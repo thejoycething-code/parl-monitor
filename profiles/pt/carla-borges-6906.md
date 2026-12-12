@@ -23,10 +23,12 @@ Group spells, as the source dates them: PSD (25 October 2019 to 28 March 2022).
 - surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-03-25; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (52)
+## Votes on our ground (95)
 
-DERIVED positions (52, from the group's vote, X5; not recorded per member): “A Favor” 25, “Contra” 17, “Abstenção” 10.
-By area (every vote): abortion: “Contra” 2; sex-based rights: “Abstenção” 6, “A Favor” 5, “Contra” 3; parental rights and education: “A Favor” 16, “Contra” 7, “Abstenção” 3; free speech and civil liberties: “A Favor” 4, “Contra” 1; religious freedom: “Contra” 1; marriage and family: “Abstenção” 1, “Contra” 1; surrogacy and embryology: “Contra” 2; prostitution and trafficking: “A Favor” 1, “Contra” 1.
+Recorded positions (5): “Contra” 5.
+DERIVED positions (90, from the group's vote, X5; not recorded per member): “A Favor” 54, “Contra” 25, “Abstenção” 11.
+By area (every vote): abortion: “Contra” 2; assisted dying: “A Favor” 12, “Contra” 5; sex-based rights: “Abstenção” 7, “A Favor” 5, “Contra” 3; parental rights and education: “A Favor” 18, “Contra” 8, “Abstenção” 3; free speech and civil liberties: “A Favor” 6, “Contra” 1; religious freedom: “Contra” 1; marriage and family: “A Favor” 13, “Contra” 3, “Abstenção” 1; surrogacy and embryology: “Contra” 8, “A Favor” 1; prostitution and trafficking: “A Favor” 4, “Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 The latest 20:
 
@@ -53,7 +55,7 @@ The latest 20:
 | 6 May 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Por uma Educação para a Sexualidade e para os Afetos cujos conteúdos reforcem a promoção da Igualdade de Géner…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110484) · bill's areas | sex-based rights, parental rights and education |
 | 6 May 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que proceda à revisão dos conteúdos da educação sexual nas escolas garantindo a promoção da i…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110438) · bill's areas | sex-based rights, parental rights and education |
 
-32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

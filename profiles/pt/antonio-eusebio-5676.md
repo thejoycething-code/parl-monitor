@@ -21,10 +21,10 @@ Group spells, as the source dates them: PS (23 October 2015 to 24 October 2019).
 - prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (36)
+## Votes on our ground (99)
 
-DERIVED positions (36, from the group's vote, X5; not recorded per member): “A Favor” 31, “Abstenção” 3, “Contra” 2.
-By area (every vote): abortion: “A Favor” 6, “Abstenção” 1; assisted dying: “Abstenção” 1, “Contra” 1; sex-based rights: “A Favor” 2; parental rights and education: “A Favor” 8, “Contra” 1; religious freedom: “A Favor” 1, “Abstenção” 1; marriage and family: “A Favor” 8; surrogacy and embryology: “A Favor” 6; prostitution and trafficking: “A Favor” 4.
+DERIVED positions (99, from the group's vote, X5; not recorded per member): “A Favor” 74, “Contra” 19, “Abstenção” 6.
+By area (every vote): abortion: “A Favor” 15, “Abstenção” 1; assisted dying: “A Favor” 6, “Abstenção” 2, “Contra” 2; sex-based rights: “A Favor” 3; parental rights and education: “A Favor” 12, “Contra” 3; religious freedom: “A Favor” 3, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 15, “Contra” 11, “Abstenção” 2; surrogacy and embryology: “A Favor” 22, “Contra” 2; prostitution and trafficking: “A Favor” 4.
 
 The latest 20:
 
@@ -43,15 +43,15 @@ The latest 20:
 | 13 Oct 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo o alargamento do quadro de competências, modalidades e financiamento dos Gabinetes de Informa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40644) · bill's areas | parental rights and education |
 | 20 Sep 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PAN, solicitando a baixa à Comissão de Assuntos Constit…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40691) · bill's areas | sex-based rights |
 | 20 Sep 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PS, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
+| 20 Sep 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo BE, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40397) · bill's areas | sex-based rights |
 | 6 Jul 2017 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Direitos das pessoas doentes em fim de vida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41529) · bill's areas | assisted dying |
 | 30 Jun 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Reforça as medidas de acompanhamento da grávida e puérpera no Serviço Nacional de Saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41501) · bill's areas | abortion |
 | 30 Jun 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à segunda alteração à Lei nº 15/2014, de 21 de março, de modo a reforçar os direitos da mulher grávida…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41499) · bill's areas | abortion |
 | 9 Jun 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Educação e Ciência relativo aos Projetos de Lei n.ºs 326/XIII/2.ª (BE), 423/…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40724) · bill's areas | abortion |
 | 19 May 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo à Proposta de Lei n.º 42/XIII/2.ª (GOV); on: Altera a utiliza…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40813) · bill's areas | surrogacy and embryology |
 | 11 May 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que intervenha de forma a potenciar as características do Santuário de Nossa Senhora da Lapa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41068) · bill's areas | religious freedom |
-| 21 Apr 2017 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo uma atuação firme, ativa e global na defesa da liberdade religiosa](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41205) · bill's areas | religious freedom |
 
-16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

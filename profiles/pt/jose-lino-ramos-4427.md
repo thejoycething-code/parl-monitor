@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 20 June 2011 to 7 June 2015 (Assembleia da República; legislature XII; CDS-PP)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: CDS-PP (20 June 2011 to 22 October 2015); CDS-PP (3 June 2025 to 13 November 2026).
+Group spells, as the source dates them: CDS-PP (20 June 2011 to 22 October 2015); CDS-PP (3 June 2025 to 11 December 2026).
 
 ## 5CA placement
 

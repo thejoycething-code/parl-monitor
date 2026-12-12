@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 26 March 2024 to 1 April 2024 (Assembleia da República; legislature XVI; PSD); 5 April 2002 to 5 April 2018 (Assembleia da República; legislature IX, X, XI, XII, XIII; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (25 October 1999 to 24 October 2019); PSD (26 March 2024 to 13 November 2026).
+Group spells, as the source dates them: PSD (25 October 1999 to 24 October 2019); PSD (26 March 2024 to 11 December 2026).
 
 ## 5CA placement
 
@@ -24,10 +24,10 @@ Group spells, as the source dates them: PSD (25 October 1999 to 24 October 2019)
 - surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (250)
+## Votes on our ground (313)
 
-DERIVED positions (250, from the group's vote, X5; not recorded per member): “A Favor” 136, “Contra” 89, “Abstenção” 25.
-By area (every vote): abortion: “A Favor” 22, “Contra” 19, “Abstenção” 6; assisted dying: “A Favor” 17, “Contra” 3, “Abstenção” 2; sex-based rights: “A Favor” 8, “Contra” 4, “Abstenção” 2; parental rights and education: “Contra” 25, “A Favor” 24, “Abstenção” 9; free speech and civil liberties: “Contra” 2; religious freedom: “A Favor” 7; marriage and family: “A Favor” 25, “Contra” 21, “Abstenção” 2; surrogacy and embryology: “A Favor” 13, “Contra” 9, “Abstenção” 2; prostitution and trafficking: “A Favor” 23, “Contra” 5, “Abstenção” 2; organ donation: “A Favor” 1, “Contra” 1.
+DERIVED positions (313, from the group's vote, X5; not recorded per member): “A Favor” 164, “Contra” 114, “Abstenção” 35.
+By area (every vote): abortion: “Contra” 28, “A Favor” 22, “Abstenção” 6; assisted dying: “A Favor” 24, “Contra” 4, “Abstenção” 2; sex-based rights: “A Favor” 9, “Contra” 4, “Abstenção” 2; parental rights and education: “A Favor” 27, “Contra” 27, “Abstenção” 10; free speech and civil liberties: “Contra” 2; religious freedom: “A Favor” 8, “Abstenção” 2; marriage and family: “A Favor” 35, “Contra” 23, “Abstenção” 10; surrogacy and embryology: “A Favor” 20, “Contra” 20, “Abstenção” 2; prostitution and trafficking: “A Favor” 23, “Contra” 5, “Abstenção” 2; organ donation: “A Favor” 1, “Contra” 1.
 
 The latest 20:
 
@@ -48,18 +48,20 @@ The latest 20:
 | 13 Oct 2017 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo o alargamento do quadro de competências, modalidades e financiamento dos Gabinetes de Informa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40644) · bill's areas | parental rights and education |
 | 20 Sep 2017 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PAN, solicitando a baixa à Comissão de Assuntos Constit…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40691) · bill's areas | sex-based rights |
 | 20 Sep 2017 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PS, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
+| 20 Sep 2017 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo BE, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40397) · bill's areas | sex-based rights |
 | 6 Jul 2017 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Direitos das pessoas doentes em fim de vida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41529) · bill's areas | assisted dying |
 | 30 Jun 2017 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Reforça as medidas de acompanhamento da grávida e puérpera no Serviço Nacional de Saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41501) · bill's areas | abortion |
 | 30 Jun 2017 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Procede à segunda alteração à Lei nº 15/2014, de 21 de março, de modo a reforçar os direitos da mulher grávida…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41499) · bill's areas | abortion |
 | 9 Jun 2017 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Educação e Ciência relativo aos Projetos de Lei n.ºs 326/XIII/2.ª (BE), 423/…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40724) · bill's areas | abortion |
-| 19 May 2017 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo à Proposta de Lei n.º 42/XIII/2.ª (GOV); on: Altera a utiliza…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40813) · bill's areas | surrogacy and embryology |
 
-230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+293 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (16)
+## Bills and items on our ground they authored or introduced (18)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 18 May 2016 | [Propõe que o Conselho Nacional de Educação desenvolva um estudo a fim de aferir a estrutura de custos do ensino público e do ensino particu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40385) | XIII/D/9 | author | parental rights and education |
+| 13 Nov 2015 | [Revisão prevista da suspensão dos feriados religiosos e correspondentes feriados civis](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39808) | XIII/R/8 | author | religious freedom |
 | 26 Jun 2015 | [Procede à sétima alteração ao Decreto-Lei n.º 113/2011, de 29 de Novembro, através da aplicação do pagamento de taxas moderadoras na interr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39685) | XII/J/1021 | author | abortion |
 | 10 Apr 2015 | [Recomenda um conjunto transversal de medidas destinadas a aprofundar a proteção das crianças, das famílias e promover a natalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39343) | XII/R/1427 | author | marriage and family |
 | 10 Apr 2015 | [Altera o Código do Imposto Sobre Veículos, introduzindo uma isenção de 50% em sede de Imposto Sobre Veículos para as famílias numerosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39347) | XII/J/871 | author | marriage and family |

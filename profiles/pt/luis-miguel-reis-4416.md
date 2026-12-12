@@ -21,12 +21,12 @@ Group spells, as the source dates them: PS (20 June 2011 to 28 March 2022).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (16)
+## Votes on our ground (21)
 
-DERIVED positions (16, from the group's vote, X5; not recorded per member): “Abstenção” 9, “A Favor” 5, “Contra” 2.
-By area (every vote): sex-based rights: “A Favor” 2, “Abstenção” 1, “Contra” 1; religious freedom: “A Favor” 1; marriage and family: “Contra” 1; surrogacy and embryology: “Abstenção” 8, “A Favor” 2.
+DERIVED positions (21, from the group's vote, X5; not recorded per member): “A Favor” 10, “Abstenção” 9, “Contra” 2.
+By area (every vote): assisted dying: “A Favor” 2; sex-based rights: “A Favor” 2, “Abstenção” 1, “Contra” 1; religious freedom: “A Favor” 1; marriage and family: “Contra” 1; surrogacy and embryology: “Abstenção” 8, “A Favor” 5.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -38,14 +38,20 @@ Every vote:
 | 26 Nov 2021 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aprova medidas de reforço da proteção na parentalidade, procedendo para o efeito à décima sexta alteração ao C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110810) · bill's areas | marriage and family |
 | 26 Nov 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Ponto 2; on: Assegurar locais de trabalho inclusivos e oportunidades de emprego para pessoas transexuais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121204) · bill's areas | sex-based rights |
 | 26 Nov 2021 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Ponto 1; on: Assegurar locais de trabalho inclusivos e oportunidades de emprego para pessoas transexuais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121204) · bill's areas | sex-based rights |
+| 26 Nov 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo aos Projetos de Lei n.ºs 71/XIV/1.ª (BE) e 247/XIV/1.ª (PAN);…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44549) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Reforço da resposta dos Centros Públicos de Procriação Medicamente Assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110492) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Plano de Recuperação da Atividade de PMA em contexto de COVID-19.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110505) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo a adopção de medidas para salvaguardar o futuro da Procriação Medicamente Assistida no SNS](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110497) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo medidas para a não exclusão de mulheres dos procedimentos de procriação medicamente assis…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110385) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação global; on: Aprova o Acordo entre a República Portuguesa e o Centro Internacional para o Diálogo Inter-religioso e Intercultural Re…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121255) · bill's areas | religious freedom |
 | 5 Nov 2021 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que exerça a sua ação diplomática junto da União Europeia, promovendo a proteção das pessoas…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=120928) · bill's areas | sex-based rights |
+| 5 Nov 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Proposta de alteração do PS, BE, PAN, PEV, IL e NiCR - aditamento de um novo artigo 1.º-A; - emenda do n.º 1 do a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43947) · bill's areas | assisted dying |
+| 5 Nov 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação novo decreto; on: Define e regula as condições em que a antecipação da morte, por decisão da própria pessoa com lesão definitiva ou…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43947) · bill's areas | assisted dying |
 | 22 Oct 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Determina as circunstâncias em que é permitida a insemina…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · bill's areas | surrogacy and embryology |
 | 22 Oct 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · their vote meant: voting Yes approved a joint amendment by PS, BE, PCP, PEV and PAN to the posthumous insemination bill, which also changes the assisted reproduction law (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 22 Oct 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44538) · their vote meant: to adopt the amendment or part put to the vote (“Votação na especialidade: Votação da proposta de alteração do PS, BE…”) on the text “Altera o Regime da Procriação Medicamente Assistida, permitindo a inseminação post mortem…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

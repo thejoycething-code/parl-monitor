@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 23 October 2025 to 31 December 2025 (Assembleia da República; legislature XVII; BE); 1 September 2013 to 21 September 2025 (Assembleia da República; legislature XII, XIII, XIV, XV, XVI, XVII; BE)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: BE (20 June 2011 to 13 November 2026).
+Group spells, as the source dates them: BE (20 June 2011 to 11 December 2026).
 
 ## 5CA placement
 
@@ -29,12 +29,12 @@ Group spells, as the source dates them: BE (20 June 2011 to 13 November 2026).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (522)
+## Votes on our ground (647)
 
-Recorded positions (4): “A Favor” 4.
-DERIVED positions (518, from the group's vote, X5; not recorded per member): “A Favor” 391, “Contra” 80, “Abstenção” 47.
-By area (every vote): abortion: “A Favor” 39, “Contra” 8, “Abstenção” 6; assisted dying: “A Favor” 44, “Contra” 16, “Abstenção” 5; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 84, “Contra” 6, “Abstenção” 2; parental rights and education: “A Favor” 55, “Contra” 17, “Abstenção” 14; free speech and civil liberties: “A Favor” 15, “Contra” 6, “Abstenção” 4; religious freedom: “A Favor” 6, “Abstenção” 3, “Contra” 1; marriage and family: “A Favor” 81, “Contra” 15, “Abstenção” 8; surrogacy and embryology: “A Favor” 65, “Abstenção” 3, “Contra” 2; prostitution and trafficking: “A Favor” 34, “Contra” 12, “Abstenção” 3; organ donation: “A Favor” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (8): “A Favor” 8.
+DERIVED positions (639, from the group's vote, X5; not recorded per member): “A Favor” 490, “Contra” 100, “Abstenção” 49.
+By area (every vote): abortion: “A Favor” 48, “Contra” 8, “Abstenção” 6; assisted dying: “A Favor” 70, “Contra” 17, “Abstenção” 5; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 94, “Contra” 8, “Abstenção” 2; parental rights and education: “A Favor” 63, “Contra” 18, “Abstenção” 14; free speech and civil liberties: “A Favor” 17, “Contra” 6, “Abstenção” 4; religious freedom: “A Favor” 8, “Abstenção” 3, “Contra” 2; marriage and family: “A Favor” 106, “Contra” 27, “Abstenção” 10; surrogacy and embryology: “A Favor” 90, “Contra” 5, “Abstenção” 3; prostitution and trafficking: “A Favor” 37, “Contra” 12, “Abstenção” 3; organ donation: “A Favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,9 +62,9 @@ The latest 20:
 | 31 Jan 2025 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284058) · bill's areas | surrogacy and embryology |
 | 31 Jan 2025 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284048) · bill's areas | surrogacy and embryology |
 
-502 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+627 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (58)
+## Bills and items on our ground they authored or introduced (75)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -89,7 +89,7 @@ The latest 20:
 | 3 Mar 2023 | [Altera o Código Penal, aprovado pelo Decreto-Lei nº 400/82, de 23 de setembro, alargando o prazo prescricional dos crimes contra a liberdad…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152577) | XV/J/611 | author | prostitution and trafficking |
 | 22 Feb 2023 | [Auditoria ao acesso à interrupção voluntária da gravidez no Serviço Nacional de Saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152533) | XV/R/500 | author | abortion |
 
-38 earlier item(s) are in the store.
+55 earlier item(s) are in the store.
 
 ## Attendance
 

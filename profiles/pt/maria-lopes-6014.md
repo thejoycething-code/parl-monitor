@@ -19,10 +19,10 @@ Group spells, as the source dates them: PS (23 October 2015 to 28 March 2022).
 
 Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (75)
+## Votes on our ground (78)
 
-DERIVED positions (75, from the group's vote, X5; not recorded per member): “A Favor” 67, “Contra” 5, “Abstenção” 3.
-By area (every vote): abortion: “A Favor” 8; assisted dying: “Abstenção” 2, “A Favor” 1; sex-based rights: “A Favor” 12, “Abstenção” 1; parental rights and education: “A Favor” 4, “Contra” 1; free speech and civil liberties: “A Favor” 1; religious freedom: “A Favor” 1; marriage and family: “A Favor” 30, “Contra” 3; surrogacy and embryology: “A Favor” 20, “Contra” 1; organ donation: “A Favor” 2.
+DERIVED positions (78, from the group's vote, X5; not recorded per member): “A Favor” 70, “Contra” 5, “Abstenção” 3.
+By area (every vote): abortion: “A Favor” 8; assisted dying: “Abstenção” 2, “A Favor” 1; sex-based rights: “A Favor” 12, “Abstenção” 1; parental rights and education: “A Favor” 4, “Contra” 1; free speech and civil liberties: “A Favor” 1; religious freedom: “A Favor” 1; marriage and family: “A Favor” 33, “Contra” 3; surrogacy and embryology: “A Favor” 20, “Contra” 1; organ donation: “A Favor” 2.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 5 Jul 2019 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que aumente o número de turmas em contratos de associação na freguesia de Fátima](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43104) · bill's areas | parental rights and education |
 | 21 Jun 2019 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

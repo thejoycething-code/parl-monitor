@@ -23,10 +23,12 @@ Group spells, as the source dates them: PS (25 October 2019 to 28 March 2022).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-03-25; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (54)
+## Votes on our ground (98)
 
-DERIVED positions (54, from the group's vote, X5; not recorded per member): “A Favor” 33, “Contra” 17, “Abstenção” 4.
-By area (every vote): abortion: “A Favor” 2; sex-based rights: “A Favor” 9, “Contra” 3, “Abstenção” 2; parental rights and education: “A Favor” 17, “Contra” 9; free speech and civil liberties: “A Favor” 2, “Contra” 2, “Abstenção” 1; religious freedom: “Contra” 1; marriage and family: “Contra” 2; surrogacy and embryology: “A Favor” 2; prostitution and trafficking: “Contra” 2, “A Favor” 1, “Abstenção” 1.
+Recorded positions (5): “Contra” 5.
+DERIVED positions (93, from the group's vote, X5; not recorded per member): “A Favor” 51, “Contra” 24, “Abstenção” 18.
+By area (every vote): abortion: “A Favor” 2; assisted dying: “Abstenção” 12, “Contra” 5; sex-based rights: “A Favor” 10, “Contra” 3, “Abstenção” 2; parental rights and education: “A Favor” 19, “Contra” 10; free speech and civil liberties: “A Favor” 4, “Contra” 2, “Abstenção” 1; religious freedom: “Contra” 1; marriage and family: “A Favor” 9, “Contra” 7, “Abstenção” 2; surrogacy and embryology: “A Favor” 8, “Contra” 1; prostitution and trafficking: “A Favor” 3, “Contra” 3, “Abstenção” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 1, against it 4.
 
 The latest 20:
 
@@ -34,6 +36,7 @@ The latest 20:
 |---|---|---|---|---|
 | 15 Oct 2021 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Alarga os prazos de prescrição de crimes contra a liberdade e autodeterminação sexual de menores e do crime de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121156) · bill's areas | prostitution and trafficking |
 | 15 Oct 2021 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Agravamento das molduras penais privativas de liberdade para as condutas que configurem os crimes de abuso sex…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121149) · bill's areas | prostitution and trafficking |
+| 15 Oct 2021 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Para uma política integrada de natalidade e de valorização da família](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44120) · bill's areas | marriage and family |
 | 8 Oct 2021 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Pelo aumento da licença parental atribuída às mães e pais do país, contribuindo, desta forma, para um fortalec…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45289) · bill's areas | marriage and family |
 | 8 Oct 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Ponto 5; on: Recomenda ao Governo a implementação de políticas públicas para um combate eficaz aos crimes de ódio em P…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121081) · bill's areas | free speech and civil liberties |
 | 8 Oct 2021 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Ponto 4; on: Recomenda ao Governo a implementação de políticas públicas para um combate eficaz aos crimes de ódio em P…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121081) · bill's areas | free speech and civil liberties |
@@ -51,9 +54,8 @@ The latest 20:
 | 28 May 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Criação de estruturas de apoio multissectorial de âmbito local para as pessoas LGBTI](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110821) · bill's areas | sex-based rights |
 | 28 May 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Criação de Centros de Abrigo Social para a Comunidade LGBTQI+](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110747) · bill's areas | sex-based rights |
 | 6 May 2021 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Pela efetiva implementação da Educação Sexual transversal e interdisciplinar em meio escolar](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110733) · bill's areas | parental rights and education |
-| 6 May 2021 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que promova a educação para a sexualidade nas escolas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110723) · bill's areas | parental rights and education |
 
-34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+78 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

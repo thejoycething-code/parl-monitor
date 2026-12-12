@@ -26,12 +26,12 @@ Group spells, as the source dates them: PS (23 October 2015 to 25 March 2024).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (334)
+## Votes on our ground (459)
 
-Recorded positions (3): “A Favor” 3.
-DERIVED positions (331, from the group's vote, X5; not recorded per member): “A Favor” 221, “Contra” 83, “Abstenção” 27.
-By area (every vote): abortion: “A Favor” 18, “Contra” 2, “Abstenção” 1; assisted dying: “A Favor” 27, “Contra” 13, “Abstenção” 6; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 66, “Contra” 10, “Abstenção” 6; parental rights and education: “A Favor” 31, “Contra” 21; free speech and civil liberties: “A Favor” 11, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 3, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 41, “Contra” 16; surrogacy and embryology: “A Favor” 38, “Abstenção” 8, “Contra” 2; prostitution and trafficking: “Contra” 17, “A Favor” 7, “Abstenção” 1; organ donation: “A Favor” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (7): “A Favor” 7.
+DERIVED positions (452, from the group's vote, X5; not recorded per member): “A Favor” 299, “Contra” 109, “Abstenção” 44.
+By area (every vote): abortion: “A Favor” 27, “Contra” 2, “Abstenção” 1; assisted dying: “A Favor” 40, “Abstenção” 19, “Contra” 14; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 76, “Contra” 12, “Abstenção” 6; parental rights and education: “A Favor” 37, “Contra” 24; free speech and civil liberties: “A Favor” 13, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “A Favor” 60, “Contra” 32, “Abstenção” 4; surrogacy and embryology: “A Favor” 63, “Abstenção” 8, “Contra” 5; prostitution and trafficking: “Contra” 18, “A Favor” 9, “Abstenção” 1; organ donation: “A Favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,18 +59,21 @@ The latest 20:
 | 20 Oct 2023 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que proceda à aprovação de uma Estratégia Nacional de Prevenção do Suicídio Ferroviário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152233) · bill's areas | assisted dying |
 | 13 Oct 2023 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=233229) · bill's areas | assisted dying |
 
-314 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+439 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (6)
+## Bills and items on our ground they authored or introduced (9)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 8 May 2023 | [Altera o regime de atribuição do nome próprio promovendo a autodeterminação da identidade e expressão de género](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=172892) | XV/J/762 | author | sex-based rights |
 | 28 Sep 2022 | [Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=151969) | XV/J/332 | author | sex-based rights, parental rights and education, **watched** |
 | 17 May 2022 | [Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) | XV/J/74 | author | assisted dying, **watched** |
+| 2 Mar 2020 | [Sétima Alteração à Lei n.º 32/2006, de 26 de Julho, alargando as situações de realização de inseminação post mortem](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44495) | XIV/J/223 | author | surrogacy and embryology |
+| 21 Nov 2019 | [Procede à 50.ª alteração ao Código Penal, regulando as condições especiais para a prática de eutanásia não punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44151) | XIV/J/104 | author | assisted dying |
 | 11 May 2018 | [Regime de proteção na pré conceção, na procriação medicamente assistida, na gravidez, no parto, no nascimento e no puerpério](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42609) | XIII/J/872 | author | surrogacy and embryology |
 | 13 Apr 2018 | [Procede à 47.ª alteração ao Código Penal e regula as condições especiais para a prática de eutanásia não punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42453) | XIII/J/832 | author | assisted dying |
 | 22 Sep 2016 | [Recomenda ao Governo o alargamento do quadro de competências, modalidades e financiamento dos Gabinetes de Informação e Apoio de educação p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40644) | XIII/R/471 | author | parental rights and education |
+| 29 Jan 2016 | [Defende a regulamentação do direito de acompanhamento da mulher grávida durante todas as fases do trabalho de parto](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40032) | XIII/R/125 | author | abortion |
 
 ## Notes
 

@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 4 January 2024 to 25 March 2024 (Assembleia da República; legislature XV; PS); 29 March 2022 to 26 November 2023 (Assembleia da República; legislature XV; PS); 26 October 2013 to 22 October 2015 (Assembleia da República; legislature XII; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (20 June 2011 to 22 October 2015); PS (29 March 2022 to 13 November 2026).
+Group spells, as the source dates them: PS (20 June 2011 to 22 October 2015); PS (29 March 2022 to 11 December 2026).
 
 ## 5CA placement
 

@@ -28,12 +28,12 @@ Group spells, as the source dates them: BE (10 March 2005 to 2 June 2025).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (460)
+## Votes on our ground (585)
 
-Recorded positions (3): “A Favor” 3.
-DERIVED positions (457, from the group's vote, X5; not recorded per member): “A Favor” 337, “Contra” 74, “Abstenção” 46.
-By area (every vote): abortion: “A Favor” 36, “Contra” 8, “Abstenção” 6; assisted dying: “A Favor” 34, “Contra” 16, “Abstenção” 4; conversion practices: “A Favor” 2; sex-based rights: “A Favor” 75, “Contra” 4, “Abstenção” 2; parental rights and education: “A Favor” 43, “Abstenção” 17, “Contra” 17; free speech and civil liberties: “A Favor” 9, “Contra” 5, “Abstenção” 1; religious freedom: “A Favor” 5, “Abstenção” 3, “Contra” 1; marriage and family: “A Favor” 78, “Contra” 14, “Abstenção” 8; surrogacy and embryology: “A Favor” 61, “Abstenção” 3, “Contra” 2; prostitution and trafficking: “A Favor” 21, “Contra” 9, “Abstenção” 2; organ donation: “A Favor” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (7): “A Favor” 7.
+DERIVED positions (578, from the group's vote, X5; not recorded per member): “A Favor” 436, “Contra” 94, “Abstenção” 48.
+By area (every vote): abortion: “A Favor” 45, “Contra” 8, “Abstenção” 6; assisted dying: “A Favor” 60, “Contra” 17, “Abstenção” 4; conversion practices: “A Favor” 2; sex-based rights: “A Favor” 85, “Contra” 6, “Abstenção” 2; parental rights and education: “A Favor” 51, “Contra” 18, “Abstenção” 17; free speech and civil liberties: “A Favor” 11, “Contra” 5, “Abstenção” 1; religious freedom: “A Favor” 7, “Abstenção” 3, “Contra” 2; marriage and family: “A Favor” 103, “Contra” 26, “Abstenção” 10; surrogacy and embryology: “A Favor” 86, “Contra” 5, “Abstenção” 3; prostitution and trafficking: “A Favor” 24, “Contra” 9, “Abstenção” 2; organ donation: “A Favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,9 +61,9 @@ The latest 20:
 | 10 Jan 2025 | Contra (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Altera a Lei 16/2007, de 17 de abril, densificando o acesso à informação relevante das grávidas para a formaçã…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314472) · **watched** · bill's areas · their vote meant: against approving it in principle (by rule, from the vote's wording and the bill) | abortion, religious freedom |
 | 10 Jan 2025 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Reforça o apoio dado às mulheres que recorrem à consulta prévia de IVG e densifica direito de objeção de consc…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314469) · **watched** · bill's areas · their vote meant: to approve XVI/J/405 (Abortion consultation and conscientious objection; rejected 10 January 2025) on the general principle (first stage) (by rule, from the vote's wording and the bill) | abortion, religious freedom |
 
-440 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+565 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (49)
+## Bills and items on our ground they authored or introduced (66)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ The latest 20:
 | 17 Sep 2021 | [Alarga e garante a atribuição da licença parental inicial igualitária em termos de género, às famílias monoparentais e por via da adoção, a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121124) | XIV/J/948 | author | marriage and family |
 | 17 Sep 2021 | [Proíbe a discriminação em razão da orientação sexual, da identidade de género, da expressão de género e das características sexuais na doaç…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121121) | XIV/J/945 | author | sex-based rights |
 
-29 earlier item(s) are in the store.
+46 earlier item(s) are in the store.
 
 ## Notes
 

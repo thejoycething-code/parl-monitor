@@ -26,11 +26,11 @@ Group spells, as the source dates them: PS (13 August 1987 to 3 November 1991); 
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (158)
+## Votes on our ground (234)
 
 Recorded positions (4): “A Favor” 4.
-DERIVED positions (154, from the group's vote, X5; not recorded per member): “A Favor” 127, “Contra” 20, “Abstenção” 7.
-By area (every vote): abortion: “A Favor” 14, “Abstenção” 1; assisted dying: “A Favor” 7, “Abstenção” 4, “Contra” 1; sex-based rights: “A Favor” 31, “Contra” 4, “Abstenção” 1; parental rights and education: “A Favor” 12, “Contra” 3; free speech and civil liberties: “A Favor” 1; religious freedom: “A Favor” 2, “Abstenção” 1; marriage and family: “A Favor” 39, “Contra” 10; surrogacy and embryology: “A Favor” 34, “Contra” 2; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
+DERIVED positions (230, from the group's vote, X5; not recorded per member): “A Favor” 181, “Contra” 39, “Abstenção” 10.
+By area (every vote): abortion: “A Favor” 23, “Abstenção” 1; assisted dying: “A Favor” 13, “Abstenção” 5, “Contra” 2; sex-based rights: “A Favor” 40, “Contra” 6, “Abstenção” 1; parental rights and education: “A Favor” 16, “Contra” 5; free speech and civil liberties: “A Favor” 1; religious freedom: “A Favor” 4, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 49, “Contra” 21, “Abstenção” 2; surrogacy and embryology: “A Favor” 50, “Contra” 4; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -59,15 +59,17 @@ The latest 20:
 | 5 Jul 2019 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que aumente o número de turmas em contratos de associação na freguesia de Fátima](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43104) · bill's areas | parental rights and education |
 | 21 Jun 2019 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 
-138 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+214 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 5 Apr 2019 | [Altera o Código Civil, estabelecendo o princípio da residência alternada do filho em caso de divórcio, separação judicial de pessoas e bens…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43655) | XIII/J/1190 | author | marriage and family |
 | 27 Feb 2019 | [Recomenda a adoção de medidas para a aplicação em Portugal do Plano Europeu de Ação contra a Desinformação](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43498) | XIII/R/2018 | author | free speech and civil liberties |
 | 13 Apr 2018 | [Procede à 47.ª alteração ao Código Penal e regula as condições especiais para a prática de eutanásia não punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42453) | XIII/J/832 | author | assisted dying |
+| 23 Oct 2015 | [Segunda Alteração à Lei n.º 32/2006, de 26 de Julho, alargando o âmbito dos beneficiários das técnicas de Procriação Medicamente Assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39762) | XIII/J/6 | author | surrogacy and embryology |
+| 23 Oct 2015 | [Restabelece o respeito pela dignidade das mulheres portuguesas e a salvaguarda da sua saúde sexual e reprodutiva, revogando as Lei n.º 134/…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39760) | XIII/J/4 | author | abortion |
 
 ## Notes
 

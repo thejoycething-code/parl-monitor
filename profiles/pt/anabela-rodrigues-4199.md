@@ -28,10 +28,12 @@ Group spells, as the source dates them: PS (15 October 2009 to 19 June 2011); PS
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (188)
+## Votes on our ground (237)
 
-DERIVED positions (188, from the group's vote, X5; not recorded per member): “A Favor” 94, “Contra” 74, “Abstenção” 20.
-By area (every vote): abortion: “A Favor” 4, “Contra” 2; assisted dying: “A Favor” 21, “Contra” 16, “Abstenção” 2; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 35, “Contra” 6, “Abstenção” 5; parental rights and education: “A Favor” 19, “Contra” 19; free speech and civil liberties: “A Favor” 10, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 11, “A Favor” 2; surrogacy and embryology: “Abstenção” 8, “A Favor” 4, “Contra” 1; prostitution and trafficking: “Contra” 17, “A Favor” 3, “Abstenção” 1.
+Recorded positions (4): “A Favor” 4.
+DERIVED positions (233, from the group's vote, X5; not recorded per member): “A Favor” 118, “Contra” 81, “Abstenção” 34.
+By area (every vote): abortion: “A Favor” 4, “Contra” 2; assisted dying: “A Favor” 28, “Contra” 16, “Abstenção” 14; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 36, “Contra” 6, “Abstenção” 5; parental rights and education: “A Favor” 21, “Contra” 20; free speech and civil liberties: “A Favor” 12, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 16, “A Favor” 11, “Abstenção” 2; surrogacy and embryology: “A Favor” 13, “Abstenção” 8, “Contra” 2; prostitution and trafficking: “Contra” 18, “A Favor” 5, “Abstenção” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 The latest 20:
 
@@ -58,7 +60,7 @@ The latest 20:
 | 20 Oct 2023 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que proceda à aprovação de uma Estratégia Nacional de Prevenção do Suicídio Ferroviário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152233) · bill's areas | assisted dying |
 | 13 Oct 2023 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=233229) · bill's areas | assisted dying |
 
-168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 

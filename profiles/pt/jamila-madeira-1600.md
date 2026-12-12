@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 18 September 2020 to 2 June 2025 (Assembleia da República; legislature XIV, XV, XVI; PS); 7 April 2018 to 24 October 2019 (Assembleia da República; legislature XIII; PS); 23 May 2016 to 7 November 2017 (Assembleia da República; legislature XIII; PS); 27 November 2009 to 25 April 2011 (Assembleia da República; legislature XI; PS); 25 October 1999 to 19 July 2004 (Assembleia da República; legislature VIII, IX; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (25 October 1999 to 9 March 2005); PS (15 October 2009 to 13 November 2026).
+Group spells, as the source dates them: PS (25 October 1999 to 9 March 2005); PS (15 October 2009 to 11 December 2026).
 
 ## 5CA placement
 
@@ -27,11 +27,11 @@ Group spells, as the source dates them: PS (25 October 1999 to 9 March 2005); PS
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (442)
+## Votes on our ground (508)
 
 Recorded positions (4): “A Favor” 4.
-DERIVED positions (438, from the group's vote, X5; not recorded per member): “A Favor” 269, “Contra” 124, “Abstenção” 45.
-By area (every vote): abortion: “A Favor” 31, “Contra” 5, “Abstenção” 4; assisted dying: “A Favor” 36, “Contra” 20, “Abstenção” 12; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 71, “Contra” 11, “Abstenção” 6; parental rights and education: “Contra” 37, “A Favor” 36, “Abstenção” 1; free speech and civil liberties: “A Favor” 11, “Contra” 8, “Abstenção” 4; religious freedom: “A Favor” 5, “Abstenção” 2, “Contra” 2; marriage and family: “A Favor” 53, “Contra” 26, “Abstenção” 6; surrogacy and embryology: “A Favor” 44, “Abstenção” 9, “Contra” 5; prostitution and trafficking: “Contra” 17, “A Favor” 9, “Abstenção” 1; organ donation: “A Favor” 2.
+DERIVED positions (504, from the group's vote, X5; not recorded per member): “A Favor” 304, “Contra” 142, “Abstenção” 58.
+By area (every vote): abortion: “A Favor” 31, “Contra” 5, “Abstenção” 4; assisted dying: “A Favor” 43, “Abstenção” 25, “Contra” 21; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 80, “Contra” 13, “Abstenção” 6; parental rights and education: “Contra” 39, “A Favor” 37, “Abstenção” 1; free speech and civil liberties: “A Favor” 11, “Contra” 8, “Abstenção” 4; religious freedom: “A Favor” 5, “Abstenção” 2, “Contra” 2; marriage and family: “A Favor” 61, “Contra” 38, “Abstenção” 6; surrogacy and embryology: “A Favor” 55, “Abstenção” 9, “Contra” 7; prostitution and trafficking: “Contra” 17, “A Favor” 9, “Abstenção” 1; organ donation: “A Favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,7 +60,7 @@ The latest 20:
 | 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=273918) · bill's areas | surrogacy and embryology |
 | 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Proíbe o casamento de menores para uma maior proteção dos direitos das crianças e dos jovens (Alteração ao Cód…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314597) · bill's areas | marriage and family |
 
-422 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+488 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (10)
 

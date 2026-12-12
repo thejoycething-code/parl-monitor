@@ -29,12 +29,12 @@ Group spells, as the source dates them: BE (15 October 2009 to 25 March 2024).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-02-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (537)
+## Votes on our ground (662)
 
-Recorded positions (4): “A Favor” 4.
-DERIVED positions (533, from the group's vote, X5; not recorded per member): “A Favor” 393, “Contra” 89, “Abstenção” 51.
-By area (every vote): abortion: “A Favor” 40, “Contra” 15, “Abstenção” 6; assisted dying: “A Favor” 47, “Contra” 15, “Abstenção” 4; conversion practices: “A Favor” 2; sex-based rights: “A Favor” 72, “Contra” 5, “Abstenção” 2; parental rights and education: “A Favor” 61, “Abstenção” 19, “Contra” 19; free speech and civil liberties: “A Favor” 14, “Contra” 5, “Abstenção” 4; religious freedom: “A Favor” 6, “Abstenção” 4; marriage and family: “A Favor” 78, “Contra” 16, “Abstenção” 8; surrogacy and embryology: “A Favor” 63, “Contra” 3, “Abstenção” 2; prostitution and trafficking: “A Favor” 34, “Contra” 13, “Abstenção” 3; organ donation: “A Favor” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (8): “A Favor” 8.
+DERIVED positions (654, from the group's vote, X5; not recorded per member): “A Favor” 492, “Contra” 109, “Abstenção” 53.
+By area (every vote): abortion: “A Favor” 49, “Contra” 15, “Abstenção” 6; assisted dying: “A Favor” 73, “Contra” 16, “Abstenção” 4; conversion practices: “A Favor” 2; sex-based rights: “A Favor” 82, “Contra” 7, “Abstenção” 2; parental rights and education: “A Favor” 69, “Contra” 20, “Abstenção” 19; free speech and civil liberties: “A Favor” 16, “Contra” 5, “Abstenção” 4; religious freedom: “A Favor” 8, “Abstenção” 4, “Contra” 1; marriage and family: “A Favor” 103, “Contra” 28, “Abstenção” 10; surrogacy and embryology: “A Favor” 88, “Contra” 6, “Abstenção” 2; prostitution and trafficking: “A Favor” 37, “Contra” 13, “Abstenção” 3; organ donation: “A Favor” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,9 +62,9 @@ The latest 20:
 | 28 Apr 2023 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que aprove os planos de ação que integram a Estratégia Nacional para a Igualdade e a Não-…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152728) · bill's areas | prostitution and trafficking |
 | 28 Apr 2023 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo a aprovação dos Planos de Ação que integram a Estratégia Nacional para a Igualdade e a Nã…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152623) · bill's areas | prostitution and trafficking |
 
-517 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+642 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (67)
+## Bills and items on our ground they authored or introduced (84)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -87,9 +87,9 @@ The latest 20:
 | 26 Feb 2021 | [Recomenda ao Governo medidas para a não exclusão de mulheres dos procedimentos de procriação medicamente assistida por atrasos devidos à pa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110385) | XIV/R/1019 | author | surrogacy and embryology |
 | 18 Dec 2020 | [Reforço da componente de apoio à família (CAF) e alargamento das atividades de enriquecimento curricular (AEC) ao 2º ciclo do ensino básico…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45549) | XIV/R/811 | author | marriage and family |
 | 18 Sep 2020 | [Garante o acompanhamento da mulher grávida na assistência à gravidez e em todas as fases do parto mesmo durante a pandemia de Covid-19](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45248) | XIV/R/636 | author | abortion |
-| 17 May 2019 | [Gratuitidade dos manuais escolares para os alunos que frequentam a escolaridade obrigatória na rede de ensino público do Ministério da Educ…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43775) | XIII/J/1218 | author | parental rights and education |
+| 25 Jun 2020 | [Recomenda o apoio às associações e coletivos LGBTI no âmbito da crise epidémica](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45049) | XIV/R/537 | author | sex-based rights |
 
-47 earlier item(s) are in the store.
+64 earlier item(s) are in the store.
 
 ## Notes
 

@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 1 November 2024 to 7 November 2024 (Assembleia da República; legislature XVI; PCP); 15 October 2024 to 28 October 2024 (Assembleia da República; legislature XVI; PCP); 6 October 2024 to 12 October 2024 (Assembleia da República; legislature XVI; PCP)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PCP (26 March 2024 to 13 November 2026).
+Group spells, as the source dates them: PCP (26 March 2024 to 11 December 2026).
 
 ## 5CA placement
 

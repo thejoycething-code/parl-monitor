@@ -25,11 +25,11 @@ Group spells, as the source dates them: PCP (23 October 2015 to 25 March 2024).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (108)
+## Votes on our ground (115)
 
 Recorded positions (4): “Contra” 4.
-DERIVED positions (104, from the group's vote, X5; not recorded per member): “A Favor” 80, “Contra” 21, “Abstenção” 3.
-By area (every vote): abortion: “A Favor” 8; assisted dying: “Contra” 4, “A Favor” 3, “Abstenção” 3; sex-based rights: “A Favor” 18, “Contra” 4; parental rights and education: “A Favor” 4, “Contra” 2; free speech and civil liberties: “Contra” 1; religious freedom: “A Favor” 1; marriage and family: “A Favor” 31, “Contra” 9; surrogacy and embryology: “A Favor” 25, “Contra” 5; organ donation: “A Favor” 2.
+DERIVED positions (111, from the group's vote, X5; not recorded per member): “A Favor” 85, “Contra” 23, “Abstenção” 3.
+By area (every vote): abortion: “A Favor” 8; assisted dying: “Contra” 4, “A Favor” 3, “Abstenção” 3; sex-based rights: “A Favor” 20, “Contra” 6; parental rights and education: “A Favor” 4, “Contra” 2; free speech and civil liberties: “Contra” 1; religious freedom: “A Favor” 1; marriage and family: “A Favor” 34, “Contra” 9; surrogacy and embryology: “A Favor” 25, “Contra” 5; organ donation: “A Favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 5 Jul 2019 | Contra (DERIVED) | PCP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que aumente o número de turmas em contratos de associação na freguesia de Fátima](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43104) · bill's areas | parental rights and education |
 | 21 Jun 2019 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 
-88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (5)
 

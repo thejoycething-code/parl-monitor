@@ -23,10 +23,12 @@ Group spells, as the source dates them: PSD (25 October 2019 to 28 March 2022).
 - surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (56)
+## Votes on our ground (102)
 
-DERIVED positions (56, from the group's vote, X5; not recorded per member): “A Favor” 25, “Contra” 20, “Abstenção” 11.
-By area (every vote): abortion: “Contra” 2; sex-based rights: “Abstenção” 6, “A Favor” 5, “Contra” 3; parental rights and education: “A Favor” 16, “Contra” 7, “Abstenção” 3; free speech and civil liberties: “A Favor” 4, “Contra” 1; religious freedom: “Contra” 1; marriage and family: “Abstenção” 1, “Contra” 1; surrogacy and embryology: “Contra” 4; prostitution and trafficking: “Contra” 2, “A Favor” 1, “Abstenção” 1.
+Recorded positions (5): “Contra” 5.
+DERIVED positions (97, from the group's vote, X5; not recorded per member): “A Favor” 55, “Contra” 30, “Abstenção” 12.
+By area (every vote): abortion: “Contra” 2; assisted dying: “A Favor” 12, “Contra” 5; sex-based rights: “Abstenção” 7, “A Favor” 5, “Contra” 3; parental rights and education: “A Favor” 18, “Contra” 8, “Abstenção” 3; free speech and civil liberties: “A Favor” 6, “Contra” 1; religious freedom: “Contra” 1; marriage and family: “A Favor” 14, “Contra” 3, “Abstenção” 1; surrogacy and embryology: “Contra” 12, “A Favor” 1; prostitution and trafficking: “A Favor” 4, “Contra” 2, “Abstenção” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 The latest 20:
 
@@ -34,8 +36,11 @@ The latest 20:
 |---|---|---|---|---|
 | 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Determina as circunstâncias em que é permitida a insemina…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · bill's areas | surrogacy and embryology |
 | 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · their vote meant: voting No opposed that joint amendment, so those parts of the bill were not changed by it (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44538) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Altera o Regime da Procriação Medicamente Assistida, perm…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44538) · bill's areas | surrogacy and embryology |
 | 15 Oct 2021 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Alarga os prazos de prescrição de crimes contra a liberdade e autodeterminação sexual de menores e do crime de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121156) · bill's areas | prostitution and trafficking |
 | 15 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Agravamento das molduras penais privativas de liberdade para as condutas que configurem os crimes de abuso sex…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121149) · bill's areas | prostitution and trafficking |
+| 15 Oct 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Para uma política integrada de natalidade e de valorização da família](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44120) · bill's areas | marriage and family |
 | 8 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Pelo aumento da licença parental atribuída às mães e pais do país, contribuindo, desta forma, para um fortalec…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45289) · bill's areas | marriage and family |
 | 8 Oct 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Ponto 5; on: Recomenda ao Governo a implementação de políticas públicas para um combate eficaz aos crimes de ódio em P…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121081) · bill's areas | free speech and civil liberties |
 | 8 Oct 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Ponto 4; on: Recomenda ao Governo a implementação de políticas públicas para um combate eficaz aos crimes de ódio em P…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121081) · bill's areas | free speech and civil liberties |
@@ -49,11 +54,8 @@ The latest 20:
 | 2 Jul 2021 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Proj…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110747) · bill's areas | sex-based rights |
 | 2 Jun 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Procede a uma alteração do Código Penal, atribuindo a natureza de crime público aos crimes de coação sexual, v…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110614) · bill's areas | sex-based rights |
 | 2 Jun 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Consagra a natureza pública dos crimes de violação, de coacção sexual, de fraude sexual, de abuso sexual de pe…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110609) · bill's areas | prostitution and trafficking |
-| 28 May 2021 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Pelo reforço das respostas locais de acesso a alojamento e habitação e pela garantia dos direitos sociais das…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110834) · bill's areas | sex-based rights |
-| 28 May 2021 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Criação de estruturas de apoio multissectorial de âmbito local para as pessoas LGBTI](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110821) · bill's areas | sex-based rights |
-| 28 May 2021 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Criação de Centros de Abrigo Social para a Comunidade LGBTQI+](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110747) · bill's areas | sex-based rights |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -27,12 +27,12 @@ Group spells, as the source dates them: PSD (25 October 2019 to 25 March 2024).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-02-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (190)
+## Votes on our ground (239)
 
-Recorded positions (23): “A Favor” 23.
-DERIVED positions (167, from the group's vote, X5; not recorded per member): “A Favor” 77, “Contra” 51, “Abstenção” 39.
-By area (every vote): abortion: “Contra” 3, “Abstenção” 2, “A Favor” 1; assisted dying: “A Favor” 31, “Abstenção” 5, “Contra” 5; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 19, “Contra” 15, “Abstenção” 12; parental rights and education: “A Favor” 20, “Contra” 11, “Abstenção” 7; free speech and civil liberties: “A Favor” 13, “Abstenção” 4, “Contra” 4; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 6, “Abstenção” 4, “A Favor” 3; surrogacy and embryology: “A Favor” 9, “Contra” 4; prostitution and trafficking: “Contra” 8, “A Favor” 7, “Abstenção” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 4, against it 19.
+Recorded positions (30): “A Favor” 30.
+DERIVED positions (209, from the group's vote, X5; not recorded per member): “A Favor” 107, “Contra” 62, “Abstenção” 40.
+By area (every vote): abortion: “Contra” 3, “Abstenção” 2, “A Favor” 1; assisted dying: “A Favor” 50, “Abstenção” 5, “Contra” 5; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 19, “Contra” 15, “Abstenção” 13; parental rights and education: “A Favor” 22, “Contra” 12, “Abstenção” 7; free speech and civil liberties: “A Favor” 15, “Abstenção” 4, “Contra” 4; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “A Favor” 17, “Contra” 8, “Abstenção” 4; surrogacy and embryology: “Contra” 13, “A Favor” 10; prostitution and trafficking: “A Favor” 10, “Contra” 8, “Abstenção” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 4, against it 26.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 0, against us 15 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,14 +60,15 @@ The latest 20:
 | 20 Oct 2023 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que proceda à aprovação de uma Estratégia Nacional de Prevenção do Suicídio Ferroviário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152233) · bill's areas | assisted dying |
 | 13 Oct 2023 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=233229) · bill's areas | assisted dying |
 
-170 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 7 Mar 2023 | [Recomenda ao Governo a aprovação dos Planos de Ação que integram a Estratégia Nacional para a Igualdade e a Não Discriminação 2018-2030 e d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152623) | XV/R/538 | author | prostitution and trafficking |
 | 5 Dec 2022 | [Propõe a realização de um referendo sobre a não punibilidade da morte medicamente assistida quando praticada ou ajudada por profissionais d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152124) | XV/R/311 | author | abortion, assisted dying |
+| 22 Nov 2019 | [76.ª alteração ao Código Civil, aprovado pelo Decreto-Lei n.º 47 344, de 25 de novembro de 1966, alterando o regime do exercício das respon…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44160) | XIV/J/107 | author | parental rights and education, marriage and family |
 
 ## Notes
 

@@ -20,10 +20,10 @@ Group spells, as the source dates them: PS (23 October 2015 to 24 October 2019);
 - parental rights and education (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-07; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (26)
+## Votes on our ground (69)
 
-DERIVED positions (26, from the group's vote, X5; not recorded per member): “A Favor” 23, “Abstenção” 2, “Contra” 1.
-By area (every vote): abortion: “A Favor” 6; assisted dying: “Abstenção” 1; sex-based rights: “A Favor” 2; parental rights and education: “A Favor” 8, “Contra” 1; religious freedom: “A Favor” 1, “Abstenção” 1; marriage and family: “A Favor” 4; surrogacy and embryology: “A Favor” 3.
+DERIVED positions (69, from the group's vote, X5; not recorded per member): “A Favor” 47, “Contra” 17, “Abstenção” 5.
+By area (every vote): abortion: “A Favor” 7; assisted dying: “A Favor” 6, “Abstenção” 2, “Contra” 1; sex-based rights: “A Favor” 3; parental rights and education: “A Favor” 10, “Contra” 3; religious freedom: “A Favor” 1, “Abstenção” 1; marriage and family: “Contra” 11, “A Favor” 10, “Abstenção” 2; surrogacy and embryology: “A Favor” 13, “Contra” 2.
 
 The latest 20:
 
@@ -32,6 +32,7 @@ The latest 20:
 | 13 Oct 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo o alargamento do quadro de competências, modalidades e financiamento dos Gabinetes de Informa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40644) · bill's areas | parental rights and education |
 | 20 Sep 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PAN, solicitando a baixa à Comissão de Assuntos Constit…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40691) · bill's areas | sex-based rights |
 | 20 Sep 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PS, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
+| 20 Sep 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo BE, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40397) · bill's areas | sex-based rights |
 | 6 Jul 2017 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Direitos das pessoas doentes em fim de vida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41529) · bill's areas | assisted dying |
 | 30 Jun 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Reforça as medidas de acompanhamento da grávida e puérpera no Serviço Nacional de Saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41501) · bill's areas | abortion |
 | 30 Jun 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à segunda alteração à Lei nº 15/2014, de 21 de março, de modo a reforçar os direitos da mulher grávida…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41499) · bill's areas | abortion |
@@ -48,15 +49,15 @@ The latest 20:
 | 10 Mar 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41077) · bill's areas | marriage and family |
 | 10 Mar 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40823) · bill's areas | abortion, marriage and family |
 | 10 Mar 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40772) · bill's areas | abortion |
-| 3 Mar 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Medidas de apoio social às mães e pais estudantes atribuindo aos pais o mesmo conjunto de direitos conferidos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40724) · bill's areas | abortion |
 
-6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 22 Sep 2016 | [Recomenda ao Governo o alargamento do quadro de competências, modalidades e financiamento dos Gabinetes de Informação e Apoio de educação p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40644) | XIII/R/471 | author | parental rights and education |
+| 1 Apr 2016 | [Regulação das responsabilidades parentais por mútuo acordo junto das Conservatórias do Registo Civil em caso de dissolução de uniões de fac…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40164) | XIII/J/149 | author | parental rights and education, marriage and family |
 
 ## Notes
 

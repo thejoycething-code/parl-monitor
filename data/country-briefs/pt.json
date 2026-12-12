@@ -2,13 +2,14 @@
  "pt-alarga-a-protecao-dos-advogados-em-materia-de-as-xvii-j-830": {
   "changelog": [
    "2026-11-28 tools/country_briefs.py drafted every cell",
-   "2026-12-05 tools/country_briefs.py refreshed by the builder"
+   "2026-12-05 tools/country_briefs.py refreshed by the builder",
+   "2026-12-12 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0b512cbb21bef95cac6a71166060929c70482b60eb2fe168e1979f1e2be94458",
+  "content": "a2e8e2f6cf4fa25cfc9c78cb409f1bf0466fa0f79a97eb26bf5e0eedb1a40dcb",
   "generated": "2026-11-28",
   "key": "XVII/J/830",
   "ready": false,
-  "sha": "2f759257da08a4ec36a91806e044c3429eeddd33066379452b1da5163946af8d",
+  "sha": "fe6f395da6591d9ab28872b31f0b7be60adb49207da6ecde0d8b9a9ca592d68c",
   "title": "Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez"
  },
  "pt-apresentacao-discussao-e-votacao-do-projeto-de-v-48445-14": {
@@ -79,6 +80,17 @@
   "ready": false,
   "sha": "c6a1d9244869efdb9e3b6db30e2135bb27bb9e3f4ae28d33d620b7411d67b411",
   "title": "Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:"
+ },
+ "pt-discussao-e-votacao-na-especialidade-das-seguint-48999-6": {
+  "changelog": [
+   "2026-12-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "46824da6a35684ba713bdcc0b18d60a3724100faff0b730bb0188e4af2516f02",
+  "generated": "2026-12-12",
+  "key": "48999-6",
+  "ready": false,
+  "sha": "2c0744ef19d2ff639269c7fbcd8999a39eadc9d65211afc285e8383db8986005",
+  "title": "Discussão e votação, na especialidade, das seguintes iniciativas:"
  },
  "pt-discussao-e-votacao-na-especialidade-do-projeto-48922-6": {
   "changelog": [

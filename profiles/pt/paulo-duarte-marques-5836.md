@@ -26,10 +26,10 @@ Group spells, as the source dates them: PS (23 October 2015 to 2 June 2025).
 - sex-based rights (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-04-21; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (118)
+## Votes on our ground (152)
 
-DERIVED positions (118, from the group's vote, X5; not recorded per member): “Contra” 57, “A Favor” 45, “Abstenção” 16.
-By area (every vote): abortion: “A Favor” 2, “Contra” 2; assisted dying: “A Favor” 21, “Contra” 16, “Abstenção” 1; conversion practices: “A Favor” 2; sex-based rights: “A Favor” 11, “Abstenção” 3, “Contra” 3; parental rights and education: “Contra” 9, “A Favor” 1; free speech and civil liberties: “A Favor” 7, “Contra” 5, “Abstenção” 3; religious freedom: “A Favor” 1; marriage and family: “Contra” 9, “A Favor” 2; surrogacy and embryology: “Abstenção” 8, “A Favor” 2, “Contra” 1; prostitution and trafficking: “Contra” 16, “A Favor” 1, “Abstenção” 1.
+DERIVED positions (152, from the group's vote, X5; not recorded per member): “A Favor” 74, “Contra” 60, “Abstenção” 18.
+By area (every vote): abortion: “A Favor” 7, “Contra” 2; assisted dying: “A Favor” 23, “Contra” 16, “Abstenção” 1; conversion practices: “A Favor” 2; sex-based rights: “A Favor” 12, “Abstenção” 3, “Contra” 3; parental rights and education: “Contra” 9, “A Favor” 6; free speech and civil liberties: “A Favor” 9, “Contra” 5, “Abstenção” 3; religious freedom: “A Favor” 3, “Contra” 1; marriage and family: “Contra” 10, “A Favor” 9, “Abstenção” 2; surrogacy and embryology: “A Favor” 10, “Abstenção” 8, “Contra” 1; prostitution and trafficking: “Contra” 17, “A Favor” 3, “Abstenção” 1.
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 7 Jun 2023 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo a implementação da lei dos serviços digitais e a promoção de ações de sensibilização e fo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=172902) · bill's areas | free speech and civil liberties |
 | 2 Jun 2023 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Assegura o cumprimento da Convenção de Istambul reforçando a proteção das vítimas em caso de assédio sexual](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=172934) · bill's areas | sex-based rights |
 
-98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+132 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

@@ -27,11 +27,11 @@ Group spells, as the source dates them: CDS-PP (10 March 2005 to 19 June 2011); 
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (158)
+## Votes on our ground (179)
 
 Recorded positions (4): “Contra” 4.
-DERIVED positions (154, from the group's vote, X5; not recorded per member): “A Favor” 104, “Contra” 38, “Abstenção” 12.
-By area (every vote): abortion: “A Favor” 10, “Abstenção” 4, “Contra” 1; assisted dying: “A Favor” 8, “Contra” 4; sex-based rights: “A Favor” 18, “Contra” 17, “Abstenção” 1; parental rights and education: “A Favor” 5, “Abstenção” 5, “Contra” 5; free speech and civil liberties: “A Favor” 1; religious freedom: “A Favor” 3; marriage and family: “A Favor” 48, “Abstenção” 1; surrogacy and embryology: “A Favor” 20, “Contra” 15, “Abstenção” 1; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
+DERIVED positions (175, from the group's vote, X5; not recorded per member): “A Favor” 115, “Contra” 47, “Abstenção” 13.
+By area (every vote): abortion: “A Favor” 10, “Abstenção” 4, “Contra” 1; assisted dying: “A Favor” 12, “Contra” 4; sex-based rights: “Contra” 25, “A Favor” 21, “Abstenção” 1; parental rights and education: “Abstenção” 6, “Contra” 6, “A Favor” 5; free speech and civil liberties: “A Favor” 1; religious freedom: “A Favor” 3; marriage and family: “A Favor” 52, “Abstenção” 2; surrogacy and embryology: “A Favor” 20, “Contra” 15, “Abstenção” 1; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,7 +60,7 @@ The latest 20:
 | 5 Jul 2019 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que aumente o número de turmas em contratos de associação na freguesia de Fátima](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43104) · bill's areas | parental rights and education |
 | 21 Jun 2019 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 
-138 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+159 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (19)
 

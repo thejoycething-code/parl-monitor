@@ -19,11 +19,12 @@ Group spells, as the source dates them: PAN (23 October 2015 to 28 March 2022).
 
 Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (194)
+## Votes on our ground (303)
 
-Recorded positions (4): “A Favor” 4.
-DERIVED positions (190, from the group's vote, X5; not recorded per member): “A Favor” 159, “Abstenção” 13, “Contra” 13, “Ausente” 5.
-By area (every vote): abortion: “A Favor” 15; assisted dying: “A Favor” 9, “Abstenção” 3; sex-based rights: “A Favor” 40, “Contra” 4, “Abstenção” 1; parental rights and education: “A Favor” 24, “Contra” 8, “Ausente” 5, “Abstenção” 4; religious freedom: “Abstenção” 2, “A Favor” 1; marriage and family: “A Favor” 47, “Abstenção” 3; surrogacy and embryology: “A Favor” 35, “Abstenção” 1, “Contra” 1; prostitution and trafficking: “A Favor” 6; organ donation: “A Favor” 3.
+Recorded positions (8): “A Favor” 8.
+DERIVED positions (295, from the group's vote, X5; not recorded per member): “A Favor” 243, “Ausente” 19, “Contra” 18, “Abstenção” 15.
+By area (every vote): abortion: “A Favor” 24; assisted dying: “A Favor” 30, “Ausente” 4, “Abstenção” 3; sex-based rights: “A Favor” 50, “Contra” 6, “Abstenção” 1; parental rights and education: “A Favor” 31, “Contra” 8, “Abstenção” 5, “Ausente” 5; free speech and civil liberties: “A Favor” 2; religious freedom: “A Favor” 4, “Abstenção” 2; marriage and family: “A Favor” 69, “Ausente” 9, “Abstenção” 4, “Contra” 2; surrogacy and embryology: “A Favor” 52, “Contra” 2, “Abstenção” 1, “Ausente” 1; prostitution and trafficking: “A Favor” 9; organ donation: “A Favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,9 +52,9 @@ The latest 20:
 | 22 Apr 2021 | A Favor (DERIVED) | PAN (group's vote on the day, X5) | [Votação na especialidade: Proposta de alteração do IL - emenda da subalínea iv) da alínea b) do artigo 2.º; on: Autoriza o Governo a legisl…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110619) · bill's areas | parental rights and education |
 | 22 Apr 2021 | A Favor (DERIVED) | PAN (group's vote on the day, X5) | [Votação na especialidade: Subalínea iii) da alínea b) do artigo 2.º; on: Autoriza o Governo a legislar sobre o regime jurídico do ensino in…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110619) · bill's areas | parental rights and education |
 
-174 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+283 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (19)
+## Bills and items on our ground they authored or introduced (23)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -62,6 +63,9 @@ The latest 20:
 | 8 Mar 2021 | [Recomenda ao Governo que cumpra a Resolução da Assembleia da República n.º 62/2019 e assegure a adopção de um código de conduta adaptado à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110440) | XIV/R/1058 | author | sex-based rights |
 | 8 Dec 2020 | [Pela erradicação da mutilação genital feminina](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45498) | XIV/R/780 | author | prostitution and trafficking |
 | 16 Sep 2020 | [Recomenda ao Governo que condene as reiteradas violações de direitos humanos perpetradas pela China e exija o fim de medidas repressivas co…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45238) | XIV/R/629 | author | religious freedom |
+| 6 Mar 2020 | [Garante o acesso à gestação de substituição, procedendo à sétima alteração à Lei n.º 32/2006, de 26 de Julho (procriação medicamente assist…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44549) | XIV/J/247 | author | surrogacy and embryology |
+| 22 Nov 2019 | [Confere aos advogados a prerrogativa de suspensão de processos judiciais nos quais sejam mandatários ou defensores oficiosos em caso de doe…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44172) | XIV/J/113 | author | marriage and family |
+| 12 Nov 2019 | [Regula o acesso à morte medicamente assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44066) | XIV/J/67 | author | assisted dying |
 | 7 Jun 2019 | [Institui o dia 22 de junho como Dia Nacional da Liberdade Religiosa e do Diálogo Inter-religioso](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43812) | XIII/R/2193 | author | religious freedom |
 | 11 Mar 2019 | [Recomenda ao Governo que seja criado um Código de Conduta adaptado à Convenção de Istambul visando a adequada cobertura noticiosa de casos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43538) | XIII/R/2033 | author | sex-based rights |
 | 29 Jan 2019 | [Altera a Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, o Decreto-Lei n.º 89/2009 e o Decreto-Lei n.º 91/2009, ambos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43357) | XIII/J/1092 | author | marriage and family |
@@ -74,8 +78,8 @@ The latest 20:
 | 19 Dec 2017 | [Recomenda ao Governo português que proceda ao combate ao tráfico de seres humanos para fins laborais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41972) | XIII/R/1209 | author | prostitution and trafficking |
 | 21 Feb 2017 | [Regula o acesso à morte medicamente assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41038) | XIII/J/418 | author | assisted dying |
 | 2 Dec 2016 | [Recomenda ao Governo a avaliação do desempenho do apoio judiciário no âmbito dos crimes de violência doméstica e regulação das responsabili…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40808) | XIII/R/558 | author | parental rights and education |
-| 2 Dec 2016 | [Afirma a necessidade de regulação urgente das responsabilidades parentais em situações de violência doméstica](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40807) | XIII/J/353 | author | parental rights and education |
-| 11 Oct 2016 | [Assegura o direito à Autodeterminação de Género](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40691) | XIII/J/317 | author | sex-based rights |
+
+3 earlier item(s) are in the store.
 
 ## Notes
 

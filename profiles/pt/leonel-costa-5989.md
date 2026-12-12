@@ -24,11 +24,11 @@ Group spells, as the source dates them: PSD (23 October 2015 to 28 March 2022).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (88)
+## Votes on our ground (97)
 
 Recorded positions (1): “A Favor” 1.
-DERIVED positions (87, from the group's vote, X5; not recorded per member): “A Favor” 69, “Abstenção” 14, “Contra” 4.
-By area (every vote): abortion: “A Favor” 7, “Abstenção” 1; assisted dying: “A Favor” 5; sex-based rights: “A Favor” 12, “Abstenção” 1; parental rights and education: “Abstenção” 3, “Contra” 2, “A Favor” 1; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 1; marriage and family: “A Favor” 31, “Abstenção” 4; surrogacy and embryology: “A Favor” 23, “Abstenção” 4, “Contra” 2; organ donation: “A Favor” 2.
+DERIVED positions (96, from the group's vote, X5; not recorded per member): “A Favor” 72, “Abstenção” 14, “Contra” 10.
+By area (every vote): abortion: “A Favor” 7, “Contra” 4, “Abstenção” 1; assisted dying: “A Favor” 5; sex-based rights: “A Favor” 12, “Abstenção” 1; parental rights and education: “Abstenção” 3, “Contra” 2, “A Favor” 1; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 1; marriage and family: “A Favor” 34, “Abstenção” 4, “Contra” 1; surrogacy and embryology: “A Favor” 23, “Abstenção” 4, “Contra” 3; organ donation: “A Favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 21 Jun 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 | 21 Jun 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Institui o dia 22 de junho como Dia Nacional da Liberdade Religiosa e do Diálogo Inter-religioso](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43812) · bill's areas | religious freedom |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

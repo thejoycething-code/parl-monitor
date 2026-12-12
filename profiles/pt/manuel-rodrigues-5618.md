@@ -19,12 +19,12 @@ Group spells, as the source dates them: PSD (23 October 2015 to 24 October 2019)
 
 Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (11)
+## Votes on our ground (67)
 
-DERIVED positions (11, from the group's vote, X5; not recorded per member): “Abstenção” 6, “A Favor” 5.
-By area (every vote): abortion: “A Favor” 3; parental rights and education: “Abstenção” 5; marriage and family: “A Favor” 2; surrogacy and embryology: “A Favor” 1, “Abstenção” 1.
+DERIVED positions (67, from the group's vote, X5; not recorded per member): “A Favor” 32, “Contra” 19, “Abstenção” 16.
+By area (every vote): abortion: “Contra” 5, “A Favor” 3; assisted dying: “A Favor” 7, “Contra” 1; parental rights and education: “Abstenção” 6, “A Favor” 3, “Contra” 2; religious freedom: “Abstenção” 2, “A Favor” 1; marriage and family: “A Favor” 12, “Abstenção” 8, “Contra” 1; surrogacy and embryology: “Contra” 10, “A Favor” 8, “Abstenção” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -32,13 +32,24 @@ Every vote:
 | 10 Mar 2017 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41077) · bill's areas | marriage and family |
 | 10 Mar 2017 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40823) · bill's areas | abortion, marriage and family |
 | 10 Mar 2017 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40772) · bill's areas | abortion |
+| 10 Mar 2017 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40328) · bill's areas | marriage and family |
 | 3 Mar 2017 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Medidas de apoio social às mães e pais estudantes atribuindo aos pais o mesmo conjunto de direitos conferidos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40724) · bill's areas | abortion |
 | 6 Jan 2017 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Altera a utilização de técnicas de procriação medicamente assistida.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40813) · bill's areas | surrogacy and embryology |
+| 6 Jan 2017 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Revoga a propina do ensino de português no estrangeiro e estabelece a gratuitidade dos manuais escolares nos C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40508) · bill's areas | parental rights and education |
+| 16 Dec 2016 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo ao Proje…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40164) · bill's areas | parental rights and education, marriage and family |
 | 7 Dec 2016 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Afirma a necessidade de regulação urgente das responsabilidades parentais em situações de violência doméstica](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40807) · bill's areas | parental rights and education |
 | 7 Dec 2016 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Ponto 3; on: Recomenda ao Governo a avaliação do desempenho do apoio judiciário no âmbito dos crimes de violência domé…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40808) · bill's areas | parental rights and education |
 | 7 Dec 2016 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Ponto 2; on: Recomenda ao Governo a avaliação do desempenho do apoio judiciário no âmbito dos crimes de violência domé…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40808) · bill's areas | parental rights and education |
 | 7 Dec 2016 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Ponto 1; on: Recomenda ao Governo a avaliação do desempenho do apoio judiciário no âmbito dos crimes de violência domé…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40808) · bill's areas | parental rights and education |
 | 7 Dec 2016 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Promove a regulação urgente das responsabilidades parentais e a atribuição de alimentos em situações de violên…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40775) · bill's areas | parental rights and education |
+| 7 Dec 2016 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: 1.ª Alteração à Lei nº 25/2012 de 16 de Julho, alargando a dimensão do Testamento Vital ao planeamento da velh…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40419) · bill's areas | assisted dying |
+| 7 Dec 2016 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Pontos 3 e 4; on: Recomenda ao Governo o reforço da formação em Cuidados Paliativos em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40421) · bill's areas | assisted dying |
+| 7 Dec 2016 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Pontos 1 e 2; on: Recomenda ao Governo o reforço da formação em Cuidados Paliativos em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40421) · bill's areas | assisted dying |
+| 7 Dec 2016 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que promova uma campanha informativa de divulgação e incentivo ao registo do Testamento Vital…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40420) · bill's areas | assisted dying |
+| 20 Jul 2016 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Regula o acesso à gestação de substituição nos casos de a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40269) · bill's areas | surrogacy and embryology |
+| 20 Jul 2016 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Votação das Propostas apresentadas pelo BE de alteração aos artigos 8.º e 14.º da Lei n.º 32/2006, de 26 de julho…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40269) | surrogacy and embryology, tier 1 |
+
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

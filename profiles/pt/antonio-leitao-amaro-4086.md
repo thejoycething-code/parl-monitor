@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 5 June 2025 to 5 June 2025 (Assembleia da República; legislature XVII; PSD); 26 March 2024 to 1 April 2024 (Assembleia da República; legislature XVI; PSD); 8 June 2019 to 24 October 2019 (Assembleia da República; legislature XIII; PSD); 18 May 2019 to 26 May 2019 (Assembleia da República; legislature XIII; PSD); 11 January 2017 to 12 May 2019 (Assembleia da República; legislature XIII; PSD); 30 October 2015 to 5 December 2016 (Assembleia da República; legislature XIII; PSD); and 2 earlier period(s), the first from 15 October 2009
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (15 October 2009 to 24 October 2019); PSD (26 March 2024 to 13 November 2026).
+Group spells, as the source dates them: PSD (15 October 2009 to 24 October 2019); PSD (26 March 2024 to 11 December 2026).
 
 ## 5CA placement
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: PSD (15 October 2009 to 24 October 2019)
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (256)
+## Votes on our ground (326)
 
-Recorded positions (8): “Contra” 4, “A Favor” 2, “Abstenção” 2.
-DERIVED positions (248, from the group's vote, X5; not recorded per member): “A Favor” 156, “Contra” 64, “Abstenção” 28.
-By area (every vote): abortion: “A Favor” 21, “Contra” 13, “Abstenção” 7; assisted dying: “A Favor” 22, “Contra” 6, “Abstenção” 2; sex-based rights: “A Favor” 22, “Contra” 16, “Abstenção” 2; parental rights and education: “A Favor” 16, “Contra” 11, “Abstenção” 7; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 7; marriage and family: “A Favor” 46, “Contra” 13, “Abstenção” 4; surrogacy and embryology: “A Favor” 32, “Abstenção” 7, “Contra” 3; prostitution and trafficking: “A Favor” 5, “Contra” 5; organ donation: “A Favor” 3, “Contra” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+Recorded positions (16): “A Favor” 10, “Contra” 4, “Abstenção” 2.
+DERIVED positions (310, from the group's vote, X5; not recorded per member): “A Favor” 187, “Contra” 86, “Abstenção” 37.
+By area (every vote): abortion: “Contra” 22, “A Favor” 21, “Abstenção” 7; assisted dying: “A Favor” 25, “Contra” 7, “Abstenção” 2; sex-based rights: “A Favor” 27, “Contra” 22, “Abstenção” 2; parental rights and education: “A Favor” 19, “Contra” 12, “Abstenção” 7; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 8, “Abstenção” 2; marriage and family: “A Favor” 60, “Contra” 14, “Abstenção” 11; surrogacy and embryology: “A Favor” 46, “Abstenção” 7, “Contra” 7; prostitution and trafficking: “A Favor” 5, “Contra” 5; organ donation: “A Favor” 3, “Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 5 Jul 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que aumente o número de turmas em contratos de associação na freguesia de Fátima](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43104) · bill's areas | parental rights and education |
 | 21 Jun 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 
-236 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+306 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 

@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 25 October 2019 to 2 November 2025 (Assembleia da República; legislature XIV, XV, XVI, XVII; PSD / CH)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (23 October 2015 to 21 January 2024); Ninsc (22 January 2024 to 25 March 2024); CH (26 March 2024 to 13 November 2026).
+Group spells, as the source dates them: PSD (23 October 2015 to 21 January 2024); Ninsc (22 January 2024 to 25 March 2024); CH (26 March 2024 to 11 December 2026).
 
 ## 5CA placement
 
@@ -27,12 +27,12 @@ Group spells, as the source dates them: PSD (23 October 2015 to 21 January 2024)
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (266)
+## Votes on our ground (315)
 
-Recorded positions (20): “Contra” 20.
-DERIVED positions (246, from the group's vote, X5; not recorded per member): “A Favor” 129, “Contra” 65, “Abstenção” 52.
-By area (every vote): abortion: “A Favor” 11, “Contra” 10, “Abstenção” 4; assisted dying: “Contra” 26, “A Favor” 16, “Abstenção” 8; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 20, “Contra” 16, “Abstenção” 12; parental rights and education: “A Favor” 25, “Contra” 13, “Abstenção” 8; free speech and civil liberties: “A Favor” 18, “Contra” 5, “Abstenção” 4; religious freedom: “A Favor” 4, “Contra” 3; marriage and family: “A Favor” 14, “Abstenção” 9, “Contra” 6; surrogacy and embryology: “A Favor” 18, “Contra” 6; prostitution and trafficking: “A Favor” 11, “Abstenção” 9, “Contra” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (27): “Contra” 27.
+DERIVED positions (288, from the group's vote, X5; not recorded per member): “A Favor” 159, “Contra” 76, “Abstenção” 53.
+By area (every vote): abortion: “A Favor” 11, “Contra” 10, “Abstenção” 4; assisted dying: “Contra” 33, “A Favor” 28, “Abstenção” 8; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 20, “Contra” 16, “Abstenção” 13; parental rights and education: “A Favor” 27, “Contra” 14, “Abstenção” 8; free speech and civil liberties: “A Favor” 20, “Contra” 5, “Abstenção” 4; religious freedom: “A Favor” 4, “Contra” 3; marriage and family: “A Favor” 28, “Abstenção” 9, “Contra” 8; surrogacy and embryology: “A Favor” 19, “Contra” 15; prostitution and trafficking: “A Favor” 14, “Abstenção” 9, “Contra” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 27, against it 0.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,9 +60,9 @@ The latest 20:
 | 14 Feb 2025 | Abstenção (DERIVED) | CH (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo que adopte medidas de prevenção do suicídio nas forças de segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=263884) · bill's areas | assisted dying |
 | 14 Feb 2025 | Contra (DERIVED) | CH (group's vote on the day, X5) | [Votação na generalidade; on: Promover a educação para a cidadania e para o desenvolvimento](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314650) · bill's areas | parental rights and education |
 
-246 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+295 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (13)
+## Bills and items on our ground they authored or introduced (14)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -79,6 +79,7 @@ The latest 20:
 | 13 Sep 2024 | [Assegura que a procriação medicamente assistida é comparticipada pelo SNS até aos 49 anos de idade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284067) | XVI/J/259 | author | surrogacy and embryology |
 | 10 Sep 2024 | [Pela Prevenção do Suicídio Jovem](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=284021) | XVI/R/265 | author | assisted dying |
 | 24 Jun 2024 | [Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=263869) | XVI/R/173 | author | assisted dying |
+| 6 Mar 2020 | [Recomenda ao Governo o reforço da rede nacional de cuidados paliativos e o apoio aos doentes, suas famílias e cuidadores informais, em cont…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44534) | XIV/R/304 | author | assisted dying |
 
 ## Attendance
 

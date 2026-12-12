@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 5 June 2025 to 5 June 2025 (Assembleia da República; legislature XVII; PSD); 26 March 2024 to 4 April 2024 (Assembleia da República; legislature XVI; PSD); 23 October 2015 to 24 October 2019 (Assembleia da República; legislature XIII; PSD)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PSD (23 October 2015 to 24 October 2019); PSD (26 March 2024 to 13 November 2026).
+Group spells, as the source dates them: PSD (23 October 2015 to 24 October 2019); PSD (26 March 2024 to 11 December 2026).
 
 ## 5CA placement
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: PSD (23 October 2015 to 24 October 2019)
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (157)
+## Votes on our ground (233)
 
-Recorded positions (7): “Contra” 4, “A Favor” 3.
-DERIVED positions (150, from the group's vote, X5; not recorded per member): “A Favor” 110, “Abstenção” 21, “Contra” 19.
-By area (every vote): abortion: “A Favor” 11, “Abstenção” 3, “Contra” 1; assisted dying: “A Favor” 8, “Contra” 4; sex-based rights: “A Favor” 22, “Contra” 13, “Abstenção” 1; parental rights and education: “Abstenção” 9, “A Favor” 4, “Contra” 2; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 3; marriage and family: “A Favor” 45, “Abstenção” 4; surrogacy and embryology: “A Favor” 29, “Abstenção” 3, “Contra” 3; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Recorded positions (8): “A Favor” 4, “Contra” 4.
+DERIVED positions (225, from the group's vote, X5; not recorded per member): “A Favor” 145, “Contra” 49, “Abstenção” 31.
+By area (every vote): abortion: “A Favor” 11, “Contra” 10, “Abstenção” 3; assisted dying: “A Favor” 15, “Contra” 5; sex-based rights: “A Favor” 27, “Contra” 19, “Abstenção” 1; parental rights and education: “Abstenção” 10, “A Favor” 7, “Contra” 4; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 4, “Abstenção” 2; marriage and family: “A Favor” 58, “Abstenção” 12, “Contra” 2; surrogacy and embryology: “A Favor” 37, “Contra” 13, “Abstenção” 3; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 21 Jun 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 | 21 Jun 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Institui o dia 22 de junho como Dia Nacional da Liberdade Religiosa e do Diálogo Inter-religioso](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43812) · bill's areas | religious freedom |
 
-137 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

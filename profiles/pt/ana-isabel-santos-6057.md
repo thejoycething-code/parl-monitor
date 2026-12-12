@@ -26,10 +26,10 @@ Group spells, as the source dates them: PS (23 October 2015 to 2 June 2025).
 - surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-02-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (132)
+## Votes on our ground (135)
 
-DERIVED positions (132, from the group's vote, X5; not recorded per member): “A Favor” 59, “Contra” 57, “Abstenção” 16.
-By area (every vote): abortion: “A Favor” 2, “Contra” 2; assisted dying: “A Favor” 21, “Contra” 16, “Abstenção” 2; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 26, “Abstenção” 3, “Contra” 3; parental rights and education: “Contra” 10, “A Favor” 2; free speech and civil liberties: “A Favor” 8, “Contra” 5, “Abstenção” 3; religious freedom: “A Favor” 1; marriage and family: “Contra” 9, “A Favor” 2; surrogacy and embryology: “Abstenção” 8, “Contra” 1; prostitution and trafficking: “Contra” 15, “A Favor” 2.
+DERIVED positions (135, from the group's vote, X5; not recorded per member): “A Favor” 62, “Contra” 57, “Abstenção” 16.
+By area (every vote): abortion: “A Favor” 2, “Contra” 2; assisted dying: “A Favor” 23, “Contra” 16, “Abstenção” 2; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 26, “Abstenção” 3, “Contra” 3; parental rights and education: “Contra” 10, “A Favor” 2; free speech and civil liberties: “A Favor” 8, “Contra” 5, “Abstenção” 3; religious freedom: “A Favor” 1; marriage and family: “Contra” 9, “A Favor” 2; surrogacy and embryology: “Abstenção” 8, “A Favor” 1, “Contra” 1; prostitution and trafficking: “Contra” 15, “A Favor” 2.
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 20 Oct 2023 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que proceda à aprovação de uma Estratégia Nacional de Prevenção do Suicídio Ferroviário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152233) · bill's areas | assisted dying |
 | 13 Oct 2023 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=233229) · bill's areas | assisted dying |
 
-112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 

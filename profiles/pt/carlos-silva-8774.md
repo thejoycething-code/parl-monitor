@@ -28,10 +28,12 @@ Group spells, as the source dates them: PS (26 March 2024 to 2 June 2025).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (69)
+## Votes on our ground (76)
 
+Recorded positions (7): “Contra” 7.
 DERIVED positions (69, from the group's vote, X5; not recorded per member): “A Favor” 37, “Abstenção” 19, “Contra” 13.
-By area (every vote): abortion: “A Favor” 10, “Abstenção” 4, “Contra” 3; assisted dying: “Abstenção” 6, “A Favor” 4, “Contra” 2; sex-based rights: “A Favor” 1, “Contra” 1; parental rights and education: “Contra” 4, “A Favor” 3, “Abstenção” 1; free speech and civil liberties: “Contra” 1; religious freedom: “A Favor” 2, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 9, “Abstenção” 6, “Contra” 1; surrogacy and embryology: “A Favor” 9, “Abstenção” 1, “Contra” 1; prostitution and trafficking: “A Favor” 6.
+By area (every vote): abortion: “A Favor” 10, “Abstenção” 4, “Contra” 3; assisted dying: “Contra” 9, “Abstenção” 6, “A Favor” 4; sex-based rights: “A Favor” 1, “Contra” 1; parental rights and education: “Contra” 4, “A Favor” 3, “Abstenção” 1; free speech and civil liberties: “Contra” 1; religious freedom: “A Favor” 2, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 9, “Abstenção” 6, “Contra” 1; surrogacy and embryology: “A Favor” 9, “Abstenção” 1, “Contra” 1; prostitution and trafficking: “A Favor” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 
 The latest 20:
 
@@ -58,7 +60,7 @@ The latest 20:
 | 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=273918) · bill's areas | surrogacy and embryology |
 | 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Proíbe o casamento de menores para uma maior proteção dos direitos das crianças e dos jovens (Alteração ao Cód…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314597) · bill's areas | marriage and family |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

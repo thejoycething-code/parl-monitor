@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 8 October 2015 to 6 November 2015 (Assembleia da República; legislature XII, XIII; PCP); 12 May 2015 to 8 June 2015 (Assembleia da República; legislature XII; PCP); 20 September 2012 to 19 October 2012 (Assembleia da República; legislature XII; PCP)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PCP (20 June 2011 to 13 November 2026).
+Group spells, as the source dates them: PCP (20 June 2011 to 11 December 2026).
 
 ## 5CA placement
 
@@ -38,10 +38,12 @@ Every vote:
 | 28 Sep 2012 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Votação na generalidade; on: Estabelece o regime aplicável aos subcentros de inseminação artificial de bovinos, procedendo, ainda, à confor…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=37214) · bill's areas | surrogacy and embryology |
 | 21 Sep 2012 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta do PCP de aditamento de um artigo 36.º-B (Divórcio, separação de facto e viuvez)); on: Cria u…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=37015) | marriage and family, tier 1 |
 
-## Bills and items on our ground they authored or introduced (1)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 16 Dec 2015 | [Revisão da suspensão dos feriados religiosos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39903) | XIII/R/51 | author | religious freedom |
+| 28 Oct 2015 | [Elimina mecanismos de coação e condicionamento sobre as mulheres no acesso à interrupção voluntária da gravidez, revoga a Lei n.º 136/2015,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39766) | XIII/J/10 | author | abortion |
 | 18 Oct 2012 | [Recomenda ao Governo o reforço de medidas de combate ao tráfico de seres humanos e à exploração na prostituição.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=37303) | XII/R/484 | author | prostitution and trafficking |
 
 ## Notes

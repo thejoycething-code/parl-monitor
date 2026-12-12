@@ -24,12 +24,12 @@ Group spells, as the source dates them: PS (10 March 2005 to 28 March 2022).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-03-25; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (259)
+## Votes on our ground (308)
 
-Recorded positions (3): “A Favor” 2, “Abstenção” 1.
-DERIVED positions (256, from the group's vote, X5; not recorded per member): “A Favor” 163, “Contra” 64, “Abstenção” 29.
-By area (every vote): abortion: “A Favor” 23, “Contra” 14, “Abstenção” 5; assisted dying: “A Favor” 15, “Contra” 4, “Abstenção” 1; sex-based rights: “A Favor” 20, “Contra” 3, “Abstenção” 2; parental rights and education: “A Favor” 41, “Contra” 26, “Abstenção” 8; free speech and civil liberties: “A Favor” 2, “Contra” 2; religious freedom: “A Favor” 5, “Contra” 1; marriage and family: “A Favor” 20, “Abstenção” 12, “Contra” 8; surrogacy and embryology: “A Favor” 17, “Abstenção” 2, “Contra” 1; prostitution and trafficking: “A Favor” 21, “Contra” 7; organ donation: “A Favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (7): “A Favor” 4, “Abstenção” 3.
+DERIVED positions (301, from the group's vote, X5; not recorded per member): “A Favor” 188, “Contra” 70, “Abstenção” 43.
+By area (every vote): abortion: “A Favor” 27, “Contra” 14, “Abstenção” 5; assisted dying: “A Favor” 18, “Abstenção” 15, “Contra” 4; sex-based rights: “A Favor” 21, “Contra” 3, “Abstenção” 2; parental rights and education: “A Favor” 43, “Contra” 27, “Abstenção” 8; free speech and civil liberties: “A Favor” 4, “Contra” 2; religious freedom: “A Favor” 5, “Contra” 1; marriage and family: “A Favor” 30, “Abstenção” 14, “Contra” 12; surrogacy and embryology: “A Favor” 24, “Abstenção” 2, “Contra” 2; prostitution and trafficking: “A Favor” 23, “Contra” 8; organ donation: “A Favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 22 Apr 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Subalínea vii) da alínea b) do artigo 2.º; on: Autoriza o Governo a legislar sobre o regime jurídico do ensino in…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110619) · bill's areas | parental rights and education |
 | 22 Apr 2021 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Proposta de alteração do PAN - emenda da subalínea vi) da alínea b) do artigo 2.º; on: Autoriza o Governo a legis…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110619) · bill's areas | parental rights and education |
 
-239 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+288 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

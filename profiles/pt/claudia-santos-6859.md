@@ -19,12 +19,12 @@ Group spells, as the source dates them: PS (25 October 2019 to 2 June 2025).
 
 Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (257)
+## Votes on our ground (306)
 
-Recorded positions (13): “Abstenção” 12, “Contra” 1.
-DERIVED positions (244, from the group's vote, X5; not recorded per member): “A Favor” 119, “Contra” 87, “Abstenção” 38.
-By area (every vote): abortion: “A Favor” 14, “Contra” 5, “Abstenção” 4; assisted dying: “A Favor” 25, “Contra” 18, “Abstenção” 8; conversion practices: “A Favor” 2, “Abstenção” 2; sex-based rights: “A Favor” 24, “Abstenção” 17, “Contra” 7; parental rights and education: “Contra” 23, “A Favor” 22, “Abstenção” 1; free speech and civil liberties: “A Favor” 10, “Contra” 8, “Abstenção” 4; religious freedom: “A Favor” 3, “Contra” 2, “Abstenção” 1; marriage and family: “Contra” 12, “A Favor” 11, “Abstenção” 6; surrogacy and embryology: “A Favor” 13, “Abstenção” 9, “Contra” 2; prostitution and trafficking: “Contra” 18, “A Favor” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (17): “Abstenção” 12, “A Favor” 4, “Contra” 1.
+DERIVED positions (289, from the group's vote, X5; not recorded per member): “A Favor” 143, “Contra” 94, “Abstenção” 52.
+By area (every vote): abortion: “A Favor” 14, “Contra” 5, “Abstenção” 4; assisted dying: “A Favor” 32, “Abstenção” 20, “Contra” 18; conversion practices: “A Favor” 2, “Abstenção” 2; sex-based rights: “A Favor” 25, “Abstenção” 17, “Contra” 7; parental rights and education: “A Favor” 24, “Contra” 24, “Abstenção” 1; free speech and civil liberties: “A Favor” 12, “Contra” 8, “Abstenção” 4; religious freedom: “A Favor” 3, “Contra” 2, “Abstenção” 1; marriage and family: “A Favor” 20, “Contra” 17, “Abstenção” 8; surrogacy and embryology: “A Favor” 22, “Abstenção” 9, “Contra” 3; prostitution and trafficking: “Contra” 19, “A Favor” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 The latest 20:
 
@@ -51,14 +51,16 @@ The latest 20:
 | 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=273918) · bill's areas | surrogacy and embryology |
 | 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Proíbe o casamento de menores para uma maior proteção dos direitos das crianças e dos jovens (Alteração ao Cód…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314597) · bill's areas | marriage and family |
 
-237 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+286 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 28 Feb 2025 | [Recomenda ao Governo a implementação de um Mecanismo de Monitorização e de um Plano Nacional de Planeamento Familiar para Pessoas com Defic…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314920) | XVI/R/770 | author | abortion |
 | 28 Feb 2025 | [Esclarece a criminalização da esterilização forçada, nomeadamente das pessoas com deficiência, e regula o recurso a meios de controlo de fe…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314924) | XVI/J/584 | author | surrogacy and embryology |
+| 19 Nov 2019 | [Reforçando a proteção de advogados em matéria de parentalidade ou doença grave, alterando o Código do Processo Civil e o Código do Processo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44122) | XIV/J/88 | author | marriage and family |
+| 19 Nov 2019 | [Altera o Código Civil, estabelecendo o princípio da residência alternada do filho em caso de divórcio, separação judicial de pessoas e bens…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44121) | XIV/J/87 | author | marriage and family |
 
 ## Notes
 

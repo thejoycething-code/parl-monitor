@@ -28,12 +28,12 @@ Group spells, as the source dates them: PS (15 October 2009 to 2 June 2025).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (453)
+## Votes on our ground (556)
 
-Recorded positions (3): “A Favor” 3.
-DERIVED positions (450, from the group's vote, X5; not recorded per member): “A Favor” 279, “Contra” 125, “Abstenção” 46.
-By area (every vote): abortion: “A Favor” 31, “Abstenção” 5, “Contra” 5; assisted dying: “A Favor” 35, “Contra” 21, “Abstenção” 12; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 71, “Contra” 11, “Abstenção” 6; parental rights and education: “Contra” 37, “A Favor” 36, “Abstenção” 1; free speech and civil liberties: “A Favor” 11, “Contra” 8, “Abstenção” 4; religious freedom: “A Favor” 5, “Abstenção” 2, “Contra” 2; marriage and family: “A Favor” 58, “Contra” 26, “Abstenção” 6; surrogacy and embryology: “A Favor” 47, “Abstenção” 9, “Contra” 5; prostitution and trafficking: “Contra” 17, “A Favor” 13, “Abstenção” 1; organ donation: “A Favor” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (7): “A Favor” 7.
+DERIVED positions (549, from the group's vote, X5; not recorded per member): “A Favor” 336, “Contra” 150, “Abstenção” 63.
+By area (every vote): abortion: “A Favor” 31, “Abstenção” 5, “Contra” 5; assisted dying: “A Favor” 48, “Abstenção” 25, “Contra” 22; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 81, “Contra” 13, “Abstenção” 6; parental rights and education: “Contra” 40, “A Favor” 39, “Abstenção” 1; free speech and civil liberties: “A Favor” 13, “Contra” 8, “Abstenção” 4; religious freedom: “A Favor” 5, “Abstenção” 2, “Contra” 2; marriage and family: “A Favor” 75, “Contra” 42, “Abstenção” 10; surrogacy and embryology: “A Favor” 66, “Abstenção” 9, “Contra” 8; prostitution and trafficking: “Contra” 18, “A Favor” 15, “Abstenção” 1; organ donation: “A Favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,9 +61,9 @@ The latest 20:
 | 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativos aos Projetos de Resolução n.º 207/XVI/1.ª (PSD), n.º 277/XVI…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=273918) · bill's areas | surrogacy and embryology |
 | 31 Jan 2025 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Proíbe o casamento de menores para uma maior proteção dos direitos das crianças e dos jovens (Alteração ao Cód…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314597) · bill's areas | marriage and family |
 
-433 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+536 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (8)
+## Bills and items on our ground they authored or introduced (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -73,6 +73,8 @@ The latest 20:
 | 15 Oct 2021 | [Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121202) | XIV/J/995 | author | sex-based rights |
 | 22 Jun 2021 | [Desenvolve o regime do artigo 6.º da Carta Portuguesa de Direitos Humanos na Era Digital, assegurando o apoio às entidades privadas que exe…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=120947) | XIV/J/884 | author | free speech and civil liberties |
 | 7 Apr 2021 | [Proíbe a discriminação em razão da identidade de género ou orientação sexual na elegibilidade para dar sangue](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110638) | XIV/J/780 | author | sex-based rights |
+| 19 Nov 2019 | [Reforçando a proteção de advogados em matéria de parentalidade ou doença grave, alterando o Código do Processo Civil e o Código do Processo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44122) | XIV/J/88 | author | marriage and family |
+| 19 Nov 2019 | [Altera o Código Civil, estabelecendo o princípio da residência alternada do filho em caso de divórcio, separação judicial de pessoas e bens…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44121) | XIV/J/87 | author | marriage and family |
 | 10 Nov 2016 | [Promove a regulação urgente das responsabilidades parentais e a atribuição de alimentos em situações de violência doméstica e de aplicação…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40775) | XIII/J/345 | author | parental rights and education |
 | 22 Sep 2016 | [Recomenda ao Governo o alargamento do quadro de competências, modalidades e financiamento dos Gabinetes de Informação e Apoio de educação p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40644) | XIII/R/471 | author | parental rights and education |
 

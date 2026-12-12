@@ -26,11 +26,11 @@ Group spells, as the source dates them: PSD (10 March 2005 to 14 October 2009); 
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (157)
+## Votes on our ground (233)
 
-Recorded positions (5): “Contra” 4, “A Favor” 1.
-DERIVED positions (152, from the group's vote, X5; not recorded per member): “A Favor” 110, “Abstenção” 23, “Contra” 19.
-By area (every vote): abortion: “A Favor” 11, “Abstenção” 3, “Contra” 1; assisted dying: “A Favor” 8, “Contra” 4; sex-based rights: “A Favor” 22, “Contra” 13, “Abstenção” 1; parental rights and education: “Abstenção” 9, “A Favor” 4, “Contra” 2; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 3; marriage and family: “A Favor” 45, “Abstenção” 4; surrogacy and embryology: “A Favor” 27, “Abstenção” 5, “Contra” 3; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
+Recorded positions (7): “Contra” 4, “Abstenção” 2, “A Favor” 1.
+DERIVED positions (226, from the group's vote, X5; not recorded per member): “A Favor” 145, “Contra” 48, “Abstenção” 33.
+By area (every vote): abortion: “A Favor” 11, “Contra” 10, “Abstenção” 3; assisted dying: “A Favor” 15, “Contra” 5; sex-based rights: “A Favor” 27, “Contra” 19, “Abstenção” 1; parental rights and education: “Abstenção” 10, “A Favor” 7, “Contra” 4; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 4, “Abstenção” 2; marriage and family: “A Favor” 58, “Abstenção” 12, “Contra” 2; surrogacy and embryology: “A Favor” 34, “Contra” 12, “Abstenção” 7; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -59,7 +59,7 @@ The latest 20:
 | 21 Jun 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 | 21 Jun 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Institui o dia 22 de junho como Dia Nacional da Liberdade Religiosa e do Diálogo Inter-religioso](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43812) · bill's areas | religious freedom |
 
-137 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

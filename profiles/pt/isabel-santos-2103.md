@@ -27,11 +27,11 @@ Group spells, as the source dates them: PS (10 March 2005 to 14 October 2009); P
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (311)
+## Votes on our ground (387)
 
-Recorded positions (5): “A Favor” 5.
-DERIVED positions (306, from the group's vote, X5; not recorded per member): “A Favor” 221, “Contra” 51, “Abstenção” 34.
-By area (every vote): abortion: “A Favor” 31, “Contra” 14, “Abstenção” 6; assisted dying: “A Favor” 18, “Abstenção” 5, “Contra” 3; sex-based rights: “A Favor” 30, “Contra” 4, “Abstenção” 1; parental rights and education: “A Favor” 32, “Abstenção” 8, “Contra” 8; free speech and civil liberties: “A Favor” 3; religious freedom: “A Favor” 7, “Abstenção” 1; marriage and family: “A Favor” 51, “Contra” 13, “Abstenção” 12; surrogacy and embryology: “A Favor” 42, “Contra” 3, “Abstenção” 1; prostitution and trafficking: “A Favor” 24, “Contra” 6; organ donation: “A Favor” 4.
+Recorded positions (10): “A Favor” 5, “Contra” 5.
+DERIVED positions (377, from the group's vote, X5; not recorded per member): “A Favor” 270, “Contra” 70, “Abstenção” 37.
+By area (every vote): abortion: “A Favor” 40, “Contra” 14, “Abstenção” 6; assisted dying: “A Favor” 24, “Abstenção” 6, “Contra” 4; sex-based rights: “A Favor” 39, “Contra” 6, “Abstenção” 1; parental rights and education: “A Favor” 36, “Contra” 10, “Abstenção” 8; free speech and civil liberties: “A Favor” 3; religious freedom: “A Favor” 9, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 61, “Contra” 24, “Abstenção” 14; surrogacy and embryology: “A Favor” 53, “Contra” 10, “Abstenção” 1; prostitution and trafficking: “A Favor” 24, “Contra” 6; organ donation: “A Favor” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,7 +60,7 @@ The latest 20:
 | 3 May 2019 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade: Texto de Substituição apresentado pela Comissão de Trabalho e Segurança Social relativo aos Projetos de Lei n.ºs 1…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41129) · bill's areas | marriage and family |
 | 3 May 2019 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto de Substituição apresentado pela Comissão de Trabalho e Segurança Social relativo aos Projetos de Lei n.ºs 177/…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41077) · bill's areas | marriage and family |
 
-291 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+367 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

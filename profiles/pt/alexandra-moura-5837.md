@@ -24,10 +24,10 @@ Group spells, as the source dates them: PS (23 October 2015 to 2 June 2025).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (88)
+## Votes on our ground (133)
 
-DERIVED positions (88, from the group's vote, X5; not recorded per member): “A Favor” 46, “Contra” 28, “Abstenção” 14.
-By area (every vote): abortion: “A Favor” 2, “Contra” 1; assisted dying: “A Favor” 4, “Contra” 1; sex-based rights: “A Favor” 11, “Contra” 5, “Abstenção” 3; parental rights and education: “A Favor” 17, “Contra” 10; free speech and civil liberties: “A Favor” 5, “Contra” 3, “Abstenção” 2; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 3, “A Favor” 1; surrogacy and embryology: “Abstenção” 8, “A Favor” 4; prostitution and trafficking: “Contra” 6, “A Favor” 1, “Abstenção” 1.
+DERIVED positions (133, from the group's vote, X5; not recorded per member): “A Favor” 70, “Contra” 35, “Abstenção” 28.
+By area (every vote): abortion: “A Favor” 2, “Contra” 1; assisted dying: “Abstenção” 12, “A Favor” 7, “Contra” 1; sex-based rights: “A Favor” 12, “Contra” 5, “Abstenção” 3; parental rights and education: “A Favor” 19, “Contra” 11; free speech and civil liberties: “A Favor” 7, “Contra” 3, “Abstenção” 2; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “A Favor” 10, “Contra” 8, “Abstenção” 2; surrogacy and embryology: “A Favor” 13, “Abstenção” 8, “Contra” 1; prostitution and trafficking: “Contra” 7, “A Favor” 3, “Abstenção” 1.
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 30 Jun 2022 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de A…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) · bill's areas | free speech and civil liberties |
 | 24 Jun 2022 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Novo regime jurídico da lecionação e da organização da disciplina e área curricular de Cidadania e Desenvolvim…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121518) · bill's areas | parental rights and education |
 | 24 Jun 2022 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Altera o modelo de nomeação dos Conselhos de Administração das Entidades Reguladoras por forma a assegurar um…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121558) · bill's areas | sex-based rights |
-| 9 Jun 2022 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Realização de um referendo sobre a despenalização da morte medicamente assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121485) · **watched** · bill's areas | assisted dying |
+| 9 Jun 2022 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Realização de um referendo sobre a despenalização da morte medicamente assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121485) · **watched** · bill's areas · their vote meant: contra voted to reject the proposal to hold a referendum on decriminalising medically assisted death (read by the free session judge) | assisted dying |
 | 9 Jun 2022 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121545) · **watched** · bill's areas · their vote meant: to approve XV/J/111 (IL euthanasia bill merged into Lei 22/2023) on the general principle (first stage) (by rule, from the vote's wording and the bill) | assisted dying |
 | 9 Jun 2022 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e procede à alteração do Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121482) · **watched** · bill's areas · their vote meant: to approve XV/J/83 (PAN euthanasia bill merged into Lei 22/2023) on the general principle (first stage) (by rule, from the vote's wording and the bill) | assisted dying |
 | 9 Jun 2022 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121331) · **watched** · bill's areas · their vote meant: to approve XV/J/5 (BE euthanasia bill; one of four merged into Lei 22/2023 (morte medicamente assistida), published 25 May 2023…) on the general principle (first stage) (by rule, from the vote's wording and the bill) | assisted dying |
@@ -54,9 +54,9 @@ The latest 20:
 | 26 Nov 2021 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo aos Projetos de Resolução n.ºs 1019/XIV/2.ª (BE); 1093/XIV/2.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110505) · bill's areas | surrogacy and embryology |
 | 26 Nov 2021 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo aos Projetos de Resolução n.ºs 1019/XIV/2.ª (BE); 1093/XIV/2.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110497) · bill's areas | surrogacy and embryology |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+113 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (4)
+## Bills and items on our ground they authored or introduced (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -64,6 +64,8 @@ The latest 20:
 | 17 May 2022 | [Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) | XV/J/74 | author | assisted dying, **watched** |
 | 15 Oct 2021 | [Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121202) | XIV/J/995 | author | sex-based rights |
 | 7 Apr 2021 | [Proíbe a discriminação em razão da identidade de género ou orientação sexual na elegibilidade para dar sangue](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110638) | XIV/J/780 | author | sex-based rights |
+| 2 Mar 2020 | [Sétima Alteração à Lei n.º 32/2006, de 26 de Julho, alargando as situações de realização de inseminação post mortem](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44495) | XIV/J/223 | author | surrogacy and embryology |
+| 21 Nov 2019 | [Procede à 50.ª alteração ao Código Penal, regulando as condições especiais para a prática de eutanásia não punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44151) | XIV/J/104 | author | assisted dying |
 
 ## Notes
 

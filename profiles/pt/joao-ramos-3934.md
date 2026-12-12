@@ -25,10 +25,10 @@ Group spells, as the source dates them: PCP (15 October 2009 to 24 October 2019)
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (233)
+## Votes on our ground (296)
 
-DERIVED positions (233, from the group's vote, X5; not recorded per member): “A Favor” 169, “Contra” 38, “Abstenção” 26.
-By area (every vote): abortion: “A Favor” 29, “Contra” 13, “Abstenção” 2; assisted dying: “A Favor” 18, “Abstenção” 3, “Contra” 1; sex-based rights: “A Favor” 13, “Abstenção” 1; parental rights and education: “A Favor” 44, “Abstenção” 9, “Contra” 5; free speech and civil liberties: “A Favor” 1, “Abstenção” 1; religious freedom: “A Favor” 6, “Contra” 1; marriage and family: “A Favor” 24, “Abstenção” 7, “Contra” 5; surrogacy and embryology: “A Favor” 17, “Contra” 6, “Abstenção” 2; prostitution and trafficking: “A Favor” 20, “Contra” 7, “Abstenção” 1; organ donation: “A Favor” 1.
+DERIVED positions (296, from the group's vote, X5; not recorded per member): “A Favor” 210, “Contra” 56, “Abstenção” 30.
+By area (every vote): abortion: “A Favor” 38, “Contra” 13, “Abstenção” 2; assisted dying: “A Favor” 22, “Abstenção” 6, “Contra” 2; sex-based rights: “A Favor” 14, “Abstenção” 1; parental rights and education: “A Favor” 49, “Abstenção” 9, “Contra” 6; free speech and civil liberties: “A Favor” 1, “Abstenção” 1; religious freedom: “A Favor” 8, “Contra” 2; marriage and family: “A Favor” 35, “Contra” 14, “Abstenção” 7; surrogacy and embryology: “A Favor” 28, “Contra” 12, “Abstenção” 3; prostitution and trafficking: “A Favor” 20, “Contra” 7, “Abstenção” 1; organ donation: “A Favor” 1.
 
 The latest 20:
 
@@ -44,6 +44,7 @@ The latest 20:
 | 13 Oct 2017 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo o alargamento do quadro de competências, modalidades e financiamento dos Gabinetes de Informa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40644) · bill's areas | parental rights and education |
 | 20 Sep 2017 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PAN, solicitando a baixa à Comissão de Assuntos Constit…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40691) · bill's areas | sex-based rights |
 | 20 Sep 2017 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PS, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
+| 20 Sep 2017 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo BE, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40397) · bill's areas | sex-based rights |
 | 6 Jul 2017 | Abstenção (DERIVED) | PCP (group's vote on the day, X5) | [Votação na generalidade; on: Direitos das pessoas doentes em fim de vida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41529) · bill's areas | assisted dying |
 | 30 Jun 2017 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Votação Deliberação; on: Reforça as medidas de acompanhamento da grávida e puérpera no Serviço Nacional de Saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41501) · bill's areas | abortion |
 | 30 Jun 2017 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Votação na generalidade; on: Procede à segunda alteração à Lei nº 15/2014, de 21 de março, de modo a reforçar os direitos da mulher grávida…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41499) · bill's areas | abortion |
@@ -53,16 +54,19 @@ The latest 20:
 | 21 Apr 2017 | Contra (DERIVED) | PCP (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo uma atuação firme, ativa e global na defesa da liberdade religiosa](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41205) · bill's areas | religious freedom |
 | 7 Apr 2017 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Proj…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40807) · bill's areas | parental rights and education |
 | 7 Apr 2017 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Proj…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40775) · bill's areas | parental rights and education |
-| 7 Apr 2017 | A Favor (DERIVED) | PCP (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que elimina as discriminações existentes em sede de IRS referentes ao exercício das responsab…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41225) · bill's areas | parental rights and education |
 
-213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+276 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (12)
+## Bills and items on our ground they authored or introduced (16)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 16 Jun 2017 | [Reforça as medidas de acompanhamento da grávida e puérpera no Serviço Nacional de Saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41501) | XIII/R/934 | author | abortion |
 | 6 Dec 2016 | [Reforça a proteção das trabalhadoras grávidas, puérperas e lactantes e de trabalhadores no gozo de licença parental e procede à alteração d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40823) | XIII/J/354 | author | abortion, marriage and family |
+| 29 Apr 2016 | [Adoção de Medidas Integradas de Incentivo à Natalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40281) | XIII/R/281 | author | marriage and family |
+| 16 Dec 2015 | [Revisão da suspensão dos feriados religiosos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39903) | XIII/R/51 | author | religious freedom |
+| 4 Dec 2015 | [Altera o Código de Processo Penal limitando a aplicação do processo sumário aos crimes de menor gravidade (Procede à 24.ª alteração ao Códi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39873) | XIII/J/64 | author | abortion |
+| 28 Oct 2015 | [Elimina mecanismos de coação e condicionamento sobre as mulheres no acesso à interrupção voluntária da gravidez, revoga a Lei n.º 136/2015,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39766) | XIII/J/10 | author | abortion |
 | 22 Apr 2015 | [Estratégia nacional para a proteção das crianças contra a exploração sexual e os abusos sexuais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39383) | XII/J/886 | author | prostitution and trafficking |
 | 28 Nov 2014 | [Altera o Código de Processo Penal limitando a aplicação do processo sumário aos crimes de menor gravidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=38805) | XII/J/690 | author | abortion |
 | 15 Nov 2013 | [Decreto-Lei n.º 152/2013, de 4 de novembro que aprova o Estatuto do Ensino Particular e Cooperativo de nível não superior.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=38044) | XII/A/69 | author | parental rights and education |

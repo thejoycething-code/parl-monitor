@@ -25,11 +25,11 @@ Group spells, as the source dates them: PSD (5 April 2002 to 24 October 2019).
 - surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-05-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (191)
+## Votes on our ground (258)
 
 Recorded positions (7): “Contra” 4, “A Favor” 3.
-DERIVED positions (184, from the group's vote, X5; not recorded per member): “A Favor” 98, “Contra” 66, “Abstenção” 20.
-By area (every vote): abortion: “A Favor” 14, “Contra” 13, “Abstenção” 6; assisted dying: “A Favor” 19, “Contra” 5, “Abstenção” 2; sex-based rights: “Contra” 16, “A Favor” 10, “Abstenção” 1; parental rights and education: “A Favor” 15, “Contra” 10, “Abstenção” 9; religious freedom: “A Favor” 6; marriage and family: “A Favor” 17, “Contra” 14; surrogacy and embryology: “A Favor” 16, “Contra” 6, “Abstenção” 2; prostitution and trafficking: “A Favor” 7, “Contra” 5; organ donation: “A Favor” 1, “Contra” 1.
+DERIVED positions (251, from the group's vote, X5; not recorded per member): “A Favor” 130, “Contra” 91, “Abstenção” 30.
+By area (every vote): abortion: “Contra” 18, “A Favor” 14, “Abstenção” 6; assisted dying: “A Favor” 26, “Contra” 6, “Abstenção” 2; sex-based rights: “Contra” 22, “A Favor” 15, “Abstenção” 1; parental rights and education: “A Favor” 18, “Contra” 12, “Abstenção” 10; religious freedom: “A Favor” 7, “Abstenção” 2; marriage and family: “A Favor” 27, “Contra” 15, “Abstenção” 8; surrogacy and embryology: “A Favor” 23, “Contra” 16, “Abstenção” 2; prostitution and trafficking: “A Favor” 7, “Contra” 5; organ donation: “A Favor” 1, “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 27 Sep 2018 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Alteração ao Decreto-Lei n.º 72/2017, de 21 de junho, de modo a promover uma bonificação às empresas que sigam…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42983) · bill's areas | marriage and family |
 | 12 Jul 2018 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Assegura o direito à Autodeterminação de Género](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40691) · bill's areas | sex-based rights |
 
-171 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+238 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

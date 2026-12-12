@@ -28,12 +28,12 @@ Group spells, as the source dates them: PS (25 October 2019 to 25 March 2024).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (188)
+## Votes on our ground (237)
 
-Recorded positions (21): “Contra” 20, “Abstenção” 1.
-DERIVED positions (167, from the group's vote, X5; not recorded per member): “Contra” 74, “A Favor” 73, “Abstenção” 20.
-By area (every vote): abortion: “A Favor” 4, “Contra” 2; assisted dying: “Contra” 36, “Abstenção” 2, “A Favor” 1; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 35, “Contra” 6, “Abstenção” 5; parental rights and education: “A Favor” 19, “Contra” 19; free speech and civil liberties: “A Favor” 10, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 11, “A Favor” 2; surrogacy and embryology: “Abstenção” 9, “A Favor” 3, “Contra” 1; prostitution and trafficking: “Contra” 17, “A Favor” 3, “Abstenção” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (32): “Contra” 27, “Abstenção” 5.
+DERIVED positions (205, from the group's vote, X5; not recorded per member): “A Favor” 90, “Contra” 81, “Abstenção” 34.
+By area (every vote): abortion: “A Favor” 4, “Contra” 2; assisted dying: “Contra” 43, “Abstenção” 14, “A Favor” 1; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 36, “Contra” 6, “Abstenção” 5; parental rights and education: “A Favor” 21, “Contra” 20; free speech and civil liberties: “A Favor” 12, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 16, “A Favor” 11, “Abstenção” 2; surrogacy and embryology: “Abstenção” 13, “A Favor” 8, “Contra” 2; prostitution and trafficking: “Contra” 18, “A Favor” 5, “Abstenção” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 23, against it 4.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,9 +61,9 @@ The latest 20:
 | 20 Oct 2023 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que proceda à aprovação de uma Estratégia Nacional de Prevenção do Suicídio Ferroviário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152233) · bill's areas | assisted dying |
 | 13 Oct 2023 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=233229) · bill's areas | assisted dying |
 
-168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (4)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -71,6 +71,7 @@ The latest 20:
 | 17 Jun 2022 | [Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de Ação Contra a Desinformação, p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) | XV/J/180 | author | free speech and civil liberties |
 | 22 Jun 2021 | [Desenvolve o regime do artigo 6.º da Carta Portuguesa de Direitos Humanos na Era Digital, assegurando o apoio às entidades privadas que exe…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=120947) | XIV/J/884 | author | free speech and civil liberties |
 | 7 Apr 2021 | [Proíbe a discriminação em razão da identidade de género ou orientação sexual na elegibilidade para dar sangue](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110638) | XIV/J/780 | author | sex-based rights |
+| 25 Jan 2020 | [Procede ao reforço do quadro sancionatório e processual em matéria de crimes contra a liberdade e autodeterminação sexual de menores, cumpr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44369) | XIV/J/187 | author | free speech and civil liberties, prostitution and trafficking |
 
 ## Notes
 

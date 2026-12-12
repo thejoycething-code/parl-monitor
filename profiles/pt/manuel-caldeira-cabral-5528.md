@@ -22,10 +22,10 @@ Group spells, as the source dates them: PS (23 October 2015 to 24 October 2019).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (65)
+## Votes on our ground (74)
 
-DERIVED positions (65, from the group's vote, X5; not recorded per member): “A Favor” 55, “Contra” 7, “Abstenção” 3.
-By area (every vote): abortion: “A Favor” 7; assisted dying: “Abstenção” 2, “A Favor” 1; sex-based rights: “A Favor” 3, “Abstenção” 1; parental rights and education: “A Favor” 2; free speech and civil liberties: “A Favor” 1; marriage and family: “A Favor” 30, “Contra” 5; surrogacy and embryology: “A Favor” 22, “Contra” 2; organ donation: “A Favor” 1.
+DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 64, “Contra” 7, “Abstenção” 3.
+By area (every vote): abortion: “A Favor” 11; assisted dying: “Abstenção” 2, “A Favor” 1; sex-based rights: “A Favor” 3, “Abstenção” 1; parental rights and education: “A Favor” 2; free speech and civil liberties: “A Favor” 1; marriage and family: “A Favor” 34, “Contra” 5; surrogacy and embryology: “A Favor” 23, “Contra” 2; organ donation: “A Favor” 1.
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 3 May 2019 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Texto de Substituição apresentado pela Comissão de Trabalho e Segurança Social relativo aos Projetos de Lei n.ºs…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41077) · bill's areas | marriage and family |
 | 3 May 2019 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade: Texto de Substituição apresentado pela Comissão de Trabalho e Segurança Social relativo aos Projetos de Lei n.ºs 1…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41077) · bill's areas | marriage and family |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

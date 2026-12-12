@@ -27,11 +27,11 @@ Group spells, as the source dates them: PS (13 November 1980 to 3 November 1985)
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (294)
+## Votes on our ground (367)
 
 Recorded positions (5): “A Favor” 5.
-DERIVED positions (289, from the group's vote, X5; not recorded per member): “A Favor” 192, “Contra” 66, “Abstenção” 31.
-By area (every vote): abortion: “A Favor” 27, “Contra” 14, “Abstenção” 6; assisted dying: “A Favor” 21, “Contra” 5, “Abstenção” 3; sex-based rights: “A Favor” 31, “Contra” 4; parental rights and education: “A Favor” 32, “Contra” 19, “Abstenção” 8; free speech and civil liberties: “A Favor” 2; religious freedom: “A Favor” 6, “Abstenção” 1; marriage and family: “A Favor” 29, “Contra” 14, “Abstenção” 12; surrogacy and embryology: “A Favor” 27, “Contra” 4, “Abstenção” 1; prostitution and trafficking: “A Favor” 24, “Contra” 6; organ donation: “A Favor” 2.
+DERIVED positions (362, from the group's vote, X5; not recorded per member): “A Favor” 243, “Contra” 85, “Abstenção” 34.
+By area (every vote): abortion: “A Favor” 36, “Contra” 14, “Abstenção” 6; assisted dying: “A Favor” 27, “Contra” 6, “Abstenção” 4; sex-based rights: “A Favor” 40, “Contra” 6; parental rights and education: “A Favor” 36, “Contra” 21, “Abstenção” 8; free speech and civil liberties: “A Favor” 2; religious freedom: “A Favor” 8, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 36, “Contra” 25, “Abstenção” 14; surrogacy and embryology: “A Favor” 43, “Contra” 6, “Abstenção” 1; prostitution and trafficking: “A Favor” 24, “Contra” 6; organ donation: “A Favor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,13 +60,14 @@ The latest 20:
 | 12 Jul 2018 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Assegura o direito à Autodeterminação de Género](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40691) · bill's areas | sex-based rights |
 | 12 Jul 2018 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Estabelece o direito à autodeterminação da identidade de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
 
-274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Apr 2018 | [Procede à 47.ª alteração ao Código Penal e regula as condições especiais para a prática de eutanásia não punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42453) | XIII/J/832 | author | assisted dying |
+| 1 Apr 2016 | [Regulação das responsabilidades parentais por mútuo acordo junto das Conservatórias do Registo Civil em caso de dissolução de uniões de fac…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40164) | XIII/J/149 | author | parental rights and education, marriage and family |
 | 8 Jul 2015 | [Reabilitação e reintegração no Exército do Capitão de Infantaria Artur Carlos Barros Basto, que foi alvo de segregação político-religiosa n…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39745) | XII/J/1047 | author | religious freedom |
 | 6 Jul 2012 | [Reabilitação e reintegração no Exército do Capitão de Infantaria Artur Carlos Barros Basto, que foi alvo de segregação político-religiosa n…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=37150) | XII/R/416 | author | religious freedom |
 

@@ -19,6 +19,17 @@ Group spells, as the source dates them: BE (23 October 2015 to 28 March 2022).
 
 Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 
+## Votes on our ground (1)
+
+DERIVED positions (1, from the group's vote, X5; not recorded per member): “A Favor” 1.
+By area (every vote): free speech and civil liberties: “A Favor” 1; prostitution and trafficking: “A Favor” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 23 Jul 2020 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo ao Proje…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44369) · bill's areas | free speech and civil liberties, prostitution and trafficking |
+
 ## Bills and items on our ground they authored or introduced (1)
 
 | Date | Title | Key | Role | Areas |

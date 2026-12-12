@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 26 October 2019 to 25 March 2024 (Assembleia da República; legislature XIV, XV; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (25 October 2019 to 13 November 2026).
+Group spells, as the source dates them: PS (25 October 2019 to 11 December 2026).
 
 ## 5CA placement
 
@@ -28,10 +28,10 @@ Group spells, as the source dates them: PS (25 October 2019 to 13 November 2026)
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (188)
+## Votes on our ground (233)
 
-DERIVED positions (188, from the group's vote, X5; not recorded per member): “A Favor” 94, “Contra” 74, “Abstenção” 20.
-By area (every vote): abortion: “A Favor” 4, “Contra” 2; assisted dying: “A Favor” 21, “Contra” 16, “Abstenção” 2; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 35, “Contra” 6, “Abstenção” 5; parental rights and education: “A Favor” 19, “Contra” 19; free speech and civil liberties: “A Favor” 10, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 11, “A Favor” 2; surrogacy and embryology: “Abstenção” 8, “A Favor” 4, “Contra” 1; prostitution and trafficking: “Contra” 17, “A Favor” 3, “Abstenção” 1.
+DERIVED positions (233, from the group's vote, X5; not recorded per member): “A Favor” 118, “Contra” 81, “Abstenção” 34.
+By area (every vote): abortion: “A Favor” 4, “Contra” 2; assisted dying: “A Favor” 24, “Contra” 16, “Abstenção” 14; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 36, “Contra” 6, “Abstenção” 5; parental rights and education: “A Favor” 21, “Contra” 20; free speech and civil liberties: “A Favor” 12, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 16, “A Favor” 11, “Abstenção” 2; surrogacy and embryology: “A Favor” 13, “Abstenção” 8, “Contra” 2; prostitution and trafficking: “Contra” 18, “A Favor” 5, “Abstenção” 1.
 
 The latest 20:
 
@@ -58,15 +58,16 @@ The latest 20:
 | 20 Oct 2023 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que proceda à aprovação de uma Estratégia Nacional de Prevenção do Suicídio Ferroviário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152233) · bill's areas | assisted dying |
 | 13 Oct 2023 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=233229) · bill's areas | assisted dying |
 
-168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (3)
+## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 17 May 2022 | [Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) | XV/J/74 | author | assisted dying, **watched** |
 | 15 Oct 2021 | [Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121202) | XIV/J/995 | author | sex-based rights |
 | 7 Apr 2021 | [Proíbe a discriminação em razão da identidade de género ou orientação sexual na elegibilidade para dar sangue](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110638) | XIV/J/780 | author | sex-based rights |
+| 2 Mar 2020 | [Sétima Alteração à Lei n.º 32/2006, de 26 de Julho, alargando as situações de realização de inseminação post mortem](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44495) | XIV/J/223 | author | surrogacy and embryology |
 
 ## Notes
 

@@ -24,10 +24,10 @@ Group spells, as the source dates them: PSD (23 October 2015 to 28 March 2022).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (74)
+## Votes on our ground (77)
 
-DERIVED positions (74, from the group's vote, X5; not recorded per member): “A Favor” 61, “Abstenção” 10, “Contra” 3.
-By area (every vote): abortion: “A Favor” 7, “Abstenção” 1; assisted dying: “A Favor” 3; sex-based rights: “A Favor” 12, “Abstenção” 1; parental rights and education: “Abstenção” 3, “A Favor” 1, “Contra” 1; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 1; marriage and family: “A Favor” 29, “Abstenção” 4; surrogacy and embryology: “A Favor” 18, “Contra” 2; organ donation: “A Favor” 2.
+DERIVED positions (77, from the group's vote, X5; not recorded per member): “A Favor” 64, “Abstenção” 10, “Contra” 3.
+By area (every vote): abortion: “A Favor” 7, “Abstenção” 1; assisted dying: “A Favor” 3; sex-based rights: “A Favor” 12, “Abstenção” 1; parental rights and education: “Abstenção” 3, “A Favor” 1, “Contra” 1; free speech and civil liberties: “Abstenção” 1; religious freedom: “A Favor” 1; marriage and family: “A Favor” 32, “Abstenção” 4; surrogacy and embryology: “A Favor” 18, “Contra” 2; organ donation: “A Favor” 2.
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 21 Jun 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 | 21 Jun 2019 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Institui o dia 22 de junho como Dia Nacional da Liberdade Religiosa e do Diálogo Inter-religioso](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43812) · bill's areas | religious freedom |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

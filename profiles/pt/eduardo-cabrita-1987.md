@@ -24,11 +24,11 @@ Group spells, as the source dates them: PS (5 April 2002 to 28 March 2022).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (212)
+## Votes on our ground (218)
 
 Recorded positions (4): “A Favor” 2, “Abstenção” 2.
-DERIVED positions (208, from the group's vote, X5; not recorded per member): “A Favor” 132, “Contra” 49, “Abstenção” 27.
-By area (every vote): abortion: “A Favor” 21, “Contra” 14, “Abstenção” 5; assisted dying: “A Favor” 15, “Contra” 4, “Abstenção” 1; sex-based rights: “A Favor” 12; parental rights and education: “A Favor” 24, “Contra” 17, “Abstenção” 8; free speech and civil liberties: “A Favor” 2; religious freedom: “A Favor” 5; marriage and family: “A Favor” 20, “Abstenção” 12, “Contra” 7; surrogacy and embryology: “A Favor” 14, “Abstenção” 3, “Contra” 1; prostitution and trafficking: “A Favor” 20, “Contra” 6; organ donation: “A Favor” 1.
+DERIVED positions (214, from the group's vote, X5; not recorded per member): “A Favor” 138, “Contra” 49, “Abstenção” 27.
+By area (every vote): abortion: “A Favor” 25, “Contra” 14, “Abstenção” 5; assisted dying: “A Favor” 15, “Contra” 4, “Abstenção” 1; sex-based rights: “A Favor” 12; parental rights and education: “A Favor” 24, “Contra” 17, “Abstenção” 8; free speech and civil liberties: “A Favor” 2; religious freedom: “A Favor” 5; marriage and family: “A Favor” 21, “Abstenção” 12, “Contra” 7; surrogacy and embryology: “A Favor” 15, “Abstenção” 3, “Contra” 1; prostitution and trafficking: “A Favor” 20, “Contra” 6; organ donation: “A Favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -36,6 +36,12 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Nov 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Revoga as Leis que humilham mulheres que recorrem à IVG (Revogação da Lei n.º 134/2015, de 7 de setembro, e da…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39756) · bill's areas | abortion |
+| 20 Nov 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Revoga a Lei nº 134/2015, de 7 de setembro, e a Lei nº 136/2015, de 7 de setembro, de modo a combater o aborto…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39774) · bill's areas | abortion |
+| 20 Nov 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Altera o Código do Registo Civil, tendo em conta a adoção, a Procriação Medicamente Assistida e o apadrinhamen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39804) · bill's areas | surrogacy and embryology |
+| 20 Nov 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Elimina mecanismos de coação e condicionamento sobre as mulheres no acesso à interrupção voluntária da gravide…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39766) · bill's areas | abortion |
+| 20 Nov 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Eliminação da impossibilidade legal de adoção por casais do mesmo sexo. Primeira alteração à Lei n.º 9/2010, d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39757) · bill's areas | marriage and family |
+| 20 Nov 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Restabelece o respeito pela dignidade das mulheres portuguesas e a salvaguarda da sua saúde sexual e reproduti…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39760) · bill's areas | abortion |
 | 22 Jul 2015 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação final global; on: Procede à sétima alteração ao Decreto-Lei n.º 113/2011, de 29 de Novembro, através da aplicação do pagamento de t…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39685) · bill's areas | abortion |
 | 22 Jul 2015 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade; on: Procede à sétima alteração ao Decreto-Lei n.º 113/2011, de 29 de Novembro, através da aplicação do pagamento…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39685) · bill's areas | abortion |
 | 22 Jul 2015 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à sétima alteração ao Decreto-Lei n.º 113/2011, de 29 de Novembro, através da aplicação do pagamento d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39685) · bill's areas | abortion |
@@ -50,14 +56,8 @@ The latest 20:
 | 22 Jul 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Texto de Substituição apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias rel…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=38487) · bill's areas | parental rights and education |
 | 22 Jul 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade: Texto de Substituição apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias rela…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=38487) · bill's areas | parental rights and education |
 | 22 Jul 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo, no âmbito das políticas de natalidade, a criação de um organismo que tutele as políticas púb…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39348) · bill's areas | marriage and family |
-| 22 Jul 2015 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação; on: Propõe um debate alargado na sociedade sobre a problemática da Natalidade e apresenta propostas concretas ao Gover…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39350) · bill's areas | marriage and family |
-| 22 Jul 2015 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Restantes pontos; on: Recomenda um conjunto transversal de medidas destinadas a aprofundar a proteção das crianças, da…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39343) · bill's areas | marriage and family |
-| 22 Jul 2015 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Pontos 1, 16 e 19; on: Recomenda um conjunto transversal de medidas destinadas a aprofundar a proteção das crianças, d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39343) · bill's areas | marriage and family |
-| 22 Jul 2015 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Pontos 2, 12, 13, 14 e 18; on: Recomenda um conjunto transversal de medidas destinadas a aprofundar a proteção das cri…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39343) · bill's areas | marriage and family |
-| 22 Jul 2015 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Restantes pontos; on: Soluções Integradas de Incentivo à Natalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39337) · bill's areas | marriage and family |
-| 22 Jul 2015 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Pontos 1, 3, 4.1, 9.1, 9.2, 9.3, 9.4, 9.6, 9.7, 9.9, 9.11 e 11; on: Soluções Integradas de Incentivo à Natalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39337) · bill's areas | marriage and family |
 
-192 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+198 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

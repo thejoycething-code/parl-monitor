@@ -26,10 +26,10 @@ Group spells, as the source dates them: CDS-PP (15 October 2009 to 24 October 20
 - surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (176)
+## Votes on our ground (239)
 
-DERIVED positions (176, from the group's vote, X5; not recorded per member): “A Favor” 103, “Contra” 52, “Abstenção” 21.
-By area (every vote): abortion: “A Favor” 11, “Contra” 7, “Abstenção” 5; assisted dying: “A Favor” 9, “Contra” 1; sex-based rights: “A Favor” 8, “Contra” 5, “Abstenção” 1; parental rights and education: “A Favor” 23, “Contra” 13, “Abstenção” 7; free speech and civil liberties: “Contra” 2; religious freedom: “A Favor” 3; marriage and family: “A Favor” 23, “Contra” 17, “Abstenção” 5; surrogacy and embryology: “A Favor” 9, “Contra” 7, “Abstenção” 1; prostitution and trafficking: “A Favor” 20, “Abstenção” 2; organ donation: “A Favor” 1.
+DERIVED positions (239, from the group's vote, X5; not recorded per member): “A Favor” 133, “Contra” 76, “Abstenção” 30.
+By area (every vote): abortion: “Contra” 16, “A Favor” 11, “Abstenção” 5; assisted dying: “A Favor” 16, “Contra” 2; sex-based rights: “A Favor” 9, “Contra” 5, “Abstenção” 1; parental rights and education: “A Favor” 26, “Contra” 15, “Abstenção” 8; free speech and civil liberties: “Contra” 2; religious freedom: “A Favor” 4, “Abstenção” 2; marriage and family: “A Favor” 35, “Contra” 18, “Abstenção” 12; surrogacy and embryology: “Contra” 18, “A Favor” 16, “Abstenção” 1; prostitution and trafficking: “A Favor” 20, “Abstenção” 2; organ donation: “A Favor” 1.
 
 The latest 20:
 
@@ -49,16 +49,16 @@ The latest 20:
 | 13 Oct 2017 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo o alargamento do quadro de competências, modalidades e financiamento dos Gabinetes de Informa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40644) · bill's areas | parental rights and education |
 | 20 Sep 2017 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PAN, solicitando a baixa à Comissão de Assuntos Constit…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40691) · bill's areas | sex-based rights |
 | 20 Sep 2017 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo PS, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41320) · bill's areas | sex-based rights |
+| 20 Sep 2017 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Requerimento de adiamento de Votação (Generalidade): Requerimento, apresentado pelo BE, solicitando a baixa à Comissão de Assuntos Constitu…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40397) · bill's areas | sex-based rights |
 | 6 Jul 2017 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Direitos das pessoas doentes em fim de vida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41529) · bill's areas | assisted dying |
 | 30 Jun 2017 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação Deliberação; on: Reforça as medidas de acompanhamento da grávida e puérpera no Serviço Nacional de Saúde](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41501) · bill's areas | abortion |
 | 30 Jun 2017 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Procede à segunda alteração à Lei nº 15/2014, de 21 de março, de modo a reforçar os direitos da mulher grávida…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41499) · bill's areas | abortion |
 | 9 Jun 2017 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Educação e Ciência relativo aos Projetos de Lei n.ºs 326/XIII/2.ª (BE), 423/…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40724) · bill's areas | abortion |
 | 19 May 2017 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo à Proposta de Lei n.º 42/XIII/2.ª (GOV); on: Altera a utiliza…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40813) · bill's areas | surrogacy and embryology |
-| 11 May 2017 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que intervenha de forma a potenciar as características do Santuário de Nossa Senhora da Lapa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41068) · bill's areas | religious freedom |
 
-156 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (16)
+## Bills and items on our ground they authored or introduced (27)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -70,14 +70,20 @@ The latest 20:
 | 3 Mar 2017 | [Recomenda ao Governo que intervenha de forma a potenciar as características do Santuário de Nossa Senhora da Lapa enquanto “produto” de int…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41068) | XIII/R/695 | author | religious freedom |
 | 3 Mar 2017 | [Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, flexibilizando a licença parental exclusiva…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41077) | XIII/J/431 | author | marriage and family |
 | 1 Feb 2017 | [Altera o Código do Imposto sobre o Rendimento das Pessoas Singulares, aprovado pelo Decreto-Lei n.º 442-A/88, de 30 de novembro, criando a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40971) | XIII/J/392 | author | religious freedom |
+| 27 May 2016 | [Recomenda ao Governo o reforço da formação em Cuidados Paliativos em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40421) | XIII/R/348 | author | assisted dying |
+| 27 May 2016 | [Recomenda ao Governo que promova uma campanha informativa de divulgação e incentivo ao registo do Testamento Vital, nos principais meios de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40420) | XIII/R/347 | author | assisted dying |
+| 27 May 2016 | [1.ª Alteração à Lei nº 25/2012 de 16 de Julho, alargando a dimensão do Testamento Vital ao planeamento da velhice, para além da situação de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40419) | XIII/J/247 | author | assisted dying |
+| 29 Apr 2016 | [Constituição de uma Comissão Eventual para o Acompanhamento das Iniciativas sobre a Família e a Natalidade](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40304) | XIII/R/290 | author | marriage and family |
+| 29 Apr 2016 | [Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, cria a licença parental para nascimento pre…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40299) | XIII/J/202 | author | marriage and family |
+| 29 Apr 2016 | [Procede à 4.ª alteração ao Decreto-Lei n.º 91/2009, de 9 de abril, e à 3.ª alteração ao Decreto-Lei n.º 89/2009, de 9 de abril, altera os m…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40298) | XIII/J/201 | author | marriage and family |
+| 29 Apr 2016 | [Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, aumenta a duração da licença parental inici…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40295) | XIII/J/198 | author | marriage and family |
+| 29 Apr 2016 | [Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, cria a licença parental pré-natal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40294) | XIII/J/197 | author | marriage and family |
+| 29 Apr 2016 | [Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, altera a licença parental exclusiva do pai](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40292) | XIII/J/195 | author | marriage and family |
+| 29 Apr 2016 | [Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, alarga o gozo da licença parental complemen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40291) | XIII/J/194 | author | marriage and family |
+| 29 Apr 2016 | [Altera o Código do IRS, com o intuito de repor o Quociente familiar](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40286) | XIII/J/189 | author | marriage and family |
 | 28 Mar 2014 | [Recomenda ao Governo que reforce o estudo das necessidades e devidas respostas no âmbito dos Cuidados Paliativos Pediátricos e que implemen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=38324) | XII/R/994 | author | assisted dying |
-| 19 Jan 2011 | [Decreto-Lei n.º 138-C/2010, de 28 de Dezembro que "Regula o apoio do Estado aos estabelecimentos do ensino particular e cooperativo, proced…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=35910) | XI/A/81 | author | parental rights and education |
-| 7 Jan 2011 | [Recomenda a alteração dos valores de financiamento aos Contratos de Associação, tendo por base os custos dos alunos nas escolas propriedade…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=35875) | XI/R/354 | author | parental rights and education |
-| 4 Oct 2010 | [Regula as directivas antecipadas de vontade em matéria do testamento vital e nomeação de procurador de cuidados de saúde e procede à criaçã…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=35677) | XI/J/429 | author | assisted dying |
-| 23 Sep 2010 | [Regula o empréstimo de manuais escolares.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=35653) | XI/J/423 | author | parental rights and education |
-| 9 Sep 2010 | [Lei de Bases dos Cuidados Paliativos.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=35627) | XI/J/408 | author | assisted dying |
-| 5 May 2010 | [Segunda alteração à Lei n.º 59/2008, de 11 de Setembro, que aprova o regime do contrato de trabalho em funções públicas, introduz a jornada…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=35281) | XI/J/256 | author | marriage and family |
-| 12 Feb 2010 | [Recomenda ao Governo a criação, junto da Presidência do Conselho de Ministros, de uma Comissão de Acompanhamento e Avaliação do Actual Regi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=35086) | XI/R/71 | author | marriage and family |
+
+7 earlier item(s) are in the store.
 
 ## Notes
 

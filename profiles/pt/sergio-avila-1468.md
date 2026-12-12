@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 29 March 2022 to 2 June 2025 (Assembleia da República; legislature XV, XVI; PS); 31 December 1997 to 31 December 1997 (Assembleia da República; legislature VII; PS); 17 October 1996 to 6 November 1996 (Assembleia da República; legislature VII; PS); 27 October 1995 to 11 August 1996 (Assembleia da República; legislature VII; PS)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: PS (27 October 1995 to 24 October 1999); PS (29 March 2022 to 13 November 2026).
+Group spells, as the source dates them: PS (27 October 1995 to 24 October 1999); PS (29 March 2022 to 11 December 2026).
 
 ## 5CA placement
 

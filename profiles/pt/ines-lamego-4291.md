@@ -19,6 +19,26 @@ Group spells, as the source dates them: PS (20 June 2011 to 24 October 2019).
 
 Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 
+## Votes on our ground (10)
+
+DERIVED positions (10, from the group's vote, X5; not recorded per member): “Contra” 8, “A Favor” 2.
+By area (every vote): marriage and family: “Contra” 7; surrogacy and embryology: “A Favor” 2, “Contra” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 20 Jul 2016 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Regula o acesso à gestação de substituição nos casos de a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40269) · bill's areas | surrogacy and embryology |
+| 20 Jul 2016 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Votação das Propostas apresentadas pelo BE de alteração aos artigos 8.º e 14.º da Lei n.º 32/2006, de 26 de julho…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40269) | surrogacy and embryology, tier 1 |
+| 20 Jul 2016 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Requerimento de adiamento de Votação: Requerimento apresentado pelo PSD, solicitando o adiamento da votação das propostas de alteração ao D…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40269) · bill's areas | surrogacy and embryology |
+| 7 Jul 2016 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, altera a licen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40292) · bill's areas | marriage and family |
+| 1 Jul 2016 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, aumenta a dura…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40293) · bill's areas | marriage and family |
+| 1 Jul 2016 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à 4.ª alteração ao Decreto-Lei n.º 91/2009, de 9 de abril, e à 3.ª alteração ao Decreto-Lei n.º 89/200…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40298) · bill's areas | marriage and family |
+| 1 Jul 2016 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, cria a licença…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40294) · bill's areas | marriage and family |
+| 1 Jul 2016 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, aumenta a dura…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40295) · bill's areas | marriage and family |
+| 1 Jul 2016 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, alarga o gozo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40291) · bill's areas | marriage and family |
+| 1 Jul 2016 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, cria a licença…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40299) · bill's areas | marriage and family |
+
 ## Bills and items on our ground they authored or introduced (1)
 
 | Date | Title | Key | Role | Areas |

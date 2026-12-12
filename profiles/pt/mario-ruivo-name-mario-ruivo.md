@@ -7,7 +7,7 @@ Portugal. From the parliamentary monitor's store; positions are as the record gi
 
 ## Length of service
 
-- Not in the service source read (pt-informacaobase, 14 November 2026: every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase)): nothing is said about this member's service.
+- Not in the service source read (pt-informacaobase, 12 December 2026: every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase)): nothing is said about this member's service.
 
 ## 5CA placement
 

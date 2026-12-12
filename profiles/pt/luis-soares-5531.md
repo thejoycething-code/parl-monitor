@@ -26,12 +26,12 @@ Group spells, as the source dates them: PS (23 October 2015 to 25 March 2024).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (339)
+## Votes on our ground (464)
 
-Recorded positions (4): “A Favor” 4.
-DERIVED positions (335, from the group's vote, X5; not recorded per member): “A Favor” 219, “Contra” 89, “Abstenção” 27.
-By area (every vote): abortion: “A Favor” 18, “Contra” 2, “Abstenção” 1; assisted dying: “A Favor” 26, “Contra” 17, “Abstenção” 6; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 66, “Contra” 10, “Abstenção” 6; parental rights and education: “A Favor” 31, “Contra” 22; free speech and civil liberties: “A Favor” 11, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 3, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 41, “Contra” 16; surrogacy and embryology: “A Favor” 38, “Abstenção” 8, “Contra” 3; prostitution and trafficking: “Contra” 17, “A Favor” 7, “Abstenção” 1; organ donation: “A Favor” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (8): “A Favor” 8.
+DERIVED positions (456, from the group's vote, X5; not recorded per member): “A Favor” 297, “Contra” 115, “Abstenção” 44.
+By area (every vote): abortion: “A Favor” 27, “Contra” 2, “Abstenção” 1; assisted dying: “A Favor” 39, “Abstenção” 19, “Contra” 18; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 76, “Contra” 12, “Abstenção” 6; parental rights and education: “A Favor” 37, “Contra” 25; free speech and civil liberties: “A Favor” 13, “Contra” 7, “Abstenção” 4; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “A Favor” 60, “Contra” 32, “Abstenção” 4; surrogacy and embryology: “A Favor” 63, “Abstenção” 8, “Contra” 6; prostitution and trafficking: “Contra” 18, “A Favor” 9, “Abstenção” 1; organ donation: “A Favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,14 +59,15 @@ The latest 20:
 | 20 Oct 2023 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que proceda à aprovação de uma Estratégia Nacional de Prevenção do Suicídio Ferroviário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152233) · bill's areas | assisted dying |
 | 13 Oct 2023 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=233229) · bill's areas | assisted dying |
 
-319 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+444 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 17 Jun 2022 | [Simplifica o regime de proteção contra a desinformação, assegurando a sua articulação com o Plano Europeu de Ação Contra a Desinformação, p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=131655) | XV/J/180 | author | free speech and civil liberties |
 | 11 May 2018 | [Regime de proteção na pré conceção, na procriação medicamente assistida, na gravidez, no parto, no nascimento e no puerpério](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42609) | XIII/J/872 | author | surrogacy and embryology |
+| 29 Jan 2016 | [Defende a regulamentação do direito de acompanhamento da mulher grávida durante todas as fases do trabalho de parto](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40032) | XIII/R/125 | author | abortion |
 
 ## Notes
 

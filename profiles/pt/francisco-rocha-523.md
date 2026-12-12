@@ -26,12 +26,12 @@ Group spells, as the source dates them: PS (23 October 2015 to 25 March 2024).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (283)
+## Votes on our ground (408)
 
-Recorded positions (4): “A Favor” 4.
-DERIVED positions (279, from the group's vote, X5; not recorded per member): “A Favor” 180, “Contra” 77, “Abstenção” 22.
-By area (every vote): abortion: “A Favor” 17, “Abstenção” 1, “Contra” 1; assisted dying: “A Favor” 16, “Contra” 14, “Abstenção” 4; sex-based rights: “A Favor” 42, “Contra” 9, “Abstenção” 5; parental rights and education: “A Favor” 29, “Contra” 18; free speech and civil liberties: “A Favor” 7, “Contra” 4, “Abstenção” 2; religious freedom: “A Favor” 3, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 41, “Contra” 18; surrogacy and embryology: “A Favor” 38, “Abstenção” 8, “Contra” 3; prostitution and trafficking: “Contra” 11, “A Favor” 5, “Abstenção” 1; organ donation: “A Favor” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (8): “A Favor” 8.
+DERIVED positions (400, from the group's vote, X5; not recorded per member): “A Favor” 258, “Contra” 103, “Abstenção” 39.
+By area (every vote): abortion: “A Favor” 26, “Abstenção” 1, “Contra” 1; assisted dying: “A Favor” 29, “Abstenção” 17, “Contra” 15; sex-based rights: “A Favor” 52, “Contra” 11, “Abstenção” 5; parental rights and education: “A Favor” 35, “Contra” 21; free speech and civil liberties: “A Favor” 9, “Contra” 4, “Abstenção” 2; religious freedom: “A Favor” 5, “Contra” 2, “Abstenção” 1; marriage and family: “A Favor” 60, “Contra” 34, “Abstenção” 4; surrogacy and embryology: “A Favor” 63, “Abstenção” 8, “Contra” 6; prostitution and trafficking: “Contra” 12, “A Favor” 7, “Abstenção” 1; organ donation: “A Favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,9 +59,9 @@ The latest 20:
 | 9 Dec 2022 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo aos Proj…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121545) · **watched** · bill's areas · their vote meant: to pass XV/J/111 (IL euthanasia bill merged into Lei 22/2023) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 9 Dec 2022 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Requerimento de adiamento de Votação: Requerimento, apresentado pelo PSD, solicitando o adiamento por uma semana da votação final global do…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121545) · **watched** · bill's areas · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying |
 
-263 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+388 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (15)
+## Bills and items on our ground they authored or introduced (22)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -69,6 +69,11 @@ The latest 20:
 | 17 May 2022 | [Regula as condições em que a morte medicamente assistida não é punível, e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121467) | XV/J/74 | author | assisted dying, **watched** |
 | 15 Oct 2021 | [Estabelece o quadro para a emissão das medidas administrativas que as escolas devem adotar para efeitos da implementação da Lei n.º 38/2018…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121202) | XIV/J/995 | author | sex-based rights |
 | 7 Apr 2021 | [Proíbe a discriminação em razão da identidade de género ou orientação sexual na elegibilidade para dar sangue](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110638) | XIV/J/780 | author | sex-based rights |
+| 2 Mar 2020 | [Sétima Alteração à Lei n.º 32/2006, de 26 de Julho, alargando as situações de realização de inseminação post mortem](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44495) | XIV/J/223 | author | surrogacy and embryology |
+| 25 Jan 2020 | [Procede ao reforço do quadro sancionatório e processual em matéria de crimes contra a liberdade e autodeterminação sexual de menores, cumpr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44369) | XIV/J/187 | author | free speech and civil liberties, prostitution and trafficking |
+| 21 Nov 2019 | [Procede à 50.ª alteração ao Código Penal, regulando as condições especiais para a prática de eutanásia não punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44151) | XIV/J/104 | author | assisted dying |
+| 19 Nov 2019 | [Reforçando a proteção de advogados em matéria de parentalidade ou doença grave, alterando o Código do Processo Civil e o Código do Processo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44122) | XIV/J/88 | author | marriage and family |
+| 19 Nov 2019 | [Altera o Código Civil, estabelecendo o princípio da residência alternada do filho em caso de divórcio, separação judicial de pessoas e bens…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44121) | XIV/J/87 | author | marriage and family |
 | 25 Jun 2019 | [Procede ao reforço do quadro sancionatório e processual em matéria de crimes contra a liberdade e autodeterminação sexual de menores, cumpr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43878) | XIII/J/1239 | author | free speech and civil liberties, prostitution and trafficking |
 | 5 Apr 2019 | [Altera o Código Civil, estabelecendo o princípio da residência alternada do filho em caso de divórcio, separação judicial de pessoas e bens…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43655) | XIII/J/1190 | author | marriage and family |
 | 8 Mar 2019 | [Reforçando a proteção de advogados em matéria de parentalidade ou doença grave, alterando o Código do Processo Civil e o Código do Processo…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43526) | XIII/J/1158 | author | marriage and family |
@@ -80,6 +85,8 @@ The latest 20:
 | 31 Mar 2017 | [Recomenda ao Governo que elimina as discriminações existentes em sede de IRS referentes ao exercício das responsabilidades parentais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41225) | XIII/R/784 | author | parental rights and education |
 | 10 Nov 2016 | [Promove a regulação urgente das responsabilidades parentais e a atribuição de alimentos em situações de violência doméstica e de aplicação…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40775) | XIII/J/345 | author | parental rights and education |
 | 22 Sep 2016 | [Recomenda ao Governo o alargamento do quadro de competências, modalidades e financiamento dos Gabinetes de Informação e Apoio de educação p…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40644) | XIII/R/471 | author | parental rights and education |
+
+2 earlier item(s) are in the store.
 
 ## Notes
 

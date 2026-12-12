@@ -27,11 +27,11 @@ Group spells, as the source dates them: CDS-PP (27 October 1995 to 24 October 20
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (371)
+## Votes on our ground (447)
 
 Recorded positions (4): “Contra” 4.
-DERIVED positions (367, from the group's vote, X5; not recorded per member): “A Favor” 214, “Contra” 125, “Abstenção” 28.
-By area (every vote): abortion: “A Favor” 28, “Contra” 21, “Abstenção” 6; assisted dying: “A Favor” 25, “Contra” 6, “Abstenção” 1; sex-based rights: “A Favor” 24, “Contra” 22, “Abstenção” 2; parental rights and education: “Contra” 29, “A Favor” 28, “Abstenção” 7; free speech and civil liberties: “Contra” 2, “A Favor” 1; religious freedom: “A Favor” 8; marriage and family: “A Favor” 63, “Contra” 20, “Abstenção” 6; surrogacy and embryology: “A Favor” 27, “Contra” 24, “Abstenção” 4; prostitution and trafficking: “A Favor” 23, “Contra” 4, “Abstenção” 2; organ donation: “A Favor” 3, “Contra” 1.
+DERIVED positions (443, from the group's vote, X5; not recorded per member): “A Favor” 249, “Contra” 157, “Abstenção” 37.
+By area (every vote): abortion: “Contra” 30, “A Favor” 28, “Abstenção” 6; assisted dying: “A Favor” 32, “Contra” 7, “Abstenção” 1; sex-based rights: “Contra” 30, “A Favor” 27, “Abstenção” 2; parental rights and education: “A Favor” 31, “Contra” 31, “Abstenção” 8; free speech and civil liberties: “Contra” 2, “A Favor” 1; religious freedom: “A Favor” 9, “Abstenção” 2; marriage and family: “A Favor” 78, “Contra” 21, “Abstenção” 13; surrogacy and embryology: “Contra” 35, “A Favor” 34, “Abstenção” 4; prostitution and trafficking: “A Favor” 23, “Contra” 4, “Abstenção” 2; organ donation: “A Favor” 3, “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,9 +60,9 @@ The latest 20:
 | 5 Jul 2019 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que aumente o número de turmas em contratos de associação na freguesia de Fátima](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43104) · bill's areas | parental rights and education |
 | 21 Jun 2019 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 
-351 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+427 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (34)
+## Bills and items on our ground they authored or introduced (47)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -85,9 +85,9 @@ The latest 20:
 | 3 Mar 2017 | [Recomenda ao Governo que intervenha de forma a potenciar as características do Santuário de Nossa Senhora da Lapa enquanto “produto” de int…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41068) | XIII/R/695 | author | religious freedom |
 | 3 Mar 2017 | [Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, flexibilizando a licença parental exclusiva…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41077) | XIII/J/431 | author | marriage and family |
 | 1 Feb 2017 | [Altera o Código do Imposto sobre o Rendimento das Pessoas Singulares, aprovado pelo Decreto-Lei n.º 442-A/88, de 30 de novembro, criando a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40971) | XIII/J/392 | author | religious freedom |
-| 26 Jun 2015 | [Procede à sétima alteração ao Decreto-Lei n.º 113/2011, de 29 de Novembro, através da aplicação do pagamento de taxas moderadoras na interr…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39685) | XII/J/1021 | author | abortion |
+| 27 May 2016 | [Recomenda ao Governo o reforço da formação em Cuidados Paliativos em Portugal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40421) | XIII/R/348 | author | assisted dying |
 
-14 earlier item(s) are in the store.
+27 earlier item(s) are in the store.
 
 ## Notes
 

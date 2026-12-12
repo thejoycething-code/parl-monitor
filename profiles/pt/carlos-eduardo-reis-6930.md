@@ -29,12 +29,12 @@ Group spells, as the source dates them: PSD (25 October 2019 to 2 June 2025).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (254)
+## Votes on our ground (302)
 
-Recorded positions (21): “Contra” 21.
-DERIVED positions (233, from the group's vote, X5; not recorded per member): “A Favor” 93, “Contra” 88, “Abstenção” 52.
-By area (every vote): abortion: “Contra” 17, “A Favor” 3, “Abstenção” 2; assisted dying: “Contra” 30, “Abstenção” 11, “A Favor” 10; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 20, “Contra” 15, “Abstenção” 13; parental rights and education: “A Favor” 24, “Contra” 15, “Abstenção” 7; free speech and civil liberties: “A Favor” 13, “Contra” 5, “Abstenção” 4; religious freedom: “Contra” 5, “A Favor” 1; marriage and family: “Contra” 16, “A Favor” 6, “Abstenção” 5; surrogacy and embryology: “A Favor” 14, “Contra” 7, “Abstenção” 3; prostitution and trafficking: “Contra” 11, “A Favor” 8, “Abstenção” 8.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
+Recorded positions (27): “Contra” 27.
+DERIVED positions (275, from the group's vote, X5; not recorded per member): “A Favor” 123, “Contra” 99, “Abstenção” 53.
+By area (every vote): abortion: “Contra” 17, “A Favor” 3, “Abstenção” 2; assisted dying: “Contra” 36, “A Favor” 22, “Abstenção” 11; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 20, “Contra” 15, “Abstenção” 14; parental rights and education: “A Favor” 26, “Contra” 16, “Abstenção” 7; free speech and civil liberties: “A Favor” 15, “Contra” 5, “Abstenção” 4; religious freedom: “Contra” 5, “A Favor” 1; marriage and family: “A Favor” 20, “Contra” 18, “Abstenção” 5; surrogacy and embryology: “Contra” 16, “A Favor” 15, “Abstenção” 3; prostitution and trafficking: “A Favor” 11, “Contra” 11, “Abstenção” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 27, against it 0.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 31 Jan 2025 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço dos meios para o combate à exploração de imigrantes e ao tráfico de seres human…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314503) · bill's areas | prostitution and trafficking |
 | 24 Jan 2025 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que garanta os direitos de parentalidade das enfermeiras em cumprimento do Despacho n.º 7…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=314510) · bill's areas | marriage and family |
 
-234 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+282 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

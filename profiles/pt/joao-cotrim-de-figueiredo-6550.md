@@ -27,10 +27,11 @@ Group spells, as the source dates them: IL (25 October 2019 to 25 March 2024).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-02-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (187)
+## Votes on our ground (236)
 
-DERIVED positions (187, from the group's vote, X5; not recorded per member): “A Favor” 126, “Abstenção” 34, “Contra” 27.
-By area (every vote): abortion: “A Favor” 6; assisted dying: “A Favor” 26, “Contra” 13; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 28, “Abstenção” 12, “Contra” 6; parental rights and education: “A Favor” 24, “Abstenção” 13, “Contra” 1; free speech and civil liberties: “A Favor” 10, “Contra” 6, “Abstenção” 5; religious freedom: “A Favor” 1; marriage and family: “A Favor” 9, “Abstenção” 4; surrogacy and embryology: “A Favor” 12, “Abstenção” 1; prostitution and trafficking: “A Favor” 14, “Abstenção” 4, “Contra” 3.
+Recorded positions (4): “Contra” 4.
+DERIVED positions (232, from the group's vote, X5; not recorded per member): “A Favor” 167, “Abstenção” 37, “Contra” 28.
+By area (every vote): abortion: “A Favor” 6; assisted dying: “A Favor” 41, “Contra” 17; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 28, “Abstenção” 13, “Contra” 6; parental rights and education: “A Favor” 26, “Abstenção” 14, “Contra” 1; free speech and civil liberties: “A Favor” 12, “Contra” 6, “Abstenção” 5; religious freedom: “A Favor” 1; marriage and family: “A Favor” 22, “Abstenção” 6, “Contra” 1; surrogacy and embryology: “A Favor” 22, “Abstenção” 1; prostitution and trafficking: “A Favor” 17, “Abstenção” 4, “Contra” 3.
 
 The latest 20:
 
@@ -57,9 +58,9 @@ The latest 20:
 | 20 Oct 2023 | A Favor (DERIVED) | IL (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que proceda à aprovação de uma Estratégia Nacional de Prevenção do Suicídio Ferroviário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152233) · bill's areas | assisted dying |
 | 13 Oct 2023 | A Favor (DERIVED) | IL (group's vote on the day, X5) | [Votação na generalidade; on: Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=233229) · bill's areas | assisted dying |
 
-167 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (9)
+## Bills and items on our ground they authored or introduced (10)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -72,6 +73,7 @@ The latest 20:
 | 2 Jun 2022 | [Regula as condições em que a morte medicamente assistida não é punível e altera o Código Penal](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121545) | XV/J/111 | author | assisted dying, **watched** |
 | 20 May 2022 | [Dispensa da Tentativa de Conciliação nos processos de divórcio sem consentimento do outro cônjuge nos casos de condenação por crime de viol…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121496) | XV/J/96 | author | marriage and family |
 | 28 Jun 2021 | [Protege a liberdade de expressão online](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=120966) | XIV/J/890 | author | free speech and civil liberties |
+| 12 Feb 2020 | [Pelo alargamento dos cuidados paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44446) | XIV/R/256 | author | assisted dying |
 
 ## Notes
 

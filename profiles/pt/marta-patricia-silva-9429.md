@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Periods:** 26 February 2026 to 27 March 2026 (Assembleia da República; legislature XVII; IL); 21 January 2026 to 19 February 2026 (Assembleia da República; legislature XVII; IL)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: IL (3 June 2025 to 13 November 2026).
+Group spells, as the source dates them: IL (3 June 2025 to 11 December 2026).
 
 ## 5CA placement
 

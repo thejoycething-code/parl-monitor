@@ -21,10 +21,10 @@ Group spells, as the source dates them: CDS-PP (25 October 2019 to 28 March 2022
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (23)
+## Votes on our ground (29)
 
-DERIVED positions (23, from the group's vote, X5; not recorded per member): “A Favor” 8, “Abstenção” 8, “Contra” 7.
-By area (every vote): sex-based rights: “Abstenção” 4, “Contra” 1; free speech and civil liberties: “Contra” 2, “Abstenção” 1; religious freedom: “A Favor” 1; marriage and family: “Contra” 2; surrogacy and embryology: “A Favor” 5, “Abstenção” 3, “Contra” 2; prostitution and trafficking: “A Favor” 2.
+DERIVED positions (29, from the group's vote, X5; not recorded per member): “Contra” 12, “A Favor” 9, “Abstenção” 8.
+By area (every vote): assisted dying: “Contra” 2; sex-based rights: “Abstenção” 4, “Contra” 1; free speech and civil liberties: “Contra” 2, “Abstenção” 1; religious freedom: “A Favor” 1; marriage and family: “Contra” 2, “A Favor” 1; surrogacy and embryology: “A Favor” 5, “Contra” 5, “Abstenção” 3; prostitution and trafficking: “A Favor” 2.
 
 The latest 20:
 
@@ -38,20 +38,26 @@ The latest 20:
 | 26 Nov 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Aprova medidas de reforço da proteção na parentalidade, procedendo para o efeito à décima sexta alteração ao C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110810) · bill's areas | marriage and family |
 | 26 Nov 2021 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação Deliberação: Ponto 2; on: Assegurar locais de trabalho inclusivos e oportunidades de emprego para pessoas transexuais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121204) · bill's areas | sex-based rights |
 | 26 Nov 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação Deliberação: Ponto 1; on: Assegurar locais de trabalho inclusivos e oportunidades de emprego para pessoas transexuais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121204) · bill's areas | sex-based rights |
+| 26 Nov 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo aos Projetos de Lei n.ºs 71/XIV/1.ª (BE) e 247/XIV/1.ª (PAN);…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44549) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Reforço da resposta dos Centros Públicos de Procriação Medicamente Assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110492) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Plano de Recuperação da Atividade de PMA em contexto de COVID-19.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110505) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo a adopção de medidas para salvaguardar o futuro da Procriação Medicamente Assistida no SNS](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110497) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo medidas para a não exclusão de mulheres dos procedimentos de procriação medicamente assis…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110385) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação global; on: Aprova o Acordo entre a República Portuguesa e o Centro Internacional para o Diálogo Inter-religioso e Intercultural Re…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121255) · bill's areas | religious freedom |
 | 5 Nov 2021 | Abstenção (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que exerça a sua ação diplomática junto da União Europeia, promovendo a proteção das pessoas…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=120928) · bill's areas | sex-based rights |
+| 5 Nov 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na especialidade: Proposta de alteração do PS, BE, PAN, PEV, IL e NiCR - aditamento de um novo artigo 1.º-A; - emenda do n.º 1 do a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43947) · bill's areas | assisted dying |
+| 5 Nov 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação novo decreto; on: Define e regula as condições em que a antecipação da morte, por decisão da própria pessoa com lesão definitiva ou…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43947) · bill's areas | assisted dying |
 | 22 Oct 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Determina as circunstâncias em que é permitida a insemina…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · bill's areas | surrogacy and embryology |
 | 22 Oct 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · their vote meant: voting No opposed that joint amendment, so those parts of the bill were not changed by it (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 15 Oct 2021 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Alarga os prazos de prescrição de crimes contra a liberdade e autodeterminação sexual de menores e do crime de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121156) · bill's areas | prostitution and trafficking |
-| 15 Oct 2021 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Agravamento das molduras penais privativas de liberdade para as condutas que configurem os crimes de abuso sex…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121149) · bill's areas | prostitution and trafficking |
-| 8 Oct 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Pelo aumento da licença parental atribuída às mães e pais do país, contribuindo, desta forma, para um fortalec…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45289) · bill's areas | marriage and family |
-| 8 Oct 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação Deliberação: Ponto 5; on: Recomenda ao Governo a implementação de políticas públicas para um combate eficaz aos crimes de ódio em P…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121081) · bill's areas | free speech and civil liberties |
+| 22 Oct 2021 | Contra (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44538) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Nov 2019 | [Para uma política integrada de natalidade e de valorização da família](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44120) | XIV/R/80 | author | marriage and family |
 
 ## Notes
 

@@ -19,10 +19,10 @@ Group spells, as the source dates them: PSD (23 October 2015 to 28 March 2022).
 
 Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (70)
+## Votes on our ground (112)
 
-DERIVED positions (70, from the group's vote, X5; not recorded per member): “A Favor” 34, “Contra” 22, “Abstenção” 14.
-By area (every vote): abortion: “Contra” 2; sex-based rights: “Abstenção” 9, “A Favor” 5, “Contra” 4; parental rights and education: “A Favor” 16, “Contra” 7, “Abstenção” 3; free speech and civil liberties: “A Favor” 4, “Contra” 1; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “Contra” 2, “Abstenção” 1; surrogacy and embryology: “A Favor” 8, “Contra” 4; prostitution and trafficking: “Contra” 2, “A Favor” 1, “Abstenção” 1.
+DERIVED positions (112, from the group's vote, X5; not recorded per member): “A Favor” 64, “Contra” 33, “Abstenção” 15.
+By area (every vote): abortion: “Contra” 2; assisted dying: “A Favor” 12; sex-based rights: “Abstenção” 10, “A Favor” 5, “Contra” 4; parental rights and education: “A Favor” 18, “Contra” 8, “Abstenção” 3; free speech and civil liberties: “A Favor” 6, “Contra” 1; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “A Favor” 14, “Contra” 4, “Abstenção” 1; surrogacy and embryology: “Contra” 13, “A Favor” 9; prostitution and trafficking: “A Favor” 4, “Contra” 2, “Abstenção” 1.
 
 The latest 20:
 
@@ -36,6 +36,7 @@ The latest 20:
 | 26 Nov 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Aprova medidas de reforço da proteção na parentalidade, procedendo para o efeito à décima sexta alteração ao C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110810) · bill's areas | marriage and family |
 | 26 Nov 2021 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Ponto 2; on: Assegurar locais de trabalho inclusivos e oportunidades de emprego para pessoas transexuais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121204) · bill's areas | sex-based rights |
 | 26 Nov 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Ponto 1; on: Assegurar locais de trabalho inclusivos e oportunidades de emprego para pessoas transexuais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121204) · bill's areas | sex-based rights |
+| 26 Nov 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Saúde relativo aos Projetos de Lei n.ºs 71/XIV/1.ª (BE) e 247/XIV/1.ª (PAN);…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44549) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Reforço da resposta dos Centros Públicos de Procriação Medicamente Assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110492) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Plano de Recuperação da Atividade de PMA em contexto de COVID-19.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110505) · bill's areas | surrogacy and embryology |
 | 19 Nov 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo a adopção de medidas para salvaguardar o futuro da Procriação Medicamente Assistida no SNS](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110497) · bill's areas | surrogacy and embryology |
@@ -44,12 +45,11 @@ The latest 20:
 | 5 Nov 2021 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que exerça a sua ação diplomática junto da União Europeia, promovendo a proteção das pessoas…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=120928) · bill's areas | sex-based rights |
 | 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Determina as circunstâncias em que é permitida a insemina…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · bill's areas | surrogacy and embryology |
 | 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · their vote meant: voting No opposed that joint amendment, so those parts of the bill were not changed by it (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44538) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Altera o Regime da Procriação Medicamente Assistida, perm…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44538) · bill's areas | surrogacy and embryology |
 | 15 Oct 2021 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Alarga os prazos de prescrição de crimes contra a liberdade e autodeterminação sexual de menores e do crime de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121156) · bill's areas | prostitution and trafficking |
-| 15 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Agravamento das molduras penais privativas de liberdade para as condutas que configurem os crimes de abuso sex…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121149) · bill's areas | prostitution and trafficking |
-| 8 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Pelo aumento da licença parental atribuída às mães e pais do país, contribuindo, desta forma, para um fortalec…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45289) · bill's areas | marriage and family |
-| 8 Oct 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação: Ponto 5; on: Recomenda ao Governo a implementação de políticas públicas para um combate eficaz aos crimes de ódio em P…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121081) · bill's areas | free speech and civil liberties |
 
-50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

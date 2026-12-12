@@ -13,7 +13,7 @@ Portugal, Assembleia da República. From the parliamentary monitor's store; posi
 - **Earlier periods:** 1 January 2026 to 31 August 2026 (legislature XVII; BE); 26 March 2024 to 2 June 2025 (legislature XVI; BE); 26 April 2021 to 11 June 2021 (legislature XIV; BE)
 - **What the source covers:** every legislature from the I to the XVII, each deputy's situations and groups (InformacaoBase). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: BE (25 October 2019 to 28 March 2022); BE (26 March 2024 to 13 November 2026).
+Group spells, as the source dates them: BE (25 October 2019 to 28 March 2022); BE (26 March 2024 to 11 December 2026).
 
 ## 5CA placement
 
@@ -29,15 +29,22 @@ Group spells, as the source dates them: BE (25 October 2019 to 28 March 2022); B
 - surrogacy and embryology (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2024-09-27; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (135)
+## Votes on our ground (142)
 
-DERIVED positions (135, from the group's vote, X5; not recorded per member): “A Favor” 91, “Abstenção” 22, “Contra” 22.
-By area (every vote): abortion: “A Favor” 13, “Abstenção” 2, “Contra” 2; assisted dying: “A Favor” 20, “Abstenção” 4, “Contra” 1; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 9, “Contra” 3, “Abstenção” 1; parental rights and education: “A Favor” 8, “Abstenção” 6, “Contra” 5; free speech and civil liberties: “A Favor” 2, “Contra” 2, “Abstenção” 1; religious freedom: “A Favor” 7, “Contra” 3, “Abstenção” 1; marriage and family: “A Favor” 20, “Contra” 6, “Abstenção” 3; surrogacy and embryology: “A Favor” 11, “Abstenção” 3; prostitution and trafficking: “A Favor” 11, “Abstenção” 1.
+DERIVED positions (142, from the group's vote, X5; not recorded per member): “A Favor” 98, “Abstenção” 22, “Contra” 22.
+By area (every vote): abortion: “A Favor” 14, “Abstenção” 2, “Contra” 2; assisted dying: “A Favor” 20, “Abstenção” 4, “Contra” 1; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 9, “Contra” 3, “Abstenção” 1; parental rights and education: “A Favor” 8, “Abstenção” 6, “Contra” 5; free speech and civil liberties: “A Favor” 2, “Contra” 2, “Abstenção” 1; religious freedom: “A Favor” 7, “Contra” 3, “Abstenção” 1; marriage and family: “A Favor” 24, “Contra” 6, “Abstenção” 3; surrogacy and embryology: “A Favor” 12, “Abstenção” 3; prostitution and trafficking: “A Favor” 12, “Abstenção” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 10 Dec 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395) · bill's areas | surrogacy and embryology |
+| 10 Dec 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Aproxima os direitos de advogadas e advogados aos direitos reconhecidos a todos os trabalhadores em situação d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377451) · bill's areas | marriage and family |
+| 10 Dec 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Garante a advogados e solicitadores o direito a suspender prazos e a adiar atos processuais na parentalidade,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377436) · bill's areas | marriage and family |
+| 10 Dec 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377420) · bill's areas | abortion |
+| 10 Dec 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Regula as relações de trabalho no exercício profissional da advocacia e reforça a proteção social dos advogado…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377389) · bill's areas | marriage and family |
+| 10 Dec 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Altera o Código de Processo Civil e o Código de Processo Penal, reforçando os direitos dos Advogados em caso d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377351) · bill's areas | marriage and family |
+| 4 Dec 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda medidas para proteger as pessoas contra deepfakes e conteúdos íntimos não consentidos gerados ou man…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377412) · bill's areas | prostitution and trafficking |
 | 16 Oct 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço das competências do Conselho Nacional de Procriação Medicamente Assistida em ca…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377312) · bill's areas | surrogacy and embryology |
 | 16 Oct 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395) · bill's areas | surrogacy and embryology |
 | 16 Oct 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786) · **watched** · bill's areas | surrogacy and embryology |
@@ -51,15 +58,8 @@ The latest 20:
 | 25 Jun 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo a criação de um verdadeiro quociente familiar em sede de IRS, considerando os dependentes…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356931) · bill's areas | marriage and family |
 | 25 Jun 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Apoio à infância e equidade fiscal: criação de um crédito fiscal que incentiva a natalidade, apoia as famílias…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356951) · bill's areas | marriage and family |
 | 25 Jun 2026 | Contra (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo o desenvolvimento de uma Estratégia Nacional para a Natalidade nas áreas da fiscalidade e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356927) · bill's areas | marriage and family |
-| 19 Jun 2026 | Contra (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Aumenta para 1,5% a consignação de IRS às entidades de utilidade pública, ambientais e religiosas](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356907) · bill's areas | religious freedom |
-| 19 Jun 2026 | Contra (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Procede à alteração do Código do Trabalho com incidência na parentalidade, na transparência salarial, na flexi…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356915) · bill's areas | marriage and family |
-| 19 Jun 2026 | Contra (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Caminho para a Flexissegurança alterando o Código do Trabalho e o Regime jurídico de proteção social na parent…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356913) · bill's areas | marriage and family |
-| 19 Jun 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Reforça os direitos laborais em matéria de parentalidade, saúde, bem-estar e conciliação da vida profissional,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356911) · bill's areas | marriage and family |
-| 19 Jun 2026 | A Favor (DERIVED) | BE (group's vote on the day, X5) | [Votação na generalidade; on: Alarga a licença parental inicial, reforça os períodos exclusivos da mãe e do pai e protege as famílias monopa…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356901) · bill's areas | marriage and family |
-| 12 Jun 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação final global: Texto final, apresentado pela Comissão de Educação e Ciência, relativo aos Projetos de Resolução n.os 26/XVII/1.ª (CD…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315666) · bill's areas | parental rights and education |
-| 12 Jun 2026 | Abstenção (DERIVED) | BE (group's vote on the day, X5) | [Votação final global: Texto final, apresentado pela Comissão de Educação e Ciência, relativo aos Projetos de Resolução n.os 26/XVII/1.ª (CD…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315358) · bill's areas | parental rights and education |
 
-115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+122 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (19)
 
@@ -85,17 +85,17 @@ The latest 20:
 | 20 May 2021 | [Criação de estruturas de apoio multissectorial de âmbito local para as pessoas LGBTI](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110821) | XIV/R/1280 | author | sex-based rights |
 | 14 May 2021 | [Reforça a proteção da orientação sexual, da identidade e expressão de género e das características sexuais (44.ª alteração ao Código Penal)](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=110803) | XIV/J/838 | author | sex-based rights |
 
-## Committees and groups (16)
+## Committees and groups (17)
 
 - **Committees:** Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias (CGP, since 2 October 2026); Comissão de Infraestruturas, Mobilidade e Habitação (Efetivo, since 2 October 2026); Comissão de Orçamento, Finanças e Administração Pública (CGP, since 2 October 2026); Comissão de Saúde (Efetivo, since 2 October 2026); Comissão de Trabalho, Segurança Social e Inclusão (CGP, since 2 October 2026); Comissão Eventual para a Resiliência Nacional, Prevenção de Catástrofes Naturais e Acompanhamento do Portugal Transformação, Recuperação e Resiliência (PTRR) (Efetivo, since 2 October 2026); Subcomissão para a Igualdade e Não Discriminação (Efetivo, since 2 October 2026); Subcomissão para a Reinserção Social e Assuntos Prisionais (Efetivo, since 2 October 2026).
 - **Inquiries:** Comissão Parlamentar de Inquérito relativa às decisões, contratações e responsabilidades na conceção e execução da classificação digital dos exames nacionais de 2025 e 2026 (CGP, since 14 October 2026).
-- **Other bodies:** Grupo de Trabalho - Alargamento da Licença Parental Inicial (Efetivo, since 2 October 2026); Grupo de Trabalho - Audição de Peticionários e Audiências (Efetivo, since 2 October 2026); Grupo de Trabalho - Audiências e Audição de Peticionários (Efetivo, since 2 October 2026); Grupo de Trabalho - Inclusão e Direitos das Pessoas com Deficiência (Efetivo, since 2 October 2026); Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado (Efetivo, since 2 October 2026); Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses (Efetivo, since 2 October 2026); Grupo de Trabalho para Avaliação dos Benefícios Fiscais (Efetivo, since 2 October 2026).
+- **Other bodies:** Grupo de Trabalho - Acesso de estrangeiros não residentes ao SNS (Efetivo, since 21 October 2026); Grupo de Trabalho - Alargamento da Licença Parental Inicial (Efetivo, since 2 October 2026); Grupo de Trabalho - Audição de Peticionários e Audiências (Efetivo, since 2 October 2026); Grupo de Trabalho - Audiências e Audição de Peticionários (Efetivo, since 2 October 2026); Grupo de Trabalho - Inclusão e Direitos das Pessoas com Deficiência (Efetivo, since 2 October 2026); Grupo de Trabalho de Acompanhamento da Plataforma Eletrónica para o Orçamento do Estado (Efetivo, since 2 October 2026); Grupo de Trabalho para a Implementação da Lei n.º 5-A 2026, de 28 de janeiro - Representação de Interesses (Efetivo, since 2 October 2026); Grupo de Trabalho para Avaliação dos Benefícios Fiscais (Efetivo, since 2 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 87 sitting(s), 2026-01-07 to 2026-12-04.
+- **Plenary**: present at 90 of 90 sitting(s), 2026-01-07 to 2026-12-11.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

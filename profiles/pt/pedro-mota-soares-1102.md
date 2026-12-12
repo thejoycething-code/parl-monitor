@@ -27,11 +27,11 @@ Group spells, as the source dates them: CDS-PP (25 October 1999 to 4 April 2002)
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (197)
+## Votes on our ground (267)
 
 Recorded positions (4): “Contra” 4.
-DERIVED positions (193, from the group's vote, X5; not recorded per member): “A Favor” 123, “Contra” 53, “Abstenção” 17.
-By area (every vote): abortion: “A Favor” 10, “Abstenção” 5, “Contra” 3; assisted dying: “A Favor” 14, “Contra” 4; sex-based rights: “Contra” 21, “A Favor” 18, “Abstenção” 1; parental rights and education: “A Favor” 16, “Abstenção” 7, “Contra” 5; free speech and civil liberties: “A Favor” 1; religious freedom: “A Favor” 3; marriage and family: “A Favor” 49, “Contra” 9, “Abstenção” 3; surrogacy and embryology: “A Favor” 21, “Contra” 15, “Abstenção” 1; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
+DERIVED positions (263, from the group's vote, X5; not recorded per member): “A Favor” 158, “Contra” 79, “Abstenção” 26.
+By area (every vote): abortion: “A Favor” 10, “Contra” 8, “Abstenção” 5; assisted dying: “A Favor” 21, “Contra” 5; sex-based rights: “Contra” 29, “A Favor” 21, “Abstenção” 1; parental rights and education: “A Favor” 19, “Abstenção” 8, “Contra” 7; free speech and civil liberties: “A Favor” 1; religious freedom: “A Favor” 4, “Abstenção” 2; marriage and family: “A Favor” 64, “Abstenção” 10, “Contra” 9; surrogacy and embryology: “A Favor” 28, “Contra” 25, “Abstenção” 1; prostitution and trafficking: “A Favor” 4; organ donation: “A Favor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,9 +60,9 @@ The latest 20:
 | 5 Jul 2019 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que aumente o número de turmas em contratos de associação na freguesia de Fátima](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43104) · bill's areas | parental rights and education |
 | 21 Jun 2019 | A Favor (DERIVED) | CDS-PP (group's vote on the day, X5) | [Votação final global: Texto Final apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias relativo à Propos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43403) · bill's areas | organ donation |
 
-177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+247 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (27)
+## Bills and items on our ground they authored or introduced (40)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@ The latest 20:
 | 3 Mar 2017 | [Procede à 11.ª alteração à Lei n.º 7/2009, de 12 de fevereiro, que aprova o Código do Trabalho, flexibilizando a licença parental exclusiva…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41077) | XIII/J/431 | author | marriage and family |
 | 1 Feb 2017 | [Altera o Código do Imposto sobre o Rendimento das Pessoas Singulares, aprovado pelo Decreto-Lei n.º 442-A/88, de 30 de novembro, criando a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40971) | XIII/J/392 | author | religious freedom |
 
-7 earlier item(s) are in the store.
+20 earlier item(s) are in the store.
 
 ## Notes
 

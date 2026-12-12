@@ -26,11 +26,11 @@ Group spells, as the source dates them: PS (13 August 1987 to 24 October 2019).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (195)
+## Votes on our ground (257)
 
 Recorded positions (2): “Abstenção” 2.
-DERIVED positions (193, from the group's vote, X5; not recorded per member): “A Favor” 132, “Contra” 32, “Abstenção” 29.
-By area (every vote): abortion: “A Favor” 24, “Contra” 14, “Abstenção” 5; assisted dying: “A Favor” 11, “Abstenção” 2, “Contra” 2; sex-based rights: “A Favor” 8; parental rights and education: “A Favor” 29, “Abstenção” 8, “Contra” 7; free speech and civil liberties: “A Favor” 2; religious freedom: “A Favor” 6, “Abstenção” 1; marriage and family: “A Favor” 16, “Abstenção” 12, “Contra” 3; surrogacy and embryology: “A Favor” 16, “Abstenção” 3; prostitution and trafficking: “A Favor” 20, “Contra” 6; organ donation: “A Favor” 1.
+DERIVED positions (255, from the group's vote, X5; not recorded per member): “A Favor” 174, “Contra” 49, “Abstenção” 32.
+By area (every vote): abortion: “A Favor” 33, “Contra” 14, “Abstenção” 5; assisted dying: “A Favor” 17, “Abstenção” 3, “Contra” 3; sex-based rights: “A Favor” 8; parental rights and education: “A Favor” 33, “Contra” 9, “Abstenção” 8; free speech and civil liberties: “A Favor” 2; religious freedom: “A Favor” 8, “Abstenção” 1, “Contra” 1; marriage and family: “A Favor” 23, “Abstenção” 14, “Contra” 14; surrogacy and embryology: “A Favor” 32, “Abstenção” 3, “Contra” 2; prostitution and trafficking: “A Favor” 20, “Contra” 6; organ donation: “A Favor” 1.
 
 The latest 20:
 
@@ -52,12 +52,12 @@ The latest 20:
 | 10 Mar 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=41077) · bill's areas | marriage and family |
 | 10 Mar 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40823) · bill's areas | abortion, marriage and family |
 | 10 Mar 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40772) · bill's areas | abortion |
+| 10 Mar 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Requerimento Baixa Comissão sem Votação (Generalidade): Requerimento, apresentado pelo PSD, PS, BE, CDS-PP, PCP e PEV solicitando a baixa à…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40328) · bill's areas | marriage and family |
 | 3 Mar 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Medidas de apoio social às mães e pais estudantes atribuindo aos pais o mesmo conjunto de direitos conferidos…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40724) · bill's areas | abortion |
 | 6 Jan 2017 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Altera a utilização de técnicas de procriação medicamente assistida.](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40813) · bill's areas | surrogacy and embryology |
-| 7 Dec 2016 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Afirma a necessidade de regulação urgente das responsabilidades parentais em situações de violência doméstica](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40807) · bill's areas | parental rights and education |
-| 7 Dec 2016 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação Deliberação: Ponto 3; on: Recomenda ao Governo a avaliação do desempenho do apoio judiciário no âmbito dos crimes de violência domé…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40808) · bill's areas | parental rights and education |
+| 6 Jan 2017 | Contra (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Revoga a propina do ensino de português no estrangeiro e estabelece a gratuitidade dos manuais escolares nos C…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=40508) · bill's areas | parental rights and education |
 
-175 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+237 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

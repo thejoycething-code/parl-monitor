@@ -29,12 +29,12 @@ Group spells, as the source dates them: PSD (20 June 2011 to 2 June 2025).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-02-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (518)
+## Votes on our ground (642)
 
-Recorded positions (26): “Contra” 24, “A Favor” 1, “Abstenção” 1.
-DERIVED positions (492, from the group's vote, X5; not recorded per member): “A Favor” 281, “Contra” 141, “Abstenção” 70.
-By area (every vote): abortion: “A Favor” 30, “Contra” 22, “Abstenção” 6; assisted dying: “Contra” 31, “A Favor” 27, “Abstenção” 7; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 47, “Contra” 29, “Abstenção” 14; parental rights and education: “Contra” 37, “A Favor” 36, “Abstenção” 16; free speech and civil liberties: “A Favor” 13, “Contra” 6, “Abstenção” 5; religious freedom: “A Favor” 9, “Contra” 1; marriage and family: “A Favor” 63, “Contra” 16, “Abstenção” 10; surrogacy and embryology: “A Favor” 44, “Contra” 15, “Abstenção” 6; prostitution and trafficking: “A Favor” 30, “Contra” 13, “Abstenção” 8; organ donation: “A Favor” 3, “Contra” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
+Recorded positions (33): “Contra” 31, “A Favor” 1, “Abstenção” 1.
+DERIVED positions (609, from the group's vote, X5; not recorded per member): “A Favor” 346, “Contra” 183, “Abstenção” 80.
+By area (every vote): abortion: “Contra” 31, “A Favor” 30, “Abstenção” 6; assisted dying: “A Favor” 46, “Contra” 39, “Abstenção” 7; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 52, “Contra” 35, “Abstenção” 14; parental rights and education: “A Favor” 41, “Contra” 40, “Abstenção” 17; free speech and civil liberties: “A Favor” 15, “Contra” 6, “Abstenção” 5; religious freedom: “A Favor” 10, “Abstenção” 2, “Contra” 1; marriage and family: “A Favor” 90, “Contra” 20, “Abstenção” 18; surrogacy and embryology: “A Favor” 52, “Contra” 35, “Abstenção” 6; prostitution and trafficking: “A Favor” 33, “Contra” 13, “Abstenção” 8; organ donation: “A Favor” 3, “Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,13 +62,14 @@ The latest 20:
 | 20 Oct 2023 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Recomenda ao Governo que proceda à aprovação de uma Estratégia Nacional de Prevenção do Suicídio Ferroviário](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=152233) · bill's areas | assisted dying |
 | 13 Oct 2023 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Pela Prevenção do Suicídio nas Forças de Segurança](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=233229) · bill's areas | assisted dying |
 
-498 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+622 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (7)
+## Bills and items on our ground they authored or introduced (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Oct 2020 | [Recomenda ao Governo que conclua o processo de avaliação, celebre os contratos e proceda aos pagamentos em dívida, referente às candidatura…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45394) | XIV/R/715 | author | religious freedom |
+| 6 Mar 2020 | [Recomenda ao Governo o reforço da rede nacional de cuidados paliativos e o apoio aos doentes, suas famílias e cuidadores informais, em cont…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44534) | XIV/R/304 | author | assisted dying |
 | 3 Dec 2018 | [Primeira alteração ao Decreto-Lei n.º 156/2015 de 10 de agosto para atribuição de um subsídio para o arrendamento para famílias numerosas e…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43193) | XIII/J/1044 | author | marriage and family |
 | 18 May 2018 | [Recomenda ao Governo o reforço dos Cuidados Paliativos](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42657) | XIII/R/1635 | author | assisted dying |
 | 4 May 2018 | [Recomenda ao Governo que crie um subsídio para o arrendamento para famílias numerosas e monoparentais](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=42584) | XIII/R/1589 | author | marriage and family |
