@@ -2,6 +2,13 @@
  "about": "The Jefe de Gabinete's Informes read from the Camara de Diputados' copies by the scheduled Argentina weekly on the Mac Mini (tools/ar_jgm_informes.py; AR4). Built blind on 13 November 2026.",
  "history": [
   {
+   "date": "2026-12-12",
+   "index_status": "read",
+   "links": 145,
+   "newest": 145,
+   "requests": 3
+  },
+  {
    "date": "2026-11-28",
    "index_status": null,
    "links": 0,
@@ -38,17 +45,71 @@
   }
  ],
  "latest": {
-  "date": "2026-11-28",
-  "gaps": [
-   "the informes index not read (HTTP 403); the step stops for this run, never retried"
-  ],
-  "index_status": null,
+  "date": "2026-12-12",
+  "gaps": [],
+  "index_status": "read",
   "index_url": "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html",
-  "links": 0,
-  "newest": null,
-  "read": [],
+  "links": 145,
+  "newest": 145,
+  "read": [
+   {
+    "answered": 2148,
+    "blocs": [],
+    "bytes": 27303593,
+    "chars": 4824273,
+    "date": "2025-03-07",
+    "number": 145,
+    "on_ground": 152,
+    "questions": 2297,
+    "reader": "jgm-1",
+    "sample": "República Argentina - Poder Ejecutivo Nacional Año de la Grandeza Argentina Nota Número: Referencia: Informe N° 145 - HCDN Art. 101 de la Constitución Nacional A: AL SEÑOR PRESIDENTE DE LA HCDN (Dr. Martín MENEM), Con Copia A: De mi mayor consideración: SEÑOR PRESIDENTE En cumplimiento del artículo 101 de la Constitución Nacional, elevo a la HONORABLE CÁMARA DE DIPUTADOS DE LA NACIÓN el INFORME N° 145 del JEFE DE GABINETE DE MINISTROS DE LA NACIÓN. Sin otro particular saluda atte. Digitally signed by GESTION DOCUMENTAL EL",
+    "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/INFORME145JGM.pdf"
+   },
+   {
+    "answered": 1336,
+    "blocs": [
+     "debe provenir de áreas no deforestadas con posterioridad al"
+    ],
+    "bytes": 19756584,
+    "chars": 3003672,
+    "date": "2025-07-31",
+    "number": 144,
+    "on_ground": 102,
+    "questions": 1395,
+    "reader": "jgm-1",
+    "sample": "INDICE COALICIÓN CÍVICA DEFENDAMOS SANTA FE DEMOCRACIA PAR A SIEMPRE ENCUENTRO F EDERAL IZQUIERDA SOCIA L ISTA FIT-UNIDAD LIGA DEL INTERIO R ELI MID - MOVIMIENTO DE INTEGRACIÓN Y DESARROLLO MOVIMIENTO POPULA R NEUQUINO PRO PTS - F RENTE DE IZQ Y DE LOS TRABAJADORES UNIDAD REPUBLI C ANOS UNIDOS UNIÓN CÍVICA RADICAL UNIÓN POR LA PAT R IA COALICIÓN CÍVICA PREGUNTA N° 1 Fondo Nacional de Tecnología – INTA Indique el destino específico del acumulado del Fondo Nacional de Tecnología, conforme lo establecido por ley, y detalle su ejecución en el presente ejercicio, con especial referencia a las",
+    "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/informe_144.pdf"
+   }
+  ],
   "reader": "jgm-1",
-  "requests": 1
+  "requests": 3
  },
- "read": {}
+ "read": {
+  "144": {
+   "answered": 1336,
+   "blocs": [
+    "debe provenir de áreas no deforestadas con posterioridad al"
+   ],
+   "bytes": 19756584,
+   "chars": 3003672,
+   "date": "2025-07-31",
+   "on_ground": 102,
+   "questions": 1395,
+   "reader": "jgm-1",
+   "sample": "INDICE COALICIÓN CÍVICA DEFENDAMOS SANTA FE DEMOCRACIA PAR A SIEMPRE ENCUENTRO F EDERAL IZQUIERDA SOCIA L ISTA FIT-UNIDAD LIGA DEL INTERIO R ELI MID - MOVIMIENTO DE INTEGRACIÓN Y DESARROLLO MOVIMIENTO POPULA R NEUQUINO PRO PTS - F RENTE DE IZQ Y DE LOS TRABAJADORES UNIDAD REPUBLI C ANOS UNIDOS UNIÓN CÍVICA RADICAL UNIÓN POR LA PAT R IA COALICIÓN CÍVICA PREGUNTA N° 1 Fondo Nacional de Tecnología – INTA Indique el destino específico del acumulado del Fondo Nacional de Tecnología, conforme lo establecido por ley, y detalle su ejecución en el presente ejercicio, con especial referencia a las",
+   "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/informe_144.pdf"
+  },
+  "145": {
+   "answered": 2148,
+   "blocs": [],
+   "bytes": 27303593,
+   "chars": 4824273,
+   "date": "2025-03-07",
+   "on_ground": 152,
+   "questions": 2297,
+   "reader": "jgm-1",
+   "sample": "República Argentina - Poder Ejecutivo Nacional Año de la Grandeza Argentina Nota Número: Referencia: Informe N° 145 - HCDN Art. 101 de la Constitución Nacional A: AL SEÑOR PRESIDENTE DE LA HCDN (Dr. Martín MENEM), Con Copia A: De mi mayor consideración: SEÑOR PRESIDENTE En cumplimiento del artículo 101 de la Constitución Nacional, elevo a la HONORABLE CÁMARA DE DIPUTADOS DE LA NACIÓN el INFORME N° 145 del JEFE DE GABINETE DE MINISTROS DE LA NACIÓN. Sin otro particular saluda atte. Digitally signed by GESTION DOCUMENTAL EL",
+   "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/INFORME145JGM.pdf"
+  }
+ }
 }

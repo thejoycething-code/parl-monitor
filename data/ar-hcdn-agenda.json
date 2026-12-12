@@ -1,25 +1,70 @@
 {
  "about": "The Cámara de Diputados' committee agenda (www.hcdn.gob.ar/comisiones/agenda/) as the scheduled Argentina monitor on the Mac Mini last read it (tools/ar_hcdn_actas.py, src/agendas/ar_hcdn.py; AR4). Read into country_agenda by src/agendas/ar.py fill_from_store.",
  "details": {
-  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1393&prosecretaria=comisiones": {
-   "read_on": "2026-11-07",
-   "room": "Sala 4 - Anexo \"A\" - Informativa",
-   "subject": "Fueron invitadas mujeres travestis y trans, víctimas de los recientes ataques transfóbicos ocurridos en los bosques de Palermo, en la Ciudad Autónoma de Buenos Aires. Fueron invitados representantes de distintas entidades a fin de abordar aspectos vinculados con la Trazabilidad de la Pesca. Proyectos de resolución y declaración. A continuación fueron invitados empresarios provinciales de la región del litio, quienes expondrán sobre desarrollos mineros en sus respectivas provincias. Fueron invitados especialistas con el objetivo de analizar la problemática de los discursos de odio y las dinámicas de estigmatización publica y su impacto en relación a los derechos de comunicación y a la libertad de expresión."
+  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1424&prosecretaria=comisiones": {
+   "read_on": "2026-12-12",
+   "room": "Sala 6 - Anexo \"A\" - Informativa",
+   "subject": "Fueron invitados miembros del Parlamento del Mercosur a fin de abordar el proyecto de Reforma Electoral y sus efectos en la elección de los integrantes del PARLASUR. GRUPO PARLAMENTARIO DE AMISTAD CON REPÚBLICA SOCIALISTA DE VIETNAM GRUPO PARLAMENTARIO DE AMISTAD CON REPÚBLICA SOCIALISTA DE VIETNAM Asistirá al encuentro una delegación integrada por miembros de la Delegación de la Comisión de Economía y Finanzas de la Asamblea Nacional de Vietnam."
+  },
+  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1425&prosecretaria=comisiones": {
+   "read_on": "2026-12-12",
+   "room": "Sala 6 - Anexo \"A\" - Informativa",
+   "subject": "Fueron invitados miembros del Parlamento del Mercosur a fin de abordar el proyecto de Reforma Electoral y sus efectos en la elección de los integrantes del PARLASUR. GRUPO PARLAMENTARIO DE AMISTAD CON REPÚBLICA SOCIALISTA DE VIETNAM GRUPO PARLAMENTARIO DE AMISTAD CON REPÚBLICA SOCIALISTA DE VIETNAM Asistirá al encuentro una delegación integrada por miembros de la Delegación de la Comisión de Economía y Finanzas de la Asamblea Nacional de Vietnam."
+  },
+  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1426&prosecretaria=comisiones": {
+   "read_on": "2026-12-12",
+   "room": "Sala 6 - Anexo \"A\" - Informativa",
+   "subject": "Fueron invitados miembros del Parlamento del Mercosur a fin de abordar el proyecto de Reforma Electoral y sus efectos en la elección de los integrantes del PARLASUR. GRUPO PARLAMENTARIO DE AMISTAD CON REPÚBLICA SOCIALISTA DE VIETNAM GRUPO PARLAMENTARIO DE AMISTAD CON REPÚBLICA SOCIALISTA DE VIETNAM Asistirá al encuentro una delegación integrada por miembros de la Delegación de la Comisión de Economía y Finanzas de la Asamblea Nacional de Vietnam."
+  },
+  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1427&prosecretaria=comisiones": {
+   "read_on": "2026-12-12",
+   "room": "Sala 6 - Anexo \"A\" - Informativa",
+   "subject": "Fueron invitados miembros del Parlamento del Mercosur a fin de abordar el proyecto de Reforma Electoral y sus efectos en la elección de los integrantes del PARLASUR. GRUPO PARLAMENTARIO DE AMISTAD CON REPÚBLICA SOCIALISTA DE VIETNAM GRUPO PARLAMENTARIO DE AMISTAD CON REPÚBLICA SOCIALISTA DE VIETNAM Asistirá al encuentro una delegación integrada por miembros de la Delegación de la Comisión de Economía y Finanzas de la Asamblea Nacional de Vietnam."
   }
  },
  "meetings": [
   {
    "committee": "REUNIÓN CONJUNTA",
-   "date": "2026-11-12",
-   "doc": "https://parlamentaria.hcdn.gob.ar/comisiones/reuniones/1393/archivo/QV1HXSV7PTVEKETJ.pdf",
-   "id": "hcdn/2026-11-12/9ced7b0155",
-   "room": "Sala 4 - Anexo \"A\" - Informativa",
-   "subject": "--> MUJERES Y DIVERSIDAD, DERECHOS HUMANOS Y GARANTIAS INVITADAS. Fueron invitadas mujeres travestis y trans, víctimas de los recientes ataques transfóbicos ocurridos en los bosques de Palermo, en la Ciudad Autónoma de Buenos Aires.",
-   "time": "14:30",
-   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1393&prosecretaria=comisiones"
+   "date": "2026-12-15",
+   "doc": "https://www.hcdn.gob.ar/_ext/parlamentaria.hcdn.gob.ar/comisiones/reuniones/1427/archivo/HHYS908GBKEZV86X.pdf",
+   "id": "hcdn/2026-12-15/75e0370793",
+   "room": "Anexo \"C\" - 2° piso",
+   "subject": "--> COMUNICACIONES E INFORMATICA, FINANZAS, LEGISLACION PENAL Proyecto de ley de combate contra el juego ilegal.",
+   "time": "13:00",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1427&prosecretaria=comisiones"
+  },
+  {
+   "committee": "REUNIÓN CONJUNTA",
+   "date": "2026-12-15",
+   "doc": "https://www.hcdn.gob.ar/_ext/parlamentaria.hcdn.gob.ar/comisiones/reuniones/1425/archivo/BETANZHHDCXTVYC9.pdf",
+   "id": "hcdn/2026-12-15/a3edf61ebe",
+   "room": "Anexo \"C\" - 2° piso",
+   "subject": "--> PRESUPUESTO Y HACIENDA, INDUSTRIA Proyecto de ley mediante el cual se crea el Régimen de Incentivo para Inversiones Relevantes –RIIR–.",
+   "time": "14:00",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1425&prosecretaria=comisiones"
+  },
+  {
+   "committee": "REUNIÓN CONJUNTA",
+   "date": "2026-12-15",
+   "doc": "https://www.hcdn.gob.ar/_ext/parlamentaria.hcdn.gob.ar/comisiones/reuniones/1424/archivo/63PSVEAM8EDP8VVS.pdf",
+   "id": "hcdn/2026-12-15/32a869e975",
+   "room": "Anexo \"C\" - 2° piso - Informativa",
+   "subject": "--> RECURSOS NATURALES Y CONSERVACION DEL AMBIENTE HUMANO, PRESUPUESTO Y HACIENDA Proyecto de ley sobre Marco Regulatorio del Mercado de Carbono. Salón Arturo Illia - Palacio Legislativo - --> BICAMERAL PERMANENTE DE TRAMITE LEGISLATIVO - LEY 26122 TEMAS VARIOS. Decretos de Necesidad y Urgencia N° 62, 366 y 575/2025 y 867/2026. Decretos de Facultades Delegadas relativos a Nomenclatura Común del Mercosur. Rendición de Cuentas Ejercicio período 2026.",
+   "time": "15:30",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1424&prosecretaria=comisiones"
+  },
+  {
+   "committee": "REUNIÓN CONJUNTA",
+   "date": "2026-12-15",
+   "doc": "https://www.hcdn.gob.ar/_ext/parlamentaria.hcdn.gob.ar/comisiones/reuniones/1426/archivo/GE28NMFS41YBSGGS.pdf",
+   "id": "hcdn/2026-12-15/6e417bba6f",
+   "room": "Sala 6 - Anexo \"A\" - Informativa",
+   "subject": "--> LEGISLACION GENERAL, FINANZAS, PRESUPUESTO Y HACIENDA INVITADOS Fueron invitados especialistas a fin de considerar el Proyecto de ley de Competitividad Financiera.",
+   "time": "17:00",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1426&prosecretaria=comisiones"
   }
  ],
- "read_on": "2026-11-07",
+ "read_on": "2026-12-12",
  "status": "ok",
  "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
 }
