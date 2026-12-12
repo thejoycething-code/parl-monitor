@@ -1,254 +1,254 @@
 # Austria: member profiles
 
-Store read 9 December 2026. 244 member(s) listed (sitting, or with a record), 242 with a record on our ground (a profile each); 485 vote(s) on our ground in the store.
-4222 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
+Store read 12 December 2026. 244 member(s) listed (sitting, or with a record), 243 with a record on our ground (a profile each); 486 vote(s) on our ground in the store.
+4224 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
-| [Aldali Lisa](aldali-lisa-38385.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 November 2025 | 32 |  |  | 6 area(s) (1 auto) |
+| [Aldali Lisa](aldali-lisa-38385.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 November 2025 | 33 |  |  | 6 area(s) (1 auto) |
 | [Amhof Nikolaus](amhof-nikolaus-33457.md) | FPÖ | Bundesrat | 9 Wien (Wien) | serving since 10 June 2025 | 15 |  |  | 1 area(s) (1 auto) |
 | [Arpa Claudia, Mag.a](arpa-claudia-mag-a-24110.md) | SPÖ | Bundesrat | 2 Kärnten (Kärnten) | serving since 13 April 2023 | 20 |  |  | 5 area(s) (3 speech, 2 auto) |
-| [Auer Katrin, Mag.](auer-katrin-mag-30688.md) | SPÖ | Nationalrat | 4D Traunviertel (O) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
+| [Auer Katrin, Mag.](auer-katrin-mag-30688.md) | SPÖ | Nationalrat | 4D Traunviertel (O) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
 | [Auer-Stüger Stephan, Mag.](auer-stuger-stephan-mag-33456.md) | SPÖ | Bundesrat | 9 Wien (Wien) | serving since 10 June 2025 | 15 |  |  | 1 area(s) (1 auto) |
-| [Auinger-Oberzaucher Gertraud, Mag.](auinger-oberzaucher-gertraud-mag-30668.md) | NEOS | Nationalrat | 3 Niederösterreich (N) | serving since 24 October 2024 | 56 | 4 |  | 7 area(s) (2 auto) |
-| [Baumann Roland](baumann-roland-30689.md) | SPÖ | Nationalrat | 4A Linz und Umgebung (O) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Baumgartner Angela](baumgartner-angela-1974.md) | ÖVP | Nationalrat | 3G Niederösterreich Ost (N) | serving since 9 November 2017 | 241 |  |  | 10 area(s) (7 auto) |
-| [Bayr Petra, MA MLS](bayr-petra-ma-mls-14835.md) | SPÖ | Nationalrat | 9D Wien Süd (W) | serving since 20 December 2002 | 396 | 4 | 10 | 11 area(s) (8 auto) |
+| [Auinger-Oberzaucher Gertraud, Mag.](auinger-oberzaucher-gertraud-mag-30668.md) | NEOS | Nationalrat | 3 Niederösterreich (N) | serving since 24 October 2024 | 57 | 4 | 1 | 7 area(s) (2 auto) |
+| [Baumann Roland](baumann-roland-30689.md) | SPÖ | Nationalrat | 4A Linz und Umgebung (O) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Baumgartner Angela](baumgartner-angela-1974.md) | ÖVP | Nationalrat | 3G Niederösterreich Ost (N) | serving since 9 November 2017 | 242 |  |  | 10 area(s) (7 auto) |
+| [Bayr Petra, MA MLS](bayr-petra-ma-mls-14835.md) | SPÖ | Nationalrat | 9D Wien Süd (W) | serving since 20 December 2002 | 397 | 5 | 10 | 11 area(s) (8 auto) |
 | [Beer Sandro](beer-sandro-31679.md) | SPÖ | Bundesrat | 9 Wien (Wien) | serving since 21 November 2024 | 17 |  |  | 1 area(s) (1 auto) |
-| [Belakowitsch Dagmar, Dr.](belakowitsch-dagmar-dr-35468.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 30 October 2006 | 395 | 8 | 24 | 11 area(s) (1 speech, 4 auto) |
-| [Berger Ricarda](berger-ricarda-2996.md) | FPÖ | Nationalrat | 9 Wien (W) | serving since 24 October 2024; 1 earlier period(s) from 20 December 2017 | 112 | 5 | 11 | 9 area(s) (3 auto) |
-| [Berger Tina Angela](berger-tina-angela-30645.md) | FPÖ | Nationalrat | 2C Kärnten West (K) | serving since 24 October 2024 | 56 |  | 1 | 8 area(s) (1 auto) |
+| [Belakowitsch Dagmar, Dr.](belakowitsch-dagmar-dr-35468.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 30 October 2006 | 396 | 8 | 24 | 11 area(s) (1 speech, 4 auto) |
+| [Berger Ricarda](berger-ricarda-2996.md) | FPÖ | Nationalrat | 9 Wien (W) | serving since 24 October 2024; 1 earlier period(s) from 20 December 2017 | 113 | 5 | 11 | 9 area(s) (3 auto) |
+| [Berger Tina Angela](berger-tina-angela-30645.md) | FPÖ | Nationalrat | 2C Kärnten West (K) | serving since 24 October 2024 | 57 |  | 1 | 8 area(s) (1 auto) |
 | [Bernard Michael](bernard-michael-3460.md) | FPÖ | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 22 March 2018 | 31 |  |  | 6 area(s) (6 auto) |
-| [Bernhard Michael](bernhard-michael-83124.md) | NEOS | Nationalrat | 9 Wien (W) | serving since 29 October 2013 | 299 | 29 | 47 | 10 area(s) (7 auto) |
-| [Binder Reinhold](binder-reinhold-30693.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Bogner-Strauß Juliane, Mag. Dr.](bogner-strauss-juliane-mag-dr-1975.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 19 October 2023; 2 earlier period(s) from 9 November 2017 | 99 | 6 | 42 | 10 area(s) (1 speech, 4 auto) |
-| [Brandstötter Henrike](brandstotter-henrike-5683.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 185 | 18 | 5 | 11 area(s) (2 speech, 5 auto) |
-| [Brandweiner Lukas](brandweiner-lukas-5438.md) | ÖVP | Nationalrat | 3 Niederösterreich (N) | serving since 12 June 2019 | 207 |  |  | 10 area(s) (8 auto) |
-| [Brückl Hermann, MA](bruckl-hermann-ma-61639.md) | FPÖ | Nationalrat | 4B Innviertel (O) | serving since 28 October 2015; 1 earlier period(s) from 21 October 2010 | 273 | 3 | 15 | 11 area(s) (5 auto) |
-| Brunner Manuel | FPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 18 November 2026 |  |  |  |  |
-| [Bures Doris](bures-doris-145.md) | SPÖ | Nationalrat | 9E Wien Süd-West (W) | serving since 2 September 2014; 3 earlier period(s) from 5 November 1990 | 291 |  | 16 | 10 area(s) (6 auto) |
-| [Darmann Gernot, Mag.](darmann-gernot-mag-35469.md) | FPÖ | Nationalrat | 2A Klagenfurt (K) | serving since 24 October 2024; 2 earlier period(s) from 30 October 2006 | 116 | 3 | 7 | 10 area(s) (4 auto) |
-| [Deckenbacher Romana, Mag.](deckenbacher-romana-mag-6506.md) | ÖVP | Nationalrat | 9 Wien (W) | serving since 9 January 2020 | 185 | 1 |  | 9 area(s) (7 auto) |
-| [Deimek Gerhard, Dipl.-Ing.](deimek-gerhard-dipl-ing-51557.md) | FPÖ | Nationalrat | 4D Traunviertel (O) | serving since 28 October 2008 | 395 |  | 4 | 11 area(s) (5 auto) |
-| [Della Rossa Antonio, Mag.](della-rossa-antonio-mag-30694.md) | SPÖ | Nationalrat | 8 Vorarlberg (V) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
+| [Bernhard Michael](bernhard-michael-83124.md) | NEOS | Nationalrat | 9 Wien (W) | serving since 29 October 2013 | 300 | 29 | 47 | 10 area(s) (7 auto) |
+| [Binder Reinhold](binder-reinhold-30693.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Bogner-Strauß Juliane, Mag. Dr.](bogner-strauss-juliane-mag-dr-1975.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 19 October 2023; 2 earlier period(s) from 9 November 2017 | 100 | 6 | 42 | 10 area(s) (1 speech, 4 auto) |
+| [Brandstötter Henrike](brandstotter-henrike-5683.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 186 | 18 | 5 | 11 area(s) (2 speech, 5 auto) |
+| [Brandweiner Lukas](brandweiner-lukas-5438.md) | ÖVP | Nationalrat | 3 Niederösterreich (N) | serving since 12 June 2019 | 208 |  |  | 10 area(s) (8 auto) |
+| [Brückl Hermann, MA](bruckl-hermann-ma-61639.md) | FPÖ | Nationalrat | 4B Innviertel (O) | serving since 28 October 2015; 1 earlier period(s) from 21 October 2010 | 274 | 3 | 15 | 11 area(s) (5 auto) |
+| [Brunner Manuel](brunner-manuel-41617.md) | FPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 18 November 2026 | 1 |  |  |  |
+| [Bures Doris](bures-doris-145.md) | SPÖ | Nationalrat | 9E Wien Süd-West (W) | serving since 2 September 2014; 3 earlier period(s) from 5 November 1990 | 292 |  | 16 | 10 area(s) (6 auto) |
+| [Darmann Gernot, Mag.](darmann-gernot-mag-35469.md) | FPÖ | Nationalrat | 2A Klagenfurt (K) | serving since 24 October 2024; 2 earlier period(s) from 30 October 2006 | 117 | 3 | 7 | 10 area(s) (4 auto) |
+| [Deckenbacher Romana, Mag.](deckenbacher-romana-mag-6506.md) | ÖVP | Nationalrat | 9 Wien (W) | serving since 9 January 2020 | 186 | 1 |  | 9 area(s) (7 auto) |
+| [Deimek Gerhard, Dipl.-Ing.](deimek-gerhard-dipl-ing-51557.md) | FPÖ | Nationalrat | 4D Traunviertel (O) | serving since 28 October 2008 | 396 |  | 4 | 11 area(s) (5 auto) |
+| [Della Rossa Antonio, Mag.](della-rossa-antonio-mag-30694.md) | SPÖ | Nationalrat | 8 Vorarlberg (V) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
 | [Dengler Veit Valentin](dengler-veit-valentin-30669.md) | OK | Nationalrat | 6 Steiermark (St) | serving since 24 October 2024 | 49 |  |  | 7 area(s) (1 auto) |
 | Deutsch Julia, Mag. Dr. | OF | Bundesrat | 9 Wien (Wien) | serving since 10 June 2025 |  |  |  |  |
-| [Diesner-Wais Martina](diesner-wais-martina-16218.md) | ÖVP | Nationalrat | 3B Waldviertel (N) | serving since 29 October 2013; 1 earlier period(s) from 24 April 2003 | 305 | 2 | 1 | 10 area(s) (8 auto) |
-| [Disoski Meri, Mag.](disoski-meri-mag-5650.md) | GRÜNE | Nationalrat | 9 Wien (W) | serving since 23 October 2019 | 185 | 7 | 16 | 10 area(s) (8 auto) |
-| [Doppelbauer Karin, Dipl.-Ing.](doppelbauer-karin-dipl-ing-91141.md) | NEOS | Nationalrat | 4 Oberösterreich (O) | serving since 4 April 2017 | 253 |  |  | 11 area(s) (7 auto) |
-| [Duzdar Muna, Mag.](duzdar-muna-mag-60446.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 March 2025; 3 earlier period(s) from 28 January 2010 | 134 |  | 4 | 11 area(s) (6 auto) |
+| [Diesner-Wais Martina](diesner-wais-martina-16218.md) | ÖVP | Nationalrat | 3B Waldviertel (N) | serving since 29 October 2013; 1 earlier period(s) from 24 April 2003 | 306 | 2 | 1 | 10 area(s) (8 auto) |
+| [Disoski Meri, Mag.](disoski-meri-mag-5650.md) | GRÜNE | Nationalrat | 9 Wien (W) | serving since 23 October 2019 | 186 | 7 | 16 | 10 area(s) (8 auto) |
+| [Doppelbauer Karin, Dipl.-Ing.](doppelbauer-karin-dipl-ing-91141.md) | NEOS | Nationalrat | 4 Oberösterreich (O) | serving since 4 April 2017 | 254 |  |  | 11 area(s) (7 auto) |
+| [Duzdar Muna, Mag.](duzdar-muna-mag-60446.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 March 2025; 3 earlier period(s) from 28 January 2010 | 135 |  | 4 | 11 area(s) (6 auto) |
 | [Ebner Franz, Mag.](ebner-franz-mag-20230.md) | ÖVP | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 23 October 2021 | 28 |  |  | 5 area(s) (5 auto) |
-| [Ecker Rosa, MBA](ecker-rosa-mba-87002.md) | FPÖ | Nationalrat | 4E Mühlviertel (O) | serving since 23 October 2019; 1 earlier period(s) from 23 October 2015 | 186 | 16 | 178 | 12 area(s) (6 auto) |
-| [Eder Heike, BSc MBA](eder-heike-bsc-mba-6151.md) | ÖVP | Nationalrat | 8B Vorarlberg Süd (V) | serving since 24 October 2024; 1 earlier period(s) from 6 November 2019 | 69 | 1 | 1 | 11 area(s) (6 auto) |
+| [Ecker Rosa, MBA](ecker-rosa-mba-87002.md) | FPÖ | Nationalrat | 4E Mühlviertel (O) | serving since 23 October 2019; 1 earlier period(s) from 23 October 2015 | 187 | 16 | 178 | 12 area(s) (6 auto) |
+| [Eder Heike, BSc MBA](eder-heike-bsc-mba-6151.md) | ÖVP | Nationalrat | 8B Vorarlberg Süd (V) | serving since 24 October 2024; 1 earlier period(s) from 6 November 2019 | 70 | 1 | 1 | 11 area(s) (6 auto) |
 | [Eder-Gitschthaler Andrea, Dr.](eder-gitschthaler-andrea-dr-35471.md) | ÖVP | Bundesrat | 5 Salzburg (Salzburg) | serving since 1 October 2017; 1 earlier period(s) from 30 October 2006 | 31 |  | 1 | 5 area(s) (5 auto) |
-| [Egger Kurt, Mag. (FH)](egger-kurt-mag-fh-20056.md) | ÖVP | Nationalrat | 6 Steiermark (St) | serving since 1 October 2021 | 128 | 1 |  |  |
-| [Eisenhut Irene](eisenhut-irene-30646.md) | FPÖ | Nationalrat | 3C Mostviertel (N) | serving since 24 October 2024 | 56 |  |  | 8 area(s) (1 auto) |
-| [Elian Thomas, Ing.](elian-thomas-ing-32569.md) | ÖVP | Nationalrat | 3E Niederösterreich Süd (N) | serving since 7 March 2025 | 55 |  |  | 6 area(s) (1 auto) |
-| [Erasim Melanie, MSc](erasim-melanie-msc-30653.md) | SPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 15 April 2021; 1 earlier period(s) from 9 November 2017 | 200 | 1 | 1 | 9 area(s) (4 auto) |
-| [Falkner Margreth](falkner-margreth-30717.md) | ÖVP | Nationalrat | 7D Oberland (T) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Feichtinger Elisabeth, BEd BEd](feichtinger-elisabeth-bed-bed-2189.md) | SPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 7 March 2025; 2 earlier period(s) from 9 November 2017 | 206 |  | 1 | 9 area(s) (5 auto) |
-| [Fiedler Fiona, BEd](fiedler-fiona-bed-5684.md) | NEOS | Nationalrat | 6 Steiermark (St) | serving since 23 October 2019 | 185 |  | 5 | 11 area(s) (7 auto) |
+| [Egger Kurt, Mag. (FH)](egger-kurt-mag-fh-20056.md) | ÖVP | Nationalrat | 6 Steiermark (St) | serving since 1 October 2021 | 129 | 1 |  |  |
+| [Eisenhut Irene](eisenhut-irene-30646.md) | FPÖ | Nationalrat | 3C Mostviertel (N) | serving since 24 October 2024 | 57 |  |  | 8 area(s) (1 auto) |
+| [Elian Thomas, Ing.](elian-thomas-ing-32569.md) | ÖVP | Nationalrat | 3E Niederösterreich Süd (N) | serving since 7 March 2025 | 56 |  |  | 6 area(s) (1 auto) |
+| [Erasim Melanie, MSc](erasim-melanie-msc-30653.md) | SPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 15 April 2021; 1 earlier period(s) from 9 November 2017 | 201 | 1 | 1 | 9 area(s) (4 auto) |
+| [Falkner Margreth](falkner-margreth-30717.md) | ÖVP | Nationalrat | 7D Oberland (T) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Feichtinger Elisabeth, BEd BEd](feichtinger-elisabeth-bed-bed-2189.md) | SPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 7 March 2025; 2 earlier period(s) from 9 November 2017 | 207 |  | 1 | 9 area(s) (5 auto) |
+| [Fiedler Fiona, BEd](fiedler-fiona-bed-5684.md) | NEOS | Nationalrat | 6 Steiermark (St) | serving since 23 October 2019 | 186 |  | 5 | 11 area(s) (7 auto) |
 | [Fischer Christian](fischer-christian-23968.md) | SPÖ | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 23 March 2023 | 20 |  |  | 3 area(s) (3 auto) |
 | [Forstner Sebastian](forstner-sebastian-31905.md) | SPÖ | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 10 December 2024 | 17 |  |  | 1 area(s) (1 auto) |
-| [Fuchs Hubert, MMag. DDr.](fuchs-hubert-mmag-ddr-83127.md) | FPÖ | Nationalrat | 9 Wien (W) | serving since 24 May 2019; 1 earlier period(s) from 29 October 2013 | 271 |  |  | 11 area(s) (5 auto) |
-| [Fürlinger Klaus, Mag.](furlinger-klaus-mag-72999.md) | ÖVP | Nationalrat | 4A Linz und Umgebung (O) | serving since 9 November 2017; 2 earlier period(s) from 5 July 2012 | 241 | 2 |  | 10 area(s) (7 auto) |
-| [Fürst Susanne, Dr.](furst-susanne-dr-1567.md) | FPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 9 November 2017 | 241 | 14 | 10 | 10 area(s) (3 auto) |
-| [Fürtbauer Michael](furtbauer-michael-30647.md) | FPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 24 October 2024 | 56 |  | 23 | 8 area(s) (1 auto) |
-| [Gasser Johannes, BA Bakk. MSc](gasser-johannes-ba-bakk-msc-30670.md) | NEOS | Nationalrat | 8 Vorarlberg (V) | serving since 24 October 2024 | 56 | 3 |  | 7 area(s) (2 auto) |
+| [Fuchs Hubert, MMag. DDr.](fuchs-hubert-mmag-ddr-83127.md) | FPÖ | Nationalrat | 9 Wien (W) | serving since 24 May 2019; 1 earlier period(s) from 29 October 2013 | 272 |  |  | 11 area(s) (5 auto) |
+| [Fürlinger Klaus, Mag.](furlinger-klaus-mag-72999.md) | ÖVP | Nationalrat | 4A Linz und Umgebung (O) | serving since 9 November 2017; 2 earlier period(s) from 5 July 2012 | 242 | 2 |  | 10 area(s) (7 auto) |
+| [Fürst Susanne, Dr.](furst-susanne-dr-1567.md) | FPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 9 November 2017 | 242 | 14 | 10 | 10 area(s) (3 auto) |
+| [Fürtbauer Michael](furtbauer-michael-30647.md) | FPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 24 October 2024 | 57 |  | 23 | 8 area(s) (1 auto) |
+| [Gasser Johannes, BA Bakk. MSc](gasser-johannes-ba-bakk-msc-30670.md) | NEOS | Nationalrat | 8 Vorarlberg (V) | serving since 24 October 2024 | 57 | 3 |  | 7 area(s) (2 auto) |
 | [Geieregger Bernadette, BA MSc](geieregger-bernadette-ba-msc-25214.md) | ÖVP | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 21 September 2023 | 20 |  |  | 4 area(s) (4 auto) |
-| [Gerstl Wolfgang, Mag.](gerstl-wolfgang-mag-67199.md) | ÖVP | Nationalrat | 9E Wien Süd-West (W) | serving since 9 September 2011 | 350 | 2 |  | 9 area(s) (8 auto) |
-| [Gewessler Leonore, BA](gewessler-leonore-ba-5653.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024; 1 earlier period(s) from 23 October 2019 | 56 | 1 | 22 | 7 area(s) (1 auto) |
+| [Gerstl Wolfgang, Mag.](gerstl-wolfgang-mag-67199.md) | ÖVP | Nationalrat | 9E Wien Süd-West (W) | serving since 9 September 2011 | 351 | 2 |  | 9 area(s) (8 auto) |
+| [Gewessler Leonore, BA](gewessler-leonore-ba-5653.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024; 1 earlier period(s) from 23 October 2019 | 57 | 1 | 22 | 7 area(s) (1 auto) |
 | [Gfrerer Silvester](gfrerer-silvester-3725.md) | ÖVP | Bundesrat | 5 Salzburg (Salzburg) | serving since 13 June 2018 | 31 |  |  | 5 area(s) (5 auto) |
-| [Giuliani-Sterrer Marie-Christine, Mag., BA](giuliani-sterrer-marie-christine-mag-ba-30648.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 56 |  | 1 | 8 area(s) (1 auto) |
-| [Gmeinbauer Daniela](gmeinbauer-daniela-30719.md) | ÖVP | Nationalrat | 6A Graz und Umgebung (St) | serving since 24 October 2024 | 56 | 2 |  | 7 area(s) (2 auto) |
-| [Gmeindl Michael](gmeindl-michael-32330.md) | FPÖ | Nationalrat | 1 Burgenland (B) | serving since 6 February 2025 | 56 |  |  | 8 area(s) (1 auto) |
-| [Gödl Ernst, Mag.](godl-ernst-mag-83409.md) | ÖVP | Nationalrat | 6A Graz und Umgebung (St) | serving since 9 November 2017; 1 earlier period(s) from 21 January 2014 | 241 | 1 | 3 | 10 area(s) (7 auto) |
-| [Götze Elisabeth, Dr.](gotze-elisabeth-dr-5654.md) | GRÜNE | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 185 | 2 |  | 10 area(s) (8 auto) |
+| [Giuliani-Sterrer Marie-Christine, Mag., BA](giuliani-sterrer-marie-christine-mag-ba-30648.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 |  | 1 | 8 area(s) (1 auto) |
+| [Gmeinbauer Daniela](gmeinbauer-daniela-30719.md) | ÖVP | Nationalrat | 6A Graz und Umgebung (St) | serving since 24 October 2024 | 57 | 2 |  | 7 area(s) (2 auto) |
+| [Gmeindl Michael](gmeindl-michael-32330.md) | FPÖ | Nationalrat | 1 Burgenland (B) | serving since 6 February 2025 | 57 |  |  | 8 area(s) (1 auto) |
+| [Gödl Ernst, Mag.](godl-ernst-mag-83409.md) | ÖVP | Nationalrat | 6A Graz und Umgebung (St) | serving since 9 November 2017; 1 earlier period(s) from 21 January 2014 | 242 | 1 | 3 | 10 area(s) (7 auto) |
+| [Götze Elisabeth, Dr.](gotze-elisabeth-dr-5654.md) | GRÜNE | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 186 | 2 |  | 10 area(s) (8 auto) |
 | [Gradwohl Werner](gradwohl-werner-31964.md) | FPÖ | Bundesrat | 6 Steiermark (Steiermark) | serving since 18 December 2024 | 17 |  |  | 1 area(s) (1 auto) |
-| [Graf Martin, Mag. Dr.](graf-martin-mag-dr-2834.md) | FPÖ | Nationalrat | 9G Wien Nord (W) | serving since 9 November 2017; 2 earlier period(s) from 7 November 1994 | 331 | 1 | 1 | 11 area(s) (5 auto) |
-| [Graf Tanja](graf-tanja-1977.md) | ÖVP | Nationalrat | 5 Salzburg (S) | serving since 9 November 2017 | 241 | 1 |  | 10 area(s) (7 auto) |
-| [Greiner Karin, Mag.](greiner-karin-mag-80479.md) | SPÖ | Nationalrat | 6 Steiermark (St) | serving since 17 December 2013; 1 earlier period(s) from 1 July 2013 | 310 | 1 |  | 10 area(s) (6 auto) |
+| [Graf Martin, Mag. Dr.](graf-martin-mag-dr-2834.md) | FPÖ | Nationalrat | 9G Wien Nord (W) | serving since 9 November 2017; 2 earlier period(s) from 7 November 1994 | 332 | 1 | 1 | 11 area(s) (5 auto) |
+| [Graf Tanja](graf-tanja-1977.md) | ÖVP | Nationalrat | 5 Salzburg (S) | serving since 9 November 2017 | 242 | 1 |  | 10 area(s) (7 auto) |
+| [Greiner Karin, Mag.](greiner-karin-mag-80479.md) | SPÖ | Nationalrat | 6 Steiermark (St) | serving since 17 December 2013; 1 earlier period(s) from 1 July 2013 | 311 | 1 |  | 10 area(s) (6 auto) |
 | [Gruber-Pruner Daniela, Mag.](gruber-pruner-daniela-mag-84868.md) | SPÖ | Bundesrat | 9 Wien (Wien) | serving since 26 September 2014 | 31 | 4 | 3 | 3 area(s) (3 auto) |
-| [Grünberg Kira](grunberg-kira-1979.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 3 July 2025; 1 earlier period(s) from 9 November 2017 | 234 | 2 |  | 11 area(s) (8 auto) |
-| [Grüner Jakob, MMag., LL.M.](gruner-jakob-mmag-ll-m-32570.md) | ÖVP | Nationalrat | 7 Tirol (T) | serving since 7 March 2025 | 55 |  |  | 6 area(s) (1 auto) |
+| [Grünberg Kira](grunberg-kira-1979.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 3 July 2025; 1 earlier period(s) from 9 November 2017 | 235 | 2 |  | 11 area(s) (8 auto) |
+| [Grüner Jakob, MMag., LL.M.](gruner-jakob-mmag-ll-m-32570.md) | ÖVP | Nationalrat | 7 Tirol (T) | serving since 7 March 2025 | 56 |  |  | 6 area(s) (1 auto) |
 | [Guggenberger Andreas](guggenberger-andreas-33458.md) | FPÖ | Bundesrat | 9 Wien (Wien) | serving since 10 June 2025 | 15 |  |  | 1 area(s) (1 auto) |
-| [Hafenecker Christian, MA](hafenecker-christian-ma-78586.md) | FPÖ | Nationalrat | 3D Niederösterreich Mitte (N) | serving since 29 October 2013; 1 earlier period(s) from 24 April 2013 | 305 | 4 | 35 | 10 area(s) (3 auto) |
-| [Haitzer Andreas](haitzer-andreas-30695.md) | SPÖ | Nationalrat | 5 Salzburg (S) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Hammer Lukas, Mag.](hammer-lukas-mag-65219.md) | GRÜNE | Nationalrat | 9 Wien (W) | serving since 23 October 2019 | 185 |  | 2 | 10 area(s) (8 auto) |
-| [Hammer Michael, Mag.](hammer-michael-mag-55227.md) | ÖVP | Nationalrat | 4E Mühlviertel (O) | serving since 22 March 2011; 1 earlier period(s) from 1 April 2009 | 357 | 1 |  | 11 area(s) (10 auto) |
-| [Hammerl Paul, Mag., MA](hammerl-paul-mag-ma-30649.md) | FPÖ | Nationalrat | 4C Hausruckviertel (O) | serving since 24 October 2024 | 56 |  | 1 | 8 area(s) (1 auto) |
-| [Hanger Andreas, Mag.](hanger-andreas-mag-83148.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 20 November 2024; 1 earlier period(s) from 29 October 2013 | 305 |  |  | 10 area(s) (8 auto) |
-| [Harrer Peter Manfred, Mag. (FH)](harrer-peter-manfred-mag-fh-32568.md) | SPÖ | Nationalrat | 6 Steiermark (St) | serving since 7 March 2025 | 55 |  |  |  |
-| [Haubner Peter](haubner-peter-12741.md) | ÖVP | Nationalrat | 5B Flachgau/Tennengau (S) | serving since 3 December 2001 | 389 |  |  | 11 area(s) (10 auto) |
+| [Hafenecker Christian, MA](hafenecker-christian-ma-78586.md) | FPÖ | Nationalrat | 3D Niederösterreich Mitte (N) | serving since 29 October 2013; 1 earlier period(s) from 24 April 2013 | 306 | 4 | 35 | 10 area(s) (3 auto) |
+| [Haitzer Andreas](haitzer-andreas-30695.md) | SPÖ | Nationalrat | 5 Salzburg (S) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Hammer Lukas, Mag.](hammer-lukas-mag-65219.md) | GRÜNE | Nationalrat | 9 Wien (W) | serving since 23 October 2019 | 186 |  | 2 | 10 area(s) (8 auto) |
+| [Hammer Michael, Mag.](hammer-michael-mag-55227.md) | ÖVP | Nationalrat | 4E Mühlviertel (O) | serving since 22 March 2011; 1 earlier period(s) from 1 April 2009 | 358 | 1 |  | 11 area(s) (10 auto) |
+| [Hammerl Paul, Mag., MA](hammerl-paul-mag-ma-30649.md) | FPÖ | Nationalrat | 4C Hausruckviertel (O) | serving since 24 October 2024 | 57 |  | 1 | 8 area(s) (1 auto) |
+| [Hanger Andreas, Mag.](hanger-andreas-mag-83148.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 20 November 2024; 1 earlier period(s) from 29 October 2013 | 306 |  |  | 10 area(s) (8 auto) |
+| [Harrer Peter Manfred, Mag. (FH)](harrer-peter-manfred-mag-fh-32568.md) | SPÖ | Nationalrat | 6 Steiermark (St) | serving since 7 March 2025 | 56 |  |  |  |
+| [Haubner Peter](haubner-peter-12741.md) | ÖVP | Nationalrat | 5B Flachgau/Tennengau (S) | serving since 3 December 2001 | 390 |  |  | 11 area(s) (10 auto) |
 | [Hauschildt-Buschberger Claudia](hauschildt-buschberger-claudia-5932.md) | OF | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 23 October 2019 | 1 | 2 |  |  |
-| [Hechenberger Josef, Ing.](hechenberger-josef-ing-5623.md) | ÖVP | Nationalrat | 7C Unterland (T) | serving since 23 October 2019 | 185 |  |  | 9 area(s) (7 auto) |
-| [Heiß Elisabeth](heiss-elisabeth-30650.md) | FPÖ | Nationalrat | 5 Salzburg (S) | serving since 24 October 2024 | 56 | 1 |  | 8 area(s) (1 auto) |
-| [Herbert Werner](herbert-werner-47187.md) | FPÖ | Nationalrat | 3G Niederösterreich Ost (N) | serving since 23 March 2023; 4 earlier period(s) from 10 April 2008 | 231 | 1 |  | 11 area(s) (6 auto) |
-| [Herr Julia Elisabeth](herr-julia-elisabeth-5639.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 185 |  | 3 | 11 area(s) (7 auto) |
+| [Hechenberger Josef, Ing.](hechenberger-josef-ing-5623.md) | ÖVP | Nationalrat | 7C Unterland (T) | serving since 23 October 2019 | 186 |  |  | 9 area(s) (7 auto) |
+| [Heiß Elisabeth](heiss-elisabeth-30650.md) | FPÖ | Nationalrat | 5 Salzburg (S) | serving since 24 October 2024 | 57 | 1 |  | 8 area(s) (1 auto) |
+| [Herbert Werner](herbert-werner-47187.md) | FPÖ | Nationalrat | 3G Niederösterreich Ost (N) | serving since 23 March 2023; 4 earlier period(s) from 10 April 2008 | 232 | 1 |  | 11 area(s) (6 auto) |
+| [Herr Julia Elisabeth](herr-julia-elisabeth-5639.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 186 |  | 3 | 11 area(s) (7 auto) |
 | [Herunter Antonia](herunter-antonia-31966.md) | ÖVP | Bundesrat | 6 Steiermark (Steiermark) | serving since 18 December 2024 | 17 |  |  | 1 area(s) (1 auto) |
-| [Herzog Bernhard](herzog-bernhard-30697.md) | SPÖ | Nationalrat | 9G Wien Nord (W) | serving since 24 October 2024 | 56 | 2 |  | 7 area(s) (2 auto) |
+| [Herzog Bernhard](herzog-bernhard-30697.md) | SPÖ | Nationalrat | 9G Wien Nord (W) | serving since 24 October 2024 | 57 | 2 |  | 7 area(s) (2 auto) |
 | [Himmer Harald, Mag.](himmer-harald-mag-3270.md) | ÖVP | Bundesrat | 9 Wien (Wien) | serving since 24 November 2020; 1 earlier period(s) from 29 June 1995 | 30 |  |  | 5 area(s) (5 auto) |
-| [Himmer Heinrich, Mag.](himmer-heinrich-mag-30698.md) | SPÖ | Nationalrat | 9 Wien (W) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Hofer Markus, MMag.](hofer-markus-mmag-30680.md) | NEOS | Nationalrat | 4 Oberösterreich (O) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Höfinger Johann, Mst., MBA](hofinger-johann-mst-mba-16234.md) | ÖVP | Nationalrat | 3D Niederösterreich Mitte (N) | serving since 30 October 2006; 1 earlier period(s) from 24 April 2003 | 389 | 1 |  | 11 area(s) (10 auto) |
-| [Hofinger Manfred, Ing.](hofinger-manfred-ing-83299.md) | ÖVP | Nationalrat | 4 Oberösterreich (O) | serving since 17 December 2013 | 304 | 3 |  | 10 area(s) (8 auto) |
-| [Höfler Bernhard](hofler-bernhard-30700.md) | SPÖ | Nationalrat | 7 Tirol (T) | serving since 24 October 2024 | 56 | 1 |  | 7 area(s) (2 auto) |
-| [Holzegger Ines](holzegger-ines-32564.md) | NEOS | Nationalrat | 9 Wien (W) | serving since 6 March 2025 | 55 |  |  | 6 area(s) (1 auto) |
-| [Hörl Franz](horl-franz-35489.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 September 2025; 3 earlier period(s) from 30 October 2006 | 293 | 1 |  | 9 area(s) (8 auto) |
-| [Hoyos-Trauttmansdorff Douglas](hoyos-trauttmansdorff-douglas-2343.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 9 November 2017 | 241 |  | 2 | 10 area(s) (6 auto) |
+| [Himmer Heinrich, Mag.](himmer-heinrich-mag-30698.md) | SPÖ | Nationalrat | 9 Wien (W) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Hofer Markus, MMag.](hofer-markus-mmag-30680.md) | NEOS | Nationalrat | 4 Oberösterreich (O) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Höfinger Johann, Mst., MBA](hofinger-johann-mst-mba-16234.md) | ÖVP | Nationalrat | 3D Niederösterreich Mitte (N) | serving since 30 October 2006; 1 earlier period(s) from 24 April 2003 | 390 | 1 |  | 11 area(s) (10 auto) |
+| [Hofinger Manfred, Ing.](hofinger-manfred-ing-83299.md) | ÖVP | Nationalrat | 4 Oberösterreich (O) | serving since 17 December 2013 | 305 | 3 |  | 10 area(s) (8 auto) |
+| [Höfler Bernhard](hofler-bernhard-30700.md) | SPÖ | Nationalrat | 7 Tirol (T) | serving since 24 October 2024 | 57 | 1 |  | 7 area(s) (2 auto) |
+| [Holzegger Ines](holzegger-ines-32564.md) | NEOS | Nationalrat | 9 Wien (W) | serving since 6 March 2025 | 56 |  |  | 6 area(s) (1 auto) |
+| [Hörl Franz](horl-franz-35489.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 September 2025; 3 earlier period(s) from 30 October 2006 | 294 | 1 |  | 9 area(s) (8 auto) |
+| [Hoyos-Trauttmansdorff Douglas](hoyos-trauttmansdorff-douglas-2343.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 9 November 2017 | 242 |  | 2 | 10 area(s) (6 auto) |
 | [Hutter Viktoria](hutter-viktoria-23961.md) | ÖVP | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 23 March 2023 | 20 |  |  | 4 area(s) (4 auto) |
-| [Jachs Johanna, Mag.](jachs-johanna-mag-1980.md) | ÖVP | Nationalrat | 4E Mühlviertel (O) | serving since 22 January 2025; 1 earlier period(s) from 9 November 2017 | 241 | 7 | 1 | 10 area(s) (7 auto) |
+| [Jachs Johanna, Mag.](jachs-johanna-mag-1980.md) | ÖVP | Nationalrat | 4E Mühlviertel (O) | serving since 22 January 2025; 1 earlier period(s) from 9 November 2017 | 242 | 7 | 1 | 10 area(s) (7 auto) |
 | [Jäckel Sandra](jackel-sandra-31483.md) | FPÖ | Bundesrat | 8 Vorarlberg (Vorarlberg) | serving since 6 November 2024 | 17 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Jagl Simone](jagl-simone-23967.md) | OF | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 23 March 2023 | 1 | 2 |  |  |
-| [Jantscher Franz](jantscher-franz-30701.md) | SPÖ | Nationalrat | 6 Steiermark (St) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Jeitler-Cincelli Carmen, Mag., BA](jeitler-cincelli-carmen-mag-ba-1981.md) | ÖVP | Nationalrat | 3F Thermenregion (N) | serving since 9 November 2017 | 241 |  |  | 10 area(s) (7 auto) |
-| [Juvan Janos, Mag. (FH)](juvan-janos-mag-fh-32563.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 6 March 2025 | 55 |  |  |  |
-| [Kainz Alois](kainz-alois-2998.md) | FPÖ | Nationalrat | 3B Waldviertel (N) | serving since 1 July 2019; 1 earlier period(s) from 20 December 2017 | 241 |  | 1 | 10 area(s) (3 auto) |
-| [Kaniak Gerhard, Mag.](kaniak-gerhard-mag-1970.md) | FPÖ | Nationalrat | 4C Hausruckviertel (O) | serving since 9 November 2017 | 241 | 3 | 1 | 10 area(s) (3 auto) |
+| [Jantscher Franz](jantscher-franz-30701.md) | SPÖ | Nationalrat | 6 Steiermark (St) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Jeitler-Cincelli Carmen, Mag., BA](jeitler-cincelli-carmen-mag-ba-1981.md) | ÖVP | Nationalrat | 3F Thermenregion (N) | serving since 9 November 2017 | 242 |  |  | 10 area(s) (7 auto) |
+| [Juvan Janos, Mag. (FH)](juvan-janos-mag-fh-32563.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 6 March 2025 | 56 |  |  |  |
+| [Kainz Alois](kainz-alois-2998.md) | FPÖ | Nationalrat | 3B Waldviertel (N) | serving since 1 July 2019; 1 earlier period(s) from 20 December 2017 | 242 |  | 1 | 10 area(s) (3 auto) |
+| [Kaniak Gerhard, Mag.](kaniak-gerhard-mag-1970.md) | FPÖ | Nationalrat | 4C Hausruckviertel (O) | serving since 9 November 2017 | 242 | 3 | 1 | 10 area(s) (3 auto) |
 | [Karacsony Thomas](karacsony-thomas-32338.md) | FPÖ | Bundesrat | 1 Burgenland (Burgenland) | serving since 6 February 2025 | 17 |  |  | 1 area(s) (1 auto) |
 | [Kerschler Bernadette, Mag.](kerschler-bernadette-mag-31957.md) | SPÖ | Bundesrat | 6 Steiermark (Steiermark) | serving since 18 December 2024 | 17 |  |  | 1 area(s) (1 auto) |
-| [Kickl Herbert](kickl-herbert-35520.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 May 2019; 1 earlier period(s) from 30 October 2006 | 361 | 3 | 31 | 11 area(s) (5 auto) |
+| [Kickl Herbert](kickl-herbert-35520.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 May 2019; 1 earlier period(s) from 30 October 2006 | 362 | 3 | 31 | 11 area(s) (5 auto) |
 | [Kittl Elisabeth, MMag., BA](kittl-elisabeth-mmag-ba-17881.md) | OF | Bundesrat | 9 Wien (Wien) | serving since 26 June 2025; 1 earlier period(s) from 24 November 2020 | 1 | 3 | 1 | 2 area(s) (2 speech) |
 | [Kober Herbert](kober-herbert-31963.md) | FPÖ | Bundesrat | 6 Steiermark (Steiermark) | serving since 18 December 2024 | 17 |  |  | 1 area(s) (1 auto) |
-| [Kocevar Wolfgang](kocevar-wolfgang-30702.md) | SPÖ | Nationalrat | 3F Thermenregion (N) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
+| [Kocevar Wolfgang](kocevar-wolfgang-30702.md) | SPÖ | Nationalrat | 3F Thermenregion (N) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
 | [Kofler Klemens](kofler-klemens-23965.md) | FPÖ | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 23 March 2023 | 20 |  |  | 5 area(s) (1 speech, 4 auto) |
-| [Kogler Werner, Mag.](kogler-werner-mag-8242.md) | GRÜNE | Nationalrat | 6A Graz und Umgebung (St) | serving since 24 October 2024; 2 earlier period(s) from 29 October 1999 | 207 |  | 28 | 10 area(s) (4 auto) |
+| [Kogler Werner, Mag.](kogler-werner-mag-8242.md) | GRÜNE | Nationalrat | 6A Graz und Umgebung (St) | serving since 24 October 2024; 2 earlier period(s) from 29 October 1999 | 208 |  | 28 | 10 area(s) (4 auto) |
 | [Kolar Gabriele](kolar-gabriele-31956.md) | SPÖ | Bundesrat | 6 Steiermark (Steiermark) | serving since 18 December 2024 | 17 |  |  | 1 area(s) (1 auto) |
-| [Köllner Maximilian, MA](kollner-maximilian-ma-5641.md) | SPÖ | Nationalrat | 1A Burgenland Nord (B) | serving since 23 October 2019 | 185 |  |  | 11 area(s) (7 auto) |
-| [Kolm Barbara, Dr.](kolm-barbara-dr-30655.md) | FPÖ | Nationalrat | 7 Tirol (T) | serving since 24 October 2024 | 56 |  |  | 8 area(s) (1 speech) |
-| [Koza Markus, Mag.](koza-markus-mag-5670.md) | GRÜNE | Nationalrat | 9 Wien (W) | serving since 23 October 2019 | 185 | 2 | 1 | 10 area(s) (8 auto) |
-| [Krainer Kai Jan](krainer-kai-jan-14842.md) | SPÖ | Nationalrat | 9 Wien (W) | serving since 17 December 2013; 1 earlier period(s) from 20 December 2002 | 395 | 2 | 6 | 11 area(s) (8 auto) |
-| [Kucher Philip](kucher-philip-83113.md) | SPÖ | Nationalrat | 2 Kärnten (K) | serving since 29 October 2013 | 305 | 2 |  | 10 area(s) (6 auto) |
-| [Kugler Gudrun, Dr.](kugler-gudrun-dr-1986.md) | ÖVP | Nationalrat | 9G Wien Nord (W) | serving since 9 November 2017 | 241 | 10 | 2 | 10 area(s) (1 speech, 6 auto) |
-| [Kühberger Andreas](kuhberger-andreas-1987.md) | ÖVP | Nationalrat | 6D Obersteiermark (St) | serving since 9 November 2017 | 241 | 1 |  | 10 area(s) (7 auto) |
-| [Kumpan-Takacs Silvia, MSc BA](kumpan-takacs-silvia-msc-ba-30704.md) | SPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Laimer Robert](laimer-robert-2330.md) | SPÖ | Nationalrat | 3D Niederösterreich Mitte (N) | serving since 9 November 2017 | 241 |  |  | 10 area(s) (6 auto) |
+| [Köllner Maximilian, MA](kollner-maximilian-ma-5641.md) | SPÖ | Nationalrat | 1A Burgenland Nord (B) | serving since 23 October 2019 | 186 |  |  | 11 area(s) (7 auto) |
+| [Kolm Barbara, Dr.](kolm-barbara-dr-30655.md) | FPÖ | Nationalrat | 7 Tirol (T) | serving since 24 October 2024 | 57 |  |  | 8 area(s) (1 speech) |
+| [Koza Markus, Mag.](koza-markus-mag-5670.md) | GRÜNE | Nationalrat | 9 Wien (W) | serving since 23 October 2019 | 186 | 2 | 1 | 10 area(s) (8 auto) |
+| [Krainer Kai Jan](krainer-kai-jan-14842.md) | SPÖ | Nationalrat | 9 Wien (W) | serving since 17 December 2013; 1 earlier period(s) from 20 December 2002 | 396 | 2 | 6 | 11 area(s) (8 auto) |
+| [Kucher Philip](kucher-philip-83113.md) | SPÖ | Nationalrat | 2 Kärnten (K) | serving since 29 October 2013 | 306 | 2 |  | 10 area(s) (6 auto) |
+| [Kugler Gudrun, Dr.](kugler-gudrun-dr-1986.md) | ÖVP | Nationalrat | 9G Wien Nord (W) | serving since 9 November 2017 | 242 | 10 | 2 | 10 area(s) (1 speech, 6 auto) |
+| [Kühberger Andreas](kuhberger-andreas-1987.md) | ÖVP | Nationalrat | 6D Obersteiermark (St) | serving since 9 November 2017 | 242 | 1 |  | 10 area(s) (7 auto) |
+| [Kumpan-Takacs Silvia, MSc BA](kumpan-takacs-silvia-msc-ba-30704.md) | SPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Laimer Robert](laimer-robert-2330.md) | SPÖ | Nationalrat | 3D Niederösterreich Mitte (N) | serving since 9 November 2017 | 242 |  |  | 10 area(s) (6 auto) |
 | [Lassnig Sandra](lassnig-sandra-24113.md) | ÖVP | Bundesrat | 2 Kärnten (Kärnten) | serving since 13 April 2023 | 20 |  |  | 4 area(s) (4 auto) |
-| [Lausch Christian](lausch-christian-51568.md) | FPÖ | Nationalrat | 3A Weinviertel (N) | serving since 28 October 2008 | 395 |  | 2 | 11 area(s) (5 auto) |
-| [Leinfellner Markus, MPA](leinfellner-markus-mpa-6407.md) | FPÖ | Nationalrat | 6C Weststeiermark (St) | serving since 16 July 2024; 1 earlier period(s) from 17 December 2019 | 70 | 2 | 8 | 13 area(s) (6 auto) |
-| [Linder Maximilian](linder-maximilian-51577.md) | FPÖ | Nationalrat | 2B Villach (K) | serving since 17 April 2023; 2 earlier period(s) from 28 October 2008 | 192 |  | 1 | 11 area(s) (6 auto) |
-| [Lindinger Klaus, Ing., BSc](lindinger-klaus-ing-bsc-2001.md) | ÖVP | Nationalrat | 4C Hausruckviertel (O) | serving since 9 November 2017 | 241 |  |  | 10 area(s) (7 auto) |
-| [Lindner Mario](lindner-mario-86613.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 1 April 2021; 2 earlier period(s) from 16 June 2015 | 200 | 34 | 113 | 9 area(s) (4 auto) |
-| [Litzke Manuel, BSc (WU)](litzke-manuel-bsc-wu-30656.md) | FPÖ | Nationalrat | 8B Vorarlberg Süd (V) | serving since 24 October 2024 | 56 | 1 |  |  |
-| [Maier Reinhold](maier-reinhold-30657.md) | FPÖ | Nationalrat | 6A Graz und Umgebung (St) | serving since 24 October 2024 | 56 |  |  | 8 area(s) (1 auto) |
-| [Mair Klaus](mair-klaus-30722.md) | ÖVP | Nationalrat | 7B Innsbruck-Land (T) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Marchetti Nico](marchetti-nico-2122.md) | ÖVP | Nationalrat | 9 Wien (W) | serving since 9 November 2017 | 241 | 8 | 1 | 10 area(s) (7 auto) |
+| [Lausch Christian](lausch-christian-51568.md) | FPÖ | Nationalrat | 3A Weinviertel (N) | serving since 28 October 2008 | 396 |  | 2 | 11 area(s) (5 auto) |
+| [Leinfellner Markus, MPA](leinfellner-markus-mpa-6407.md) | FPÖ | Nationalrat | 6C Weststeiermark (St) | serving since 16 July 2024; 1 earlier period(s) from 17 December 2019 | 71 | 2 | 8 | 13 area(s) (6 auto) |
+| [Linder Maximilian](linder-maximilian-51577.md) | FPÖ | Nationalrat | 2B Villach (K) | serving since 17 April 2023; 2 earlier period(s) from 28 October 2008 | 193 |  | 1 | 11 area(s) (6 auto) |
+| [Lindinger Klaus, Ing., BSc](lindinger-klaus-ing-bsc-2001.md) | ÖVP | Nationalrat | 4C Hausruckviertel (O) | serving since 9 November 2017 | 242 |  |  | 10 area(s) (7 auto) |
+| [Lindner Mario](lindner-mario-86613.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 1 April 2021; 2 earlier period(s) from 16 June 2015 | 201 | 34 | 113 | 9 area(s) (4 auto) |
+| [Litzke Manuel, BSc (WU)](litzke-manuel-bsc-wu-30656.md) | FPÖ | Nationalrat | 8B Vorarlberg Süd (V) | serving since 24 October 2024 | 57 | 1 |  |  |
+| [Maier Reinhold](maier-reinhold-30657.md) | FPÖ | Nationalrat | 6A Graz und Umgebung (St) | serving since 24 October 2024 | 57 |  |  | 8 area(s) (1 auto) |
+| [Mair Klaus](mair-klaus-30722.md) | ÖVP | Nationalrat | 7B Innsbruck-Land (T) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Marchetti Nico](marchetti-nico-2122.md) | ÖVP | Nationalrat | 9 Wien (W) | serving since 9 November 2017 | 242 | 8 | 1 | 10 area(s) (7 auto) |
 | [Markytan Wolfgang, MA](markytan-wolfgang-ma-39602.md) | SPÖ | Bundesrat | 9 Wien (Wien) | serving since 25 March 2026 | 6 |  |  |  |
-| [Matznetter Christoph, Dr.](matznetter-christoph-dr-14844.md) | SPÖ | Nationalrat | 9 Wien (W) | serving since 25 March 2026; 5 earlier period(s) from 20 December 2002 | 345 | 1 |  | 11 area(s) (8 auto) |
-| [Maurer Sigrid, BA](maurer-sigrid-ba-83101.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019; 1 earlier period(s) from 29 October 2013 | 248 | 1 | 3 | 9 area(s) (8 auto) |
+| [Matznetter Christoph, Dr.](matznetter-christoph-dr-14844.md) | SPÖ | Nationalrat | 9 Wien (W) | serving since 25 March 2026; 5 earlier period(s) from 20 December 2002 | 346 | 1 |  | 11 area(s) (8 auto) |
+| [Maurer Sigrid, BA](maurer-sigrid-ba-83101.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019; 1 earlier period(s) from 29 October 2013 | 249 | 1 | 3 | 9 area(s) (8 auto) |
 | [Mertel Manfred, Dr.](mertel-manfred-dr-24112.md) | SPÖ | Bundesrat | 2 Kärnten (Kärnten) | serving since 13 April 2023 | 20 |  |  | 3 area(s) (3 auto) |
 | [Miesenberger Johanna](miesenberger-johanna-5557.md) | ÖVP | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 19 September 2019 | 30 |  |  | 5 area(s) (5 auto) |
-| [Minnich Andreas](minnich-andreas-5626.md) | ÖVP | Nationalrat | 3A Weinviertel (N) | serving since 23 October 2019 | 185 |  |  | 9 area(s) (7 auto) |
-| [Moitzi Wolfgang](moitzi-wolfgang-30705.md) | SPÖ | Nationalrat | 6D Obersteiermark (St) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Mölzer Wendelin](molzer-wendelin-36187.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024; 1 earlier period(s) from 29 October 2013 | 176 | 5 | 1 | 10 area(s) (3 auto) |
-| [Muchitsch Josef](muchitsch-josef-35497.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 30 October 2006 | 396 | 3 |  | 11 area(s) (8 auto) |
+| [Minnich Andreas](minnich-andreas-5626.md) | ÖVP | Nationalrat | 3A Weinviertel (N) | serving since 23 October 2019 | 186 | 1 |  | 9 area(s) (7 auto) |
+| [Moitzi Wolfgang](moitzi-wolfgang-30705.md) | SPÖ | Nationalrat | 6D Obersteiermark (St) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Mölzer Wendelin](molzer-wendelin-36187.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024; 1 earlier period(s) from 29 October 2013 | 177 | 5 | 1 | 10 area(s) (3 auto) |
+| [Muchitsch Josef](muchitsch-josef-35497.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 30 October 2006 | 397 | 3 |  | 11 area(s) (8 auto) |
 | [Muthsam Amelie](muthsam-amelie-32817.md) | SPÖ | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 27 March 2025 | 16 | 1 |  | 1 area(s) (1 auto) |
 | [Nemeth Norbert, Mag.](nemeth-norbert-mag-35568.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | last period ended 4 November 2026 | 56 |  | 3 | 8 area(s) (1 auto) |
-| [Neßler Barbara](nessler-barbara-5672.md) | GRÜNE | Nationalrat | 7 Tirol (T) | serving since 23 October 2019 | 185 | 17 | 4 | 10 area(s) (8 auto) |
-| [Neumann Maria, MMst. Mag. (FH)](neumann-maria-mmst-mag-fh-3133.md) | ÖVP | Nationalrat | 9 Wien (W) | serving since 24 January 2018 | 241 |  |  |  |
-| [Neumann-Hartberger Irene](neumann-hartberger-irene-6498.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 March 2025; 2 earlier period(s) from 9 January 2020 | 183 |  |  | 10 area(s) (8 auto) |
+| [Neßler Barbara](nessler-barbara-5672.md) | GRÜNE | Nationalrat | 7 Tirol (T) | serving since 23 October 2019 | 186 | 18 | 4 | 10 area(s) (8 auto) |
+| [Neumann Maria, MMst. Mag. (FH)](neumann-maria-mmst-mag-fh-3133.md) | ÖVP | Nationalrat | 9 Wien (W) | serving since 24 January 2018 | 242 |  |  |  |
+| [Neumann-Hartberger Irene](neumann-hartberger-irene-6498.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 March 2025; 2 earlier period(s) from 9 January 2020 | 184 |  |  | 10 area(s) (8 auto) |
 | [Neurauter Klara](neurauter-klara-3487.md) | ÖVP | Bundesrat | 7 Tirol (Tirol) | serving since 25 October 2022; 1 earlier period(s) from 28 March 2018 | 22 |  |  | 6 area(s) (2 speech, 4 auto) |
-| [Nussbaum Verena, Mag.a](nussbaum-verena-mag-a-2334.md) | SPÖ | Nationalrat | 6A Graz und Umgebung (St) | serving since 9 November 2017 | 241 | 3 | 4 | 10 area(s) (6 auto) |
-| [Oberhofer Dominik](oberhofer-dominik-30681.md) | NEOS | Nationalrat | 7 Tirol (T) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Oberlechner Michael, MA](oberlechner-michael-ma-30658.md) | FPÖ | Nationalrat | 9 Wien (W) | serving since 24 October 2024 | 56 |  |  | 8 area(s) (1 auto) |
-| [Obernosterer Gabriel](obernosterer-gabriel-35487.md) | ÖVP | Nationalrat | 2 Kärnten (K) | serving since 30 October 2006 | 389 |  |  | 11 area(s) (10 auto) |
-| [Oberrauner Petra, Mag.a Dr.in](oberrauner-petra-mag-a-dr-in-5643.md) | SPÖ | Nationalrat | 2 Kärnten (K) | serving since 23 October 2019 | 185 | 1 |  | 11 area(s) (7 auto) |
-| [Ofenauer Friedrich, Mag.](ofenauer-friedrich-mag-83300.md) | ÖVP | Nationalrat | 3 Niederösterreich (N) | serving since 7 March 2025; 1 earlier period(s) from 17 December 2013 | 303 |  |  | 10 area(s) (8 auto) |
-| [Ottenschläger Andreas](ottenschlager-andreas-83150.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 29 October 2013 | 305 |  |  | 10 area(s) (8 auto) |
-| [Oxonitsch Christian](oxonitsch-christian-23167.md) | SPÖ | Nationalrat | 9F Wien Nord-West (W) | serving since 15 December 2022 | 94 | 6 | 2 | 9 area(s) (5 auto) |
+| [Nussbaum Verena, Mag.a](nussbaum-verena-mag-a-2334.md) | SPÖ | Nationalrat | 6A Graz und Umgebung (St) | serving since 9 November 2017 | 242 | 3 | 4 | 10 area(s) (6 auto) |
+| [Oberhofer Dominik](oberhofer-dominik-30681.md) | NEOS | Nationalrat | 7 Tirol (T) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Oberlechner Michael, MA](oberlechner-michael-ma-30658.md) | FPÖ | Nationalrat | 9 Wien (W) | serving since 24 October 2024 | 57 |  |  | 8 area(s) (1 auto) |
+| [Obernosterer Gabriel](obernosterer-gabriel-35487.md) | ÖVP | Nationalrat | 2 Kärnten (K) | serving since 30 October 2006 | 390 |  |  | 11 area(s) (10 auto) |
+| [Oberrauner Petra, Mag.a Dr.in](oberrauner-petra-mag-a-dr-in-5643.md) | SPÖ | Nationalrat | 2 Kärnten (K) | serving since 23 October 2019 | 186 | 1 |  | 11 area(s) (7 auto) |
+| [Ofenauer Friedrich, Mag.](ofenauer-friedrich-mag-83300.md) | ÖVP | Nationalrat | 3 Niederösterreich (N) | serving since 7 March 2025; 1 earlier period(s) from 17 December 2013 | 304 |  |  | 10 area(s) (8 auto) |
+| [Ottenschläger Andreas](ottenschlager-andreas-83150.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 29 October 2013 | 306 |  |  | 10 area(s) (8 auto) |
+| [Oxonitsch Christian](oxonitsch-christian-23167.md) | SPÖ | Nationalrat | 9F Wien Nord-West (W) | serving since 15 December 2022 | 95 | 6 | 2 | 9 area(s) (5 auto) |
 | [Partl Irene](partl-irene-31081.md) | FPÖ | Bundesrat | 7 Tirol (Tirol) | serving since 24 October 2024 | 17 | 2 |  | 1 area(s) (1 auto) |
 | [Peterl Martin](peterl-martin-31080.md) | SPÖ | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 24 October 2024 | 17 |  |  | 1 area(s) (1 auto) |
-| [Petschnig Alexander, MMag.](petschnig-alexander-mmag-30659.md) | FPÖ | Nationalrat | 1A Burgenland Nord (B) | serving since 24 October 2024 | 56 |  |  | 8 area(s) (1 auto) |
-| [Pfeifer Manuel](pfeifer-manuel-30660.md) | FPÖ | Nationalrat | 6B Oststeiermark (St) | serving since 24 October 2024 | 56 |  |  | 8 area(s) (1 auto) |
-| [Pöttinger Laurenz](pottinger-laurenz-5486.md) | ÖVP | Nationalrat | 4C Hausruckviertel (O) | serving since 2 July 2019 | 207 |  |  | 10 area(s) (8 auto) |
-| [Pracher-Hilander Katayun, Mag.](pracher-hilander-katayun-mag-30661.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 56 |  | 6 | 8 area(s) (1 auto) |
-| [Pramhofer Christoph, Mag.](pramhofer-christoph-mag-30684.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Prammer Agnes Sirkka, Mag.](prammer-agnes-sirkka-mag-6502.md) | GRÜNE | Nationalrat | 4 Oberösterreich (O) | serving since 9 January 2020 | 185 | 13 | 3 | 10 area(s) (8 auto) |
+| [Petschnig Alexander, MMag.](petschnig-alexander-mmag-30659.md) | FPÖ | Nationalrat | 1A Burgenland Nord (B) | serving since 24 October 2024 | 57 |  |  | 8 area(s) (1 auto) |
+| [Pfeifer Manuel](pfeifer-manuel-30660.md) | FPÖ | Nationalrat | 6B Oststeiermark (St) | serving since 24 October 2024 | 57 |  |  | 8 area(s) (1 auto) |
+| [Pöttinger Laurenz](pottinger-laurenz-5486.md) | ÖVP | Nationalrat | 4C Hausruckviertel (O) | serving since 2 July 2019 | 208 |  |  | 10 area(s) (8 auto) |
+| [Pracher-Hilander Katayun, Mag.](pracher-hilander-katayun-mag-30661.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 |  | 6 | 8 area(s) (1 auto) |
+| [Pramhofer Christoph, Mag.](pramhofer-christoph-mag-30684.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Prammer Agnes Sirkka, Mag.](prammer-agnes-sirkka-mag-6502.md) | GRÜNE | Nationalrat | 4 Oberösterreich (O) | serving since 9 January 2020 | 186 | 13 | 3 | 10 area(s) (8 auto) |
 | [Pröller Günter](proller-gunter-20233.md) | FPÖ | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 23 October 2021 | 28 | 1 |  | 7 area(s) (1 speech, 6 auto) |
 | [Prügl Barbara](prugl-barbara-20236.md) | ÖVP | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 23 October 2021 | 28 | 2 |  | 5 area(s) (5 auto) |
-| [Ragger Christian, Mag.](ragger-christian-mag-1937.md) | FPÖ | Nationalrat | 2D Kärnten Ost (K) | serving since 9 November 2017 | 241 | 2 | 1 | 10 area(s) (1 speech, 2 auto) |
-| [Ranzmaier Christofer](ranzmaier-christofer-30662.md) | FPÖ | Nationalrat | 7C Unterland (T) | serving since 24 October 2024 | 56 |  | 1 | 8 area(s) (1 auto) |
-| [Reifenberger Volker, Ing. Mag.](reifenberger-volker-ing-mag-3717.md) | FPÖ | Nationalrat | 5B Flachgau/Tennengau (S) | serving since 13 June 2018 | 236 |  | 6 | 11 area(s) (4 auto) |
+| [Ragger Christian, Mag.](ragger-christian-mag-1937.md) | FPÖ | Nationalrat | 2D Kärnten Ost (K) | serving since 9 November 2017 | 242 | 2 | 1 | 10 area(s) (1 speech, 2 auto) |
+| [Ranzmaier Christofer](ranzmaier-christofer-30662.md) | FPÖ | Nationalrat | 7C Unterland (T) | serving since 24 October 2024 | 57 |  | 1 | 8 area(s) (1 auto) |
+| [Reifenberger Volker, Ing. Mag.](reifenberger-volker-ing-mag-3717.md) | FPÖ | Nationalrat | 5B Flachgau/Tennengau (S) | serving since 13 June 2018 | 237 |  | 6 | 11 area(s) (4 auto) |
 | [Reisinger Dominik](reisinger-dominik-4483.md) | SPÖ | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 8 October 2018 | 30 |  |  | 4 area(s) (4 auto) |
-| [Reiter Carina](reiter-carina-5627.md) | ÖVP | Nationalrat | 5C Lungau/Pinzgau/Pongau (S) | serving since 23 October 2019 | 185 | 2 |  | 9 area(s) (7 auto) |
+| [Reiter Carina](reiter-carina-5627.md) | ÖVP | Nationalrat | 5C Lungau/Pinzgau/Pongau (S) | serving since 23 October 2019 | 186 | 2 |  | 9 area(s) (7 auto) |
 | [Repolust Manfred](repolust-manfred-31965.md) | FPÖ | Bundesrat | 6 Steiermark (Steiermark) | serving since 18 December 2024 | 17 |  |  | 1 area(s) (1 auto) |
-| [Rosenkranz Walter, Dr.](rosenkranz-walter-dr-51570.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024; 1 earlier period(s) from 28 October 2008 | 244 | 6 | 44 | 10 area(s) (5 auto) |
-| [Royer Albert](royer-albert-31991.md) | FPÖ | Nationalrat | 6D Obersteiermark (St) | serving since 20 December 2024 | 56 |  |  | 8 area(s) (1 auto) |
+| [Rosenkranz Walter, Dr.](rosenkranz-walter-dr-51570.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024; 1 earlier period(s) from 28 October 2008 | 245 | 6 | 44 | 10 area(s) (5 auto) |
+| [Royer Albert](royer-albert-31991.md) | FPÖ | Nationalrat | 6D Obersteiermark (St) | serving since 20 December 2024 | 57 |  |  | 8 area(s) (1 auto) |
 | [Ruf Bernhard, Mag.](ruf-bernhard-mag-27589.md) | ÖVP | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 25 January 2024 | 17 |  |  | 1 area(s) (1 auto) |
 | [Ruprecht Günther](ruprecht-gunther-25764.md) | ÖVP | Bundesrat | 6 Steiermark (Steiermark) | serving since 17 October 2023 | 20 | 1 |  | 4 area(s) (4 auto) |
-| [Sams Manfred, Mag.](sams-manfred-mag-30706.md) | SPÖ | Nationalrat | 4C Hausruckviertel (O) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
+| [Sams Manfred, Mag.](sams-manfred-mag-30706.md) | SPÖ | Nationalrat | 4C Hausruckviertel (O) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
 | [Samt Peter](samt-peter-86618.md) | FPÖ | Bundesrat | 6 Steiermark (Steiermark) | serving since 18 December 2024; 1 earlier period(s) from 16 June 2015 | 18 |  | 2 | 2 area(s) (2 auto) |
-| [Schallmeiner Ralph](schallmeiner-ralph-5676.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 185 | 2 |  | 10 area(s) (8 auto) |
-| [Schandor Christian, Dipl.-Ing.](schandor-christian-dipl-ing-1971.md) | FPÖ | Nationalrat | 6B Oststeiermark (St) | serving since 24 October 2024; 1 earlier period(s) from 9 November 2017 | 112 | 1 |  | 9 area(s) (3 auto) |
-| [Schartel Andrea Michaela](schartel-andrea-michaela-3155.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024; 2 earlier period(s) from 29 January 2018 | 125 | 1 | 1 | 14 area(s) (8 auto) |
-| [Schatz Sabine](schatz-sabine-2337.md) | SPÖ | Nationalrat | 4E Mühlviertel (O) | serving since 9 November 2017 | 241 | 8 | 4 | 10 area(s) (1 speech, 5 auto) |
-| [Scherak Nikolaus, Dr., MA](scherak-nikolaus-dr-ma-83125.md) | NEOS | Nationalrat | 3 Niederösterreich (N) | serving since 29 October 2013 | 299 | 10 | 26 | 10 area(s) (1 speech, 6 auto) |
-| [Scheucher-Pichler Elisabeth, Mag.](scheucher-pichler-elisabeth-mag-14896.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019; 1 earlier period(s) from 20 December 2002 | 185 | 3 |  | 9 area(s) (7 auto) |
-| [Schiefer Arnold, Mag.](schiefer-arnold-mag-30663.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 56 |  |  | 8 area(s) (1 auto) |
-| [Schilchegger Michael, MMag. Dr.](schilchegger-michael-mmag-dr-5065.md) | FPÖ | Nationalrat | 4A Linz und Umgebung (O) | serving since 24 October 2024; 1 earlier period(s) from 7 March 2019 | 58 | 1 | 11 | 8 area(s) (1 auto) |
+| [Schallmeiner Ralph](schallmeiner-ralph-5676.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 186 | 2 |  | 10 area(s) (8 auto) |
+| [Schandor Christian, Dipl.-Ing.](schandor-christian-dipl-ing-1971.md) | FPÖ | Nationalrat | 6B Oststeiermark (St) | serving since 24 October 2024; 1 earlier period(s) from 9 November 2017 | 113 | 1 |  | 9 area(s) (3 auto) |
+| [Schartel Andrea Michaela](schartel-andrea-michaela-3155.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024; 2 earlier period(s) from 29 January 2018 | 126 | 1 | 1 | 14 area(s) (8 auto) |
+| [Schatz Sabine](schatz-sabine-2337.md) | SPÖ | Nationalrat | 4E Mühlviertel (O) | serving since 9 November 2017 | 242 | 8 | 4 | 10 area(s) (1 speech, 5 auto) |
+| [Scherak Nikolaus, Dr., MA](scherak-nikolaus-dr-ma-83125.md) | NEOS | Nationalrat | 3 Niederösterreich (N) | serving since 29 October 2013 | 300 | 11 | 26 | 10 area(s) (1 speech, 6 auto) |
+| [Scheucher-Pichler Elisabeth, Mag.](scheucher-pichler-elisabeth-mag-14896.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019; 1 earlier period(s) from 20 December 2002 | 186 | 3 |  | 9 area(s) (7 auto) |
+| [Schiefer Arnold, Mag.](schiefer-arnold-mag-30663.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 |  |  | 8 area(s) (1 auto) |
+| [Schilchegger Michael, MMag. Dr.](schilchegger-michael-mmag-dr-5065.md) | FPÖ | Nationalrat | 4A Linz und Umgebung (O) | serving since 24 October 2024; 1 earlier period(s) from 7 March 2019 | 59 | 1 | 11 | 8 area(s) (1 auto) |
 | [Schmid Daniel](schmid-daniel-22827.md) | SPÖ | Bundesrat | 7 Tirol (Tirol) | serving since 25 October 2022 | 21 |  |  | 3 area(s) (3 auto) |
 | [Schmid Thomas, Ing.](schmid-thomas-ing-32337.md) | SPÖ | Bundesrat | 1 Burgenland (Burgenland) | serving since 6 February 2025 | 17 | 2 |  | 1 area(s) (1 auto) |
-| [Schmiedlechner Peter](schmiedlechner-peter-1944.md) | FPÖ | Nationalrat | 3E Niederösterreich Süd (N) | serving since 9 November 2017 | 241 |  | 17 | 10 area(s) (3 auto) |
-| [Schmuckenschlager Johannes](schmuckenschlager-johannes-52727.md) | ÖVP | Nationalrat | 3 Niederösterreich (N) | serving since 3 December 2008 | 389 |  |  | 11 area(s) (10 auto) |
-| [Schnabel Joachim, Mst.](schnabel-joachim-mst-5630.md) | ÖVP | Nationalrat | 6C Weststeiermark (St) | serving since 23 October 2019 | 185 | 1 | 1 | 9 area(s) (7 auto) |
-| [Schnedlitz Michael](schnedlitz-michael-64022.md) | FPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 185 |  | 20 | 11 area(s) (5 auto) |
-| [Schroll Alois](schroll-alois-5644.md) | SPÖ | Nationalrat | 3C Mostviertel (N) | serving since 23 October 2019 | 185 |  |  | 11 area(s) (7 auto) |
-| [Schuch-Gubik Lisa](schuch-gubik-lisa-87039.md) | FPÖ | Nationalrat | 3F Thermenregion (N) | serving since 24 October 2024 | 56 |  | 29 | 8 area(s) (1 auto) |
-| [Schuh Harald, Mag.](schuh-harald-mag-30664.md) | FPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 24 October 2024 | 56 | 1 | 7 | 8 area(s) (1 auto) |
-| [Schwaighofer Sebastian](schwaighofer-sebastian-30969.md) | FPÖ | Nationalrat | 5C Lungau/Pinzgau/Pongau (S) |  | 395 |  | 6 | 11 area(s) (5 auto) |
-| [Schwarz Jakob, Mag. Dr., BA](schwarz-jakob-mag-dr-ba-5677.md) | GRÜNE | Nationalrat | 6 Steiermark (St) | serving since 23 October 2019 | 185 |  |  | 10 area(s) (8 auto) |
+| [Schmiedlechner Peter](schmiedlechner-peter-1944.md) | FPÖ | Nationalrat | 3E Niederösterreich Süd (N) | serving since 9 November 2017 | 242 |  | 17 | 10 area(s) (3 auto) |
+| [Schmuckenschlager Johannes](schmuckenschlager-johannes-52727.md) | ÖVP | Nationalrat | 3 Niederösterreich (N) | serving since 3 December 2008 | 390 |  |  | 11 area(s) (10 auto) |
+| [Schnabel Joachim, Mst.](schnabel-joachim-mst-5630.md) | ÖVP | Nationalrat | 6C Weststeiermark (St) | serving since 23 October 2019 | 186 | 1 | 1 | 9 area(s) (7 auto) |
+| [Schnedlitz Michael](schnedlitz-michael-64022.md) | FPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 186 |  | 20 | 11 area(s) (5 auto) |
+| [Schroll Alois](schroll-alois-5644.md) | SPÖ | Nationalrat | 3C Mostviertel (N) | serving since 23 October 2019 | 186 |  |  | 11 area(s) (7 auto) |
+| [Schuch-Gubik Lisa](schuch-gubik-lisa-87039.md) | FPÖ | Nationalrat | 3F Thermenregion (N) | serving since 24 October 2024 | 57 |  | 29 | 8 area(s) (1 auto) |
+| [Schuh Harald, Mag.](schuh-harald-mag-30664.md) | FPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 24 October 2024 | 57 | 1 | 7 | 8 area(s) (1 auto) |
+| [Schwaighofer Sebastian](schwaighofer-sebastian-30969.md) | FPÖ | Nationalrat | 5C Lungau/Pinzgau/Pongau (S) | serving since 24 October 2024 | 57 |  | 6 | 11 area(s) (5 auto) |
+| [Schwarz Jakob, Mag. Dr., BA](schwarz-jakob-mag-dr-ba-5677.md) | GRÜNE | Nationalrat | 6 Steiermark (St) | serving since 23 October 2019 | 186 |  |  | 10 area(s) (8 auto) |
 | [Schwarz-Fuchs Christine, Mag.](schwarz-fuchs-christine-mag-6534.md) | ÖVP | Bundesrat | 8 Vorarlberg (Vorarlberg) | serving since 14 January 2020 | 30 |  |  | 5 area(s) (5 auto) |
 | [Schweiger Verena, BA MA MA](schweiger-verena-ba-ma-ma-33455.md) | SPÖ | Bundesrat | 9 Wien (Wien) | serving since 10 June 2025 | 15 |  |  | 1 area(s) (1 auto) |
 | [Schwindsackl Ernest](schwindsackl-ernest-4986.md) | ÖVP | Bundesrat | 6 Steiermark (Steiermark) | serving since 15 January 2019 | 30 | 1 |  | 5 area(s) (5 auto) |
-| [Seemayer Michael](seemayer-michael-5645.md) | SPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 23 October 2019 | 185 |  |  | 11 area(s) (7 auto) |
+| [Seemayer Michael](seemayer-michael-5645.md) | SPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 23 October 2019 | 186 |  |  | 11 area(s) (7 auto) |
 | [Seitner Katja](seitner-katja-40763.md) | ÖVP | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 24 September 2026 | 1 |  |  |  |
-| [Seltenheim Klaus](seltenheim-klaus-32567.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 March 2025 | 55 |  |  | 6 area(s) (1 auto) |
-| [Servus Harald, Mag.](servus-harald-mag-30723.md) | ÖVP | Nationalrat | 3 Niederösterreich (N) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Shetty Yannick, Mag.](shetty-yannick-mag-5687.md) | NEOS | Nationalrat | 9 Wien (W) | serving since 23 October 2019 | 185 | 29 | 38 | 11 area(s) (7 auto) |
-| [Sieber Norbert](sieber-norbert-14769.md) | ÖVP | Nationalrat | 8A Vorarlberg Nord (V) | serving since 29 October 2013; 1 earlier period(s) from 20 December 2002 | 305 | 11 | 1 | 10 area(s) (8 auto) |
-| [Silvan Rudolf](silvan-rudolf-5646.md) | SPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 185 |  | 1 | 11 area(s) (7 auto) |
-| [Spalt Thomas](spalt-thomas-22847.md) | FPÖ | Nationalrat | 8A Vorarlberg Nord (V) | serving since 1 November 2022 | 98 |  | 2 | 10 area(s) (5 auto) |
+| [Seltenheim Klaus](seltenheim-klaus-32567.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 March 2025 | 56 |  |  | 6 area(s) (1 auto) |
+| [Servus Harald, Mag.](servus-harald-mag-30723.md) | ÖVP | Nationalrat | 3 Niederösterreich (N) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Shetty Yannick, Mag.](shetty-yannick-mag-5687.md) | NEOS | Nationalrat | 9 Wien (W) | serving since 23 October 2019 | 186 | 29 | 38 | 11 area(s) (7 auto) |
+| [Sieber Norbert](sieber-norbert-14769.md) | ÖVP | Nationalrat | 8A Vorarlberg Nord (V) | serving since 29 October 2013; 1 earlier period(s) from 20 December 2002 | 306 | 11 | 1 | 10 area(s) (8 auto) |
+| [Silvan Rudolf](silvan-rudolf-5646.md) | SPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 186 |  | 1 | 11 area(s) (7 auto) |
+| [Spalt Thomas](spalt-thomas-22847.md) | FPÖ | Nationalrat | 8A Vorarlberg Nord (V) | serving since 1 November 2022 | 99 |  | 4 | 10 area(s) (5 auto) |
 | [Spanring Andreas Arthur](spanring-andreas-arthur-3459.md) | FPÖ | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 22 March 2018 | 31 | 2 | 4 | 6 area(s) (6 auto) |
-| [Staller Hedwig, Dipl.-Ing.](staller-hedwig-dipl-ing-40745.md) | FPÖ | Nationalrat | 6A Graz und Umgebung (St) | serving since 21 September 2026 | 6 |  |  |  |
-| [Stark Christoph](stark-christoph-2327.md) | ÖVP | Nationalrat | 6B Oststeiermark (St) | serving since 9 November 2017 | 241 |  |  | 10 area(s) (7 auto) |
+| [Staller Hedwig, Dipl.-Ing.](staller-hedwig-dipl-ing-40745.md) | FPÖ | Nationalrat | 6A Graz und Umgebung (St) | serving since 21 September 2026 | 7 |  |  |  |
+| [Stark Christoph](stark-christoph-2327.md) | ÖVP | Nationalrat | 6B Oststeiermark (St) | serving since 9 November 2017 | 242 |  |  | 10 area(s) (7 auto) |
 | [Stark Sebastian, BA MSc](stark-sebastian-ba-msc-33491.md) | ÖVP | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 12 June 2025 | 15 |  |  | 1 area(s) (1 auto) |
-| [Stefan Harald, Mag.](stefan-harald-mag-51571.md) | FPÖ | Nationalrat | 9D Wien Süd (W) | serving since 28 October 2008 | 395 | 11 | 17 | 11 area(s) (5 auto) |
-| [Steiner Christoph](steiner-christoph-3489.md) | FPÖ | Nationalrat | 7B Innsbruck-Land (T) | serving since 24 October 2024; 1 earlier period(s) from 28 March 2018 | 70 | 7 | 23 | 13 area(s) (6 auto) |
+| [Stefan Harald, Mag.](stefan-harald-mag-51571.md) | FPÖ | Nationalrat | 9D Wien Süd (W) | serving since 28 October 2008 | 396 | 11 | 17 | 11 area(s) (5 auto) |
+| [Steiner Christoph](steiner-christoph-3489.md) | FPÖ | Nationalrat | 7B Innsbruck-Land (T) | serving since 24 October 2024; 1 earlier period(s) from 28 March 2018 | 71 | 7 | 23 | 13 area(s) (6 auto) |
 | [Steinmaurer Markus](steinmaurer-markus-20245.md) | FPÖ | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 23 October 2021 | 28 |  |  | 6 area(s) (6 auto) |
-| [Stich Paul](stich-paul-30707.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
+| [Stich Paul](stich-paul-30707.md) | SPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
 | [Stillebacher Christoph](stillebacher-christoph-22824.md) | ÖVP | Bundesrat | 7 Tirol (Tirol) | serving since 25 October 2022 | 21 | 5 |  | 4 area(s) (4 auto) |
-| [Stögmüller David](stogmuller-david-87001.md) | GRÜNE | Nationalrat | 4 Oberösterreich (O) | serving since 23 October 2019; 1 earlier period(s) from 23 October 2015 | 185 | 18 | 4 | 10 area(s) (8 auto) |
+| [Stögmüller David](stogmuller-david-87001.md) | GRÜNE | Nationalrat | 4 Oberösterreich (O) | serving since 23 October 2019; 1 earlier period(s) from 23 October 2015 | 186 | 19 | 4 | 10 area(s) (8 auto) |
 | [Stotter Markus, BA](stotter-markus-ba-22822.md) | ÖVP | Bundesrat | 7 Tirol (Tirol) | serving since 25 October 2022 | 21 |  |  | 4 area(s) (4 auto) |
-| [Strasser Georg, Dipl.-Ing.](strasser-georg-dipl-ing-83153.md) | ÖVP | Nationalrat | 3C Mostviertel (N) | serving since 29 October 2013 | 305 | 1 |  | 10 area(s) (8 auto) |
-| [Sunitsch Nicole](sunitsch-nicole-30665.md) | FPÖ | Nationalrat | 6 Steiermark (St) | serving since 24 October 2024 | 56 |  | 2 | 8 area(s) (1 auto) |
-| [Tanzler Petra](tanzler-petra-5647.md) | SPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 185 | 2 | 2 | 11 area(s) (7 auto) |
-| [Taschner Rudolf, Mag. Dr.](taschner-rudolf-mag-dr-2329.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 March 2025; 2 earlier period(s) from 9 November 2017 | 240 | 5 |  | 11 area(s) (8 auto) |
-| [Teiber Barbara, MA](teiber-barbara-ma-30708.md) | SPÖ | Nationalrat | 9 Wien (W) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Thau Harald, Ing.](thau-harald-ing-30666.md) | FPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 24 October 2024 | 56 |  | 1 | 8 area(s) (1 auto) |
+| [Strasser Georg, Dipl.-Ing.](strasser-georg-dipl-ing-83153.md) | ÖVP | Nationalrat | 3C Mostviertel (N) | serving since 29 October 2013 | 306 | 1 |  | 10 area(s) (8 auto) |
+| [Sunitsch Nicole](sunitsch-nicole-30665.md) | FPÖ | Nationalrat | 6 Steiermark (St) | serving since 24 October 2024 | 57 |  | 2 | 8 area(s) (1 auto) |
+| [Tanzler Petra](tanzler-petra-5647.md) | SPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 186 | 2 | 2 | 11 area(s) (7 auto) |
+| [Taschner Rudolf, Mag. Dr.](taschner-rudolf-mag-dr-2329.md) | ÖVP | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 7 March 2025; 2 earlier period(s) from 9 November 2017 | 241 | 5 |  | 11 area(s) (8 auto) |
+| [Teiber Barbara, MA](teiber-barbara-ma-30708.md) | SPÖ | Nationalrat | 9 Wien (W) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Thau Harald, Ing.](thau-harald-ing-30666.md) | FPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 24 October 2024 | 57 |  | 1 | 8 area(s) (1 auto) |
 | [Theuermann Isabella, Mag.](theuermann-isabella-mag-24111.md) | FPÖ | Bundesrat | 2 Kärnten (Kärnten) | serving since 13 April 2023 | 20 |  | 1 | 4 area(s) (4 auto) |
 | [Thoma Christoph](thoma-christoph-31470.md) | ÖVP | Bundesrat | 8 Vorarlberg (Vorarlberg) | serving since 6 November 2024 | 17 |  |  | 1 area(s) (1 auto) |
 | [Tiefnig Ferdinand](tiefnig-ferdinand-18446.md) | ÖVP | Bundesrat | 4 Oberösterreich (Oberösterreich) | serving since 9 December 2021; 1 earlier period(s) from 23 October 2003 | 29 | 3 | 1 | 5 area(s) (5 auto) |
-| [Tomaselli Nina, Mag.](tomaselli-nina-mag-5678.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 185 |  |  | 10 area(s) (8 auto) |
-| [Totter Agnes, MMag. Dr., BEd](totter-agnes-mmag-dr-bed-5632.md) | ÖVP | Nationalrat | 6B Oststeiermark (St) | serving since 23 October 2019 | 185 |  |  | 9 area(s) (7 auto) |
+| [Tomaselli Nina, Mag.](tomaselli-nina-mag-5678.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 186 |  |  | 10 area(s) (8 auto) |
+| [Totter Agnes, MMag. Dr., BEd](totter-agnes-mmag-dr-bed-5632.md) | ÖVP | Nationalrat | 6B Oststeiermark (St) | serving since 23 October 2019 | 186 |  |  | 9 area(s) (7 auto) |
 | [Trinkl Mario](trinkl-mario-32336.md) | SPÖ | Bundesrat | 1 Burgenland (Burgenland) | serving since 6 February 2025 | 17 |  |  | 2 area(s) (1 speech, 1 auto) |
-| [Tschank Markus, Dr.](tschank-markus-dr-1972.md) | FPÖ | Nationalrat | 9E Wien Süd-West (W) | serving since 24 October 2024; 1 earlier period(s) from 9 November 2017 | 112 | 2 | 1 | 9 area(s) (3 auto) |
+| [Tschank Markus, Dr.](tschank-markus-dr-1972.md) | FPÖ | Nationalrat | 9E Wien Süd-West (W) | serving since 24 October 2024; 1 earlier period(s) from 9 November 2017 | 113 | 2 | 1 | 9 area(s) (3 auto) |
 | [Viertler Wolfgang, Dr.](viertler-wolfgang-dr-39606.md) | FPÖ | Bundesrat | 5 Salzburg (Salzburg) | serving since 25 March 2026 | 6 |  |  | 1 area(s) (1 speech) |
-| [Voglauer Olga, Dipl.-Ing.](voglauer-olga-dipl-ing-5679.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 185 |  |  | 10 area(s) (8 auto) |
-| [von Künsberg Sarre Martina, Mag.](von-kunsberg-sarre-martina-mag-5685.md) | NEOS | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 185 | 3 | 1 | 11 area(s) (7 auto) |
+| [Voglauer Olga, Dipl.-Ing.](voglauer-olga-dipl-ing-5679.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 23 October 2019 | 186 |  |  | 10 area(s) (8 auto) |
+| [von Künsberg Sarre Martina, Mag.](von-kunsberg-sarre-martina-mag-5685.md) | NEOS | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 186 | 3 | 1 | 11 area(s) (7 auto) |
 | [Wanner Michael](wanner-michael-3441.md) | SPÖ | Bundesrat | 5 Salzburg (Salzburg) | serving since 14 June 2023; 1 earlier period(s) from 21 March 2018 | 21 | 1 |  | 4 area(s) (4 auto) |
-| [Weber Johann, Ing.](weber-johann-ing-5633.md) | ÖVP | Nationalrat | 2 Kärnten (K) | serving since 7 March 2025; 1 earlier period(s) from 23 October 2019 | 184 |  |  | 10 area(s) (8 auto) |
+| [Weber Johann, Ing.](weber-johann-ing-5633.md) | ÖVP | Nationalrat | 2 Kärnten (K) | serving since 7 March 2025; 1 earlier period(s) from 23 October 2019 | 185 |  |  | 10 area(s) (8 auto) |
 | [Weber Karl, Mag., MSc](weber-karl-mag-msc-33346.md) | ÖVP | Bundesrat | 3 Niederösterreich (Niederösterreich) | serving since 22 May 2025 | 15 |  |  | 1 area(s) (1 auto) |
-| [Weinzierl Maximilian](weinzierl-maximilian-30667.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 56 |  |  | 8 area(s) (1 auto) |
-| [Wieninger Pia Maria, MMag.](wieninger-pia-maria-mmag-30709.md) | SPÖ | Nationalrat | 9G Wien Nord (W) | serving since 24 October 2024 | 56 |  |  | 7 area(s) (2 auto) |
-| [Wöginger August](woginger-august-14795.md) | ÖVP | Nationalrat | 4B Innviertel (O) | serving since 20 December 2002 | 389 | 4 | 1 | 11 area(s) (10 auto) |
-| [Wotschke Sophie Marie, Mag.](wotschke-sophie-marie-mag-30685.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 56 | 4 |  | 7 area(s) (2 auto) |
-| [Wurm Peter](wurm-peter-83137.md) | FPÖ | Nationalrat | 7 Tirol (T) | serving since 29 October 2013 | 305 |  | 10 | 10 area(s) (3 auto) |
-| [Yildirim Selma, Mag.](yildirim-selma-mag-2339.md) | SPÖ | Nationalrat | 7 Tirol (T) | serving since 9 November 2017 | 241 | 8 | 4 | 10 area(s) (1 speech, 5 auto) |
-| [Zadić Alma, Dr., LL.M.](zadic-alma-dr-ll-m-2345.md) | GRÜNE | Nationalrat | 9 Wien (W) | serving since 24 October 2024; 1 earlier period(s) from 9 November 2017 | 56 | 10 | 164 | 8 area(s) (1 speech, 1 auto) |
-| [Zanger Wolfgang](zanger-wolfgang-35514.md) | FPÖ | Nationalrat | 6D Obersteiermark (St) | serving since 30 October 2006 | 395 | 1 | 1 | 11 area(s) (5 auto) |
-| [Zarits Christoph](zarits-christoph-2332.md) | ÖVP | Nationalrat | 1A Burgenland Nord (B) | serving since 9 November 2017 | 241 |  |  | 10 area(s) (7 auto) |
-| [Zopf Bettina](zopf-bettina-5634.md) | ÖVP | Nationalrat | 4D Traunviertel (O) | serving since 23 October 2019 | 185 |  |  | 9 area(s) (7 auto) |
-| [Zorba Süleyman](zorba-suleyman-5681.md) | GRÜNE | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 185 | 10 | 4 | 10 area(s) (1 speech, 7 auto) |
+| [Weinzierl Maximilian](weinzierl-maximilian-30667.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 |  |  | 8 area(s) (1 auto) |
+| [Wieninger Pia Maria, MMag.](wieninger-pia-maria-mmag-30709.md) | SPÖ | Nationalrat | 9G Wien Nord (W) | serving since 24 October 2024 | 57 |  |  | 7 area(s) (2 auto) |
+| [Wöginger August](woginger-august-14795.md) | ÖVP | Nationalrat | 4B Innviertel (O) | serving since 20 December 2002 | 390 | 4 | 1 | 11 area(s) (10 auto) |
+| [Wotschke Sophie Marie, Mag.](wotschke-sophie-marie-mag-30685.md) | NEOS | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 | 4 |  | 7 area(s) (2 auto) |
+| [Wurm Peter](wurm-peter-83137.md) | FPÖ | Nationalrat | 7 Tirol (T) | serving since 29 October 2013 | 306 |  | 10 | 10 area(s) (3 auto) |
+| [Yildirim Selma, Mag.](yildirim-selma-mag-2339.md) | SPÖ | Nationalrat | 7 Tirol (T) | serving since 9 November 2017 | 242 | 8 | 4 | 10 area(s) (1 speech, 5 auto) |
+| [Zadić Alma, Dr., LL.M.](zadic-alma-dr-ll-m-2345.md) | GRÜNE | Nationalrat | 9 Wien (W) | serving since 24 October 2024; 1 earlier period(s) from 9 November 2017 | 57 | 10 | 164 | 8 area(s) (1 speech, 1 auto) |
+| [Zanger Wolfgang](zanger-wolfgang-35514.md) | FPÖ | Nationalrat | 6D Obersteiermark (St) | serving since 30 October 2006 | 396 | 1 | 1 | 11 area(s) (5 auto) |
+| [Zarits Christoph](zarits-christoph-2332.md) | ÖVP | Nationalrat | 1A Burgenland Nord (B) | serving since 9 November 2017 | 242 |  |  | 10 area(s) (7 auto) |
+| [Zopf Bettina](zopf-bettina-5634.md) | ÖVP | Nationalrat | 4D Traunviertel (O) | serving since 23 October 2019 | 186 |  |  | 9 area(s) (7 auto) |
+| [Zorba Süleyman](zorba-suleyman-5681.md) | GRÜNE | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 186 | 10 | 4 | 10 area(s) (1 speech, 7 auto) |
 
 ## Groups on our ground
 
@@ -285,7 +285,7 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-at.yaml (which wins); it is what the vote did, never whose side it was on.
 - Declared interests: the Parliament's own list under § 6 of the Unvereinbarkeits- und Transparenz-Gesetz (§ 9 BezBegrBVG): leading positions in companies, other paid activities, leading honorary positions and the yearly income category, as the member reported them (parlament.gv.at).
 - 5CA placement: the country's 5CA sheets (data/5ca/at-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; at-biografien read 5 December 2026: every Nationalrat and Bundesrat mandate the Parliament's biographies list). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- DERIVED positions follow the record of who sat: where the parliament dates a member's seats and group, a member is given a group's vote only for a day they sat, and by the group they were in that day ('group's vote on the day'); 37910 position(s) the store's derivation by today's group would have given were left out on that ground. A member without dated rows is derived by their latest group, as labelled.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; at-ausschuesse read 2026-12-09 (2866 row(s)); at-bilaterale-gruppen read 2026-12-09 (501 row(s)); at-unvtrans read 2026-12-09 (2209 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; at-biografien read 12 December 2026: every Nationalrat and Bundesrat mandate the Parliament's biographies list). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- DERIVED positions follow the record of who sat: where the parliament dates a member's seats and group, a member is given a group's vote only for a day they sat, and by the group they were in that day ('group's vote on the day'); 38250 position(s) the store's derivation by today's group would have given were left out on that ground. A member without dated rows is derived by their latest group, as labelled.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; at-ausschuesse read 2026-12-12 (2866 row(s)); at-bilaterale-gruppen read 2026-12-12 (500 row(s)); at-unvtrans read 2026-12-12 (2210 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

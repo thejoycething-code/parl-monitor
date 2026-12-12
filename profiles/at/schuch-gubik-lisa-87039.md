@@ -25,15 +25,16 @@ Group spells, as the source dates them: FPÖ (24 October 2024 to now).
 - sex-based rights (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
-## Votes on our ground (56)
+## Votes on our ground (57)
 
-DERIVED positions (56, from the group's vote, X5; not recorded per member): “Dagegen” 31, “Dafür” 25.
-By area (every vote): abortion: “Dafür” 1, “Dagegen” 1; assisted dying: “Dafür” 3; gender medicine and children: “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 10, “Dafür” 3; parental rights and education: “Dagegen” 1; religious freedom: “Dafür” 9, “Dagegen” 1; marriage and family: “Dagegen” 18, “Dafür” 7; organ donation: “Dafür” 2.
+DERIVED positions (57, from the group's vote, X5; not recorded per member): “Dagegen” 32, “Dafür” 25.
+By area (every vote): abortion: “Dafür” 1, “Dagegen” 1; assisted dying: “Dafür” 3; gender medicine and children: “Dagegen” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dagegen” 10, “Dafür” 3; parental rights and education: “Dagegen” 1; religious freedom: “Dafür” 9, “Dagegen” 1; marriage and family: “Dagegen” 19, “Dafür” 7; organ donation: “Dafür” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 10 Dec 2026 | Dagegen (DERIVED) | FPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/UEA/241) · their vote meant: against adopting the resolution (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 23 Sep 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Abstimmung über die dem Auschussbericht beigedruckten Entschließung 22/AEA; on: Abbau von Hürden bei Kinderbetreuungsgeldanträgen](https://www.parlament.gv.at/gegenstand/XXVIII/I/604) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dagegen (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dagegen (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
@@ -53,9 +54,8 @@ The latest 20:
 | 10 Jun 2026 | Dagegen (DERIVED) | FPÖ (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.1) · their vote meant: to refuse to accept the committee's negative report, keeping the motion on protecting women's sport by biological sex alive (read by the free session judge) | sex-based rights, tier 1 |
 | 10 Jun 2026 | Dagegen (DERIVED) | FPÖ (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.2) · their vote meant: to refuse to accept the committee's negative report, keeping the motion on protecting women's sport by biological sex alive (read by the free session judge) | sex-based rights, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
-| 20 May 2026 | Dafür (DERIVED) | FPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (29)
 

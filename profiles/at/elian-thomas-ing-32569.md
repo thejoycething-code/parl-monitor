@@ -23,15 +23,16 @@ Group spells, as the source dates them: ÖVP (7 March 2025 to now).
 - sex-based rights (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
-## Votes on our ground (55)
+## Votes on our ground (56)
 
-DERIVED positions (55, from the group's vote, X5; not recorded per member): “Dafür” 36, “Dagegen” 19.
-By area (every vote): abortion: “Dafür” 1, “Dagegen” 1; assisted dying: “Dafür” 3; gender medicine and children: “Dafür” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dafür” 7, “Dagegen” 6; parental rights and education: “Dafür” 1; religious freedom: “Dafür” 5, “Dagegen” 4; marriage and family: “Dafür” 18, “Dagegen” 7; organ donation: “Dafür” 2.
+DERIVED positions (56, from the group's vote, X5; not recorded per member): “Dafür” 36, “Dagegen” 20.
+By area (every vote): abortion: “Dafür” 1, “Dagegen” 1; assisted dying: “Dafür” 3; gender medicine and children: “Dafür” 1; conversion practices: “Dagegen” 1; sex-based rights: “Dafür” 7, “Dagegen” 6; parental rights and education: “Dafür” 1; religious freedom: “Dafür” 5, “Dagegen” 4; marriage and family: “Dafür” 18, “Dagegen” 8; organ donation: “Dafür” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 10 Dec 2026 | Dagegen (DERIVED) | ÖVP (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/UEA/241) · their vote meant: against adopting the resolution (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 23 Sep 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Abstimmung über die dem Auschussbericht beigedruckten Entschließung 22/AEA; on: Abbau von Hürden bei Kinderbetreuungsgeldanträgen](https://www.parlament.gv.at/gegenstand/XXVIII/I/604) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
@@ -51,9 +52,8 @@ The latest 20:
 | 10 Jun 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.1) · their vote meant: to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward (read by the free session judge) | sex-based rights, tier 1 |
 | 10 Jun 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.2) · their vote meant: to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward (read by the free session judge) | sex-based rights, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
-| 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (12)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (13)
+## Declared interests (14)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -75,13 +75,14 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NÖAAB Gemeindegruppe Schwarzau am Steinfeld | Obmann-Stellvertreter | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NÖAAB Landesvorstand | Mitglied des Vorstands | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | NÖAAB Teilbezirk Neunkirchen | Obmann | keine Vermögensvorteile |  |
-| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Bezirkspartei Neunkirchen | Mitglied des Vorstands | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Bezirkspartei Neunkirchen | Mitglied des Vorstands (bis 02.12.2026) | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Bezirkspartei Neunkirchen | Obmann-Stellvertreter (ab 02.12.2026) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP Schwarzau am Steinfeld | Obmann | keine Vermögensvorteile |  |
 | Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Schwarzauer Kommunalimmobilienverwaltungs Gesellschaft m.b.H (303220m) | Prokurist | keine Vermögensvorteile |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Constantia Patz Ges.m.b.H. | Software Entwickler | Vermögensvorteile (lit. a) |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Gemeinde Schwarzau am Steinfeld | Gf. Gemeinderat | Vermögensvorteile (lit. c) |  |
 
-From the declaration lodged with the the register on 21 January 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+From the declaration lodged with the the register on 11 December 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

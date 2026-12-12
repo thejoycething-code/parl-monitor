@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-12T03:18:02+00:00",
+ "source": "country_vote_briefs",
+ "text": ":ballot_box_with_ballot: *Vote briefs after the Austria collection: 1 vote brief*\n\n:flag-at: *Austria, 10 Dec: Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)*\ntier-1 term in the title · marriage and family\n• _Unselbständiger Entschließungsantrag_: Result as recorded: “abgelehnt” (Klub vote).\n  Meaning: *Dafür* = to adopt the resolution motion on the text “Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung…”; *Dagegen* = against adopting the resolution. _(by rule, from the vote's wording and the bill)_\n5CA: no 5CA reading for this vote yet (config/at_stance.yaml has no entry).\nBrief: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/at-votes-2026-12-10-XXVIII-UEA-241.md\nRecord: https://www.parlament.gv.at/gegenstand/XXVIII/UEA/241",
+ "job": "at-weekly"
+}

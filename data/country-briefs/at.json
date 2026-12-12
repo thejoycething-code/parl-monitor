@@ -215,5 +215,16 @@
   "ready": true,
   "sha": "e3161bd4f537055e9794537f78fb17b3bd1246ba23c4bd19d6f330041b1aa77c",
   "title": "Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhüllungsgesetzes nach internationalem Vorbild (FPÖ)"
+ },
+ "at-wiederaufnahme-der-kindergrundsicherung-in-die-r-xxviii-uea-241": {
+  "changelog": [
+   "2026-12-12 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "ba7bfc7f5fddf0df85ef4fd6dc04902a4b8b26f0d5fca631a99f4162ae5bf8a7",
+  "generated": "2026-12-12",
+  "key": "XXVIII/UEA/241",
+  "ready": false,
+  "sha": "79fe5819b036dd343acc6da2532494d49b0fc28e23aff035afd8ce99d66c7373",
+  "title": "Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)"
  }
 }

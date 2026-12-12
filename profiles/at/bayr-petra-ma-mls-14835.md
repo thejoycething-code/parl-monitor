@@ -28,15 +28,16 @@ Group spells, as the source dates them: SPÖ (20 December 2002 to now).
 - surrogacy and embryology (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2015-01-21; derived (group vote, confirmed reading; not the member's own record)).
 - From the sheets (data/5ca/at-5ca-*.csv).
 
-## Votes on our ground (396)
+## Votes on our ground (397)
 
-DERIVED positions (396, from the group's vote, X5; not recorded per member): “Dafür” 253, “Dagegen” 143.
-By area (every vote): abortion: “Dafür” 11, “Dagegen” 5; assisted dying: “Dafür” 20, “Dagegen” 3; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 50, “Dagegen” 32; parental rights and education: “Dagegen” 12, “Dafür” 10; free speech and civil liberties: “Dafür” 12, “Dagegen” 5; religious freedom: “Dafür” 34, “Dagegen” 18; marriage and family: “Dafür” 90, “Dagegen” 61; surrogacy and embryology: “Dafür” 7, “Dagegen” 3; prostitution and trafficking: “Dafür” 9, “Dagegen” 2; organ donation: “Dafür” 5.
+DERIVED positions (397, from the group's vote, X5; not recorded per member): “Dafür” 253, “Dagegen” 144.
+By area (every vote): abortion: “Dafür” 11, “Dagegen” 5; assisted dying: “Dafür” 20, “Dagegen” 3; gender medicine and children: “Dagegen” 3, “Dafür” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 50, “Dagegen” 32; parental rights and education: “Dagegen” 12, “Dafür” 10; free speech and civil liberties: “Dafür” 12, “Dagegen” 5; religious freedom: “Dafür” 34, “Dagegen” 19; marriage and family: “Dafür” 90, “Dagegen” 62; surrogacy and embryology: “Dafür” 7, “Dagegen” 4; prostitution and trafficking: “Dafür” 9, “Dagegen” 2; organ donation: “Dafür” 5.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 10 Dec 2026 | Dagegen (DERIVED) | SPÖ (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/UEA/241) · their vote meant: against adopting the resolution (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 23 Sep 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Abstimmung über die dem Auschussbericht beigedruckten Entschließung 22/AEA; on: Abbau von Hürden bei Kinderbetreuungsgeldanträgen](https://www.parlament.gv.at/gegenstand/XXVIII/I/604) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
@@ -56,14 +57,14 @@ The latest 20:
 | 10 Jun 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.1) · their vote meant: to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward (read by the free session judge) | sex-based rights, tier 1 |
 | 10 Jun 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.2) · their vote meant: to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward (read by the free session judge) | sex-based rights, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
-| 20 May 2026 | Dafür (DERIVED) | SPÖ (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-376 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+377 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (4)
+## Bills and items on our ground they authored or introduced (5)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 11 Dec 2026 | [Einsatz für Meinungs-, Presse- und Vereinigungsfreiheit, die Rechte der demokratischen Opposition, die Rechte von LGBTIQ-Personen, Rechtsst…](https://www.parlament.gv.at/gegenstand/XXVIII/A/1224) | XXVIII/A/1224 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 | 13 Dec 2022 | [Verankerung von Stealthing im Sexualkundeunterricht (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/3043) | XXVII/A/3043 | named on the item (Selbständiger Entschließungsantrag) | parental rights and education |
 | 23 Jun 2020 | [illegaler Organhandel in China (ÖVP, GRÜNE, NEOS, SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/AEA/25) | XXVII/AEA/25 | named on the item (Selbständiger Ausschuss-Entschließungsantrag) | organ donation |
 | 28 May 2020 | [Schluss mit dem diskriminierenden Erlass gegen intergeschlechtliche Menschen (SPÖ)](https://www.parlament.gv.at/gegenstand/XXVII/A/577) | XXVII/A/577 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |

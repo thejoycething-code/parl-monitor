@@ -28,15 +28,16 @@ Group spells, as the source dates them: ÖVP (9 November 2017 to 22 January 2018
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/at-5ca-*.csv): 1 of these 10 rest on speech readings.
 
-## Votes on our ground (99)
+## Votes on our ground (100)
 
-DERIVED positions (99, from the group's vote, X5; not recorded per member): “Dafür” 60, “Dagegen” 39.
-By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dafür” 3, “Dagegen” 1; sex-based rights: “Dagegen” 19, “Dafür” 16; parental rights and education: “Dafür” 4; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dagegen” 6, “Dafür” 5; marriage and family: “Dafür” 21, “Dagegen” 11; surrogacy and embryology: “Dafür” 4; organ donation: “Dafür” 2.
+DERIVED positions (100, from the group's vote, X5; not recorded per member): “Dafür” 60, “Dagegen” 40.
+By area (every vote): abortion: “Dafür” 2, “Dagegen” 1; assisted dying: “Dafür” 4; gender medicine and children: “Dafür” 1, “Dagegen” 1; conversion practices: “Dafür” 3, “Dagegen” 1; sex-based rights: “Dagegen” 19, “Dafür” 16; parental rights and education: “Dafür” 4; free speech and civil liberties: “Dagegen” 1; religious freedom: “Dagegen” 6, “Dafür” 5; marriage and family: “Dafür” 21, “Dagegen” 12; surrogacy and embryology: “Dafür” 4; organ donation: “Dafür” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 10 Dec 2026 | Dagegen (DERIVED) | ÖVP (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/UEA/241) · their vote meant: against adopting the resolution (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 23 Sep 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Abstimmung über die dem Auschussbericht beigedruckten Entschließung 22/AEA; on: Abbau von Hürden bei Kinderbetreuungsgeldanträgen](https://www.parlament.gv.at/gegenstand/XXVIII/I/604) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
@@ -56,9 +57,8 @@ The latest 20:
 | 10 Jun 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.1) · their vote meant: to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward (read by the free session judge) | sex-based rights, tier 1 |
 | 10 Jun 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.2) · their vote meant: to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward (read by the free session judge) | sex-based rights, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
-| 20 May 2026 | Dafür (DERIVED) | ÖVP (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (6)
 

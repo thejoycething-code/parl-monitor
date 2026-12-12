@@ -27,15 +27,16 @@ Group spells, as the source dates them: Klub von NEOS und LIF (29 October 2013 t
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/at-5ca-*.csv): 1 of these 10 rest on speech readings.
 
-## Votes on our ground (299)
+## Votes on our ground (300)
 
-DERIVED positions (299, from the group's vote, X5; not recorded per member): “Dafür” 195, “Dagegen” 104.
-By area (every vote): abortion: “Dafür” 10, “Dagegen” 5; assisted dying: “Dafür” 16, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 41, “Dagegen” 32; parental rights and education: “Dagegen” 9, “Dafür” 5; free speech and civil liberties: “Dagegen” 6, “Dafür” 5; religious freedom: “Dafür” 26, “Dagegen” 15; marriage and family: “Dafür” 72, “Dagegen” 29; surrogacy and embryology: “Dafür” 7, “Dagegen” 1; prostitution and trafficking: “Dafür” 6, “Dagegen” 1; organ donation: “Dafür” 2.
+DERIVED positions (300, from the group's vote, X5; not recorded per member): “Dafür” 195, “Dagegen” 105.
+By area (every vote): abortion: “Dafür” 10, “Dagegen” 5; assisted dying: “Dafür” 16, “Dagegen” 4; gender medicine and children: “Dafür” 3, “Dagegen” 1; conversion practices: “Dafür” 7, “Dagegen” 2; sex-based rights: “Dafür” 41, “Dagegen” 32; parental rights and education: “Dagegen” 9, “Dafür” 5; free speech and civil liberties: “Dagegen” 6, “Dafür” 5; religious freedom: “Dafür” 26, “Dagegen” 15; marriage and family: “Dafür” 72, “Dagegen” 30; surrogacy and embryology: “Dafür” 7, “Dagegen” 1; prostitution and trafficking: “Dafür” 6, “Dagegen” 1; organ donation: “Dafür” 2.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 10 Dec 2026 | Dagegen (DERIVED) | NEOS (group's vote on the day, X5) | [Unselbständiger Entschließungsantrag; on: Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/UEA/241) · their vote meant: against adopting the resolution (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 23 Sep 2026 | Dafür (DERIVED) | NEOS (group's vote on the day, X5) | [Abstimmung über die dem Auschussbericht beigedruckten Entschließung 22/AEA; on: Abbau von Hürden bei Kinderbetreuungsgeldanträgen](https://www.parlament.gv.at/gegenstand/XXVIII/I/604) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dafür (DERIVED) | NEOS (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
 | 23 Sep 2026 | Dafür (DERIVED) | NEOS (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Familienlastenausgleichsgesetz, Kinderbetreuungsgeldgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/96/A_-_20_18_11_01019168.html#173.1) | marriage and family, tier 2 |
@@ -55,14 +56,14 @@ The latest 20:
 | 10 Jun 2026 | Dafür (DERIVED) | NEOS (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.1) · their vote meant: to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward (read by the free session judge) | sex-based rights, tier 1 |
 | 10 Jun 2026 | Dafür (DERIVED) | NEOS (group's vote on the day, X5) | [Antrag, den ablehnenden Ausschussbericht zur Kenntnis zu nehmen; on: Schutz des Frauensports - Teilnahmepflicht nach dem biologischen Gesch…](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/81/A_-_18_30_24_00972937.html#112.2) · their vote meant: to accept the committee's negative report on the motion to protect women's sport by requiring participation by biological sex, so the motion is not taken forward (read by the free session judge) | sex-based rights, tier 1 |
 | 20 May 2026 | Dafür (DERIVED) | NEOS (group's vote on the day, X5) | [Gesetzesvorschlag in dritter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at third and final reading (read by the free session judge) | organ donation, tier 1 |
-| 20 May 2026 | Dafür (DERIVED) | NEOS (group's vote on the day, X5) | [Gesetzesvorschlag in zweiter Lesung; on: Organtransplantationsgesetz, Änderung](https://www.parlament.gv.at/dokument/XXVIII/NRSITZ/77/A_-_14_29_34_00961774.html#70) · their vote meant: to pass the amendment to the Organ Transplantation Act at second reading (read by the free session judge) | organ donation, tier 1 |
 
-279 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+280 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Bills and items on our ground they authored or introduced (10)
+## Bills and items on our ground they authored or introduced (11)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 11 Dec 2026 | [Einsatz für Meinungs-, Presse- und Vereinigungsfreiheit, die Rechte der demokratischen Opposition, die Rechte von LGBTIQ-Personen, Rechtsst…](https://www.parlament.gv.at/gegenstand/XXVIII/A/1224) | XXVIII/A/1224 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 | 27 Apr 2022 | [Grundrechtskonforme Chatkontrolle (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/2445) | XXVII/A/2445 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
 | 7 Jul 2021 | [Für ein nationales Verbot des Einsatzes von Software zur automatisierten und massenhaften Gesichtserkennung im öffentlichen Raum (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1795) | XXVII/A/1795 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
 | 7 Jul 2021 | [Für ein nationales Verbot des Einsatzes von Software zur automatisierten und massenhaften Gesichtserkennung im öffentlichen Raum (NEOS)](https://www.parlament.gv.at/gegenstand/XXVII/A/1794) | XXVII/A/1794 | named on the item (Selbständiger Entschließungsantrag) | free speech and civil liberties |
@@ -101,10 +102,10 @@ The latest 20:
 
 6 earlier item(s) are in the store.
 
-## Committees and groups (19)
+## Committees and groups (18)
 
 - **Committees:** **Ausschuss für Menschenrechte und Volksanwaltschaft (Mitglied, since 26 February 2025)** (on our ground: the human rights committee); **Ausschuss für Menschenrechte und Volksanwaltschaft (Obmann, since 26 February 2025)** (on our ground: the human rights committee); **Justizausschuss (Ersatzmitglied, since 26 February 2025)** (on our ground: the justice committee); Ausschuss für innere Angelegenheiten (Ersatzmitglied, since 26 February 2025); Außenpolitischer Ausschuss (Mitglied, since 14 March 2025); Geschäftsordnungsausschuss (Mitglied, since 24 October 2024); Hauptausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Mitglied, since 24 October 2024); Immunitätsausschuss (Obfraustellvertreter, since 24 October 2024); Ständiger Unterausschuss des Hauptausschusses (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss in Angelegenheiten der Europäischen Union (Mitglied, since 24 October 2024); Unvereinbarkeitsausschuss (Ersatzmitglied, since 24 October 2024); Verfassungsausschuss (Mitglied, since 26 February 2025); Verfassungsausschuss (Obfraustellvertreter, since 26 February 2025).
-- **Cross-party groups:** Parlamentarische Gruppe Österreich-Japan (Obmann); Parlamentarische Gruppe Österreich-Naher und Mittlerer Osten (Bahrain, Irak, Jemen, Jordanien, Katar, Kuwait, Libanon, Oman, Palästinensische Gebiete, Saudi-Arabien, Syrien, VAE) (Mitglied); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied).
+- **Cross-party groups:** Parlamentarische Gruppe Österreich-Japan (Obmann); Parlamentarische Gruppe Österreich-Südamerika (Argentinien, Bolivien, Chile, Ecuador, Kolumbien, Paraguay, Peru, Uruguay, Venezuela) (Mitglied); Parlamentarische Gruppe Österreich-Türkei, Aserbaidschan (Mitglied); Parlamentarische Gruppe Österreich-USA, Kanada (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
