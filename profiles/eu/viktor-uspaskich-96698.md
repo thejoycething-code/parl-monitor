@@ -20,14 +20,14 @@ Group spells, as the source dates them: ALDE (14 July 2009 to 15 November 2012);
 - The grid's comment: AUTOMATIC (1 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (12)
+## Votes on our ground (605)
 
-Recorded positions (12): “favor” 6, “against” 5, “abstention” 1.
-By area (every vote): free speech and civil liberties: “favor” 6, “against” 5, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 7, against it 4.
+Recorded positions (605): “abstention” 305, “favor” 201, “against” 99.
+By area (every vote): abortion: “abstention” 103, “against” 10; assisted dying: “favor” 1; sex-based rights: “abstention” 159, “favor” 15, “against” 9; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 146, “against” 73, “abstention” 39; religious freedom: “favor” 3; surrogacy and embryology: “abstention” 2, “favor” 1; prostitution and trafficking: “favor” 32, “against” 7, “abstention” 2; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 294 vote(s): with their party's majority 246, against it 48.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -43,6 +43,16 @@ Every vote:
 | 18 Jan 2024 | favor | NI (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - After § 1 - Am 4; on: Extending the l…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 18 Jan 2024 | against | NI (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - Motion for a resolution (text as a wh…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 16 Jan 2024 | favor | NI (on the day, dated spells) | [Implementation of territorial development (CPR, Title III, Chapter II) and its application in the European Territorial agenda 2030 - Mise e…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-16-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 3 Oct 2023 | favor | NI (on the day, dated spells) | [Economic coercion by third countries - A9-0246/2022 - Bernd Lange - Provisional agreement - Am 78](https://www.europarl.europa.eu/doceo/document/PV-10-2023-10-03-RCV_EN.html) | assisted dying, tier 2 |
+| 14 Sep 2023 | abstention | NI (on the day, dated spells) | [Regulation of prostitution in the EU: its cross-border implications and impact on gender equality and women’s rights - A9-0240/2023 - Maria…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-09-14-RCV_EN.html) | prostitution and trafficking, tier 2 |
+| 12 Sep 2023 | favor | NI (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on standards of quality and safety for substances of…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-09-12-RCV_EN.html) | surrogacy and embryology, tier 2 |
+| 12 Sep 2023 | abstention | NI (on the day, dated spells) | [Standards of quality and safety for substances of human origin intended for human application - A9-0250/2023 - Nathalie Colin-Oesterlé - Am…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-09-12-RCV_EN.html) | surrogacy and embryology, tier 2 |
+| 12 Sep 2023 | abstention | NI (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on standards of quality and safety for substances of…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-09-12-RCV_EN.html) | surrogacy and embryology, tier 2 |
+| 15 Jun 2023 | favor | NI (on the day, dated spells) | [REPORT on the implementation and delivery of the Sustainable Development Goals - A9-0213/2023 - Udo Bullmann, Petros Kokkalis - § 126/1](https://www.europarl.europa.eu/doceo/document/PV-10-2023-06-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 15 Jun 2023 | favor | NI (on the day, dated spells) | [REPORT on the implementation and delivery of the Sustainable Development Goals - A9-0213/2023 - Udo Bullmann, Petros Kokkalis - § 95/2](https://www.europarl.europa.eu/doceo/document/PV-10-2023-06-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 15 Jun 2023 | favor | NI (on the day, dated spells) | [REPORT on the implementation and delivery of the Sustainable Development Goals - A9-0213/2023 - Udo Bullmann, Petros Kokkalis - § 90 - Am 1](https://www.europarl.europa.eu/doceo/document/PV-10-2023-06-15-RCV_EN.html) | free speech and civil liberties, tier 2 |
+
+585 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

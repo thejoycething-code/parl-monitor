@@ -23,11 +23,11 @@ Party spells, as the source dates them: Christlich-Soziale Union in Bayern e.V. 
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 8 of 10 earlier votes against; the column still follows the whole record.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (868)
+## Votes on our ground (1297)
 
-Recorded positions (868): “against” 519, “favor” 345, “abstention” 4.
-By area (every vote): abortion: “against” 107, “favor” 62, “abstention” 3; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 17, “against” 7, “abstention” 2; sex-based rights: “against” 79, “favor” 56, “abstention” 2; parental rights and education: “favor” 41, “against” 12, “abstention” 2; free speech and civil liberties: “against” 399, “favor” 260, “abstention” 2; religious freedom: “against” 130, “favor” 55, “abstention” 1; marriage and family: “against” 3, “favor” 2; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 864 vote(s): with their party's majority 856, against it 8.
+Recorded positions (1297): “against” 677, “favor” 583, “abstention” 37.
+By area (every vote): abortion: “against” 150, “favor” 136, “abstention” 29; assisted dying: “against” 2, “favor” 2; conversion practices: “favor” 17, “against” 7, “abstention” 2; sex-based rights: “against” 148, “favor” 106, “abstention” 7; parental rights and education: “favor” 42, “against” 12, “abstention” 2; free speech and civil liberties: “against” 433, “favor” 342, “abstention” 3; religious freedom: “against” 131, “favor” 59, “abstention” 2; marriage and family: “against” 3, “favor” 2; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 31, “against” 11, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1260 vote(s): with their party's majority 1246, against it 14.
 With us or against us, on the 98 recorded vote(s) with a verdict: with us 41, against us 57 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 12 Nov 2026 | against | PPE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 20; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 | 12 Nov 2026 | against | PPE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 8D; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 
-848 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1277 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 11 Aug 2026 | [Restrictions on the use of church bells and freedom of religion](https://www.europarl.europa.eu/doceo/document/E-10-2026-003253_EN.html) | E-10-2026-003253 | written question | religious freedom |
 
-## Committees and groups (5)
+## Committees and groups (3)
 
 - **Committees:** Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Legal Affairs (JURI) (Substitute, since 19 July 2024); Petitions (PETI) (Member, since 8 July 2025).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); Intergroup on Traditional Minorities, National Communities and Languages (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

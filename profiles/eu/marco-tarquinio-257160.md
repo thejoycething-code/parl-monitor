@@ -57,10 +57,9 @@ The latest 20:
 
 943 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (4)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Development (DEVE) (Member, since 19 July 2024); Foreign Affairs (AFET) (Substitute, since 19 July 2024); Human Rights (DROI) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Anti-Racism and Diversity (Chair co, since 14 February 2025); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on Fighting against Poverty (Member, since 24 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: S&D (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-17; thin (only 1 evidence item on record). 2023-10-17 SPEECH (passage) Situation of Ukrainian women refugees, including access to S: "Madam President, I'm sorry. Commissioner, I'm sorry. Friends and colleagues! Russia’s invasion of Uk" [stance pass -1: Criticises restrictive reproductive health rules for refugee women, implying support for wider access including abortion; automatic, not signed off]; 2021-07-05 SPEECH (passage) Old continent growing older - possibilities and challenges r: "Madam President, I'm sorry. We are dealing with a report which, as Mrs Szydło rightly said, raises t" [stance pass +0: Discusses ageing policy; the rapporteur passage is truncated, so direction is unclear.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (90)
+## Votes on our ground (800)
 
-Recorded positions (90): “favor” 51, “against” 39.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “favor” 6, “against” 4; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 26, “against” 19; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 90, against it 0.
+Recorded positions (800): “favor” 473, “against” 319, “abstention” 8.
+By area (every vote): abortion: “favor” 144, “against” 38; assisted dying: “favor” 1; sex-based rights: “favor” 95, “against” 76, “abstention” 7; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 183, “against” 173, “abstention” 1; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 19, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 33, “against” 9; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 792 vote(s): with their party's majority 786, against it 6.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,7 @@ The latest 20:
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
-
-## Questions on our ground (1)
-
-| Date | Title | Key | Role | Areas |
-|---|---|---|---|---|
-| 17 Feb 2022 | [Disinformation campaign by state-owned energy companies to blame the EU for energy price increases in Poland](https://www.europarl.europa.eu/doceo/document/E-9-2022-000691_EN.html) | E-9-2022-000691 | written question | free speech and civil liberties |
+780 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

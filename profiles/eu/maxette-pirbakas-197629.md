@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (2 July 2019 to 1 February 2022); NI 
 - The grid's comment: AUTOMATIC (3 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (37)
+## Votes on our ground (564)
 
-Recorded positions (37): “abstention” 15, “favor” 13, “against” 9.
-By area (every vote): parental rights and education: “favor” 1; free speech and civil liberties: “abstention” 15, “favor” 10, “against” 9; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 13, against it 9.
+Recorded positions (564): “favor” 266, “against” 209, “abstention” 89.
+By area (every vote): abortion: “against” 23, “abstention” 19, “favor” 10; assisted dying: “favor” 1; sex-based rights: “against” 78, “favor” 42, “abstention” 26; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 174, “against” 79, “abstention” 32; religious freedom: “favor” 3; marriage and family: “against” 15, “favor” 7, “abstention” 6; surrogacy and embryology: “favor” 2, “abstention” 1, “against” 1; prostitution and trafficking: “favor” 24, “against” 12, “abstention” 5; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 465 vote(s): with their party's majority 383, against it 82.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 28 Feb 2024 | favor | NI (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 57 - Am 14; on: Report on the Commission’s 2023 R…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
 | 28 Feb 2024 | abstention | NI (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 47 - Am 13; on: Report on the Commission’s 2023 R…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+544 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

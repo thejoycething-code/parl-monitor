@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (2 July 2019 to 22 May 2024); NI (23 
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-18; thin (only 1 evidence item on record). 2023-10-18 SPEECH (passage) Fighting disinformation and dissemination of illegal content: "Mr President! Large online platforms and search engines such as Facebook, WhatsApp, Google, Apple or" [stance pass +2: Attacks DSA censorship of online opinion and COVID criticism, defending free expression against EU speech controls.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (83)
+## Votes on our ground (814)
 
-Recorded positions (83): “against” 46, “favor” 31, “abstention” 6.
-By area (every vote): abortion: “against” 15, “favor” 14; sex-based rights: “against” 6, “favor” 4; parental rights and education: “abstention” 1, “against” 1; free speech and civil liberties: “against” 23, “favor” 12, “abstention” 5; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 72, against it 5.
+Recorded positions (814): “against” 424, “favor” 327, “abstention” 63.
+By area (every vote): abortion: “against” 144, “favor” 24, “abstention” 8; assisted dying: “abstention” 1; sex-based rights: “against” 114, “favor” 69, “abstention” 15; parental rights and education: “against” 2, “abstention” 1; free speech and civil liberties: “favor” 186, “against” 140, “abstention” 32; religious freedom: “favor” 6; marriage and family: “favor” 19, “against” 8; surrogacy and embryology: “against” 3, “abstention” 1; prostitution and trafficking: “favor” 24, “against” 13, “abstention” 5; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 747 vote(s): with their party's majority 648, against it 99.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+794 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -57,6 +57,12 @@ The latest 20:
 
 780 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Apr 2026 | [Questionable rules governing the application of the politicised EU rule of law conditionality mechanism under the SAFE instrument](https://www.europarl.europa.eu/doceo/document/E-10-2026-001383_EN.html) | E-10-2026-001383 | written question | free speech and civil liberties |
+
 ## Committees and groups (3)
 
 - **Committees:** Foreign Affairs (AFET) (Substitute, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Member, since 19 July 2024); Security and Defence (SEDE) (Vice-Chair, since 16 June 2025).

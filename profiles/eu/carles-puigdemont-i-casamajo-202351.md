@@ -20,11 +20,11 @@ Group spells, as the source dates them: NI (2 July 2019 to 15 July 2024).
 - The grid's comment: AUTOMATIC (3 with, 8 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (70)
+## Votes on our ground (780)
 
-Recorded positions (70): “favor” 36, “against” 28, “abstention” 6.
-By area (every vote): abortion: “favor” 16, “against” 15; parental rights and education: “against” 1; free speech and civil liberties: “favor” 19, “against” 12, “abstention” 6; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 38, against it 22.
+Recorded positions (780): “favor” 494, “against” 237, “abstention” 49.
+By area (every vote): abortion: “favor” 146, “against” 36; sex-based rights: “favor” 107, “against” 72, “abstention” 3; parental rights and education: “against” 2; free speech and civil liberties: “favor” 203, “against” 93, “abstention” 39; religious freedom: “favor” 4, “abstention” 1, “against” 1; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 24, “against” 14, “abstention” 4; organ donation: “abstention” 2, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 677 vote(s): with their party's majority 425, against it 252.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 3, against us 8 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | NI (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | NI (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8 - Am 5; on: Inclusion of the right to abort…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+760 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (5)
 
@@ -62,7 +62,7 @@ The latest 20:
 | 24 May 2023 | [Commission view on proposals to ban encryption](https://www.europarl.europa.eu/doceo/document/E-9-2023-001661_EN.html) | E-9-2023-001661 | written question | free speech and civil liberties |
 | 9 Mar 2023 | [Addressing the serious irregular activities of the Spanish judiciary and police in the upcoming rule of law report on Spain](https://www.europarl.europa.eu/doceo/document/E-9-2023-000815_EN.html) | E-9-2023-000815 | written question | free speech and civil liberties |
 | 21 Jun 2021 | [Spread of disinformation and propaganda by an EU Member State institution](https://www.europarl.europa.eu/doceo/document/E-9-2021-003236_EN.html) | E-9-2021-003236 | written question | free speech and civil liberties |
-| 16 Jun 2021 | [The European Digital Identity and existing regional and national eIDs](https://www.europarl.europa.eu/doceo/document/E-9-2021-003186_EN.html) | E-9-2021-003186 | written question | free speech and civil liberties |
+| 2 Oct 2020 | [2020 Rule of Law Report](https://www.europarl.europa.eu/doceo/document/E-9-2020-005412_EN.html) | E-9-2020-005412 | written question | free speech and civil liberties |
 
 ## Notes
 

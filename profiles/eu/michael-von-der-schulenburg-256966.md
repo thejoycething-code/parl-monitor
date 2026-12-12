@@ -57,9 +57,9 @@ The latest 20:
 
 997 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (1)
 
-- **Committees:** Foreign Affairs (AFET) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Member, since 23 January 2025).
+- **Committees:** Foreign Affairs (AFET) (Substitute, since 19 July 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

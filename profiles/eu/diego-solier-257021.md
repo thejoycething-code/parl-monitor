@@ -57,10 +57,9 @@ The latest 20:
 
 938 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (2)
 
 - **Committees:** Industry, Research and Energy (ITRE) (Member, since 12 February 2025); Petitions (PETI) (Member, since 8 September 2025).
-- **Cross-party groups:** Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

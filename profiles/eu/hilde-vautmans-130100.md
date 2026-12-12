@@ -23,11 +23,11 @@ Party spells, as the source dates them: Open Vlaamse Liberalen en Democraten (Op
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 7 of 12 earlier votes against; the column still follows the whole record.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1120)
+## Votes on our ground (1813)
 
-Recorded positions (1120): “against” 560, “favor” 541, “abstention” 19.
-By area (every vote): abortion: “favor” 157, “against” 77, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 107, “against” 60; parental rights and education: “favor” 64, “against” 9; free speech and civil liberties: “against” 439, “favor” 396, “abstention” 15; religious freedom: “against” 139, “favor” 76, “abstention” 2; marriage and family: “favor” 10, “against” 5; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1101 vote(s): with their party's majority 1089, against it 12.
+Recorded positions (1813): “favor” 953, “against” 840, “abstention” 20.
+By area (every vote): abortion: “favor” 286, “against” 99, “abstention” 3; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 199, “against” 144, “abstention” 1; parental rights and education: “favor” 65, “against” 9; free speech and civil liberties: “against” 577, “favor” 543, “abstention” 15; religious freedom: “against” 142, “favor” 79, “abstention” 2; marriage and family: “against” 25, “favor” 19; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 32, “against” 11; organ donation: “against” 19, “favor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1793 vote(s): with their party's majority 1780, against it 13.
 With us or against us, on the 127 recorded vote(s) with a verdict: with us 35, against us 92 (114 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,19 +55,19 @@ The latest 20:
 | 25 Nov 2026 | against | Renew (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | Renew (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1793 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Oct 2026 | [Addressing the legal gender recognition reform in the Commission’s 2026 report on Montenegro](https://www.europarl.europa.eu/doceo/document/E-10-2026-004128_EN.html) | E-10-2026-004128 | written question | sex-based rights |
 | 27 Oct 2021 | [Alleged organ harvesting targeting minorities held in detention in China](https://www.europarl.europa.eu/doceo/document/E-9-2021-004868_EN.html) | E-9-2021-004868 | written question | organ donation |
+| 27 Apr 2020 | [Increase in domestic violence against children and child sexual exploitation material online during the coronavirus lockdown](https://www.europarl.europa.eu/doceo/document/E-9-2020-002542_EN.html) | E-9-2020-002542 | written question | parental rights and education |
 
-## Committees and groups (11)
+## Committees and groups (4)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Development (DEVE) (Substitute, since 25 September 2025); Foreign Affairs (AFET) (Member, since 19 July 2024); Security and Defence (SEDE) (Substitute, since 23 January 2025).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Chair co, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

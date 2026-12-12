@@ -23,11 +23,11 @@ Party spells, as the source dates them: Coalition of the Radical Left (SYRIZA) (
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (722)
+## Votes on our ground (1386)
 
-Recorded positions (722): “favor” 381, “against” 307, “abstention” 34.
-By area (every vote): abortion: “favor” 128, “against” 45, “abstention” 3; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 48, “against” 4; sex-based rights: “favor” 74, “against” 43, “abstention” 12; parental rights and education: “favor” 68, “against” 6, “abstention” 1; free speech and civil liberties: “favor” 255, “against” 251, “abstention” 29; religious freedom: “against” 100, “favor” 57, “abstention” 12; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “against” 1; prostitution and trafficking: “against” 1; organ donation: “favor” 19, “against” 3, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 688 vote(s): with their party's majority 682, against it 6.
+Recorded positions (1386): “favor” 821, “against” 493, “abstention” 72.
+By area (every vote): abortion: “favor” 248, “against” 53, “abstention” 4; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 48, “against” 4; sex-based rights: “favor” 182, “against” 119, “abstention” 17; parental rights and education: “favor” 68, “against” 6, “abstention” 2; free speech and civil liberties: “favor” 430, “against” 315, “abstention” 59; religious freedom: “against” 100, “favor” 60, “abstention” 12; marriage and family: “against” 25, “favor” 13; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 24, “against” 16, “abstention” 1; organ donation: “favor” 19, “against” 6, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1314 vote(s): with their party's majority 1298, against it 16.
 With us or against us, on the 67 recorded vote(s) with a verdict: with us 17, against us 50 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,18 +55,18 @@ The latest 20:
 | 25 Nov 2026 | favor | The Left (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | The Left (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, §…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-702 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1366 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 4 Sep 2026 | [Possible designation of Spotify as a very large online platform under the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-10-2026-003512_EN.html) | E-10-2026-003512 | written question | free speech and civil liberties |
+| 29 May 2020 | [Gender-based violence in the EU during the Coronavirus pandemic](https://www.europarl.europa.eu/doceo/document/E-9-2020-003268_EN.html) | E-9-2020-003268 | written question | abortion, sex-based rights |
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 1 June 2026); Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Member, since 23 January 2025).
-- **Cross-party groups:** Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -57,10 +57,9 @@ The latest 20:
 
 955 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (5)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 3 July 2025); Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Employment and Social Affairs (EMPL) (Vice-Chair, since 25 June 2025); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Member, since 23 January 2025).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on the Police (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

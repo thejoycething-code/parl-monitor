@@ -23,11 +23,11 @@ Party spells, as the source dates them: Forza Italia (FI) (16 July 2024 to now).
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report. Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 6 of 7 earlier votes against; the column still follows the whole record.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (453)
+## Votes on our ground (1167)
 
-Recorded positions (453): “against” 264, “favor” 168, “abstention” 21.
-By area (every vote): abortion: “abstention” 19, “against” 2, “favor” 1; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 2; sex-based rights: “favor” 1; parental rights and education: “favor” 15, “against” 1; free speech and civil liberties: “against” 237, “favor” 140, “abstention” 1; religious freedom: “against” 56, “favor” 32, “abstention” 1; marriage and family: “against” 3, “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 432 vote(s): with their party's majority 419, against it 13.
+Recorded positions (1167): “against” 563, “favor” 467, “abstention” 137.
+By area (every vote): abortion: “abstention” 77, “favor” 59, “against” 30; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 2; sex-based rights: “favor” 73, “against” 69, “abstention” 49; parental rights and education: “favor” 16, “against” 1; free speech and civil liberties: “against” 404, “favor” 267, “abstention” 9; religious freedom: “against” 57, “favor” 34, “abstention” 1; marriage and family: “against” 23, “favor” 11; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 27, “against” 12, “abstention” 1; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1030 vote(s): with their party's majority 974, against it 56.
 With us or against us, on the 69 recorded vote(s) with a verdict: with us 23, against us 46 (61 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 8 Oct 2026 | favor | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PPE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-433 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1147 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (2)
 
@@ -64,10 +64,9 @@ The latest 20:
 | 28 Jun 2023 | [Persecution of Christians in Nigeria](https://www.europarl.europa.eu/doceo/document/E-9-2023-002046_EN.html) | E-9-2023-002046 | written question | religious freedom |
 | 30 Dec 2021 | [Persecution of Christians in India and Myanmar](https://www.europarl.europa.eu/doceo/document/E-9-2021-005735_EN.html) | E-9-2021-005735 | written question | religious freedom |
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Development (DEVE) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Member, since 23 January 2025).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Chair vice, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

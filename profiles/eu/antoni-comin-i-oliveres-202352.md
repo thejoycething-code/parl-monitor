@@ -24,11 +24,11 @@ Party spells, as the source dates them: Junts i Lliures per Europa (JUNTS-UE) (2
 - The grid's comment: AUTOMATIC (5 with, 8 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (237)
+## Votes on our ground (907)
 
-Recorded positions (237): “favor” 116, “against” 85, “abstention” 36.
-By area (every vote): abortion: “against” 15, “favor” 15; sex-based rights: “favor” 6, “against” 4; parental rights and education: “favor” 7, “abstention” 2, “against” 2; free speech and civil liberties: “favor” 83, “against” 63, “abstention” 18; religious freedom: “against” 11, “favor” 2; organ donation: “abstention” 16, “favor” 5, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 188 vote(s): with their party's majority 112, against it 76.
+Recorded positions (907): “favor” 555, “against” 275, “abstention” 77.
+By area (every vote): abortion: “favor” 145, “against” 36; sex-based rights: “favor” 112, “against” 76, “abstention” 3; parental rights and education: “favor” 7, “against” 3, “abstention” 2; free speech and civil liberties: “favor” 260, “against” 145, “abstention” 50; religious freedom: “against” 12, “favor” 6, “abstention” 1; prostitution and trafficking: “favor” 24, “against” 14, “abstention” 3; organ donation: “abstention” 18, “favor” 6, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 770 vote(s): with their party's majority 487, against it 283.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 5, against us 8 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,13 +56,14 @@ The latest 20:
 | 25 Nov 2026 | abstention | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | abstention | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+887 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 22 Jul 2022 | [2022 Rule of Law Report: Spyware operation against Catalans](https://www.europarl.europa.eu/doceo/document/E-9-2022-002704_EN.html) | E-9-2022-002704 | written question | free speech and civil liberties |
+| 24 Apr 2020 | [Government control of the media and freedom of expression in the Member States during the COVID-19 crisis](https://www.europarl.europa.eu/doceo/document/E-9-2020-002494_EN.html) | E-9-2020-002494 | written question | free speech and civil liberties |
 
 ## Committees and groups (2)
 

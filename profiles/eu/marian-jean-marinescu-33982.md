@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE-DE (26 September 2005 to 13 July 200
 - The grid's comment: AUTOMATIC (2 with, 2 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (58)
+## Votes on our ground (795)
 
-Recorded positions (58): “favor” 28, “against” 25, “abstention” 5.
-By area (every vote): sex-based rights: “against” 5, “favor” 5; parental rights and education: “favor” 2; free speech and civil liberties: “against” 20, “favor” 19, “abstention” 5; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 51, against it 2.
+Recorded positions (795): “favor” 422, “against” 348, “abstention” 25.
+By area (every vote): abortion: “favor” 116, “against” 30, “abstention” 4; assisted dying: “favor” 1; sex-based rights: “against” 108, “favor” 81, “abstention” 11; parental rights and education: “favor” 3; free speech and civil liberties: “against” 193, “favor” 160, “abstention” 8; religious freedom: “favor” 4, “abstention” 1, “against” 1; marriage and family: “favor” 25, “abstention” 2, “against” 2; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 30, “against” 12; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 770 vote(s): with their party's majority 696, against it 74.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 28 Feb 2024 | against | PPE (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 93; on: Report on the Commission’s 2023 Rule of L…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 28 Feb 2024 | favor | PPE (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 67/3: ‘believes that the right to safe and legal…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
 
-38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+775 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

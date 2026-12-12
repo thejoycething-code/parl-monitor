@@ -19,13 +19,13 @@ Group spells, as the source dates them: PPE (2 December 2019 to 15 July 2024).
 - Column: **0** (not placed).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (9)
+## Votes on our ground (675)
 
-Recorded positions (9): “abstention” 4, “favor” 3, “against” 2.
-By area (every vote): parental rights and education: “favor” 1; free speech and civil liberties: “abstention” 4, “against” 2, “favor” 1; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+Recorded positions (675): “favor” 350, “against” 298, “abstention” 27.
+By area (every vote): abortion: “favor” 101, “against” 34, “abstention” 9; assisted dying: “favor” 1; sex-based rights: “against” 91, “favor” 78, “abstention” 13; parental rights and education: “favor” 2; free speech and civil liberties: “against” 141, “favor” 126, “abstention” 4; religious freedom: “favor” 2, “against” 1; marriage and family: “against” 19, “favor” 9, “abstention” 1; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 29, “against” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 648 vote(s): with their party's majority 626, against it 22.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -38,6 +38,25 @@ Every vote:
 | 24 Apr 2024 | abstention | PPE (on the day, dated spells) | [Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rule of law and its budgetary implications - B9-0223/2024 - § 1…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 24 Apr 2024 | favor | PPE (on the day, dated spells) | [Standards of quality and safety for substances of human origin intended for human application ∗∗∗I - A9-0250/2023 - Nathalie Colin-Oesterlé…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | surrogacy and embryology, tier 2 |
 | 7 Feb 2024 | favor | PPE (on the day, dated spells) | [Temporary derogation: combating online child sexual abuse ∗∗∗I - A9-0021/2024 - Birgit Sippel - Decision to enter into interinstitutional n…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-07-RCV_EN.html) | parental rights and education, tier 2 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | favor | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) · **against their party's majority** (derived from the roll call) | marriage and family, tier 1 |
+
+655 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Dec 2020 | [Digital Services Act](https://www.europarl.europa.eu/doceo/document/P-9-2020-006753_EN.html) | P-9-2020-006753 | priority question | free speech and civil liberties |
 
 ## Notes
 

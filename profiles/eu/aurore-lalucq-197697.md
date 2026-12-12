@@ -23,11 +23,11 @@ Party spells, as the source dates them: Place publique (16 July 2024 to now).
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report. Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (835)
+## Votes on our ground (1548)
 
-Recorded positions (835): “favor” 444, “against” 362, “abstention” 29.
-By area (every vote): abortion: “favor” 93, “against” 30, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 51, “against” 3; sex-based rights: “favor” 101, “against” 45, “abstention” 5; parental rights and education: “favor” 64, “against” 4; free speech and civil liberties: “favor” 345, “against” 309, “abstention” 22; religious freedom: “against” 74, “favor” 37, “abstention” 6; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 16, “abstention” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 806 vote(s): with their party's majority 779, against it 27.
+Recorded positions (1548): “favor” 884, “against” 625, “abstention” 39.
+By area (every vote): abortion: “favor” 221, “against” 52, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 51, “against” 3; sex-based rights: “favor” 197, “against” 122, “abstention” 8; parental rights and education: “favor” 65, “against” 4; free speech and civil liberties: “favor” 517, “against” 438, “abstention” 29; religious freedom: “against” 77, “favor” 40, “abstention” 6; marriage and family: “against” 26, “favor” 18; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 30, “against” 13; organ donation: “favor” 18, “abstention” 6, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1509 vote(s): with their party's majority 1429, against it 80.
 With us or against us, on the 96 recorded vote(s) with a verdict: with us 25, against us 71 (89 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,11 @@ The latest 20:
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-815 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1528 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (3)
 
 - **Committees:** Culture and Education (CULT) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Chair, since 23 July 2024); Tax Matters (FISC) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Attracting Investment to Ensure a Competitive and Sustainable European Union (Member, since 31 January 2025); Intergroup on Fighting against Poverty (Member, since 24 January 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

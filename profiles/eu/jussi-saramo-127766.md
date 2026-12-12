@@ -57,10 +57,9 @@ The latest 20:
 
 1026 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (4)
 
 - **Committees:** Budgets (BUDG) (Member, since 20 May 2026); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Tax Matters (FISC) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

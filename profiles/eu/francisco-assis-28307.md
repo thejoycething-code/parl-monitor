@@ -58,10 +58,16 @@ The latest 20:
 
 827 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Feb 2019 | [VP/HR - clampdown on freedom of expression in the Republic of the Union of Myanmar](https://www.europarl.europa.eu/doceo/document/E-8-2019-000728_EN.html) | E-8-2019-000728 | written question | free speech and civil liberties |
+| 6 Feb 2019 | [Threats to freedom of expression in Malaysia](https://www.europarl.europa.eu/doceo/document/E-8-2019-000718_EN.html) | E-8-2019-000718 | written question | free speech and civil liberties |
+
+## Committees and groups (5)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Foreign Affairs (AFET) (Substitute, since 19 July 2024); Human Rights (DROI) (Member, since 19 July 2024); International Trade (INTA) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

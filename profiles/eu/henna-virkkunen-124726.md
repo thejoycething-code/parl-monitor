@@ -23,11 +23,11 @@ Party spells, as the source dates them: Kansallinen Kokoomus (KOK) (16 July 2024
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2026-10-06; consistent (2 items). 2026-11-23 SPEECH (passage) Revising the Audiovisual Media Services Directive to strengt: "Madam President, honourable Members, Europe's cultural diversity, creative capacity and democratic r" [stance pass +0: Commissioner presents support for media sustainability and democratic resilience; no clear free-speech or overreach stan; automatic, not signed off]; 2026-10-06 SPEECH (passage) Effective measures to protect and empower children in the di: "Madam President, honourable Members, for too long, our children have been engaging with technologies" [stance pass -1: Champions Digital Services Act enforcement on minors online, a regulatory approach CitizenGO is wary of, though child pr; automatic, not signed off]; 2026-10-06 SPEECH (passage) Effective measures to protect and empower children in the di: "Madam President, honourable Members, thank you very much for your interventions. The important point" [stance pass -1: Commits the Commission to faster, more comprehensive online safety rules, leaning toward regulatory expansion that Citiz; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (78)
+## Votes on our ground (687)
 
-Recorded positions (78): “favor” 48, “against” 30.
-By area (every vote): abortion: “against” 15, “favor” 15; sex-based rights: “against” 5, “favor” 5; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 24, “against” 10; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 78 vote(s): with their party's majority 65, against it 13.
+Recorded positions (687): “favor” 420, “against” 259, “abstention” 8.
+By area (every vote): abortion: “favor” 124, “against” 22, “abstention” 2; assisted dying: “favor” 1; sex-based rights: “favor” 92, “against” 84, “abstention” 3; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 162, “against” 142, “abstention” 1; religious freedom: “favor” 2, “against” 1; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 31, “against” 9, “abstention” 2; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 678 vote(s): with their party's majority 618, against it 60.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 3, against us 7 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+667 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

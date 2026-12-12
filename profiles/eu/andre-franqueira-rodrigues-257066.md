@@ -57,10 +57,9 @@ The latest 20:
 
 610 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (5)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Fisheries (PECH) (Member, since 19 July 2024); Security and Defence (SEDE) (Substitute, since 29 January 2025); Transport and Tourism (TRAN) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025); Intergroup on Resilience, Disaster Management and Civil Protection (Member, since 17 March 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Chair vice, since 4 February 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -57,9 +57,9 @@ The latest 20:
 
 1020 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (7)
 
-- **Committees:** Constitutional Affairs (AFCO) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Member, since 23 January 2025).
+- **Committees:** Constitutional Affairs (AFCO) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024).
 - **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

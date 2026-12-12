@@ -20,11 +20,11 @@ Group spells, as the source dates them: UEN (20 July 2004 to 22 November 2005); 
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2024-01-17; thin (only 1 evidence item on record). 2024-01-17 SPEECH (passage) The ongoing persecution of Falun Gong in China, notably the : "Madam President, the outstanding British human rights activist Benedict Rodgers stipulates in his ne" [stance pass +2: Condemns Chinese persecution of Falun Gong and urges protection of religious freedom and belief.; automatic, not signed off]; 2022-09-27 QUESTION Lessons to be drawn from the Russian disinformation campaign: "Lessons to be drawn from the Russian disinformation campaign against the Vistula Spit Crossing" [stance pass +0: Title only: asks about lessons from a Russian disinformation campaign; information-seeking, no clear direction.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (88)
+## Votes on our ground (811)
 
-Recorded positions (88): “against” 41, “favor” 39, “abstention” 8.
-By area (every vote): abortion: “against” 15, “favor” 15; sex-based rights: “favor” 4, “abstention” 3, “against” 3; parental rights and education: “abstention” 1; free speech and civil liberties: “against” 23, “favor” 19, “abstention” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 79, against it 1.
+Recorded positions (811): “against” 408, “favor” 340, “abstention” 63.
+By area (every vote): abortion: “against” 121, “favor” 44, “abstention” 9; assisted dying: “favor” 1; sex-based rights: “against” 97, “favor” 78, “abstention” 25; parental rights and education: “abstention” 1, “favor” 1; free speech and civil liberties: “against” 169, “favor” 163, “abstention” 22; religious freedom: “favor” 3; marriage and family: “favor” 20, “against” 9; surrogacy and embryology: “abstention” 2, “against” 1, “favor” 1; prostitution and trafficking: “favor” 27, “against” 11, “abstention” 4; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 748 vote(s): with their party's majority 746, against it 2.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,14 @@ The latest 20:
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+791 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 27 Sep 2022 | [Lessons to be drawn from the Russian disinformation campaign against the Vistula Spit Crossing](https://www.europarl.europa.eu/doceo/document/E-9-2022-003202_EN.html) | E-9-2022-003202 | written question | free speech and civil liberties |
+| 17 Dec 2019 | [Tackling lobbying and disinformation promoting the controversial Nord Stream 2 project](https://www.europarl.europa.eu/doceo/document/P-9-2019-004453_EN.html) | P-9-2019-004453 | priority question | free speech and civil liberties |
 
 ## Notes
 

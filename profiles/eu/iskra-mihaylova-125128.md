@@ -20,11 +20,11 @@ Group spells, as the source dates them: ALDE (1 July 2014 to 1 July 2019); Renew
 - The grid's comment: AUTOMATIC (1 with, 9 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (68)
+## Votes on our ground (751)
 
-Recorded positions (68): “favor” 38, “against” 26, “abstention” 4.
-By area (every vote): abortion: “favor” 16, “against” 15; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 21, “against” 11, “abstention” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 63, against it 1.
+Recorded positions (751): “favor” 447, “against” 295, “abstention” 9.
+By area (every vote): abortion: “favor” 144, “against” 37; assisted dying: “favor” 1; sex-based rights: “favor” 99, “against” 78, “abstention” 4; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 159, “against” 145, “abstention” 5; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 30, “against” 10; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 742 vote(s): with their party's majority 738, against it 4.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 1, against us 9 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,14 @@ The latest 20:
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8 - Am 5; on: Inclusion of the right to abort…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/2: ‘calls on Poland and Malta to repeal the…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 
-48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+731 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Jun 2020 | [EU-level measures against disinformation](https://www.europarl.europa.eu/doceo/document/E-9-2020-003684_EN.html) | E-9-2020-003684 | written question | free speech and civil liberties |
+| 27 Nov 2019 | [Election of Valeri Simeonov as Vice-President of the Bulgarian National Assembly and dealing with hate speech](https://www.europarl.europa.eu/doceo/document/P-9-2019-004048_EN.html) | P-9-2019-004048 | priority question | free speech and civil liberties |
 
 ## Notes
 

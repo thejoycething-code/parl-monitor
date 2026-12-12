@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 28 Apr 2026 | [Security and anonymity in the EU age verification app](https://www.europarl.europa.eu/doceo/document/E-10-2026-001716_EN.html) | E-10-2026-001716 | written question | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (2)
 
 - **Committees:** Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Women's Rights and Gender Equality (FEMM) (Substitute, since 24 April 2025).
-- **Cross-party groups:** **Intergroup on Freedom of Religion, Belief and Conscience (Member, since 3 June 2026)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

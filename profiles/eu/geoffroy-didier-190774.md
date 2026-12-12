@@ -20,14 +20,14 @@ Group spells, as the source dates them: PPE (1 December 2017 to 15 July 2024).
 - The grid's comment: AUTOMATIC (0 with, 2 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (17)
+## Votes on our ground (696)
 
-Recorded positions (17): “favor” 12, “against” 4, “abstention” 1.
-By area (every vote): sex-based rights: “favor” 7, “against” 2, “abstention” 1; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 2, “against” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 11, against it 5.
+Recorded positions (696): “favor” 378, “against” 270, “abstention” 48.
+By area (every vote): abortion: “favor” 103, “abstention” 24, “against” 18; assisted dying: “favor” 1; sex-based rights: “favor” 97, “against” 93, “abstention” 10; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 130, “against” 125, “abstention” 12; religious freedom: “favor” 2, “against” 1; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 29, “against” 11, “abstention” 2; organ donation: “against” 2, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 648 vote(s): with their party's majority 562, against it 86.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -48,6 +48,11 @@ Every vote:
 | 8 Feb 2024 | favor | PPE (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - After § 4 - Am 6; on: Implementation repo…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 1 |
 | 8 Feb 2024 | abstention | PPE (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - Motion for a resolution (text as a whole)…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) | sex-based rights, tier 1 |
 | 7 Feb 2024 | favor | PPE (on the day, dated spells) | [Temporary derogation: combating online child sexual abuse ∗∗∗I - A9-0021/2024 - Birgit Sippel - Decision to enter into interinstitutional n…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-07-RCV_EN.html) | parental rights and education, tier 2 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+
+676 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

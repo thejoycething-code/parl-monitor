@@ -20,11 +20,11 @@ Group spells, as the source dates them: NI (1 February 2020 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-10-17; thin (only 1 evidence item on record). 2023-10-17 QUESTION Political persecution of the Catalan people by Spain omitted: "Political persecution of the Catalan people by Spain omitted from 2023 Rule of Law Report" [stance pass +1: Alleges political persecution omitted from a Rule of Law report, leaning towards defending political expression and righ; automatic, not signed off]; 2023-02-28 QUESTION Commercialisation of disinformation and electoral interferen: "Commercialisation of disinformation and electoral interference services in the EU" [stance pass +0: Title on disinformation-for-hire services in the EU; neutral, no clear free speech direction.; automatic, not signed off]; 2022-06-30 QUESTION LGBTIQ rights during the FIFA Qatar World Cup: "LGBTIQ rights during the FIFA Qatar World Cup" [stance pass +0: Information-seeking question on LGBTIQ rights at a sporting event; no clear direction shown.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (30)
+## Votes on our ground (686)
 
-Recorded positions (30): “against” 16, “favor” 13, “abstention” 1.
-By area (every vote): sex-based rights: “favor” 6, “against” 4; parental rights and education: “against” 2; free speech and civil liberties: “against” 10, “favor” 6, “abstention” 1; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 8, against it 20.
+Recorded positions (686): “favor” 452, “against” 192, “abstention” 42.
+By area (every vote): abortion: “favor” 130, “against” 21; sex-based rights: “favor” 112, “against” 76, “abstention” 3; parental rights and education: “against” 3; free speech and civil liberties: “favor” 172, “against” 56, “abstention” 34; religious freedom: “favor” 4, “abstention” 1, “against” 1; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 23, “against” 16, “abstention” 2; organ donation: “abstention” 2, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 594 vote(s): with their party's majority 377, against it 217.
 
 The latest 20:
 
@@ -51,7 +51,7 @@ The latest 20:
 | 8 Feb 2024 | against | NI (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - After § 4 - Am 6; on: Implementation repo…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) | sex-based rights, tier 1 |
 | 8 Feb 2024 | favor | NI (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - Motion for a resolution (text as a whole)…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 1 |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+666 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (2)
 

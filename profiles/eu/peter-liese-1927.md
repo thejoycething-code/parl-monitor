@@ -23,11 +23,11 @@ Party spells, as the source dates them: Christlich Demokratische Union Deutschla
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (810)
+## Votes on our ground (1487)
 
-Recorded positions (810): “against” 481, “favor” 323, “abstention” 6.
-By area (every vote): abortion: “against” 136, “favor” 61, “abstention” 2; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 32, “favor” 22; sex-based rights: “against” 99, “favor” 54, “abstention” 1; parental rights and education: “favor” 48, “against” 37, “abstention” 1; free speech and civil liberties: “against” 363, “favor” 247, “abstention” 3; religious freedom: “against” 100, “favor” 38, “abstention” 2; marriage and family: “favor” 5, “against” 4, “abstention” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 804 vote(s): with their party's majority 770, against it 34.
+Recorded positions (1487): “against” 804, “favor” 657, “abstention” 26.
+By area (every vote): abortion: “against” 172, “favor” 135, “abstention” 14; assisted dying: “against” 2, “favor” 2; conversion practices: “against” 32, “favor” 22; sex-based rights: “against” 198, “favor” 136, “abstention” 7; parental rights and education: “favor” 49, “against” 37, “abstention” 1; free speech and civil liberties: “against” 537, “favor” 390, “abstention” 5; religious freedom: “against” 101, “favor” 42, “abstention” 3; marriage and family: “favor” 5, “against” 4, “abstention” 1; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 29, “against” 11; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1461 vote(s): with their party's majority 1386, against it 75.
 With us or against us, on the 90 recorded vote(s) with a verdict: with us 44, against us 46 (81 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,11 @@ The latest 20:
 | 12 Nov 2026 | against | PPE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 20; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 | 12 Nov 2026 | against | PPE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 8D; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 
-790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1467 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (3)
+## Committees and groups (2)
 
 - **Committees:** Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Public Health (SANT) (Member, since 23 January 2025).
-- **Cross-party groups:** Intergroup on the Welfare and Conservation of Animals (Member, since 10 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

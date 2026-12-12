@@ -57,10 +57,9 @@ The latest 20:
 
 744 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (4)
 
 - **Committees:** Fisheries (PECH) (Substitute, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 12 February 2025); Public Health (SANT) (Substitute, since 23 January 2025); Transport and Tourism (TRAN) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

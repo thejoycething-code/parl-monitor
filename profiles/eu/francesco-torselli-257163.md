@@ -57,10 +57,9 @@ The latest 20:
 
 1006 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (3)
 
 - **Committees:** Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024); International Trade (INTA) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

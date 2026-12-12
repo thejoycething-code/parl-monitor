@@ -57,10 +57,9 @@ The latest 20:
 
 1011 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (2)
 
 - **Committees:** Human Rights (DROI) (Member, since 21 May 2025); International Trade (INTA) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 27 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 10 September 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on Cohesion Policy and Outermost Regions (Member, since 19 March 2025); Intergroup on Mental Health (Member, since 5 May 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 26 February 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 3 March 2025); Intergroup on Trade Unions (Member, since 3 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

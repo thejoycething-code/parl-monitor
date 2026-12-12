@@ -23,11 +23,11 @@ Party spells, as the source dates them: DIE LINKE. (16 July 2024 to now).
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1043)
+## Votes on our ground (1603)
 
-Recorded positions (1043): “favor” 561, “against” 428, “abstention” 54.
-By area (every vote): abortion: “favor” 166, “against” 65, “abstention” 3; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 99, “against” 47, “abstention” 11; parental rights and education: “favor” 72, “against” 8, “abstention” 1; free speech and civil liberties: “favor” 399, “against” 346, “abstention” 49; religious freedom: “against” 114, “favor” 76, “abstention” 11; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “against” 1, “favor” 1; prostitution and trafficking: “against” 1; organ donation: “favor” 19, “against” 3, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 989 vote(s): with their party's majority 978, against it 11.
+Recorded positions (1603): “favor” 958, “against” 572, “abstention” 73.
+By area (every vote): abortion: “favor” 274, “against” 84, “abstention” 3; assisted dying: “abstention” 2, “against” 1, “favor” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 184, “against” 56, “abstention” 12; parental rights and education: “favor” 72, “against” 9, “abstention” 1; free speech and civil liberties: “favor” 565, “against” 423, “abstention” 65; religious freedom: “against” 114, “favor” 77, “abstention” 11; marriage and family: “against” 25, “favor” 14; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 25, “against” 16, “abstention” 1; organ donation: “favor” 19, “against” 6, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1530 vote(s): with their party's majority 1511, against it 19.
 With us or against us, on the 100 recorded vote(s) with a verdict: with us 28, against us 72 (94 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 25 Nov 2026 | favor | The Left (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | The Left (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1023 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1583 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (2)
 
@@ -64,10 +64,9 @@ The latest 20:
 | 7 Dec 2022 | [Staff necessitated by Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2022-003983_EN.html) | E-9-2022-003983 | written question | free speech and civil liberties |
 | 5 Mar 2021 | [Transparency Register - Digital Services Act and Digital Markets Act](https://www.europarl.europa.eu/doceo/document/P-9-2021-001287_EN.html) | P-9-2021-001287 | priority question | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); International Trade (INTA) (Substitute, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

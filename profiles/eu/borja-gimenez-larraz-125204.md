@@ -57,10 +57,9 @@ The latest 20:
 
 854 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Constitutional Affairs (AFCO) (Substitute, since 19 July 2024); International Trade (INTA) (Substitute, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Member, since 19 January 2026); Transport and Tourism (TRAN) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

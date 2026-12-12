@@ -57,10 +57,9 @@ The latest 20:
 
 1011 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (5)
 
 - **Committees:** Culture and Education (CULT) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Petitions (PETI) (Substitute, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Substitute, since 23 January 2025); Women's Rights and Gender Equality (FEMM) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

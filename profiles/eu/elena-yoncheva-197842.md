@@ -23,11 +23,11 @@ Party spells, as the source dates them: Movement for Rights and Freedoms (DPS) (
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (443)
+## Votes on our ground (1107)
 
-Recorded positions (443): “favor” 263, “against” 157, “abstention” 23.
-By area (every vote): abortion: “favor” 49, “against” 34, “abstention” 1; assisted dying: “favor” 3; conversion practices: “favor” 32, “abstention” 1; sex-based rights: “favor” 65, “against” 21, “abstention” 1; parental rights and education: “favor” 35, “abstention” 1, “against” 1; free speech and civil liberties: “favor” 214, “against” 112, “abstention” 21; religious freedom: “favor” 51, “against” 40, “abstention” 3; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “against” 15, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 177 vote(s): with their party's majority 108, against it 69.
+Recorded positions (1107): “favor” 669, “against” 398, “abstention” 40.
+By area (every vote): abortion: “favor” 169, “against” 56, “abstention” 1; assisted dying: “favor” 4; conversion practices: “favor” 32, “abstention” 1; sex-based rights: “favor” 166, “against” 99, “abstention” 10; parental rights and education: “favor” 36, “abstention” 1, “against” 1; free speech and civil liberties: “favor” 362, “against” 243, “abstention” 29; religious freedom: “favor” 53, “against” 41, “abstention” 3; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 32, “against” 9; organ donation: “against” 15, “favor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 824 vote(s): with their party's majority 733, against it 91.
 With us or against us, on the 34 recorded vote(s) with a verdict: with us 19, against us 15 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 25 Nov 2026 | favor | European Conservatives and Reformists Group (as listed, not at the vote) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | European Conservatives and Reformists Group (as listed, not at the vote) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1087 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

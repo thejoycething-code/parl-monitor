@@ -57,6 +57,12 @@ The latest 20:
 
 297 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Dec 2026 | [Enforcement of the ban on nudifier apps](https://www.europarl.europa.eu/doceo/document/P-10-2026-005075_EN.html) | P-10-2026-005075 | priority question | free speech and civil liberties |
+
 ## Committees and groups (4)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 5 October 2026); Environment, Climate and Food Safety (ENVI) (Substitute, since 2 October 2026); Fisheries (PECH) (Substitute, since 2 October 2026); Public Health (SANT) (Substitute, since 2 October 2026).

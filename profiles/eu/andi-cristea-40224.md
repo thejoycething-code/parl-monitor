@@ -58,10 +58,9 @@ The latest 20:
 
 973 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (4)
 
 - **Committees:** Industry, Research and Energy (ITRE) (Substitute, since 20 March 2025); International Trade (INTA) (Member, since 20 January 2025); Petitions (PETI) (Substitute, since 18 December 2024); Regional Development (REGI) (Member, since 18 December 2024).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 4 February 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 10 November 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

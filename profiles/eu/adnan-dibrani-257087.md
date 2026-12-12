@@ -57,10 +57,9 @@ The latest 20:
 
 1021 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (3)
 
 - **Committees:** Budgets (BUDG) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Substitute, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Attracting Investment to Ensure a Competitive and Sustainable European Union (Member, since 31 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -57,10 +57,9 @@ The latest 20:
 
 995 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (3)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Substitute, since 23 January 2025).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on the Police (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -23,11 +23,11 @@ Party spells, as the source dates them: Socialistisk Folkeparti (F) (16 July 202
 - The grid's comment: AUTOMATIC (20 with, 39 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor. Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-07-09) went with us, after 4 of 7 earlier votes against; the column still follows the whole record.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (620)
+## Votes on our ground (1323)
 
-Recorded positions (620): “favor” 338, “against” 261, “abstention” 21.
-By area (every vote): abortion: “favor” 117, “against” 60, “abstention” 4; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 2; sex-based rights: “favor” 55, “against” 53, “abstention” 5; parental rights and education: “favor” 12, “against” 4, “abstention” 2; free speech and civil liberties: “favor” 194, “against” 174, “abstention” 11; religious freedom: “against” 85, “favor” 61, “abstention” 9; marriage and family: “against” 7, “favor” 7, “abstention” 1; prostitution and trafficking: “abstention” 1, “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 599 vote(s): with their party's majority 594, against it 5.
+Recorded positions (1323): “favor” 780, “against” 506, “abstention” 37.
+By area (every vote): abortion: “favor” 243, “against” 72, “abstention” 5; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 2; sex-based rights: “favor” 148, “against” 131, “abstention” 11; parental rights and education: “favor” 12, “against” 5, “abstention” 2; free speech and civil liberties: “favor” 380, “against” 291, “abstention” 16; religious freedom: “against” 88, “favor” 64, “abstention” 9; marriage and family: “against” 27, “favor” 16, “abstention” 1; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 24, “against” 13, “abstention” 5; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1286 vote(s): with their party's majority 1279, against it 7.
 With us or against us, on the 67 recorded vote(s) with a verdict: with us 24, against us 43 (59 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,11 @@ The latest 20:
 | 9 Jul 2026 | against | Verts/ALE (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 14; on: Temporary derogation fr…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 9 Jul 2026 | favor | Verts/ALE (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 26 CP1= 31 CP1= 4 CP1=; on: Tem…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-600 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1303 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Substitute, since 6 July 2026); Employment and Social Affairs (EMPL) (Member, since 18 May 2026); Legal Affairs (JURI) (Substitute, since 6 July 2026); Tax Matters (FISC) (Vice-Chair, since 23 July 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

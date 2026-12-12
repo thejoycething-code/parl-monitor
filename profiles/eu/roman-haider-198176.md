@@ -23,11 +23,11 @@ Party spells, as the source dates them: Freiheitliche Partei Österreichs (FPÖ)
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1135)
+## Votes on our ground (1877)
 
-Recorded positions (1135): “favor” 504, “against” 472, “abstention” 159.
-By area (every vote): abortion: “against” 133, “favor” 74, “abstention” 30; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 46, “favor” 5, “abstention” 4; sex-based rights: “against” 78, “favor” 60, “abstention” 30; parental rights and education: “against” 60, “favor” 19, “abstention” 8; free speech and civil liberties: “favor” 379, “against” 357, “abstention” 116; religious freedom: “favor” 116, “against” 54, “abstention” 47; marriage and family: “favor” 7, “abstention” 5, “against” 3; surrogacy and embryology: “against” 2; prostitution and trafficking: “abstention” 1, “favor” 1; organ donation: “favor” 20, “abstention” 2, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 975 vote(s): with their party's majority 907, against it 68.
+Recorded positions (1877): “favor” 830, “against” 817, “abstention” 230.
+By area (every vote): abortion: “against” 241, “favor” 100, “abstention” 47; assisted dying: “against” 2, “favor” 2; conversion practices: “against” 46, “favor” 5, “abstention” 4; sex-based rights: “against” 175, “favor” 127, “abstention” 56; parental rights and education: “against” 60, “favor” 19, “abstention” 9; free speech and civil liberties: “favor” 554, “against” 479, “abstention” 140; religious freedom: “favor” 122, “against” 54, “abstention” 47; marriage and family: “favor” 27, “against” 12, “abstention” 5; surrogacy and embryology: “against” 4, “abstention” 1; prostitution and trafficking: “favor” 33, “against” 7, “abstention” 3; organ donation: “favor” 23, “abstention” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1643 vote(s): with their party's majority 1471, against it 172.
 With us or against us, on the 111 recorded vote(s) with a verdict: with us 94, against us 17 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,14 +55,18 @@ The latest 20:
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1857 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 3 Mar 2023 | [Commission proposal on surrogacy](https://www.europarl.europa.eu/doceo/document/E-9-2023-000726_EN.html) | E-9-2023-000726 | written question | marriage and family, surrogacy and embryology |
 | 30 Mar 2021 | [Possible funding of Islamist groups by the EU](https://www.europarl.europa.eu/doceo/document/E-9-2021-001741_EN.html) | E-9-2021-001741 | written question | free speech and civil liberties |
+| 3 Mar 2021 | [Action plan against disinformation in 2020](https://www.europarl.europa.eu/doceo/document/E-9-2021-001240_EN.html) | E-9-2021-001240 | written question | free speech and civil liberties |
+| 11 Nov 2020 | [Support for anti-Islamist initiatives in the EU](https://www.europarl.europa.eu/doceo/document/E-9-2020-006113_EN.html) | E-9-2020-006113 | written question | free speech and civil liberties |
+| 5 Nov 2020 | [Support for anti-Islamist initiatives in the EU](https://www.europarl.europa.eu/doceo/document/E-9-2020-006028_EN.html) | E-9-2020-006028 | written question | free speech and civil liberties |
+| 24 Sep 2019 | [Persecution of Christians](https://www.europarl.europa.eu/doceo/document/E-9-2019-002940_EN.html) | E-9-2019-002940 | written question | religious freedom |
 
 ## Committees and groups (6)
 

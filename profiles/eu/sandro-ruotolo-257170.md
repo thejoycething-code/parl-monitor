@@ -56,10 +56,9 @@ The latest 20:
 
 823 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (4)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Culture and Education (CULT) (Member, since 19 July 2024); Petitions (PETI) (Member, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Member, since 6 July 2026).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

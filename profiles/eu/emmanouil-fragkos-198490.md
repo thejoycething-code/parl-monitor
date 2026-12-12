@@ -23,11 +23,11 @@ Party spells, as the source dates them: Elliniki Lusi-Greek Solution (EL) (16 Ju
 - The grid's comment: with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (15 of 35 European Conservatives and Reformists Group); with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1074)
+## Votes on our ground (1729)
 
-Recorded positions (1074): “favor” 505, “against” 450, “abstention” 119.
-By area (every vote): abortion: “against” 113, “favor” 65, “abstention” 27; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 45, “abstention” 6, “favor” 4; sex-based rights: “against” 89, “favor” 64, “abstention” 15; parental rights and education: “against” 58, “abstention” 18, “favor” 11; free speech and civil liberties: “favor” 389, “against” 352, “abstention” 82; religious freedom: “favor” 119, “against” 64, “abstention” 32; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “against” 2; prostitution and trafficking: “favor” 1; organ donation: “favor” 20, “against” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 952 vote(s): with their party's majority 802, against it 150.
+Recorded positions (1729): “favor” 791, “against” 706, “abstention” 232.
+By area (every vote): abortion: “against” 196, “favor” 97, “abstention” 53; assisted dying: “against” 2, “favor” 2; conversion practices: “against” 45, “abstention” 6, “favor” 4; sex-based rights: “against” 172, “favor” 136, “abstention” 42; parental rights and education: “against” 58, “abstention” 18, “favor” 12; free speech and civil liberties: “favor” 541, “against” 431, “abstention” 134; religious freedom: “favor” 125, “against” 64, “abstention” 32; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “against” 3, “abstention” 1; prostitution and trafficking: “favor” 25, “against” 10, “abstention” 6; organ donation: “favor” 22, “against” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1494 vote(s): with their party's majority 1308, against it 186.
 With us or against us, on the 112 recorded vote(s) with a verdict: with us 90, against us 22 (99 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1054 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1709 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (7)
 
@@ -65,9 +65,9 @@ The latest 20:
 | 23 Dec 2022 | [Funding to stimulate birth rates in Greece rather than Türkiye](https://www.europarl.europa.eu/doceo/document/E-9-2022-004164_EN.html) | E-9-2022-004164 | written question | marriage and family |
 | 2 May 2022 | [Systematic transgender mainstreaming and sport](https://www.europarl.europa.eu/doceo/document/E-9-2022-001645_EN.html) | E-9-2022-001645 | written question | sex-based rights |
 | 11 Mar 2022 | [Child protection](https://www.europarl.europa.eu/doceo/document/E-9-2022-000974_EN.html) | E-9-2022-000974 | written question | parental rights and education |
-| 10 Aug 2021 | [Misinformation from the Commission on the causes of fires in Greece](https://www.europarl.europa.eu/doceo/document/E-9-2021-003873_EN.html) | E-9-2021-003873 | written question | free speech and civil liberties |
 | 17 May 2021 | [Hamas, Islamist terrorism and EU funding](https://www.europarl.europa.eu/doceo/document/P-9-2021-002645_EN.html) | P-9-2021-002645 | priority question | free speech and civil liberties |
 | 2 May 2021 | [Issues with the ‘Atlas of Demography’](https://www.europarl.europa.eu/doceo/document/E-9-2021-002381_EN.html) | E-9-2021-002381 | written question | marriage and family |
+| 2 Nov 2020 | [Islamist terrorism in Europe](https://www.europarl.europa.eu/doceo/document/E-9-2020-005955_EN.html) | E-9-2020-005955 | written question | free speech and civil liberties |
 
 ## Committees and groups (6)
 

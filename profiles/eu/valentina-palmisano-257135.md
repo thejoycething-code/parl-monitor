@@ -57,10 +57,9 @@ The latest 20:
 
 993 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Petitions (PETI) (Member, since 19 July 2024); Public Health (SANT) (Member, since 23 January 2025); Regional Development (REGI) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

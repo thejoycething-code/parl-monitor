@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE (14 October 2021 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2021-11-11; thin (only 1 evidence item on record). 2021-11-11 SPEECH (passage) The first anniversary of the de facto abortion ban in Poland: "Mr President! I voted today in favour of the European Parliament's motion for a resolution, which cr" [stance pass -2: Condemns Poland's abortion ban as interference and backs women's right to self-determined decisions.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (90)
+## Votes on our ground (431)
 
-Recorded positions (90): “favor” 49, “against” 40, “abstention” 1.
-By area (every vote): abortion: “against” 16, “favor” 14, “abstention” 1; sex-based rights: “against” 5, “favor” 5; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 26, “against” 19; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 77, against it 12.
+Recorded positions (431): “against” 226, “favor” 200, “abstention” 5.
+By area (every vote): abortion: “favor” 30, “against” 22, “abstention” 2; assisted dying: “favor” 1; sex-based rights: “favor” 43, “against” 28, “abstention” 3; parental rights and education: “favor” 2; free speech and civil liberties: “against” 154, “favor” 109; religious freedom: “favor” 3; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 426 vote(s): with their party's majority 398, against it 28.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 3, against us 8 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

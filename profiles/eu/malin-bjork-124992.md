@@ -20,11 +20,11 @@ Group spells, as the source dates them: GUE/NGL (1 July 2014 to 17 December 2020
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-14; conflicting (2 items point the other way). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, first of all, let me be clear, there are many ways to make a family and have kids: " [stance pass +2: Denounces the surrogacy industry as commodification of women and children, clearly opposing commercial surrogacy.; automatic, not signed off]; 2022-06-08 SPEECH (passage) Global threats to abortion rights: the possible overturn of : "Madam President, if unwanted pregnancies was something that happened to men, we would have an aborti" [stance pass -2: Opposes abortion bans in US, Poland and Malta, framing them as control of women's lives.; automatic, not signed off]; 2022-01-20 SPEECH (passage) Sexual and Reproductive Health and Rights in the European Un: "Madam President, electing an EPP Chair that has a poor voting track record on sexual and reproductiv" [stance pass -2: Criticises EPP's record on abortion rights and backs women's right to decide over their bodies.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (80)
+## Votes on our ground (774)
 
-Recorded positions (80): “favor” 40, “against” 38, “abstention” 2.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “favor” 6, “against” 4; parental rights and education: “against” 2; free speech and civil liberties: “favor” 18, “against” 16, “abstention” 2; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 78 vote(s): with their party's majority 77, against it 1.
+Recorded positions (774): “favor” 503, “against” 253, “abstention” 18.
+By area (every vote): abortion: “favor” 146, “against” 33, “abstention” 2; assisted dying: “abstention” 1; sex-based rights: “favor” 118, “against” 81, “abstention” 1; parental rights and education: “against” 3; free speech and civil liberties: “favor” 198, “against” 98, “abstention” 14; religious freedom: “favor” 4, “against” 2; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 27, “against” 15; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 756 vote(s): with their party's majority 729, against it 27.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8 - Am 5; on: Inclusion of the right to abort…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+754 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

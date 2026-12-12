@@ -1,0 +1,34 @@
+{
+ "cc": "eu",
+ "date": "2026-12-16",
+ "built": "2026-12-12",
+ "sample": false,
+ "subject": "agenda:MTG-PL-2026-12-16-OJ-ITM-D-100",
+ "title": "Israeli settler attacks on churches in the West Bank and violations of freedom of religion",
+ "ids": [
+  "agenda:MTG-PL-2026-12-16-OJ-ITM-D-100"
+ ],
+ "areas": [
+  8
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "MTG-PL-2026-12-16-OJ-ITM-D-100"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "EP PLENARY",
+  "matched_by": "agenda:MTG-PL-2026-12-16-OJ-ITM-D-100"
+ }
+}

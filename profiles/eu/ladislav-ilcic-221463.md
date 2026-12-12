@@ -20,11 +20,11 @@ Group spells, as the source dates them: ECR (1 July 2021 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-12-13; consistent (9 items). 2023-12-13 SPEECH (passage) Jurisdiction, applicable law, recognition of decisions and a: "Dear Mr Geuking, you said now that this report has nothing to do with surrogacy and nothing to do wi" [stance pass +1: Challenges the parenthood report's surrogacy and LGBT implications, questioning supporters' consistency; leans towards C; automatic, not signed off]; 2023-07-12 SPEECH (passage) India, the situation in Manipur: "The Honourable Chairman, although the dramatic violence in India in Manipur began due to land owners" [stance pass +2: Condemns religiously conditioned attacks on churches and proposes an envoy visit to defend religious freedom.; automatic, not signed off]; 2023-05-31 SPEECH (passage) Sexual harassment in the EU and MeToo evaluation (debate): "Dear Chairman, Honourable Ladies and Gentlemen, the root cause of this horrible violence against wom" [stance pass +2: Attacks gender ideology as threatening women's integrity, aligning with sex-based rights.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (88)
+## Votes on our ground (513)
 
-Recorded positions (88): “against” 45, “favor” 36, “abstention” 7.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “against” 4, “abstention” 3, “favor” 3; parental rights and education: “favor” 1; free speech and civil liberties: “against” 24, “favor” 17, “abstention” 4; surrogacy and embryology: “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 81, against it 0.
+Recorded positions (513): “against” 267, “favor” 209, “abstention” 37.
+By area (every vote): abortion: “against” 43, “favor” 21; assisted dying: “favor” 1; sex-based rights: “against” 90, “favor” 36, “abstention” 20; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 125, “against” 122, “abstention” 16; religious freedom: “favor” 3; marriage and family: “favor” 20, “against” 9; surrogacy and embryology: “against” 3, “favor” 1; prostitution and trafficking: “abstention” 1; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 476 vote(s): with their party's majority 467, against it 9.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-68 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+493 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

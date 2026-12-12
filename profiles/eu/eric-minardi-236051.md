@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (29 July 2022 to 15 July 2024).
 - The grid's comment: AUTOMATIC (2 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (23)
+## Votes on our ground (97)
 
-Recorded positions (23): “favor” 17, “against” 5, “abstention” 1.
-By area (every vote): sex-based rights: “favor” 7, “against” 3; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 9, “against” 2, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 19, against it 3.
+Recorded positions (97): “favor” 49, “against” 38, “abstention” 10.
+By area (every vote): abortion: “against” 4, “favor” 1; assisted dying: “favor” 1; sex-based rights: “against” 10, “favor” 8, “abstention” 5; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 17, “against” 12, “abstention” 5; religious freedom: “favor” 3; marriage and family: “favor” 20, “against” 9; surrogacy and embryology: “against” 2, “favor” 1; prostitution and trafficking: “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 87 vote(s): with their party's majority 83, against it 4.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 18 Jan 2024 | favor | ID (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - After § 1 - Am 8; on: Extending the l…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 18 Jan 2024 | favor | ID (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - After § 1 - Am 7; on: Extending the l…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

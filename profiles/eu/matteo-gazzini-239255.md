@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (2 November 2022 to 6 December 2023);
 - The grid's comment: AUTOMATIC (1 with, 2 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (33)
+## Votes on our ground (130)
 
-Recorded positions (33): “against” 19, “favor” 14.
-By area (every vote): sex-based rights: “against” 5, “favor” 5; parental rights and education: “favor” 1; free speech and civil liberties: “against” 14, “favor” 6; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 33, against it 0.
+Recorded positions (130): “favor” 64, “against” 51, “abstention” 15.
+By area (every vote): abortion: “abstention” 3, “against” 1, “favor” 1; assisted dying: “favor” 1; sex-based rights: “against” 5, “favor” 5; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 44, “against” 24, “abstention” 10; religious freedom: “favor” 3; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 2, “abstention” 1, “against” 1; prostitution and trafficking: “abstention” 1, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 86, against it 25.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 8 Feb 2024 | against | PPE (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - After § 13 - Am 7; on: Implementation rep…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) | sex-based rights, tier 1 |
 | 8 Feb 2024 | against | PPE (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - § 7 - Am 2/2: that word; on: Implementati…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) | sex-based rights, tier 1 |
 
-13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

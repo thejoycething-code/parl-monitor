@@ -57,10 +57,9 @@ The latest 20:
 
 893 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (5)
 
 - **Committees:** Budgetary Control (CONT) (Member, since 19 July 2024); Budgets (BUDG) (Member, since 19 July 2024); Development (DEVE) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Substitute, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

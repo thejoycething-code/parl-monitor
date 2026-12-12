@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 19 May 2026 | [Rule of law conditionality in respect of EU cooperation funding for El Salvador](https://www.europarl.europa.eu/doceo/document/E-10-2026-002047_EN.html) | E-10-2026-002047 | written question | free speech and civil liberties |
 
-## Committees and groups (7)
+## Committees and groups (3)
 
 - **Committees:** Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

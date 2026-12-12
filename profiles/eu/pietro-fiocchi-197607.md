@@ -23,11 +23,11 @@ Party spells, as the source dates them: FRATELLI D' ITALIA (FdL) (16 July 2024 t
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (877)
+## Votes on our ground (1584)
 
-Recorded positions (877): “favor” 405, “against” 359, “abstention” 113.
-By area (every vote): abortion: “against” 76, “favor” 35, “abstention” 12; assisted dying: “favor” 2, “abstention” 1; conversion practices: “against” 40, “abstention” 7, “favor” 5; sex-based rights: “against” 70, “favor” 61, “abstention” 24; parental rights and education: “against” 54, “favor” 17, “abstention” 12; free speech and civil liberties: “favor” 332, “against” 290, “abstention” 97; religious freedom: “favor” 80, “against” 32, “abstention” 12; marriage and family: “favor” 7, “against” 6, “abstention” 2; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 763 vote(s): with their party's majority 748, against it 15.
+Recorded positions (1584): “favor” 705, “against” 668, “abstention” 211.
+By area (every vote): abortion: “against” 163, “favor” 63, “abstention” 35; assisted dying: “favor” 3, “abstention” 1; conversion practices: “against” 40, “abstention” 7, “favor” 5; sex-based rights: “against” 153, “favor” 130, “abstention” 62; parental rights and education: “against” 54, “favor” 18, “abstention” 12; free speech and civil liberties: “favor” 481, “against” 414, “abstention” 127; religious freedom: “favor” 86, “against” 32, “abstention” 12; marriage and family: “favor” 27, “against” 15, “abstention” 2; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 29, “abstention” 7, “against” 6; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1372 vote(s): with their party's majority 1331, against it 41.
 With us or against us, on the 104 recorded vote(s) with a verdict: with us 81, against us 23 (93 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 12 Nov 2026 | favor | ECR (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 34 - Am 19; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 | 12 Nov 2026 | against | ECR (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 32/2: ‘and to make use, in accordance with their national compete…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 
-857 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1564 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 
@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 9 Jun 2021 | [Participation of transgender athletes in female sports competitions](https://www.europarl.europa.eu/doceo/document/E-9-2021-003044_EN.html) | E-9-2021-003044 | written question | sex-based rights |
 
-## Committees and groups (7)
+## Committees and groups (3)
 
 - **Committees:** Environment, Climate and Food Safety (ENVI) (Vice-Chair, since 20 January 2025); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024); Public Health (SANT) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Biodiversity, Hunting and Countryside (Chair vice, since 31 March 2025); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

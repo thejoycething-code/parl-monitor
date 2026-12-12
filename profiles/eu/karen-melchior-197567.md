@@ -20,11 +20,11 @@ Group spells, as the source dates them: Renew (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2024-03-14; conflicting (1 item point the other way). 2024-03-14 SPEECH (passage) Inclusion of the right to abortion in the EU Charter of Fund: "Mr President, the right to decide over our own bodies is fundamental. We cannot have equality withou" [stance pass -2: Argues abortion is a fundamental right and urges its inclusion in the EU Charter.; automatic, not signed off]; 2024-02-07 SPEECH (passage) The fight against hate speech and disinformation: responsibi: "Mr President, I would like to thank the Commissioner for being here and the rapporteur on the Digita" [stance pass +0: Criticises over-removal of pro-Palestinian content while backing platform duties against hate speech; mixed signal.; automatic, not signed off]; 2022-07-13 QUESTION Ensuring freedom of speech on very large online platforms fo: "Ensuring freedom of speech on very large online platforms for the defence of the fundamental right t" [stance pass +1: Title only: frames free speech on large platforms as a safeguard, alongside health rights under the DSA.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (89)
+## Votes on our ground (749)
 
-Recorded positions (89): “favor” 48, “against” 37, “abstention” 4.
-By area (every vote): abortion: “favor” 16, “against” 15; sex-based rights: “against” 5, “favor” 5; parental rights and education: “against” 2; free speech and civil liberties: “favor” 25, “against” 15, “abstention” 4; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 80, against it 5.
+Recorded positions (749): “favor” 442, “against” 299, “abstention” 8.
+By area (every vote): abortion: “favor” 146, “against” 36; assisted dying: “favor” 1; sex-based rights: “against” 74, “favor” 70, “abstention” 1; parental rights and education: “against” 2, “abstention” 1; free speech and civil liberties: “favor” 180, “against” 153, “abstention” 5; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 19, “favor” 9, “abstention” 1; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 31, “against” 11; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 741 vote(s): with their party's majority 695, against it 46.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,13 @@ The latest 20:
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+729 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 13 Jul 2022 | [Ensuring freedom of speech on very large online platforms for the defence of the fundamental right to health under the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2022-002562_EN.html) | E-9-2022-002562 | written question | free speech and civil liberties |
+| 13 Jul 2022 | [Ensuring freedom of speech on very large online platforms for the defence of the fundamental right to health under the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2022-002562_EN.html) | E-9-2022-002562 | written question | abortion, free speech and civil liberties |
 
 ## Notes
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE-DE (20 July 1999 to 13 July 2009); P
 - The grid's comment: AUTOMATIC (7 with, 3 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (89)
+## Votes on our ground (775)
 
-Recorded positions (89): “against” 42, “favor” 35, “abstention” 12.
-By area (every vote): abortion: “against” 16, “abstention” 12, “favor” 3; sex-based rights: “against” 5, “favor” 5; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 24, “against” 21; surrogacy and embryology: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 72, against it 5.
+Recorded positions (775): “favor” 380, “against” 367, “abstention” 28.
+By area (every vote): abortion: “favor” 90, “against” 69, “abstention” 19; assisted dying: “favor” 1; sex-based rights: “against” 104, “favor” 90, “abstention” 6; parental rights and education: “favor” 3; free speech and civil liberties: “against” 163, “favor” 152, “abstention” 1; religious freedom: “favor” 3, “against” 2; marriage and family: “against” 17, “favor” 11; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 28, “against” 11, “abstention” 2; organ donation: “against” 1, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 747 vote(s): with their party's majority 707, against it 40.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 7, against us 3 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+755 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

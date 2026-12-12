@@ -20,11 +20,11 @@ Group spells, as the source dates them: ECR (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2021-10-07; thin (only 1 evidence item on record). 2021-10-07 SPEECH (passage) Human rights situation in Myanmar, including the situation o: "Mr President, thank you very much. Commissioner, I'm sorry. The ongoing civil war in Myanmar is caus" [stance pass +2: Highlights persecution of Christians in Myanmar and criticises EU delay on religious freedom envoy.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (85)
+## Votes on our ground (765)
 
-Recorded positions (85): “against” 41, “favor” 37, “abstention” 7.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “favor” 4, “abstention” 3, “against” 3; parental rights and education: “favor” 1; free speech and civil liberties: “against” 22, “favor” 16, “abstention” 3; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 78 vote(s): with their party's majority 78, against it 0.
+Recorded positions (765): “against” 411, “favor” 304, “abstention” 50.
+By area (every vote): abortion: “against” 128, “favor” 43, “abstention” 9; assisted dying: “favor” 1; sex-based rights: “against” 93, “favor” 40, “abstention” 22; parental rights and education: “favor” 2; free speech and civil liberties: “against” 170, “favor” 167, “abstention” 13; religious freedom: “favor” 6; marriage and family: “favor” 18, “against” 9; surrogacy and embryology: “abstention” 2, “against” 1, “favor” 1; prostitution and trafficking: “favor” 27, “against” 10, “abstention” 4; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 715 vote(s): with their party's majority 714, against it 1.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,14 @@ The latest 20:
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+745 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 5 May 2021 | [The inclusion of abortion in the post-Cotonou partnership agreement](https://www.europarl.europa.eu/doceo/document/P-9-2021-002433_EN.html) | P-9-2021-002433 | priority question | abortion |
+| 18 May 2020 | [Situation of persons with Down's syndrome](https://www.europarl.europa.eu/doceo/document/E-9-2020-003055_EN.html) | E-9-2020-003055 | written question | abortion |
 
 ## Notes
 

@@ -23,11 +23,11 @@ Party spells, as the source dates them: Tėvynės sąjunga-Lietuvos krikščiony
 - The grid's comment: AUTOMATIC (4 with, 4 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (59)
+## Votes on our ground (781)
 
-Recorded positions (59): “favor” 31, “against” 26, “abstention” 2.
-By area (every vote): abortion: “against” 3; sex-based rights: “against” 5, “favor” 5; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 22, “against” 18, “abstention” 2; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 57, against it 0.
+Recorded positions (781): “against” 404, “favor” 346, “abstention” 31.
+By area (every vote): abortion: “against” 77, “favor” 66, “abstention” 10; assisted dying: “favor” 1; sex-based rights: “against” 101, “favor” 82, “abstention” 17; parental rights and education: “favor” 3; free speech and civil liberties: “against” 193, “favor” 150, “abstention” 3; religious freedom: “favor” 4, “abstention” 1, “against” 1; marriage and family: “against” 19, “favor” 9; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 30, “against” 11, “abstention” 1; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 750 vote(s): with their party's majority 708, against it 42.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 28 Feb 2024 | abstention | PPE (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - Après le § 71 - Am 15; on: Report on the Commission…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 28 Feb 2024 | against | PPE (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 71/2: the words ‘calls for the establishment of a…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+761 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

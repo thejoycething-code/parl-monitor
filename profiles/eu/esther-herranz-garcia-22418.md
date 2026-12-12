@@ -58,10 +58,9 @@ The latest 20:
 
 859 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (4)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Vice-Chair, since 20 January 2025); Regional Development (REGI) (Substitute, since 6 March 2026); Transport and Tourism (TRAN) (Substitute, since 6 March 2026).
-- **Cross-party groups:** Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Cohesion Policy and Outermost Regions (Member, since 19 March 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Chair co, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

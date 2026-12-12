@@ -23,11 +23,11 @@ Party spells, as the source dates them: ANO 2011 (16 July 2024 to 30 July 2025).
 - The grid's comment: AUTOMATIC (11 with, 8 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (143)
+## Votes on our ground (853)
 
-Recorded positions (143): “favor” 69, “against” 49, “abstention” 25.
-By area (every vote): abortion: “favor” 15, “abstention” 8, “against” 8; conversion practices: “abstention” 1, “favor” 1; sex-based rights: “favor” 5, “against” 4, “abstention” 2; parental rights and education: “favor” 9, “abstention” 4, “against” 3; free speech and civil liberties: “favor” 36, “against” 35, “abstention” 11; religious freedom: “favor” 3; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 118 vote(s): with their party's majority 71, against it 47.
+Recorded positions (853): “favor” 428, “against” 325, “abstention” 100.
+By area (every vote): abortion: “favor” 141, “against” 28, “abstention” 13; assisted dying: “favor” 1; conversion practices: “abstention” 1, “favor” 1; sex-based rights: “against” 92, “favor” 69, “abstention” 39; parental rights and education: “favor” 10, “abstention” 4, “against” 3; free speech and civil liberties: “against” 189, “favor” 172, “abstention” 40; religious freedom: “favor” 6, “against” 2, “abstention” 1; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 29, “against” 10, “abstention” 3; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 753 vote(s): with their party's majority 682, against it 71.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 11, against us 8 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 18 Jun 2025 | against | PfE (on the day, dated spells) | [The Commission’s 2024 Rule of Law report - A10-0100/2025 - Ana Catarina Mendes - § 47/4: ‘urges the Commission to systematically monitor th…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 18 Jun 2025 | against | PfE (on the day, dated spells) | [The Commission’s 2024 Rule of Law report - A10-0100/2025 - Ana Catarina Mendes - § 47/3: ‘calls on the Member States to refrain from dispro…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-18-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
-123 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+833 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -24,11 +24,11 @@ Party spells, as the source dates them: Les Républicains (8 October 2026 to now
 - The grid's comment: AUTOMATIC (5 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (221)
+## Votes on our ground (945)
 
-Recorded positions (221): “favor” 125, “against” 83, “abstention” 13.
-By area (every vote): sex-based rights: “favor” 7, “against” 2, “abstention” 1; parental rights and education: “favor” 8, “against” 3; free speech and civil liberties: “favor” 100, “against” 62, “abstention” 12; religious freedom: “favor” 10, “against” 3; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 1; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 208 vote(s): with their party's majority 179, against it 29.
+Recorded positions (945): “favor” 495, “against” 402, “abstention” 48.
+By area (every vote): abortion: “favor” 112, “against” 27, “abstention” 12; assisted dying: “favor” 1; sex-based rights: “against” 95, “favor” 92, “abstention” 13; parental rights and education: “favor” 9, “against” 3; free speech and civil liberties: “against” 229, “favor” 228, “abstention” 21; religious freedom: “favor” 15, “against” 4; marriage and family: “against” 19, “favor” 8, “abstention” 1; surrogacy and embryology: “favor” 5; prostitution and trafficking: “favor” 30, “against” 11, “abstention” 1; organ donation: “against” 18, “favor” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 897 vote(s): with their party's majority 771, against it 126.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+925 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE (1 July 2014 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-04-06; thin (only 1 evidence item on record). 2022-04-06 SPEECH (passage) Human rights situation in North Korea, including the persecu: "Mr President, Commissioner, we see staggering war crimes in Ukraine and we should not forget, howeve" [stance pass +2: Condemns North Korea's killing of religious minorities and insists there can be no religious freedom there.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (59)
+## Votes on our ground (750)
 
-Recorded positions (59): “favor” 36, “against” 19, “abstention” 4.
-By area (every vote): abortion: “against” 1; sex-based rights: “favor” 5, “against” 3, “abstention” 2; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 27, “against” 15, “abstention” 2; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 51, against it 4.
+Recorded positions (750): “favor” 396, “against” 323, “abstention” 31.
+By area (every vote): abortion: “favor” 106, “against” 24, “abstention” 18; assisted dying: “favor” 1; sex-based rights: “against” 100, “favor” 79, “abstention” 8; parental rights and education: “favor” 3; free speech and civil liberties: “against” 170, “favor” 161, “abstention” 3; religious freedom: “favor” 5, “against” 1; marriage and family: “against” 16, “favor” 12, “abstention” 1; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 30, “against” 11, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 718 vote(s): with their party's majority 683, against it 35.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 28 Feb 2024 | favor | PPE (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 71/1: the text without the words ‘calls for the e…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 28 Feb 2024 | against | PPE (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 93; on: Report on the Commission’s 2023 Rule of L…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+730 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

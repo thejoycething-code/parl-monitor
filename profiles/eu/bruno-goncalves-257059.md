@@ -57,10 +57,9 @@ The latest 20:
 
 904 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (4)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Substitute, since 19 July 2024); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Tax Matters (FISC) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Attracting Investment to Ensure a Competitive and Sustainable European Union (Member, since 31 January 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

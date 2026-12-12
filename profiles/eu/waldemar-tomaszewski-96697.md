@@ -23,11 +23,11 @@ Party spells, as the source dates them: Lietuvos lenkų rinkimų akcija - Krikš
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), ePrivacy derogation: rejection proposal (Left, Greens, ESN). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (789)
+## Votes on our ground (1470)
 
-Recorded positions (789): “favor” 381, “against” 348, “abstention” 60.
-By area (every vote): abortion: “against” 134, “favor” 84, “abstention” 18; assisted dying: “abstention” 2, “favor” 1; conversion practices: “against” 42, “favor” 7, “abstention” 4; sex-based rights: “against” 53, “favor” 30, “abstention” 14; parental rights and education: “against” 47, “favor” 10, “abstention” 5; free speech and civil liberties: “favor” 271, “against” 242, “abstention” 44; religious freedom: “favor” 94, “against” 64, “abstention” 13; marriage and family: “against” 4, “favor” 1; surrogacy and embryology: “abstention” 1, “favor” 1; prostitution and trafficking: “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 729 vote(s): with their party's majority 711, against it 18.
+Recorded positions (1470): “against” 714, “favor” 659, “abstention” 97.
+By area (every vote): abortion: “against” 252, “favor” 115, “abstention” 19; assisted dying: “abstention” 2, “favor” 1; conversion practices: “against” 42, “favor” 7, “abstention” 4; sex-based rights: “against” 146, “favor” 100, “abstention” 33; parental rights and education: “against” 47, “favor” 11, “abstention” 5; free speech and civil liberties: “favor” 395, “against” 378, “abstention” 54; religious freedom: “favor” 100, “against” 64, “abstention” 13; marriage and family: “favor” 21, “against” 13; surrogacy and embryology: “abstention” 2, “favor” 2, “against” 1; prostitution and trafficking: “favor” 29, “against” 9, “abstention” 5; organ donation: “favor” 2, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1373 vote(s): with their party's majority 1342, against it 31.
 With us or against us, on the 103 recorded vote(s) with a verdict: with us 82, against us 21 (94 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,11 @@ The latest 20:
 | 8 Oct 2026 | against | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | ECR (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Après le con…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-769 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1450 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (4)
 
 - **Committees:** Development (DEVE) (Member, since 19 July 2024); Human Rights (DROI) (Substitute, since 19 July 2024); Petitions (PETI) (Substitute, since 15 July 2026); Regional Development (REGI) (Substitute, since 14 September 2026).
-- **Cross-party groups:** Intergroup on Traditional Minorities, National Communities and Languages (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

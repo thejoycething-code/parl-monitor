@@ -20,14 +20,14 @@ Group spells, as the source dates them: GUE/NGL (14 July 2009 to 17 December 202
 - The grid's comment: AUTOMATIC (0 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (20)
+## Votes on our ground (749)
 
-Recorded positions (20): “against” 11, “favor” 9.
-By area (every vote): sex-based rights: “favor” 6, “against” 4; parental rights and education: “favor” 1; free speech and civil liberties: “against” 7, “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 19, against it 1.
+Recorded positions (749): “favor” 479, “against” 246, “abstention” 24.
+By area (every vote): abortion: “favor” 129, “against” 18; assisted dying: “favor” 1; sex-based rights: “favor” 112, “against” 79, “abstention” 1; parental rights and education: “against” 1, “favor” 1; free speech and civil liberties: “favor” 199, “against” 107, “abstention” 23; religious freedom: “favor” 4, “against” 2; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 23, “against” 18; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 725 vote(s): with their party's majority 706, against it 19.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -51,6 +51,8 @@ Every vote:
 | 18 Jan 2024 | against | The Left (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - After § 1 - Am 4; on: Extending the l…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 18 Jan 2024 | favor | The Left (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - Motion for a resolution (text as a wh…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 16 Jan 2024 | favor | The Left (on the day, dated spells) | [Implementation of territorial development (CPR, Title III, Chapter II) and its application in the European Territorial agenda 2030 - Mise e…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-16-RCV_EN.html) | free speech and civil liberties, tier 2 |
+
+729 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

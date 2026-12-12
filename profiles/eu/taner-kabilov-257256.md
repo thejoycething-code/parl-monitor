@@ -57,10 +57,9 @@ The latest 20:
 
 776 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (2)
 
 - **Committees:** Industry, Research and Energy (ITRE) (Substitute, since 15 July 2026); Regional Development (REGI) (Member, since 14 September 2026).
-- **Cross-party groups:** Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on Traditional Minorities, National Communities and Languages (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

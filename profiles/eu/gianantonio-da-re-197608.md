@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2022-10-14; thin (only 1 evidence item on record). 2023-12-14 QUESTION EU initiatives to prevent and combat gender-based violence: "EU initiatives to prevent and combat gender-based violence" [stance pass +0: Neutral title on EU gender-based violence initiatives; information-seeking, no direction shown.; automatic, not signed off]; 2023-10-17 QUESTION Dissemination of illegal content and disinformation on Tik T: "Dissemination of illegal content and disinformation on Tik Tok" [stance pass +0: Information-seeking question on illegal TikTok content and disinformation; no clear direction on the underlying question; automatic, not signed off]; 2022-10-14 QUESTION Religious freedom in Europe: Christian teacher arrested in I: "Religious freedom in Europe: Christian teacher arrested in Ireland for refusing to use a gender-neut" [stance pass +2: Frames arrest of a Christian teacher over pronoun refusal as a religious freedom violation.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (49)
+## Votes on our ground (791)
 
-Recorded positions (49): “against” 23, “favor” 23, “abstention” 3.
-By area (every vote): sex-based rights: “against” 7, “favor” 3; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 18, “against” 16, “abstention” 3; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 43, against it 3.
+Recorded positions (791): “favor” 336, “against” 291, “abstention” 164.
+By area (every vote): abortion: “against” 58, “abstention” 52, “favor” 41; assisted dying: “favor” 1; sex-based rights: “against” 91, “favor” 75, “abstention” 34; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 164, “against” 121, “abstention” 73; religious freedom: “favor” 6; marriage and family: “favor” 20, “against” 9; surrogacy and embryology: “abstention” 1, “against” 1, “favor” 1; prostitution and trafficking: “favor” 27, “against” 11, “abstention” 4; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 625 vote(s): with their party's majority 585, against it 40.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,9 +52,9 @@ The latest 20:
 | 28 Feb 2024 | against | ID (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 28 - Am 10; on: Report on the Commission’s 2023 R…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 28 Feb 2024 | against | ID (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 27 - Am 9; on: Report on the Commission’s 2023 Ru…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-29 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+771 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (5)
+## Questions on our ground (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -63,6 +63,7 @@ The latest 20:
 | 14 Oct 2022 | [Religious freedom in Europe: Christian teacher arrested in Ireland for refusing to use a gender-neutral pronoun in addressing a transgender…](https://www.europarl.europa.eu/doceo/document/E-9-2022-003385_EN.html) | E-9-2022-003385 | written question | sex-based rights, religious freedom |
 | 10 May 2022 | [Appointment of a new Special Envoy for the promotion of freedom of religion or belief](https://www.europarl.europa.eu/doceo/document/E-9-2022-001724_EN.html) | E-9-2022-001724 | written question | religious freedom |
 | 8 Jun 2021 | [Clarification on the Commission's measures to combat disinformation](https://www.europarl.europa.eu/doceo/document/E-9-2021-003019_EN.html) | E-9-2021-003019 | written question | free speech and civil liberties |
+| 4 Dec 2019 | [International Day to End Impunity for Crimes against Journalists: freedom of expression on social media](https://www.europarl.europa.eu/doceo/document/E-9-2019-004217_EN.html) | E-9-2019-004217 | written question | free speech and civil liberties |
 
 ## Notes
 

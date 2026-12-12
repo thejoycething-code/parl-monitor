@@ -23,11 +23,11 @@ Party spells, as the source dates them: Christlich Demokratische Union Deutschla
 - The grid's comment: AUTOMATIC (14 with, 13 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (209)
+## Votes on our ground (927)
 
-Recorded positions (209): “against” 107, “favor” 96, “abstention” 6.
-By area (every vote): abortion: “against” 35, “abstention” 4, “favor” 3; conversion practices: “favor” 2; sex-based rights: “against” 7, “favor” 6; parental rights and education: “favor” 13, “against” 3; free speech and civil liberties: “favor” 71, “against” 61, “abstention” 2; religious freedom: “against” 3, “favor” 2; prostitution and trafficking: “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 203 vote(s): with their party's majority 196, against it 7.
+Recorded positions (927): “against” 447, “favor” 435, “abstention” 45.
+By area (every vote): abortion: “favor” 82, “against” 75, “abstention” 32; assisted dying: “favor” 1; conversion practices: “favor” 2; sex-based rights: “against” 104, “favor” 89, “abstention” 9; parental rights and education: “favor” 14, “against” 3; free speech and civil liberties: “against” 229, “favor” 206, “abstention” 3; religious freedom: “favor” 7, “against” 4; marriage and family: “against” 20, “favor” 7; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 31, “against” 11, “abstention” 1; organ donation: “against” 2, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 882 vote(s): with their party's majority 854, against it 28.
 With us or against us, on the 27 recorded vote(s) with a verdict: with us 14, against us 13 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 17 Dec 2025 | abstention | PPE (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital S; on: European Citizens’ I…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
 | 17 Dec 2025 | favor | PPE (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - After recital P - Am 7; on: Europea…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
 
-189 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+907 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

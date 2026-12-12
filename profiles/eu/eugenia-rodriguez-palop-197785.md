@@ -20,11 +20,11 @@ Group spells, as the source dates them: GUE/NGL (2 July 2019 to 17 December 2020
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-14; thin (only 1 evidence item on record). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, children a la carte. Surrogate pregnancy is a eugenic practice that consists of div" [stance pass +2: Denounces surrogacy as eugenic and exploitative, strongly aligned with CitizenGO's opposition to commercial surrogacy.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (81)
+## Votes on our ground (816)
 
-Recorded positions (81): “favor” 43, “against” 32, “abstention” 6.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “favor” 6, “against” 4; parental rights and education: “abstention” 2; free speech and civil liberties: “favor” 20, “against” 12, “abstention” 4; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 75, against it 0.
+Recorded positions (816): “favor” 519, “against” 270, “abstention” 27.
+By area (every vote): abortion: “favor” 144, “against” 38; sex-based rights: “favor” 118, “against” 80, “abstention” 1; parental rights and education: “abstention” 3; free speech and civil liberties: “favor” 212, “against” 119, “abstention” 21; religious freedom: “favor” 4; marriage and family: “against” 19, “favor” 9, “abstention” 1; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 30, “against” 11, “abstention” 1; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 789 vote(s): with their party's majority 778, against it 11.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 2, against us 8 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,13 @@ The latest 20:
 | 11 Apr 2024 | against | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+796 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 8 Jul 2020 | [Backlash against sexual and reproductive health and rights (SRHR) and LGBTI rights in Poland and Hungary](https://www.europarl.europa.eu/doceo/document/E-9-2020-004066_EN.html) | E-9-2020-004066 | written question | abortion, sex-based rights |
 
 ## Notes
 

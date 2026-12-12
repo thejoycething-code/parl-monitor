@@ -24,11 +24,11 @@ Party spells, as the source dates them: Partito Democratico (PD) (16 July 2024 t
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1092)
+## Votes on our ground (1804)
 
-Recorded positions (1092): “favor” 565, “against” 491, “abstention” 36.
-By area (every vote): abortion: “favor” 143, “against” 60, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 103, “against” 59, “abstention” 5; parental rights and education: “favor” 80, “against” 7; free speech and civil liberties: “favor” 411, “against” 407, “abstention” 25; religious freedom: “against” 126, “favor” 81, “abstention” 8; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “favor” 11, “abstention” 9, “against” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1056 vote(s): with their party's majority 1037, against it 19.
+Recorded positions (1804): “favor” 998, “against” 762, “abstention” 44.
+By area (every vote): abortion: “favor” 272, “against” 82, “abstention” 2; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 208, “against” 136, “abstention” 12; parental rights and education: “favor” 81, “against” 7; free speech and civil liberties: “favor” 573, “against” 566, “abstention” 25; religious freedom: “against” 129, “favor” 84, “abstention” 8; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 5; prostitution and trafficking: “favor” 33, “against” 9, “abstention” 1; organ donation: “favor” 11, “abstention” 9, “against” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1760 vote(s): with their party's majority 1733, against it 27.
 With us or against us, on the 124 recorded vote(s) with a verdict: with us 33, against us 91 (112 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1072 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1784 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

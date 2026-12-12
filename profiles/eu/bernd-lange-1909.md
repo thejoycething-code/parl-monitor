@@ -24,11 +24,11 @@ Party spells, as the source dates them: Sozialdemokratische Partei Deutschlands 
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1100)
+## Votes on our ground (1789)
 
-Recorded positions (1100): “favor” 580, “against” 496, “abstention” 24.
-By area (every vote): abortion: “favor” 164, “against” 67, “abstention” 4; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 51, “against” 3; sex-based rights: “favor” 100, “against” 60, “abstention” 5; parental rights and education: “favor” 70, “against” 9, “abstention” 1; free speech and civil liberties: “favor” 406, “against” 403, “abstention” 16; religious freedom: “against” 135, “favor” 78, “abstention” 2; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 18, “abstention” 4, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1076 vote(s): with their party's majority 1045, against it 31.
+Recorded positions (1789): “favor” 1026, “against” 732, “abstention” 31.
+By area (every vote): abortion: “favor” 287, “against” 86, “abstention” 4; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 51, “against” 3; sex-based rights: “favor” 205, “against” 137, “abstention” 12; parental rights and education: “favor” 71, “against” 9, “abstention” 1; free speech and civil liberties: “favor” 580, “against” 509, “abstention” 16; religious freedom: “against” 138, “favor” 80, “abstention” 2; marriage and family: “against” 26, “favor” 18; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 32, “against” 10; organ donation: “favor” 18, “abstention” 4, “against” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1758 vote(s): with their party's majority 1699, against it 59.
 With us or against us, on the 121 recorded vote(s) with a verdict: with us 31, against us 90 (112 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,12 +56,11 @@ The latest 20:
 | 25 Nov 2026 | favor | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties |
 | 25 Nov 2026 | favor | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties |
 
-1080 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1769 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (2)
+## Committees and groups (1)
 
 - **Committees:** International Trade (INTA) (Chair, since 23 July 2024).
-- **Cross-party groups:** Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

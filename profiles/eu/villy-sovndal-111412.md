@@ -57,10 +57,9 @@ The latest 20:
 
 914 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (3)
 
 - **Committees:** Foreign Affairs (AFET) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 13 May 2026); Security and Defence (SEDE) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Fighting against Poverty (Member, since 24 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Chair vice, since 29 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: EFDD (1 July 2014 to 15 October 2014); N
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-04-27; thin (only 1 evidence item on record). 2023-04-27 QUESTION Vice-President’s Jourová’s statements on free speech: "Vice-President’s Jourová’s statements on free speech" [stance pass +1: Questions Commission statements on free speech, leaning towards scrutiny of EU speech regulation.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (61)
+## Votes on our ground (773)
 
-Recorded positions (61): “favor” 31, “against” 25, “abstention” 5.
-By area (every vote): abortion: “against” 13, “favor” 13, “abstention” 4; sex-based rights: “against” 6, “favor” 4; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 11, “against” 6; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 56 vote(s): with their party's majority 55, against it 1.
+Recorded positions (773): “favor” 324, “against” 281, “abstention” 168.
+By area (every vote): abortion: “against” 70, “abstention” 57, “favor” 54; assisted dying: “favor” 1; sex-based rights: “against” 90, “favor” 75, “abstention” 35; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 158, “against” 109, “abstention” 70; religious freedom: “favor” 6; surrogacy and embryology: “abstention” 2, “against” 1, “favor” 1; prostitution and trafficking: “favor” 27, “against” 11, “abstention” 4; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 603 vote(s): with their party's majority 566, against it 37.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,14 @@ The latest 20:
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+753 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 27 Apr 2023 | [Vice-President’s Jourová’s statements on free speech](https://www.europarl.europa.eu/doceo/document/E-9-2023-001393_EN.html) | E-9-2023-001393 | written question | free speech and civil liberties |
+| 8 Nov 2019 | [Funding by the EU of controversial Turkish study on islamophobia](https://www.europarl.europa.eu/doceo/document/E-9-2019-003735_EN.html) | E-9-2019-003735 | written question | free speech and civil liberties |
 
 ## Notes
 

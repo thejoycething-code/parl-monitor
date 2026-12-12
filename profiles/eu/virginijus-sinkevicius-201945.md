@@ -57,10 +57,9 @@ The latest 20:
 
 878 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (3)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Substitute, since 24 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024); Transport and Tourism (TRAN) (Vice-Chair, since 23 July 2024).
-- **Cross-party groups:** Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Chair vice, since 4 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on the Police (Member, since 11 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

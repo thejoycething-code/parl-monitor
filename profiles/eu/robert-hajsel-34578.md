@@ -20,11 +20,11 @@ Group spells, as the source dates them: S&D (2 July 2019 to 15 July 2024).
 - The grid's comment: AUTOMATIC (1 with, 4 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (50)
+## Votes on our ground (729)
 
-Recorded positions (50): “favor” 26, “against” 20, “abstention” 4.
-By area (every vote): abortion: “abstention” 3, “against” 2; sex-based rights: “favor” 6, “against” 3; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 16, “against” 15, “abstention” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 45, against it 1.
+Recorded positions (729): “favor” 410, “against” 254, “abstention” 65.
+By area (every vote): abortion: “favor” 119, “against” 24, “abstention” 4; assisted dying: “favor” 1; sex-based rights: “against” 75, “favor” 75, “abstention” 27; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 169, “against” 134, “abstention” 26; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 11, “favor” 8, “abstention” 5; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 30, “against” 9, “abstention” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 664 vote(s): with their party's majority 643, against it 21.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 28 Feb 2024 | favor | S&D (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 35/2: the words ‘lack of decisive breakthrough in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 28 Feb 2024 | favor | S&D (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 35/1: the text without the words ‘lack of decisiv…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+709 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

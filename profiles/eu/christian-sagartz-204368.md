@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE (23 January 2020 to 15 July 2024).
 - The grid's comment: AUTOMATIC (6 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (34)
+## Votes on our ground (656)
 
-Recorded positions (34): “against” 14, “abstention” 10, “favor” 10.
-By area (every vote): abortion: “against” 14, “abstention” 10, “favor” 7; parental rights and education: “favor” 2; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 16, against it 8.
+Recorded positions (656): “against” 315, “favor” 310, “abstention” 31.
+By area (every vote): abortion: “favor” 84, “against” 56, “abstention” 19; assisted dying: “favor” 1; sex-based rights: “against” 86, “favor” 86, “abstention” 10; parental rights and education: “favor” 3; free speech and civil liberties: “against” 160, “favor” 104, “abstention” 1; religious freedom: “favor” 2, “against” 1; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 29, “against” 11, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 625 vote(s): with their party's majority 596, against it 29.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | abstention | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8 - Am 5; on: Inclusion of the right to abort…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
 
-14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+636 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -58,10 +58,9 @@ The latest 20:
 
 857 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (5)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Constitutional Affairs (AFCO) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Public Health (SANT) (Substitute, since 23 January 2025); Security and Defence (SEDE) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 25 March 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

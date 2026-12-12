@@ -23,11 +23,11 @@ Party spells, as the source dates them: Esquerra Republicana de Catalunya (ERC) 
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (781)
+## Votes on our ground (1498)
 
-Recorded positions (781): “favor” 428, “against” 328, “abstention” 25.
-By area (every vote): abortion: “favor” 94, “against” 31; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 74, “against” 14; parental rights and education: “favor” 78, “against” 8; free speech and civil liberties: “favor” 337, “against” 275, “abstention” 24; religious freedom: “against” 46, “favor” 27, “abstention” 12; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “against” 1, “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 756 vote(s): with their party's majority 738, against it 18.
+Recorded positions (1498): “favor” 878, “against” 583, “abstention” 37.
+By area (every vote): abortion: “favor” 229, “against” 46, “abstention” 1; assisted dying: “favor” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 178, “against” 96, “abstention” 4; parental rights and education: “favor” 78, “against” 9; free speech and civil liberties: “favor” 511, “against” 394, “abstention” 27; religious freedom: “against” 49, “favor” 30, “abstention” 12; marriage and family: “against” 21, “favor” 13; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 24, “against” 15, “abstention” 4; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1461 vote(s): with their party's majority 1441, against it 20.
 With us or against us, on the 117 recorded vote(s) with a verdict: with us 34, against us 83 (105 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 12 Nov 2026 | against | Verts/ALE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 8D; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 | 12 Nov 2026 | against | Verts/ALE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 34 - Am 19; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 
-761 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1478 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (2)
 
@@ -64,10 +64,9 @@ The latest 20:
 | 5 Oct 2023 | [Censorship of books containing LGBTI themes](https://www.europarl.europa.eu/doceo/document/E-9-2023-002952_EN.html) | E-9-2023-002952 | written question | free speech and civil liberties |
 | 27 Sep 2023 | [Hate speech by the former Spanish Prime Minister, Felipe González](https://www.europarl.europa.eu/doceo/document/E-9-2023-002842_EN.html) | E-9-2023-002842 | written question | free speech and civil liberties |
 
-## Committees and groups (8)
+## Committees and groups (3)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Culture and Education (CULT) (Vice-Chair, since 23 July 2024); Foreign Affairs (AFET) (Substitute, since 22 January 2025).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 10 September 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on Traditional Minorities, National Communities and Languages (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

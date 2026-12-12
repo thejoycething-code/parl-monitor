@@ -57,10 +57,9 @@ The latest 20:
 
 906 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (3)
 
 - **Committees:** Constitutional Affairs (AFCO) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Public Health (SANT) (Member, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

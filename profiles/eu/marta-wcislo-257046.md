@@ -57,10 +57,9 @@ The latest 20:
 
 1020 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (3)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 19 July 2024); Regional Development (REGI) (Member, since 19 July 2024); Security and Defence (SEDE) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

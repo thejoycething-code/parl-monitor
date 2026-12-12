@@ -57,6 +57,12 @@ The latest 20:
 
 828 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Apr 2026 | [Conditionality for EU support to Nigeria in view of violations of human rights and religious freedom](https://www.europarl.europa.eu/doceo/document/E-10-2026-001524_EN.html) | E-10-2026-001524 | written question | religious freedom |
+
 ## Committees and groups (2)
 
 - **Committees:** Fisheries (PECH) (Substitute, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Member, since 19 July 2024).

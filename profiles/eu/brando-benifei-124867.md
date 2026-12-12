@@ -22,11 +22,11 @@ Party spells, as the source dates them: Partito Democratico (PD) (16 July 2024 t
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (766)
+## Votes on our ground (1502)
 
-Recorded positions (766): “favor” 421, “against” 329, “abstention” 16.
-By area (every vote): abortion: “favor” 169, “against” 61, “abstention” 2; assisted dying: “against” 1, “favor” 1; conversion practices: “favor” 49, “against” 3; sex-based rights: “favor” 78, “against” 46, “abstention” 1; parental rights and education: “favor” 68, “against” 6; free speech and civil liberties: “against” 258, “favor” 258, “abstention” 8; religious freedom: “against” 113, “favor” 76, “abstention” 7; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 12, “abstention” 6, “against” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 750 vote(s): with their party's majority 733, against it 17.
+Recorded positions (1502): “favor” 863, “against” 615, “abstention” 24.
+By area (every vote): abortion: “favor” 298, “against” 81, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 49, “against” 3; sex-based rights: “favor” 184, “against” 123, “abstention” 7; parental rights and education: “favor” 69, “against” 6; free speech and civil liberties: “favor” 420, “against” 414, “abstention” 8; religious freedom: “against” 115, “favor” 80, “abstention” 7; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 32, “against” 9, “abstention” 2; organ donation: “favor” 12, “abstention” 6, “against” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1478 vote(s): with their party's majority 1453, against it 25.
 With us or against us, on the 93 recorded vote(s) with a verdict: with us 26, against us 67 (86 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,18 +54,18 @@ The latest 20:
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-746 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1482 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 1 Aug 2023 | [Legal protection of rainbow families in Italy](https://www.europarl.europa.eu/doceo/document/E-9-2023-002383_EN.html) | E-9-2023-002383 | written question | marriage and family |
+| 2 Jun 2020 | [Religious freedom, forced conversions of underage girls in Pakistan, and compliance with GSP+ criteria](https://www.europarl.europa.eu/doceo/document/E-9-2020-003319_EN.html) | E-9-2020-003319 | written question | religious freedom |
 
-## Committees and groups (14)
+## Committees and groups (4)
 
 - **Committees:** Constitutional Affairs (AFCO) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); International Trade (INTA) (Member, since 19 July 2024); Legal Affairs (JURI) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Chair vice, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on Fighting against Poverty (Member, since 20 February 2026); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

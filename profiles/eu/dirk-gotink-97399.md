@@ -57,10 +57,9 @@ The latest 20:
 
 1004 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (5)
 
 - **Committees:** Budgetary Control (CONT) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); International Trade (INTA) (Substitute, since 11 March 2026); Special Committee on the Housing Crisis in the European Union (HOUS) (Vice-Chair, since 30 January 2025).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on Attracting Investment to Ensure a Competitive and Sustainable European Union (Chair co, since 31 January 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -4,7 +4,6 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 
 - **Party:** European Conservatives and Reformists Group; the MEP's current political group, as listed, not party at the vote, X6
 - **Constituency or region:** Croatia
-- **National party:** Dom i nacionalno okupljanje (DOMiNO)
 - **Status:** sitting, on the source's current list
 - **Source id:** `257000`
 
@@ -15,7 +14,7 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 
 Group spells, as the source dates them: ECR (16 July 2024 to now).
 
-Party spells, as the source dates them: Domovinski pokret (DP) (16 July 2024 to 27 September 2024); Dom i nacionalno okupljanje (DOMiNO) (28 September 2024 to now).
+Party spells, as the source dates them: Domovinski pokret (DP) (16 July 2024 to 27 September 2024).
 
 ## 5CA placement
 

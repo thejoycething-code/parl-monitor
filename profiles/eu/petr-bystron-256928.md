@@ -57,6 +57,12 @@ The latest 20:
 
 940 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 8 Apr 2026 | [De facto mandatory nature of the codes of conduct on disinformation and hate speech](https://www.europarl.europa.eu/doceo/document/E-10-2026-001432_EN.html) | E-10-2026-001432 | written question | sex-based rights, free speech and civil liberties |
+
 ## Committees and groups (3)
 
 - **Committees:** Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Foreign Affairs (AFET) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Member, since 19 July 2024).

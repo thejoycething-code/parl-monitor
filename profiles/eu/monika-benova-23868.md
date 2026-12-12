@@ -23,11 +23,11 @@ Party spells, as the source dates them: SMER-Sociálna demokracia (SMER-SD) (16 
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (776)
+## Votes on our ground (1439)
 
-Recorded positions (776): “favor” 478, “against” 198, “abstention” 100.
-By area (every vote): abortion: “favor” 110, “against” 45, “abstention” 23; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 29, “against” 19, “abstention” 7; sex-based rights: “favor” 85, “against” 41, “abstention” 31; parental rights and education: “favor” 42, “against” 25, “abstention” 14; free speech and civil liberties: “favor” 368, “against” 169, “abstention” 73; religious freedom: “favor” 101, “against” 50, “abstention” 19; marriage and family: “favor” 8, “abstention” 2; prostitution and trafficking: “favor” 2; organ donation: “favor” 19, “abstention” 2, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 654 vote(s): with their party's majority 570, against it 84.
+Recorded positions (1439): “favor” 846, “against” 453, “abstention” 140.
+By area (every vote): abortion: “favor” 222, “against” 60, “abstention” 23; assisted dying: “against” 2, “favor” 2; conversion practices: “favor” 29, “against” 19, “abstention” 7; sex-based rights: “favor” 153, “against” 118, “abstention” 52; parental rights and education: “favor” 43, “against” 25, “abstention” 14; free speech and civil liberties: “favor” 516, “against” 305, “abstention” 83; religious freedom: “favor” 104, “against” 53, “abstention” 19; marriage and family: “favor” 17, “against” 14, “abstention” 8; prostitution and trafficking: “favor” 30, “against” 9, “abstention” 3; organ donation: “favor” 19, “against” 5, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1273 vote(s): with their party's majority 1159, against it 114.
 With us or against us, on the 61 recorded vote(s) with a verdict: with us 39, against us 22 (55 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 25 Nov 2026 | abstention | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-756 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1419 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 
@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 30 Apr 2021 | [Digital identity online](https://www.europarl.europa.eu/doceo/document/E-9-2021-002360_EN.html) | E-9-2021-002360 | written question | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Industry, Research and Energy (ITRE) (Substitute, since 14 November 2024); Public Health (SANT) (Member, since 23 January 2025); Special Committee on the Housing Crisis in the European Union (HOUS) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

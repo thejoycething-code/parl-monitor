@@ -66,9 +66,9 @@ The latest 20:
 | 2 Sep 2026 | [Conditionality of EU aid to Africa and respect for freedom of religion](https://www.europarl.europa.eu/doceo/document/E-10-2026-003461_EN.html) | E-10-2026-003461 | written question | religious freedom |
 | 29 Aug 2026 | [Strengthening the protection of freedom of religion or belief in the EU’s external policy](https://www.europarl.europa.eu/doceo/document/E-10-2026-003367_EN.html) | E-10-2026-003367 | written question | religious freedom |
 
-## Committees and groups (3)
+## Committees and groups (2)
 
-- **Committees:** Foreign Affairs (AFET) (Member, since 19 July 2024); Human Rights (DROI) (Vice-Chair, since 26 June 2025); Legal Affairs (JURI) (Substitute, since 19 July 2024).
+- **Committees:** Human Rights (DROI) (Vice-Chair, since 26 June 2025); Legal Affairs (JURI) (Substitute, since 19 July 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

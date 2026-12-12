@@ -56,9 +56,9 @@ The latest 20:
 
 834 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (7)
 
-- **Committees:** Budgets (BUDG) (Member, since 19 July 2024); International Trade (INTA) (Member, since 15 December 2025); Transport and Tourism (TRAN) (Substitute, since 19 July 2024).
+- **Committees:** International Trade (INTA) (Member, since 15 December 2025); Transport and Tourism (TRAN) (Substitute, since 19 July 2024).
 - **Cross-party groups:** Intergroup on Attracting Investment to Ensure a Competitive and Sustainable European Union (Member, since 31 January 2025); Intergroup on Fighting against Poverty (Member, since 24 January 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

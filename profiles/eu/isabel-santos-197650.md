@@ -20,11 +20,11 @@ Group spells, as the source dates them: S&D (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-17; thin (only 1 evidence item on record). 2023-10-17 SPEECH (passage) Situation of Ukrainian women refugees, including access to S: "Madam President, the situation of Ukrainian refugee women has made even more visible the regression " [stance pass -2: Condemns regression of abortion and reproductive rights in Poland, Hungary and Romania as inhumane and intolerable.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (89)
+## Votes on our ground (819)
 
-Recorded positions (89): “favor” 50, “against” 39.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “favor” 6, “against” 4; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 26, “against” 19; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 89, against it 0.
+Recorded positions (819): “favor” 485, “against” 327, “abstention” 7.
+By area (every vote): abortion: “favor” 138, “against” 38; assisted dying: “favor” 1; sex-based rights: “favor” 111, “against” 81, “abstention” 7; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 186, “against” 175; religious freedom: “favor” 2, “against” 1; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 33, “against” 9; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 812 vote(s): with their party's majority 811, against it 1.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,13 @@ The latest 20:
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+799 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Oct 2019 | [China - Fatal human organ harvesting from members of ethnic and religious minorities (Falun Gong and Uighurs)](https://www.europarl.europa.eu/doceo/document/E-9-2019-003094_EN.html) | E-9-2019-003094 | written question | religious freedom, organ donation |
 
 ## Notes
 

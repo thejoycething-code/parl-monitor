@@ -57,10 +57,9 @@ The latest 20:
 
 815 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (4)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Foreign Affairs (AFET) (Substitute, since 19 July 2024); Human Rights (DROI) (Substitute, since 9 September 2024); Security and Defence (SEDE) (Member, since 23 January 2025).
-- **Cross-party groups:** Intergroup on the Police (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

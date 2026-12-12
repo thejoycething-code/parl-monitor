@@ -20,11 +20,11 @@ Group spells, as the source dates them: GUE/NGL (5 September 2013 to 17 December
 - The grid's comment: AUTOMATIC (4 with, 8 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (90)
+## Votes on our ground (739)
 
-Recorded positions (90): “favor” 44, “against” 43, “abstention” 3.
-By area (every vote): abortion: “against” 17, “favor” 14; sex-based rights: “favor” 6, “against” 4; parental rights and education: “against” 2; free speech and civil liberties: “favor” 22, “against” 20, “abstention” 3; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 87 vote(s): with their party's majority 86, against it 1.
+Recorded positions (739): “favor” 478, “against” 244, “abstention” 17.
+By area (every vote): abortion: “favor” 133, “against” 36; assisted dying: “abstention” 1; sex-based rights: “favor” 97, “against” 41; parental rights and education: “against” 3; free speech and civil liberties: “favor” 205, “against” 132, “abstention” 14; religious freedom: “favor” 4, “against” 2; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 28, “against” 12, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 722 vote(s): with their party's majority 716, against it 6.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 4, against us 8 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | against | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+719 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

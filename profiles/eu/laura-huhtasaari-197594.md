@@ -19,6 +19,39 @@ Group spells, as the source dates them: ID (2 July 2019 to 4 April 2023); NI (5 
 - Column: **0** (not placed).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
+## Votes on our ground (642)
+
+Recorded positions (642): “favor” 240, “against” 216, “abstention” 186.
+By area (every vote): abortion: “abstention” 64, “against” 44, “favor” 37; sex-based rights: “against” 85, “favor” 76, “abstention” 29; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 103, “abstention” 81, “against” 77; religious freedom: “favor” 3; prostitution and trafficking: “favor” 18, “abstention” 12, “against” 10; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 454 vote(s): with their party's majority 399, against it 55.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 20 Oct 2022 | against | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | abstention | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | against | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | against | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | against | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | against | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | against | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | against | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 2 |
+| 20 Oct 2022 | against | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | ID (on the day, dated spells) | [Growing hate crimes against LGBTIQ people across Europe in light of the recent homophobic murder in Slovakia - B9-0477/2022 - § 6 - Am 1](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 2 |
+| 15 Sep 2022 | against | ID (on the day, dated spells) | [INTERIM REPORT on the proposal for a Council decision determining, pursuant to Article 7(1) of the Treaty on European Union, the existence…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-09-15-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 15 Sep 2022 | against | ID (on the day, dated spells) | [INTERIM REPORT on the proposal for a Council decision determining, pursuant to Article 7(1) of the Treaty on European Union, the existence…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-09-15-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 7 Jul 2022 | abstention | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on the US Supreme Court decision to overturn abortion rights in the United States and the need to safeguard abortio…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-07-RCV_EN.html) | abortion, tier 1 |
+| 7 Jul 2022 | favor | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on the US Supreme Court decision to overturn abortion rights in the United States and the need to safeguard abortio…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-07-RCV_EN.html) | abortion, tier 1 |
+| 7 Jul 2022 | favor | ID (on the day, dated spells) | [MOTION FOR A RESOLUTION on the US Supreme Court decision to overturn abortion rights in the United States and the need to safeguard abortio…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-07-RCV_EN.html) | abortion, tier 1 |
+| 7 Jul 2022 | favor | ID (on the day, dated spells) | [US Supreme Court decision to overturn abortion rights in the United States and the need to safeguard abortion rights and Women’s health in…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-07-RCV_EN.html) | abortion, tier 1 |
+| 5 Jul 2022 | against | ID (on the day, dated spells) | [Digital Services Act - A9-0356/2021 - Christel Schaldemose - Provisional agreement - Am 564](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-05-RCV_EN.html) | free speech and civil liberties, tier 1 |
+
+622 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
 ## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |

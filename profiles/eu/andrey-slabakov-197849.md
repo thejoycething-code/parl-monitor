@@ -20,11 +20,11 @@ Group spells, as the source dates them: ECR (2 July 2019 to 15 July 2024).
 - The grid's comment: AUTOMATIC (10 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (87)
+## Votes on our ground (767)
 
-Recorded positions (87): “against” 39, “favor” 38, “abstention” 10.
-By area (every vote): abortion: “against” 15, “favor” 14; sex-based rights: “favor” 4, “abstention” 3, “against” 3; parental rights and education: “favor” 2; free speech and civil liberties: “against” 21, “favor” 17, “abstention” 6; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 77, against it 0.
+Recorded positions (767): “against” 368, “favor” 301, “abstention” 98.
+By area (every vote): abortion: “against” 82, “favor” 48, “abstention” 43; sex-based rights: “against” 98, “favor” 73, “abstention” 29; parental rights and education: “favor” 3; free speech and civil liberties: “against” 170, “favor” 127, “abstention” 21; religious freedom: “favor” 3; marriage and family: “favor” 20, “against” 9; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 28, “against” 9, “abstention” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 669 vote(s): with their party's majority 654, against it 15.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | ECR (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 10; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+747 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

@@ -23,11 +23,11 @@ Party spells, as the source dates them: Partido Socialista Obrero Español (PSOE
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1121)
+## Votes on our ground (1812)
 
-Recorded positions (1121): “favor” 571, “against” 521, “abstention” 29.
-By area (every vote): abortion: “favor” 169, “against” 63, “abstention” 4; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 101, “against” 60, “abstention” 5; parental rights and education: “favor” 71, “against” 9; free speech and civil liberties: “against” 423, “favor” 403, “abstention” 19; religious freedom: “against” 131, “favor” 78, “abstention” 7; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 10, “favor” 7, “abstention” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1092 vote(s): with their party's majority 1084, against it 8.
+Recorded positions (1812): “favor” 995, “against” 781, “abstention” 36.
+By area (every vote): abortion: “favor” 297, “against” 82, “abstention” 4; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 194, “against” 136, “abstention” 12; parental rights and education: “favor” 72, “against” 9; free speech and civil liberties: “against” 575, “favor” 569, “abstention” 19; religious freedom: “against” 134, “favor” 81, “abstention” 7; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 5; prostitution and trafficking: “favor” 33, “against” 9; organ donation: “against” 13, “favor” 7, “abstention” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1776 vote(s): with their party's majority 1761, against it 15.
 With us or against us, on the 123 recorded vote(s) with a verdict: with us 30, against us 93 (113 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,11 @@ The latest 20:
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1101 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1792 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (3)
 
 - **Committees:** Budgets (BUDG) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Tax Matters (FISC) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

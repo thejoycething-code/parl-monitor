@@ -23,11 +23,11 @@ Party spells, as the source dates them: Lega (L) (16 July 2024 to now).
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 1, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1096)
+## Votes on our ground (1819)
 
-Recorded positions (1096): “favor” 561, “against” 418, “abstention” 117.
-By area (every vote): abortion: “against” 112, “favor” 96, “abstention” 29; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 35, “abstention” 10, “favor” 10; sex-based rights: “favor” 84, “against” 61, “abstention” 23; parental rights and education: “against” 49, “favor” 16, “abstention” 13; free speech and civil liberties: “favor” 425, “against” 314, “abstention” 86; religious freedom: “favor” 148, “against” 55, “abstention” 12; marriage and family: “favor” 11, “against” 4; surrogacy and embryology: “abstention” 2; prostitution and trafficking: “against” 1; organ donation: “favor” 16, “abstention” 6, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 978 vote(s): with their party's majority 926, against it 52.
+Recorded positions (1819): “favor” 869, “against” 674, “abstention” 276.
+By area (every vote): abortion: “against” 161, “favor” 134, “abstention” 81; assisted dying: “against” 2, “favor” 2; conversion practices: “against” 35, “abstention” 10, “favor” 10; sex-based rights: “favor” 155, “against” 146, “abstention” 57; parental rights and education: “against” 49, “favor” 17, “abstention” 13; free speech and civil liberties: “favor” 570, “against” 415, “abstention” 154; religious freedom: “favor” 154, “against” 55, “abstention” 12; marriage and family: “favor” 31, “against” 13; surrogacy and embryology: “abstention” 3, “against” 1, “favor” 1; prostitution and trafficking: “favor” 26, “against” 12, “abstention” 4; organ donation: “favor” 19, “abstention” 6, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1540 vote(s): with their party's majority 1452, against it 88.
 With us or against us, on the 119 recorded vote(s) with a verdict: with us 100, against us 19 (106 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,14 +55,16 @@ The latest 20:
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1076 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1799 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 20 Nov 2026 | [Family benefits and polygamy: Shortcomings of EU rules on equal treatment](https://www.europarl.europa.eu/doceo/document/E-10-2026-004818_EN.html) | E-10-2026-004818 | written question | marriage and family |
 | 9 Dec 2021 | [Transgender Virgin Mary - call for the Commission to clarify a German influencer’s appointment and role as EU ambassador](https://www.europarl.europa.eu/doceo/document/P-9-2021-005509_EN.html) | P-9-2021-005509 | priority question | sex-based rights |
+| 5 Jan 2021 | [EU contribution to specific policies in support of the birth rate in Italy](https://www.europarl.europa.eu/doceo/document/E-9-2021-000022_EN.html) | E-9-2021-000022 | written question | marriage and family |
+| 12 Nov 2019 | [Escaped Islamist terrorists in Syria and the risk that Islamic State may be able to re-establish itself](https://www.europarl.europa.eu/doceo/document/E-9-2019-003794_EN.html) | E-9-2019-003794 | written question | free speech and civil liberties |
 
 ## Committees and groups (4)
 

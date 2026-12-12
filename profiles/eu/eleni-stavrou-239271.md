@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE (2 November 2022 to 15 July 2024).
 - The grid's comment: AUTOMATIC (1 with, 6 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (34)
+## Votes on our ground (77)
 
-Recorded positions (34): “against” 15, “favor” 15, “abstention” 4.
-By area (every vote): abortion: “against” 15, “favor” 12, “abstention” 4; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 21, against it 9.
+Recorded positions (77): “against” 51, “favor” 22, “abstention” 4.
+By area (every vote): abortion: “against” 15, “favor” 12, “abstention” 4; assisted dying: “favor” 1; parental rights and education: “favor” 2; free speech and civil liberties: “against” 35, “favor” 5; surrogacy and embryology: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 73 vote(s): with their party's majority 64, against it 9.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 1, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8 - Am 5; on: Inclusion of the right to abort…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/2: ‘calls on Poland and Malta to repeal the…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 
-14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

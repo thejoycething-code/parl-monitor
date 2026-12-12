@@ -23,11 +23,11 @@ Party spells, as the source dates them: Alternative für Deutschland (AfD) (16 J
 - The grid's comment: AUTOMATIC (4 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (35)
+## Votes on our ground (759)
 
-Recorded positions (35): “against” 22, “favor” 13.
-By area (every vote): sex-based rights: “against” 5, “favor” 4; free speech and civil liberties: “against” 17, “favor” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 33, against it 2.
+Recorded positions (759): “against” 400, “favor” 307, “abstention” 52.
+By area (every vote): abortion: “against” 129, “favor” 13, “abstention” 8; sex-based rights: “against” 112, “favor” 71, “abstention” 14; parental rights and education: “against” 1; free speech and civil liberties: “favor” 181, “against” 133, “abstention” 24; religious freedom: “favor” 3; marriage and family: “favor” 20, “against” 9; surrogacy and embryology: “against” 2, “abstention” 1; prostitution and trafficking: “favor” 22, “against” 14, “abstention” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 703 vote(s): with their party's majority 607, against it 96.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 29 Feb 2024 | against | ID (on the day, dated spells) | [European Digital Identity Framework ∗∗∗I - A9-0038/2023 - Romana Jerković - Demande de mettre aux voix les amendements au projet d'acte lég…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-29-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 1 |
 | 29 Feb 2024 | favor | ID (on the day, dated spells) | [European Digital Identity Framework ∗∗∗I - Cadre européen relatif à une identité numérique - European Digital Identity framework - Rahmen f…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-29-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+739 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

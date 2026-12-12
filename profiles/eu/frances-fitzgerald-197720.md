@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-03-15; thin (only 1 evidence item on record). 2023-03-15 SPEECH (passage) Women activism - human rights defenders related to sexual an: "Madam President, human rights defenders should never be a target. Their work day in and day out is i" [stance pass -1: Champions sexual and reproductive health rights as human rights; leans against pro-life positions.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (80)
+## Votes on our ground (814)
 
-Recorded positions (80): “favor” 41, “against” 33, “abstention” 6.
-By area (every vote): abortion: “against” 16, “favor” 9, “abstention” 6; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 28, “against” 17; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 74 vote(s): with their party's majority 63, against it 11.
+Recorded positions (814): “favor” 441, “against” 342, “abstention” 31.
+By area (every vote): abortion: “favor” 127, “against” 33, “abstention” 22; assisted dying: “favor” 1; sex-based rights: “favor” 95, “against” 91, “abstention” 4; parental rights and education: “favor” 3; free speech and civil liberties: “against” 183, “favor” 170, “abstention” 5; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 29, “against” 13; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 783 vote(s): with their party's majority 729, against it 54.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 3, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,13 @@ The latest 20:
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+794 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 12 Jul 2021 | [Violence against LGBTIQ persons during Tbilisi Pride and the ineffective response from the Georgian authorities](https://www.europarl.europa.eu/doceo/document/E-9-2021-003521_EN.html) | E-9-2021-003521 | written question | sex-based rights |
+| 12 Jul 2021 | [Violence against LGBTIQ persons during Tbilisi Pride and the ineffective response from the Georgian authorities](https://www.europarl.europa.eu/doceo/document/E-9-2021-003521_EN.html) | E-9-2021-003521 | written question | sex-based rights, free speech and civil liberties |
 
 ## Notes
 

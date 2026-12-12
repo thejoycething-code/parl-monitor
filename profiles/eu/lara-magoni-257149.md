@@ -57,10 +57,9 @@ The latest 20:
 
 1016 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (4)
 
 - **Committees:** Culture and Education (CULT) (Member, since 19 July 2024); Employment and Social Affairs (EMPL) (Substitute, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Member, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Disability (Member, since 11 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

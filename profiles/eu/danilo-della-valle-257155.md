@@ -57,10 +57,9 @@ The latest 20:
 
 899 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (5)
 
 - **Committees:** Foreign Affairs (AFET) (Member, since 19 July 2024); Human Rights (DROI) (Substitute, since 19 July 2024); International Trade (INTA) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Substitute, since 14 July 2026); Special Committee on the European Democracy Shield (EUDS) (Member, since 23 January 2025).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on Fighting against Poverty (Chair vice, since 3 March 2026); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

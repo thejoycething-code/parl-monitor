@@ -23,11 +23,11 @@ Party spells, as the source dates them: Socialdemokratiet (A) (16 July 2024 to n
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column; against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (615)
+## Votes on our ground (1319)
 
-Recorded positions (615): “favor” 320, “against” 279, “abstention” 16.
-By area (every vote): abortion: “favor” 93, “against” 52, “abstention” 7; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 2; sex-based rights: “favor” 57, “against” 52, “abstention” 5; parental rights and education: “favor” 14, “against” 3; free speech and civil liberties: “against” 202, “favor” 195, “abstention” 9; religious freedom: “against” 89, “favor” 59, “abstention” 4; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 599 vote(s): with their party's majority 568, against it 31.
+Recorded positions (1319): “favor” 718, “against” 577, “abstention” 24.
+By area (every vote): abortion: “favor” 218, “against” 76, “abstention” 9; assisted dying: “favor” 2, “abstention” 1, “against” 1; conversion practices: “favor” 2; sex-based rights: “favor” 144, “against” 139, “abstention” 7; parental rights and education: “favor” 15, “against” 3; free speech and civil liberties: “against” 356, “favor” 341, “abstention” 10; religious freedom: “against” 92, “favor” 62, “abstention” 4; marriage and family: “against” 26, “favor” 18; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 30, “against” 9, “abstention” 3; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1295 vote(s): with their party's majority 1237, against it 58.
 With us or against us, on the 60 recorded vote(s) with a verdict: with us 18, against us 42 (51 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,11 @@ The latest 20:
 | 9 Jul 2026 | against | S&D (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 14; on: Temporary derogation fr…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 9 Jul 2026 | against | S&D (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 26 CP1= 31 CP1= 4 CP1=; on: Tem…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-595 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1299 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (3)
 
 - **Committees:** Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Transport and Tourism (TRAN) (Substitute, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Disability (Member, since 11 March 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 25 September 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

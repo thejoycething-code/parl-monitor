@@ -24,11 +24,11 @@ Party spells, as the source dates them: Renaissance (Ren) (16 July 2024 to now).
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 11 of 12 earlier votes against; the column still follows the whole record; against us, defying their group, on ePrivacy scanning derogation: fast-track request; against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN); against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30); against us, defying their group, on ePrivacy derogation: final rejection proposal (Rule 68(4)).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1104)
+## Votes on our ground (1831)
 
-Recorded positions (1104): “against” 558, “favor” 531, “abstention” 15.
-By area (every vote): abortion: “favor” 156, “against” 74, “abstention” 3; assisted dying: “against” 1, “favor” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 99, “against” 64, “abstention” 2; parental rights and education: “favor” 66, “against” 7; free speech and civil liberties: “against” 444, “favor” 386, “abstention” 11; religious freedom: “against” 136, “favor” 74, “abstention” 4; marriage and family: “favor” 9, “against” 5; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1089 vote(s): with their party's majority 1065, against it 24.
+Recorded positions (1831): “favor” 954, “against” 860, “abstention” 17.
+By area (every vote): abortion: “favor” 285, “against” 96, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 50, “against” 3; sex-based rights: “favor” 203, “against” 149, “abstention” 3; parental rights and education: “favor” 67, “against” 7; free speech and civil liberties: “against” 607, “favor” 530, “abstention” 11; religious freedom: “against” 138, “favor” 78, “abstention” 4; marriage and family: “against” 25, “favor” 18; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 32, “against” 10, “abstention” 1; organ donation: “against” 17, “favor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1814 vote(s): with their party's majority 1765, against it 49.
 With us or against us, on the 126 recorded vote(s) with a verdict: with us 30, against us 96 (113 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,12 +56,11 @@ The latest 20:
 | 25 Nov 2026 | against | Renew (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | Renew (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1084 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1811 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (2)
 
 - **Committees:** Budgets (BUDG) (Member, since 19 July 2024); Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Resilience, Disaster Management and Civil Protection (Member, since 17 March 2025); Intergroup on Sky and Space (Member, since 27 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

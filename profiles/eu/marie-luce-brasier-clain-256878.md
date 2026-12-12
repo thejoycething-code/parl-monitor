@@ -59,7 +59,7 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** Environment, Climate and Food Safety (ENVI) (Member, since 22 January 2026); Public Health (SANT) (Substitute, since 22 January 2026); Regional Development (REGI) (Substitute, since 19 July 2024).
+- **Committees:** Environment, Climate and Food Safety (ENVI) (Member, since 22 January 2026); Public Health (SANT) (Member, since 11 November 2026); Regional Development (REGI) (Substitute, since 19 July 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

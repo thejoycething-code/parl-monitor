@@ -20,11 +20,11 @@ Group spells, as the source dates them: S&D (2 July 2019 to 15 July 2024).
 - The grid's comment: AUTOMATIC (2 with, 10 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (90)
+## Votes on our ground (825)
 
-Recorded positions (90): “favor” 51, “against” 39.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “favor” 6, “against” 4; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 26, “against” 19; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 90, against it 0.
+Recorded positions (825): “favor” 499, “against” 319, “abstention” 7.
+By area (every vote): abortion: “favor” 144, “against” 38; assisted dying: “favor” 1; sex-based rights: “favor” 111, “against” 81, “abstention” 7; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 193, “against” 173; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 14, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 33, “against” 9; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 818 vote(s): with their party's majority 807, against it 11.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+805 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

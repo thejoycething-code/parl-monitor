@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (6 April 2023 to 28 April 2024); NI (
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2024-01-17; thin (only 1 evidence item on record). 2024-01-17 SPEECH (passage) Gender aspects of the rising cost of living and the impact o: "Madam President, ladies and gentlemen, we all recognise the gravity of the situation, but I would li" [stance pass +2: Rejects gender ideology in an EU report and opposes a proposed European Gender Coordinator post.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (51)
+## Votes on our ground (108)
 
-Recorded positions (51): “favor” 27, “against” 19, “abstention” 5.
-By area (every vote): abortion: “favor” 14, “against” 13, “abstention” 4; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 11, “against” 6; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+Recorded positions (108): “favor” 57, “against” 38, “abstention” 13.
+By area (every vote): abortion: “against” 15, “favor” 15, “abstention” 7; assisted dying: “favor” 1; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 18, “against” 13, “abstention” 3; religious freedom: “favor” 3; marriage and family: “favor” 20, “against” 9; surrogacy and embryology: “abstention” 2, “against” 1, “favor” 1; prostitution and trafficking: “abstention” 1, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 95 vote(s): with their party's majority 94, against it 1.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

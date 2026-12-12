@@ -56,10 +56,9 @@ The latest 20:
 
 826 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (4)
 
 - **Committees:** Budgetary Control (CONT) (Member, since 19 July 2024); Budgets (BUDG) (Vice-Chair, since 23 July 2024); Fisheries (PECH) (Member, since 19 July 2024); Transport and Tourism (TRAN) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: Verts/ALE (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-05-09; thin (only 1 evidence item on record). 2023-05-09 SPEECH (passage) Council of Europe Convention on preventing and combating vio: "Madam President, the Istanbul Convention is the first instrument in Europe to establish legal standa" [stance pass -1: Welcomes EU ratification of the Istanbul Convention, endorsing its gender-based framework against violence against women; automatic, not signed off]; 2022-05-05 SPEECH (passage) The impact of the war against Ukraine on women (debate): "Mr President, Commissioner, the Russian offensive in Ukraine and besieged cities has put millions of" [stance pass +0: Highlights sexual violence and trafficking against Ukrainian refugee women; no clear migration-policy direction.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (90)
+## Votes on our ground (829)
 
-Recorded positions (90): “favor” 50, “against” 39, “abstention” 1.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “favor” 6, “against” 4; parental rights and education: “against” 2; free speech and civil liberties: “favor” 27, “against” 17, “abstention” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 89, against it 0.
+Recorded positions (829): “favor” 514, “against” 294, “abstention” 21.
+By area (every vote): abortion: “favor” 148, “against” 32, “abstention” 1; assisted dying: “favor” 1; sex-based rights: “favor” 107, “against” 85, “abstention” 6; parental rights and education: “against” 3; free speech and civil liberties: “favor” 221, “against” 137, “abstention” 8; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 23, “against” 13, “abstention” 6; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 808 vote(s): with their party's majority 805, against it 3.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 3, against us 9 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+809 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

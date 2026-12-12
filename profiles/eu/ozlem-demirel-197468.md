@@ -23,11 +23,11 @@ Party spells, as the source dates them: DIE LINKE. (16 July 2024 to now).
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (887)
+## Votes on our ground (1535)
 
-Recorded positions (887): “favor” 464, “against” 376, “abstention” 47.
-By area (every vote): abortion: “favor” 114, “against” 60, “abstention” 3; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 2; sex-based rights: “favor” 47, “against” 46, “abstention” 14; parental rights and education: “favor” 20, “against” 5, “abstention” 2; free speech and civil liberties: “favor” 294, “against” 286, “abstention” 41; religious freedom: “against” 122, “favor” 73, “abstention” 10; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “against” 1, “favor” 1; prostitution and trafficking: “against” 1; organ donation: “favor” 20, “against” 2, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 840 vote(s): with their party's majority 824, against it 16.
+Recorded positions (1535): “favor” 909, “against” 567, “abstention” 59.
+By area (every vote): abortion: “favor” 234, “against” 79, “abstention” 3; assisted dying: “abstention” 2, “against” 1, “favor” 1; conversion practices: “favor” 2; sex-based rights: “favor” 148, “against” 122, “abstention” 14; parental rights and education: “favor” 20, “against” 6, “abstention” 2; free speech and civil liberties: “favor” 486, “against” 365, “abstention” 52; religious freedom: “against” 124, “favor” 77, “abstention” 10; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 27, “against” 14; organ donation: “favor” 20, “against” 5, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1476 vote(s): with their party's majority 1455, against it 21.
 With us or against us, on the 73 recorded vote(s) with a verdict: with us 23, against us 50 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 25 Nov 2026 | favor | The Left (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, §…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | The Left (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-867 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1515 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 
@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 28 Jan 2026 | [New EU sanctions regime against migrant smuggling and human trafficking](https://www.europarl.europa.eu/doceo/document/P-10-2026-000337_EN.html) | P-10-2026-000337 | priority question | prostitution and trafficking |
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Employment and Social Affairs (EMPL) (Substitute, since 19 July 2024); Foreign Affairs (AFET) (Member, since 19 July 2024); Security and Defence (SEDE) (Member, since 23 January 2025).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

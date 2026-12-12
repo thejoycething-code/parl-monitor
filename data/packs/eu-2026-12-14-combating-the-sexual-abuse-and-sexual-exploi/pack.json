@@ -1,0 +1,34 @@
+{
+ "cc": "eu",
+ "date": "2026-12-14",
+ "built": "2026-12-12",
+ "sample": false,
+ "subject": "agenda:MTG-PL-2026-12-14-OJ-ITM-D-42",
+ "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material (recast)",
+ "ids": [
+  "agenda:MTG-PL-2026-12-14-OJ-ITM-D-42"
+ ],
+ "areas": [
+  6
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "MTG-PL-2026-12-14-OJ-ITM-D-42"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary",
+  "score": 2,
+  "where": "EP PLENARY",
+  "matched_by": "agenda:MTG-PL-2026-12-14-OJ-ITM-D-42"
+ }
+}

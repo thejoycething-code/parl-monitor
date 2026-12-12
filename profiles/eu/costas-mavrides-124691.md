@@ -23,11 +23,11 @@ Party spells, as the source dates them: Democratic Party (DI.KO.) (16 July 2024 
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), European Democracy Shield: special committee report. Placed by the majority of votes; latest on that side European Democracy Shield: special committee report (2026-09-15): read the acts, not the column; with us AGAINST their group on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor (7 of 124 Group of the Progressive Alliance of Socialists and Democrats in the European Parliament).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (701)
+## Votes on our ground (1364)
 
-Recorded positions (701): “favor” 382, “against” 289, “abstention” 30.
-By area (every vote): abortion: “favor” 112, “against” 41, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 42, “against” 6; sex-based rights: “favor” 103, “against” 32, “abstention” 15; parental rights and education: “favor” 55, “against” 8; free speech and civil liberties: “favor” 286, “against” 251, “abstention” 26; religious freedom: “favor” 69, “against” 61, “abstention” 9; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 12, “against” 8, “abstention” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 671 vote(s): with their party's majority 626, against it 45.
+Recorded positions (1364): “favor” 785, “against” 542, “abstention” 37.
+By area (every vote): abortion: “favor” 233, “against” 60, “abstention” 1; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 42, “against” 6; sex-based rights: “favor” 200, “against” 104, “abstention” 22; parental rights and education: “favor” 56, “against” 8; free speech and civil liberties: “favor” 434, “against” 400, “abstention” 26; religious freedom: “favor” 73, “against” 62, “abstention” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 32, “against” 9; organ donation: “favor” 12, “against” 11, “abstention” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1327 vote(s): with their party's majority 1275, against it 52.
 With us or against us, on the 69 recorded vote(s) with a verdict: with us 14, against us 55 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,11 @@ The latest 20:
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-681 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1344 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (5)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Foreign Affairs (AFET) (Member, since 19 July 2024); International Trade (INTA) (Substitute, since 19 July 2024); Petitions (PETI) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Member, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

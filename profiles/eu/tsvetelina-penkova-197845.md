@@ -23,11 +23,11 @@ Party spells, as the source dates them: Bulgarian Socialist Party (BSP) (16 July
 - The grid's comment: MIXED RECORD: with us on Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; against us, defying their group, on ePrivacy derogation: exclude end-to-end encryption (Am 30).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (816)
+## Votes on our ground (1411)
 
-Recorded positions (816): “favor” 426, “against” 365, “abstention” 25.
-By area (every vote): abortion: “favor” 147, “against” 48, “abstention” 4; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 48, “against” 3; sex-based rights: “favor” 94, “against” 56, “abstention” 5; parental rights and education: “favor” 57, “against” 4; free speech and civil liberties: “favor” 297, “against” 293, “abstention” 15; religious freedom: “against” 124, “favor” 70, “abstention” 4; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 9, “against” 8, “abstention” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 790 vote(s): with their party's majority 767, against it 23.
+Recorded positions (1411): “favor” 799, “against” 570, “abstention” 42.
+By area (every vote): abortion: “favor” 269, “against” 70, “abstention” 4; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 48, “against” 3; sex-based rights: “favor” 164, “against” 106, “abstention” 13; parental rights and education: “favor” 58, “against” 4; free speech and civil liberties: “favor” 441, “against” 413, “abstention” 24; religious freedom: “against” 125, “favor” 72, “abstention” 4; marriage and family: “favor” 9, “against” 6; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 33, “against” 9; organ donation: “against” 11, “favor” 9, “abstention” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1368 vote(s): with their party's majority 1340, against it 28.
 With us or against us, on the 85 recorded vote(s) with a verdict: with us 19, against us 66 (74 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,11 @@ The latest 20:
 | 25 Nov 2026 | favor | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-796 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1391 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (4)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Substitute, since 19 July 2024); Industry, Research and Energy (ITRE) (Vice-Chair, since 23 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Regional Development (REGI) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Sky and Space (Member, since 27 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

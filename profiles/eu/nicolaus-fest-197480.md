@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (2 July 2019 to 22 May 2024); NI (23 
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2022-06-13; consistent (3 items). 2022-06-13 QUESTION Can the gender pay gap be tackled without gender mainstreami: "Can the gender pay gap be tackled without gender mainstreaming, as in Poland?" [stance pass +1: Presents Poland's approach without gender mainstreaming as a model, leaning against mainstreaming.; automatic, not signed off]; 2022-06-13 QUESTION Can a higher proportion of women in leadership positions be : "Can a higher proportion of women in leadership positions be achieved without gender mainstreaming, a" [stance pass +1: Cites Poland approvingly and questions mainstreaming, leaning against the gender mainstreaming approach.; automatic, not signed off]; 2022-06-13 QUESTION <p>In the wake of Musk’s purchase of Twitter: is the Digital: "<p>In the wake of Musk’s purchase of Twitter: is the Digital Services Act at odds with free speech</" [stance pass +1: Questions whether the Digital Services Act conflicts with free speech, leaning towards concern about online overreach.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (89)
+## Votes on our ground (823)
 
-Recorded positions (89): “against” 48, “favor” 34, “abstention” 7.
-By area (every vote): abortion: “against” 15, “favor” 15, “abstention” 1; sex-based rights: “against” 6, “favor” 4; parental rights and education: “abstention” 1, “against” 1; free speech and civil liberties: “against” 25, “favor” 14, “abstention” 5; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 82 vote(s): with their party's majority 76, against it 6.
+Recorded positions (823): “against” 429, “favor” 330, “abstention” 64.
+By area (every vote): abortion: “against” 144, “favor” 24, “abstention” 9; assisted dying: “abstention” 1; sex-based rights: “against” 115, “favor” 69, “abstention” 15; parental rights and education: “against” 2, “abstention” 1; free speech and civil liberties: “favor” 192, “against” 142, “abstention” 30; religious freedom: “favor” 6; marriage and family: “favor” 20, “against” 9; surrogacy and embryology: “against” 3, “abstention” 1; prostitution and trafficking: “favor” 23, “against” 13, “abstention” 6; organ donation: “abstention” 1, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 755 vote(s): with their party's majority 655, against it 100.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+803 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (4)
 

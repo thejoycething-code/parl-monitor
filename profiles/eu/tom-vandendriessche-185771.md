@@ -23,11 +23,11 @@ Party spells, as the source dates them: Vlaams Belang (16 July 2024 to now).
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1131)
+## Votes on our ground (1873)
 
-Recorded positions (1131): “favor” 530, “against” 457, “abstention” 144.
-By area (every vote): abortion: “against” 110, “favor” 87, “abstention” 39; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 31, “abstention” 16, “favor” 8; sex-based rights: “favor” 74, “against” 61, “abstention” 33; parental rights and education: “against” 46, “abstention” 22, “favor” 19; free speech and civil liberties: “favor” 401, “against” 336, “abstention” 112; religious freedom: “favor” 133, “against” 75, “abstention” 8; marriage and family: “favor” 7, “against” 6, “abstention” 2; surrogacy and embryology: “against” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 14, “favor” 8, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 985 vote(s): with their party's majority 918, against it 67.
+Recorded positions (1873): “favor” 841, “against” 785, “abstention” 247.
+By area (every vote): abortion: “against” 197, “favor” 139, “abstention” 51; assisted dying: “against” 2, “favor” 2; conversion practices: “against” 31, “abstention” 16, “favor” 8; sex-based rights: “against” 153, “favor” 125, “abstention” 80; parental rights and education: “against” 46, “abstention” 22, “favor” 20; free speech and civil liberties: “favor” 560, “against” 461, “abstention” 149; religious freedom: “favor” 139, “against” 75, “abstention” 8; marriage and family: “favor” 26, “against” 14, “abstention” 4; surrogacy and embryology: “against” 4, “abstention” 1; prostitution and trafficking: “favor” 25, “against” 14, “abstention” 4; organ donation: “against” 14, “favor” 11, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1620 vote(s): with their party's majority 1464, against it 156.
 With us or against us, on the 117 recorded vote(s) with a verdict: with us 103, against us 14 (104 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,13 +55,15 @@ The latest 20:
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1111 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1853 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 24 Aug 2021 | [Consultation with the social media sector with respect to content moderation](https://www.europarl.europa.eu/doceo/document/E-9-2021-003939_EN.html) | E-9-2021-003939 | written question | free speech and civil liberties |
+| 22 Feb 2021 | [Censorship and free market restrictions including shadow banning and concealment or suppression of organic search results on internet](https://www.europarl.europa.eu/doceo/document/E-9-2021-001037_EN.html) | E-9-2021-001037 | written question | free speech and civil liberties |
+| 2 Sep 2020 | [Censorship on social media](https://www.europarl.europa.eu/doceo/document/E-9-2020-004760_EN.html) | E-9-2020-004760 | written question | free speech and civil liberties |
 
 ## Committees and groups (2)
 

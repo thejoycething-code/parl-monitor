@@ -63,9 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 17 Jun 2026 | [Scientific basis for the Commission’s policy references to ‘transgender youth’ following its evasive reply to E-000395/2026](https://www.europarl.europa.eu/doceo/document/E-10-2026-002509_EN.html) | E-10-2026-002509 | written question | gender medicine and children, sex-based rights |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); International Trade (INTA) (Member, since 19 July 2024); Petitions (PETI) (Member, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 25 November 2024).
+- **Committees:** International Trade (INTA) (Member, since 19 July 2024); Petitions (PETI) (Member, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 25 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

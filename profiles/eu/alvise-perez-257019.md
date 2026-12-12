@@ -57,9 +57,9 @@ The latest 20:
 
 647 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
+## Committees and groups (3)
 
-- **Committees:** Petitions (PETI) (Substitute, since 16 September 2026).
+- **Committees:** Internal Market and Consumer Protection (IMCO) (Member, since 11 November 2026); International Trade (INTA) (Substitute, since 10 November 2026); Petitions (PETI) (Substitute, since 16 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

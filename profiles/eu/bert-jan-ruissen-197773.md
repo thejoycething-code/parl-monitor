@@ -23,11 +23,11 @@ Party spells, as the source dates them: Staatkundig Gereformeerde Partij (SGP) (
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (15 of 35 European Conservatives and Reformists Group); against us, defying their group, on ePrivacy derogation: rejection proposal (Left, Greens, ESN).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1135)
+## Votes on our ground (1877)
 
-Recorded positions (1135): “favor” 494, “against” 487, “abstention” 154.
-By area (every vote): abortion: “against” 144, “favor” 67, “abstention” 26; assisted dying: “favor” 3; conversion practices: “against” 45, “favor” 8, “abstention” 2; sex-based rights: “against” 81, “favor” 66, “abstention” 20; parental rights and education: “against” 59, “favor” 22, “abstention” 6; free speech and civil liberties: “favor” 391, “against” 341, “abstention” 120; religious freedom: “favor” 111, “against” 68, “abstention” 38; marriage and family: “against” 7, “favor” 5, “abstention” 3; surrogacy and embryology: “abstention” 1, “against” 1; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 979 vote(s): with their party's majority 883, against it 96.
+Recorded positions (1877): “against” 832, “favor” 819, “abstention” 226.
+By area (every vote): abortion: “against” 246, “favor” 96, “abstention” 46; assisted dying: “favor” 4; conversion practices: “against” 45, “favor” 8, “abstention” 2; sex-based rights: “against” 180, “favor” 123, “abstention” 54; parental rights and education: “against” 59, “favor” 23, “abstention” 6; free speech and civil liberties: “favor” 572, “against” 465, “abstention” 136; religious freedom: “favor” 117, “against” 68, “abstention” 38; marriage and family: “favor” 25, “against” 16, “abstention” 3; surrogacy and embryology: “against” 3, “abstention” 1, “favor” 1; prostitution and trafficking: “favor” 32, “against” 9, “abstention” 2; organ donation: “against” 16, “favor” 10.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1649 vote(s): with their party's majority 1472, against it 177.
 With us or against us, on the 125 recorded vote(s) with a verdict: with us 95, against us 30 (113 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,9 +55,9 @@ The latest 20:
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1857 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (5)
+## Questions on our ground (6)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -66,11 +66,11 @@ The latest 20:
 | 2 Jul 2021 | [Organ harvesting in China](https://www.europarl.europa.eu/doceo/document/E-9-2021-003418_EN.html) | E-9-2021-003418 | written question | organ donation |
 | 19 Apr 2021 | [The new GSP+-status of Uzbekistan and the safeguarding of human rights, including freedom of religion or belief](https://www.europarl.europa.eu/doceo/document/E-9-2021-002087_EN.html) | E-9-2021-002087 | written question | religious freedom |
 | 19 Feb 2021 | [Appointment of an EU Special Envoy for the promotion of freedom of religion or belief outside the EU](https://www.europarl.europa.eu/doceo/document/O-9-2021-000009_EN.html) | O-9-2021-000009 | oral question | religious freedom |
+| 7 Dec 2020 | [Special Envoy for the promotion of freedom of religion or belief outside the EU](https://www.europarl.europa.eu/doceo/document/P-9-2020-006663_EN.html) | P-9-2020-006663 | priority question | religious freedom |
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 19 July 2024); Budgetary Control (CONT) (Substitute, since 19 July 2024); Fisheries (PECH) (Member, since 19 July 2024); Human Rights (DROI) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Freedom of Religion, Belief and Conscience (Chair co, since 27 January 2025)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

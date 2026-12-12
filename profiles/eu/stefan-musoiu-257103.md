@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 26 Aug 2026 | [The need to speed up the presentation of legislative proposals and establish clear restrictions on social media access for minors](https://www.europarl.europa.eu/doceo/document/E-10-2026-003339_EN.html) | E-10-2026-003339 | written question | parental rights and education |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Human Rights (DROI) (Substitute, since 19 July 2024); International Trade (INTA) (Member, since 19 July 2024); Transport and Tourism (TRAN) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

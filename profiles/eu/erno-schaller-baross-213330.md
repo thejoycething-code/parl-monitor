@@ -23,11 +23,11 @@ Party spells, as the source dates them: Fidesz-Magyar Polgári Szövetség-Keres
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (773)
+## Votes on our ground (1210)
 
-Recorded positions (773): “favor” 356, “against” 325, “abstention” 92.
-By area (every vote): abortion: “against” 98, “favor” 63, “abstention” 14; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 38, “favor” 9, “abstention” 4; sex-based rights: “against” 60, “favor” 40, “abstention” 19; parental rights and education: “against” 49, “favor” 22, “abstention” 5; free speech and civil liberties: “favor” 271, “against” 249, “abstention” 84; religious freedom: “favor” 67, “against” 46, “abstention” 33; marriage and family: “favor” 8, “abstention” 1, “against” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 2; organ donation: “favor” 19, “abstention” 2, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 676 vote(s): with their party's majority 600, against it 76.
+Recorded positions (1210): “favor” 560, “against” 516, “abstention” 134.
+By area (every vote): abortion: “against” 153, “favor” 99, “abstention” 28; assisted dying: “against” 3, “favor” 1; conversion practices: “against” 38, “favor” 9, “abstention” 4; sex-based rights: “against” 145, “favor” 109, “abstention” 34; parental rights and education: “against” 49, “favor” 23, “abstention” 5; free speech and civil liberties: “favor” 318, “against” 279, “abstention” 94; religious freedom: “favor” 69, “against” 47, “abstention” 33; marriage and family: “favor” 27, “against” 11, “abstention” 1; surrogacy and embryology: “abstention” 2, “against” 2; prostitution and trafficking: “favor” 33, “against” 7, “abstention” 2; organ donation: “favor” 19, “abstention” 2, “against” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1028 vote(s): with their party's majority 880, against it 148.
 With us or against us, on the 66 recorded vote(s) with a verdict: with us 55, against us 11 (64 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-753 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1190 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: GUE/NGL (31 January 2016 to 1 July 2019)
 - The grid's comment: AUTOMATIC (3 with, 6 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (75)
+## Votes on our ground (468)
 
-Recorded positions (75): “against” 35, “favor” 32, “abstention” 8.
-By area (every vote): abortion: “against” 15, “favor” 14; sex-based rights: “favor” 6, “against” 4; parental rights and education: “abstention” 1, “against” 1; free speech and civil liberties: “against” 15, “favor” 10, “abstention” 7; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 67 vote(s): with their party's majority 65, against it 2.
+Recorded positions (468): “favor” 205, “against” 203, “abstention” 60.
+By area (every vote): abortion: “favor” 38, “against” 22; assisted dying: “against” 1; sex-based rights: “favor” 65, “against” 55, “abstention” 18; parental rights and education: “against” 2, “abstention” 1; free speech and civil liberties: “against” 111, “favor” 89, “abstention” 40; religious freedom: “against” 2, “favor” 1; marriage and family: “against” 9, “favor” 8, “abstention” 1; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 2; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 407 vote(s): with their party's majority 360, against it 47.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 3, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,13 @@ The latest 20:
 | 11 Apr 2024 | favor | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 11; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+448 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Mar 2019 | [Disinformation: pretext for censorship policies and freedom restrictions](https://www.europarl.europa.eu/doceo/document/E-8-2019-001376_EN.html) | E-8-2019-001376 | written question | free speech and civil liberties |
 
 ## Notes
 

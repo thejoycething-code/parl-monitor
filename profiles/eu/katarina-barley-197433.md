@@ -22,11 +22,11 @@ Party spells, as the source dates them: Sozialdemokratische Partei Deutschlands 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (717)
+## Votes on our ground (1353)
 
-Recorded positions (717): “favor” 390, “against” 314, “abstention” 13.
-By area (every vote): abortion: “favor” 120, “against” 54, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 51, “against” 4; sex-based rights: “favor” 86, “against” 55, “abstention” 2; parental rights and education: “favor” 76, “against” 9, “abstention” 1; free speech and civil liberties: “favor” 265, “against” 255, “abstention” 7; religious freedom: “against” 101, “favor” 62, “abstention” 3; prostitution and trafficking: “favor” 2; organ donation: “favor” 18, “abstention” 4, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 704 vote(s): with their party's majority 684, against it 20.
+Recorded positions (1353): “favor” 783, “against” 546, “abstention” 24.
+By area (every vote): abortion: “favor” 233, “against” 73, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 51, “against” 4; sex-based rights: “favor” 197, “against” 132, “abstention” 3; parental rights and education: “favor” 76, “against” 9, “abstention” 2; free speech and civil liberties: “favor” 401, “against” 379, “abstention” 16; religious freedom: “against” 102, “favor” 64, “abstention” 3; prostitution and trafficking: “favor” 34, “against” 9; organ donation: “favor” 18, “abstention” 4, “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1329 vote(s): with their party's majority 1291, against it 38.
 With us or against us, on the 83 recorded vote(s) with a verdict: with us 24, against us 59 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 25 Nov 2026 | favor | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties |
 | 25 Nov 2026 | favor | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties |
 
-697 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1333 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

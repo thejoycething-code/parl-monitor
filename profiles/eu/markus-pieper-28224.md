@@ -20,14 +20,14 @@ Group spells, as the source dates them: PPE-DE (20 July 2004 to 13 July 2009); P
 - The grid's comment: AUTOMATIC (1 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (20)
+## Votes on our ground (719)
 
-Recorded positions (20): “abstention” 8, “favor” 8, “against” 4.
-By area (every vote): sex-based rights: “abstention” 5, “favor” 4, “against” 1; parental rights and education: “favor” 1; free speech and civil liberties: “abstention” 3, “against” 3, “favor” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 11, against it 1.
+Recorded positions (719): “favor” 323, “against” 322, “abstention” 74.
+By area (every vote): abortion: “favor” 70, “against” 37, “abstention” 33; assisted dying: “favor” 1; sex-based rights: “against” 97, “favor” 82, “abstention” 18; parental rights and education: “favor” 2; free speech and civil liberties: “against” 168, “favor” 131, “abstention” 9; religious freedom: “favor” 4, “against” 1; marriage and family: “abstention” 13, “against” 5, “favor” 2; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 30, “against” 11, “abstention” 1; organ donation: “against” 2, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 644 vote(s): with their party's majority 622, against it 22.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -51,6 +51,8 @@ Every vote:
 | 8 Feb 2024 | abstention | PPE (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - Motion for a resolution (text as a whole)…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) | sex-based rights, tier 1 |
 | 7 Feb 2024 | favor | PPE (on the day, dated spells) | [Temporary derogation: combating online child sexual abuse ∗∗∗I - A9-0021/2024 - Birgit Sippel - Decision to enter into interinstitutional n…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-07-RCV_EN.html) | parental rights and education, tier 2 |
 | 16 Jan 2024 | favor | PPE (on the day, dated spells) | [Implementation of territorial development (CPR, Title III, Chapter II) and its application in the European Territorial agenda 2030 - Mise e…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-16-RCV_EN.html) | free speech and civil liberties, tier 2 |
+
+699 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -64,10 +64,9 @@ The latest 20:
 |---|---|---|---|---|
 | 10 Nov 2026 | [Use of Palantir software to analyse EU citizens’ private communications under Chat Control](https://www.europarl.europa.eu/doceo/document/E-10-2026-004620_EN.html) | E-10-2026-004620 | written question | free speech and civil liberties |
 
-## Committees and groups (5)
+## Committees and groups (4)
 
 - **Committees:** Budgetary Control (CONT) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Foreign Affairs (AFET) (Substitute, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

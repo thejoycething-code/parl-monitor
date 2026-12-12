@@ -57,10 +57,9 @@ The latest 20:
 
 1012 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Culture and Education (CULT) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Regional Development (REGI) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

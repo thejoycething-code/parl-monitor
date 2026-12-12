@@ -58,10 +58,9 @@ The latest 20:
 
 869 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (4)
 
 - **Committees:** Constitutional Affairs (AFCO) (Member, since 19 July 2024); Foreign Affairs (AFET) (Substitute, since 19 July 2024); Security and Defence (SEDE) (Substitute, since 25 June 2025); Special Committee on the European Democracy Shield (EUDS) (Vice-Chair, since 3 February 2025).
-- **Cross-party groups:** **Intergroup on Demography (Chair co, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

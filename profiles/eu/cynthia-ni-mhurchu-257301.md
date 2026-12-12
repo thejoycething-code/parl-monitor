@@ -57,10 +57,9 @@ The latest 20:
 
 535 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (15)
+## Committees and groups (4)
 
 - **Committees:** Internal Market and Consumer Protection (IMCO) (Member, since 19 July 2024); Petitions (PETI) (Member, since 17 September 2026); Special Committee on the European Democracy Shield (EUDS) (Substitute, since 23 January 2025); Transport and Tourism (TRAN) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Member, since 4 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025); Intergroup on Traditional Minorities, National Communities and Languages (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

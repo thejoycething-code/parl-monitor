@@ -23,11 +23,11 @@ Party spells, as the source dates them: Partidul Naţional Liberal (PNL) (16 Jul
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (644)
+## Votes on our ground (1369)
 
-Recorded positions (644): “against” 350, “favor” 280, “abstention” 14.
-By area (every vote): abortion: “against” 43, “favor” 26, “abstention” 4; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 2; sex-based rights: “against” 62, “favor” 38, “abstention” 4; parental rights and education: “favor” 22, “against” 5; free speech and civil liberties: “against” 272, “favor” 211, “abstention” 5; religious freedom: “against” 86, “favor” 37, “abstention” 1; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 630 vote(s): with their party's majority 620, against it 10.
+Recorded positions (1369): “against” 696, “favor” 605, “abstention” 68.
+By area (every vote): abortion: “favor” 96, “against” 74, “abstention” 42; assisted dying: “against” 2, “favor” 2; conversion practices: “favor” 2; sex-based rights: “against” 161, “favor” 122, “abstention” 11; parental rights and education: “favor” 23, “against” 5; free speech and civil liberties: “against” 459, “favor” 338, “abstention” 9; religious freedom: “against” 87, “favor” 42, “abstention” 1; marriage and family: “against” 22, “favor” 15, “abstention” 5; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 31, “against” 11, “abstention” 1; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1301 vote(s): with their party's majority 1267, against it 34.
 With us or against us, on the 68 recorded vote(s) with a verdict: with us 30, against us 38 (59 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 12 Nov 2026 | against | PPE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 20; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 | 12 Nov 2026 | against | PPE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 8D; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 
-624 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

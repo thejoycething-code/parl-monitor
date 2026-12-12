@@ -20,11 +20,11 @@ Group spells, as the source dates them: Renew (2 July 2019 to 15 July 2024).
 - The grid's comment: AUTOMATIC (4 with, 8 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (89)
+## Votes on our ground (799)
 
-Recorded positions (89): “favor” 44, “against” 41, “abstention” 4.
-By area (every vote): abortion: “against” 22, “favor” 9; sex-based rights: “against” 5, “favor” 5; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 26, “against” 14, “abstention” 4; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 79, against it 6.
+Recorded positions (799): “favor” 438, “against” 352, “abstention” 9.
+By area (every vote): abortion: “favor” 125, “against” 42, “abstention” 2; sex-based rights: “favor” 101, “against” 95, “abstention” 3; parental rights and education: “favor” 3; free speech and civil liberties: “against” 181, “favor” 164, “abstention” 4; religious freedom: “favor” 4, “against” 2; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 31, “against” 11; organ donation: “against” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 790 vote(s): with their party's majority 747, against it 43.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 4, against us 8 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,14 @@ The latest 20:
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+779 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Nov 2020 | [Mechanism for government surveillance and monitoring of disinformation in Spain](https://www.europarl.europa.eu/doceo/document/E-9-2020-006054_EN.html) | E-9-2020-006054 | written question | free speech and civil liberties |
+| 18 Oct 2019 | [Inequality between married couples and couples in civil partnerships](https://www.europarl.europa.eu/doceo/document/E-9-2019-003380_EN.html) | E-9-2019-003380 | written question | marriage and family |
 
 ## Notes
 

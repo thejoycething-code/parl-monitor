@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 25 Feb 2026 | [Epstein case and potential European implications of the fight against child sexual exploitation](https://www.europarl.europa.eu/doceo/document/P-10-2026-000781_EN.html) | P-10-2026-000781 | priority question | parental rights and education |
 
-## Committees and groups (13)
+## Committees and groups (4)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Development (DEVE) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Petitions (PETI) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); **Intergroup on Demography (Chair co, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); **Intergroup on Freedom of Religion, Belief and Conscience (Member, since 27 January 2025)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on the Police (Member, since 29 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

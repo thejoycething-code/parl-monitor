@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (2 July 2019 to 2 October 2023); NI (
 - The grid's comment: AUTOMATIC (6 with, 4 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (89)
+## Votes on our ground (830)
 
-Recorded positions (89): “against” 51, “favor” 29, “abstention” 9.
-By area (every vote): abortion: “against” 25, “abstention” 5, “favor” 1; sex-based rights: “against” 7, “favor” 2, “abstention” 1; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 22, “against” 19, “abstention” 3; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 70, against it 10.
+Recorded positions (830): “favor” 338, “against” 323, “abstention” 169.
+By area (every vote): abortion: “against” 86, “abstention” 53, “favor” 42; assisted dying: “favor” 1; sex-based rights: “against” 91, “favor” 74, “abstention” 35; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 168, “against” 124, “abstention” 73; religious freedom: “favor” 6; marriage and family: “favor” 16, “against” 10, “abstention” 3; surrogacy and embryology: “favor” 2, “abstention” 1, “against” 1; prostitution and trafficking: “favor” 27, “against” 11, “abstention” 4; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 659 vote(s): with their party's majority 588, against it 71.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 6, against us 4 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,14 @@ The latest 20:
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+810 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 17 Apr 2021 | [Censorship by Facebook](https://www.europarl.europa.eu/doceo/document/E-9-2021-002085_EN.html) | E-9-2021-002085 | written question | free speech and civil liberties |
+| 8 Jan 2020 | [Persecution of Christians](https://www.europarl.europa.eu/doceo/document/P-9-2020-000079_EN.html) | P-9-2020-000079 | priority question | religious freedom |
 
 ## Notes
 

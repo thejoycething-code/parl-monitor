@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (2 July 2019 to 5 October 2021); NI (
 - The grid's comment: AUTOMATIC (1 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (21)
+## Votes on our ground (710)
 
-Recorded positions (21): “favor” 13, “abstention” 5, “against” 3.
-By area (every vote): sex-based rights: “favor” 5, “abstention” 3, “against” 2; parental rights and education: “abstention” 1, “favor” 1; free speech and civil liberties: “favor” 7, “abstention” 1, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 13, against it 2.
+Recorded positions (710): “favor” 322, “against” 236, “abstention” 152.
+By area (every vote): abortion: “against” 48, “favor” 48, “abstention” 43; assisted dying: “abstention” 1; sex-based rights: “favor” 89, “against” 76, “abstention” 35; parental rights and education: “abstention” 1, “favor” 1; free speech and civil liberties: “favor” 150, “against” 101, “abstention” 69; religious freedom: “favor” 6; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 27, “against” 11, “abstention” 3; organ donation: “favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 550 vote(s): with their party's majority 463, against it 87.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 18 Jan 2024 | favor | NI (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - After § 1 - Am 4; on: Extending the l…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 18 Jan 2024 | against | NI (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - Motion for a resolution (text as a wh…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+690 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -57,10 +57,9 @@ The latest 20:
 
 791 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (4)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Substitute, since 13 September 2024); Regional Development (REGI) (Substitute, since 15 December 2025); Special Committee on the Housing Crisis in the European Union (HOUS) (Substitute, since 23 January 2025); Women's Rights and Gender Equality (FEMM) (Vice-Chair, since 14 October 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 10 September 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Disability (Member, since 10 December 2025); Intergroup on Resilience, Disaster Management and Civil Protection (Member, since 17 March 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

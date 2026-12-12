@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 14 Aug 2026 | [Muslim Brotherhood infiltration and Islamist radicalisation in the EU - request for a European fact-finding assessment](https://www.europarl.europa.eu/doceo/document/P-10-2026-003281_EN.html) | P-10-2026-003281 | priority question | free speech and civil liberties |
 
-## Committees and groups (10)
+## Committees and groups (4)
 
 - **Committees:** Employment and Social Affairs (EMPL) (Substitute, since 14 September 2026); Industry, Research and Energy (ITRE) (Vice-Chair, since 23 July 2024); Security and Defence (SEDE) (Member, since 23 January 2025); Women's Rights and Gender Equality (FEMM) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); **Intergroup on Freedom of Religion, Belief and Conscience (Member, since 27 January 2025)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Sky and Space (Chair vice, since 27 February 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

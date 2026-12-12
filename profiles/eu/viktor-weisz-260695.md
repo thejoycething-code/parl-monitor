@@ -57,10 +57,9 @@ The latest 20:
 
 682 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (2)
 
 - **Committees:** Culture and Education (CULT) (Member, since 15 June 2026); Employment and Social Affairs (EMPL) (Substitute, since 12 June 2026).
-- **Cross-party groups:** Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 2 October 2026); Intergroup on Traditional Minorities, National Communities and Languages (Member, since 8 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

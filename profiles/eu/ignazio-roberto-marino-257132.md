@@ -57,10 +57,9 @@ The latest 20:
 
 876 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (3)
 
 - **Committees:** Budgets (BUDG) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Member, since 20 January 2025); Public Health (SANT) (Member, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on the Social Economy and Services of General Interest (Chair co, since 26 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

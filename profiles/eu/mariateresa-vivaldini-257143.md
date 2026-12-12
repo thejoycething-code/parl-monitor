@@ -57,10 +57,9 @@ The latest 20:
 
 969 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (4)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Substitute, since 4 June 2025); Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); **Intergroup on Freedom of Religion, Belief and Conscience (Member, since 27 January 2025)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

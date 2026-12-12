@@ -57,10 +57,9 @@ The latest 20:
 
 932 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 7 October 2024); Economic and Monetary Affairs (ECON) (Member, since 21 October 2024); Industry, Research and Energy (ITRE) (Substitute, since 27 April 2026); Tax Matters (FISC) (Member, since 21 May 2025).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

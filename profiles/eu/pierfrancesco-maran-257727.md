@@ -57,10 +57,9 @@ The latest 20:
 
 965 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (2)
 
 - **Committees:** Employment and Social Affairs (EMPL) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Chair, since 9 February 2026).
-- **Cross-party groups:** Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: Verts/ALE (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-10-05; thin (only 1 evidence item on record). 2023-11-03 QUESTION Chat Control 1.0 Regulation (EU) 2021/1232: "Chat Control 1.0 Regulation (EU) 2021/1232" [stance pass +0: Question on the Chat Control 1.0 interim regulation; the title alone gives no clear direction on the underlying question; automatic, not signed off]; 2023-10-05 SPEECH (passage) The new European strategy for a better internet for kids (BI: "Madam President, The best way to protect kids and teens online is to listen to them and respect thei" [stance pass +2: Rejects chat control scanning of private chats and age-based social media bans as censorship.; automatic, not signed off]; 2022-09-22 QUESTION Reporting obligations pursuant to Regulation (EU) 2021/1232 : "Reporting obligations pursuant to Regulation (EU) 2021/1232 on detected online child sexual abuse" [stance pass +0: Title only: procedural question on reporting duties for detected online abuse; no clear direction.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (82)
+## Votes on our ground (792)
 
-Recorded positions (82): “favor” 48, “against” 32, “abstention” 2.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “favor” 6, “against” 4; parental rights and education: “against” 2; free speech and civil liberties: “favor” 26, “against” 10, “abstention” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 80, against it 0.
+Recorded positions (792): “favor” 493, “against” 286, “abstention” 13.
+By area (every vote): abortion: “favor” 141, “against” 28, “abstention” 1; assisted dying: “favor” 1; sex-based rights: “against” 101, “favor” 94, “abstention” 5; parental rights and education: “against” 3; free speech and civil liberties: “favor” 219, “against” 114, “abstention” 5; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 24, “against” 16, “abstention” 2; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 779 vote(s): with their party's majority 743, against it 36.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 2, against us 8 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,9 +52,9 @@ The latest 20:
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+772 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (5)
+## Questions on our ground (8)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
@@ -62,7 +62,10 @@ The latest 20:
 | 22 Sep 2022 | [Reporting obligations pursuant to Regulation (EU) 2021/1232 on detected online child sexual abuse](https://www.europarl.europa.eu/doceo/document/E-9-2022-003150_EN.html) | E-9-2022-003150 | written question | parental rights and education |
 | 21 Oct 2021 | [Use of unsafe encryption standards in criminal law and police matters](https://www.europarl.europa.eu/doceo/document/E-9-2021-004790_EN.html) | E-9-2021-004790 | written question | free speech and civil liberties |
 | 11 Oct 2021 | [Platforms oppressing public interest research and data access and Article 31 of the Digital Services Act](https://www.europarl.europa.eu/doceo/document/E-9-2021-004606_EN.html) | E-9-2021-004606 | written question | free speech and civil liberties |
-| 1 Jul 2021 | [Use of unsafe encryption standards](https://www.europarl.europa.eu/doceo/document/E-9-2021-003397_EN.html) | E-9-2021-003397 | written question | free speech and civil liberties |
+| 23 Oct 2020 | [Regulating data tracking tools: the Digital Services Act and ePrivacy Regulation](https://www.europarl.europa.eu/doceo/document/E-9-2020-005766_EN.html) | E-9-2020-005766 | written question | free speech and civil liberties |
+| 10 Jun 2020 | [Promoting ‘authoritative content’ to counter disinformation and misinformation](https://www.europarl.europa.eu/doceo/document/E-9-2020-003468_EN.html) | E-9-2020-003468 | written question | free speech and civil liberties |
+| 8 Jun 2020 | [End-to-end encryption of communications](https://www.europarl.europa.eu/doceo/document/E-9-2020-003404_EN.html) | E-9-2020-003404 | written question | free speech and civil liberties |
+| 2 Jun 2020 | [Definition of disinformation used by EUvsDisinfo](https://www.europarl.europa.eu/doceo/document/E-9-2020-003318_EN.html) | E-9-2020-003318 | written question | free speech and civil liberties |
 
 ## Notes
 

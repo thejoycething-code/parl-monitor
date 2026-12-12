@@ -20,11 +20,11 @@ Group spells, as the source dates them: Verts/ALE (14 July 2009 to 15 July 2024)
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2023-06-14; thin (only 1 evidence item on record). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, ladies and gentlemen, I will tell you as I think: The European Parliament is the pl" [stance pass -1: Defends surrogacy as a family-building right for LGBT families and criticises ECR's opposition.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (55)
+## Votes on our ground (713)
 
-Recorded positions (55): “against” 30, “favor” 25.
-By area (every vote): abortion: “against” 16, “favor” 15; parental rights and education: “against” 2; free speech and civil liberties: “against” 12, “favor” 8; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
+Recorded positions (713): “favor” 467, “against” 231, “abstention” 15.
+By area (every vote): abortion: “favor” 144, “against” 30, “abstention” 2; assisted dying: “favor” 1; sex-based rights: “favor” 103, “against” 82, “abstention” 5; parental rights and education: “against” 3; free speech and civil liberties: “favor” 190, “against” 98, “abstention” 5; religious freedom: “favor” 2, “against” 1; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 24, “against” 14, “abstention” 3; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 698 vote(s): with their party's majority 695, against it 3.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 3, against us 7 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+693 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

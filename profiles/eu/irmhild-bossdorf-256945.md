@@ -64,9 +64,9 @@ The latest 20:
 | 14 Oct 2026 | [Systematic gender-based violence on illegal maritime routes and the need for effective external border security](https://www.europarl.europa.eu/doceo/document/E-10-2026-004169_EN.html) | E-10-2026-004169 | written question | sex-based rights |
 | 22 Jul 2026 | [Lessons for the European Union from the Rape Gang Inquiry Report](https://www.europarl.europa.eu/doceo/document/P-10-2026-003082_EN.html) | P-10-2026-003082 | priority question | parental rights and education, religious freedom |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Regional Development (REGI) (Member, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Member, since 23 January 2025); Women's Rights and Gender Equality (FEMM) (Member, since 19 July 2024).
+- **Committees:** Regional Development (REGI) (Member, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 19 July 2024).
 - **Cross-party groups:** Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

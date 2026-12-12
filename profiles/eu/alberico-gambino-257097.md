@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 23 Oct 2026 | [Looting in Milan organised via Instagram, TikTok and Telegram and the Digital Services Act’s obligations for online platforms](https://www.europarl.europa.eu/doceo/document/E-10-2026-004364_EN.html) | E-10-2026-004364 | written question | free speech and civil liberties |
 
-## Committees and groups (6)
+## Committees and groups (3)
 
 - **Committees:** Foreign Affairs (AFET) (Vice-Chair, since 23 July 2024); Security and Defence (SEDE) (Member, since 6 May 2025); Transport and Tourism (TRAN) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 21 April 2026)** (on our ground: the Intergroup on Children's Rights); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Sky and Space (Member, since 27 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

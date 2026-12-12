@@ -58,10 +58,9 @@ The latest 20:
 
 727 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Constitutional Affairs (AFCO) (Substitute, since 19 July 2024); Employment and Social Affairs (EMPL) (Substitute, since 19 July 2024); Legal Affairs (JURI) (Vice-Chair, since 23 July 2024).
-- **Cross-party groups:** Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

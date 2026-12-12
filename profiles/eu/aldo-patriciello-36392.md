@@ -23,10 +23,10 @@ Party spells, as the source dates them: Lega (L) (16 July 2024 to now).
 - The grid's comment: MIXED RECORD: with us on Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (536)
+## Votes on our ground (1148)
 
-Recorded positions (536): “favor” 254, “against” 226, “abstention” 56.
-By area (every vote): abortion: “against” 89, “favor” 79, “abstention” 34; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 30, “abstention” 13, “favor” 10; sex-based rights: “against” 37, “favor” 22, “abstention” 14; parental rights and education: “against” 35, “favor” 20, “abstention” 15; free speech and civil liberties: “favor” 158, “against” 156, “abstention” 33; religious freedom: “favor” 93, “against” 49, “abstention” 8.
+Recorded positions (1148): “favor” 509, “against” 489, “abstention” 150.
+By area (every vote): abortion: “favor” 134, “against” 116, “abstention” 80; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 30, “abstention” 13, “favor” 10; sex-based rights: “against” 102, “favor” 82, “abstention” 58; parental rights and education: “against” 35, “favor” 21, “abstention” 15; free speech and civil liberties: “against” 313, “favor” 268, “abstention” 35; religious freedom: “favor” 95, “against” 50, “abstention” 8; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 26, “against” 12, “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 479 vote(s): with their party's majority 456, against it 23.
 With us or against us, on the 52 recorded vote(s) with a verdict: with us 43, against us 9 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -55,12 +55,17 @@ The latest 20:
 | 12 Nov 2026 | favor | PfE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 20; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 | 12 Nov 2026 | favor | PfE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 8D; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 
-516 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Apr 2026 | [Protection of religious freedom and possible discrimination in the field of European sports competitions](https://www.europarl.europa.eu/doceo/document/E-10-2026-001398_EN.html) | E-10-2026-001398 | written question | religious freedom |
+
+## Committees and groups (5)
 
 - **Committees:** Environment, Climate and Food Safety (ENVI) (Substitute, since 22 January 2026); Industry, Research and Energy (ITRE) (Member, since 22 January 2026); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024); Public Health (SANT) (Substitute, since 23 January 2025); Regional Development (REGI) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on Disability (Member, since 11 March 2025); Intergroup on Sky and Space (Member, since 27 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

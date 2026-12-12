@@ -23,11 +23,11 @@ Party spells, as the source dates them: Christen Democratisch Appèl (CDA) (16 J
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 9 of 11 earlier votes against; the column still follows the whole record.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1134)
+## Votes on our ground (1854)
 
-Recorded positions (1134): “against” 627, “favor” 487, “abstention” 20.
-By area (every vote): abortion: “favor” 117, “against” 103, “abstention” 16; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 43, “against” 8, “abstention” 4; sex-based rights: “favor” 82, “against” 81, “abstention” 4; parental rights and education: “favor” 68, “against” 15, “abstention” 4; free speech and civil liberties: “against” 484, “favor” 361, “abstention” 7; religious freedom: “against” 153, “favor” 63, “abstention” 1; marriage and family: “against” 7, “favor” 7, “abstention” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1114 vote(s): with their party's majority 1086, against it 28.
+Recorded positions (1854): “against” 942, “favor” 881, “abstention” 31.
+By area (every vote): abortion: “favor” 240, “against” 122, “abstention” 21; assisted dying: “against” 2, “favor” 2; conversion practices: “favor” 43, “against” 8, “abstention” 4; sex-based rights: “against” 176, “favor” 173, “abstention” 8; parental rights and education: “favor” 69, “against” 15, “abstention” 4; free speech and civil liberties: “against” 651, “favor” 497, “abstention” 7; religious freedom: “against” 154, “favor” 68, “abstention” 1; marriage and family: “against” 27, “favor” 16, “abstention” 1; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 30, “against” 11, “abstention” 2; organ donation: “against” 17, “favor” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1823 vote(s): with their party's majority 1763, against it 60.
 With us or against us, on the 125 recorded vote(s) with a verdict: with us 45, against us 80 (113 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,20 @@ The latest 20:
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1834 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Oct 2020 | [Punishing independently acts committed at the preparatory stage of child sexual abuse](https://www.europarl.europa.eu/doceo/document/E-9-2020-005917_EN.html) | E-9-2020-005917 | written question | parental rights and education |
+| 4 Mar 2020 | [Follow-up question to Question E-003281/2019/rev.1: Role of deepfake technologies in spreading disinformation and influencing public opinion](https://www.europarl.europa.eu/doceo/document/E-9-2020-001329_EN.html) | E-9-2020-001329 | written question | free speech and civil liberties |
+| 5 Nov 2019 | [Confusing privacy rules are hampering action against human trafficking](https://www.europarl.europa.eu/doceo/document/E-9-2019-003625_EN.html) | E-9-2019-003625 | written question | prostitution and trafficking |
+| 14 Oct 2019 | [Role of deepfake technologies in spreading disinformation and influencing public opinion](https://www.europarl.europa.eu/doceo/document/E-9-2019-003281_EN.html) | E-9-2019-003281 | written question | free speech and civil liberties |
+
+## Committees and groups (2)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Employment and Social Affairs (EMPL) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on the Police (Chair vice, since 9 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -4,7 +4,6 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 
 - **Party:** Group of the European People's Party (Christian Democrats); the MEP's current political group, as listed, not party at the vote, X6
 - **Constituency or region:** Netherlands
-- **National party:** Christen Democratisch Appèl (CDA)
 - **Status:** sitting, on the source's current list
 - **Source id:** `256968`
 
@@ -14,8 +13,6 @@ European Union, European Parliament. From the parliamentary monitor's store; pos
 - **What the source covers:** every European Parliament term of each MEP in the store (the EP's open data, from 1979), with the dated political groups and national parties. Service outside it is not in it, and nothing here says whether this is a first term.
 
 Group spells, as the source dates them: PPE (16 July 2024 to now).
-
-Party spells, as the source dates them: Christen Democratisch Appèl (CDA) (16 July 2024 to now).
 
 ## 5CA placement
 

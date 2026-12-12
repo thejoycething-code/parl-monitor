@@ -23,11 +23,11 @@ Party spells, as the source dates them: Democrats for Strong Bulgaria (DSB) (16 
 - The grid's comment: AUTOMATIC (32 with, 50 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on European Democracy Shield: special committee report. Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 1 of 1 earlier vote against; the column still follows the whole record.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (882)
+## Votes on our ground (1585)
 
-Recorded positions (882): “favor” 401, “against” 393, “abstention” 88.
-By area (every vote): abortion: “favor” 98, “against” 52, “abstention” 25; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 33, “abstention” 9, “against” 3; sex-based rights: “favor” 65, “against” 43, “abstention” 22; parental rights and education: “favor” 53, “abstention” 9, “against” 7; free speech and civil liberties: “against” 318, “favor” 294, “abstention” 68; religious freedom: “against” 93, “favor” 67, “abstention” 22; marriage and family: “favor” 5, “abstention” 3, “against” 2; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 794 vote(s): with their party's majority 732, against it 62.
+Recorded positions (1585): “favor” 765, “against” 700, “abstention” 120.
+By area (every vote): abortion: “favor” 185, “against” 97, “abstention” 44; assisted dying: “favor” 2, “abstention” 1, “against” 1; conversion practices: “favor” 33, “abstention” 9, “against” 3; sex-based rights: “favor” 146, “against” 139, “abstention” 35; parental rights and education: “favor” 54, “abstention” 9, “against” 7; free speech and civil liberties: “against” 450, “favor” 444, “abstention” 68; religious freedom: “against” 94, “favor” 72, “abstention” 22; marriage and family: “against” 21, “favor” 15, “abstention” 3; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 30, “against” 13; organ donation: “against” 17, “favor” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1465 vote(s): with their party's majority 1354, against it 111.
 With us or against us, on the 84 recorded vote(s) with a verdict: with us 33, against us 51 (82 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-862 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1565 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

@@ -23,11 +23,11 @@ Party spells, as the source dates them: Independent (16 July 2024 to 21 August 2
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (982)
+## Votes on our ground (1706)
 
-Recorded positions (982): “against” 461, “favor” 451, “abstention” 70.
-By area (every vote): abortion: “against” 146, “favor” 72, “abstention” 15; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “against” 46, “favor” 5, “abstention” 2; sex-based rights: “against” 76, “favor” 66, “abstention” 20; parental rights and education: “against” 63, “favor” 16, “abstention” 6; free speech and civil liberties: “favor” 349, “against” 319, “abstention” 52; religious freedom: “favor” 108, “against” 75, “abstention” 13; marriage and family: “favor” 6, “against” 4; surrogacy and embryology: “favor” 2; prostitution and trafficking: “abstention” 1, “favor” 1; organ donation: “against” 15, “favor” 5, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 910 vote(s): with their party's majority 858, against it 52.
+Recorded positions (1706): “against” 791, “favor” 761, “abstention” 154.
+By area (every vote): abortion: “against” 255, “favor” 91, “abstention” 38; assisted dying: “favor” 2, “abstention” 1, “against” 1; conversion practices: “against” 46, “favor” 5, “abstention” 2; sex-based rights: “against” 173, “favor” 123, “abstention” 56; parental rights and education: “against” 63, “favor” 17, “abstention” 6; free speech and civil liberties: “favor” 524, “against” 426, “abstention” 73; religious freedom: “favor” 114, “against” 75, “abstention” 13; marriage and family: “favor” 26, “against” 12, “abstention” 1; surrogacy and embryology: “against” 2, “favor” 2, “abstention” 1; prostitution and trafficking: “favor” 33, “against” 7, “abstention” 3; organ donation: “against” 15, “favor” 8, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1547 vote(s): with their party's majority 1379, against it 168.
 With us or against us, on the 85 recorded vote(s) with a verdict: with us 68, against us 17 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,11 @@ The latest 20:
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-962 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1686 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (2)
 
 - **Committees:** Foreign Affairs (AFET) (Member, since 19 July 2024); International Trade (INTA) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on Disability (Member, since 11 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -57,10 +57,9 @@ The latest 20:
 
 1018 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (3)
 
 - **Committees:** Development (DEVE) (Member, since 19 July 2024); Foreign Affairs (AFET) (Substitute, since 19 July 2024); Human Rights (DROI) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Freedom of Religion, Belief and Conscience (Member, since 27 January 2025)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

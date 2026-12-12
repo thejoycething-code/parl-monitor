@@ -57,10 +57,9 @@ The latest 20:
 
 955 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (5)
 
 - **Committees:** Budgetary Control (CONT) (Member, since 19 July 2024); Constitutional Affairs (AFCO) (Substitute, since 6 July 2026); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Tax Matters (FISC) (Chair, since 23 July 2024); Transport and Tourism (TRAN) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Fighting against Poverty (Member, since 3 March 2026); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

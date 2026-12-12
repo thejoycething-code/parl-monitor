@@ -20,14 +20,14 @@ Group spells, as the source dates them: PPE (1 July 2014 to 15 July 2024).
 - The grid's comment: AUTOMATIC (1 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (11)
+## Votes on our ground (703)
 
-Recorded positions (11): “against” 7, “favor” 4.
-By area (every vote): parental rights and education: “favor” 1; free speech and civil liberties: “against” 7, “favor” 2; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+Recorded positions (703): “favor” 394, “against” 300, “abstention” 9.
+By area (every vote): abortion: “favor” 120, “against” 13, “abstention” 6; assisted dying: “favor” 1; sex-based rights: “against” 97, “favor” 90, “abstention” 3; parental rights and education: “favor” 2; free speech and civil liberties: “against” 159, “favor” 136; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 18, “favor” 11; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 31, “against” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 694 vote(s): with their party's majority 662, against it 32.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -42,6 +42,23 @@ Every vote:
 | 18 Jan 2024 | against | PPE (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - After § 1 - Am 4; on: Extending the l…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 18 Jan 2024 | favor | PPE (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - Motion for a resolution (text as a wh…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 16 Jan 2024 | favor | PPE (on the day, dated spells) | [Implementation of territorial development (CPR, Title III, Chapter II) and its application in the European Territorial agenda 2030 - Mise e…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-16-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | favor | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) · **against their party's majority** (derived from the roll call) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | PPE (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+
+683 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 4 Dec 2020 | [Anonymous website for the sharing of pornographic material and personal data of victims](https://www.europarl.europa.eu/doceo/document/E-9-2020-006622_EN.html) | E-9-2020-006622 | written question | free speech and civil liberties |
 
 ## Notes
 

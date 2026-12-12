@@ -23,11 +23,11 @@ Party spells, as the source dates them: Christlich Demokratische Union Deutschla
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column; SHIFTING? their most recent vote (2026-10-08) went with us, after 7 of 9 earlier votes against; the column still follows the whole record.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (860)
+## Votes on our ground (1579)
 
-Recorded positions (860): “against” 521, “favor” 338, “abstention” 1.
-By area (every vote): abortion: “against” 78, “favor” 34; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 2, “against” 1; sex-based rights: “against” 63, “favor” 32; parental rights and education: “favor” 21, “against” 3; free speech and civil liberties: “against” 401, “favor” 262; religious freedom: “against” 138, “favor” 57, “abstention” 1; marriage and family: “favor” 7, “against” 5; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 859 vote(s): with their party's majority 847, against it 12.
+Recorded positions (1579): “against” 869, “favor” 678, “abstention” 32.
+By area (every vote): abortion: “against” 117, “favor” 113, “abstention” 20; assisted dying: “against” 2, “favor” 2; conversion practices: “favor” 2, “against” 1; sex-based rights: “against” 158, “favor” 117, “abstention” 8; parental rights and education: “favor” 22, “against” 3; free speech and civil liberties: “against” 582, “favor” 393, “abstention” 1; religious freedom: “against” 139, “favor” 62, “abstention” 1; marriage and family: “against” 23, “favor” 18; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 31, “against” 11, “abstention” 1; organ donation: “against” 18, “favor” 7, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1547 vote(s): with their party's majority 1520, against it 27.
 With us or against us, on the 80 recorded vote(s) with a verdict: with us 31, against us 49 (70 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,13 @@ The latest 20:
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-840 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1559 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Oct 2020 | [The Commission’s efforts to tackle hate speech](https://www.europarl.europa.eu/doceo/document/E-9-2020-005489_EN.html) | E-9-2020-005489 | written question | free speech and civil liberties |
 
 ## Committees and groups (2)
 

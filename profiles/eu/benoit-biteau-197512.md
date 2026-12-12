@@ -20,11 +20,11 @@ Group spells, as the source dates them: Verts/ALE (2 July 2019 to 15 July 2024).
 - The grid's comment: AUTOMATIC (2 with, 8 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (56)
+## Votes on our ground (755)
 
-Recorded positions (56): “against” 31, “favor” 25.
-By area (every vote): abortion: “against” 17, “favor” 14; sex-based rights: “favor” 6, “against” 4; parental rights and education: “against” 1; free speech and civil liberties: “against” 9, “favor” 3; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 56 vote(s): with their party's majority 55, against it 1.
+Recorded positions (755): “favor” 483, “against” 257, “abstention” 15.
+By area (every vote): abortion: “favor” 148, “against” 33, “abstention” 1; assisted dying: “favor” 1; sex-based rights: “favor” 109, “against” 87, “abstention” 4; parental rights and education: “against” 2; free speech and civil liberties: “favor” 187, “against” 97, “abstention” 6; religious freedom: “favor” 3, “against” 2, “abstention” 1; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 24, “against” 15, “abstention” 3; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 740 vote(s): with their party's majority 736, against it 4.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 2, against us 8 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 11; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+735 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

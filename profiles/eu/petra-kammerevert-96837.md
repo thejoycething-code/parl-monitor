@@ -19,13 +19,13 @@ Group spells, as the source dates them: S&D (14 July 2009 to 15 July 2024).
 - Column: **0** (not placed).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (14)
+## Votes on our ground (730)
 
-Recorded positions (14): “favor” 7, “against” 6, “abstention” 1.
-By area (every vote): abortion: “against” 1; sex-based rights: “favor” 6, “against” 4; parental rights and education: “abstention” 1, “against” 1; free speech and civil liberties: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 12, against it 1.
+Recorded positions (730): “favor” 447, “against” 273, “abstention” 10.
+By area (every vote): abortion: “favor” 129, “against” 23; sex-based rights: “favor” 112, “against” 80, “abstention” 7; parental rights and education: “against” 2, “abstention” 1; free speech and civil liberties: “favor” 165, “against” 137, “abstention” 2; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 19, “favor” 8; prostitution and trafficking: “favor” 32, “against” 8; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 720 vote(s): with their party's majority 689, against it 31.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -43,6 +43,14 @@ Every vote:
 | 8 Feb 2024 | favor | S&D (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - Motion for a resolution (text as a whole)…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) | sex-based rights, tier 1 |
 | 7 Feb 2024 | against | S&D (on the day, dated spells) | [Temporary derogation: combating online child sexual abuse ∗∗∗I - A9-0021/2024 - Birgit Sippel - Decision to enter into interinstitutional n…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-07-RCV_EN.html) · **against their party's majority** (derived from the roll call) | parental rights and education, tier 2 |
 | 16 Jan 2024 | favor | S&D (on the day, dated spells) | [Implementation of territorial development (CPR, Title III, Chapter II) and its application in the European Territorial agenda 2030 - Mise e…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-16-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 14 Dec 2023 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+| 14 Dec 2023 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
+
+710 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

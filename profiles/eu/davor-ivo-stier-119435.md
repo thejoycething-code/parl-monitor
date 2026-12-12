@@ -58,10 +58,9 @@ The latest 20:
 
 921 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (2)
 
 - **Committees:** Foreign Affairs (AFET) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); **Intergroup on Freedom of Religion, Belief and Conscience (Member, since 27 January 2025)** (on our ground: the Intergroup on Freedom of Religion, Belief and Conscience); Intergroup on Cohesion Policy and Outermost Regions (Member, since 25 February 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

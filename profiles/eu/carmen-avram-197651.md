@@ -22,11 +22,11 @@ Party spells, as the source dates them: Partidul Social Democrat (PSD) (2 July 2
 - The grid's comment: AUTOMATIC (5 with, 5 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (64)
+## Votes on our ground (727)
 
-Recorded positions (64): “against” 36, “favor” 27, “abstention” 1.
-By area (every vote): abortion: “against” 18, “favor” 12; parental rights and education: “favor” 2; free speech and civil liberties: “against” 18, “favor” 13, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 55, against it 8.
+Recorded positions (727): “favor” 415, “against” 289, “abstention” 23.
+By area (every vote): abortion: “favor” 109, “against” 35; sex-based rights: “favor” 98, “against” 77, “abstention” 12; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 171, “against” 167, “abstention” 10; religious freedom: “against” 3, “favor” 3; surrogacy and embryology: “abstention” 1, “favor” 1; prostitution and trafficking: “favor” 32, “against” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 704 vote(s): with their party's majority 671, against it 33.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 5, against us 5 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,17 @@ The latest 20:
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/2: ‘calls on Poland and Malta to repeal the…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/1: ‘Urges the Member States to fully decrim…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+707 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Oct 2020 | [New competition rules and Digital Services Act and criteria for the list of large platforms: market share of revenues and number of users,…](https://www.europarl.europa.eu/doceo/document/E-9-2020-005562_EN.html) | E-9-2020-005562 | written question | free speech and civil liberties |
+| 21 Sep 2020 | [The Digital Services Act and the EU’s new powers to take on big technology companies - structural separation remedies - default search engi…](https://www.europarl.europa.eu/doceo/document/E-9-2020-005124_EN.html) | E-9-2020-005124 | written question | free speech and civil liberties |
+| 25 Aug 2020 | [Follow-up to questions E-003412/2020, E-003368/2020 and P-002969/2020 - timeline for the rollout of the Digital Services Act and new compet…](https://www.europarl.europa.eu/doceo/document/E-9-2020-004625_EN.html) | E-9-2020-004625 | written question | free speech and civil liberties |
+| 8 Jun 2020 | [Follow-up on question E-002175/2020 and revision of the market definition notice: Digital Services Act package, new competition tool and da…](https://www.europarl.europa.eu/doceo/document/E-9-2020-003412_EN.html) | E-9-2020-003412 | written question | free speech and civil liberties |
+| 4 Jun 2020 | [The Digital Services Act package and the new competition tool to address market imbalances in particular in the digital sector - follow up…](https://www.europarl.europa.eu/doceo/document/E-9-2020-003368_EN.html) | E-9-2020-003368 | written question | free speech and civil liberties |
 
 ## Notes
 

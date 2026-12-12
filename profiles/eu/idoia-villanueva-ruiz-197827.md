@@ -20,11 +20,11 @@ Group spells, as the source dates them: GUE/NGL (2 July 2019 to 17 December 2020
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-06-28; thin (only 1 evidence item on record). 2023-06-28 QUESTION The ban on LGBTI flags and demonstrations against gender-bas: "The ban on LGBTI flags and demonstrations against gender-based violence in Náquera (Valencia)" [stance pass +1: Questions a ban on LGBTI flags, framing it as a free expression concern.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (61)
+## Votes on our ground (796)
 
-Recorded positions (61): “favor” 31, “against” 28, “abstention” 2.
-By area (every vote): abortion: “favor” 16, “against” 15; sex-based rights: “favor” 7, “against” 3; parental rights and education: “abstention” 2; free speech and civil liberties: “against” 10, “favor” 7; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 57, against it 2.
+Recorded positions (796): “favor” 505, “against” 267, “abstention” 24.
+By area (every vote): abortion: “favor” 145, “against” 37; assisted dying: “abstention” 1; sex-based rights: “favor” 119, “against” 79, “abstention” 1; parental rights and education: “abstention” 3; free speech and civil liberties: “favor” 201, “against” 119, “abstention” 17; religious freedom: “favor” 4, “against” 2; marriage and family: “against” 18, “favor” 8, “abstention” 1; prostitution and trafficking: “favor” 30, “against” 11, “abstention” 1; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 772 vote(s): with their party's majority 758, against it 14.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 2, against us 7 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,14 +52,15 @@ The latest 20:
 | 11 Apr 2024 | against | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | The Left (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+776 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 28 Jun 2023 | [The ban on LGBTI flags and demonstrations against gender-based violence in Náquera (Valencia)](https://www.europarl.europa.eu/doceo/document/E-9-2023-002050_EN.html) | E-9-2023-002050 | written question | sex-based rights |
 | 26 Mar 2021 | [Turkey’s withdrawal from the Istanbul Convention](https://www.europarl.europa.eu/doceo/document/E-9-2021-001699_EN.html) | E-9-2021-001699 | written question | sex-based rights |
+| 1 Feb 2021 | [Respect for autonomy and freedom of expression in Turkish universities](https://www.europarl.europa.eu/doceo/document/E-9-2021-000631_EN.html) | E-9-2021-000631 | written question | free speech and civil liberties |
 
 ## Notes
 

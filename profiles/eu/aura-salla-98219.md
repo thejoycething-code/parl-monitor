@@ -57,10 +57,9 @@ The latest 20:
 
 802 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (3)
 
 - **Committees:** Budgets (BUDG) (Substitute, since 2 December 2024); Industry, Research and Energy (ITRE) (Member, since 16 December 2024); Internal Market and Consumer Protection (IMCO) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Attracting Investment to Ensure a Competitive and Sustainable European Union (Member, since 31 January 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 10 March 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: ALDE (20 July 2004 to 1 July 2019); Rene
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-10-13; thin (only 1 evidence item on record). 2023-10-13 QUESTION The Commission’s microtargeting campaign on X about its cont: "The Commission’s microtargeting campaign on X about its controversial chat control proposal" [stance pass +1: Questions Commission microtargeting promoting a controversial chat control proposal; implicitly wary of online-safety ov; automatic, not signed off]; 2023-07-31 QUESTION Swiss company hired by UAE for anti-Muslim disinformation ca: "Swiss company hired by UAE for anti-Muslim disinformation campaign" [stance pass +0: Concern about a disinformation campaign targeting Muslims; direction on CitizenGO's areas is unclear.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (89)
+## Votes on our ground (830)
 
-Recorded positions (89): “favor” 46, “against” 37, “abstention” 6.
-By area (every vote): abortion: “against” 16, “favor” 14; sex-based rights: “against” 5, “favor” 5; parental rights and education: “against” 2; free speech and civil liberties: “favor” 26, “against” 14, “abstention” 5; surrogacy and embryology: “favor” 1; prostitution and trafficking: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 83 vote(s): with their party's majority 81, against it 2.
+Recorded positions (830): “favor” 475, “against” 343, “abstention” 12.
+By area (every vote): abortion: “favor” 143, “against” 38; assisted dying: “favor” 1; sex-based rights: “favor” 109, “against” 89, “abstention” 2; parental rights and education: “against” 2, “favor” 1; free speech and civil liberties: “favor” 181, “against” 179, “abstention” 6; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 20, “favor” 8; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 27, “against” 11, “abstention” 4; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 818 vote(s): with their party's majority 799, against it 19.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 1, against us 9 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,14 +52,16 @@ The latest 20:
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+810 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 13 Oct 2023 | [The Commission’s microtargeting campaign on X about its controversial chat control proposal](https://www.europarl.europa.eu/doceo/document/P-9-2023-003037_EN.html) | P-9-2023-003037 | priority question | free speech and civil liberties |
 | 31 Jul 2023 | [Swiss company hired by UAE for anti-Muslim disinformation campaign](https://www.europarl.europa.eu/doceo/document/P-9-2023-002379_EN.html) | P-9-2023-002379 | priority question | free speech and civil liberties |
+| 12 Jun 2020 | [EU funding for research on palliative care](https://www.europarl.europa.eu/doceo/document/E-9-2020-003542_EN.html) | E-9-2020-003542 | written question | assisted dying |
+| 29 Apr 2020 | [Support for sex workers during the COVID-19 crisis](https://www.europarl.europa.eu/doceo/document/E-9-2020-002587_EN.html) | E-9-2020-002587 | written question | prostitution and trafficking |
 
 ## Notes
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: ID (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a question reading (stance pass, automatic, not signed off), 2023-05-30; thin (only 1 evidence item on record). 2023-05-30 QUESTION Pornography - a scourge for adolescents: "Pornography - a scourge for adolescents" [stance pass +1: Calls pornography a scourge for adolescents; protective concern for minors that leans towards family-values positions.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (60)
+## Votes on our ground (702)
 
-Recorded positions (60): “favor” 28, “against” 23, “abstention” 9.
-By area (every vote): abortion: “favor” 2, “against” 1; sex-based rights: “favor” 7, “against” 3; parental rights and education: “favor” 2; free speech and civil liberties: “against” 18, “favor” 16, “abstention” 9; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 47, against it 4.
+Recorded positions (702): “favor” 367, “against” 253, “abstention” 82.
+By area (every vote): abortion: “favor” 50, “against” 40, “abstention” 26; assisted dying: “favor” 1; sex-based rights: “against” 82, “favor” 51, “abstention” 23; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 213, “against” 106, “abstention” 28; religious freedom: “favor” 3; marriage and family: “favor” 20, “against” 9; surrogacy and embryology: “against” 3, “favor” 1; prostitution and trafficking: “favor” 24, “against” 13, “abstention” 5; organ donation: “favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 617 vote(s): with their party's majority 568, against it 49.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 28 Feb 2024 | against | ID (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 71/1: the text without the words ‘calls for the e…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 28 Feb 2024 | against | ID (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 93; on: Report on the Commission’s 2023 Rule of L…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+682 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (2)
 

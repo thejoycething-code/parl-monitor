@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE-DE (20 July 2004 to 13 July 2009); P
 - The grid's comment: AUTOMATIC (1 with, 0 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (28)
+## Votes on our ground (672)
 
-Recorded positions (28): “favor” 15, “against” 11, “abstention” 2.
-By area (every vote): sex-based rights: “against” 6, “favor” 3, “abstention” 1; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 10, “against” 5; surrogacy and embryology: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 20, against it 5.
+Recorded positions (672): “favor” 324, “against” 305, “abstention” 43.
+By area (every vote): abortion: “against” 49, “favor” 35, “abstention” 13; assisted dying: “against” 1; sex-based rights: “against” 99, “favor” 73, “abstention” 18; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 161, “against” 138, “abstention” 11; religious freedom: “favor” 2, “against” 1; marriage and family: “favor” 18, “against” 10; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “favor” 33, “against” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 579 vote(s): with their party's majority 459, against it 120.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 8 Feb 2024 | against | NI (on the day, dated spells) | [Implementation report on the EU LGBTIQ Equality Strategy 2020-2025 - A9-0030/2024 - José Gusmão - Motion for a resolution (text as a whole)…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-08-RCV_EN.html) | sex-based rights, tier 1 |
 | 7 Feb 2024 | favor | NI (on the day, dated spells) | [Temporary derogation: combating online child sexual abuse ∗∗∗I - A9-0021/2024 - Birgit Sippel - Decision to enter into interinstitutional n…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-07-RCV_EN.html) | parental rights and education, tier 2 |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+652 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

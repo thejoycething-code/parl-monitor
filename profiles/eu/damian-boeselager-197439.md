@@ -23,11 +23,11 @@ Party spells, as the source dates them: Volt (V) (16 July 2024 to now).
 - The grid's comment: MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)); against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, European Democracy Shield: special committee report, Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1017)
+## Votes on our ground (1741)
 
-Recorded positions (1017): “favor” 558, “against” 443, “abstention” 16.
-By area (every vote): abortion: “favor” 169, “against” 62, “abstention” 3; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 77, “against” 20; parental rights and education: “favor” 75, “against” 10; free speech and civil liberties: “favor” 390, “against” 339, “abstention” 11; religious freedom: “against” 105, “favor” 71, “abstention” 9; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “against” 1, “favor” 1; organ donation: “against” 14, “favor” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1001 vote(s): with their party's majority 975, against it 26.
+Recorded positions (1741): “favor” 1022, “against” 690, “abstention” 29.
+By area (every vote): abortion: “favor” 303, “against” 77, “abstention” 4; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 183, “against” 99, “abstention” 5; parental rights and education: “favor” 75, “against” 11; free speech and civil liberties: “favor” 576, “against” 453, “abstention” 15; religious freedom: “against” 107, “favor” 74, “abstention” 9; marriage and family: “against” 21, “favor” 13; surrogacy and embryology: “favor” 5; prostitution and trafficking: “favor” 25, “against” 15, “abstention” 3; organ donation: “against” 17, “favor” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1712 vote(s): with their party's majority 1683, against it 29.
 With us or against us, on the 125 recorded vote(s) with a verdict: with us 36, against us 89 (113 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,13 @@ The latest 20:
 | 25 Nov 2026 | favor | Verts/ALE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | Verts/ALE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-997 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1721 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 26 Nov 2020 | [Adding gender-based violence to the list of EU crimes](https://www.europarl.europa.eu/doceo/document/E-9-2020-006465_EN.html) | E-9-2020-006465 | written question | sex-based rights |
 
 ## Committees and groups (4)
 

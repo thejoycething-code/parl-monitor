@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE (2 July 2019 to 15 July 2024).
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2022-07-04; conflicting (1 item point the other way). 2023-06-14 SPEECH (passage) Surrogacy in the EU - risks of exploitation and commercialis: "Madam President, Commissioner, ladies and gentlemen, few countries allow surrogacy in Europe, and th" [stance pass +2: Opposes exploitative and commercial surrogacy, urging EU action against women's exploitation by criminal networks.; automatic, not signed off]; 2022-07-04 SPEECH (passage) US Supreme Court decision to overturn abortion rights in the: "Madam President, Commissioner, a week ago, the US Supreme Court put an end to the almost 50-year-old" [stance pass -2: Calls the US ruling a serious regression for women's rights and urges EU action on abortion.; automatic, not signed off]; 2022-06-27 QUESTION Inclusion of the right to abortion in the Charter of Fundame: "Inclusion of the right to abortion in the Charter of Fundamental Rights" [stance pass -1: Asks about enshrining an abortion right in the EU Charter, leaning against the pro-life position.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (26)
+## Votes on our ground (765)
 
-Recorded positions (26): “favor” 14, “abstention” 6, “against” 6.
-By area (every vote): sex-based rights: “favor” 6, “abstention” 2, “against” 2; parental rights and education: “favor” 2; free speech and civil liberties: “abstention” 4, “against” 4, “favor” 4; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 16, against it 4.
+Recorded positions (765): “favor” 410, “against” 290, “abstention” 65.
+By area (every vote): abortion: “favor” 120, “abstention” 23, “against” 8; assisted dying: “favor” 1; sex-based rights: “favor” 96, “against” 89, “abstention” 15; parental rights and education: “favor” 3; free speech and civil liberties: “against” 166, “favor” 148, “abstention” 18; religious freedom: “favor” 4, “against” 2; marriage and family: “against” 19, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 27, “abstention” 7, “against” 7; organ donation: “abstention” 2, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 699 vote(s): with their party's majority 619, against it 80.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 18 Jan 2024 | against | PPE (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - § 10 - Am 11; on: Extending the list…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 18 Jan 2024 | abstention | PPE (on the day, dated spells) | [Extending the list of EU crimes to hate speech and hate crime - A9-0377/2023 - Maite Pagazaurtundúa - After § 9 - Am 9; on: Extending the l…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-01-18-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+745 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

@@ -57,10 +57,9 @@ The latest 20:
 
 998 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (2)
 
-- **Committees:** Development (DEVE) (Member, since 19 July 2024); Fisheries (PECH) (Substitute, since 24 April 2025); Public Health (SANT) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
+- **Committees:** Fisheries (PECH) (Substitute, since 24 April 2025); Public Health (SANT) (Substitute, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

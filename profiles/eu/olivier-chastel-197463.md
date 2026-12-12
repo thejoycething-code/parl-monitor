@@ -23,11 +23,11 @@ Party spells, as the source dates them: Mouvement Réformateur (MR) (16 July 202
 - The grid's comment: against us, defying their group, on ePrivacy scanning derogation: fast-track request.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1053)
+## Votes on our ground (1791)
 
-Recorded positions (1053): “against” 543, “favor” 501, “abstention” 9.
-By area (every vote): abortion: “favor” 140, “against” 81; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 100, “against” 64; parental rights and education: “favor” 70, “against” 9; free speech and civil liberties: “against” 429, “favor” 375, “abstention” 6; religious freedom: “against” 138, “favor” 59, “abstention” 3; marriage and family: “favor” 6, “against” 4; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1044 vote(s): with their party's majority 1023, against it 21.
+Recorded positions (1791): “favor” 931, “against” 847, “abstention” 13.
+By area (every vote): abortion: “favor” 269, “against” 103; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 204, “against” 148, “abstention” 2; parental rights and education: “favor” 71, “against” 9; free speech and civil liberties: “against” 592, “favor” 527, “abstention” 8; religious freedom: “against” 140, “favor” 63, “abstention” 3; marriage and family: “against” 24, “favor” 15; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 32, “against” 11; organ donation: “against” 19, “favor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1778 vote(s): with their party's majority 1743, against it 35.
 With us or against us, on the 104 recorded vote(s) with a verdict: with us 24, against us 80 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,13 +55,7 @@ The latest 20:
 | 25 Nov 2026 | favor | Renew (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | Renew (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1033 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
-
-## Questions on our ground (1)
-
-| Date | Title | Key | Role | Areas |
-|---|---|---|---|---|
-| 20 May 2021 | [Euthanasia of pet animals from third countries](https://www.europarl.europa.eu/doceo/document/E-9-2021-002733_EN.html) | E-9-2021-002733 | written question | assisted dying |
+1771 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

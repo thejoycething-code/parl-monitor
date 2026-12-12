@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 1 Apr 2026 | [Infertility, the principal medical cause of declining birth rates](https://www.europarl.europa.eu/doceo/document/P-10-2026-001350_EN.html) | P-10-2026-001350 | priority question | marriage and family, surrogacy and embryology |
 
-## Committees and groups (3)
+## Committees and groups (2)
 
 - **Committees:** Culture and Education (CULT) (Member, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

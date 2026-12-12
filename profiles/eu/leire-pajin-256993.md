@@ -66,9 +66,9 @@ The latest 20:
 | 22 Jun 2026 | [Application of the Digital Services Act (DSA - Regulation (EU) 2022/2065) to content delivery network (CDN) services](https://www.europarl.europa.eu/doceo/document/E-10-2026-002556_EN.html) | E-10-2026-002556 | written question | free speech and civil liberties |
 | 22 Jun 2026 | [Application of the Digital Services Act (DSA - Regulation (EU) 2022/2065) to domain name resolution (DSN) services](https://www.europarl.europa.eu/doceo/document/E-10-2026-002555_EN.html) | E-10-2026-002555 | written question | free speech and civil liberties |
 
-## Committees and groups (8)
+## Committees and groups (7)
 
-- **Committees:** Development (DEVE) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Legal Affairs (JURI) (Substitute, since 19 July 2024); Public Health (SANT) (Substitute, since 23 January 2025).
+- **Committees:** Development (DEVE) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Public Health (SANT) (Substitute, since 23 January 2025).
 - **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); Intergroup on Resilience, Disaster Management and Civil Protection (Member, since 13 November 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

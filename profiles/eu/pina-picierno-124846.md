@@ -23,11 +23,11 @@ Party spells, as the source dates them: Partito Democratico (PD) (16 July 2024 t
 - The grid's comment: against us, defying their group, on ePrivacy scanning derogation: fast-track request.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (772)
+## Votes on our ground (1470)
 
-Recorded positions (772): “favor” 446, “against” 322, “abstention” 4.
-By area (every vote): abortion: “favor” 168, “against” 63, “abstention” 2; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 102, “against” 55; parental rights and education: “favor” 78, “against” 9; free speech and civil liberties: “favor” 293, “against” 240, “abstention” 2; religious freedom: “against” 103, “favor” 73, “abstention” 1; marriage and family: “favor” 6, “against” 4; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 2; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 768 vote(s): with their party's majority 754, against it 14.
+Recorded positions (1470): “favor” 861, “against” 594, “abstention” 15.
+By area (every vote): abortion: “favor” 291, “against” 85, “abstention” 2; assisted dying: “favor” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 207, “against” 131, “abstention” 8; parental rights and education: “favor” 79, “against” 9; free speech and civil liberties: “favor” 439, “against” 385, “abstention” 3; religious freedom: “against” 104, “favor” 75, “abstention” 1; marriage and family: “against” 23, “favor” 15; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 31, “against” 9, “abstention” 2; organ donation: “against” 16, “favor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1455 vote(s): with their party's majority 1436, against it 19.
 With us or against us, on the 73 recorded vote(s) with a verdict: with us 22, against us 51 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,18 @@ The latest 20:
 | 25 Nov 2026 | favor | Renew (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | Renew (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-752 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1450 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Sep 2019 | [VP/HR - Gender-based Violence in Afghanistan](https://www.europarl.europa.eu/doceo/document/E-9-2019-002675_EN.html) | E-9-2019-002675 | written question | sex-based rights |
+| 16 Jan 2019 | [International trafficking in organs](https://www.europarl.europa.eu/doceo/document/E-8-2019-000184_EN.html) | E-8-2019-000184 | written question | organ donation |
+
+## Committees and groups (3)
 
 - **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 9 July 2026); Foreign Affairs (AFET) (Substitute, since 9 July 2026); Special Committee on the European Democracy Shield (EUDS) (Member, since 9 July 2026).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Member, since 13 May 2026)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

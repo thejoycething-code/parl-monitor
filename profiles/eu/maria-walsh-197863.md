@@ -23,11 +23,11 @@ Party spells, as the source dates them: Fine Gael Party (FG) (16 July 2024 to no
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)). Placed by the majority of votes; latest on that side ePrivacy derogation: final rejection proposal (Rule 68(4)) (2026-07-09): read the acts, not the column.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (578)
+## Votes on our ground (1309)
 
-Recorded positions (578): “against” 304, “favor” 267, “abstention” 7.
-By area (every vote): abortion: “favor” 78, “against” 73, “abstention” 1; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 2; sex-based rights: “against” 71, “favor” 43; parental rights and education: “favor” 15, “against” 3; free speech and civil liberties: “against” 212, “favor” 162, “abstention” 6; religious freedom: “against” 94, “favor” 48; marriage and family: “against” 7, “favor” 7, “abstention” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 571 vote(s): with their party's majority 531, against it 40.
+Recorded positions (1309): “favor” 679, “against” 614, “abstention” 16.
+By area (every vote): abortion: “favor” 208, “against” 90, “abstention” 5; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 2; sex-based rights: “against” 163, “favor” 137, “abstention” 4; parental rights and education: “favor” 16, “against” 3; free speech and civil liberties: “against” 378, “favor” 309, “abstention” 7; religious freedom: “against” 97, “favor” 51; marriage and family: “against” 27, “favor” 16, “abstention” 1; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 28, “against” 13.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1293 vote(s): with their party's majority 1192, against it 101.
 With us or against us, on the 58 recorded vote(s) with a verdict: with us 20, against us 38 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,17 @@ The latest 20:
 | 9 Jul 2026 | against | PPE (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 14; on: Temporary derogation fr…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 9 Jul 2026 | against | PPE (on the day, dated spells) | [Temporary derogation from the ePrivacy directive ∗∗∗II ∗∗∗II - C10-0178/2026 - Article 3, § 1, point a - Am 26 CP1= 31 CP1= 4 CP1=; on: Tem…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-07-09-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-558 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1289 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 25 May 2020 | [Hate speech against LGBTI persons in Turkey by institutional and governmental representatives](https://www.europarl.europa.eu/doceo/document/E-9-2020-003154_EN.html) | E-9-2020-003154 | written question | free speech and civil liberties, religious freedom |
+
+## Committees and groups (4)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 19 July 2024); Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024); Regional Development (REGI) (Substitute, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 7 October 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Chair vice, since 10 September 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Disability (Member, since 11 March 2025); Intergroup on European Cultural Heritage, Ways of Saint James and other European Cultural Routes (Member, since 29 January 2025); Intergroup on Fighting against Poverty (Member, since 20 February 2026); Intergroup on Mental Health (Chair co, since 5 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 11 June 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

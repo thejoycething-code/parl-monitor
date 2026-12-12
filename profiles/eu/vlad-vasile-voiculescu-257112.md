@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 4 Nov 2026 | [Application of the Digital Services Act and freedom of expression in the context of online medical information](https://www.europarl.europa.eu/doceo/document/E-10-2026-004503_EN.html) | E-10-2026-004503 | written question | free speech and civil liberties |
 
-## Committees and groups (10)
+## Committees and groups (6)
 
 - **Committees:** Budgetary Control (CONT) (Substitute, since 19 July 2024); Development (DEVE) (Substitute, since 23 September 2024); Economic and Monetary Affairs (ECON) (Substitute, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Public Health (SANT) (Member, since 23 January 2025); Special Committee on the Housing Crisis in the European Union (HOUS) (Substitute, since 23 January 2025).
-- **Cross-party groups:** Intergroup on Cancer and Rare Diseases (Chair co, since 27 January 2025); Intergroup on Mental Health (Member, since 5 February 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on the Two-State Solution for Israel and Palestine (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

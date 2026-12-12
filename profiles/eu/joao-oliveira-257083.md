@@ -57,10 +57,9 @@ The latest 20:
 
 877 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (4)
 
 - **Committees:** Budgets (BUDG) (Member, since 19 July 2024); Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 23 July 2024); Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Substitute, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Fighting against Poverty (Member, since 24 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

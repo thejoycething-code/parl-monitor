@@ -57,10 +57,9 @@ The latest 20:
 
 1020 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (3)
 
 - **Committees:** Culture and Education (CULT) (Member, since 19 July 2024); Employment and Social Affairs (EMPL) (Substitute, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Seas, Rivers, Islands and Coastal Areas (SEARICA) (Chair vice, since 4 February 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

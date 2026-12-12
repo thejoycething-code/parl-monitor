@@ -23,11 +23,11 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on ePrivacy scanning derogation: fast-track request. Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on ePrivacy scanning derogation: fast-track request.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (772)
+## Votes on our ground (822)
 
-Recorded positions (772): “favor” 407, “against” 274, “abstention” 91.
-By area (every vote): abortion: “favor” 106, “against” 52, “abstention” 37; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 25, “abstention” 15, “against” 15; sex-based rights: “favor” 82, “against” 40, “abstention” 24; parental rights and education: “favor” 38, “abstention” 21, “against” 19; free speech and civil liberties: “favor” 296, “against” 222, “abstention” 64; religious freedom: “favor” 121, “against” 39, “abstention” 18; surrogacy and embryology: “abstention” 1, “against” 1; prostitution and trafficking: “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 679 vote(s): with their party's majority 638, against it 41.
+Recorded positions (822): “favor” 419, “against” 303, “abstention” 100.
+By area (every vote): abortion: “favor” 107, “against” 57, “abstention” 37; assisted dying: “against” 2, “favor” 2; conversion practices: “favor” 25, “abstention” 15, “against” 15; sex-based rights: “favor” 83, “against” 47, “abstention” 29; parental rights and education: “favor” 38, “abstention” 21, “against” 19; free speech and civil liberties: “favor” 304, “against” 236, “abstention” 68; religious freedom: “favor” 124, “against” 39, “abstention” 18; surrogacy and embryology: “against” 3, “abstention” 1, “favor” 1; prostitution and trafficking: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 720 vote(s): with their party's majority 677, against it 43.
 With us or against us, on the 80 recorded vote(s) with a verdict: with us 61, against us 19 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 8 Oct 2026 | against | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 8 Oct 2026 | favor | PfE (on the day, dated spells) | [The need for an EU strategy to counter Islamist entryism and the influence of the Muslim Brotherhood network - B10-0424/2026 - Considérant…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-08-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-752 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+802 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

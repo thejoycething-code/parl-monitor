@@ -20,11 +20,11 @@ Group spells, as the source dates them: GUE/NGL (2 July 2019 to 17 December 2020
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2021-11-25; thin (only 1 evidence item on record). 2022-07-11 QUESTION Abortion law in Malta: "Abortion law in Malta" [stance pass +0: Title only: asks about Malta's abortion law with no framing showing a position; information-seeking.; automatic, not signed off]; 2021-11-25 SPEECH (passage) The International Day of Elimination of Violence Against Wom: "Mr President, unfortunately, domestic violence remains a widespread phenomenon in Europe. One in fiv" [stance pass -2: Dismisses critics of Istanbul Convention ratification as 'virtual patriarchy' and urges states to ratify it.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (47)
+## Votes on our ground (758)
 
-Recorded positions (47): “against” 21, “favor” 17, “abstention” 9.
-By area (every vote): sex-based rights: “favor” 6, “against” 4; parental rights and education: “abstention” 1; free speech and civil liberties: “against” 17, “favor” 11, “abstention” 8.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 37, against it 1.
+Recorded positions (758): “favor” 454, “against” 249, “abstention” 55.
+By area (every vote): abortion: “favor” 118, “against” 19, “abstention” 4; assisted dying: “against” 1; sex-based rights: “favor” 105, “against” 82, “abstention” 12; parental rights and education: “abstention” 1, “against” 1; free speech and civil liberties: “favor” 190, “against” 112, “abstention” 36; religious freedom: “favor” 3, “against” 2, “abstention” 1; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 27, “against” 12, “abstention” 1; organ donation: “against” 2, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 703 vote(s): with their party's majority 679, against it 24.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 28 Feb 2024 | favor | The Left (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 24/2: the words ‘notes, with great concern, the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 28 Feb 2024 | favor | The Left (on the day, dated spells) | [Report on the Commission’s 2023 Rule of Law report - A9-0025/2024 - Sophia in 't Veld - § 24/1: the text without the words ‘notes, with gre…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-02-28-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+738 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

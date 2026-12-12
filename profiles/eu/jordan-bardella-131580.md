@@ -23,11 +23,11 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (797)
+## Votes on our ground (1438)
 
-Recorded positions (797): “favor” 450, “against” 236, “abstention” 111.
-By area (every vote): abortion: “favor” 115, “against” 58, “abstention” 41; assisted dying: “against” 2, “favor” 1; conversion practices: “favor” 24, “abstention” 15, “against” 15; sex-based rights: “favor” 80, “against” 34, “abstention” 23; parental rights and education: “favor” 40, “abstention” 19, “against” 19; free speech and civil liberties: “favor” 310, “against” 172, “abstention” 79; religious freedom: “favor” 129, “against” 39, “abstention” 20; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 14, “against” 6, “abstention” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 684 vote(s): with their party's majority 639, against it 45.
+Recorded positions (1438): “favor” 784, “against” 469, “abstention” 185.
+By area (every vote): abortion: “favor” 159, “against” 107, “abstention” 70; assisted dying: “against” 2, “favor” 2; conversion practices: “favor” 24, “abstention” 15, “against” 15; sex-based rights: “favor” 124, “against” 112, “abstention” 46; parental rights and education: “favor” 41, “abstention” 19, “against” 19; free speech and civil liberties: “favor” 506, “against” 255, “abstention” 96; religious freedom: “favor” 135, “against” 39, “abstention” 20; marriage and family: “favor” 19, “against” 9; surrogacy and embryology: “against” 3, “favor” 1; prostitution and trafficking: “favor” 24, “against” 12, “abstention” 5; organ donation: “favor” 17, “against” 6, “abstention” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1248 vote(s): with their party's majority 1163, against it 85.
 With us or against us, on the 73 recorded vote(s) with a verdict: with us 53, against us 20 (72 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,13 +55,16 @@ The latest 20:
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-777 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1418 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (4)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 7 Jul 2021 | [EU funding of associations linked to Islamist networks](https://www.europarl.europa.eu/doceo/document/E-9-2021-003486_EN.html) | E-9-2021-003486 | written question | free speech and civil liberties |
+| 13 Jan 2021 | [Digital Services Act and aggressive lobbying by Google](https://www.europarl.europa.eu/doceo/document/E-9-2021-000162_EN.html) | E-9-2021-000162 | written question | free speech and civil liberties |
+| 20 Oct 2020 | [Keeping tabs on Islamist associations’ relationships with EU institutions](https://www.europarl.europa.eu/doceo/document/E-9-2020-005680_EN.html) | E-9-2020-005680 | written question | free speech and civil liberties |
+| 2 Jul 2020 | [Digital Services Act and freedom of expression](https://www.europarl.europa.eu/doceo/document/E-9-2020-003930_EN.html) | E-9-2020-003930 | written question | free speech and civil liberties |
 
 ## Committees and groups (1)
 

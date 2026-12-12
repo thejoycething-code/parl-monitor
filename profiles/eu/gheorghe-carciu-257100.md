@@ -56,10 +56,9 @@ The latest 20:
 
 437 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (2)
 
 - **Committees:** Agriculture and Rural Development (AGRI) (Member, since 19 July 2024); Civil Liberties, Justice and Home Affairs (LIBE) (Substitute, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 10 March 2026)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on Sustainable Livestock (Member, since 31 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

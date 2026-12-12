@@ -56,10 +56,9 @@ The latest 20:
 
 138 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Employment and Social Affairs (EMPL) (Member, since 5 October 2026); Foreign Affairs (AFET) (Substitute, since 30 September 2026); Human Rights (DROI) (Member, since 5 October 2026).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 7 October 2026)** (on our ground: the Intergroup on Demography (family and birth-rate policy)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -22,11 +22,11 @@ Party spells, as the source dates them: GroenLinks (16 July 2024 to 12 February 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (820)
+## Votes on our ground (1546)
 
-Recorded positions (820): “favor” 463, “against” 340, “abstention” 17.
-By area (every vote): abortion: “favor” 128, “against” 56, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 85, “against” 46, “abstention” 5; parental rights and education: “favor” 76, “against” 10; free speech and civil liberties: “favor” 354, “against” 278, “abstention” 15; religious freedom: “against” 92, “favor” 70, “abstention” 8; marriage and family: “favor” 5, “against” 4, “abstention” 1; surrogacy and embryology: “favor” 2; prostitution and trafficking: “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 803 vote(s): with their party's majority 800, against it 3.
+Recorded positions (1546): “favor” 921, “against” 597, “abstention” 28.
+By area (every vote): abortion: “favor” 261, “against” 72, “abstention” 3; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 52, “against” 3; sex-based rights: “favor” 189, “against” 128, “abstention” 9; parental rights and education: “favor” 76, “against” 11; free speech and civil liberties: “favor” 538, “against” 396, “abstention” 20; religious freedom: “against” 95, “favor” 73, “abstention” 8; marriage and family: “against” 24, “favor” 13, “abstention” 1; surrogacy and embryology: “favor” 5; prostitution and trafficking: “favor” 26, “against” 16, “abstention” 1; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1518 vote(s): with their party's majority 1511, against it 7.
 With us or against us, on the 99 recorded vote(s) with a verdict: with us 26, against us 73 (95 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 12 Nov 2026 | against | Verts/ALE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 20; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 | 12 Nov 2026 | against | Verts/ALE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 8D; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 
-800 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1526 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (5)
 
@@ -66,10 +66,9 @@ The latest 20:
 | 7 Apr 2022 | [Access to safe abortion for women fleeing the war in Ukraine](https://www.europarl.europa.eu/doceo/document/E-9-2022-001401_EN.html) | E-9-2022-001401 | written question | abortion |
 | 10 May 2021 | [Digital Services Act: liability for own‑initiative investigations](https://www.europarl.europa.eu/doceo/document/E-9-2021-002477_EN.html) | E-9-2021-002477 | written question | free speech and civil liberties |
 
-## Committees and groups (8)
+## Committees and groups (3)
 
 - **Committees:** Employment and Social Affairs (EMPL) (Substitute, since 19 July 2024); Internal Market and Consumer Protection (IMCO) (Member, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Member, since 23 January 2025).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on LGBTIQ+ (Chair co, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Anti-Racism and Diversity (Member, since 14 February 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

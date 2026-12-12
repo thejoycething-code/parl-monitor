@@ -20,11 +20,11 @@ Group spells, as the source dates them: Verts/ALE (2 July 2019 to 15 July 2024).
 - The grid's comment: AUTOMATIC (2 with, 7 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (52)
+## Votes on our ground (720)
 
-Recorded positions (52): “against” 28, “favor” 24.
-By area (every vote): abortion: “against” 16, “favor” 15; parental rights and education: “against” 2; free speech and civil liberties: “against” 10, “favor” 7; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 52, against it 0.
+Recorded positions (720): “favor” 450, “against” 260, “abstention” 10.
+By area (every vote): abortion: “favor” 136, “against” 31, “abstention” 1; sex-based rights: “favor” 103, “against” 81, “abstention” 5; parental rights and education: “against” 3; free speech and civil liberties: “favor” 199, “against” 120, “abstention” 4; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 1; prostitution and trafficking: “against” 1, “favor” 1; organ donation: “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 710 vote(s): with their party's majority 710, against it 0.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 2, against us 7 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,13 @@ The latest 20:
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | Verts/ALE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+700 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Apr 2020 | [COVID-19, a Report on the Impact of Demographic Change and the Green Paper on Ageing](https://www.europarl.europa.eu/doceo/document/E-9-2020-002550_EN.html) | E-9-2020-002550 | written question | marriage and family |
 
 ## Notes
 

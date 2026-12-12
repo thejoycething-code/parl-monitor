@@ -57,10 +57,9 @@ The latest 20:
 
 740 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Economic and Monetary Affairs (ECON) (Member, since 11 September 2025); Employment and Social Affairs (EMPL) (Substitute, since 10 September 2025); Legal Affairs (JURI) (Substitute, since 24 April 2026).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Member, since 12 January 2026)** (on our ground: the Intergroup on Christians in the Middle East).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

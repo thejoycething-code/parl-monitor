@@ -20,11 +20,11 @@ Group spells, as the source dates them: ALDE (20 July 2004 to 13 July 2009); S&D
 - The grid's comment: AUTOMATIC (2 with, 6 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (66)
+## Votes on our ground (737)
 
-Recorded positions (66): “favor” 42, “against” 23, “abstention” 1.
-By area (every vote): abortion: “favor” 9, “against” 3, “abstention” 1; sex-based rights: “favor” 6, “against” 3; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 23, “against” 17; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 65 vote(s): with their party's majority 63, against it 2.
+Recorded positions (737): “favor” 448, “against” 272, “abstention” 17.
+By area (every vote): abortion: “favor” 118, “against” 23, “abstention” 3; assisted dying: “favor” 1; sex-based rights: “favor” 112, “against” 75, “abstention” 8; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 178, “against” 162, “abstention” 4; religious freedom: “favor” 4, “abstention” 2; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 31, “against” 11; organ donation: “abstention” 1, “against” 1, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 720 vote(s): with their party's majority 691, against it 29.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/2: ‘calls on Poland and Malta to repeal the…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After § 5 - Am 17; on: Inclusion of the right t…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+717 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

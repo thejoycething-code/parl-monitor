@@ -23,11 +23,11 @@ Party spells, as the source dates them: VOX (16 July 2024 to now).
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 1, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (26 of 61 Patriots for Europe Group); with us AGAINST their group on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3) (20 of 58 Patriots for Europe Group).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (1042)
+## Votes on our ground (1736)
 
-Recorded positions (1042): “favor” 480, “against” 475, “abstention” 87.
-By area (every vote): abortion: “against” 140, “favor” 73, “abstention” 23; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 43, “abstention” 7, “favor” 5; sex-based rights: “against” 71, “favor” 65, “abstention” 21; parental rights and education: “against” 60, “favor” 16, “abstention” 11; free speech and civil liberties: “favor” 383, “against” 344, “abstention” 57; religious freedom: “favor” 121, “against” 68, “abstention” 10; marriage and family: “favor” 7, “against” 3; surrogacy and embryology: “abstention” 1, “against” 1; prostitution and trafficking: “favor” 2; organ donation: “abstention” 10, “against” 9, “favor” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 953 vote(s): with their party's majority 882, against it 71.
+Recorded positions (1736): “against” 845, “favor” 768, “abstention” 123.
+By area (every vote): abortion: “against” 246, “favor” 91, “abstention” 30; assisted dying: “against” 3, “favor” 1; conversion practices: “against” 43, “abstention” 7, “favor” 5; sex-based rights: “against” 174, “favor” 123, “abstention” 34; parental rights and education: “against” 60, “favor” 17, “abstention” 11; free speech and civil liberties: “favor” 542, “against” 480, “abstention” 71; religious freedom: “favor” 127, “against” 68, “abstention” 10; marriage and family: “favor” 27, “against” 12; surrogacy and embryology: “abstention” 2, “against” 2, “favor” 1; prostitution and trafficking: “favor” 28, “against” 14, “abstention” 1; organ donation: “abstention” 10, “against” 9, “favor” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1611 vote(s): with their party's majority 1490, against it 121.
 With us or against us, on the 107 recorded vote(s) with a verdict: with us 89, against us 18 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,14 +55,21 @@ The latest 20:
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | favor | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1022 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1716 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (9)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 29 Sep 2023 | [Defence of freedom of speech and of expression in the face of inadmissible interference by a member of PSOE](https://www.europarl.europa.eu/doceo/document/E-9-2023-002878_EN.html) | E-9-2023-002878 | written question | free speech and civil liberties |
 | 20 Sep 2023 | [Withdrawal of joint investigation teams from African countries on human trafficking routes](https://www.europarl.europa.eu/doceo/document/E-9-2023-002757_EN.html) | E-9-2023-002757 | written question | prostitution and trafficking |
+| 28 Jan 2021 | [Censorship and interference by Twitter in the regional elections in Catalonia](https://www.europarl.europa.eu/doceo/document/E-9-2021-000568_EN.html) | E-9-2021-000568 | written question | free speech and civil liberties |
+| 15 Oct 2020 | [Ideological censorship on social media](https://www.europarl.europa.eu/doceo/document/E-9-2020-005641_EN.html) | E-9-2020-005641 | written question | free speech and civil liberties |
+| 30 Jul 2020 | [Disinformation of the public by Spain’s Socialist Government as regards the establishment of a committee that has never existed](https://www.europarl.europa.eu/doceo/document/P-9-2020-004445_EN.html) | P-9-2020-004445 | priority question | free speech and civil liberties |
+| 16 Apr 2020 | [Fact checkers and freedom of expression](https://www.europarl.europa.eu/doceo/document/P-9-2020-002312_EN.html) | P-9-2020-002312 | priority question | free speech and civil liberties |
+| 6 Apr 2020 | [Press censorship by Spanish Socialist Government and EU standards](https://www.europarl.europa.eu/doceo/document/E-9-2020-002109_EN.html) | E-9-2020-002109 | written question | free speech and civil liberties |
+| 6 Apr 2020 | [Press censorship by Spanish Socialist Government and EU standards](https://www.europarl.europa.eu/doceo/document/E-9-2020-002108_EN.html) | E-9-2020-002108 | written question | free speech and civil liberties |
+| 10 Sep 2019 | [European aid for Planned Parenthood](https://www.europarl.europa.eu/doceo/document/E-9-2019-002701_EN.html) | E-9-2019-002701 | written question | abortion |
 
 ## Committees and groups (4)
 

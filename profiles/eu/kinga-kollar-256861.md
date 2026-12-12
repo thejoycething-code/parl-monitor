@@ -57,9 +57,9 @@ The latest 20:
 
 730 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Budgetary Control (CONT) (Member, since 19 July 2024); Budgets (BUDG) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Tax Matters (FISC) (Substitute, since 19 July 2024).
+- **Committees:** Budgets (BUDG) (Substitute, since 19 July 2024); Economic and Monetary Affairs (ECON) (Member, since 19 July 2024); Tax Matters (FISC) (Substitute, since 19 July 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -20,11 +20,11 @@ Group spells, as the source dates them: ALDE (14 July 2009 to 1 July 2019); Rene
 - The grid's comment: AUTOMATIC (2 with, 10 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (90)
+## Votes on our ground (831)
 
-Recorded positions (90): “favor” 51, “against” 35, “abstention” 4.
-By area (every vote): abortion: “against” 16, “favor” 15; sex-based rights: “favor” 6, “against” 4; parental rights and education: “favor” 2; free speech and civil liberties: “favor” 26, “against” 15, “abstention” 4; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 86 vote(s): with their party's majority 85, against it 1.
+Recorded positions (831): “favor” 495, “against” 331, “abstention” 5.
+By area (every vote): abortion: “favor” 144, “against” 38; assisted dying: “favor” 1; sex-based rights: “favor” 111, “against” 88, “abstention” 1; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 190, “against” 172, “abstention” 4; religious freedom: “against” 3, “favor” 3; marriage and family: “against” 19, “favor” 9; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 31, “against” 11; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 826 vote(s): with their party's majority 808, against it 18.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,13 +52,15 @@ The latest 20:
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | Renew (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+811 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 12 Jan 2022 | [Down Syndrome and the Paralympic Games](https://www.europarl.europa.eu/doceo/document/E-9-2022-000149_EN.html) | E-9-2022-000149 | written question | abortion |
+| 18 Nov 2020 | [Rule of Law Report in Spain and monitoring lawsuits in the Court of Justice of the European Union](https://www.europarl.europa.eu/doceo/document/E-9-2020-006269_EN.html) | E-9-2020-006269 | written question | free speech and civil liberties |
+| 4 Nov 2020 | [2020 Rule of law report and reform of the Constitutional Court in Spain](https://www.europarl.europa.eu/doceo/document/E-9-2020-005994_EN.html) | E-9-2020-005994 | written question | free speech and civil liberties |
 
 ## Notes
 

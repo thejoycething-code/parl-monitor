@@ -57,10 +57,9 @@ The latest 20:
 
 955 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (5)
+## Committees and groups (3)
 
 - **Committees:** Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Regional Development (REGI) (Member, since 19 July 2024); Special Committee on the Housing Crisis in the European Union (HOUS) (Member, since 23 January 2025).
-- **Cross-party groups:** **Intergroup on Children’s Rights (Member, since 19 February 2025)** (on our ground: the Intergroup on Children's Rights); **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

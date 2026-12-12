@@ -63,9 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 6 Feb 2026 | [Serious allegations of censorship and interference in election campaigns by the Commission presented by the Committee on the Judiciary of t…](https://www.europarl.europa.eu/doceo/document/P-10-2026-000489_EN.html) | P-10-2026-000489 | priority question | free speech and civil liberties |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Development (DEVE) (Substitute, since 19 July 2024); Human Rights (DROI) (Substitute, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Substitute, since 23 January 2025).
+- **Committees:** Civil Liberties, Justice and Home Affairs (LIBE) (Member, since 19 July 2024); Human Rights (DROI) (Substitute, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Substitute, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

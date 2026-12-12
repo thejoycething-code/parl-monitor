@@ -19,6 +19,39 @@ Group spells, as the source dates them: ID (2 July 2019 to 20 June 2021); NI (21
 - Column: **0** (not placed).
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
+## Votes on our ground (636)
+
+Recorded positions (636): “favor” 306, “against” 239, “abstention” 91.
+By area (every vote): abortion: “favor” 66, “against” 43, “abstention” 36; sex-based rights: “favor” 102, “against” 59, “abstention” 21; parental rights and education: “favor” 1; free speech and civil liberties: “against” 124, “favor” 108, “abstention” 31; religious freedom: “favor” 3; prostitution and trafficking: “favor” 26, “against” 11, “abstention” 3; organ donation: “against” 2, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 541 vote(s): with their party's majority 491, against it 50.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 20 Oct 2022 | favor | PPE (on the day, dated spells) | [Growing hate crimes against LGBTIQ people across Europe in light of the recent homophobic murder in Slovakia - B9-0477/2022 - § 6 - Am 1](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
+| 15 Sep 2022 | favor | PPE (on the day, dated spells) | [INTERIM REPORT on the proposal for a Council decision determining, pursuant to Article 7(1) of the Treaty on European Union, the existence…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-09-15-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 15 Sep 2022 | favor | PPE (on the day, dated spells) | [INTERIM REPORT on the proposal for a Council decision determining, pursuant to Article 7(1) of the Treaty on European Union, the existence…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-09-15-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 7 Jul 2022 | against | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on the US Supreme Court decision to overturn abortion rights in the United States and the need to safeguard abortio…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-07-RCV_EN.html) | abortion, tier 1 |
+| 7 Jul 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on the US Supreme Court decision to overturn abortion rights in the United States and the need to safeguard abortio…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-07-RCV_EN.html) | abortion, tier 1 |
+| 7 Jul 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on the US Supreme Court decision to overturn abortion rights in the United States and the need to safeguard abortio…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-07-RCV_EN.html) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
+| 7 Jul 2022 | favor | PPE (on the day, dated spells) | [US Supreme Court decision to overturn abortion rights in the United States and the need to safeguard abortion rights and Women’s health in…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-07-RCV_EN.html) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
+| 5 Jul 2022 | favor | PPE (on the day, dated spells) | [Digital Services Act - A9-0356/2021 - Christel Schaldemose - Provisional agreement - Am 564](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-05-RCV_EN.html) | free speech and civil liberties, tier 1 |
+
+616 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
 ## Questions on our ground (1)
 
 | Date | Title | Key | Role | Areas |

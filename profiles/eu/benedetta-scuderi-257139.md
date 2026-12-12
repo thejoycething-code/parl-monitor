@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 30 Nov 2026 | [The EU’s response to HIV/AIDS: towards a new EU action plan and coordination with the LGBTIQ+ equality strategy 2026-2030](https://www.europarl.europa.eu/doceo/document/O-10-2026-000049_EN.html) | O-10-2026-000049 | oral question | sex-based rights |
 
-## Committees and groups (12)
+## Committees and groups (4)
 
 - **Committees:** Culture and Education (CULT) (Substitute, since 19 July 2024); Employment and Social Affairs (EMPL) (Substitute, since 19 July 2024); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Women's Rights and Gender Equality (FEMM) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on LGBTIQ+ (Member, since 31 January 2025)** (on our ground: the Intergroup on LGBTIQ+); Intergroup on Anti-Corruption (Member, since 16 January 2025); Intergroup on Anti-Racism and Diversity (Chair vice, since 14 February 2025); Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025); Intergroup on the Social Economy and Services of General Interest (Chair vice, since 30 January 2025); Intergroup on the Welfare and Conservation of Animals (Member, since 8 January 2025); Intergroup on Trade Unions (Member, since 31 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

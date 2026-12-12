@@ -20,11 +20,11 @@ Group spells, as the source dates them: PPE (1 July 2014 to 5 April 2024); NI (6
 - The grid's comment: AUTOMATIC (2 with, 6 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (41)
+## Votes on our ground (697)
 
-Recorded positions (41): “against” 22, “favor” 19.
-By area (every vote): abortion: “against” 15, “favor” 15; parental rights and education: “favor” 2; free speech and civil liberties: “against” 7, “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 33, against it 4.
+Recorded positions (697): “favor” 374, “against” 306, “abstention” 17.
+By area (every vote): abortion: “favor” 128, “against” 24, “abstention” 6; sex-based rights: “against” 98, “favor” 76, “abstention” 3; parental rights and education: “favor” 3; free speech and civil liberties: “against” 170, “favor” 135, “abstention” 6; religious freedom: “favor” 3, “abstention” 2, “against” 1; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 29, “against” 11; organ donation: “abstention” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 676 vote(s): with their party's majority 636, against it 40.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | favor | NI (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/2: ‘calls on Poland and Malta to repeal the…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 11 Apr 2024 | favor | NI (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/1: ‘Urges the Member States to fully decrim…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 
-21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+677 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

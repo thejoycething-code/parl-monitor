@@ -5123,50 +5123,6 @@ null
 },
 "texts": [
 {
-"areas": "[7]",
-"body_read": "2026-11-12",
-"date": "2026-11-12",
-"identifier": "TA-10-2026-0378",
-"matched_terms": "[\"Digital Services Act\", \"freedom of expression\"]",
-"procedure": "2025-2118",
-"tier": null,
-"title": "Institutional aspects of artificial intelligence in the context of European integration",
-"triage_score": 1
-},
-{
-"areas": "[6, 11]",
-"body_read": "2026-11-12",
-"date": "2026-11-12",
-"identifier": "TA-10-2026-0380",
-"matched_terms": "[\"deportation*\", \"indoctrination\"]",
-"procedure": "2026-2947",
-"tier": null,
-"title": "Ukrainian children forcibly deported to Russia or living in Russian-occupied territories in Ukraine",
-"triage_score": 1
-},
-{
-"areas": "[7]",
-"body_read": "2026-11-12",
-"date": "2026-11-12",
-"identifier": "TA-10-2026-0371",
-"matched_terms": "[\"Digital Services Act\", \"International Health Regulations\", \"disinformation\", \"misinformation\"]",
-"procedure": "2025-0223",
-"tier": null,
-"title": "Union Civil Protection Mechanism and Union support for health emergency preparedness and response",
-"triage_score": 0
-},
-{
-"areas": "[7]",
-"body_read": "2026-11-12",
-"date": "2026-11-12",
-"identifier": "TA-10-2026-0376",
-"matched_terms": "[\"age verification\", \"digital identity\"]",
-"procedure": "2025-2139",
-"tier": null,
-"title": "Europe’s Beating Cancer Plan",
-"triage_score": 0
-},
-{
 "areas": "[11]",
 "body_read": "2026-11-25",
 "date": "2026-11-25",

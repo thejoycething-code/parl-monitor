@@ -57,10 +57,9 @@ The latest 20:
 
 951 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (3)
 
 - **Committees:** Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Internal Market and Consumer Protection (IMCO) (Member, since 19 July 2024); Special Committee on the European Democracy Shield (EUDS) (Vice-Chair, since 3 February 2025).
-- **Cross-party groups:** **Intergroup on Demography (Member, since 27 January 2025)** (on our ground: the Intergroup on Demography (family and birth-rate policy)); Intergroup on Biodiversity, Hunting and Countryside (Member, since 4 February 2025); Intergroup on Small and Medium-Sized Enterprises (SMEs) (Member, since 12 March 2025); Intergroup on the Social Economy and Services of General Interest (Member, since 30 January 2025); Intergroup on Wine, Quality Foodstuffs and Spirits (Member, since 23 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

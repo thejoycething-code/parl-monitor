@@ -57,10 +57,9 @@ The latest 20:
 
 995 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (5)
 
 - **Committees:** Budgets (BUDG) (Substitute, since 22 July 2024); Employment and Social Affairs (EMPL) (Member, since 19 July 2024); Environment, Climate and Food Safety (ENVI) (Substitute, since 20 January 2025); Public Health (SANT) (Substitute, since 23 January 2025); Regional Development (REGI) (Member, since 19 July 2024).
-- **Cross-party groups:** Intergroup on Cancer and Rare Diseases (Member, since 27 January 2025); Intergroup on the Future of Education and Skills for a Competitive Europe (Member, since 29 January 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

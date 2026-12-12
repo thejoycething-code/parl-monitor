@@ -23,11 +23,11 @@ Party spells, as the source dates them: Dansk Folkeparti (O) (16 July 2024 to 13
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2025-10-08; thin (only 1 evidence item on record). 2025-10-08 SPEECH (passage) Promoting EU digital rules: protecting European sovereignty : "Mr President, the so-called 'chat control' proposal is nothing less than an EU attempt to read every" [stance pass +2: Strongly opposes chat control as a threat to free expression and censorship of dissent under the banner of safety.; automatic, not signed off].
 - From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
 
-## Votes on our ground (203)
+## Votes on our ground (283)
 
-Recorded positions (203): “favor” 95, “against” 79, “abstention” 29.
-By area (every vote): abortion: “against” 23, “favor” 21, “abstention” 9; conversion practices: “against” 1, “favor” 1; sex-based rights: “favor” 5, “abstention” 4, “against” 4; parental rights and education: “favor” 8, “against” 6, “abstention” 2; free speech and civil liberties: “favor” 58, “against” 48, “abstention” 12; religious freedom: “favor” 3, “abstention” 1; surrogacy and embryology: “favor” 1; prostitution and trafficking: “abstention” 1, “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 174 vote(s): with their party's majority 165, against it 9.
+Recorded positions (283): “favor” 155, “against” 92, “abstention” 36.
+By area (every vote): abortion: “against” 26, “favor” 21, “abstention” 12; assisted dying: “favor” 1; conversion practices: “against” 1, “favor” 1; sex-based rights: “favor” 5, “abstention” 4, “against” 4; parental rights and education: “favor” 8, “against” 6, “abstention” 2; free speech and civil liberties: “favor” 93, “against” 51, “abstention” 15; religious freedom: “favor” 6, “abstention” 1; marriage and family: “favor” 23, “against” 4, “abstention” 1; surrogacy and embryology: “against” 2, “favor” 2; prostitution and trafficking: “abstention” 1, “against” 1, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 247 vote(s): with their party's majority 230, against it 17.
 With us or against us, on the 25 recorded vote(s) with a verdict: with us 18, against us 7 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 17 Dec 2025 | against | PfE (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital S; on: European Citizens’ I…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
 | 17 Dec 2025 | against | PfE (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital R; on: European Citizens’ I…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
 
-183 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+263 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

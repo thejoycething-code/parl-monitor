@@ -63,10 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 18 Jun 2026 | [Use of European Social Fund Plus resources to finance abortion, and the definition of healthcare](https://www.europarl.europa.eu/doceo/document/E-10-2026-002536_EN.html) | E-10-2026-002536 | written question | abortion |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
 - **Committees:** Budgetary Control (CONT) (Substitute, since 12 September 2024); Foreign Affairs (AFET) (Substitute, since 19 July 2024); Regional Development (REGI) (Member, since 19 July 2024).
-- **Cross-party groups:** **Intergroup on Christians in the Middle East (Chair vice, since 20 February 2025)** (on our ground: the Intergroup on Christians in the Middle East).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

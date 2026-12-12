@@ -63,9 +63,9 @@ The latest 20:
 |---|---|---|---|---|
 | 9 Sep 2026 | [Online recruitment of minors and implementation of the EU framework against trafficking in human beings](https://www.europarl.europa.eu/doceo/document/E-10-2026-003590_EN.html) | E-10-2026-003590 | written question | prostitution and trafficking |
 
-## Committees and groups (4)
+## Committees and groups (3)
 
-- **Committees:** Culture and Education (CULT) (Member, since 19 July 2024); Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Petitions (PETI) (Substitute, since 19 July 2024).
+- **Committees:** Industry, Research and Energy (ITRE) (Member, since 19 July 2024); Petitions (PETI) (Substitute, since 19 July 2024).
 - **Cross-party groups:** Intergroup on Disability (Member, since 11 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
