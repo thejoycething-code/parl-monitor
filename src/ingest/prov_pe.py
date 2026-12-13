@@ -278,6 +278,58 @@ _LIST_HEAD = re.compile(r"^[ \t]*(YEAS|NAYS)[ \t]*$", re.M)
 _SURNAME_LINE = re.compile(r"^\s*([A-Z][A-Za-z'’\-]+(?:\s+[A-Z][A-Za-z'’\-]+)?)\s*$")
 
 
+# A division is also one where the bells were rung and the Clerk then called a
+# roll, however it was asked for ("There's been a request for a recorded
+# division", "The member has requested a standing division": 8 divisions of
+# 2023-25 were missed on the wording alone, 13 December 2026).
+_BELLS = re.compile(r"\[\s*(?:The\s+)?bells?\s+(?:were|was)\s+rung\s*\]", re.I)
+_ROLL = re.compile(r"\[\s*The\s+(?:Deputy\s+)?Clerk\s+(?:calls|(?P<more>continues\s+to\s+call))\s+the\s+roll\s*\]", re.I)
+_AGAINST = re.compile(r"\b(?:against|oppos\w*|not\s+(?:support\w*|wishing|in\s+favou?r))\b", re.I)
+
+
+def _asked(text):
+    """[(start, end)] of what opens each division: the bells, or a request
+    with no bells before the next request."""
+    marks = [(m.start(), m.end(), "bells") for m in _BELLS.finditer(text)]
+    marks += [(m.start(), m.end(), "asked") for m in _TRIGGER.finditer(text)]
+    marks.sort()
+    out = []
+    for i, (start, end, kind) in enumerate(marks):
+        later = next(((s, k) for s, _e, k in marks[i + 1:] if k == "bells"), None)
+        if kind == "asked" and later and later[0] - end < 4000 and not (
+                _LIST_HEAD.search(text, end, later[0]) or _ROLL.search(text, end, later[0])):
+            continue                                   # its bells follow: one division
+        out.append((start, end))
+    return out
+
+
+def _rolls(window):
+    """[(side, names, position)] of the Clerk's lists in one division: under
+    a YEAS or NAYS head, or, where the list has none (15 November 2023, 3
+    April 2025), the side the Speaker had just called to stand. "[The Deputy
+    Clerk continues to call the roll]" goes on with the same side."""
+    marks = [(m.start(), m.group(1), False) for m in _LIST_HEAD.finditer(window)]
+    out, side, last = [], None, 0
+    for m in _ROLL.finditer(window):
+        if not re.match(r"[ \t]*\n\s*(?:YEAS|NAYS)[ \t]*\n", window[m.end():m.end() + 200]):
+            marks.append((m.end(), None, bool(m.group("more"))))
+    for pos, head, more in sorted(marks):
+        if head:
+            side = head
+        elif not more:
+            calls = re.findall(r"([^.?!\]]*\bplease\s+(?:stand|rise)\b)", window[last:pos], re.I)
+            if not calls:
+                continue
+            side = "NAYS" if _AGAINST.search(calls[-1]) else "YEAS"
+        if side is None:
+            continue
+        names = _list_after(window, pos)
+        if head or names:
+            out.append((side, names, pos))
+            last = pos
+    return out
+
+
 def _list_after(text, pos):
     """The surnames on the lines after a YEAS/NAYS head, to the first line
     that is not one (a speaker's label, a bracket, prose)."""
@@ -299,27 +351,28 @@ def parse_votes(text):
     """[division]: {seq, yeas, nays, yea_labels, nay_labels, question,
     motion_text, result, stage, bill_number, vote_on, problem}."""
     text = text or ""
-    trigs = list(_TRIGGER.finditer(text))
+    trigs = _asked(text)
     out = []
     for i, trig in enumerate(trigs):
-        end = trigs[i + 1].start() if i + 1 < len(trigs) else len(text)
-        window = text[trig.end():min(end, trig.end() + 12000)]
-        heads = list(_LIST_HEAD.finditer(window))
-        if not heads:
+        end = trigs[i + 1][0] if i + 1 < len(trigs) else len(text)
+        window = text[trig[1]:min(end, trig[1] + 12000)]
+        rolls = _rolls(window)
+        if not rolls:
             continue                                   # requested, then withdrawn or not taken
         lists = {"YEAS": [], "NAYS": []}
-        for h in heads:
-            lists[h.group(1)] += _list_after(window, h.start())
-        last = heads[-1].start()
+        for side, names, _pos in rolls:
+            lists[side] += names
+        last = rolls[-1][2]
         after = window[last:last + 4000]
         said = re.search(r"Speaker:\s*(.{0,400})", after, re.S)
         tail = said.group(1) if said else ""
         # The first word that says which way it went: the Speaker's ruling,
         # not a "Shall it carry? Carried." on the next item.
-        word = re.search(r"\b(carried|passed|carries|adopted|defeated|lost|fails|negatived)\b", tail, re.I)
+        word = re.search(r"\b(not\s+)?(carried|passed|carries|adopted|defeated|lost|fails|negatived)\b", tail, re.I)
         result = None if not word else (
-            "defeated" if word.group(1).lower() in ("defeated", "lost", "fails", "negatived") else "carried")
-        before = text[max(0, trig.start() - 6000):trig.start()]
+            "defeated" if word.group(1) or word.group(2).lower() in ("defeated", "lost", "fails", "negatived")
+            else "carried")
+        before = text[max(0, trig[0] - 6000):trig[0]]
         moved = list(re.finditer(r"I\s+move[^.]{0,40}?that\s[^.]{5,500}\.", before, re.S))
         question = " ".join(moved[-1].group(0).split()) if moved else None
         # The bill is named where its order was called, often long before
@@ -327,10 +380,21 @@ def parse_votes(text):
         # A private member's motion called later than the last bill named is
         # what is being voted on ("Committee Clerk: Motion 102: Demanding ..."),
         # so no bill (10 April 2024 voted Motion 102, after Bill 110's report).
-        look = text[max(0, trig.start() - 60000):trig.start()]
+        look = text[max(0, trig[0] - 60000):trig[0]]
         bills = list(re.finditer(r"\bBill\s+(?:No\.\s*)?(\d{1,3})\b", look))
         motions = list(re.finditer(r"\bMotion\s+(?:No\.\s*)?(\d{1,3})\b", look))
         bill = bills[-1].group(1) if bills else None
+        # "those voting in favour of the motion" with no bill, report or
+        # reading spoken of just before is a motion's own vote: a bill named
+        # in its debate is not what was decided (16 April 2025, Motion 7).
+        # So is an amendment to the reply to the throne speech (3 April 2025).
+        near = " ".join(text[max(0, trig[0] - 1500):trig[0]].split())
+        on = re.search(r"\bplease\s+(?:stand|rise)\b", window, re.I)
+        on = re.search(r"\bvoting\s[^.]{0,30}?\bthe\s+(motion|amendment)\b", window[:on.start()] if on else "", re.I)
+        own = bool(on) and not re.search(r"\b(?:bill|report\s+of\s+the\s+committee|(?:first|second|third)\s+(?:time|"
+                                         r"reading))\b", near, re.I)
+        if own and bills:
+            bill, bills = None, []
         if motions and (not bills or motions[-1].start() > bills[-1].start()):
             bill = None
             if not question:
@@ -351,7 +415,8 @@ def parse_votes(text):
             "yea_labels": lists["YEAS"], "nay_labels": lists["NAYS"], "abs_labels": [],
             "question": question, "motion_text": " ".join(before[-2500:].split()),
             "result": result, "stage": stage, "bill_number": bill,
-            "vote_on": "amendment" if re.search(r"\bamendment\b", question or "", re.I) else "motion",
+            "vote_on": "amendment" if re.search(r"\bamendment\b", question or "", re.I)
+                       or (own and on.group(1).lower() == "amendment") else "motion",
             "problem": None if lists["YEAS"] or lists["NAYS"] else "no names under YEAS or NAYS"})
     return out
 

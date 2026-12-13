@@ -19,6 +19,7 @@ sys.path.insert(0, ROOT)
 from src import prov_store as ps  # noqa: E402
 from src.ingest import prov_pe as pe  # noqa: E402
 from src.ingest import prov_pe_hansard as ph  # noqa: E402
+from src.ingest import prov_pe_journal as pj  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "prov")
 
@@ -178,6 +179,52 @@ class Divisions(unittest.TestCase):
         key, how = pe.SurnameResolver(cover).resolve("MacKay")
         self.assertIsNone(key)
         self.assertTrue(how.startswith("ambiguous: "))
+
+
+class MissedLists(unittest.TestCase):
+    """The 2023-25 divisions parse_votes did not read (13 December 2026)."""
+
+    BELLS = "[The bells were rung]\nG. McNeilly: Madam Speaker, opposition is ready for the vote.\n"
+
+    def test_no_heads_the_speakers_call_says_the_side(self):       # 15 November 2023
+        d, = pe.parse_votes(
+            "Clerk: Bill No. 28, Mental Health Act, read a third time.\nSpeaker: A recorded division has been "
+            "requested. Please ring the bell.\n" + self.BELLS +
+            "Speaker: Hon. members, all those voting against the motion, please stand.\n[The Clerk calls the roll]\n"
+            "Bernard\nBevan-Baker\nSpeaker: All those voting in support of the motion, please stand.\n"
+            "[The Clerk calls the roll]\nArsenault\nBell\nBurridge\nSpeaker: Carried.\n")
+        self.assertEqual((d["nay_labels"], d["yea_labels"]),
+                         (["Bernard", "Bevan-Baker"], ["Arsenault", "Bell", "Burridge"]))
+        self.assertEqual((d["result"], d["bill_number"]), ("carried", "28"))
+
+    def test_other_words_a_list_taken_up_again_and_a_lost_amendment(self):       # 3 April 2025
+        d, = pe.parse_votes(
+            "R. Henderson: Bill 10 is before us." + " We debate." * 200 + "\nShall the amendment carry?\n"
+            "Speaker: A recorded division has been required.\n" + self.BELLS +
+            "Speaker: All those voting against the amendment, please stand.\n[The Deputy Clerk calls the roll]\nNAYS\n"
+            "Bell\nBurridge\nCompton\nChair: Hon. members - clerk, I'm so sorry.\n"
+            "[The Deputy Clerk continues to call the roll]\nArsenault\nCroucher\n"
+            "Speaker: All those voting in favour of the amendment, please stand.\n[The Deputy Clerk calls the roll]\n"
+            "YEAS\nBernard\nPerry\nSpeaker: Hon. member, your amendment has not passed.\n")
+        self.assertEqual(d["nay_labels"], ["Bell", "Burridge", "Compton", "Arsenault", "Croucher"])
+        self.assertEqual(d["yea_labels"], ["Bernard", "Perry"])
+        self.assertEqual((d["result"], d["vote_on"], d["bill_number"]), ("defeated", "amendment", None))
+
+    def test_two_divisions_one_by_each_wording(self):              # 29 November 2023
+        one = (self.BELLS + "Speaker: All those voting against the motion, please stand.\n[The Clerk calls the roll]\n"
+               "NAYS\nPerry\nSpeaker: All those supporting the motion, please stand.\n[The Clerk calls the roll]\nYEAS\n"
+               "Arsenault\nBell\nSpeaker: Hon. members, the motion has passed.\n")
+        got = pe.parse_votes("Speaker: The member has requested a standing division.\n" + one +
+                             "Speaker: A recorded division has been requested.\n" + one +
+                             "Speaker: A recorded division has been requested. No? Withdrawn.\n")
+        self.assertEqual([(d["seq"], d["yeas"], d["nays"]) for d in got], [(1, 2, 1), (2, 2, 1)])
+
+    def test_journal_heads_wholly_in_brackets(self):               # 12 June 2018
+        d, = pj.parse("(Bill No. 29)\nOn the Motion that the Bill do now pass, a Recorded Division was sought and the "
+                      "names were recorded by the Clerk Assistant as follows:\n(Nays 1)\nJamie Fox (Borden-Kinkora)\n"
+                      "(Yeas 2)\nHon. Premier\nHon. Heath MacDonald (Finance)\nThe Question was CARRIED.\n")
+        self.assertEqual((d["yeas"], len(d["yea_labels"]), d["nays"], len(d["nay_labels"]), d["bill_number"]),
+                         (2, 2, 1, 1, "29"))
 
 
 class OrderPaper(unittest.TestCase):

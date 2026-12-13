@@ -49,7 +49,8 @@ from src import prov_names as pn
 
 ROLES = os.path.join(os.path.dirname(__file__), "..", "..", "config", "prov_pe_roles.yaml")
 
-_HEAD = re.compile(r"^[ \t]*(Yeas|Nays)[ \t]*\((\d{1,2})\)[ \t]*$", re.M | re.I)
+# "Yeas (13)", and on 12 June and 5 December 2018 "(Yeas 16)".
+_HEAD = re.compile(r"^[ \t]*\(?(Yeas|Nays)[ \t]*\(?(\d{1,2})\)[ \t]*$", re.M | re.I)
 # "=====PAGE" is what prov_fetch.pdf_text puts between pages: a list of names
 # runs on over it ("Yeas (18)" at the foot of a page, 22 November 2018).
 _PAGE_LINE = re.compile(r"^(?:=====PAGE|JOURNAL\s+OF\s+THE\s+LEGISLATIVE\s+ASSEMBLY|\d{1,4}|"
