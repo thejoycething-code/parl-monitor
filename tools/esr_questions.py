@@ -18,6 +18,9 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
     cl  Castilla y León  no list: one page per number (POP, PE, POC), read upwards from where the
                          last run stopped (a cursor row in esr_record_reads); five missing in a row end it
 
+    vc  Valencia     the site's JSON search, a month a request; the asker from a second one per question
+    ib  Balears      webGTP, the Parlament's file search, ten a page with the asker
+
 Stored in esr_questions
 (src/chamber_store's questions shape under the prefix 'esr'); question_id is '<region>:<number>'.
 Never asks a host that refuses us; no challenge is ever answered.
@@ -111,6 +114,38 @@ CT_KINDS = {"314-": "written", "310-": "oral", "311-": "oral-committee"}
 CT_LIMIT = 50          # 200 a page timed out (11 December 2026); 50 answers in seconds
 CT_WAITS = (8, 20, 40)  # seconds before each further try at one page
 CT_MISSES = 3          # pages of a type missed in a row before the type is left
+
+BACKFILL_PAGES = 50    # more list pages than this asked for: the whole legislature, not the newest
+
+# Scoped 13 December 2026 (tests/fixtures/es_regions_q4). Les Corts: the site's search is JSON, one POST for
+# as many rows as asked; the asker is in a second POST per question. Balears: webGTP, the Parlament's old
+# file search, ten rows a page with asker, group, date and title, answered in Latin-1.
+VC_API = "https://www.cortsvalencianes.es/IniciativasCV/"
+VC_PAGE = "https://www.cortsvalencianes.es/es/consulta_iniciativas"
+VC_LEG = "XI"
+VC_FIRST = "2023-06"
+VC_ROWS = 3000
+VC_KINDS = {"Preguntas escritas": ("PE", "written"), "Preguntas orales pleno": ("PO", "oral"),
+            "Preguntas orales comisión": ("POC", "oral-committee"),
+            "Preguntas orales pleno por procedimiento especial de urgencia": ("POU", "oral"),
+            "Preguntas president del Consell de interés general": ("PIG", "oral-president")}
+IB_SEARCH = "https://web.parlamentib.es/webgtp/scripts/cexptran.asp"
+IB_ITEM = "https://web.parlamentib.es/webgtp/scripts/Unregexpn.asp?CFnumExp={0}"
+IB_TYPES = {"PROP": "oral", "PROC": "oral-committee", "PREE": "written"}
+IB_FIRST_YEAR = 2023
+IB_UNSET = ("selCodtra", "txtiniciativa", "proponent", "organisme", "txtPle", "txtComissio", "txtsituacio",
+            "txtestat")
+# The search ignores accents and matches inside words. Only what it finds here is classified, by the
+# taxonomies as everywhere; a written question whose title has none of these words is not seen.
+IB_WORDS = ("avortament", "abort", "interrupci", "embaras", "embaraz", "anticoncep", "prenatal", "gestaci",
+            "eutanasia", "mort digna", "muerte digna", "suicidi", "paliativ", "liatives", "anticipad",
+            "genere", "genero", "transsex", "transex", "transg", "persones trans", "personas trans", "menors trans",
+            "menores trans", "llei trans", "ley trans", "LGTB", "LGBT", "sexual", "ideolog", "adoctrin",
+            "concertad", "concertat", "parental", "potestad", "potestat", "llibertat", "libertad", "odi ", "odio",
+            "xarxes socials", "redes sociales", "desinformaci", "verificaci", "pornogr", "prostituci", "trata ",
+            "tracta de", "religi", "culte", "culto", "esglesi", "iglesia", "consciencia", "conciencia",
+            "subrogad", "natalitat", "natalidad", "maternitat", "maternidad", "nombros", "numerosa", "provida",
+            "masclis", "machis")
 
 MONTHS = esr_diario.MONTHS
 
@@ -829,8 +864,181 @@ def catalonia(ctx):
                 break
 
 
-READERS = {"cb": cantabria, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
-           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia}
+# --- Comunitat Valenciana ------------------------------------------------------------------------------
+
+def vc_months(today, first=VC_FIRST, months=None):
+    """(first day, last day) of each month back to `first`, newest first; `months` keeps the newest."""
+    y, m = int(today[:4]), int(today[5:7])
+    out = []
+    while "{0}-{1:02d}".format(y, m) >= first and (months is None or len(out) < months):
+        last = (datetime.date(y + m // 12, m % 12 + 1, 1) - datetime.timedelta(days=1)).day
+        out.append(("01-{0:02d}-{1}".format(m, y), "{0}-{1:02d}-{2}".format(last, m, y)))
+        y, m = (y - 1, 12) if m == 1 else (y, m - 1)
+    return out
+
+
+def _vc_json(reply):
+    d = json.loads(reply, strict=False)
+    if d.get("estat") != "correcte":
+        raise ValueError("the search answered " + str(d.get("missatge"))[:100])
+    return d["dades"]
+
+
+def parse_vc_list(reply):
+    """(total, rows, keys): the rows of one mostrarLista reply; `keys` gives each question's record key."""
+    d = _vc_json(reply)
+    rows, keys = [], {}
+    for key, kind, title, date, _state, num, _year, leg in d.get("items") or []:
+        if kind not in VC_KINDS:
+            continue
+        code, kind = VC_KINDS[kind]
+        qid = "vc:{0}/{1}/{2}".format(leg, code, num)
+        rows.append({"question_id": qid, "kind": kind, "date": _dmy(date), "title": _text(title),
+                     "url": VC_PAGE})
+        keys[qid] = key
+    return int(d.get("total") or 0), rows, keys
+
+
+def parse_vc_item(reply):
+    """(askers, groups) of one mostrarDetalle reply."""
+    it = _vc_json(reply).get("iniciativa") or []
+    if len(it) < 9:
+        return None, None
+    return "; ".join(x.strip() for x in it[7]) or None, "; ".join(x.strip() for x in it[8]) or None
+
+
+def valencia(ctx):
+    """Les Corts's own search (a JSON reply to one POST), a month a request, newest first."""
+    for start, end in vc_months(ctx.today, months=None if ctx.pages > BACKFILL_PAGES else 2):
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        fields = {"idioma": "es_ES", "rpp": str(VC_ROWS), "member": "1", "select": "", "seleccionados": "",
+                  "orden": "fecha", "ordenModo": "desc", "f_num_expediente": "", "f_titulo": "",
+                  "f_tipo_iniciativa": ",".join('"%s"' % k for k in VC_KINDS), "f_legislatura": '"%s"' % VC_LEG,
+                  "fdr_f_fecha_apertura": start, "fdr_t_fecha_apertura": end}
+        try:
+            total, rows, keys = parse_vc_list(ctx.client.post_form(VC_API + "mostrarLista", fields, FEED,
+                                                                   "vc-q-" + start[3:], timeout=120, archive=True))
+        except (FetchError, ValueError, KeyError) as e:
+            ctx.gap("vc list {0}: {1}".format(start[3:], str(e)[-120:]))
+            continue
+        if total > len(rows):
+            ctx.gap("vc list {0}: {1} of {2} questions came".format(start[3:], len(rows), total))
+
+        def detail(rec):
+            key = keys[rec["question_id"]]
+            try:
+                rec["asker"], rec["party"] = parse_vc_item(ctx.client.post_form(
+                    VC_API + "mostrarDetalle", {"idioma": "es_ES", "clave": key}, FEED, "vc-q-item-" + key,
+                    timeout=60, archive=True))
+            except ValueError as e:
+                raise FetchError(VC_API + "mostrarDetalle", FEED, key, 1, e)
+        for r in rows:
+            consider(ctx, r, detail)
+
+
+# --- Illes Balears -------------------------------------------------------------------------------------
+
+def ib_name(s):
+    """'Malena RIUDAVETS I SUÁREZ' -> 'Malena Riudavets i Suárez'."""
+    return " ".join(w.lower() if w in ("I", "DE", "DEL", "LA", "Y") else w.title() if w.isupper() else w
+                    for w in _text(s).split())
+
+
+def parse_ib_list(page, kind):
+    """(total, rows) of one results page; the site's 'nothing found' page is (0, [])."""
+    if "No existeix cap Expedient" in (page or ""):
+        return 0, []
+    total = re.search(r"Nombre expedients seleccionats\s*:\s*([\d.]+)", page or "")
+    if not total:
+        raise ValueError("not a results page")
+    rows = []
+    for block in page.split("<!-- Número d'expedient-->")[1:]:
+        num = re.search(r"cridaUnExpTra\('(\w+-\d+)'\)\"\s+title=\"[^\"]*\">\d+-(\d{4}/\w+-\d+)</a>", block)
+        if not num:
+            continue
+        date = re.search(r"<!-- Data-->\s*<br>\s*([\d/]+)", block)
+        who = re.search(r"cridaUnRegPers\('[^']*'\)\">(.*?)</a>", block, re.S)
+        org = re.search(r"<!-- Organisme-->\s*<br>(.*?)</td>", block, re.S)
+        title = re.search(r"<!-- Extracte-->\s*<td[^>]*>(.*?)</td>", block, re.S)
+        rows.append({"question_id": "ib:" + num.group(2), "kind": kind, "date": _dmy(date.group(1) if date else ""),
+                     "title": _text(title.group(1)) if title else "",
+                     "asker": ib_name(who.group(1)) if who else None,
+                     "party": re.sub(r"\s*i altres organismes\.*$", "", _text(org.group(1))) or None if org else None,
+                     "url": IB_ITEM.format(num.group(1))})
+    return int(total.group(1).replace(".", "")), rows
+
+
+def ib_next(page, n):
+    """The form fields behind the results page's own link to page n, as the page gives them; None when it
+    has no such link. They go back unchanged: nothing in them is written here."""
+    for a, b, p in re.findall(r"canviaPag\('((?:[^'\\]|\\.)*)','((?:[^'\\]|\\.)*)','?(\d+)'?\)", page or ""):
+        if int(p) == n:
+            a, b = (re.sub(r"\\(.)", r"\1", urllib.parse.unquote(x, encoding="latin-1")) for x in (a, b))
+            return [("CFnumExp", ""), ("CFstrSQL", a.encode("latin-1")), ("CFdescrConsulta", b.encode("latin-1")),
+                    ("CFPageNo", str(n))]
+    return None
+
+
+def ib_search(ctx, code, kind, slug, start="", end="", word=""):
+    """Every results page of one search (ten a page), considered as it comes."""
+    fields = dict.fromkeys(IB_UNSET, "-1")
+    fields.update({"hProponent": "", "hOrganisme": "", "legis11": "29", "txtnumexpe": "", "txttipex": code,
+                   "txtdataini": start, "txtdatafi": end, "txttema": word.encode("latin-1"), "opConnectius": "AND",
+                   "submit1": "Consultar"})
+    n, seen = 1, 0
+    while fields:
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            for wait in (10, 30, None):
+                try:
+                    page = ctx.client.post_form(IB_SEARCH, fields, FEED, "{0}-p{1}".format(slug, n), timeout=120,
+                                                archive=True, encoding="latin-1")
+                    total, rows = parse_ib_list(page, kind)
+                    break
+                except (FetchError, ValueError):
+                    if wait is None:
+                        raise
+                    ctx.sleep(wait)
+        except (FetchError, ValueError) as e:
+            ctx.gap("{0} page {1}: {2}".format(slug, n, str(e)[-120:]))
+            return
+        for r in rows:
+            consider(ctx, r)
+        seen += len(rows)
+        n += 1
+        fields = ib_next(page, n) if rows and seen < total else None
+    if seen < total:
+        ctx.gap("{0}: {1} of {2} questions came".format(slug, seen, total))
+
+
+def balears(ctx):
+    """webGTP, the Parlament's own file search. Weekly: the last two weeks of each type. Backfill: every
+    oral question a quarter at a time; the written ones (34,000 in the XI, ten a page) by IB_WORDS."""
+    day = datetime.date.fromisoformat(ctx.today)
+    if ctx.pages <= BACKFILL_PAGES:
+        start = day - datetime.timedelta(days=14)
+        for code, kind in IB_TYPES.items():
+            ib_search(ctx, code, kind, "ib-q-{0}-{1}".format(code, start), start.strftime("%d/%m/%Y"),
+                      day.strftime("%d/%m/%Y"))
+        return
+    for word in IB_WORDS:
+        ib_search(ctx, "PREE", "written", "ib-q-PREE-" + re.sub(r"\W+", "_", word), word=word)
+    for y in range(day.year, IB_FIRST_YEAR - 1, -1):
+        for m in (10, 7, 4, 1):
+            start, end = datetime.date(y, m, 1), datetime.date(y + m // 12, (m + 2) % 12 + 1, 1)
+            if start > day:
+                continue
+            for code in ("PROP", "PROC"):
+                ib_search(ctx, code, IB_TYPES[code], "ib-q-{0}-{1}-{2}".format(code, y, m),
+                          start.strftime("%d/%m/%Y"), (end - datetime.timedelta(days=1)).strftime("%d/%m/%Y"))
+
+
+READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
+           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears}
 
 
 def main(argv=None):

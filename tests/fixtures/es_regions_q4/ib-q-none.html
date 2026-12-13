@@ -1,0 +1,93 @@
+<!--
+Pantalla de resultats de consulta de l'àrea d'expedients i tràmits
+Per a cada registre es mostra:
+	* NºRegistre - Data
+	* Primer remitent - Organisme
+	* Situació - Estat
+	* Extracte
+-->
+
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link REL="stylesheet" TYPE="text/css" HREF="https://web.parlamentib.es/webgtp/Estils/EstilsGTP.css">
+<script language="JavaScript">
+	function cridaUnExpTra(strNumExp){
+		myWin= window.open("", "dades", config='height=400, width=500, toolbar=yes, menubar=no, scrollbars=yes, resizable=yes, location=no, directories=no, status=no');
+		document.FParam.action="Unregexpn.asp";
+		document.FParam.target="dades";
+		document.FParam.CFnumExp.value=strNumExp;
+		document.FParam.submit();
+	}
+	function cridaPExpTra(strSQL,DescrConsulta){
+		document.FParam.action="pexptran.asp";
+		document.FParam.target="_blank";
+		document.FParam.CFstrSQL.value=strSQL;
+		document.FParam.CFdescrConsulta.value=DescrConsulta;
+		document.FParam.submit();
+	}
+	
+	function canviaPag(strSQL,DescrConsulta,PageNo){
+		document.FParam.action="cexptran.asp";
+		document.FParam.target="_self";
+		document.FParam.CFstrSQL.value=strSQL;
+		document.FParam.CFdescrConsulta.value=DescrConsulta;
+		document.FParam.CFPageNo.value=PageNo;
+		document.FParam.submit();
+	}
+	
+	// (JMT, 2/2/2016) Funció per incloure un link al RGE
+	function cridaUnRegEnt(strNumReg){
+		myWin=window.open("", "dades", config='height=700, width=600, toolbar=yes, menubar=no, scrollbars=yes, resizable=yes, location=no, directories=no, status=no');
+		document.FParam.action="Unregentn.asp?CFNumReg=" + strNumReg;
+		document.FParam.target="dades";
+		//document.FParam.CFnumReg.value=strNumReg;
+		document.FParam.submit();
+	}
+
+	// (JMT, 2/2/2016) Funció per incloure un link a l'autor
+	function cridaUnRegPers(strNumAutor){
+		myWin=window.open("", "dades", config='height=700, width=600, toolbar=yes, menubar=no, scrollbars=yes, resizable=yes, location=no, directories=no, status=no');
+		document.FParam.action="unregpers.asp?CFautor=" + strNumAutor;
+		document.FParam.target="dades";
+		document.FParam.submit();
+	}
+		
+	if (window.focus) {
+		self.focus();
+	}
+			
+</script>
+
+<title>webGTP 3.1</title>
+
+<!-- Codi incrustat per al seguiment des del Google Analytics -->
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-1613402-5', 'auto');
+  ga('send', 'pageview');
+</script>
+<!-- Fi del codi incrustat per al seguiment des del Google Analytics -->
+
+</head>
+
+<body bgcolor="#fffbec">
+
+<!--Formulari per passar amb el mètode POST els paràmetres a altres pàgines asp-->
+<FORM Name="FParam" id="FParam" METHOD="POST">
+	<INPUT TYPE="HIDDEN" NAME="CFnumExp">	
+	<INPUT TYPE="HIDDEN" NAME="CFstrSQL">
+	<INPUT TYPE="HIDDEN" NAME="CFdescrConsulta">			
+	<INPUT TYPE="HIDDEN" NAME="CFPageNo">	
+</FORM>
+
+
+		<p><h1>No existeix cap Expedient que compleixi aquestes condicions</h1></p>
+		
+
+</body>
+</html>

@@ -479,3 +479,17 @@ Andalucía, Aragón, Cantabria, Castilla-La Mancha (PDF). Catalonia gives a rost
   rOpenSpain/senadoRES holds code only: no data files, no releases. No Spanish
   Tor exit could be had (the three so labelled share a range, the one checked is
   in Bucharest), so what a Spanish address is served is unknown.
+
+### Valencia and Balears questions (13 December 2026)
+
+Both answer our own user agent, with no challenge; read by tools/esr_questions.py.
+
+- **vc:** the search page (`/es/consulta_iniciativas`) is a script over a JSON service: POST
+  `https://www.cortsvalencianes.es/IniciativasCV/mostrarLista` with `f_legislatura="XI"`, the types, an opening-date
+  window and `rpp` (3,000 rows come in about a second). The asker and group are in `mostrarDetalle` (`clave`).
+  No address for one question: the stored link is the search page.
+- **ib:** webGTP (`web.parlamentib.es/webgtp/scripts/cexptran.asp`), a Latin-1 form, ten rows a page with asker,
+  first group, date and title. The next page is reached with the fields the page's own link carries, sent back
+  unchanged. 34,000 written questions in the XI, so the backfill asks for those by word (`IB_WORDS`: the search
+  ignores accents and matches inside words); oral ones are read whole. The weekly reads the last 14 days of all.
+  Many written titles are only a topic and a number ("Habitatge i territori (11)"): those cannot be classified.

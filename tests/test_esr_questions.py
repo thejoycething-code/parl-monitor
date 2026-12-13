@@ -222,6 +222,76 @@ class Reader(unittest.TestCase):
         self.assertTrue(all(int(u.rsplit("=", 1)[1]) >= 4 for u in Client.asked if "CodigoIniciativa=PE" in u))
 
 
+class ValenciaBalears(unittest.TestCase):
+    """13 December 2026: Les Corts's JSON search and the Balearic Parlament's webGTP."""
+    Q4 = os.path.join(ROOT, "tests", "fixtures", "es_regions_q4")
+
+    def ctx(self, client, pages, today="2026-11-30"):
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        c = q.Ctx(conn, client, esr_chamber.taxonomies(), today, drain.Budget(600), pages, 50,
+                  log=lambda *_: None)
+        c.sleep = lambda s: None
+        return c
+
+    def test_valencia_list_takes_questions_only(self):
+        total, rows, keys = q.parse_vc_list(text("vc-q-list.json", where=self.Q4))
+        self.assertEqual((total, len(rows)), (12, 12))            # the senators' appointment is not one
+        self.assertEqual(rows[0]["question_id"], "vc:XI/PE/22836")
+        self.assertEqual((rows[0]["date"], rows[0]["kind"], rows[0]["title"]),
+                         ("2026-11-30", "written", "la inspección de seguridad"))
+        self.assertEqual(keys["vc:XI/PE/22836"], "192453351261612")
+
+    def test_valencia_item(self):
+        self.assertEqual(q.parse_vc_item(text("vc-q-item.json", where=self.Q4)),
+                         ("Granel Cabedo, Vicent", "GRUPO PARLAMENTARIO COMPROMÍS"))
+
+    def test_valencia_error_reply_is_not_an_empty_month(self):
+        with self.assertRaises(ValueError):
+            q.parse_vc_list('{"estat": "error", "missatge": {"titol": "x"}}')
+
+    def test_valencia_months(self):
+        self.assertEqual(q.vc_months("2024-02-10", months=3),
+                         [("01-02-2024", "29-02-2024"), ("01-01-2024", "31-01-2024"), ("01-12-2023", "31-12-2023")])
+        self.assertEqual(q.vc_months("2026-12-13")[-1][0], "01-06-2023")
+
+    def test_balears_list(self):
+        total, rows = q.parse_ib_list(text("ib-q-list-p2.html", "latin-1", self.Q4), "written")
+        self.assertEqual((total, len(rows)), (322, 10))
+        r = rows[0]
+        self.assertEqual((r["question_id"], r["date"], r["title"], r["asker"], r["party"]),
+                         ("ib:2026/PREE-7806", "2026-10-01", "Habitatge i territori (11)",
+                          "Mercedes Garrido i Rodríguez", "GRUP PARLAMENTARI SOCIALISTA"))
+        self.assertTrue(r["url"].endswith("CFnumExp=112026PREE-7806"))
+        self.assertEqual(q.parse_ib_list(text("ib-q-none.html", "latin-1", self.Q4), "written"), (0, []))
+        with self.assertRaises(ValueError):
+            q.parse_ib_list("<html>error</html>", "written")
+
+    def test_balears_next_page_sends_the_pages_own_fields(self):
+        page = text("ib-q-list-p1.html", "latin-1", self.Q4)
+        fields = dict(q.ib_next(page, 2))
+        self.assertEqual(fields["CFPageNo"], "2")
+        self.assertIn(b"expedien.tipex = 'PREE'", fields["CFstrSQL"])
+        self.assertIn("següents".encode("latin-1"), fields["CFdescrConsulta"])
+        self.assertIsNone(q.ib_next(page, 999))
+
+    def test_balears_reads_on_and_a_page_lost_is_a_gap(self):
+        pages = [text("ib-q-list-p1.html", "latin-1", self.Q4), text("ib-q-list-p2.html", "latin-1", self.Q4)]
+
+        class Client:
+            calls = []
+
+            def post_form(self, url, fields, feed, slug, **kw):
+                self.calls.append(slug)
+                n = int(slug.rsplit("-p", 1)[1])
+                if n > 2:
+                    raise q.FetchError(url, feed, slug, 1, "timed out")
+                return pages[n - 1]
+        c = self.ctx(Client(), 2)
+        q.ib_search(c, "PREE", "written", "ib-q-x")
+        self.assertEqual((c.listed, c.gaps), (20, 1))
+        self.assertEqual(Client.calls, ["ib-q-x-p1", "ib-q-x-p2"] + ["ib-q-x-p3"] * 3)
+
+
 if __name__ == "__main__":
     unittest.main()
 

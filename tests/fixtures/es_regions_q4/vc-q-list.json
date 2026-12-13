@@ -1,0 +1,149 @@
+{
+ "estat": "correcte",
+ "missatge": {
+  "titol": "",
+  "text": ""
+ },
+ "dades": {
+  "tipus": "r",
+  "desde": "cerca",
+  "ordre": "fecha",
+  "ordreMode": "desc",
+  "total": 12,
+  "perPagina": 500,
+  "member": 1,
+  "select": "",
+  "items": [
+   [
+    "192453351261612",
+    "Preguntas escritas",
+    "la inspección de seguridad",
+    "30-11-2026",
+    "EN CURSO",
+    "22836",
+    "2026",
+    "XI"
+   ],
+   [
+    "192453350786612",
+    "Preguntas escritas",
+    "las medidas para proteger las interrupciones del embarazo",
+    "30-11-2026",
+    "EN CURSO",
+    "22835",
+    "2026",
+    "XI"
+   ],
+   [
+    "192449338932470",
+    "Preguntas escritas",
+    "la Ronda Oeste de Castellón de la Plana",
+    "26-11-2026",
+    "EN CURSO",
+    "22834",
+    "2026",
+    "XI"
+   ],
+   [
+    "192449338928532",
+    "Preguntas escritas",
+    "la Ronda Oeste de Castellón de la Plana",
+    "26-11-2026",
+    "EN CURSO",
+    "22833",
+    "2026",
+    "XI"
+   ],
+   [
+    "192449338926352",
+    "Preguntas escritas",
+    "la Ronda Oeste de Castellón de la Plana",
+    "26-11-2026",
+    "EN CURSO",
+    "22832",
+    "2026",
+    "XI"
+   ],
+   [
+    "192449338386770",
+    "Preguntas escritas",
+    "los bienes inmuebles propiedad de la Generalitat en la ciudad de Castellón de la Plana",
+    "26-11-2026",
+    "EN CURSO",
+    "22831",
+    "2026",
+    "XI"
+   ],
+   [
+    "192449338069540",
+    "Preguntas escritas",
+    "los bienes inmuebles vendidos propiedad de la Generalitat en la ciudad de Castellón de la Plana",
+    "26-11-2026",
+    "EN CURSO",
+    "22830",
+    "2026",
+    "XI"
+   ],
+   [
+    "192447586781152",
+    "Preguntas escritas",
+    "la ronda oeste de Castellón",
+    "25-11-2026",
+    "EN CURSO",
+    "22829",
+    "2026",
+    "XI"
+   ],
+   [
+    "192447586777486",
+    "Preguntas escritas",
+    "la ronda oeste de Castellón",
+    "25-11-2026",
+    "EN CURSO",
+    "22828",
+    "2026",
+    "XI"
+   ],
+   [
+    "192447586773386",
+    "Preguntas escritas",
+    "la ronda oeste de Castellón",
+    "25-11-2026",
+    "EN CURSO",
+    "22827",
+    "2026",
+    "XI"
+   ],
+   [
+    "192447586768862",
+    "Preguntas escritas",
+    "la ronda oeste de Castellón",
+    "25-11-2026",
+    "EN CURSO",
+    "22826",
+    "2026",
+    "XI"
+   ],
+   [
+    "192447586766432",
+    "Preguntas escritas",
+    "la ronda oeste de Castellón",
+    "25-11-2026",
+    "EN CURSO",
+    "22825",
+    "2026",
+    "XI"
+   ],
+   [
+    "192462338635470",
+    "Designación de senadores en representación de la Comunidad Valenciana",
+    "Designación de una vacante en representación de la Comunitat Valenciana, por renuncia de una senadora sin suplente",
+    "22-02-2085",
+    "EN CURSO",
+    "2",
+    "2026",
+    "XI"
+   ]
+  ]
+ }
+}
