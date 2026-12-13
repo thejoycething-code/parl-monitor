@@ -497,6 +497,12 @@ route exists: a run notes one gap each and moves on.
   ignores accents and matches inside words); oral ones are read whole. The weekly reads the last 14 days of all.
   Many written titles are only a topic and a number ("Habitatge i territori (11)"): those cannot be classified.
 
+**Balearic questions from the bulletins (13 December 2026).** The Wayback Machine holds all 141 numbers of the BOPIB
+from June 2023 to 5 June 2026, and each prints every question admitted whole: register number, asker, group, subject,
+the question and its date. `ib-bopib` reads each number once (some copies are cut at 1 MB: an older one is tried).
+Ids are the register's, which webGTP appears to use too (not confirmed: no date is in both samples). After June 2026
+the gap stays until newer numbers are archived; the weekly asks the index again.
+
 ### Navarra questions (13 December 2026)
 
 The site answers us with a browser check, so it is never asked. The Wayback Machine holds 165 of the 11th

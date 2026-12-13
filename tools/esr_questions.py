@@ -21,6 +21,7 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
     vc  Valencia     the site's JSON search, a month a request; the asker from a second one per question
     ib  Balears      webGTP, the Parlament's file search, ten a page with the asker
     pv  País Vasco   its open data, a file per type with everything, through the Spanish route
+        (ib-bopib: its archived bulletins, June 2023 to June 2026, since webGTP does not answer the Mini)
     nc  Navarra      the Wayback Machine's copies of the item pages (the site itself refuses us): a sample
 
 Stored in esr_questions
@@ -155,6 +156,7 @@ MONTHS = esr_diario.MONTHS
 # Navarra (13 December 2026): only the Wayback Machine's copies, never the site.
 NC_PREFIX = "parlamentodenavarra.es/es/expedientes/11-"
 NC_PATTERN = r"/es/expedientes/(11-\d{2}(?:pes|por)-\d{5})/?$"
+IB_BOPIB = "web.parlamentib.es/repositori/PUBLICACIONS/11/bopibs/bopib-11-"
 NC_WAITS = (60, 180)
 NC_KINDS = {"PES": "written", "POR": "oral"}
 
@@ -1191,8 +1193,98 @@ def pais_vasco(ctx):
             consider(ctx, r)
 
 
+# --- Illes Balears, from the archived bulletins --------------------------------------------------------
+
+def parse_bopib(lines):
+    """(rows, summary): the questions of one Butlletí Oficial, with their own words, and how many its summary
+    announces. An item is a letter alone on its line, then 'RGE núm. 347/26, de la diputada X, del Grup
+    Parlamentari Y, relativa a Z.', the form of words, the question and its date."""
+    text = "\n".join(" ".join((x or "").split()) for x in lines
+                     if not re.match(r"^\s*(?:\d+ )?BOPIB núm\. \d+", x or ""))
+    out, summary, kind = [], 0, None
+    for part in re.split(r"\n(?=\d\.\d+\. ?[A-Z])", text):
+        head = " ".join(part.split("\n")[:4])
+        m = re.match(r"\d\.\d+\. ?PREGUNTES AMB SOL\S*LICITUD DE\s+RESPOSTA (ESCRITA|ORAL)(?: DAVANT (PLE|COMISSI))?", head)
+        if not m:
+            continue
+        code = "PREE" if m.group(1) == "ESCRITA" else "PROC" if m.group(2) == "COMISSI" else "PROP"
+        kind = IB_TYPES[code]
+        summary += len(re.findall(r"(?m)^[A-Z]{1,3}\) RGE núm\.", part))
+        for item in re.split(r"\n[A-Z]{1,3}\)\n(?=RGE núm\.)", part)[1:]:
+            h = re.match(r"(?s)RGE núm\. (\d+)/(\d{2}), (.+?)[,;]\srelativ[ae]s?\s(?:a|al|als)\s(.+?)\.\n", item)
+            if not h:
+                continue
+            who, title = " ".join(h.group(3).split()), " ".join(h.group(4).split())
+            group = re.search(r", del (Grup Parlamentari .+)$", who)
+            asker = re.sub(r"^(?:de la|del|de l['’]|dels|de les) (?:diputad[ae]s?|diputats?)(?: no adscrit[ae]?)? ", "",
+                           who[:group.start()] if group else who)
+            body = item[h.end():]
+            body = re.sub(r"(?s)^(?:D['’]acord|De acuerdo).{0,700}?(?:resposta|respuesta)\s(?:escrita|oral[^.]{0,60})\.\n", "",
+                          body)
+            signed = list(re.finditer(r"(?mi)^(\d{1,2} d(?:e |['’])\S+ de \d{4})$", body))
+            if signed:
+                body = body[:signed[0].start()]
+            out.append({"question_id": "ib:20{0}/{1}-{2}".format(h.group(2), code, h.group(1)), "kind": kind,
+                        "title": title, "asker": asker, "party": group.group(1).upper() if group else None,
+                        "text": " ".join(body.split()) or None,
+                        "date": esr_diario.first_date(signed[0].group(1)) if signed else None})
+    return out, summary
+
+
+def balears_bulletins(ctx):
+    """The Parlament does not answer the Mini, but the Wayback Machine keeps its bulletins: every number of
+    the XI from June 2023 to 5 June 2026 (141) on 13 December 2026, each with every question admitted, whole.
+    The register's number is the one webGTP uses, so `balears` would update the same rows."""
+    q = urllib.parse.urlencode([("url", IB_BOPIB), ("matchType", "prefix"), ("filter", "statuscode:200"),
+                                ("fl", "timestamp,original")])
+    try:
+        rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED, "ib-bopib-wayback-cdx",
+                                                         timeout=180))
+    except FetchError as e:
+        ctx.gap("ib bulletins: Wayback index: {0}".format(str(e)[:120]))
+        return
+    copies = {}
+    for ts, url in sorted(rows, reverse=True):
+        m = re.search(r"/bopib-11-(\d{3})\.pdf$", url, re.I)
+        if m:
+            copies.setdefault("ib-q:" + m.group(1), []).append(esr_chamber.RAW.format(ts=ts, url=url))
+    for doc in sorted(copies, reverse=True):
+        if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
+            continue
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        lines, url, err = [], None, "no text in any copy"
+        for url in copies[doc][:4]:              # some copies were cut at 1 MB and have no text: an older one
+            for wait in NC_WAITS + (None,):
+                try:
+                    lines = esr_chamber._pdf_lines(ctx.client.get_bytes(url, FEED, doc.replace(":", "-"), timeout=180))
+                    break
+                except FetchError as e:
+                    err = str(e)[:120]
+                    if wait is None or ctx.budget.exhausted():
+                        break
+                    ctx.sleep(wait)
+            if lines:
+                break
+        if not lines:
+            ctx.gap("{0}: {1}".format(doc, err))
+            continue
+        issue = esr_diario.first_date("\n".join(lines[:30]))
+        questions, summary = parse_bopib(lines)
+        if len(questions) < summary * 0.9:
+            ctx.gap("{0}: {1} of {2} questions could be read".format(doc, len(questions), summary))
+        kept = 0
+        for r in questions:
+            r["date"], r["url"] = r["date"] or issue, url.replace("id_/", "/", 1)
+            kept += consider(ctx, r)
+        if not ctx.dry_run:
+            cs.mark_read(ctx.conn, CC, doc, "questions", issue, url, len(questions), kept, 0, ctx.today)
+            ctx.conn.commit()
+
+
 READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
-           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra, "pv": pais_vasco}
+           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra, "pv": pais_vasco, "ib-bopib": balears_bulletins}
 
 
 def main(argv=None):
