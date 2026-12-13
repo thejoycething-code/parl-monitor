@@ -129,6 +129,18 @@ LXIV_FROM = "2018-09-01"
 LXIV_INDEXES = (CRONICA + "Estenografia/index.html", CRONICA + "DDebates/index.html")
 LXIV_FOLDER = "64"
 LXIV_INDEX_PAGES = 120
+# Back to 2009 (13 December 2026, Chris: "keep going ... closing gaps"; the
+# Chamber's votes are stored from the LXI on). The same two indexes list the
+# older legislatures: the versiones estenográficas under 'LXIII/', 'LXII/',
+# 'LXI/', the Diario de los Debates under '63/', '62/', '61/' (mx-weekly raw
+# archive of 6 December 2026). One legislature is walked per run, at most
+# LXIV_INDEX_PAGES pages per index, and its documents remembered
+# (state['docs_<n>']); a legislature whose walk finds no dated document is
+# a gap, tried again on the next run, and given up after OLDER_TRIES.
+OLDER = ((63, ("63", "LXIII"), "2015-09-01", "2018-09-01"),
+         (62, ("62", "LXII"), "2012-09-01", "2015-09-01"),
+         (61, ("61", "LXI"), "2009-09-01", "2012-09-01"))
+OLDER_TRIES = 3
 RECENT_DAYS = 60       # a listing page with a sitting this recent ends the walk
 HOST_DELAY = 1.0        # one a second per host, as the Chamber's other readers (no 429 met)
 SAMPLE_MAX = 20
@@ -622,14 +634,16 @@ def find_documents(run, state):
 def lxiv_pages(page, base, folder=LXIV_FOLDER):
     """The links of an index page that lead into the LXIV's own folder
     ('…/Estenografia/64/…', '…/DDebates/64/…') and are not dated documents:
-    the legislature's page, its periods and their month pages."""
+    the legislature's page, its periods and their month pages. `folder` may
+    be a tuple of names (an older legislature's 'LXIII' and '63')."""
+    folders = (folder,) if isinstance(folder, str) else tuple(folder)
     out = []
     for url, text in links(page, base):
         url = url.split("#")[0]
         if not _on_cronica(url) or date_of(url, text):
             continue
         parts = [x for x in urllib.parse.urlsplit(url).path.split("/") if x]
-        if folder not in parts[1:2]:
+        if not set(folders) & set(parts[1:2]):
             continue
         ext = os.path.splitext(parts[-1])[1].lower() if parts else ""
         if ext not in ("", ".html", ".htm") or "movil" in url.lower():
@@ -639,11 +653,11 @@ def lxiv_pages(page, base, folder=LXIV_FOLDER):
     return out
 
 
-def walk_lxiv(get, page, start, limit=LXIV_INDEX_PAGES, slug="lxiv"):
+def walk_lxiv(get, page, start, limit=LXIV_INDEX_PAGES, slug="lxiv", folder=LXIV_FOLDER):
     """Breadth first from an index page through the LXIV folder's pages, at
     most `limit` pages. Returns {url: date} of the dated documents found."""
     docs = document_links(page, start)
-    queue, asked = lxiv_pages(page, start), []
+    queue, asked = lxiv_pages(page, start, folder), []
     while queue and len(asked) < limit:
         url = queue.pop(0)
         if url in asked:
@@ -653,7 +667,7 @@ def walk_lxiv(get, page, start, limit=LXIV_INDEX_PAGES, slug="lxiv"):
         if got is None:
             continue
         docs.update(document_links(got, url))
-        for u in lxiv_pages(got, url):
+        for u in lxiv_pages(got, url, folder):
             if u not in asked and u not in queue:
                 queue.append(u)
     return docs
@@ -686,6 +700,48 @@ def lxiv_documents(run, state):
         run.gap("the Crónica's history indexes ({0}) list no LXIV sitting document; layout "
                 "not recognised (the pages are in the raw archive)".format(", ".join(LXIV_INDEXES)),
                 permanent=False)
+    return docs
+
+
+def older_documents(run, state):
+    """{url: date} of the LXIII's, LXII's and LXI's sitting documents: those
+    remembered, plus the walk of the first legislature not yet walked (one a
+    run). A walk that finds nothing is a gap and is tried again next run, at
+    most OLDER_TRIES times."""
+    docs = {}
+    walked = False
+
+    def get(url, slug):
+        return _get(run, url, slug, "a Crónica history index page")
+
+    for leg, folders, start_d, end_d in OLDER:
+        key = "docs_{0}".format(leg)
+        if state.get(key):
+            docs.update(state[key])
+            continue
+        tries = state.get("tries_{0}".format(leg), 0)
+        if walked or tries >= OLDER_TRIES:
+            continue
+        walked = True
+        found = {}
+        for i, start in enumerate(LXIV_INDEXES):
+            page = get(start, "older-{0}-index-{1}".format(leg, i))
+            if page is None:
+                continue
+            got = walk_lxiv(get, page, start, slug="older-{0}-{1}".format(leg, i), folder=folders)
+            got = {u: d for u, d in got.items() if start_d <= d < end_d}
+            have = set(found.values())
+            found.update({u: d for u, d in got.items() if d not in have})
+        if found:
+            state[key] = found
+            docs.update(found)
+            run.log("mx-chamber: {0} sitting document(s) of the {1} found in the history indexes, "
+                    "{2} to {3}".format(len(found), leg, min(found.values()), max(found.values())))
+        else:
+            state["tries_{0}".format(leg)] = tries + 1
+            run.gap("the Crónica's history indexes list no sitting document of the {0} under {1}; "
+                    "layout not recognised (try {2} of {3}; the pages are in the raw archive)".format(
+                        leg, "/".join(folders), tries + 1, OLDER_TRIES), permanent=tries + 1 >= OLDER_TRIES)
     return docs
 
 
@@ -735,8 +791,13 @@ def collect(run, state, max_docs=None, shard=None):
     if docs:
         for u, d in lxiv_documents(run, state).items():
             docs.setdefault(u, d)
+        older = older_documents(run, state)
+        for u, d in older.items():
+            docs.setdefault(u, d)
+    else:
+        older = {}
     unread = [(d, u) for u, d in docs.items()
-              if d >= LXIV_FROM and in_shard(u, shard)
+              if (d >= LXIV_FROM or u in older) and in_shard(u, shard)
               and cs.read_state(run.conn, CC, doc_id(u))[1] != "read"]
     window = sorted((d, u) for d, u in unread if d >= run.since)
     backlog = sorted(((d, u) for d, u in unread if d < run.since), reverse=True)

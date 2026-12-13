@@ -336,6 +336,29 @@ class Speeches(unittest.TestCase):
         self.assertEqual(mc.lxiv_documents(run, state), got)
         self.assertEqual(client.asked, [])
 
+    def test_older_legislatures_walked_one_a_run(self):
+        # 13 December 2026: the LXIII, LXII and LXI from the same indexes, one walked a run.
+        est, dd = mc.LXIV_INDEXES
+        base = "https://cronica.diputados.gob.mx/"
+        top = ('<html><a href="64/index.html">LXIV</a><a href="LXIII/index.html">LXIII</a>'
+               '<a href="LXII/index.html">LXII</a></html>').encode()
+        leg = '<html><a href="sep/20150908.html">8 sep</a><a href="sep/20190908.html">x</a></html>'.encode()
+        dtop = '<html><a href="63/index.html">LXIII</a></html>'.encode()
+        dleg = '<html><a href="01L63A1P002.html">Año I, 8 de septiembre de 2015</a></html>'.encode()
+        client = Client({est: top, base + "Estenografia/LXIII/index.html": leg,
+                         dd: dtop, base + "DDebates/63/index.html": dleg})
+        run = make_run(store(), client)
+        state = {}
+        got = mc.older_documents(run, state)
+        self.assertEqual(got, {base + "Estenografia/LXIII/sep/20150908.html": "2015-09-08"})
+        self.assertNotIn(base + "Estenografia/LXII/index.html", client.asked)
+        self.assertEqual(state["docs_63"], got)
+        # Next run: the LXIII remembered, the LXII walked (nothing found: a gap, tried again).
+        client.asked.clear()
+        self.assertEqual(mc.older_documents(run, state), got)
+        self.assertIn(base + "Estenografia/LXII/index.html", client.asked)
+        self.assertEqual(state["tries_62"], 1)
+
     def test_a_long_page_with_no_turn_is_a_gap(self):
         conn = store()
         client = Client({mc.CRONICA: page("home"), INDEX: page("index"),
