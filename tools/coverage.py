@@ -1535,6 +1535,9 @@ ON_DEMAND = {
     "Uruguay Diarios backfill": "Mac Mini only, by hand (jobs/uy-diario-backfill.sh, 13 December 2026): "
                                 "the Cámara's vote totals of February 2020 to February 2025 from its Diarios "
                                 "(tools/uy_diario.py --since)",
+    "Italy Senate open data backfill": "Mac Mini only, by hand (jobs/it-senato-dump-backfill.sh, "
+                                       "13 December 2026): the Senate's bills, votes and positions of "
+                                       "2008 to 2018 from its files on GitHub (tools/it_senato_dump.py)",
     "Italy sitting records backfill": "Mac Mini only, by hand (jobs/it-stenografici-backfill.sh, "
                                       "11 December 2026): the Camera's roll calls of 2008 to 2018 from "
                                       "its sitting records (tools/it_stenografici.py)",

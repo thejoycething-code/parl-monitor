@@ -81,13 +81,17 @@ class PeriodEnvTests(unittest.TestCase):
         envs = []
 
         def runner(argv, env, timeout, log=print):
-            envs.append((argv[argv.index("--legislature") + 1], argv[3], env.get("IT_CAMERA_SOURCE")))
+            envs.append((argv[argv.index("--legislature") + 1],
+                         [a for a in argv if a.endswith(".py")][0].rsplit("/", 1)[-1],
+                         "--no-camera" in argv, env.get("IT_CAMERA_SOURCE")))
             return 0, "ok\n"
         hb.run(sqlite3.connect(":memory:"), plan, runner=runner, log=lambda *a: None,
                force_hours=True)
-        self.assertEqual(envs, [("18", "--no-camera", None), ("18", "--no-senate", None),
-                                ("17", "--no-camera", None), ("17", "--no-senate", "camera"),
-                                ("16", "--no-camera", None), ("16", "--no-senate", "camera")])
+        self.assertEqual(envs, [("18", "it_rollcalls.py", True, None), ("18", "it_rollcalls.py", False, None),
+                                ("17", "it_senato_dump.py", False, None),
+                                ("17", "it_stenografici.py", False, None),
+                                ("16", "it_senato_dump.py", False, None),
+                                ("16", "it_stenografici.py", False, None)])
 
 
 if __name__ == "__main__":
