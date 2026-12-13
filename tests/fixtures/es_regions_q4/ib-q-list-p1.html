@@ -1,0 +1,793 @@
+<!--
+Pantalla de resultats de consulta de l'àrea d'expedients i tràmits
+Per a cada registre es mostra:
+	* NºRegistre - Data
+	* Primer remitent - Organisme
+	* Situació - Estat
+	* Extracte
+-->
+
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<link REL="stylesheet" TYPE="text/css" HREF="https://web.parlamentib.es/webgtp/Estils/EstilsGTP.css">
+<script language="JavaScript">
+	function cridaUnExpTra(strNumExp){
+		myWin= window.open("", "dades", config='height=400, width=500, toolbar=yes, menubar=no, scrollbars=yes, resizable=yes, location=no, directories=no, status=no');
+		document.FParam.action="Unregexpn.asp";
+		document.FParam.target="dades";
+		document.FParam.CFnumExp.value=strNumExp;
+		document.FParam.submit();
+	}
+	function cridaPExpTra(strSQL,DescrConsulta){
+		document.FParam.action="pexptran.asp";
+		document.FParam.target="_blank";
+		document.FParam.CFstrSQL.value=strSQL;
+		document.FParam.CFdescrConsulta.value=DescrConsulta;
+		document.FParam.submit();
+	}
+	
+	function canviaPag(strSQL,DescrConsulta,PageNo){
+		document.FParam.action="cexptran.asp";
+		document.FParam.target="_self";
+		document.FParam.CFstrSQL.value=strSQL;
+		document.FParam.CFdescrConsulta.value=DescrConsulta;
+		document.FParam.CFPageNo.value=PageNo;
+		document.FParam.submit();
+	}
+	
+	// (JMT, 2/2/2016) Funció per incloure un link al RGE
+	function cridaUnRegEnt(strNumReg){
+		myWin=window.open("", "dades", config='height=700, width=600, toolbar=yes, menubar=no, scrollbars=yes, resizable=yes, location=no, directories=no, status=no');
+		document.FParam.action="Unregentn.asp?CFNumReg=" + strNumReg;
+		document.FParam.target="dades";
+		//document.FParam.CFnumReg.value=strNumReg;
+		document.FParam.submit();
+	}
+
+	// (JMT, 2/2/2016) Funció per incloure un link a l'autor
+	function cridaUnRegPers(strNumAutor){
+		myWin=window.open("", "dades", config='height=700, width=600, toolbar=yes, menubar=no, scrollbars=yes, resizable=yes, location=no, directories=no, status=no');
+		document.FParam.action="unregpers.asp?CFautor=" + strNumAutor;
+		document.FParam.target="dades";
+		document.FParam.submit();
+	}
+		
+	if (window.focus) {
+		self.focus();
+	}
+			
+</script>
+
+<title>webGTP 3.1</title>
+
+<!-- Codi incrustat per al seguiment des del Google Analytics -->
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+  ga('create', 'UA-1613402-5', 'auto');
+  ga('send', 'pageview');
+</script>
+<!-- Fi del codi incrustat per al seguiment des del Google Analytics -->
+
+</head>
+
+<body bgcolor="#fffbec">
+
+<!--Formulari per passar amb el mètode POST els paràmetres a altres pàgines asp-->
+<FORM Name="FParam" id="FParam" METHOD="POST">
+	<INPUT TYPE="HIDDEN" NAME="CFnumExp">	
+	<INPUT TYPE="HIDDEN" NAME="CFstrSQL">
+	<INPUT TYPE="HIDDEN" NAME="CFdescrConsulta">			
+	<INPUT TYPE="HIDDEN" NAME="CFPageNo">	
+</FORM>
+
+
+		<table width="100%" cellspacing="2" cellpadding="2"> 
+		<tr><td></td>
+			<td colspan="4"><font color="#808000">Termes de la consulta:<br>Expedients que compleixen totes les condicions següents:  són de la 11ª legislatura, el tipus d'expedient és 'PREGUNTA AMB RESPOSTA ESCRITA', la data de l'expedient és igual o posterior a 01/10/2026, la data de l'expedient és anterior o igual a 31/10/2026, ordenats pel núm. d'expedient.</font></td>
+			<td align="right">
+			
+			<a HREF="javascript:cridaPExpTra('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.')"><img src="https://web.parlamentib.es/webgtp/imatges/versio%20per%20imprimir%201.gif" WIDTH="78" HEIGHT="13" border="0"></a>
+			</td>
+		</tr>	
+				
+		<tr><td></td>
+		 <td colspan="4" align="left"><font color="#808000"> Nombre expedients seleccionats : 322</font></td>
+		 <td align="right"><font color="#808000"> Pàgina 1 de 33</font></td>
+		 </tr>
+
+		<tr><td height="5"></td></tr>
+				
+		<tr align="left" valign="bottom">
+		<td></td>
+		<td width="100"><font color="#808000"><strong>Núm. Expedient<br>Núm. Registre<br>Data</strong></font></td>
+		<td><font color="#808000"><strong>Iniciativa de<br>Primer Proponent<br>Primer Organisme</strong></font></td>
+		<td><font color="#808000"><strong>Situació<br>Data<br>Estat</strong></font></td>
+		<td><font color="#808000"><strong>Extracte</strong></font></td>
+		</tr>
+				
+				
+		<tr><td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            1
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7796')">11-2026/PREE-7796</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7796')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7796</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613410')">13410/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (1)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            2
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7797')">11-2026/PREE-7797</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7797')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7797</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613411')">13411/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (2)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            3
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7798')">11-2026/PREE-7798</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7798')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7798</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613412')">13412/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (3)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            4
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7799')">11-2026/PREE-7799</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7799')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7799</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613413')">13413/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (4)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            5
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7800')">11-2026/PREE-7800</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7800')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7800</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613414')">13414/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (5)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            6
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7801')">11-2026/PREE-7801</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7801')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7801</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613415')">13415/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (6)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            7
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7802')">11-2026/PREE-7802</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7802')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7802</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613416')">13416/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (7)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            8
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7803')">11-2026/PREE-7803</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7803')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7803</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613417')">13417/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (8)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            9
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7804')">11-2026/PREE-7804</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7804')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7804</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613418')">13418/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (9)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+				    
+		<tr valign="top">
+
+		<!-- Número d'expedient-->
+		<td> 
+		  <font color="#808000">
+		            10
+		  </font>
+		</td>
+
+		<!-- Número registre d'expedient, amb link-->
+		<td width="100">
+			
+			<!-- (JMT, 13/5/2016) Mostram TIPEX-DES com a tooltip -->
+			<!--<a HREF="javascript:cridaUnExpTra('112026PREE-7805')">11-2026/PREE-7805</a>-->
+			<a HREF="javascript:cridaUnExpTra('112026PREE-7805')" title="PREGUNTA AMB RESPOSTA ESCRITA">11-2026/PREE-7805</a>
+
+		<!-- Núm. Registre-->
+		<br>
+		            
+						<a HREF="javascript:cridaUnRegEnt('202613419')">13419/2026</a>
+					  
+		<!-- Data-->
+		<br>
+					1/10/2026
+		</td>
+		<!-- Iniciativa de-->
+		<td width="225">
+					DIPUTAT
+				
+		<!-- Proponent-->
+				
+		            
+							<!--<br>-->
+						<br>
+							<a HREF="javascript:cridaUnRegPers('407')">Mercedes GARRIDO I RODRÍGUEZ</a>
+						
+
+		<!-- Organisme-->
+		            <br>GRUP PARLAMENTARI SOCIALISTA i altres organismes...
+					
+		</td>
+		<!-- situació i estat-->
+		<td>
+		            TRAMITABLE
+		            <br>
+		            Pendent Publicacio Final
+		</td>
+		<!-- Extracte-->
+		<td colspan="2">
+		            Habitatge i territori (10)
+     
+		</td>
+		</tr>
+		<tr>
+		<td></td>
+		<!--<td colspan="5"><hr color="#808000" size="1"></td>-->
+		<td colspan="5"><hr style="background-color:#808000; border:0; height:1px"></td>
+		</tr>
+		    
+			<tr><td></td><td colspan="2" valign="top"><font color="#808000">Accés a altres pàgines:</font></td>
+			<td colspan="3" valign="top">
+			 1 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','2')"> 2</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','3')"> 3</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','4')"> 4</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','5')"> 5</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','6')"> 6</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','7')"> 7</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','8')"> 8</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','9')"> 9</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','10')">10</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','11')">11</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','12')">12</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','13')">13</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','14')">14</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','15')">15</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','16')">16</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','17')">17</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','18')">18</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','19')">19</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','20')">20</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','21')">21</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','22')">22</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','23')">23</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','24')">24</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','25')">25</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','26')">26</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','27')">27</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','28')">28</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','29')">29</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','30')">30</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','31')">31</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','32')">32</a>
+				 
+					<a HREF="javascript:canviaPag('SELECT%20distinct%28expedien.numexpe%29%2Cmin%28expedien.tipex%29%20as%20%22TIPEX%22%2C%20min%28expedien.iniciativa%29%20as%20%22INICIATIVA%22%2C%20min%28expedien.nroregistre%29%20AS%20%22NROREGISTRE%22%2C%20min%28expedien.proponente%29%20as%20%22PROPONENTE%22%2C%20min%28expedien.organismo%29%20as%20%22ORGANISMO%22%2C%20min%28expedien.organ%29%20as%20%22ORGAN%22%2C%20min%28expedien.%22f-tramite%22%29%20as%20%22F-TRAMITE%22%2C%20min%28expedien.situacion%29%20as%20%22SITUACION%22%2C%20min%28desestat%29%20as%20%22DESESTAT%22%2C%20min%28expedien.autor%29%20as%20%22AUTOR%22%20%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%201%2C%201%29%29%29%20AS%20%22EXTRACTO@1%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%202%2C%202%29%29%29%20AS%20%22EXTRACTO@2%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%203%2C%203%29%29%29%20AS%20%22EXTRACTO@3%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%204%2C%204%29%29%29%20AS%20%22EXTRACTO@4%22%2C%20min%28PRO_ARR_DESCAPE%28PRO_ELEMENT%28EXTRACTO%2C%205%2C%205%29%29%29%20AS%20%22EXTRACTO@5%22%2C%20min%28%22f-ultra%22%29%20as%20%22F-ULTRA%22%2C%20min%28%22TIPEX-DES%22%29%20as%20%22TIPEX-DES%22%20FROM%20EXPEDIEN%20%20left%20join%20estat%20on%20expedien.codestat%3Destat.codestat%20%20LEFT%20JOIN%20tipoexpe%20ON%20expedien.tipex%3Dtipoexpe.tipex%20%20WHERE%20%20%28%20expedien.legis%3D11%29%20%20AND%20expedien.tipex%20%3D%20%5C%27PREE%5C%27%20AND%20expedien.%22f-tramite%22%20%3E%3D%20%5C%272026/10/01%5C%27%20AND%20expedien.%22f-tramite%22%20%3C%3D%20%5C%272026/10/31%5C%27%20and%20expedien.mutant%3D%5C%27N%5C%27%20%20GROUP%20BY%20expedien.numexpe%20ORDER%20BY%20expedien.numexpe','Expedients%20que%20compleixen%20totes%20les%20condicions%20seg%FCents%3A%20%20s%F3n%20de%20la%2011%AA%20legislatura%2C%20el%20tipus%20d%5C%27expedient%20%E9s%20%5C%27PREGUNTA%20AMB%20RESPOSTA%20ESCRITA%5C%27%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20igual%20o%20posterior%20a%2001/10/2026%2C%20la%20data%20de%20l%5C%27expedient%20%E9s%20anterior%20o%20igual%20a%2031/10/2026%2C%20ordenats%20pel%20n%FAm.%20d%5C%27expedient.','33')">33</a>
+				 
+		</td></tr>	
+				
+		</table>
+	
+
+</body>
+</html>
