@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8056639488,
+  "bytes": 8056758272,
   "form": "shards",
   "gz_bytes": 182219968,
-  "gz_total_bytes": 1600434476,
-  "manifest_sha256": "3a8490c67ebc26a2a57fe05cd04c07d5c281cc5eab36c4dcdc999eed19ae7d8c",
+  "gz_total_bytes": 1600444847,
+  "manifest_sha256": "cc2e30ea69b9331521786549cca3ff5d482b95dac7821654e975d63556bd6b53",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-13T08:47:31Z",
-  "sha256": "94326b3373e6c5c6baecea9e0ab78d026756610334f9bc5e7de96843c01b0a4b",
+  "published_utc": "2026-12-13T08:50:26Z",
+  "sha256": "c039c83ad015b4dd96e47d1fb4e014710b90d0db4c50a3c38d461bf461492365",
   "shards": {
     "ar": {
       "asset": "store-ar-19919bc8282272d5.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "30a115e646773de38335cad6f8d91e0b40c15c97a6ddf337086dd77f4b8c4be5"
     },
     "core": {
-      "asset": "store-core-45be6bd85454d603.db.gz",
-      "bytes": 331276288,
-      "gz_bytes": 55363707,
-      "gz_sha256": "45be6bd85454d60381501129594fb0ce0e0269c980da84e8cf2d6ac2aed309cd",
-      "sha256": "1469e2e53761faab3a26034aaf4dd11b44175819cd26ad5e8437d42307cbe300"
+      "asset": "store-core-b9a1160a81a61a69.db.gz",
+      "bytes": 331345920,
+      "gz_bytes": 55368968,
+      "gz_sha256": "b9a1160a81a61a69cd840c82d394b74fe619e45ba506a0bb372f6dc6bfb474b4",
+      "sha256": "6af25c04e8c58693897472e4ca57d4c4473540d326c40d19c522f0a0eec77b99"
     },
     "de": {
       "asset": "store-de-750e8c583ece522e.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "0ea2650902327e0b8a937922067c86358f21de08079992d6c26434d2a0e94eda"
     },
     "runs": {
-      "asset": "store-runs-e8213a93285d95fc.db.gz",
+      "asset": "store-runs-da6022244432d7fe.db.gz",
       "bytes": 151552,
-      "gz_bytes": 47340,
-      "gz_sha256": "e8213a93285d95fce75739563decfd9097a7b29e51ebb768abdbc7343fb3400c",
-      "sha256": "2c9198196a42f1612a205603a95dc6b80e6cde200bc2f2e5e0ab49eb12e31e36"
+      "gz_bytes": 47363,
+      "gz_sha256": "da6022244432d7fec93cdfbd37e1a9d4c00ab6425d55f458335ca120249acfd0",
+      "sha256": "52d87428ff618cf2069ee12ac8101ad8ac5de59bcede6780180b15add10681c5"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -306,11 +306,11 @@
       "sha256": "b1d8d1e801ba1d41ed9da11a1e1692bbdd91fea177fe8d8122ba8405cd90ec0d"
     },
     "uk": {
-      "asset": "store-uk-7526d072f2c8eedb.db.gz",
-      "bytes": 220561408,
-      "gz_bytes": 53133532,
-      "gz_sha256": "7526d072f2c8eedb99ef9b9e6d36bf2110a15a76f3803f2129745e87f9f228b9",
-      "sha256": "f8e42cc403de7bb0886cf11034c7c758e779affe062a020e0c2509068ed49675"
+      "asset": "store-uk-92b3b84c51bde135.db.gz",
+      "bytes": 220606464,
+      "gz_bytes": 53138619,
+      "gz_sha256": "92b3b84c51bde135bf4cb36427f60ac795409fadb94f94a3568f672182450ee2",
+      "sha256": "f7e0ed6cafcec4e341856ab1826cb11ac9dbcff5212569f445833d21375c7e3e"
     },
     "un": {
       "asset": "store-un-f9bc3e991aa152fd.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "688837fb3fc71bd413c749f5874ff83fedfb726307e512d7e77a0c7a3d6aaf49",
+  "store_sha": "d7ee96783494ba779ccc1adf84ad4adce7356128202443a9164d27b783293a51",
   "tables": {
-    "_delta_applied": 1033,
+    "_delta_applied": 1034,
     "ad_spend": 1360,
     "amendment_text": 123561,
     "amendment_text_tries": 6413,
@@ -677,7 +677,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 63887,
+    "gaps": 64160,
     "gov_departments": 27,
     "gov_doc_runs": 835,
     "gov_doc_text_reads": 4922,
@@ -822,7 +822,7 @@
     "mx_votes": 1875077,
     "mxs_items": 11088,
     "mxs_reads": 32,
-    "ni_affiliations": 63353,
+    "ni_affiliations": 63443,
     "ni_agenda": 1397,
     "ni_committees": 23,
     "ni_divisions": 1109,
@@ -833,7 +833,7 @@
     "ni_speech_reads": 678,
     "ni_speeches": 4136,
     "ni_sponsors": 11,
-    "ni_votes": 12861,
+    "ni_votes": 13145,
     "nic_gazette_issues": 54,
     "nic_gazette_items": 84,
     "nl_divisions": 60976,
@@ -938,7 +938,7 @@
     "seat_info": 650,
     "seat_results": 46570,
     "sec_leg": 288,
-    "sec_leg_runs": 375,
+    "sec_leg_runs": 376,
     "sec_leg_steps": 597,
     "session_scores": 43066,
     "sitting_calendar": 66,
