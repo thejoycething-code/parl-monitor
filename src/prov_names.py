@@ -770,6 +770,78 @@ class Aliased:
         return targets[0], "alias (reviewed, config/prov_record.yaml)"
 
 
+_TITLE_CLASSES = {"mr": "m", "m": "m", "ms": "f", "mrs": "f", "miss": "f", "mme": "f"}
+
+
+def title_class(label):
+    """'m' / 'f' from the title a label opens with ("Mr. Wright", "Hon. Ms.
+    Landry", "Mme Gaudreault"), else None."""
+    for word in (label or "").split()[:2]:
+        cls = _TITLE_CLASSES.get(re.sub(r"[^a-z]", "", word.lower()))
+        if cls:
+            return cls
+    return None
+
+
+def load_titles(prov, path=None):
+    """`titles:` -- the title a record prints for a member, read where an
+    official page joins it to the full name (a fact type approved by
+    Christopher, 7 October 2026, for NB and NL; AB and QC, 13 December 2026)."""
+    return _reviewed(prov, "titles", ("member", "title", "document", "quoted", "verified_against", "why"), path)
+
+
+class Titled:
+    """Two members of one surname, told apart by the title the Hansard prints
+    ("Ms Sigurdson" is Lori, "Mr. Sigurdson" R.J.). Consulted only for a label
+    the inner resolver found AMBIGUOUS, and it settles one only when reviewed
+    titles rule out every candidate but one. A candidate with no reviewed
+    title is never ruled out."""
+
+    def __init__(self, inner, titles):
+        self.inner = inner
+        self.titles = {str(a["member"]): title_class(a["title"]) for a in titles}
+
+    def __getattr__(self, name):
+        return getattr(self.__dict__["inner"], name)
+
+    def resolve(self, raw, date, legislature=None, document=None):
+        try:
+            key, how = self.inner.resolve(raw, date, legislature, document=document)
+        except TypeError:            # a resolver without the document argument
+            key, how = self.inner.resolve(raw, date, legislature)
+        if key or not str(how).startswith("ambiguous:"):
+            return key, how
+        candidates = [k.strip() for k in str(how).partition(":")[2].split(",") if k.strip()]
+        cls = title_class(raw)
+        left = [k for k in candidates if self.titles.get(k, cls) == cls]
+        if cls and len(left) == 1 and len(left) < len(candidates):
+            return left[0], "title (reviewed, config/prov_record.yaml; {0})".format(how)
+        return key, how
+
+
+class Hyphened:
+    """A double surname the Hansard prints with and without its hyphen
+    ("Mrs. Anderson-Mason", "Mrs. Anderson Mason", New Brunswick, 5 June
+    2019). Only for a label nobody answers to: its last two words are joined
+    by a hyphen and asked again. Unique-or-nothing as always."""
+
+    def __init__(self, inner):
+        self.inner = inner
+
+    def __getattr__(self, name):
+        return getattr(self.__dict__["inner"], name)
+
+    def resolve(self, raw, date, legislature=None, document=None):
+        key, how = self.inner.resolve(raw, date, legislature, document=document)
+        if key or not str(how).startswith("unknown"):
+            return key, how
+        joined = re.sub(r"([A-Za-z'\u2019]{2,})\s+([A-Z][A-Za-z'\u2019]+)\s*$", r"\1-\2", (raw or "").strip())
+        if joined == (raw or "").strip():
+            return key, how
+        key2, how2 = self.inner.resolve(joined, date, legislature, document=document)
+        return (key2, how2 + " (hyphen restored)") if key2 else (key, how)
+
+
 def _norm_label(s):
     return re.sub(r"\s+", " ", (s or "").translate(_DASHES)).strip()
 

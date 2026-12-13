@@ -88,6 +88,12 @@
 #                                ~/runner/ca-yt-hansard-kept). Asks the site for
 #                                nothing. Then Yukon's 5CA sheets.
 #
+#                       reattribute  The stored speeches that name nobody,
+#                                asked again of PROVINCES' own resolvers after a
+#                                reviewed fact is added (13 December 2026,
+#                                tools/prov_reattribute.py). Fetches no Hansard.
+#                                Then those provinces' 5CA sheets.
+#
 # A day or session read badly stays owed and is read again by the next run.
 # Runs under the Mini's lock, so it queues behind (and holds up) the
 # scheduled jobs: start long ones when the calendar is quiet.
@@ -102,8 +108,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived) ;;
-  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register or yt-archived, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived|reattribute) ;;
+  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register, yt-archived or reattribute, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -158,6 +164,14 @@ elif [ "${ONE_OFF:-}" = "yt-archived" ]; then
   echo "one-off yt-archived: Yukon's owed Hansard days from $YT_ARCHIVE_DIR"
   step python3 tools/prov_archived_hansard.py --prov yt --dir "$YT_ARCHIVE_DIR"
   set -- yt
+elif [ "${ONE_OFF:-}" = "reattribute" ]; then
+  # Who spoke, asked again for the speeches that name nobody (tools/prov_reattribute.py).
+  [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=reattribute needs PROVINCES"; exit 2; }
+  echo "one-off reattribute: ${PROVINCES}"
+  # shellcheck disable=SC2086
+  step python3 tools/prov_reattribute.py --prov ${PROVINCES}
+  # shellcheck disable=SC2086
+  set -- ${PROVINCES}
 elif [ "${ONE_OFF:-}" = "qc-register" ]; then
   # Quebec's untrusted divisions checked against the Assembly's own vote register (8 December 2026,
   # tools/qc_register.py): its record stored beside the PV annex's. The register outranks the annex

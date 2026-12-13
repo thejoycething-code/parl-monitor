@@ -33,7 +33,7 @@ from __future__ import annotations
 import collections
 import re
 
-from src import prov_speeches as sp
+from src import prov_speeches as sp, prov_names as pn
 from src.ingest import prov_nb as base
 from src.prov_fetch import Unreadable, rebuild_cut_xref
 
@@ -357,4 +357,4 @@ def source_changed(ctx, day, note):
 
 
 def resolver(ctx):
-    return base.make_resolver(ctx.conn)
+    return pn.Hyphened(base.make_resolver(ctx.conn))
