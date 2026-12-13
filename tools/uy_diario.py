@@ -3,6 +3,7 @@
 
     python3 tools/uy_diario.py                  # the weekly read: up to 4 new Diarios
     python3 tools/uy_diario.py --max 100        # the L legislature's backlog (Mini)
+    python3 tools/uy_diario.py --since 2020-02-15 --max 1000   # older ones (jobs/uy-diario-backfill.sh)
     python3 tools/uy_diario.py --file d4578.pdf --diario 4578   # one PDF, offline
     python3 tools/uy_diario.py --reclassify
     python3 tools/uy_diario.py --db /tmp/uy.db
@@ -58,6 +59,7 @@ import json
 import os
 import re
 import sys
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -291,20 +293,29 @@ def store(conn, diario, date, pages, text, votes, tax, today):
     return sum(1 for a, _, _ in sect.values() if courts.on_ground(a))
 
 
-def pending(conn, limit, every_legislature=False):
+def pending(conn, limit, every_legislature=False, since=None):
     sql = ("SELECT s.diario, s.date, s.url FROM uy_sittings s LEFT JOIN uy_diario_reads r "
            "ON r.chamber = s.chamber AND r.diario = s.diario WHERE s.chamber = ? AND "
            "r.diario IS NULL AND s.url IS NOT NULL")
-    if not every_legislature:
+    args = [CHAMBER]
+    if since:
+        sql += " AND s.date >= ?"
+        args.append(since)
+    elif not every_legislature:
         sql += " AND s.legislature = 'L'"
     return conn.execute(sql + " ORDER BY s.date DESC, s.diario DESC LIMIT ?",
-                        (CHAMBER, limit)).fetchall()
+                        args + [limit]).fetchall()
 
 
-def pull(conn, client, today, tax, limit=MAX_READ, every_legislature=False, log=print):
+def pull(conn, client, today, tax, limit=MAX_READ, every_legislature=False, log=print,
+         budget_s=None, clock=time.monotonic, since=None):
     """Returns (diarios read, votes, sections on our ground, gaps)."""
     read = votes = ours = gaps = 0
-    for diario, date, url in pending(conn, limit, every_legislature):
+    t0 = clock()
+    for diario, date, url in pending(conn, limit, every_legislature, since):
+        if budget_s and clock() - t0 > budget_s:
+            log("  time budget ({0:.0f} s) reached; the rest on a later run".format(budget_s))
+            break
         try:
             raw = client.get_bytes(url, FEED, "d{0}".format(diario), archive=False)
             pages, text = pdf_text(raw)
@@ -347,6 +358,8 @@ def main(argv=None):
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--max", type=int, default=MAX_READ, help="Diarios to read this run")
     ap.add_argument("--all", action="store_true", help="older legislatures too")
+    ap.add_argument("--since", help="every Diario of this date (YYYY-MM-DD) or later, any legislature")
+    ap.add_argument("--budget-seconds", type=float, default=None)
     ap.add_argument("--file", help="read one local PDF (with --diario and --date)")
     ap.add_argument("--diario", type=int)
     ap.add_argument("--date")
@@ -367,8 +380,9 @@ def main(argv=None):
             args.diario, len(got), n))
         return 0
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=2.0), FEED)
-    read, votes, ours, gaps = pull(conn, client, today, tax, args.max, args.all)
-    left = len(pending(conn, 100000, args.all))
+    read, votes, ours, gaps = pull(conn, client, today, tax, args.max, args.all,
+                                   budget_s=args.budget_seconds, since=args.since)
+    left = len(pending(conn, 100000, args.all, args.since))
     print("uy-diario: {0} Diario(s) read, {1} vote total(s), {2} section(s) on our ground; "
           "{3} Diario(s) still to read.".format(read, votes, ours, left))
     conn.close()
