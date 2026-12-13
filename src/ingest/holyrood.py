@@ -265,9 +265,16 @@ def parse_votes(payload):
 # NOT in votesmotion: that endpoint carries motion decisions only. In 2026 the
 # Official Report held 672 division results, of which 530 were bill amendments
 # -- including all 215 of the Assisted Dying Bill's Stage 3 amendment battle.
-# The OR prints AGGREGATE results only ("For 47, Against 67, Abstentions 0");
-# no per-member roll exists anywhere in the open data, so these divisions can
-# never place anyone in a 5CA -- they are record and context.
+# Correction (13 December 2026): the OR DOES print the roll. The contribution
+# just before each result (in ContributionDisplayOrder, not payload order)
+# lists every voter by name, "Allan, Alasdair (Na h-Eileanan an Iar) (SNP)",
+# under For / Against / Abstentions headings. Three layouts were measured:
+# <span class="DivisionHeading">For</span> (2016-2026), plain "For<br />"
+# lines inside the "There will be a division." row (2010-2016), and, in the
+# Seventh Session, bare <p> groups in For, Against, Abstentions order with
+# empty groups left out. parse_or_divisions attaches the lists as `names`
+# only when every list's length equals the printed count (names_status
+# 'exact'); anything else is reported, never guessed.
 _OR_RESULT = re.compile(
     r"result of the division(?: on)?[^:]*is:\s*"
     r"For\s*(\d+),\s*Against\s*(\d+),\s*Abstentions\s*(\d+)", re.I)
@@ -287,6 +294,101 @@ class ORDivision:
     outcome: str             # agreed | disagreed | None
     motion_ref: str          # set when the result cites a motion: those rows
                              # duplicate votesmotion and the caller skips them
+    names: dict = None       # {'Yes': [OrName], 'No': [...], 'Abstain': [...]}
+    names_status: str = "none"   # exact | mismatch | none
+
+
+@dataclass
+class OrName:
+    name: str                # 'Allan, Alasdair' as printed
+    seat: str                # 'Na h-Eileanan an Iar'
+    party: str               # 'SNP'
+
+
+_OR_HEADS = (("For", "Yes"), ("Against", "No"), ("Abstentions", "Abstain"))
+_OR_NAME = re.compile(r"^(?P<name>[^()]+?)\s*\((?P<seat>[^()]*(?:\([^()]*\)[^()]*)*)\)"
+                      r"\s*\((?P<party>[^()]+)\)\s*$")
+
+
+def _or_lines(fragment):
+    """HTML fragment -> clean text lines (one per <br>/<p>)."""
+    parts = re.split(r"<br\s*/?>|</?p[^>]*>", fragment or "", flags=re.I)
+    out = []
+    for p in parts:
+        t = clean(re.sub(r"<[^>]+>", " ", p))
+        if t:
+            out.append(t)
+    return out
+
+
+def _or_name(line):
+    m = _OR_NAME.match(line)
+    if not m:
+        return None
+    return OrName(name=clean(m.group("name")), seat=clean(m.group("seat")),
+                  party=clean(m.group("party")))
+
+
+def parse_or_roll(html_text):
+    """A roll as printed -> list of (heading or None, [OrName]) groups.
+
+    Headed layouts give ('For', [...]) etc.; the bare Seventh Session layout
+    gives (None, [...]) per <p>. Lines that are not names (the Presiding
+    Officer's words, 'There will be a division.') are dropped, so a group is
+    only the names under it. Returns [] when the text holds no names."""
+    text = html_text or ""
+    heads = {h for h, _v in _OR_HEADS}
+    groups = []
+    if re.search(r"DivisionHeading", text):
+        parts = re.split(r'<span class="DivisionHeading">\s*([^<]+?)\s*</span>', text)
+        for k in range(1, len(parts), 2):
+            names = [n for n in (_or_name(l) for l in _or_lines(parts[k + 1])) if n]
+            groups.append((clean(parts[k]), names))
+        return groups
+    lines = _or_lines(text)
+    if any(l in heads for l in lines):
+        current = None
+        for l in lines:
+            if l in heads:
+                current = (l, [])
+                groups.append(current)
+            elif current is not None:
+                n = _or_name(l)
+                if n:
+                    current[1].append(n)
+        return groups
+    # Bare layout: one <p> per list.
+    for para in re.findall(r"<p[^>]*>(.*?)</p>", text, flags=re.S | re.I):
+        names = [n for n in (_or_name(l) for l in _or_lines(para)) if n]
+        if names:
+            groups.append((None, names))
+    return groups
+
+
+def match_or_roll(groups, vote_for, vote_against, abstentions):
+    """Groups + printed counts -> ({'Yes': [...], ...}, status).
+
+    Headed groups map by heading; bare groups map in order onto the non-zero
+    counts. 'exact' only when every list's length equals its count."""
+    counts = {"Yes": vote_for, "No": vote_against, "Abstain": abstentions}
+    if not groups:
+        return None, "none"
+    out = {"Yes": [], "No": [], "Abstain": []}
+    if all(h is not None for h, _n in groups):
+        mapping = dict(_OR_HEADS)
+        for h, names in groups:
+            if h not in mapping:
+                return None, "mismatch"
+            out[mapping[h]].extend(names)
+    else:
+        slots = [v for _h, v in _OR_HEADS if counts[v]]
+        if len(groups) != len(slots):
+            return None, "mismatch"
+        for (_h, names), v in zip(groups, slots):
+            out[v] = names
+    if all(len(out[v]) == counts[v] for v in out):
+        return out, "exact"
+    return None, "mismatch"
 
 
 def parse_or_divisions(payload):
@@ -296,6 +398,32 @@ def parse_or_divisions(payload):
     (672 by finditer == 672 by search), and the amendment outcome sits in the
     same row's text, so no cross-row stitching is needed.
     """
+    # The roll sits in the contribution BEFORE the result in display order
+    # (payload order is not display order: measured 13 Dec 2026, result row
+    # 438, its roll row 491). Walk each meeting in display order and keep the
+    # latest roll since the previous result.
+    rolls = {}
+    meetings = {}
+    for r in payload or []:
+        meetings.setdefault((r.get("Meeting") or {}).get("ID"), []).append(r)
+    for rows in meetings.values():
+        rows.sort(key=lambda x: ((x.get("Detail") or {}).get("ContributionDisplayOrder") or 0))
+        pending = None
+        for r in rows:
+            detail = r.get("Detail") or {}
+            raw = detail.get("EditedTextHTML") or ""
+            text = detail.get("EditedText") or ""
+            m = _OR_RESULT.search(text)
+            if m:
+                # 2010-era rows can carry the roll and the result together.
+                head = raw.split("result of the division")[0] if raw else ""
+                own = parse_or_roll(head) if head else []
+                rolls[detail.get("ContributionID") or r.get("ID")] = own or pending
+                pending = None
+                continue
+            groups = parse_or_roll(raw)
+            if groups:
+                pending = groups
     out = []
     for r in payload or []:
         detail = r.get("Detail") or {}
@@ -306,6 +434,8 @@ def parse_or_divisions(payload):
         amd = _OR_AMENDMENT.search(text)
         ref = _OR_MOTION.search(text)
         cid = detail.get("ContributionID") or r.get("ID")
+        names, status = match_or_roll(rolls.get(cid), int(m.group(1)),
+                                      int(m.group(2)), int(m.group(3)))
         out.append(ORDivision(
             key="or{0}".format(cid),
             dated=day((r.get("Time") or {}).get("Start")),
@@ -314,7 +444,8 @@ def parse_or_divisions(payload):
             abstentions=int(m.group(3)),
             amendment_no=amd.group(1) if amd else None,
             outcome=(amd.group(2).lower() if amd else None),
-            motion_ref=ref.group(1) if ref else None))
+            motion_ref=ref.group(1) if ref else None,
+            names=names, names_status=status))
     return out
 
 
