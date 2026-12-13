@@ -58,6 +58,8 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import glob
+import gzip
 import io
 import json
 import os
@@ -136,8 +138,12 @@ def classify(page1):
 
 _ACTA = re.compile(
     r"Acta\s+(?:de\s+Plenaria\s+)?n[uú]mero\s+(\d+)\s+de\s+la\s+sesi[oó]n\b(.{0,160}?)"
-    r"d[ií]a\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s*)?"
-    r"(\d{1,2})\s+de\s+([a-zA-Z]+)\s+(?:de|del)\s+(\d{4})", re.I | re.S)
+    # 'del día martes, 1° de octubre', 'del miércoles 14 de mayo', 'presencial,
+    # martes 30 de julio' (13 December 2026: 'día' was required and '1°' not
+    # known, so 13 Senate issues had no date and their 82 votes were not stored)
+    r"(?:d[ií]a\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s*)?|"
+    r"\b(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s*)"
+    r"(\d{1,2})[°º]?\s+de\s+([a-zA-Z]+)\s+(?:de|del)\s+(\d{4})", re.I | re.S)
 
 
 def actas_in(text):
@@ -303,6 +309,10 @@ def agrees(v):
     return tally(v) == "ok"
 
 
+NO_HEADING = "vote with no acta heading above it: "
+# In the note of an issue still without one, so it is read again once, not at every run.
+HEADINGS_V2 = "[headings 2] "
+
 PARTIAL_NOTE = ("* one member's vote unknown, the printed names trusted: the Gaceta prints "
                 "{0} name(s) under the Secretaría's totals of {1} Sí, {2} No")
 
@@ -316,7 +326,7 @@ def divisions_of(text, year, number):
     for v in votes_in(text):
         above = [h for h in heads if h[0] < v["offset"]]
         if not above:
-            notes.append("vote with no acta heading above it: " + v["question"][:60])
+            notes.append(NO_HEADING + v["question"][:60])
             continue
         _, acta, date = above[-1]
         if date <= COVERED_UNTIL:
@@ -647,7 +657,8 @@ def store_text(conn, text, year, number, today, size=None, log=print):
     total = len(votes_in(text))
     ledger(conn, year, number, "senado_acta", today, size=size,
            actas=json.dumps([[a, d] for _, a, d in actas_in(text)][:20]),
-           divisions=total, stored=len(divisions), note="; ".join(notes)[:2000] or None,
+           divisions=total, stored=len(divisions),
+           note=((HEADINGS_V2 if any(n.startswith(NO_HEADING) for n in notes) else "") + "; ".join(notes))[:2000] or None,
            read_at=today)
     for n in notes:
         _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), n)[:300])
@@ -756,6 +767,41 @@ def recheck_holes(conn, client, today, budget, log=print, read=True):
     return found
 
 
+def archived_text(raw_dir, year, number):
+    """The issue's text as read_issue archived it, or None."""
+    slug = "gc-{0}-{1:04d}-text".format(year, number)
+    for path in sorted(glob.glob(os.path.join(raw_dir, "20*", "{0}_{1}.*".format(FEED, slug))), reverse=True):
+        try:
+            with open(path, "rb") as fh:
+                raw = fh.read()
+            text = (gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw).decode("utf-8", "replace")
+        except (OSError, EOFError):
+            continue
+        if len(text) > 5000:
+            return text
+    return None
+
+
+def redate(conn, client, today, budget, log=print):
+    """The Senate issues read before a heading's date was understood, from our
+    own archive of their text: their votes had no sitting to go under."""
+    gaps = 0
+    for year, number, size in conn.execute(
+            "SELECT year, number, size FROM co_gacetas WHERE kind='senado_acta' AND read_at IS NOT NULL "
+            "AND note LIKE ? AND note NOT LIKE ? ORDER BY year, number",
+            ("%" + NO_HEADING + "%", HEADINGS_V2 + "%")).fetchall():
+        if budget.exhausted():
+            break
+        text = archived_text(getattr(client, "raw_dir", None) or os.path.join(ROOT, "data", "raw"), year, number)
+        if text is None:
+            log("  [gap] gaceta {0}: its text is not in the archive here".format(gaceta_key(year, number)))
+            gaps += 1
+            continue
+        gaps += store_text(conn, text, year, number, today, size=size, log=log)[1]
+        conn.commit()
+    return gaps
+
+
 def owed(conn, camara=False):
     """(year, number, kind) of the issues still to read: Senate actas, and
     Cámara actas when Tesseract is here to read their registers. Issues before
@@ -800,6 +846,7 @@ def run(conn, client, today, budget, log=print, reread=False, years=None, read=T
         camara = ocr_ready() if camara is None else camara
         if not camara:
             log("  [skip] Cámara actas: OCR not available here (tesseract with spa); they stay owed")
+        gaps += redate(conn, client, today, budget, log=log)
         gaps += read_owed(conn, client, today, budget, log=log, camara=camara)
     if recheck_holes(conn, client, today, budget, log=log) and read:
         gaps += read_owed(conn, client, today, budget, log=log, camara=camara)   # a late acta
@@ -933,7 +980,7 @@ def main():
             conn.commit()
         return 0
     client = make_client(args.raw_dir)
-    snapshot = ("SELECT COUNT(*), COUNT(read_at), SUM(kind != 'missing'), "
+    snapshot = ("SELECT COUNT(*), COUNT(read_at), SUM(kind != 'missing'), SUM(stored), "
                 "(SELECT COUNT(*) FROM co_registers WHERE status='stored') FROM co_gacetas")
     before = conn.execute(snapshot).fetchone()
     gaps = run(conn, client, today, drain.Budget(args.budget_seconds), reread=args.reread,

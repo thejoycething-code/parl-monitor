@@ -40,8 +40,6 @@ Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
 from __future__ import annotations
 
 import datetime
-import glob
-import gzip
 import os
 import re
 import sys
@@ -58,6 +56,7 @@ import co_gaceta as gaceta  # noqa: E402
 CC = "co"
 FEED = "co-chamber"
 READERS = {"senado_acta": "co-2", "camara_acta": "co-1"}
+UNDATED = "/d2"                # marks an issue with no date found; raise it when actas_in learns another form
 THROTTLE_S = 1.0
 MAX_ISSUES = 6             # actas a weekly run reads, at most
 KINDS = {"senado_acta": ("senado", "Senado de la República"),
@@ -75,27 +74,9 @@ def fold(text):
 
 # --- the text --------------------------------------------------------------------------
 
-def archived_text(raw_dir, year, number):
-    """The issue's text as tools/co_gaceta.py archived it, or None."""
-    slug = "gc-{0}-{1:04d}-text".format(year, number)
-    hits = sorted(glob.glob(os.path.join(raw_dir, "20*", "{0}_{1}.*".format(gaceta.FEED, slug))))
-    for path in reversed(hits):
-        try:
-            with open(path, "rb") as fh:
-                raw = fh.read()
-            if raw[:2] == b"\x1f\x8b":
-                raw = gzip.decompress(raw)
-            text = raw.decode("utf-8", "replace")
-        except (OSError, EOFError):
-            continue
-        if len(text) > 5000:
-            return text
-    return None
-
-
 def issue_text(run, year, number):
-    text = archived_text(getattr(run.client, "raw_dir", None) or os.path.join(ROOT, "data", "raw"),
-                         year, number)
+    text = gaceta.archived_text(getattr(run.client, "raw_dir", None) or os.path.join(ROOT, "data", "raw"),
+                                year, number)
     if text:
         return text
     raw = run.client.get_bytes(gaceta.url_for(year, number), FEED,
@@ -217,13 +198,32 @@ def contributions(text, kind):
 # 2025' (no 'día'), and the acta's opening words: 'a los veintinueve (29) días
 # del mes de octubre de dos mil veinticinco (2025)'.
 _ACTA = re.compile(r"Acta\s+(?:de\s+Plenaria\s+)?n[uú]mero\s+(\d+)\s+de\s+la\s+sesi[oó]n\b[^.\d]{0,160}?"
-                   r"(\d{1,2})\s+de\s+([a-z]+)\s+del?\s+(\d{4})", re.I)
-_OPENING = re.compile(r"\((\d{1,2})\)\s+d[ií]as\s+del\s+mes\s+de\s+([a-z]+)\s+del?\s+[^()]{0,60}\((\d{4})\)", re.I)
+                   r"(\d{1,2})[°º]?\s+de\s+([a-z]+)\s+del?\s+(\d{4})", re.I)
+# 'Acta de Plenaria número 307 de la sesión plenaria ordinaria del día martes 21
+# de abril.': no year, so the weekday has to settle it.
+_NO_YEAR = re.compile(r"Acta\s+(?:de\s+Plenaria\s+)?n[uú]mero\s+(\d+)\s+de\s+la\s+sesi[oó]n\b[^.\d]{0,160}?\b"
+                      r"(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo),?\s+"
+                      r"(\d{1,2})[°º]?\s+de\s+([a-z]+)(?=\s*\.)", re.I)
+WEEKDAYS = ("lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo")
+_OPENING = re.compile(r"\((\d{1,2})[°º]?\)\s+d[ií]as?\s+del\s+mes\s+de\s+([a-z]+)\s+del?\s+[^()]{0,60}\((\d{4})\)", re.I)
 
 
-def actas_in(text):
+def on_weekday(weekday, day, month, year):
+    """The ISO date in the issue's year, or the one before, that fell on that weekday."""
+    for y in (year, year - 1):
+        try:
+            got = datetime.date(y, gaceta.MONTHS.get(fold(month)) or 0, int(day))
+        except ValueError:
+            continue
+        if WEEKDAYS[got.weekday()] == fold(weekday):
+            return got.isoformat()
+    return None
+
+
+def actas_in(text, year=None):
     """[(offset, acta number or None, ISO date)]: every acta heading; the opening
-    words only where no heading gives a date."""
+    words only where no heading gives a date; a heading without a year last,
+    read against `year`, the issue's own."""
     out = []
     for pattern in (_ACTA, _OPENING):
         for m in pattern.finditer(text):
@@ -236,6 +236,9 @@ def actas_in(text):
             out.append((m.start(), int(number) if number else None, date))
         if out:
             break
+    if not out and year:
+        out = [(m.start(), int(m.group(1)), date) for m in _NO_YEAR.finditer(text)
+               for date in [on_weekday(m.group(2), m.group(3), m.group(4), int(year))] if date]
     return out
 
 
@@ -281,8 +284,13 @@ def resolve(name, chamber, rolls):
 # --- the run ---------------------------------------------------------------------------
 
 def due(conn, doc_id, kind):
+    """Not read by this reader yet; an issue no date was found in is read again
+    once the dates are read better (UNDATED)."""
     version, status = cs.read_state(conn, CC, doc_id)
-    return status != "read" or version != READERS[kind]
+    if status != "read" or not (version or "").startswith(READERS[kind]):
+        return True
+    dated = conn.execute("SELECT date FROM co_record_reads WHERE doc_id=?", (doc_id,)).fetchone()[0]
+    return not dated and version != READERS[kind] + UNDATED
 
 
 def speeches(run):
@@ -333,7 +341,7 @@ def speeches(run):
 def process(run, doc_id, key, url, kind, text, rolls):
     chamber, chamber_name = KINDS[kind]
     text = tidy(text)
-    actas = actas_in(text)
+    actas = actas_in(text, key.split("/")[0])
     said = contributions(text, kind)
     if not actas:
         run.gap("gaceta {0}: no acta heading with a date, {1} contribution(s) not stored".format(
@@ -360,7 +368,8 @@ def process(run, doc_id, key, url, kind, text, rolls):
                     "party": hit[1] if hit else None, "role": t["role"],
                     "person_id": hit[0] if hit else None, "text": t["text"], "url": url,
                     "title_areas": none.areas}, m)
-    run.read(doc_id, "speeches", actas[-1][2] if actas else None, READERS[kind], len(said), matched, chars, "read")
+    run.read(doc_id, "speeches", actas[-1][2] if actas else None,
+             READERS[kind] + ("" if actas else UNDATED), len(said), matched, chars, "read")
     run.log("  [gaceta] {0} {1} {2}: {3} contribution(s), {4} by a member on the roster, {5} on our "
             "ground".format(key, chamber, actas[-1][2] if actas else "undated", len(said), named, matched))
 

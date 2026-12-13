@@ -18,6 +18,8 @@ import importlib.util
 import json
 import os
 import re
+import tempfile
+import gzip
 import sys
 import unittest
 from types import SimpleNamespace
@@ -200,6 +202,41 @@ class NameTests(unittest.TestCase):
         self.assertEqual(s.resolve("senado/bitar castilla liliana esther"),
                          "senado/bitar castilla liliana esther")
         self.assertEqual(s.resolve("senado/perez giraldo carlos"), "senado/perez giraldo carlos")
+
+
+class HeadingTests(unittest.TestCase):
+    def test_every_way_a_sitting_is_dated(self):
+        for words, want in (
+                ("del día miércoles 1° de octubre de 2025", "2025-10-01"),
+                ("del día martes, 1° de octubre de 2024", "2024-10-01"),
+                ("ordinaria del miércoles 30 de julio de 2025", "2025-07-30"),
+                ("plenaria presencial del viernes, 20 de junio de 2025", "2025-06-20"),
+                ("plenaria presencial, martes 30 de julio de 2024", "2024-07-30"),
+                ("ordinaria del día 4 de junio de 2025", "2025-06-04")):
+            self.assertEqual([a[1:] for a in g.actas_in("Acta número 19 de la sesión " + words + ".")], [(19, want)], words)
+        self.assertEqual(g.actas_in("Acta número 19 de la sesión del pasado 4 de junio de 2025"), [])
+
+    def test_issues_once_without_a_date_are_read_again_from_our_archive(self):
+        conn, text, lines = store(), fixture(769), []
+        undated = re.sub(r"(?i)(Acta\s+(?:de\s+Plenaria\s+)?n[uú]mero)", "Nota", text)
+        g.store_text(conn, undated, 2026, 769, TODAY, log=lambda *_: None)
+        conn.execute("UPDATE co_gacetas SET note=REPLACE(note, ?, '')", (g.HEADINGS_V2,))      # as they were stored
+        self.assertEqual(conn.execute("SELECT divisions, stored FROM co_gacetas").fetchone()[:], (10, 0))
+        with tempfile.TemporaryDirectory() as raw:
+            client = FakeClient({})
+            client.raw_dir = raw
+            self.assertEqual(g.redate(conn, client, TODAY, drain.Budget(60), log=lines.append), 1)  # not here: said
+            os.makedirs(os.path.join(raw, "2026-11-14"))
+            path = os.path.join(raw, "2026-11-14", "co-gaceta_gc-2026-0769-text.json.gz")
+            for body, stored in ((undated, 0), (text, 0)):                                  # still none: once only
+                with open(path, "wb") as fh:
+                    fh.write(gzip.compress(body.encode("utf-8")))
+                g.redate(conn, client, TODAY, drain.Budget(60), log=lines.append)
+                self.assertEqual(conn.execute("SELECT stored FROM co_gacetas").fetchone()[0], stored)
+            conn.execute("UPDATE co_gacetas SET note=REPLACE(note, ?, '')", (g.HEADINGS_V2,))
+            g.redate(conn, client, TODAY, drain.Budget(60), log=lines.append)
+        self.assertEqual(conn.execute("SELECT stored, note FROM co_gacetas").fetchone()[0], 10)
+        self.assertEqual(client.sent, [])
 
 
 class FakeClient:
