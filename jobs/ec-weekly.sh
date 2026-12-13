@@ -48,6 +48,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/ec_courts.py \
     || echo "  [gap] ec-courts recorded gaps or failed; the next run retries"
 fi
+# What was said in the plenary (tools/ec_chamber.py, 13 December 2026): up to 6
+# sets of minutes the Asamblea's archive has opened since last week; the years
+# before by the history backfill. Its failure is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/ec_chamber.py --only speeches \
+    --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
+    || [ $? -eq 3 ] || echo "  [gap] ec-chamber failed; the next run retries"
+fi
 # Same-day vote briefs (tools/country_vote_briefs.py, src/country_vote_brief.py):
 # this country's watched and tier-1 votes not briefed yet, written to
 # data/briefs/ and sent in one DM to Chris alone, de-duplicated in

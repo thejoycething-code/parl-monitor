@@ -3252,6 +3252,9 @@ TABLES = (
     "pa_record_reads",
     # Chile's, from the BCN's session diaries (13 December 2026, tools/cl_chamber.py).
     "cl_speeches",
+    # Ecuador's, from its archive's minutes (13 December 2026, tools/ec_chamber.py).
+    "ec_speeches",
+    "ec_record_reads",
     "cl_record_reads",
     "uy_record_reads",
     # Colombia's, from the Gaceta del Congreso (13 December 2026, tools/co_chamber.py).
