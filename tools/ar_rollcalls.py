@@ -764,6 +764,17 @@ def pull_senate(conn, client, today, years, tax, wl, log=print, budget=None, wl_
             stats["gaps"] += 1
             continue
         actas = parse_actas(page)
+        if not actas and "busqueda_actas" not in page and "detalleActa" not in page:
+            # Not the listing at all. On 13 December 2026 the whole site
+            # answered 200 "Sitio Web en Mantenimiento", and twelve years read
+            # as 0 actas with no gap. Every year is the same page: stop here.
+            what = ("the site is down for maintenance" if "mantenimiento" in page.lower()
+                    else "the answer is not the listing")
+            _gap(conn, today, "senado actas {0}: {1}; nothing more asked".format(year, what))
+            log("  [gap] senado actas {0}: {1}; nothing more asked of the Senate this run".format(
+                year, what))
+            stats["gaps"] += 1
+            break
         stats["listed"] += len(actas)
         if not actas and "detalleActa" in page:
             _gap(conn, today, "senado actas {0}: listing changed shape".format(year))

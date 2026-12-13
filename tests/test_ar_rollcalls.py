@@ -269,6 +269,16 @@ class PullTests(unittest.TestCase):
         return arr.pull_senate(self.conn, client, TODAY, list(years), self.tax, self.wl,
                                log=self.log.append)
 
+    def test_a_maintenance_page_is_a_gap_and_stops_the_run(self):
+        down = "<html><title>Senado Argentina</title><p>Sitio Web en Mantenimiento</p></html>"
+        client = FakeClient(senate_pages(**{"actas?anio=2021": down, "actas?anio=2020": down}))
+        s = self.pull(client, years=(2021, 2020))
+        self.assertEqual((s["listed"], s["gaps"]), (0, 1))
+        self.assertTrue(any("down for maintenance" in line for line in self.log), self.log)
+        self.assertFalse(any("2020" in str(c) for c in client.calls), client.calls)
+        self.assertEqual(self.conn.execute(
+            "SELECT COUNT(*) FROM ar_reads WHERE kind='senate-year'").fetchone()[0], 0)
+
     def test_a_vote_is_read_once(self):
         client = FakeClient(senate_pages())
         s = self.pull(client)
