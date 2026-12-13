@@ -235,7 +235,7 @@ class Reader(unittest.TestCase):
         self.assertIn("web.archive.org/cdx", asked[0])
         self.assertNotIn("parlamentodenavarra.es/sites", asked[0].split("?")[0])
         ch.READERS["md"](c)
-        self.assertIn("original%3A.%2AXIII-DS", asked[1])
+        self.assertIn("publicaciones%2FXIII-DS-&matchType=prefix", asked[1])     # the whole domain never came back
 
     def test_catalonia_heads_by_roster(self):
         from src.pq_answers_es import pdf_text
