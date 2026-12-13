@@ -4,12 +4,12 @@
   "bytes": 8025513984,
   "form": "shards",
   "gz_bytes": 182219968,
-  "gz_total_bytes": 1593334063,
-  "manifest_sha256": "68fa0ed8d42b6c7dbcaeecddd26e7f0f683c0e98d771cab874f894125f9b6a04",
+  "gz_total_bytes": 1593334133,
+  "manifest_sha256": "9814328a7b975013b1229033f050594e6de05b165da7b17a877b9eae6695b5e4",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-13T07:14:18Z",
-  "sha256": "d9c064a6d006efd217b12c58de6665f574f372f885ca2c70ee64663764d80e50",
+  "published_utc": "2026-12-13T07:16:29Z",
+  "sha256": "2c9bec54a7d35487a967d1c893a6b175fe0fed08c0092df6d786e5eb1f77ab77",
   "shards": {
     "ar": {
       "asset": "store-ar-19919bc8282272d5.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "0ea2650902327e0b8a937922067c86358f21de08079992d6c26434d2a0e94eda"
     },
     "runs": {
-      "asset": "store-runs-46e1be9055baf4d5.db.gz",
+      "asset": "store-runs-d9114b46b0768a29.db.gz",
       "bytes": 151552,
-      "gz_bytes": 46272,
-      "gz_sha256": "46e1be9055baf4d52c12bab349de6d7af9186b05a136d9c37d29d94ae46f6d9f",
-      "sha256": "e52a0363e716cb4f86340a572db7aa8caf74885a0ca01644c4bb92b421267783"
+      "gz_bytes": 46342,
+      "gz_sha256": "d9114b46b0768a29230a2f99e62a0d071c5d0f077439161358c952bf56d4201b",
+      "sha256": "7133208784391339ae76fade63c6166e67970bcd8eab57f2bfdca6c93f5c1753"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "62b1076fbdf53a3403751d87699b689a66b6bec5b544e9dfc87f445d0d1b1904",
+  "store_sha": "ca1eb5975165496190f3a7e5797ba50c5c536bb975c5ecc7b8e9aeb357836be1",
   "tables": {
-    "_delta_applied": 1001,
+    "_delta_applied": 1002,
     "ad_spend": 1360,
     "amendment_text": 123561,
     "amendment_text_tries": 6413,
@@ -951,7 +951,7 @@
     "sk_votes": 3706571,
     "social_scan": 695,
     "social_seen": 568970,
-    "source_runs": 144,
+    "source_runs": 145,
     "sp_affiliations": 978,
     "sp_agenda": 344,
     "sp_bills": 476,

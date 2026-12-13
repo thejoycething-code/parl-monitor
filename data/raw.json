@@ -6478,8 +6478,9 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 324943993,
+      "bytes": 324950401,
       "feeds": [
+        "ar-rollcalls",
         "bills",
         "ch-pq-answers",
         "cl-senate-wayback",
@@ -6516,11 +6517,11 @@
         "whatson",
         "wms"
       ],
-      "files": 5963,
-      "parts": 7,
+      "files": 5975,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-13T07:10:01Z",
-      "sha256": "80698663bff5062b65900b9afc1a214bbc2e8f5a2aaa07bed7b334e2d228c1a9"
+      "published_utc": "2026-12-13T07:14:55Z",
+      "sha256": "e2f0568a665fdba716752f770ab1b0c7b39b1fb68640e6711ce354c1cc492afb"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
