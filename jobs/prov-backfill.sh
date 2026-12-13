@@ -216,8 +216,18 @@ else:
     if os.environ["ONE_OFF"] == "on-untrusted":
         where += " and date >= '2025-01-01'"
 marks = ",".join("?" * len(provs))
-for p, s, d in db.execute("select distinct prov, legislature || '-' || session, date from prov_divisions "
-                          "where prov in (" + marks + ") and " + where + " order by prov, date", provs):
+days = set(db.execute("select distinct prov, legislature || '-' || session, date from prov_divisions "
+                      "where prov in (" + marks + ") and " + where, provs))
+if os.environ["ONE_OFF"] == "untrusted":
+    # A sitting kept a gap because a vote was called and not read has no
+    # untrusted division to find it by (NWT, 3 June 2022: four called, three
+    # read, all three trusted). Keys are <prov>-<legislature>-<session>-<date>.
+    for p, key, d in db.execute("select prov, sitting_key, date from prov_sittings where status = 'gap' "
+                                "and prov in (" + marks + ")", provs):
+        parts = key.split("-")
+        if key.startswith(p + "-") and len(parts) >= 6 and parts[1].isdigit() and parts[2].isdigit():
+            days.add((p, parts[1] + "-" + parts[2], d))
+for p, s, d in sorted(days, key=lambda r: (r[0], r[2], r[1])):
     print(p, s, d)
 PY
 ) || { echo "could not list the ${ONE_OFF} days"; exit 1; }
