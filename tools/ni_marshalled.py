@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import os
+import re
 import sys
 import time
 
@@ -28,6 +29,10 @@ from src.ingest import ni_marshalled as nm  # noqa: E402
 FEED = "ni-marshalled"
 MAX_DEPTH = 3
 MAX_PAGES = 1500
+# A Bill's own documents (notices of amendments, grouping lists, reports): never
+# a page that lists Bills or Marshalled Lists, so never fetched.
+DOCUMENT = re.compile(r"notice|grouping|withdraw|amendments-tabled|explanatory|report|consultation|"
+                      r"as-introduced|as-amended|letter|briefing|minutes|evidence|stage|annotated", re.I)
 
 
 def crawl(client, root, held, deadline, log=print):
@@ -48,7 +53,8 @@ def crawl(client, root, held, deadline, log=print):
             if nm.is_list(p):
                 if p not in held:
                     found.append(p)
-            elif depth + 1 <= MAX_DEPTH and not p.endswith((".pdf/", ".doc/", ".docx/")):
+            elif depth + 1 <= MAX_DEPTH and not p.endswith((".pdf/", ".doc/", ".docx/")) \
+                    and not DOCUMENT.search(p.rstrip("/").rsplit("/", 1)[-1]):
                 queue.append((p, depth + 1))
     return found, unread
 
