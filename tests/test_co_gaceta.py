@@ -115,18 +115,18 @@ class VoteTests(unittest.TestCase):
     def test_actas_46_75_55(self):
         """Totals without a colon (Acta 55), 'Honorables Senadores' again
         before the No list, a page break inside the repeated heading, one
-        senator printed twice on a side (Acta 75), one on both sides (Acta 55,
-        refused)."""
+        senator printed twice on a side (Acta 75), one on both sides (Acta 55:
+        28 and 40 read out, stored without that senator)."""
         want = {776: [(6, 58, True), (5, 62, False), (63, 0, False), (55, 0, False)],
                 778: [(1, 56, False), (1, 54, True)],
-                782: [(3, 73, False), (4, 64, False), (27, 31, False), (48, 6, False)]}
+                782: [(27, 39, True), (3, 73, False), (4, 64, False), (27, 31, False), (48, 6, False)]}
         for number, rows in want.items():
             divisions, notes = g.divisions_of(fixture(number), 2026, number)
             got = [(sum(p == "yes" for p in d["votes"].values()),
                     sum(p == "no" for p in d["votes"].values()), bool(d["tally_note"]))
                    for d in divisions]
             self.assertEqual(got, rows, number)
-            self.assertEqual(len(notes), 1 if number == 782 else 0, (number, notes))
+            self.assertEqual(notes, [], number)
 
     def test_names_against_totals(self):
         v = {"yes": ["A B", "C D"], "no": [], "said_yes": 2, "said_no": None}
@@ -146,13 +146,60 @@ class VoteTests(unittest.TestCase):
         self.assertEqual(len(notes), 1)
         self.assertIn("57/0 against totals 60/None", notes[0])
 
-    def test_sittings_the_open_data_holds_are_skipped(self):
-        text = fixture(815).replace("de abril de 2026", "de septiembre de 2024").replace(
-            "martes 7", "martes 24")
-        self.assertEqual(g.divisions_of(text, 2026, 815), ([], []))
+    def test_a_senator_on_both_sides_is_unknown_and_named(self):
+        both = next(d for d in g.divisions_of(fixture(782), 2026, 782)[0] if "both" in (d["tally_note"] or ""))
+        self.assertNotIn("senado/moreno hurtado gustavo adolfo", both["votes"])
+        self.assertIn("Moreno Hurtado Gustavo Adolfo under both", both["tally_note"])
+        self.assertIn("28 Sí, 40 No", both["tally_note"])
+
+    def test_both_sides_only_when_it_is_the_only_fault(self):
+        yes = ["S{0} T A".format(i) for i in range(20)]
+        v = {"yes": yes, "no": [yes[0], "X Y Z"], "said_yes": 20, "said_no": 2}
+        self.assertEqual(g.on_both_sides(v), [yes[0]])
+        self.assertEqual(g.on_both_sides(dict(v, said_no=3)), [])             # and a name short
+        self.assertEqual(g.on_both_sides(dict(v, no=yes[:9], said_no=9)), [])   # two lists run together
+        accents = dict(v, yes=yes[1:] + ["Gómez Amín Mauricio"], no=["X Y Z", "Gomez Amín Mauricio"])
+        self.assertIsNone(g.tally(accents))
+        self.assertEqual(g.on_both_sides(accents), ["Gómez Amín Mauricio"])
 
 
 class StoreTests(unittest.TestCase):
+    def _september_2024(self, conn):
+        text = fixture(815).replace("de abril de 2026", "de septiembre de 2024").replace("martes 7", "martes 24")
+        g.store_text(conn, text, 2026, 815, TODAY, log=lambda *_: None)
+        return conn.execute("SELECT COUNT(*) FROM co_divisions WHERE source LIKE 'gaceta/%'").fetchone()[0]
+
+    def test_a_vote_the_open_data_holds_is_not_stored_twice(self):
+        for bill, yes, no, stored in (("senado/2024/367", 58, 0, 0),    # the same vote, one more counted
+                                      ("senado/2024/367", 8, 49, 1),    # another vote on the bill
+                                      ("senado/2023/1", 57, 0, 1)):     # another bill that day
+            conn = store()
+            conn.execute("INSERT INTO co_divisions (division_key, chamber, date, question, bill_key, yes, no, "
+                         "source, first_seen, last_seen) VALUES ('d', 'senado', '2024-09-24', 'q', ?, ?, ?, "
+                         "'datos.gov.co/ucmr-52df', ?, ?)", (bill, yes, no, TODAY, TODAY))
+            self.assertEqual(self._september_2024(conn), stored, (bill, yes, no))
+            note = conn.execute("SELECT note FROM co_gacetas").fetchone()[0]
+            self.assertEqual(bool(note and g.NOTE_MARK in note), not stored)      # not re-read for ever
+
+    def test_a_day_the_open_data_lacks_is_stored(self):
+        self.assertEqual(self._september_2024(store()), 1)
+
+    def test_read_again_a_senator_keeps_the_key_of_the_first_reading(self):
+        conn = store()
+        key, date = "senado-2026-04-07-x", "2026-04-07"
+        def put(name):
+            mk = "senado/" + name
+            g.store_divisions(conn, [{"division_key": key, "date": date, "question": "q", "bill_key": None,
+                                      "other_key": None, "votes": {mk: "yes"}, "names": {mk: name},
+                                      "source": "gaceta/2026/0001", "tally_note": None}], TODAY)
+        put("quiroga carrillo jahel")
+        for other in ("senado/quiroga carrillo jael",):      # a later sitting brought the other spelling
+            conn.execute("INSERT INTO co_members (member_key, chamber, name, first_seen, last_seen) "
+                         "VALUES (?, 'senado', 'x', ?, ?)", (other, TODAY, TODAY))
+        put("quiroga carrillo jael")
+        self.assertEqual([r[0] for r in conn.execute("SELECT member_key FROM co_votes")],
+                         ["senado/quiroga carrillo jahel"])
+
     def test_store_and_read_again(self):
         conn = store()
         g.store_text(conn, fixture(769), 2026, 769, TODAY, log=lambda *_: None)

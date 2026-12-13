@@ -863,3 +863,13 @@ Tried on all 149 Senate issues: about 6,760 contributions, 96% of them joined to
 `tools/co_camara_ocr.py` marked every register on or before 25 September 2024 'covered', but the open-data file that date comes from is the Senate's: the Cámara's votes of April to September 2024 are nowhere else. They are now settled like the rest. A register whose start date the OCR lost, or read as an impossible year (one vote was stored as 16 June 7025), takes the date of its issue's other registers when those agree. Tried on the published store: 22 more votes with names stored, one date put right, three repeated sheets set aside.
 
 Most registers still unread are hand-kept sheets (633 of about 1,300, marks in columns the OCR does not keep) or have no readable totals (about 330).
+
+## Senate votes with a senator on both sides, and votes before 26 September 2024 (13 December 2026, branch `co-both`)
+
+**On both sides.** In 31 Senate votes the Gaceta prints one or more senators under both "Por el Sí" and "Por el No", and each side's names still add up to the total read out. Chris, 13 December 2026: look for where they stood elsewhere; otherwise store the vote with those senators unknown. So the vote is stored, they have no row in `co_votes`, and `tally_note` names them and gives the Secretaría's totals. `yes` and `no` count the senators whose side is known. One of the 31 is settled: the open data has Sandra Jaimes Cruz voting No on PL 172/2023 (13 June 2024).
+
+Looked at for the rest, without a result: the senators' own words in the same actas; scanned pictures in the issues (amendment texts, no registers); the same acta printed twice; Congreso Visible (no senator's vote); the press (totals only); the Secretaría's site, http://www.secretariasenado.gov.co, whose "Votaciones" section stops in 2012-2013 and whose folders for each sitting hold proposals, impedimentos and statements, not registers.
+
+**Before 26 September 2024.** `ucmr-52df` was taken to hold every vote up to its last day, so the Gaceta's were skipped. It does not: of 217 printed for March to September 2024, 142 fell on days it has nothing for, and on the other days it has one vote a bill. Those are now stored, except where the open data has the same bill on the same day, the same side winning and the losing side within three.
+
+**Read again.** A vote read a second time could store a senator under another spelling's key beside the first (69 votes). It now keeps the first reading's keys. The doubled rows already stored are not touched here: moving them needs Chris's approval (`src/votes_set_aside.py`).
