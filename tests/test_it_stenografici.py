@@ -119,6 +119,32 @@ class ShiftedRow(unittest.TestCase):
         self.assertEqual(got["ROSSI"], {1: None, 2: None, 3: None})
 
 
+class AccentedRows(unittest.TestCase):
+    def test_sitting_16_674_adds_up(self):
+        """LUCÀ, LIBÈ, VOLONTÈ and LAGANÀ FORTUGNO print their letters half a
+        column left; read back, all 10 votes match their printed totals."""
+        votes, notes = st.parse_annex(record("leg16-674")["bbox"])
+        self.assertEqual((len(votes), notes), (10, []))
+        self.assertTrue(all(st.adds_up(r) for r in votes.values()))
+        self.assertEqual([votes[n]["cells"]["LUCÀ"] for n in (1, 8, 10)], ["A", "F", "F"])
+        self.assertEqual(votes[1]["cells"]["LIBÈ"], "C")
+
+
+class SharedNames(unittest.TestCase):
+    def test_a_name_with_two_memberships_keeps_the_key_holding_the_legislatures_votes(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for key in ("C:591", "C:718"):
+            conn.execute("INSERT INTO it_members (member_key, chamber, name, first_seen, last_seen) "
+                         "VALUES (?, 'camera', 'Alessandro Zan', '2026-10-10', '2026-12-12')", (key,))
+        conn.execute("INSERT INTO it_divisions (division_key, chamber, legislature, sitting, number) "
+                     "VALUES ('camera-vs17_100_001', 'camera', 17, 100, 1)")
+        conn.execute("INSERT INTO it_votes (division_key, member_key, position) "
+                     "VALUES ('camera-vs17_100_001', 'C:591', 'aye')")
+        zan = tool.rc.name_tokens("Alessandro Zan")
+        self.assertEqual(tool.Members(conn, 17, "2026-12-13").by_name.get(zan), "C:591")
+        self.assertIsNone(tool.Members(conn, 16, "2026-12-13").by_name.get(zan))
+
+
 class Store(unittest.TestCase):
     def setUp(self):
         self.conn = db.init_db(db.connect(":memory:"))
@@ -244,6 +270,17 @@ class Walk(unittest.TestCase):
         with mock.patch.object(tool, "fetch", lambda *_a: None), mock.patch.dict(tool.TOP, {17: 2}):
             tool.run(conn, None, 17, TAX, WL, "2026-12-13")
         self.assertEqual([n for (n,) in conn.execute("SELECT sitting FROM it_steno_sittings ORDER BY 1")], [1, 2])
+
+    def test_fetch_uses_todays_archived_parts(self):
+        archived = json.dumps({"url": "https://x/sed0674/stenografico.pdf", "sha256": "0", "index": "i",
+                               "header": ["2012-07-10", 674], "bbox": "<page >"}).encode()
+
+        class Client:
+            def get_bytes(self, *_a, **_k):
+                return archived
+        parts = tool.fetch(Client(), 16, 674)
+        self.assertEqual((parts["header"], parts["url"], parts["bbox"]),
+                         (("2012-07-10", 674), "https://x/sed0674/stenografico.pdf", "<page >"))
 
     def test_fetch(self):
         class Client:

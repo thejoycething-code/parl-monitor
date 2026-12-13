@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 639908372,
+      "bytes": 652431186,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6503,7 +6503,9 @@
         "hr-transcripts",
         "hu-felicitas",
         "it-pq-answers",
+        "it-regions",
         "it-rollcalls",
+        "it-senato-dump",
         "it-stenografici",
         "latam-ministers",
         "legislation-gov-uk",
@@ -6522,9 +6524,11 @@
         "pl-regions",
         "pl-rollcalls",
         "pq",
+        "prov-bc",
         "prov-nb",
         "prov-nt",
         "prov-nu",
+        "prov-on",
         "prov-pe",
         "prov-sk",
         "pt-pq-answers",
@@ -6537,11 +6541,21 @@
         "whatson",
         "wms"
       ],
-      "files": 11192,
-      "parts": 29,
+      "files": 12372,
       "published_by": "local",
-      "published_utc": "2026-12-13T08:48:05Z",
-      "sha256": "29fef20b3048f91ff7f0316dc8418c4c2d2abbd80dbbe056ae8f268b4fb7b524"
+      "published_utc": "2026-12-13T09:27:24Z",
+      "sha256": "36f10beb7f11a5cbc292331660bd766dee9ff95e3d949bb06eb44c14fcf68c90"
+    },
+    "captions": {
+      "bytes": 2035476,
+      "feeds": [
+        "ca-yt/",
+        "pt/"
+      ],
+      "files": 18,
+      "published_by": "local",
+      "published_utc": "2026-12-13T09:02:15Z",
+      "sha256": "3e4f14db949543970f0bd4b22698bffe524285eeaef8906a8705822155403d7a"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
@@ -6595,6 +6609,17 @@
       "published_by": "local",
       "published_utc": "2026-09-07T11:27:47Z",
       "sha256": "d1a5d1c5d775d2cea9141516c60db2aa3dd6f76738be63a157becc66b7af012a"
+    },
+    "hu-captions": {
+      "bytes": 490680,
+      "feeds": [
+        "2026-11-05/",
+        "2026-12-02/"
+      ],
+      "files": 2,
+      "published_by": "local",
+      "published_utc": "2026-12-13T09:02:15Z",
+      "sha256": "38d3b8cd312bcba66edb516e9689f0e728029a6a89e35ed86cd22bbdb6383e12"
     },
     "member-photos": {
       "bytes": 50132113,

@@ -237,6 +237,28 @@ class SettleTests(unittest.TestCase):
         self.assertEqual(pe_sicr.crop_marks(tsv, 1000, 0.3, 0.19, 0, cells), {0: "NO", 3: "SI"})
 
 
+class StoredKeyTests(unittest.TestCase):
+    def test_a_better_reading_of_the_number_updates_the_same_vote(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        for key, time, yes, no in (("congreso/01114-09760-00573", "10:11", None, 0),
+                                   ("congreso/a", "11:00", 50, 40), ("congreso/b", "12:00", 60, 1),
+                                   ("congreso/c", "12:00", 61, 2)):
+            conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, time, source_url, yes, no, "
+                         "counts_match) VALUES (?,'congreso','2017-03-08',?,'u',?,?,0)", (key, time, yes, no))
+
+        def got(time, yes, no, key="congreso/new", url="u", others=()):
+            return tool.stored_key(conn, {"date": "2017-03-08", "time": time, "totals": {"SI": yes, "NO": no}},
+                                   key, url, others)
+        self.assertEqual(got("10:11", 102, 0), "congreso/01114-09760-00573")
+        self.assertEqual(got("10:11", 102, 0, key="congreso/a"), "congreso/a")      # stored as itself
+        self.assertEqual(got("10:11", 102, 0, url="v"), "congreso/new")              # another sheet
+        self.assertEqual(got("10:11", 102, 0, others={"congreso/01114-09760-00573"}), "congreso/new")
+        self.assertEqual(got("11:00", 80, 3), "congreso/new")                        # another vote that minute
+        self.assertEqual(got("12:00", None, None), "congreso/new")                   # either of two
+        self.assertEqual(got(None, 102, 0), "congreso/new")
+
+
 class RedoTests(unittest.TestCase):
     def test_a_redo_reads_a_file_once_per_reader(self):
         conn = db.init_db(db.connect(":memory:"))

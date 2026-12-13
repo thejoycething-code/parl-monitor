@@ -122,13 +122,21 @@ COUNTRIES["uy"] = ("speeches",)
 # Colombia (13 December 2026): both chambers' plenary actas in the Gaceta del
 # Congreso (tools/co_chamber.py).
 COUNTRIES["co"] = ("speeches",)
+# Panama (13 December 2026): the plenary's and the committees' actas on Legispan
+# (tools/pa_chamber.py).
+COUNTRIES["pa"] = ("speeches",)
+# Chile (13 December 2026): both chambers' session diaries, from the BCN's open
+# data (tools/cl_chamber.py).
+COUNTRIES["cl"] = ("speeches",)
 # Countries with no src/editions/<cc>.py: the taxonomy files their chamber
 # collector reads (as their vote collector does).
 NO_EDITION_TAXONOMIES = {"do": (("taxonomy-es.yaml", "do"),),
                          "gt": (("taxonomy-es.yaml", "gt"),),
                          "pe": (("taxonomy-es.yaml", "pe"),),
                          "uy": (("taxonomy-es.yaml", "uy"),),
-                         "co": (("taxonomy-es.yaml", "co"),)}
+                         "co": (("taxonomy-es.yaml", "co"),),
+                         "pa": (("taxonomy-es.yaml", "pa"),),
+                         "cl": (("taxonomy-es.yaml", "cl"),)}
 
 
 def heartbeat(cc):

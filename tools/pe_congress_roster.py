@@ -221,7 +221,23 @@ def resolve(members, name_raw):
     toks = (name_raw or "").split()
     if hit is None and len(toks) > 2 and "," not in toks[0]:
         hit = resolve_once(members, " ".join(toks[1:]))
+    clean = _unspecked(name_raw)
+    if hit is None and clean != (name_raw or ""):
+        hit = resolve_once(members, clean)
     return hit
+
+
+def _unspecked(name_raw):
+    """The name without what a speck or the seal left at its ends (13 December
+    2026): ', SEGURA IZQUIERDO, CÉSAR', 'ALCORTA SUERO, LOURDES CU', 'APAZA
+    ORDÓÑEZ, JUSTINIANO OSI'. The records print capitals only, so a last word
+    with anything else in it, or of three letters or fewer, is no given name;
+    the first given name always stays and has to be the member's."""
+    s, comma, g = re.sub(r"^[\W_]+", "", name_raw or "").partition(",")
+    toks = g.split()
+    while len(toks) > 1 and (len(toks[-1]) <= 3 or not toks[-1].isalpha() or toks[-1] != toks[-1].upper()):
+        toks.pop()
+    return s + ", " + " ".join(toks) if comma and toks else s
 
 
 def resolve_once(members, name_raw):

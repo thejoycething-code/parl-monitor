@@ -681,8 +681,14 @@ MEMBERS = [
     Plan("ca", "members", "na", "", note="Already held: ca_members has 993 people from earlier "
          "Parliaments (read from the House's pages before the block), and openparliament's "
          "ballots carry the politician."),
-    Plan("cl", "members", "na", "", note="Already held: cl_party_spells reaches back to 1990 "
-         "(392 spells), and the Cámara's vote records carry each deputy."),
+    Plan("cl", "members", "ready", "Cámara opendata, every deputy since 1990", "2010",
+         "cl_rollcalls --past-members: the names and dated parties of past deputies, then the party "
+         "held on the day on the stored Cámara votes that have none. One request a period.",
+         periods=tuple(Period("parties-" + a[:4], a, b, ("tools/cl_rollcalls.py", "--past-members",
+                                                       "--since", a, "--until", b), 1)
+                       for a, b in (("2022-03-11", "2026-12-12"), ("2018-03-11", "2022-03-10"),
+                                    ("2014-03-11", "2018-03-10"), ("2010-01-01", "2014-03-10"))),
+         hosts=("opendata.camara.cl",)),
     Plan("gt", "members", "na", "", note="Guatemala's positions are stored by the name the vote "
          "page prints (gt_votes.name_key), so no past roster is needed."),
     Plan("sd", "members", "with-votes", "Senedd members from the Record's export"),
@@ -972,6 +978,25 @@ QUESTIONS = [
                                           ("2024", "2024", 35), ("2024-jan-aug", "2024", 3000)) +
                        tuple((str(y), str(y), 3000) for y in range(2023, 2012, -1))),
          hosts=("www.redjurista.com",)),
+    Plan("pa", "speeches", "ready", "Legispan actas, full text", "2004",
+         "pa_chamber: plenary and committee actas, 20 a page of 1 to 4 MB, some 450 pages with text in "
+         "all; older actas are scans with none. A period's first page is found by halving.",
+         periods=tuple(Period("term-" + a[:4], a, b,
+                              ("tools/pa_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), 120)
+                       for a, b in (("2024-07-01", "2026-12-12"), ("2019-07-01", "2024-06-30"),
+                                    ("2014-07-01", "2019-06-30"), ("2009-07-01", "2014-06-30"),
+                                    ("2004-07-01", "2009-06-30"), ("1999-07-01", "2004-06-30"))),
+         hosts=("legispan.asamblea.gob.pa",)),
+    Plan("cl", "speeches", "ready", "Diarios de Sesión, datos.bcn.cl", "1990",
+         "cl_chamber: the Cámara's and the Senate's session diaries, some 230 a year, half a megabyte "
+         "each, 10 s apart as robots.txt asks: about 50 minutes a year.",
+         periods=tuple(Period("year-" + a[:4], a, b,
+                              ("tools/cl_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), 235)
+                       for a, b in [("2026-01-01", "2026-12-12")] + [
+                           ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2025, 1989, -1)]),
+         hosts=("datos.bcn.cl",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),
     Plan("pe", "questions", "ready", "Congreso pedidos API, 2021-2026 single chamber", "2021",

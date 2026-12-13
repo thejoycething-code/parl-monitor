@@ -104,6 +104,18 @@ def fetch(client, leg, sitting):
             raise
     if raw is None:
         return None
+    if raw.startswith(b"{"):
+        # A 404 at the first address with today's archive under the same name:
+        # the client serves what we archived from this record earlier today
+        # (16/674, 13 December 2026). It holds the parts read, so use them.
+        try:
+            held = json.loads(raw.decode("utf-8"))
+        except ValueError:
+            held = None
+        if isinstance(held, dict) and "bbox" in held and held.get("url"):
+            header = held.get("header") or (None, None)
+            return {"index": held.get("index") or "", "header": tuple(header),
+                    "bbox": held["bbox"], "url": held["url"]}
     if not raw.startswith(b"%PDF"):
         raise Refused("{0} answered a page, not a PDF".format(url))
     parts = read_pdf(raw)
@@ -134,6 +146,20 @@ class Members:
             elif not cid and key.startswith("C:") and name:
                 names.setdefault(rc.name_tokens(name), []).append(key)
         self.by_name = {k: v[0] for k, v in names.items() if len(v) == 1}
+        # One person, two Openpolis memberships (the 18th's, loaded 12 December
+        # 2026, beside the 19th's): a name with several keys keeps the one that
+        # already holds this legislature's votes, so a re-read never moves them.
+        # With none, or more than one, it stays ambiguous ('CD:').
+        shared = {key: toks for toks, keys in names.items() if len(keys) > 1 for key in keys}
+        if shared:
+            held = {}
+            for (key,) in conn.execute(
+                    "SELECT DISTINCT v.member_key FROM it_votes v JOIN it_divisions d "
+                    "ON d.division_key = v.division_key WHERE d.chamber='camera' AND d.legislature=? "
+                    "AND v.member_key LIKE 'C:%'", (leg,)):
+                if key in shared:
+                    held.setdefault(shared[key], []).append(key)
+            self.by_name.update({toks: keys[0] for toks, keys in held.items() if len(keys) == 1})
 
     def key(self, cid):
         if cid not in self.by_id:
@@ -369,6 +395,8 @@ def main():
     sittings = [int(s) for s in args.sittings.split(",")] if args.sittings else None
     total, finished = run(conn, client, leg, tax, rc.empty_watchlist(), today,
                           drain.Budget(args.budget_seconds), sittings, args.positions)
+    from src import it_people
+    it_people.link(conn)
     absent = missing_inside(conn, leg)
     if absent and finished:
         print("  {0} sitting(s) of the {1}th have no record at their address: {2}".format(

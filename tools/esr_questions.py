@@ -21,6 +21,9 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
     vc  Valencia     the site's JSON search, a month a request; the asker from a second one per question
     ib  Balears      webGTP, the Parlament's file search, ten a page with the asker
     pv  País Vasco   its open data, a file per type with everything, through the Spanish route
+        (ib-bopib: its archived bulletins, June 2023 to June 2026, since webGTP does not answer the Mini)
+        (vc-archive: the archived lists of the group leaders' questions to the Valencian president)
+    ga  Galicia        its archived bulletins (the parliament refuses us): March 2024 to October 2026
     nc  Navarra      the Wayback Machine's copies of the item pages (the site itself refuses us): a sample
 
 Stored in esr_questions
@@ -33,6 +36,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import html as htmlmod
+import io
 import json
 import os
 import re
@@ -155,6 +159,7 @@ MONTHS = esr_diario.MONTHS
 # Navarra (13 December 2026): only the Wayback Machine's copies, never the site.
 NC_PREFIX = "parlamentodenavarra.es/es/expedientes/11-"
 NC_PATTERN = r"/es/expedientes/(11-\d{2}(?:pes|por)-\d{5})/?$"
+IB_BOPIB = "web.parlamentib.es/repositori/PUBLICACIONS/11/bopibs/bopib-11-"
 NC_WAITS = (60, 180)
 NC_KINDS = {"PES": "written", "POR": "oral"}
 
@@ -1191,8 +1196,296 @@ def pais_vasco(ctx):
             consider(ctx, r)
 
 
+# --- Illes Balears, from the archived bulletins --------------------------------------------------------
+
+def parse_bopib(lines):
+    """(rows, summary): the questions of one Butlletí Oficial, with their own words, and how many its summary
+    announces. An item is a letter alone on its line, then 'RGE núm. 347/26, de la diputada X, del Grup
+    Parlamentari Y, relativa a Z.', the form of words, the question and its date."""
+    text = "\n".join(" ".join((x or "").split()) for x in lines
+                     if not re.match(r"^\s*(?:\d+ )?BOPIB núm\. \d+", x or ""))
+    out, summary, kind = [], 0, None
+    for part in re.split(r"\n(?=\d\.\d+\. ?[A-Z])", text):
+        head = " ".join(part.split("\n")[:4])
+        m = re.match(r"\d\.\d+\. ?PREGUNTES AMB SOL\S*LICITUD DE\s+RESPOSTA (ESCRITA|ORAL)(?: DAVANT (PLE|COMISSI))?", head)
+        if not m:
+            continue
+        code = "PREE" if m.group(1) == "ESCRITA" else "PROC" if m.group(2) == "COMISSI" else "PROP"
+        kind = IB_TYPES[code]
+        summary += len(re.findall(r"(?m)^[A-Z]{1,3}\) RGE núm\.", part))
+        for item in re.split(r"\n[A-Z]{1,3}\)\n(?=RGE núm\.)", part)[1:]:
+            h = re.match(r"(?s)RGE núm\. (\d+)/(\d{2}), (.+?)[,;]\srelativ[ae]s?\s(?:a|al|als)\s(.+?)\.\n", item)
+            if not h:
+                continue
+            who, title = " ".join(h.group(3).split()), " ".join(h.group(4).split())
+            group = re.search(r", del (Grup Parlamentari .+)$", who)
+            asker = re.sub(r"^(?:de la|del|de l['’]|dels|de les) (?:diputad[ae]s?|diputats?)(?: no adscrit[ae]?)? ", "",
+                           who[:group.start()] if group else who)
+            body = item[h.end():]
+            body = re.sub(r"(?s)^(?:D['’]acord|De acuerdo).{0,700}?(?:resposta|respuesta)\s(?:escrita|oral[^.]{0,60})\.\n", "",
+                          body)
+            signed = list(re.finditer(r"(?mi)^(\d{1,2} d(?:e |['’])\S+ de \d{4})$", body))
+            if signed:
+                body = body[:signed[0].start()]
+            out.append({"question_id": "ib:20{0}/{1}-{2}".format(h.group(2), code, h.group(1)), "kind": kind,
+                        "title": title, "asker": asker, "party": group.group(1).upper() if group else None,
+                        "text": " ".join(body.split()) or None,
+                        "date": esr_diario.first_date(signed[0].group(1)) if signed else None})
+    return out, summary
+
+
+def balears_bulletins(ctx):
+    """The Parlament does not answer the Mini, but the Wayback Machine keeps its bulletins: every number of
+    the XI from June 2023 to 5 June 2026 (141) on 13 December 2026, each with every question admitted, whole.
+    The register's number is the one webGTP uses, so `balears` would update the same rows."""
+    q = urllib.parse.urlencode([("url", IB_BOPIB), ("matchType", "prefix"), ("filter", "statuscode:200"),
+                                ("fl", "timestamp,original")])
+    try:
+        rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED, "ib-bopib-wayback-cdx",
+                                                         timeout=180))
+    except FetchError as e:
+        ctx.gap("ib bulletins: Wayback index: {0}".format(str(e)[:120]))
+        return
+    copies = {}
+    for ts, url in sorted(rows, reverse=True):
+        m = re.search(r"/bopib-11-(\d{3})\.pdf$", url, re.I)
+        if m:
+            copies.setdefault("ib-q:" + m.group(1), []).append(esr_chamber.RAW.format(ts=ts, url=url))
+    for doc in sorted(copies, reverse=True):
+        if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
+            continue
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        lines, url, err = [], None, "no text in any copy"
+        for url in copies[doc][:4]:              # some copies were cut at 1 MB and have no text: an older one
+            for wait in NC_WAITS + (None,):
+                try:
+                    lines = esr_chamber._pdf_lines(ctx.client.get_bytes(url, FEED, doc.replace(":", "-"), timeout=180))
+                    break
+                except FetchError as e:
+                    err = str(e)[:120]
+                    if wait is None or ctx.budget.exhausted():
+                        break
+                    ctx.sleep(wait)
+            if lines:
+                break
+        if not lines:
+            ctx.gap("{0}: {1}".format(doc, err))
+            continue
+        issue = esr_diario.first_date("\n".join(lines[:30]))
+        questions, summary = parse_bopib(lines)
+        if len(questions) < summary * 0.9:
+            ctx.gap("{0}: {1} of {2} questions could be read".format(doc, len(questions), summary))
+        kept = 0
+        for r in questions:
+            r["date"], r["url"] = r["date"] or issue, url.replace("id_/", "/", 1)
+            kept += consider(ctx, r)
+        if not ctx.dry_run:
+            cs.mark_read(ctx.conn, CC, doc, "questions", issue, url, len(questions), kept, 0, ctx.today)
+            ctx.conn.commit()
+
+
+# --- Comunitat Valenciana, from the archived pages of the questions to the president -------------------
+
+VC_ARCHIVE = ("www.cortsvalencianes.es/es/actividad/pregunta", "www.cortsvalencianes.es/ca-va/activitat/pregunta")
+VC_ARCHIVE_FROM = "20230915"
+# Of some 2,900 copies, the lists the XI's questions are on: no filter, the XI, its years, the first pages.
+VC_ARCHIVE_PAGE = re.compile(r"/pregunta/?(?:\?(?:field_taxon_legislature_target_id=1133|field_year_value=202[3-9]|"
+                             r"page=(?:\d|1\d)))?$")
+
+
+def parse_vc_archived(page, url):
+    """The questions of the XI on one 'Preguntas de interés general' page (es or ca): the question, the
+    group that asked it, its number, and the plenary it was answered in, whose date is the one kept."""
+    out = []
+    for item in re.split(r'<div class="item-group-date">', page or "")[1:]:
+        field = lambda n: (lambda m: _text(m.group(1)) if m else "")(
+            re.search(r'(?s)views-field-field-' + n + r' .*?<div class="field-content">(.*?)</div>', item))
+        title = re.search(r'(?s)<p class="item-title-simple">(.*?)</p>', item)
+        num, leg = field("number"), field("taxon-legislature").split(" ")[0]
+        date = re.search(r"\d{1,2}/\d{1,2}/\d{4}", field("newsletter-date"))
+        if not (title and num.isdigit() and leg == VC_LEG):
+            continue
+        out.append({"question_id": "vc:{0}/PIG/{1}".format(leg, num), "kind": "oral-president",
+                    "date": _dmy(date.group(0)) if date else None, "title": _text(title.group(1)),
+                    "asker": field("author") or None, "party": field("author") or None, "url": url})
+    return out
+
+
+def valencia_archived(ctx):
+    """The Corts do not answer the Mini, but the Wayback Machine keeps their lists of the group leaders'
+    questions to the president ('de interés general'), September 2023 to October 2026. The written and other
+    oral questions are only in the search form (`valencia`), which it does not hold."""
+    copies = []
+    for prefix in VC_ARCHIVE:
+        q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("from", VC_ARCHIVE_FROM),
+                                    ("filter", "statuscode:200"), ("collapse", "digest"),
+                                    ("fl", "timestamp,original"), ("limit", "5000")])
+        try:
+            rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED,
+                                                             "vc-archive-cdx-" + prefix.split("/")[1], timeout=180))
+        except FetchError as e:
+            ctx.gap("vc archive: Wayback index: {0}".format(str(e)[:120]))
+            continue
+        # Castilian first: a question is kept as first read, and only its Valencian copy may be archived.
+        copies += sorted((r for r in rows if VC_ARCHIVE_PAGE.search(r[1])), reverse=True)
+    seen = set()
+    for ts, url in copies:
+        doc = "vc-q:{0}-{1}".format(ts, "es" if "/es/" in url else "ca")
+        if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
+            continue
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        page = None
+        for wait in NC_WAITS + (None,):
+            try:
+                page = ctx.client.get_text(esr_chamber.RAW.format(ts=ts, url=url), FEED, doc.replace(":", "-"),
+                                           timeout=120)
+                break
+            except FetchError as e:
+                if wait is None or ctx.budget.exhausted():
+                    ctx.gap("{0}: {1}".format(doc, str(e)[:120]))
+                    break
+                ctx.sleep(wait)
+        if page is None:
+            continue
+        rows = parse_vc_archived(page, "https://web.archive.org/web/{0}/{1}".format(ts, url))
+        if 'class="view-results"' not in page:
+            ctx.gap("{0}: the page is not a list of questions".format(doc))
+            continue
+        kept = 0
+        for r in rows:
+            if r["question_id"] in seen or ctx.have(r["question_id"]):
+                continue
+            seen.add(r["question_id"])
+            kept += consider(ctx, r)
+        if not ctx.dry_run:
+            cs.mark_read(ctx.conn, CC, doc, "questions", "-".join((ts[:4], ts[4:6], ts[6:8])), url, len(rows), kept, 0,
+                         ctx.today)
+            ctx.conn.commit()
+
+
+# --- Galicia, from the archived bulletins ---------------------------------------------------------------
+
+GA_BULLETINS = "parlamentodegalicia.es/sitios/web/BibliotecaBoletinsOficiais/B12"     # the XII legislature's
+GA_KINDS = {"PRE": "written", "POC": "oral-committee", "POP": "oral", "PUP": "oral", "POPX": "oral-president"}
+GA_ITEM = re.compile(r"^\W{0,3}[ıi•]?\s*\d{1,6}(?: ?- ?\d{1,6})? \(12/(P[A-Z]{2,3})-(\d{6})\)\s*$")
+
+GA_ABOUT = re.compile(r"(?i)(?:sobre|acerca|en relación|relativ)")
+GA_FURNITURE = re.compile(r"(?:\d{5,6}$|CSV:|Verificación:|https://sede\.|XII lexislatura\. Número)")
+
+
+def ga_summary_lines(raw):
+    """The bulletin's first pages, while they list initiatives: the summary is ten or so of some 300 pages,
+    and reading them all takes a quarter of a minute."""
+    import pypdf
+    out, bare = [], 0
+    for n, page in enumerate(pypdf.PdfReader(io.BytesIO(raw)).pages):
+        text = page.extract_text() or ""
+        out += text.splitlines()
+        bare = 0 if re.search(r"\(12/[A-Z]{2,5}-\d{6}\)", text) else bare + 1
+        if n > 3 and bare > 1:
+            break
+    return out
+
+
+def parse_ga_bulletin(lines):
+    """(date, rows) of one fascicle of the Boletín Oficial: every question its summary lists, admitted or
+    answered. An entry is the register number and the question's own ('64370 (12/PRE-021180)'), the group,
+    who asks, and what about ('Sobre ...'), to the next blank line. Answered ones carry no date: the
+    bulletin's is the answer's. The full questions follow in the bulletin; the subject is enough to classify."""
+    lines = [" ".join((x or "").split()) for x in lines]
+    head = re.search(r"(?m)^Número \d+\n(\d{1,2} de [a-zñ]+ de \d{4})", "\n".join(lines[:60]))
+    date = esr_diario.first_date(head.group(1) if head else "\n".join(lines[:20]))
+    out, seen, answered = [], set(), False
+    for k, line in enumerate(lines):
+        if re.match(r"\d\.\d\.\d+\.", line):
+            answered = "respostas a preguntas" in line.lower()
+        m = GA_ITEM.match(line)
+        if not m or m.group(1) not in GA_KINDS:
+            continue
+        block, about, broken = [], False, False
+        for x in lines[k + 1:k + 45]:             # a page may end inside an entry: its furniture is stepped over
+            if GA_ITEM.match(x) or re.match(r"\d\.\d", x):
+                break
+            if GA_FURNITURE.match(x):
+                broken = True
+            elif not x:
+                if about and not broken:
+                    break
+            elif about and broken and not re.match(r"[a-zà-ÿ\d(]", x):
+                break                             # the subject ended with the page
+            else:
+                about = about or (len(block) > 1 and bool(GA_ABOUT.match(x)))
+                broken = False
+                block.append(x)
+        qid = "ga:12/{0}-{1}".format(*m.groups())
+        if qid in seen or len(block) < 3 or not re.match(r"(?i)grupo|deputad", block[0]):
+            continue
+        start = next((n for n, x in enumerate(block) if n > 1 and GA_ABOUT.match(x)), 2)
+        seen.add(qid)
+        out.append({"question_id": qid, "kind": GA_KINDS[m.group(1)], "date": None if answered else date,
+                    "title": re.sub(r"(?<=[a-zà-ÿ])- (?=[a-zà-ÿ])", "", " ".join(block[start:])),
+                    "asker": " ".join(block[1:start]), "party": block[0]})
+    return date, out
+
+
+def galicia_bulletins(ctx):
+    """The Parlamento refuses us (Akamai, 403), and no Galician host is asked: the Wayback Machine keeps its
+    bulletins of the XII, 648 fascicles of 378 of the 446 numbers on 13 December 2026, to 15 October; most of
+    May to September 2026 is missing, though a question answered since is listed again with its answer. The
+    PDFs (about 5 MB each, over 3 GB in all) are not copied into our raw archive: each row names its copy."""
+    q = urllib.parse.urlencode([("url", GA_BULLETINS), ("matchType", "prefix"), ("filter", "statuscode:200"),
+                                ("collapse", "urlkey"), ("fl", "timestamp,original")])
+    try:
+        rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED, "ga-bulletins-wayback-cdx",
+                                                         timeout=180))
+    except FetchError as e:
+        ctx.gap("ga bulletins: Wayback index: {0}".format(str(e)[:120]))
+        return
+    for doc, url in esr_chamber.wayback_items(rows, r"/B(12\d{4}(?:_\d+)?)\.pdf$", "ga-q"):
+        if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
+            continue
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        raw = None
+        for wait in NC_WAITS + (None,):
+            try:
+                raw = ctx.client.get_bytes(url, FEED, doc.replace(":", "-"), timeout=240, archive=False)
+                break
+            except FetchError as e:
+                if wait is None or ctx.budget.exhausted():
+                    ctx.gap("{0}: {1}".format(doc, str(e)[:120]))
+                    break
+                ctx.sleep(wait)
+        if raw is None:
+            continue
+        try:
+            lines = ga_summary_lines(raw)
+        except Exception as e:                            # pypdf's many errors: a copy cut short
+            ctx.gap("{0}: the PDF cannot be read ({1})".format(doc, type(e).__name__))
+            continue
+        if not any(x.strip() for x in lines):
+            ctx.gap("{0}: no text in the copy".format(doc))
+            continue
+        date, questions = parse_ga_bulletin(lines)
+        kept = 0
+        for r in questions:
+            if r["date"] is None and ctx.have(r["question_id"]):
+                continue                                  # its answer: what was read when it was asked stays
+            r["url"] = url.replace("id_/", "/", 1)
+            kept += consider(ctx, r)
+        if not ctx.dry_run:
+            cs.mark_read(ctx.conn, CC, doc, "questions", date, url, len(questions), kept, 0, ctx.today)
+            ctx.conn.commit()
+
+
 READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
-           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra, "pv": pais_vasco}
+           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra, "pv": pais_vasco, "ib-bopib": balears_bulletins,
+           "vc-archive": valencia_archived, "ga": galicia_bulletins}
 
 
 def main(argv=None):

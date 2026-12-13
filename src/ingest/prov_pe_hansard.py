@@ -31,9 +31,11 @@ import datetime
 import re
 from urllib.parse import quote
 
+import yaml
+
 from src import prov_names as pn, prov_speeches as sp
 from src.http import FetchError
-from src.ingest import prov_pe as base
+from src.ingest import prov_pe as base, prov_pe_journal as pj
 from src.prov_fetch import Unreadable, _status, pdf_text
 
 PROV = "pe"
@@ -61,8 +63,21 @@ _NAME = r"[A-Z][A-Za-z'’\-]+"
 # "Hon. R. Lantz:" / "C. Simpson:" (2024 on); "Mr. Gallant:", "Ms. Altass:",
 # "Premier King:" (2022).
 _LABEL = re.compile(r"^((?:Hon\.\s+)?[A-Z]\.\s*" + _NAME + r"(?:\s+" + _NAME + r")?|"
-                    r"(?:Mr|Ms|Mrs|Miss|Dr)\.\s+" + _NAME + r"|Premier\s+" + _NAME + r"|(?:Deputy\s+)?Speaker|"
+                    r"(?:Mr|Ms|Mrs|Miss|Dr)\.\s+(?:[A-Z]\.\s*)?" + _NAME + r"|Leader\s+of\s+the\s+(?:Opposition|Third\s+Party)|Premier\s+" + _NAME + r"|(?:Deputy\s+)?Speaker|"
                     r"(?:Deputy\s+)?Chair|Clerk|An\s+Hon\.\s+Member|Some\s+Hon\.\s+Members)\s*:\s*(.*)$")
+# A witness or an officer of the House by full name ("Gordon MacFadyen:",
+# "Denise Lewis Fleming Director:", "Clerk Assistant (E. Doiron):"). Their
+# words are theirs, never the member's who spoke before them. Read only where
+# a turn can open (after a blank line or a finished sentence), so a wrapped
+# line is not one, and never before a figure, which is an estimates heading
+# ("Total Corporate Services: 1,000").
+_WITNESS = re.compile(r"^([A-Z][\w'’.\-]*(?:\s+(?:\([A-Z][\w. ]+\)|[A-Z][\w'’.,\-]*)){1,5}|"
+                      r"Clerk\s+Assistant\s+and\s+Clerk\s+of\s+Committees)\s*:\s*(?![\d$(])(.*)$")
+_NOT_WITNESS = re.compile(r"^(?:Total|Grand|Question|To|Again|The|In|My|Now|Dear|Professional|General|Corporate)\s|"
+                          r"\b(?:Services?|Operations|Programs?|Grants?|Administration|Management|Improvements?\S*|"
+                          r"Training|Equipment|Affairs|Development|Agriculture|Secretariat|Beverages|Contribution|"
+                          r"College|Record|Launch|Role|Teams|Replacement|Women|Forward|Sovereign|Christmas)\b", re.I)
+_SENTENCE_END = re.compile(r"[.?!–—)\]][\"”’]?$")
 _CHAIR = re.compile(r"^(?:(?:Deputy\s+)?Speaker|(?:Deputy\s+)?Chair|Clerk|An\s+Hon|Some\s+Hon)", re.I)
 _FURNITURE = re.compile(r"^(?:=====PAGE|HANSARD\s+PEI\s+LEGISLATIVE\s+ASSEMBLY.*|Question\s+Period\s+"
                         r"Preliminary\s+Proceedings.*|\d{1,4})\s*$")
@@ -102,13 +117,19 @@ def parse_day(text):
             blocks.append(("para", re.sub(r"\s+", " ", " ".join(buf)).strip()))
             buf.clear()
 
+    before = ""                      # the line above: blank, or the text it ends
     for line in lines[start:]:
+        above, before = before, line
         if not line or _FURNITURE.match(line):
             continue
         if _END.match(line):
             flush()
             break
         label = _LABEL.match(line)
+        if not label and (not above or _SENTENCE_END.search(above)):
+            label = _WITNESS.match(line)
+            if label and _NOT_WITNESS.search(label.group(1)):
+                label = None
         if label:
             flush()
             blocks.append(("label", re.sub(r"\s+", " ", label.group(1)).strip(), ""))
@@ -217,36 +238,66 @@ def read_day(ctx, day):
     return turns, []
 
 
+def load_sat(path=pj.ROLES):
+    """{member_key: (from, to, title class)} from config/prov_pe_roles.yaml."""
+    with open(path, encoding="utf-8") as fh:
+        data = yaml.safe_load(fh) or {}
+    return {base.slug(s["name"]): (str(s.get("from") or ""), str(s.get("to") or "9999"),
+                                   pn.title_class(s.get("title"))) for s in data.get("sat") or []}
+
+
 class _Initialled:
     """'Hon. R. Lantz' / 'C. Simpson': the one PEI member with that surname
-    whose given name starts with that initial, else the province resolver."""
+    whose given name starts with that initial, else the province resolver.
+    An office ("Leader of the Opposition") is whoever held it that day. Two
+    members of one surname are told apart by who sat that day and by the
+    printed title (`sat`, config/prov_pe_roles.yaml); a member that file does
+    not name is never ruled out."""
 
     def __init__(self, inner, conn):
         self.inner = inner
         self.people = conn.execute("SELECT member_key, given, surname FROM prov_members WHERE prov=?",
                                    (PROV,)).fetchall()
+        self.names = {base.slug("{0} {1}".format(g or "", s or "")): k for k, g, s in self.people}
+        self.roles, self.sat = pj.load_roles(), load_sat()
+
+    def _one(self, hits, raw, date, how):
+        if len(hits) > 1:
+            cls = pn.title_class(raw)
+            left = set()
+            for k in hits:
+                start, end, title = self.sat.get(k, ("", "9999", None))
+                if start <= date < end and not (cls and title and cls != title):
+                    left.add(k)
+            if len(left) == 1:
+                return next(iter(left)), how + " (sat that day)"
+            hits = left or hits
+        if len(hits) == 1:
+            return next(iter(hits)), how
+        return (None, "ambiguous: {0}".format(", ".join(sorted(hits)))) if hits else None
 
     def party_at(self, member_key, date, legislature=None):
         return self.inner.party_at(member_key, date, legislature)
 
     def resolve(self, raw, date, legislature=None, document=None):
-        m = re.match(r"^(?:Hon\.\s+)?([A-Z])\.\s*(.+)$", (raw or "").strip())
+        raw = (raw or "").strip()
+        holder = pj.role_holder(self.roles, raw, date)
+        if holder and self.names.get(base.slug(holder)):
+            return self.names[base.slug(holder)], "office held that day (config/prov_pe_roles.yaml)"
+        m = re.match(r"^(?:(?:Hon|Mr|Ms|Mrs|Miss|Dr)\.\s+)?([A-Z])\.\s*(.+)$", raw)
         if m:
             surname = pn.fold(m.group(2))
-            hits = {k for k, given, sur in self.people
-                    if pn.fold(sur or "") == surname and pn.fold(given or "")[:1] == m.group(1).lower()}
-            if len(hits) == 1:
-                return next(iter(hits)), "initial and surname"
-            if len(hits) > 1:
-                return None, "ambiguous: {0}".format(", ".join(sorted(hits)))
-        m = re.match(r"^(?:(?:Mr|Ms|Mrs|Miss|Dr)\.|Premier)\s+(.+)$", (raw or "").strip())
+            got = self._one({k for k, given, sur in self.people if pn.fold(sur or "") == surname
+                             and pn.fold(given or "")[:1] == m.group(1).lower()}, raw, date, "initial and surname")
+            if got:
+                return got
+        m = re.match(r"^(?:(?:Mr|Ms|Mrs|Miss|Dr)\.|Premier)\s+(.+)$", raw)
         if m:
             surname = pn.fold(m.group(1))
-            hits = {k for k, _given, sur in self.people if pn.fold(sur or "") == surname}
-            if len(hits) == 1:
-                return next(iter(hits)), "title and surname"
-            if len(hits) > 1:
-                return None, "ambiguous: {0}".format(", ".join(sorted(hits)))
+            got = self._one({k for k, _given, sur in self.people if pn.fold(sur or "") == surname},
+                            raw, date, "title and surname")
+            if got:
+                return got
         return self.inner.resolve(raw, date, legislature)
 
 

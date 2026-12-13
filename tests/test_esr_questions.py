@@ -411,6 +411,126 @@ class PaisVasco(unittest.TestCase):
         self.assertTrue(urllib.parse.urlsplit(q.PV_FILE).netloc.endswith("legebiltzarra.eus"))
 
 
+class BalearBulletins(unittest.TestCase):
+    """13 December 2026: the Balearic questions from the Wayback Machine's copies of the BOPIB."""
+    LINES = text("ib-bopib-124.txt", where=os.path.join(ROOT, "tests", "fixtures", "es_regions_q5")).split("\n")
+
+    def test_questions_with_their_own_words(self):
+        rows, summary = q.parse_bopib(self.LINES)
+        self.assertEqual([r["question_id"] for r in rows],
+                         ["ib:2026/PREE-347", "ib:2026/PREE-348", "ib:2026/PREE-349", "ib:2026/PROP-511"])
+        self.assertEqual(summary, 3)                      # the motions are not counted
+        r = rows[2]
+        self.assertEqual((r["kind"], r["date"], r["asker"], r["party"], r["title"]),
+                         ("written", "2026-01-26", "Marta Carrió i Palou", "GRUP PARLAMENTARI MÉS PER MALLORCA",
+                          "baixa a la UTASI"))
+        self.assertTrue(r["text"].startswith("S'ha cobert la baixa"))      # the form of words is left out
+        self.assertNotIn("BOPIB", r["text"])
+        self.assertEqual(rows[3]["text"], "Quan pagarà els seus compromisos salarials?")
+
+    def test_a_cut_copy_gives_way_to_an_older_one_and_a_number_is_read_once(self):
+        base = "https://web.parlamentib.es/repositori/PUBLICACIONS/11/bopibs/bopib-11-124.pdf"
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                return "20260301000000 " + base + "\n20260401000000 " + base
+
+            def get_bytes(self, url, feed, slug, **kw):
+                asked.append(url)
+                return b"cut" if "20260401" in url else b"whole"
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        real, esr_chamber._pdf_lines = esr_chamber._pdf_lines, lambda raw: self.LINES if raw == b"whole" else []
+        try:
+            for _ in range(2):
+                c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50,
+                          log=lambda *_: None)
+                q.balears_bulletins(c)
+                self.assertEqual(c.gaps, 0)
+        finally:
+            esr_chamber._pdf_lines = real
+        self.assertEqual([u[28:36] for u in asked], ["20260401", "20260301"])
+
+
+class ValenciaArchive(unittest.TestCase):
+    """13 December 2026: the group leaders' questions to the president, from the Wayback Machine's copies."""
+    PAGE = text("vc-archive.html", where=os.path.join(ROOT, "tests", "fixtures", "es_regions_q5"))
+
+    def test_only_this_legislature_with_the_date_it_was_answered(self):
+        rows = q.parse_vc_archived(self.PAGE, "u")
+        self.assertEqual([r["question_id"] for r in rows], ["vc:XI/PIG/45448", "vc:XI/PIG/44443"])
+        self.assertEqual((rows[0]["date"], rows[0]["kind"], rows[0]["party"]),
+                         ("2025-04-10", "oral-president", "Grupo Parlamentario VOX Cortes Valencianas"))
+        self.assertIn("la inmigración regular y legal", rows[0]["title"])
+
+    def test_reads_the_lists_that_can_hold_them_once_each(self):
+        es = "https://www.cortsvalencianes.es/es/actividad/pregunta"
+        ca = "https://www.cortsvalencianes.es/ca-va/activitat/pregunta"
+        asked, page = [], self.PAGE
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                if "cdx" in url:
+                    return ("20260514000000 {0}?field_year_value=2025\n20260514000001 {0}?field_year_value=2012\n"
+                            "20260514000002 {0}?field_taxon_matter_mult_target_id=9".format(es) if "actividad" in url
+                            else "20260614000000 {0}?page=4".format(ca))
+                asked.append(slug)
+                return page if slug.endswith("-es") else "<p>down</p>"
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        for gaps in (1, 1):                            # the page that is no list is asked for again next time
+            c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50,
+                      log=lambda *_: None)
+            q.valencia_archived(c)
+            self.assertEqual(c.gaps, gaps)
+        self.assertEqual(asked, ["vc-q-20260514000000-es"] + ["vc-q-20260614000000-ca"] * 2)
+        self.assertEqual(conn.execute("SELECT question_id FROM esr_questions").fetchall(), [("vc:XI/PIG/45448",)])
+
+
+class GalicianBulletins(unittest.TestCase):
+    """13 December 2026: the Galician questions from the Wayback Machine's copies of the BOPG."""
+    LINES = text("ga-bulletin-446.txt", where=os.path.join(ROOT, "tests", "fixtures", "es_regions_q5")).split("\n")
+
+    def test_the_summary(self):
+        date, rows = q.parse_ga_bulletin(self.LINES)
+        self.assertEqual(date, "2026-10-15")           # not the running head of another number
+        self.assertEqual([(r["question_id"], r["date"]) for r in rows], [
+            ("ga:12/PRE-021178", "2026-10-15"), ("ga:12/PRE-021179", "2026-10-15"),
+            ("ga:12/PRE-021187", "2026-10-15"), ("ga:12/PRE-020401", None)])       # the last, an answer
+        r = rows[2]                                    # its entry runs over a page
+        self.assertEqual((r["asker"], r["party"], r["kind"]), (
+            "Bouza Manso, Aitor e López Font, Carlos", "Grupo Parlamentario Socialista de Galicia", "written"))
+        self.assertTrue(r["title"].startswith("Sobre o número de vivendas"), r["title"])
+        self.assertTrue(r["title"].endswith("distribución territorial"), r["title"])
+        self.assertIn("Área Sanitaria de Ourense", rows[1]["title"])       # a word split over two lines
+
+    def test_an_answer_never_takes_the_date_of_the_question(self):
+        base = "https://www.parlamentodegalicia.es/sitios/web/BibliotecaBoletinsOficiais/B12044{0}.pdf"
+        item = ["Número 44{0}", "1{0} de outubro de 2026", "{1}", "ı 1 (12/PRE-000007)", "Grupo Mixto", "Pérez, Ana",
+                "Sobre a violencia machista", ""]
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                return "\n".join("2026101500000{0} {1}".format(n, base.format(n)) for n in (5, 6))
+
+            def get_bytes(self, url, feed, slug, archive=True, **kw):
+                assert archive is False
+                return url[-5:-4].encode()
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        real = q.ga_summary_lines
+        q.ga_summary_lines = lambda raw: [x.format(int(raw), "1.4.4. Preguntas" if raw == b"5" else
+                                                   "1.4.5. Respostas a preguntas") for x in item]
+        try:
+            for _ in range(2):
+                c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50,
+                          log=lambda *_: None)
+                q.galicia_bulletins(c)
+        finally:
+            q.ga_summary_lines = real
+        self.assertEqual(conn.execute("SELECT question_id, date FROM esr_questions").fetchall(),
+                         [("ga:12/PRE-000007", "2026-10-15")])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM esr_record_reads").fetchone()[0], 2)
+
+
 if __name__ == "__main__":
     unittest.main()
 

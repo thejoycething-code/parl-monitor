@@ -136,6 +136,11 @@ class LabelTests(unittest.TestCase):
         self.assertIsNone(sp.bold_label("<b>House Business</b>"))
         self.assertIsNone(sp.bold_label("Plain text then <b>bold:</b>"))
 
+    def test_bold_inside_bold_is_still_a_label(self):
+        self.assertEqual(sp.bold_label("<b>Mr. Greg </b><b><a>Nesbitt</a><b></b> (Riding Mountain):</b> It's my pleasure"),
+                         ("Mr. Greg Nesbitt (Riding Mountain)", "It's my pleasure"))
+        self.assertIsNone(sp.bold_label("<b>An <b>emphasised</b> phrase</b> and more"))
+
     def test_the_honorific(self):
         self.assertEqual(sp.honorific("Mrs. Smith"), "f")
         self.assertEqual(sp.honorific("Hon. Mr. Herron"), "mr")

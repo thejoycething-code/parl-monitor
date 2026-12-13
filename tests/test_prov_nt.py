@@ -652,6 +652,10 @@ class BackfillForms(unittest.TestCase):
             {"key": "i", "name": "Rocky Simpson", "riding": "Hay River South"}]})
         self.assertEqual(res.resolve("Tu Nedhe-Weledeh")[0], "e")
         self.assertEqual(res.resolve("Boot Lake")[0], "g")
+        self.assertIsNone(res.resolve("Inuvik")[0])
+        great = nt.CoverResolver({"speaker": None, "members": [{"key": "g", "name": "Glen Abernethy",
+                                                                "riding": "Great Slave"}]})
+        self.assertEqual(great.resolve("Great")[0], "g")                   # 30 October 2018
         self.assertEqual(res.resolve("Inuvik Boot Leg")[0], "g")
         self.assertIsNone(res.resolve("Hay River")[0])
         self.assertIsNone(res.resolve("Hay River sore")[0])
@@ -721,6 +725,16 @@ class RollCalls1312(unittest.TestCase):
 
     def vote(self, body):
         return nt.parse_votes("YELLOWKNIFE, NORTHWEST TERRITORIES\nMR. SPEAKER: " + body)[0]
+
+    def test_words_the_pdf_split_lose_neither_the_vote_nor_a_name(self):
+        for said, want in (("one in fav our, 14 opposed, one abstention", (1, 14, 1)),          # 29 October 2018
+                           ("i n favour, 18; opposed, zero; abstentions, zero", (18, 0, 0)),    # 22 September 2017
+                           ("four in favour of the motion; 12 opposed to the motion; and no abstentions", (4, 12, 0))):
+            d = self.vote("All those in favour, please rise.\nRECORDED VOTE\n" + self.C +
+                          "The Member for Kam Lake, the Member fo r Nahendeh, the Member of Inuvik Twin Lakes, the Member "
+                          "for Sahtu.\nMR. SPEAKER: The results of the recorded vote: " + said + ". The motion is defeated.")
+            self.assertEqual((d["yeas"], d["nays"], d["abstentions"]), want)
+            self.assertEqual(d["yea_labels"], ["Kam Lake", "Nahendeh", "Inuvik Twin Lakes", "Sahtu"])
 
     def test_results_and_calls(self):
         d = self.vote("All those in favour? All those opposed? All those in favour, please rise.\nRECORDED VOTE\n" +

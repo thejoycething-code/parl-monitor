@@ -592,10 +592,25 @@ other 97 are bill votes ("Boletín N° ...", 94; a comisión investigadora, an
 listed, 22 with areas on the materia.
 
 
-## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
+## Speeches from the session diaries (13 December 2026, branch `cl-speeches`)
 
-No legitimate current source answered. www.camara.cl answers a Cloudflare "Attention Required" challenge (403), never worked around; the Senate's `wspublico/sesiones.php` gives each sitting's IDIARIO, but `diariosesion.php` returns an image, the appsenado getDocto route 0 bytes, and the new senado.cl JSON:API has no diario type; diarios exist only up to 23 September (IDIARIO 0 since). BCN's `datos.bcn.cl` has the Diarios de Sesión as Akoma Ntoso XML (SPARQL `bcnres:DiarioDeSesion`, crawl-delay 10 s) but the newest was of 5 August 2026 (eleven weeks behind) and its 2026 files carry no speech markup (`debateSection`/`p` only). A gap.
+`tools/cl_chamber.py` (shared chamber layer, tables `cl_speeches`, `cl_record_reads`) reads both chambers' Diarios de Sesión from the Congress library's open data (`datos.bcn.cl`): its SPARQL endpoint lists them by date, and each has an Akoma Ntoso XML file. 1990 to 5 August 2026, some 230 a year. Weekly, up to 15 new diaries; the years before by the history-backfill plan `cl speeches`, one period a year, newest first.
+
+The reading of 21 October left this source because its 2026 files mark up no speeches and lag eleven weeks. The markup is not needed: in every year tried (2008, 2015, 2021, 2026) a contribution opens with "El señor X.-" on its own paragraph, under a section heading that names the debate and usually the boletín. The lag stands, so these are for the record and the member profiles, not for alerts.
+
+- **Who spoke** is joined to a member who voted in that chamber within three months of the sitting, when exactly one fits (surname, given name where printed, then "El señor" / "La señora"). Otherwise the diary's name stands with no party. No votes are held before January 2010 (Cámara) or May 2007 (Senate), so earlier speakers are never joined.
+- **Not stored:** the Presidency, the secretaries, and the documents printed after the sitting.
+- A few diaries are listed with no text file yet; they are counted in the log and tried again.
+- www.camara.cl still refuses us and is not touched.
 
 ## Written requests (oficios de fiscalización): blocked (23 October 2026, branch `tier2-pq-secleg`)
 
 The Cámara's oficios de fiscalización and their answers are on www.camara.cl, which answers us with a Cloudflare challenge (403 to the pages; its robots.txt is Cloudflare's managed file); opendata.camara.cl offers no oficios service. Not worked round; Chris's access request to the Cámara covers it. See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Past deputies' names and parties (13 December 2026, branch `cl-names`)
+
+64 of the 463 deputies with stored votes stood under another deputy's name: D-972, Gabriel Boric, as "Ximena Vidal Lázaro", who is D-916. They were stored in mid-November from vote details that then gave those names; the same details give the right ones now. The votes themselves are right: 16,214 positions in 130 votes of 2010 to 2026, read again, match the store exactly.
+
+`tools/cl_rollcalls.py` now reads `WSDiputado.asmx/retornarDiputados` (every deputy since 1990, with dated parties, one request of 600 KB) each week and replaces a name only when it is another person's. The same list gives the party held on the day: on a copy of the store it put a party on 1,783,892 Cámara positions that had none, taking the share with a party from 31% to 99%. The stored votes are filled once by the history plan `cl members`; no position is changed.
+
+Left as they are: 155 rows of deputies under ids 1487 to 1641 (stored 19 November 2026, no votes), which repeat members held under their own ids.

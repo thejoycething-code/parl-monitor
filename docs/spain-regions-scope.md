@@ -497,6 +497,25 @@ route exists: a run notes one gap each and moves on.
   ignores accents and matches inside words); oral ones are read whole. The weekly reads the last 14 days of all.
   Many written titles are only a topic and a number ("Habitatge i territori (11)"): those cannot be classified.
 
+**Balearic questions from the bulletins (13 December 2026).** The Wayback Machine holds all 141 numbers of the BOPIB
+from June 2023 to 5 June 2026, and each prints every question admitted whole: register number, asker, group, subject,
+the question and its date. `ib-bopib` reads each number once (some copies are cut at 1 MB: an older one is tried).
+Ids are the register's, which webGTP appears to use too (not confirmed: no date is in both samples). After June 2026
+the gap stays until newer numbers are archived; the weekly asks the index again.
+
+**Valencian questions to the president from the archive (13 December 2026).** The Wayback Machine holds some 80 copies
+(September 2023 to October 2026) of the Corts' lists of "preguntas de interés general", the group leaders' questions
+to the president: question, group, number and the plenary that answered it. `vc-archive` reads each copy once. The
+written questions and the other oral ones are only in the search form, which is not archived: that gap stays. The
+number is the list's own; whether the search form uses the same one for these is not known.
+
+**Galician questions from the bulletins (13 December 2026).** The parliament refuses us, but the Wayback Machine holds
+648 fascicles of the XII's BOPG (378 of 446 numbers, March 2024 to 15 October 2026; numbers 378 to 438 mostly
+missing). Each fascicle opens with a summary of every initiative: register number, the question's own number, group,
+deputies and subject. `ga` reads the summary only, newest first, and keeps the subject as the title. A question is
+listed again when answered: one first met that way is kept without a date until its admission is read. The PDFs are
+not put in our raw archive (over 3 GB); each row links its archived copy.
+
 ### Navarra questions (13 December 2026)
 
 The site answers us with a browser check, so it is never asked. The Wayback Machine holds 165 of the 11th

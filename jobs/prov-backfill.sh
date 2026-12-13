@@ -94,6 +94,12 @@
 #                                tools/prov_reattribute.py). Fetches no Hansard.
 #                                Then those provinces' 5CA sheets.
 #
+#                       reviewed-votes  Stored votes settled by a newly reviewed
+#                                division fact, where the site cannot be asked
+#                                again (13 December 2026, Yukon,
+#                                tools/prov_apply_reviewed.py). Fetches nothing.
+#                                Then Yukon's 5CA sheets.
+#
 # A day or session read badly stays owed and is read again by the next run.
 # Runs under the Mini's lock, so it queues behind (and holds up) the
 # scheduled jobs: start long ones when the calendar is quiet.
@@ -108,8 +114,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived|reattribute) ;;
-  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register, yt-archived or reattribute, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived|reattribute|reviewed-votes) ;;
+  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register, yt-archived, reattribute or reviewed-votes, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -164,6 +170,11 @@ elif [ "${ONE_OFF:-}" = "yt-archived" ]; then
   echo "one-off yt-archived: Yukon's owed Hansard days from $YT_ARCHIVE_DIR"
   step python3 tools/prov_archived_hansard.py --prov yt --dir "$YT_ARCHIVE_DIR"
   set -- yt
+elif [ "${ONE_OFF:-}" = "reviewed-votes" ]; then
+  # Yukon's stored votes, put through the check again with the newly reviewed facts (tools/prov_apply_reviewed.py).
+  echo "one-off reviewed-votes: yt"
+  step python3 tools/prov_apply_reviewed.py --prov yt
+  set -- yt
 elif [ "${ONE_OFF:-}" = "reattribute" ]; then
   # Who spoke, asked again for the speeches that name nobody (tools/prov_reattribute.py).
   [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=reattribute needs PROVINCES"; exit 2; }
@@ -216,8 +227,18 @@ else:
     if os.environ["ONE_OFF"] == "on-untrusted":
         where += " and date >= '2025-01-01'"
 marks = ",".join("?" * len(provs))
-for p, s, d in db.execute("select distinct prov, legislature || '-' || session, date from prov_divisions "
-                          "where prov in (" + marks + ") and " + where + " order by prov, date", provs):
+days = set(db.execute("select distinct prov, legislature || '-' || session, date from prov_divisions "
+                      "where prov in (" + marks + ") and " + where, provs))
+if os.environ["ONE_OFF"] == "untrusted":
+    # A sitting kept a gap because a vote was called and not read has no
+    # untrusted division to find it by (NWT, 3 June 2022: four called, three
+    # read, all three trusted). Keys are <prov>-<legislature>-<session>-<date>.
+    for p, key, d in db.execute("select prov, sitting_key, date from prov_sittings where status = 'gap' "
+                                "and prov in (" + marks + ")", provs):
+        parts = key.split("-")
+        if key.startswith(p + "-") and len(parts) >= 6 and parts[1].isdigit() and parts[2].isdigit():
+            days.add((p, parts[1] + "-" + parts[2], d))
+for p, s, d in sorted(days, key=lambda r: (r[0], r[2], r[1])):
     print(p, s, d)
 PY
 ) || { echo "could not list the ${ONE_OFF} days"; exit 1; }

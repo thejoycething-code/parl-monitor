@@ -3247,6 +3247,12 @@ TABLES = (
     "pe_record_reads",
     # Uruguay's, from the Diario de Sesiones (13 December 2026, tools/uy_chamber.py).
     "uy_speeches",
+    # Panama's, from Legispan's actas (13 December 2026, tools/pa_chamber.py).
+    "pa_speeches",
+    "pa_record_reads",
+    # Chile's, from the BCN's session diaries (13 December 2026, tools/cl_chamber.py).
+    "cl_speeches",
+    "cl_record_reads",
     "uy_record_reads",
     # Colombia's, from the Gaceta del Congreso (13 December 2026, tools/co_chamber.py).
     "co_speeches",
