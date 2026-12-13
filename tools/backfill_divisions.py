@@ -1,6 +1,11 @@
 """Backfill division member-breakdowns into the MP intelligence ledger.
 
-    python3 tools/backfill_divisions.py [cutoff-date] [end-date]
+    python3 tools/backfill_divisions.py [cutoff-date] [end-date] [--house Lords]
+
+--house restricts the sweep to one House. The Lords Votes API reaches back
+before 2016 (the Commons Votes API starts on 9 March 2016, so earlier
+Commons divisions come from tools/backfill_hansard_divisions.py instead);
+history_plans runs the Lords alone for 2010 to March 2016.
 
 Sweeps config/settings.yaml division_sweep_terms through both votes APIs
 (Commons + Lords, keyless, fast) from the cutoff (default 2020-01-01),
@@ -43,8 +48,14 @@ def load_settings():
 
 
 def main():
-    cutoff = sys.argv[1] if len(sys.argv) > 1 else "2020-01-01"
-    end = sys.argv[2] if len(sys.argv) > 2 else datetime.date.today().isoformat()
+    argv = list(sys.argv[1:])
+    house_only = None
+    if "--house" in argv:
+        i = argv.index("--house")
+        house_only = argv[i + 1]
+        del argv[i:i + 2]
+    cutoff = argv[0] if len(argv) > 0 else "2020-01-01"
+    end = argv[1] if len(argv) > 1 else datetime.date.today().isoformat()
     conn = db.init_db(db.connect(os.path.join(ROOT, "data", "parl-monitor.db")))
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
@@ -54,6 +65,8 @@ def main():
     print("backfilling divisions {0} -> {1}".format(cutoff, end))
     total, matched_n = 0, 0
     for house, prefix, search, breakdown in HOUSES:
+        if house_only and house.lower() != house_only.lower():
+            continue
         seen = set()
         for term in terms:
             try:
