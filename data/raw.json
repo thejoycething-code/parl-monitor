@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 512170204,
+      "bytes": 526366296,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6503,6 +6503,7 @@
         "hu-felicitas",
         "it-pq-answers",
         "it-rollcalls",
+        "it-stenografici",
         "member-intel",
         "member-service",
         "ministers",
@@ -6527,11 +6528,11 @@
         "whatson",
         "wms"
       ],
-      "files": 7736,
-      "parts": 18,
+      "files": 7851,
+      "parts": 19,
       "published_by": "local",
-      "published_utc": "2026-12-13T07:58:54Z",
-      "sha256": "9182da7a4a879bc5028d0c437d8002eaa700dc141e5e9f967ff50d83562cfcfc"
+      "published_utc": "2026-12-13T08:06:53Z",
+      "sha256": "bbe91398d93f6b0bb778e7f7704b9f08b4335c194e1d3501c5a71d6d97d39dfe"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
