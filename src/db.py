@@ -1256,6 +1256,19 @@ CREATE TABLE IF NOT EXISTS local_results (
   candidate TEXT, party TEXT, votes INTEGER, share REAL, elected INTEGER, url TEXT,
   PRIMARY KEY (council_code, election, ward, position)
 );
+-- Marshalled Lists of Amendments (13 December 2026): each amendment's own
+-- wording, for a division whose Hansard printed only its number
+-- (src/ingest/ni_marshalled.py; read offline by tools/ni_classify.py).
+CREATE TABLE IF NOT EXISTS ni_marshalled (
+  url TEXT NOT NULL,              -- the list page
+  amendment_no INTEGER NOT NULL,
+  bill TEXT,                      -- ni_marshalled.bill_key
+  stage TEXT,                     -- consideration | further consideration
+  sitting TEXT,                   -- the sitting the list was printed for
+  text TEXT,
+  captured_at TEXT NOT NULL,
+  PRIMARY KEY (url, amendment_no)
+);
 CREATE TABLE IF NOT EXISTS ni_committees (
   committee_id TEXT PRIMARY KEY,  -- OrganisationId from organisations.asmx
   name TEXT NOT NULL,
@@ -2637,6 +2650,7 @@ TABLES = (
     "sp_supports",
     "sd_items",
     "sd_members",
+    "ni_marshalled",
     "la_members",
     "la_items",
     "la_divisions",

@@ -125,6 +125,42 @@ def stated_areas():
             if d.get("signed_off") and d.get("areas") and not d.get("not_ours")}
 
 
+def marshalled_lists(conn):
+    """[(bill, stage, sitting, url)] of the Marshalled Lists held (tools/ni_marshalled.py)."""
+    try:
+        return [tuple(r) for r in conn.execute(
+            "SELECT DISTINCT bill, stage, sitting, url FROM ni_marshalled")]
+    except Exception:  # noqa: BLE001 - a store from before the table
+        return []
+
+
+def from_marshalled(conn, lists, ev, row):
+    """A division whose Hansard printed only an amendment's number, read from the day's Marshalled
+    List instead (13 December 2026) -> the Evidence with the amendment's own wording, or ev unchanged.
+    Bill amendments only: a motion amendment is a diff of the motion, and its wording is in Hansard."""
+    import dataclasses
+    from src.ingest import ni_marshalled as nm
+    if ev.source == ni_hansard.AMENDMENT_TEXT or not lists:
+        return ev
+    subject = row["subject"] or ""
+    m = _SUBJECT_AMD.search(subject)
+    number = ev.amendment_no if ev.amendment_no is not None else (int(m.group(1)) if m else None)
+    name = ev.item_name or subject
+    stage = nm.stage_of(name) or nm.stage_of(subject)
+    bill = nm.bill_in(ev.item_name) or nm.bill_in(subject)
+    if number is None or stage is None or not bill:
+        return ev
+    url = nm.pick(lists, bill, stage, ev.when)
+    if url is None:
+        return ev
+    got = conn.execute("SELECT text FROM ni_marshalled WHERE url = ? AND amendment_no = ?",
+                       (url, number)).fetchone()
+    if not got or not got[0]:
+        return ev
+    return dataclasses.replace(ev, amendment_no=number, on_amendment=True, amendment_text=got[0],
+                               source=ni_hansard.AMENDMENT_TEXT)
+
+
 def main():
     struck = not_ours_keys()
     stated = stated_areas()
@@ -139,6 +175,7 @@ def main():
     watch = watched_names()
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
 
+    lists = marshalled_lists(conn)
     rows = [r for r in conn.execute(
         "SELECT doc_id, subject, dated, bill, watched, areas FROM ni_divisions "
         "WHERE dated IS NOT NULL ORDER BY dated DESC, doc_id")]
@@ -172,6 +209,7 @@ def main():
             row = index.get(ev.doc_id)
             if row is None:
                 continue
+            ev = from_marshalled(conn, lists, ev, row)
             if ev.item_id or ev.item_name:
                 scoped += 1
             if ev.on_amendment:
