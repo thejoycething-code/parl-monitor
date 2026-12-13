@@ -83,6 +83,32 @@ class RosterTests(unittest.TestCase):
 
 
 
+class AliasTests(unittest.TestCase):
+    """Members the vote records print under another name than the register's."""
+
+    def test_each_links_in_its_own_congress(self):
+        c = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(c)
+        roster.store_roster(c, 2011, ["MULDER BEDOYA, CLAUDE MAURICE", "VALLE RAMÍREZ, TITO",
+                                      "NÚÑEZ, CAMPOS CARMEN ROSA", "ACUÑA NÚÑEZ, RICHARD FRANK"], "2026-12-13")
+        roster.store_roster(c, 2016, ["Mulder Bedoya, Claude Maurice"], "2026-12-13")
+        roster.store_roster(c, 2020, ["CÉSPEDES CÁRDENAS, MARÍA TERESA"], "2026-12-13")
+        want = {("a", "2015-05-07", "MULDER BEDOYA, MAURICIO"): "2011-2016/mulder-bedoya-claude-maurice",
+                ("a", "2015-05-07", "VALLE RAMÍREZ, WILLYAM TITO"): "2011-2016/valle-ramirez-tito",
+                ("a", "2015-05-07", "NÚÑEZ DE ACUÑA, CARMEN ROSA"): "2011-2016/nunez-campos-carmen-rosa",
+                ("b", "2015-12-03", "NÚÑEZ CAMPOS, CARMEN ROSA"): "2011-2016/nunez-campos-carmen-rosa",
+                ("c", "2018-05-03", "MULDER BEDOYA, MAURICIO"): "2016-2019/mulder-bedoya-claude-maurice",
+                ("d", "2020-06-04", "CÉSPEDES CÁRDENAS DE VELÁSQUEZ, M"): "2020-2021/cespedes-cardenas-maria-teresa"}
+        for k, d, n in want:
+            c.execute("INSERT OR IGNORE INTO pe_divisions (division_key, chamber, date, counts_match) "
+                      "VALUES (?, 'congreso', ?, 1)", (k, d))
+            c.execute("INSERT INTO pe_votes (division_key, name_raw, position) VALUES (?,?,'SI')", (k, n))
+        for period in (2011, 2016, 2020):
+            self.assertEqual(roster.relink(c, period)[1], set())
+        got = {(k, n): m for k, n, m in c.execute("SELECT division_key, name_raw, member_key FROM pe_votes")}
+        self.assertEqual(got, {(k, n): "congreso/" + m for (k, _, n), m in want.items()})
+
+
 class NearTests(unittest.TestCase):
     M = [("k/heidinger", "Heidinger Ballesteros", "Nelcy Lidia", None),
          ("k/alva", "Alva Rojas", "Carlos Enrique", None),

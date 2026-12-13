@@ -280,7 +280,19 @@ def roster_index(conn, period):
 # A name the register and the vote records print too differently to compare:
 # Gladys Echaíz Ramos, viuda de Núñez Izaga, is 'Echaíz de Núñez Izaga' in one
 # and 'Echaíz Ramos Vda de Núñez' in the other.
-ALIASES = {2021: {"ECHAIZ RAMOS": "congreso/2021-2026/echaiz-de-nunez-izaga-gladys-margot"}}
+# Claude Maurice Mulder Bedoya votes as 'MULDER BEDOYA, MAURICIO'; Tito Valle
+# Ramírez as 'WILLYAM TITO'; Carmen Rosa Núñez Campos as 'NÚÑEZ DE ACUÑA' to 19
+# November 2015 and 'NÚÑEZ CAMPOS' from the 25th, never both in one vote (the
+# register misplaces her comma); María Teresa Céspedes Cárdenas as 'CÉSPEDES
+# CÁRDENAS DE VELÁSQUEZ'. Each pair of surnames is one member's in that Congress
+# (checked 13 December 2026). Keys are written as _key reads them.
+ALIASES = {2021: {"ECHAIZ RAMOS": "congreso/2021-2026/echaiz-de-nunez-izaga-gladys-margot"},
+           2020: {"CESPEDES CARDENAS DE": "congreso/2020-2021/cespedes-cardenas-maria-teresa"},
+           2016: {"MULDER BEDOYA": "congreso/2016-2019/mulder-bedoya-claude-maurice"},
+           2011: {"MULDER BEDOYA": "congreso/2011-2016/mulder-bedoya-claude-maurice",
+                  "VALLE RAMIREZ": "congreso/2011-2016/valle-ramirez-tito",
+                  "NUNEZ DE ACUNA": "congreso/2011-2016/nunez-campos-carmen-rosa",
+                  "NUNEZ CAMPOS": "congreso/2011-2016/nunez-campos-carmen-rosa"}}
 NEAR = 3        # letters a misread name may differ by ...
 CLEAR = 4       # ... when the next member is at least this many further off
 
