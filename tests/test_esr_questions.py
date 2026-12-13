@@ -486,6 +486,51 @@ class ValenciaArchive(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT question_id FROM esr_questions").fetchall(), [("vc:XI/PIG/45448",)])
 
 
+class GalicianBulletins(unittest.TestCase):
+    """13 December 2026: the Galician questions from the Wayback Machine's copies of the BOPG."""
+    LINES = text("ga-bulletin-446.txt", where=os.path.join(ROOT, "tests", "fixtures", "es_regions_q5")).split("\n")
+
+    def test_the_summary(self):
+        date, rows = q.parse_ga_bulletin(self.LINES)
+        self.assertEqual(date, "2026-10-15")           # not the running head of another number
+        self.assertEqual([(r["question_id"], r["date"]) for r in rows], [
+            ("ga:12/PRE-021178", "2026-10-15"), ("ga:12/PRE-021179", "2026-10-15"),
+            ("ga:12/PRE-021187", "2026-10-15"), ("ga:12/PRE-020401", None)])       # the last, an answer
+        r = rows[2]                                    # its entry runs over a page
+        self.assertEqual((r["asker"], r["party"], r["kind"]), (
+            "Bouza Manso, Aitor e López Font, Carlos", "Grupo Parlamentario Socialista de Galicia", "written"))
+        self.assertTrue(r["title"].startswith("Sobre o número de vivendas"), r["title"])
+        self.assertTrue(r["title"].endswith("distribución territorial"), r["title"])
+        self.assertIn("Área Sanitaria de Ourense", rows[1]["title"])       # a word split over two lines
+
+    def test_an_answer_never_takes_the_date_of_the_question(self):
+        base = "https://www.parlamentodegalicia.es/sitios/web/BibliotecaBoletinsOficiais/B12044{0}.pdf"
+        item = ["Número 44{0}", "1{0} de outubro de 2026", "{1}", "ı 1 (12/PRE-000007)", "Grupo Mixto", "Pérez, Ana",
+                "Sobre a violencia machista", ""]
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                return "\n".join("2026101500000{0} {1}".format(n, base.format(n)) for n in (5, 6))
+
+            def get_bytes(self, url, feed, slug, archive=True, **kw):
+                assert archive is False
+                return url[-5:-4].encode()
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        real = q.ga_summary_lines
+        q.ga_summary_lines = lambda raw: [x.format(int(raw), "1.4.4. Preguntas" if raw == b"5" else
+                                                   "1.4.5. Respostas a preguntas") for x in item]
+        try:
+            for _ in range(2):
+                c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50,
+                          log=lambda *_: None)
+                q.galicia_bulletins(c)
+        finally:
+            q.ga_summary_lines = real
+        self.assertEqual(conn.execute("SELECT question_id, date FROM esr_questions").fetchall(),
+                         [("ga:12/PRE-000007", "2026-10-15")])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM esr_record_reads").fetchone()[0], 2)
+
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -509,6 +509,13 @@ to the president: question, group, number and the plenary that answered it. `vc-
 written questions and the other oral ones are only in the search form, which is not archived: that gap stays. The
 number is the list's own; whether the search form uses the same one for these is not known.
 
+**Galician questions from the bulletins (13 December 2026).** The parliament refuses us, but the Wayback Machine holds
+648 fascicles of the XII's BOPG (378 of 446 numbers, March 2024 to 15 October 2026; numbers 378 to 438 mostly
+missing). Each fascicle opens with a summary of every initiative: register number, the question's own number, group,
+deputies and subject. `ga` reads the summary only, newest first, and keeps the subject as the title. A question is
+listed again when answered: one first met that way is kept without a date until its admission is read. The PDFs are
+not put in our raw archive (over 3 GB); each row links its archived copy.
+
 ### Navarra questions (13 December 2026)
 
 The site answers us with a browser check, so it is never asked. The Wayback Machine holds 165 of the 11th
