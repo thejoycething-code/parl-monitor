@@ -188,6 +188,22 @@ class YearTests(unittest.TestCase):
         self.assertEqual([c.args[0] for c in client.get_bytes.call_args_list], ["2020-06-04", "2020-12-12"])
 
 
+class RedoTests(unittest.TestCase):
+    def test_a_redo_reads_a_file_once_per_reader(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        for url, read_at, n in (("old", "2026-12-13", 3), ("new", "2099-01-01T08:00", 3),
+                                ("new-none", "2099-01-01T08:00", 0), ("old-none", "2026-12-10", 0),
+                                ("old-good", "2026-12-10", 3)):
+            conn.execute("INSERT INTO pe_vote_files (url, chamber, divisions, read_at) "
+                         "VALUES (?,'congreso',?,?)", (url, n, read_at))
+            conn.execute("INSERT INTO pe_divisions (division_key, chamber, source_url, counts_match) "
+                         "VALUES (?,'congreso',?,?)", (url, url, int(url == "old-good")))
+        self.assertEqual([u for u in ("old", "new", "new-none", "old-none", "old-good", "unseen")
+                          if not tool.file_done(conn, u, redo_untrusted=True)], ["old", "old-none", "unseen"])
+        self.assertTrue(tool.now() > tool.READER_SINCE)
+
+
 class MarkMisreadTests(unittest.TestCase):
     """10 December 2026: marks misread in the 2021-26 votes that did not add up."""
 
