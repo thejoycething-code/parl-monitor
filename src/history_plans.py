@@ -681,8 +681,14 @@ MEMBERS = [
     Plan("ca", "members", "na", "", note="Already held: ca_members has 993 people from earlier "
          "Parliaments (read from the House's pages before the block), and openparliament's "
          "ballots carry the politician."),
-    Plan("cl", "members", "na", "", note="Already held: cl_party_spells reaches back to 1990 "
-         "(392 spells), and the Cámara's vote records carry each deputy."),
+    Plan("cl", "members", "ready", "Cámara opendata, every deputy since 1990", "2010",
+         "cl_rollcalls --past-members: the names and dated parties of past deputies, then the party "
+         "held on the day on the stored Cámara votes that have none. One request a period.",
+         periods=tuple(Period("parties-" + a[:4], a, b, ("tools/cl_rollcalls.py", "--past-members",
+                                                       "--since", a, "--until", b), 1)
+                       for a, b in (("2022-03-11", "2026-12-12"), ("2018-03-11", "2022-03-10"),
+                                    ("2014-03-11", "2018-03-10"), ("2010-01-01", "2014-03-10"))),
+         hosts=("opendata.camara.cl",)),
     Plan("gt", "members", "na", "", note="Guatemala's positions are stored by the name the vote "
          "page prints (gt_votes.name_key), so no past roster is needed."),
     Plan("sd", "members", "with-votes", "Senedd members from the Record's export"),

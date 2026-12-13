@@ -122,6 +122,10 @@ class RunTests(unittest.TestCase):
             ("José Pérez Arriagada", "X", "Cámara de Diputados", "member"),
             ("Paris, ministro de Salud", None, "Cámara de Diputados", "minister")])
         self.assertIn(1, json.loads(rows[0][4]))                           
+        self.conn.execute("UPDATE cl_speeches SET party=NULL")                # a party on file later is put on
+        self.run_window("2021-08-20")
+        self.assertEqual([r[0] for r in self.conn.execute("SELECT party FROM cl_speeches ORDER BY speech_id")],
+                         ["RN", None, None])
         self.assertEqual(rows[0][5], "https://datos.bcn.cl/recurso/cl/documento/7")
 
 

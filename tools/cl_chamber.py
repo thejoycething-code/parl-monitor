@@ -217,7 +217,7 @@ class Roll:
 
     def party(self, key, date, voted=None):
         """The party of the spell that covers the date, else that of the votes about it."""
-        held = [p for a, b, p in sorted(self.spells.get(key, ())) if a <= date < b]
+        held = [p for a, b, p in sorted(self.spells.get(key, ())) if a <= date <= b]
         return held[-1] if held else voted
 
     def near(self, chamber, date):
@@ -269,7 +269,18 @@ def diaries(run, since, until):
     return sorted(out.values(), key=lambda r: (r[1], r[0]), reverse=True)
 
 
+def fill_parties(conn):
+    """The party of the day on stored speeches joined to a member whose party
+    was not on file when they were read."""
+    return conn.execute(
+        "UPDATE cl_speeches SET party=(SELECT s.party FROM cl_party_spells s WHERE s.member_key=cl_speeches.person_id "
+        "AND s.start<=cl_speeches.date AND COALESCE(s.end,'9999')>=cl_speeches.date ORDER BY s.start DESC LIMIT 1) "
+        "WHERE party IS NULL AND person_id IN (SELECT member_key FROM cl_party_spells)").rowcount
+
+
 def speeches(run):
+    if not run.dry_run:
+        fill_parties(run.conn)
     until = run.until or run.today
     since = run.since if run.until else min(run.since, (datetime.date.fromisoformat(run.today)
                                                         - datetime.timedelta(days=WEEKLY_BACK)).isoformat())
