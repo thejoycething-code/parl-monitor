@@ -19,7 +19,7 @@ same night (docs/spain-regions-scope.md, "Members, votes, speeches and questions
                        ones from transcripcions-ple; the speaker's name stands alone on a line, so heads are
                        recognised by the roster (esr_members) and the chair's and government's offices
     md, nc             Madrid and Navarra put a browser check in front of every host: the Wayback Machine's
-                       copies only (WAYBACK_ONLY), thin (68 and 9 files)
+                       copies only (WAYBACK_ONLY), thin (25 and 9 files)
     pv  País Vasco     the plenary sittings' list (an APEX report) and each one's verbatim transcript, through
                        the free Spanish route; in Spanish and Basque as spoken, the Basque turns not classified
     vc                 the Corts Valencianes time out to us: the 5 Diaris of the XI the archive holds
@@ -607,7 +607,9 @@ def balears(ctx, leg=IB_LEG):
 # Parliaments that refuse us (a browser check, which is never answered) but whose Diarios the Wayback
 # Machine holds (counted 11 December 2026): (CDX url, matchType, file-name pattern, CDX original filter).
 WAYBACK_ONLY = {
-    "md": ("asambleamadrid.es", "domain", r"/(XIII-DS-\d{1,4})\.pdf$", r".*XIII-DS-[0-9]+\.pdf"),  # 68 of the XIII
+    # 13 December 2026: a search of the whole domain never came back (504, every run), so none had been read. The
+    # folder's own list does: 25 Diarios of the XIII, plenary and committee.
+    "md": ("asambleamadrid.es/static/doc/publicaciones/XIII-DS-", "prefix", r"/(XIII-DS-\d{1,4})\.pdf$", None),
     "nc": ("parlamentodenavarra.es/sites/default/files/diarios-sesiones/", "prefix",
            r"/(Plen11\d{3,4})\.pdf$", None),                                       # 9 plenary files of the 11th
     # 11 December 2026: the Corts Valencianes time out to us; the archive holds 5 Diaris of the XI (020, 460,
