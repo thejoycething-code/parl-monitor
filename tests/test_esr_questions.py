@@ -428,6 +428,10 @@ class BalearBulletins(unittest.TestCase):
         self.assertNotIn("BOPIB", r["text"])
         self.assertEqual(rows[3]["text"], "Quan pagarà els seus compromisos salarials?")
 
+    def test_a_number_with_a_four_figure_year(self):
+        lines = [x.replace("RGE núm. 348/26", "RGE núm. 348/2026") for x in self.LINES]
+        self.assertEqual(q.parse_bopib(lines)[0][1]["question_id"], "ib:2026/PREE-348")
+
     def test_a_cut_copy_gives_way_to_an_older_one_and_a_number_is_read_once(self):
         base = "https://web.parlamentib.es/repositori/PUBLICACIONS/11/bopibs/bopib-11-124.pdf"
         asked = []
@@ -545,6 +549,30 @@ class MadridBulletins(unittest.TestCase):
         self.assertEqual((rows[0]["asker"], rows[0]["party"]), ("Morales Porro", "GPS"))
         self.assertTrue(rows[0]["title"].endswith("durante lo que llevamos de 2024"))      # not the page number
         self.assertTrue(rows[2]["title"].endswith("para el ejercicio 2024"))
+
+
+class NavarraBulletins(unittest.TestCase):
+    """13 December 2026: Navarra's questions from the Wayback Machine's copies of its bulletin."""
+
+    def rows(self, n):
+        return q.parse_nc_bulletin(text("nc-bulletin-{0}.txt".format(n), where=os.path.join(
+            ROOT, "tests", "fixtures", "es_regions_q5")).split("\n"))
+
+    def test_asked(self):
+        date, rows = self.rows(111)
+        self.assertEqual(date, "2024-10-04")
+        self.assertEqual([(r["question_id"], r["kind"], r["asker"]) for r in rows], [
+            ("nc:11-24/POR-00304", "oral", "Marta Álvarez Alonso"), ("nc:11-24/POR-00305", "oral", "Isabel Olave Ballarena"),
+            ("nc:11-24/POR-00306", "oral", "Isabel Olave Ballarena"),
+            ("nc:11-24/PES-00399", "written", "Leticia San Martín Rodríguez")])
+        self.assertEqual(rows[1]["title"], "sobre la redacción de un Estatuto de las Mujeres Rurales en Navarra")
+        self.assertEqual({r["date"] for r in rows}, {"2024-10-04"})
+
+    def test_answered_has_no_date_or_asker(self):
+        _, rows = self.rows(51)
+        self.assertEqual(rows[0], {"question_id": "nc:11-23/PES-00234", "kind": "written", "date": None, "url": None,
+                                   "asker": None, "title": "sobre el modelo de gestión de los centros de acogida de "
+                                                           "animales de compañía"})
 
 
 if __name__ == "__main__":
