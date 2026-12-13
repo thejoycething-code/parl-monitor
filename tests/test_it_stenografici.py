@@ -47,6 +47,11 @@ class Parsing(unittest.TestCase):
                          (31, 367, "Respinta", False))
         self.assertEqual(rec["label"], "Pdl 3634 - ques. preg. cost. 1 e 2")
 
+    def test_a_misprinted_month_is_passed_over(self):
+        line = "XVI LEGISLATURA — DISCUSSIONI — SEDUTA DEL 6 {0} 2011 — N. 496\n"
+        self.assertEqual(st.sitting_header(line.format("LULGIO") + line.format("LUGLIO")), ("2011-07-06", 496))
+        self.assertEqual(st.sitting_header(line.format("LULGIO")), (None, None))
+
     def test_every_name_is_one_deputy(self):
         for leg, name in ((16, "leg16-171"), (17, "leg17-621")):
             parts = record(name)
@@ -201,6 +206,15 @@ class Walk(unittest.TestCase):
         self.assertEqual(asked, ["https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed700/SINTERO.pdf",
                                  "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed0700/stenografico.pdf"])
         self.assertEqual(parts["url"], asked[-1])
+
+    def test_numbers_past_the_last_sitting_are_forgotten(self):
+        conn = db.init_db(db.connect(":memory:"))
+        conn.executemany("INSERT INTO it_steno_sittings (legislature, sitting, votes, status, url, read_at) "
+                         "VALUES (17,?,0,'missing',?,'2026-12-11')",
+                         [(n, st.urls(17, n)[-1]) for n in (2, 3)])
+        with mock.patch.object(tool, "fetch", lambda *_a: None), mock.patch.dict(tool.TOP, {17: 2}):
+            tool.run(conn, None, 17, TAX, WL, "2026-12-13")
+        self.assertEqual([n for (n,) in conn.execute("SELECT sitting FROM it_steno_sittings ORDER BY 1")], [1, 2])
 
     def test_fetch(self):
         class Client:

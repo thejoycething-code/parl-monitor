@@ -2413,7 +2413,10 @@ there. They are at the 17th's layout instead:
 `documenti.camera.it/leg16/resoconti/assemblea/html/sedNNNN/stenografico.pdf`
 (found in search results, e.g. sed0652, sed0686). tools/it_stenografici.py now
 tries both, and asks again once every sitting it had marked missing at the old
-address.
+address. The Camera's own lists of sittings end at 739 (22 January 2013, 16th)
+and 905 (17 January 2018, 17th): nothing is missing past them. Sitting 496's
+first pages print "6 LULGIO 2011", which hid its 77 votes (all on the living
+wills bill) until the heading was read from a later page.
 
 ## Hungary and Yukon: the CAPTCHA came back because the Mini's address changed (13 December 2026)
 
@@ -2430,3 +2433,4 @@ the first morning the address no longer matches one of them.
 Checked the same day: the Wayback Machine holds only a few parlament.hu bill PDFs from December and none
 of the felicitas or W-API replies (POST queries are not archived), so it cannot fill the votes. The Sejm
 API's `/sejm/term10/proceedings` list, which gave an F5 WAF page on 9 December, answers 200 JSON again.
+

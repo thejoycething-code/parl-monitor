@@ -44,6 +44,9 @@ URLS = {16: ("https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed{0:
 def urls(leg, sitting):
     """The addresses to try for one sitting's record, in order."""
     return [u.format(sitting) for u in URLS[leg]]
+# Each legislature's last sitting on the Camera's own lists (leg16.camera.it/207,
+# www.camera.it/leg17/207): 22 January 2013 and 17 January 2018.
+LAST = {16: 739, 17: 905}
 END = {16: "2013-03-14", 17: "2018-03-22"}
 
 LETTERS = {"F": "aye", "C": "no", "A": "abstain", "M": "mission", "V": "secret",
@@ -102,9 +105,11 @@ def _kind(lines):
 
 
 def sitting_header(text):
-    """(ISO date, sitting number) from the running header, or (None, None)."""
-    hit = _HEADER.search(text or "")
-    if not hit or hit.group(2).lower() not in MONTHS:
+    """(ISO date, sitting number) from the running header, or (None, None).
+    A header with a misprinted month ("LULGIO", 16th, sitting 496) is passed
+    over for the next page's."""
+    hit = next((h for h in _HEADER.finditer(text or "") if h.group(2).lower() in MONTHS), None)
+    if not hit:
         return None, None
     day = int(re.sub(r"[O°oº]$", "", hit.group(1)))
     return ("{0}-{1:02d}-{2:02d}".format(hit.group(3), MONTHS[hit.group(2).lower()], day),
