@@ -68,6 +68,10 @@ python3 tools/co_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/co_courts.py \
     || echo "  [gap] co-courts recorded gaps or failed; the next run retries"
+  # Every other ruling since 13 December 2026, by the Court's own subject
+  # headings (tools/co_rulings.py: the open list, then up to 60 pages' tops).
+  python3 tools/co_rulings.py --budget-seconds "$(bash tools/collector_budget.sh 240 "$SECONDS" 300)" \
+    || echo "  [gap] co-rulings recorded gaps or failed; the next run retries"
 fi
 # Committee seats (tools/member_intel.py co, src/member_intel.fetch_co, 21
 # October 2026): both chambers' committees with their members, from the

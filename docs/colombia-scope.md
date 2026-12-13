@@ -467,6 +467,14 @@ Later phases and items for Chris (not built at the merge):
   "Constitutional court" items: decided in the window, or first seen in it
   when decided at most 120 days before (src/courts.py); the first day's
   load is history, never news.
+- **Every ruling (13 December 2026):** `tools/co_rulings.py`, a step in
+  `co-weekly`, and `jobs/co-rulings-backfill.sh` for 2010 on. The Court's open
+  list of all rulings (datos.gov.co `v2k4-2t8s`; 11,930 since 2010, the newest
+  of 30 October) names no subject, so the first 256 KB of each ruling's page
+  under /relatoria/ is read for the Relatoría's own headings, and only those
+  are classified (src/co_relatoria.py). Kind `ruling`, keyed
+  'sentencia:C-055/22' beside the exhortation's 'C-055/22'. Checked on 80-odd pages
+  of 2010 to 2026 (the newest rulings have no page for some weeks). A source's first day is history, never news (src/courts.py).
 - **The press releases (comunicados) are NOT read.** The Court's site lists
   them through an API that wants a key held in the site's own code
   (`X-APIWEB-KEY`; /API/ is also disallowed by robots.txt), which our rules

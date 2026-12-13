@@ -1529,6 +1529,9 @@ ON_DEMAND = {
     "Panama tallies backfill": "Mac Mini only, by hand (jobs/pa-tallies-backfill.sh, 11 December 2026): "
                                "Panama's plenary and committee vote totals back to 2010 from Legispan's "
                                "actas (tools/pa_tallies.py --back-to)",
+    "Colombia rulings backfill": "Mac Mini only, by hand (jobs/co-rulings-backfill.sh, 13 December 2026): "
+                                 "the Corte Constitucional's rulings since 2010 by the Court's own "
+                                 "subject headings (tools/co_rulings.py)",
     "Uruguay Diarios backfill": "Mac Mini only, by hand (jobs/uy-diario-backfill.sh, 13 December 2026): "
                                 "the Cámara's vote totals of February 2020 to February 2025 from its Diarios "
                                 "(tools/uy_diario.py --since)",
