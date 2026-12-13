@@ -296,6 +296,10 @@ jobs:
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 20
         run: python3 tools/prov_speeches.py --prov yt --resume --budget-seconds 600 | tee /tmp/prov-sp-yt.log
+      - name: Yukon speeches from the broadcast captions (provisional)
+        if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
+        timeout-minutes: 10
+        run: python3 tools/caption_record.py --cc ca-yt --budget-seconds 300 | tee /tmp/prov-cap-yt.log
       - name: Hansard speeches, Northwest Territories
         if: always() && steps.fetch.outcome == 'success' && (github.event_name == 'schedule' || inputs.provinces == '')
         timeout-minutes: 10
