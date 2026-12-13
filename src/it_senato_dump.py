@@ -233,6 +233,6 @@ def short_by(m, lists):
 def position_rows(lists, ballot):
     """SPARQL-shaped rows of one vote's lists. `votante` is read only for a
     secret ballot, where it is all there is."""
-    return [{"p": "http://dati.senato.it/osr/" + name, "s": "http://dati.senato.it/senatore/{0}".format(who)}
+    return [{"p": "/osr/" + name, "s": "/senatore/{0}".format(who)}
             for name in LISTS if name != "votante" or ballot
             for who in lists.get(name, ())]
