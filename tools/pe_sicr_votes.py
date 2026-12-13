@@ -63,6 +63,7 @@ CHAMBER = "congreso"
 LANG = "spa"
 ROTATIONS = (270, 90)   # a page read as nothing is tried turned, 270 first (the 2022 scans)
 PASSES = ((0, 6), (4900, 6), (3300, 4))   # (min_width, psm) of the readings after the first
+CROP_TIMES = (2, 3)      # the crops read when the page's readings do not add up
 MIN_WIDTH = 3300   # 1653 px scans read best upscaled 2x (sips); 4960 px ones as they are
 BASE = "https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/"
 LIST_URL = BASE + "new_asistenciavotacion?OpenForm&ExpandView&Seq=1"
@@ -73,7 +74,7 @@ FILE_TIMEOUT_S = 300
 # last read before it, so it comes to an end: what this reader could not read
 # it will not read the second time. Move it on with every reader fix. (read_at
 # was a bare date to 13 December 2026, which sorts before any time of that day.)
-READER_SINCE = "2026-12-13T07:40"
+READER_SINCE = "2026-12-13T08:08"
 
 
 def list_files(page):
@@ -143,7 +144,33 @@ def read_page(data, name):
     for got in [pe_sicr.combine(reads)] + reads:
         if pe_sicr.infer_one(got):
             return got
-    return rec
+    return pe_sicr.settle(reads, *read_crops(data, name, pe_sicr.combine(reads))) or rec
+
+
+def read_crops(data, name, rec):
+    """(totals, marks) for pe_sicr.settle: the results table and each column of
+    marks cut out and read on their own, at two sizes."""
+    ys = sorted(c["at"][1] for c in rec["cells"] if c.get("at"))
+    if rec.get("totals_y") is None or len(ys) < 60:
+        return [], []
+    boxes, what = [], []
+    for times in CROP_TIMES:
+        boxes.append((0.0, rec["totals_y"] - 0.01, pe_sicr.TOTAL_X[1] + 0.015, 0.36, times))
+        what.append(None)
+        for k, x in enumerate(rec["marks_x"]):
+            if x is not None:
+                boxes.append((x - 0.008, ys[0] - 0.012, 0.056, ys[-1] - ys[0] + 0.036, times))
+                what.append(k)
+    totals, marks = [], []
+    for box, k, (image, scale) in zip(boxes, what, ocr.cropped(data, boxes, name)):
+        tsv = ocr.image_tsv(image, "crop.png", LANG) if image else None
+        if not tsv:
+            continue
+        if k is None:
+            totals.append(pe_sicr.read_totals(pe_sicr.read_tsv(tsv)[1], scale, pe_sicr.TOTALS))
+        else:
+            marks.append(pe_sicr.crop_marks(tsv, scale, box[0], box[1], k, rec["cells"]))
+    return totals, marks
 
 
 def read_pdf(raw, workers=4):
