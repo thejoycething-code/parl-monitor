@@ -448,3 +448,17 @@ and the Mini (20 October 2026); the Presidency's "Normativa Externa" page
 lists five hand-picked norms. Roll calls: still none (no actas, votes or
 Diario de Sesiones on either chamber's site; the Senate's `/page/sesiones`
 total is 0).
+
+## Plenary speeches and the rolls called aloud (13 December 2026, branch `bo-redactor`)
+
+This corrects the two notes above that the chambers publish no record and no named vote. The Cámara de Diputados publishes **El Redactor**, its verbatim record, one PDF a month with its own text, at `diputados.gob.bo/el-redactor-camara-de-diputados/`: 29 volumes on 13 December 2026, November 2023 to December 2024 and September 2025 to September 2026, one to two months behind. The site serves no robots.txt.
+
+`tools/bo_chamber.py` reads them into `bo_speeches` and `bo_record_reads` (a step of the weekly; the history plan `bo speeches`), and the rolls called aloud into `bo_divisions` and `bo_votes`.
+
+- **Named votes.** The chamber votes by show of hands, or on a board whose names are never released. A member may ask for a "votación nominal"; the secretary then reads the roll and the record prints each answer. Those are the only named votes Bolivia publishes: two on 8 May 2026 (the repeal of Ley 1720) one on 3 April 2024 (mining contracts) and two in November 2023 (the chamber's officers; the budget, in a joint sitting, where only the deputies' half is read) in the first four volumes read.
+- The answers are counted as printed, so a count can be a few short of the total read out (61 to 33 printed, 64 to 34 announced): a name the secretary calls with no answer printed, or an answer that is not plainly yes or no, is not guessed. Both figures are kept.
+- An election to a post (December 2025) is called the same way, each member naming candidates: not stored as a vote.
+- Some members explain themselves for minutes before voting. Their vote is taken only from the words that state it, at the end, and left empty when those are not plain; the end of the answer is kept beside it.
+- Speakers are joined to the roster, which holds the members elected in 2025; those of the assembly before are stored under the name printed, without a party.
+- The chair and the secretaries are not stored. The debate is the bill the chair last named alone by its number.
+- The Senado still publishes neither.

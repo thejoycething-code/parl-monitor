@@ -1329,6 +1329,8 @@ EXEMPT = {
                 "published; recess weeks add none (la_members is the heartbeat)",
     "la_divisions": "London Assembly plenary votes, one row per vote read from published minutes; weeks "
                     "without a plenary add none (la_members is the heartbeat)",
+    "bo_divisions": "rolls called aloud in the Bolivian Diputados, read with the monthly Redactor (tools/bo_chamber.py); "
+                    "months pass with none, so an old last_seen is not a fault",
     "la_votes": "members' names on London Assembly votes, written with their la_divisions row",
     "ni_marshalled": "Stormont Marshalled Lists of Amendments, one row per amendment, written once when a list "
                      "is published (ni-weekly); weeks without a Bill's amending stage add none",

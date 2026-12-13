@@ -3149,6 +3149,8 @@ TABLES = (
     "bo_bills",
     "bo_bill_changes",
     "bo_questions",
+    "bo_divisions",                 # rolls called aloud (tools/bo_chamber.py, 13 December 2026)
+    "bo_votes",
     # Panama's Asamblea Nacional (tools/pa_rollcalls.py), created by
     # src/pa_store.ensure_schema -- declared from day one. No votes table:
     # the Asamblea publishes no per-member votes (docs/panama-scope.md).
@@ -3255,6 +3257,9 @@ TABLES = (
     # Ecuador's, from its archive's minutes (13 December 2026, tools/ec_chamber.py).
     "ec_speeches",
     "ec_record_reads",
+    # Bolivia's, from El Redactor (13 December 2026, tools/bo_chamber.py).
+    "bo_speeches",
+    "bo_record_reads",
     "cl_record_reads",
     "uy_record_reads",
     # Colombia's, from the Gaceta del Congreso (13 December 2026, tools/co_chamber.py).

@@ -136,6 +136,8 @@ SOURCES = {
     "cl": "Diarios de Sesión of both chambers (datos.bcn.cl)",
     # Ecuador (13 December 2026, tools/ec_chamber.py).
     "ec": "Actas of the Pleno (archivo.asambleanacional.gob.ec)",
+    # Bolivia (13 December 2026, tools/bo_chamber.py).
+    "bo": "El Redactor of the Cámara de Diputados (diputados.gob.bo)",
 }
 LANGUAGES = {"nl": "Dutch", "ch": "German, French or Italian", "at": "German", "fr": "French",
              "be": "Dutch or French", "hr": "Croatian", "sk": "Slovak", "pl": "Polish",

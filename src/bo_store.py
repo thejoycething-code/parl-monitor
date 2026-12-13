@@ -10,11 +10,11 @@ stays true.
 SEPARATION GUARANTEE. Nothing outside tools/bo_*.py writes these tables,
 and nothing here touches another jurisdiction's table.
 
-NO VOTE TABLES, ON PURPOSE. Neither chamber publishes how members voted:
-the Diputados' electronic system's results are never released, the Senado
-API's `sesiones` list is empty, and news items report "por mayoria" or
-"por unanimidad" without names (docs/bolivia-scope.md). bo_divisions and
-bo_votes are added the day a per-member source exists, not before.
+THE VOTES. Neither chamber publishes the results of its electronic board, and
+news items report "por mayoria" without names. The one exception is a roll
+called aloud ('votacion nominal'), which the Diputados' verbatim record prints
+answer by answer: bo_divisions and bo_votes hold those and nothing else
+(tools/bo_chamber.py, 13 December 2026).
 
 KEYS. A proyecto de ley is numbered per legislative year and per chamber of
 origin, so the key carries all three, in one canonical spelling whatever
@@ -124,9 +124,42 @@ SCHEMA = (
         last_seen    TEXT
     )""",
     "CREATE INDEX IF NOT EXISTS bo_questions_date ON bo_questions (date)",
+    # 13 December 2026 (tools/bo_chamber.py): rolls called aloud in the
+    # Diputados, from El Redactor.
+    """CREATE TABLE IF NOT EXISTS bo_divisions (
+        division_key TEXT PRIMARY KEY,   -- 'bo-dip-2026-05-08-1a2b3c'
+        chamber      TEXT NOT NULL,      -- 'diputados'
+        date         TEXT NOT NULL,
+        sitting      TEXT,               -- '105ª SESIÓN ORDINARIA'
+        bill_key     TEXT,               -- the bill last named by its number before the roll
+        title        TEXT,
+        question     TEXT,               -- what the chair put, verbatim
+        yes          INTEGER,            -- counted from the answers printed
+        no           INTEGER,
+        abstain      INTEGER,
+        unclear      INTEGER,            -- answers that are not plainly one of the three
+        announced_yes INTEGER,           -- as the secretary read them out, when both are printed
+        announced_no INTEGER,
+        url          TEXT,
+        areas        TEXT,               -- JSON list; taxonomy-es for bo
+        matched_terms TEXT,
+        tier         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS bo_votes (
+        division_key TEXT NOT NULL,
+        member_key   TEXT NOT NULL,      -- bo_members key, or 'name/<words>' when not on the roster
+        name         TEXT,
+        position     TEXT,               -- 'Sí' / 'No' / 'Abstención'; NULL when the answer is not plain
+        words        TEXT,               -- the answer, verbatim
+        PRIMARY KEY (division_key, member_key)
+    ) WITHOUT ROWID""",
+    "CREATE INDEX IF NOT EXISTS bo_divisions_date ON bo_divisions (date)",
+    "CREATE INDEX IF NOT EXISTS bo_votes_member ON bo_votes (member_key)",
 )
 
-TABLES = ("bo_members", "bo_bills", "bo_bill_changes", "bo_questions")
+TABLES = ("bo_members", "bo_bills", "bo_bill_changes", "bo_questions", "bo_divisions", "bo_votes")
 
 
 def ensure_schema(conn):
