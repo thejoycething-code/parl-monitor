@@ -32,8 +32,18 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEPUTIES = os.path.join(ROOT, "config", "it-camera-deputies.json")
 
-URLS = {16: "https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed{0:03d}/SINTERO.pdf",
-        17: "https://documenti.camera.it/leg17/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf"}
+# Where a sitting's record may be, in the order asked. The 16th moved to the
+# 17th's layout part-way (13 December 2026: sitting 625 of 20 April 2012 is the
+# last under _dati/; 626 on are under leg16/resoconti), so its later sittings
+# answer 404 at the old address.
+URLS = {16: ("https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed{0:03d}/SINTERO.pdf",
+             "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf"),
+        17: ("https://documenti.camera.it/leg17/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf",)}
+
+
+def urls(leg, sitting):
+    """The addresses to try for one sitting's record, in order."""
+    return [u.format(sitting) for u in URLS[leg]]
 END = {16: "2013-03-14", 17: "2018-03-22"}
 
 LETTERS = {"F": "aye", "C": "no", "A": "abstain", "M": "mission", "V": "secret",

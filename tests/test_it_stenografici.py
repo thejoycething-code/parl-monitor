@@ -161,6 +161,47 @@ class Walk(unittest.TestCase):
             tool.run(conn, None, 17, TAX, WL, "2026-12-11")
             self.assertEqual(asked, [620])
 
+    def test_old_missing_sittings_of_the_16th_asked_again_at_the_new_address(self):
+        conn = db.init_db(db.connect(":memory:"))
+        old = "https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed{0:03d}/SINTERO.pdf"
+        for n in (2, 3):
+            conn.execute("INSERT INTO it_steno_sittings (legislature, sitting, votes, status, url, read_at) "
+                         "VALUES (16,?,0,'missing',?,'2026-12-11')", (n, old.format(n)))
+        conn.execute("INSERT INTO it_steno_sittings (legislature, sitting, votes, status, url, read_at) "
+                     "VALUES (16,1,5,'read',?,'2026-12-11')", (old.format(1),))
+        asked = []
+
+        def fetch(_client, leg, n):
+            asked.append(n)
+            return None
+        with mock.patch.object(tool, "fetch", fetch), mock.patch.dict(tool.TOP, {16: 3}):
+            tool.run(conn, None, 16, TAX, WL, "2026-12-13")
+            self.assertEqual(asked, [3, 2])
+            self.assertEqual({u for (u,) in conn.execute("SELECT url FROM it_steno_sittings WHERE status='missing'")},
+                             {"https://documenti.camera.it/leg16/resoconti/assemblea/html/sed0002/stenografico.pdf",
+                              "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed0003/stenografico.pdf"})
+            asked.clear()
+            tool.run(conn, None, 16, TAX, WL, "2026-12-13")
+            self.assertEqual(asked, [])
+
+    def test_fetch_tries_the_16ths_second_address(self):
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, *_a, **_k):
+                asked.append(url)
+                if "SINTERO" in url:
+                    raise FetchError("u", "f", "s", 1, Exception("x"))
+                return b"%PDF-1.4"
+        with mock.patch.object(tool.rc, "_status", return_value=404), \
+                mock.patch.object(tool, "read_pdf", return_value={"index": "", "header": (None, None), "bbox": ""}):
+            client = Client()
+            client.archive = lambda *a, **k: None
+            parts = tool.fetch(client, 16, 700)
+        self.assertEqual(asked, ["https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed700/SINTERO.pdf",
+                                 "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed0700/stenografico.pdf"])
+        self.assertEqual(parts["url"], asked[-1])
+
     def test_fetch(self):
         class Client:
             def __init__(self, out):

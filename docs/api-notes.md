@@ -2404,3 +2404,13 @@ reproducing the site's content for non-commercial public information, naming
 the source (CC BY-NC-ND 4.0; derived works need written consent). Neither
 names documenti.camera.it. We store the facts of each vote with a link to the
 record, and do not republish the PDFs.
+
+## Italy: the 16th legislature's later sitting records moved (13 December 2026)
+
+The run of 11 December read the 16th's sittings 1 to 625 (to 20 April 2012) at
+`_dati/leg16/lavori/stenografici/sedNNN/SINTERO.pdf`; 626 on answered 404
+there. They are at the 17th's layout instead:
+`documenti.camera.it/leg16/resoconti/assemblea/html/sedNNNN/stenografico.pdf`
+(found in search results, e.g. sed0652, sed0686). tools/it_stenografici.py now
+tries both, and asks again once every sitting it had marked missing at the old
+address.
