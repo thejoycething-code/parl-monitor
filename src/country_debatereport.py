@@ -126,19 +126,22 @@ SOURCES = {
     "gt": "Diario de Sesiones of the Congreso (PDFs sent under LAIP request 727-2026)",
     # Peru (10 December 2026, tools/pe_chamber.py).
     "pe": "Diario de los Debates (congreso.gob.pe), 2006 to July 2017",
+    # Uruguay (13 December 2026, tools/uy_chamber.py).
+    "uy": "Diario de Sesiones (diputados.gub.uy), February 2020 on",
 }
 LANGUAGES = {"nl": "Dutch", "ch": "German, French or Italian", "at": "German", "fr": "French",
              "be": "Dutch or French", "hr": "Croatian", "sk": "Slovak", "pl": "Polish",
              "br": "Portuguese", "it": "Italian", "pt": "Portuguese", "ar": "Spanish",
              "hu": "Hungarian", "ca": "English or French", "do": "Spanish",
-             "gt": "Spanish", "pe": "Spanish"}
+             "gt": "Spanish", "pe": "Spanish", "uy": "Spanish"}
 CHAMBERS = {"nl": "Tweede Kamer", "ch": "Federal Assembly", "at": "Nationalrat",
             "fr": "Assemblée nationale", "be": "Chamber of Representatives",
             "hr": "Hrvatski sabor", "sk": "Národná rada", "pl": "Sejm",
             "br": "Câmara dos Deputados", "it": "Camera dei deputati",
             "pt": "Assembleia da República", "ar": "Senado de la Nación", "hu": "Országgyűlés",
             "ca": "House of Commons", "do": "Cámara de Diputados",
-            "gt": "Congreso de la República", "pe": "Congreso de la República"}
+            "gt": "Congreso de la República", "pe": "Congreso de la República",
+            "uy": "Cámara de Representantes"}
 
 QUEUE_MARKER = "<!-- country-debate-report-translations v1 -->"
 PENDING = "[translation pending]"

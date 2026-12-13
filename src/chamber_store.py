@@ -116,11 +116,15 @@ COUNTRIES["gt"] = ("speeches",)
 # Peru (10 December 2026): the Diario de los Debates, 2006 to July 2017, a
 # history only (tools/pe_chamber.py; no weekly).
 COUNTRIES["pe"] = ("speeches",)
+# Uruguay (13 December 2026): the Cámara's Diario de Sesiones, 2020 on
+# (tools/uy_chamber.py).
+COUNTRIES["uy"] = ("speeches",)
 # Countries with no src/editions/<cc>.py: the taxonomy files their chamber
 # collector reads (as their vote collector does).
 NO_EDITION_TAXONOMIES = {"do": (("taxonomy-es.yaml", "do"),),
                          "gt": (("taxonomy-es.yaml", "gt"),),
-                         "pe": (("taxonomy-es.yaml", "pe"),)}
+                         "pe": (("taxonomy-es.yaml", "pe"),),
+                         "uy": (("taxonomy-es.yaml", "uy"),)}
 
 
 def heartbeat(cc):

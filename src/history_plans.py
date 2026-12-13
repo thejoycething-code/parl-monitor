@@ -931,6 +931,16 @@ QUESTIONS = [
          "Federal Council's answers for those on our ground (pq_answers_ch).",
          periods=once("answers", "2007-12-03", list(answers("ch")), 2000),
          hosts=("ws.parlament.ch",)),
+    Plan("uy", "speeches", "ready", "Diario de Sesiones PDFs", "2020",
+         "uy_chamber: the Cámara's transcripts, 95 of the L legislature and 283 of the XLIX when "
+         "listed on 13 December 2026; older files are 404s. tools/uy_rollcalls.py reads the index "
+         "first.",
+         periods=tuple(Period("leg-" + n, a, b,
+                              ("tools/uy_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), r)
+                       for n, a, b, r in (("L", "2025-02-15", "2026-12-12", 95),
+                                          ("XLIX", "2020-02-15", "2025-02-14", 283))),
+         hosts=("www.diputados.gub.uy",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),
     Plan("pe", "questions", "ready", "Congreso pedidos API, 2021-2026 single chamber", "2021",
