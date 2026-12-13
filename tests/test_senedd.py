@@ -38,6 +38,23 @@ class ParseTests(unittest.TestCase):
         self.assertIsNone(q.answer)
         self.assertIn("Health", q.answered_by)
 
+    def test_assembly_era_waq_reference_parses(self):
+        """Before 6 May 2020 the page prints 'WAQ80137' for id 80137; the
+        backward walk stopped there while only 'WQ' was read."""
+        page = ('<div class="memberDetail"><span class="name ">Rhun ap Iorwerth</span>'
+                '<span class="area">Ynys M&#244;n</span></div></a></div>'
+                '<span class="title"> WAQ80137 </span><span class="tabledIn">(e)</span>'
+                '<span class="date">Tabled on 06/05/2020</span></div>'
+                '<div class="itemContent__content"><p>Will the Minister publish '
+                'statistics?</p></div>'
+                '<p>Answered by Minister for Health and Social Services | Answered on '
+                '05/06/2020</p><p>Substantive response</p><p>Contact us</p>')
+        q = senedd.parse_question(page, 80137)
+        self.assertEqual(q.reference, "WAQ80137")
+        self.assertEqual(q.member_name, "Rhun ap Iorwerth")
+        self.assertEqual(q.dated, "2020-05-06")
+        self.assertIn("statistics", q.body)
+
     def test_the_miss_signature_is_no_tabled_line(self):
         """A nonexistent id serves the site shell WITHOUT 'Tabled on' -- the
         walker's stop condition. It must be None, never a garbage row."""

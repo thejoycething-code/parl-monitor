@@ -98,11 +98,16 @@ def parse_question(page, wq_id):
     if "Tabled on" not in page:
         return None
     lines = _lines(page)
-    ref = "WQ{0}".format(wq_id)
+    # Before the Assembly became the Senedd (6 May 2020) the same ids were
+    # printed 'WAQ80137' (Written Assembly Question); the id space is one.
+    # Reading only 'WQ' made every older page look like a miss, so the
+    # backward walk stopped at WQ80138 (found 13 December 2026).
+    refs = ("WQ{0}".format(wq_id), "WAQ{0}".format(wq_id))
     try:
-        i = next(k for k, l in enumerate(lines) if l == ref)
+        i = next(k for k, l in enumerate(lines) if l in refs)
     except StopIteration:
         return None
+    ref = lines[i]
     name = lines[i - 2] if i >= 2 else ""
     seat = lines[i - 1] if i >= 1 else ""
     welsh = (i + 1 < len(lines) and lines[i + 1].strip("()") == "w")
