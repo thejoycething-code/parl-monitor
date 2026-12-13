@@ -66,6 +66,18 @@ class HouseRose(unittest.TestCase):
         self.assertFalse(nt.house_rose("---ADJOURNMENT\n" + "x" * 7000))
 
 
+class CommitteeRecords(unittest.TestCase):
+    """Days of 2015 to 2019 stored unreadable until 13 December 2026: the
+    cover of a committee of all Members names no session."""
+
+    def test_the_assembly_and_session_nought(self):
+        head = "NORTHWEST TERRITORIES LEGISLATIVE ASSEMBLY \n 18th Assembly \n"
+        for kind in ("ROUND TABLE", "TERRITORIAL LEADERSHIP COMMITTEE", "Mid-Term Review Committee"):
+            self.assertEqual(nt.session_of(head + kind + " \nMonday"), (18, 0), kind)
+        self.assertEqual(nt.session_of(head + "HANSARD \nMonday"), (None, None))
+        self.assertTrue(nt.house_rose("We are adjourned. \n---ADJOURNED \n"))      # 18 October 2019
+
+
 class Listing(unittest.TestCase):
     def test_days_and_pdfs(self):
         days = nt.list_days(fxz("nt_hansard_listing_p0.html.gz"))
@@ -229,6 +241,68 @@ class VotesAndProceedingsTests(unittest.TestCase):
 
 def vp_counts(v):
     return (v["yeas"], v["nays"], v["abstentions"])
+
+
+class HeadedResults1312(unittest.TestCase):
+    """Votes of 2010 to 2026 called and not read until 13 December 2026: the
+    Speaker's count in any other wording, under a RECORDED VOTE heading."""
+
+    def vote(self, said, yea="Mr. Moses, Ms. Bisaro and Mr. Bromley", nay="Mr. Nadli",
+             clerk="CLERK OF THE HOUSE (Mr. Mercer)"):
+        text = ("YELLOWKNIFE, NORTHWEST TERRITORIES\nRECORDED VOTE\nMR. SPEAKER: All those in favour, please stand.\n"
+                "{0}: {1}.\nMR. SPEAKER: All those opposed, please stand.\n{0}: {2}.\nMR. SPEAKER: {3}\n"
+                "---Carried\nItem 18, first reading of bills.\n").format(clerk, yea, nay, said)
+        got = nt.parse_votes(text)
+        self.assertEqual(nt.recorded_votes_called(text), 1)
+        return [(d["yeas"], d["nays"], d["abstentions"], len(d["yea_labels"]), len(d["nay_labels"])) for d in got]
+
+    def test_the_wordings(self):
+        for said in (
+                "All those in favour, three; all those opposed, one; abstentions, zero. The motion is carried.",
+                "All those abstaining, please stand. Thank you. For: three; against: one; abstaining: zero. Motion is carried.",
+                "Results: yes, three; no, one; abstentions, zero. Motion is carried.",
+                "All those abstaining? Three yes, one no, zero abstentions. The motion is carried.",
+                "The Legislative Assembly recorded vote results: in favour, 3; opposed, 1. The motion is carried.",
+                "No problem. The recorded vote: all those in favour, 3; those opposed, one. The motion is carried.",
+                "All those abstaining. Three yes, one no. The motion is carried.",
+                "The motion is three yes, one no, zero abstentions. The motion is carried. Three in favour, one against.",
+                "To the motion, three yeses. One against. Zero abstention. The motion has passed.",
+                "There are two no -- sorry, there are 3 in favour, 1 for no, 0 abstentions. Motion carried.",
+                "To the motion, there is 3 in favour, 1 voted no, and zero for abstention. Motion carried.",
+                "The results of the recorded vote are th ree in favour, one opposed, zero abstentions.",
+                "All those in favour, 3. Those opposed, one. Abstentions, zero. Bill 15 has passed.",
+                "The motion is carried three to one."):
+            self.assertEqual(self.vote(said), [(3, 1, 0, 3, 1)], said)
+
+    def test_a_count_that_cannot_be_paired_is_not_read(self):
+        for said in ("Motion is carried unanimously.", "In favour, three; opposed, one; opposed, two. The motion is carried.",
+                     "Three in favour and some opposed. The motion is carried."):
+            self.assertEqual(self.vote(said), [], said)
+
+    def test_who_reads_the_list(self):                  # 2012, 2014, 2015
+        for clerk in ("HONOURARY TA BLE OFFICER (Mr. Tony Whitford)", "HONOURARY TABLE OFFICER (Mr. Whitford)",
+                      "PRINCIPAL CLERK, CORPORATE AND INTERPARLIAMENTARY AFFAIRS (Ms. Bennett)",
+                      "PRINCIPAL CLERK, COMMITTEES AND PUBLIC AFFAIRS (Mr. Ball)"):
+            self.assertEqual(self.vote("Yes, three; no, one; abstentions, zero.", clerk=clerk), [(3, 1, 0, 3, 1)], clerk)
+
+    def test_the_speaker_adds_a_member(self):           # 2 November 2016
+        got = self.vote("For the record, Member for Deh Cho is also in support of the motion. All those in favour of "
+                        "the motion: 3. All those opposed: 1. All those abstained: 0.",
+                        yea="Member for Sahtu, Member for Thebacha", nay="Member for Kam Lake")
+        self.assertEqual(got, [(3, 1, 0, 3, 1)])
+
+    def test_no_one_opposing_and_the_contents_line(self):
+        self.assertEqual(self.vote("The results of the recorded vote: 3 in favour, no abstentions, no one opposing.", nay=""),
+                         [(3, 0, 0, 3, 0)])                                     # 26 February 2019
+        self.assertIsNone(nt._HEAD.search("RECORDED VOTE ......................... 2602"))
+
+    def test_three_unread_votes_count_as_three(self):   # 24 February 2014
+        one = "RECORDED VOTE\nCHAIRMAN: All those in favour.\nCLERK (Ms. X): Mr. Moses.\nCHAIRMAN: Carried.\n---Carried\n"
+        self.assertEqual(nt.recorded_votes_called("YELLOWKNIFE, NORTHWEST TERRITORIES\n" + one * 3), 3)
+
+    def test_a_surname_one_letter_out(self):            # "Mr. Ramsey", 7 March 2014
+        cover = {"members": [{"key": "david-ramsay", "name": "David Ramsay", "riding": "Kam Lake"}]}
+        self.assertEqual(nt.CoverResolver(cover).resolve("Mr. Ramsey")[0], "david-ramsay")
 
 
 if __name__ == "__main__":
