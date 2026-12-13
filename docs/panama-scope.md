@@ -523,3 +523,13 @@ A tally joins a bill only of its own term (`term_of`: terms open 1 July 2004,
 current bill. On the Mini: `jobs/pa-tallies-backfill.sh` (BACK_TO, MINUTES,
 PAGES). How far back Legispan's actas go was not measured from the cloud (its
 proxy refuses the host): the first run's log says.
+
+## Speeches from the actas (13 December 2026, branch `pa-speeches`)
+
+`tools/pa_chamber.py` (shared chamber layer, tables `pa_speeches`, `pa_record_reads`) reads what was said in the plenary and in the committees from the same Legispan search `tools/pa_tallies.py` takes the vote counts from: each record carries its acta's whole text. Weekly, the actas up to 45 days under the newest read; the years before by the history-backfill plan `pa speeches`, one period a term, back to July 1999 (older actas are scans with no text).
+
+- **No debate titles.** An acta heads no debates, so a speech is classified on its own words; the debate stored is the body, "Pleno" or the committee.
+- **Parties** for the 2024-2029 Asamblea only, the one roster we hold. Earlier deputies stand under the name the acta prints.
+- **Not stored:** the chair, the secretaries and the relator. Ministers and the guests committees hear are, with their office.
+- **The text of 2009 to 2011 is poor OCR** in places: names run together ("Yanibelábrego") and are kept as read.
+- **The lag is Legispan's**, about seven weeks after the sitting.
