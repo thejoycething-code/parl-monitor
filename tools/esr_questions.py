@@ -20,6 +20,7 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
 
     vc  Valencia     the site's JSON search, a month a request; the asker from a second one per question
     ib  Balears      webGTP, the Parlament's file search, ten a page with the asker
+    nc  Navarra      the Wayback Machine's copies of the item pages (the site itself refuses us): a sample
 
 Stored in esr_questions
 (src/chamber_store's questions shape under the prefix 'esr'); question_id is '<region>:<number>'.
@@ -149,6 +150,11 @@ IB_WORDS = ("avortament", "abort", "interrupci", "embaras", "embaraz", "anticonc
 
 MONTHS = esr_diario.MONTHS
 
+# Navarra (13 December 2026): only the Wayback Machine's copies, never the site.
+NC_PREFIX = "parlamentodenavarra.es/es/expedientes/11-"
+NC_PATTERN = r"/es/expedientes/(11-\d{2}(?:pes|por)-\d{5})/?$"
+NC_KINDS = {"PES": "written", "POR": "oral"}
+
 
 def _text(fragment):
     return re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", fragment or ""))).strip()
@@ -167,6 +173,7 @@ class Ctx:
         self.listed = self.kept = self.items = self.gaps = self.left = 0
         self._fetched = {}
         self.sleep = time.sleep
+        self.ct_from = None       # [(type, first page)]: part of Catalonia's lists only
 
     def gap(self, detail):
         self.gaps += 1
@@ -834,12 +841,21 @@ def ct_page(ctx, prefix, p):
             ctx.sleep(wait)
 
 
+def ct_parts(spec):
+    """'314:120,310' -> [('314-', 120), ('310-', 0)] (CT_KINDS only)."""
+    out = [(k.strip() + "-", int(n or 0)) for k, _, n in (x.partition(":") for x in spec.split(",") if x.strip())]
+    for k, _ in out:
+        if k not in CT_KINDS:
+            raise ValueError("no such Catalan type: " + k)
+    return out or None
+
+
 def catalonia(ctx):
     """parlament.cat's siap-cerca, newest first: for each type, a fresh search page and one POST per page
     of CT_LIMIT rows. The site times out often: CT_WAITS, and a page missed is a gap, not the end."""
-    for prefix in CT_KINDS:
+    for prefix, first in ctx.ct_from or [(k, 0) for k in CT_KINDS]:
         misses = 0
-        for p in range(ctx.pages):
+        for p in range(first, ctx.pages):
             if ctx.budget.exhausted():
                 ctx.left += 1
                 return
@@ -909,6 +925,7 @@ def parse_vc_item(reply):
 
 def valencia(ctx):
     """Les Corts's own search (a JSON reply to one POST), a month a request, newest first."""
+    answered = False
     for start, end in vc_months(ctx.today, months=None if ctx.pages > BACKFILL_PAGES else 2):
         if ctx.budget.exhausted():
             ctx.left += 1
@@ -922,7 +939,10 @@ def valencia(ctx):
                                                                    "vc-q-" + start[3:], timeout=120, archive=True))
         except (FetchError, ValueError, KeyError) as e:
             ctx.gap("vc list {0}: {1}".format(start[3:], str(e)[-120:]))
+            if isinstance(e, FetchError) and not answered:
+                return                    # the site does not answer us at all: one gap, not one a month
             continue
+        answered = True
         if total > len(rows):
             ctx.gap("vc list {0}: {1} of {2} questions came".format(start[3:], len(rows), total))
 
@@ -982,7 +1002,7 @@ def ib_next(page, n):
 
 
 def ib_search(ctx, code, kind, slug, start="", end="", word=""):
-    """Every results page of one search (ten a page), considered as it comes."""
+    """Every results page of one search (ten a page), considered as it comes. False: not even the first came."""
     fields = dict.fromkeys(IB_UNSET, "-1")
     fields.update({"hProponent": "", "hOrganisme": "", "legis11": "29", "txtnumexpe": "", "txttipex": code,
                    "txtdataini": start, "txtdatafi": end, "txttema": word.encode("latin-1"), "opConnectius": "AND",
@@ -1005,7 +1025,7 @@ def ib_search(ctx, code, kind, slug, start="", end="", word=""):
                     ctx.sleep(wait)
         except (FetchError, ValueError) as e:
             ctx.gap("{0} page {1}: {2}".format(slug, n, str(e)[-120:]))
-            return
+            return n > 1
         for r in rows:
             consider(ctx, r)
         seen += len(rows)
@@ -1013,6 +1033,7 @@ def ib_search(ctx, code, kind, slug, start="", end="", word=""):
         fields = ib_next(page, n) if rows and seen < total else None
     if seen < total:
         ctx.gap("{0}: {1} of {2} questions came".format(slug, seen, total))
+    return True
 
 
 def balears(ctx):
@@ -1022,11 +1043,13 @@ def balears(ctx):
     if ctx.pages <= BACKFILL_PAGES:
         start = day - datetime.timedelta(days=14)
         for code, kind in IB_TYPES.items():
-            ib_search(ctx, code, kind, "ib-q-{0}-{1}".format(code, start), start.strftime("%d/%m/%Y"),
-                      day.strftime("%d/%m/%Y"))
+            if ib_search(ctx, code, kind, "ib-q-{0}-{1}".format(code, start), start.strftime("%d/%m/%Y"),
+                         day.strftime("%d/%m/%Y")) is False:
+                return                    # the site does not answer us: one gap
         return
     for word in IB_WORDS:
-        ib_search(ctx, "PREE", "written", "ib-q-PREE-" + re.sub(r"\W+", "_", word), word=word)
+        if ib_search(ctx, "PREE", "written", "ib-q-PREE-" + re.sub(r"\W+", "_", word), word=word) is False:
+            return
     for y in range(day.year, IB_FIRST_YEAR - 1, -1):
         for m in (10, 7, 4, 1):
             start, end = datetime.date(y, m, 1), datetime.date(y + m // 12, (m + 2) % 12 + 1, 1)
@@ -1037,8 +1060,65 @@ def balears(ctx):
                           start.strftime("%d/%m/%Y"), (end - datetime.timedelta(days=1)).strftime("%d/%m/%Y"))
 
 
+# --- Navarra -----------------------------------------------------------------------------------------
+
+def parse_nc_item(page):
+    """(title, asker, date) of one expediente page, or None."""
+    def field(name):
+        m = re.search(r'(?s)field-name-field-' + name + r'\b.*?<div class="field-item even">(.*?)</div>', page or "")
+        return _text(m.group(1)) if m else None
+    title = field("expediente-extracto")
+    if not title:
+        return None
+    askers = []
+    for x in re.findall(r'(?s)field-name-field-referencia-persona\b.*?<div class="field-item even">(.*?)</div>', page):
+        name = re.sub(r"^(Sra?|D\.?ª?|Dña)\.?\s+", "", _text(x))
+        last, _, first = name.partition(",")
+        name = (first.strip() + " " + last.strip()).strip()
+        if name and name not in askers:
+            askers.append(name)
+    date = re.search(r'field-name-field-fecha .*?content="(\d{4}-\d{2}-\d{2})', page, re.S)
+    return title, "; ".join(askers) or None, date.group(1) if date else None
+
+
+def navarra(ctx):
+    """parlamentodenavarra.es answers us with a browser check, so it is not asked: its pages are read from the
+    Wayback Machine's copies (165 questions of the 11th legislature on 13 December 2026, June 2023 to June 2025,
+    a sample and not the whole list). The title is only on the item's page, so each is read once."""
+    q = urllib.parse.urlencode([("url", NC_PREFIX), ("matchType", "prefix"), ("filter", "statuscode:200"),
+                                ("fl", "timestamp,original")])
+    try:
+        rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED, "nc-q-wayback-cdx",
+                                                         timeout=180))
+    except FetchError as e:
+        ctx.gap("nc: Wayback index: {0}".format(str(e)[:120]))
+        return
+    for num, url in esr_chamber.wayback_items(rows, NC_PATTERN, "nc"):
+        num = num.split(":", 1)[1].upper()
+        doc = "nc-q:" + num
+        if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
+            continue
+        if not ctx.may_fetch("nc"):
+            return
+        try:
+            got = parse_nc_item(ctx.client.get_text(url, FEED, "nc-q-" + num))
+        except FetchError as e:
+            ctx.gap("nc {0}: {1}".format(num, str(e)[:120]))
+            continue
+        if not got:
+            ctx.gap("nc {0}: no title on the archived page".format(num))
+            continue
+        title, asker, date = got
+        leg, code, n = num.split("-")             # 11-25PES-00215, which the site writes 11-25/PES-00215
+        kept = consider(ctx, {"question_id": "nc:{0}-{1}/{2}-{3}".format(leg, code[:2], code[2:], n),
+                              "kind": NC_KINDS[code[2:]], "date": date, "title": title, "asker": asker,
+                              "url": url.replace("id_/", "/", 1)})
+        if not ctx.dry_run:
+            cs.mark_read(ctx.conn, CC, doc, "questions", date, url, 1, int(bool(kept)), 0, ctx.today)
+
+
 READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
-           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears}
+           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra}
 
 
 def main(argv=None):
@@ -1049,12 +1129,14 @@ def main(argv=None):
     ap.add_argument("--pages", type=int, default=PAGES, help="list pages per type per run")
     ap.add_argument("--max-items", type=int, default=MAX_ITEMS, help="item pages per region per run")
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
+    ap.add_argument("--ct-from", default="", help="Catalonia: only these types, from this page: 314:120,310")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
     conn = es_regions_store.ensure_schema(db.init_db(db.connect(args.db)))
     ctx = Ctx(conn, esr_chamber.make_client(args.raw_dir), esr_chamber.taxonomies(),
               datetime.date.today().isoformat(), drain.Budget(args.budget_seconds), args.pages,
               args.max_items, dry_run=args.dry_run)
+    ctx.ct_from = ct_parts(args.ct_from)
     for region, fn in READERS.items():
         if args.only and region not in args.only.split(","):
             continue
