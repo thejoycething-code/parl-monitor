@@ -1358,9 +1358,12 @@ CREATE TABLE IF NOT EXISTS sp_divisions (
   abstentions INTEGER,
   amendment_no TEXT,              -- bill amendments only, from the OR
   source TEXT,                    -- 'votesmotion' (per-MSP votes held) or
-                                  -- 'official-report' (AGGREGATE ONLY: the OR
-                                  -- prints no roll-call, so these rows can
-                                  -- never place anyone -- record and context)
+                                  -- 'official-report' (a bill amendment: its
+                                  -- roll is read from the OR's printed names
+                                  -- since 13 Dec 2026; see roll_status)
+  roll_status TEXT,               -- OR rows: exact | yesno | short (names
+                                  -- held) | mismatch | none | duplicate (a
+                                  -- votesmotion division holds the votes)
   item_id TEXT,                   -- sp_items id of the amendment/motion voted
   areas TEXT, matched_terms TEXT, tier INTEGER,   -- from that item's wording
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
@@ -3698,6 +3701,10 @@ def init_db(conn):
             if column not in nd_cols:
                 conn.execute("ALTER TABLE ni_divisions ADD COLUMN {0} {1}"
                              .format(column, decl))
+    # sp_divisions.roll_status (13 Dec 2026): Official Report rolls read.
+    spd_cols = {r[1] for r in conn.execute("PRAGMA table_info(sp_divisions)")}
+    if spd_cols and "roll_status" not in spd_cols:
+        conn.execute("ALTER TABLE sp_divisions ADD COLUMN roll_status TEXT")
     # eu_divisions.outcome (17 Sept 2026): the Parliament's own verdict on a
     # division, so nothing has to infer one from the tallies. A second-reading
     # rejection needs a majority of COMPONENT members, so 314 for against 276

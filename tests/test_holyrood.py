@@ -314,6 +314,86 @@ class ORDivisionTests(unittest.TestCase):
         self.assertEqual(rows, [])
 
 
+def _or_row(cid, order, html_text, meeting=1, text=None):
+    import re as _re
+    return {"ID": "C{0}".format(cid), "Meeting": {"ID": meeting},
+            "Detail": {"ContributionID": cid, "ContributionDisplayOrder": order,
+                       "EditedTextHTML": html_text,
+                       "EditedText": text if text is not None
+                       else _re.sub(r"<[^>]+>", "", html_text)},
+            "ItemOfBusiness": {"Heading": "Assisted Dying for Terminally Ill "
+                               "Adults (Scotland) Bill: Stage 3"},
+            "Time": {"Start": "2026-03-13T09:30:00"}}
+
+
+class ORRollTests(unittest.TestCase):
+    """The OR prints each division's roll (measured 13 December 2026: 643
+    of 649 Stage 3 amendment results in 2026 fit their counts exactly)."""
+
+    HEADED = ('<p><span class="DivisionHeading">For</span></p><p>Allan, Alasdair '
+              '(Na h-Eileanan an Iar) (SNP)<br>Baillie, Jackie (Dumbarton) (Lab)</p>'
+              '<p><span class="DivisionHeading">Against</span></p><p>Adam, George '
+              '(Paisley) (SNP)</p><p><span class="DivisionHeading">Abstentions'
+              '</span></p><p>Arthur, Tom (Renfrewshire South) (SNP)</p>')
+    RESULT = ("<p>The result of the division is: For 2, Against 1, Abstentions 1."
+              "</p><p>Amendment 121 agreed to.</p>")
+
+    def test_roll_found_by_display_order_not_payload_order(self):
+        # The result comes FIRST in the payload, as it did in the 2026 dump.
+        payload = [_or_row(10, 438, self.RESULT), _or_row(11, 437, self.HEADED),
+                   _or_row(9, 436, "<p>There will be a division.</p>")]
+        d = holyrood.parse_or_divisions(payload)[0]
+        self.assertEqual(d.names_status, "exact")
+        self.assertEqual([n.name for n in d.names["Yes"]],
+                         ["Allan, Alasdair", "Baillie, Jackie"])
+        self.assertEqual(d.names["No"][0].seat, "Paisley")
+        self.assertEqual(d.names["Abstain"][0].party, "SNP")
+
+    def test_2010_layout_plain_headings(self):
+        roll = ("There will be a division.<br /><br />For<br /><br />Brown, Robert "
+                "(Glasgow) (LD) <br /><br />Against<br /><br />Adam, Brian (Aberdeen "
+                "North) (SNP)<br /><br />Aitken, Bill (Glasgow) (Con)<br /><br />")
+        res = "The result of the division is: For 1, Against 2, Abstentions 0.<br /><br />"
+        d = holyrood.parse_or_divisions([_or_row(1, 1, roll), _or_row(2, 2, res)])[0]
+        self.assertEqual(d.names_status, "exact")
+        self.assertEqual(len(d.names["No"]), 2)
+
+    def test_bare_layout_maps_onto_nonzero_counts(self):
+        roll = ("<p>Bannerman, Max (Highlands and Islands) (Reform)</p>"
+                "<p>Adam, George (Paisley) (SNP)<br>Hepburn, Jamie (Cumbernauld and Kilsyth)</p>")
+        res = "<p>The result of the division is: For 1, Against 2, Abstentions 0.</p>"
+        d = holyrood.parse_or_divisions([_or_row(1, 1, roll), _or_row(2, 2, res)])[0]
+        self.assertEqual(d.names_status, "exact")
+        self.assertEqual(d.names["Yes"][0].name, "Bannerman, Max")
+        self.assertIsNone(d.names["No"][1].party)
+
+    def test_short_roll_kept_long_roll_refused(self):
+        res = "<p>The result of the division is: For 3, Against 1, Abstentions 0.</p>"
+        d = holyrood.parse_or_divisions([_or_row(1, 1, self.HEADED), _or_row(2, 2, res)])[0]
+        # For 2 of 3 named; one abstention printed against a count of 0.
+        self.assertEqual(d.names_status, "mismatch")
+        self.assertIsNone(d.names)
+        head = self.HEADED.split('<p><span class="DivisionHeading">Abstentions')[0]
+        d = holyrood.parse_or_divisions([_or_row(1, 1, head), _or_row(2, 2, res)])[0]
+        self.assertEqual(d.names_status, "short")
+
+    def test_too_many_unnamed_is_a_mismatch(self):
+        res = "<p>The result of the division is: For 9, Against 1, Abstentions 0.</p>"
+        head = self.HEADED.split('<p><span class="DivisionHeading">Abstentions')[0]
+        d = holyrood.parse_or_divisions([_or_row(1, 1, head), _or_row(2, 2, res)])[0]
+        self.assertEqual(d.names_status, "mismatch")
+
+    def test_roll_does_not_carry_past_a_result(self):
+        res1 = "<p>The result of the division is: For 2, Against 1, Abstentions 1.</p>"
+        res2 = "<p>The result of the division is: For 2, Against 1, Abstentions 1.</p>"
+        out = holyrood.parse_or_divisions([_or_row(1, 1, self.HEADED), _or_row(2, 2, res1),
+                                           _or_row(3, 3, res2)])
+        self.assertEqual([d.names_status for d in out], ["exact", "none"])
+
+    def test_speech_lines_are_not_names(self):
+        self.assertIsNone(holyrood._or_name("Thank you, Ms Mochan. That will be recorded."))
+
+
 class ORSpeechTests(unittest.TestCase):
     """Speeches ride the same OR payload as divisions -- one 65MB fetch."""
 
