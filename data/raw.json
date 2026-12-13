@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 288908946,
+      "bytes": 324943993,
       "feeds": [
         "bills",
         "ch-pq-answers",
@@ -6489,6 +6489,7 @@
         "division",
         "ec",
         "edm",
+        "es-regions",
         "es-senado",
         "fr-chamber",
         "govuk",
@@ -6515,11 +6516,11 @@
         "whatson",
         "wms"
       ],
-      "files": 5938,
-      "parts": 6,
+      "files": 5963,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-13T05:43:45Z",
-      "sha256": "0dcc6a87f18f30f312e2b922992b51146b304b97ce237f0fc7d843df9bc424a2"
+      "published_utc": "2026-12-13T07:10:01Z",
+      "sha256": "80698663bff5062b65900b9afc1a214bbc2e8f5a2aaa07bed7b334e2d228c1a9"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
