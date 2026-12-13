@@ -6543,6 +6543,17 @@
       "published_utc": "2026-12-13T08:48:05Z",
       "sha256": "29fef20b3048f91ff7f0316dc8418c4c2d2abbd80dbbe056ae8f268b4fb7b524"
     },
+    "captions": {
+      "bytes": 2035476,
+      "feeds": [
+        "ca-yt/",
+        "pt/"
+      ],
+      "files": 18,
+      "published_by": "local",
+      "published_utc": "2026-12-13T09:02:15Z",
+      "sha256": "3e4f14db949543970f0bd4b22698bffe524285eeaef8906a8705822155403d7a"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
@@ -6595,6 +6606,17 @@
       "published_by": "local",
       "published_utc": "2026-09-07T11:27:47Z",
       "sha256": "d1a5d1c5d775d2cea9141516c60db2aa3dd6f76738be63a157becc66b7af012a"
+    },
+    "hu-captions": {
+      "bytes": 490680,
+      "feeds": [
+        "2026-11-05/",
+        "2026-12-02/"
+      ],
+      "files": 2,
+      "published_by": "local",
+      "published_utc": "2026-12-13T09:02:15Z",
+      "sha256": "38d3b8cd312bcba66edb516e9689f0e728029a6a89e35ed86cd22bbdb6383e12"
     },
     "member-photos": {
       "bytes": 50132113,
