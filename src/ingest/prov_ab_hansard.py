@@ -176,4 +176,6 @@ def read_day(ctx, day):
 
 
 def resolver(ctx):
-    return pn.Resolver.from_conn(ctx.conn, PROV)
+    # The reviewed facts the votes already use (Michaela Frey, who sat as
+    # Glasgo), then titles: two Sigurdsons and two Wrights sat together.
+    return pn.Titled(base.make_resolver(ctx.conn), pn.load_titles(PROV))

@@ -130,4 +130,4 @@ def resolver(ctx):
     if pages is None:
         pages = base.MemberPages(ctx, pn.Resolver.from_conn(ctx.conn, PROV))
         ctx._qc_member_pages = pages
-    return pages
+    return pn.Titled(pages, pn.load_titles(PROV))

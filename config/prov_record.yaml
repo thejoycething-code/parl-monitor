@@ -22,7 +22,7 @@
 #                  on it when the member is absent from the next or the
 #                  previous year's summary. Approved by Christopher, 7
 #                  October 2026.
-#   titles         (nb, nl) The title a record prints for a member, read
+#   titles         (nb, nl; ab, qc for speeches, 13 December 2026) The title a record prints for a member, read
 #                  where it joins the title to the full name; settles an
 #                  AMBIGUOUS label only (prov_nb.CaseExact, prov_nl.Titled).
 #   other_surnames A surname a member ALSO sat under, as the member's own
@@ -93,6 +93,45 @@
 
 provinces:
   "ab":
+    titles:
+      # The title the Assembly's own member page gives each of two members of
+      # one surname who sat together. Used by prov_names.Titled, for speeches
+      # only, and only for a label the resolver found AMBIGUOUS. Read 13
+      # December 2026.
+      - member: "0875"
+        title: "Ms"
+        document: https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0875
+        quoted: "Ms. Sigurdson worked in many fields of practice"
+        verified_against: >-
+          The page is headed "Honourable Lori Sigurdson, ECA ... MLA for
+          Edmonton-Riverview".
+        why: &ab_titles_why >-
+          Hansard prints 'Ms Sigurdson' and 'Mr. Sigurdson', 'Ms Wright' and
+          'Mr. Wright'; the shared resolver ignores titles, so 43 speeches on
+          our issues (2019-2026) named nobody.
+      - member: "0945"
+        title: "Mr."
+        document: https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0945
+        quoted: "Mr. Sigurdson was sworn in as the Minister of Affordability and Utilities"
+        verified_against: >-
+          The page is headed "Honourable R.J. Sigurdson, ECA ... MLA for Highwood".
+        why: *ab_titles_why
+      - member: "0971"
+        title: "Ms"
+        document: https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0971
+        quoted: "Ms Peggy Wright"
+        verified_against: >-
+          The page is headed "Ms Peggy Wright ... MLA for
+          Edmonton-Beverly-Clareview".
+        why: *ab_titles_why
+      - member: "0982"
+        title: "Mr."
+        document: https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0982
+        quoted: "Mr. Wright was sworn in as Minister of Primary and Preventative"
+        verified_against: >-
+          The page is headed "Honourable Justin Wright, ECA ... MLA for
+          Cypress-Medicine Hat".
+        why: *ab_titles_why
     other_surnames:
       - member: "0918"
         surname: "Glasgo"
@@ -1470,6 +1509,106 @@ provinces:
   # contradicts it is replaced (hansard_totals, replaces:); an annex list
   # that contradicts it stays a gap (config/prov_known_gaps.yaml).
   "qc":
+    titles:
+      # Each member's own biography on assnat.qc.ca says "Élu député" or "Élue
+      # députée", under the member's full name: 'M.' and 'Mme' in the Journal
+      # des débats. Used by prov_names.Titled, for speeches only, and only for
+      # a label the resolver found AMBIGUOUS. Read 13 December 2026.
+      - member: "959"
+        title: "Mme"
+        document: https://www.assnat.qc.ca/fr/deputes/gaudreault-maryse-959/index.html
+        quoted: "Élue députée libérale dans Hull"
+        verified_against: >-
+          The page is that of Maryse Gaudreault (member 959).
+        why: &qc_titles_why >-
+          The Journal des débats prints 'Mme Gaudreault' and 'M. Gaudreault',
+          'M. Roy', 'M. Proulx', 'Mme Bélanger' with no riding; the shared
+          resolver ignores titles, so 27 speeches on our issues (2011-2025)
+          named nobody.
+      - member: "1001"
+        title: "M."
+        document: https://www.assnat.qc.ca/fr/deputes/gaudreault-sylvain-1001/index.html
+        quoted: "Élu député péquiste dans Jonquière en 2007"
+        verified_against: >-
+          The page is that of Sylvain Gaudreault (member 1001).
+        why: *qc_titles_why
+      - member: "16775"
+        title: "Mme"
+        document: https://www.assnat.qc.ca/fr/deputes/fournier-catherine-16775/index.html
+        quoted: "Élue députée du Parti québécois dans Marie-Victorin"
+        verified_against: >-
+          The page is that of Catherine Fournier (member 16775).
+        why: *qc_titles_why
+      - member: "3233"
+        title: "M."
+        document: https://www.assnat.qc.ca/fr/deputes/fournier-jean-marc-3233/index.html
+        quoted: "Élu député du Parti libéral du Québec dans Châteauguay en 1994"
+        verified_against: >-
+          The page is that of Jean-Marc Fournier (member 3233).
+        why: *qc_titles_why
+      - member: "12163"
+        title: "M."
+        document: https://www.assnat.qc.ca/fr/deputes/roy-sylvain-12163/index.html
+        quoted: "Élu député dans cette circonscription en 2012"
+        verified_against: >-
+          The page is that of Sylvain Roy (member 12163).
+        why: *qc_titles_why
+      - member: "12187"
+        title: "Mme"
+        document: https://www.assnat.qc.ca/fr/deputes/roy-nathalie-12187/index.html
+        quoted: "Élue députée de la Coalition avenir Québec dans Montarville en 2012"
+        verified_against: >-
+          The page is that of Nathalie Roy (member 12187).
+        why: *qc_titles_why
+      - member: "17837"
+        title: "Mme"
+        document: https://www.assnat.qc.ca/fr/deputes/proulx-caroline-17837/index.html
+        quoted: "Élue députée de la Coalition avenir Québec dans Berthier en 2018"
+        verified_against: >-
+          The page is that of Caroline Proulx (member 17837).
+        why: *qc_titles_why
+      - member: "17915"
+        title: "Mme"
+        document: https://www.assnat.qc.ca/fr/deputes/proulx-marie-eve-17915/index.html
+        quoted: "Élue députée de la circonscription de Côte-du-Sud"
+        verified_against: >-
+          The page is that of Marie-Eve Proulx (member 17915).
+        why: *qc_titles_why
+      - member: "5899"
+        title: "M."
+        document: https://www.assnat.qc.ca/fr/deputes/proulx-sebastien-5899/index.html
+        quoted: "Élu député libéral dans Jean-Talon"
+        verified_against: >-
+          The page is that of Sébastien Proulx (member 5899).
+        why: *qc_titles_why
+      - member: "17925"
+        title: "M."
+        document: https://www.assnat.qc.ca/fr/deputes/belanger-gilles-17925/index.html
+        quoted: "Élu député de la circonscription d'Orford"
+        verified_against: >-
+          The page is that of Gilles Bélanger (member 17925).
+        why: *qc_titles_why
+      - member: "19281"
+        title: "Mme"
+        document: https://www.assnat.qc.ca/fr/deputes/belanger-sonia-19281/index.html
+        quoted: "Élue députée de la Coalition avenir Québec dans Prévost en 2022"
+        verified_against: >-
+          The page is that of Sonia Bélanger (member 19281).
+        why: *qc_titles_why
+      - member: "655"
+        title: "M."
+        document: https://www.assnat.qc.ca/fr/deputes/picard-marc-655/index.html
+        quoted: "Élu député de la circonscription des Chutes-de-la-Chaudière"
+        verified_against: >-
+          The page is that of Marc Picard (member 655).
+        why: *qc_titles_why
+      - member: "17891"
+        title: "Mme"
+        document: https://www.assnat.qc.ca/fr/deputes/picard-marilyne-17891/index.html
+        quoted: "Élue députée de la Coalition avenir Québec dans Soulanges en 2018"
+        verified_against: >-
+          The page is that of Marilyne Picard (member 17891).
+        why: *qc_titles_why
     misprints:
       - printed: "Charrette"
         member: "195"
