@@ -1500,6 +1500,8 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Captions backfill": "Mac Mini only, by hand (jobs/captions-backfill.sh, 13 December 2026): the provisional "
+                         "record of sitting days from the chambers' broadcast captions (Hungary, Portugal, Yukon)",
     "Votes set aside": "Mac Mini only, by hand (jobs/votes-set-aside.sh, 11 December 2026): duplicate vote rows "
                        "moved to their side tables (src/votes_set_aside.py), or put back",
     "Italy regions backfill": "Mac Mini only, by hand (jobs/it-regions-backfill.sh, 13 December 2026): the first read "
