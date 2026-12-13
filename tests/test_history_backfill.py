@@ -633,6 +633,27 @@ class AutoDrainTests(unittest.TestCase):
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", limit=1), [("fr", "votes")])
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", skip=("fr", "pl")), [])
 
+    def test_a_country_whose_site_showed_a_captcha_is_left_out(self):
+        # 13 December 2026: parlament.hu answered a CAPTCHA to the history
+        # runs and then to the daily reads; the drain stops asking for 3 days.
+        tool = self._load_tool()
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        conn.execute("CREATE TABLE gaps (edition TEXT, feed TEXT, detail TEXT)")
+        conn.execute("INSERT INTO gaps VALUES ('2026-12-12', 'pl-chamber', "
+                     "'W-API blocked: answered a CAPTCHA page')")
+        conn.execute("INSERT INTO gaps VALUES ('2026-12-12', 'fr-chamber', 'HTTP 503')")
+        plans = self._plans()
+        lines = []
+        keys = tool.auto_keys(conn, plans, "2010-01-01", log=lines.append, today="2026-12-13")
+        self.assertNotIn(("pl", "votes"), keys)
+        self.assertNotIn(("pl", "speeches"), keys)
+        self.assertIn(("fr", "votes"), keys)
+        self.assertIn("CAPTCHA", lines[0])
+        # Three clean days later it is drained again.
+        keys = tool.auto_keys(conn, plans, "2010-01-01", today="2026-12-16")
+        self.assertIn(("pl", "votes"), keys)
+
     def test_yields_and_time_outs_never_make_a_plan_stuck(self):
         # 14 November 2026: the first night's runs yielded the lock at once,
         # again and again, and auto then left out br, cl, do, ec and it votes.

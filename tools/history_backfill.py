@@ -67,10 +67,41 @@ def _refused(row):
     return bool(hb.REFUSED.search(row.get("note") or ""))
 
 
+CHALLENGE_DAYS = 3
+CHALLENGE_WORDS = ("captcha", "bot-management")
+
+
+def challenged(conn, today=None, days=CHALLENGE_DAYS):
+    """Countries whose site answered a CAPTCHA in the gaps of the last `days`
+    days (13 December 2026: parlament.hu showed one to the Hungarian history
+    runs and then to the daily reads too). The nightly drain leaves them out,
+    so history does not keep asking a site that is challenging us; once their
+    own daily reads come through clean for `days` days, they are drained again.
+    We never try to get past a challenge."""
+    import datetime
+    day = datetime.date.fromisoformat(today) if today else datetime.date.today()
+    since = (day - datetime.timedelta(days=days)).isoformat()
+    try:
+        rows = conn.execute("SELECT feed, detail FROM gaps WHERE edition >= ?", (since,)).fetchall()
+    except Exception:  # noqa: BLE001 - no gaps table yet: nothing challenged
+        return set()
+    out = set()
+    for feed, detail in rows:
+        text = (detail or "").lower()
+        if feed and any(w in text for w in CHALLENGE_WORDS):
+            out.add(str(feed).split("-", 1)[0])
+    return out
+
+
 def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=None,
-              skip=(), log=None):
+              skip=(), log=None, today=None):
     """[(cc, kind)] for HB_PLANS=auto, in priority order, at most `limit`."""
     rows = hb.progress(conn)
+    held = challenged(conn, today)
+    if held and log:
+        log("auto: left out, the site answered a CAPTCHA in the last {0} days: {1}".format(
+            CHALLENGE_DAYS, " ".join(sorted(held))))
+    skip = tuple(skip) + tuple(held)
     order = {k: i for i, k in enumerate(KIND_ORDER)}
     out, stuck = [], []
     for (cc, kind), plan in sorted(plans.items(),
