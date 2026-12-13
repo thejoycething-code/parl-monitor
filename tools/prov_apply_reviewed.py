@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Apply newly reviewed division facts to the votes already stored.
+
+    python3 tools/prov_apply_reviewed.py --prov yt
+    python3 tools/prov_apply_reviewed.py --prov yt --dry-run      # list, store nothing
+
+A reviewed fact about one division (config/prov_record.yaml: `hansard_totals`,
+`added_members`) takes effect when its record is next read. Yukon's site no
+longer lets the Mini in (config/ip_allowlists.yaml), so its Journals cannot be
+read again. This rebuilds each such division from the names and totals the
+store kept from the record, and puts it through the reader's own
+resolve_division, the tally check included. Nothing is fetched. Only a
+division that has a reviewed fact AND is stored untrusted or with a member
+unknown is looked at, and it is written only when the check then passes in
+full; otherwise it stays exactly as it was.
+"""
+
+from __future__ import annotations
+
+import argparse
+import importlib
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, prov_names as pn, prov_store as ps  # noqa: E402
+
+
+def owed(conn, prov):
+    """The stored divisions with a vote still owed."""
+    return conn.execute(
+        "SELECT division_key, legislature, date, yeas, nays, source_url FROM prov_divisions "
+        "WHERE prov=? AND kind='recorded' AND (positions_ok=0 OR tally_note LIKE '*%') "
+        "ORDER BY division_key", (prov,)).fetchall()
+
+
+def run(conn, prov, dry_run=False, log=print):
+    reader = importlib.import_module("src.ingest.prov_{0}".format(prov))
+    reviewed = pn.ReviewedDivisions.load(prov)
+    base = reader.make_resolver(conn)
+    resolver = pn.Aliased(base, pn.load_aliases(prov), base=base)
+    settled = 0
+    for key, leg, date, yeas, nays, url in owed(conn, prov):
+        if not reviewed.facts(key):
+            continue
+        labels = {"Yea": [], "Nay": []}
+        for position, label in conn.execute(
+                "SELECT position, raw_label FROM prov_votes WHERE division_key=? ORDER BY position, ordinal", (key,)):
+            labels[position].append(label)
+        if not labels["Yea"] and not labels["Nay"]:
+            log("  {0}: no names stored from the record; left as it was".format(key))
+            continue
+        raw = {"yeas": yeas, "nays": nays, "yea_labels": labels["Yea"], "nay_labels": labels["Nay"], "problem": None}
+        votes, ok, note = reader.resolve_division(raw, resolver, date, int(leg), document=url.split("#")[0],
+                                                  reviewed=reviewed, division_key=key)
+        log("  {0}: {1}; {2}".format(key, "settled" if ok else "still owed, left as it was", note))
+        if not ok:
+            continue
+        settled += 1
+        if dry_run:
+            continue
+        conn.execute("UPDATE prov_divisions SET yeas=?, nays=?, positions_ok=1, tally_note=?, last_seen=? "
+                     "WHERE division_key=?", (raw["yeas"], raw["nays"], note, ps.today(), key))
+        have = {(p, n) for p, n in conn.execute(
+            "SELECT position, ordinal FROM prov_votes WHERE division_key=?", (key,))}
+        for v in votes:
+            if (v["position"], v["ordinal"]) not in have:
+                conn.execute("INSERT INTO prov_votes (division_key, position, ordinal, raw_label, member_key, how, "
+                             "party_at_vote) VALUES (?,?,?,?,?,?,?)",
+                             (key, v["position"], v["ordinal"], v["raw_label"], v["member_key"], v["how"],
+                              v["party_at_vote"]))
+        if not conn.execute("SELECT 1 FROM prov_divisions WHERE prov=? AND source_url=? AND "
+                            "(positions_ok=0 OR tally_note LIKE '*%')", (prov, url)).fetchone():
+            conn.execute("UPDATE prov_sittings SET status='ok' WHERE prov=? AND record_url=? AND status='gap'",
+                         (prov, url))
+    if not dry_run:
+        conn.commit()
+    log("{0}: {1} division(s) settled".format(prov, settled))
+    return settled
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--prov", required=True, choices=("yt",))
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    args = ap.parse_args(argv)
+    conn = db.init_db(db.connect(args.db))
+    run(conn, args.prov, dry_run=args.dry_run)
+    conn.close()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
