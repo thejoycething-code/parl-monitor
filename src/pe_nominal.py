@@ -169,6 +169,33 @@ def grid(np, dark):
     return xs, halves[0], halves[1], top
 
 
+def tilt(np, dark):
+    """How far the sheet's rules fall for each pixel to the right: the slope
+    that lines the ink up best in rows."""
+    h, w = dark.shape
+    n = 48
+    edge = [w * i // n for i in range(n + 1)]
+    sums = np.stack([dark[:, a:b].sum(axis=1) for a, b in zip(edge, edge[1:])]).astype(np.float64)
+
+    def sharp(k):
+        total = np.zeros(h)
+        for i in range(n):
+            total += np.roll(sums[i], -int(round(k * ((edge[i] + edge[i + 1]) / 2.0 - w / 2.0))))
+        return float((total ** 2).sum())
+    return max((k / 4000.0 for k in range(-100, 101)), key=sharp)
+
+
+def straightened(np, dark, k):
+    """The ink turned back by the tilt k (two shears: a degree or so at most)."""
+    h, w = dark.shape
+    out = np.empty_like(dark)
+    for x in range(w):
+        out[:, x] = np.roll(dark[:, x], -int(round(k * (x - w / 2.0))))
+    for y in range(h):
+        out[y] = np.roll(out[y], int(round(k * (y - h / 2.0))))
+    return out
+
+
 def erased(np, dark):
     """The ink less the rules."""
     h, w = dark.shape
@@ -233,6 +260,19 @@ def parse(data, name="page.jpg"):
     dark = grey < DARK
     if dark.shape[1] < 1900:                    # 200 dpi: as 400, for the rules and Tesseract
         dark = np.repeat(np.repeat(dark, 2, 0), 2, 1)
+    rec = read_sheet(np, dark)
+    if rec is None or not pe_sicr.adds_up(rec):
+        # A sheet scanned crooked loses rows, its rules drifting out of line
+        # (2 December 2020: half a degree, 97 of 130 members read).
+        k = tilt(np, dark)
+        again = read_sheet(np, straightened(np, dark, k)) if abs(k) >= 0.001 else None
+        if again and (rec is None or pe_sicr.adds_up(again) or len(again["cells"]) > len(rec["cells"])):
+            return again
+    return rec
+
+
+def read_sheet(np, dark):
+    """The record of one sheet's ink, or None."""
     got = grid(np, dark)
     if got is None:
         return None

@@ -73,6 +73,17 @@ class PixelTests(unittest.TestCase):
     def test_a_plain_page_has_no_grid(self):
         self.assertIsNone(pn.grid(np, np.zeros((3507, 2480), bool)))
 
+    def test_a_crooked_scan_is_straightened(self):
+        # 2 December 2020: half a degree, 97 of 130 members read, or no table found.
+        crooked = pn.straightened(np, sheet({}), 0.0095)
+        got = pn.grid(np, crooked)
+        self.assertTrue(got is None or (len(got[1]), len(got[2])) != (ROWS, ROWS))
+        k = pn.tilt(np, crooked)
+        self.assertAlmostEqual(k, -0.0095, delta=0.0006)
+        _, left, right, _ = pn.grid(np, pn.straightened(np, crooked, k))
+        self.assertEqual((len(left), len(right)), (ROWS, ROWS))
+        self.assertLess(abs(pn.tilt(np, sheet({}))), 0.001)      # a straight one is left alone
+
     def test_ticks_words_and_blanks(self):
         marks = {(0, i): 0 for i in range(ROWS)}
         marks.update({(1, i): 2 for i in range(ROWS)})
@@ -89,7 +100,7 @@ class PixelTests(unittest.TestCase):
         with mock.patch.object(pn, "pixels", return_value=np.where(dark, 0, 255)), \
                 mock.patch.object(pn, "_column", side_effect=column), \
                 mock.patch.object(pn, "_words", return_value=[]), \
-                mock.patch.object(pn, "record", side_effect=lambda c, *a: kept.extend(c) or {}):
+                mock.patch.object(pn, "record", side_effect=lambda c, *a: kept.extend(c) or {"unread": 1, "cells": c}):
             pn.parse(b"x")
         got = [c["position"] for c in kept]
         self.assertEqual(got[0], "SI")

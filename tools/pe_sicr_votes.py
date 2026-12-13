@@ -75,6 +75,11 @@ FILE_TIMEOUT_S = 300
 # it will not read the second time. Move it on with every reader fix. (read_at
 # was a bare date to 13 December 2026, which sorts before any time of that day.)
 READER_SINCE = "2026-12-13T08:08"
+# The virtual sessions' files are read again once whatever they hold: until then
+# a sheet scanned crooked was passed over with nothing said (four of the eleven
+# votes of 2 December 2020).
+VIRTUAL = ("2020-04-01", "2021-03-01")
+VIRTUAL_SINCE = "2026-12-13T10:30"
 
 
 def list_files(page):
@@ -107,10 +112,12 @@ def file_done(conn, url, redo_untrusted=False):
     """True for a file read before; with redo_untrusted, not when any of its
     votes is still untrusted, or none was read from it (a reader that has
     learned to read more) and the reader has changed since (READER_SINCE)."""
-    row = conn.execute("SELECT read_at, divisions FROM pe_vote_files WHERE url=?", (url,)).fetchone()
+    row = conn.execute("SELECT read_at, divisions, uploaded FROM pe_vote_files WHERE url=?", (url,)).fetchone()
     if not (row and row[0]):
         return False
     if redo_untrusted:
+        if VIRTUAL[0] <= (row[2] or "") < VIRTUAL[1] and row[0] < VIRTUAL_SINCE:
+            return False
         if row[0] >= READER_SINCE:
             return True         # this reader has had its turn
         if not row[1]:
@@ -127,7 +134,7 @@ def read_page(data, name):
     tsv = ocr.image_tsv(data, name, LANG, min_width=MIN_WIDTH) or ""
     rec = pe_sicr.parse_page(tsv)
     if rec is None:
-        return pe_nominal.parse(data, name) if pe_nominal.is_nominal(tsv) else None
+        return (pe_nominal.parse(data, name) or {"kind": "lost"}) if pe_nominal.is_nominal(tsv) else None
     if rec["kind"] != "vote" or pe_sicr.adds_up(rec):
         return rec
     reads, seen = [rec], {tsv}
@@ -380,6 +387,13 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
             db.record_gap(conn, FEED, "{0}: not a PDF: {1}".format(f["date"], f["url"]), today)
             continue
         pages = read_pdf(raw, workers)
+        lost = [n for n, rec in pages if rec and rec["kind"] == "lost"]
+        pages = [(n, None if n in lost else rec) for n, rec in pages]
+        if lost:
+            gaps += 1
+            db.record_gap(conn, FEED, "{0}: {1} vote sheet(s) whose table could not be found, not stored: "
+                          "page {2} ({3})".format(f["date"], len(lost), ", ".join(map(str, lost)), f["url"]),
+                          today)
         n_div = untrusted = 0
         inferred = []
         keys = {}           # every page's own, before any is stored
