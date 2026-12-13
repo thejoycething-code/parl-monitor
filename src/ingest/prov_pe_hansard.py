@@ -42,6 +42,11 @@ CURRENT_SESSION = base.CURRENT_SESSION
 DATE_DRIVEN = True
 QP = base.FILES + "OQP%20Transcripts/QP-{0}.pdf"
 SITTING_WEEKDAYS = (1, 2, 3, 4)          # Tuesday to Friday
+# The first date a Question Period file is asked for. The earliest one read is
+# of 9 April 2025; 18 sitting days of 2016 to 2024, asked for on 13 December
+# 2026, all answered 404. Without a floor, the backfill from 2010 asked for
+# some 3,000 weekdays, one request each, before it read its first Hansard.
+QP_SINCE = "2025-01-01"
 
 RUBRICS = ("Matters of Privilege and Recognition of Guests", "Statements by Members",
            "Responses to Questions Taken as Notice", "Oral Questions", "Questions by Members",
@@ -154,7 +159,7 @@ def list_days(ctx, session=None):
                              ("read from the Question Period transcript; the Hansard is now listed",
                               d["key"], d["url"]))
         ctx.conn.commit()
-    day = datetime.date.fromisoformat(since)
+    day = datetime.date.fromisoformat(max(since, QP_SINCE))
     last = datetime.date.fromisoformat(until)
     while day <= last:
         iso = day.isoformat()
