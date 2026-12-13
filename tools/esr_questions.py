@@ -20,6 +20,7 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
 
     vc  Valencia     the site's JSON search, a month a request; the asker from a second one per question
     ib  Balears      webGTP, the Parlament's file search, ten a page with the asker
+    pv  País Vasco   its open data, a file per type with everything, through the Spanish route
     nc  Navarra      the Wayback Machine's copies of the item pages (the site itself refuses us): a sample
 
 Stored in esr_questions
@@ -46,6 +47,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 from src import chamber_store as cs, db, drain, es_regions_store, esr_diario  # noqa: E402
 from src.http import FetchError  # noqa: E402
 from src.pq_answers_ca import cookie_header  # noqa: E402
+import es_regions  # noqa: E402
 import esr_chamber  # noqa: E402
 
 CC = "esr"
@@ -153,7 +155,15 @@ MONTHS = esr_diario.MONTHS
 # Navarra (13 December 2026): only the Wayback Machine's copies, never the site.
 NC_PREFIX = "parlamentodenavarra.es/es/expedientes/11-"
 NC_PATTERN = r"/es/expedientes/(11-\d{2}(?:pes|por)-\d{5})/?$"
+NC_WAITS = (60, 180)
 NC_KINDS = {"PES": "written", "POR": "oral"}
+
+# País Vasco (13 December 2026): es_regions.py reads the bills from the same open-data page. One file per type.
+PV_FILE = es_regions.SOURCES["pv"][0].replace("_13_02.xml", "_13_{0}.xml")
+PV_TYPES = {"17": "oral", "18": "oral-committee", "19": "written"}
+PV_ITEM = ("https://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:RESETBRCRMB,P18_ID:Y,{0}"
+           "&p_lang=es")
+PV_WAITS = (5, 15, 30, 60)      # an exit drops a long file half-way about every other time
 
 
 def _text(fragment):
@@ -1100,11 +1110,19 @@ def navarra(ctx):
             continue
         if not ctx.may_fetch("nc"):
             return
-        try:
-            got = parse_nc_item(ctx.client.get_text(url, FEED, "nc-q-" + num))
-        except FetchError as e:
-            ctx.gap("nc {0}: {1}".format(num, str(e)[:120]))
+        page = None
+        for wait in NC_WAITS + (None,):           # the archive shuts the door for some minutes after a run of asks
+            try:
+                page = ctx.client.get_text(url, FEED, "nc-q-" + num)
+                break
+            except FetchError as e:
+                if wait is None or ctx.budget.exhausted():
+                    ctx.gap("nc {0}: {1}".format(num, str(e)[:120]))
+                    break
+                ctx.sleep(wait)
+        if page is None:
             continue
+        got = parse_nc_item(page)
         if not got:
             ctx.gap("nc {0}: no title on the archived page".format(num))
             continue
@@ -1117,8 +1135,64 @@ def navarra(ctx):
             cs.mark_read(ctx.conn, CC, doc, "questions", date, url, 1, int(bool(kept)), 0, ctx.today)
 
 
+# --- País Vasco --------------------------------------------------------------------------------------
+
+def parse_pv(text, kind):
+    """One open-data file of the Parlamento Vasco: every question of a type in the legislature. A file cut
+    short (the connection drops often) has no closing tag: ValueError, never a short list."""
+    if "</iniciativas_open_data>" not in (text or "")[-200:]:
+        raise ValueError("the file was cut short")
+    out = []
+    for rec in text.split("<iniciativas_expediente>")[1:]:
+        def tags(name):
+            return [_text(re.sub(r"<!\[CDATA\[|\]\]>", " ", x)) for x in
+                    re.findall(r"(?s)<iniciativas_{0}>(.*?)</iniciativas_{0}>".format(name), rec)]
+        num = re.search(r'clave="(\d+(?:\\\d+){4})"', rec)
+        title = (tags("titulo") or [""])[0]
+        if not num or not title:
+            continue
+        askers = []
+        for person in tags("proponente_persona"):
+            last, _, first = person.partition(",")
+            name = (first.strip() + " " + last.strip()).strip()
+            if name and name not in askers:
+                askers.append(name)
+        page = re.search(r"P18_ID:Y,\\?(\d+)", rec)
+        date = re.match(r"(\d{2})\.(\d{2})\.(\d{4})$", (tags("alta_fecha") or [""])[0])
+        out.append({"question_id": "pv:" + num.group(1).replace("\\", "/"), "kind": kind, "title": title,
+                    "date": "-".join(reversed(date.groups())) if date else None,
+                    "text": "; ".join(tags("descriptor")) or None, "asker": "; ".join(askers) or None,
+                    "party": "; ".join(dict.fromkeys(tags("proponente_grupo"))) or None,
+                    "addressee": "; ".join(dict.fromkeys(tags("dirigida_a"))) or None,
+                    "url": PV_ITEM.format(page.group(1)) if page else None})
+    return out
+
+
+def pais_vasco(ctx):
+    """Its open-data page, through the free Spanish route (config/geo_routes.yaml): a file per type holds the
+    whole legislature, so every run reads all of it."""
+    for n, kind in PV_TYPES.items():
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        for wait in PV_WAITS + (None,):
+            try:
+                # Declared ISO-8859-1, with a few Windows-1252 quotation marks in it.
+                rows = parse_pv(re.sub("[\x80-\x9f]", "", ctx.client.get_text(
+                    PV_FILE.format(n), FEED, "pv-q-" + n, timeout=300, fallback_encoding="latin-1")), kind)
+                break
+            except (FetchError, ValueError) as e:
+                if wait is None:
+                    ctx.gap("pv file {0}: {1}".format(n, str(e)[-120:]))
+                    rows = []
+                else:
+                    ctx.sleep(wait)
+        for r in rows:
+            consider(ctx, r)
+
+
 READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
-           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra}
+           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra, "pv": pais_vasco}
 
 
 def main(argv=None):
