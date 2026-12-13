@@ -873,3 +873,5 @@ Looked at for the rest, without a result: the senators' own words in the same ac
 **Before 26 September 2024.** `ucmr-52df` was taken to hold every vote up to its last day, so the Gaceta's were skipped. It does not: of 217 printed for March to September 2024, 142 fell on days it has nothing for, and on the other days it has one vote a bill. Those are now stored, except where the open data has the same bill on the same day, the same side winning and the losing side within three.
 
 **Read again.** A vote read a second time could store a senator under another spelling's key beside the first (69 votes). It now keeps the first reading's keys. The doubled rows already stored are not touched here: moving them needs Chris's approval (`src/votes_set_aside.py`).
+
+**One question, two ballots** (branch `co-twice`). A question tied or challenged is put again in the same sitting (19 June 2024: 29-29, then 38-21). Both had one key, so the second ballot's totals stood over a mixture of the two lists. The last ballot keeps the key; an earlier one is its own vote, its question ending "(votación repetida después)". Three so far.

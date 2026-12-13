@@ -385,13 +385,16 @@ def agrees(v):
 NO_HEADING = "vote with no acta heading above it: "
 # In the note of an issue that still leaves votes out, so it is read again once
 # when the reader learns something, not at every run. Raise it then.
-NOTE_MARK = "[reader 4] "
+NOTE_MARK = "[reader 5] "
 
 PARTIAL_NOTE = ("* one member's vote unknown, the printed names trusted: the Gaceta prints "
                 "{0} name(s) under the Secretaría's totals of {1} Sí, {2} No")
 
 BOTH_NOTE = ("* the Gaceta prints {0} under both Sí and No (its error): vote unknown, left out here; "
              "the Secretaría's totals are {1} Sí, {2} No")
+
+
+REPEATED = " (votación repetida después)"
 
 
 def divisions_of(text, year, number):
@@ -435,6 +438,15 @@ def divisions_of(text, year, number):
                         len(positions), v["said_yes"] or 0, v["said_no"] or 0)
                     if verdict == "partial" else BOTH_NOTE.format(
                         ", ".join(both), v["said_yes"] or 0, v["said_no"] or 0) if both else None})
+    # One question put twice in a sitting (29-29, then 38-21) is two votes: the
+    # last keeps the key, an earlier one says it was repeated.
+    last = {d["division_key"]: n for n, d in enumerate(out)}
+    for n, d in enumerate(out):
+        if last[d["division_key"]] != n:
+            again = sum(x["date"] == d["date"] and x["question"].startswith(d["question"] + REPEATED[:-1])
+                        for x in out[:n])
+            d["question"] += REPEATED if not again else REPEATED[:-1] + ", {0})".format(again + 1)
+            d["division_key"] = division_key("senado", d["date"], d["question"])
     return out, notes
 
 
@@ -769,7 +781,7 @@ def store_text(conn, text, year, number, today, size=None, log=print):
     ledger(conn, year, number, "senado_acta", today, size=size,
            actas=json.dumps([[a, d] for _, a, d in actas_in(text)][:20]),
            divisions=total, stored=len(divisions),
-           note=(NOTE_MARK + "; ".join(said))[:2000] if said else None,
+           note=(NOTE_MARK + "; ".join(said))[:2000],
            read_at=today)
     for n in notes:
         _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), n)[:300])
@@ -898,13 +910,13 @@ def newest_text(paths):
 
 
 def reread_archived(conn, client, today, budget, log=print):
-    """The Senate issues an older reader left votes out of, read again from our
+    """The Senate issues an older reader read, once each, read again from our
     own archive of their text: no request. A vote is stored on the same terms
     as any other, and one already stored keeps its key."""
     todo = conn.execute(
         "SELECT year, number, size FROM co_gacetas WHERE kind='senado_acta' AND read_at IS NOT NULL "
-        "AND COALESCE(divisions, 0) > COALESCE(stored, 0) AND substr(COALESCE(note, ''), 1, ?) != ? "
-        "ORDER BY year, number",
+        "AND year >= {0} AND substr(COALESCE(note, ''), 1, ?) != ? "
+        "ORDER BY year, number".format(FIRST_YEAR),
         (len(NOTE_MARK), NOTE_MARK)).fetchall()
     if not todo:
         return 0
