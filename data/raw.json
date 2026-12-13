@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 652431186,
+      "bytes": 744984894,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6541,10 +6541,11 @@
         "whatson",
         "wms"
       ],
-      "files": 12372,
+      "files": 16009,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-13T09:27:24Z",
-      "sha256": "36f10beb7f11a5cbc292331660bd766dee9ff95e3d949bb06eb44c14fcf68c90"
+      "published_utc": "2026-12-13T09:44:16Z",
+      "sha256": "998fcafa175a3554dd728a97850f5abc875dac16330552c441e285bde222c0c5"
     },
     "captions": {
       "bytes": 2035476,
