@@ -554,9 +554,14 @@ def with_roster(cover, legislature, date, roster=None):
     (config/prov_pe_rosters.yaml) sitting on `date` whose seat the cover
     does not fill: the 63rd to 66th Assemblies' Hansards print no
     members table and their divisions name members by riding."""
-    sitting = {r["key"]: r for r in (roster if roster is not None else load_rosters())
-               if int(r["legislature"]) == legislature
-               and str(r.get("from") or "") <= date < str(r.get("to") or "9")}
+    listed = [r for r in (roster if roster is not None else load_rosters()) if int(r["legislature"]) == legislature]
+    sitting = {r["key"]: r for r in listed
+               if str(r.get("from") or "") <= date < str(r.get("to") or "9")}
+    # A stored member the list shows had left (or not yet come) holds no seat:
+    # the nearest stored cover of a 2022 day is of 2019, and its Heath
+    # MacDonald kept Mark McLane out of Cornwall-Meadowbank.
+    away = {r["key"] for r in listed} - set(sitting)
+    cover = dict(cover, members=[m for m in cover["members"] if m["key"] not in away])
     # The listed district stands over a stored one: a Journal's misprint
     # ("Rustico-Emeraly") can be the one the store holds.
     members = [dict(m, riding=sitting[m["key"]]["riding"]) if m["key"] in sitting else m for m in cover["members"]]
