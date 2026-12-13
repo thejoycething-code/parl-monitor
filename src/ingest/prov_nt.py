@@ -271,6 +271,10 @@ _PAGE_BREAK = re.compile(r"\n[ \t]*=====PAGE[ \t]*\n(?:[ \t]*\n|[^\n]*NORTHWEST 
                          r"[ \t]*(?:[ivx]{1,4}|\d{1,4})[ \t]*\n)*")
 
 
+_SPLIT_WORDS = [(re.compile(r"\b" + r"[ \t]?".join(w) + r"\b"), w) for w in (
+    "favour", "opposed", "abstention", "abstentions", "abstaining", "recorded", "results")]
+
+
 def _unpaged(text):
     """The text without page breaks and running heads: a result or a list
     the page breaks in two ("16 in favour, / Page 3116 ... / zero opposed",
@@ -278,6 +282,16 @@ def _unpaged(text):
     text = _PAGE_BREAK.sub("\n", text or "")
     # "16 in favour, no abstentions, no one opposing" (26 February 2019)
     text = re.sub(r"\bno\s+one\s+oppos(?:ing|ed)\b", "zero opposed", text)
+    # A side's word the PDF split: "one in fav our, 14 opposed" (29 October
+    # 2018), "10 in favo ur" (30 May 2018). Unread, the vote was lost, and the
+    # next one took its names.
+    for pattern, word in _SPLIT_WORDS:
+        text = pattern.sub(word, text)
+    text = re.sub(r"\bi n(?=\s+favour\b)", "in", text)      # 22 September 2017, 20 August 2019
+    # "four in favour of the motion; 12 opposed to the motion; and no
+    # abstentions" (3 November 2020)
+    text = re.sub(r"\b(in\s+favou?r)\s+of\s+the\s+motion(?=\s*[;,])", r"\1", text)
+    text = re.sub(r"\b(opposed)\s+to\s+the\s+motion(?=\s*[;,.])", r"\1", text)
     # A total split in two: "1 5 in favour" (16 October 2018).
     return re.sub(r"\b(\d) (\d)(?=\s+in\s+favou?r)", r"\1\2", text)
 
@@ -463,8 +477,8 @@ _CLERK = re.compile(r"(?:DEPUTY\s+|LAW\s+|COMMITTEE\s+|PRINCIPAL\s+)?C\s?L\s?E\s
                     r"|\b(?:Deputy\s+)?Clerk\s+of\s+the\s+(?:House|Committee)\s*\([^)]*\)\s*:")   # 3 March 2016
 # "The Member for Sahtu." each in its own sentence (2023 on), or "the Member
 # for Sahtu, the Member for ..." one list (2019, 2022); pypdf may split a word
-# ("Member f or").
-_MEMBER = re.compile(r"(?:[Tt]he\s+)?[Mm]\s?e\s?m\s?b\s?e\s?r\s+(?:(?:f\s?or|f\s?rom)\s+)?(?:the\s+)?([A-Z][^.,]{1,40}?)"
+# ("Member f or", "Member fo r"). "the Member of Inuvik Twin Lakes" (27 May 2019).
+_MEMBER = re.compile(r"(?:[Tt]he\s+)?[Mm]\s?e\s?m\s?b\s?e\s?r\s+(?:(?:f\s?o\s?r|f\s?rom|of)\s+)?(?:the\s+)?([A-Z][^.,]{1,40}?)"
                      r"\s*(?:[.,;]|--|(?=\s(?:has|is|indicat\w*|confirm\w*)\b)|(?=\s+(?:and\s+)?the\s+[Mm]ember\s+f)|\s*$)")   # or the list's end, no full stop (30 May 2018); "Nahendeh and the Member for Sahtu" (30 October 2018)
 _LABEL = re.compile(r"(?:\b(?:MR|MS|MRS|HON)\.\s+[A-Z][A-Za-z'’.\-]*(?:\s+[A-Z][A-Za-z'’.\-]*){0,3}|"
                     r"\b(?:DEPUTY\s+)?(?:SPEAKER|CHAIRPERSON|CHAIRMAN)\s*(?:\([^)]*\))?|\bSOME\s+HON\.\s+MEMBERS)\s*:")   # "DEPUTY SPEAKER:" (4 November 2020)
@@ -840,7 +854,10 @@ class CoverResolver:
             words = [riding_key(w) for w in label.split() if riding_key(w)]
             gap = re.compile("[a-z]*" + "[a-z]*".join(map(re.escape, words)))   # or the first ("Boot Lake", 16 March 2020)
             near = [k for r, k in self.by_riding.items()
-                    if len(k) == 1 and len(words) >= 2 and r != want and gap.fullmatch(r)]
+                    if len(k) == 1 and r != want and (
+                        gap.fullmatch(r) if len(words) >= 2
+                        # ... or the last: "the Member for Great" (30 October 2018)
+                        else len(want) >= 5 and r.startswith(want))]
             if len(near) == 1:
                 return near[0][0], "constituency (the day's cover, a word dropped)"
         if not keys:
