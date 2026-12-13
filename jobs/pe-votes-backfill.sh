@@ -20,6 +20,8 @@
 #              reader fix); a vote that added up is never undone
 #     ORDER=oldest  read the oldest files first (a redo's tail, which a
 #              newest-first run's clock never reaches)
+#     YEAR=2020  only that year's sessions (13 December 2026: the virtual
+#              sittings of 2020 lie in the middle of their period)
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish.
@@ -38,11 +40,12 @@ ROSTER_MINUTES="${ROSTER_MINUTES:-120}"
 [[ "$ROSTER_MINUTES" =~ ^[0-9]+$ ]] || { echo "ROSTER_MINUTES must be a number, not '$ROSTER_MINUTES'"; exit 2; }
 case "${ORDER:-}" in "") order= ;; oldest) order=--oldest-first ;; *) echo "ORDER must be oldest or unset"; exit 2 ;; esac
 case "${REDO:-}" in "") redo= ;; 1) redo=--redo-untrusted ;; *) echo "REDO must be 1 or unset"; exit 2 ;; esac
+[[ "${YEAR:-}" =~ ^(20[0-9][0-9])?$ ]] || { echo "YEAR must be a year or unset, not '$YEAR'"; exit 2; }
 python3 tools/raw_state.py --pull || exit 1
 rc=0
 r=0
 python3 tools/pe_sicr_votes.py --period "$PERIOD" --workers "$WORKERS" \
-  --budget-seconds $(( MINUTES * 60 )) $redo $order || r=$?
+  --budget-seconds $(( MINUTES * 60 )) $redo $order ${YEAR:+--year "$YEAR"} || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] pe-sicr-votes: files remain, or votes flagged or names gapped; what it read is saved"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
 # The period's members from the Congress's bill register (SPLey for 2021),

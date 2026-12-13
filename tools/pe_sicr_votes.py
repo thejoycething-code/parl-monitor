@@ -272,7 +272,7 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
 
 
 def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, log=print,
-        redo_untrusted=False, oldest_first=False):
+        redo_untrusted=False, oldest_first=False, year=None):
     """{'files', 'votes', 'trusted', 'untrusted', 'attendance', 'attendance_ok'}, gaps, finished."""
     t0 = time.monotonic()
     page = client.get_text(LIST_URL, FEED, "sicr-list", archive=False, timeout=120)
@@ -296,6 +296,8 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
     stats = dict(files=0, votes=0, trusted=0, untrusted=0, attendance=0, attendance_ok=0, pages=0)
     gaps, unmatched = 0, {}
     todo = [f for f in files if not file_done(conn, f["url"], redo_untrusted)]
+    if year:
+        todo = [f for f in todo if f["date"].startswith("{0}-".format(year))]
     if oldest_first:
         todo.reverse()
     log("pe-sicr-votes {0}: {1} file(s) listed, {2} to read".format(period, len(files), len(todo)))
@@ -382,6 +384,7 @@ def main(argv=None):
     ap.add_argument("--list", action="store_true", help="count the listed files and stop")
     ap.add_argument("--redo-untrusted", action="store_true",
                     help="read again the files with a vote that did not add up (after a reader fix)")
+    ap.add_argument("--year", type=int, default=None, help="only the files of this year's sessions")
     ap.add_argument("--oldest-first", action="store_true",
                     help="read the oldest files first (a redo's tail)")
     args = ap.parse_args(argv)
@@ -401,7 +404,7 @@ def main(argv=None):
     pe_store.ensure_schema(conn)
     stats, gaps, finished = run(conn, client, args.period, today, args.workers,
                                 args.budget_seconds, args.max_files, redo_untrusted=args.redo_untrusted,
-                                oldest_first=args.oldest_first)
+                                oldest_first=args.oldest_first, year=args.year)
     conn.close()
     print("pe-sicr-votes {0}: {1} file(s) read, {2} page(s); {3} vote(s): {4} trusted ({9} with one "
           "position inferred), {5} flagged (totals only); attendance {6}, {7} adding up{8}.".format(
