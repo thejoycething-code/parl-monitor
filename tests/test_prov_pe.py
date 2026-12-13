@@ -239,6 +239,21 @@ class OrderPaper(unittest.TestCase):
 
 
 class Speeches(unittest.TestCase):
+    def test_question_period_files_are_asked_for_from_2025_only(self):
+        import sqlite3
+        from types import SimpleNamespace
+        from unittest import mock
+        asked = []
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE prov_speech_sittings (sitting_key, status, note, record_url)")
+        ctx = SimpleNamespace(since="2010-01-01", until="2025-01-10", dry_run=False, refresh=False,
+                              conn=conn, stop=lambda: False)
+        with mock.patch.object(ph, "_qp_bytes", side_effect=lambda c, d: asked.append(d["date"])), \
+                mock.patch.object(pe, "listed_days", return_value=[]):
+            self.assertEqual(ph.list_days(ctx), [])
+        self.assertEqual(asked, ["2025-01-01", "2025-01-02", "2025-01-03",
+                                 "2025-01-07", "2025-01-08", "2025-01-09", "2025-01-10"])
+
     def test_the_hansard_day(self):
         turns = ph.parse_day(HANSARD)
         self.assertGreater(len(turns), 300)
