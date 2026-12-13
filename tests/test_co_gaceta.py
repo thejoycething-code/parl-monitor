@@ -219,6 +219,21 @@ class ListTests(unittest.TestCase):
         self.assertEqual(g._whole_name("Giraldo Hernández óscar Mauricio"), "Giraldo Hernández óscar Mauricio")
 
 
+    def test_the_other_half_under_a_heading_worded_otherwise(self):
+        def acta(second, no="Blel Scaff Nadia\nAmín Saleme Fabio"):
+            return ("Por el Sí: 1\nPor el No: 2\nVotación nominal a los impedimentos presentados por los honorables Senadores "
+                    "Carlos Farelo Daza y Beatriz Ríos Cuéllar al Proyecto de Ley número 141 de 2024 Senado\n"
+                    "Honorables Senadores\nPor el Sí\nCepeda Castro Iván\n"
+                    "Votación nominal " + second + "\nHonorables Senadores\nPor el No\n" + no + "\nEn consecuencia.\n")
+        turned = ("al impedimento presentado por los honorables Senadores Beatriz Ríos Cuéllar, Carlos Farelo Daza "
+                  "al Proyecto de Ley número 141 de 2024 Senado")
+        self.assertEqual([(len(v["yes"]), len(v["no"]), g.tally(v)) for v in g.votes_in(acta(turned))], [(1, 2, "ok")])
+        # one name fewer than the total read out: not shown to be the same vote
+        self.assertEqual(len(g.votes_in(acta(turned, "Blel Scaff Nadia"))), 2)
+        # another senator's own
+        self.assertEqual(len(g.votes_in(acta("al impedimento presentado por Antonio Zabaraín Guevara"))), 2)
+
+
 class HeadingTests(unittest.TestCase):
     def test_every_way_a_sitting_is_dated(self):
         for words, want in (

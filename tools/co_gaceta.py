@@ -277,8 +277,8 @@ def votes_in(text):
         # names, then the heading again / Por el No / names): one vote. A
         # block with totals of its own above it is a new vote, even under the
         # same words (two impedimentos on one bill read alike).
-        if prev and not said and _same(prev["question"], question) and not (
-                (yes and prev["yes"]) or (no and prev["no"])):
+        if prev and not said and not ((yes and prev["yes"]) or (no and prev["no"])) and (
+                _same(prev["question"], question) or _other_half(prev, yes, no, question)):
             prev["yes"] += yes
             prev["no"] += no
             continue
@@ -300,6 +300,26 @@ def _same(a, b):
     ops = difflib.SequenceMatcher(None, wa, wb, autojunk=False).get_opcodes()
     changed = sum(max(i2 - i1, j2 - j1) for tag, i1, i2, j1, j2 in ops if tag != "equal")
     return changed <= 2
+
+
+def _other_half(prev, yes, no, question):
+    """The second block of one vote under a heading worded otherwise ('los
+    impedimentos presentados por A y B' / 'por B y A'). The numbers say so:
+    the first block has both totals and all the names of one side only, and
+    this one prints exactly as many names as the other side's total. The words
+    must still be largely the same, so that two senators' own impedimentos
+    (Gaceta 1990 of 2025) stay apart."""
+    side, names = ("yes", yes) if yes else ("no", no)
+    other = "no" if side == "yes" else "yes"
+    if (yes and no) or not names or prev["said_" + side] != len(set(names)) \
+            or not prev[other] or prev["said_" + other] != len(set(prev[other])):
+        return False
+
+    def words(q):
+        return {w for w in re.sub(r"[^a-z0-9 ]", " ", co_store_deaccent(q).lower()).split()
+                if len(w) > 3 and not re.match(r"honorable|senador", w)}
+    mine = words(question)
+    return bool(mine) and len(mine & words(prev["question"])) >= 0.75 * len(mine)
 
 
 def tally(v):
@@ -341,7 +361,7 @@ def agrees(v):
 NO_HEADING = "vote with no acta heading above it: "
 # In the note of an issue that still leaves votes out, so it is read again once
 # when the reader learns something, not at every run. Raise it then.
-NOTE_MARK = "[reader 2] "
+NOTE_MARK = "[reader 3] "
 
 PARTIAL_NOTE = ("* one member's vote unknown, the printed names trusted: the Gaceta prints "
                 "{0} name(s) under the Secretaría's totals of {1} Sí, {2} No")
