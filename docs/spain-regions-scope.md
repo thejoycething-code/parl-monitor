@@ -505,6 +505,15 @@ title, asker and date. `nc` reads each copy once. It is a sample of the legislat
 information (`pei`) are not questions and are left out. Madrid's archived lists are 47 pages of single deputies'
 questions, nearly all from 2023, and are not read.
 
+### País Vasco questions (13 December 2026)
+
+The open-data page that gives the bills has a file per type of question too: `_17` oral in plenary (480), `_18` oral
+in committee (23), `_19` written (1,132, 9 MB), the whole legislature from May 2024, updated daily, with asker,
+group, addressee and the parliament's own subject words, which are classified with the title. Read by `pv` in
+tools/esr_questions.py through the free Spanish route. A long file is cut off about every other time, so one without
+its closing tag is asked again. The sessions' business in these files links to minutes (`acta`) and to verbatim
+committee transcripts with "NAME SURNAME:" heads.
+
 ### Catalonia in parts
 
 The site is slow (up to a minute and a half a page of 50 on 13 December), and each run starts from the newest.

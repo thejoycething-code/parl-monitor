@@ -357,6 +357,59 @@ class Navarra(unittest.TestCase):
                          [("nc:11-25/PES-00215", "written", "Irati Jiménez Aragón",
                            "https://web.archive.org/web/20250618181550/" + base + "11-25pes-00215")])
 
+    def test_a_refused_copy_is_asked_again(self):
+        page, calls = text("nc-q-oral.html", where=self.Q5), []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                if "/cdx/" in url:
+                    return "20250618184621 https://parlamentodenavarra.es/es/expedientes/11-25por-00205"
+                calls.append(url)
+                if len(calls) < 3:
+                    raise q.FetchError(url, feed, slug, 1, "refused")
+                return page
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50, log=lambda *_: None)
+        c.sleep = lambda s: None
+        q.navarra(c)
+        self.assertEqual((len(calls), c.gaps, c.listed), (3, 0, 1))
+
+
+class PaisVasco(unittest.TestCase):
+    """13 December 2026: the Parlamento Vasco's open-data files, the whole legislature by type."""
+    FILE = text("pv-q-19.xml", "latin-1", os.path.join(ROOT, "tests", "fixtures", "es_regions_q5"))
+
+    def test_records(self):
+        rows = q.parse_pv(self.FILE, "written")
+        self.assertEqual(len(rows), 2)
+        r = rows[0]
+        self.assertEqual((r["question_id"], r["date"], r["asker"], r["party"], r["addressee"]),
+                         ("pv:13/10/05/03/00001", "2024-05-21", "Rebeka Ubera Aranzeta", "GP EH Bildu",
+                          "Departamento de Salud, consejera"))
+        self.assertTrue(r["url"].endswith("P18_ID:Y,83733&p_lang=es"))
+        self.assertIn("aborto", rows[1]["text"])              # the Parlamento's own subject words
+
+    def test_a_file_cut_short_is_asked_again_and_never_read_as_the_list(self):
+        with self.assertRaises(ValueError):
+            q.parse_pv(self.FILE[:-40], "written")
+        replies = {"17": [self.FILE[:3000], self.FILE], "18": [self.FILE[:3000]] * 9, "19": [self.FILE]}
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                return replies[slug[-2:]].pop(0)
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50, log=lambda *_: None)
+        c.sleep = lambda s: None
+        q.pais_vasco(c)
+        self.assertEqual((c.gaps, c.listed), (1, 2 * 2))
+        self.assertEqual(conn.execute("SELECT count(*) FROM esr_questions").fetchone()[0], 1)
+
+    def test_the_site_is_asked_through_the_spanish_route(self):
+        import urllib.parse
+        with open(os.path.join(ROOT, "config", "geo_routes.yaml"), encoding="utf-8") as fh:
+            self.assertIn("legebiltzarra.eus, country: es", fh.read())
+        self.assertTrue(urllib.parse.urlsplit(q.PV_FILE).netloc.endswith("legebiltzarra.eus"))
+
 
 if __name__ == "__main__":
     unittest.main()
