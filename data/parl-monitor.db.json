@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8305422336,
+  "bytes": 8305426432,
   "form": "shards",
   "gz_bytes": 182219968,
-  "gz_total_bytes": 1652575918,
-  "manifest_sha256": "5fbda7324d1ff16e271523aefbd6d8cbeaf43a5d51d6f5e0475af1bc27a2ed86",
+  "gz_total_bytes": 1652573143,
+  "manifest_sha256": "eaf9f18f3fa17b5770b38a1baf9615402050aac351da984f1a8d5bee4fd3b881",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-13T11:46:02Z",
-  "sha256": "11f7f1ea5f68d1dac3b16ff5902723bb486c3cd218ef885aa870343b821cdd2b",
+  "published_utc": "2026-12-13T11:50:02Z",
+  "sha256": "f3c1165df30b662b2733ff7e6edfefd971c5354ed91fcf5f13d57d045cbf4922",
   "shards": {
     "ar": {
       "asset": "store-ar-19919bc8282272d5.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "b81e8a0dd0196ce11972e7a099488b564b14bfcf57ae9470be375f304f5749cb"
     },
     "core": {
-      "asset": "store-core-d8b46c122dd8a3d7.db.gz",
+      "asset": "store-core-afec3ab96d87ff5a.db.gz",
       "bytes": 374198272,
-      "gz_bytes": 65131068,
-      "gz_sha256": "d8b46c122dd8a3d78a0620c0cedda2d6508ed0d054085f67a7c8e50bd42a13b7",
-      "sha256": "0d6eae5617afa2338143cdfa3c24fea955deceee70731383d3c9b99c745ba4c8"
+      "gz_bytes": 65131867,
+      "gz_sha256": "afec3ab96d87ff5a052d4541d872bc90a449103413095a889dff4a518721068b",
+      "sha256": "fc726ed58b9e9dd2f7d768767724c20e7a94b2d5348d217a4accf4b810b043b0"
     },
     "de": {
       "asset": "store-de-750e8c583ece522e.db.gz",
@@ -208,11 +208,11 @@
       "sha256": "ad96c842536ec5d86414e67d750c698802ffdf7a0c4f869268e58db2504ef4dd"
     },
     "it": {
-      "asset": "store-it-0e91b261e0ece5ca.db.gz",
-      "bytes": 419352576,
-      "gz_bytes": 77947240,
-      "gz_sha256": "0e91b261e0ece5ca706d005480b3da2970766ead58e9ec0bd4da4e0f384833d4",
-      "sha256": "7f679993c8243c034fe829863935ebdfcc1ddb01f5b774794026b244614ad534"
+      "asset": "store-it-3fb43be50af008ed.db.gz",
+      "bytes": 419344384,
+      "gz_bytes": 77943617,
+      "gz_sha256": "3fb43be50af008ed28ab1d7234925b9a88ea26a20723985c7e11780ba77dbd23",
+      "sha256": "22752108ac95a645186258ccde21ce2ade6b1a6cdc68d5606906b016bbd3c757"
     },
     "mx": {
       "asset": "store-mx-1d8cc43feff72a1a.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "31b3898b9c59975c411994e830ec3657abe87342b4eba0cb4de00a65bf446e37"
     },
     "runs": {
-      "asset": "store-runs-bb8e010582fba470.db.gz",
+      "asset": "store-runs-3ac710add27764e0.db.gz",
       "bytes": 159744,
-      "gz_bytes": 49729,
-      "gz_sha256": "bb8e010582fba470c72fd6f79866168218f01963ad0edf07d9c34fb8c4f7be70",
-      "sha256": "15cc88d877e7d84f20cbd74903b0408f53b746380f934f66a4d0c7ab65549980"
+      "gz_bytes": 49778,
+      "gz_sha256": "3ac710add27764e030b0070c442e3deca7f988543156d66d94c20d2e77530855",
+      "sha256": "4c9c62b4e1b56b50951134f2375dd320e012391b333709de69c8921e45108d68"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "3a1828d240ff5e11ab14abc9bbc1e96681ee83ff99dcf12785b78ce551351f01",
+  "store_sha": "6a6b387b2e5a7ddf95606620abaebde80214d67015a91b9327868edce3001783",
   "tables": {
-    "_delta_applied": 1086,
+    "_delta_applied": 1087,
     "ad_spend": 1360,
     "amendment_text": 123562,
     "amendment_text_tries": 6482,
@@ -686,7 +686,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 66455,
+    "gaps": 66463,
     "gov_departments": 27,
     "gov_doc_runs": 837,
     "gov_doc_text_reads": 4922,
@@ -778,7 +778,7 @@
     "it_senate_amendment_votes": 38,
     "it_senate_amendments": 334,
     "it_speeches": 1036,
-    "it_steno_sittings": 1709,
+    "it_steno_sittings": 1644,
     "it_vote_keys": 25179,
     "it_votes": 7718979,
     "it_votes_n": 7718979,
