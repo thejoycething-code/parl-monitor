@@ -115,7 +115,10 @@ class PdfListTests(unittest.TestCase):
                                 datetime.date(2022, 3, 8))])
 
     def test_pdf_text(self):
-        text = ("Marshalled List\nAmendment 1\nClause 1, Page 1, Line 5\nLeave out 'fatal'\nMs Paula Bradshaw\n"
+        text = ("Marshalled List\nAmendment 1 [Negatived on division]\nClause 1, Page 1, Line 5\nLeave out 'fatal'\n"
+                "Ms Paula Bradshaw\nSevere Fetal Impairment Abortion (Amendment) Bill ML1 Bill 15/17-22\n"
+                "Clause 2 [Question that Clause 2 stand part negatived on division]\nThe Members listed below give "
+                "notice of their intention to oppose\nMs Clare Bailey [R]\n"
                 "Page 2\nAmendment 2\nLong Title\nAt end insert 'and for connected purposes'\nMr Paul Givan\n")
         self.assertEqual(nm.parse_pdf_text(text), {1: "Clause 1, Page 1, Line 5 Leave out 'fatal'",
                                                    2: "Long Title At end insert 'and for connected purposes'"})

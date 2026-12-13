@@ -141,6 +141,12 @@ def parse_amendments(lines):
             continue
         if not started:
             continue
+        if re.search(r"\[Question that|^The Members? listed below give", ln, re.I):
+            close()                  # a clause stand part notice, not an amendment
+            cur, buf = None, []
+            continue
+        if re.search(r"\bML\d*\s+Bill \d+/\d+-\d+\s*$|^Bill \d+/\d+-\d+\s*$", ln):
+            continue                 # the PDF's running foot
         if re.match(r"^(Back to top|Related Links|Contact us|Accessibility|Privacy|Find MLAs|Locate MLAs|"
                     r"News and Media Centre)", ln, re.I):
             break
