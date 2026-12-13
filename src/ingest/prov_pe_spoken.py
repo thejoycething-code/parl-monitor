@@ -20,8 +20,11 @@ the Clerk's lists, as for the later YEAS / NAYS days (prov_pe.ROLL_NOTE).
 
 from __future__ import annotations
 
+import datetime
 import re
 from collections import Counter
+
+import yaml
 
 from src import prov_names as pn
 from src.ingest import prov_pe_journal as pj
@@ -176,27 +179,41 @@ def recognised(text):
     return out
 
 
-def learn_offices(texts):
-    """{office key: surname} from Hansards of one session: the member who
-    answers when the Speaker recognises the office, when that is at least
-    three quarters of the times it was recognised, and at least twice (an
-    acting minister answers now and then)."""
+def learn_offices(dated, date, days=3):
+    """{office key: surname} on `date`, from [(date, text)]: who answered to
+    the office on the `days` nearest days it was recognised, when that is at
+    least three quarters of the times it was recognised, and at least twice
+    (an acting minister answers now and then). A cabinet changes within a session (Transportation
+    and Infrastructure had three ministers in the 66th Assembly), so the
+    whole session often has no one holder."""
+    at = datetime.date.fromisoformat(date)
     seen = {}
-    for text in ([texts] if isinstance(texts, str) else texts):
+    for day, text in dated:
         for office, surname in recognised(text):
-            seen.setdefault(office, Counter())[surname] += 1
+            seen.setdefault(office, {}).setdefault(day, Counter())[surname] += 1
     out = {}
-    for office, counts in seen.items():
+    for office, by_day in seen.items():
+        away = {d: abs((datetime.date.fromisoformat(d) - at).days) for d in by_day}
+        close = [d for d in by_day if away[d] <= 120] or list(by_day)
+        near = sorted(close, key=lambda d: (away[d], d))[:days]
+        counts = sum((by_day[d] for d in near), Counter())
         surname, n = counts.most_common(1)[0]
         if n >= 2 and n >= 0.75 * sum(counts.values()):
             out[office] = surname
     return out
 
 
+def load_offices(path=pj.ROLES):
+    """[(office key, from, to, name)] of config/prov_pe_roles.yaml `offices`."""
+    with open(path, encoding="utf-8") as f:
+        rows = (yaml.safe_load(f) or {}).get("offices") or []
+    return [(office_key(r["office"]), str(r["from"]), str(r["to"]), r["name"]) for r in rows]
+
+
 class SpokenResolver:
     """A roll-call label -> member key: 'Member from <riding>' by the day's
     roster; an office by who answered to it in the session's Hansards
-    (learn_offices) or, for the Premier and party leaders,
+    nearest the day (learn_offices) or, for the Premier and party leaders,
     config/prov_pe_roles.yaml. resolve_all() leaves unresolved any two
     labels of one division that would name the same member."""
 
@@ -204,7 +221,8 @@ class SpokenResolver:
         self.members = members
         self.date = date
         self.roles = pj.load_roles() if roles is None else roles
-        self.offices = learn_offices(texts)
+        self.offices = learn_offices(texts, date)
+        self.dated = {k: name for k, start, end, name in load_offices() if start <= date < end}
 
     def _by(self, field, value):
         want = pn.fold(value or "").replace(" ", "").replace("-", "")
@@ -219,12 +237,17 @@ class SpokenResolver:
             key = self._by("riding", m.group(1))
             return (key, "riding (the day's roster)") if key else (
                 None, "unknown: no member for {0!r} on the day's roster".format(m.group(1)))
-        name = pj.role_holder(self.roles, flat, self.date)
+        # "Premier and Minister of Justice and Public Safety" (27 November 2015)
+        name = pj.role_holder(self.roles, re.sub(r"(?i)^(premier)\s+and\s.*$", r"\1", flat), self.date)
         if name:
             key = self._by("name", name)
             if key:
                 return key, "office (config/prov_pe_roles.yaml)"
         want = office_key(flat)
+        if want in self.dated:
+            key = self._by("name", self.dated[want])
+            if key:
+                return key, "office (config/prov_pe_roles.yaml)"
         hits = {s for k, s in self.offices.items() if k == want}
         if not hits:
             # The Clerk names the whole portfolio ("Minister of Finance and

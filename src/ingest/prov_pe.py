@@ -552,20 +552,24 @@ def load_rosters(path=ROSTERS):
 def with_roster(cover, legislature, date, roster=None):
     """The stored cover with the hand-listed General Assembly's members
     (config/prov_pe_rosters.yaml) sitting on `date` whose seat the cover
-    does not fill: the 63rd, 64th and 66th Assemblies' Hansards print no
+    does not fill: the 63rd to 66th Assemblies' Hansards print no
     members table and their divisions name members by riding."""
-    held = {pn.fold(m.get("riding") or "") for m in cover["members"]}
-    keys = {m["key"] for m in cover["members"]}
+    sitting = {r["key"]: r for r in (roster if roster is not None else load_rosters())
+               if int(r["legislature"]) == legislature
+               and str(r.get("from") or "") <= date < str(r.get("to") or "9")}
+    # The listed district stands over a stored one: a Journal's misprint
+    # ("Rustico-Emeraly") can be the one the store holds.
+    members = [dict(m, riding=sitting[m["key"]]["riding"]) if m["key"] in sitting else m for m in cover["members"]]
+    held = {pn.fold(m.get("riding") or "") for m in members}
+    keys = {m["key"] for m in members}
     add = [{"key": r["key"], "name": r["name"], "given": r["given"], "surname": r["surname"],
             "riding": r["riding"], "party": r["party"], "role": ""}
-           for r in (roster if roster is not None else load_rosters())
-           if int(r["legislature"]) == legislature and str(r.get("from") or "") <= date < str(r.get("to") or "9")
-           and pn.fold(r["riding"]) not in held and r["key"] not in keys]
-    return {"speaker": cover["speaker"], "members": cover["members"] + add} if add else cover
+           for r in sitting.values() if pn.fold(r["riding"]) not in held and r["key"] not in keys]
+    return {"speaker": cover["speaker"], "members": members + add}
 
 
 def session_texts(ctx, legislature, session, date, text):
-    """The text of every listed Hansard of the same session (fetched once a
+    """[(date, text)] of every listed Hansard of the same session (fetched once a
     run), for prov_pe_spoken.learn_offices: who answers to which office."""
     cache = getattr(ctx, "_pe_session_texts", None)
     if cache is None:
@@ -582,9 +586,9 @@ def session_texts(ctx, legislature, session, date, text):
             except Unreadable:
                 continue
             if got and (got[2], got[3]) == (legislature, session):
-                texts.append(got[0])
+                texts.append((d["date"], got[0]))
         cache[(legislature, session)] = texts
-    return cache[(legislature, session)] + [text]
+    return cache[(legislature, session)] + [(date, text)]
 
 
 def spoken_division(raw, resolver):
