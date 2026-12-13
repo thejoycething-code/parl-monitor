@@ -25,6 +25,10 @@ export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 
 rc=0
+# The Marshalled Lists of Amendments (13 December 2026): an amendment's own
+# wording where Hansard printed only its number, read by ni_classify below.
+# New lists only; a gap here never stops the weekly.
+python3 tools/ni_marshalled.py --budget-seconds 900 || rc=1
 (
   set -e
   python3 tools/ni_pull.py
