@@ -1428,6 +1428,55 @@ CREATE TABLE IF NOT EXISTS sd_items (
   areas TEXT, matched_terms TEXT, tier INTEGER,
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
+-- ============================ LONDON ASSEMBLY ===============================
+-- London Assembly (13 December 2026, the UK gaps thread): its own tables, as
+-- the devolved ones, so nothing here can reach the Slack digest. Read from
+-- the Assembly's Modern.gov minutes and written-answer reports
+-- (src/ingest/london_assembly.py, tools/la_pull.py). Members are keyed by
+-- name: the sources print names only, and la_members holds the sitting 25.
+CREATE TABLE IF NOT EXISTS la_members (
+  name TEXT PRIMARY KEY,          -- honours and 'AM' dropped (norm_name)
+  party TEXT, seat TEXT, role TEXT,
+  sitting INTEGER,                -- 1 on the current index, 0 once off it
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS la_items (
+  id TEXT PRIMARY KEY,            -- 'la-question:2026/3547'
+  kind TEXT NOT NULL,             -- question (to the Mayor)
+  reference TEXT,                 -- '2026/3547'
+  title TEXT,
+  member_name TEXT,               -- the asking Member, as printed (normalised)
+  dated TEXT,                     -- the Mayor's Question Time it was put to
+  meeting_id INTEGER,
+  body TEXT,                      -- the question, whole
+  answer TEXT,                    -- kept only for rows on our ground
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  url TEXT,                       -- the written-answer report it came from
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS la_divisions (
+  id TEXT PRIMARY KEY,            -- 'la-div:8042:7.21' (meeting id, minute)
+  meeting_id INTEGER NOT NULL,
+  dated TEXT,
+  para TEXT,
+  on_amendment INTEGER,
+  result TEXT,                    -- carried | not carried | unanimous
+  for_n INTEGER, against_n INTEGER, abstain_n INTEGER,
+  recorded INTEGER,               -- 1 = named recorded vote (Standing Order 2.7)
+  names_status TEXT,              -- none | exact | yesno | mismatch
+  proposer TEXT,
+  motion TEXT,                    -- the quoted text voted on, whole
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  url TEXT,                       -- the printed minutes
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS la_votes (
+  division_id TEXT NOT NULL,
+  member_name TEXT NOT NULL,
+  vote TEXT NOT NULL,             -- for | against | abstain
+  captured_at TEXT NOT NULL,
+  PRIMARY KEY (division_id, member_name)
+) WITHOUT ROWID;
 -- Senedd roster from mySociety parlparse (the honest party source: the
 -- Senedd's own party pages sit behind a WAF that rejects our User-Agent, and
 -- parlparse is maintained, public and needs no games -- 96 members stamped
@@ -2588,6 +2637,10 @@ TABLES = (
     "sp_supports",
     "sd_items",
     "sd_members",
+    "la_members",
+    "la_items",
+    "la_divisions",
+    "la_votes",
     "member_aliases",
     "source_runs",
     "sd_divisions",
