@@ -1,0 +1,1549 @@
+{
+ "source": "https://www.youtube.com/watch?v=dg7tCcaA13Q",
+ "date": "2025-06-03",
+ "read_on": "2026-12-13",
+ "generated_by": "tools/do_senate_boards.py",
+ "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
+ "boards": {
+  "sen/2025-06-03/51/001": {
+   "video_time": "0:03:57",
+   "board_yes": 16,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/002": {
+   "video_time": "0:57:18",
+   "board_yes": 24,
+   "board_no": 2,
+   "board_no_vote": 1,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Gustavo Lara Salazar"
+   ],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/003": {
+   "video_time": "1:41:45",
+   "board_yes": 21,
+   "board_no": 2,
+   "board_no_vote": 1,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Gustavo Lara Salazar"
+   ],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/004": {
+   "video_time": "1:42:59",
+   "board_yes": 21,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "NO",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/005": {
+   "video_time": "1:43:49",
+   "board_yes": 23,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "NO",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/006": {
+   "video_time": "1:44:37",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 2,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0,
+   "near": true,
+   "acta_yes": 23,
+   "undecided": [
+    "Julito Fulcar Encarnación",
+    "Manuel María Rodríguez Ortega"
+   ]
+  },
+  "sen/2025-06-03/51/007": {
+   "video_time": "1:45:41",
+   "board_yes": 24,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/008": {
+   "video_time": "1:46:49",
+   "board_yes": 20,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "NO",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/009": {
+   "video_time": "1:47:49",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 2,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Milciades Aneudy Ortiz Sajiun",
+    "Odalis Rafael Rodríguez Rodríguez"
+   ],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/010": {
+   "video_time": "1:48:41",
+   "board_yes": 21,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "NO",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/011": {
+   "video_time": "1:50:41",
+   "board_yes": 23,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "NO",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2025-06-03/51/012": {
+   "video_time": "1:51:47",
+   "board_yes": 21,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Moisés Ayala Pérez",
+     "position": "NO",
+     "confidence": "medium"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Barón Duluc Rijo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  }
+ }
+}

@@ -1,0 +1,674 @@
+{
+ "source": "https://www.youtube.com/watch?v=f-m6gYwE_L0",
+ "date": "2025-07-18",
+ "read_on": "2026-12-13",
+ "generated_by": "tools/do_senate_boards.py",
+ "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
+ "boards": {
+  "sen/2025-07-18/62/001": {
+   "video_time": "0:08:35",
+   "board_yes": 23,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/002": {
+   "video_time": "0:10:12",
+   "board_yes": 23,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/003": {
+   "video_time": "1:52:06",
+   "board_yes": 20,
+   "board_no": 7,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2025-07-18/62/004": {
+   "video_time": "1:53:51",
+   "board_yes": 24,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2025-07-18/62/005": {
+   "video_time": "1:55:51",
+   "board_yes": 27,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2025-07-18/62/006": {
+   "video_time": "1:58:09",
+   "board_yes": 26,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2025-07-18/62/007": {
+   "video_time": "1:59:14",
+   "board_yes": 26,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2025-07-18/62/008": {
+   "video_time": "2:00:14",
+   "board_yes": 23,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27,
+   "near": true,
+   "acta_yes": 23,
+   "undecided": []
+  },
+  "sen/2025-07-18/62/009": {
+   "video_time": "2:01:10",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/010": {
+   "video_time": "2:04:57",
+   "board_yes": 26,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/011": {
+   "video_time": "2:09:18",
+   "board_yes": 26,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/012": {
+   "video_time": "2:12:31",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/014": {
+   "video_time": "2:22:51",
+   "board_yes": 21,
+   "board_no": 7,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/015": {
+   "video_time": "2:25:56",
+   "board_yes": 27,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/016": {
+   "video_time": "2:29:21",
+   "board_yes": 27,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/017": {
+   "video_time": "2:30:50",
+   "board_yes": 27,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/018": {
+   "video_time": "2:32:22",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/019": {
+   "video_time": "2:33:35",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/021": {
+   "video_time": "2:35:30",
+   "board_yes": 26,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2025-07-18/62/023": {
+   "video_time": "2:50:47",
+   "board_yes": 22,
+   "board_no": 6,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/024": {
+   "video_time": "2:53:34",
+   "board_yes": 25,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/025": {
+   "video_time": "2:58:00",
+   "board_yes": 24,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/026": {
+   "video_time": "3:02:09",
+   "board_yes": 25,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/027": {
+   "video_time": "3:08:24",
+   "board_yes": 24,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2025-07-18/62/031": {
+   "video_time": "3:16:29",
+   "board_yes": 20,
+   "board_no": 7,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2025-07-18/62/032": {
+   "video_time": "3:18:35",
+   "board_yes": 22,
+   "board_no": 6,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2025-07-18/62/033": {
+   "video_time": "3:19:54",
+   "board_yes": 22,
+   "board_no": 5,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27,
+   "near": true,
+   "acta_yes": 23,
+   "undecided": []
+  },
+  "sen/2025-07-18/62/034": {
+   "video_time": "3:24:33",
+   "board_yes": 24,
+   "board_no": 0,
+   "board_no_vote": 2,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 26,
+   "near": true,
+   "acta_yes": 25,
+   "undecided": []
+  },
+  "sen/2025-07-18/62/035": {
+   "video_time": "3:25:41",
+   "board_yes": 23,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/036": {
+   "video_time": "3:27:20",
+   "board_yes": 22,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/037": {
+   "video_time": "3:29:12",
+   "board_yes": 22,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/038": {
+   "video_time": "3:29:38",
+   "board_yes": 23,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/039": {
+   "video_time": "3:34:20",
+   "board_yes": 21,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/040": {
+   "video_time": "3:35:40",
+   "board_yes": 21,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 23
+  },
+  "sen/2025-07-18/62/041": {
+   "video_time": "3:36:39",
+   "board_yes": 22,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 23
+  },
+  "sen/2025-07-18/62/042": {
+   "video_time": "3:39:32",
+   "board_yes": 24,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/043": {
+   "video_time": "3:40:43",
+   "board_yes": 23,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/044": {
+   "video_time": "3:42:29",
+   "board_yes": 24,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/045": {
+   "video_time": "3:44:07",
+   "board_yes": 22,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/046": {
+   "video_time": "3:46:16",
+   "board_yes": 22,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/047": {
+   "video_time": "3:47:15",
+   "board_yes": 23,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/048": {
+   "video_time": "3:48:20",
+   "board_yes": 23,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/049": {
+   "video_time": "3:49:51",
+   "board_yes": 21,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/050": {
+   "video_time": "3:50:55",
+   "board_yes": 22,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/051": {
+   "video_time": "3:52:35",
+   "board_yes": 23,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/053": {
+   "video_time": "4:00:01",
+   "board_yes": 18,
+   "board_no": 6,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/055": {
+   "video_time": "4:05:08",
+   "board_yes": 21,
+   "board_no": 2,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/056": {
+   "video_time": "4:08:24",
+   "board_yes": 25,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/057": {
+   "video_time": "4:11:09",
+   "board_yes": 24,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/058": {
+   "video_time": "4:12:35",
+   "board_yes": 25,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/059": {
+   "video_time": "4:13:58",
+   "board_yes": 23,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/061": {
+   "video_time": "4:16:20",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 3,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/062": {
+   "video_time": "4:17:30",
+   "board_yes": 21,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 23
+  },
+  "sen/2025-07-18/62/063": {
+   "video_time": "4:23:12",
+   "board_yes": 20,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/064": {
+   "video_time": "4:29:22",
+   "board_yes": 23,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/065": {
+   "video_time": "4:31:05",
+   "board_yes": 24,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/066": {
+   "video_time": "4:32:32",
+   "board_yes": 20,
+   "board_no": 3,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/067": {
+   "video_time": "4:34:15",
+   "board_yes": 22,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2025-07-18/62/068": {
+   "video_time": "4:35:48",
+   "board_yes": 23,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/069": {
+   "video_time": "4:38:36",
+   "board_yes": 24,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/070": {
+   "video_time": "4:39:53",
+   "board_yes": 22,
+   "board_no": 2,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25,
+   "near": true,
+   "acta_yes": 22,
+   "undecided": []
+  },
+  "sen/2025-07-18/62/071": {
+   "video_time": "4:40:51",
+   "board_yes": 22,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2025-07-18/62/072": {
+   "video_time": "4:46:26",
+   "board_yes": 25,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 26
+  },
+  "sen/2025-07-18/62/073": {
+   "video_time": "4:47:03",
+   "board_yes": 24,
+   "board_no": 1,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 26,
+   "near": true,
+   "acta_yes": 24,
+   "undecided": []
+  },
+  "sen/2025-07-18/62/074": {
+   "video_time": "4:56:09",
+   "board_yes": 24,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 26
+  }
+ }
+}

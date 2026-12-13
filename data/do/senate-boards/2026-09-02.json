@@ -1,0 +1,205 @@
+{
+ "source": "https://www.youtube.com/watch?v=2ssBbbmLnzg",
+ "date": "2026-09-02",
+ "read_on": "2026-12-13",
+ "generated_by": "tools/do_senate_boards.py",
+ "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
+ "boards": {
+  "sen/2026-09-02/132/001": {
+   "video_time": "0:07:05",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 22
+  },
+  "sen/2026-09-02/132/002": {
+   "video_time": "0:30:23",
+   "board_yes": 24,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2026-09-02/132/003": {
+   "video_time": "0:57:46",
+   "board_yes": 25,
+   "board_no": 0,
+   "board_no_vote": 2,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2026-09-02/132/004": {
+   "video_time": "1:24:01",
+   "board_yes": 27,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27
+  },
+  "sen/2026-09-02/132/005": {
+   "video_time": "1:24:50",
+   "board_yes": 23,
+   "board_no": 0,
+   "board_no_vote": 4,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 27,
+   "near": true,
+   "acta_yes": 24,
+   "undecided": []
+  },
+  "sen/2026-09-02/132/006": {
+   "video_time": "1:25:38",
+   "board_yes": 26,
+   "board_no": 0,
+   "board_no_vote": 2,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/007": {
+   "video_time": "1:26:12",
+   "board_yes": 27,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/008": {
+   "video_time": "1:26:49",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 6,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/009": {
+   "video_time": "1:27:39",
+   "board_yes": 26,
+   "board_no": 0,
+   "board_no_vote": 2,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/012": {
+   "video_time": "1:31:42",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/013": {
+   "video_time": "1:32:18",
+   "board_yes": 20,
+   "board_no": 0,
+   "board_no_vote": 8,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28,
+   "near": true,
+   "acta_yes": 21,
+   "undecided": []
+  },
+  "sen/2026-09-02/132/014": {
+   "video_time": "1:33:02",
+   "board_yes": 27,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/019": {
+   "video_time": "1:37:19",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/020": {
+   "video_time": "1:38:06",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/021": {
+   "video_time": "1:38:54",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/022": {
+   "video_time": "1:40:01",
+   "board_yes": 27,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/023": {
+   "video_time": "1:40:45",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/024": {
+   "video_time": "1:41:22",
+   "board_yes": 27,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  },
+  "sen/2026-09-02/132/025": {
+   "video_time": "1:42:09",
+   "board_yes": 28,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 28
+  }
+ }
+}

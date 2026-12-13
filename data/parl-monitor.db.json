@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8305446912,
+  "bytes": 8308805632,
   "form": "shards",
   "gz_bytes": 182219968,
-  "gz_total_bytes": 1652573985,
-  "manifest_sha256": "205e3c92c8f01314afc2cf2d592d2b4278f0d743278a895dd4e36c4eb06bfa1a",
+  "gz_total_bytes": 1652797135,
+  "manifest_sha256": "452cef99a3c7683fa3abc411239efd2c677d33743c5a3f29ae49efe94b1e6c2c",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-13T11:54:10Z",
-  "sha256": "7fe9c5de0dfc32c77a8c085bf3561aea99e8d37d10c3c9c2534e0fa3d7c7569f",
+  "published_utc": "2026-12-13T11:56:41Z",
+  "sha256": "82c27f79800237f7a2935a170474acc1f6163d33ce4a1a457c7681582b2b7749",
   "shards": {
     "ar": {
       "asset": "store-ar-19919bc8282272d5.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "b81e8a0dd0196ce11972e7a099488b564b14bfcf57ae9470be375f304f5749cb"
     },
     "core": {
-      "asset": "store-core-afec3ab96d87ff5a.db.gz",
-      "bytes": 374198272,
-      "gz_bytes": 65131867,
-      "gz_sha256": "afec3ab96d87ff5a052d4541d872bc90a449103413095a889dff4a518721068b",
-      "sha256": "fc726ed58b9e9dd2f7d768767724c20e7a94b2d5348d217a4accf4b810b043b0"
+      "asset": "store-core-ac22fdf2374b7c2f.db.gz",
+      "bytes": 374206464,
+      "gz_bytes": 65134215,
+      "gz_sha256": "ac22fdf2374b7c2f8d289c0f203cfa53ba9eaaf46d170d244fcfaeac834655a1",
+      "sha256": "d5d51479c52e66f77099eaf33f14fb4e4184e1315c643e8f92ced7989e0fafae"
     },
     "de": {
       "asset": "store-de-750e8c583ece522e.db.gz",
@@ -131,11 +131,11 @@
       "sha256": "aaeeee27a10b1f6ff53614902ecb1784a7dd2feb3ba58fa1eeef825d358894d5"
     },
     "do": {
-      "asset": "store-do-6f8ab3583ba1ad8b.db.gz",
-      "bytes": 39780352,
-      "gz_bytes": 5903015,
-      "gz_sha256": "6f8ab3583ba1ad8b362a5b98f6f8a77379299046afdf1bfbec2d1f6d118cd859",
-      "sha256": "7b30d823c79944573477a8a1bff75d0589502be0e736118d9edc768ce63f402a"
+      "asset": "store-do-a80633579c4ddb1a.db.gz",
+      "bytes": 43003904,
+      "gz_bytes": 6123782,
+      "gz_sha256": "a80633579c4ddb1a62ebed1cd2b8999cbcab31f72223201e4dcd4e97e0cda2ab",
+      "sha256": "22e694fb0832b099a20fec6c8a44a6d9268997d47e3b6b85f8aea28e52a9b525"
     },
     "ec": {
       "asset": "store-ec-d79804bbc9f4e73b.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "31b3898b9c59975c411994e830ec3657abe87342b4eba0cb4de00a65bf446e37"
     },
     "runs": {
-      "asset": "store-runs-356850caa61b190c.db.gz",
+      "asset": "store-runs-114f8f7255bff481.db.gz",
       "bytes": 159744,
-      "gz_bytes": 49851,
-      "gz_sha256": "356850caa61b190c0b9d3a312c95ecd92802a19e625602beca9c73c07d37f0ce",
-      "sha256": "d5dbc86541ae9fcad0a08389ad76f80f9d29916ceefcf57de81e7a0dc2a4c51b"
+      "gz_bytes": 49886,
+      "gz_sha256": "114f8f7255bff48189e520548de4bfe04331b64bd909542c55e898de300f1224",
+      "sha256": "5298c1ae3af940fb43eff72b95cbc7733673526d38ee4480cd77194e48b7bc02"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "77690e8c8fa6e03f36bf0c0d0c793752890c7eb1e18f897afe40088f8cdbc5c1",
+  "store_sha": "d6b2f044ec3209bbbdffc0c9f1dfcf6b1c96062bec3c7585d0608a4a71a92b39",
   "tables": {
-    "_delta_applied": 1089,
+    "_delta_applied": 1090,
     "ad_spend": 1360,
     "amendment_text": 123562,
     "amendment_text_tries": 6482,
@@ -612,7 +612,7 @@
     "do_senate_actas": 360,
     "do_sessions": 600,
     "do_speeches": 230,
-    "do_votes": 88150,
+    "do_votes": 104411,
     "dv_contact": 281,
     "dv_petition_snapshots": 211,
     "dv_petitions": 25,
@@ -686,7 +686,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 66463,
+    "gaps": 66498,
     "gov_departments": 27,
     "gov_doc_runs": 837,
     "gov_doc_text_reads": 4922,

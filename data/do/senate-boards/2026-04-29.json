@@ -1,7 +1,7 @@
 {
  "source": "https://www.youtube.com/watch?v=cGtrzhBZ60Q",
  "date": "2026-04-29",
- "read_on": "2026-12-11",
+ "read_on": "2026-12-13",
  "generated_by": "tools/do_senate_boards.py",
  "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
  "boards": {}

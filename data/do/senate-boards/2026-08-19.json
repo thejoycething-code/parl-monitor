@@ -1,8 +1,62 @@
 {
  "source": "https://www.youtube.com/watch?v=x_ualsIH3Fs",
  "date": "2026-08-19",
- "read_on": "2026-12-11",
+ "read_on": "2026-12-13",
  "generated_by": "tools/do_senate_boards.py",
  "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
- "boards": {}
+ "boards": {
+  "sen/2026-08-19/130/001": {
+   "video_time": "0:03:47",
+   "board_yes": 17,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 17,
+   "near": true,
+   "acta_yes": 19,
+   "undecided": []
+  },
+  "sen/2026-08-19/130/002": {
+   "video_time": "0:44:31",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 23
+  },
+  "sen/2026-08-19/130/003": {
+   "video_time": "1:05:33",
+   "board_yes": 24,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 24
+  },
+  "sen/2026-08-19/130/004": {
+   "video_time": "3:04:43",
+   "board_yes": 23,
+   "board_no": 0,
+   "board_no_vote": 2,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  },
+  "sen/2026-08-19/130/005": {
+   "video_time": "3:05:34",
+   "board_yes": 22,
+   "board_no": 1,
+   "board_no_vote": 2,
+   "positions": [],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 25
+  }
+ }
 }

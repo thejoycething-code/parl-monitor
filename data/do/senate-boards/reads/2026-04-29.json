@@ -3,7 +3,17 @@
  "videos": [
   "cGtrzhBZ60Q"
  ],
- "read_on": "2026-12-11",
+ "read_on": "2026-12-13",
+ "reader": 2,
  "seats": null,
- "boards": []
+ "boards": [
+  {
+   "t": 7808.5,
+   "board": "GGGGGGGG?.GG.GGG??G.G..?GGGGGGGG",
+   "tiles": "GGGGGGGG?.GG.GGG??G.G..?GGGGGGGG",
+   "acta": "109",
+   "vote": "001",
+   "fit": 1
+  }
+ ]
 }
