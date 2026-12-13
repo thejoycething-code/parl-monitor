@@ -327,6 +327,69 @@ class DriftTest(unittest.TestCase):
         self.assertEqual(B.drift_seating([d["tiles"]], [q for k, q in enumerate(d["portraits"]) if k != 14]), {})
 
 
+class BesideTest(unittest.TestCase):
+    """13 December 2026: a board its neighbours settle."""
+
+    @staticmethod
+    def board(g, r=0, y=0):
+        return (0, "G" * g + "R" * r + "Y" * y + "." * (32 - g - r - y))
+
+    def place(self, boards, votes):
+        return B.beside(boards, votes, B.match(boards, votes))
+
+    def test_one_board_one_vote_between_two_sure_ones(self):
+        votes = [("81", "003", 23, 24), ("81", "004", 21, 22), ("81", "005", 19, 22)]
+        boards = [self.board(23, 1), self.board(20, 0, 2), self.board(19, 2, 1)]
+        self.assertEqual(self.place(boards, votes), {0: (0, 2), 1: (1, B.NEAR), 2: (2, 2)})
+
+    def test_two_boards_for_one_vote_stay_unplaced(self):
+        votes = [("89", "005", 18, 23), ("89", "006", 22, 23), ("89", "007", 15, 23)]
+        boards = [self.board(18, 5), self.board(21, 0, 2), self.board(23), self.board(15, 8)]
+        self.assertEqual({i for i, (_, f) in self.place(boards, votes).items() if f in (2, B.NEAR)}, {0, 3})
+
+    def test_a_missing_vote_number_places_nothing(self):
+        votes = [("81", "003", 23, 24), ("81", "005", 21, 22), ("81", "006", 19, 22)]
+        boards = [self.board(23, 1), self.board(20, 0, 2), self.board(19, 2, 1)]
+        self.assertNotIn(1, self.place(boards, votes))
+
+    def test_a_board_with_more_yes_or_more_no_than_the_acta_is_not_near(self):
+        self.assertFalse(B.near(self.board(26, 0, 1)[1], ("88", "015", 25, 27)))
+        self.assertFalse(B.near(self.board(22, 4)[1], ("93", "030", 22, 24)))
+        self.assertFalse(B.near(self.board(26, 1)[1], ("123", "011", 27, 26)))
+
+    def test_a_board_short_of_the_acta_stores_its_yes_alone(self):
+        tl = "GRY" + "." * 29
+        names = {str(i): {"name": n, "confidence": "high"} for i, n in enumerate(("Uno A", "Dos B", "Tres C"))}
+        read = {"date": "2025-10-09", "videos": ["x"], "read_on": "2026-12-13", "boards": [
+            {"t": 1, "board": tl, "tiles": tl, "acta": "81", "vote": "004", "fit": B.NEAR, "acta_yes": 2}]}
+        b = B.board_file(read, names)["boards"]["sen/2025-10-09/81/004"]
+        self.assertEqual([(p["name"], p["position"]) for p in b["positions"]], [("Uno A", "SI")])
+        self.assertEqual((b["no_vote"], b["undecided"]), ([], ["Dos B", "Tres C"]))
+
+
+class OffTheRollTest(unittest.TestCase):
+    """18 May 2026: the acta lists Taveras absent, the board shows that tile
+    voting twice. The other 31 tiles still stand."""
+
+    def broken(self, seats):
+        names = {str(i): {"name": n, "confidence": "high"} for i, n in enumerate(("Uno A", "Dos B", "Tres C"))}
+        rolled = {B._mk(n): n for n in ("Uno A", "Dos B")}
+
+        def day(date, tl, who):
+            tl += "." * (32 - len(tl))
+            return ({"date": date, "seats": seats, "boards": [
+                {"t": 1, "board": tl, "tiles": tl, "acta": "112", "vote": "001", "fit": 2}]}, who)
+        every = dict(rolled, **{B._mk("Tres C"): "Tres C"})
+        days = [day("2026-04-%02d" % d, "GGG", every) for d in range(1, 13)] + [day("2026-05-18", "GGG", rolled)]
+        return B.verify({"tiles": names, "portraits": ["00"] * 32}, days, {})[2]
+
+    def test_one_senator_off_the_roll_does_not_hold_the_day_back(self):
+        self.assertEqual(self.broken(list(range(32))), {})
+
+    def test_without_every_portrait_told_it_does(self):
+        self.assertEqual(list(self.broken(None)), ["2026-05-18"])
+
+
 class BotCheckTest(StoreBase):
     def test_the_run_stops_at_youtube_s_bot_check(self):
         saved, B.MAPS = B.MAPS, os.path.join(self.tmp, "maps.json")

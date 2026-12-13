@@ -89,6 +89,7 @@ VIDEO_DIR = os.environ.get("DO_BOARDS_VIDEO_DIR") or (
     os.path.join(SSD, "do-senate-boards-video") if os.path.isdir(SSD)
     else os.path.expanduser("~/runner/do-senate-boards-video"))
 GAPS_EXIT = 3
+NEAR = 3                                      # a board's fit: one step short of its vote, placed by its neighbours
 BOT_CHECK = "not a bot"                       # YouTube: "Sign in to confirm you're not a bot"
 
 W, H = 480, 270                               # frames are read at this size
@@ -524,6 +525,47 @@ def match(boards, votes):
     return out
 
 
+def near(board, vote):
+    """True when a board one step short of its vote's printed totals can still
+    be that vote: the acta counts a senator or two who pressed as it closed
+    (81/004: 20 Sí and two not voted on the board, 21 of 22 in the acta), or
+    one more or fewer present. Never more Sí than the acta, nor more No than
+    it leaves room for."""
+    c = counts(board)
+    yes, present = vote[2], vote[3]
+    if not present or yes > present:
+        return False
+    apart = present - (c["yes"] + c["no"] + c["no_vote"] + c["unread"])
+    more = yes - c["yes"]
+    return (abs(apart) <= 1 and 0 <= more <= min(2, c["no_vote"] + c["unread"] + max(apart, 0))
+            and c["no"] <= present - yes)
+
+
+def beside(boards, votes, pairs):
+    """`pairs` with the boards their neighbours settle. Between two sure pairs
+    (or the day's start or end), as many boards as votes, no vote number
+    missing and every pair in order an exact or a near() one: each board is
+    that vote's. An exact one gets a fit of 2, a near one NEAR."""
+    def follows(a, b):
+        if not (a[1].isdigit() and b[1].isdigit()):
+            return False
+        return int(b[1]) == (int(a[1]) + 1 if a[0] == b[0] else 1)
+    out = dict(pairs)
+    sure = [(-1, -1)] + sorted((i, j) for i, (j, f) in pairs.items() if f == 2) + [(len(boards), len(votes))]
+    for (i0, j0), (i1, j1) in zip(sure, sure[1:]):
+        n = j1 - j0 - 1
+        if not n or i1 - i0 - 1 != n:
+            continue
+        chain = votes[max(j0, 0):j1 + 1]
+        if not all(follows(a, b) for a, b in zip(chain, chain[1:])) or (j0 < 0 and votes[0][1] != "001"):
+            continue
+        fit = [fits(boards[i0 + k][1], votes[j0 + k]) for k in range(1, n + 1)]
+        if all(f == 2 or near(boards[i0 + k][1], votes[j0 + k]) for k, f in enumerate(fit, 1)):
+            for k, f in enumerate(fit, 1):
+                out[i0 + k] = (j0 + k, 2 if f == 2 else NEAR)
+    return out
+
+
 # ---------------------------------------------------------------- maps
 
 def load_maps(path=None):
@@ -676,10 +718,11 @@ def verify(period, days, known):
     April 2025: tile 13, read as Tineo on 22 July, live while he is on no roll
     call). A day where a tile that is not doubtful breaks them stores nothing.
     A map is verified by three clean days, with no more than one in ten broken."""
-    per_day, live = {}, {}
+    per_day, live, seated = {}, {}, {}
     for read, rolled in days:
         bad = day_conflicts(read, period.get("tiles") or {}, rolled, known)
         per_day[read["date"]] = bad
+        seated[read["date"]] = len([x for x in read.get("seats") or () if x is not None]) == 32
         for i in range(len(period.get("portraits") or ()) or 32):
             if any(b["tiles"][i:i + 1] in tuple(LIVE) for b in read["boards"] if b.get("fit") == 2):
                 live[i] = live.get(i, 0) + 1
@@ -691,6 +734,12 @@ def verify(period, days, known):
     clean, broken = [], {}
     for d, bad in per_day.items():
         bad = [x for x in bad if int(re.match(r"tile (\d+)", x).group(1)) not in doubtful]
+        # One senator the acta lists absent but the board shows voting (18 May
+        # 2026, Taveras, two votes): the tiles are told by their portraits, so
+        # it says nothing of the other 31. store_board reports that one and
+        # stores no row for them.
+        if len(bad) == 1 and bad[0].endswith("live, not on the roll calls") and seated.get(d):
+            bad = []
         if bad:
             broken[d] = bad
         else:
@@ -720,10 +769,13 @@ def board_file(read, tilemap, drop=()):
     from tools.do_senate_actas import division_key
     boards = {}
     for b in read["boards"]:
-        if b.get("fit") != 2:
+        if b.get("fit") not in (2, NEAR):
             continue
+        # A board short of the acta's Sí count: its Sí are Sí, but who turned
+        # afterwards is not on it, so its No and its blanks are not stored.
+        short = b["fit"] == NEAR and b["acta_yes"] != counts(b.get("board") or b["tiles"])["yes"]
         c = counts(b.get("board") or b["tiles"])
-        positions, no_vote, unread, unnamed = [], [], [], 0
+        positions, no_vote, unread, undecided, unnamed = [], [], [], [], 0
         for i, ch in enumerate(b["tiles"]):
             t = None if i in drop else tilemap.get(str(i))
             if ch in LIVE + "?" and not t:
@@ -731,7 +783,9 @@ def board_file(read, tilemap, drop=()):
                 continue
             if not t:
                 continue
-            if ch in "GR":
+            if short and ch in "RY":
+                undecided.append(t["name"])
+            elif ch in "GR":
                 positions.append({"name": t["name"], "position": "SI" if ch == "G" else "NO",
                                   "confidence": t.get("confidence", "medium")})
             elif ch == "Y":
@@ -741,6 +795,9 @@ def board_file(read, tilemap, drop=()):
         boards[division_key(read["date"], b["acta"], b["vote"])] = {
             "video_time": clock(b["t"]), "board_yes": c["yes"], "board_no": c["no"], "board_no_vote": c["no_vote"],
             "positions": positions, "no_vote": no_vote, "unread": unread, "unnamed_tiles": unnamed}
+        if b["fit"] == NEAR:
+            boards[division_key(read["date"], b["acta"], b["vote"])].update(
+                {"near": True, "acta_yes": b["acta_yes"], "undecided": undecided})
     return {"source": "https://www.youtube.com/watch?v=" + ",".join(read["videos"]), "date": read["date"],
             "read_on": read["read_on"], "generated_by": "tools/do_senate_boards.py",
             "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); "
@@ -759,13 +816,16 @@ def rematch(conn, reads):
     fetched."""
     for d, r in reads.items():
         votes = day_votes(conn, d)[0]
-        pairs = match([(b["t"], b.get("board") or b["tiles"]) for b in r["boards"]], votes)
+        boards = [(b["t"], b.get("board") or b["tiles"]) for b in r["boards"]]
+        pairs = beside(boards, votes, match(boards, votes))
         for i, b in enumerate(r["boards"]):
-            for k in ("acta", "vote", "fit"):
+            for k in ("acta", "vote", "fit", "acta_yes"):
                 b.pop(k, None)
             if i in pairs:
                 j, f = pairs[i]
                 b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})
+                if f == NEAR:
+                    b["acta_yes"] = votes[j][2]
 
 
 def apply(conn, today, reads=None, maps=None, log=print, write=True):
@@ -833,7 +893,7 @@ def read_day(conn, today, date, videos, read_video_=read_video, download_=downlo
         finally:
             if os.path.exists(path):
                 os.remove(path)
-    pairs = match(boards, votes)
+    pairs = beside(boards, votes, match(boards, votes))
     prints = [b[2] for b in boards if len(b) > 2]
     seats = None
     if prints and portraits is not None:
@@ -855,6 +915,8 @@ def read_day(conn, today, date, videos, read_video_=read_video, download_=downlo
         if i in pairs:
             j, f = pairs[i]
             b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})
+            if f == NEAR:
+                b["acta_yes"] = votes[j][2]
             if f == 1:
                 if fits(tl, votes[j]) == 2:
                     gap(conn, today, "vote board %s acta %s vote %s: votes in a row share these totals and the "
@@ -870,7 +932,7 @@ def read_day(conn, today, date, videos, read_video_=read_video, download_=downlo
         gap(conn, today, "vote board %s: %d board(s) match no acta vote (%s)" % (
             date, len(loose), ", ".join(clock(b["t"]) for b in loose[:6])))
     log("  %s: %d boards read, %d matched of %d acta votes" % (
-        date, len(boards), sum(1 for b in out if b.get("fit") == 2), len(votes)))
+        date, len(boards), sum(1 for b in out if b.get("fit") in (2, NEAR)), len(votes)))
     return {"date": date, "videos": [v for _, v in videos], "read_on": today, "reader": READER,
             "seats": [seats.get(i) for i in range(32)] if seats else None, "boards": out}
 
