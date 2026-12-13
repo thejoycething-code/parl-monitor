@@ -273,8 +273,10 @@ def parse_votes(payload):
 # lines inside the "There will be a division." row (2010-2016), and, in the
 # Seventh Session, bare <p> groups in For, Against, Abstentions order with
 # empty groups left out. parse_or_divisions attaches the lists as `names`
-# only when every list's length equals the printed count (names_status
-# 'exact'); anything else is reported, never guessed.
+# when every list's length equals the printed count ('exact'), or when no
+# list is longer than its count ('yesno': only abstentions short; 'short':
+# the roll names fewer voters than the count, the rest unknown). A list
+# longer than its count is 'mismatch' and nothing is attached.
 _OR_RESULT = re.compile(
     r"result of the division(?: on)?[^:]*is:\s*"
     r"For\s*(\d+),\s*Against\s*(\d+),\s*Abstentions\s*(\d+)", re.I)
@@ -295,7 +297,7 @@ class ORDivision:
     motion_ref: str          # set when the result cites a motion: those rows
                              # duplicate votesmotion and the caller skips them
     names: dict = None       # {'Yes': [OrName], 'No': [...], 'Abstain': [...]}
-    names_status: str = "none"   # exact | mismatch | none
+    names_status: str = "none"   # exact | yesno | short | mismatch | none
 
 
 @dataclass
@@ -306,8 +308,11 @@ class OrName:
 
 
 _OR_HEADS = (("For", "Yes"), ("Against", "No"), ("Abstentions", "Abstain"))
-_OR_NAME = re.compile(r"^(?P<name>[^()]+?)\s*\((?P<seat>[^()]*(?:\([^()]*\)[^()]*)*)\)"
-                      r"\s*\((?P<party>[^()]+)\)\s*$")
+# 'Surname, Forename (Seat) (Party)'. The comma is required (it keeps the
+# Presiding Officer's sentences out); the party may be missing and a stray
+# letter may trail it, both seen in the 2026 Official Report.
+_OR_NAME = re.compile(r"^(?P<name>[^(),]+,[^(),]+?)\s*\((?P<seat>[^()]*)\)"
+                      r"(?:\s*\((?P<party>[^()]+)\))?\s*\S{0,2}$")
 
 
 def _or_lines(fragment):
@@ -326,7 +331,7 @@ def _or_name(line):
     if not m:
         return None
     return OrName(name=clean(m.group("name")), seat=clean(m.group("seat")),
-                  party=clean(m.group("party")))
+                  party=clean(m.group("party")) or None)
 
 
 def parse_or_roll(html_text):
@@ -388,7 +393,15 @@ def match_or_roll(groups, vote_for, vote_against, abstentions):
             out[v] = names
     if all(len(out[v]) == counts[v] for v in out):
         return out, "exact"
-    return None, "mismatch"
+    if any(len(out[v]) > counts[v] for v in out):
+        return None, "mismatch"
+    # Every list is at most its count: each printed name is a recorded vote,
+    # and the rest are members the roll does not name (a remote vote the
+    # Presiding Officer added afterwards). 'yesno' when only the abstentions
+    # fall short (abstaining places nobody); 'short' otherwise.
+    if len(out["Yes"]) == counts["Yes"] and len(out["No"]) == counts["No"]:
+        return out, "yesno"
+    return out, "short"
 
 
 def parse_or_divisions(payload):
