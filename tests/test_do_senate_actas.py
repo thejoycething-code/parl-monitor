@@ -3,6 +3,7 @@
 Fixtures: five actas from memoriahistorica.senadord.gob.do, pdftotext
 -layout text (tests/fixtures/do/senate/, fetched on the Mini by the probe in
 docs/do-senate-probe-2026-11-19.md). No network."""
+import json
 import os
 import sqlite3
 import sys
@@ -318,6 +319,117 @@ class NameVariantTest(unittest.TestCase):
     def test_a_page_heading_is_no_senator(self):
         self.assertEqual(sa._names("Antonio Manuel Taveras Guzmán\n   SENADO\n  REPÚBLICA DOMINICANA\nAlexis Victoria Yeb"),
                          ["Antonio Manuel Taveras Guzmán", "Alexis Victoria Yeb"])
+
+
+class OldFormTest(unittest.TestCase):
+    """The actas of August 2020 to early 2022, set in capitals (read since
+    13 December 2026)."""
+
+    @staticmethod
+    def text(*path):
+        with open(os.path.join(ROOT, "tests", "fixtures", "do", "senate", *path), encoding="utf-8") as fh:
+            return fh.read()
+
+    def test_a_whole_acta(self):
+        a = sa.parse(self.text("old", "acta-0028-2021-01-19.txt"))
+        self.assertEqual((a["acta"], a["date"], a["old_form"]), ("28", "2021-01-19", True))
+        self.assertEqual((a["opening_count"], len(a["opening"]), a["final_count"], len(a["final"])), (29, 29, 29, 29))
+        self.assertIn("Rafael Eduardo Estrella Virella", a["final"])
+        self.assertTrue(sa.complete(a))
+        self.assertEqual([v["n"] for v in a["votes"]], ["001", "002"])
+
+    def test_acta_0026_rolls_late_arrivals_and_votes(self):
+        a = sa.parse(self.text("sheets", "misfiled-0096-holds-2021-acta-026.txt"))
+        self.assertEqual((a["acta"], a["date"]), ("26", "2021-01-07"))
+        self.assertEqual((len(a["opening"]), len(a["late"]), len(a["final"])),
+                         (a["opening_count"], a["late_count"] or 0, a["final_count"]))
+        self.assertTrue(a["votes"])
+        self.assertTrue(all(0 < v["yes"] <= v["present"] <= 32 for v in a["votes"]))
+
+    HEAD = "ACTA {0} 057, DEL MARTES 06 DE JULIO DE 2021, PÁGINA NO. 2 DE 80\n"
+
+    def form(self, body, head="NÚM."):
+        return sa.parse(self.HEAD.format(head) + body)
+
+    def test_both_headings_are_read(self):
+        for head in ("NO.", "NÚM.", "NO"):
+            self.assertEqual(self.form("", head)["date"], "2021-07-06")
+
+    def test_one_vote_on_several_initiatives_is_one_vote(self):
+        box = ("Votación 013 “Sometida a votación la iniciativa {0}, resolución. 22 VOTOS A FAVOR, 24 SENADORES "
+               "PRESENTES PARA ESTA VOTACIÓN. APROBADO EN ÚNICA LECTURA.”\n")
+        v = self.form(box.format("01408-2013") + box.format("01680-2013"))["votes"]
+        self.assertEqual([(x["n"], x["yes"], x["present"]) for x in v], [("013", 22, 24)])
+        self.assertIn("01680-2013", v[0]["motion"])
+
+    def test_a_number_used_for_two_votes_keeps_both(self):
+        a = self.form("Votación 024 “Sometida a votación la Iniciativa 00449-2020. 27 VOTOS A FAVOR, 30 SENADORES "
+                      "PRESENTES PARA ESTA VOTACIÓN. APROBADO.”\nVotación 024 “Sometida a votación la Iniciativa "
+                      "00703-2021. 28 VOTOS A FAVOR, 30 SENADORES PRESENTES PARA ESTA VOTACIÓN. APROBADO.”\n")
+        self.assertEqual([(x["n"], x["yes"]) for x in sa.resolve(a)], [("024a", 27), ("024", 28)])
+        # an acta stored before numbers were told apart gains the missing vote
+        conn = db.init_db(db.connect(":memory:"))
+        do_store.ensure_schema(conn)
+        tool.store_acta(conn, a, {"uuid": "u", "name": "n", "date": "2021-07-06"}, "2026-12-13", {})
+        conn.execute("DELETE FROM do_divisions WHERE division_key='sen/2021-07-06/57/024a'")
+        self.assertEqual(tool.split_repeats(conn, "2026-12-13", {}, log=lambda *_: None), 1)
+        self.assertEqual(tool.split_repeats(conn, "2026-12-13", {}, log=lambda *_: None), 0)
+        self.assertEqual(conn.execute("SELECT yes FROM do_divisions WHERE number='024a'").fetchone()[0], 27)
+
+    def test_absentees_listed_as_present_come_off_when_the_count_says_so(self):
+        roll = ("\n 1.1) PRIMER PASE DE LISTA\n\nSENADORES PRESENTES: (02)\n\nALEXIS VICTORIA YEB : PRESIDENTE\n"
+                "LENIN VALDEZ LÓPEZ\n\n 11. PASE DE LISTA FINAL\n\nSENADORES PRESENTES: ({0})\n\nALEXIS VICTORIA YEB\n"
+                "LENIN VALDEZ LÓPEZ\nVIRGILIO CEDANO CEDANO\n\nSENADORES AUSENTES CON EXCUSA LEGÍTIMA: (01)\n\n"
+                "VIRGILIO CEDANO CEDANO\n\n12. CIERRE DE LA SESIÓN\n")
+        a = self.form(roll.format("02"))
+        self.assertEqual(a["final"], ["Alexis Victoria Yeb", "Lenin Valdez López"])
+        self.assertTrue(sa.complete(a))
+        self.assertFalse(sa.complete(self.form(roll.format("03"))))      # the acta contradicts itself
+
+
+class MisfiledTest(unittest.TestCase):
+    """Archive item 0096 of 18 December 2025 holds acta 0026 of 7 January 2021."""
+
+    def setUp(self):
+        self.conn = db.init_db(db.connect(":memory:"))
+        do_store.ensure_schema(self.conn)
+        self.kept = tool.pdftotext, tool.pdf_info
+        tool.pdftotext = lambda raw: OldFormTest.text("sheets", "misfiled-0096-holds-2021-acta-026.txt")
+        tool.pdf_info = lambda client, uuid: ("https://x/" + uuid, "md5")
+
+    def tearDown(self):
+        tool.pdftotext, tool.pdf_info = self.kept
+
+    def read(self, name, date):
+        client = type("C", (), {"get_bytes": lambda *a, **k: b""})()
+        return tool.read_item(self.conn, client, {"uuid": "u", "name": name, "date": date, "last_modified": "t"},
+                              "2026-12-13", {}, lambda text: self.fail("no DM: " + text), log=lambda *_: None)
+
+    def test_another_sittings_file_is_a_gap_and_stores_no_vote(self):
+        self.assertEqual(self.read("Acta núm. 0096 de la sesión ordinaria", "2025-12-18"), (0, 0, 0))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_divisions").fetchone()[0], 0)
+        gaps = [r[0] for r in self.conn.execute("SELECT detail FROM gaps")]
+        self.assertEqual(len(gaps), 1)
+        self.assertIn("the archive's file is acta 0026 del 2021-01-07", gaps[0])
+        parsed = json.loads(self.conn.execute("SELECT parsed FROM do_senate_actas WHERE item_uuid='u'").fetchone()[0])
+        self.assertEqual(parsed["parser"], sa.PARSER_VERSION)           # not downloaded again every week
+
+    def test_its_own_item_is_stored(self):
+        self.assertGreater(self.read("Acta núm. 0026 de la sesión ordinaria", "2021-01-07")[0], 0)
+        n = self.conn.execute("SELECT COUNT(*) FROM do_divisions WHERE division_key LIKE 'sen/2021-01-07/26/%'")
+        self.assertGreater(n.fetchone()[0], 0)
+
+    def test_a_wrong_date_on_the_right_acta_is_only_a_label(self):
+        a = {"acta": "42", "date": "2021-04-27"}
+        self.assertIsNone(tool.misfiled({"name": "Acta núm. 0042 de la sesión", "date": "2021-03-27"}, a))
+
+    def test_rows_under_another_spelling_move_to_the_one_key(self):
+        old, new = next(iter(sa.ALIASES.items()))
+        key = lambda k: "sen/" + k.replace(" ", "-")
+        self.conn.execute("INSERT INTO do_votes (division_key, member_key, position) VALUES ('sen/2025-01-07/29/001', ?, 'SI')",
+                          (key(old),))
+        tool.migrate_keys(self.conn, log=lambda *_: None)
+        self.assertEqual([r[0] for r in self.conn.execute("SELECT member_key FROM do_votes")], [key(new)])
 
 
 if __name__ == "__main__":

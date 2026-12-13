@@ -1,6 +1,8 @@
 #!/bin/bash
 # The Dominican Senate's actas read again by a newer parser, on the Mac Mini,
 # BY HAND (11 December 2026): tools/do_senate_actas.py with 75 minutes.
+# 13 December 2026: parser 4 reads the 104 actas of August 2020 to March 2022,
+# about half a minute each, and the few incomplete later ones again.
 # Parser 3 finds votes the older ones missed, so all 262 actas are read once
 # more; the weekly's ten minutes would take weeks over it. Run it when no
 # do-senate-boards run is going: that one re-stores actas from its own copy.
