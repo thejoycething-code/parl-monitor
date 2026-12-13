@@ -48,6 +48,21 @@ class ItalyTests(unittest.TestCase):
         self.assertIn("2022-02-01", run.gap.call_args[0][0])
         run.read.assert_called_once()
 
+    def test_an_endpoint_down_for_maintenance_is_asked_twice_not_twelve_times(self):
+        from src.http import FetchError
+        asked = []
+
+        def sparql(run, query, slug):
+            asked.append(slug)
+            raise FetchError("u", "it-chamber", slug, 4, "HTTP Error 503: Service Unavailable")
+        run = mock.Mock(term="18", since="2021-01-01", until="2021-12-31")
+        with mock.patch.object(it_chamber, "sparql", side_effect=sparql):
+            it_chamber.questions(run)
+        self.assertEqual((len(asked), run.gap.call_count), (2, 2))
+        self.assertIn("[source down]", run.log.call_args[0][0])
+        run.read.assert_not_called()
+
+
 class SlovakiaTests(unittest.TestCase):
     def test_records_are_read_for_the_rows_own_term(self):
         client = mock.Mock()

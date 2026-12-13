@@ -223,6 +223,8 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print, t
             got, size = site.voters(v["felicitas_id"])
         except (FetchError, ValueError, OSError) as exc:
             gap("felicitas voters {0} ({1}) failed: {2}".format(v["ts"], v["felicitas_id"], exc))
+            if getattr(site, "challenged", False):
+                break
             continue
         voters = [(pid, name, faction, hu_store.wapi_position(word))
                   for pid, name, faction, word in got]

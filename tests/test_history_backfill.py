@@ -681,6 +681,21 @@ class AutoDrainTests(unittest.TestCase):
         hb.record(conn, it, it.periods[0], "partial", 3, 1, "[breaker] host closed for this run")
         self.assertNotIn(("it", "votes"), tool.auto_keys(conn, plans, "2010-01-01"))
 
+    def test_a_source_that_is_down_never_makes_a_period_stuck(self):
+        # 13 December 2026: Italy's questions of 2022, three runs against an
+        # endpoint closed for maintenance.
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        plan = self._plans()[("pl", "votes")]
+        out = "  [source down] the endpoint answers 503\nx-chamber: 0 document(s) read; 2 gap(s)."
+        for _ in range(4):
+            hb.run(conn, plan, since="2010-01-01", runner=lambda *a: (1, out), log=lambda *_a: None)
+        row = hb.progress(conn)[("pl", "votes", plan.periods[0].label)]
+        self.assertEqual((row["status"], row["runs"]), ("failed", 0))
+        self.assertTrue(row["note"].startswith(hb.DOWN_NOTE))
+        self.assertFalse(hb.stuck(dict(row, runs=9), 3))
+        self.assertTrue(hb.stuck({"status": "failed", "runs": 9, "note": "0 read"}, 3))
+
     def test_a_stuck_period_no_longer_holds_back_its_plan(self):
         # 11 December 2026: Belgium's leg-55-od2 waited from 14 November
         # behind leg-55, refused every night, which closed the host first.

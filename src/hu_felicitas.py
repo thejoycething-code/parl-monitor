@@ -176,19 +176,35 @@ def voters_body(vote_id, value):
     return {"pSzavazasId": vote_id, "pSzavazatErtek": value, "pFrakcioId": None}
 
 
+class Challenged(ValueError):
+    """The site answered its CAPTCHA page, not JSON. Never worked around: the
+    object asks nothing more (13 December 2026, when the Mini's address changed
+    and the Office's exemption no longer covered it)."""
+
+
 class Felicitas:
     """The two queries over a (robots-guarded) src/http client."""
 
     def __init__(self, client):
         self.client = client
         self.requests = 0
+        self.challenged = False
         if hasattr(client, "set_host_throttle"):
             client.set_host_throttle("www.parlament.hu", THROTTLE_S)
 
     def _post(self, query, params, body, slug):
+        if self.challenged:
+            raise Challenged("not asked: www.parlament.hu answered a CAPTCHA page this run")
         url = BASE + query + "?" + params
         self.requests += 1
-        return self.client.post_json(url, json.dumps(body, ensure_ascii=False), FEED, slug)
+        try:
+            return self.client.post_json(url, json.dumps(body, ensure_ascii=False), FEED, slug)
+        except json.JSONDecodeError as exc:
+            if "captcha" not in (exc.doc or "")[:4096].lower():
+                raise
+            self.challenged = True
+            raise Challenged("www.parlament.hu answered a CAPTCHA page (bot-management); "
+                             "nothing more asked this run") from None
 
     def votes(self, since, until, today, term=TERM, term_start=TERM_START):
         """Every vote from `since` to `until` (ISO dates), oldest first, paged.
