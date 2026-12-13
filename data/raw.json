@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 652427987,
+      "bytes": 652431186,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6505,6 +6505,7 @@
         "it-pq-answers",
         "it-regions",
         "it-rollcalls",
+        "it-senato-dump",
         "it-stenografici",
         "latam-ministers",
         "legislation-gov-uk",
@@ -6540,11 +6541,10 @@
         "whatson",
         "wms"
       ],
-      "files": 12357,
-      "parts": 32,
+      "files": 12372,
       "published_by": "local",
-      "published_utc": "2026-12-13T09:20:52Z",
-      "sha256": "17b6eecff06b8d4b2192bd22e8eadb6d9a068c2d83920d91675938212cf14277"
+      "published_utc": "2026-12-13T09:27:24Z",
+      "sha256": "36f10beb7f11a5cbc292331660bd766dee9ff95e3d949bb06eb44c14fcf68c90"
     },
     "captions": {
       "bytes": 2035476,
