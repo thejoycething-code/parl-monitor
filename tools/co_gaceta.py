@@ -193,17 +193,46 @@ def is_name(line):
     return not re.match(r"^(Por|Honorables?|Senadores?|Votaci|Total|La|El|Los|Las|Con)\b", line)
 
 
+# What stands between the names of one list besides the running head: the
+# page's filing date ('10.XII.2024', '28.V .2025'), 'ANEXO No. 27', and a
+# masthead whose letters the font garbles but whose date is plain.
+_LIST_NOISE = re.compile(
+    r"^(?:\d{1,2}\s?\.\s?[IVX]+\s?\.\s?\d{4}\.?|ANEXO\s+No\.?\s*\d+|"
+    r".*\b(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo),\s+\d{1,2}\s+de\s+\w+\s+de\s+\d{4}\s+P[aá]gina\s+\d+)$", re.I)
+_ACCENT_FIRST = re.compile(r"(?:[oó]scar|[aá]ngel|[aá]lvar|[aá]vila|[eé]dgar|[eé]rika|[uú]rsula|[ií]ngrid|[ií]rma|[eé]dison|[aá]lex)", re.I)
+
+
+def _whole_name(line):
+    """pypdf splits a word at an accent now and then: 'Epiey ú Martha',
+    'Barrera Rodr íguez', 'Gloria Iné s'. Put it back; a name that begins
+    with the accent ('Hernández óscar Mauricio') keeps its own word."""
+    def join(m):
+        if _ACCENT_FIRST.match(m.group(2)):
+            return m.group(1) + " " + m.group(2)
+        return m.group(1) + m.group(2)
+    line = re.sub(r"(\w) ([áéíóúñ][a-zñ]*)(?=\s|$)", join, line)
+    return re.sub(r"([áéíóú]) ([b-df-hj-np-tv-xz])(?=\s|$)", r"\1\2", line)
+
+
 def _clean_lines(block):
-    # pypdf splits a word before an accented last letter now and then
-    # ('Peralta Epiey ú Martha Isabel'): put it back.
+    """A question's lines. A division's key is made from them, so what this
+    does to a line never changes: the name lists have list_lines."""
     return [re.sub(r"(\w) ([áéíóúñ])(?=\s|$)", r"\1\2", re.sub(r"\s+", " ", ln.strip()))
             for ln in block.splitlines()
             if ln.strip() and not _FURNITURE.match(ln.strip())]
 
 
+def list_lines(block):
+    lines = (re.sub(r"\s+", " ", ln.strip()) for ln in block.splitlines())
+    return [_whole_name(ln) for ln in lines
+            if ln and not _FURNITURE.match(ln) and not _LIST_NOISE.match(ln)]
+
+
 def _join_split_words(text):
     # pypdf splits a kerned capital from its word now and then: 'V otos'.
-    return re.sub(r"\bV otos\b", "Votos", text)
+    # Some issues put it on a line of its own ('V' / 'otación nominal a ...',
+    # 'T' / 'OTAL:'): the heading, and the side under it, went unseen.
+    return re.sub(r"(?m)\bV(?:[ ]|[ ]?\n)(ot(?:os|aci[oó]n)\b)", r"V\1", text)
 
 
 def votes_in(text):
@@ -220,7 +249,7 @@ def votes_in(text):
         if not hon:
             continue
         question = " ".join(_clean_lines(body[:hon.start()]))   # a page break can fall inside it
-        lines = _clean_lines(body[hon.end():])
+        lines = list_lines(body[hon.end():])
         yes, no, side = [], [], None
         for ln in lines:
             if re.match(r"^Honorables\s+Senador(?:es|as)$", ln, re.I):
@@ -310,8 +339,9 @@ def agrees(v):
 
 
 NO_HEADING = "vote with no acta heading above it: "
-# In the note of an issue still without one, so it is read again once, not at every run.
-HEADINGS_V2 = "[headings 2] "
+# In the note of an issue that still leaves votes out, so it is read again once
+# when the reader learns something, not at every run. Raise it then.
+NOTE_MARK = "[reader 2] "
 
 PARTIAL_NOTE = ("* one member's vote unknown, the printed names trusted: the Gaceta prints "
                 "{0} name(s) under the Secretaría's totals of {1} Sí, {2} No")
@@ -658,7 +688,7 @@ def store_text(conn, text, year, number, today, size=None, log=print):
     ledger(conn, year, number, "senado_acta", today, size=size,
            actas=json.dumps([[a, d] for _, a, d in actas_in(text)][:20]),
            divisions=total, stored=len(divisions),
-           note=((HEADINGS_V2 if any(n.startswith(NO_HEADING) for n in notes) else "") + "; ".join(notes))[:2000] or None,
+           note=(NOTE_MARK + "; ".join(notes))[:2000] if notes else None,
            read_at=today)
     for n in notes:
         _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), n)[:300])
@@ -770,7 +800,11 @@ def recheck_holes(conn, client, today, budget, log=print, read=True):
 def archived_text(raw_dir, year, number):
     """The issue's text as read_issue archived it, or None."""
     slug = "gc-{0}-{1:04d}-text".format(year, number)
-    for path in sorted(glob.glob(os.path.join(raw_dir, "20*", "{0}_{1}.*".format(FEED, slug))), reverse=True):
+    return newest_text(glob.glob(os.path.join(raw_dir, "20*", "{0}_{1}.*".format(FEED, slug))))
+
+
+def newest_text(paths):
+    for path in sorted(paths, reverse=True):
         try:
             with open(path, "rb") as fh:
                 raw = fh.read()
@@ -782,17 +816,24 @@ def archived_text(raw_dir, year, number):
     return None
 
 
-def redate(conn, client, today, budget, log=print):
-    """The Senate issues read before a heading's date was understood, from our
-    own archive of their text: their votes had no sitting to go under."""
-    gaps = 0
-    for year, number, size in conn.execute(
-            "SELECT year, number, size FROM co_gacetas WHERE kind='senado_acta' AND read_at IS NOT NULL "
-            "AND note LIKE ? AND note NOT LIKE ? ORDER BY year, number",
-            ("%" + NO_HEADING + "%", HEADINGS_V2 + "%")).fetchall():
+def reread_archived(conn, client, today, budget, log=print):
+    """The Senate issues an older reader left votes out of, read again from our
+    own archive of their text: no request. A vote is stored on the same terms
+    as any other, and one already stored keeps its key."""
+    todo = conn.execute(
+        "SELECT year, number, size FROM co_gacetas WHERE kind='senado_acta' AND read_at IS NOT NULL "
+        "AND note IS NOT NULL AND substr(note, 1, ?) != ? ORDER BY year, number",
+        (len(NOTE_MARK), NOTE_MARK)).fetchall()
+    if not todo:
+        return 0
+    raw_dir = getattr(client, "raw_dir", None) or os.path.join(ROOT, "data", "raw")
+    held, gaps = {}, 0
+    for path in glob.glob(os.path.join(raw_dir, "20*", FEED + "_gc-*-text.*")):     # one sweep of the archive
+        held.setdefault(os.path.basename(path).split("-text")[0], []).append(path)
+    for year, number, size in todo:
         if budget.exhausted():
             break
-        text = archived_text(getattr(client, "raw_dir", None) or os.path.join(ROOT, "data", "raw"), year, number)
+        text = newest_text(held.get("{0}_gc-{1}-{2:04d}".format(FEED, year, number), []))
         if text is None:
             log("  [gap] gaceta {0}: its text is not in the archive here".format(gaceta_key(year, number)))
             gaps += 1
@@ -846,7 +887,7 @@ def run(conn, client, today, budget, log=print, reread=False, years=None, read=T
         camara = ocr_ready() if camara is None else camara
         if not camara:
             log("  [skip] Cámara actas: OCR not available here (tesseract with spa); they stay owed")
-        gaps += redate(conn, client, today, budget, log=log)
+        gaps += reread_archived(conn, client, today, budget, log=log)
         gaps += read_owed(conn, client, today, budget, log=log, camara=camara)
     if recheck_holes(conn, client, today, budget, log=log) and read:
         gaps += read_owed(conn, client, today, budget, log=log, camara=camara)   # a late acta
