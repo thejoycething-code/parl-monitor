@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 1781159206,
+      "bytes": 1782956099,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6527,6 +6527,7 @@
         "legislation-gov-uk",
         "member-intel",
         "member-service",
+        "members",
         "ministers",
         "mx-chamber",
         "mx-senate",
@@ -6560,11 +6561,11 @@
         "whatson",
         "wms"
       ],
-      "files": 32652,
-      "parts": 24,
+      "files": 34346,
+      "parts": 25,
       "published_by": "local",
-      "published_utc": "2026-12-13T12:08:02Z",
-      "sha256": "304d2933339040bdd73cedc5f25f182e6966e7fe409ba773be293a04468c0b11"
+      "published_utc": "2026-12-13T12:30:11Z",
+      "sha256": "5a9648e080e32da76fb8cce9e3dbb6754f36acd5ade2abe6440eecafb79f7ea3"
     },
     "captions": {
       "bytes": 2035476,
