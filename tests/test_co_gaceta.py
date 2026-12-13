@@ -152,6 +152,13 @@ class VoteTests(unittest.TestCase):
         self.assertIn("Moreno Hurtado Gustavo Adolfo under both", both["tally_note"])
         self.assertIn("28 Sí, 40 No", both["tally_note"])
 
+    def test_a_question_put_twice_is_two_votes(self):
+        once = g.divisions_of(fixture(782), 2026, 782)[0]
+        twice = g.divisions_of(fixture(782) + "\n" + fixture(782), 2026, 782)[0]
+        self.assertEqual(len({d["division_key"] for d in twice}), 2 * len(once))
+        self.assertEqual([d["division_key"] for d in twice[len(once):]], [d["division_key"] for d in once])
+        self.assertTrue(all(d["question"].endswith("(votación repetida después)") for d in twice[:len(once)]))
+
     def test_both_sides_only_when_it_is_the_only_fault(self):
         yes = ["S{0} T A".format(i) for i in range(20)]
         v = {"yes": yes, "no": [yes[0], "X Y Z"], "said_yes": 20, "said_no": 2}
@@ -179,7 +186,8 @@ class StoreTests(unittest.TestCase):
                          "'datos.gov.co/ucmr-52df', ?, ?)", (bill, yes, no, TODAY, TODAY))
             self.assertEqual(self._september_2024(conn), stored, (bill, yes, no))
             note = conn.execute("SELECT note FROM co_gacetas").fetchone()[0]
-            self.assertEqual(bool(note and g.NOTE_MARK in note), not stored)      # not re-read for ever
+            self.assertTrue(note.startswith(g.NOTE_MARK))         # not re-read for ever
+            self.assertEqual("holds already" in note, not stored)
 
     def test_a_day_the_open_data_lacks_is_stored(self):
         self.assertEqual(self._september_2024(store()), 1)
