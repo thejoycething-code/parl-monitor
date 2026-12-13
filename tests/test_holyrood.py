@@ -486,3 +486,34 @@ class CommitteeSpeechTests(unittest.TestCase):
                                "sp-weekly.yml"), encoding="utf-8") as fh:
             wf = fh.read()
         self.assertIn("tools/sp_committees.py", wf)
+
+
+class ORNameResolveTests(unittest.TestCase):
+    """Printed OR names -> sp_members person ids (tools/sp_divisions.py)."""
+
+    def setUp(self):
+        import sqlite3
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import sp_divisions
+        self.t = sp_divisions
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE sp_members (person_id TEXT, name TEXT, constituency TEXT)")
+        conn.executemany("INSERT INTO sp_members VALUES (?,?,?)", [
+            ("2641", "Allan, Dr Alasdair", "Na h-Eileanan an Iar"),
+            ("4014", "Smith, Liz", "Mid Scotland and Fife"),
+            ("1769", "Smith, Elaine", "Coatbridge and Chryston"),
+            ("2030", "O'Donnell, Hugh", None)])
+        self.index = sp_divisions.member_index(conn)
+
+    def resolve(self, name, seat):
+        return self.t.resolve_msp(self.index, holyrood.OrName(name, seat, None))
+
+    def test_honorific_and_curly_quote(self):
+        self.assertEqual(self.resolve("Allan, Alasdair", "Na h-Eileanan an Iar"), "2641")
+        self.assertEqual(self.resolve("O’Donnell, Hugh", "Central Scotland"), "2030")
+
+    def test_surname_and_seat_fallback(self):
+        self.assertEqual(self.resolve("Smith, Elizabeth", "Mid Scotland and Fife"), "4014")
+
+    def test_unknown_is_none(self):
+        self.assertIsNone(self.resolve("Smith, Bob", "Glasgow"))
