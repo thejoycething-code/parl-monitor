@@ -1,0 +1,18 @@
+# Sites that let the Mac Mini through a CAPTCHA or bot challenge because
+# their staff put its public address on an exception list (13 December 2026).
+# The Mini sits on home broadband, and the address changes now and then
+# (.254 -> .193 on 28 October, .193 -> .217 about 7 December 2026). When it
+# does, these sites show their challenge again until we email the new
+# address. tools/ip_watch.py compares the Mini's address with each entry and
+# the 07:30 health DM names every one to re-send. Update `address` once a
+# site confirms the new one. Never route round a challenge instead.
+allowlists:
+  - name: Hungary W-API (Országgyűlés Hivatala)
+    address: 31.51.160.193
+    contact: api-reg2@parlament.hu
+    thread: "Gmail thread 'W-API: CAPTCHA again since 28 October (IP exception)'"
+    pending: 31.51.160.217   # draft reply with the new address, 13 Dec 2026
+  - name: Yukon Legislative Assembly (Cloudflare allowlist)
+    address: 31.51.160.193
+    contact: Dave.Rogers@yukon.ca (cc Logan.Ockenden@yukonassembly.ca), who allowlisted us on 30 October 2026
+    pending: 31.51.160.217   # draft reply with the new address, 13 Dec 2026

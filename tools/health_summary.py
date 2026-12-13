@@ -410,6 +410,18 @@ def meta_token_lines(runner=None, now=None):
     return out
 
 
+def ip_watch_lines(offline=False):
+    """The Mini's public address against the sites that allowlisted it
+    (tools/ip_watch.py, 13 December 2026). Never fails the summary."""
+    if offline:
+        return []
+    try:
+        import ip_watch
+        return ip_watch.watch_lines()
+    except Exception as exc:                                # noqa: BLE001
+        return ["• the address watch failed: {0}".format(str(exc)[:160])]
+
+
 def _http_json(url, headers):
     import urllib.request
     req = urllib.request.Request(url, headers=headers)
@@ -735,7 +747,7 @@ def main(argv=None):
                   country_jobs=country_health.all_jobs() if countries else (),
                   store=(store_size(os.path.join(ROOT, "data", "parl-monitor.db.json")) or [])
                   + (raw_size(os.path.join(ROOT, "data", "raw.json")) or [])
-                  + disk_lines() + pass_lines() + meta_token_lines()
+                  + disk_lines() + pass_lines() + meta_token_lines() + ip_watch_lines(offline)
                   + (monthly_cost_lines(now) if "--dm" in argv else [])
                   + backfill_lines(os.path.join(ROOT, "data", "parl-monitor.db"), now) or None,
                   stalls=stalls, warnings=source_warnings(full))
