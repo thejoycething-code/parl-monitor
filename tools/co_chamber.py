@@ -4,6 +4,7 @@ in the Gaceta del Congreso.
 
     python3 tools/co_chamber.py --only speeches                 # the weekly step: new actas
     python3 tools/co_chamber.py --only speeches --term 2025     # the Gacetas of one year
+    python3 tools/co_chamber.py --only speeches --term 2019     # an older year: lists its issues, then reads them
     python3 tools/co_chamber.py --reclassify
 
 Built 13 December 2026 (Chris: "keep going in every thread closing gaps"), on
@@ -56,7 +57,7 @@ import co_gaceta as gaceta  # noqa: E402
 
 CC = "co"
 FEED = "co-chamber"
-READER = "co-1"
+READERS = {"senado_acta": "co-2", "camara_acta": "co-1"}
 THROTTLE_S = 1.0
 MAX_ISSUES = 6             # actas a weekly run reads, at most
 KINDS = {"senado_acta": ("senado", "Senado de la República"),
@@ -111,7 +112,10 @@ _KERNED = re.compile(r"(?<![^\W\d_])([BCDFGHJKLMNPQRSTVWXZÑ] (?=[a-záéíóú�
 def tidy(text):
     """The text's lines with page furniture dropped and kerned capitals put back."""
     lines = (re.sub(r"\s+", " ", l).strip() for l in (text or "").splitlines())
-    return "\n".join(_KERNED.sub(lambda m: m.group(0)[0], l) for l in lines if l and not gaceta._FURNITURE.match(l))
+    text = "\n".join(_KERNED.sub(lambda m: m.group(0)[0], l) for l in lines if l and not gaceta._FURNITURE.match(l))
+    text = re.sub(r"(?<=[a-z])¿(?=[a-zéí])", "fi", text)           # the 'fi' of some 2017 fonts: 'O¿cina'
+    # A word broken at the line's end goes whole on the first line ('Aristi-' / 'zábal').
+    return re.sub(r"([^\W\d_])-\n([a-záéíóúñü]+)(?: |(?=\n)|(?=[^\w]))", r"\1\2\n", text)
 
 
 # --- the acta --------------------------------------------------------------------------
@@ -121,15 +125,16 @@ _CAMARA = re.compile(
     r"^Intervenci[oó]n\s+(?:del|de\s+la)\s+(?:honorable\s+)?(?:Representante(?:\s+a\s+la\s+C[aá]mara)?|"
     r"(?P<office>(?:señora?\s+)?(?:Vicem|M)inistr[oa]\b[^:.\d]{3,110}?))\s*,?\s+(?P<name>" + _NAME + r")\s*(?::[ \n]|\.\n)",
     re.M)
+_VENIA = r"Con\s+la\s+venia\s+(?:de\s+la|e\s+la|del\s+a)\s+[Pp]residencia\b"
 _SENADO = re.compile(
-    r"^Con\s+la\s+venia\s+(?:de\s+la|e\s+la|del\s+a)\s+[Pp]residencia\b[^:.\d]{0,60}?,?\s+(?:hace\s+uso\s+de\s+la\s+palabra|interviene|"
-    r"hacen?\s+uso)\b[^:.\d]{0,20}?\s+(?:el|la|al|a\s+la)\s+(?:(?:[Hh]onorable\s+)?Senadora?(?:\s+ponente)?|"
+    r"^(?:Recobra\s+el\s+uso\s+de\s+la\s+palabra|" + _VENIA + r"[^:.\d]{0,60}?,?\s+(?:hace\s+uso\s+de\s+la\s+"
+    r"palabra|interviene|interpela|hacen?\s+uso))\b[^:.\d]{0,20}?\s+(?:el|la|al|a\s+la)\s+(?:(?:[Hh]onorable\s+)?Senadora?(?:\s+ponente)?|"
     r"(?P<office>(?:señora?\s+)?(?:doctora?\s+)?(?:Vicem|M)inistr[oa]\b[^:.\d]{3,110}?)|honorable\s+Representante"
     r"(?:\s+a\s+la\s+C[aá]mara)?|honorable)\s*,?\s+(?P<name>" + _NAME + r")\s*(?::[ \n]|\.\n)",
     re.M)
 # Any other voice or any of the acta's own matter: the contribution above ends.
 _CLOSE = re.compile(
-    r"^(?:Intervenci[oó]n\s+(?:del|de\s+la)\b|Con\s+la\s+venia\s+(?:de\s+la|e\s+la|del\s+a)\s+Presidencia\b|"
+    r"^(?:Intervenci[oó]n\s+(?:del|de\s+la)\b|" + _VENIA + r"|Recobra\s+el\s+uso\s+de\s+la\s+palabra\b|"
     r"Direcci[oó]n\s+de\s+(?:la\s+)?Presidencia\b|(?:Sub)?[Ss]ecretari[oa]\s+General\b|"
     r"La\s+Presidencia\s+(?:concede|somete|cierra|abre|pregunta|indica|interrumpe|solicita|ofrece|manifiesta|"
     r"designa|informa|ordena|da|levanta|hace|aplaza|dispone|interviene|reabre|declara|aclara|anuncia|convoca|"
@@ -149,7 +154,7 @@ MIN_WORDS, MAX_WORDS = 2, 8
 
 def clean_name(raw):
     name = _TRAIL.sub("", " ".join((raw or "").split())).strip(" ,")
-    name = re.sub(r"^(?:(?:ponente|autora?|doctora?)\s+)+", "", name, flags=re.I)
+    name = re.sub(r"^(?:(?:ponente|autora?|doctora?),?\s+)+", "", name, flags=re.I)
     words = name.split()
     if not MIN_WORDS <= len(words) <= MAX_WORDS:
         return None
@@ -275,12 +280,25 @@ def resolve(name, chamber, rolls):
 
 # --- the run ---------------------------------------------------------------------------
 
-def due(conn, doc_id):
+def due(conn, doc_id, kind):
     version, status = cs.read_state(conn, CC, doc_id)
-    return status != "read" or version != READER
+    return status != "read" or version != READERS[kind]
 
 
 def speeches(run):
+    year = int(run.term) if run.term else None
+    if year and (year < gaceta.FIRST_YEAR or year in gaceta.START):
+        # An older year is not in the ledger yet (nor the first part of 2024):
+        # list it first (a resumed run goes on where the last stopped), then
+        # read what it found.
+        if year in gaceta.START:
+            found = gaceta.list_early(run.conn, run.client, year, run.today, run.budget, log=run.log)
+        else:
+            found = gaceta.scan_year(run.conn, run.client, year, run.today, run.budget, True,
+                                     log=run.log, read=False)[0]
+        run.log("  [gaceta] {0}: {1} more issue(s) listed".format(year, found))
+        if run.out_of_time("issues listed", found):
+            return
     rows = run.conn.execute(
         "SELECT gaceta_key, year, number, kind FROM co_gacetas WHERE kind IN ('senado_acta','camara_acta') "
         "AND (? IS NULL OR year = ?) ORDER BY year DESC, number DESC",
@@ -292,7 +310,7 @@ def speeches(run):
     rolls, done = rosters(run.conn), 0
     for key, year, number, kind in rows:
         doc_id = "gaceta/" + key
-        if not due(run.conn, doc_id):
+        if not due(run.conn, doc_id, kind):
             continue
         if run.term is None and done >= MAX_ISSUES:
             run.log("  [gaceta] {0} read, the most one run reads; the rest next run".format(done))
@@ -342,7 +360,7 @@ def process(run, doc_id, key, url, kind, text, rolls):
                     "party": hit[1] if hit else None, "role": t["role"],
                     "person_id": hit[0] if hit else None, "text": t["text"], "url": url,
                     "title_areas": none.areas}, m)
-    run.read(doc_id, "speeches", actas[-1][2] if actas else None, READER, len(said), matched, chars, "read")
+    run.read(doc_id, "speeches", actas[-1][2] if actas else None, READERS[kind], len(said), matched, chars, "read")
     run.log("  [gaceta] {0} {1} {2}: {3} contribution(s), {4} by a member on the roster, {5} on our "
             "ground".format(key, chamber, actas[-1][2] if actas else "undated", len(said), named, matched))
 

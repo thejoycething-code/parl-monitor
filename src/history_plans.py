@@ -955,11 +955,15 @@ QUESTIONS = [
          hosts=("www.diputados.gub.uy",)),
     Plan("co", "speeches", "ready", "Gaceta del Congreso plenary actas", "2024-09",
          "co_chamber: both chambers' actas, about 300 issues in co_gacetas on 13 December 2026; "
-         "the Senate's text is read from our own archive where the machine holds it.",
-         periods=tuple(Period("gacetas-" + y, y + "-01-01", y + "-12-31",
+         "the Senate's text is read from our own archive where the machine holds it. 2013 to "
+         "2023 first list their issues (one or two small requests each); 2012 and before are "
+         "404s.",
+         periods=tuple(Period("gacetas-" + name, y + "-01-01", y + "-12-31",
                               ("tools/co_chamber.py", "--only", "speeches", "--term", y,
                                "--budget-seconds", B), r)
-                       for y, r in (("2026", 125), ("2025", 140), ("2024", 35))),
+                       for name, y, r in (("2026", "2026", 125), ("2025", "2025", 140),
+                                          ("2024", "2024", 35), ("2024-jan-aug", "2024", 3000)) +
+                       tuple((str(y), str(y), 3000) for y in range(2023, 2012, -1))),
          hosts=("www.redjurista.com",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),

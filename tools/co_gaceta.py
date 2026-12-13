@@ -124,7 +124,7 @@ def classify(page1):
     de 2025 Comisión Quinta') and joint sittings are 'other'."""
     flat = _compact(page1)
     head = flat[:1500]
-    senate = "SENADODELAREPUBLICA" in head
+    senate = "SENADODELAREPUBLICA" in flat      # the reader can give a name list before the masthead
     camara = "CAMARADEREPRESENTANTES" in head
     if senate and ("ACTASDEPLENARIA" in flat or "ACTADEPLENARIA" in flat) \
             and re.search(r"ACTANUMERO\d+DELASESION(?:ORDINARIA|EXTRAORDINARIA)?(?:PRESENCIAL|MIXTA|VIRTUAL|NOPRESENCIAL)?PLENARIA|ACTANUMERO\d+DELASESIONPLENARIA|ACTANUMERO\d+DELASESION(?:ORDINARIA|EXTRAORDINARIA)", flat):
@@ -498,13 +498,62 @@ def pdf_pages(raw):
     return reader
 
 
+# Some issues of about 2016-2017 embed fonts with no character map, so pypdf
+# gives the glyph numbers: '6(1$'2' for 'SENADO', '5HS~EOLFD' for 'República'.
+# The numbers are the usual TrueType order: ASCII less 29, the Mac accents less
+# 30 to 32. Only lines that read as Spanish once put back are changed.
+_SHIFTED = {i: i + 29 for i in range(3, 98)}
+_SHIFTED.update({i: ord(bytes([i + 30]).decode("mac_roman")) for i in range(98, 130)})
+_SHIFTED.update({ord(a): ord(b) for a, b in zip("ÈËÏÒ", "ÁÍÓÚ")})
+
+
+# What only a line of glyph numbers holds: control characters, the symbols
+# that stand for capitals, or a long run of capitals with no vowel sense.
+_GLYPHS = re.compile(r"[\x03-\x08\x0e-\x1f$&'*+<=>@#\[\]\\^_{|}~]|[B-DF-HJ-NP-TV-Z]{6}")
+_SPANISH = re.compile(r"^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9 .,;:()\-/°º\"“”¿?¡!&']+$")
+
+
+def _reads(line):
+    letters = [c for c in line if c.isalpha()]
+    vowels = sum(1 for c in letters if co_store_deaccent(c).lower() in "aeiou")
+    return len(letters) >= 0.6 * len(re.sub(r"\s", "", line)) and 0.28 <= vowels / max(1, len(letters)) <= 0.7
+
+
+def _lower(line):
+    letters = [c for c in line if c.isalpha()]
+    return sum(1 for c in letters if c.islower()) / max(1, len(letters))
+
+
+def unshift(text):
+    out = []
+    for line in text.split("\n"):
+        if len(line.strip()) >= 6 and _GLYPHS.search(line):
+            back = line.replace(" ", "\x03").translate(_SHIFTED)
+            if _SPANISH.match(back) and _reads(back) and (
+                    not _reads(line) or (_lower(line) < 0.25 and _lower(back) > 0.6)):
+                # Some lines lose their spaces too: a name's capitals part it.
+                line = back if " " in back.strip() else re.sub(
+                    r"(?<=[a-záéíóúñü])(?=[A-ZÁÉÍÓÚÑ])", " ", back)
+        out.append(line)
+    return "\n".join(out)
+
+
 def page1_text(head, tail):
     """Page 1 from the first and last bytes of a PDF (see the module head).
     The tail is laid at the end of the head; pypdf finds the xref by
     scanning when the offsets do not fit."""
-    raw = head if tail is None or tail == head else head + b"\n" + tail
+    if tail is None or tail == head:
+        raw = head
+    elif len(tail) < TAIL_BYTES:                         # the 'last 512 KB' is the whole file
+        raw = tail
+    else:
+        # A file under 768 KB: head and tail overlap, and joined end to end
+        # every object would stand twice, out of place (13 December 2026: page
+        # 1 of a quarter to a half of 2013-2017's issues read as no text).
+        at = head.find(tail[:64])
+        raw = head[:at] + tail if at >= 0 else head + b"\n" + tail
     try:
-        return pdf_pages(raw).pages[0].extract_text() or ""
+        return unshift(pdf_pages(raw).pages[0].extract_text() or "")
     except Exception:                                    # noqa: BLE001 - any parser failure
         return ""
 
@@ -514,7 +563,7 @@ def all_text(raw):
     parts = []
     for i, page in enumerate(reader.pages, 1):
         try:
-            parts.append("=== page {0} ===\n{1}".format(i, page.extract_text() or ""))
+            parts.append("=== page {0} ===\n{1}".format(i, unshift(page.extract_text() or "")))
         except Exception as exc:                         # noqa: BLE001
             parts.append("=== page {0} ===\n[unreadable: {1}]".format(i, exc))
     return "\n".join(parts)
@@ -615,6 +664,23 @@ def next_number(conn, year):
     return max(start, (row[0] or 0) + 1)
 
 
+def list_early(conn, client, year, today, budget, log=print):
+    """The issues before START[year], which the vote reading never asked for,
+    newest first: a number is asked once, and a 404 is a hole."""
+    have = {r[0] for r in conn.execute("SELECT number FROM co_gacetas WHERE year=?", (year,))}
+    found = 0
+    for number in range(START.get(year, 1) - 1, 0, -1):
+        if number in have:
+            continue
+        if budget.exhausted():
+            break
+        kind, _ = peek(client, year, number)
+        ledger(conn, year, number, kind or "missing", today)
+        conn.commit()
+        found += kind is not None
+    return found
+
+
 def scan_year(conn, client, year, today, budget, closed, log=print, read=True):
     """Ask for each number after the highest known one until MISS_RUN 404s
     in a row. 404s below a later hit are holes ('missing'); the trailing ones
@@ -692,11 +758,13 @@ def recheck_holes(conn, client, today, budget, log=print, read=True):
 
 def owed(conn, camara=False):
     """(year, number, kind) of the issues still to read: Senate actas, and
-    Cámara actas when Tesseract is here to read their registers."""
+    Cámara actas when Tesseract is here to read their registers. Issues before
+    FIRST_YEAR are in the ledger for their speeches only (tools/co_chamber.py
+    --term): their votes are not read."""
     kinds = "('senado_acta', 'camara_acta')" if camara else "('senado_acta')"
     return [tuple(r) for r in conn.execute(
         "SELECT year, number, kind FROM co_gacetas WHERE kind IN {0} AND read_at IS NULL "
-        "ORDER BY year, number".format(kinds))]
+        "AND year >= ? ORDER BY year, number".format(kinds), (FIRST_YEAR,))]
 
 
 def ocr_ready():
