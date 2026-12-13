@@ -997,6 +997,15 @@ QUESTIONS = [
                        for a, b in [("2026-01-01", "2026-12-12")] + [
                            ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2025, 1989, -1)]),
          hosts=("datos.bcn.cl",)),
+    Plan("ec", "speeches", "ready", "The Asamblea's archive, plenary minutes", "2009",
+         "ec_chamber: some 1,470 sittings from July 2009 to 2025, one scan of 5 to 25 MB each with its "
+         "text layer, at about 115 KB a second: one to three minutes a sitting.",
+         periods=tuple(Period("year-" + a[:4], a, b,
+                              ("tools/ec_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), 235)
+                       for a, b in [("2025-01-01", "2026-12-12")] + [
+                           ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2024, 2008, -1)]),
+         hosts=("archivo.asambleanacional.gob.ec",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),
     Plan("pe", "questions", "ready", "Congreso pedidos API, 2021-2026 single chamber", "2021",

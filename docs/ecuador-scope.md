@@ -570,3 +570,14 @@ documents. Credentials found in a site's code are never used (the same as the
 bills service). Route: the Asamblea's permission or a documented access;
 draft in docs/country-parity-handover.md, "Latin American gaps". Juicio
 político votes are already in ec_divisions; they have no written answer.
+
+## Plenary speeches (13 December 2026, branch `ec-speeches`)
+
+The Asamblea's own archive, `archivo.asambleanacional.gob.ec` (AtoM, open, robots.txt disallows nothing), holds the plenary's verbatim minutes from July 2009: about 1,470 sittings with an open file on 13 December 2026, 17 of them of the current term. Each is a scan of 5 to 25 MB with the scanner's text layer. The rest of the current term is listed there without its files, which are not public; nothing tries to reach them, and the weekly step reads them when the archive opens them.
+
+`tools/ec_chamber.py` reads them into `ec_speeches` and `ec_record_reads`: the weekly up to 6 new sittings, the history plan `ec speeches` a year at a time, newest first. The archive serves about 115 KB a second, so a sitting takes one to three minutes.
+
+- Speakers are compared letter by letter with those who voted within three months ("pALAcIos orro" is Vera Palacios Otto Santiago) and left as printed when no single member is close. The chair and the secretaries are not stored.
+- 18 files are entered twice; the file's checksum, which is its folder in the archive, is the key. Some entries carry the wrong year, so the day is the one two of the minutes, the file's name and the entry agree on.
+- Party is stored only for the current term: the vote service and the minutes print none.
+- The text keeps the scanner's misreadings. Most files of 2009 to 2012, and some of 2020 and 2025, are pictures with no text: those are read by Tesseract on the Mini, about a second a page, and come out cleaner than the scanner's own.

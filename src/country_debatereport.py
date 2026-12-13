@@ -134,6 +134,8 @@ SOURCES = {
     "pa": "plenary and committee actas (legispan.asamblea.gob.pa)",
     # Chile (13 December 2026, tools/cl_chamber.py).
     "cl": "Diarios de Sesión of both chambers (datos.bcn.cl)",
+    # Ecuador (13 December 2026, tools/ec_chamber.py).
+    "ec": "Actas of the Pleno (archivo.asambleanacional.gob.ec)",
 }
 LANGUAGES = {"nl": "Dutch", "ch": "German, French or Italian", "at": "German", "fr": "French",
              "be": "Dutch or French", "hr": "Croatian", "sk": "Slovak", "pl": "Polish",
