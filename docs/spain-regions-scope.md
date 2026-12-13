@@ -277,8 +277,13 @@ Shared files touched: `src/db.py` (three table names and one
 - **Madrid, Navarra, Galicia:** bot checks (Sucuri, Cloudflare, Akamai). Never
   bypassed. Ask each parliament for an open feed or an allow-listed agent if
   bills in passage there matter before their laws reach the BOE.
-- **Murcia, Extremadura:** robots.txt disallows everything; a request to each
-  parliament would be needed.
+- **Extremadura:** robots.txt disallows everything (robots.txt is ignored project-wide since 7 December 2026).
+- **Murcia: a firewall, not robots.txt** (checked from the Mini with our own user agent, 13 December 2026).
+  www.asambleamurcia.es answers 400 "Request Rejected" (`server: volt-adc`, F5) to the home page, the Diario page and
+  robots.txt itself; hermes. (the PDFs) and novena. do not answer. Not bypassed. The Wayback Machine has 26,805 of its
+  pages since June 2023, but for the XI no Diario de Sesiones, 7 numbers of the BOAR (21 September to 31 October 2023)
+  and 27 pages of questions and appearances. All 34 were read: one question on our ground (oral, September 2023, the
+  waiting time to register parejas de hecho, María Marín Martínez, Grupo Mixto). No reader built.
 - **Illes Balears, Aragón's base:** no answer from the laptop; a
   GitHub probe run would tell whether they refuse UK connections.
 
@@ -391,7 +396,7 @@ What was tried for the regions not read:
   Mesa, plenary and committee tabs) from `/web2/paginas/calendario.php`,
   which robots.txt disallows. The BOCCLM bulletins publish convocations
   only after the fact.
-- **Murcia, Extremadura:** robots.txt disallows everything.
+- **Extremadura:** robots.txt disallows everything. **Murcia:** a firewall (above).
 - **Illes Balears:** the agenda is read (above); their bills, below.
 - **La Rioja:** routes above; worth a re-check of `ics_view` (a 500 may be
   transient) and of whether future sittings ever appear in the sessions
