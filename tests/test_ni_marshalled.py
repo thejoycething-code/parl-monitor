@@ -20,6 +20,8 @@ PAGE = """<html><head><title>x</title></head><body>
 <p>Mr Steven Agnew</p>
 <p>Amendment 2</p><p>Clause 26</p><p>At end insert - &lsquo;(c) abortion services shall not be commissioned.&rsquo;</p>
 <p>Mrs Dolores Kelly</p><p> Mr Alex Attwood</p>
+<p><span>Amendment 3 </span><span> [Negatived on a cross community vote] </span><span>Clause 2</span>
+<span>At end insert - &lsquo;(2B) to promote <em>Irish-medium</em> education.&rsquo;</span></p><p>Mr Trevor Lunn</p>
 <p>Back to top</p><p>Contact us</p></body></html>"""
 
 
@@ -28,7 +30,9 @@ class ParseTests(unittest.TestCase):
         ml = nm.parse_list(PAGE)
         self.assertEqual((ml.bill, ml.stage, ml.sitting),
                          ("welfare reform bill", "further consideration", datetime.date(2015, 2, 24)))
-        self.assertEqual(sorted(ml.amendments), [1, 2])
+        self.assertEqual(sorted(ml.amendments), [1, 2, 3])
+        self.assertNotIn("Negatived", ml.amendments[3])
+        self.assertIn("Irish-medium education", ml.amendments[3])
         self.assertIn("two thirds of the higher rate", ml.amendments[1])
         self.assertNotIn("Agnew", ml.amendments[1])
         self.assertNotIn("Attwood", ml.amendments[2])
@@ -84,3 +88,25 @@ class ClassifyHookTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PdfListTests(unittest.TestCase):
+    BILL = ("<h1>Severe Fetal Impairment Abortion (Amendment) Bill</h1><h3>Consideration Stage</h3><table><tr>"
+            "<td>Annotated Marshalled List of Amendments - </td><td><a href=\"/globalassets/x/aml---con-stage.pdf\">"
+            "14 December 2021</a></td></tr></table><h3>Further Consideration Stage</h3><table><tr><td>"
+            "Marshalled List of Amendments - </td><td><a href=\"/globalassets/x/ml-fcs.pdf\">8 March 2022</a></td>"
+            "</tr></table>")
+
+    def test_bill_page_pdf_lists(self):
+        self.assertEqual(nm.bill_name(self.BILL), "severe fetal impairment abortion amendment bill")
+        got = nm.pdf_lists(self.BILL)
+        self.assertEqual(got, [(nm.BASE + "/globalassets/x/aml---con-stage.pdf", "consideration",
+                                datetime.date(2021, 12, 14)),
+                               (nm.BASE + "/globalassets/x/ml-fcs.pdf", "further consideration",
+                                datetime.date(2022, 3, 8))])
+
+    def test_pdf_text(self):
+        text = ("Marshalled List\nAmendment 1\nClause 1, Page 1, Line 5\nLeave out 'fatal'\nMs Paula Bradshaw\n"
+                "Page 2\nAmendment 2\nLong Title\nAt end insert 'and for connected purposes'\nMr Paul Givan\n")
+        self.assertEqual(nm.parse_pdf_text(text), {1: "Clause 1, Page 1, Line 5 Leave out 'fatal'",
+                                                   2: "Long Title At end insert 'and for connected purposes'"})

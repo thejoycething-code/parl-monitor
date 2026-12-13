@@ -22,7 +22,7 @@ import time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db  # noqa: E402
+from src import db, prov_fetch  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.ingest import ni_marshalled as nm  # noqa: E402
 
@@ -38,6 +38,7 @@ DOCUMENT = re.compile(r"notice|grouping|withdraw|amendments-tabled|explanatory|r
 def crawl(client, root, held, deadline, log=print):
     """BFS under one mandate's legislation pages -> list-page paths not yet held."""
     queue, seen, found, unread = [(root, 0)], {root}, [], 0
+    pdfs = {}
     while queue and time.time() < deadline and len(seen) < MAX_PAGES:
         path, depth = queue.pop(0)
         try:
@@ -46,6 +47,10 @@ def crawl(client, root, held, deadline, log=print):
             log("  [gap] {0}: {1}".format(path, exc.cause))
             unread += 1
             continue
+        bill = nm.bill_name(page)
+        for url, stage, sitting in nm.pdf_lists(page):
+            if url not in held and url not in pdfs and bill:
+                pdfs[url] = (bill, stage, sitting)
         for p in nm.links(page, root):
             if p in seen:
                 continue
@@ -56,7 +61,7 @@ def crawl(client, root, held, deadline, log=print):
             elif depth + 1 <= MAX_DEPTH and not p.endswith((".pdf/", ".doc/", ".docx/")) \
                     and not DOCUMENT.search(p.rstrip("/").rsplit("/", 1)[-1]):
                 queue.append((p, depth + 1))
-    return found, unread
+    return found, pdfs, unread
 
 
 def main(argv=None):
@@ -70,13 +75,34 @@ def main(argv=None):
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     now = datetime.datetime.now().isoformat(timespec="seconds")
     held = {r[0] for r in conn.execute("SELECT DISTINCT url FROM ni_marshalled")}
-    held = {u.replace(nm.BASE, "") for u in held}
+    held = held | {u.replace(nm.BASE, "") for u in held}
     roots = [r for r in nm.ROOTS if not args.mandate or args.mandate in r]
     unread = stored = 0
     for root in roots:
-        found, bad = crawl(client, root, held, deadline)
+        found, pdfs, bad = crawl(client, root, held, deadline)
         unread += bad
-        print("{0}: {1} new list page(s)".format(root, len(found)))
+        print("{0}: {1} new list page(s), {2} PDF list(s)".format(root, len(found), len(pdfs)))
+        for url, (bill, stage, sitting) in pdfs.items():
+            if time.time() > deadline:
+                break
+            try:
+                text = prov_fetch.pdf_text(client.get_bytes(url, FEED, "pdf"), joiner="\n")
+            except (FetchError, prov_fetch.Unreadable) as exc:
+                db.record_gaps(conn, FEED, ["{0}: {1}".format(url, getattr(exc, "cause", None) or exc)])
+                unread += 1
+                continue
+            amds = nm.parse_pdf_text(text)
+            if not amds:
+                db.record_gaps(conn, FEED, ["{0}: no amendments read".format(url)])
+                unread += 1
+                continue
+            for n, wording in amds.items():
+                conn.execute(
+                    "INSERT OR REPLACE INTO ni_marshalled (url, amendment_no, bill, stage, sitting, text, "
+                    "captured_at) VALUES (?,?,?,?,?,?,?)",
+                    (url, n, bill, stage, sitting.isoformat() if sitting else None, wording, now))
+            stored += 1
+            conn.commit()
         for path in found:
             if time.time() > deadline:
                 print("  [gap] out of time; the rest next run")

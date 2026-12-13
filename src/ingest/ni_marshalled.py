@@ -98,8 +98,9 @@ def _date(text):
 
 def _text(page):
     t = re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S | re.I)
-    t = re.sub(r"<br\s*/?>|</(p|div|h\d|li|tr)>", "\n", t, flags=re.I)
-    t = htmllib.unescape(re.sub(r"<[^>]+>", " ", t))
+    # Every tag ends a line: the 2014 lists put "Amendment 1", its status and
+    # its clause in sibling spans, not paragraphs.
+    t = htmllib.unescape(re.sub(r"<[^>]+>", "\n", t))
     lines = [re.sub(r"[ \t ]+", " ", x).strip() for x in t.split("\n")]
     return [x for x in lines if x]
 
@@ -117,20 +118,13 @@ _AMD = re.compile(r"^Amendment\s+(\d+)\s*$", re.I)
 _TABLER = re.compile(r"^(Mr|Mrs|Ms|Miss|Dr|Lord|Sir|Dame|The Minister|Minister)\b")
 
 
-def parse_list(page):
-    """A Marshalled List page -> MarshalledList, or None when it is not one."""
-    lines = _text(page)
-    head = next((ln for ln in lines if _HEAD.match(ln)), None)
-    if head is None:
-        return None
-    m = _HEAD.match(head)
-    bill, rest = m.group(1), m.group(2)
-    stage = stage_of(rest) or stage_of(head)
+def parse_amendments(lines):
+    """{number: wording} from a list's lines, from its first "Amendment N" on."""
     out, cur, buf = {}, None, []
 
     def close():
         if cur is not None:
-            words = [b for b in buf if not _TABLER.match(b)]
+            words = [b for b in buf if not _TABLER.match(b) and not re.match(r"^\[.*\]$", b)]
             out[cur] = " ".join(words).strip()
 
     started = False
@@ -146,7 +140,56 @@ def parse_list(page):
             break
         buf.append(ln)
     close()
-    return MarshalledList(bill_key(bill), stage, _date(rest) or _date(head), out)
+    return out
+
+
+def parse_list(page):
+    """A Marshalled List page (HTML, to 2016) -> MarshalledList, or None when it is not one."""
+    lines = _text(page)
+    head = next((ln for ln in lines if _HEAD.match(ln)), None)
+    if head is None:
+        return None
+    m = _HEAD.match(head)
+    bill, rest = m.group(1), m.group(2)
+    stage = stage_of(rest) or stage_of(head)
+    return MarshalledList(bill_key(bill), stage, _date(rest) or _date(head), parse_amendments(lines))
+
+
+def parse_pdf_text(text):
+    """A Marshalled List printed as PDF (2017 on): {number: wording}. Page furniture ('Page 3', the
+    running head) falls between amendments and is dropped with the tablers' names."""
+    lines = [re.sub(r"\s+", " ", x).strip() for x in (text or "").split("\n")]
+    lines = [x for x in lines if x and not re.match(r"^(Page \d+( of \d+)?|\d+)$", x)]
+    return parse_amendments(lines)
+
+
+_PDF_LIST = re.compile(r"Marshalled List of Amendments\s*-?\s*(?:<[^>]+>\s*|\|\s*)*?.{0,400}?"
+                       r"<a[^>]+href=\"([^\"]+\.pdf)\"[^>]*>\s*([^<]{6,40}?)\s*</a>", re.S | re.I)
+
+
+def bill_name(page):
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S | re.I) or re.search(r"<title>(.*?)</title>", page, re.S | re.I)
+    return bill_key(htmllib.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))) if m else None
+
+
+def pdf_lists(page):
+    """The Marshalled Lists a Bill page (2017 on) links as PDFs -> [(url, stage, sitting)]. The stage is
+    the section the link sits in: the last "Further Consideration Stage" or "Consideration Stage" heading
+    above it."""
+    low = page.lower()
+    out = []
+    for m in _PDF_LIST.finditer(page):
+        before = low[:m.start()]
+        f = before.rfind("further consideration stage")
+        c = max((i for i in [mm.start() for mm in re.finditer(r"(?<!further )consideration stage", before)]),
+                default=-1)
+        stage = "further consideration" if f > c else ("consideration" if c >= 0 else None)
+        name = m.group(1).rsplit("/", 1)[-1].lower()
+        if "fcs" in name or "further" in name:
+            stage = "further consideration"
+        url = m.group(1) if m.group(1).startswith("http") else BASE + m.group(1)
+        out.append((url, stage, _date(m.group(2))))
+    return out
 
 
 def pick(lists, bill, stage, day, slack=21):
