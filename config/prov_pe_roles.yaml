@@ -43,6 +43,10 @@
 # November 2023) and Ernie Hudson (Transportation
 # and Infrastructure) in the cabinet sworn in on 14 April 2023 (the
 # Government's news releases of 15 July 2022 and 14 April 2023, and CBC).
+# Mark McLane, Finance, 15 July 2022 to 14 April 2023 (the Assembly's member
+# page: "Minister of Finance", July 2022 to April 2023; CBC, 15 July 2022): he
+# gives every Finance answer in the Hansards of November 2022, and Darlene
+# Compton all but one before May, so the session as a whole shows no one holder.
 # 27 March 2013 to 27 November 2014: Valerie Docherty (32 of 34 times called
 # as Community Services and Seniors), Robert Henderson (every time, Tourism
 # and Culture) and Ron MacKinley (every time, Fisheries) in the listed
@@ -72,6 +76,7 @@ roles:
     - {from: 2019-09-16, to: 2022-11-19, name: Sonny Gallant}
 offices:
   - {office: Deputy Premier, from: 2019-05-09, to: 2023-04-14, name: Darlene Compton}
+  - {office: Minister of Finance, from: 2022-07-15, to: 2023-04-14, name: Mark McLane}
   - {office: Minister of Agriculture, from: 2023-04-14, to: 2024-01-01, name: Bloyce Thompson}
   - {office: Minister of Transportation and Infrastructure, from: 2023-04-14, to: 2024-01-01, name: Ernie Hudson}
   - {office: "Minister of Economic Development, Innovation and Trade", from: 2023-04-14, to: 2024-01-01, name: Gilles Arsenault}
