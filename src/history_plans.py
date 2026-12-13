@@ -707,12 +707,16 @@ QUESTIONS = [
          "2014-05",
          "The API's history starts in May 2014 (asked live on 23 October 2026: one question "
          "tabled before 2014, 25,195 to the end of 2014); earlier written answers are in "
-         "Hansard only "
-         "(not wired). Stores ledger rows (mp_events) for questions on our ground; "
+         "Hansard only, read from mySociety's parlparse scrape (backfill_wrans_twfy.py, "
+         "13 December 2026; periods twfy-2010 to twfy-2014, to 11 May 2014). Stores ledger "
+         "rows (mp_events) for questions on our ground; "
          "backfill_pq_text.py then reads their text and answers.",
-         periods=years("backfill_mp_ledger.py", lambda y, s, e: [s, e], first=2014, per=1500),
+         periods=years("backfill_mp_ledger.py", lambda y, s, e: [s, e], first=2014, per=1500)
+         + years("backfill_wrans_twfy.py", lambda y, s, e: [s, min(e, "2014-05-11")],
+                 first=2010, last=2014, per=1000, prefix="twfy-"),
          hosts=("questions-statements-api.parliament.uk",
-                "oralquestionsandmotions-api.parliament.uk"),
+                "oralquestionsandmotions-api.parliament.uk", "www.theyworkforyou.com",
+                "raw.githubusercontent.com"),
          after=("tools/backfill_pq_text.py", "--limit", "2000")),
     Plan("sp", "questions", "ready", "Holyrood open data: written questions by year",
          "1999", "Every question kept and classified; answers for those on our ground.",
@@ -1358,7 +1362,14 @@ OTHER += [
          "2026: 235 in 2010, 706 in 2016), classified by the weekly's gate and kept on our ground "
          "in uk_committee_pubs_history, apart from the weekly's items.",
          periods=years("uk_committees_history.py", lambda y, s0, e0: ["--year", str(y)],
-                       last=int(TODAY[:4]) - 1, per=15),
+                       last=int(TODAY[:4]) - 1, per=15)
+         # Hearings and witnesses of earlier Parliaments (13 December 2026):
+         # pull_committees --since/--until lists a year's business (matched on
+         # titles) and reads kept business in full (sessions, witnesses,
+         # transcripts, publications). The store held them from October 2024.
+         + years("pull_committees.py",
+                 lambda y, s0, e0: ["--since", s0, "--until", min(e0, "2024-07-03")],
+                 first=2010, last=2024, per=60, prefix="hearings-"),
          hosts=("committees-api.parliament.uk",)),
     Plan("eu", "committees", "ready", "EP open data committee documents of the watched committees, "
          "by year", "2013",
