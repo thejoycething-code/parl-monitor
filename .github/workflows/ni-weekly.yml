@@ -117,6 +117,11 @@ jobs:
         # card embeds its thumbnail), never the whole archive, which outgrows
         # a runner's disk (24 October 2026: Chris, "Apply all these fixes").
         run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
+      - name: Read new Marshalled Lists of Amendments
+        # 13 December 2026: an amendment's wording where Hansard printed only
+        # its number (tools/ni_marshalled.py), read by ni_classify below.
+        # Never fatal: a page it could not read is a gaps row.
+        run: python3 tools/ni_marshalled.py --budget-seconds 900 || true
       - name: Pull questions, motions, diary and the forward Order Paper
         run: python3 tools/ni_pull.py | tee /tmp/ni-pull.log
       - name: Harvest divisions, member votes and Hansard
