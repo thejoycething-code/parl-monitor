@@ -61,6 +61,14 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/bo_questions.py "${qargs[@]}" \
     || echo "  [gap] bo-questions recorded gaps or failed; the next run retries"
 fi
+# What was said in the Diputados' plenary, and the rolls called aloud
+# (tools/bo_chamber.py, 13 December 2026): the month's volume of El Redactor
+# when a new one is out. Its failure is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/bo_chamber.py --only speeches \
+    --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
+    || [ $? -eq 3 ] || echo "  [gap] bo-chamber failed; the next run retries"
+fi
 # The executive's replies to the Senate's written questions on our ground
 # (20 October 2026, tools/pq_answers.py, src/pq_answers_bo.py): the answer
 # bundle the Senate's API links, newest first within five minutes, the rest

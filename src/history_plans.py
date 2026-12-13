@@ -648,7 +648,8 @@ VOTES = [
     Plan("pe", "votes", "na", "", "2026",
          "Vote PDFs are published for the 2026 chambers only; the old Diario's host is "
          "Disallow: /."),
-    Plan("bo", "votes", "na", "", note="Bolivia publishes no roll calls."),
+    Plan("bo", "votes", "na", "", note="Only the rolls called aloud are published, in El Redactor: read with "
+         "the speeches (tools/bo_chamber.py)."),
     Plan("hn", "votes", "na", "", note="Honduras publishes no roll calls."),
     Plan("pa", "votes", "na", "", note="Panama publishes no per-member votes."),
     Plan("ar", "votes", "excluded", "senado.gob.ar actas by year", "2004",
@@ -1006,6 +1007,15 @@ QUESTIONS = [
                        for a, b in [("2025-01-01", "2026-12-12")] + [
                            ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2024, 2008, -1)]),
          hosts=("archivo.asambleanacional.gob.ec",)),
+    Plan("bo", "speeches", "ready", "The Diputados' El Redactor, one PDF a month", "2023",
+         "bo_chamber: 29 volumes, November 2023 to December 2024 and September 2025 to September 2026, "
+         "with the rolls called aloud; 4 to 10 MB each, one to five minutes a volume.",
+         periods=tuple(Period("year-" + a[:4], a, b,
+                              ("tools/bo_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), 235)
+                       for a, b in [("2026-01-01", "2026-12-12"), ("2025-01-01", "2025-12-31"),
+                                    ("2023-11-01", "2024-12-31")]),
+         hosts=("diputados.gob.bo",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),
     Plan("pe", "questions", "ready", "Congreso pedidos API, 2021-2026 single chamber", "2021",

@@ -95,8 +95,11 @@ class SchemaAndKeys(unittest.TestCase):
             self.assertIn(t, db.TABLES)
             self.assertIn(t, names)
 
-    def test_no_vote_tables_until_a_source_exists(self):
-        self.assertFalse([t for t in bo_store.TABLES if "vote" in t or "division" in t])
+    def test_only_the_redactor_writes_the_vote_tables(self):
+        """13 December 2026: the rolls called aloud, tools/bo_chamber.py."""
+        self.assertEqual([t for t in bo_store.TABLES if "vote" in t or "division" in t], ["bo_divisions", "bo_votes"])
+        with open(os.path.join(ROOT, "tools", "bo_rollcalls.py"), encoding="utf-8") as fh:
+            self.assertNotIn("bo_votes", fh.read())
 
     def test_every_diputados_spelling_keys_the_same_way(self):
         cases = {
