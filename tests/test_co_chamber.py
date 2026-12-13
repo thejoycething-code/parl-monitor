@@ -70,6 +70,22 @@ class ActaTests(unittest.TestCase):
             got = cc.actas_in(text)[0]
             self.assertEqual(got[1:], want[1:])
 
+    def test_the_first_of_a_month_and_a_heading_with_no_year(self):
+        first = "Acta de Plenaria número 276 de la sesión ordinaria del día miércoles\n1° de octubre de 2025\n"
+        self.assertEqual([a[1:] for a in cc.actas_in(first)], [(276, "2025-10-01")])
+        bare = "Acta de Plenaria número 307 de la sesión\nplenaria ordinaria del día martes 21 de abril.\n"
+        self.assertEqual([a[1:] for a in cc.actas_in(bare, "2026")], [(307, "2026-04-21")])
+        self.assertEqual([a[1:] for a in cc.actas_in(bare.replace("martes", "lunes"), "2026")], [(307, "2025-04-21")])
+        self.assertEqual(cc.actas_in(bare.replace("martes", "jueves"), "2026"), [])      # never guessed
+        self.assertEqual(cc.actas_in(bare), [])
+
+    def test_an_undated_issue_is_read_again_once(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for doc, date, version in (("a", None, "co-1"), ("b", None, "co-1" + cc.UNDATED), ("c", "2026-04-21", "co-1")):
+            conn.execute("INSERT INTO co_record_reads (doc_id, feed, date, version, status) VALUES (?,'speeches',?,?,'read')",
+                         (doc, date, version))
+        self.assertEqual([cc.due(conn, d, "camara_acta") for d in "abc"], [True, False, False])
+
 
 class RunTests(unittest.TestCase):
     def setUp(self):
