@@ -1,0 +1,61 @@
+# GENERATED FILE - do not hand-edit (handoff section 6 / CLAUDE.md).
+# Source of truth: docs/keyword-taxonomy-gl.md
+# Regenerate: python3 tools/generate_taxonomy.py --lang gl
+version: 0.1
+areas:
+  1_abortion:
+    tier1: ["aborto*", "interrupción voluntaria do embarazo", "interrupción do embarazo", "pílula abortiva", "non nacido*", nasciturus, "do concibido", {term: "dereito á vida", with: [concibido, nacer, embarazo, aborto, xestación, concepción]}, {term: "obxección de conciencia", with: ["aborto*", embarazo, "sanitari*"]}]
+    tier2: ["saúde sexual e reprodutiva", "dereitos sexuais e reprodutivos", "anticoncepci*", "anticonceptiv*", "pílula do día despois", "anticoncepción de emerxencia", {term: "mulleres embarazadas", with: [apoio, axuda, "vulnerab*"]}, "diagnóstico prenatal", "loito xestacional", "loito perinatal", "morte perinatal"]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 1. Bare "concibido" is not a term (it also means "designed").
+  2_assisted_dying:
+    tier1: ["eutanasi*", "morte digna", "suicidio asistido", "axuda para morrer", "prestación de axuda para morrer"]
+    tier2: ["coidados paliativos", "sedación paliativa", "vontades anticipadas", "instrucións previas", "testamento vital"]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 2; "prestación de axuda para morrer" is the Galician name of the LORE's act.
+  3_gender_medicine_children:
+    tier1: ["bloqueador* da puberdade", "disforia de xénero", "reasignación de sexo", "menores trans", "infancia trans", "detransici*"]
+    tier2: [{term: "identidade de xénero", with: ["menor*", "nen*", infancia, "adolescent*", "escola*", "cativ*"]}, {term: "tratamento* hormona*", with: ["menor*", "nen*", infancia, "adolescent*"]}]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 3.
+  4_conversion_practices:
+    tier1: ["terapia* de conversión", "terapia* de aversión"]
+    tier2: [{term: "acompañamento espiritual", with: [conversión, orientación, identidade]}]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 4.
+  5_sex_based_rights:
+    tier1: ["LGTBI*", "LGBTI*", "identidade de xénero", "autodeterminación de xénero", "ideoloxía de xénero", "lei trans", "persoas trans", "transexual*", "non binari*"]
+    tier2: ["expresión de xénero", "orientación sexual", {term: "perspectiva de xénero", with: [educación, "escola*", menores, currículo, infancia]}, "violencia de xénero", "violencia machista", "linguaxe inclusiva"]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 5; gender-violence terms at tier 2 (X11).
+  6_parental_rights_education:
+    tier1: ["escola concertada", "escolas concertadas", "educación concertada", "ensino concertado", "pin parental", "dereito dos pais", "dereitos dos pais", "liberdade de ensino", "educación diferenciada"]
+    tier2: ["educación sexual", "educación afectivo-sexual", "educación afectivosexual", "consentimento parental", "patria potestade", {term: "redes sociais", with: [menores, nenos, nenas, adolescentes]}]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 6.
+  7_free_speech_online_safety:
+    name: "Free speech, privacy and civil liberties"
+    tier1: ["liberdade de expresión", "discurso de odio", "discursos de odio", "delito* de odio", "incitación ao odio"]
+    tier2: ["desinformaci*", "liberdade de prensa", "liberdade de información", "verificación de idade", "pornografi*"]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 7; bare "odio" is never a term.
+  8_freedom_of_religion:
+    tier1: ["liberdade relixiosa", "liberdade de conciencia", "persecución dos cristiáns", "persecución relixiosa", "Santa Sé"]
+    tier2: ["Igrexa católica", "confesións relixiosas", "lugares de culto", "ensino da relixión", "obxección de conciencia"]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 8; bare igrexa is never a term.
+  9_marriage_family:
+    tier1: ["matrimonio entre persoas do mesmo sexo", "matrimonio homosexual", "protección da familia", "política familiar", "familia numerosa", "familias numerosas"]
+    tier2: ["apoio á familia", "apoio ás familias", {term: familia, with: [natalidade, "numeros*", "monoparental*", conciliación]}, natalidade, "familias monoparentais", "custodia compartida", "permiso de maternidade", "permiso de paternidade", "permiso por nacemento", "conciliación da vida familiar", {term: adopción, with: [menores, nenos, nenas, "famili*"]}]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 9; bare familia only guarded.
+  10_surrogacy_embryology:
+    tier1: ["xestación subrogada", "xestación por substitución", "maternidade subrogada", "ventre* de aluguer"]
+    tier2: ["reprodución asistida", "reprodución humana asistida", "embrión*", "fecundación in vitro"]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 10.
+  11_migration:
+    tier1: [inmigración, "inmigrante*"]
+    tier2: ["migrante*", "migratori*", "persoas migrantes"]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): collated, never campaigned, hidden on every surface, as in the Spanish list for Spain.
+  12_prostitution:
+    name: "Prostitution, trafficking and sexual exploitation"
+    tier1: [prostitución, proxenetismo, "proxeneta*", "trata de seres humanos"]
+    tier2: ["trata de persoas", "explotación sexual", "traballo sexual", "traballadoras sexuais"]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 12; bare "trata" is never a term.
+  13_organ_donation:
+    name: Organ donation and transplant ethics
+    tier1: ["doazón de órganos", "transplante* de órganos", "tráfico de órganos"]
+    tier2: ["doador* de órganos", "morte encefálica"]
+    # note: Galician v0.1 (13 December 2026, unmeasured draft, awaiting Chris): mirror of the Catalan area 13.
+exclusions_global: [familia, vida, xénero, sexo, menores, matrimonio, liberdade, relixión, educación, odio, muller, igualdade, trans, trata, igrexa, concibido]
