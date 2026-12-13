@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8027762688,
+  "bytes": 8027996160,
   "form": "shards",
   "gz_bytes": 182219968,
-  "gz_total_bytes": 1593687516,
-  "manifest_sha256": "f6de59bd5fd93b844d782bd2c3bff15fcb8c1ac2a3230d869b297595ea09e91f",
+  "gz_total_bytes": 1593696502,
+  "manifest_sha256": "27cf463b7cc394ab1e9828033bc5b6435d6ee4d3398b9c253952be7c3dd8a284",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-13T07:41:11Z",
-  "sha256": "348d44ec9dbf0e16102bb3741ca42a1356d881344326e1029a66924c37938078",
+  "published_utc": "2026-12-13T07:43:48Z",
+  "sha256": "15c82ee7bf44b42c91ba3bcc644fc1fbc489e0300418ffe07e414621a399ee50",
   "shards": {
     "ar": {
       "asset": "store-ar-19919bc8282272d5.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "4ecadd20142e20564f62cdfd72f9a52744f2e23b08953109ee0f313326c9107f"
     },
     "core": {
-      "asset": "store-core-c1389661081db708.db.gz",
+      "asset": "store-core-404b0bba2ed54ffc.db.gz",
       "bytes": 331251712,
-      "gz_bytes": 55357380,
-      "gz_sha256": "c1389661081db7080f6590f6112cb36f33c48a686d1c3695211fd7f18ad42e69",
-      "sha256": "e94f2b99edc32132356d68ce9cbd1ff8412d09df93ff6fa9f616de06f07ac292"
+      "gz_bytes": 55357908,
+      "gz_sha256": "404b0bba2ed54ffc3f6e38846389dc24e66e5390800d1f38092ed2e4e4ef7196",
+      "sha256": "dfe38853982356855204ffbc7d8a172231b3c352ccb6f0f9465d01e0a44f443d"
     },
     "de": {
       "asset": "store-de-750e8c583ece522e.db.gz",
@@ -271,11 +271,11 @@
       "sha256": "8592dcfc920eeb529b8b4b6a379d6949571df4c43b56ccb52447af568948d941"
     },
     "prov": {
-      "asset": "store-prov-2c7d246e2de7d3db.db.gz",
-      "bytes": 191516672,
-      "gz_bytes": 39092369,
-      "gz_sha256": "2c7d246e2de7d3db738bbfa1d12e85826d47b1790a27b348eb7c8116aa6fa7f6",
-      "sha256": "bc0777162a47a1ca5a5c2cfad256489c9a9601b1ad34e79927b79062d124eb5c"
+      "asset": "store-prov-70ef0b59aebd7b78.db.gz",
+      "bytes": 191574016,
+      "gz_bytes": 39100791,
+      "gz_sha256": "70ef0b59aebd7b789902798a4327c937a68fd0a0e63e038200a9b9f12a8933e0",
+      "sha256": "beba91fb1d3c140e238a0ec35ae7aca8cb7bdd9f4fae03dccf6843e8f94c57fa"
     },
     "pt": {
       "asset": "store-pt-cc46811385678293.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "0ea2650902327e0b8a937922067c86358f21de08079992d6c26434d2a0e94eda"
     },
     "runs": {
-      "asset": "store-runs-07058b8264a96731.db.gz",
+      "asset": "store-runs-778f33b88ee16048.db.gz",
       "bytes": 151552,
-      "gz_bytes": 46524,
-      "gz_sha256": "07058b8264a96731e8c642aa7ed72f4b8736555b0e6ba82628dbbd7054417d3a",
-      "sha256": "948c6366276841e07f0ceb55d3add941b8fd6e3d8f0db6cbd0c6a3a4fbdf3ef6"
+      "gz_bytes": 46560,
+      "gz_sha256": "778f33b88ee1604849f3e7b270ecdfd8af1ed4f3ab0774e1d30296be50adef77",
+      "sha256": "d54de873dcac2be709be6388cfa49740462e21b2072add4bf71cb02ee1810c6a"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "f596ef9967e92ad1d4513548be7fd74d1364650c5255f2ad794046b19f6d9e1e",
+  "store_sha": "7f1eb37c1a11927fb52c417a129b6d89cb6827ea30ce7619d3fa8b2e3156dd3a",
   "tables": {
-    "_delta_applied": 1011,
+    "_delta_applied": 1012,
     "ad_spend": 1360,
     "amendment_text": 123561,
     "amendment_text_tries": 6413,
@@ -675,7 +675,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 63815,
+    "gaps": 63820,
     "gov_departments": 27,
     "gov_doc_runs": 835,
     "gov_doc_text_reads": 4922,
@@ -905,7 +905,7 @@
     "prov_sittings": 12194,
     "prov_speech_sittings": 12922,
     "prov_speeches": 14569,
-    "prov_votes": 660788,
+    "prov_votes": 661273,
     "prov_votes_set_aside": 0,
     "pt_authors": 151007,
     "pt_divisions": 19181,
