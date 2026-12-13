@@ -34,6 +34,21 @@ PEOPLE = [("hannah-bell", "Hannah", "Bell"), ("zack-bell", "Zack", "Bell"), ("do
 
 
 class TurnTests(unittest.TestCase):
+    def test_a_hansard_with_no_opening_line_starts_at_the_speakers_first_words(self):      # 21 June 2019
+        text = ("PRINCE EDWARD ISLAND LEGISLATIVE ASSEMBLY\n\nSpeaker: Hon. Colin LaVie Hansard\n\n"
+                "HANSARD PEI LEGISLATIVE ASSEMBLY 21 JUNE 2019\n\n206\n\nSpeaker: I'll call on the hon. Premier.\n\n"
+                "Premier King: Good morning to everybody.\n")
+        self.assertEqual([t["label"] for t in ph.parse_day(text)], ["Speaker", "Premier King"])
+        self.assertEqual(ph.parse_day("Speaker: Hon. Colin LaVie Hansard\n\nMr. Myers: Words.\n"), [])
+
+    def test_finance_minister_of_november_2022(self):
+        from src.ingest import prov_pe_spoken as spoken
+        people = [{"key": "mark-mclane", "name": "Mark McLane", "surname": "McLane", "riding": "Cornwall-Meadowbank"},
+                  {"key": "darlene-compton", "name": "Darlene Compton", "surname": "Compton",
+                   "riding": "Belfast-Murray River"}]
+        for date, want in (("2022-11-09", "mark-mclane"), ("2022-05-06", None)):
+            self.assertEqual(spoken.SpokenResolver(people, [], date).resolve("Minister of Finance")[0], want, date)
+
     def test_every_speaker_opens_a_turn_and_a_figure_or_a_question_does_not(self):
         turns = ph.parse_day(DAY)
         self.assertEqual([t["label"] for t in turns], ["Mr. Gallant", "Leader of the Opposition", "Mr. J. Brown",

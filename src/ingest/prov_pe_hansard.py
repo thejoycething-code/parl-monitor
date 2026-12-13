@@ -84,6 +84,7 @@ _FURNITURE = re.compile(r"^(?:=====PAGE|HANSARD\s+PEI\s+LEGISLATIVE\s+ASSEMBLY.*
 _PROC = re.compile(r"^\[.*\]$")
 # "[The Legislature met at 1:04 p.m.]"; 2022: "The Legislature sat at 1:00 p.m."
 _START = re.compile(r"^\[?The\s+Legislature\s+(?:met|sat)\b|^\[\d{1,2}:\d{2}\s*[ap]\.m\.\]$")
+_PAGE_HEAD = re.compile(r"^HANSARD\s+PEI\s+LEGISLATIVE\s+ASSEMBLY\b")
 _END = re.compile(r"^\[?The\s+Legislature\s+adjourned\b")
 
 
@@ -107,6 +108,12 @@ def toc_subjects(text):
 def parse_day(text):
     lines = [l.strip() for l in (text or "").splitlines()]
     start = next((i for i, l in enumerate(lines) if _START.match(l)), None)
+    if start is None:
+        # 21 June 2019 prints no "The Legislature sat at": the sitting opens
+        # at the Speaker's first words under the running page header (the
+        # title page's "Speaker: Hon. Colin LaVie" stands above any).
+        head = next((i for i, l in enumerate(lines) if _PAGE_HEAD.match(l)), len(lines))
+        start = next((i for i, l in enumerate(lines) if i > head and l.startswith("Speaker:")), None)
     if start is None:
         return []
     subjects = toc_subjects(text)
