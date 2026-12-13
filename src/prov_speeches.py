@@ -616,6 +616,29 @@ def bold_label(fragment, max_len=140):
     s = re.sub(r"(?i)<br[^>]*>", " ", s)
     s = _TAGS.sub("", s)
     s = _html.unescape(s).replace("\xa0", " ").replace("\xad", "")
+    return _bold_lead(s, max_len) or _bold_lead(_outer_bold(s), max_len)
+
+
+def _outer_bold(s):
+    """Bold inside bold as the page shows it: only the outermost marks kept
+    ('<b>Nesbitt<b></b> (Riding Mountain):</b>', Manitoba, 2024 on, whose
+    speech otherwise joined the previous member's)."""
+    out, depth = [], 0
+    for ch in s:
+        if ch == "\x01":
+            depth += 1
+            if depth > 1:
+                continue
+        elif ch == "\x02":
+            if depth != 1:
+                depth = max(0, depth - 1)
+                continue
+            depth = 0
+        out.append(ch)
+    return "".join(out)
+
+
+def _bold_lead(s, max_len):
     m = _LEAD.match(s)
     if not m:
         return None
