@@ -263,6 +263,37 @@ class LawWalkTests(unittest.TestCase):
         self.assertEqual(uyr.law_plan(store()), ([], uyr.START_LAW, None))
 
 
+class DiarioBacklogTests(unittest.TestCase):
+    """tools/uy_diario.py --since: older legislatures, a clock, newest first (13 December 2026)."""
+
+    def setUp(self):
+        spec = importlib.util.spec_from_file_location("uy_diario", os.path.join(ROOT, "tools", "uy_diario.py"))
+        self.ud = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.ud)
+        self.conn = db.init_db(sqlite3.connect(":memory:"))
+        for diario, leg, date in ((4636, "L", "2026-07-14"), (4538, "XLIX", "2024-09-10"),
+                                  (4286, "XLIX", "2020-07-02"), (3911, "XLVII", "2014-03-11")):
+            self.conn.execute("INSERT INTO uy_sittings (chamber, diario, legislature, date, url) "
+                              "VALUES (?,?,?,?,?)", (self.ud.CHAMBER, diario, leg, date, "http://x/d.pdf"))
+
+    def test_since_reaches_older_legislatures_and_stops_there(self):
+        self.assertEqual([r[0] for r in self.ud.pending(self.conn, 9)], [4636])
+        self.assertEqual([r[0] for r in self.ud.pending(self.conn, 9, since="2020-02-15")], [4636, 4538, 4286])
+
+    def test_the_clock_stops_the_reading(self):
+        asked, now = [], iter([0, 1, 100])
+
+        class Client:
+            def get_bytes(self, url, feed, key, archive=True):
+                asked.append(key)
+                return b"%PDF"
+        self.ud.pdf_text = lambda raw: (1, "")
+        got = self.ud.pull(self.conn, Client(), "2026-12-13", None, 9, since="2020-02-15",
+                           budget_s=50, clock=lambda: next(now), log=lambda *a: None)
+        self.assertEqual(asked, ["d4636"])
+        self.assertEqual(got[0], 1)
+
+
 class ReclassifyAndSchemaTests(unittest.TestCase):
     def test_reclassify_offline(self):
         conn = store()

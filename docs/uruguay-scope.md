@@ -506,6 +506,10 @@ Later phases and items for Chris (not built at the merge):
   resultado es: AFIRMATIVA" only). The Latam edition shows a section's
   votes as one item (sample: `editions/latam-monitor-2025-08-31.md`). The
   backlog (about 80 Diarios) is read once by `jobs/latam-courts-backfill.sh`.
+- **The XLIX legislature (13 December 2026):** `jobs/uy-diario-backfill.sh`
+  (SINCE, MINUTES) reads the 283 Diarios of February 2020 to February 2025.
+  Four tried (2020, 2021, 2023, 2024): all 253 result lines read. The 304 older
+  ones in the index are 404s on www.diputados.gub.uy (six asked, none there).
 
 
 ## Debate packs (built 10 October 2026, branch `camp-debate-packs`)
