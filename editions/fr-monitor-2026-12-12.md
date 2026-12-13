@@ -8,7 +8,7 @@ _Assemblée nationale and Sénat. Edition 13, covering 6 December 2026 to 12 Dec
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Mon 14 Dec | ASSEMBLÉE NATIONALE | [Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution pour 2027)](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31165), Séance publique; also on the agenda: Vote solennel Vote sur la motion de censure déposée par M. Vallaud et 60 députés; Vote solennel Vote sur la motion de censure déposée par Mme Chatelain, Mme Panot; Vote sur la motion de censure déposée par M. Vallaud et 60 députés and 1 more on our issues | free speech and civil liberties |
+| Mon 14 Dec | ASSEMBLÉE NATIONALE | [Vote sur la motion de censure déposée par M. Vallaud et 60 députés](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31165), Séance publique; also on the agenda: Vote sur la motion de censure déposée par Mme Panot, Mme Chatelain, M. Peu et 113 députés | free speech and civil liberties |
 | Wed 16 Dec | ASSEMBLÉE NATIONALE | [audition de M. Martin Ajdari, président de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), sur le rapport d’activité 2025 de l’Arcom et sur les sujets d’actualité.](https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461917), Commission des affaires culturelles et de l'éducation. *The Culture and Education Committee of the National Assembly hears Martin Ajdari, president of the audiovisual and digital communication regulator Arcom, on its 2025 activity report and current topics, relevant to free speech.* | free speech and civil liberties |
 | Standing note | GOVT | [Aide à mourir: decrees to watch](https://www.assemblee-nationale.fr/dyn/17/dossiers/fin_de_vie_17e), decrees to watch for in the Journal officiel: The decree in Conseil d'État on the procedure (art. 13, L.1111-12-11): information, the request and its confirmation, checking the conditions, access to the art. 427-1 register.; The Haute Autorité de santé's recommendations on the lethal substances and good practice (L.161-37 23° CSS): not a decree; its working group sat until 8 October 2026.; The decree in Conseil d'État on the commission de contrôle et d'évaluation (art. 15, L.1111-12-13 IV): its membership and independence.; The ministerial arrêtés designating the pharmacies à usage intérieur that prepare and dispense the substance (art. 6, L.1111-12-4 VIII; art. 16, L.5121-1).; The decree in Conseil d'État on the information system recording each step, after the CNIL's opinion (art. 15, L.1111-12-13 II).; The decree in Conseil d'État, after the CNIL's opinion, on the register of conscience-clause declarations (L.1111-12-13 I 3°).; The joint health and social security arrêté on prices and fees (art. 17 II), due by about 18 November 2026.; The decree setting when the art. 427-1 register check starts (art. 5 II), by 31 December 2028 at the latest.; The ordonnance extending the law overseas (art. 19), due within a year of promulgation.. *This standing note lists the decrees, arrêtés and recommendations still awaited to put France's aide à mourir (assisted dying) law into effect, covering the procedure, the oversight commission, pharmacies and prices.* | assisted dying |
 
@@ -24,8 +24,7 @@ _Assemblée nationale and Sénat. Edition 13, covering 6 December 2026 to 12 Dec
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Tue 8 Dec | ASSEMBLÉE NATIONALE | [QE 20264](https://questions.assemblee-nationale.fr/q17/17-20264QE.htm), Mme Clémence Guetté (LFI-NFP): *Difficultés d'accès à l'autoconservation d'ovocytes* | to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées |
-| Tue 8 Dec | ASSEMBLÉE NATIONALE | [QE 20286](https://questions.assemblee-nationale.fr/q17/17-20286QE.htm), M. Jean-Louis Thiériot (DR): *Suppressions de postes d'aumôniers catholiques hospitaliers* | to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées |
+| Tue 8 Dec | ASSEMBLÉE NATIONALE | [QE 20286](https://questions.assemblee-nationale.fr/q17/17-20286QE.htm), M. Jean-Louis Thiériot (DR): *Suppressions de postes d'aumôniers catholiques hospitaliers* | M. Jean-Louis Thiériot (DR) asked the Ministry of Health, Families, Autonomy and Persons with Disabilities about cuts to posts for Catholic hospital chaplains; no answer is recorded. The matter bears on religious freedom, as it concerns the staffing of Catholic chaplaincy in hospitals. |
 | Tue 1 Dec | ASSEMBLÉE NATIONALE | [QE 20044](https://questions.assemblee-nationale.fr/q17/17-20044QE.htm), M. Thibault Bazin (DR): *Recommandations de bonne pratique relatives à l'aide à mourir* | On 1 December Thibault Bazin (DR) asked the Ministry of Health, Families, Autonomy and Persons with Disabilities about recommendations of good practice relating to assisted dying (aide à mourir); no answer is recorded. The question bears on the guidance that governs assisted dying in France. |
 | Thu 26 Nov | ASSEMBLÉE NATIONALE | [SEQ26111392S](https://www.senat.fr/questions/base/2026/qSEQ26111392S.html), M. Alexis Robin (Les Républicains): *Recrudescence des actes antichrétiens et protection des lieux de culte* | Alexis Robin (Les Républicains) asked the Interior Ministry about the rise in anti-Christian acts and the protection of places of worship. No answer is recorded yet; the question bears on religious freedom, as it concerns the safety of places of worship. |
 | Tue 24 Nov | ASSEMBLÉE NATIONALE | [QE 19856](https://questions.assemblee-nationale.fr/q17/17-19856QE.htm), Mme Virginie Duby-Muller (DR): *Évolution du régime juridique de l'instruction en famille* | Virginie Duby-Muller (DR) asked the Education Ministry about the evolution of the legal framework for home education. No answer is recorded yet; the question bears on parental rights and education, and on religious freedom. |
@@ -56,17 +55,15 @@ _Assemblée nationale and Sénat. Edition 13, covering 6 December 2026 to 12 Dec
 
 *6 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/fr/bills.html).*
 
-> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 8 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**20 item(s) on our ground**: 1 new item, 1 court ruling, 2 petitions and consultations, 9 questions, 7 debates; none watched.
+**17 item(s) on our ground**: 1 new item, 1 court ruling, 2 petitions and consultations, 9 questions, 4 debates; none watched.
 
 Leading:
 - Debate: *Mettre fin au devoir conjugal* (abortion, marriage and family, surrogacy and embryology)
-- Question: *Difficultés d'accès à l'autoconservation d'ovocytes* (surrogacy and embryology)
 - Question: *Suppressions de postes d'aumôniers catholiques hospitaliers* (religious freedom)
-- Question: *Contraceptifs féminins menacés de destruction en France* (abortion)
 
 ### New on our ground
 
@@ -88,6 +85,7 @@ Leading:
 - **Petition or consultation** · an:i-7735 · 12 Dec · free speech and civil liberties · tier 1
   *Pour la souveraineté numérique des services publics et la liberté d'accès des citoyens*
   Petition (Commission des affaires économiques): new in this edition. Status: “Enregistrée”.
+  _Judge 1/3: A one-signature petition on digital sovereignty and state ID apps, far from its 100,000 threshold. Background only; note it in case digital ID rules expand._
   Signatures: 1; 100,000 needed: online for the Conférence des présidents, which may decide a debate.
   Dates: opened 4 November 2026, closes 19 June 2029.
   In its own words: “Pour installer France Identité, l'application officielle de l'État pour l'identité numérique, le seu”
@@ -102,21 +100,12 @@ Leading:
 
 ### Questions
 
-- **Question** · QE 20264 · 8 Dec · surrogacy and embryology · tier 1
-  *Difficultés d'accès à l'autoconservation d'ovocytes*
-  Written question from Mme Clémence Guetté (LFI-NFP) to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées; no answer recorded yet.
-  No answer yet.
-  [Source](https://questions.assemblee-nationale.fr/q17/17-20264QE.htm)
 - **Question** · QE 20286 · 8 Dec · religious freedom · tier 1
   *Suppressions de postes d'aumôniers catholiques hospitaliers*
   Written question from M. Jean-Louis Thiériot (DR) to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées; no answer recorded yet.
+  _Judge 2/3: A written question on the removal of Catholic hospital chaplain posts, a direct freedom of religion issue in healthcare. Track the minister's reply and be ready to publicise any lost chaplaincy._
   No answer yet.
   [Source](https://questions.assemblee-nationale.fr/q17/17-20286QE.htm)
-- **Question** · QE 9470 · 2 Sep · abortion · tier 1
-  *Contraceptifs féminins menacés de destruction en France*
-  Written question from M. Hervé Saulignac (SOC) to Ministère du travail, de la santé, des solidarités et des familles; answered 8 Dec.
-  Answered on 8 Dec by Ministère de la santé, des familles, de l’autonomie et des personnes handicapées: “Pour cela, elle tient compte des situations d'accès dégradé à la contraception et des besoins des acteurs de terrain.”
-  [Source](https://questions.assemblee-nationale.fr/q17/17-9470QE.htm)
 - **Question** · SEQ261211062 · 10 Dec · assisted dying · tier 2
   *Place des aumôneries hospitalières dans la politique nationale de développement des soins palliatifs*
   Written question (Sénat) from M. Alexis Robin (Les Républicains) to Santé, familles, autonomie et personnes handicapées; no answer recorded yet.
@@ -127,6 +116,12 @@ Leading:
   Written question from M. Cyril Tribuiani (RN) to Ministère de l'intérieur; no answer recorded yet.
   No answer yet.
   [Source](https://questions.assemblee-nationale.fr/q17/17-20261QE.htm)
+- **Question** · QE 20264 · 8 Dec · surrogacy and embryology · tier 1
+  *Difficultés d'accès à l'autoconservation d'ovocytes*
+  Written question from Mme Clémence Guetté (LFI-NFP) to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées; no answer recorded yet.
+  _Judge 1/3: A written question on access to egg freezing, a bioethics matter with no current campaign hook. Background only, unless it moves towards public funding for reproductive technology._
+  No answer yet.
+  [Source](https://questions.assemblee-nationale.fr/q17/17-20264QE.htm)
 - **Question** · QE 20268 · 8 Dec · assisted dying · tier 2
   *Accès aux directives anticipées dans « Mon espace santé »*
   Written question from M. Philippe Bonnecarrère (NI) to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées; no answer recorded yet.
@@ -137,6 +132,12 @@ Leading:
   Written question from M. Davy Rimane (GDR) to Ministère de la justice; answered 8 Dec.
   Answered on 8 Dec by Ministère de la justice: “Les époux et les partenaires qui choisissent de s'unir par le mariage ou le PACS se soumettent à une solidarité financière pour les dettes ménagères (articles 220 et 515-4 du code civil).”
   [Source](https://questions.assemblee-nationale.fr/q17/17-18302QE.htm)
+- **Question** · QE 9470 · 2 Sep · abortion · tier 1
+  *Contraceptifs féminins menacés de destruction en France*
+  Written question from M. Hervé Saulignac (SOC) to Ministère du travail, de la santé, des solidarités et des familles; answered 8 Dec.
+  _Judge 1/3: A written question on female contraceptives facing destruction, answered on 8 December. Contraception is not a campaign area here and the abortion match is incidental; background only._
+  Answered on 8 Dec by Ministère de la santé, des familles, de l’autonomie et des personnes handicapées: “Pour cela, elle tient compte des situations d'accès dégradé à la contraception et des besoins des acteurs de terrain.”
+  [Source](https://questions.assemblee-nationale.fr/q17/17-9470QE.htm)
 - **Question** · QE 9219 · 5 Aug · abortion · tier 2
   *Destruction de contraceptifs américains sur le sol français*
   Written question from M. Alain David (SOC) to Ministère délégué auprès du Premier ministre, chargé de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations; answered 8 Dec.
@@ -150,45 +151,34 @@ Leading:
 
 ### Said in the chamber
 
-- **Debate** · debate-9357e6b0c362 · 10 Dec · gender medicine and children · tier 1
-  *Financement de la rénovation énergétique par les économies d’énergie*
-  1 speech on our ground, each matched in its own words: Mme Carole Guillerm.
-  Mme Carole Guillerm (DEM): “...c’est vivre mieux. Et que c’est contribuer, à une échelle individuelle, à la transition et à la souveraineté énergétiques.Il entend sans cesse parler d’écologie punitive. Nous devons comprendre ce sentiment - parfois ce ressentiment - exprimé...”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N094.xml)
-- **Debate** · debate-2d0d8eeee6e4 · 9 Dec · free speech and civil liberties · tier 1
-  *Accord de protection des investissements entre l’Union européenne et le Vietnam*
-  1 speech on our ground, each matched in its own words: M. Jean-Paul Lecoq.
-  M. Jean-Paul Lecoq (GDR): “Onze ans après l’adoption des accords de Paris, nous ne devrions même plus avoir à nous prononcer sur un tel texte.Face à l’augmentation des échanges commerciaux et des émissions de carbone qui en découlent, il convient de prendre des mesures pour protéger...”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N093.xml)
 - **Debate** · debate-8e171279d85a · 9 Dec · parental rights and education, prostitution and trafficking · tier 1
   *Protection des enfants*
   3 speeches on our ground, each matched in its own words: Mme Marianne Maximi, Mme Gabrielle Cathala, Mme Marine Hamelet.
-  Mme Marianne Maximi (LFI-NFP), rapporteure de la commission mixte paritaire: “On n’aura parlé ni d’exploitation sexuelle des mineurs ni des violences dans les structures de protection de l’enfance ; on n’aura parlé ni du salaire des professionnels ni des places qui manquent ; on n’aura parlé ni des mineurs non accompagnés ni...”
-  Mme Gabrielle Cathala (LFI-NFP): “...protéger ? Le formulaire doit être rempli par les enfants à l’issue d’une séance d’éducation à la vie affective, relationnelle et sexuelle (Evars) faite en trente minutes chrono par un tandem constitué d’une enseignante et d’un membre du personnel...”
-  Mme Marine Hamelet (RN): “...livre, à la vue de tous, plus de 10 000 jeunes filles et jeunes femmes aux réseaux proxénètes ; il réduit presque à néant les chances de réussite des jeunes passés entre ses mains.Le texte arrive au terme de son parcours législatif, après plus de...”
+  _Judge 2/3: Joint committee text on child protection, with speeches questioning school sex education (EVARS) and care failings. Parental rights in education are in play; watch the final vote._
+  Mme Marianne Maximi (LFI-NFP), rapporteure de la commission mixte paritaire: Marianne Maximi, the joint committee's rapporteure, criticises the child protection bill as coming late, leaning on penal measures and lacking resources, and dropping reform of child welfare services (“On n’aura parlé ni d’exploitation sexuelle des mineurs ni des violences dans les structures de protection de l’enfance…”)
+  Mme Gabrielle Cathala (LFI-NFP): Asked how child victims will feel protected by a questionnaire on sexist and sexual violence filled in after a thirty-minute lesson, and said helplines need nine more staff (“...protéger ? Le formulaire doit être rempli par les enfants à l’issue d’une séance d’éducation à la vie affective, rel…”)
+  Mme Marine Hamelet (RN): Argued that the child welfare system separates families, entrusts children to predators and treats territories unequally, and welcomed the bill's measures against child sexual abuse (“...livre, à la vue de tous, plus de 10 000 jeunes filles et jeunes femmes aux réseaux proxénètes ; il réduit presque à…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N093.xml)
 - **Debate** · debate-a4dd02608a6e · 9 Dec · abortion, marriage and family, surrogacy and embryology · tier 1
   *Mettre fin au devoir conjugal*
   3 speeches on our ground, each matched in its own words: Mme Marie Mesmeur, M. Olivier Fayssat.
-  Mme Marie Mesmeur (LFI-NFP): “» Une autre femme explique ne pas pouvoir envisager un divorce pour des raisons financières, car elle risquerait de finir à la rue ; dès lors, elle se contraint. Voilà pourquoi il s’agit bien d’une affaire publique !Comme l’a dit notre chère collègue...”
-  Mme Marie Mesmeur (LFI-NFP): “...applaudissent également), ou Bruno Retailleau, engagé contre l’inscription de l’IVG dans la Constitution, à baisser les subventions des associations féministes ou à défendre la première dame quand elle traitait de « sales connes » les militantes...”
-  M. Olivier Fayssat (UDR): “...effets bien réels, puisque le refus de relations sexuelles pouvait justifier un divorce pour faute, aux torts exclusifs de l’époux qui s’y refusait.Le 23 janvier 2025, la Cour européenne des droits de l’homme a condamné notre pays pour avoir...”
+  _Judge 2/3: Debate on ending the marital duty touches marriage, divorce and reproductive law. Its outcome will shape how family law treats consent within marriage; track the bill's text._
+  Mme Marie Mesmeur (LFI-NFP): Marie Mesmeur describes women's accounts of sexual blackmail in marriage and argues that the bill ending the marital duty is a public matter, not a private one (“» Une autre femme explique ne pas pouvoir envisager un divorce pour des raisons financières, car elle risquerait de fin…”)
+  Mme Marie Mesmeur (LFI-NFP): Marie Mesmeur argues that marital duty legitimises marital rape, citing a 2019 Versailles appeal ruling and the poverty risk for women after divorce (“...applaudissent également), ou Bruno Retailleau, engagé contre l’inscription de l’IVG dans la Constitution, à baisser…”)
+  M. Olivier Fayssat (UDR): Olivier Fayssat argues Parliament should settle the marital duty question itself rather than leave it to the European Court of Human Rights, which found against France on 23 January 2025 (“...effets bien réels, puisque le refus de relations sexuelles pouvait justifier un divorce pour faute, aux torts exclus…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N093.xml)
 - **Debate** · debate-91d2787258e7 · 8 Dec · free speech and civil liberties · tier 1
   *Questions au gouvernement: Disparition du dernier Français survivant du camp du Struthof*
   1 speech on our ground, each matched in its own words: Mme Louise Morel.
-  Mme Louise Morel (DEM): “...partout, les tentatives de réécriture de l’histoire se multiplient et les discours de haine refont surface. En 2026, nous voyons encore se produire des assassinats racistes dans notre pays. Souvenons-nous que la majorité des déportés du...”
+  _Judge 1/3: A commemorative exchange on the last Struthof survivor, with a passing reference to hate speech. Background only; no campaign action needed._
+  Mme Louise Morel (DEM): Paid tribute to Roger Boulanger, the last French survivor of the Struthof camp, who died on 19 November, and called for forced enlistment to be taught in school textbooks (“...partout, les tentatives de réécriture de l’histoire se multiplient et les discours de haine refont surface. En 2026,…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N092.xml)
-- **Debate** · debate-9d8e5e79249e · 8 Dec · gender medicine and children · tier 1
-  *Questions orales sans débat: Prix des équipements automobiles à La Réunion*
-  1 speech on our ground, each matched in its own words: M. Sébastien Martin.
-  M. Sébastien Martin, ministre délégué chargé de l’industrie: “...chères que les pièces neuves, ce qui favorise l’économie circulaire. Depuis la loi relative à la transition énergétique de 2015, les garagistes doivent informer leurs clients de cette possibilité. Ensuite, nous faisons respecter cette obligation.”
-  [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N091.xml)
 - **Debate** · debate-d745e9950112 · 7 Dec · prostitution and trafficking · tier 1
   *Améliorer les moyens d’action de l’Agrasc*
   2 speeches on our ground, each matched in its own words: M. Laurent Panifous, Mme Céline Thiébault-Martinez.
-  M. Laurent Panifous, ministre délégué chargé des relations avec le Parlement: “...réaffecté aux forces de l’ordre, à la lutte contre les addictions ou contre le proxénétisme.Cette efficacité a cependant un prix. L’Agrasc gère des biens toujours plus nombreux, plus complexes, plus volatils : véhicules, biens de luxe, comptes...”
-  Mme Céline Thiébault-Martinez (SOC): “...réseaux criminels, qu’il s’agisse du narcotrafic ou des réseaux qui organisent la traite des êtres humains et l’exploitation sexuelle, il faut aussi frapper là où ils sont vulnérables : au portefeuille. Les saisies et les confiscations sont donc un...”
+  _Judge 1/3: A debate on the asset-recovery agency's resources, where proxenetism appears only as one use of seized funds. Routine funding line; background only._
+  M. Laurent Panifous, ministre délégué chargé des relations avec le Parlement: Urged final adoption of a bill to strengthen the Agrasc, the agency that manages seized and confiscated assets, after a joint committee agreement on 17 November (“...réaffecté aux forces de l’ordre, à la lutte contre les addictions ou contre le proxénétisme.Cette efficacité a cepen…”)
+  Mme Céline Thiébault-Martinez (SOC): Supported strengthening the Agrasc to target criminal networks' assets, while warning that efficiency must not lead to a purely repressive approach that puts procedural guarantees at risk (“...réseaux criminels, qu’il s’agisse du narcotrafic ou des réseaux qui organisent la traite des êtres humains et l’expl…”)
   [Source](https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N090.xml)
 
 ### Watchlist
@@ -200,8 +190,9 @@ None of the 7 watched item(s) moved in this edition's period.
 - Countdown: the tables read the latest agenda run (country_agenda), 4 row(s) on our ground or watched to Sun 14 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Journal officiel décrets and arrêtés; draft décrets and arrêtés out to the environment ministry's public consultation (mirrored from gov docs): read 2026-12-12, 2 in the window, 2 on our ground.
+- Left out of the tables: 4 items the judge scored 0.
 - Big dates are rows the free session judge scored 3 (2 of 4 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 12 December 2026.
+- Store last read 13 December 2026.
 - Dossiers, scrutins and deputies come from the Assemblée nationale's open data (the weekly zips are archived, FR3).
 - The Sénat (FR5) comes from data.senat.fr's Dosleg dump, read at most weekly and only when it changed; it records no outcome word, so Senate votes show their counts and the majority required.
 - The store keeps a dossier's latest act only: an act in the week that a later scheduled act has overtaken shows under the week ahead instead.
@@ -210,6 +201,6 @@ None of the 7 watched item(s) moved in this edition's period.
 - Questions: 4 batch(es) read in the window, 131712 questions in them, 2566 on our ground.
 - Petitions and consultations: Assemblée nationale e-petitions: read 12 December 2026, 2738 listed, 141 on our ground (28 listing page(s), open petitions; pages read only when the listed words match); Sénat e-petitions: read 12 December 2026, 124 listed, 2 on our ground (2 listing page(s), open petitions).
 - Week ahead (the Assemblée nationale's open data, Agenda.json.zip): read 12 December 2026, 243 point(s), 8 on our ground or watched; the agenda reaches 2 February 2027; next sitting 14 December 2026.
-- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): 3 items the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

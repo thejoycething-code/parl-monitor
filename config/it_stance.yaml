@@ -11791,3 +11791,1331 @@ divisions:
     read_first: "An amendment, an article or one point ('ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 6 (parental rights and education)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camera-vs16_203_001"
+    status: needs_reading
+    title: "Moz. 1-192 e 1-211 - I p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico"
+    dated: "2009-07-15"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Approvata; Favorevole 291, Contrario 2, Abstain 169"
+    lobbies: "Favorevole: ? 291. Contrario: ? 2. Abstain: ? 169"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. 1-192 e 1-211 - I p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_203_002"
+    status: needs_reading
+    title: "Moz. Buttiglione e a 1-192 II p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico"
+    dated: "2009-07-15"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Approvata; Favorevole 291, Contrario 6, Abstain 166"
+    lobbies: "Favorevole: ? 291. Contrario: ? 6. Abstain: ? 166"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Buttiglione e a 1-192 II p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografic'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_203_003"
+    status: needs_reading
+    title: "Moz. Barani e a 1-211 II p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico"
+    dated: "2009-07-15"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Approvata; Favorevole 277, Contrario 5, Abstain 181"
+    lobbies: "Favorevole: ? 277. Contrario: ? 5. Abstain: ? 181"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Barani e a 1-211 II p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_203_004"
+    status: needs_reading
+    title: "Moz. Farina Coscioni e a 1-213: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico"
+    dated: "2009-07-15"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Respinta; Favorevole 176, Contrario 266, Abstain 21"
+    lobbies: "Favorevole: ? 176. Contrario: ? 266. Abstain: ? 21"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Farina Coscioni e a 1-213: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_203_005"
+    status: needs_reading
+    title: "Moz. Mura e a 1-214: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico"
+    dated: "2009-07-15"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Respinta; Favorevole 162, Contrario 271, Abstain 30"
+    lobbies: "Favorevole: ? 162. Contrario: ? 271. Abstain: ? 30"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Mura e a 1-214: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_203_006"
+    status: needs_reading
+    title: "Moz. Livia Turco e a 1-221 I p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico"
+    dated: "2009-07-15"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Respinta; Favorevole 194, Contrario 256, Abstain 12"
+    lobbies: "Favorevole: ? 194. Contrario: ? 256. Abstain: ? 12"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Livia Turco e a 1-221 I p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_203_007"
+    status: needs_reading
+    title: "Moz. Livia Turco e a 1-221 II p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografico"
+    dated: "2009-07-15"
+    chamber: "camera"
+    areas: [1]
+    tier: 1
+    result: "Respinta; Favorevole 228, Contrario 228, Abstain 10"
+    lobbies: "Favorevole: ? 228. Contrario: ? 228. Abstain: ? 10"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Livia Turco e a 1-221 II p: Iniziative volte a contrastare l’uso dell’aborto come strumento di controllo demografic'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_251_001"
+    status: needs_reading
+    title: "Moz. Soro ed a. n.1-260: Iniziative in materia di contrasto dell’immigrazione clandestina e per assicurare il rispetto delle norme costituzionali e internazionali, con particolare riferimento alle operazioni di respingimento"
+    dated: "2009-11-24"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 251, Contrario 267, Abstain 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Soro ed a. n.1-260: Iniziative in materia di contrasto dell’immigrazione clandestina e per assicurare il rispetto d'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_251_002"
+    status: needs_reading
+    title: "Moz. Di Pietro ed a. n.1-230: Iniziative in materia di contrasto dell’immigrazione clandestina e per assicurare il rispetto delle norme costituzionali e internazionali, con particolare riferimento alle operazioni di respingimento"
+    dated: "2009-11-24"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 251, Contrario 266, Abstain 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Di Pietro ed a. n.1-230: Iniziative in materia di contrasto dell’immigrazione clandestina e per assicurare il rispe'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_251_004"
+    status: needs_reading
+    title: "Moz. Cicchito, Cota ed a. n.1-275: Iniziative in materia di contrasto dell’immigrazione clandestina e per assicurare il rispetto delle norme costituzionali e internazionali, con particolare riferimento alle operazioni di respingimento"
+    dated: "2009-11-24"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 267, Contrario 250, Abstain 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Cicchito, Cota ed a. n.1-275: Iniziative in materia di contrasto dell’immigrazione clandestina e per assicurare il '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_335_011"
+    status: needs_reading
+    title: "Moz. Boniver ed altri 1-338: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai detenuti per reati di opinione"
+    dated: "2010-06-10"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Approvata; Favorevole 285, Contrario 11, Abstain 199"
+    lobbies: "Favorevole: ? 285. Contrario: ? 11. Abstain: ? 199"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Boniver ed altri 1-338: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissident'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_335_012"
+    status: needs_reading
+    title: "Moz. Mecacci ed altri 1-344 n.f.: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai detenuti per reati di opinione"
+    dated: "2010-06-10"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta; Favorevole 27, Contrario 353, Abstain 109"
+    lobbies: "Favorevole: ? 27. Contrario: ? 353. Abstain: ? 109"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Mecacci ed altri 1-344 n.f.: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai diss'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_335_013"
+    status: needs_reading
+    title: "Moz. Evangelisti ed altri 1-376: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai detenuti per reati di opinione"
+    dated: "2010-06-10"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta; Favorevole 47, Contrario 83, Abstain 365"
+    lobbies: "Favorevole: ? 47. Contrario: ? 83. Abstain: ? 365"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Evangelisti ed altri 1-376: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissi'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_335_014"
+    status: needs_reading
+    title: "Moz. Misiti ed altri 1-379: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai detenuti per reati di opinione"
+    dated: "2010-06-10"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Approvata; Favorevole 51, Contrario 26, Abstain 420"
+    lobbies: "Favorevole: ? 51. Contrario: ? 26. Abstain: ? 420"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Misiti ed altri 1-379: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_335_015"
+    status: needs_reading
+    title: "Moz. Tempestini ed altri 1-381: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai detenuti per reati di opinione"
+    dated: "2010-06-10"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Approvata; Favorevole 225, Contrario 24, Abstain 242"
+    lobbies: "Favorevole: ? 225. Contrario: ? 24. Abstain: ? 242"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Tempestini ed altri 1-381: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissid'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_335_016"
+    status: needs_reading
+    title: "Moz. Vietti ed altri 1-383: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai detenuti per reati di opinione"
+    dated: "2010-06-10"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Approvata; Favorevole 417, Contrario 0, Abstain 72"
+    lobbies: "Favorevole: ? 417. Abstain: ? 72"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Vietti ed altri 1-383: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-16-575-1"
+    status: needs_reading
+    title: "Mozione 1-00408, Finocchiaro e altri, sui flussi migratori dal Nord Africa"
+    dated: "2011-06-29"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "respinto; Favorevole 117, Contrario 127"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione 1-00408, Finocchiaro e altri, sui flussi migratori dal Nord Africa'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-16-575-2"
+    status: needs_reading
+    title: "Mozione 1-00443 (testo corretto), Pardi e altri, sui flussi migratori dal Nord Africa"
+    dated: "2011-06-29"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "respinto; Favorevole 101, Contrario 132, Abstain 13"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozione 1-00443 (testo corretto), Pardi e altri, sui flussi migratori dal Nord Africa'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_572_007"
+    status: needs_reading
+    title: "Moz. Reguzzoni e a 1-803: Cooperazione con il Governo libico per la gestione dei flussi migratori originati dalla Libia durante il recente conflitto"
+    dated: "2012-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 78, Contrario 257, Abstain 119"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Reguzzoni e a 1-803: Cooperazione con il Governo libico per la gestione dei flussi migratori originati dalla Libia '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_572_008"
+    status: needs_reading
+    title: "Moz. Orlando L. e a 1-805: Cooperazione con il Governo libico per la gestione dei flussi migratori originati dalla Libia durante il recente conflitto"
+    dated: "2012-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 236, Contrario 215, Abstain 5"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Orlando L. e a 1-805: Cooperazione con il Governo libico per la gestione dei flussi migratori originati dalla Libia'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_572_009"
+    status: needs_reading
+    title: "Moz. Cicchitto e a 1-806: Cooperazione con il Governo libico per la gestione dei flussi migratori originati dalla Libia durante il recente conflitto"
+    dated: "2012-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 182, Contrario 29, Abstain 246"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Cicchitto e a 1-806: Cooperazione con il Governo libico per la gestione dei flussi migratori originati dalla Libia '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs16_572_011"
+    status: needs_reading
+    title: "Moz. Amici e a 1-811: Cooperazione con il Governo libico per la gestione dei flussi migratori originati dalla Libia durante il recente conflitto"
+    dated: "2012-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 259, Contrario 66, Abstain 129"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Amici e a 1-811: Cooperazione con il Governo libico per la gestione dei flussi migratori originati dalla Libia dura'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_255_002"
+    status: needs_reading
+    title: "Moz. Binetti e a 1-423 u.n.f.: Iniziative volte alla tutela della libertà religiosa, con particolare riferimento ai cristiani e alle minoranze perseguitate"
+    dated: "2014-07-02"
+    chamber: "camera"
+    areas: [8]
+    tier: 1
+    result: "Approvata; Favorevole 436, Contrario 1, Abstain 24"
+    lobbies: "Favorevole: ? 436. Contrario: ? 1. Abstain: ? 24"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Binetti e a 1-423 u.n.f.: Iniziative volte alla tutela della libertà religiosa, con particolare riferimento ai cris'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_255_003"
+    status: needs_reading
+    title: "Moz. Fratoianni e a 1-518 rif.: Iniziative volte alla tutela della libertà religiosa, con particolare riferimento ai cristiani e alle minoranze perseguitate"
+    dated: "2014-07-02"
+    chamber: "camera"
+    areas: [8]
+    tier: 1
+    result: "Approvata; Favorevole 438, Contrario 23, Abstain 2"
+    lobbies: "Favorevole: ? 438. Contrario: ? 23. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Fratoianni e a 1-518 rif.: Iniziative volte alla tutela della libertà religiosa, con particolare riferimento ai cri'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_352_001"
+    status: needs_reading
+    title: "Moz. Nicoletti e a 1-603 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare riferimento alla revisione del regolamento dell’Unione europea noto come « Dublino III »"
+    dated: "2014-12-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 353, Contrario 30, Abstain 56"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Nicoletti e a 1-603 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare r'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_352_002"
+    status: needs_reading
+    title: "Moz. Santerini e a 1-604 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare riferimento alla revisione del regolamento dell’Unione europea noto come « Dublino III »"
+    dated: "2014-12-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 355, Contrario 17, Abstain 72"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Santerini e a 1-604 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare r'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_352_003"
+    status: needs_reading
+    title: "Moz. Di Stefano M. e a 1-605 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare riferimento alla revisione del regolamento dell’Unione europea noto come « Dublino III »"
+    dated: "2014-12-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 354, Contrario 21, Abstain 72"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Di Stefano M. e a 1-605 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particola'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_352_004"
+    status: needs_reading
+    title: "Moz. Palazzotto e a 1-616 n.f.rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare riferimento alla revisione del regolamento dell’Unione europea noto come « Dublino III »"
+    dated: "2014-12-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 375, Contrario 20, Abstain 52"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Palazzotto e a 1-616 n.f.rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particol'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_352_005"
+    status: needs_reading
+    title: "Moz. Bianchi D. e a 1-617 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare riferimento alla revisione del regolamento dell’Unione europea noto come « Dublino III »"
+    dated: "2014-12-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 356, Contrario 19, Abstain 73"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Bianchi D. e a 1-617 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_352_006"
+    status: needs_reading
+    title: "Moz. Bragantini M. e a 1-618: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare riferimento alla revisione del regolamento dell’Unione europea noto come « Dublino III »"
+    dated: "2014-12-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 63, Contrario 304, Abstain 84"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Bragantini M. e a 1-618: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare ri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_352_007"
+    status: needs_reading
+    title: "Moz. Brunetta e a 1-619 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare riferimento alla revisione del regolamento dell’Unione europea noto come « Dublino III »"
+    dated: "2014-12-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 134, Contrario 30, Abstain 290"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Brunetta e a 1-619 rif.: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare ri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_352_008"
+    status: needs_reading
+    title: "Moz. Rampelli e a 1-654: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare riferimento alla revisione del regolamento dell’Unione europea noto come « Dublino III »"
+    dated: "2014-12-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 409, Contrario 21, Abstain 26"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rampelli e a 1-654: Iniziative in materia di diritti dei richiedenti asilo e dei rifugiati, con particolare riferim'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_001"
+    status: needs_reading
+    title: "Moz. De Girolamo e a. 1-659: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 302, Contrario 0, Abstain 72"
+    lobbies: "Favorevole: ? 302. Abstain: ? 72"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. De Girolamo e a. 1-659: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_002"
+    status: needs_reading
+    title: "Moz. Carfagna e a. 1-791: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 357, Contrario 0, Abstain 23"
+    lobbies: "Favorevole: ? 357. Abstain: ? 23"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Carfagna e a. 1-791: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_003"
+    status: needs_reading
+    title: "Moz. Lombardi e a. 1-794 rif.: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 375, Contrario 0, Abstain 8"
+    lobbies: "Favorevole: ? 375. Abstain: ? 8"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Lombardi e a. 1-794 rif.: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_004"
+    status: needs_reading
+    title: "Moz. Nicchi e a. 1-798 I p. rif.: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 373, Contrario 14, Abstain 1"
+    lobbies: "Favorevole: ? 373. Contrario: ? 14. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Nicchi e a. 1-798 I p. rif.: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_005"
+    status: needs_reading
+    title: "Moz. Nicchi e a. 1-798 II p.: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 352, Contrario 37, Abstain 5"
+    lobbies: "Favorevole: ? 352. Contrario: ? 37. Abstain: ? 5"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Nicchi e a. 1-798 II p.: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_006"
+    status: needs_reading
+    title: "Moz. Nicchi e a. 1-798 III p.: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 352, Contrario 39, Abstain 3"
+    lobbies: "Favorevole: ? 352. Contrario: ? 39. Abstain: ? 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Nicchi e a. 1-798 III p.: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_007"
+    status: needs_reading
+    title: "Moz. Rostellato e a. 1-802: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 373, Contrario 3, Abstain 20"
+    lobbies: "Favorevole: ? 373. Contrario: ? 3. Abstain: ? 20"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rostellato e a. 1-802: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_008"
+    status: needs_reading
+    title: "Moz. Gigli e a. 1-804 rif.: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 371, Contrario 19, Abstain 3"
+    lobbies: "Favorevole: ? 371. Contrario: ? 19. Abstain: ? 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Gigli e a. 1-804 rif.: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_009"
+    status: needs_reading
+    title: "Moz. Sbrollini e a. 1-806: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 399, Contrario 0"
+    lobbies: "Favorevole: ? 399"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Sbrollini e a. 1-806: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_010"
+    status: needs_reading
+    title: "Moz. Rondini e a. 1-809 I p. rif.: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 317, Contrario 0, Abstain 82"
+    lobbies: "Favorevole: ? 317. Abstain: ? 82"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rondini e a. 1-809 I p. rif.: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_011"
+    status: needs_reading
+    title: "Moz. Rondini e a. 1-809 II p.: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 68, Contrario 260, Abstain 70"
+    lobbies: "Favorevole: ? 68. Contrario: ? 260. Abstain: ? 70"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rondini e a. 1-809 II p.: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_410_012"
+    status: needs_reading
+    title: "Moz. Rondini e a. 1-809 III p.: Politiche a favore della natalità"
+    dated: "2015-04-16"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Respinta; Favorevole 70, Contrario 269, Abstain 62"
+    lobbies: "Favorevole: ? 70. Contrario: ? 269. Abstain: ? 62"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rondini e a. 1-809 III p.: Politiche a favore della natalità'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_470_001"
+    status: needs_reading
+    title: "Moz. Locatelli e a. 1-553 n.f.: Iniziative in ambito internazionale in relazione al fenomeno dei matrimoni precoci e forzati di minori"
+    dated: "2015-07-28"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 449, Contrario 0"
+    lobbies: "Favorevole: ? 449"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Locatelli e a. 1-553 n.f.: Iniziative in ambito internazionale in relazione al fenomeno dei matrimoni precoci e for'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_470_002"
+    status: needs_reading
+    title: "Moz. Rondini e a. 1-945 rif.: Iniziative in ambito internazionale in relazione al fenomeno dei matrimoni precoci e forzati di minori"
+    dated: "2015-07-28"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 426, Contrario 0, Abstain 28"
+    lobbies: "Favorevole: ? 426. Abstain: ? 28"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rondini e a. 1-945 rif.: Iniziative in ambito internazionale in relazione al fenomeno dei matrimoni precoci e forza'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_511_016"
+    status: needs_reading
+    title: "Moz. Alli e a. 1-956 n.f.: Iniziative per rafforzare la cooperazione allo sviluppo a favore dei Paesi africani, anche nella prospettiva della riduzione dei flussi migratori"
+    dated: "2015-10-27"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 411, Contrario 0, Abstain 17"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Alli e a. 1-956 n.f.: Iniziative per rafforzare la cooperazione allo sviluppo a favore dei Paesi africani, anche ne'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_511_020"
+    status: needs_reading
+    title: "Moz. Vargiu e a. 1-1027 rif.: Iniziative per rafforzare la cooperazione allo sviluppo a favore dei Paesi africani, anche nella prospettiva della riduzione dei flussi migratori"
+    dated: "2015-10-27"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 413, Contrario 1, Abstain 21"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Vargiu e a. 1-1027 rif.: Iniziative per rafforzare la cooperazione allo sviluppo a favore dei Paesi africani, anche'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_511_021"
+    status: needs_reading
+    title: "Moz. Guidesi e a. 1-1028: Iniziative per rafforzare la cooperazione allo sviluppo a favore dei Paesi africani, anche nella prospettiva della riduzione dei flussi migratori"
+    dated: "2015-10-27"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 137, Contrario 294, Abstain 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Guidesi e a. 1-1028: Iniziative per rafforzare la cooperazione allo sviluppo a favore dei Paesi africani, anche nel'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_511_024"
+    status: needs_reading
+    title: "Moz. Sberna e a. 1-1038 rif.: Iniziative per rafforzare la cooperazione allo sviluppo a favore dei Paesi africani, anche nella prospettiva della riduzione dei flussi migratori"
+    dated: "2015-10-27"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 408, Contrario 5, Abstain 17"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Sberna e a. 1-1038 rif.: Iniziative per rafforzare la cooperazione allo sviluppo a favore dei Paesi africani, anche'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_512_082"
+    status: needs_reading
+    title: "Moz. Ravetto e a. n. 1-989: iniziative volte all’istituzione presso i tribunali ordinari di sezioni specializzate per i procedimenti giurisdizionali in materia di immigrazione"
+    dated: "2015-10-28"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 271, Contrario 0, Abstain 76"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Ravetto e a. n. 1-989: iniziative volte all’istituzione presso i tribunali ordinari di sezioni specializzate per i '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_512_083"
+    status: needs_reading
+    title: "Moz. Brescia e a. n. 1-1033: iniziative volte all’istituzione presso i tribunali ordinari di sezioni specializzate per i procedimenti giurisdizionali in materia di immigrazione"
+    dated: "2015-10-28"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 88, Contrario 236, Abstain 23"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Brescia e a. n. 1-1033: iniziative volte all’istituzione presso i tribunali ordinari di sezioni specializzate per i'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_512_084"
+    status: needs_reading
+    title: "Moz. Fiano e a. n. 1-1035: iniziative volte all’istituzione presso i tribunali ordinari di sezioni specializzate per i procedimenti giurisdizionali in materia di immigrazione"
+    dated: "2015-10-28"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 268, Contrario 76, Abstain 5"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Fiano e a. n. 1-1035: iniziative volte all’istituzione presso i tribunali ordinari di sezioni specializzate per i p'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_512_085"
+    status: needs_reading
+    title: "Moz. Marotta e a. n. 1-1039: iniziative volte all’istituzione presso i tribunali ordinari di sezioni specializzate per i procedimenti giurisdizionali in materia di immigrazione"
+    dated: "2015-10-28"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 270, Contrario 75, Abstain 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Marotta e a. n. 1-1039: iniziative volte all’istituzione presso i tribunali ordinari di sezioni specializzate per i'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_081"
+    status: needs_reading
+    title: "Moz. Lupi e a. 1-1195 n.f. I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Approvata; Favorevole 279, Contrario 62, Abstain 17"
+    lobbies: "Favorevole: ? 279. Contrario: ? 62. Abstain: ? 17"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Lupi e a. 1-1195 n.f. I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_082"
+    status: needs_reading
+    title: "Moz. Lupi e a. 1-1195 n.f. II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Approvata; Favorevole 80, Contrario 63, Abstain 218"
+    lobbies: "Favorevole: ? 80. Contrario: ? 63. Abstain: ? 218"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Lupi e a. 1-1195 n.f. II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme d'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_083"
+    status: needs_reading
+    title: "Moz. Carfagna e a. 1-1187 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Approvata; Favorevole 306, Contrario 40, Abstain 23"
+    lobbies: "Favorevole: ? 306. Contrario: ? 40. Abstain: ? 23"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Carfagna e a. 1-1187 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_084"
+    status: needs_reading
+    title: "Moz. Carfagna e a. 1-1187 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta; Favorevole 71, Contrario 211, Abstain 81"
+    lobbies: "Favorevole: ? 71. Contrario: ? 211. Abstain: ? 81"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Carfagna e a. 1-1187 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_085"
+    status: needs_reading
+    title: "Moz. Carfagna e a. 1-1187 III p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta; Favorevole 71, Contrario 90, Abstain 214"
+    lobbies: "Favorevole: ? 71. Contrario: ? 90. Abstain: ? 214"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Carfagna e a. 1-1187 III p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme d'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_087"
+    status: needs_reading
+    title: "Moz. Spadoni e a. 1-1223 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Approvata; Favorevole 268, Contrario 35, Abstain 62"
+    lobbies: "Favorevole: ? 268. Contrario: ? 35. Abstain: ? 62"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Spadoni e a. 1-1223 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di s'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_088"
+    status: needs_reading
+    title: "Moz. Spadoni e a. 1-1223 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Approvata; Favorevole 72, Contrario 41, Abstain 252"
+    lobbies: "Favorevole: ? 72. Contrario: ? 41. Abstain: ? 252"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Spadoni e a. 1-1223 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_089"
+    status: needs_reading
+    title: "Moz. Dellai e a. 1-1225 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta; Favorevole 131, Contrario 208, Abstain 29"
+    lobbies: "Favorevole: ? 131. Contrario: ? 208. Abstain: ? 29"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Dellai e a. 1-1225 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di su'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_090"
+    status: needs_reading
+    title: "Moz. Dellai e a. 1-1225 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta; Favorevole 60, Contrario 215, Abstain 94"
+    lobbies: "Favorevole: ? 60. Contrario: ? 215. Abstain: ? 94"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Dellai e a. 1-1225 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di s'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_092"
+    status: needs_reading
+    title: "Moz. Vezzali e a. 1-1227: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta; Favorevole 69, Contrario 216, Abstain 78"
+    lobbies: "Favorevole: ? 69. Contrario: ? 216. Abstain: ? 78"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Vezzali e a. 1-1227: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrog'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_093"
+    status: needs_reading
+    title: "Moz. Rampelli e a. 1-1228 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta; Favorevole 56, Contrario 231, Abstain 76"
+    lobbies: "Favorevole: ? 56. Contrario: ? 231. Abstain: ? 76"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rampelli e a. 1-1228 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_094"
+    status: needs_reading
+    title: "Moz. Rampelli e a. 1-1228 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta; Favorevole 113, Contrario 228, Abstain 23"
+    lobbies: "Favorevole: ? 113. Contrario: ? 228. Abstain: ? 23"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rampelli e a. 1-1228 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_095"
+    status: needs_reading
+    title: "Moz. Nicchi e a. 1-1230 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta; Favorevole 65, Contrario 278, Abstain 12"
+    lobbies: "Favorevole: ? 65. Contrario: ? 278. Abstain: ? 12"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Nicchi e a. 1-1230 I p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di su'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_096"
+    status: needs_reading
+    title: "Moz. Nicchi e a. 1-1230 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Approvata; Favorevole 250, Contrario 89, Abstain 13"
+    lobbies: "Favorevole: ? 250. Contrario: ? 89. Abstain: ? 13"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Nicchi e a. 1-1230 II p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di s'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_097"
+    status: needs_reading
+    title: "Moz. Nicchi e a. 1-1230 III p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Approvata; Favorevole 267, Contrario 76, Abstain 12"
+    lobbies: "Favorevole: ? 267. Contrario: ? 76. Abstain: ? 12"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Nicchi e a. 1-1230 III p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_098"
+    status: needs_reading
+    title: "Moz. Nicchi e a. 1-1230 IV p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Approvata; Favorevole 205, Contrario 75, Abstain 75"
+    lobbies: "Favorevole: ? 205. Contrario: ? 75. Abstain: ? 75"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Nicchi e a. 1-1230 IV p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di s'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_619_099"
+    status: needs_reading
+    title: "Moz. Nicchi e a. 1-1230 V p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di surrogazione di maternità"
+    dated: "2016-05-04"
+    chamber: "camera"
+    areas: [10]
+    tier: 1
+    result: "Respinta; Favorevole 72, Contrario 79, Abstain 200"
+    lobbies: "Favorevole: ? 72. Contrario: ? 79. Abstain: ? 200"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Nicchi e a. 1-1230 V p.: Iniziative, in ambito nazionale e sovranazionale, per il contrasto di tutte le forme di su'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_685_025"
+    status: needs_reading
+    title: "Moz. Lorefice e a. 1-1342: iniziative in relazione al centro di accoglienza per richiedenti asilo di Mineo"
+    dated: "2016-10-04"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 77, Contrario 282"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Lorefice e a. 1-1342: iniziative in relazione al centro di accoglienza per richiedenti asilo di Mineo'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-700-4"
+    status: needs_reading
+    title: "Mozioni per contrasto al fenomeno del matrimonio forzato. Mozione 1-00637, Fedeli e altri."
+    dated: "2016-10-13"
+    chamber: "senato"
+    areas: [9]
+    tier: 1
+    result: "approvato; Favorevole 203, Contrario 0"
+    lobbies: "Favorevole: PD 85, M5S 20, Misto 18, PdL 16, NCD 10, AL-A 10, LN-Aut 9, AP (NCD-UDC) 6, Aut (SVP, UV, PATT, UPT) - PSI 6, FI-PdL XVII 5, Aut (SVP, UV, PATT, UPT)-PSI-MAIE 5, CRi 5, GAL 3, CoR 2, GAL (GS, PpI, FV, M, MBI, Id) 1, AL-A (MpA) 1, GAL (GS, PpI, M, Id, E-E, MPL) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni per contrasto al fenomeno del matrimonio forzato. Mozione 1-00637, Fedeli e altri.'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-700-5"
+    status: needs_reading
+    title: "Mozioni per contrasto al fenomeno del matrimonio forzato. Mozione 1-00649 (testo 2), Donno e altri."
+    dated: "2016-10-13"
+    chamber: "senato"
+    areas: [9]
+    tier: 1
+    result: "approvato; Favorevole 188, Contrario 0, Abstain 18"
+    lobbies: "Favorevole: PD 84, M5S 21, Misto 19, AL-A 10, NCD 9, LN-Aut 8, AP (NCD-UDC) 6, Aut (SVP, UV, PATT, UPT) - PSI 6, Aut (SVP, UV, PATT, UPT)-PSI-MAIE 5, CRi 5, FI-PdL XVII 3, GAL 3, PdL 3, CoR 2, GAL (GS, PpI, FV, M, MBI, Id) 1, AL-A (MpA) 1, GAL (GS, LA-nS, MpA, NPSI, PpI, IdV, VGF) 1, GAL (GS, PpI, M, Id, E-E, MPL) 1. Abstain: PdL 13, FI-PdL XVII 2, LN-Aut 1, PD 1, NCD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni per contrasto al fenomeno del matrimonio forzato. Mozione 1-00649 (testo 2), Donno e altri.'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-708-10"
+    status: needs_reading
+    title: "Mozioni in materia di immigrazione. Mozione 1-00670, Giovanni Mauro e altri"
+    dated: "2016-10-25"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "respinto; Favorevole 53, Contrario 188, Abstain 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni in materia di immigrazione. Mozione 1-00670, Giovanni Mauro e altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-708-2"
+    status: needs_reading
+    title: "Mozioni in materia di immigrazione. Mozione 1-00627, Paolo Romani e altri"
+    dated: "2016-10-25"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "respinto; Favorevole 57, Contrario 153, Abstain 28"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni in materia di immigrazione. Mozione 1-00627, Paolo Romani e altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-708-3"
+    status: needs_reading
+    title: "Mozioni in materia di immigrazione. Mozione 1-00661, Arrigoni e altri"
+    dated: "2016-10-25"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "respinto; Favorevole 59, Contrario 180, Abstain 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni in materia di immigrazione. Mozione 1-00661, Arrigoni e altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-708-4"
+    status: needs_reading
+    title: "Mozioni in materia di immigrazione. Mozione 1-00662 (t. 2), Barani e altri"
+    dated: "2016-10-25"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "approvato; Favorevole 135, Contrario 81, Abstain 23"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni in materia di immigrazione. Mozione 1-00662 (t. 2), Barani e altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-708-5"
+    status: needs_reading
+    title: "Mozioni in materia di immigrazione. Mozione 1-00663 (t. 2), Orellana e altri"
+    dated: "2016-10-25"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "approvato; Favorevole 144, Contrario 78, Abstain 18"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni in materia di immigrazione. Mozione 1-00663 (t. 2), Orellana e altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-708-6"
+    status: needs_reading
+    title: "Mozioni in materia di immigrazione. Mozione 1-00664 (t. 3), Bertorotta e altri"
+    dated: "2016-10-25"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "approvato; Favorevole 178, Contrario 56, Abstain 9"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni in materia di immigrazione. Mozione 1-00664 (t. 3), Bertorotta e altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-708-7"
+    status: needs_reading
+    title: "Mozioni in materia di immigrazione. Mozione 1-00667 (1a p.),Petraglia e altri"
+    dated: "2016-10-25"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "approvato; Favorevole 185, Contrario 56, Abstain 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni in materia di immigrazione. Mozione 1-00667 (1a p.),Petraglia e altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-708-8"
+    status: needs_reading
+    title: "Mozioni in materia di immigrazione. Mozione 1-00667 (2a p.),Petraglia e altri"
+    dated: "2016-10-25"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "respinto; Favorevole 41, Contrario 183, Abstain 11"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni in materia di immigrazione. Mozione 1-00667 (2a p.),Petraglia e altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senato-17-708-9"
+    status: needs_reading
+    title: "Mozioni in materia di immigrazione. Mozione 1-00668 (t. 2), Finocchiaro e altri"
+    dated: "2016-10-25"
+    chamber: "senato"
+    areas: [11]
+    tier: 1
+    result: "approvato; Favorevole 145, Contrario 82, Abstain 17"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Mozioni in materia di immigrazione. Mozione 1-00668 (t. 2), Finocchiaro e altri'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_001"
+    status: needs_reading
+    title: "Moz. Fedriga e a. n. 1-1231: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 74, Contrario 313, Abstain 70"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Fedriga e a. n. 1-1231: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolar'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_002"
+    status: needs_reading
+    title: "Moz. Palazzotto e a. n. 1-1465 pI: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 34, Contrario 346, Abstain 71"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Palazzotto e a. n. 1-1465 pI: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti ci'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_003"
+    status: needs_reading
+    title: "Moz. Palazzotto e a. n. 1-1465 pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 314, Contrario 38, Abstain 105"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Palazzotto e a. n. 1-1465 pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti c'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_004"
+    status: needs_reading
+    title: "Moz. Altieri e a. n.1-1466 pI rif.: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 352, Contrario 33, Abstain 67"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Altieri e a. n.1-1466 pI rif.: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti c'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_005"
+    status: needs_reading
+    title: "Moz. Altieri e a. n. 1-1466 pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 69, Contrario 317, Abstain 72"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Altieri e a. n. 1-1466 pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circ'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_008"
+    status: needs_reading
+    title: "Moz. Santerini e a. 1-1468 n.f. pI: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 307, Contrario 73, Abstain 81"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Santerini e a. 1-1468 n.f. pI: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti c'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_009"
+    status: needs_reading
+    title: "Moz.Santerini e a. 1-1468 n.f. pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 8, Contrario 352, Abstain 103"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz.Santerini e a. 1-1468 n.f. pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti c'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_010"
+    status: needs_reading
+    title: "Moz. Dieni e a. n. 1-1469 pI: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 353, Contrario 38, Abstain 69"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Dieni e a. n. 1-1469 pI: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circola'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_011"
+    status: needs_reading
+    title: "Moz. Dieni e a. n. 1-1469 pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 70, Contrario 348, Abstain 40"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Dieni e a. n. 1-1469 pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circol'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_014"
+    status: needs_reading
+    title: "Moz. Rampelli e a. n. 1-1471 pI: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 74, Contrario 312, Abstain 66"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rampelli e a. n. 1-1471 pI: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circ'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs17_726_015"
+    status: needs_reading
+    title: "Moz. Rampelli e a. n. 1-1471 pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti circolari del Ministero dell’interno"
+    dated: "2017-01-18"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata; Favorevole 350, Contrario 33, Abstain 72"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moz. Rampelli e a. n. 1-1471 pII: iniziative in materia di gestione dei flussi migratori, anche alla luce di recenti cir'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs18_092_056"
+    status: needs_reading
+    title: "Conversione in legge, con modificazioni, del decreto-legge 4 ottobre 2018, n. 113, recante disposizioni urgenti in materia di protezione internazionale e immigrazione, sicurezza pubblica, nonch&amp;eacute; misure per la funzionalit&amp;agra"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 4 ottobre 2018, n. 113, recante disposizioni urgenti in materia di protezione internazionale e immigrazione, sicurezza pubblica, nonché misur"
+    dated: "2018-11-28"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 18/C.1346: CitizenGO's position on 'Conversione in legge, con modificazioni, del decreto-legge 4 ottobre 2018, n. 113, recante disposizioni urgenti in materia di protezione int' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs18_146_050"
+    status: needs_reading
+    title: "Conversione in legge, con modificazioni, del decreto-legge 28 gennaio 2019, n. 4, recante disposizioni urgenti in materia di reddito di cittadinanza e di pensioni (Approvato dal Senato) (DDL 1637) - Votazione finale DDL n.1637"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 28 gennaio 2019, n. 4, recante disposizioni urgenti in materia di reddito di cittadinanza e di pensioni"
+    dated: "2019-03-21"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 18/C.1637: CitizenGO's position on 'Conversione in legge, con modificazioni, del decreto-legge 28 gennaio 2019, n. 4, recante disposizioni urgenti in materia di reddito di citt' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs18_175_111"
+    status: needs_reading
+    title: "Modifiche all&amp;#39;articolo 5 della legge 1&amp;deg; dicembre 1970, n. 898, in materia di assegno spettante a seguito di scioglimento del matrimonio o dell&amp;#39;unione civile (PDL 506) - Votazione finale PDL n.0506"
+    "on": "Modifiche alla legge 1° dicembre 1970, n. 898, in materia di assegno spettante a seguito di scioglimento del matrimonio o dell'unione civile"
+    dated: "2019-05-14"
+    chamber: "camera"
+    areas: [9]
+    tier: 1
+    result: "Approvata; Favorevole 386, Contrario 0, Abstain 19"
+    lobbies: "Favorevole: M5S 165, LEGA 92, PD 74, FI 37, MISTO 10, LEU-ART 1-SI 8. Abstain: FDI 16, FI 2, MISTO 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 18/C.506: CitizenGO's position on 'Modifiche alla legge 1° dicembre 1970, n. 898, in materia di assegno spettante a seguito di scioglimento del matrimonio o dell'unione civile' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "camera-vs18_440_007"
+    status: needs_reading
+    title: "Conversione in legge del decreto-legge 21 ottobre 2020, n. 130, recante disposizioni urgenti in materia di immigrazione, protezione internazionale e complementare, modifiche agli articoli 131-bis, 391-bis, 391-ter e 588 del codice penale, n"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 21 ottobre 2020, n. 130, recante disposizioni urgenti in materia di immigrazione, protezione internazionale e complementare, modifiche agli a"
+    dated: "2020-12-09"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Approvata"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 18/C.2727: CitizenGO's position on 'Conversione in legge, con modificazioni, del decreto-legge 21 ottobre 2020, n. 130, recante disposizioni urgenti in materia di immigrazione,' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

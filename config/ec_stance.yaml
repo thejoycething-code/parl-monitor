@@ -1017,3 +1017,793 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Segundo debate del Proyecto de Código Orgánico Administrativo / Moción que autoriza a la Secretaría General a realizar e'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "ec-1002452"
+    status: needs_reading
+    title: "Proyecto de Resolución que condena el desproporcionado aumento del Arancel Consular y Diplomático y exhorta la derogatoria del Acuerdo 036 del Ministerio de Relaciones Exteriores y Movilidad Humana, publicado en el Registro Oficial No. 441"
+    "on": "Proyecto de Resolución que condena el desproporcionado aumento del Arancel Consular y Diplomático y exhorta la derogatoria del Acuerdo 036 del Ministerio de Relaciones Exteriores y Movilidad Humana, p"
+    dated: "2021-06-23"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 71, No 3, Abstain 59"
+    lobbies: "Sí: ? 52, Revolución Ciudadana 17, 16 1, Acción Democrática Nacional (ADN) 1. No: ? 3. Abstain: ? 59, Pachakutik 1, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución que condena el desproporcionado aumento del Arancel Consular y Diplomático y exhorta la derogator'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002512"
+    status: needs_reading
+    title: "Proyecto de Resolución para apoyar y fortalecer las acciones del Ministerio de Relaciones Exteriores y Movilidad Humana del Ecuador, que realicen o lleguen a realizar a fin de investigar la presencia de buques extranjeros particularmente aq"
+    "on": "Proyecto de Resolución para apoyar y fortalecer las acciones del Ministerio de Relaciones Exteriores y Movilidad Humana del Ecuador, que realicen o lleguen a realizar a fin de investigar la presencia"
+    dated: "2021-07-27"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 125, No 0, Abstain 4"
+    lobbies: "Sí: ? 106, Revolución Ciudadana 16, Pachakutik 1, Acción Democrática Nacional (ADN) 1, 16 1. Abstain: ? 3, Revolución Ciudadana 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución para apoyar y fortalecer las acciones del Ministerio de Relaciones Exteriores y Movilidad Humana '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002544"
+    status: needs_reading
+    title: "Proyecto de Resolución sobre la necesidad urgente para el restablecimiento del servicio de asesoría jurídica hipotecaria y psicológica gratuita a la comunidad migrante en España e incluir al Consulado ad-honorem del Ecuador en Bilbao dentro"
+    "on": "Proyecto de Resolución sobre la necesidad urgente para el restablecimiento del servicio de asesoría jurídica hipotecaria y psicológica gratuita a la comunidad migrante en España e incluir al Consulado"
+    dated: "2021-09-07"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 105, No 1, Abstain 26"
+    lobbies: "Sí: ? 86, Revolución Ciudadana 15, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. No: ? 1. Abstain: ? 26"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución sobre la necesidad urgente para el restablecimiento del servicio de asesoría jurídica hipotecaria'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002665"
+    status: needs_reading
+    title: "Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y Mujeres en caso de Violación / Moción presentada por la Asambleísta Johanna Moreira para aprobar el te"
+    "on": "Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y Mujeres en caso de Violación"
+    dated: "2022-02-17"
+    chamber: "asamblea"
+    areas: [1, 12]
+    tier: 1
+    watched: "ec-1002665"
+    result: "Sí 66, No 40, Abstain 27"
+    lobbies: "Sí: ? 57, Revolución Ciudadana 8, 16 1. No: ? 37, Revolución Ciudadana 3. Abstain: ? 20, Revolución Ciudadana 5, Acción Democrática Nacional (ADN) 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niña'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002666"
+    status: needs_reading
+    title: "Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y Mujeres en caso de Violación / Moción presentada por la Asambleísta Johanna Moreira para aprobar el nu"
+    "on": "Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y Mujeres en caso de Violación"
+    dated: "2022-02-17"
+    chamber: "asamblea"
+    areas: [1, 12]
+    tier: 1
+    watched: "ec-1002666"
+    result: "Sí 75, No 41, Abstain 14"
+    lobbies: "Sí: ? 65, Revolución Ciudadana 9, 16 1. No: ? 36, Revolución Ciudadana 4, Acción Democrática Nacional (ADN) 1. Abstain: ? 11, Revolución Ciudadana 2, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niña'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002667"
+    status: needs_reading
+    title: "Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y Mujeres en caso de Violación / Reconsideración de la moción presentada por la Asambleísta Johanna More"
+    "on": "Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y Mujeres en caso de Violación"
+    dated: "2022-02-17"
+    chamber: "asamblea"
+    areas: [1, 12]
+    tier: 1
+    watched: "ec-1002667"
+    result: "Sí 41, No 78, Abstain 11"
+    lobbies: "Sí: ? 36, Revolución Ciudadana 4, Acción Democrática Nacional (ADN) 1. No: ? 67, Revolución Ciudadana 10, 16 1. Abstain: ? 8, Revolución Ciudadana 2, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niña'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002697"
+    status: needs_reading
+    title: "Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Embarazo para Niñas, Adolescentes y Mujeres en Caso de Violación / Moción presentada por la Asambleísta"
+    "on": "Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Embarazo para Niñas, Adolescentes y Mujeres en Caso de Violació"
+    dated: "2022-04-05"
+    chamber: "asamblea"
+    areas: [1, 12]
+    tier: 1
+    watched: "ec-1002697"
+    result: "Sí 75, No 49, Abstain 11"
+    lobbies: "Sí: ? 65, Revolución Ciudadana 8, Pachakutik 1, 16 1. No: ? 41, Revolución Ciudadana 7, Acción Democrática Nacional (ADN) 1. Abstain: ? 8, Revolución Ciudadana 2, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la '): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002698"
+    status: needs_reading
+    title: "Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Embarazo para Niñas, Adolescentes y Mujeres en Caso de Violación / Reconsideración de la moción present"
+    "on": "Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Embarazo para Niñas, Adolescentes y Mujeres en Caso de Violació"
+    dated: "2022-04-05"
+    chamber: "asamblea"
+    areas: [1, 12]
+    tier: 1
+    watched: "ec-1002698"
+    result: "Sí 50, No 80, Abstain 7"
+    lobbies: "Sí: ? 42, Revolución Ciudadana 7, Acción Democrática Nacional (ADN) 1. No: ? 69, Revolución Ciudadana 9, Pachakutik 1, 16 1. Abstain: ? 5, Revolución Ciudadana 1, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la '): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002706"
+    status: needs_reading
+    title: "Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Embarazo para Niñas, Adolescentes y Mujeres en Caso de Violación / Moción presentada por la Asambleísta"
+    "on": "Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Embarazo para Niñas, Adolescentes y Mujeres en Caso de Violació"
+    dated: "2022-04-14"
+    chamber: "asamblea"
+    areas: [1, 12]
+    tier: 1
+    watched: "ec-1002706"
+    result: "Sí 17, No 73, Abstain 40"
+    lobbies: "Sí: ? 9, Revolución Ciudadana 7, Acción Democrática Nacional (ADN) 1. No: ? 62, Revolución Ciudadana 9, Pachakutik 1, 16 1. Abstain: ? 38, Revolución Ciudadana 1, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la '): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002825"
+    status: needs_reading
+    title: "Proyecto de Resolución que exhorta al Ministerio de Relaciones Exteriores y Movilidad Humana y a la Secretaría de Educación Superior, Ciencia, Tecnología e Innovación tomar medidas que garanticen los derechos humanos de las ecuatorianas y e"
+    "on": "Proyecto de Resolución que exhorta al Ministerio de Relaciones Exteriores y Movilidad Humana y a la Secretaría de Educación Superior, Ciencia, Tecnología e Innovación tomar medidas que garanticen los"
+    dated: "2022-08-16"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 95, No 0, Abstain 24"
+    lobbies: "Sí: ? 73, Revolución Ciudadana 18, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. Abstain: ? 24"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución que exhorta al Ministerio de Relaciones Exteriores y Movilidad Humana y a la Secretaría de Educac'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002838"
+    status: needs_reading
+    title: "Juicio Político en contra de la ex Presidenta del Consejo de la Judicatura, María del Carmen Maldonado Sánchez, y de los vocales del Consejo de la Judicatura Fausto Roberto Murillo Fierro, Ruth Maribel Barreno Velin y Juan José Morillo Vela"
+    "on": "Juicio Político en contra de la ex Presidenta del Consejo de la Judicatura, María del Carmen Maldonado Sánchez, y de los vocales del Consejo de la Judicatura Fausto Roberto Murillo Fierro, Ruth Maribe"
+    dated: "2022-09-01"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 87, No 0, Abstain 49"
+    lobbies: "Sí: ? 67, Revolución Ciudadana 17, Acción Democrática Nacional (ADN) 2, 16 1. Abstain: ? 48, Pachakutik 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Juicio Político en contra de la ex Presidenta del Consejo de la Judicatura, María del Carmen Maldonado Sánchez, y de los'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002857"
+    status: needs_reading
+    title: "Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Moción presentada por la Asambleísta Viviana Veloz para aprobar la Resolución que censura a María del Carmen Maldonado Sánchez, ex Presidenta de"
+    "on": "Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    dated: "2022-10-13"
+    chamber: "asamblea"
+    areas: [7, 11]
+    tier: 1
+    result: "Sí 86, No 20, Abstain 25"
+    lobbies: "Sí: ? 66, Revolución Ciudadana 17, Pachakutik 1, 16 1, Acción Democrática Nacional (ADN) 1. No: ? 20. Abstain: ? 25, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Moción presentada por la'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002866"
+    status: needs_reading
+    title: "Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación / Moción presentada por la Asambleísta Marjorie Cháve"
+    "on": "Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación"
+    dated: "2022-10-20"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 85, No 45, Abstain 2"
+    lobbies: "Sí: ? 82, Pachakutik 1, Revolución Ciudadana 1, Acción Democrática Nacional (ADN) 1. No: ? 29, Revolución Ciudadana 14, 16 1, Acción Democrática Nacional (ADN) 1. Abstain: Revolución Ciudadana 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyec'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002867"
+    status: needs_reading
+    title: "Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación / Moción presentada por la Asambleísta Marjorie Cháve"
+    "on": "Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación"
+    dated: "2022-10-20"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 41, No 59, Abstain 32"
+    lobbies: "Sí: ? 41. No: ? 40, Revolución Ciudadana 16, Pachakutik 1, 16 1, Acción Democrática Nacional (ADN) 1. Abstain: ? 31, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyec'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002868"
+    status: needs_reading
+    title: "Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación / Moción presentada por el Asambleísta Ángel Maita pa"
+    "on": "Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación"
+    dated: "2022-10-20"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 89, No 0, Abstain 42"
+    lobbies: "Sí: ? 69, Revolución Ciudadana 16, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. Abstain: ? 42"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyec'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002869"
+    status: needs_reading
+    title: "Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación / Moción presentada por el Asambleísta Mario Ruiz par"
+    "on": "Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica Reformatoria de la Ley Orgánica de Comunicación"
+    dated: "2022-10-20"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 87, No 0, Abstain 44"
+    lobbies: "Sí: ? 67, Revolución Ciudadana 16, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. Abstain: ? 44"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyec'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002875"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech) / Reconsideración de la Moción presentada por el Asambleísta Mario Ruiz para que se ratifique los A"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech)"
+    dated: "2022-10-30"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 93, No 21, Abstain 21"
+    lobbies: "Sí: ? 70, Revolución Ciudadana 19, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. No: ? 21. Abstain: ? 21"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnol'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002876"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech) / Moción presentada por el Asambleísta Mario Ruiz para que se ratifique los Artículos 1, 24 y 44 de"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech)"
+    dated: "2022-10-30"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 92, No 17, Abstain 25"
+    lobbies: "Sí: ? 69, Revolución Ciudadana 19, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. No: ? 17. Abstain: ? 25"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnol'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002908"
+    status: needs_reading
+    title: "Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth Estupiñán Gómez, Abogada María Fernanda Rivadeneira Cuzco, Doctor Francisco Lorenzo Bravo Macías y A"
+    "on": "Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth Estupiñán Gómez, Abogada María Fernanda Rivadeneira Cuzco, D"
+    dated: "2022-11-18"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 85, No 2, Abstain 28"
+    lobbies: "Sí: ? 65, Revolución Ciudadana 16, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. No: ? 2. Abstain: ? 30"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Econom'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002909"
+    status: needs_reading
+    title: "Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth Estupiñán Gómez, Abogada María Fernanda Rivadeneira Cuzco, Doctor Francisco Lorenzo Bravo Macías y A"
+    "on": "Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth Estupiñán Gómez, Abogada María Fernanda Rivadeneira Cuzco, D"
+    dated: "2022-11-18"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 12, No 85, Abstain 16"
+    lobbies: "Sí: ? 12. No: ? 67, Revolución Ciudadana 14, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. Abstain: ? 14, Revolución Ciudadana 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Econom'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002918"
+    status: needs_reading
+    title: "Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Aprobación del texto final del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    "on": "Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    dated: "2022-11-28"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 129, No 0, Abstain 3"
+    lobbies: "Sí: ? 109, Revolución Ciudadana 16, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. Abstain: ? 2, Revolución Ciudadana 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Aprobación'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002931"
+    status: needs_reading
+    title: "Proyecto de Resolución mediante el cual la Asamblea Nacional del Ecuador reconoce el histórico aporte de la comunidad migrante a la economía, cultura y sociedad ecuatoriana, y dispone la colocación de una placa de reconocimiento a la comuni"
+    "on": "Proyecto de Resolución mediante el cual la Asamblea Nacional del Ecuador reconoce el histórico aporte de la comunidad migrante a la economía, cultura y sociedad ecuatoriana, y dispone la colocación de"
+    dated: "2022-12-09"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 131, No 0"
+    lobbies: "Sí: ? 108, Revolución Ciudadana 19, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución mediante el cual la Asamblea Nacional del Ecuador reconoce el histórico aporte de la comunidad mi'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002937"
+    status: needs_reading
+    title: "Resolución que Declara el 18 de diciembre como el Día Nacional del Migrante / Aprobación del Proyecto de Resolución que declara el 18 de diciembre como el Día Nacional del Migrante y del Migrante Ecuatoriano Retornado"
+    "on": "Resolución que Declara el 18 de diciembre como el Día Nacional del Migrante"
+    dated: "2022-12-15"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 121, No 0"
+    lobbies: "Sí: ? 100, Revolución Ciudadana 18, Pachakutik 1, 16 1, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Resolución que Declara el 18 de diciembre como el Día Nacional del Migrante / Aprobación del Proyecto de Resolución que '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002938"
+    status: needs_reading
+    title: "Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de Personas y el Tráfico Ilícito de Migrantes / Aprobación del Proyecto de Resolución que declara el mes de julio de cada año como el mes Contra la Trata de Per"
+    "on": "Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de Personas y el Tráfico Ilícito de Migrantes"
+    dated: "2022-12-15"
+    chamber: "asamblea"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 118, No 0"
+    lobbies: "Sí: ? 97, Revolución Ciudadana 18, Pachakutik 1, 16 1, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de Personas y el Tráfico Ilícito de Migr'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002939"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Aprobación del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    dated: "2022-12-15"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 118, No 0"
+    lobbies: "Sí: ? 97, Revolución Ciudadana 18, Pachakutik 1, 16 1, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Aprobación del Proyecto'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002975"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del Proyecto de Ley Orgánica contra la Trata de Personas y Tráfico Ilícito de Migrantes, con excepción de"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante"
+    dated: "2023-01-12"
+    chamber: "asamblea"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 120, No 0, Abstain 2"
+    lobbies: "Sí: ? 99, Revolución Ciudadana 17, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. Abstain: Revolución Ciudadana 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación de'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002976"
+    status: needs_reading
+    title: "Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación de las las Disposiciones Reformatorias Segunda y Tercera del texto final del Proyecto de Ley Orgánica contra la Trata de P"
+    "on": "Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante"
+    dated: "2023-01-12"
+    chamber: "asamblea"
+    areas: [11, 12]
+    tier: 1
+    result: "Sí 0, No 0, Abstain 119"
+    lobbies: "Abstain: ? 99, Revolución Ciudadana 17, Pachakutik 1, Acción Democrática Nacional (ADN) 1, 16 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación de'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002986"
+    status: needs_reading
+    title: "Informe No Vinculante respecto de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Allanamiento a los artículos 2 y 3 de la Objeción Parcial al Proyecto de L"
+    "on": "Informe No Vinculante respecto de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    dated: "2023-01-31"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 129, No 0, Abstain 1"
+    lobbies: "Sí: ? 105, Revolución Ciudadana 20, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante respecto de la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reforma'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002996"
+    status: needs_reading
+    title: "Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-2023-134 / Moción presentada por el Asambleísta Ricardo Vanegas para aprobar la Resolución que censura"
+    "on": "Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-2023-134"
+    dated: "2023-02-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 102, No 7, Abstain 14"
+    lobbies: "Sí: ? 81, Revolución Ciudadana 18, Pachakutik 1, 16 1, Acción Democrática Nacional (ADN) 1. No: ? 7. Abstain: ? 14"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resoluc'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1002997"
+    status: needs_reading
+    title: "Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-2023-134 / Reconsideración de la Moción presentada por el Asambleísta Ricardo Vanegas para aprobar la R"
+    "on": "Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-2023-134"
+    dated: "2023-02-14"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 18, No 99, Abstain 5"
+    lobbies: "Sí: ? 18. No: ? 80, Revolución Ciudadana 16, Pachakutik 1, 16 1, Acción Democrática Nacional (ADN) 1. Abstain: ? 5"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resoluc'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003003"
+    status: needs_reading
+    title: "Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior / Moción presentada por la Asambleísta Jhajaira Urresta para aprobar la Resolución de censura del ex Ministro del Interior, Gral."
+    "on": "Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior"
+    dated: "2023-02-23"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 105, No 0, Abstain 19"
+    lobbies: "Sí: ? 84, Revolución Ciudadana 17, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. Abstain: ? 19"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior / Moción '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003004"
+    status: needs_reading
+    title: "Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior / Reconsideración de la Moción presentada por la Asambleísta Jhajaira Urresta para aprobar la Resolución de censura del ex Minist"
+    "on": "Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior"
+    dated: "2023-02-23"
+    chamber: "asamblea"
+    areas: [7]
+    tier: 1
+    result: "Sí 11, No 101, Abstain 7"
+    lobbies: "Sí: ? 11. No: ? 80, Revolución Ciudadana 17, Acción Democrática Nacional (ADN) 2, Pachakutik 1, 16 1. Abstain: ? 7"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior / Reconsi'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003006"
+    status: needs_reading
+    title: "Informe No Vinculante sobre la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana-Cumplimiento Sentencias 335-13-JP/20 y 1214-18-EP/22 (Unificado) / Allanamiento a"
+    "on": "Informe No Vinculante sobre la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana-Cumplimiento Sentencias 335-13-JP/20 y 121"
+    dated: "2023-02-28"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 111, No 0, Abstain 3"
+    lobbies: "Sí: ? 94, Revolución Ciudadana 15, Pachakutik 1, Acción Democrática Nacional (ADN) 1. Abstain: Revolución Ciudadana 2, Acción Democrática Nacional (ADN) 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante sobre la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003007"
+    status: needs_reading
+    title: "Informe No Vinculante sobre la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana-Cumplimiento Sentencias 335-13-JP/20 y 1214-18-EP/22 (Unificado) / Ratificación de"
+    "on": "Informe No Vinculante sobre la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana-Cumplimiento Sentencias 335-13-JP/20 y 121"
+    dated: "2023-02-28"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 114, No 0, Abstain 1"
+    lobbies: "Sí: ? 96, Revolución Ciudadana 16, Pachakutik 1, 16 1. Abstain: Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe No Vinculante sobre la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica Reformatoria '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003173"
+    status: needs_reading
+    title: "Presentación y aprobación por parte del Pleno de la Asamblea Nacional del Informe de Evaluación de la Ley Orgánica de Movilidad Humana, elaborado por el Grupo Parlamentario por los Derechos de las Personas en Movilidad Humana / Aprobación d"
+    "on": "Presentación y aprobación por parte del Pleno de la Asamblea Nacional del Informe de Evaluación de la Ley Orgánica de Movilidad Humana, elaborado por el Grupo Parlamentario por los Derechos de las Per"
+    dated: "2023-12-19"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 127, No 0"
+    lobbies: "Sí: ? 88, Revolución Ciudadana 20, Acción Democrática Nacional (ADN) 16, Pachakutik 2, 16 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Presentación y aprobación por parte del Pleno de la Asamblea Nacional del Informe de Evaluación de la Ley Orgánica de Mo'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003174"
+    status: needs_reading
+    title: "Presentación y aprobación por parte del Pleno de la Asamblea Nacional del Informe de Evaluación de la Ley Orgánica de Movilidad Humana, elaborado por el Grupo Parlamentario por los Derechos de las Personas en Movilidad Humana / Reconsiderac"
+    "on": "Presentación y aprobación por parte del Pleno de la Asamblea Nacional del Informe de Evaluación de la Ley Orgánica de Movilidad Humana, elaborado por el Grupo Parlamentario por los Derechos de las Per"
+    dated: "2023-12-19"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 0, No 123, Abstain 1"
+    lobbies: "No: ? 84, Revolución Ciudadana 20, Acción Democrática Nacional (ADN) 16, Pachakutik 2, 16 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Presentación y aprobación por parte del Pleno de la Asamblea Nacional del Informe de Evaluación de la Ley Orgánica de Mo'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003175"
+    status: needs_reading
+    title: "Proyecto de Resolución para exhortar al Estado Ecuatoriano, a través del Ministerio de Relaciones Exteriores y Movilidad Humana, se hagan todas las gestiones ante el Secretario del Departamento de Seguridad Nacional de los Estados Unidos de"
+    "on": "Proyecto de Resolución para exhortar al Estado Ecuatoriano, a través del Ministerio de Relaciones Exteriores y Movilidad Humana, se hagan todas las gestiones ante el Secretario del Departamento de Seg"
+    dated: "2023-12-19"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 124, No 0"
+    lobbies: "Sí: ? 86, Revolución Ciudadana 20, Acción Democrática Nacional (ADN) 15, Pachakutik 2, 16 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución para exhortar al Estado Ecuatoriano, a través del Ministerio de Relaciones Exteriores y Movilidad'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003247"
+    status: needs_reading
+    title: "Proyecto de Resolución sobre la necesidad urgente para el restablecimiento del servicio de asesoría jurídica hipotecaria y psicológica gratuita a la Comunidad Migrante Ecuatoriana afectada por la burbuja inmobiliaria en España / Aprobación"
+    "on": "Proyecto de Resolución sobre la necesidad urgente para el restablecimiento del servicio de asesoría jurídica hipotecaria y psicológica gratuita a la Comunidad Migrante Ecuatoriana afectada por la burb"
+    dated: "2024-02-20"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 116, No 0"
+    lobbies: "Sí: ? 83, Revolución Ciudadana 17, Acción Democrática Nacional (ADN) 13, Pachakutik 2, 16 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución sobre la necesidad urgente para el restablecimiento del servicio de asesoría jurídica hipotecaria'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003344"
+    status: needs_reading
+    title: "Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Aprobación del Texto Final del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad"
+    "on": "Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    dated: "2024-05-16"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 125, No 0"
+    lobbies: "Sí: ? 88, Revolución Ciudadana 19, Acción Democrática Nacional (ADN) 16, 16 1, Pachakutik 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003345"
+    status: needs_reading
+    title: "Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Aprobación del artículo 4 del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad H"
+    "on": "Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    dated: "2024-05-16"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 16, No 105, Abstain 1"
+    lobbies: "Sí: ? 15, Acción Democrática Nacional (ADN) 1. No: ? 69, Revolución Ciudadana 19, Acción Democrática Nacional (ADN) 15, 16 1, Pachakutik 1. Abstain: ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003346"
+    status: needs_reading
+    title: "Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Aprobación de la Disposición Reformatoria del artículo 84 de la Ley Orgánica de Servicio Exterior"
+    "on": "Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    dated: "2024-05-16"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 48, No 66, Abstain 10"
+    lobbies: "Sí: ? 34, Acción Democrática Nacional (ADN) 14. No: ? 43, Revolución Ciudadana 19, Acción Democrática Nacional (ADN) 2, 16 1, Pachakutik 1. Abstain: ? 10"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003347"
+    status: needs_reading
+    title: "Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Reconsideración de las votaciones referentes al Proyecto de Ley Orgánica Reformatoria a la Ley Orgán"
+    "on": "Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana"
+    dated: "2024-05-16"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 0, No 78, Abstain 44"
+    lobbies: "No: ? 55, Revolución Ciudadana 19, Acción Democrática Nacional (ADN) 2, 16 1, Pachakutik 1. Abstain: ? 30, Acción Democrática Nacional (ADN) 14"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe de Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003478"
+    status: needs_reading
+    title: "Informe de posturas respecto de la sustanciación de la solicitud de juicio político en contra de la licenciada María Gabriela Sommerfeld Rosero, Ministra de Relaciones Internacionales y Movilidad Humana, de conformidad a lo dispuesto en el"
+    "on": "Informe de posturas respecto de la sustanciación de la solicitud de juicio político en contra de la licenciada María Gabriela Sommerfeld Rosero, Ministra de Relaciones Internacionales y Movilidad Huma"
+    dated: "2024-08-08"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 76, No 44, Abstain 8"
+    lobbies: "Sí: ? 61, Acción Democrática Nacional (ADN) 15. No: ? 25, Revolución Ciudadana 18, 16 1. Abstain: ? 6, Pachakutik 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de posturas respecto de la sustanciación de la solicitud de juicio político en contra de la licenciada María Gab'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003479"
+    status: needs_reading
+    title: "Informe de posturas respecto de la sustanciación de la solicitud de juicio político en contra de la licenciada María Gabriela Sommerfeld Rosero, Ministra de Relaciones Internacionales y Movilidad Humana, de conformidad a lo dispuesto en el"
+    "on": "Informe de posturas respecto de la sustanciación de la solicitud de juicio político en contra de la licenciada María Gabriela Sommerfeld Rosero, Ministra de Relaciones Internacionales y Movilidad Huma"
+    dated: "2024-08-08"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 44, No 78, Abstain 6"
+    lobbies: "Sí: ? 24, Revolución Ciudadana 19, 16 1. No: ? 62, Acción Democrática Nacional (ADN) 14, Pachakutik 2. Abstain: ? 5, Acción Democrática Nacional (ADN) 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de posturas respecto de la sustanciación de la solicitud de juicio político en contra de la licenciada María Gab'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003622"
+    status: needs_reading
+    title: "Informe de Fiscalización acerca de las Políticas Públicas, Programas, Planes, Proyectos y Servicios que lleva a cabo el Ministerio de Relaciones Exteriores y Movilidad Humana en Relación a la Defensa, Garantía y Promoción de los Derechos de"
+    "on": "Informe de Fiscalización acerca de las Políticas Públicas, Programas, Planes, Proyectos y Servicios que lleva a cabo el Ministerio de Relaciones Exteriores y Movilidad Humana en Relación a la Defensa,"
+    dated: "2024-11-19"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 65, No 45, Abstain 3"
+    lobbies: "Sí: ? 49, Acción Democrática Nacional (ADN) 16. No: ? 24, Revolución Ciudadana 18, Pachakutik 2, 16 1. Abstain: ? 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de Fiscalización acerca de las Políticas Públicas, Programas, Planes, Proyectos y Servicios que lleva a cabo el '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003623"
+    status: needs_reading
+    title: "Informe de Fiscalización acerca de las Políticas Públicas, Programas, Planes, Proyectos y Servicios que lleva a cabo el Ministerio de Relaciones Exteriores y Movilidad Humana en Relación a la Defensa, Garantía y Promoción de los Derechos de"
+    "on": "Informe de Fiscalización acerca de las Políticas Públicas, Programas, Planes, Proyectos y Servicios que lleva a cabo el Ministerio de Relaciones Exteriores y Movilidad Humana en Relación a la Defensa,"
+    dated: "2024-11-19"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 46, No 34, Abstain 29"
+    lobbies: "Sí: ? 24, Revolución Ciudadana 19, Pachakutik 2, 16 1. No: ? 19, Acción Democrática Nacional (ADN) 15. Abstain: ? 29"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de Fiscalización acerca de las Políticas Públicas, Programas, Planes, Proyectos y Servicios que lleva a cabo el '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003731"
+    status: needs_reading
+    title: "Informe de Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasplante de Órganos, Tejidos y Células / Aprobación de la Moción para que la Asambleísta Rosa Belén Mayorga Tapia, miembro de la Comisión d"
+    "on": "Informe de Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasplante de Órganos, Tejidos y Células"
+    dated: "2025-01-07"
+    chamber: "asamblea"
+    areas: [13]
+    tier: 1
+    result: "Sí 96, No 0, Abstain 2"
+    lobbies: "Sí: ? 96. Abstain: ? 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasplante de Órganos'): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003744"
+    status: needs_reading
+    title: "Proyecto de Resolución para rechazar las políticas migratorias que vulneren los derechos y atenten la dignidad de los migrantes ecuatorianos deportados de Estados Unidos de América / Aprobación del Proyecto de Resolución para rechazar las p"
+    "on": "Proyecto de Resolución para rechazar las políticas migratorias que vulneren los derechos y atenten la dignidad de los migrantes ecuatorianos deportados de Estados Unidos de América"
+    dated: "2025-02-05"
+    chamber: "asamblea"
+    areas: [11]
+    tier: 1
+    result: "Sí 114, No 0, Abstain 6"
+    lobbies: "Sí: ? 114. Abstain: ? 6"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución para rechazar las políticas migratorias que vulneren los derechos y atenten la dignidad de los mi'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003814"
+    status: needs_reading
+    title: "Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa"
+    "on": "Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo)"
+    dated: "2025-04-23"
+    chamber: "asamblea"
+    areas: [8]
+    tier: 1
+    watched: "ec-1003814"
+    result: "Sí 97, No 0, Abstain 4"
+    lobbies: "Sí: ? 74, Revolución Ciudadana 14, Acción Democrática Nacional (ADN) 7, Pachakutik 1, 16 1. Abstain: ? 3, Revolución Ciudadana 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de a'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003815"
+    status: needs_reading
+    title: "Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconsideración del Archivo del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa"
+    "on": "Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo)"
+    dated: "2025-04-23"
+    chamber: "asamblea"
+    areas: [8]
+    tier: 1
+    result: "Sí 0, No 86, Abstain 4"
+    lobbies: "No: ? 67, Revolución Ciudadana 12, Acción Democrática Nacional (ADN) 5, Pachakutik 1, 16 1. Abstain: ? 3, Revolución Ciudadana 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de a'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003822"
+    status: needs_reading
+    title: "Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos no nacidos / Archivo del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales para el regis"
+    "on": "Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos no nacidos"
+    dated: "2025-04-28"
+    chamber: "asamblea"
+    areas: [1]
+    tier: 1
+    watched: "ec-1003822"
+    result: "Sí 110, No 0"
+    lobbies: "Sí: ? 86, Revolución Ciudadana 13, Acción Democrática Nacional (ADN) 9, Pachakutik 1, 16 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defun'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ec-1003863"
+    status: needs_reading
+    title: "Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Código Orgánico de Protección Integral a Niñas, Niños y Adolescentes / Aprobación del Código Orgánico de Protección Integral a Niñas, Niños y Adolescentes, de forma"
+    "on": "Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Código Orgánico de Protección Integral a Niñas, Niños y Adolescentes"
+    dated: "2025-05-12"
+    chamber: "asamblea"
+    areas: [6]
+    tier: 2
+    watched: "ec-1003863"
+    result: "Sí 45, No 1, Abstain 60"
+    lobbies: "Sí: ? 27, Revolución Ciudadana 17, 16 1. No: ? 1. Abstain: ? 44, Acción Democrática Nacional (ADN) 14, Pachakutik 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Código Orgánico de Protección Integral a Niñ'): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

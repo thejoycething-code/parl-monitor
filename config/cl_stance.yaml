@@ -2018,3 +2018,1563 @@ divisions:
     read_first: "An amendment, an article or one point ('Boletín N° 15383-05 Indicación del diputado Von Mühlenbrock y del diputado señor Schalper Votación Separada Partida 05 M'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 11 (migration)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "senado-v920"
+    status: needs_reading
+    title: "Proyecto de ley de la Honorable Cámara de Diputados, que crea el Instituto Nacional de Derechos Humanos, con informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía. (Boletín Nº 3.878-17). Con urgencia calificada de ¿suma¿."
+    dated: "2007-05-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 28, En contra 0"
+    lobbies: "Afirmativo: ? 16, Partido Renovación Nacional 4, Partido Unión Demócrata Independiente 3, Partido Socialista de Chile 2, Partido Por la Democracia 1, Partido Demócrata Cristiano 1, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley de la Honorable Cámara de Diputados, que crea el Instituto Nacional de Derechos Humanos, con informe de '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v3816"
+    status: needs_reading
+    title: "Votación de la proposición de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía para designar a la señora Pamela Pereira Fernández y al señor Luis Edgardo Hermosilla Osorio como integrantes del Consejo del Instituto Nacional de Der"
+    dated: "2010-01-20"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 25, En contra 0"
+    lobbies: "Afirmativo: ? 13, Partido Renovación Nacional 4, Partido Unión Demócrata Independiente 3, Partido Socialista de Chile 2, Independiente 2, Partido Por la Democracia 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votación de la proposición de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía para designar a la señora Pamel'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v3858"
+    status: needs_reading
+    title: "Votación, en general y en particular a la vez, del proyecto de ley, de la Honorable Cámara de Diputados, sobre otorgamiento de nacionalidad chilena, por especial gracia, al señor Hugo Saucedo Vaca (Boletín N° 1.885-17)."
+    dated: "2010-05-05"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 23, En contra 0"
+    lobbies: "Afirmativo: Partido Renovación Nacional 6, ? 6, Partido Unión Demócrata Independiente 3, Partido Demócrata Cristiano 3, Partido Socialista de Chile 2, Independiente 2, Partido Por la Democracia 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 1885-17: CitizenGO's position on 'Votación, en general y en particular a la vez, del proyecto de ley, de la Honorable Cámara de Diputados, sobre otorgamiento de nacionalidad ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v3877"
+    status: needs_reading
+    title: "Votación de las enmiendas unánimes respecto del proyecto de ley, de la Honorable Cámara de Diputados, que sanciona el acoso sexual de menores, la pornografía infantil y la posesión de material pornográfico infantil (Boletín N° 5.837-07)."
+    "on": "Sanciona el acoso sexual de menores, la pornografía infantil y la posesión de material pornográfico infantil."
+    dated: "2010-05-19"
+    chamber: "senado"
+    areas: [7, 12]
+    tier: 1
+    result: "Afirmativo 26, En contra 0"
+    lobbies: "Afirmativo: ? 9, Partido Renovación Nacional 5, Partido Demócrata Cristiano 5, Independiente 3, Partido Por la Democracia 2, Partido Socialista de Chile 1, Partido Unión Demócrata Independiente 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votación de las enmiendas unánimes respecto del proyecto de ley, de la Honorable Cámara de Diputados, que sanciona el ac'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v3954"
+    status: needs_reading
+    title: "Votación en general y en particular, a la vez, del proyecto de ley, iniciado en Moción de los Honorables Senadores señores Chahuán y Tuma, en primer trámite constitucional, que concede la nacionalidad chilena, por especial gracia, al señor"
+    "on": "Concede la nacionalidad chilena, por especial gracia, al señor Sergio Abad Antoun."
+    dated: "2010-08-11"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 22, En contra 0"
+    lobbies: "Afirmativo: ? 6, Partido Por la Democracia 4, Partido Demócrata Cristiano 4, Partido Renovación Nacional 3, Independiente 2, Partido Unión Demócrata Independiente 2, Partido Socialista de Chile 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 7042-07: CitizenGO's position on 'Concede la nacionalidad chilena, por especial gracia, al señor Sergio Abad Antoun.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4198"
+    status: needs_reading
+    title: "Votación en general y en particular del proyecto de ley, en segundo trámite constitucional, que prorroga plazo de calificación otorgado a la Comisión Asesora para la Calificación de Detenidos Desaparecidos, Ejecutados Políticos y Víctimas d"
+    "on": "Prorroga plazo de calificación, otorgado a la Comisión Asesora para la Calificación de Detenidos Desaparecidos, Ejecutados Políticos y Víctimas de Prisión Política y Tortura, creada por ley N° 20.405"
+    dated: "2011-01-19"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 26, En contra 0"
+    lobbies: "Afirmativo: ? 10, Partido Renovación Nacional 5, Partido Unión Demócrata Independiente 3, Partido Socialista de Chile 2, Partido Por la Democracia 2, Independiente 2, Partido Demócrata Cristiano 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 7435-17: CitizenGO's position on 'Prorroga plazo de calificación, otorgado a la Comisión Asesora para la Calificación de Detenidos Desaparecidos, Ejecutados Políticos y Vícti' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4207"
+    status: needs_reading
+    title: "Votación en general y en particular del proyecto de ley, iniciado en Moción del Honorable Senador señor Horvath, en primer trámite constitucional, que concede la nacionalidad chilena por gracia al señor Eduardo Simon Bernheim (Boletín Nº 7."
+    "on": "Concede nacionalidad chilena por gracia, al señor Eduardo Simon Bernheim."
+    dated: "2011-03-01"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 13, En contra 0"
+    lobbies: "Afirmativo: Partido Renovación Nacional 3, ? 3, Partido Por la Democracia 2, Partido Demócrata Cristiano 2, Independiente 2, Partido Unión Demócrata Independiente 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 7346-07: CitizenGO's position on 'Concede nacionalidad chilena por gracia, al señor Eduardo Simon Bernheim.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4209"
+    status: needs_reading
+    title: "Votación en particular de los artículos aprobados con enmiendas, en especial los que contienen normas orgànicas constitucionales, del proyecto de ley, en segundo trámite constitucional, que tipifica los delitos de tráfico ilícito de migrant"
+    "on": "Tipifica el delito de tráfico de niños y personas adultas y establece normas para su prevención y más efectiva persecución criminal."
+    dated: "2011-03-02"
+    chamber: "senado"
+    areas: [11, 12]
+    tier: 1
+    result: "Afirmativo 23, En contra 0"
+    lobbies: "Afirmativo: ? 8, Partido Renovación Nacional 3, Partido Por la Democracia 3, Partido Demócrata Cristiano 3, Partido Socialista de Chile 2, Independiente 2, Partido Unión Demócrata Independiente 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votación en particular de los artículos aprobados con enmiendas, en especial los que contienen normas orgànicas constitu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4259"
+    status: needs_reading
+    title: "Votación en general y en particular del proyecto de ley, iniciado en Moción del Honorable Senador señor Chahuán, en primer trámite constitucional, que concede la nacionalidad chilena por gracia al señor Gerardo Alkemade Dolle(Boletín N° 7.2"
+    dated: "2011-04-06"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 27, En contra 1"
+    lobbies: "Afirmativo: ? 9, Partido Renovación Nacional 4, Partido Unión Demócrata Independiente 4, Partido Demócrata Cristiano 4, Independiente 3, Partido Por la Democracia 2, Partido Socialista de Chile 1. En contra: ? 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 7237-07: CitizenGO's position on 'Votación en general y en particular del proyecto de ley, iniciado en Moción del Honorable Senador señor Chahuán, en primer trámite constituc' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4418"
+    status: needs_reading
+    title: "Votación en general y en particular del proyecto de ley, en segundo trámite constitucional, que modifica la Ley General de Telecomunicaciones derogando el derecho preferente a que se refiere el artículo 13 C) (Boletín N° 7.617-15)"
+    "on": "Modifica la Ley General de Telecomunicaciones derogando el derecho preferente a que se refiere el artículo 13 C)."
+    dated: "2011-10-04"
+    chamber: "senado"
+    areas: [6]
+    tier: 1
+    result: "Afirmativo 27, En contra 0, Abstain 2"
+    lobbies: "Afirmativo: ? 9, Partido Demócrata Cristiano 5, Partido Por la Democracia 4, Partido Renovación Nacional 3, Partido Unión Demócrata Independiente 3, Partido Socialista de Chile 2, Independiente 1. Abstain: Partido Renovación Nacional 1, ? 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 7617-15: CitizenGO's position on 'Modifica la Ley General de Telecomunicaciones derogando el derecho preferente a que se refiere el artículo 13 C).' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4599"
+    status: needs_reading
+    title: "Aprobación en general del proyecto de ley que regulariza la construcción y posesión de bienes raíces de entidades religiosas."
+    dated: "2012-01-11"
+    chamber: "senado"
+    areas: [8]
+    tier: 1
+    result: "Afirmativo 20, En contra 0"
+    lobbies: "Afirmativo: Partido Renovación Nacional 6, ? 6, Partido Unión Demócrata Independiente 3, Partido Demócrata Cristiano 2, Independiente 2, Partido Por la Democracia 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Aprobación en general del proyecto de ley que regulariza la construcción y posesión de bienes raíces de entidades religiosas.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4658"
+    status: needs_reading
+    title: "Votación en general del proyecto de ley, en primer trámite constitucional, que despenaliza la interrupción del embarazo por razones médicas."
+    dated: "2012-04-04"
+    chamber: "senado"
+    areas: [1]
+    tier: 1
+    result: "Afirmativo 12, En contra 19"
+    lobbies: "Afirmativo: ? 5, Partido Por la Democracia 3, Partido Demócrata Cristiano 2, Partido Socialista de Chile 1, Independiente 1. En contra: Partido Unión Demócrata Independiente 6, ? 5, Partido Renovación Nacional 4, Partido Demócrata Cristiano 3, Independiente 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Votación en general del proyecto de ley, en primer trámite constitucional, que despenaliza la interrupción del embarazo por razones médicas.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4711"
+    status: needs_reading
+    title: "Aprobación en general del proyecto de ley, en segundo trámite constitucional, que reemplaza los artículos 2° bis y 9° de la ley N° 19.451, que establece el modo de determinar quiénes pueden ser considerados donantes de órganos, con informe"
+    dated: "2012-06-06"
+    chamber: "senado"
+    areas: [13]
+    tier: 1
+    result: "Afirmativo 24, En contra 2"
+    lobbies: "Afirmativo: ? 7, Partido Renovación Nacional 6, Partido Por la Democracia 4, Partido Demócrata Cristiano 4, Partido Unión Demócrata Independiente 2, Partido Socialista de Chile 1. En contra: Partido Unión Demócrata Independiente 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Aprobación en general del proyecto de ley, en segundo trámite constitucional, que reemplaza los artículos 2° bis y 9° de la ley N° 19.451, q' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4786"
+    status: needs_reading
+    title: "Aprobación en general del proyecto de ley, iniciado en Moción del Honorable Senador señor Letelier, en primer trámite constitucional, que sanciona el trato degradante a menores de edad, con informe de la Comisión de Derechos Humanos, Nacion"
+    dated: "2012-08-29"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 15, En contra 0"
+    lobbies: "Afirmativo: ? 4, Partido Unión Demócrata Independiente 3, Partido Demócrata Cristiano 3, Partido Renovación Nacional 2, Partido Por la Democracia 2, Independiente 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Aprobación en general del proyecto de ley, iniciado en Moción del Honorable Senador señor Letelier, en primer trámite constitucional, que sa' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v4832"
+    status: needs_reading
+    title: "Aprobación, en general y en particular, del proyecto de ley, iniciado en iniciado en Moción del Honorable Senador señor Letelier, en primer trámite constitucional, que concede la nacionalidad chilena, por especial gracia, al profesor Massim"
+    dated: "2012-10-31"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 27, En contra 0"
+    lobbies: "Afirmativo: ? 8, Partido Renovación Nacional 5, Partido Demócrata Cristiano 5, Partido Unión Demócrata Independiente 4, Partido Socialista de Chile 2, Partido Por la Democracia 2, Independiente 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Aprobación, en general y en particular, del proyecto de ley, iniciado en iniciado en Moción del Honorable Senador señor Letelier, en primer ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5013"
+    status: needs_reading
+    title: "Aprobación del proyecto de ley, en segundo trámite constitucional, que concede la nacionalidad por gracia al músico Daniel Lencina D´Andrea, con informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía (Boletín Nº 8.368-17)."
+    "on": "Concede la nacionalidad por gracia al músico Daniel Lencina D´Andrea."
+    dated: "2013-04-02"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 31, En contra 0"
+    lobbies: "Afirmativo: ? 10, Partido Unión Demócrata Independiente 6, Partido Demócrata Cristiano 5, Partido Renovación Nacional 4, Partido Socialista de Chile 2, Partido Por la Democracia 2, Independiente 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del proyecto de ley, en segundo trámite constitucional, que concede la nacionalidad por gracia al músico Dani'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5014"
+    status: needs_reading
+    title: "Aprobación del proyecto de ley, en primer trámite constitucional, que concede la nacionalidad chilena, por especial gracia, al sacerdote Edelino Bertocco Gasparella, con informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía."
+    "on": "Concede nacionalidad chilena, por especial gracia, al sacerdote Edelino Bertocco Gasparella."
+    dated: "2013-04-02"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 32, En contra 0"
+    lobbies: "Afirmativo: ? 9, Partido Renovación Nacional 6, Partido Unión Demócrata Independiente 6, Partido Demócrata Cristiano 4, Independiente 3, Partido Socialista de Chile 2, Partido Por la Democracia 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del proyecto de ley, en primer trámite constitucional, que concede la nacionalidad chilena, por especial grac'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5095"
+    status: needs_reading
+    title: "Proyecto de ley iniciado en Moción de la Senadora señora Pérez San Martín, que concede la nacionalidad chilena, por especial gracia, al señor David Feurstein Wielgus, con informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía"
+    "on": "Concede nacionalidad chilena, por especial gracia, al señor David Feuerstein."
+    dated: "2013-05-22"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 29, En contra 0"
+    lobbies: "Afirmativo: ? 8, Partido Unión Demócrata Independiente 6, Partido Renovación Nacional 5, Partido Demócrata Cristiano 4, Partido Socialista de Chile 2, Partido Por la Democracia 2, Independiente 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley iniciado en Moción de la Senadora señora Pérez San Martín, que concede la nacionalidad chilena, por espe'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5228"
+    status: needs_reading
+    title: "Aprobación en general del proyecto de ley que tipifica el delito de incitación al odio racial y religioso, con informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía. (Boletín N° 7.130-07)."
+    dated: "2013-09-16"
+    chamber: "senado"
+    areas: [7, 11]
+    tier: 1
+    result: "Afirmativo 18, En contra 0"
+    lobbies: "Afirmativo: Partido Renovación Nacional 4, Partido Unión Demócrata Independiente 3, Partido Demócrata Cristiano 3, Partido Socialista de Chile 2, Partido Por la Democracia 2, Independiente 2, ? 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 7130-07: CitizenGO's position on 'Aprobación en general del proyecto de ley que tipifica el delito de incitación al odio racial y religioso, con informe de la Comisión de Der' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5344"
+    status: needs_reading
+    title: "Aprobación en general del proyecto de ley, en primer trámite constitucional, que reconoce y da protección al derecho a la identidad de género, con informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía. (Boletín N° 8.924-07)."
+    "on": "Reconoce y da protección al derecho a la identidad de género."
+    dated: "2014-01-21"
+    chamber: "senado"
+    areas: [5, 11]
+    tier: 1
+    result: "Afirmativo 29, En contra 0, Abstain 3"
+    lobbies: "Afirmativo: ? 8, Partido Demócrata Cristiano 5, Partido Por la Democracia 4, Partido Renovación Nacional 3, Partido Unión Demócrata Independiente 3, Independiente 3, Partido Socialista de Chile 2, Amplitud 1. Abstain: Partido Unión Demócrata Independiente 1, Partido Renovación Nacional 1, ? 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 8924-07: CitizenGO's position on 'Reconoce y da protección al derecho a la identidad de género.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5378"
+    status: needs_reading
+    title: "Proyecto de ley, en segundo trámite constitucional, que concede, por especial gracia, la nacionalidad chilena al artista bailarín señor Luis Ortigoza Marchisio, con informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía. (pro"
+    dated: "2014-03-12"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 29, En contra 0, Abstain 3"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 7, Partido Renovación Nacional 5, Partido Por la Democracia 5, Partido Demócrata Cristiano 4, Independiente 3, Partido Socialista de Chile 2, ? 2, Amplitud 1. Abstain: Partido Socialista de Chile 2, Partido Demócrata Cristiano 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en segundo trámite constitucional, que concede, por especial gracia, la nacionalidad chilena al artista'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5520"
+    status: needs_reading
+    title: "Aprobación en general del proyecto de ley, iniciado en Moción de los Honorables Senadores señores Letelier, Chahuán, García-Huidobro, Lagos y Pizarro, en primer trámite constitucional, que establece la conmemoración anual el 20 de junio del"
+    "on": "Establece la conmemoración anual el 20 de junio del Día Mundial de los Refugiado y el 18 de diciembre, Día Mundial de los Migrantes."
+    dated: "2014-09-23"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 20, En contra 0"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 6, Partido Renovación Nacional 5, Independiente 3, Partido Socialista de Chile 2, Partido Por la Democracia 2, Amplitud 1, Partido Demócrata Cristiano 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9324-17: CitizenGO's position on 'Establece la conmemoración anual el 20 de junio del Día Mundial de los Refugiado y el 18 de diciembre, Día Mundial de los Migrantes.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5827"
+    status: needs_reading
+    title: "Aprobación en general y en particular del proyecto de ley, iniciado en Moción de los Honorables Senadores señores De Urresti y Quinteros, en primer trámite constitucional, que revoca la nacionalidad chilena otorgada, por especial gracia, al"
+    dated: "2015-03-18"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 28, En contra 0"
+    lobbies: "Afirmativo: Independiente 5, Partido Socialista de Chile 5, Partido Por la Democracia 5, Partido Demócrata Cristiano 5, Partido Renovación Nacional 4, ? 2, Partido Unión Demócrata Independiente 1, Amplitud 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9717-17: CitizenGO's position on 'Aprobación en general y en particular del proyecto de ley, iniciado en Moción de los Honorables Senadores señores De Urresti y Quinteros, en' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5828"
+    status: needs_reading
+    title: "Aprobación en general y en particular del proyecto de ley, en segundo trámite constitucional, que revoca la nacionalidad chilena concedida por especial gracia al sacerdote irlandés John Joseph Reilly, con informe de la Comisión de Derechos"
+    "on": "Revoca la nacionalidad concedida por gracia a don John Joseph O¿ Reilly."
+    dated: "2015-03-18"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 22, En contra 0"
+    lobbies: "Afirmativo: Partido Demócrata Cristiano 6, Partido Por la Democracia 4, Independiente 3, Partido Renovación Nacional 3, Partido Socialista de Chile 3, ? 1, Partido Unión Demócrata Independiente 1, Amplitud 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9718-06: CitizenGO's position on 'Revoca la nacionalidad concedida por gracia a don John Joseph O¿ Reilly.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v5913"
+    status: needs_reading
+    title: "Aprobación del voto de censura al Vicepresidente del Senado."
+    dated: "2015-07-01"
+    chamber: "senado"
+    areas: [7]
+    tier: 1
+    result: "Afirmativo 30, En contra 2, Abstain 2"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 7, Partido Demócrata Cristiano 6, Partido Renovación Nacional 5, Partido Socialista de Chile 4, Partido Por la Democracia 4, Independiente 2, ? 2. En contra: Independiente 2. Abstain: Amplitud 1, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del voto de censura al Vicepresidente del Senado.'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6482"
+    status: needs_reading
+    title: "Proyecto de ley, en segundo trámite constitucional, que concede nacionalidad por gracia al diácono Guido Goossens Roell."
+    dated: "2016-08-17"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 15, En contra 0"
+    lobbies: "Afirmativo: Independiente 4, Partido Unión Demócrata Independiente 3, Partido Renovación Nacional 3, Partido Por la Democracia 2, Partido Socialista de Chile 2, Amplitud 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en segundo trámite constitucional, que concede nacionalidad por gracia al diácono Guido Goossens Roell.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6483"
+    status: needs_reading
+    title: "Proyecto de ley, iniciado en moción de los Honorables Senadores señora Allende y señores De Urresti, Letelier, Navarro y Quinteros, en primer trámite constitucional, que concede nacionalidad por gracia al ciudadano estadounidense, señor Tho"
+    dated: "2016-08-17"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 20, En contra 0"
+    lobbies: "Afirmativo: Independiente 4, Partido Unión Demócrata Independiente 3, Partido Renovación Nacional 3, Partido Por la Democracia 3, Partido Socialista de Chile 3, Partido Demócrata Cristiano 3, Amplitud 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Proyecto de ley, iniciado en moción de los Honorables Senadores señora Allende y señores De Urresti, Letelier, Navarro y Quinteros, en prime' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6668"
+    status: needs_reading
+    title: "Proyecto de ley, en segundo trámite constitucional, que regula la despenalización de la interrupción voluntaria del embarazo en tres causales."
+    dated: "2017-01-25"
+    chamber: "senado"
+    areas: [1]
+    tier: 1
+    result: "Afirmativo 20, En contra 15, Abstain 2"
+    lobbies: "Afirmativo: Partido Socialista de Chile 5, Partido Por la Democracia 5, Independiente 4, Partido Demócrata Cristiano 3, ? 2, Amplitud 1. En contra: Partido Unión Demócrata Independiente 7, Partido Renovación Nacional 6, Partido Demócrata Cristiano 1, Independiente 1. Abstain: Partido Demócrata Cristiano 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en segundo trámite constitucional, que regula la despenalización de la interrupción voluntaria del emba'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6742"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al inciso primero del artículo 5º que pasó a ser 4º."
+    dated: "2017-06-07"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 17, En contra 3, Abstain 4"
+    lobbies: "Afirmativo: Partido Demócrata Cristiano 6, Independiente 5, Partido Por la Democracia 3, Partido Socialista de Chile 2, Amplitud 1. En contra: Partido Unión Demócrata Independiente 3. Abstain: Partido Renovación Nacional 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al inciso primero del artículo 5º que '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6743"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al inciso segundo del artículo 5º que pasó a ser 4º."
+    dated: "2017-06-07"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 23, En contra 0"
+    lobbies: "Afirmativo: Partido Demócrata Cristiano 6, Independiente 5, Partido Renovación Nacional 4, Partido Por la Democracia 3, Partido Socialista de Chile 2, Partido Unión Demócrata Independiente 2, Amplitud 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al inciso segundo del artículo 5º que '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6747"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al inciso quinto del artículo 5º que pasó a ser 4º."
+    dated: "2017-06-07"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 6, En contra 12"
+    lobbies: "Afirmativo: Partido Renovación Nacional 3, Partido Unión Demócrata Independiente 3. En contra: Independiente 3, Partido Por la Democracia 3, Partido Demócrata Cristiano 3, Partido Socialista de Chile 2, Amplitud 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al inciso quinto del artículo 5º que p'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6749"
+    status: needs_reading
+    title: "Proyecto de ley, en primer trámite constitucional, que reconoce y da protección al derecho a la identidad de género. Propuesta de agregar una frase al inciso quinto del artículo 5º, nuevo."
+    dated: "2017-06-13"
+    chamber: "senado"
+    areas: [5]
+    tier: 1
+    result: "Afirmativo 17, En contra 12"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 6, Partido Demócrata Cristiano 6, Partido Renovación Nacional 4, Independiente 1. En contra: Partido Socialista de Chile 4, Partido Por la Democracia 4, Independiente 2, Amplitud 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en primer trámite constitucional, que reconoce y da protección al derecho a la identidad de género. Pro'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6750"
+    status: needs_reading
+    title: "Indicaciones Renovadas relativas al Acuerdo de Unión Civil"
+    dated: "2017-06-13"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Afirmativo 7, En contra 13, Abstain 2"
+    lobbies: "Afirmativo: Partido Demócrata Cristiano 3, Partido Renovación Nacional 2, Partido Unión Demócrata Independiente 1, Amplitud 1. En contra: Partido Por la Democracia 4, Partido Socialista de Chile 3, Partido Unión Demócrata Independiente 3, Partido Renovación Nacional 1, Independiente 1, Partido Demócrata Cristiano 1. Abstain: Partido Renovación Nacional 1, Independiente 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Indicaciones Renovadas relativas al Acuerdo de Unión Civil'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6751"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que incorpora artículo 6, nuevo"
+    dated: "2017-06-13"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 15, En contra 0, Abstain 3"
+    lobbies: "Afirmativo: Partido Socialista de Chile 3, Partido Unión Demócrata Independiente 3, Partido Por la Democracia 3, Partido Demócrata Cristiano 3, Independiente 2, Partido Renovación Nacional 1. Abstain: Partido Renovación Nacional 2, Partido Unión Demócrata Independiente 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que incorpora artículo 6, nuevo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6752"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que incorpora artículo 7º, nuevo"
+    dated: "2017-06-13"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 13, En contra 1, Abstain 2"
+    lobbies: "Afirmativo: Partido Socialista de Chile 3, Partido Por la Democracia 3, Partido Demócrata Cristiano 3, Partido Renovación Nacional 2, Independiente 1, Amplitud 1. En contra: Independiente 1. Abstain: Partido Renovación Nacional 1, Partido Unión Demócrata Independiente 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que incorpora artículo 7º, nuevo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6753"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que incorpora artículo 8º, nuevo, con excepción de los incisos tercero y último."
+    dated: "2017-06-14"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 14, En contra 0, Abstain 5"
+    lobbies: "Afirmativo: Partido Demócrata Cristiano 4, Independiente 3, Partido Socialista de Chile 3, Partido Por la Democracia 2, ? 1, Partido Unión Demócrata Independiente 1. Abstain: Partido Renovación Nacional 4, Partido Unión Demócrata Independiente 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que incorpora artículo 8º, nuevo, con '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6754"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que incorpora el inciso tercero del artículo 8º, nuevo"
+    dated: "2017-06-14"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 20, En contra 0, Abstain 1"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 5, Independiente 4, Partido Socialista de Chile 3, Partido Demócrata Cristiano 3, Partido Por la Democracia 2, ? 1, Partido Renovación Nacional 1, Amplitud 1. Abstain: Partido Unión Demócrata Independiente 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que incorpora el inciso tercero del ar'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6755"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que recae sobre el artículo 8º, que paso a ser 9º."
+    dated: "2017-06-14"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 14, En contra 0, Abstain 1"
+    lobbies: "Afirmativo: Partido Por la Democracia 3, Partido Socialista de Chile 3, Partido Demócrata Cristiano 3, Independiente 2, ? 1, Partido Renovación Nacional 1, Amplitud 1. Abstain: Partido Unión Demócrata Independiente 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que recae sobre el artículo 8º, que pa'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6756"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que recae sobre el artículo 9º, que paso a ser 10º."
+    dated: "2017-06-14"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 17, En contra 0"
+    lobbies: "Afirmativo: Independiente 4, Partido Demócrata Cristiano 4, Partido Por la Democracia 3, Partido Renovación Nacional 2, Partido Socialista de Chile 1, Partido Unión Demócrata Independiente 1, ? 1, Amplitud 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que recae sobre el artículo 9º, que pa'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6757"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que recae sobre los incisos primero y segundo del artículo 10º, que paso a ser 11º."
+    dated: "2017-06-14"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 23, En contra 2"
+    lobbies: "Afirmativo: Partido Demócrata Cristiano 6, Independiente 4, Partido Por la Democracia 4, Partido Socialista de Chile 3, Partido Unión Demócrata Independiente 2, Partido Renovación Nacional 2, ? 1, Amplitud 1. En contra: Partido Unión Demócrata Independiente 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que recae sobre los incisos primero y '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6761"
+    status: needs_reading
+    title: "Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que recae sobre la letra c), del inciso tercero del artículo 1º."
+    dated: "2017-06-14"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 12, En contra 7, Abstain 2"
+    lobbies: "Afirmativo: Partido Por la Democracia 3, Partido Socialista de Chile 3, Independiente 2, Partido Demócrata Cristiano 2, ? 1, Amplitud 1. En contra: Partido Renovación Nacional 4, Partido Unión Demócrata Independiente 3. Abstain: Partido Demócrata Cristiano 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Enmienda propuesta por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que recae sobre la letra c), del incis'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6819"
+    status: needs_reading
+    title: "Informe de la Comisión mixta encargada de proponer la forma y modo de superar las discrepancias producidas entre la Cámara de Diputados y el Senado, respecto del proyecto de ley que regula la despenalización de la interrupción voluntaria de"
+    dated: "2017-08-02"
+    chamber: "senado"
+    areas: [1]
+    tier: 1
+    result: "Afirmativo 22, En contra 13"
+    lobbies: "Afirmativo: Partido Socialista de Chile 5, Partido Por la Democracia 5, Partido Demócrata Cristiano 5, Independiente 4, ? 2, Amplitud 1. En contra: Partido Unión Demócrata Independiente 6, Partido Renovación Nacional 6, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de la Comisión mixta encargada de proponer la forma y modo de superar las discrepancias producidas entre la Cáma'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v6954"
+    status: needs_reading
+    title: "Proyecto de ley, en segundo trámite constitucional, que modifica el Código del Trabajo, con el objeto de aplicar al trabajador que celebra un acuerdo de unión civil el permiso laboral que se otorga a quien contrae matrimonio."
+    dated: "2017-10-18"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Afirmativo 15, En contra 0"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 4, Partido Por la Democracia 3, Partido Demócrata Cristiano 3, Independiente 2, Partido Socialista de Chile 2, Partido Renovación Nacional 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en segundo trámite constitucional, que modifica el Código del Trabajo, con el objeto de aplicar al trab'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7157"
+    status: needs_reading
+    title: "Informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que propone a la señora Patricia Muñoz García para su designación como Defensor de la Niñez. (Boletín Nº S 1.974-13)"
+    dated: "2018-04-18"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 39, En contra 0"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 7, Independiente 6, Partido Socialista de Chile 6, Partido Renovación Nacional 5, Partido Demócrata Cristiano 5, Partido Por la Democracia 5, ? 2, Partido Evolución Política 2, Revolución Democrática 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía que propone a la señora Patricia Muñoz García para'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7236"
+    status: needs_reading
+    title: "Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.451, con el objeto de incentivar la donación de órganos. (Boletines Nos 11.849-11, 11.872-11 Y 11.893-11, refundidos)"
+    "on": "Modifica la ley N° 19.451, con el objeto de incentivar la donación de órganos."
+    dated: "2018-08-14"
+    chamber: "senado"
+    areas: [13]
+    tier: 1
+    result: "Afirmativo 22, En contra 0, Abstain 4"
+    lobbies: "Afirmativo: Partido Demócrata Cristiano 5, Partido Por la Democracia 4, Partido Renovación Nacional 3, Partido Evolución Política 2, Independiente 2, Partido Socialista de Chile 2, Partido Unión Demócrata Independiente 2, ? 1, Revolución Democrática 1. Abstain: Partido Unión Demócrata Independiente 3, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.451, con el objeto de incentivar la donació'): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7260"
+    status: needs_reading
+    title: "Informe de la Comisión Mixta constituida para resolver las divergencias suscitadas durante la tramitación del proyecto de ley que reconoce y da protección al derecho a la identidad de género. Primera proposición de la Comisión Mixta"
+    dated: "2018-09-04"
+    chamber: "senado"
+    areas: [5]
+    tier: 1
+    result: "Afirmativo 26, En contra 14"
+    lobbies: "Afirmativo: Partido Socialista de Chile 6, Independiente 5, Partido Por la Democracia 5, Partido Demócrata Cristiano 4, Partido Evolución Política 2, Partido Renovación Nacional 2, Revolución Democrática 1, ? 1. En contra: Partido Unión Demócrata Independiente 8, Partido Renovación Nacional 3, Independiente 2, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de la Comisión Mixta constituida para resolver las divergencias suscitadas durante la tramitación del proyecto d'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7378"
+    status: needs_reading
+    title: "Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.451, con el objeto de incentivar la donación de órganos."
+    dated: "2019-01-15"
+    chamber: "senado"
+    areas: [13]
+    tier: 1
+    result: "Afirmativo 33, En contra 0"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Partido Unión Demócrata Independiente 6, Partido Demócrata Cristiano 4, Independiente 4, Partido Renovación Nacional 4, Partido Por la Democracia 3, ? 2, Partido Evolución Política 2, Revolución Democrática 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 19.451, con el objeto de incentivar la donació'): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7398"
+    status: needs_reading
+    title: "Proyecto de ley, en segundo trámite constitucional, que otorga reconocimiento legal al pueblo tribal afrodescendiente chileno. Enmiendas propuestas por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía."
+    dated: "2019-01-23"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 37, En contra 0, Abstain 1"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Partido Unión Demócrata Independiente 7, Partido Demócrata Cristiano 5, Partido Por la Democracia 5, Partido Renovación Nacional 4, Independiente 4, ? 2, Partido Evolución Política 2, Revolución Democrática 1. Abstain: Partido Renovación Nacional 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Proyecto de ley, en segundo trámite constitucional, que otorga reconocimiento legal al pueblo tribal afrodescendiente ch'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7403"
+    status: needs_reading
+    title: "Proyecto de ley, en tercer trámite constitucional, que modifica la ley N° 19.451, con el objeto de incentivar la donación de órganos. Enmiendas introducidas por la Cámara de Diputados."
+    dated: "2019-01-23"
+    chamber: "senado"
+    areas: [13]
+    tier: 1
+    result: "Afirmativo 31, En contra 0"
+    lobbies: "Afirmativo: Independiente 6, Partido Unión Demócrata Independiente 6, Partido Socialista de Chile 5, Partido Renovación Nacional 5, Partido Demócrata Cristiano 3, Partido Por la Democracia 3, Partido Evolución Política 1, Revolución Democrática 1, ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Proyecto de ley, en tercer trámite constitucional, que modifica la ley N° 19.451, con el objeto de incentivar la donació'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7535"
+    status: needs_reading
+    title: "Proyecto de ley, en segundo trámite constitucional, sobre migración y extranjería."
+    dated: "2019-08-13"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 41, En contra 0"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 9, Partido Socialista de Chile 7, Partido Renovación Nacional 5, Partido Demócrata Cristiano 5, Partido Por la Democracia 5, Independiente 5, ? 3, Partido Evolución Política 1, Revolución Democrática 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en segundo trámite constitucional, sobre migración y extranjería.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7556"
+    status: needs_reading
+    title: "Proyecto de ley, en primer trámite constitucional, que amplía la posibilidad de donación de órganos entre vivos, incluyendo a los parientes por afinidad. Enmienda de la Comisión informante."
+    dated: "2019-09-11"
+    chamber: "senado"
+    areas: [13]
+    tier: 1
+    result: "Afirmativo 20, En contra 0"
+    lobbies: "Afirmativo: Partido Socialista de Chile 4, Partido Unión Demócrata Independiente 4, Independiente 3, Partido Renovación Nacional 3, Partido Por la Democracia 2, Partido Demócrata Cristiano 2, ? 1, Revolución Democrática 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Proyecto de ley, en primer trámite constitucional, que amplía la posibilidad de donación de órganos entre vivos, incluye'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7764"
+    status: needs_reading
+    title: "Proyecto de ley, en primer trámite constitucional, que modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio de parejas del mismo sexo."
+    dated: "2020-01-15"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Afirmativo 22, En contra 16, Abstain 1"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Independiente 4, Partido Demócrata Cristiano 4, Partido Por la Democracia 4, Partido Evolución Política 1, Revolución Democrática 1, ? 1. En contra: Partido Unión Demócrata Independiente 9, Partido Renovación Nacional 3, ? 2, Independiente 2. Abstain: Partido Renovación Nacional 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en primer trámite constitucional, que modifica diversos cuerpos legales para regular, en igualdad de co'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7885"
+    status: needs_reading
+    title: "Aprobación en general del proyecto de ley, en primer trámite constitucional, que regula el derecho de filiación de los hijos e hijas de parejas del mismo sexo, con informe de la Comisión Especial encargada de tramitar proyectos de ley relac"
+    dated: "2020-07-01"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Afirmativo 27, En contra 13, Abstain 1"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Independiente 5, Partido Demócrata Cristiano 5, Partido Por la Democracia 5, ? 2, Partido Evolución Política 1, Revolución Democrática 1, Partido Renovación Nacional 1. En contra: Partido Unión Demócrata Independiente 9, Partido Renovación Nacional 2, ? 1, Independiente 1. Abstain: Independiente 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10626-07: CitizenGO's position on 'Aprobación en general del proyecto de ley, en primer trámite constitucional, que regula el derecho de filiación de los hijos e hijas de pare' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7955"
+    status: needs_reading
+    title: "Aprobación de las enmiendas propuestas por la Comisión de Hacienda al texto del proyecto de ley sobre Migración y Extranjería (Boletín N° 8.970-06), respecto de las cuales no se renovaron indicaciones ni se pidieron votaciones separadas."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-03"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 38, En contra 0, Abstain 1"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, Partido Socialista de Chile 6, Independiente 6, Partido Por la Democracia 5, ? 5, Partido Demócrata Cristiano 4, Partido Renovación Nacional 3, Partido Evolución Política 1. Abstain: Revolución Democrática 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprobación de las enmiendas propuestas por la Comisión de Hacienda al texto del proyecto de ley sobre Migración y Extran'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7956"
+    status: needs_reading
+    title: "Votación recaída respecto de las enmiendas propuestas por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al texto del proyecto de ley sobre Migración y Extranjería (Boletín N° 8.970-06), respecto de las cuales no se renovaron in"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-03"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 17, En contra 18, Abstain 5"
+    lobbies: "Afirmativo: Partido Por la Democracia 5, Partido Socialista de Chile 5, Partido Demócrata Cristiano 3, Independiente 3, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 8, ? 4, Partido Renovación Nacional 3, Independiente 2, Partido Evolución Política 1. Abstain: Independiente 2, Partido Socialista de Chile 1, Partido Demócrata Cristiano 1, ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votación recaída respecto de las enmiendas propuestas por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7957"
+    status: needs_reading
+    title: "Segunda Votación efectuada respecto de las enmiendas propuestas por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al texto del proyecto de ley sobre Migración y Extranjería (Boletín N° 8.970-06), respecto de las cuales no se re"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-03"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 15, En contra 18, Abstain 5"
+    lobbies: "Afirmativo: Partido Socialista de Chile 5, Partido Por la Democracia 4, Partido Demócrata Cristiano 3, Independiente 2, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 8, ? 4, Partido Renovación Nacional 3, Independiente 2, Partido Evolución Política 1. Abstain: Independiente 2, Partido Socialista de Chile 1, Partido Demócrata Cristiano 1, ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Segunda Votación efectuada respecto de las enmiendas propuestas por la Comisión de Derechos Humanos, Nacionalidad y Ciud'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7962"
+    status: needs_reading
+    title: "Aprobación del N° 4 del artículo 70 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería, de acuerdo a la numeración del segundo informe de la Comisión de Gobierno, Descentralización y Regionalización"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 34, En contra 0, Abstain 3"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Partido Unión Demócrata Independiente 7, Partido Demócrata Cristiano 4, Partido Por la Democracia 4, ? 4, Independiente 4, Partido Renovación Nacional 3, Partido Evolución Política 1. Abstain: Partido Demócrata Cristiano 1, Revolución Democrática 1, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del N° 4 del artículo 70 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Ext'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7963"
+    status: needs_reading
+    title: "Aprobación del artículo 127 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería, de acuerdo a la numeración del segundo informe de la Comisión de Gobierno, Descentralización y Regionalización (Boletí"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 26, En contra 4, Abstain 6"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 7, ? 5, Independiente 4, Partido Renovación Nacional 3, Partido Demócrata Cristiano 3, Partido Socialista de Chile 2, Partido Por la Democracia 2. En contra: Partido Demócrata Cristiano 1, Revolución Democrática 1, Independiente 1, Partido Socialista de Chile 1. Abstain: Partido Socialista de Chile 3, Partido Por la Democracia 2, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del artículo 127 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7964"
+    status: needs_reading
+    title: "Aprobación del artículo 133 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería, propuesto en el informe de la Comisión de Hacienda (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 42, En contra 0"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, Independiente 7, Partido Socialista de Chile 7, Partido Demócrata Cristiano 5, ? 5, Partido Renovación Nacional 4, Partido Por la Democracia 4, Partido Evolución Política 1, Revolución Democrática 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del artículo 133 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7965"
+    status: needs_reading
+    title: "Primera votación recaída en el artículo 155 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería, de acuerdo a la numeración del segundo informe de la Comisión de Gobierno, Descentralización y Regiona"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 10, En contra 16, Abstain 14"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 5, Partido Renovación Nacional 2, Independiente 1, ? 1, Partido Socialista de Chile 1. En contra: Partido Demócrata Cristiano 3, ? 3, Partido Unión Demócrata Independiente 3, Partido Por la Democracia 2, Partido Socialista de Chile 1, Partido Evolución Política 1, Revolución Democrática 1, Partido Renovación Nacional 1, Independiente 1. Abstain: Partido Socialista de Chile 5, Independiente 4, Partido Por la Democracia 3, Partido Demócrata Cristiano 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Primera votación recaída en el artículo 155 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migraci'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7966"
+    status: needs_reading
+    title: "Segunda votación recaída en el artículo 155 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería, de acuerdo a la numeración del segundo informe de la Comisión de Gobierno, Descentralización y Regiona"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 9, En contra 29, Abstain 2"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 5, Partido Renovación Nacional 2, Independiente 1, Partido Socialista de Chile 1. En contra: Partido Socialista de Chile 5, Partido Por la Democracia 5, ? 5, Independiente 4, Partido Demócrata Cristiano 4, Partido Unión Demócrata Independiente 3, Partido Evolución Política 1, Revolución Democrática 1, Partido Renovación Nacional 1. Abstain: Partido Socialista de Chile 1, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Segunda votación recaída en el artículo 155 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migraci'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7967"
+    status: needs_reading
+    title: "Votación separada respecto de los incisos segundo, tercero y cuarto del artículo 3° del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería, de acuerdo a la numeración del segundo informe de la Comisión"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 12, En contra 27"
+    lobbies: "Afirmativo: Partido Socialista de Chile 4, Partido Por la Democracia 3, Partido Demócrata Cristiano 2, Independiente 2, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 8, Independiente 5, ? 5, Partido Renovación Nacional 3, Partido Socialista de Chile 2, Partido Por la Democracia 2, Partido Evolución Política 1, Partido Demócrata Cristiano 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votación separada respecto de los incisos segundo, tercero y cuarto del artículo 3° del proyecto de ley, en segundo trám'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7968"
+    status: needs_reading
+    title: "Aprobación del inciso quinto del artículo 13 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería, de acuerdo a la numeración del segundo informe de la Comisión de Hacienda (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 21, En contra 17, Abstain 3"
+    lobbies: "Afirmativo: Partido Socialista de Chile 6, Independiente 5, Partido Demócrata Cristiano 4, Partido Por la Democracia 4, Revolución Democrática 1, ? 1. En contra: Partido Unión Demócrata Independiente 8, Partido Renovación Nacional 4, ? 3, Partido Evolución Política 1, Independiente 1. Abstain: Independiente 1, Partido Por la Democracia 1, Partido Demócrata Cristiano 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del inciso quinto del artículo 13 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migrac'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7969"
+    status: needs_reading
+    title: "Aprobación del inciso segundo del artículo 16 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migración y Extranjería, de acuerdo a la numeración del segundo informe de la Comisión de Hacienda (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 29, En contra 8"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, Independiente 6, ? 5, Partido Renovación Nacional 3, Partido Socialista de Chile 2, Partido Por la Democracia 2, Partido Demócrata Cristiano 2, Partido Evolución Política 1. En contra: Partido Socialista de Chile 4, Partido Demócrata Cristiano 1, Revolución Democrática 1, Partido Por la Democracia 1, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del inciso segundo del artículo 16 del proyecto de ley, en segundo trámite constitucional, sobre Ley de Migra'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7970"
+    status: needs_reading
+    title: "Rechazo de la indicación 14 H, renovada por el Ejecutivo.referida al artículo 22 del proyecto de ley de Migración y Extranjería (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-10"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 19, En contra 20"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, ? 4, Partido Renovación Nacional 3, Independiente 2, Partido Evolución Política 1, Partido Demócrata Cristiano 1. En contra: Partido Socialista de Chile 6, Independiente 4, Partido Demócrata Cristiano 4, Partido Por la Democracia 4, Revolución Democrática 1, ? 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Rechazo de la indicación 14 H, renovada por el Ejecutivo.referida al artículo 22 del proyecto de ley de Migración y Extr'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7971"
+    status: needs_reading
+    title: "Aprobación del artículo 22 del proyecto de ley de Migración y Extranjería (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-10"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 26, En contra 13, Abstain 1"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, Independiente 5, Partido Renovación Nacional 4, ? 4, Partido Por la Democracia 2, Partido Demócrata Cristiano 2, Partido Socialista de Chile 1. En contra: Partido Socialista de Chile 6, Partido Por la Democracia 3, Partido Demócrata Cristiano 1, Revolución Democrática 1, Independiente 1, ? 1. Abstain: Partido Demócrata Cristiano 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del artículo 22 del proyecto de ley de Migración y Extranjería (Boletín N° 8.970-06).'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7972"
+    status: needs_reading
+    title: "Rechazo de la modificación introducida por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al inciso segundo del artículo 27 del proyecto de ley de Migración y Extranjería (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-10"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 18, En contra 24, Abstain 1"
+    lobbies: "Afirmativo: Partido Socialista de Chile 5, Partido Por la Democracia 5, Partido Demócrata Cristiano 3, Independiente 3, Revolución Democrática 1, ? 1. En contra: Partido Unión Demócrata Independiente 8, Independiente 4, Partido Renovación Nacional 4, ? 4, Partido Socialista de Chile 2, Partido Evolución Política 1, Partido Demócrata Cristiano 1. Abstain: Partido Demócrata Cristiano 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Rechazo de la modificación introducida por la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía al inciso segundo '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7973"
+    status: needs_reading
+    title: "Aprobación de la modificación introducida por la Comisión de Gobierno, Descentralización y Regionalización al inciso segundo del artículo 27 del proyecto de ley de Migración y Extranjería (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-10"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 24, En contra 4, Abstain 12"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, ? 5, Independiente 4, Partido Renovación Nacional 4, Partido Socialista de Chile 2, Partido Evolución Política 1. En contra: Partido Socialista de Chile 1, Partido Demócrata Cristiano 1, Partido Por la Democracia 1, Independiente 1. Abstain: Partido Socialista de Chile 4, Partido Demócrata Cristiano 3, Partido Por la Democracia 2, Independiente 2, Revolución Democrática 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación de la modificación introducida por la Comisión de Gobierno, Descentralización y Regionalización al inciso seg'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7988"
+    status: needs_reading
+    title: "Rechazo del artículo 56 bis del texto aprobado por la Comisión de Hacienda para el proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-29"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 16, En contra 25"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Partido Por la Democracia 4, Partido Demócrata Cristiano 3, Revolución Democrática 1, Independiente 1. En contra: Partido Unión Demócrata Independiente 8, Independiente 5, ? 5, Partido Renovación Nacional 4, Partido Evolución Política 1, Partido Por la Democracia 1, Partido Demócrata Cristiano 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Rechazo del artículo 56 bis del texto aprobado por la Comisión de Hacienda para el proyecto de ley sobre Ley de Migració'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7989"
+    status: needs_reading
+    title: "Aprobación en particular del artículo 58 del texto aprobado por la Comisión de Hacienda para el proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-29"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 39, En contra 2"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, Independiente 7, Partido Socialista de Chile 7, ? 5, Partido Renovación Nacional 4, Partido Por la Democracia 4, Partido Demócrata Cristiano 3, Partido Evolución Política 1. En contra: Partido Demócrata Cristiano 1, Revolución Democrática 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprobación en particular del artículo 58 del texto aprobado por la Comisión de Hacienda para el proyecto de ley sobre Le'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7990"
+    status: needs_reading
+    title: "Aprobación en particular del número 13 del artículo 70 del texto aprobado por la Comisión de Hacienda para el proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-29"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 20, En contra 15, Abstain 1"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Independiente 5, Partido Por la Democracia 4, Partido Demócrata Cristiano 2, Revolución Democrática 1, ? 1. En contra: Partido Unión Demócrata Independiente 7, ? 3, Independiente 2, Partido Renovación Nacional 2, Partido Evolución Política 1. Abstain: Partido Unión Demócrata Independiente 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprobación en particular del número 13 del artículo 70 del texto aprobado por la Comisión de Hacienda para el proyecto d'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7991"
+    status: needs_reading
+    title: "Aprobación en particular del artículo 131 del texto aprobado por la Comisión de Hacienda para el proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 32, En contra 3"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 7, Partido Socialista de Chile 6, ? 5, Independiente 5, Partido Por la Democracia 4, Partido Renovación Nacional 3, Partido Demócrata Cristiano 2. En contra: Partido Demócrata Cristiano 1, Revolución Democrática 1, Independiente 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprobación en particular del artículo 131 del texto aprobado por la Comisión de Hacienda para el proyecto de ley sobre L'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7992"
+    status: needs_reading
+    title: "Rechazo del inciso sexto del artículo 131 del texto aprobado por la Comisión de Hacienda para el proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 17, En contra 18"
+    lobbies: "Afirmativo: Partido Socialista de Chile 5, Partido Demócrata Cristiano 4, Independiente 3, Partido Por la Democracia 3, Revolución Democrática 1, ? 1. En contra: Partido Unión Demócrata Independiente 7, Partido Renovación Nacional 4, ? 4, Independiente 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Rechazo del inciso sexto del artículo 131 del texto aprobado por la Comisión de Hacienda para el proyecto de ley sobre L'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7994"
+    status: needs_reading
+    title: "Aprobación del inciso sexto del artículo 131 del texto aprobado por la Comisión de Gobierno, Descentralización y Regionalización para el proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 35, En contra 1"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 7, Independiente 6, Partido Socialista de Chile 5, ? 5, Partido Renovación Nacional 4, Partido Por la Democracia 4, Partido Demócrata Cristiano 3, Revolución Democrática 1. En contra: Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del inciso sexto del artículo 131 del texto aprobado por la Comisión de Gobierno, Descentralización y Regiona'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7996"
+    status: needs_reading
+    title: "Aprobación del artículo 132 del texto aprobado por la Comisión de Gobierno, Descentralización y Regionalización para el proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 33, En contra 1"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 7, Independiente 6, Partido Socialista de Chile 6, Partido Por la Democracia 4, ? 4, Partido Demócrata Cristiano 3, Partido Renovación Nacional 2, Revolución Democrática 1. En contra: Partido Renovación Nacional 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del artículo 132 del texto aprobado por la Comisión de Gobierno, Descentralización y Regionalización para el '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v7999"
+    status: needs_reading
+    title: "Aprobación de los incisos primero y tercero del artículo 135 del proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 28, En contra 3, Abstain 1"
+    lobbies: "Afirmativo: Independiente 6, Partido Unión Demócrata Independiente 6, Partido Socialista de Chile 5, Partido Por la Democracia 4, ? 4, Partido Renovación Nacional 2, Partido Demócrata Cristiano 1. En contra: Partido Demócrata Cristiano 1, Partido Socialista de Chile 1, Revolución Democrática 1. Abstain: Partido Demócrata Cristiano 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación de los incisos primero y tercero del artículo 135 del proyecto de ley sobre Ley de Migración y Extranjería. ('): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8003"
+    status: needs_reading
+    title: "Aprobación del artículo 146 propuesto por la Comisión de Hacienda para el proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 27, En contra 6"
+    lobbies: "Afirmativo: Independiente 6, Partido Socialista de Chile 6, Partido Unión Demócrata Independiente 6, ? 4, Partido Renovación Nacional 3, Partido Evolución Política 1, Partido Demócrata Cristiano 1. En contra: Partido Por la Democracia 3, Partido Demócrata Cristiano 1, Revolución Democrática 1, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del artículo 146 propuesto por la Comisión de Hacienda para el proyecto de ley sobre Ley de Migración y Extra'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8004"
+    status: needs_reading
+    title: "Aprobación de las dos oraciones finales del inciso primero del artículo 175 propuesto por la Comisión de Hacienda para el proyecto de ley sobre Ley de Migración y Extranjería. (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 17, En contra 11"
+    lobbies: "Afirmativo: Independiente 5, Partido Unión Demócrata Independiente 5, ? 3, Partido Renovación Nacional 3, Partido Demócrata Cristiano 1. En contra: Partido Socialista de Chile 4, Partido Por la Democracia 3, Independiente 2, Partido Demócrata Cristiano 1, Revolución Democrática 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación de las dos oraciones finales del inciso primero del artículo 175 propuesto por la Comisión de Hacienda para e'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8006"
+    status: needs_reading
+    title: "Rechazo de la proposición de la Comisión de Hacienda para el artículo 8° transitorio del proyecto de ley sobre Migración y Extranjería (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 0, En contra 19, Abstain 9"
+    lobbies: "En contra: Independiente 5, Partido Unión Demócrata Independiente 5, ? 3, Partido Renovación Nacional 3, Partido Socialista de Chile 1, Partido Por la Democracia 1, Partido Demócrata Cristiano 1. Abstain: Partido Socialista de Chile 3, Partido Por la Democracia 2, Independiente 2, Partido Demócrata Cristiano 1, Revolución Democrática 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Rechazo de la proposición de la Comisión de Hacienda para el artículo 8° transitorio del proyecto de ley sobre Migración'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8007"
+    status: needs_reading
+    title: "Aprobación de la proposición de la Comisión de Gobierno, Descentralización y Regionalización para el artículo 8° transitorio del proyecto de ley sobre Migración y Extranjería (Boletín N° 8.970-06)."
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-09-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 22, En contra 2, Abstain 2"
+    lobbies: "Afirmativo: Partido Socialista de Chile 4, Independiente 4, Partido Unión Demócrata Independiente 3, Partido Por la Democracia 3, ? 3, Partido Demócrata Cristiano 2, Partido Renovación Nacional 2, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 2. Abstain: Partido Renovación Nacional 1, Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación de la proposición de la Comisión de Gobierno, Descentralización y Regionalización para el artículo 8° transit'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8011"
+    status: needs_reading
+    title: "Aprobación del proyecto de ley que modifica las normas de admisión escolar para garantizar la libertad de enseñanza, vinculación de apoderados con los proyectos educativos, y entregar prioridad en la admisión a estudiantes bajo cuidado alte"
+    dated: "2020-10-06"
+    chamber: "senado"
+    areas: [6]
+    tier: 1
+    result: "Afirmativo 37, En contra 0"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 7, Independiente 6, Partido Socialista de Chile 6, ? 5, Partido Renovación Nacional 4, Partido Demócrata Cristiano 4, Partido Por la Democracia 3, Partido Evolución Política 1, Revolución Democrática 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del proyecto de ley que modifica las normas de admisión escolar para garantizar la libertad de enseñanza, vin'): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8146"
+    status: needs_reading
+    title: "Votación de las propuestas de la Comisión Mixta respecto del proyecto de ley sobre migración y extranjería, salvo su artículo octavo transitorio"
+    dated: "2020-12-03"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 38, En contra 2"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, Partido Socialista de Chile 7, ? 5, Independiente 5, Partido Renovación Nacional 4, Partido Demócrata Cristiano 4, Partido Por la Democracia 4, Partido Evolución Política 1. En contra: Partido Demócrata Cristiano 1, Revolución Democrática 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votación de las propuestas de la Comisión Mixta respecto del proyecto de ley sobre migración y extranjería, salvo su art'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8147"
+    status: needs_reading
+    title: "Votación del artículo octavo transitorio propuesto por la Comisión Mixta que se formó en relación con el proyecto de ley sobre migración y extranjería (Boletín N° 8970-06)"
+    "on": "Ley de Migración y Extranjería."
+    dated: "2020-12-03"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 18, En contra 14"
+    lobbies: "Afirmativo: Partido Socialista de Chile 6, Partido Demócrata Cristiano 4, Partido Por la Democracia 3, Independiente 3, Partido Renovación Nacional 1, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 8, ? 2, Independiente 2, Partido Renovación Nacional 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votación del artículo octavo transitorio propuesto por la Comisión Mixta que se formó en relación con el proyecto de ley'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8225"
+    status: needs_reading
+    title: "Aprobación en general, salvo de las normas de rango orgánico constitucional, del proyecto de ley, iniciado en Moción de los Honorables Senadores señor Insulza, señora Muñoz y señores Elizalde, Guillier y Latorre, en primer trámite constituc"
+    "on": "Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación."
+    dated: "2021-01-27"
+    chamber: "senado"
+    areas: [5]
+    tier: 1
+    result: "Afirmativo 24, En contra 15, Abstain 1"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Partido Demócrata Cristiano 5, Partido Por la Democracia 5, Independiente 4, Partido Evolución Política 1, Revolución Democrática 1, ? 1. En contra: Partido Unión Demócrata Independiente 7, Partido Renovación Nacional 4, ? 2, Independiente 2. Abstain: Partido Unión Demócrata Independiente 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 12748-17: CitizenGO's position on 'Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8339"
+    status: needs_reading
+    title: "Aprobación en general del proyecto de ley, iniciado en Moción de los Honorables Senadores señores Navarro y Quintana, en primer trámite constitucional, que modifica el Código Procesal Penal en materia de procedencia de la prisión preventiva"
+    dated: "2021-05-20"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 19, En contra 13, Abstain 2"
+    lobbies: "Afirmativo: Partido Socialista de Chile 5, Partido Demócrata Cristiano 5, Partido Por la Democracia 4, Independiente 4, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 5, Partido Renovación Nacional 3, ? 3, Independiente 2. Abstain: Independiente 1, Partido Renovación Nacional 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 11073-07: CitizenGO's position on 'Aprobación en general del proyecto de ley, iniciado en Moción de los Honorables Senadores señores Navarro y Quintana, en primer trámite cons' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8395"
+    status: needs_reading
+    title: "Aprobación de las normas que no fueron objeto de modificaciones, ni de indicaciones del proyecto de ley, iniciado en Mensaje de la ex Presidenta de la República, señora Michelle Bachelet Jeria, en primer trámite constitucional, que modifica"
+    "on": "Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio de parejas del mismo sexo."
+    dated: "2021-07-21"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Afirmativo 28, En contra 13"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Partido Por la Democracia 6, Independiente 5, Partido Demócrata Cristiano 5, ? 2, Partido Evolución Política 1, Revolución Democrática 1, Partido Renovación Nacional 1. En contra: Partido Unión Demócrata Independiente 7, Partido Renovación Nacional 2, ? 2, Independiente 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprobación de las normas que no fueron objeto de modificaciones, ni de indicaciones del proyecto de ley, iniciado en Men'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8396"
+    status: needs_reading
+    title: "Aprobación de los artículos relativos al matrimonio de personas del mismo sexo respecto de los cuales se pidió votación separada del proyecto de ley que modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimon"
+    "on": "Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio de parejas del mismo sexo."
+    dated: "2021-07-21"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Afirmativo 28, En contra 14"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Partido Por la Democracia 6, Independiente 5, Partido Demócrata Cristiano 5, ? 2, Partido Evolución Política 1, Revolución Democrática 1, Partido Renovación Nacional 1. En contra: Partido Unión Demócrata Independiente 7, Partido Renovación Nacional 3, ? 2, Independiente 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprobación de los artículos relativos al matrimonio de personas del mismo sexo respecto de los cuales se pidió votación '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8397"
+    status: needs_reading
+    title: "Aprobación de los artículos relativos a filiación y adopción respecto de los cuales se pidió votación separada del proyecto de ley que modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio de parejas del"
+    "on": "Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio de parejas del mismo sexo."
+    dated: "2021-07-21"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Afirmativo 29, En contra 14"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Partido Por la Democracia 6, Independiente 5, Partido Demócrata Cristiano 5, ? 2, Partido Evolución Política 1, Revolución Democrática 1, Partido Renovación Nacional 1, Partido Unión Demócrata Independiente 1. En contra: Partido Unión Demócrata Independiente 7, Partido Renovación Nacional 3, ? 2, Independiente 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Aprobación de los artículos relativos a filiación y adopción respecto de los cuales se pidió votación separada del proye'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8417"
+    status: needs_reading
+    title: "Rechazo del artículo 3 ter, contenido en el número 6 del artículo primero del proyecto de ley, iniciado en Moción de los Honorables Senadores señor Insulza, señora Muñoz y señores Elizalde, Guillier y Latorre, en primer trámite constitucion"
+    "on": "Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación."
+    dated: "2021-08-03"
+    chamber: "senado"
+    areas: [5, 11]
+    tier: 1
+    result: "Afirmativo 22, En contra 14, Abstain 1"
+    lobbies: "Afirmativo: Partido Socialista de Chile 6, Partido Demócrata Cristiano 5, Partido Por la Democracia 5, Independiente 4, Partido Renovación Nacional 1, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 7, ? 3, Independiente 2, Partido Evolución Política 1, Partido Renovación Nacional 1. Abstain: Partido Renovación Nacional 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 12748-17: CitizenGO's position on 'Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8418"
+    status: needs_reading
+    title: "Aprobación del inciso cuarto, del artículo 4 del número 8 del proyecto de ley, iniciado en Moción de los Honorables Senadores señor Insulza, señora Muñoz y señores Elizalde, Guillier y Latorre, en primer trámite constitucional, que modifica"
+    "on": "Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación."
+    dated: "2021-08-03"
+    chamber: "senado"
+    areas: [5, 11]
+    tier: 1
+    result: "Afirmativo 20, En contra 15"
+    lobbies: "Afirmativo: Partido Socialista de Chile 5, Partido Demócrata Cristiano 5, Independiente 4, Partido Por la Democracia 4, Partido Renovación Nacional 1, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 7, ? 3, Independiente 2, Partido Renovación Nacional 2, Partido Evolución Política 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 12748-17: CitizenGO's position on 'Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8419"
+    status: needs_reading
+    title: "Aprobación de frase que incorpora el ordinal ii) de la letra b) del número 22 del proyecto de ley, iniciado en Moción de los Honorables Senadores señor Insulza, señora Muñoz y señores Elizalde, Guillier y Latorre, en primer trámite constitu"
+    "on": "Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación."
+    dated: "2021-08-03"
+    chamber: "senado"
+    areas: [5, 11]
+    tier: 1
+    result: "Afirmativo 20, En contra 15"
+    lobbies: "Afirmativo: Partido Socialista de Chile 6, Partido Demócrata Cristiano 5, Independiente 4, Partido Por la Democracia 3, Partido Renovación Nacional 1, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 7, ? 3, Independiente 2, Partido Renovación Nacional 2, Partido Evolución Política 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 12748-17: CitizenGO's position on 'Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8420"
+    status: needs_reading
+    title: "Rechazo del inciso quinto que incorpora la letra c) del número 22 del proyecto de ley, iniciado en Moción de los Honorables Senadores señor Insulza, señora Muñoz y señores Elizalde, Guillier y Latorre, en primer trámite constitucional, que"
+    "on": "Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación."
+    dated: "2021-08-03"
+    chamber: "senado"
+    areas: [5, 11]
+    tier: 1
+    result: "Afirmativo 21, En contra 13, Abstain 2"
+    lobbies: "Afirmativo: Partido Socialista de Chile 7, Partido Demócrata Cristiano 5, Independiente 4, Partido Por la Democracia 3, Partido Renovación Nacional 1, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 7, ? 3, Independiente 2, Partido Evolución Política 1. Abstain: Partido Renovación Nacional 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 12748-17: CitizenGO's position on 'Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8421"
+    status: needs_reading
+    title: "Aprobación del inciso tercero, nuevo, del artículo 10, literal b) del número 20 del proyecto de ley, iniciado en Moción de los Honorables Senadores señor Insulza, señora Muñoz y señores Elizalde, Guillier y Latorre, en primer trámite consti"
+    "on": "Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación."
+    dated: "2021-08-03"
+    chamber: "senado"
+    areas: [5, 11]
+    tier: 1
+    result: "Afirmativo 21, En contra 16"
+    lobbies: "Afirmativo: Partido Socialista de Chile 6, Partido Demócrata Cristiano 5, Partido Por la Democracia 5, Independiente 3, Partido Renovación Nacional 1, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 7, ? 3, Partido Renovación Nacional 3, Independiente 2, Partido Evolución Política 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 12748-17: CitizenGO's position on 'Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra la discriminación.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8474"
+    status: needs_reading
+    title: "Aprobación del proyecto de acuerdo de los Honorables Senadores señora Rincón y señores Montes y Pizarro, señoras Allende, Carvajal, Muñoz, Órdenes y Provoste, y señores Araya, Bianchi, De Urresti, Elizalde, Girardi, Guillier, Huenchumilla,"
+    dated: "2021-10-05"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 14, En contra 8"
+    lobbies: "Afirmativo: Partido Socialista de Chile 4, Partido Por la Democracia 4, Partido Demócrata Cristiano 3, Independiente 2, Revolución Democrática 1. En contra: Partido Unión Demócrata Independiente 3, ? 2, Independiente 2, Partido Renovación Nacional 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del proyecto de acuerdo de los Honorables Senadores señora Rincón y señores Montes y Pizarro, señoras Allende'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8572"
+    status: needs_reading
+    title: "Aprobación del informe de la Comisión Mixta, constituida para resolver las divergencias suscitadas entre ambas Cámaras durante la tramitación del proyecto de ley que modifica diversos cuerpos legales para regular, en igualdad de condiciones"
+    "on": "Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio de parejas del mismo sexo."
+    dated: "2021-12-07"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Afirmativo 21, En contra 8, Abstain 3"
+    lobbies: "Afirmativo: Partido Socialista de Chile 5, Partido Por la Democracia 5, Partido Demócrata Cristiano 4, Independiente 3, ? 1, Partido Evolución Política 1, Revolución Democrática 1, Partido Renovación Nacional 1. En contra: Partido Renovación Nacional 3, Partido Unión Demócrata Independiente 3, ? 1, Independiente 1. Abstain: Partido Unión Demócrata Independiente 2, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del informe de la Comisión Mixta, constituida para resolver las divergencias suscitadas entre ambas Cámaras d'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8823"
+    status: needs_reading
+    title: "Aprobación del proyecto de ley que concede, por especial gracia, la nacionalidad chilena al destacado deportista señor Santiago Adolfo Ford Romero (Boletín Nº 15.120-17)."
+    "on": "Concede nacionalidad, por especial gracia, al destacado deportista señor Santiago Adolfo Ford Romero."
+    dated: "2022-10-12"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 20, En contra 0, Abstain 2"
+    lobbies: "Afirmativo: Independiente 5, Partido Renovación Nacional 4, Partido Unión Demócrata Independiente 4, Partido Demócrata Cristiano 2, Partido Evolución Política 2, Partido Socialista de Chile 1, Partido Comunista de Chile 1, Federación Regionalista Verde Social 1. Abstain: Partido Comunista de Chile 1, Partido Socialista de Chile 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del proyecto de ley que concede, por especial gracia, la nacionalidad chilena al destacado deportista señor S'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8824"
+    status: needs_reading
+    title: "Aprobación del proyecto de ley que concede, por especial gracia, la nacionalidad chilena al destacado deportista señor Néstor Evián Almanza Truyol (Boletín Nº 15.121-17)."
+    "on": "Concede nacionalidad, por especial gracia, al destacado deportista señor Néstor Evián Almanza Truyol."
+    dated: "2022-10-12"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 22, En contra 1"
+    lobbies: "Afirmativo: Independiente 5, Partido Renovación Nacional 4, Partido Unión Demócrata Independiente 4, Partido Demócrata Cristiano 2, Partido Evolución Política 2, Partido Comunista de Chile 2, Partido Socialista de Chile 1, Federación Regionalista Verde Social 1, ? 1. En contra: Partido Socialista de Chile 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del proyecto de ley que concede, por especial gracia, la nacionalidad chilena al destacado deportista señor N'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8825"
+    status: needs_reading
+    title: "Aprobación del proyecto de ley que concede, por especial gracia, la nacionalidad chilena al destacado deportista señor Eduardo Josué Bernal Molina. (Boletín Nº 15.122-17)."
+    "on": "Concede nacionalidad, por especial gracia, al destacado deportista señor Eduardo Josué Bernal Molina."
+    dated: "2022-10-12"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 22, En contra 0"
+    lobbies: "Afirmativo: Independiente 5, Partido Renovación Nacional 4, Partido Unión Demócrata Independiente 4, Partido Demócrata Cristiano 2, Partido Evolución Política 2, Partido Comunista de Chile 2, Partido Socialista de Chile 1, Federación Regionalista Verde Social 1, ? 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Aprobación del proyecto de ley que concede, por especial gracia, la nacionalidad chilena al destacado deportista señor E'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v8869"
+    status: needs_reading
+    title: "Aprobación en general y en particular del proyecto de ley que modifica la ley N° 21.325, Ley de Migración y Extranjería, con el objeto de agregar formas alternativas de notificación del inicio de los procedimientos administrativos de expuls"
+    "on": "Modifica la ley N° 21.325, Ley de Migración y Extranjería, con el objeto de agregar formas alternativas de notificación del inicio de los procedimientos administrativos de expulsión."
+    dated: "2022-11-15"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 37, En contra 0"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, Partido Socialista de Chile 5, Partido Renovación Nacional 5, Independiente 4, Partido Demócrata Cristiano 3, ? 3, Partido Evolución Política 2, Federación Regionalista Verde Social 2, Partido democratas chile 2, Partido Comunista de Chile 1, Partido Por la Democracia 1, Revolución Democrática 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 15409-06: CitizenGO's position on 'Modifica la ley N° 21.325, Ley de Migración y Extranjería, con el objeto de agregar formas alternativas de notificación del inicio de los pr' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v9068"
+    status: needs_reading
+    title: "Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.120, sobre la investigación científica en el ser humano, su genoma y prohíbe la clonación humana, con el objeto de regular la edición del genoma humano y tipificar"
+    dated: "2023-03-22"
+    chamber: "senado"
+    areas: [10]
+    tier: 1
+    result: "Afirmativo 36, En contra 0, Abstain 2"
+    lobbies: "Afirmativo: Partido Renovación Nacional 6, Partido Unión Demócrata Independiente 5, Partido Socialista de Chile 5, Partido Por la Democracia 4, Independiente 4, Partido Evolución Política 3, Partido Demócrata Cristiano 2, Federación Regionalista Verde Social 2, Partido democratas chile 2, ? 2, Revolución Democrática 1. Abstain: Partido Comunista de Chile 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.120, sobre la investigación científica en e'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v9073"
+    status: needs_reading
+    title: "Proyecto de ley, en segundo trámite constitucional, que modifica la ley N° 20.931, para ampliar las facultades de control policial para efectos de aplicar las medidas establecidas en la ley N° 21.325, de Migración y Extranjería, con certifi"
+    "on": "Modifica la ley N°20.931, para ampliar las facultades de control policial para efectos de aplicar las medidas establecidas en la ley N°21.325, de migración y extranjería"
+    dated: "2023-03-30"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 41, En contra 0, Abstain 2"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 8, Partido Socialista de Chile 6, Partido Renovación Nacional 6, Partido Por la Democracia 4, Partido Demócrata Cristiano 3, Partido Evolución Política 3, Independiente 3, Partido democratas chile 2, ? 2, Partido Comunista de Chile 1, Federación Regionalista Verde Social 1, Partido republicano de chile 1, Revolución Democrática 1. Abstain: Independiente 1, Partido Socialista de Chile 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en segundo trámite constitucional, que modifica la ley N° 20.931, para ampliar las facultades de contro'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v9100"
+    status: needs_reading
+    title: "Proyecto de ley, iniciado en Moción de los Honorables Senadores señor Chahuán, señora Campillai y señores Araya, Kuschel y Saavedra, en primer trámite constitucional, que concede la nacionalidad chilena, por especial gracia, a la ciudadana"
+    "on": "Concede la nacionalidad chilena, por especial gracia, a la ciudadana neozelandesa, señora Hazel Mary Farrugia."
+    dated: "2023-04-11"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 20, En contra 0"
+    lobbies: "Afirmativo: Partido Socialista de Chile 6, Partido Unión Demócrata Independiente 4, Independiente 3, Partido Renovación Nacional 3, Partido democratas chile 2, Partido Demócrata Cristiano 1, Partido Evolución Política 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 15436-17: CitizenGO's position on 'Concede la nacionalidad chilena, por especial gracia, a la ciudadana neozelandesa, señora Hazel Mary Farrugia.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v9224"
+    status: needs_reading
+    title: "Informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía, con su propuesta para el nombramiento del Defensor o Defensora de la Niñez, en virtud de lo dispuesto en la ley N° 21.067, que crea la Defensoría de los Derechos de la N"
+    dated: "2023-06-20"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 25, En contra 15, Abstain 3"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 9, Partido Renovación Nacional 7, Independiente 3, ? 2, Partido Demócrata Cristiano 1, Partido Evolución Política 1, Partido democratas chile 1, Partido republicano de chile 1. En contra: Independiente 5, Partido Socialista de Chile 4, Partido Por la Democracia 2, Partido Comunista de Chile 2, Partido Demócrata Cristiano 1, Revolución Democrática 1. Abstain: Partido Socialista de Chile 2, Partido Demócrata Cristiano 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de la Comisión de Derechos Humanos, Nacionalidad y Ciudadanía, con su propuesta para el nombramiento del Defenso'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v9286"
+    status: needs_reading
+    title: "Proyecto de ley, iniciado en Mensaje de S.E. el Presidente de la República, en primer trámite constitucional, que modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado,"
+    "on": "Modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley N° 21.325, en relación con la medida de reconducción o devolución"
+    dated: "2023-08-23"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 28, En contra 1"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 6, Partido Socialista de Chile 4, Partido Evolución Política 3, Partido Renovación Nacional 3, Partido Demócrata Cristiano 2, Partido Por la Democracia 2, Partido democratas chile 2, Independiente 2, Partido Comunista de Chile 1, Federación Regionalista Verde Social 1, ? 1, Partido republicano de chile 1. En contra: Partido Unión Demócrata Independiente 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 16034-06: CitizenGO's position on 'Modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley N° 21' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v9560"
+    status: needs_reading
+    title: "Proyecto de ley, en tercer trámite constitucional, que modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley N° 21.325, en relación con la medida de reconducci"
+    "on": "Modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley N° 21.325, en relación con la medida de reconducción o devolución"
+    dated: "2023-12-13"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 2, En contra 29"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 2. En contra: Partido Renovación Nacional 5, Partido Unión Demócrata Independiente 4, Independiente 4, Partido Socialista de Chile 4, Partido Demócrata Cristiano 3, Partido Por la Democracia 3, Partido Comunista de Chile 2, Federación Regionalista Verde Social 1, Partido democratas chile 1, Partido republicano de chile 1, Revolución Democrática 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Proyecto de ley, en tercer trámite constitucional, que modifica la ley N° 20.430, para establecer una etapa inicial del '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v9608"
+    status: needs_reading
+    title: "Informe de la Comisión Mixta, constituida para resolver las divergencias suscitadas entre ambas Cámaras durante la tramitación del proyecto de ley que modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determi"
+    "on": "Modifica la ley N° 20.430, para establecer una etapa inicial del procedimiento de determinación de la condición de refugiado, y la ley N° 21.325, en relación con la medida de reconducción o devolución"
+    dated: "2024-01-16"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 36, En contra 0, Abstain 3"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 9, Independiente 6, Partido Renovación Nacional 6, Partido Por la Democracia 4, Partido Socialista de Chile 4, Partido Evolución Política 2, Partido Demócrata Cristiano 1, Federación Regionalista Verde Social 1, Partido republicano de chile 1, Revolución Democrática 1, ? 1. Abstain: Partido Socialista de Chile 2, Partido Comunista de Chile 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Informe de la Comisión Mixta, constituida para resolver las divergencias suscitadas entre ambas Cámaras durante la trami'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-v9714"
+    status: needs_reading
+    title: "Proyecto de ley, en primer trámite constitucional, que concede la nacionalidad por gracia a la escritora señora Gioconda Belli Pereira (Boletín Nº 15847-17). APROBADO."
+    "on": "Concede la nacionalidad por gracia a la escritora señora Gioconda Belli Pereira"
+    dated: "2024-05-07"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Afirmativo 22, En contra 0, Abstain 1"
+    lobbies: "Afirmativo: Partido Unión Demócrata Independiente 6, Independiente 4, Partido Renovación Nacional 3, Partido Socialista de Chile 2, Partido Por la Democracia 2, Partido Evolución Política 1, Federación Regionalista Verde Social 1, Partido democratas chile 1, ? 1, Revolución Democrática 1. Abstain: Independiente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en primer trámite constitucional, que concede la nacionalidad por gracia a la escritora señora Gioconda'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

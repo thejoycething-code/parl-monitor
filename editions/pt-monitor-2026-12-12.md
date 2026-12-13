@@ -8,9 +8,8 @@ _Assembleia da República. Edition 12, covering 6 December 2026 to 12 December 2
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Tue 15 Dec | ASSEMBLEIA DA REPÚBLICA | [Audição dos peticionários da Petição - 196/XVII/1.ª - Pela estabilidade profissional e pela valorização das condições de trabalho dos Coordenadores, Adjuntos, Docentes e Leitores do Ensino de Português no Estrangeiro.](https://agenda.parlamento.pt/), Comissão de Negócios Estrangeiros e Comunidades Portuguesas Reunião n.º 51 | assisted dying |
 | Wed 16 Dec | ASSEMBLEIA DA REPÚBLICA | [Discussão e votação na especialidade dos projetos de resolução n.ºs 1317/XVII/2 - Recomenda ao Governo o reforço da reflexão ética e das garantias que assegurem o primado da Pessoa humana na utilização da inteligência](https://agenda.parlamento.pt/), Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias Reunião n.º 114 | prostitution and trafficking |
-| Wed 16 Dec | ASSEMBLEIA DA REPÚBLICA | [Discussão e votação, na especialidade, das seguintes iniciativas:](https://agenda.parlamento.pt/), Comissão de Saúde Reunião n.º 71. *Watched: Statute of the national council for medically assisted procreation (CNPMA); amends Lei 32/2006.* | surrogacy and embryology |
+| Wed 16 Dec | ASSEMBLEIA DA REPÚBLICA | [Discussão e votação, na especialidade, das seguintes iniciativas:](https://agenda.parlamento.pt/), Comissão de Saúde Reunião n.º 71. *Health committee holds the detailed discussion and vote on PSD Bill 623/XVII, which sets the statute of the National Council for Medically Assisted Procreation, bearing on surrogacy and embryology.* | surrogacy and embryology |
 
 ## Further afield · Mon 21 December to 14 February
 
@@ -22,7 +21,7 @@ _Assembleia da República. Edition 12, covering 6 December 2026 to 12 December 2
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Wed 2 Dec | ASSEMBLEIA DA REPÚBLICA | [XVII/2/P/489](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=232138), Ana Martins and 59 other(s) (CH): *Professor condenado por abuso sexual de crianças regressa às aulas em escola de Leiria* | to Ministro da Educação, Ciência e Inovação; no answer yet, due 1 Jan |
+| Wed 2 Dec | ASSEMBLEIA DA REPÚBLICA | [XVII/2/P/489](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalhePerguntaRequerimento.aspx?BID=232138), Ana Martins and 59 other(s) (CH): *Professor condenado por abuso sexual de crianças regressa às aulas em escola de Leiria* | Ana Martins and 59 others from CH asked the Minister of Education, Science and Innovation about a teacher convicted of sexual abuse of children returning to classes at a school in Leiria. No answer is recorded yet, and the question concerns the protection of children in schools. |
 
 ## Petitions
 
@@ -54,7 +53,7 @@ _Assembleia da República. Edition 12, covering 6 December 2026 to 12 December 2
 
 *44 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/pt/bills.html).*
 
-> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. 4 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Portugal store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-pt.yaml. 5 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Portugal votes by group: the record names a deputy only when they broke from their group, so member positions shown are DERIVED from the group vote (X5), with the deputy's latest group, and labelled as derived. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pt.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -135,6 +134,7 @@ Leading:
 - **Stage move** · XVII/J/804 · 10 Dec · marriage and family · tier 2
   *Reforça a proteção dos advogados em matéria de parentalidade, doença grave e gravidez de risco*
   Projeto de Lei 804/XVII; by PSD; latest phase on 10 December 2026. Status: “Baixa comissão especialidade”.
+  _Judge 1/3: A labour protection bill for lawyers on parenthood and pregnancy is background, with no direct marriage or family policy shift._
   [Source](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377345)
 - **Stage move** · XVII/J/805 · 10 Dec · marriage and family · tier 2
   *Altera o Código de Processo Civil e o Código de Processo Penal, reforçando os direitos dos Advogados em caso de doença grave ou exercício dos direitos de parentalidade, bem como à 3ª alteração ao Decreto-Lei n.º 131/2009, de 1 de junho, na sua redação em vigor*
@@ -165,10 +165,11 @@ None of the 45 watched item(s) moved in this edition's period.
 
 ### Coverage
 
-- Countdown: the tables read the latest agenda run (country_agenda), 3 row(s) on our ground or watched to Sun 14 Feb; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 2 row(s) on our ground or watched to Sun 14 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Apreciação parlamentar requests on decree-laws (mirrored): read 2026-12-12, 19 in the window, 0 on our ground; Diário da República portarias and regulations; draft decrees on ConsultaLEX (mirrored from gov docs): read 2026-12-12, 3 in the window, 3 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (2 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Store last read 12 December 2026.
 - Initiatives, votes and deputies come from the Assembleia's open data (Iniciativas and InformacaoBase, XVII legislature).
 - Constitutional court: the Tribunal Constitucional's acórdãos of the Plenário and the Secções, read slowly (it rate-limits), on their opening and dispositivo.

@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 23 procedural (evidence only), 107 need reading, 206 confirmed (105 automatically). 31 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 23 procedural (evidence only), 122 need reading, 206 confirmed (105 automatically). 43 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Procedural (evidence only once confirmed)
 
@@ -150,14 +150,34 @@ Counts: 0 proposed, 23 procedural (evidence only), 107 need reading, 206 confirm
 
 ## Needs reading (no box: write the values first)
 
+- `pl-10-71-22` 2026-12-04 wniosek mniejszości 2 [amendment]: An amendment, an article or one point ('wniosek mniejszości 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the committee minority's motion to the text “Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy budżetowej na rok 2027 (druki nr…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-10-69-91` 2026-11-19 poprawki nr 2-3, 12-14, 19, 23-24 i 29 [amendment]: An amendment, an article or one point ('poprawki nr 2-3, 12-14, 19, 23-24 i 29'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Za** = a Yes voted to accept Senate amendments 2-3, 12-14, 19, 23-24 and 29 to the bill amending the public health care funding act; **Przeciw** = a No voted to reject those Senate amendments 2-3, 12-14, 19, 23-24 and 29 to the bill amending the public health care funding act. _(read by the free session judge)_
+- `pl-10-39-132` 2025-08-05 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-22-89` 2024-11-21 poprawka 9 [amendment]: An amendment, an article or one point ('poprawka 9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 9 to the text “Pkt. 13 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o sporcie oraz…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-81-154` 2023-08-17 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-77-87` 2023-06-16 poprawki nr 2, 12 i 25 [amendment]: An amendment, an article or one point ('poprawki nr 2, 12 i 25'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendments 2, 12 and 25 to the text “Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o niektórych zawodach medycznych…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-73-165` 2023-03-09 poprawki nr 11, 19-20 i 25 [amendment]: An amendment, an article or one point ('poprawki nr 11, 19-20 i 25'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendments 11 and 19 to the text “Pkt. 31 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-9-73-6` 2023-03-07 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/3008: CitizenGO's position on 'Pkt. 9 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy z dnia 7 stycznia 1993 r
   - Meaning: **Za** = to reject, outright at first reading, the citizens' bill amending Poland's 1993 family planning and abortion conditions law; **Przeciw** = to refuse to reject the citizens' bill at first reading, so it proceeds to further consideration. _(read by the free session judge)_
+- `pl-9-70-38` 2023-01-13 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 31 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-69-36` 2022-12-15 poprawka 33 [amendment]: An amendment, an article or one point ('poprawka 33'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 33 to the text “Pkt. 14 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o szczególnej ochronie…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-9-69-1` 2022-12-15 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/2756: CitizenGO's position on 'Pkt. 1 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy - Kodeks karny (druk nr 
   - Meaning: **Za** = a yes vote backed the motion to reject the citizens' bill amending the Criminal Code at first reading, stopping it there; **Przeciw** = a no vote opposed that rejection, so the citizens' Criminal Code bill would carry on to further readings. _(read by the free session judge)_
 - `pl-9-57-39` 2022-06-23 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/2298: CitizenGO's position on 'Pkt. 11 Pierwsze czytanie obywatelskiego projektu ustawy o bezpiecznym przerywaniu ciąży i innych
   - Meaning: **Za** = a Yes (Za) vote backed a motion to reject the citizens' bill on safe termination of pregnancy and other reproductive rights outright at first reading; **Przeciw** = a No (Przeciw) vote opposed that motion, so the citizens' bill on safe termination of pregnancy would go on to the next stage. _(read by the free session judge)_
+- `pl-9-56-13` 2022-06-08 poprawka 12 [amendment]: An amendment, an article or one point ('poprawka 12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 12 to the text “Pkt. 1 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-52-111` 2022-04-08 poprawka 32 [amendment]: An amendment, an article or one point ('poprawka 32'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 32 to the text “Pkt. 26 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-9-52-62` 2022-04-07 poprawki nr 7-9 [amendment]: An amendment, an article or one point ('poprawki nr 7-9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Za** = voting yes meant adopting amendments 7 to 9 to the medical devices bill returned by the Senate; **Przeciw** = voting no meant rejecting amendments 7 to 9, so the text stayed as it stood. _(read by the free session judge)_
 - `pl-9-52-61` 2022-04-07 poprawki nr 4-5 [amendment]: An amendment, an article or one point ('poprawki nr 4-5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -168,8 +188,18 @@ Counts: 0 proposed, 23 procedural (evidence only), 107 need reading, 206 confirm
   - Meaning: **Za** = voting yes meant adopting amendments 2 and 6 to the medical devices bill returned by the Senate; **Przeciw** = voting no meant rejecting amendments 2 and 6, so the text stayed as it stood. _(read by the free session judge)_
 - `pl-9-52-58` 2022-04-07 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Za** = voting yes meant adopting amendment 1 to the medical devices bill returned by the Senate; **Przeciw** = voting no meant rejecting amendment 1, so the text stayed as it stood. _(read by the free session judge)_
+- `pl-9-51-30` 2022-03-24 poprawka 5 [amendment]: An amendment, an article or one point ('poprawka 5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 5 to the text “Pkt. 10 Sprawozdanie Komisji o rządowym projekcie ustawy o zasadach realizacji zadań…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-9-50-5` 2022-03-09 głosowanie nad całością projektu. [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 9/1764: CitizenGO's position on 'Pkt. 1 Sprawozdanie Komisji o rządowym projekcie ustawy o wyrobach medycznych (druki nr 1764 i 2047)' n
   - Meaning: **Za** = voting yes passed the government's bill on medical devices as a whole, setting the rules for medical devices in Poland; **Przeciw** = voting no opposed passing the government's bill on medical devices as a whole. _(read by the free session judge)_
+- `pl-9-50-30` 2022-03-09 poprawka 6 [amendment]: An amendment, an article or one point ('poprawka 6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 6 to the text “Pkt. 11 Sprawozdanie Komisji o rządowym projekcie ustawy o pomocy obywatelom Ukrainy w…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-47-65` 2022-01-27 poprawka 7 [amendment]: An amendment, an article or one point ('poprawka 7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 7 to the text “Pkt. 20 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy budżetowej na rok 2022…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-47-54` 2022-01-27 poprawki nr 4, 6-11 i 13 [amendment]: An amendment, an article or one point ('poprawki nr 4, 6-11 i 13'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendments 4 and 6 to the text “Pkt. 16 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o dokumentach…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-9-47-21` 2022-01-26 poprawka 2 [amendment]: An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 2 to the text “Pkt. 5 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o szczególnych…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-9-43-20` 2021-12-02 wniosek o odrzucenie projektu w pierwszym czytaniu. [reject]: A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/1693: CitizenGO's position on 'Pkt. 16 Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy Kodeks karny oraz o zmi
   - Meaning: **Za** = voting yes backed a motion to reject the citizens' bill amending the Criminal Code at first reading, stopping it from going further; **Przeciw** = voting no opposed rejecting the citizens' bill amending the Criminal Code at first reading, so it goes on. _(read by the free session judge)_
 - `pl-9-43-118` 2021-12-02 poprawka 15 [amendment]: An amendment, an article or one point ('poprawka 15'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -1398,6 +1428,18 @@ Counts: 0 proposed, 23 procedural (evidence only), 107 need reading, 206 confirm
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `pl-10-29-64` 2025-02-21 poprawka 12
+- `pl-10-29-38` 2025-02-21 poprawka 1
+- `pl-9-73-156` 2023-03-09 poprawki nr 1 i 23
+- `pl-9-70-97` 2023-01-13 poprawki nr 4, 9, 15-17, 22, 24 i 30
+- `pl-9-52-42` 2022-04-07 poprawka 11
+- `pl-9-50-193` 2022-03-12 poprawka 34
+- `pl-9-50-86` 2022-03-09 poprawka 63
+- `pl-9-43-99` 2021-12-02 poprawka 23
+- `pl-9-43-100` 2021-12-02 poprawka 24
+- `pl-9-42-17` 2021-11-17 poprawka 1
+- `pl-9-40-88` 2021-10-29 poprawka 4
+- `pl-9-40-86` 2021-10-29 poprawka 2
 - `pl-9-40-71` 2021-10-29 poprawka 12
 - `pl-9-40-70` 2021-10-29 poprawka 11
 - `pl-9-40-69` 2021-10-29 poprawka 10

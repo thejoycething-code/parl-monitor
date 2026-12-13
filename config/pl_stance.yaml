@@ -7020,3 +7020,409 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu uchwały w sprawie ochrony wolności wyznania i promocji wartości będących ws'): read the question put, then write yea/nay."
     reasoning: "Area 8 (religious freedom). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-29"
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "pl-9-40-86"
+    status: needs_reading
+    title: "poprawka 2"
+    "on": "Pkt. 6 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o elektromobilności i paliwach alternatywnych oraz niektórych innych ustaw (druki nr 1633, 1666 i 1666-A)"
+    dated: "2021-10-29"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 206, Przeciw 234"
+    lobbies: "Za: KO 119, Lewica 44, KP 21, Polska2050 8, Porozumienie 5, PS 4, PiS 4, niez. 1. Przeciw: PiS 219, Konfederacja 10, Kukiz15 3, niez. 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-40-88"
+    status: needs_reading
+    title: "poprawka 4"
+    "on": "Pkt. 6 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o elektromobilności i paliwach alternatywnych oraz niektórych innych ustaw (druki nr 1633, 1666 i 1666-A)"
+    dated: "2021-10-29"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 199, Przeciw 239"
+    lobbies: "Za: KO 116, Lewica 44, KP 21, Polska2050 8, Porozumienie 5, PS 4, niez. 1. Przeciw: PiS 224, Konfederacja 10, Kukiz15 3, niez. 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 4'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-42-17"
+    status: needs_reading
+    title: "poprawka 1"
+    "on": "Pkt. 15 Sprawozdanie Komisji o pilnym rządowym projekcie ustawy o zmianie ustawy o ochronie granicy państwowej i niektórych innych ustaw (druki nr 1754, 1756 i 1756-A)"
+    dated: "2021-11-17"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 196, Przeciw 240, Abstain 1"
+    lobbies: "Za: KO 115, Lewica 46, KP 22, Polska2050 8, Porozumienie 4, niez. 1. Przeciw: PiS 226, Konfederacja 5, PS 4, Kukiz15 3, niez. 2. Abstain: Konfederacja 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-43-100"
+    status: needs_reading
+    title: "poprawka 24"
+    "on": "Pkt. 29 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o elektromobilności i paliwach alternatywnych oraz niektórych innych ustaw (druki nr 1783 i 1801)"
+    dated: "2021-12-02"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 235, Przeciw 201"
+    lobbies: "Za: PiS 221, Konfederacja 9, Kukiz15 3, niez. 2. Przeciw: KO 118, Lewica 46, KP 21, Polska2050 8, Porozumienie 4, PS 3, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 24'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-43-99"
+    status: needs_reading
+    title: "poprawka 23"
+    "on": "Pkt. 29 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o elektromobilności i paliwach alternatywnych oraz niektórych innych ustaw (druki nr 1783 i 1801)"
+    dated: "2021-12-02"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 234, Przeciw 202"
+    lobbies: "Za: PiS 220, Konfederacja 9, Kukiz15 3, niez. 2. Przeciw: KO 118, Lewica 46, KP 22, Polska2050 8, Porozumienie 4, PS 3, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-47-21"
+    status: needs_reading
+    title: "poprawka 2"
+    "on": "Pkt. 5 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych w związku z sytuacją na rynku gazu (druki nr 1942 i 1954)"
+    dated: "2022-01-26"
+    chamber: "sejm"
+    areas: [8]
+    tier: 1
+    result: "Za 233, Przeciw 227"
+    lobbies: "Za: PiS 228, Kukiz15 3, niez. 2. Przeciw: KO 126, Lewica 44, KP 24, Konfederacja 11, Polska2050 8, Porozumienie 5, PS 4, PPS 3, niez. 1, Kukiz15 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-47-54"
+    status: needs_reading
+    title: "poprawki nr 4, 6-11 i 13"
+    "on": "Pkt. 16 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o dokumentach paszportowych (druki nr 1941 i 1950)"
+    dated: "2022-01-27"
+    chamber: "sejm"
+    areas: [6]
+    tier: 1
+    result: "Za 271, Przeciw 186, Abstain 2"
+    lobbies: "Za: PiS 226, KP 22, Konfederacja 11, Porozumienie 5, Kukiz15 4, niez. 2, PS 1. Przeciw: KO 126, Lewica 44, Polska2050 8, PPS 3, KP 2, niez. 1, PiS 1, PS 1. Abstain: PS 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawki nr 4, 6-11 i 13'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-47-65"
+    status: needs_reading
+    title: "poprawka 7"
+    "on": "Pkt. 20 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy budżetowej na rok 2022 (druki nr 1933 i 1936)"
+    dated: "2022-01-27"
+    chamber: "sejm"
+    areas: [10]
+    tier: 1
+    result: "Za 244, Przeciw 214, Abstain 2"
+    lobbies: "Za: PiS 228, Konfederacja 10, Kukiz15 3, niez. 2, Porozumienie 1. Przeciw: KO 126, Lewica 44, KP 24, Polska2050 8, PS 4, PPS 3, Porozumienie 3, niez. 1, Kukiz15 1. Abstain: Porozumienie 1, Konfederacja 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-50-30"
+    status: needs_reading
+    title: "poprawka 6"
+    "on": "Pkt. 11 Sprawozdanie Komisji o rządowym projekcie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (druki nr 2069, 2069-A, 2077 i 2077-A)"
+    dated: "2022-03-09"
+    chamber: "sejm"
+    areas: [9]
+    tier: 1
+    result: "Za 213, Przeciw 241, Abstain 3"
+    lobbies: "Za: KO 126, Lewica 43, KP 24, Polska2050 8, Porozumienie 5, PS 3, PPS 3, niez. 1. Przeciw: PiS 227, Konfederacja 8, Kukiz15 3, niez. 2, Lewica 1. Abstain: Konfederacja 2, Kukiz15 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-50-86"
+    status: needs_reading
+    title: "poprawka 63"
+    "on": "Pkt. 11 Sprawozdanie Komisji o rządowym projekcie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (druki nr 2069, 2069-A, 2077 i 2077-A)"
+    dated: "2022-03-09"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 387, Przeciw 55, Abstain 11"
+    lobbies: "Za: PiS 223, KO 123, KP 24, Porozumienie 5, PS 4, Kukiz15 3, PPS 3, niez. 2. Przeciw: Lewica 44, Polska2050 8, PiS 2, KO 1. Abstain: Konfederacja 9, KO 1, Kukiz15 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 63'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-50-193"
+    status: needs_reading
+    title: "poprawka 34"
+    "on": "Pkt. 17 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (druki nr 2083 i 2084)"
+    dated: "2022-03-12"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 12, Przeciw 439"
+    lobbies: "Za: Konfederacja 10, PiS 2. Przeciw: PiS 224, KO 126, Lewica 43, KP 21, Polska2050 8, Porozumienie 5, niez. 3, PS 3, Kukiz15 3, PPS 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 34'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-51-30"
+    status: needs_reading
+    title: "poprawka 5"
+    "on": "Pkt. 10 Sprawozdanie Komisji o rządowym projekcie ustawy o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021-2027 (druki nr 2022, 2065 i 2065-A)"
+    dated: "2022-03-24"
+    chamber: "sejm"
+    areas: [5]
+    tier: 1
+    result: "Za 184, Przeciw 245, Abstain 29"
+    lobbies: "Za: KO 126, Lewica 44, Polska2050 8, PPS 3, niez. 1, KP 1, PS 1. Przeciw: PiS 227, Konfederacja 11, Kukiz15 3, niez. 2, PS 2. Abstain: KP 22, Porozumienie 5, PS 1, Kukiz15 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-52-42"
+    status: needs_reading
+    title: "poprawka 11"
+    "on": "Pkt. 9 Sprawozdanie Komisji o rządowym projekcie ustawy o szczególnych rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie bezpieczeństwa narodowego (druki"
+    dated: "2022-04-07"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 214, Przeciw 241"
+    lobbies: "Za: KO 126, Lewica 44, KP 22, Polska2050 8, Porozumienie 5, PPS 3, PS 3, Kukiz15 2, Konfederacja 1. Przeciw: PiS 227, Konfederacja 10, niez. 2, PS 1, Kukiz15 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 11'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-52-111"
+    status: needs_reading
+    title: "poprawka 32"
+    "on": "Pkt. 26 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz niektórych innych ustaw (druki nr"
+    dated: "2022-04-08"
+    chamber: "sejm"
+    areas: [1, 11]
+    tier: 1
+    result: "Za 182, Przeciw 246, Abstain 13"
+    lobbies: "Za: KO 123, Lewica 42, KP 6, Polska2050 6, PPS 3, niez. 1, PS 1. Przeciw: PiS 223, Konfederacja 11, KP 6, niez. 2, PS 1, Porozumienie 1, Polska2050 1, Kukiz15 1. Abstain: KP 8, Porozumienie 4, Polska2050 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 32'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-56-13"
+    status: needs_reading
+    title: "poprawka 12"
+    "on": "Pkt. 1 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz niektórych innych ustaw (druki nr 2"
+    dated: "2022-06-08"
+    chamber: "sejm"
+    areas: [1]
+    tier: 1
+    result: "Za 183, Przeciw 259, Abstain 3"
+    lobbies: "Za: KO 126, Lewica 43, Polska2050 6, KP 4, PPS 3, niez. 1. Przeciw: PiS 221, KP 17, Konfederacja 11, PS 3, Kukiz15 3, niez. 2, Porozumienie 2. Abstain: Porozumienie 2, PS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-69-36"
+    status: needs_reading
+    title: "poprawka 33"
+    "on": "Pkt. 14 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o szczególnej ochronie niektórych odbiorców paliw gazowych w 2023 r. w związku z sytuacją na rynku gazu (druki nr 2881 i 2884)"
+    dated: "2022-12-15"
+    chamber: "sejm"
+    areas: [9]
+    tier: 1
+    result: "Za 3, Przeciw 428, Abstain 11"
+    lobbies: "Za: PiS 3. Przeciw: PiS 222, KO 122, Lewica 41, KP 21, Polska2050 7, Porozumienie 5, niez. 4, PS 3, PPS 2, Kukiz15 1. Abstain: Konfederacja 11"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 33'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-70-38"
+    status: needs_reading
+    title: "poprawka 1"
+    "on": "Pkt. 31 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o Państwowej Komisji do spraw wyjaśniania przypadków czynności skierowanych przeciwko wolności seksualnej i obyczajności"
+    dated: "2023-01-13"
+    chamber: "sejm"
+    areas: [12]
+    tier: 1
+    result: "Za 232, Przeciw 219"
+    lobbies: "Za: PiS 224, niez. 3, PS 3, KO 1, Konfederacja 1. Przeciw: KO 124, Lewica 43, KP 22, Konfederacja 10, Polska2050 7, Porozumienie 5, Kukiz15 3, PPS 3, niez. 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-70-97"
+    status: needs_reading
+    title: "poprawki nr 4, 9, 15-17, 22, 24 i 30"
+    "on": "Pkt. 34 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa oraz niektórych innych ustaw (dru"
+    dated: "2023-01-13"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 11, Przeciw 442"
+    lobbies: "Za: Konfederacja 10, PS 1. Przeciw: PiS 226, KO 124, Lewica 44, KP 22, Polska2050 7, niez. 5, Porozumienie 5, Kukiz15 3, PPS 3, PS 2, Konfederacja 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawki nr 4, 9, 15-17, 22, 24 i 30'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-73-156"
+    status: needs_reading
+    title: "poprawki nr 1 i 23"
+    "on": "Pkt. 31 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (druki nr 3037 i 3065)"
+    dated: "2023-03-09"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 8, Przeciw 431, Abstain 5"
+    lobbies: "Za: Konfederacja 7, PiS 1. Przeciw: PiS 224, KO 119, Lewica 40, KP 23, niez. 7, Polska2050 5, Porozumienie 4, PS 3, Kukiz15 3, LD 3. Abstain: Wolnościowcy 3, Konfederacja 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawki nr 1 i 23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-73-165"
+    status: needs_reading
+    title: "poprawki nr 11, 19-20 i 25"
+    "on": "Pkt. 31 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (druki nr 3037 i 3065)"
+    dated: "2023-03-09"
+    chamber: "sejm"
+    areas: [6, 11]
+    tier: 1
+    result: "Za 1, Przeciw 441, Abstain 3"
+    lobbies: "Za: PiS 1. Przeciw: PiS 224, KO 119, Lewica 39, KP 24, Konfederacja 9, niez. 7, Polska2050 6, Porozumienie 4, PS 3, Kukiz15 3, LD 3. Abstain: Wolnościowcy 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawki nr 11, 19-20 i 25'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-77-87"
+    status: needs_reading
+    title: "poprawki nr 2, 12 i 25"
+    "on": "Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o niektórych zawodach medycznych (druki nr 3183, 3231 i 3231-A)"
+    dated: "2023-06-16"
+    chamber: "sejm"
+    areas: [6]
+    tier: 1
+    result: "Za 206, Przeciw 244, Abstain 2"
+    lobbies: "Za: KO 122, Lewica 43, KP 23, Polska2050 6, Porozumienie 4, niez. 4, LD 3, Kukiz15 1. Przeciw: PiS 227, Konfederacja 8, Wolnościowcy 3, PS 3, niez. 2, Kukiz15 1. Abstain: niez. 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawki nr 2, 12 i 25'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-9-81-154"
+    status: needs_reading
+    title: "poprawka 1"
+    "on": "Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i 3587-A)"
+    dated: "2023-08-17"
+    chamber: "sejm"
+    areas: [6]
+    tier: 1
+    result: "Za 175, Przeciw 265, Abstain 1"
+    lobbies: "Za: KO 123, Lewica 41, Polska2050 6, LD 3, niez. 2. Przeciw: PiS 221, KP 24, Konfederacja 10, niez. 4, PS 3, Kukiz15 3. Abstain: niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-10-22-89"
+    status: needs_reading
+    title: "poprawka 9"
+    "on": "Pkt. 13 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o sporcie oraz niektórych innych ustaw (druki nr 742, 794 i 794-A)"
+    dated: "2024-11-21"
+    chamber: "sejm"
+    areas: [9]
+    tier: 1
+    result: "Za 427, Przeciw 0, Abstain 17"
+    lobbies: "Za: PiS 183, KO 152, PSL-TD 32, Polska2050-TD 30, Lewica 21, Razem 5, Republikanie 3, niez. 1. Abstain: Konfederacja 17"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-10-29-38"
+    status: needs_reading
+    title: "poprawka 1"
+    "on": "Pkt. 6 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (druki nr 924, 1010 i 1010-A)"
+    dated: "2025-02-21"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 32, Przeciw 394"
+    lobbies: "Za: Lewica 18, KO 7, Razem 5, PiS 2. Przeciw: PiS 175, KO 138, PSL-TD 31, Polska2050-TD 30, Konfederacja 15, Republikanie 4, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-10-29-64"
+    status: needs_reading
+    title: "poprawka 12"
+    "on": "Pkt. 18 Sprawozdanie Komisji o rządowym projekcie ustawy o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej (druki nr 949, 1022 i 1022-A)"
+    dated: "2025-02-21"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 20, Przeciw 232, Abstain 173"
+    lobbies: "Za: Konfederacja 15, Republikanie 4, PiS 1. Przeciw: KO 149, Polska2050-TD 30, PSL-TD 29, Lewica 18, Razem 4, niez. 1, PiS 1. Abstain: PiS 173"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 12'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-10-39-132"
+    status: needs_reading
+    title: "poprawka 1"
+    "on": "Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich, ustawy o Krajowym Rejestrze Karnym or"
+    dated: "2025-08-05"
+    chamber: "sejm"
+    areas: [6]
+    tier: 1
+    result: "Za 236, Przeciw 19, Abstain 174"
+    lobbies: "Za: KO 152, PSL-TD 31, Polska2050-TD 28, Lewica 18, Razem 4, niez. 2, PiS 1. Przeciw: Konfederacja 14, Konfederacja_KP 3, PiS 2. Abstain: PiS 170, Republikanie 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "pl-10-71-22"
+    status: needs_reading
+    title: "wniosek mniejszości 2"
+    "on": "Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy budżetowej na rok 2027 (druki nr 3150, 3387 i 3387-A) - trzecie czytanie"
+    dated: "2026-12-04"
+    chamber: "sejm"
+    areas: [8]
+    tier: 1
+    result: "Za 33, Przeciw 402, Abstain 2"
+    lobbies: "Za: Lewica 17, Centrum 5, Razem 4, niez. 3, KO 2, Polska2050 1, PiS 1. Przeciw: KO 151, PiS 141, RozwojPlus 34, PSL-TD 31, Konfederacja 14, Polska2050 11, niez. 5, Centrum 5, Lewica 4, Demokracja 3, Konfederacja_KP 3. Abstain: Polska2050 1, Centrum 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('wniosek mniejszości 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

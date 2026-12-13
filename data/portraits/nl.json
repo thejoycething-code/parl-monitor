@@ -368,6 +368,14 @@
    "sha256": "c83c9c97714d0b15fe120e154132c80e2870f890fec21dfd160517d36ea646d0",
    "bytes": 3412
   },
+  "1e5fb811-ea58-4239-8404-ade3e8fcd480": {
+   "file": "aa3e3723e213f7e8.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1e5fb811-ea58-4239-8404-ade3e8fcd480)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1e5fb811-ea58-4239-8404-ade3e8fcd480)",
+   "fetched": "2026-12-13",
+   "sha256": "021200b14fea1780d4ca1ebbcd6f0275f4da9b6331ca8a9f2e655ebfea6e812b",
+   "bytes": 8163
+  },
   "1e8aa099-9c94-432d-bff7-ac9fe20ff3ff": {
    "file": "9393b604595aeac2.jpg",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(1e8aa099-9c94-432d-bff7-ac9fe20ff3ff)/resource",
@@ -439,6 +447,14 @@
    "fetched": "2026-10-18",
    "sha256": "c717030c1b4074149306523b80e400b6b2e38dc3fe1a332ca03c2cfe90c41589",
    "bytes": 3549
+  },
+  "27b46aa9-1f94-490e-9cc1-ea7f49f84639": {
+   "file": "f59e8fef05817861.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(27b46aa9-1f94-490e-9cc1-ea7f49f84639)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(27b46aa9-1f94-490e-9cc1-ea7f49f84639)",
+   "fetched": "2026-12-13",
+   "sha256": "9f0c773249c7612c757fef3e009e74deef547139659c9087d582bcacb6d22c24",
+   "bytes": 7479
   },
   "28982db2-a196-4026-9cfb-43aace37f150": {
    "file": "e96910d5d45f864d.jpg",
@@ -671,6 +687,14 @@
    "fetched": "2026-10-18",
    "sha256": "96367224dc58e499b8c20b3a2f1167e0e5fa039f1e013b15f213258bfcd306b5",
    "bytes": 3190
+  },
+  "45ef5aae-a6d0-4bad-861e-dd5b883a9665": {
+   "file": "0c8dbcbfb42ccc28.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(45ef5aae-a6d0-4bad-861e-dd5b883a9665)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(45ef5aae-a6d0-4bad-861e-dd5b883a9665)",
+   "fetched": "2026-12-13",
+   "sha256": "32930688098f671b712240c7b8886c4679d1885229844d161e18601912be7e9e",
+   "bytes": 3573
   },
   "48108814-4f16-4de8-85b2-e20e75294676": {
    "file": "09a793b58e08bacb.jpg",
@@ -1519,6 +1543,14 @@
    "fetched": "2026-10-23",
    "sha256": "e16766c3fc27f2d682f90db8bb6696daadd08439554a3fbaa59573bc88cb2c87",
    "bytes": 7298
+  },
+  "a23a7698-9aa7-4f20-a885-9a3e040d8c64": {
+   "file": "9b364d29dace3aaf.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a23a7698-9aa7-4f20-a885-9a3e040d8c64)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(a23a7698-9aa7-4f20-a885-9a3e040d8c64)",
+   "fetched": "2026-12-13",
+   "sha256": "aeea7b09c82a5ce581c3cab48bd6b93c39cb1c2bba07564bb55a0e87e9429ab7",
+   "bytes": 3494
   },
   "a396ae20-6309-456b-a5ae-e4068dea8a67": {
    "file": "00d38055777fbf67.jpg",
@@ -2458,6 +2490,11 @@
    "checked": "2026-11-22",
    "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-22ab22875abf810d: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f1eff7d1-9fc0-41ea-bd5f-0f2fa0773b8b)/resource"
+  },
+  "f98ca770-661a-409a-b49f-4c81266d8597": {
+   "checked": "2026-12-13",
+   "why": "fetch failed: fetch failed after 1 attempt(s) for portraits/nl-466a66d8ed8e0488: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(f98ca770-661a-409a-b49f-4c81266d8597)/resource"
   }
  },
  "country": "nl",

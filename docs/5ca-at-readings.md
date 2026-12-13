@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc at --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/at_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirmed (19 automatically). 7 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 53 proposed, 97 procedural (evidence only), 13 need reading, 21 confirmed (19 automatically). 7 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -1118,6 +1118,8 @@ Counts: 53 proposed, 97 procedural (evidence only), 12 need reading, 21 confirme
 
 ## Needs reading (no box: write the values first)
 
+- `XXVIII/UEA/241@NR/2026-12-10#1` 2026-12-10 Unselbständiger Entschließungsantrag [final]: A vote on the whole text or the motion itself, but no bill direction is on file for XXVIII/UEA/241: CitizenGO's position on 'Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)' n
+  - Meaning: **Dafür** = to adopt the resolution motion on the text “Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung…”; **Dagegen** = against adopting the resolution. _(by rule, from the vote's wording and the bill)_
 - `XXVII/AA/364@XXVII/NRSITZ/247#TEXTOBJ_313433` 2023-12-15 Antrag [other]: The kind of vote could not be read from its wording ('Antrag'): read the question put, then write yea/nay.
   - Meaning: **Dafür** = supporting the 2023 Act adjusting Austria's law on legal parentage (AbAG 2023); **Dagegen** = opposing the 2023 Act adjusting Austria's law on legal parentage (AbAG 2023). _(read by the free session judge)_
 - `XXVII/A/3754@XXVII/NRSITZ/247#RU_313394` 2023-12-15 Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kolleg [amendment]: An amendment, an article or one point ('Abänderungsantrag der Abgeordneten Mag. Michaela Steinacker, Mag. Agnes Sirkka Prammer, Kolleginnen und Kollegen (AA-364'): which side is ours depends on its text, which the store 

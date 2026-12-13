@@ -23560,3 +23560,1249 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2026Z26461, 37020-XVII: CitizenGO's position on '[\"Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2027\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "5ec4d07e-430b-4ef3-9436-fef00f76022d"
+    status: needs_reading
+    title: "Motie: Motie van het lid Voortman over het verbeteren van de screening van IND-tolken"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2015-12-15"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 28, Tegen 122"
+    lobbies: "Voor: SP 17, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2. Tegen: VVD 46, PvdA 36, D66 15, CDA 13, PVV 12, SGP 3, GrBvK 2, Houwers 1, Klein 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2015Z24001, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "72a96e4b-6278-4967-9261-cfac951d86e5"
+    status: needs_reading
+    title: "Motie: Motie van het lid Sjoerdsma over het uitsplitsen van asielcijfers"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2015-12-15"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 54, Tegen 96"
+    lobbies: "Voor: SP 17, D66 15, PVV 12, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2, Klein 1, 50PLUS 1. Tegen: VVD 46, PvdA 36, CDA 13, SGP 3, GrBvK 2, Houwers 1, Van Vliet 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2015Z23998, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "c121808b-63db-4445-92d5-bb85d7d25a27"
+    status: needs_reading
+    title: "Motie: Motie van de leden Ronnes en Keijzer over de huisvesting van vluchtelingen"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2015-12-15"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 54, Tegen 96"
+    lobbies: "Voor: SP 17, D66 15, CDA 13, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2, 50PLUS 1. Tegen: VVD 46, PvdA 36, PVV 12, SGP 3, GrBvK 2, Houwers 1, Klein 1, Van Vliet 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2015Z24138, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "a625e7dd-ad68-44a0-a8af-b49f66192d0f"
+    status: needs_reading
+    title: "Motie: Gewijzigde motie van het lid Sjoerdsma (t.v.v. 32824, nr. 109) over op korte termijn aanbieden van taalcursussen op de noodopvanglocaties"
+    "on": "[\"Integratiebeleid\"]"
+    dated: "2015-12-17"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 77, Tegen 73"
+    lobbies: "Voor: PvdA 36, SP 17, D66 15, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2, Klein 1. Tegen: VVD 46, CDA 13, PVV 12, SGP 3, GrBvK 2, Houwers 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2015Z24717, 32824: CitizenGO's position on '[\"Integratiebeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "98801aeb-beb8-4426-94f8-b54da7d641a9"
+    status: needs_reading
+    title: "Motie: Gewijzigde motie van het lid Voortman (t.v.v. 19637, nr. 2139) over de Prinses Julianakazerne in Den Haag"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2016-03-01"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 31, Tegen 119"
+    lobbies: "Voor: SP 17, ChristenUnie 5, GroenLinks 4, SGP 3, PvdD 2, GrKÖ 2. Tegen: VVD 46, PvdA 36, D66 15, CDA 13, PVV 12, GrBvK 2, Houwers 1, Klein 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z03720, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "55b7b505-44d2-4a08-9dcc-8b6ebec1f406"
+    status: needs_reading
+    title: "Motie: Motie van het lid Fritsma over een streep halen door de migratiedeal tussen de EU en Turkije"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2016-03-03"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 14, Tegen 135"
+    lobbies: "Voor: PVV 12, GrBvK 2. Tegen: VVD 46, PvdA 36, SP 17, D66 15, CDA 13, ChristenUnie 5, GroenLinks 4, SGP 3, PvdD 2, GrKÖ 2, Houwers 1, Klein 1, Van Vliet 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z04492, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "6a7c2970-273d-4789-8d05-bf26c1fca0c5"
+    status: needs_reading
+    title: "Amendement: Amendement van het lid Van Toorenburg c.s. dat regelt dat een bevel tot voorlopige hechtenis kan worden gegeven ingeval van een verdenking van een vreemdeling die in Nederland verblijft van het feit dat hij weet of ernstige rede"
+    "on": "[\"Wijziging van de Rijkswet op het Nederlanderschap in verband met het intrekken van het Nederlanderschap in het belang van de nationale veiligheid\"]"
+    dated: "2016-05-24"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 72, Tegen 78"
+    lobbies: "Voor: VVD 46, CDA 13, PVV 12, SGP 3, GrBvK 2, Van Vliet 1, 50PLUS 1. Tegen: PvdA 36, SP 17, D66 15, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2, Houwers 1, Klein 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van het lid Van Toorenburg c.s. dat regelt dat een bevel tot voorlopige hechtenis kan worden gege'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "6a4e2550-46da-43de-975a-03bfc96023bf"
+    status: needs_reading
+    title: "Motie: Motie van het lid Beertema over het besteden van de beschikbare menskracht en het beschikbare onderwijsbudget aan het reguliere onderwijs"
+    "on": "[\"Onderwijs aan vreemdelingen\"]"
+    dated: "2016-06-07"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 14, Tegen 136"
+    lobbies: "Voor: PVV 12, GrBvK 2. Tegen: VVD 46, PvdA 36, SP 17, D66 15, CDA 13, ChristenUnie 5, GroenLinks 4, SGP 3, PvdD 2, GrKÖ 2, Houwers 1, Klein 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z10790, 34334: CitizenGO's position on '[\"Onderwijs aan vreemdelingen\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "016499b5-50b8-474a-bac4-a6002b92696f"
+    status: needs_reading
+    title: "Motie: Motie van de leden Fritsma en de Graaf over afwijzing van de verblijfsaanvraag bij misdrijf"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2016-06-28"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 15, Tegen 135"
+    lobbies: "Voor: PVV 12, GrBvK 2, Van Vliet 1. Tegen: VVD 46, PvdA 36, SP 17, D66 15, CDA 13, ChristenUnie 5, GroenLinks 4, SGP 3, PvdD 2, GrKÖ 2, Houwers 1, Klein 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z12587, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "0c0ad635-62a5-439b-b0d4-fb13f1833d97"
+    status: needs_reading
+    title: "Motie: Motie van het lid Van Veldhoven over herkenbaar opnemen van de kosten voor eerstejaarsasielopvang"
+    "on": "[\"Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2016\"]"
+    dated: "2016-06-28"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 95, Tegen 55"
+    lobbies: "Voor: PvdA 36, SP 17, D66 15, PVV 12, ChristenUnie 5, GroenLinks 4, SGP 3, GrBvK 2, PvdD 2, GrKÖ 2, Klein 1, 50PLUS 1. Tegen: VVD 46, CDA 13, Houwers 1, Van Vliet 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2015Z22816, 34300-XVII: CitizenGO's position on '[\"Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2016\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "da844c4d-d4c9-4f9a-a9d8-c5159776ee8e"
+    status: needs_reading
+    title: "Amendement: Amendement van de leden Van der Staaij en Keijzer ter vervanging van nr. 16 dat onder andere regelt dat ook de verblijfsvergunning asiel voor onbepaalde tijd na zeven jaar aangevraagd kan worden"
+    "on": "[\"Wijziging van de Rijkswet op het Nederlanderschap ter verlenging van de termijnen voor verlening van het Nederlanderschap en enige andere wijzigingen\"]"
+    dated: "2016-06-28"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 72, Tegen 78"
+    lobbies: "Voor: VVD 46, CDA 13, PVV 12, SGP 3, GrBvK 2, Van Vliet 1, 50PLUS 1. Tegen: PvdA 36, SP 17, D66 15, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2, Houwers 1, Klein 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van de leden Van der Staaij en Keijzer ter vervanging van nr. 16 dat onder andere regelt dat ook '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "4e8d8551-69a6-4d0c-9755-2b60135569a8"
+    status: needs_reading
+    title: "Amendement: Amendement van het lid Sjoerdsma waarmee 75 miljoen uit de asielreserve gehaald wordt en aangewend wordt voor taalonderwijs voor vluchtelingen"
+    "on": "[\"Wijziging van de begrotingsstaten van het Ministerie van Veiligheid en Justitie (VI) voor het jaar 2016 (wijziging samenhangende met de Voorjaarsnota)\"]"
+    dated: "2016-06-30"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 41, Tegen 109"
+    lobbies: "Voor: SP 17, D66 15, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2, Klein 1. Tegen: VVD 46, PvdA 36, CDA 13, PVV 12, SGP 3, GrBvK 2, Houwers 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van het lid Sjoerdsma waarmee 75 miljoen uit de asielreserve gehaald wordt en aangewend wordt voo'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "c8603a18-2ebc-48dc-ab75-7fb5d33e1b33"
+    status: needs_reading
+    title: "Motie: Motie van de leden Segers en Mei Li Vos over het aanstellen van een Nationaal Rapporteur Verslaving"
+    "on": "[\"Wijziging van de Wet op de kansspelen, de Wet op de kansspelbelasting en enkele andere wetten in verband met het organiseren van kansspelen op afstand\"]"
+    dated: "2016-07-05"
+    chamber: "tk"
+    areas: [12]
+    tier: 1
+    result: "Verworpen.; Voor 65, Tegen 83"
+    lobbies: "Voor: PvdA 36, CDA 13, ChristenUnie 5, GroenLinks 4, SGP 3, PvdD 2, Klein 1, 50PLUS 1. Tegen: VVD 46, SP 17, D66 15, PVV 12, GrBvK 2, Houwers 1, Van Vliet 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z13519, 33996: CitizenGO's position on '[\"Wijziging van de Wet op de kansspelen, de Wet op de kansspelbelasting en enkele andere wetten in verband met het organiseren van kansspele' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "38dbcec8-57dd-4f74-8ebc-9fdb4b31eb4b"
+    status: needs_reading
+    title: "Motie: Motie van het lid Segers c.s. over opschorten van de gesprekken over visumliberalisatie"
+    "on": "[\"Integratiebeleid\"]"
+    dated: "2016-09-27"
+    chamber: "tk"
+    areas: [7]
+    tier: 1
+    result: "Verworpen.; Voor 71, Tegen 79"
+    lobbies: "Voor: SP 17, D66 15, CDA 13, PVV 12, ChristenUnie 5, GroenLinks 4, SGP 3, GrBvK 2, PvdD 2, Houwers 1, Klein 1, 50PLUS 1. Tegen: VVD 46, PvdA 36, GrKÖ 2, Van Vliet 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z16522, 32824: CitizenGO's position on '[\"Integratiebeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "6293ffaa-3edd-40e2-a352-9b5d3142aec2"
+    status: needs_reading
+    title: "Amendement: Amendement van het lid Ronnes over maatregelen tegen verdringing door woningzoekenden met urgentie"
+    "on": "[\"Wijziging van de Huisvestingswet 2014 inzake de huisvesting van vergunninghouders\"]"
+    dated: "2016-09-27"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 35, Tegen 115"
+    lobbies: "Voor: D66 15, CDA 13, ChristenUnie 5, SGP 3, Houwers 1, 50PLUS 1. Tegen: VVD 46, PvdA 36, SP 17, PVV 12, GroenLinks 4, GrBvK 2, PvdD 2, GrKÖ 2, Klein 1, Van Vliet 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van het lid Ronnes over maatregelen tegen verdringing door woningzoekenden met urgentie'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "90348764-e9f8-48c6-85b7-bc45fe8d1994"
+    status: needs_reading
+    title: "Motie: Motie van het lid Kuzu over opstellen van een nationaal actieplan \"Bestrijding sociaal isolement van ouderen\""
+    "on": "[\"Levensbeëindiging\"]"
+    dated: "2016-11-01"
+    chamber: "tk"
+    areas: [2]
+    tier: 1
+    result: "Verworpen.; Voor 33, Tegen 117"
+    lobbies: "Voor: SP 17, PVV 12, PvdD 2, GrKÖ 2, Klein 1, 50PLUS 1. Tegen: VVD 46, PvdA 36, D66 15, CDA 13, ChristenUnie 5, GroenLinks 4, SGP 3, GrBvK 2, Houwers 1, Van Vliet 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z19612, 32647: CitizenGO's position on '[\"Levensbeëindiging\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 2 (assisted dying). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "a15b8f9a-4dbb-4d5e-8ea3-27756376f290"
+    status: needs_reading
+    title: "Motie: Gewijzigde motie van het lid Krol c.s. over een harde leeftijdsgrens in het komende wetsvoorstel (t.v.v. 32647, nr. 62)"
+    "on": "[\"Levensbeëindiging\"]"
+    dated: "2016-11-01"
+    chamber: "tk"
+    areas: [2]
+    tier: 1
+    result: "Verworpen.; Voor 21, Tegen 129"
+    lobbies: "Voor: PVV 12, GroenLinks 4, PvdD 2, Houwers 1, Van Vliet 1, 50PLUS 1. Tegen: VVD 46, PvdA 36, SP 17, D66 15, CDA 13, ChristenUnie 5, SGP 3, GrBvK 2, GrKÖ 2, Klein 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z19728, 32647: CitizenGO's position on '[\"Levensbeëindiging\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 2 (assisted dying). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "daa01f9a-9944-42e3-ab4e-85b5bb1e1d38"
+    status: needs_reading
+    title: "Motie: Motie van het lid Voortman c.s. over herplaatsen van 200 vluchtelingen per maand"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2016-11-08"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 42, Tegen 107"
+    lobbies: "Voor: SP 17, D66 15, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2, Klein 1, Monasch 1. Tegen: VVD 46, PvdA 35, CDA 13, PVV 12, SGP 3, GrBvK 2, Houwers 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z20037, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "44044083-8eda-4e3f-951c-f7c0e1b9f08c"
+    status: needs_reading
+    title: "Motie: Motie van het lid Van Laar c.s. over verlenging van het noodhulpfonds in 2017"
+    "on": "[\"Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2017\"]"
+    dated: "2016-11-15"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 136, Tegen 14"
+    lobbies: "Voor: VVD 46, PvdA 35, SP 17, D66 15, CDA 13, ChristenUnie 5, GroenLinks 4, SGP 3, PvdD 2, GrKÖ 2, Houwers 1, Klein 1, Monasch 1, Van Vliet 1, 50PLUS 1. Tegen: PVV 12, GrBvK 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z20979, 34550-XVII: CitizenGO's position on '[\"Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2017\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "7163db8c-513f-4a57-b1eb-1408be333166"
+    status: needs_reading
+    title: "Motie: Motie van het lid Voordewind over de kosten voor eerstejaarsopvang in tijden van verhoogde asielinstroom"
+    "on": "[\"Beleid ten aanzien van ontwikkelingssamenwerking\"]"
+    dated: "2016-11-15"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 44, Tegen 106"
+    lobbies: "Voor: SP 17, D66 15, ChristenUnie 5, GroenLinks 4, SGP 3, PvdD 2, GrKÖ 2, Klein 1. Tegen: VVD 46, PvdA 35, CDA 13, PVV 12, GrBvK 2, Houwers 1, Monasch 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2016Z14026, 32605: CitizenGO's position on '[\"Beleid ten aanzien van ontwikkelingssamenwerking\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "38a7a7e8-e14b-4ed9-a880-1bb1ad6c2d5c"
+    status: needs_reading
+    title: "Amendement: Gewijzigd amendement van het lid Voortman c.s. ter vervanging van nr. 60 over subsidie voor tolken in de zorg"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn en Sport (XVI) voor het jaar 2017\"]"
+    dated: "2016-12-08"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 42, Tegen 108"
+    lobbies: "Voor: SP 17, D66 15, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2, Klein 1, 50PLUS 1. Tegen: VVD 46, PvdA 35, CDA 13, PVV 12, SGP 3, GrBvK 2, Houwers 1, Monasch 1, Van Vliet 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Gewijzigd amendement van het lid Voortman c.s. ter vervanging van nr. 60 over subsidie voor tolken in de zor'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "c549c3d1-01d1-4b97-a5e5-b93ac6b9049f"
+    status: needs_reading
+    title: "Amendement: Amendement van het lid Van der Staaij over financiering voor coalitie ‘Van betekenis tot het einde’"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn en Sport (XVI) voor het jaar 2017\"]"
+    dated: "2016-12-08"
+    chamber: "tk"
+    areas: [2]
+    tier: 1
+    result: "Aangenomen.; Voor 143, Tegen 7"
+    lobbies: "Voor: VVD 46, PvdA 35, SP 17, D66 15, CDA 13, PVV 12, ChristenUnie 5, SGP 3, PvdD 2, GrKÖ 2, Houwers 1, Klein 1, Monasch 1, Van Vliet 1. Tegen: GroenLinks 4, GrBvK 2, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van het lid Van der Staaij over financiering voor coalitie ‘Van betekenis tot het einde’'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "601ece79-201d-4cba-9678-83244e318df5"
+    status: needs_reading
+    title: "Amendement: Amendement van het lid Rog over het niet vallen onder een openbaar schoolbestuur"
+    "on": "[\"Wijziging van diverse onderwijswetten in verband met de vereenvoudiging van de vorming van samenwerkingsscholen (Wet samen sterker door vereenvoudiging samenwerkingsschool)\"]"
+    dated: "2016-12-22"
+    chamber: "tk"
+    areas: [6]
+    tier: 1
+    result: "Verworpen.; Voor 37, Tegen 113"
+    lobbies: "Voor: CDA 13, PVV 12, ChristenUnie 5, SGP 3, GrBvK 2, PvdD 2. Tegen: VVD 46, PvdA 35, SP 17, D66 15, GroenLinks 4, GrKÖ 2, Houwers 1, Klein 1, Monasch 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van het lid Rog over het niet vallen onder een openbaar schoolbestuur'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "b1d2999b-8129-4dd1-8e4f-0a18e94bc6cf"
+    status: needs_reading
+    title: "Amendement: Amendement van het lid Bisschop over overheersende invloed in de identiteitscommissie"
+    "on": "[\"Wijziging van diverse onderwijswetten in verband met de vereenvoudiging van de vorming van samenwerkingsscholen (Wet samen sterker door vereenvoudiging samenwerkingsschool)\"]"
+    dated: "2016-12-22"
+    chamber: "tk"
+    areas: [6]
+    tier: 1
+    result: "Verworpen.; Voor 10, Tegen 140"
+    lobbies: "Voor: ChristenUnie 5, SGP 3, PvdD 2. Tegen: VVD 46, PvdA 35, SP 17, D66 15, CDA 13, PVV 12, GroenLinks 4, GrBvK 2, GrKÖ 2, Houwers 1, Klein 1, Monasch 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van het lid Bisschop over overheersende invloed in de identiteitscommissie'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "d8c89a95-5177-4aa4-9885-075e534f7837"
+    status: needs_reading
+    title: "Motie: Motie van het lid Fritsma over een volledige asielstop"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2017-02-07"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 14, Tegen 136"
+    lobbies: "Voor: PVV 12, GrBvK 2. Tegen: VVD 46, PvdA 35, SP 17, D66 15, CDA 13, ChristenUnie 5, GroenLinks 4, SGP 3, PvdD 2, GrKÖ 2, Houwers 1, Klein 1, Monasch 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z01529, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "397c9523-4447-4b57-ab19-45d30d281efd"
+    status: needs_reading
+    title: "Amendement: Amendement van het lid Verhoeven over geen verwerking van persoonsgegevens wegens iemands burgerlijke staat, nationaliteit en seksuele oriëntatie"
+    "on": "[\"Regels met betrekking tot de inlichtingen- en veiligheidsdiensten alsmede wijziging van enkele wetten (Wet op de inlichtingen- en veiligheidsdiensten 20..)\"]"
+    dated: "2017-02-14"
+    chamber: "tk"
+    areas: [5, 7, 8]
+    tier: 1
+    result: "Verworpen.; Voor 73, Tegen 77"
+    lobbies: "Voor: PvdA 35, SP 17, D66 15, GroenLinks 4, PvdD 2, GrKÖ 2, Houwers 1, Klein 1, Monasch 1. Tegen: VVD 46, CDA 13, PVV 12, ChristenUnie 5, SGP 3, GrBvK 2, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van het lid Verhoeven over geen verwerking van persoonsgegevens wegens iemands burgerlijke staat,'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 7 (free speech and civil liberties), 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "29154164-96f5-4725-9768-48ad908eadc9"
+    status: needs_reading
+    title: "Amendement: Amendement van het lid Van Meenen over (nadere) voorschriften inzake aspecten transnationaal onderwijs"
+    "on": "[\"Wijziging van de Wet op het hoger onderwijs en wetenschappelijk onderzoek in verband met een verbeterde regeling voor het gezamenlijk verzorgen van hoger onderwijs door Nederlandse en buitenlandse i"
+    dated: "2017-02-23"
+    chamber: "tk"
+    areas: [7]
+    tier: 1
+    result: "Aangenomen.; Voor 150, Tegen 0"
+    lobbies: "Voor: VVD 46, PvdA 35, SP 17, D66 15, CDA 13, PVV 12, ChristenUnie 5, GroenLinks 4, SGP 3, GrBvK 2, PvdD 2, GrKÖ 2, Houwers 1, Klein 1, Monasch 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van het lid Van Meenen over (nadere) voorschriften inzake aspecten transnationaal onderwijs'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "6aa63ebe-25ac-42be-bb44-be9f0ec5fdfb"
+    status: needs_reading
+    title: "Motie: Motie van het lid Van Meenen over het beginnen van het inburgeringstraject in het azc"
+    "on": "[\"Wijziging van de Wet inburgering en enkele andere wetten in verband met het toevoegen van het onderdeel participatieverklaring aan het inburgeringsexamen en de wettelijke vastlegging van de maatscha"
+    dated: "2017-02-23"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 41, Tegen 109"
+    lobbies: "Voor: SP 17, D66 15, ChristenUnie 5, GroenLinks 4, PvdD 2, GrKÖ 2, Klein 1. Tegen: VVD 46, PvdA 35, CDA 13, PVV 12, SGP 3, GrBvK 2, Houwers 1, Monasch 1, Van Vliet 1, 50PLUS 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z02702, 34584: CitizenGO's position on '[\"Wijziging van de Wet inburgering en enkele andere wetten in verband met het toevoegen van het onderdeel participatieverklaring aan het inb' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "0d5ba780-ff50-439f-bfc2-df15a63dfeca"
+    status: needs_reading
+    title: "Motie: Gewijzigde motie van het lid Jasper van Dijk (t.v.v. 19637-2321) over bindende afspraken met veilige landen"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2017-05-16"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 150, Tegen 0"
+    lobbies: "Voor: VVD 39, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z06210, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "76cfb1ff-a988-4255-bc7d-998dcc5f1b89"
+    status: needs_reading
+    title: "Motie: Motie van het lid Fritsma over het toepassen van de systematiek van \"uitzetten of vastzetten\""
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2017-05-16"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 22, Tegen 128"
+    lobbies: "Voor: PVV 20, FVD 2. Tegen: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z06162, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ab7125c0-610f-4d20-8c9a-4a614f669502"
+    status: needs_reading
+    title: "Motie: Motie van het lid Fritsma over de aanduiding \"spoorloos verdwenen\" in plaats van \"vertrokken\""
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2017-05-16"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 29, Tegen 121"
+    lobbies: "Voor: PVV 20, 50PLUS 4, SGP 3, FVD 2. Tegen: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, DENK 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z06163, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ba6d8532-e76f-41e3-9092-e22f3e41da42"
+    status: needs_reading
+    title: "Motie: Motie van de leden Van der Molen en Paternotte over pleiten voor een adequaat takenpakket van ERGA"
+    "on": "[\"Raad voor Onderwijs, Jeugd, Cultuur en Sport\"]"
+    dated: "2017-05-18"
+    chamber: "tk"
+    areas: [7]
+    tier: 1
+    result: "Aangenomen.; Voor 95, Tegen 53"
+    lobbies: "Voor: D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3. Tegen: VVD 39, PVV 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z06562, 21501-34: CitizenGO's position on '[\"Raad voor Onderwijs, Jeugd, Cultuur en Sport\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "0fa7a0ad-fe57-4447-ac27-34aa01909f36"
+    status: needs_reading
+    title: "Motie: Gewijzigde motie van het lid Van den Berg c.s. over meer beschermingsinstrumenten tegen ongewenste dan wel vijandige overnames (t.v.v. 29826-72)"
+    "on": "[\"Industriebeleid\"]"
+    dated: "2017-07-06"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Aangenomen.; Voor 93, Tegen 57"
+    lobbies: "Voor: PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3. Tegen: VVD 39, D66 22, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z09520, 29826: CitizenGO's position on '[\"Industriebeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "69714b9f-31d8-4980-9254-a510a7ef1d8d"
+    status: needs_reading
+    title: "Motie: Motie van het lid Van der Lee c.s. over het in de statuten vastleggen van de langetermijndoelen voor maatschappelijk verantwoord en duurzaam ondernemen"
+    "on": "[\"Industriebeleid\"]"
+    dated: "2017-07-06"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Verworpen.; Voor 73, Tegen 77"
+    lobbies: "Voor: D66 22, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3. Tegen: VVD 39, PVV 20, CDA 19, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z09280, 29826: CitizenGO's position on '[\"Industriebeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "f7765cd6-216e-44a1-bfe0-fa3b1ceb6580"
+    status: needs_reading
+    title: "Motie: Motie van het lid Fritsma over het bijhouden van de verblijfsstatus van iedereen die wordt aangehouden en veroordeeld inzake het plegen van een misdrijf"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2017-09-26"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 36, Tegen 114"
+    lobbies: "Voor: PVV 20, SP 16, FVD 2. Tegen: VVD 39, D66 22, CDA 19, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z11960, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "80f48f1f-2440-4e5d-b2fe-6028efe8dacb"
+    status: needs_reading
+    title: "Motie: Motie van het lid Baudet over bijhouden wie er nu precies Nederland binnenkomen"
+    "on": "[\"Nota over de toestand van ’s Rijks Financiën\"]"
+    dated: "2017-11-02"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 22, Tegen 128"
+    lobbies: "Voor: PVV 20, FVD 2. Tegen: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z14655, 34775: CitizenGO's position on '[\"Nota over de toestand van ’s Rijks Financiën\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "0637b8c6-b185-423b-8d0a-ae0b1c4b0876"
+    status: needs_reading
+    title: "Motie: Motie van het lid Hiddema over het aanzetten tot gewelddadig optreden strafbaar stellen"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2018\"]"
+    dated: "2017-12-05"
+    chamber: "tk"
+    areas: [7]
+    tier: 1
+    result: "Verworpen.; Voor 22, Tegen 128"
+    lobbies: "Voor: PVV 20, FVD 2. Tegen: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z16852, 34775-VI: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2018\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "7d1fbad8-9ef5-42a0-a8d5-d10f64581032"
+    status: needs_reading
+    title: "Motie: Motie van het lid Groothuizen c.s. over de geloofwaardigheid van bekeerlingen"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2018\"]"
+    dated: "2017-12-05"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 130, Tegen 20"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2. Tegen: PVV 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z16826, 34775-VI: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2018\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "1ca2d0b0-6e26-44ce-adc2-b550c1d6f8a7"
+    status: needs_reading
+    title: "Motie: Motie van de leden Kops en Fritsma over sociale huurwoningen uitsluitend aan Nederlanders toewijzen"
+    "on": "[\"Vaststelling van de begrotingsstaten van Wonen en Rijksdienst (XVIII) voor het jaar 2018\"]"
+    dated: "2017-12-19"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 20, Tegen 130"
+    lobbies: "Voor: PVV 20. Tegen: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z17666, 34775-XVIII: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van Wonen en Rijksdienst (XVIII) voor het jaar 2018\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "bd31f641-065f-467d-97dc-63bcece4e4cf"
+    status: needs_reading
+    title: "Motie: Motie van de leden Hijink en Van der Lee over bescherming van beursgenoteerde bedrijven"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Economische Zaken en Klimaat (XIII), de begrotingsstaten van het Ministerie van Landbouw, Natuur en Voedselkwaliteit en het Diergezondheid"
+    dated: "2017-12-19"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Verworpen.; Voor 69, Tegen 81"
+    lobbies: "Voor: PVV 20, SP 16, GroenLinks 14, PvdA 9, PvdD 5, 50PLUS 4, DENK 3. Tegen: VVD 39, D66 22, CDA 19, ChristenUnie 5, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z18104, 34775-XIII: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van het Ministerie van Economische Zaken en Klimaat (XIII), de begrotingsstaten van het Ministerie va' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "8583801d-b26d-4c81-b076-ce7f01aa5fbb"
+    status: needs_reading
+    title: "Motie: Motie van het lid Bisschop over de mogelijkheid om onbeperkt vervolgaanvragen in te kunnen dienen"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2017-12-21"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 29, Tegen 121"
+    lobbies: "Voor: PVV 20, 50PLUS 4, SGP 3, FVD 2. Tegen: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, DENK 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2017Z18841, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "33918661-a888-4bcb-9cb0-16881f1dc3ad"
+    status: needs_reading
+    title: "Motie: Motie van het lid Groothuizen c.s. over verruiming van de aangifteplicht"
+    "on": "[\"Kindermishandeling\"]"
+    dated: "2018-04-03"
+    chamber: "tk"
+    areas: [12]
+    tier: 1
+    result: "Aangenomen.; Voor 150, Tegen 0"
+    lobbies: "Voor: VVD 39, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z05506, 31015: CitizenGO's position on '[\"Kindermishandeling\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "d6d48d95-91a1-4cee-8716-9887cea670dd"
+    status: needs_reading
+    title: "Motie: Motie van het lid Kuiken over informatie uit Bibob-onderzoeken"
+    "on": "[\"Bestrijding georganiseerde criminaliteit\"]"
+    dated: "2018-04-03"
+    chamber: "tk"
+    areas: [12]
+    tier: 1
+    result: "Aangenomen.; Voor 130, Tegen 20"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2. Tegen: PVV 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z05187, 29911: CitizenGO's position on '[\"Bestrijding georganiseerde criminaliteit\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "28bb36f1-a7d6-4051-a202-8f0e81dbe3c0"
+    status: needs_reading
+    title: "Motie: Motie van de leden Van Oosten en Van Toorenburg over beschermen van slachtoffers bij berechting"
+    "on": "[\"Reclasseringsbeleid\"]"
+    dated: "2018-06-12"
+    chamber: "tk"
+    areas: [12]
+    tier: 1
+    result: "Aangenomen.; Voor 150, Tegen 0"
+    lobbies: "Voor: VVD 39, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z10554, 29270: CitizenGO's position on '[\"Reclasseringsbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "95a03351-3a8e-40dc-ad01-a95f85e11b63"
+    status: needs_reading
+    title: "Motie: Motie van het lid Beertema over aanstellen van een ombudsman door de VSNU"
+    "on": "[\"Wetenschapsbudget\"]"
+    dated: "2018-06-19"
+    chamber: "tk"
+    areas: [7]
+    tier: 1
+    result: "Verworpen.; Voor 22, Tegen 128"
+    lobbies: "Voor: PVV 20, FVD 2. Tegen: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z11125, 29338: CitizenGO's position on '[\"Wetenschapsbudget\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "f310afda-300d-480c-8419-0e86505ccff9"
+    status: needs_reading
+    title: "Amendement: Amendement van de leden Voordewind en Groothuizen over vreemdelingenbewaring als uiterste middel"
+    "on": "[\"Regels met betrekking tot de terugkeer van vreemdelingen en vreemdelingenbewaring (Wet terugkeer en vreemdelingenbewaring)\"]"
+    dated: "2018-06-19"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 128, Tegen 22"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3. Tegen: PVV 20, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van de leden Voordewind en Groothuizen over vreemdelingenbewaring als uiterste middel'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "a7fe122b-2023-4dd3-8f65-cb739e651987"
+    status: needs_reading
+    title: "Motie: Motie van het lid Pechtold over verder verkennen van de mogelijkheid van legale migratieroutes"
+    "on": "[\"Migratiebeleid\"]"
+    dated: "2018-06-21"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 54, Tegen 96"
+    lobbies: "Voor: D66 22, GroenLinks 14, PvdA 9, ChristenUnie 5, 50PLUS 4, DENK 3. Tegen: VVD 39, PVV 20, CDA 19, SP 16, PvdD 5, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z12103, 30573: CitizenGO's position on '[\"Migratiebeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "6e4a7836-8838-4ae1-be73-0af6417e48c1"
+    status: needs_reading
+    title: "Motie: Motie van het lid Krol over een EU-marshallplan voor Afrika"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2018-07-03"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 6, Tegen 144"
+    lobbies: "Voor: 50PLUS 4, FVD 2. Tegen: VVD 39, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, DENK 3, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z12728, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "7ba59512-b497-4539-9773-c5f2e8082b43"
+    status: needs_reading
+    title: "Motie: Gewijzigde motie van het lid Kuik c.s. over vergroten van de weerbaarheid van vrouwen en meisjes (t.v.v. 34952-5)"
+    "on": "[\"Investeren in Perspectief - Goed voor de Wereld, Goed voor Nederland\"]"
+    dated: "2018-07-03"
+    chamber: "tk"
+    areas: [12]
+    tier: 1
+    result: "Aangenomen.; Voor 130, Tegen 20"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2. Tegen: PVV 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z13113, 34952: CitizenGO's position on '[\"Investeren in Perspectief - Goed voor de Wereld, Goed voor Nederland\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "eba13839-a4d0-4974-9a58-40d709dd2e1b"
+    status: needs_reading
+    title: "Motie: Motie van de leden Baudet en Hiddema over een integrale herziening van het immigratiebeleid naar Australisch voorbeeld"
+    "on": "[\"Nota over de toestand van ’s Rijks Financiën\"]"
+    dated: "2018-09-21"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 6, Tegen 144"
+    lobbies: "Voor: 50PLUS 4, FVD 2. Tegen: VVD 39, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, DENK 3, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z16583, 35000: CitizenGO's position on '[\"Nota over de toestand van ’s Rijks Financiën\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "877fe9dd-d074-478f-8e54-b4670cb548ef"
+    status: needs_reading
+    title: "Amendement: Amendement van de leden Kwint en Westerveld over een voorhangbepaling inzake de artikelen 15 t/m 23"
+    "on": "[\"Bundeling en aanpassing van regels over de registers met betrekking tot onderwijsdeelnemers (Wet register onderwijsdeelnemers)\"]"
+    dated: "2018-09-25"
+    chamber: "tk"
+    areas: [6]
+    tier: 1
+    result: "Aangenomen.; Voor 117, Tegen 33"
+    lobbies: "Voor: D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2. Tegen: VVD 39 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van de leden Kwint en Westerveld over een voorhangbepaling inzake de artikelen 15 t/m 23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "93c17b25-fad7-4c89-9fd5-76775ee027be"
+    status: needs_reading
+    title: "Motie: Motie van de leden Ellemeet en Ploumen over overheidsfinanciering voor organisaties die keuzehulp bieden aan onbedoeld zwangere vrouwen"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn en Sport (XVI) voor het jaar 2019\"]"
+    dated: "2018-10-30"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Verworpen (Hoofdelijk 66-77); Voor 66, Tegen 77"
+    lobbies: "Voor: PVV 16, GroenLinks 14, SP 14, PvdA 8, PvdD 5, 50PLUS 4, DENK 3, FVD 2. Tegen: VVD 32, D66 19, CDA 18, ChristenUnie 5, SGP 3"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z18839, 35000-XVI: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn en Sport (XVI) voor het jaar 2019\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "031b801e-9dd8-4e1f-928e-04890d411c57"
+    status: needs_reading
+    title: "Motie: Motie van het lid Jasper van Dijk c.s. over voldoende capaciteit bij de IND"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2018-11-13"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 128, Tegen 22"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3. Tegen: PVV 20, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z20381, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "1873c354-ab9f-4cc4-b80d-9edc4d3cd15a"
+    status: needs_reading
+    title: "Motie: Motie van het lid Ronnes c.s. over oppakken van maatschappelijke opgaven door de corporaties"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2019\"]"
+    dated: "2018-11-20"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 128, Tegen 22"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3. Tegen: PVV 20, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z20840, 35000-VII: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2019\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "8d7d642e-f9a7-416d-9d8b-ff24979c28d5"
+    status: needs_reading
+    title: "Motie: Motie van de leden Kops en Fritsma over vrijkomende sociale huurwoningen uitsluitend toewijzen aan Nederlanders"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2019\"]"
+    dated: "2018-11-20"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 20, Tegen 130"
+    lobbies: "Voor: PVV 20. Tegen: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z20829, 35000-VII: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2019\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "adc97f39-0820-4844-8beb-3926612dcf63"
+    status: needs_reading
+    title: "Motie: Motie van het lid Van der Staaij c.s. over het verbieden van hoorbare gebedsoproepen in azc's"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2019\"]"
+    dated: "2018-11-27"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 67, Tegen 83"
+    lobbies: "Voor: VVD 39, PVV 20, ChristenUnie 5, 50PLUS 4, SGP 3, FVD 2. Tegen: D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, PvdD 5, DENK 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z22020, 35000-VI: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI) voor het jaar 2019\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "fd53d9e7-22b8-44ac-b8b4-376060d49519"
+    status: needs_reading
+    title: "Motie: Motie van de leden Westerveld en Van der Hul over maatregelen om racisme, discriminatie, antisemitisme en bedreigingen tegen te gaan"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2019\"]"
+    dated: "2018-12-04"
+    chamber: "tk"
+    areas: [7]
+    tier: 1
+    result: "Aangenomen.; Voor 128, Tegen 22"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3. Tegen: PVV 20, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z22841, 35000-VIII: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2019\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "c1d4e740-ed97-46ff-83ed-4551c147ca7d"
+    status: needs_reading
+    title: "Motie: Motie van het lid Wassenberg over onderzoek naar het terugdringen van impulsaankopen van dieren"
+    "on": "[\"Dierenwelzijn\"]"
+    dated: "2018-12-11"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Aangenomen.; Voor 95, Tegen 55"
+    lobbies: "Voor: D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3. Tegen: VVD 39, PVV 20, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z23002, 28286: CitizenGO's position on '[\"Dierenwelzijn\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "50bcf0dd-4898-4019-9a15-6a317d979eab"
+    status: needs_reading
+    title: "Motie: Motie van de leden Ploumen en Ellemeet over geen subsidie voor sturende keuzehulp bij ongewenste zwangerschap"
+    "on": "[\"Zorg rond zwangerschap en geboorte\"]"
+    dated: "2018-12-18"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Verworpen.; Voor 69, Tegen 81"
+    lobbies: "Voor: PVV 20, SP 16, GroenLinks 14, PvdA 9, PvdD 5, 50PLUS 4, DENK 3. Tegen: VVD 39, D66 22, CDA 19, ChristenUnie 5, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2018Z23525, 32279: CitizenGO's position on '[\"Zorg rond zwangerschap en geboorte\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "56dbf7d4-154f-4b63-8670-e8bdb6200fb4"
+    status: needs_reading
+    title: "Motie: Motie van het lid De Graaf over stoppen met voorbereiden van de hangmatwet"
+    "on": "[\"Integratiebeleid\"]"
+    dated: "2019-03-12"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 20, Tegen 130"
+    lobbies: "Voor: PVV 20. Tegen: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z04265, 32824: CitizenGO's position on '[\"Integratiebeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "c7ca9cb7-3df1-41bf-b539-e6899b762694"
+    status: needs_reading
+    title: "Motie: Motie van het lid Westerveld c.s. over de wettelijke bescherming van leerlingen tegen antidemocratisch gedachtegoed en extremisme"
+    "on": "[\"Grondrechten in een pluriforme samenleving\"]"
+    dated: "2019-03-19"
+    chamber: "tk"
+    areas: [6]
+    tier: 1
+    result: "Aangenomen.; Voor 130, Tegen 20"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2. Tegen: PVV 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z05170, 29614: CitizenGO's position on '[\"Grondrechten in een pluriforme samenleving\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "be2c550f-86a4-4f22-906b-9165298232bc"
+    status: needs_reading
+    title: "Motie: Motie van de leden Van der Graaf en Omtzigt over aandacht vragen voor de mensenrechtensituatie in China"
+    "on": "[\"Europese Raad\"]"
+    dated: "2019-03-21"
+    chamber: "tk"
+    areas: [8]
+    tier: 1
+    result: "Aangenomen.; Voor 128, Tegen 22"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3. Tegen: PVV 20, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z05533, 21501-20: CitizenGO's position on '[\"Europese Raad\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 8 (religious freedom). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "293a88f7-e074-491f-9592-1608182ffc22"
+    status: needs_reading
+    title: "Motie: Gewijzigde motie van de leden Diks en Bosman over informeren over het risico op weeshuistoerisme in de reisadviezen (t.v.v. 35069-6)"
+    "on": "[\"Initiatiefnota van het lid Van Haga: “Een goede bedoeling is niet altijd een goed idee: een voorstel tot bestrijding van weeshuistoerisme”\"]"
+    dated: "2019-04-16"
+    chamber: "tk"
+    areas: [12]
+    tier: 1
+    result: "Aangenomen.; Voor 150, Tegen 0"
+    lobbies: "Voor: VVD 39, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z07522, 35069: CitizenGO's position on '[\"Initiatiefnota van het lid Van Haga: “Een goede bedoeling is niet altijd een goed idee: een voorstel tot bestrijding van weeshuistoerisme”' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "35272e22-ee75-4737-8063-1c14659cbe51"
+    status: needs_reading
+    title: "Motie: Motie van het lid Becker over een verbod op straatintimidatie"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2019-04-23"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 150, Tegen 0"
+    lobbies: "Voor: VVD 39, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z08154, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "437f9fbf-f10d-479c-921b-0fac17b7faa4"
+    status: needs_reading
+    title: "Motie: Motie van het lid Van Ojik over intensievere terugkeerondersteuning"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2019-04-23"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 54, Tegen 96"
+    lobbies: "Voor: SP 16, GroenLinks 14, PvdA 9, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2. Tegen: VVD 39, D66 22, PVV 20, CDA 19, ChristenUnie 5 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z08157, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "82cff206-87e9-4306-9c3b-e8860eafe400"
+    status: needs_reading
+    title: "Motie: Motie van het lid Westerveld c.s. over alleen subsidie aan Siriz toekennen als zij niet verdergaan met VBOK"
+    "on": "[\"Zorg rond zwangerschap en geboorte\"]"
+    dated: "2019-04-25"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Verworpen.; Voor 65, Tegen 83"
+    lobbies: "Voor: PVV 20, SP 16, GroenLinks 14, PvdA 9, PvdD 5, DENK 3. Tegen: VVD 39, D66 22, CDA 19, ChristenUnie 5, 50PLUS 4, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z08545, 32279: CitizenGO's position on '[\"Zorg rond zwangerschap en geboorte\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "8c5ed472-b973-46ea-a9b4-97eb41c6f8dc"
+    status: needs_reading
+    title: "Motie: Motie van het lid Westerveld c.s. over aanpassing van criteria voor overheidsfinanciering voor keuzehulporganisaties"
+    "on": "[\"Zorg rond zwangerschap en geboorte\"]"
+    dated: "2019-04-25"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Verworpen.; Voor 69, Tegen 79"
+    lobbies: "Voor: PVV 20, SP 16, GroenLinks 14, PvdA 9, PvdD 5, 50PLUS 4, DENK 3. Tegen: VVD 39, D66 22, CDA 19, ChristenUnie 5, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z08546, 32279: CitizenGO's position on '[\"Zorg rond zwangerschap en geboorte\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "ce44d5d4-98c3-439b-819c-3b344faf6f25"
+    status: needs_reading
+    title: "Amendement: Amendement van de leden Van Nispen en Jasper van Dijk over het opnemen van seksuele gerichtheid"
+    "on": "[\"Wijziging van onder meer het Wetboek van Strafrecht in verband met de herwaardering van de strafbaarstelling van enkele actuele delictsvormen (herwaardering strafbaarstelling actuele delictsvormen)\""
+    dated: "2019-05-21"
+    chamber: "tk"
+    areas: [5, 7]
+    tier: 1
+    result: "Verworpen.; Voor 67, Tegen 83"
+    lobbies: "Voor: PVV 20, SP 16, GroenLinks 14, PvdA 9, PvdD 5, DENK 3, FVD 2. Tegen: VVD 39, D66 22, CDA 19, ChristenUnie 5, 50PLUS 4, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van de leden Van Nispen en Jasper van Dijk over het opnemen van seksuele gerichtheid'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "242ca80f-f049-4753-9e79-922398c9d71c"
+    status: needs_reading
+    title: "Motie: Motie van de leden Pia Dijkstra en Tellegen over vergroting van de aangiftebereidheid van geïntimideerde vrouwen"
+    "on": "[\"Zorg rond zwangerschap en geboorte\"]"
+    dated: "2019-06-18"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Aangenomen.; Voor 120, Tegen 30"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, PvdD 5, 50PLUS 4, DENK 3. Tegen: PVV 20, ChristenUnie 5, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z11823, 32279: CitizenGO's position on '[\"Zorg rond zwangerschap en geboorte\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "caa2edeb-09f1-4f92-abac-754941e52ebd"
+    status: needs_reading
+    title: "Motie: Motie van het lid Ploumen c.s. over een parkeerverbod voor antiabortusvoertuigen"
+    "on": "[\"Zorg rond zwangerschap en geboorte\"]"
+    dated: "2019-06-18"
+    chamber: "tk"
+    areas: [1]
+    tier: 1
+    result: "Verworpen.; Voor 47, Tegen 103"
+    lobbies: "Voor: SP 16, GroenLinks 14, PvdA 9, PvdD 5, DENK 3, FVD 2. Tegen: VVD 39, D66 22, PVV 20, CDA 19, ChristenUnie 5, 50PLUS 4, SGP 3 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z11818, 32279: CitizenGO's position on '[\"Zorg rond zwangerschap en geboorte\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "97518a6d-4e99-40dd-857b-703cb809b911"
+    status: needs_reading
+    title: "Motie: Motie van het lid Ellemeet c.s. over de kennis over endocrinologische zorg"
+    "on": "[\"Ziekenhuiszorg\"]"
+    dated: "2019-06-25"
+    chamber: "tk"
+    areas: [5]
+    tier: 1
+    result: "Aangenomen.; Voor 150, Tegen 0"
+    lobbies: "Voor: VVD 39, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z12501, 31016: CitizenGO's position on '[\"Ziekenhuiszorg\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "f3be3e82-5532-465c-838f-22d5864d0991"
+    status: needs_reading
+    title: "Motie: Motie van de leden Ploumen en Bergkamp over een tijdige hormonale behandeling voor pubers en adolescenten"
+    "on": "[\"Ziekenhuiszorg\"]"
+    dated: "2019-06-25"
+    chamber: "tk"
+    areas: [3, 5]
+    tier: 1
+    result: "Aangenomen.; Voor 120, Tegen 30"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, PvdD 5, 50PLUS 4, DENK 3. Tegen: PVV 20, ChristenUnie 5, SGP 3, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z12502, 31016: CitizenGO's position on '[\"Ziekenhuiszorg\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 3 (gender medicine and children), 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "faec3985-98f3-44f8-bb53-cf74fddd8924"
+    status: needs_reading
+    title: "Motie: Motie van de leden Peters en Paternotte over het verschil in de geslaagde integratie op de arbeidsmarkt tussen Nederland en andere (West-Europese) landen"
+    "on": "[\"Integratiebeleid\"]"
+    dated: "2019-07-04"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 128, Tegen 22"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 5, 50PLUS 4, DENK 3, SGP 3. Tegen: PVV 20, FVD 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z14593, 32824: CitizenGO's position on '[\"Integratiebeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "717c31a7-e84b-4b87-95be-9309f7410436"
+    status: needs_reading
+    title: "Motie: Motie van de leden Segers en Asscher over structureel tien miljoen euro extra ten behoeve van de AVIM"
+    "on": "[\"Nota over de toestand van ’s Rijks Financiën\"]"
+    dated: "2019-09-19"
+    chamber: "tk"
+    areas: [12]
+    tier: 1
+    result: "Aangenomen.; Voor 130, Tegen 20"
+    lobbies: "Voor: VVD 39, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, 50PLUS 4, PvdD 4, DENK 3, SGP 3, FVD 2, Van Kooten-Arissen 1. Tegen: PVV 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z17558, 35300: CitizenGO's position on '[\"Nota over de toestand van ’s Rijks Financiën\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "3ec7b05f-71c3-46b5-9d17-a157e128bde3"
+    status: needs_reading
+    title: "Motie: Motie van de leden Van Ojik en Kuiken over zich voegen bij de intentieverklaring voor een oplossing voor de ontscheping en opvang van vluchtelingen"
+    "on": "[\"JBZ-Raad\"]"
+    dated: "2019-10-03"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 45, Tegen 103"
+    lobbies: "Voor: SP 16, GroenLinks 14, PvdA 9, PvdD 4, DENK 3, Van Kooten-Arissen 1. Tegen: VVD 38, D66 22, PVV 20, CDA 19, ChristenUnie 5, 50PLUS 4, SGP 3, Van Haga 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z18727, 32317: CitizenGO's position on '[\"JBZ-Raad\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "510d1f70-bf25-4928-a97d-d21c2dce5239"
+    status: needs_reading
+    title: "Motie: Motie van de leden Paternotte en Van den Berge over een vast zomerprogramma voor asielkinderen"
+    "on": "[\"Vaststelling van de begrotingsstaten van het Ministerie van Sociale Zaken en Werkgelegenheid (XV) voor het jaar 2020\"]"
+    dated: "2019-11-26"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Aangenomen.; Voor 95, Tegen 54"
+    lobbies: "Voor: D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, 50PLUS 4, PvdD 4, DENK 3, SGP 3, Van Kooten-Arissen 1. Tegen: VVD 38, PVV 19, FVD 2, Van Haga 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z22444, 35300-XV: CitizenGO's position on '[\"Vaststelling van de begrotingsstaten van het Ministerie van Sociale Zaken en Werkgelegenheid (XV) voor het jaar 2020\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "7d117352-8aea-493c-bac5-bb3f0bfb17f6"
+    status: needs_reading
+    title: "Amendement: Amendement van de leden Voordewind en Kuik over middelen voor de bestrijding van kinderprostitutie"
+    "on": "[\"Vaststelling van de begrotingsstaat van Buitenlandse Handel en Ontwikkelingssamenwerking (XVII) voor het jaar 2020\"]"
+    dated: "2019-12-03"
+    chamber: "tk"
+    areas: [12]
+    tier: 1
+    result: "Aangenomen.; Voor 130, Tegen 20"
+    lobbies: "Voor: VVD 38, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, 50PLUS 4, PvdD 4, DENK 3, SGP 3, FVD 2, Van Kooten-Arissen 1, Van Haga 1. Tegen: PVV 20 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Amendement van de leden Voordewind en Kuik over middelen voor de bestrijding van kinderprostitutie'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "dc95c0e9-513d-4137-85f4-3dc20374f83c"
+    status: needs_reading
+    title: "Amendement: Gewijzigd amendement van het lid Van der Staaij t.v.v. nr. 13 over middelen voor psychische en geestelijke zorg aan geloofsvervolgden"
+    "on": "[\"Vaststelling van de begrotingsstaat van het Ministerie van Buitenlandse Zaken (V) voor het jaar 2020\"]"
+    dated: "2019-12-05"
+    chamber: "tk"
+    areas: [8]
+    tier: 1
+    result: "Aangenomen.; Voor 123, Tegen 27"
+    lobbies: "Voor: VVD 38, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, PvdD 4, DENK 3, SGP 3, Van Kooten-Arissen 1. Tegen: PVV 20, 50PLUS 4, FVD 2, Van Haga 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Amendement: Gewijzigd amendement van het lid Van der Staaij t.v.v. nr. 13 over middelen voor psychische en geestelijke z'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "2741e068-f332-47fb-bc28-d65935945a0e"
+    status: needs_reading
+    title: "Motie: Motie van het lid Karabulut c.s. over vrijlating van alle politieke gevangenen in Iran"
+    "on": "[\"Nucleaire ontwapening en non-proliferatie\"]"
+    dated: "2019-12-17"
+    chamber: "tk"
+    areas: [7]
+    tier: 1
+    result: "Aangenomen.; Voor 150, Tegen 0"
+    lobbies: "Voor: VVD 38, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, 50PLUS 4, PvdD 4, DENK 3, SGP 3, FVD 2, Van Kooten-Arissen 1, Van Haga 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z24998, 33783: CitizenGO's position on '[\"Nucleaire ontwapening en non-proliferatie\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "a2c3788b-1767-41ae-bb99-e3ab9c0a4ca9"
+    status: needs_reading
+    title: "Motie: Gewijzigde motie van het lid Van Kooten-Arissen over heroverweging van aanbevelingen inzake het asielbeleid voor lhbti's en bekeerlingen (t.v.v. 19637-2556)"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2019-12-19"
+    chamber: "tk"
+    areas: [5, 11]
+    tier: 1
+    result: "Verworpen.; Voor 46, Tegen 104"
+    lobbies: "Voor: SP 16, GroenLinks 14, PvdA 9, 50PLUS 4, PvdD 4, Van Kooten-Arissen 1. Tegen: VVD 38, D66 22, PVV 20, CDA 19, ChristenUnie 5, DENK 3, SGP 3, FVD 2, Van Haga 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z25782, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "cf3f426b-2715-4abc-9420-f5c29e89d00c"
+    status: needs_reading
+    title: "Motie: Motie van de leden Jasper van Dijk en Kuiken over zo snel mogelijk gesprekken met Marokko starten"
+    "on": "[\"Vreemdelingenbeleid\"]"
+    dated: "2019-12-19"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 51, Tegen 99"
+    lobbies: "Voor: SP 16, GroenLinks 14, PvdA 9, 50PLUS 4, PvdD 4, DENK 3, FVD 2, Van Kooten-Arissen 1. Tegen: VVD 38, D66 22, PVV 20, CDA 19, ChristenUnie 5, SGP 3, Van Haga 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2019Z25649, 19637: CitizenGO's position on '[\"Vreemdelingenbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "f4d9f5fd-15d5-4dfc-b880-4842ed733696"
+    status: needs_reading
+    title: "Motie: Motie van de leden De Jong en Wilders over het niet inperken van de rechten en zekerheden van werknemers"
+    "on": "[\"Arbeidsmarktbeleid\"]"
+    dated: "2020-02-11"
+    chamber: "tk"
+    areas: [11]
+    tier: 1
+    result: "Verworpen.; Voor 20, Tegen 130"
+    lobbies: "Voor: PVV 20. Tegen: VVD 38, D66 22, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, 50PLUS 4, PvdD 4, DENK 3, SGP 3, FVD 2, Van Kooten-Arissen 1, Van Haga 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2020Z02224, 29544: CitizenGO's position on '[\"Arbeidsmarktbeleid\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "357729bd-fbc6-4eac-9b09-0c5b3fee3c8c"
+    status: needs_reading
+    title: "Motie: Motie van het lid Van der Graaf c.s. over een online programma ontwikkelen voor slachtoffers van seksueel misbruik"
+    "on": "[\"Kindermishandeling\"]"
+    dated: "2020-02-18"
+    chamber: "tk"
+    areas: [12]
+    tier: 1
+    result: "Aangenomen.; Voor 150, Tegen 0"
+    lobbies: "Voor: VVD 38, D66 22, PVV 20, CDA 19, SP 16, GroenLinks 14, PvdA 9, ChristenUnie 5, 50PLUS 4, PvdD 4, DENK 3, SGP 3, FVD 2, Van Kooten-Arissen 1, Van Haga 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2020Z02721, 31015: CitizenGO's position on '[\"Kindermishandeling\"]' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

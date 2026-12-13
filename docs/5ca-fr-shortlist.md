@@ -1,12 +1,12 @@
 # France 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-08, by rules, no AI call. **This list confirms nothing.** It ranks the 328 readings waiting in `config/fr_stance.yaml` (12 proposed, 81 procedural, 235 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-fr-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 636 readings waiting in `config/fr_stance.yaml` (12 proposed, 81 procedural, 543 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-fr-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc fr --confirm an-17-5728 an-17-5492 an-17-5442 an-17-5469 an-17-2106 an-17-1725 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc fr --confirm an-17-5728 an-17-5492 --by 'Christopher Joyce'
 
 ## Top 20
 
@@ -22,7 +22,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L17N55079: CitizenGO's position on 'Autoriser le dia))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-17-10285` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-17-10285 --by 'Christopher Joyce'`
 
-### 2. `an-15-4414` l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).
+### 2. `senat-2019-89` sur l'ensemble du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique
+
+- **Why first (83 points):** a vote on the whole text; tier 1; close: 153-143; split CRCE-K, Les Indépendants, Les Républicains, NI and 3 more (47 against their group); meaning line quotes the source.
+- **When / result:** 2020-02-04; Sénat; Pour 153, Contre 143, Abstain 45
+- **Area:** surrogacy and embryology
+- **Lobbies:** Pour: SER 63, Les Républicains 25, RDPI 18, RDSE 18, CRCE-K 15, UCI 11, Les Indépendants 2, NI 1. Contre: Les Républicains 97, UCI 26, Les Indépendants 7, NI 5, RDPI 5, SER 2, CRCE-K 1. Abstain: Les Républicains 19, UCI 14, SER 5, Les Indépendants 4, RDSE 3
+- Meaning: **Pour** = to pass the text “sur l'ensemble du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'sur l'ensemble du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique' needs a human reading. Add a `bill_directions` l
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'sur l'ensemble du pr))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senat-2019-89` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm senat-2019-89 --by 'Christopher Joyce'`
+
+### 3. `an-15-4414` l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).
 
 - **Why first (80 points):** a vote on the whole text; the last such vote on its bill; tier 1; split AGIR-E, DEM, LAREM, LR and 3 more (26 against their group); meaning line ready.
 - **When / result:** 2022-02-23; Assemblée nationale; adopté; Pour 135, Contre 47, Abstain 9
@@ -34,7 +45,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N40346: CitizenGO's position on 'Renforcement du ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-15-4414` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-15-4414 --by 'Christopher Joyce'`
 
-### 3. `an-15-3855` l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).
+### 4. `an-15-3855` l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).
 
 - **Why first (80 points):** a vote on the whole text; the last such vote on its bill; tier 1; split AGIR-E, DEM, LAREM, LR and 4 more (35 against their group); meaning line ready.
 - **When / result:** 2021-06-29; Assemblée nationale; adopté; Pour 326, Contre 115, Abstain 42
@@ -46,7 +57,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37672: CitizenGO's position on 'Bioéthique' need))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-15-3855` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-15-3855 --by 'Christopher Joyce'`
 
-### 4. `an-16-3289` l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).
+### 5. `an-16-3289` l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).
 
 - **Why first (77 points):** a vote on the whole text; the last such vote on its bill; tier 1; split LIOT, LR, NI, RN (30 against their group); meaning line ready.
 - **When / result:** 2024-01-30; Assemblée nationale; adopté; Pour 493, Contre 30, Abstain 23
@@ -58,7 +69,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L16N49095: CitizenGO's position on 'Liberté de recou))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-16-3289` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-16-3289 --by 'Christopher Joyce'`
 
-### 5. `an-16-629` l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de gr
+### 6. `an-16-629` l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de gr
 
 - **Why first (77 points):** a vote on the whole text; the last such vote on its bill; tier 1; split LIOT, LR, NI, RN (32 against their group); meaning line ready.
 - **When / result:** 2022-11-24; Assemblée nationale; adopté; Pour 337, Contre 32, Abstain 18
@@ -70,7 +81,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L16N46412: CitizenGO's position on 'Protéger et gara))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-16-629` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-16-629 --by 'Christopher Joyce'`
 
-### 6. `an-14-1291` l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).
+### 7. `senat-2019-19` sur l'ensemble de la proposition de loi tendant à assurer la neutralité religieuse des personnes concourant au service public de l'éducation
+
+- **Why first (76 points):** a vote on the whole text; the last such vote on its bill; tier 1; contested: 163-114; split Les Indépendants, Les Républicains, RDSE, UCI (17 against their group); meaning line quotes the source.
+- **When / result:** 2019-10-29; Sénat; Pour 163, Contre 114, Abstain 40
+- **On:** Service public de l'éducation et neutralité religieuse
+- **Area:** religious freedom
+- **Lobbies:** Pour: Les Républicains 130, UCI 13, RDSE 13, NI 5, Les Indépendants 2. Contre: SER 56, RDPI 23, CRCE-K 16, UCI 9, Les Indépendants 4, Les Républicains 3, RDSE 3. Abstain: UCI 20, Les Républicains 10, Les Indépendants 7, RDSE 3
+- Meaning: **Pour** = to pass the text “Service public de l'éducation et neutralité religieuse” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37850: CitizenGO's position on 'Service public de l'éducation et neutralité religieuse' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37850: CitizenGO's position on 'Service public d))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senat-2019-19` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm senat-2019-19 --by 'Christopher Joyce'`
+
+### 8. `an-14-1291` l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).
 
 - **Why first (75 points):** a vote on the whole text; the last such vote on its bill; tier 1; close: 241-262; meaning line ready.
 - **When / result:** 2016-06-21; Assemblée nationale; rejeté; Pour 241, Contre 262, Abstain 29
@@ -82,7 +105,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L14N33834: CitizenGO's position on 'Société : lutte ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-14-1291` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-14-1291 --by 'Christopher Joyce'`
 
-### 7. `an-15-2952` l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).
+### 9. `an-15-2952` l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).
 
 - **Why first (73 points):** a vote on the whole text; tier 1; contested: 86-59; split AGIR-E, DEM, LAREM, LR (16 against their group); meaning line ready.
 - **When / result:** 2020-10-08; Assemblée nationale; adopté; Pour 86, Contre 59, Abstain 7
@@ -94,7 +117,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N40346: CitizenGO's position on 'Renforcement du ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-15-2952` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-15-2952 --by 'Christopher Joyce'`
 
-### 8. `an-15-2742` l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).
+### 10. `an-15-2742` l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).
 
 - **Why first (73 points):** a vote on the whole text; the last such vote on its bill; tier 1; split LAREM, LT, MODEM, NI and 2 more (6 against their group); meaning line ready.
 - **When / result:** 2020-05-13; Assemblée nationale; adopté; Pour 355, Contre 150, Abstain 47
@@ -106,7 +129,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37327: CitizenGO's position on 'Lutte contre la ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-15-2742` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-15-2742 --by 'Christopher Joyce'`
 
-### 9. `an-15-2146` l'ensemble du projet de loi relatif à la bioéthique (première lecture).
+### 11. `senat-2022-8` sur l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire d
+
+- **Why first (71 points):** a vote on the whole text; tier 1; contested: 139-172; split Les Indépendants, Les Républicains, NI, RDSE and 1 more (22 against their group); meaning line quotes the source.
+- **When / result:** 2022-10-19; Sénat; Pour 139, Contre 172, Abstain 25
+- **Area:** abortion
+- **Lobbies:** Pour: SER 64, RDPI 18, CRCE-K 15, UCI 15, GEST 12, RDSE 9, Les Indépendants 3, Les Républicains 2, NI 1. Contre: Les Républicains 134, UCI 33, Les Indépendants 3, NI 1, RDSE 1. Abstain: Les Républicains 6, UCI 6, RDPI 6, RDSE 4, Les Indépendants 3
+- Meaning: **Pour** = to pass the text “sur l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'sur l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire d
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'sur l'ensemble de la))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senat-2022-8` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm senat-2022-8 --by 'Christopher Joyce'`
+
+### 12. `an-15-2146` l'ensemble du projet de loi relatif à la bioéthique (première lecture).
 
 - **Why first (70 points):** a vote on the whole text; tier 1; split GDR, LAREM, LR, LT and 4 more (38 against their group); meaning line ready.
 - **When / result:** 2019-10-15; Assemblée nationale; adopté; Pour 359, Contre 114, Abstain 72
@@ -118,7 +152,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37672: CitizenGO's position on 'Bioéthique' need))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-15-2146` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-15-2146 --by 'Christopher Joyce'`
 
-### 10. `senat-2025-328` sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la question
+### 13. `senat-2010-251` sur l'ensemble du projet de loi relatif à la bioéthique dans la rédaction du texte proposé par la commission mixte paritaire
+
+- **Why first (70 points):** a vote on the whole text; tier 1; close: 170-157; split Les Républicains, NI, UCI (7 against their group); meaning line quotes the source.
+- **When / result:** 2011-06-23; Sénat; Pour 170, Contre 157, Abstain 12
+- **Area:** surrogacy and embryology
+- **Lobbies:** Pour: Les Républicains 141, UCI 25, NI 4. Contre: SER 115, CRCE-K 24, RDSE 11, Les Républicains 3, NI 2, UCI 2. Abstain: RDSE 7, Les Républicains 2, NI 2, UCI 1
+- Meaning: **Pour** = to pass the text “sur l'ensemble du projet de loi relatif à la bioéthique dans la rédaction du texte…” as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'sur l'ensemble du projet de loi relatif à la bioéthique dans la rédaction du texte proposé par la commission mixte paritaire' needs a human 
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'sur l'ensemble du pr))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senat-2010-251` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm senat-2010-251 --by 'Christopher Joyce'`
+
+### 14. `senat-2025-328` sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la question
 
 - **Why first (67 points):** tier 1; close: 169-164; split Les Indépendants, Les Républicains, RDPI, UCI (23 against their group); meaning line ready; this year.
 - **When / result:** 2026-07-07; Sénat; Pour 169, Contre 164, Abstain 11
@@ -129,7 +174,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commissio))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `senat-2025-328` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm senat-2025-328 --by 'Christopher Joyce'`
 
-### 11. `an-17-5728` l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).
+### 15. `an-17-5728` l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).
 
 - **Why first (65 points):** a vote on the whole text; watched bill DLR5L17N51672; values proposed: one tick to sign; near-unanimous (491-0, lower); meaning line ready; this year.
 - **When / result:** 2026-02-25; Assemblée nationale; adopté; Pour 491, Contre 0, Abstain 69
@@ -142,7 +187,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (unanimous (Pour 491, Contre 0): it tells nobody apart)
 - **Sign:** `python3 tools/country_5ca.py --cc fr --confirm an-17-5728 --by 'Christopher Joyce'`
 
-### 12. `an-15-4204` l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).
+### 16. `an-15-4204` l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).
 
 - **Why first (64 points):** a vote on the whole text; tier 1; split AGIR-E, LAREM, NI, SOC (14 against their group); meaning line ready.
 - **When / result:** 2021-11-30; Assemblée nationale; adopté; Pour 79, Contre 36, Abstain 8
@@ -154,7 +199,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N40346: CitizenGO's position on 'Renforcement du ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-15-4204` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-15-4204 --by 'Christopher Joyce'`
 
-### 13. `an-15-3808` l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture).
+### 17. `an-15-3808` l'ensemble du projet de loi relatif à la bioéthique (nouvelle lecture).
 
 - **Why first (64 points):** a vote on the whole text; tier 1; split DEM, LAREM, LR, NI and 1 more (8 against their group); meaning line ready.
 - **When / result:** 2021-06-09; Assemblée nationale; adopté; Pour 84, Contre 43, Abstain 3
@@ -166,7 +211,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37672: CitizenGO's position on 'Bioéthique' need))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-15-3808` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-15-3808 --by 'Christopher Joyce'`
 
-### 14. `an-14-569` l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous cert
+### 18. `an-14-569` l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous cert
 
 - **Why first (63 points):** a vote on the whole text; the last such vote on its bill; tier 1; contested: 314-223; meaning line ready.
 - **When / result:** 2013-07-16; Assemblée nationale; adopté; Pour 314, Contre 223, Abstain 3
@@ -178,7 +223,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L14N29621: CitizenGO's position on 'Modifier la loi ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-14-569` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-14-569 --by 'Christopher Joyce'`
 
-### 15. `an-15-2856` l'ensemble du projet de loi relatif à la bioéthique (deuxième lecture).
+### 19. `an-15-2856` l'ensemble du projet de loi relatif à la bioéthique (deuxième lecture).
 
 - **Why first (62 points):** a vote on the whole text; tier 1; split LAREM, LR, MODEM, SOC (11 against their group); meaning line ready.
 - **When / result:** 2020-07-31; Assemblée nationale; adopté; Pour 60, Contre 37, Abstain 4
@@ -190,7 +235,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for DLR5L15N37672: CitizenGO's position on 'Bioéthique' need))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `an-15-2856` in config/fr_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc fr --confirm an-15-2856 --by 'Christopher Joyce'`
 
-### 16. `an-17-5492` l'amendement n° 211 de Mme Abadie-Amiel à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et
+### 20. `an-17-5492` l'amendement n° 211 de Mme Abadie-Amiel à l'article 14 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et
 
 - **Why first (61 points):** amendment-level (lower); watched bill DLR5L17N51672; close: 48-45; split DEM, ECOS, EPR, HOR (8 against their group); meaning line ready; this year.
 - **When / result:** 2026-02-18; Assemblée nationale; adopté; Pour 48, Contre 45, Abstain 45
@@ -202,67 +247,21 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc fr --confirm an-17-5492 --by 'Christopher Joyce'`
 
-### 17. `an-17-5442` l'amendement n° 11 de Mme Corneloup et les amendements identiques suivants à l'article premier de la proposition de loi visant à garantir l'
-
-- **Why first (61 points):** amendment-level (lower); watched bill DLR5L17N51672; close-ish: 88-104; split DEM, DR, EPR, HOR and 2 more (14 against their group); meaning line ready; this year.
-- **When / result:** 2026-02-17; Assemblée nationale; rejeté; Pour 88, Contre 104, Abstain 2
-- **On:** Soins palliatifs et d’accompagnement
-- **Area:** assisted dying
-- **Lobbies:** Pour: RN 52, DR 13, UDDPLR 8, HOR 4, EPR 3, LIOT 3, NI 2, GDR 2, DEM 1. Contre: LFI-NFP 27, SOC 23, EPR 20, ECOS 13, HOR 8, DEM 6, LIOT 3, NI 3, DR 1. Abstain: GDR 1, HOR 1
-- Meaning: **Pour** = to adopt amendment 11 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Makes help from the care team with advance directives optional at the patient's wish; an autonomy tweak with no clea)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc fr --confirm an-17-5442 --by 'Christopher Joyce'`
-
-### 18. `an-17-5469` l'amendement n° 86 de M. Pilato à l'article 7 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soin
-
-- **Why first (60 points):** amendment-level (lower); watched bill DLR5L17N51672; close: 87-84; split EPR, LIOT, NI, SOC (7 against their group); meaning line ready; this year.
-- **When / result:** 2026-02-17; Assemblée nationale; adopté; Pour 87, Contre 84, Abstain 14
-- **On:** Soins palliatifs et d’accompagnement
-- **Area:** assisted dying
-- **Lobbies:** Pour: SOC 29, LFI-NFP 29, ECOS 15, GDR 4, EPR 4, DR 3, LIOT 2, NI 1. Contre: RN 40, EPR 17, HOR 12, UDDPLR 6, NI 4, DEM 3, SOC 1, LIOT 1. Abstain: DR 13, EPR 1
-- Meaning: **Pour** = to adopt amendment 86 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026); **Contre** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** procedural: evidence only, places nobody (Not scored (amendment reading, 2026-10-12): Adds prescribed sports activities to the funded scope; marginal with no clear CitizenGO stake.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc fr --confirm an-17-5469 --by 'Christopher Joyce'`
-
-### 19. `an-17-2106` l’ensemble de la proposition de loi visant à garantir l'égal accès de tous à l’accompagnement et aux soins palliatifs (première lecture).
-
-- **Why first (60 points):** a vote on the whole text; watched bill DLR5L17N51672; values proposed: one tick to sign; near-unanimous (560-0, lower); meaning line ready.
-- **When / result:** 2025-05-27; Assemblée nationale; adopté; Pour 560, Contre 0, Abstain 3
-- **On:** Soins palliatifs et d’accompagnement
-- **Area:** assisted dying
-- **Lobbies:** Pour: RN 121, EPR 90, LFI-NFP 67, SOC 65, DR 49, ECOS 36, DEM 35, HOR 33, LIOT 23, PO847173 16, GDR 15, NI 10. Abstain: RN 2, DEM 1
-- Meaning: **Pour** = to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole; **Contre** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** Pour +2, Contre -2
-  - Voted Pour on DLR5L17N51672 (Palliative care law (Loi 2026-404): funds palliative units, non-profit maisons d'accompagn): for passing it, with CitizenGO's position.
-- **Auto-check:** left for a person: not placeable (unanimous (Pour 560, Contre 0): it tells nobody apart)
-- **Sign:** `python3 tools/country_5ca.py --cc fr --confirm an-17-2106 --by 'Christopher Joyce'`
-
-### 20. `an-17-1725` l'ensemble de la proposition de loi visant à lutter contre la pédocriminalité (première lecture).
-
-- **Why first (60 points):** a vote on the whole text; the last such vote on its bill; tier 1; values proposed: one tick to sign; near-unanimous (56-0, lower); meaning line ready.
-- **When / result:** 2025-05-15; Assemblée nationale; adopté; Pour 56, Contre 0
-- **On:** Lutter contre la pédocriminalité
-- **Area:** prostitution and trafficking
-- **Lobbies:** Pour: LIOT 13, RN 10, DEM 7, SOC 6, LFI-NFP 5, HOR 4, GDR 3, ECOS 3, EPR 2, PO847173 2, DR 1
-- Meaning: **Pour** = voted to pass, as a whole and at first reading, the bill to combat the sexual abuse of children; **Contre** = voted against passing that bill to combat the sexual abuse of children. _(read by the free session judge)_
-- **Proposed:** Pour +2, Contre -2
-  - Voted Pour on DLR5L17N50627 (Strengthens criminal law against child sexual abuse and exploitation): for passing it, with CitizenGO's position.
-- **Auto-check:** left for a person: not placeable (unanimous (Pour 56, Contre 0): it tells nobody apart)
-- **Sign:** `python3 tools/country_5ca.py --cc fr --confirm an-17-1725 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
-- **abortion** (38 waiting): #2 `an-15-4414` 2022-02-23, 80 pts; #4 `an-16-3289` 2024-01-30, 77 pts; #5 `an-16-629` 2022-11-24, 77 pts
-- **assisted dying** (76 waiting): #10 `senat-2025-328` 2026-07-07, 67 pts; #11 `an-17-5728` 2026-02-25, 65 pts; #16 `an-17-5492` 2026-02-18, 61 pts
-- **gender medicine and children** (3 waiting): #201 `senat-2023-201` 2024-05-28, 19 pts; #202 `senat-2023-202` 2024-05-28, 19 pts; #208 `senat-2023-203` 2024-05-28, 18 pts
-- **parental rights and education** (4 waiting): #90 `an-17-8667` 2026-10-09, 32 pts; #110 `an-15-1516` 2018-11-29, 30 pts; #233 `an-17-7216` 2026-06-01, 15 pts
-- **free speech and civil liberties** (42 waiting): #8 `an-15-2742` 2020-05-13, 73 pts; #23 `an-17-5190` 2026-01-26, 55 pts; #26 `an-17-5180` 2026-01-26, 54 pts
-- **religious freedom** (10 waiting): #111 `senat-2025-234` 2026-05-05, 29 pts; #112 `senat-2025-235` 2026-05-05, 29 pts; #113 `senat-2025-236` 2026-05-05, 29 pts
-- **marriage and family** (10 waiting): #40 `an-15-4410` 2022-02-21, 49 pts; #50 `an-15-4419` 2022-02-24, 43 pts; #312 `an-14-122` 2013-02-03, 5 pts
-- **surrogacy and embryology** (142 waiting): #1 `an-17-10285` 2026-12-02, 83 pts; #3 `an-15-3855` 2021-06-29, 80 pts; #6 `an-14-1291` 2016-06-21, 75 pts
-- **prostitution and trafficking** (10 waiting): #20 `an-17-1725` 2025-05-15, 60 pts; #25 `an-14-1265` 2016-04-06, 55 pts; #46 `an-14-738` 2013-12-04, 45 pts
+- **abortion** (53 waiting): #3 `an-15-4414` 2022-02-23, 80 pts; #5 `an-16-3289` 2024-01-30, 77 pts; #6 `an-16-629` 2022-11-24, 77 pts
+- **assisted dying** (132 waiting): #14 `senat-2025-328` 2026-07-07, 67 pts; #15 `an-17-5728` 2026-02-25, 65 pts; #20 `an-17-5492` 2026-02-18, 61 pts
+- **gender medicine and children** (6 waiting): #267 `senat-2023-201` 2024-05-28, 19 pts; #268 `senat-2023-202` 2024-05-28, 19 pts; #280 `senat-2023-203` 2024-05-28, 18 pts
+- **conversion practices** (1 waiting): #400 `senat-2021-55` 2021-12-07, 11 pts
+- **sex-based rights** (1 waiting): #504 `an-15-1440` 2018-11-21, 1 pts
+- **parental rights and education** (17 waiting): #105 `an-17-8667` 2026-10-09, 32 pts; #132 `an-15-1516` 2018-11-29, 30 pts; #327 `an-17-7216` 2026-06-01, 15 pts
+- **free speech and civil liberties** (63 waiting): #10 `an-15-2742` 2020-05-13, 73 pts; #30 `an-17-5190` 2026-01-26, 55 pts; #33 `an-17-5180` 2026-01-26, 54 pts
+- **religious freedom** (41 waiting): #7 `senat-2019-19` 2019-10-29, 76 pts; #29 `senat-2022-271` 2023-04-11, 56 pts; #49 `senat-2020-112` 2021-04-12, 49 pts
+- **marriage and family** (105 waiting): #48 `an-15-4410` 2022-02-21, 49 pts; #61 `an-15-4419` 2022-02-24, 43 pts; #117 `senat-2019-72` 2020-01-23, 31 pts
+- **surrogacy and embryology** (218 waiting): #1 `an-17-10285` 2026-12-02, 83 pts; #2 `senat-2019-89` 2020-02-04, 83 pts; #4 `an-15-3855` 2021-06-29, 80 pts
+- **migration** (1 waiting): #204 `senat-2007-8` 2007-10-03, 24 pts
+- **prostitution and trafficking** (26 waiting): #24 `an-17-1725` 2025-05-15, 60 pts; #26 `senat-2015-174` 2016-03-10, 60 pts; #32 `an-14-1265` 2016-04-06, 55 pts
+- **organ donation** (1 waiting): #417 `an-16-4064` 2024-06-06, 9 pts
 
 ## How the points work
 

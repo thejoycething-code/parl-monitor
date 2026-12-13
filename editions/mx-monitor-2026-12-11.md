@@ -6,9 +6,7 @@ _Cámara de Diputados. Edition 9, covering 11 December 2026 to 11 December 2026.
 
 ## This week · Fri 11 to Sun 20 December
 
-| When | Where | What | Issue |
-|---|---|---|---|
-| Tue 15 Dec | DIPUTADOS | [De la Comisión de Presupuesto y Cuenta Pública, a la vigésima sexta reunión ordinaria, que tendrá lugar el martes 15 de diciembre, a las 10:30 horas](https://gaceta.diputados.gob.mx/Gaceta/66/2026/dic/20261210.html#Convocatoria7), Comisión de Presupuesto y Cuenta Pública | sex-based rights · free speech and civil liberties |
+*Nothing on our issues in the published agendas this week.*
 
 ## Further afield · Mon 21 December to 14 February
 
@@ -44,16 +42,17 @@ _Cámara de Diputados. Edition 9, covering 11 December 2026 to 11 December 2026.
 **A quiet fortnight.** Nothing on our ground in the Cámara de Diputados between 11 December 2026 and 11 December 2026.
 
 - Watchlist: 12 item(s), none moved.
-- Store last read 11 December 2026.
+- Store last read 13 December 2026.
 - Left out by the noise filters: nothing.
 - Week ahead (the Gaceta Parlamentaria's orden del día and committee convocatorias (Cámara de Diputados)): read 11 December 2026, 1231 point(s), 105 on our ground or watched; the agenda reaches 15 December 2026. 12 Gaceta issue(s) read from 2026-12-12 back 16 days.
 
 ### Coverage notes
 
-- Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 14 Feb; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 0 row(s) on our ground or watched to Sun 14 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Diario Oficial de la Federación acuerdos, reglamentos and NOMs, and draft NOMs out for comment (mirrored from gov docs): read 2026-12-11, 2 in the window, 2 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 
 ### State congresses
 

@@ -132,3 +132,109 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO'): read the question put, then write yea/nay."
     reasoning: "Area 5 (sex-based rights). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "senado-2024-05-22-15e191e40a"
+    status: needs_reading
+    title: "A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 250 de 2022 Senado por medio de la cual se aprueba el “Protocolo contra el Tráfico Ilícito de Migrantes por Tierra, Mar y Aire, que complementa la C"
+    "on": "TRAFICO ILICITO DE MIGRANTES POR MEDIO DE LA CUAL SE APRUEBA EL «PROTOCOLO CONTRA EL TRÁFICO ILÍCITO DE MIGRANTES POR TIERRA, MAR Y AIRE, QUE COMPLEMENTA LA CONVENCIÓN DE LAS NACIONES UNIDAS CONTRA LA"
+    dated: "2024-05-22"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Sí 59, No 0"
+    lobbies: "Sí: ? 59"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 250 de 2022 Senado por medio'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-2024-05-22-7b536f1c33"
+    status: needs_reading
+    title: "A la omisión de la lectura del articulado, el bloque del articulado, título y que haga su Tránsito a la otra Cámara del Proyecto de Ley número 250 de 2022 Senado por medio de la cual se aprueba el “Protocolo contra el Tráfico Ilícito de Mig"
+    "on": "TRAFICO ILICITO DE MIGRANTES POR MEDIO DE LA CUAL SE APRUEBA EL «PROTOCOLO CONTRA EL TRÁFICO ILÍCITO DE MIGRANTES POR TIERRA, MAR Y AIRE, QUE COMPLEMENTA LA CONVENCIÓN DE LAS NACIONES UNIDAS CONTRA LA"
+    dated: "2024-05-22"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "Sí 61, No 0"
+    lobbies: "Sí: ? 61"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A la omisión de la lectura del articulado, el bloque del articulado, título y que haga su Tránsito a la otra Cámara del '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-2024-06-06-19e8d8ec9c"
+    status: needs_reading
+    title: "A LA OMISIÓN DE LA LECTURA DEL BLOQUE DEL ARTICULADO, BLOQUE DEL ARTICULADO CON PROPOSICIÓN MODIFICATIV A AL ARTÍCULO 2 TÍTULO Y QUE SEA LEY DEL PROYECTO DE LEY NÚMERO 257 DE 2024 SENADO, 383 DE 2023 CÁMARA por el cual se promueve la donaci"
+    "on": "DONACIÓN DE ALIMENTOS EN COLOMBIA Por el cual se promueve la donación de alimentos, la seguridad alimentaria y se aporta al objetivo de “hambre cero” en Colombia y se dictan otras disposiciones"
+    dated: "2024-06-06"
+    chamber: "senado"
+    areas: [8]
+    tier: 1
+    result: "Sí 77, No 0"
+    lobbies: "Sí: ? 77"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A LA OMISIÓN DE LA LECTURA DEL BLOQUE DEL ARTICULADO, BLOQUE DEL ARTICULADO CON PROPOSICIÓN MODIFICATIV A AL ARTÍCULO 2 '): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-2024-07-31-ac4cf809dc"
+    status: needs_reading
+    title: "A la omisión de la lectura del articulado, bloque del articulado con las modificaciones propuestas, titulo y tránsito del Proyecto de Ley número 83 de 2023 Senado por medio de la cual se establecen disposiciones para el desarrollo de entorn"
+    "on": "ENTORNOS DIGITALES SEGUROS Por medio de la cual se establecen disposiciones para el desarrollo de entornos digitales sanos y seguros para los niños, niñas y adolescentes del país"
+    dated: "2024-07-31"
+    chamber: "senado"
+    areas: [6, 7]
+    tier: 1
+    result: "Sí 50, No 0"
+    lobbies: "Sí: ? 50"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('A la omisión de la lectura del articulado, bloque del articulado con las modificaciones propuestas, titulo y tránsito de'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-2024-09-04-a9f713b499"
+    status: needs_reading
+    title: "A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones 2º, 5º, 6º, 10 y 15 avaladas, el título y que haga su tránsito a la Honorable Cámara de Representantes del Proyecto de Ley número 162 de 2023 Senado p"
+    "on": "SALUD MENTAL Por medio del cual se crean medidas de sensibilización, visibilización, prevención, protección, atención frente a la salud mental y la violencia del entorno digital en los niños, niñas y"
+    dated: "2024-09-04"
+    chamber: "senado"
+    areas: [6]
+    tier: 1
+    result: "Sí 67, No 0"
+    lobbies: "Sí: ? 67"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones 2º, 5º, 6º, 10 y 15 avaladas, '): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-2024-11-13-6a6a155b6c"
+    status: needs_reading
+    title: "A la proposición modificativa al artículo 15 presentada por la honorable Senadora Clara Eugenia López Obregón y Aída Marina Quilcué Vivas al Proyecto de Ley número 297 de 2024 Senado, 155 de 2023 Cámara, acumulado por el Proyecto de Ley 164"
+    "on": "PROHIBICIÓN MATRIMONIO INFANTIL Por medio del cual se prohíbe el Matrimonio Infantil y las Uniones Tempranas (MIUT) en las cuales uno o ambos de los contrayentes o compañeros permanentes sean personas"
+    dated: "2024-11-13"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Sí 23, No 31"
+    lobbies: "Sí: ? 23. No: ? 31"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A la proposición modificativa al artículo 15 presentada por la honorable Senadora Clara Eugenia López Obregón y Aída Mar'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "senado-2024-11-13-9971872309"
+    status: needs_reading
+    title: "A la proposición modificativa al artículo 15 presentada por la honorable Senadora Karina Espinosa Oliver al Proyecto de Ley número 297 de 2024 Senado, 155 de 2023 Cámara, acumulado por el Proyecto de Ley número 164 de 2023 Cámara por medio"
+    "on": "PROHIBICIÓN MATRIMONIO INFANTIL Por medio del cual se prohíbe el Matrimonio Infantil y las Uniones Tempranas (MIUT) en las cuales uno o ambos de los contrayentes o compañeros permanentes sean personas"
+    dated: "2024-11-13"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    result: "Sí 15, No 38"
+    lobbies: "Sí: ? 15. No: ? 38"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A la proposición modificativa al artículo 15 presentada por la honorable Senadora Karina Espinosa Oliver al Proyecto de '): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

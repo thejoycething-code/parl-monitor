@@ -50,7 +50,7 @@ _Congreso de los Diputados. Edition 12, covering 6 December 2026 to 12 December 
 - Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 14 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: BOE reales decretos and órdenes; draft reales decretos and órdenes in audiencia pública (mirrored from gov docs): read 2026-12-12, 6 in the window, 6 on our ground; Reales decretos-leyes: the Congreso's convalidation votes (mirrored): read 2026-12-12, 22 in the window, 0 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 
 ### Regional parliaments

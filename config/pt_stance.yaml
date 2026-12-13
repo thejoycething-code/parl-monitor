@@ -2804,3 +2804,169 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XVI/J/533: CitizenGO's position on 'Consagra o acesso ao passaporte especial para os funcionários consulares em funções no estrangeiro, alterando o Decreto-Lei n.º 83/2000, de ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "XIII/-347324603"
+    status: needs_reading
+    title: "Votação na especialidade: Votação das Propostas apresentadas pelo BE de alteração aos artigos 8.º e 14.º da Lei n.º 32/2006, de 26 de julho"
+    "on": "Regula o acesso à gestação de substituição nos casos de ausência de útero, de lesão ou de doença deste órgão que impeça de forma absoluta e definitiva a gravidez, procedendo à segunda alteração à lei"
+    dated: "2016-07-20"
+    chamber: "ar"
+    areas: [10]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 84, PSD 20, BE 19, PEV 2, PAN 1. Contra: PSD 63, CDS-PP 18, PCP 15, PS 2. Abstain: PSD 8 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação na especialidade: Votação das Propostas apresentadas pelo BE de alteração aos artigos 8.º e 14.º da Lei n.º 32/2'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-1970590879"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração da IL, de emenda ao n.º 3 do artigo 3.º da Lei da Nacionalidade, constante do artigo 2.º do Decreto"
+    "on": "Alarga a aplicação do princípio do jus soli na Lei da Nacionalidade Portuguesa (Nona alteração à Lei n.º 37/81, de 3 de outubro, que aprova a Lei da Nacionalidade)"
+    dated: "2020-10-02"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Rejeitado"
+    lobbies: "A favor: PAN 3, IL 1. Contra: PS 108, PSD 79, PCP 10, CDS-PP 5, PEV 2, CH 1. Abstain: BE 19, Ninsc 2 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração da IL, de emenda ao n.º 3 do artigo 3.º da Lei da Nacionalidade, constan'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-216311374"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do PS, de aditamento de um novo n.º 3 ao artigo 9.º da Lei da Nacionalidade, constante do artigo 2.º do Decreto"
+    "on": "Alarga a aplicação do princípio do jus soli na Lei da Nacionalidade Portuguesa (Nona alteração à Lei n.º 37/81, de 3 de outubro, que aprova a Lei da Nacionalidade)"
+    dated: "2020-10-02"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 108, PSD 79, PCP 10, PAN 3, PEV 2, Ninsc 1. Contra: CDS-PP 5, CH 1, IL 1. Abstain: BE 19, Ninsc 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação na especialidade: Proposta de alteração do PS, de aditamento de um novo n.º 3 ao artigo 9.º da Lei da Nacionalid'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-217295605"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do BE, de eliminação do n.º 4 do artigo 3.º da Lei da Nacionalidade, constante do artigo 2.º do Decreto"
+    "on": "Alarga a aplicação do princípio do jus soli na Lei da Nacionalidade Portuguesa (Nona alteração à Lei n.º 37/81, de 3 de outubro, que aprova a Lei da Nacionalidade)"
+    dated: "2020-10-02"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 108, PSD 79, BE 19, PCP 10, PAN 3, Ninsc 2, PEV 2. Contra: CDS-PP 5, CH 1, IL 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação na especialidade: Proposta de alteração do BE, de eliminação do n.º 4 do artigo 3.º da Lei da Nacionalidade, con'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-2595896527"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do BE, de emenda ao n.º 3 do artigo 3.º da Lei da Nacionalidade, constante do artigo 2.º do Decreto"
+    "on": "Alarga a aplicação do princípio do jus soli na Lei da Nacionalidade Portuguesa (Nona alteração à Lei n.º 37/81, de 3 de outubro, que aprova a Lei da Nacionalidade)"
+    dated: "2020-10-02"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Rejeitado"
+    lobbies: "A favor: BE 19, PCP 10, PAN 3, PEV 2, Ninsc 1. Contra: PS 108, PSD 79, CDS-PP 5, Ninsc 1, CH 1, IL 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do BE, de emenda ao n.º 3 do artigo 3.º da Lei da Nacionalidade, constan'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-3256190140"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do BE, de emenda ao n.º 1 do artigo 3.º da Lei da Nacionalidade, constante do artigo 2.º do Decreto"
+    "on": "Alarga a aplicação do princípio do jus soli na Lei da Nacionalidade Portuguesa (Nona alteração à Lei n.º 37/81, de 3 de outubro, que aprova a Lei da Nacionalidade)"
+    dated: "2020-10-02"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Rejeitado"
+    lobbies: "A favor: BE 19, PCP 10, PAN 3, PEV 2, Ninsc 1. Contra: PS 108, PSD 79, CDS-PP 5, Ninsc 1, CH 1, IL 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do BE, de emenda ao n.º 1 do artigo 3.º da Lei da Nacionalidade, constan'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-3500675002"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do BE, de eliminação do n.º 5 do artigo 3.º da Lei da Nacionalidade, constante do artigo 2.º do Decreto"
+    "on": "Alarga a aplicação do princípio do jus soli na Lei da Nacionalidade Portuguesa (Nona alteração à Lei n.º 37/81, de 3 de outubro, que aprova a Lei da Nacionalidade)"
+    dated: "2020-10-02"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 108, PSD 79, BE 19, PCP 10, CDS-PP 5, PAN 3, Ninsc 2, PEV 2, CH 1. Contra: IL 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação na especialidade: Proposta de alteração do BE, de eliminação do n.º 5 do artigo 3.º da Lei da Nacionalidade, con'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-839129675"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do BE, de aditamento de um novo n.º 3 ao artigo 9.º da Lei da Nacionalidade, constante do artigo 2.º do Decreto"
+    "on": "Alarga a aplicação do princípio do jus soli na Lei da Nacionalidade Portuguesa (Nona alteração à Lei n.º 37/81, de 3 de outubro, que aprova a Lei da Nacionalidade)"
+    dated: "2020-10-02"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Rejeitado"
+    lobbies: "A favor: BE 19, PCP 10, PAN 3, Ninsc 2, PEV 2. Contra: PS 108, PSD 79, CDS-PP 5, CH 1, IL 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação na especialidade: Proposta de alteração do BE, de aditamento de um novo n.º 3 ao artigo 9.º da Lei da Nacionalid'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-846866082"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração da IL, de emenda ao n.º 1 do artigo 3.º da Lei da Nacionalidade, constante do artigo 2.º do Decreto"
+    "on": "Alarga a aplicação do princípio do jus soli na Lei da Nacionalidade Portuguesa (Nona alteração à Lei n.º 37/81, de 3 de outubro, que aprova a Lei da Nacionalidade)"
+    dated: "2020-10-02"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Rejeitado"
+    lobbies: "A favor: BE 19, PAN 3, Ninsc 2, IL 1. Contra: PS 108, PSD 79, PCP 10, CDS-PP 5, PEV 2, CH 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração da IL, de emenda ao n.º 1 do artigo 3.º da Lei da Nacionalidade, constan'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-984751145"
+    status: needs_reading
+    title: "Votação na especialidade: Proposta de alteração do BE, de emenda do n.º 2 do artigo 9.º da Lei da Nacionalidade, constante do artigo 2.º do Decreto"
+    "on": "Alarga a aplicação do princípio do jus soli na Lei da Nacionalidade Portuguesa (Nona alteração à Lei n.º 37/81, de 3 de outubro, que aprova a Lei da Nacionalidade)"
+    dated: "2020-10-02"
+    chamber: "ar"
+    areas: [11]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 108, PSD 79, BE 19, PCP 10, PAN 3, Ninsc 2, PEV 2. Contra: CDS-PP 5, CH 1, IL 1 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Proposta de alteração do BE, de emenda do n.º 2 do artigo 9.º da Lei da Nacionalidade, constan'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "XIV/-874399373"
+    status: needs_reading
+    title: "Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de 26 de julho (constante do artigo 2.º do Decreto); Emenda ao n.º 1 do artigo 22.º-A da Lei n.º 32/200"
+    "on": "Altera o Regime da Procriação Medicamente Assistida, permitindo a inseminação post mortem para realização de projeto parental claramente estabelecido (sétima alteração à Lei n.º 32/2006, de 26 de julh"
+    dated: "2021-10-22"
+    chamber: "ar"
+    areas: [10]
+    tier: 1
+    result: "Aprovado"
+    lobbies: "A favor: PS 103, BE 19, PCP 10, PAN 3, Ninsc 2, PEV 2, IL 1. Contra: PSD 79, CDS-PP 5, CH 1. Abstain: PS 5 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

@@ -75,6 +75,7 @@
 | [S-252](https://www.parl.ca/legisinfo/en/bill/45-1/s-252) Stopping Internet Sexual Exploitation Act (the Protect Act) | Free speech, privacy and civil liberties | Senate Public Bill | At consideration in committee in the Senate (last stage: Second reading in the Senate, 2026-12-03) | Yonah Martin |
 | [C-255](https://www.parl.ca/legisinfo/en/bill/45-1/c-255) An Act to amend the Criminal Code (mischief - religious property) | Freedom of religion | Private Member's Bill | Bill defeated (source: openparliament.ca (republishing House of Commons data)) | Kelly Block |
 
+- *S-235, judge 2/3: Senate bill for a national anti-trafficking strategy has cleared third reading and now goes to the Commons. Track its scope and any wording on sexual exploitation before House debate.*
 - *S-252, judge 2/3: A Senate bill on consent for pornographic material is at second reading. It touches online safety and the line between protecting victims and expanding speech controls, so the edition should track it.*
 
 ### New bills this week (0)
@@ -110,10 +111,12 @@
 
 ### Debate on our ground (2 speeches, 2 debates)
 
-*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted.*
+*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted. Under a debate, one line per member says what they argued, where the free session judge has read the speech.*
 
 - **House**, [2026-12-02](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-177/hansard): The Economy. 1 speech(es) by Tamara Kronis (CPC 1). *Areas: Assisted dying.*
+  - Tamara Kronis (CPC): Tamara Kronis argued that the government's reply to a question on promised food bank funding was a non-answer, and that it had tried to renege on that funding.
 - **House**, [2026-12-03](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-178/hansard): Health. 1 speech(es) by Corey Tochor (CPC 1). *Areas: Assisted dying.*
+  - Corey Tochor (CPC): Corey Tochor argued that a dying man was left waiting nine months for psilocybin, which the government then blocked, and was approved for MAID instead.
 
 ### Committees: witnesses on our ground (none this week; last 30 days: 63 testimony)
 
@@ -167,16 +170,22 @@
   - 2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property)
   - Meaning: **Yea** = to give Bill C-255 (mischief, religious property) a second reading: agree its principle and send it to committee; **Nay** = against giving it a second reading. _(by rule, from the vote's wording and the bill)_
   - *5CA: no reading yet: places nobody until one is written and signed.*
+  - *Judge 3/3: Every Liberal and Bloc MP voted down C-255 on attacks on places of worship, 194 to 129; Conservatives alone backed it. Press MPs on this split now.*
 
 ### Written questions (5 on our ground, asked or answered this week)
 
 *Questions on the Order Paper, in the member's own words; the government has 45 days to respond. The response's text is on the House's Written Questions site.*
 
 - [Q-1784](https://www.ourcommons.ca/written-questions/45-1/q-1784) **Fraser Tolmie** (Conservative), 2026-12-04: With regard to Veterans Affairs Canada and medical assistance in dying, since June 17, 2016 *No answer yet (due 25 Jan).* *Areas: Assisted dying.*
+  - *Judge 2/3: A written question asks for every Veterans Affairs training script and guidance document on assisted dying since 2016. The answer will show whether veterans are being steered towards MAID.*
 - [Q-1773](https://www.ourcommons.ca/written-questions/45-1/q-1773) **Tamara Jansen** (Conservative), 2026-12-03: With regard to consultations and discussions by Health Canada and the Department of Justice Canada concerning advance requests for medical assistance in dying since June… *No answer yet (due 25 Jan).* *Areas: Assisted dying.*
+  - *Judge 3/3: This question asks for the details of Health Canada's advance-request consultations on MAID, a live route to expanding assisted dying. The answer could signal policy, so brief MPs now.*
 - [Q-1771](https://www.ourcommons.ca/written-questions/45-1/q-1771) **Tamara Jansen** (Conservative), 2026-12-02: With regard to federal-provincial-territorial discussions on advance requests for medical assistance in dying and Quebec's advance-request regime, since October 30, 2024 *No answer yet (due 25 Jan).* *Areas: Assisted dying.*
+  - *Judge 2/3: Asks for the meetings and data behind federal-provincial talks on advance MAID requests since October 2024. The reply will show whether Quebec's regime is being expanded. Track it.*
 - [Q-1770](https://www.ourcommons.ca/written-questions/45-1/q-1770) **Tamara Jansen** (Conservative), 2026-12-02: With regard to clinical guidance and evidence supporting the advance-request provisions of Bill C-41, Medical Assistance in Dying Safeguards Act *No answer yet (due 25 Jan).* *Areas: Assisted dying.*
+  - *Judge 2/3: Asks whether Health Canada has any clinical standard for assessing advance requests under Bill C-41. A "no" would expose a gap in safeguards, so track the reply.*
 - [Q-1769](https://www.ourcommons.ca/written-questions/45-1/q-1769) **Tamara Jansen** (Conservative), 2026-12-02: With regard to the federal monitoring of advance requests for medical assistance in dying and Bill C-41, Medical Assistance in Dying Safeguards Act *No answer yet (due 25 Jan).* *Areas: Assisted dying.*
+  - *Judge 2/3: Asks whether Health Canada is amending monitoring rules for advance assisted-dying requests under Bill C-41. The reply will show whether safeguards are keeping pace. Track it.*
 
 ### Coverage
 

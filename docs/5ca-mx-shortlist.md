@@ -1,12 +1,12 @@
 # Mexico 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-08, by rules, no AI call. **This list confirms nothing.** It ranks the 24 readings waiting in `config/mx_stance.yaml` (1 proposed, 5 procedural, 18 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-mx-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 38 readings waiting in `config/mx_stance.yaml` (1 proposed, 5 procedural, 32 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-mx-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
 **All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
 
-    python3 tools/country_5ca.py --cc mx --confirm dip-66-234 dip-66-316 dip-66-280 dip-66-283 dip-66-200 dip-66-199 --by 'Christopher Joyce'
+    python3 tools/country_5ca.py --cc mx --confirm dip-66-234 dip-66-316 dip-66-280 dip-66-283 dip-66-200 --by 'Christopher Joyce'
 
 ## Top 20
 
@@ -44,7 +44,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc mx --confirm dip-66-316 --by 'Christopher Joyce'`
 
-### 4. `dip-66-280` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATER
+### 4. `dip-65-526` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE SALUD, EN MATERIA DE OBJECIÓN DE CONCIENCIA (EN LO GE
+
+- **Why first (45 points):** a vote on the whole text; tier 1; split MORENA, PRI (3 against their group); meaning line quotes the source.
+- **When / result:** 2023-10-31; Cámara de Diputados; A favor 304, En contra 101, Abstain 13
+- **Area:** abortion, religious freedom
+- **Lobbies:** A favor: MORENA 170, PRI 46, PVEM 32, PT 24, MC 20, PRD 12. En contra: PAN 98, PRI 2, MORENA 1. Abstain: PRI 9, PT 2, PRD 1, MORENA 1
+- Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 65/1093, 65/1122, 65/1130, 65/1244, 65/1293, 65/1628, 65/1707, 65/1877, 65/1989: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE L
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 65/1093, 65/1122, 65/1130, 65/1244, 65/1293, 65/1628, 65))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-65-526` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-65-526 --by 'Christopher Joyce'`
+
+### 5. `dip-66-280` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, EN MATER
 
 - **Why first (40 points):** a vote on the whole text; tier 1; near-unanimous (449-0, lower); meaning line ready; this year.
 - **When / result:** 2026-04-29; Cámara de Diputados; A favor 449, En contra 0
@@ -55,7 +66,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc mx --confirm dip-66-280 --by 'Christopher Joyce'`
 
-### 5. `dip-66-283` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR,
+### 6. `dip-66-283` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 199 OCTIES Y 199 NONIES DEL CÓDIGO PENAL FEDERAL Y 16 LA LEY GENERAL PARA PREVENIR,
 
 - **Why first (40 points):** a vote on the whole text; tier 1; near-unanimous (455-0, lower); meaning line ready; this year.
 - **When / result:** 2026-04-29; Cámara de Diputados; A favor 455, En contra 0
@@ -66,7 +77,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc mx --confirm dip-66-283 --by 'Christopher Joyce'`
 
-### 6. `dip-64-158` DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL, EN MATERIA DE PROHIBICIÓN DEL MATRIMONIO INFANTIL 
+### 7. `dip-64-158` DECRETO POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL FEDERAL, EN MATERIA DE PROHIBICIÓN DEL MATRIMONIO INFANTIL 
 
 - **Why first (33 points):** a vote on the whole text; tier 1; near-unanimous (435-1, lower); split MORENA (1 against their group); meaning line ready.
 - **When / result:** 2019-04-30; Cámara de Diputados; A favor 435, En contra 1
@@ -77,7 +88,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 64/1090: CitizenGO's position on 'DECRETO POR EL QUE SE ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-64-158` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-64-158 --by 'Christopher Joyce'`
 
-### 7. `dip-64-23` DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA LEY DEL INSTITUTO DE SEGURIDAD Y SERV
+### 8. `dip-64-23` DECRETO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DEL SEGURO SOCIAL Y DE LA LEY DEL INSTITUTO DE SEGURIDAD Y SERV
 
 - **Why first (30 points):** a vote on the whole text; tier 1; near-unanimous (415-0, lower); meaning line ready.
 - **When / result:** 2018-11-28; Cámara de Diputados; A favor 415, En contra 0, Abstain 6
@@ -88,7 +99,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 64/373: CitizenGO's position on 'DECRETO, POR EL QUE SE ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-64-23` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-64-23 --by 'Christopher Joyce'`
 
-### 8. `dip-61-311124` De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adiciona el párrafo segundo de la fracción X
+### 9. `dip-61-311124` De las Comisiones Unidas de Puntos Constitucionales, y de Justicia, con proyecto de decreto que adiciona el párrafo segundo de la fracción X
 
 - **Why first (30 points):** a vote on the whole text; tier 1; near-unanimous (362-0, lower); meaning line ready.
 - **When / result:** 2011-10-25; Cámara de Diputados; A favor 362, En contra 0, Abstain 2
@@ -99,7 +110,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 61/1303: CitizenGO's position on 'De las Comisiones Unid))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-61-311124` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-61-311124 --by 'Christopher Joyce'`
 
-### 9. `dip-61-311156` De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6 de la Ley para prevenir y sancionar 
+### 10. `dip-61-311156` De la Comisión de Derechos Humanos, con proyecto de decreto que deroga el último párrafo del artículo 6 de la Ley para prevenir y sancionar 
 
 - **Why first (30 points):** a vote on the whole text; tier 1; near-unanimous (325-0, lower); meaning line ready.
 - **When / result:** 2011-10-25; Cámara de Diputados; A favor 325, En contra 0, Abstain 1
@@ -110,7 +121,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 61/162: CitizenGO's position on 'De la Comisión de Derec))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-61-311156` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-61-311156 --by 'Christopher Joyce'`
 
-### 10. `dip-61-311025` De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley para prevenir y sanciona
+### 11. `dip-61-311025` De la Comisión de Derechos Humanos, con proyecto de decreto que reforma y adiciona diversas disposiciones de la Ley para prevenir y sanciona
 
 - **Why first (30 points):** a vote on the whole text; tier 1; near-unanimous (350-0, lower); meaning line ready.
 - **When / result:** 2011-09-29; Cámara de Diputados; A favor 350, En contra 0
@@ -121,7 +132,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 61/1022: CitizenGO's position on 'De la Comisión de Dere))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-61-311025` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-61-311025 --by 'Christopher Joyce'`
 
-### 11. `dip-61-212044` De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas disposiciones de la Ley para prevenir y sancionar la Trata
+### 12. `dip-61-212044` De la Comisión de Derechos Humanos, con proyecto de decreto que adiciona diversas disposiciones de la Ley para prevenir y sancionar la Trata
 
 - **Why first (30 points):** a vote on the whole text; tier 1; near-unanimous (401-0, lower); meaning line ready.
 - **When / result:** 2011-03-15; Cámara de Diputados; A favor 401, En contra 0, Abstain 6
@@ -132,7 +143,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 61/1426: CitizenGO's position on 'De la Comisión de Dere))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-61-212044` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-61-212044 --by 'Christopher Joyce'`
 
-### 12. `dip-66-200` DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE LA
+### 13. `dip-66-200` DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE LA
 
 - **Why first (23 points):** tier 1; split PRI (1 against their group); meaning line ready.
 - **When / result:** 2025-12-02; Cámara de Diputados; A favor 333, En contra 70, Abstain 22
@@ -143,7 +154,62 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
 - **Sign:** `python3 tools/country_5ca.py --cc mx --confirm dip-66-200 --by 'Christopher Joyce'`
 
-### 13. `dip-62-311077` De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones d
+### 14. `dip-65-538` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATE
+
+- **Why first (23 points):** a vote on the whole text; tier 1; near-unanimous (438-0, lower); meaning line quotes the source.
+- **When / result:** 2023-11-23; Cámara de Diputados; A favor 438, En contra 0
+- **Area:** prostitution and trafficking
+- **Lobbies:** A favor: MORENA 176, PAN 101, PRI 57, PVEM 32, PT 30, MC 27, PRD 15
+- Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 65/3829, 65/3991, 65/4245: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 65/3829, 65/3991, 65/4245: CitizenGO's position on 'DECR))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-65-538` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-65-538 --by 'Christopher Joyce'`
+
+### 15. `dip-65-518` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATE
+
+- **Why first (23 points):** a vote on the whole text; tier 1; near-unanimous (412-0, lower); meaning line quotes the source.
+- **When / result:** 2023-10-25; Cámara de Diputados; A favor 412, En contra 0
+- **Area:** sex-based rights, prostitution and trafficking
+- **Lobbies:** A favor: MORENA 170, PAN 85, PRI 57, PVEM 37, PT 30, MC 20, PRD 13
+- Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 65/6117: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATE' 
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 65/6117: CitizenGO's position on 'DECRETO POR EL QUE SE ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-65-518` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-65-518 --by 'Christopher Joyce'`
+
+### 16. `dip-65-202` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTICULAR) 8-Septiembre-202
+
+- **Why first (23 points):** a vote on the whole text; tier 1; near-unanimous (456-0, lower); meaning line quotes the source.
+- **When / result:** 2022-09-08; Cámara de Diputados; A favor 456, En contra 0
+- **Area:** sex-based rights, migration
+- **Lobbies:** A favor: MORENA 184, PAN 104, PRI 64, PVEM 39, PT 31, MC 23, PRD 11
+- Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MIGRACIÓN…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for 65/1871: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTICULAR) 8-Septiembre-202' 
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 65/1871: CitizenGO's position on 'DECRETO POR EL QUE SE ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-65-202` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-65-202 --by 'Christopher Joyce'`
+
+### 17. `dip-65-176` DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL FEDERAL, EN MATERIA DE MATRIMONIO FORZADO DE PERSONAS MEN
+
+- **Why first (23 points):** a vote on the whole text; tier 1; near-unanimous (474-0, lower); meaning line quotes the source.
+- **When / result:** 2022-04-26; Cámara de Diputados; A favor 474, En contra 0
+- **Area:** marriage and family, prostitution and trafficking
+- **Lobbies:** A favor: MORENA 195, PAN 107, PRI 65, PVEM 39, PT 31, MC 23, PRD 14
+- Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL FEDERAL, EN MATERIA DE MATRIMONIO FORZADO DE PERSONAS MEN
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE S))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-65-176` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-65-176 --by 'Christopher Joyce'`
+
+### 18. `dip-65-147` DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 105 DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATERIA DE TRATA DE PER
+
+- **Why first (23 points):** a vote on the whole text; tier 1; near-unanimous (472-0, lower); meaning line quotes the source.
+- **When / result:** 2022-03-31; Cámara de Diputados; A favor 472, En contra 0
+- **Area:** prostitution and trafficking
+- **Lobbies:** A favor: MORENA 192, PAN 104, PRI 69, PVEM 41, PT 29, MC 24, PRD 13
+- Meaning: **A favor** = to approve the text “DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 105 DE LA LEY GENERAL PARA PREVENIR, SANCIONAR…” in general and in its articles, in one vote; **En contra** = against approving it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 105 DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATERIA DE TRATA DE PER
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'DECRETO POR EL QUE S))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-65-147` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-65-147 --by 'Christopher Joyce'`
+
+### 19. `dip-62-311077` De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones d
 
 - **Why first (21 points):** amendment-level (lower); tier 1; split MC, PRD (32 against their group); meaning line ready.
 - **When / result:** 2014-12-03; Cámara de Diputados; A favor 301, En contra 49, Abstain 4
@@ -154,7 +220,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, ad))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-62-311077` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-62-311077 --by 'Christopher Joyce'`
 
-### 14. `dip-62-311078` De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones d
+### 20. `dip-62-311078` De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones d
 
 - **Why first (15 points):** amendment-level (lower); tier 1; split PAN, PRD (8 against their group); meaning line ready.
 - **When / result:** 2014-12-03; Cámara de Diputados; A favor 255, En contra 77, Abstain 4
@@ -165,81 +231,16 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('De las Comisiones Unidas de Justicia, y de Derechos Humanos, con proyecto de decreto que reforma, ad))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-62-311078` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-62-311078 --by 'Christopher Joyce'`
 
-### 15. `dip-66-199` DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES; DE LA
-
-- **Why first (5 points):** tier 1; near-unanimous (442-0, lower); meaning line ready.
-- **When / result:** 2025-12-02; Cámara de Diputados; A favor 442, En contra 0
-- **Area:** sex-based rights, migration
-- **Lobbies:** A favor: MORENA 219, PAN 64, PVEM 56, PT 45, PRI 31, MC 26, IND 1
-- Meaning: **A favor** = voting yes meant approving the decree amending several laws on gender equality, women's access to a life free of violence, health, education and social development; **En contra** = voting no meant opposing the decree amending several laws on gender equality and women's right to a life free of violence. _(read by the free session judge)_
-- **Proposed:** procedural: evidence only, places nobody (Unanimous: a vote everyone cast the same way tells no member apart.)
-- **Auto-check:** left for a person: not placeable (struck or procedural: evidence only, signed by a person)
-- **Sign:** `python3 tools/country_5ca.py --cc mx --confirm dip-66-199 --by 'Christopher Joyce'`
-
-### 16. `sen-66-5036730-5037499` Con proyecto decreto por el que reforma y adiciona diversas disposiciones de la Ley de Migración y de la Ley General para Prevenir, Sanciona
-
-- **Why first (0 points):** tier 1; near-unanimous (112-0, lower); this year.
-- **When / result:** 2026-03-11; Senado; A favor 112, En contra 0
-- **Area:** migration, prostitution and trafficking
-- **Lobbies:** A favor: Morena 61, PAN 19, PVEM 13, PRI 9, MC 5, PT 4, Sin Partido 1
-- Meaning: none yet (no line from a person, the judge or the rules).
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('Con proyecto decreto por el que reforma y adiciona diversas disposiciones de la Ley de Migración y de la Ley General par'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('Con proyecto decreto por el que reforma y adiciona diversas disposiciones de la Ley de))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `sen-66-5036730-5037499` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm sen-66-5036730-5037499 --by 'Christopher Joyce'`
-
-### 17. `dip-61-312100` De las Comisiones Unidas de Derechos Humanos y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y err
-
-- **Why first (0 points):** tier 1; near-unanimous (268-0, lower); meaning line ready.
-- **When / result:** 2012-04-27; Cámara de Diputados; A favor 268, En contra 0
-- **Area:** prostitution and trafficking
-- **Lobbies:** A favor: PRI 117, PAN 80, PRD 41, PVEM 12, PT 9, PNA 5, MC 3, SP 1
-- Meaning: **A favor** = voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation; **En contra** = voting no opposed that General Law against human trafficking and its related reforms to federal criminal legislation. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('De las Comisiones Unidas de Derechos Humanos y de Justicia, con proyecto de decreto que expide la Ley General para preve'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('De las Comisiones Unidas de Derechos Humanos y de Justicia, con proyecto de decreto qu))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-61-312100` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-61-312100 --by 'Christopher Joyce'`
-
-### 18. `dip-61-312049` De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y er
-
-- **Why first (0 points):** tier 1; near-unanimous (315-0, lower); meaning line ready.
-- **When / result:** 2012-03-15; Cámara de Diputados; A favor 315, En contra 0
-- **Area:** prostitution and trafficking
-- **Lobbies:** A favor: PRI 142, PAN 99, PRD 45, PVEM 15, PT 8, PNA 3, MC 2, SP 1
-- Meaning: **A favor** = voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation; **En contra** = voting no opposed that General Law against human trafficking and its related reforms to federal criminal legislation. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prev'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto q))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-61-312049` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-61-312049 --by 'Christopher Joyce'`
-
-### 19. `dip-61-312050` De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prevenir, sancionar y er
-
-- **Why first (0 points):** tier 1; near-unanimous (320-0, lower); meaning line ready.
-- **When / result:** 2012-03-15; Cámara de Diputados; A favor 320, En contra 0, Abstain 1
-- **Area:** prostitution and trafficking
-- **Lobbies:** A favor: PRI 147, PAN 98, PRD 51, PVEM 13, PT 5, MC 3, PNA 3. Abstain: MC 1
-- Meaning: **A favor** = voting yes approved the General Law against human trafficking, with victim protection, and related reforms to federal criminal legislation; **En contra** = voting no opposed that General Law against human trafficking and its related reforms to federal criminal legislation. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto que expide la Ley General para prev'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('De las Comisiones Unidas de Derechos Humanos, y de Justicia, con proyecto de decreto q))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-61-312050` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-61-312050 --by 'Christopher Joyce'`
-
-### 20. `dip-61-212120` De las Comisiones Unidas de Población, Fronteras y Asuntos Migratorios y de Justicia, con proyecto de decreto que expide la Ley de Migración
-
-- **Why first (0 points):** tier 1; near-unanimous (432-0, lower); meaning line ready.
-- **When / result:** 2011-04-29; Cámara de Diputados; A favor 432, En contra 0
-- **Area:** religious freedom, migration
-- **Lobbies:** A favor: PRI 210, PAN 120, PRD 61, PVEM 17, PT 11, CONV 7, PNA 5, SP 1
-- Meaning: **A favor** = voting to approve the committee report recommending the new Migration Law and changes to several related laws; **En contra** = voting against the committee report recommending the new Migration Law and changes to several related laws. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('De las Comisiones Unidas de Población, Fronteras y Asuntos Migratorios y de Justicia, con proyecto de decreto que expide'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('De las Comisiones Unidas de Población, Fronteras y Asuntos Migratorios y de Justicia, ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `dip-61-212120` in config/mx_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc mx --confirm dip-61-212120 --by 'Christopher Joyce'`
-
 ## By area (rank in the whole list)
 
-- **sex-based rights** (4 waiting): #4 `dip-66-280` 2026-04-29, 40 pts; #12 `dip-66-200` 2025-12-02, 23 pts; #15 `dip-66-199` 2025-12-02, 5 pts
-- **parental rights and education** (1 waiting): #4 `dip-66-280` 2026-04-29, 40 pts
-- **free speech and civil liberties** (2 waiting): #4 `dip-66-280` 2026-04-29, 40 pts; #8 `dip-61-311124` 2011-10-25, 30 pts
-- **religious freedom** (1 waiting): #20 `dip-61-212120` 2011-04-29, 0 pts
-- **marriage and family** (4 waiting): #4 `dip-66-280` 2026-04-29, 40 pts; #6 `dip-64-158` 2019-04-30, 33 pts; #7 `dip-64-23` 2018-11-28, 30 pts
-- **migration** (4 waiting): #12 `dip-66-200` 2025-12-02, 23 pts; #15 `dip-66-199` 2025-12-02, 5 pts; #16 `sen-66-5036730-5037499` 2026-03-11, 0 pts
-- **prostitution and trafficking** (17 waiting): #1 `dip-66-234` 2026-03-03, 55 pts; #2 `dip-62-112064` 2013-03-20, 53 pts; #3 `dip-66-316` 2026-10-20, 45 pts
+- **abortion** (2 waiting): #4 `dip-65-526` 2023-10-31, 45 pts; #21 `dip-65-527` 2023-10-31, 9 pts
+- **sex-based rights** (10 waiting): #5 `dip-66-280` 2026-04-29, 40 pts; #13 `dip-66-200` 2025-12-02, 23 pts; #15 `dip-65-518` 2023-10-25, 23 pts
+- **parental rights and education** (1 waiting): #5 `dip-66-280` 2026-04-29, 40 pts
+- **free speech and civil liberties** (2 waiting): #5 `dip-66-280` 2026-04-29, 40 pts; #9 `dip-61-311124` 2011-10-25, 30 pts
+- **religious freedom** (3 waiting): #4 `dip-65-526` 2023-10-31, 45 pts; #21 `dip-65-527` 2023-10-31, 9 pts; #27 `dip-61-212120` 2011-04-29, 0 pts
+- **marriage and family** (5 waiting): #5 `dip-66-280` 2026-04-29, 40 pts; #7 `dip-64-158` 2019-04-30, 33 pts; #8 `dip-64-23` 2018-11-28, 30 pts
+- **migration** (7 waiting): #13 `dip-66-200` 2025-12-02, 23 pts; #16 `dip-65-202` 2022-09-08, 23 pts; #22 `dip-66-199` 2025-12-02, 5 pts
+- **prostitution and trafficking** (24 waiting): #1 `dip-66-234` 2026-03-03, 55 pts; #2 `dip-62-112064` 2013-03-20, 53 pts; #3 `dip-66-316` 2026-10-20, 45 pts
 
 ## How the points work
 

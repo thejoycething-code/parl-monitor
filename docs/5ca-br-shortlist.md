@@ -1,6 +1,6 @@
 # Brazil 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-08, by rules, no AI call. **This list confirms nothing.** It ranks the 37 readings waiting in `config/br_stance.yaml` (0 proposed, 11 procedural, 26 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 38 readings waiting in `config/br_stance.yaml` (0 proposed, 11 procedural, 27 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-br-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -245,7 +245,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **sex-based rights** (1 waiting): #20 `camara-2208720-68` 2019-10-15, 30 pts
 - **parental rights and education** (12 waiting): #6 `camara-534328-180` 2022-05-19, 40 pts; #7 `camara-534328-184` 2022-05-19, 40 pts; #8 `camara-534328-187` 2022-05-19, 40 pts
 - **free speech and civil liberties** (4 waiting): #2 `camara-2310837-8` 2023-04-25, 48 pts; #3 `senado-6147` 2020-06-30, 46 pts; #4 `senado-6148` 2020-06-30, 46 pts
-- **religious freedom** (4 waiting): #22 `camara-2351506-95` 2026-05-28, 27 pts; #33 `camara-2351506-102` 2026-05-28, 0 pts; #36 `camara-2351506-34` 2023-09-19, -17 pts
+- **religious freedom** (5 waiting): #22 `camara-2351506-95` 2026-05-28, 27 pts; #33 `camara-2351506-102` 2026-05-28, 0 pts; #36 `senado-5541` 2016-03-22, -10 pts
 - **marriage and family** (4 waiting): #26 `camara-346155-112` 2023-10-10, 25 pts; #28 `senado-4758` 2010-07-07, 19 pts; #30 `camara-597005-101` 2015-09-24, 15 pts
 - **prostitution and trafficking** (1 waiting): #34 `senado-5692` 2017-04-19, 0 pts
 - **gambling and betting** (4 waiting): #16 `camara-2374400-58` 2023-09-13, 38 pts; #18 `senado-6797` 2023-12-12, 34 pts; #19 `camara-15460-176` 2022-02-24, 30 pts

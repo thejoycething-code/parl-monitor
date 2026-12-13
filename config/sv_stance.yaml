@@ -222,3 +222,377 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('COMISION DE SALVADOREÑOS EN EL EXTERIOR, LEGISLACION Y GOB. DICTAMEN #85 FAVORABLE: a la iniciativa del presidente de la'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sv-5CE44CD7-3C1D-443A-823A-C04E1B24D2D2"
+    status: needs_reading
+    title: "COMISION DE CULTURA, DICTAMEN No 148 FAVORABLE: A la iniciativa del presidente de la asamblea legislativa diputado guillermo antonio gallegos navarrete, en el sentido se conceda al señor dominic woodson, de nacionalidad estadounidense, la c"
+    "on": "A la iniciativa del presidente de la asamblea legislativa diputado guillermo antonio gallegos navarrete, en el sentido se conceda al señor dominic woodson, de nacionalidad estadounidense, la calidad d"
+    dated: "2018-04-26"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 32, No 0"
+    lobbies: "Sí: FMLN 12, PCN 3, GANA 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE CULTURA, DICTAMEN No 148 FAVORABLE: A la iniciativa del presidente de la asamblea legislativa diputado guill'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-A927182A-5D1F-444E-8809-86F7FA1D651D"
+    status: needs_reading
+    title: "RELACIONES EXTERIORES DICTAMEN No5 FAVORABLE: A la iniciativa del presidente de la República por medio del ministro de Justicia y Seguridad Pública y de varios Diputados, en el sentido se apruebe la “Ley Especial de Migración y de Extranjer"
+    "on": "A la iniciativa del presidente de la República por medio del ministro de Justicia y Seguridad Pública y de varios Diputados, en el sentido se apruebe la “Ley Especial de Migración y de Extranjería”."
+    dated: "2019-04-02"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 72, No 0"
+    lobbies: "Sí: ARENA 30, FMLN 21, PCN 9, GANA 7, PDC 3, CD 1, NO PARTIDARIO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('RELACIONES EXTERIORES DICTAMEN No5 FAVORABLE: A la iniciativa del presidente de la República por medio del ministro de J'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-BA009A52-AF1F-4867-B5A7-899D8C2FE4B8"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #26 FAVORABLE: a la iniciativa de varios diputados, en el sentido se conceda al futbolista Victor Rafael García Muniz, de nacionalidad uruguaya, la calidad de salvadoreño por naturalización."
+    "on": "a la iniciativa de varios diputados, en el sentido se conceda al futbolista Victor Rafael García Muniz, de nacionalidad uruguaya, la calidad de salvadoreño por naturalización."
+    dated: "2019-04-10"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 59, No 0"
+    lobbies: "Sí: FMLN 21, ARENA 20, GANA 7, PCN 6, PDC 3, CD 1, NO PARTIDARIO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #26 FAVORABLE: a la iniciativa de varios diputados, en el sentido se conceda al futbolista '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-5A79E858-462B-4F28-ADA6-47A451362BB7"
+    status: needs_reading
+    title: "RELACIONES EXTERIORES DICTAMEN No28 ARCHIVO: por haberse resuelto lo solicitado en el Decreto No. 286 del 2 de abril del corriente año, los expedientes que por su orden contienen: a) 2728-4-2000, que contiene iniciativa del presidente de la"
+    "on": "por haberse resuelto lo solicitado en el Decreto No. 286 del 2 de abril del corriente año, los expedientes que por su orden contienen: a) 2728-4-2000, que contiene iniciativa del presidente de la Repú"
+    dated: "2019-05-02"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 43, No 0"
+    lobbies: "Sí: ARENA 23, FMLN 14, PCN 3, GANA 2, PDC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('RELACIONES EXTERIORES DICTAMEN No28 ARCHIVO: por haberse resuelto lo solicitado en el Decreto No. 286 del 2 de abril del'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-E4E534E8-BBCF-4BC0-BF40-B177ED583368"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #35 FAVORABLE: a la iniciativa del diputado Reinaldo Carballo, en el sentido se conceda al doctor Oscar Carlos Picardo Joao, de nacionalidad uruguaya, la calidad de salvadoreño por naturalización."
+    "on": "a la iniciativa del diputado Reinaldo Carballo, en el sentido se conceda al doctor Oscar Carlos Picardo Joao, de nacionalidad uruguaya, la calidad de salvadoreño por naturalización."
+    dated: "2019-07-11"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 63, No 0"
+    lobbies: "Sí: ARENA 27, FMLN 19, GANA 6, PCN 6, PDC 3, CD 1, NO PARTIDARIO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #35 FAVORABLE: a la iniciativa del diputado Reinaldo Carballo, en el sentido se conceda al '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-2A3CEF2A-8E0C-4F6D-908A-349931D766B9"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #56 FAVORABLE.: a la iniciativa de varios diputados, en el sentido se conceda al futbolista Matías Nahuel Coloca Lavandeira, de nacionalidad española, la calidad de salvadoreño por naturalización."
+    "on": "a la iniciativa de varios diputados, en el sentido se conceda al futbolista Matías Nahuel Coloca Lavandeira, de nacionalidad española, la calidad de salvadoreño por naturalización."
+    dated: "2019-10-24"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 47, No 0"
+    lobbies: "Sí: ARENA 27, PCN 9, GANA 7, PDC 2, CD 1, NO PARTIDARIO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #56 FAVORABLE.: a la iniciativa de varios diputados, en el sentido se conceda al futbolista'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-DBCB1280-22AA-40F6-A0A3-A464D63B7358"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #59 FAVORABLE: a la iniciativa del diputado Josué Godoy, en el sentido se conceda al futbolista Guillermo Nicolás Estradella, de nacionalidad argentina, la calidad de salvadoreño por naturalización."
+    "on": "a la iniciativa del diputado Josué Godoy, en el sentido se conceda al futbolista Guillermo Nicolás Estradella, de nacionalidad argentina, la calidad de salvadoreño por naturalización."
+    dated: "2019-10-24"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 43, No 0"
+    lobbies: "Sí: ARENA 25, PCN 9, GANA 6, PDC 2, NO PARTIDARIO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #59 FAVORABLE: a la iniciativa del diputado Josué Godoy, en el sentido se conceda al futbol'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-2F062BD9-EE15-4C77-8FB5-6F1180828875"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #65 FAVORABLE.: a la iniciativa de varios diputados, en el sentido se conceda al futbolista Mayer Andrés Gil Hurtado, de nacionalidad colombiana, la calidad de salvadoreño por naturalización."
+    "on": "a la iniciativa de varios diputados, en el sentido se conceda al futbolista Mayer Andrés Gil Hurtado, de nacionalidad colombiana, la calidad de salvadoreño por naturalización."
+    dated: "2019-12-05"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 59, No 0"
+    lobbies: "Sí: FMLN 22, ARENA 20, PCN 7, GANA 6, PDC 2, NO PARTIDARIO 1, CD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #65 FAVORABLE.: a la iniciativa de varios diputados, en el sentido se conceda al futbolista'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-6BCF5EE3-EEB1-426D-88E6-7CBA9D2AD730"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #64 FAVORABLE: a la iniciativa de varios diputados, en el sentido se conceda al futbolista Cristian David Gil Hurtado, de nacionalidad colombiana, la calidad de salvadoreño por naturalización."
+    "on": "a la iniciativa de varios diputados, en el sentido se conceda al futbolista Cristian David Gil Hurtado, de nacionalidad colombiana, la calidad de salvadoreño por naturalización."
+    dated: "2019-12-05"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 57, No 0"
+    lobbies: "Sí: FMLN 22, ARENA 16, GANA 8, PCN 7, PDC 2, NO PARTIDARIO 1, CD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #64 FAVORABLE: a la iniciativa de varios diputados, en el sentido se conceda al futbolista '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-9900B3E7-48F8-469C-AA27-08DD604FFA3E"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #63 FAVORABLE: a la iniciativa de varios diputados, en el sentido se conceda al futbolista Brayan Alexander Gil Hurtado, de nacionalidad colombiana, la calidad de salvadoreño por naturalización."
+    "on": "a la iniciativa de varios diputados, en el sentido se conceda al futbolista Brayan Alexander Gil Hurtado, de nacionalidad colombiana, la calidad de salvadoreño por naturalización."
+    dated: "2019-12-05"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 50, No 0"
+    lobbies: "Sí: FMLN 18, ARENA 15, GANA 7, PCN 6, PDC 2, NO PARTIDARIO 1, CD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #63 FAVORABLE: a la iniciativa de varios diputados, en el sentido se conceda al futbolista '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-E98F7FE6-63EC-4B3B-99A4-DDC813D55846"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #63 FAVORABLE: a la iniciativa de varios diputados, en el sentido se conceda al futbolista Brayan Alexander Gil Hurtado, de nacionalidad colombiana, la calidad de salvadoreño por naturalización."
+    "on": "a la iniciativa de varios diputados, en el sentido se conceda al futbolista Brayan Alexander Gil Hurtado, de nacionalidad colombiana, la calidad de salvadoreño por naturalización."
+    dated: "2019-12-05"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 50, No 0"
+    lobbies: "Sí: FMLN 18, ARENA 15, GANA 7, PCN 6, PDC 2, NO PARTIDARIO 1, CD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #63 FAVORABLE: a la iniciativa de varios diputados, en el sentido se conceda al futbolista '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-9A0FC19C-B5BE-4509-89E2-7EDF0D9BBC79"
+    status: needs_reading
+    title: "SALUD DICTAMEN #26 FAVORABLE.: a los expedientes N.° 296-8-2018-1, 466-10-2018-1 y 553-12-2018-1, que por su orden contienen: a) Iniciativa de diputados del Grupo Parlamentario de ARENA, en el sentido se emita “Ley Especial de Donación y Tr"
+    "on": "a los expedientes N.° 296-8-2018-1, 466-10-2018-1 y 553-12-2018-1, que por su orden contienen: a) Iniciativa de diputados del Grupo Parlamentario de ARENA, en el sentido se emita “Ley Especial de Dona"
+    dated: "2020-06-04"
+    chamber: "al"
+    areas: [13]
+    tier: 1
+    result: "Sí 75, No 0"
+    lobbies: "Sí: ARENA 32, FMLN 22, GANA 9, PCN 8, PDC 2, CD 1, NO PARTIDARIO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('SALUD DICTAMEN #26 FAVORABLE.: a los expedientes N.° 296-8-2018-1, 466-10-2018-1 y 553-12-2018-1, que por su orden conti'): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-A8DEC2CD-7ED2-40A2-AA5F-35F1CE6D6074"
+    status: needs_reading
+    title: "SALUD DICTAMEN #31 RECHAZANDO OBSERVACIONES.: a la nota del presidente de la República devolviendo observado el Decreto Legislativo N.° 651, de fecha 4 de junio de 2020, el cual contiene la “Ley Especial de Donación y Trasplante de Órganos,"
+    "on": "a la nota del presidente de la República devolviendo observado el Decreto Legislativo N.° 651, de fecha 4 de junio de 2020, el cual contiene la “Ley Especial de Donación y Trasplante de Órganos, Tejid"
+    dated: "2020-07-29"
+    chamber: "al"
+    areas: [13]
+    tier: 1
+    result: "Sí 49, No 4"
+    lobbies: "Sí: ARENA 24, FMLN 21, PDC 2, NO PARTIDARIO 1, PCN 1. No: GANA 3, PCN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('SALUD DICTAMEN #31 RECHAZANDO OBSERVACIONES.: a la nota del presidente de la República devolviendo observado el Decreto '): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-4020BC68-6964-4C8C-93BD-15A1EC72CBD1"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #91 FAVORABLE: que contiene iniciativa del diputado Juan José Martel, en el sentido se conceda al señor Ignacio de Cossío Pérez de Mendoza, de nacionalidad española la calidad de salvadoreño por naturalización."
+    "on": "que contiene iniciativa del diputado Juan José Martel, en el sentido se conceda al señor Ignacio de Cossío Pérez de Mendoza, de nacionalidad española la calidad de salvadoreño por naturalización."
+    dated: "2020-11-12"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 53, No 0"
+    lobbies: "Sí: ARENA 22, FMLN 21, GANA 6, PDC 2, NO PARTIDARIO 1, CD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #91 FAVORABLE: que contiene iniciativa del diputado Juan José Martel, en el sentido se conc'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-1973811B-48A9-45FD-821A-A35BFD9BE2A8"
+    status: needs_reading
+    title: "RELACIONES EXTERIORES DICTAMEN #65 FAVORABLE: A la iniciativa del presidente de la República por medio de la ministra de Relaciones Exteriores, en el sentido se ratifique el Convenio de Sede suscrito entre el Gobierno de la República de El"
+    "on": "A la iniciativa del presidente de la República por medio de la ministra de Relaciones Exteriores, en el sentido se ratifique el Convenio de Sede suscrito entre el Gobierno de la República de El Salvad"
+    dated: "2020-12-17"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 57, No 0"
+    lobbies: "Sí: ARENA 26, FMLN 18, PCN 6, GANA 5, PDC 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('RELACIONES EXTERIORES DICTAMEN #65 FAVORABLE: A la iniciativa del presidente de la República por medio de la ministra de'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-623A81E2-E843-4E78-A962-81D4F3E89CA5"
+    status: needs_reading
+    title: "COMISION DE LA FAMILIA DICTAMEN #13 ARCHIVO: Por haber perdido actualidad a la fecha y por haberse resuelto el fondo de lo solicitado en las mociones de mérito, a las iniciativas contenidas en los expedientes n.° 490-10-2018-1, 600-1-2019-1"
+    "on": "Por haber perdido actualidad a la fecha y por haberse resuelto el fondo de lo solicitado en las mociones de mérito, a las iniciativas contenidas en los expedientes n.° 490-10-2018-1, 600-1-2019-1, 104"
+    dated: "2021-03-25"
+    chamber: "al"
+    areas: [6, 7, 9]
+    tier: 1
+    result: "Sí 43, No 0"
+    lobbies: "Sí: ARENA 16, FMLN 14, PCN 5, GANA 5, PDC 2, CD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('COMISION DE LA FAMILIA DICTAMEN #13 ARCHIVO: Por haber perdido actualidad a la fecha y por haberse resuelto el fondo de '): read the question put, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties), 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-61CDA8D5-1927-4A7F-9A63-1A9A80E042C8"
+    status: needs_reading
+    title: "SALUD DICTAMEN #47 ARCHIVO: a los expedientes número: a) 1678-1-2020-1, que contiene solicitud de diputados del Grupo Parlamentario de ARENA, en el sentido se recomiende a la Ministra de Educación, Ciencia y Tecnología, realizar acciones pe"
+    "on": "a los expedientes número: a) 1678-1-2020-1, que contiene solicitud de diputados del Grupo Parlamentario de ARENA, en el sentido se recomiende a la Ministra de Educación, Ciencia y Tecnología, realizar"
+    dated: "2021-04-15"
+    chamber: "al"
+    areas: [13]
+    tier: 1
+    result: "Sí 46, No 4"
+    lobbies: "Sí: FMLN 22, ARENA 12, GANA 7, PCN 4, CD 1. No: ARENA 3, PCN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('SALUD DICTAMEN #47 ARCHIVO: a los expedientes número: a) 1678-1-2020-1, que contiene solicitud de diputados del Grupo Pa'): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-E5261F06-1942-4820-8452-F6B208A8D13C"
+    status: needs_reading
+    title: "LEGISLACION DICTAMEN #15 DESFAVORABLE: a la iniciativa de varios diputados, en el sentido se adicione un artículo 133-A al Código Penal, por considerar que dicha iniciativa es inconstitucional."
+    "on": "a la iniciativa de varios diputados, en el sentido se adicione un artículo 133-A al Código Penal, por considerar que dicha iniciativa es inconstitucional."
+    dated: "2021-10-20"
+    chamber: "al"
+    areas: [1]
+    tier: 1
+    result: "Sí 75, No 1, Abstain 2"
+    lobbies: "Sí: NUEVAS IDEAS 56, ARENA 11, GANA 5, PCN 2, PDC 1. No: NUESTRO TIEMPO 1. Abstain: FMLN 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('LEGISLACION DICTAMEN #15 DESFAVORABLE: a la iniciativa de varios diputados, en el sentido se adicione un artículo 133-A '): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-0D28E6F9-DF9D-4534-8462-0A5F9B847801"
+    status: needs_reading
+    title: "HACIENDA DICTAMEN #146 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Hacienda, en el sentido se reforme la Ley de Presupuesto 2022, para la incorporación de recursos por un monto de UN MILLÓN DOSCIENTO"
+    "on": "a la iniciativa del presidente de la República, por medio del ministro de Hacienda, en el sentido se reforme la Ley de Presupuesto 2022, para la incorporación de recursos por un monto de UN MILLÓN DOS"
+    dated: "2022-06-21"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 80, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 55, ARENA 10, FMLN 4, PDC 4, GANA 4, PCN 2, VAMOS 1, NUESTRO TIEMPO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('HACIENDA DICTAMEN #146 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Hacienda, en'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-4A528DC4-5E03-4CD3-AA1C-5670331C046A"
+    status: needs_reading
+    title: "HACIENDA DICTAMEN #190 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Justicia y Seguridad Pública, en el sentido se apruebe Decreto Especial y Transitorio para el Retiro y Otorgamiento de Compensación"
+    "on": "a la iniciativa del presidente de la República, por medio del ministro de Justicia y Seguridad Pública, en el sentido se apruebe Decreto Especial y Transitorio para el Retiro y Otorgamiento de Compens"
+    dated: "2022-12-14"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 65, No 15"
+    lobbies: "Sí: NUEVAS IDEAS 57, PDC 4, GANA 3, PCN 2. No: ARENA 9, FMLN 4, VAMOS 1, NUESTRO TIEMPO 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('HACIENDA DICTAMEN #190 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Justicia y S'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-2FA210A5-9BCA-411D-9B06-5BECAF848F8C"
+    status: needs_reading
+    title: "CULTURA Y EDUCACION DICTAMEN #39 FAVORABLE.: a la iniciativa del diputado Juan Carlos Mendoza, en el sentido se conceda al señor José Nito González Grueso, de nacionalidad colombiana, la calidad de salvadoreño por naturalización, por su des"
+    "on": "a la iniciativa del diputado Juan Carlos Mendoza, en el sentido se conceda al señor José Nito González Grueso, de nacionalidad colombiana, la calidad de salvadoreño por naturalización, por su destacad"
+    dated: "2023-04-26"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CULTURA Y EDUCACION DICTAMEN #39 FAVORABLE.: a la iniciativa del diputado Juan Carlos Mendoza, en el sentido se conceda '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-0DE165F8-987A-4A54-B993-73F9FCF513B9"
+    status: needs_reading
+    title: "PIEZA 4A FS: Iniciativa del presidente de la República, por medio de la viceministra de Diáspora y Movilidad Humana, encargada del despacho ministerial, en el sentido se ratifique el “Canje de Notas entre el Gobierno de la República de El S"
+    "on": "ratifique el “Canje de Notas entre el Gobierno de la República de El Salvador y el Gobierno del Japón Concerniente al Proyecto de Becas para el Desarrollo de Recursos Humanos”, suscrito el 25 de octub"
+    dated: "2023-12-20"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 70, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 56, ARENA 4, PDC 4, GANA 3, PCN 2, VAMOS 1, NUESTRO TIEMPO 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2021-2024/137/4A: CitizenGO's position on 'ratifique el “Canje de Notas entre el Gobierno de la República de El Salvador y el Gobierno del Japón Concerniente al Proyecto de Becas para' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-137CAD7C-14BA-48BF-8938-D9AFA41B6386"
+    status: needs_reading
+    title: "PIEZA 2A FS: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en sentido se reforme la “Ley Especial de Migración y Extranjería”, a efecto de agregar causal para la obtención de nacionalidad salvadoreña por naturalización."
+    "on": "sentido se reforme la “Ley Especial de Migración y Extranjería”, a efecto de agregar causal para la obtención de nacionalidad salvadoreña por naturalización."
+    dated: "2023-12-20"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 63, No 11"
+    lobbies: "Sí: NUEVAS IDEAS 56, PDC 4, GANA 3, PCN 1. No: ARENA 5, FMLN 4, VAMOS 1, NUESTRO TIEMPO 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2021-2024/137/2A: CitizenGO's position on 'sentido se reforme la “Ley Especial de Migración y Extranjería”, a efecto de agregar causal para la obtención de nacionalidad salvadoreña po' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-1E1536C5-38D1-464C-A88D-0FC24800CEF5"
+    status: needs_reading
+    title: "PIEZA 4A DT: Iniciativa del presidente de la República, por medio de la viceministra de Diáspora y Movilidad Humana, encargada del despacho ministerial, en el sentido se ratifique el “Canje de Notas entre el Gobierno de la República de El S"
+    "on": "ratifique el “Canje de Notas entre el Gobierno de la República de El Salvador y el Gobierno del Japón Concerniente al Proyecto de Becas para el Desarrollo de Recursos Humanos”, suscrito el 25 de octub"
+    dated: "2023-12-20"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 63, No 0"
+    lobbies: "Sí: NUEVAS IDEAS 56, PDC 4, GANA 3, PCN 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2021-2024/137/4A: CitizenGO's position on 'ratifique el “Canje de Notas entre el Gobierno de la República de El Salvador y el Gobierno del Japón Concerniente al Proyecto de Becas para' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  - key: "sv-7CDC2C89-BE2A-403C-9371-57509D9B2B6E"
+    status: needs_reading
+    title: "PIEZA 2A DT: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en sentido se reforme la “Ley Especial de Migración y Extranjería”, a efecto de agregar causal para la obtención de nacionalidad salvadoreña por naturalización."
+    "on": "sentido se reforme la “Ley Especial de Migración y Extranjería”, a efecto de agregar causal para la obtención de nacionalidad salvadoreña por naturalización."
+    dated: "2023-12-20"
+    chamber: "al"
+    areas: [11]
+    tier: 1
+    result: "Sí 64, No 1"
+    lobbies: "Sí: NUEVAS IDEAS 56, PDC 4, GANA 3, PCN 2. No: VAMOS 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 2021-2024/137/2A: CitizenGO's position on 'sentido se reforme la “Ley Especial de Migración y Extranjería”, a efecto de agregar causal para la obtención de nacionalidad salvadoreña po' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

@@ -3833,3 +3833,19 @@ divisions:
     reason: "Not placeable: Outside CitizenGO's settled positions: domestic-violence protection."
     reasoning: "Area 5. Outside CitizenGO's settled positions: domestic-violence protection. Drafted by Claude for Chris, 28 October 2026 (decisions page: 'Claude drafts directions for Chris')."
 
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "XXVIII/UEA/241@NR/2026-12-10#1"
+    status: needs_reading
+    title: "Unselbständiger Entschließungsantrag"
+    "on": "Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)"
+    dated: "2026-12-10"
+    chamber: "NR"
+    areas: [9]
+    tier: 1
+    result: "abgelehnt"
+    lobbies: "Dafür: GRÜNE 16. Dagegen: FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17 (counts include members DERIVED from their group's vote, X5)"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for XXVIII/UEA/241: CitizenGO's position on 'Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 9 (marriage and family). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

@@ -66,16 +66,17 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 12, covering 3 De
 
 *13 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/hu/bills.html).*
 
-> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Hungary store, classified by taxonomy-hu v0.2 (approved without a native read, X4) and config/watchlist-hu.yaml. 4 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Hungarian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every member's position on every recorded vote, from the Országgyűlés's own record (its W-API, by name, joined to the members' list), the group as the record gives it at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hu.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**5 item(s) on our ground**: 3 recorded votes, 1 question, 1 gazette notice; none watched.
+**4 item(s) on our ground**: 3 recorded votes, 1 gazette notice; none watched.
 
 ### Recorded votes
 
 - **3 recorded votes on one item** · 7 Dec to 7 Dec · free speech and civil liberties
   *A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvénynek a közszolgálati média finanszírozásával összefüggő módosításáról*
+  _Judge 1/3: A party-line vote on a summary amendment to public media funding is background, unless the bill touches speech or online safety._
   - **Decisive vote** (7 Dec): *önálló indítvány egyszerű többséget igénylő része elfogadva*
     The final vote on T/1111, the part needing a simple majority. T/1111 is a bill
     Matched (its paper's title): médiaszolgáltatás*.
@@ -88,20 +89,12 @@ _Országgyűlés (its W-API) and the Magyar Közlöny. Edition 12, covering 3 De
   - 7 Dec: *önálló indítvány minősített többséget igénylő része elfogadva*. 129 for, 49 against (needing two-thirds of those present); result as recorded: “Elfogadva”
     The final vote on T/1111, the part needing a qualified majority. T/1111 is a bill.
 
-### Questions
-
-- **Question** · K/1302 · 7 Dec · parental rights and education · tier 2
-  *Negyedik éve is fennmarad a technikai dolgozók hátrányos megkülönböztetése a köznevelési intézményekben?*
-  Written question K/1302, submitted 7 December 2026 by Novák Előd (Mi Hazánk). Put to the oktatási és gyermekügyi miniszter. Status on 9 December 2026, as recorded: “írásos válaszra vár”.
-  Matched: köznevelés*.
-  No answer yet.
-  [Source](https://www.parlament.hu/irom43/01302/01302.pdf)
-
 ### Gazette notices
 
 - **Gazette notice** · 686/2026. (XII. 8.) Korm. rendelet · 8 Dec · parental rights and education · tier 2
   *A Nemzeti Köznevelési Infrastruktúra Fejlesztési Program keretében megvalósítandó tanuszoda, tornaterem, tanterem beruházásokkal összefüggő közigazgatási hatósági ügyek kiemelt jelentőségű üggyé nyilvánításáról és az eljáró hatóságok kijelöléséről szóló 141/2014. (IV. 30.) Korm. rendelet módosításáról*
   Government decree 686/2026, published in Magyar Közlöny No. 189 of 8 December 2026, page 6913. By its title: it amends existing law.
+  _Judge 1/3: Decree amends a 2014 scheme for expediting school gym, pool and classroom building. It is infrastructure administration with no parental rights content. Background only._
   Matched: köznevelés*.
   [Source](https://magyarkozlony.hu/dokumentumok/8b4f0a432150da41e64adf49482bf47510bcedd7/megtekintes)
 
@@ -115,13 +108,13 @@ None of the 13 watched item(s) moved in this edition's period.
 - Secondary legislation: Draft decrees in social consultation (mirrored from gov docs): read 2026-12-09, 109 in the window, 109 on our ground; Magyar Közlöny decrees (mirrored from the gazette collector): read 2026-12-09, 460 in the window, 27 on our ground.
 - Left out of the tables: 1 item the judge scored 0.
 - Big dates are rows the free session judge scored 3 (0 of 3 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 9 December 2026.
+- Store last read 11 December 2026.
 - The Magyar Közlöny is read in full, every issue; each contents entry is classified by its Hungarian title.
 - Presidential (KE) and Prime Minister's (ME) decisions, mostly appointments, and the Kúria's local-government rulings are stored but not shown unless watched.
 - The Hivatalos Értesítő and the Indokolások Tára (the explanatory memoranda) are not read.
 - Members, sitting days, recorded votes with every member's position, and the term's papers with their events come from the Országgyűlés's W-API (tools/hu_rollcalls.py, weekly, the term from 9 May 2026); the amendment a vote names is read from its PDF (tools/amendment_text.py --cc hu).
 - karzat's open data (a one-off backfill of 9 May to 28 August 2026) stands only where the W-API has not replaced it; such rows are marked.
 - Week ahead (the Országgyűlés's W-API (sitting days, papers' events and committees' meeting invitations), read by tools/hu_rollcalls.py): read 9 December 2026, 11 point(s), 0 on our ground or watched; the agenda reaches 11 December 2026. the W-API lists sitting days as they are held, not ahead; the last was 2026-12-07.
-- **Left out by the noise filters** (config/edition-noise-hu.yaml, config/edition-mute-hu.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-hu.yaml, config/edition-mute-hu.yaml; never a watched item): 1 item the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

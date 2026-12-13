@@ -34,7 +34,7 @@ _Hrvatski sabor. Edition 11, covering 6 December 2026 to 12 December 2026. Weekl
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Fri 4 Dec | SABOR | [15362](https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15362), Vlašić Iljkić, Martina (SDP): *dostupnost postupaka medicinski potpomognute oplodnje u Hrvatskoj* | to Hrstić, Irena / Ministarstvo zdravstva |
+| Fri 4 Dec | SABOR | [15362](https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15362), Vlašić Iljkić, Martina (SDP): *dostupnost postupaka medicinski potpomognute oplodnje u Hrvatskoj* | Martina Vlašić Iljkić (SDP) asked Irena Hrstić at the Ministry of Health about the availability of medically assisted fertilisation procedures in Croatia. No answer is recorded yet, and the subject bears on embryology and surrogacy policy. |
 | Fri 27 Nov | SABOR | [15348](https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15348), Vlašić Iljkić, Martina (SDP): *ostvarivanje prava roditelja njegovatelja i njegovatelja na bolovanje i godišnji odmor* | On Friday 27 November Martina Vlašić Iljkić (SDP) put a written question to Alen Ružić of the Ministry of Labour, Pension System, Family and Social Policy, on how parent carers and carers exercise rights to sick leave and annual leave. The record shows no answer yet, and the question bears on parental rights, as it concerns leave for parents who are carers. |
 
 ## Reference
@@ -48,7 +48,7 @@ _Hrvatski sabor. Edition 11, covering 6 December 2026 to 12 December 2026. Weekl
 
 *6 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/hr/bills.html).*
 
-> **How to read this edition.** Items come from the Croatia store, classified by taxonomy-hr v0.2 (approved without a native read, X4) and config/watchlist-hr.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Croatian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote states the question put: on a conclusion not to accept a bill, “Za” is a vote to reject it. Party splits use the party in the member list when the vote was collected, not party at the vote (X6), so no member-level claims are made. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Croatia store, classified by taxonomy-hr v0.2 (approved without a native read, X4) and config/watchlist-hr.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Croatian, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every recorded vote states the question put: on a conclusion not to accept a bill, “Za” is a vote to reject it. Party splits use the party in the member list when the vote was collected, not party at the vote (X6), so no member-level claims are made. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-hr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -59,6 +59,7 @@ _Hrvatski sabor. Edition 11, covering 6 December 2026 to 12 December 2026. Weekl
 - **Question** · 15251 · 20 Oct · marriage and family · tier 2
   *mjere zaštite građana koji zbog teške bolesti, gubitka posla ili smrti člana obitelji privremeno ne mogu otplaćivati kredit*
   Written question from Barbir, Damir (Centar) to Plenković, Andrej / Predsjednik Vlade RH.
+  _Judge 1/3: A question on loan relief for families hit by illness, job loss or bereavement is social policy with no direct campaign hook._
   Answered on 10 Dec by Predsjednik Vlade RH: “HRVATSKI SABOR KLASA: 021-03/26-14/346 URBROJ: 65-26-5 Zagreb, 10. prosinca 2026.”
   [Source](https://edoc.sabor.hr/Views/ZastupnickoPitanjeKarticaView.aspx?id=15251)
 
@@ -71,12 +72,12 @@ None of the 8 watched item(s) moved in this edition's period.
 - Countdown: the tables read the latest agenda run (country_agenda), 15 row(s) on our ground or watched to Sun 14 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: Narodne novine uredbe and pravilnici, and draft regulations on e-Savjetovanja (mirrored from gov docs): read 2026-12-12, 1 in the window, 1 on our ground.
-- Big dates are rows the free session judge scored 3 (14 of 15 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 12 December 2026.
+- Big dates are rows the free session judge scored 3 (15 of 15 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Store last read 13 December 2026.
 - Classification reads agenda titles only: Criminal Code and Health Care Act amendments are title-blind, and opposition bills are scanned PDFs (OCR is a later phase, X7).
 - Amendments are not voted by roll call in the Sabor's service; items voted with no recorded vote (mostly unanimous) carry no positions.
 - The week ahead is the current session's agenda: items on our ground not yet voted.
-- Said in the chamber: 1 report(s) read in the window, 2015176 speeches in them, 0 on our ground (each speech matched in its own words, never the whole sitting).
+- Said in the chamber: 1 report(s) read in the window, 2012176 speeches in them, 0 on our ground (each speech matched in its own words, never the whole sitting).
 - Questions: 3 batch(es) read in the window, 1923 questions in them, 167 on our ground.
 - Week ahead (the Sabor's announcements (Najave) and the plenary's agenda): read 12 December 2026, 28 point(s), 1 on our ground or watched; the agenda reaches 15 December 2026; next sitting 14 December 2026. 8 committee sitting(s) announced.
 - **Left out by the noise filters** (config/edition-noise-hr.yaml, config/edition-mute-hr.yaml; never a watched item): nothing.

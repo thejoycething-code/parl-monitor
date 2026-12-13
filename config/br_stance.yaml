@@ -849,3 +849,19 @@ divisions:
     read_first: "An amendment, an article or one point ('Rejeitada a Emenda n° 72. Sim 114, não 284, total 398.'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 5 (sex-based rights)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-11-22"
+
+  # --- drafted 2026-12-13 by tools/country_5ca.py (rules, no AI) ---
+  - key: "senado-5541"
+    status: needs_reading
+    title: "Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de qualquer culto, ainda que sejam apenas locatários do bem imóvel."
+    "on": "Acrescenta § 1º-A ao art. 156 da Constituição Federal para prever a não incidência sobre templos de qualquer culto do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), ainda que as enti"
+    dated: "2016-03-22"
+    chamber: "senado"
+    areas: [8]
+    tier: 1
+    result: "A; Sim 55, Não 0, Abstain 26"
+    lobbies: "Sim: MDB 14, PSDB 9, PSB 6, PT 4, PL 3, PP 3, DEM 3, PSD 3, PDT 2, S/Partido 2, PTB 2, REDE 1, REPUBLICANOS 1, CIDADANIA 1, PV 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"

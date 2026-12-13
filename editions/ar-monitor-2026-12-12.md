@@ -19,25 +19,21 @@ _Senado and Cámara de Diputados de la Nación. Edition 13, covering 6 December 
 
 *19 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/ar/bills.html).*
 
-> **How to read this edition.** Items come from the Argentina store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-ar.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Senate roll calls carry every senator's position and bloc at the vote; Diputados roll calls are not collected (votaciones.hcdn.gob.ar refuses our clients), so Diputados appears through its register of expedientes only. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ar.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Argentina store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-ar.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Senate roll calls carry every senator's position and bloc at the vote; Diputados roll calls are not collected (votaciones.hcdn.gob.ar refuses our clients), so Diputados appears through its register of expedientes only. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ar.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**2 item(s) on our ground**: 2 court rulings; none watched.
+**1 item(s) on our ground**: 1 court ruling; none watched.
 
 Leading:
-- Court ruling: *Expulsión de un migrante: indebida sustitución de atribuciones (Recurso Queja Nº 2 - YAMPA ESPINOZA, CARLOS ALBERTO c/…* (sex-based rights, prostitution and trafficking)
 - Court ruling: *Libertad de expresión: doctrina "Campillay" y fuente anónima (INSFRAN, GILDO c/ HERNANDEZ, GABRIEL Y OTROS s/DAÑOS Y PE…* (free speech and civil liberties)
 
 ### Court rulings
 
-- **Court ruling** · ar:8347061 · 3 Dec · sex-based rights, prostitution and trafficking · tier 1
-  *Expulsión de un migrante: indebida sustitución de atribuciones (Recurso Queja Nº 2 - YAMPA ESPINOZA, CARLOS ALBERTO c/ EN-M INTERIOR OP Y V-DNM s/RECURSO DIRECTO DNM)*
-  Ruling of the Corte Suprema de Justicia de la Nación, case CAF 000155/2019/2/RH001, Administrativo.
-  [Source](https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8347061)
 - **Court ruling** · ar:8370221 · 3 Dec · free speech and civil liberties · tier 1
   *Libertad de expresión: doctrina "Campillay" y fuente anónima (INSFRAN, GILDO c/ HERNANDEZ, GABRIEL Y OTROS s/DAÑOS Y PERJUICIOS - JUICIO ORDINARIO)*
   Ruling of the Corte Suprema de Justicia de la Nación, case CSJ 001740/2019/RH001, Civil - Comercial.
+  _Judge 2/3: The Supreme Court ruled on the Campillay doctrine in a damages suit against radio presenters who repeated anonymous claims about a governor. It bears on media liability for relaying anonymous sources._
   [Source](https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoByIdLinksJSP.html?idDocumento=8370221)
 
 ### Nearing lapse (Ley 13.640)
@@ -173,6 +169,6 @@ None of the 19 watched item(s) moved in this edition's period.
 - Lapse dates follow Ley 13.640 (AR7) and are computed, not printed by either chamber.
 - Petitions and consultations: national public consultations (consultapublica): read 12 December 2026, 1 listed, 0 on our ground (20 consultations on the site, 1 open or just closed).
 - Week ahead (the Senate's agenda of activities and the Diputados committee agenda): read 12 December 2026, 6 point(s), 0 on our ground or watched; the agenda reaches 18 December 2026.
-- **Left out by the noise filters** (config/edition-noise-ar.yaml, config/edition-mute-ar.yaml; never a watched item): nothing.
+- **Left out by the noise filters** (config/edition-noise-ar.yaml, config/edition-mute-ar.yaml; never a watched item): 1 item the judge scored 0.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

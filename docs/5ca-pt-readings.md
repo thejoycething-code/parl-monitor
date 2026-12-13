@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pt --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pt_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 2 proposed, 8 procedural (evidence only), 22 need reading, 52 confirmed (44 automatically). 64 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 2 proposed, 8 procedural (evidence only), 24 need reading, 52 confirmed (44 automatically). 73 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -122,8 +122,11 @@ Counts: 2 proposed, 8 procedural (evidence only), 22 need reading, 52 confirmed 
   - Meaning: **A favor** = a favor voted for the proposal to hold a referendum on decriminalising medically assisted death, which the chamber rejected overall; **Contra** = contra voted to reject the proposal to hold a referendum on decriminalising medically assisted death. _(read by the free session judge)_
 - `XIV/92010` 2021-10-22 Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artig [amendment]: An amendment, an article or one point ('Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da '): which side is ours depends on its text, which the store 
   - Meaning: **A favor** = voting Yes approved a joint amendment by PS, BE, PCP, PEV and PAN to the posthumous insemination bill, which also changes the assisted reproduction law; **Contra** = voting No opposed that joint amendment, so those parts of the bill were not changed by it. _(read by the free session judge)_
+- `XIV/-874399373` 2021-10-22 Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artig [amendment]: An amendment, an article or one point ('Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da '): which side is ours depends on its text, which the store 
+  - Meaning: **A favor** = to adopt the amendment or part put to the vote (“Votação na especialidade: Votação da proposta de alteração do PS, BE…”) on the text “Altera o Regime da Procriação Medicamente Assistida, permitindo a inseminação post mortem…”; **Contra** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `XIII/84765` 2019-07-19 Votação na especialidade: Votação da proposta apresentada pelo BE de alteração do artigo 14.º da Lei n.º 32/20 [other]: The kind of vote could not be read from its wording ('Votação na especialidade: Votação da proposta apresentada pelo BE de alteração do artigo 14.º da Lei n.º 32/2006, de 26 '): read the question put, then write yea/nay.
   - Meaning: **A favor** = yes supported a Left Bloc amendment to article 14 of the 2006 law on assisted reproduction and surrogacy, and the House rejected it; **Contra** = no opposed the Left Bloc amendment to article 14 of the 2006 law on assisted reproduction and surrogacy, so it was rejected. _(read by the free session judge)_
+- `XIII/-347324603` 2016-07-20 Votação na especialidade: Votação das Propostas apresentadas pelo BE de alteração aos artigos 8.º e 14.º da Le [other]: The kind of vote could not be read from its wording ('Votação na especialidade: Votação das Propostas apresentadas pelo BE de alteração aos artigos 8.º e 14.º da Lei n.º 32/2'): read the question put, then write yea/nay.
 - `XII/61683` 2012-09-21 Votação na especialidade: Votação da proposta do PCP de aditamento de um artigo 36.º-B (Divórcio, separação de [other]: The kind of vote could not be read from its wording ('Votação na especialidade: Votação da proposta do PCP de aditamento de um artigo 36.º-B (Divórcio, separação de facto e v'): read the question put, then write yea/nay.
 
 ## Confirmed
@@ -450,6 +453,15 @@ Counts: 2 proposed, 8 procedural (evidence only), 22 need reading, 52 confirmed 
 - `XIV/92356` 2021-11-19 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
 - `XIV/89764` 2021-01-20 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
 - `XIV/89763` 2021-01-20 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
+- `XIV/-984751145` 2020-10-02 Votação na especialidade: Proposta de alteração do BE, de emenda do n.º 2 do artigo 9.º da Lei da Nacionalidad
+- `XIV/-846866082` 2020-10-02 Votação na especialidade: Proposta de alteração da IL, de emenda ao n.º 1 do artigo 3.º da Lei da Nacionalidad
+- `XIV/-839129675` 2020-10-02 Votação na especialidade: Proposta de alteração do BE, de aditamento de um novo n.º 3 ao artigo 9.º da Lei da 
+- `XIV/-3500675002` 2020-10-02 Votação na especialidade: Proposta de alteração do BE, de eliminação do n.º 5 do artigo 3.º da Lei da Nacional
+- `XIV/-3256190140` 2020-10-02 Votação na especialidade: Proposta de alteração do BE, de emenda ao n.º 1 do artigo 3.º da Lei da Nacionalidad
+- `XIV/-2595896527` 2020-10-02 Votação na especialidade: Proposta de alteração do BE, de emenda ao n.º 3 do artigo 3.º da Lei da Nacionalidad
+- `XIV/-217295605` 2020-10-02 Votação na especialidade: Proposta de alteração do BE, de eliminação do n.º 4 do artigo 3.º da Lei da Nacional
+- `XIV/-216311374` 2020-10-02 Votação na especialidade: Proposta de alteração do PS, de aditamento de um novo n.º 3 ao artigo 9.º da Lei da 
+- `XIV/-1970590879` 2020-10-02 Votação na especialidade: Proposta de alteração da IL, de emenda ao n.º 3 do artigo 3.º da Lei da Nacionalidad
 - `XIII/84860` 2019-05-10 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
 - `XII/68465` 2015-02-06 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas
 - `XII/64784` 2013-07-29 Votação final global: Texto Final apresentado pela Comissão de Negócios Estrangeiros e Comunidades Portuguesas

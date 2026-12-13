@@ -1,6 +1,6 @@
 # Netherlands 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-08, by rules, no AI call. **This list confirms nothing.** It ranks the 558 readings waiting in `config/nl_stance.yaml` (0 proposed, 9 procedural, 549 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-nl-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 598 readings waiting in `config/nl_stance.yaml` (0 proposed, 9 procedural, 589 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-nl-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -248,19 +248,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (92 waiting): #2 `1a2cf652-52f5-4b89-b7d8-3555d866b3bb` 2026-10-27, 88 pts; #4 `a10da565-7bff-462b-b35a-ed56b6964187` 2025-10-02, 80 pts; #5 `51d3baff-36c4-400d-9f29-63a4093fe338` 2025-09-23, 80 pts
-- **assisted dying** (31 waiting): #6 `7b2e845b-de2b-4937-8c05-74c986771f12` 2025-06-25, 80 pts; #7 `938d68a1-0f16-44bf-bcc0-f6e4a9a7c9da` 2025-06-25, 80 pts; #36 `a8903a0e-cd23-4e45-94a2-eade1c09d19b` 2025-06-25, 74 pts
-- **gender medicine and children** (33 waiting): #14 `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` 2024-04-23, 75 pts; #15 `962eac9e-a697-4ac1-a3bf-829f7b60084e` 2024-01-30, 75 pts; #19 `69755ebc-4c98-4611-b922-444f70845a96` 2021-02-25, 75 pts
-- **conversion practices** (7 waiting): #52 `ed614a5b-c9c5-411c-8d04-48bdd723d83c` 2025-09-09, 70 pts; #53 `ed802fbe-421f-4acd-9887-72978abce150` 2025-09-09, 70 pts; #227 `789602b2-ed4f-4eee-8993-d7d47ecb06c8` 2021-01-26, 55 pts
-- **sex-based rights** (46 waiting): #14 `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` 2024-04-23, 75 pts; #19 `69755ebc-4c98-4611-b922-444f70845a96` 2021-02-25, 75 pts; #51 `111360c7-7eec-4831-ae9b-edae78c5da2a` 2026-10-06, 70 pts
-- **parental rights and education** (41 waiting): #54 `ad2389d7-3e64-4dcb-99b7-5328a98800ae` 2024-12-03, 69 pts; #55 `14000375-2145-423f-975b-1d1a3ad29eeb` 2024-10-15, 69 pts; #56 `0b412bc7-ae78-4160-a0f9-28bfcdbe371c` 2024-06-18, 69 pts
-- **free speech and civil liberties** (63 waiting): #3 `73100562-d9b8-4e0f-bf4f-5c1e04414d1e` 2025-10-02, 80 pts; #13 `d062d763-ec35-4bf7-9ea0-f1f6d970507f` 2024-10-15, 75 pts; #17 `cc857e23-a976-456c-a47a-f4718802ed48` 2023-02-21, 75 pts
-- **religious freedom** (52 waiting): #10 `3f35abc6-e420-4a10-bee1-7cc687a1eed7` 2026-06-23, 79 pts; #32 `e9b935ec-c7d6-4125-b9ef-2351559e21cd` 2025-10-02, 74 pts; #38 `47d6d09f-0d60-4b6b-b8cd-653331e889b0` 2025-06-17, 74 pts
+- **abortion** (102 waiting): #2 `1a2cf652-52f5-4b89-b7d8-3555d866b3bb` 2026-10-27, 88 pts; #4 `a10da565-7bff-462b-b35a-ed56b6964187` 2025-10-02, 80 pts; #5 `51d3baff-36c4-400d-9f29-63a4093fe338` 2025-09-23, 80 pts
+- **assisted dying** (34 waiting): #6 `7b2e845b-de2b-4937-8c05-74c986771f12` 2025-06-25, 80 pts; #7 `938d68a1-0f16-44bf-bcc0-f6e4a9a7c9da` 2025-06-25, 80 pts; #36 `a8903a0e-cd23-4e45-94a2-eade1c09d19b` 2025-06-25, 74 pts
+- **gender medicine and children** (34 waiting): #14 `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` 2024-04-23, 75 pts; #15 `962eac9e-a697-4ac1-a3bf-829f7b60084e` 2024-01-30, 75 pts; #19 `69755ebc-4c98-4611-b922-444f70845a96` 2021-02-25, 75 pts
+- **conversion practices** (7 waiting): #52 `ed614a5b-c9c5-411c-8d04-48bdd723d83c` 2025-09-09, 70 pts; #53 `ed802fbe-421f-4acd-9887-72978abce150` 2025-09-09, 70 pts; #235 `789602b2-ed4f-4eee-8993-d7d47ecb06c8` 2021-01-26, 55 pts
+- **sex-based rights** (51 waiting): #14 `e4495a2f-7299-41bd-a2e8-0e19f0d4967e` 2024-04-23, 75 pts; #19 `69755ebc-4c98-4611-b922-444f70845a96` 2021-02-25, 75 pts; #51 `111360c7-7eec-4831-ae9b-edae78c5da2a` 2026-10-06, 70 pts
+- **parental rights and education** (45 waiting): #54 `ad2389d7-3e64-4dcb-99b7-5328a98800ae` 2024-12-03, 69 pts; #55 `14000375-2145-423f-975b-1d1a3ad29eeb` 2024-10-15, 69 pts; #56 `0b412bc7-ae78-4160-a0f9-28bfcdbe371c` 2024-06-18, 69 pts
+- **free speech and civil liberties** (72 waiting): #3 `73100562-d9b8-4e0f-bf4f-5c1e04414d1e` 2025-10-02, 80 pts; #13 `d062d763-ec35-4bf7-9ea0-f1f6d970507f` 2024-10-15, 75 pts; #17 `cc857e23-a976-456c-a47a-f4718802ed48` 2023-02-21, 75 pts
+- **religious freedom** (55 waiting): #10 `3f35abc6-e420-4a10-bee1-7cc687a1eed7` 2026-06-23, 79 pts; #32 `e9b935ec-c7d6-4125-b9ef-2351559e21cd` 2025-10-02, 74 pts; #38 `47d6d09f-0d60-4b6b-b8cd-653331e889b0` 2025-06-17, 74 pts
 - **marriage and family** (35 waiting): #9 `322b18a0-a79f-48cf-be0c-f0b7f906190a` 2025-04-08, 80 pts; #27 `95a711a7-704c-4eb1-bda0-f9e0fc623278` 2012-03-20, 75 pts; #39 `b8eea955-0068-42a6-bd4c-b1d9b907475c` 2025-04-08, 74 pts
 - **surrogacy and embryology** (36 waiting): #1 `8fb1d920-3b7c-448b-8913-93f7b76078f8` 2026-10-27, 90 pts; #48 `873edab1-beb6-4dc1-b8c0-ccd6f903c8cf` 2026-10-27, 70 pts; #49 `fec0f537-1610-4f62-aab7-40ea761089dc` 2026-10-27, 70 pts
-- **migration** (15 waiting): #8 `3570d22f-9fed-448e-a5a1-9333d7d8a9b9` 2025-05-20, 80 pts; #10 `3f35abc6-e420-4a10-bee1-7cc687a1eed7` 2026-06-23, 79 pts; #27 `95a711a7-704c-4eb1-bda0-f9e0fc623278` 2012-03-20, 75 pts
-- **prostitution and trafficking** (180 waiting): #8 `3570d22f-9fed-448e-a5a1-9333d7d8a9b9` 2025-05-20, 80 pts; #16 `4313b8b6-b02b-4c20-b4f1-011f0e9ce147` 2023-12-21, 75 pts; #20 `d6d5175a-95d6-4b5f-8fd1-e3b7619e39db` 2019-07-04, 75 pts
-- **organ donation** (1 waiting): #411 `13eaadee-f30d-4efd-9933-f9c20141a1f1` 2018-10-18, 40 pts
+- **migration** (16 waiting): #8 `3570d22f-9fed-448e-a5a1-9333d7d8a9b9` 2025-05-20, 80 pts; #10 `3f35abc6-e420-4a10-bee1-7cc687a1eed7` 2026-06-23, 79 pts; #27 `95a711a7-704c-4eb1-bda0-f9e0fc623278` 2012-03-20, 75 pts
+- **prostitution and trafficking** (189 waiting): #8 `3570d22f-9fed-448e-a5a1-9333d7d8a9b9` 2025-05-20, 80 pts; #16 `4313b8b6-b02b-4c20-b4f1-011f0e9ce147` 2023-12-21, 75 pts; #20 `d6d5175a-95d6-4b5f-8fd1-e3b7619e39db` 2019-07-04, 75 pts
+- **organ donation** (1 waiting): #436 `13eaadee-f30d-4efd-9933-f9c20141a1f1` 2018-10-18, 40 pts
 
 ## How the points work
 

@@ -1934,6 +1934,10 @@
    "checked": "2026-11-22",
    "why": "robots.txt disallows",
    "page_url": "https://www.parlament.gv.at/person/30969"
+  },
+  "41617": {
+   "checked": "2026-12-13",
+   "why": "no photo URL for this member"
   }
  },
  "country": "at",
