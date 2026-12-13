@@ -362,7 +362,7 @@ class CheckTests(unittest.TestCase):
         # Canada through its own source (22 October 2026, ca-debate-report);
         # MX since its speeches (29 October 2026).
         self.assertEqual(set(cdr.COUNTRIES), {"nl", "ch", "at", "fr", "be", "hr", "sk", "pl",
-                                              "br", "it", "pt", "ar", "hu", "mx", "ca", "do", "gt", "pe", "uy"})
+                                              "br", "it", "pt", "ar", "hu", "mx", "ca", "do", "gt", "pe", "uy", "co"})
 
 
 if __name__ == "__main__":
