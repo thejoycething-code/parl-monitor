@@ -79,6 +79,10 @@ KINDS = (("diputado", "diputados"), ("senador", "senado"))
 # own detail (`/pedidos-web-detail/<id>`); keys 'congreso/PI 02924/2025'.
 # Read once by the history backfill (--period 2021): 11,876 requests, 60
 # pages of 200, nothing after March 2025 (9 December 2026).
+# NO OLDER PERIOD TO ADD (asked live 13 December 2026): the service ignores
+# periodoParlamentarioId. 2001, 2006, 2011, 2016 and 2020 each answer the same
+# 2021-2026 register (2,376 pages of 5, '02924/2025' first, '00001/2021' the
+# oldest), so a period added here would store it again under a wrong label.
 PERIOD_KINDS = {2026: KINDS, 2021: (("", "congreso"),)}
 
 
