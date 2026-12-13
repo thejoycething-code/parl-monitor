@@ -593,7 +593,11 @@ def session_texts(ctx, legislature, session, date, text):
             if got and (got[2], got[3]) == (legislature, session):
                 texts.append((d["date"], got[0]))
         cache[(legislature, session)] = texts
-    return cache[(legislature, session)] + [(date, text)]
+    # The day's own Hansard once: the list is made from the first day read, so
+    # for any other day it holds that day's too, and one answer by an acting
+    # minister counted as the two that learn_offices asks for (Matthew MacKay
+    # for Fisheries, 16 November 2021).
+    return [(d, t) for d, t in cache[(legislature, session)] if d != date] + [(date, text)]
 
 
 def spoken_division(raw, resolver):
