@@ -162,6 +162,19 @@ class OldAnnexTests(unittest.TestCase):
         self.assertEqual((out[2], out[4]), (0, 0))
         self.assertTrue(any("1 roll call(s) on a text whose title" in x for x in logs), logs)
 
+    def test_a_title_printed_on_an_earlier_vote_is_carried(self):
+        titles = eu_rcv.Titles(client=None)          # never asks the API for a learned text
+        titles.learn("Foreign interference in all democratic processes in the EU \u2013 "
+                     "A9-0022/2022 \u2013 Sandra Kalniete \u2013 after \u00a7 1 \u2013 Am 9")
+        titles.learn("C9-0050/2021 - Am 2")          # no title: nothing learned
+        self.assertEqual(
+            titles.label("A9-0022/2022 \u2013 Sandra Kalniete \u2013 \u00a7 3 \u2013 Am 3"),
+            "Foreign interference in all democratic processes in the EU - "
+            "A9-0022/2022 \u2013 Sandra Kalniete \u2013 \u00a7 3 \u2013 Am 3")
+        titles.learn("Abortion and the Council - C9-0050/2021 - Rapporteur - Am 1")
+        self.assertTrue(titles.label("C9-0050/2021 - Am 2").startswith("Abortion and the Council - "))
+        self.assertEqual(titles.untitled, 0)
+
     def test_an_unknown_member_is_a_gap_never_a_guess(self):
         xml = self.XML.replace(b'MepId="7089"', b'MepId="999999"')
         conn, out, logs = self.pull(self.client(xml=xml))
