@@ -340,7 +340,7 @@ class Journal(unittest.TestCase):
         self.assertEqual(r.resolve("Hon. Richard Brown (Workforce and Advanced Learning)")[0], "richard-brown")
 
     def test_an_office_with_no_dated_holder_stays_unknown(self):
-        r = self.pj.JournalResolver([], self.pj.load_roles(), "2015-06-01", pe.slug)
+        r = self.pj.JournalResolver([], self.pj.load_roles(), "2012-06-01", pe.slug)
         self.assertIsNone(r.resolve("Hon. Leader of the Opposition")[0])
 
 
