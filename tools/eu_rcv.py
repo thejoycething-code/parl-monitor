@@ -139,13 +139,16 @@ def document_id(label):
 
 
 class Titles:
-    """English titles of the texts voted on: from the annex itself first (the
-    first vote on a text prints its title, later ones drop it; 409 roll calls
-    of 2020-24 were left untitled before this, mostly C9- proposals the
-    documents API does not hold), else asked of the API once a text."""
+    """English titles of the texts voted on: asked of the API once a text
+    (its full title, 'REPORT on ...', names more of the subject, so the
+    taxonomy matches more: the annex's short title first cost 14 of 2022's
+    roll calls on our ground, 13 December 2026), else the title the annex
+    itself printed on the text's first vote (later votes drop it; 409 roll
+    calls of 2020-24 were left untitled before, mostly C9- proposals the
+    documents API does not hold)."""
 
     def __init__(self, client):
-        self.client, self.cache, self.untitled = client, {}, 0
+        self.client, self.cache, self.learned, self.untitled = client, {}, {}, 0
 
     def learn(self, label):
         """Note the title a titled label prints for its reference."""
@@ -153,8 +156,8 @@ class Titles:
         if m and not REFERENCE.match(label):
             doc = document_id(m.group(2))
             title = " ".join(m.group(1).split())
-            if doc and title and not self.cache.get(doc):
-                self.cache[doc] = title
+            if doc and title:
+                self.learned.setdefault(doc, title)
 
     def get(self, doc):
         if doc not in self.cache:
@@ -167,7 +170,7 @@ class Titles:
                 if "404" not in str(getattr(exc, "cause", exc)):
                     raise
             self.cache[doc] = " ".join(title.split()) if title else None
-        return self.cache[doc]
+        return self.cache[doc] or self.learned.get(doc)
 
     def label(self, label):
         doc = document_id(label)
