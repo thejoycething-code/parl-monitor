@@ -30,15 +30,23 @@ Only these, and nothing else:
       src/ingest/prov_pe.mark_leftovers marks the old second half. It moves
       with its members' votes and its bills (CHILDREN), from the note alone.
 
+  co  Colombia's Senate (Chris, 13 December 2026). 106 rows of one senator under
+      two spellings at the same position (the key used in more votes stays), 15
+      the earlier of two ballots on one question left in the later one (held
+      there too), and one senator the Gaceta prints on both sides. Which
+      rows was settled against the archived Gacetas, so they are a list, not a
+      rule: co_votes_set_aside.tsv. A row no longer as listed is left.
+
 A pair whose positions differ is never touched. `APPROVED` is the most rows
 Chris has agreed to for each: a run that finds more moves none.
 """
 
 import difflib
+import os
 import re
 import unicodedata
 
-APPROVED = {"be": 26375, "pe": 3080, "cl": 412, "ca": 10, "pediv": 23}
+APPROVED = {"be": 26375, "pe": 3080, "cl": 412, "ca": 10, "pediv": 23, "co": 122}
 
 SCHEMA = {
     "be": """CREATE TABLE IF NOT EXISTS ch_canton_divisions_set_aside (
@@ -75,6 +83,13 @@ SCHEMA = {
         kept         TEXT,               -- the member_key of the row that stayed
         PRIMARY KEY (division_key, member_key)
     ) WITHOUT ROWID""",
+    "co": """CREATE TABLE IF NOT EXISTS co_votes_set_aside (
+        division_key TEXT NOT NULL, member_key TEXT NOT NULL, position TEXT,
+        reason       TEXT NOT NULL,
+        set_aside_on TEXT NOT NULL,
+        kept         TEXT,               -- the member_key of the row that stayed, where there is one
+        PRIMARY KEY (division_key, member_key)
+    ) WITHOUT ROWID""",
     "ca": """CREATE TABLE IF NOT EXISTS prov_divisions_set_aside (
         division_key TEXT PRIMARY KEY, prov TEXT NOT NULL, legislature INTEGER, session INTEGER,
         date TEXT, seq TEXT, kind TEXT NOT NULL, question TEXT, vote_on TEXT, bill_key TEXT,
@@ -103,7 +118,8 @@ CHILDREN = {
     },
 }
 TABLES = ("ch_canton_divisions_set_aside", "pe_votes_set_aside", "pe_divisions_set_aside", "cl_votes_set_aside",
-          "prov_divisions_set_aside", "prov_votes_set_aside", "prov_division_bills_set_aside")
+          "prov_divisions_set_aside", "prov_votes_set_aside", "prov_division_bills_set_aside",
+          "co_votes_set_aside")
 
 # country: (table, key columns, every column)
 SPEC = {
@@ -119,6 +135,7 @@ SPEC = {
                "own_areas", "areas", "matched_terms", "tier", "first_seen", "last_seen")),
     "cl": ("cl_votes", ("division_key", "member_key"),
            ("division_key", "member_key", "position", "party")),
+    "co": ("co_votes", ("division_key", "member_key"), ("division_key", "member_key", "position")),
     "ca": ("prov_divisions", ("division_key",),
            ("division_key", "prov", "legislature", "session", "date", "seq", "kind", "question",
             "vote_on", "bill_key", "stage", "result", "yeas", "nays", "abstentions",
@@ -274,7 +291,25 @@ def find_ca(conn):
             if conn.execute("SELECT 1 FROM prov_divisions WHERE division_key=?", (note[len(LEFTOVER):],)).fetchone()]
 
 
-FIND = {"be": find_be, "pe": find_pe, "pediv": find_pediv, "cl": find_cl, "ca": find_ca}
+CO_LIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), "co_votes_set_aside.tsv")
+
+
+def find_co(conn):
+    """The listed rows still stored as listed, the row to keep beside them."""
+    def position(div, member):
+        row = conn.execute("SELECT position FROM co_votes WHERE division_key=? AND member_key=?",
+                           (div, member)).fetchone()
+        return row[0] if row else None
+    out = []
+    with open(CO_LIST, encoding="utf-8") as fh:
+        for line in fh:
+            div, member, pos, reason, kept = line.rstrip("\n").split("\t")
+            if position(div, member) == pos and (not kept or position(div, kept) == pos):
+                out.append(((div, member), reason, kept or None))
+    return out
+
+
+FIND = {"be": find_be, "pe": find_pe, "pediv": find_pediv, "cl": find_cl, "ca": find_ca, "co": find_co}
 
 
 # --- the move and the way back ------------------------------------------------

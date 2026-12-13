@@ -3141,6 +3141,7 @@ TABLES = (
     "co_attendance",
     "co_divisions",
     "co_votes",
+    "co_votes_set_aside",  # duplicate rows moved out, kept (src/votes_set_aside.py)
     "co_rulings",
     "co_gacetas",
     "co_registers",

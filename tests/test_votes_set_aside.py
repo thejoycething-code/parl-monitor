@@ -7,7 +7,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import ch_store, cl_store, db, pe_store, votes_set_aside as vsa  # noqa: E402
+from src import ch_store, cl_store, co_store, db, pe_store, votes_set_aside as vsa  # noqa: E402
 
 TODAY = "2026-12-11"
 
@@ -85,6 +85,37 @@ class BernTests(Base):
         vsa.move(self.conn, "be", TODAY)
         self.assertEqual(ch_cantons.keep_bern_keys(self.conn, [{"url": "u1", "key": "new"}])[0]["key"],
                          "be/v/b")
+
+
+class ColombiaTests(Base):
+    store = co_store
+
+    def setUp(self):
+        super().setUp()
+        with open(vsa.CO_LIST, encoding="utf-8") as fh:
+            self.listed = [line.rstrip("\n").split("\t") for line in fh]
+        for div, member, pos, _why, kept in self.listed:
+            for m in filter(None, (member, kept)):
+                self.conn.execute("INSERT OR IGNORE INTO co_votes VALUES (?,?,?)", (div, m, pos))
+        self.conn.execute("INSERT INTO co_votes VALUES ('d', 'senado/otro', 'yes')")
+
+    def test_the_list_is_what_was_approved(self):
+        self.assertEqual(len(self.listed), vsa.APPROVED["co"])
+        self.assertEqual(len({(r[0], r[1]) for r in self.listed}), 122)
+        self.assertFalse({(r[0], r[1]) for r in self.listed} & {(r[0], r[4]) for r in self.listed})
+
+    def test_the_listed_rows_move_and_come_back(self):
+        before = rows(self.conn, "SELECT * FROM co_votes ORDER BY 1, 2")
+        st = vsa.move(self.conn, "co", TODAY)
+        self.assertEqual((st["moved"], st["after"]), (122, st["before"] - 122))
+        self.assertEqual(vsa.move(self.conn, "co", TODAY)["moved"], 0)
+        self.assertEqual(vsa.restore(self.conn, "co"), (122, 0))
+        self.assertEqual(rows(self.conn, "SELECT * FROM co_votes ORDER BY 1, 2"), before)
+
+    def test_a_row_no_longer_as_listed_stays(self):
+        div, member, _pos, _why, kept = next(r for r in self.listed if r[4])
+        self.conn.execute("DELETE FROM co_votes WHERE division_key=? AND member_key=?", (div, kept))
+        self.assertNotIn((div, member), [k for k, _, _ in vsa.find_co(self.conn)])
 
 
 class PeruTests(Base):
