@@ -503,6 +503,12 @@ the question and its date. `ib-bopib` reads each number once (some copies are cu
 Ids are the register's, which webGTP appears to use too (not confirmed: no date is in both samples). After June 2026
 the gap stays until newer numbers are archived; the weekly asks the index again.
 
+**Valencian questions to the president from the archive (13 December 2026).** The Wayback Machine holds some 80 copies
+(September 2023 to October 2026) of the Corts' lists of "preguntas de interés general", the group leaders' questions
+to the president: question, group, number and the plenary that answered it. `vc-archive` reads each copy once. The
+written questions and the other oral ones are only in the search form, which is not archived: that gap stays. The
+number is the list's own; whether the search form uses the same one for these is not known.
+
 ### Navarra questions (13 December 2026)
 
 The site answers us with a browser check, so it is never asked. The Wayback Machine holds 165 of the 11th
