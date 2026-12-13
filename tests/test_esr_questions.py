@@ -531,6 +531,22 @@ class GalicianBulletins(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM esr_record_reads").fetchone()[0], 2)
 
 
+class MadridBulletins(unittest.TestCase):
+    """13 December 2026: Madrid's questions from the Wayback Machine's copies of the BOAM."""
+
+    def test_the_summary(self):
+        lines = text("md-bulletin-57.txt", where=os.path.join(ROOT, "tests", "fixtures", "es_regions_q5")).split("\n")
+        date, rows = q.parse_md_bulletin(lines)
+        self.assertEqual(date, "2024-06-24")
+        self.assertEqual([(r["question_id"], r["kind"], r["date"]) for r in rows], [
+            ("md:PE-1329/2024", "written", "2024-06-24"), ("md:PE-1330/2024", "written", "2024-06-24"),
+            ("md:PE-600/2024", "written", None),       # answered; the request for information is left out
+            ("md:PCOP-3675/2024", "oral", "2024-06-24"), ("md:PCOP-3676/2024", "oral", "2024-06-24")])
+        self.assertEqual((rows[0]["asker"], rows[0]["party"]), ("Morales Porro", "GPS"))
+        self.assertTrue(rows[0]["title"].endswith("durante lo que llevamos de 2024"))      # not the page number
+        self.assertTrue(rows[2]["title"].endswith("para el ejercicio 2024"))
+
+
 if __name__ == "__main__":
     unittest.main()
 
