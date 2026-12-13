@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 1968159347,
+      "bytes": 1968857437,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6514,6 +6514,7 @@
         "govuk",
         "hansard",
         "hn-chamber",
+        "hn-rollcalls",
         "hr-transcripts",
         "hu-felicitas",
         "it-allegato-b",
@@ -6561,11 +6562,11 @@
         "whatson",
         "wms"
       ],
-      "files": 38847,
-      "parts": 2,
+      "files": 38889,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-13T13:46:49Z",
-      "sha256": "8dc6a0c8a39b32221d5c175509dd84c20ae364bccd859308b6580199814753c3"
+      "published_utc": "2026-12-13T14:07:55Z",
+      "sha256": "2a33bbac9f9c6b2ce453d776ee57f73f586afa7f507ab02088dd0a5dfb8e73a9"
     },
     "captions": {
       "bytes": 2035476,
