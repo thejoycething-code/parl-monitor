@@ -844,3 +844,13 @@ OCR could read, and 25 lose too many vote cells on shaded rows (both
 sides open) or too many rows. Hand-checked: Gaceta 1712, PL.348/24 (98-2),
 both No votes; Gaceta 793, the order of the day of 26 March 2026 (40-50).
 Also 75 hand-kept sheets, never stored. About 2.5 minutes of OCR an acta.
+
+## Speeches from the plenary actas (13 December 2026, branch `co-speeches`)
+
+`tools/co_chamber.py` (shared chamber layer, tables `co_speeches`, `co_record_reads`) reads what was said in both chambers' plenaries from the same Gaceta issues `tools/co_gaceta.py` takes the votes from: 149 Senate and 146 Cámara actas since September 2024 in `co_gacetas`. The Senate's text is already in our raw archive, so those need no download; a Cámara issue is fetched from redjurista.com. Weekly, up to six; the rest by the history-backfill plan `co speeches`, one period a year of Gacetas.
+
+Tried on all 149 Senate issues: about 6,150 contributions (some 94% of the acta's speaker headings), 96% of them joined to a roster member, 276 on our ground. Not read: guests who are neither member nor minister, and headings that lost their closing colon in print.
+
+- **No debate titles.** The acta heads no debates, so a speech is classified on its own words.
+- **Dates** come from the acta heading, or from its opening words ("a los treinta (30) días del mes de julio ...") where the heading has no year.
+- **The lag is the Gaceta's**: 3 to 13 months after the sitting.

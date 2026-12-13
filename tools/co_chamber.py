@@ -1,0 +1,351 @@
+#!/usr/bin/env python3
+"""Colombia: what was said in both chambers' plenaries, from the actas printed
+in the Gaceta del Congreso.
+
+    python3 tools/co_chamber.py --only speeches                 # the weekly step: new actas
+    python3 tools/co_chamber.py --only speeches --term 2025     # the Gacetas of one year
+    python3 tools/co_chamber.py --reclassify
+
+Built 13 December 2026 (Chris: "keep going in every thread closing gaps"), on
+the shared chamber layer (src/chamber_store.py).
+
+THE SOURCE: the same issues tools/co_gaceta.py reads the votes from. Its ledger
+(co_gacetas) already says which numbers are plenary actas, Senate or Cámara,
+since about September 2024, so nothing is searched for here. The Senate issues'
+text was archived when their votes were read (data/raw/<day>/
+co-gaceta_gc-<year>-<number>-text.json.gz), so that copy is used where this machine holds it;
+otherwise the issue is fetched from www.redjurista.com's keyless copy. An acta is
+printed 3 to 13 months after its sitting: for the record, not for alerts.
+
+A contribution opens on the acta's own heading, over one to four lines:
+    Cámara  'Intervención del Representante a la Cámara, Santiago Osorio Marín:'
+    Senate  'Con la venia de la Presidencia hace uso de la palabra la honorable
+             Senadora María Angélica Guerra López, quien deja una constancia:'
+and runs to the next heading of any kind: another speaker, the Presidency
+('Dirección de Presidencia, ...', 'La Presidencia concede ...') or the
+Secretaría. Those two are never stored. The contents list at the front ends its
+entries in dots and page numbers, so it opens nothing.
+
+THE DEBATE is the sitting: the acta heads no debates, so a speech is classified
+on its own words only. An issue may print several actas; a speech takes the date
+of the nearest acta heading above it.
+
+WHO SPOKE. The acta prints given names first, the rosters (co_members) surnames
+first, so the two are joined on the set of names, within the chamber; otherwise the acta's name is kept and no member is guessed.
+
+Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
+"""
+
+from __future__ import annotations
+
+import datetime
+import glob
+import gzip
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import chamber_store as cs  # noqa: E402
+from src.http import FetchError  # noqa: E402
+
+import co_gaceta as gaceta  # noqa: E402
+
+CC = "co"
+FEED = "co-chamber"
+READER = "co-1"
+THROTTLE_S = 1.0
+MAX_ISSUES = 6             # actas a weekly run reads, at most
+KINDS = {"senado_acta": ("senado", "Senado de la República"),
+         "camara_acta": ("camara", "Cámara de Representantes")}
+
+
+def configure(client):
+    if hasattr(client, "set_host_throttle"):
+        client.set_host_throttle(gaceta.HOST, THROTTLE_S)
+
+
+def fold(text):
+    return gaceta.co_store_deaccent(text or "").lower()
+
+
+# --- the text --------------------------------------------------------------------------
+
+def archived_text(raw_dir, year, number):
+    """The issue's text as tools/co_gaceta.py archived it, or None."""
+    slug = "gc-{0}-{1:04d}-text".format(year, number)
+    hits = sorted(glob.glob(os.path.join(raw_dir, "20*", "{0}_{1}.*".format(gaceta.FEED, slug))))
+    for path in reversed(hits):
+        try:
+            with open(path, "rb") as fh:
+                raw = fh.read()
+            if raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            text = raw.decode("utf-8", "replace")
+        except (OSError, EOFError):
+            continue
+        if len(text) > 5000:
+            return text
+    return None
+
+
+def issue_text(run, year, number):
+    text = archived_text(getattr(run.client, "raw_dir", None) or os.path.join(ROOT, "data", "raw"),
+                         year, number)
+    if text:
+        return text
+    raw = run.client.get_bytes(gaceta.url_for(year, number), FEED,
+                               "gc-{0}-{1:04d}".format(year, number), archive=False, timeout=600)
+    if len(raw) > gaceta.MAX_PDF:
+        raise ValueError("{0} bytes, over the cap".format(len(raw)))
+    return gaceta.all_text(raw)
+
+
+# A capital kerned away from its word: 'V otación', 'T iene' (A, E, O and Y are words).
+_KERNED = re.compile(r"(?<![^\W\d_])([BCDFGHJKLMNPQRSTVWXZÑ] (?=[a-záéíóúñü]{2,})|A (?=ída\b|ngel))")
+
+
+def tidy(text):
+    """The text's lines with page furniture dropped and kerned capitals put back."""
+    lines = (re.sub(r"\s+", " ", l).strip() for l in (text or "").splitlines())
+    return "\n".join(_KERNED.sub(lambda m: m.group(0)[0], l) for l in lines if l and not gaceta._FURNITURE.match(l))
+
+
+# --- the acta --------------------------------------------------------------------------
+
+_NAME = r"[A-ZÁÉÍÓÚÑÜ][^\d:;.…()\"“”]{4,110}?"
+_CAMARA = re.compile(
+    r"^Intervenci[oó]n\s+(?:del|de\s+la)\s+(?:honorable\s+)?(?:Representante(?:\s+a\s+la\s+C[aá]mara)?|"
+    r"(?P<office>(?:señora?\s+)?(?:Vicem|M)inistr[oa]\b[^:.\d]{3,110}?))\s*,?\s+(?P<name>" + _NAME + r")\s*(?::[ \n]|\.\n)",
+    re.M)
+_SENADO = re.compile(
+    r"^Con\s+la\s+venia\s+(?:de\s+la|e\s+la|del\s+a)\s+[Pp]residencia\b[^:.\d]{0,60}?,?\s+(?:hace\s+uso\s+de\s+la\s+palabra|interviene|"
+    r"hacen?\s+uso)\b[^:.\d]{0,20}?\s+(?:el|la|al|a\s+la)\s+(?:(?:[Hh]onorable\s+)?Senadora?(?:\s+ponente)?|"
+    r"(?P<office>(?:señora?\s+)?(?:doctora?\s+)?(?:Vicem|M)inistr[oa]\b[^:.\d]{3,110}?)|honorable\s+Representante"
+    r"(?:\s+a\s+la\s+C[aá]mara)?|honorable)\s*,?\s+(?P<name>" + _NAME + r")\s*(?::[ \n]|\.\n)",
+    re.M)
+# Any other voice or any of the acta's own matter: the contribution above ends.
+_CLOSE = re.compile(
+    r"^(?:Intervenci[oó]n\s+(?:del|de\s+la)\b|Con\s+la\s+venia\s+(?:de\s+la|e\s+la|del\s+a)\s+Presidencia\b|"
+    r"Direcci[oó]n\s+de\s+(?:la\s+)?Presidencia\b|(?:Sub)?[Ss]ecretari[oa]\s+General\b|"
+    r"La\s+Presidencia\s+(?:concede|somete|cierra|abre|pregunta|indica|interrumpe|solicita|ofrece|manifiesta|"
+    r"designa|informa|ordena|da|levanta|hace|aplaza|dispone|interviene|reabre|declara|aclara|anuncia|convoca|"
+    r"pide|aprueba|deja|comunica|agradece)\b|"
+    r"(?:El|La)\s+(?:Presidente|Presidenta|Secretari[oa]|Subsecretari[oa]|Segund[oa]\s+Vicepresident[ea]|"
+    r"Primer[oa]?\s+Vicepresident[ea])\b[^.\n]{0,60}(?:\n[^.\n]{0,60}){0,2}(?:manifiesta|informa|da\s+lectura|:)|"
+    r"Por\s+(?:Secretar[ií]a|instrucciones\s+de\s+la\s+Presidencia|solicitud\s+de)\b|"
+    r"La\s+Secretar[ií]a\s+(?:informa|da|deja|manifiesta|procede|abre|cierra|certifica|lee|anuncia)\b|"
+    r"Palabras\s+(?:del|de\s+la)\s+|Publicaci[oó]n\s+(?:registro|ponencia)|Resultado\s+Registro|"
+    r"Votaci[oó]n\s+nominal\b|Honorables\s+Senadores\s*$|Se\s+abre\s+(?:el\s+registro|la\s+votaci[oó]n)\b|"
+    r"Leída\s+(?:est|la)|(?-i:INFORME\s+DE|TEXTO\s|PROYECTO\s+DE)|Cerrad[oa]\s+(?:su|la)\s+discusi[oó]n|I{1,3}V?\s*$|IV\s*$|VI{0,3}\s*$)", re.M | re.I)
+_TRAIL = re.compile(r"(?:,\s*|\s+)(?:quien|qui[eé]n|manifiesta|y\s+manifiesta|para\s+(?:una|un)|deja|presenta|"
+                    r"como\s+(?:autor|ponente|coordinador)|autora?\s+d|ponente|coordinador|en\s+su\s+(?:calidad|condici[oó]n))\b.*$",
+                    re.S | re.I)
+MIN_WORDS, MAX_WORDS = 2, 8
+
+
+def clean_name(raw):
+    name = _TRAIL.sub("", " ".join((raw or "").split())).strip(" ,")
+    name = re.sub(r"^(?:(?:ponente|autora?|doctora?)\s+)+", "", name, flags=re.I)
+    words = name.split()
+    if not MIN_WORDS <= len(words) <= MAX_WORDS:
+        return None
+    if any(w[0].islower() and fold(w) not in gaceta._PARTICLES for w in words):
+        return None
+    return name
+
+
+def minister(whole):
+    """('Ministro de Salud y Protección Social', 'Guillermo Alfonso Jaramillo')
+    of the heading's whole run: the name follows its last comma or 'doctor'.
+    Where neither marks it, the office alone names the speaker."""
+    whole = _TRAIL.sub("", " ".join(whole.split())).strip(" ,")
+    office, sep, name = whole.rpartition(", ")
+    if not sep or "doctor" in name:
+        office, sep, name = re.sub(r"\s+doctora?,?\s+", "|", whole).rpartition("|")
+    name = clean_name(name) if sep else None
+    return (re.sub(r"\s+doctora?$", "", office.strip(" ,")), name) if name else ("", whole)
+
+
+def prose(text):
+    """Column lines as paragraphs: a short line ending a sentence ends one."""
+    paras, cur = [], ""
+    for line in text.split("\n"):
+        line = line.strip()
+        if not line:
+            continue
+        if re.search(r"[^\W\d_]-$", cur) and line[:1].islower():
+            cur = cur[:-1] + line
+        else:
+            cur = (cur + " " + line).strip()
+        if line[-1:] in ".?!”»\"" and len(line) < 42:
+            paras.append(cur)
+            cur = ""
+    if cur:
+        paras.append(cur)
+    return "\n".join(paras)
+
+
+def contributions(text, kind):
+    """[{'offset', 'name', 'role', 'office', 'text'}] of a tidied issue."""
+    opener = _SENADO if kind == "senado_acta" else _CAMARA
+    out = []
+    for m in opener.finditer(text):
+        raw_name, office = m.group("name"), " ".join((m.group("office") or "").split()).strip(" ,")
+        if office:
+            office, name = minister(office + m.string[m.end("office"):m.end("name")])
+        else:
+            name = clean_name(raw_name)
+        if name is None:
+            continue
+        stop = _CLOSE.search(text, m.end())
+        body = prose(text[m.end():stop.start() if stop else len(text)])
+        out.append({"offset": m.start(), "name": name, "role": "minister" if m.group("office") else "member",
+                    "office": office, "text": body})
+    return out
+
+
+# 'Acta número 70 de la sesión plenaria presencial del miércoles 14 de mayo de
+# 2025' (no 'día'), and the acta's opening words: 'a los veintinueve (29) días
+# del mes de octubre de dos mil veinticinco (2025)'.
+_ACTA = re.compile(r"Acta\s+(?:de\s+Plenaria\s+)?n[uú]mero\s+(\d+)\s+de\s+la\s+sesi[oó]n\b[^.\d]{0,160}?"
+                   r"(\d{1,2})\s+de\s+([a-z]+)\s+del?\s+(\d{4})", re.I)
+_OPENING = re.compile(r"\((\d{1,2})\)\s+d[ií]as\s+del\s+mes\s+de\s+([a-z]+)\s+del?\s+[^()]{0,60}\((\d{4})\)", re.I)
+
+
+def actas_in(text):
+    """[(offset, acta number or None, ISO date)]: every acta heading; the opening
+    words only where no heading gives a date."""
+    out = []
+    for pattern in (_ACTA, _OPENING):
+        for m in pattern.finditer(text):
+            number, day, month, year = ((None,) + m.groups())[-4:]
+            month = gaceta.MONTHS.get(fold(month))
+            try:
+                date = datetime.date(int(year), month or 0, int(day)).isoformat()
+            except ValueError:
+                continue
+            out.append((m.start(), int(number) if number else None, date))
+        if out:
+            break
+    return out
+
+
+def sitting_of(offset, actas):
+    """(acta number, ISO date) of the nearest acta heading above, or the first."""
+    above = [a for a in actas if a[0] <= offset]
+    hit = above[-1] if above else (actas[0] if actas else None)
+    return (hit[1], hit[2]) if hit else (None, None)
+
+
+# --- who spoke -------------------------------------------------------------------------
+
+def name_key(name):
+    return " ".join(sorted(w for w in re.findall(r"[a-z]+", fold(name).replace("'", ""))
+                           if w not in gaceta._PARTICLES))
+
+
+def rosters(conn):
+    """{(chamber, the name's words in order of the alphabet): [(key, party)]}"""
+    out = {}
+    for key, chamber, name, party in conn.execute("SELECT member_key, chamber, name, party FROM co_members "
+                                                "ORDER BY source LIKE 'gaceta%', member_key"):
+        out.setdefault((chamber, name_key(name)), []).append((key, party))
+    return out
+
+
+def resolve(name, chamber, rolls):
+    """(member_key, party) or None. The vote lists print one senator's name in
+    more than one order, so the store holds a few under two keys with the very
+    same words: one person, the open-data row first. A name that leaves one
+    out ('Inti Asprilla Reyes') joins the only member who bears all of it."""
+    key = name_key(name)
+    hits = rolls.get((chamber, key)) or []
+    words = set(key.split())
+    if not hits and len(words) >= 3:
+        fits = [v for (ch, k), v in rolls.items() if ch == chamber and words < set(k.split())]
+        hits = fits[0] if len(fits) == 1 else []
+    if len({party for _k, party in hits if party}) > 1:
+        return None
+    return hits[0] if hits else None
+
+
+# --- the run ---------------------------------------------------------------------------
+
+def due(conn, doc_id):
+    version, status = cs.read_state(conn, CC, doc_id)
+    return status != "read" or version != READER
+
+
+def speeches(run):
+    rows = run.conn.execute(
+        "SELECT gaceta_key, year, number, kind FROM co_gacetas WHERE kind IN ('senado_acta','camara_acta') "
+        "AND (? IS NULL OR year = ?) ORDER BY year DESC, number DESC",
+        (run.term, int(run.term) if run.term else None)).fetchall()
+    run.log("  [gaceta] {0} plenary acta issue(s) in the ledger".format(len(rows)))
+    if not rows:
+        run.gap("no plenary acta in co_gacetas; tools/co_gaceta.py lists them first")
+        return
+    rolls, done = rosters(run.conn), 0
+    for key, year, number, kind in rows:
+        doc_id = "gaceta/" + key
+        if not due(run.conn, doc_id):
+            continue
+        if run.term is None and done >= MAX_ISSUES:
+            run.log("  [gaceta] {0} read, the most one run reads; the rest next run".format(done))
+            return
+        if run.out_of_time("actas", done):
+            return
+        done += 1
+        try:
+            text = issue_text(run, year, number)
+        except (FetchError, ValueError) as exc:
+            run.gap("gaceta {0} is unreadable: {1}".format(key, str(exc)[:100]))
+            continue
+        except Exception as exc:                    # noqa: BLE001 - a broken PDF is a gap
+            run.gap("gaceta {0}: no text ({1})".format(key, str(exc)[:80]))
+            continue
+        process(run, doc_id, key, gaceta.url_for(year, number), kind, text, rolls)
+        run.conn.commit()
+
+
+def process(run, doc_id, key, url, kind, text, rolls):
+    chamber, chamber_name = KINDS[kind]
+    text = tidy(text)
+    actas = actas_in(text)
+    said = contributions(text, kind)
+    if not actas:
+        run.gap("gaceta {0}: no acta heading with a date, {1} contribution(s) not stored".format(
+            key, len(said)), permanent=True)
+    elif not said:
+        run.gap("gaceta {0}: no contribution found".format(key), permanent=True)
+    none = cs.classify_title(run.taxes, "")
+    matched = chars = named = 0
+    for n, t in enumerate(said if actas else (), 1):
+        if not t["text"]:
+            continue
+        chars += len(t["text"])
+        hit = resolve(t["name"], chamber, rolls) if t["role"] == "member" else None
+        named += hit is not None
+        m = cs.classify_speech(run.taxes, t["text"], none)
+        if not m:
+            continue
+        matched += 1
+        acta, date = sitting_of(t["offset"], actas)
+        run.speech({"speech_id": "{0}#{1}".format(doc_id, n), "doc_id": doc_id, "date": date,
+                    "chamber": chamber_name, "debate_id": cs.short_id(doc_id, str(acta)),
+                    "debate": "{0}, plenaria{1}".format(chamber_name, ", acta {0}".format(acta) if acta else ""),
+                    "speaker": "{0}, {1}".format(t["name"], t["office"]) if t["office"] else t["name"],
+                    "party": hit[1] if hit else None, "role": t["role"],
+                    "person_id": hit[0] if hit else None, "text": t["text"], "url": url,
+                    "title_areas": none.areas}, m)
+    run.read(doc_id, "speeches", actas[-1][2] if actas else None, READER, len(said), matched, chars, "read")
+    run.log("  [gaceta] {0} {1} {2}: {3} contribution(s), {4} by a member on the roster, {5} on our "
+            "ground".format(key, chamber, actas[-1][2] if actas else "undated", len(said), named, matched))
+
+
+if __name__ == "__main__":
+    sys.exit(cs.main(CC, {"speeches": speeches}, doc=__doc__, configure=configure))
