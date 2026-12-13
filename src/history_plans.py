@@ -707,12 +707,16 @@ QUESTIONS = [
          "2014-05",
          "The API's history starts in May 2014 (asked live on 23 October 2026: one question "
          "tabled before 2014, 25,195 to the end of 2014); earlier written answers are in "
-         "Hansard only "
-         "(not wired). Stores ledger rows (mp_events) for questions on our ground; "
+         "Hansard only, read from mySociety's parlparse scrape (backfill_wrans_twfy.py, "
+         "13 December 2026; periods twfy-2010 to twfy-2014, to 11 May 2014). Stores ledger "
+         "rows (mp_events) for questions on our ground; "
          "backfill_pq_text.py then reads their text and answers.",
-         periods=years("backfill_mp_ledger.py", lambda y, s, e: [s, e], first=2014, per=1500),
+         periods=years("backfill_mp_ledger.py", lambda y, s, e: [s, e], first=2014, per=1500)
+         + years("backfill_wrans_twfy.py", lambda y, s, e: [s, min(e, "2014-05-11")],
+                 first=2010, last=2014, per=1000, prefix="twfy-"),
          hosts=("questions-statements-api.parliament.uk",
-                "oralquestionsandmotions-api.parliament.uk"),
+                "oralquestionsandmotions-api.parliament.uk", "www.theyworkforyou.com",
+                "raw.githubusercontent.com"),
          after=("tools/backfill_pq_text.py", "--limit", "2000")),
     Plan("sp", "questions", "ready", "Holyrood open data: written questions by year",
          "1999", "Every question kept and classified; answers for those on our ground.",
