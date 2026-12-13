@@ -51,6 +51,10 @@ python3 tools/pa_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/pa_tallies.py \
     || echo "  [gap] pa-tallies recorded gaps or failed; the next run retries"
+  # What was said in those actas (tools/pa_chamber.py, 13 December 2026); the
+  # years before by the history backfill.
+  python3 tools/pa_chamber.py --only speeches --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 600)" \
+    || [ $? -eq 3 ] || echo "  [gap] pa-chamber failed; the next run retries"
 fi
 # Government publications and secondary legislation (20 October 2026, branch
 # gaps-latam): Panama's Gaceta Oficial, each new issue's CONTENIDO (src/gov_doc_sources/pa.py: the

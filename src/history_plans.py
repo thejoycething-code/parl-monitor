@@ -969,6 +969,16 @@ QUESTIONS = [
                                           ("2024", "2024", 35), ("2024-jan-aug", "2024", 3000)) +
                        tuple((str(y), str(y), 3000) for y in range(2023, 2012, -1))),
          hosts=("www.redjurista.com",)),
+    Plan("pa", "speeches", "ready", "Legispan actas, full text", "2004",
+         "pa_chamber: plenary and committee actas, 20 a page of 1 to 4 MB, some 450 pages with text in "
+         "all; older actas are scans with none. A period's first page is found by halving.",
+         periods=tuple(Period("term-" + a[:4], a, b,
+                              ("tools/pa_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), 120)
+                       for a, b in (("2024-07-01", "2026-12-12"), ("2019-07-01", "2024-06-30"),
+                                    ("2014-07-01", "2019-06-30"), ("2009-07-01", "2014-06-30"),
+                                    ("2004-07-01", "2009-06-30"), ("1999-07-01", "2004-06-30"))),
+         hosts=("legispan.asamblea.gob.pa",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),
     Plan("pe", "questions", "ready", "Congreso pedidos API, 2021-2026 single chamber", "2021",
