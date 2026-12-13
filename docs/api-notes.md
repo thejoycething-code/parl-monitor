@@ -2405,6 +2405,19 @@ the source (CC BY-NC-ND 4.0; derived works need written consent). Neither
 names documenti.camera.it. We store the facts of each vote with a link to the
 record, and do not republish the PDFs.
 
+## Two sources down, not two readers broken (13 December 2026)
+
+- **dati.camera.it/sparql** (Italy's questions): the 503 carries a notice, "Endpoint SPARQL temporaneamente sospeso
+  per manutenzione", last modified 6 December, Retry-After 3600; the rest of the portal is up, and dati@camera.it is
+  given for particular needs. The history run now stops after two months' 503s instead of twelve.
+- **www.parlament.hu** (Hungary's votes, papers and speeches): every reply to the Mini since 12 December is the
+  CAPTCHA page; none was from 1 to 11 December. The Office's exemption of 2 November names the Mini's address, and
+  the Mini came back from its outage of 11 December on another one. A CAPTCHA is never worked around: the fix is the
+  Office exempting the new address. The readers stop at the first CAPTCHA page, W-API or public pages.
+- A collector that prints `[source down]` is not counted towards the three failed runs after which the nightly drain
+  leaves a period out. Periods left out before today (it questions 18-2022, hu speeches term-40) need one run by
+  hand, HB_PERIODS=..., once their source answers.
+
 ## Italy: the 16th legislature's later sitting records moved (13 December 2026)
 
 The run of 11 December read the 16th's sittings 1 to 625 (to 20 April 2012) at

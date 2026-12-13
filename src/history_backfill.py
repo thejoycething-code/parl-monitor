@@ -185,6 +185,14 @@ HOST_CLOSED = re.compile(r"\[breaker\]|closed for this run|request cap \d+ reach
 CAP_SPENT = re.compile(r"request cap \d+ reached")
 REFUSED = re.compile(r"\[breaker\]|closed for this run")
 
+# The collector's own word that its source is down (maintenance, a CAPTCHA
+# shown to everyone; src/chamber_store.SOURCE_DOWN). Such a run says nothing
+# about the period, so it is not counted towards `stuck` (13 December 2026:
+# Italy's questions of 2022 were left out for good after three runs against
+# an endpoint closed for maintenance).
+SOURCE_DOWN = re.compile(r"\[source down\]")
+DOWN_NOTE = "source down: "
+
 EXIT_OK, EXIT_NOTHING, EXIT_GAPS = 0, 1, 3
 
 
@@ -323,6 +331,8 @@ def stuck(row, max_runs):
     """A period the nightly drain stops asking: its last run failed or a host
     refused it, and it has run max_runs times already."""
     if not row or (row.get("runs") or 0) < max_runs:
+        return False
+    if (row.get("note") or "").startswith(DOWN_NOTE):
         return False
     return row.get("status") == "failed" or bool(REFUSED.search(row.get("note") or ""))
 
@@ -573,7 +583,10 @@ def run(conn, plan, since=SINCE_DEFAULT, minutes=MINUTES_DEFAULT, runner=None, c
                 status, note = "done", SETTLED_MARK + " " + note
                 log("  {0} {1}: the rerun added nothing and no new gaps; settled, its gaps on "
                     "record for a repair".format(plan.cc, p.label))
-            record(conn, plan, p, status, rc, clock() - t0, note, counts=not yielded)
+            down = status != "done" and bool(SOURCE_DOWN.search(out or ""))
+            if down:
+                note = DOWN_NOTE + note
+            record(conn, plan, p, status, rc, clock() - t0, note, counts=not (yielded or down))
             ran += 1
             log("  -> {0} {1}: {2} (exit {3})".format(plan.cc, p.label, status, rc))
             if yielded:

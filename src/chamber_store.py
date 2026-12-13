@@ -523,6 +523,12 @@ def stamp(conn, heartbeat, today, note):
     db.step_heartbeat(conn, heartbeat, today, note)
 
 
+# The line a collector prints when its whole source is down or challenging us,
+# so the history backfill does not count the run against the period
+# (src/history_backfill.py, 13 December 2026).
+SOURCE_DOWN = "[source down]"
+
+
 def gap(conn, feed, detail, log=print):
     """A gap in the shared gaps table and a [gap] line in the log."""
     from src import db

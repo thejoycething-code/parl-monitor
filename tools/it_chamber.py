@@ -577,7 +577,7 @@ def questions(run):
     # the whole year. A month that fails is a gap of its own; the rest is kept.
     windows = month_windows(run.since, until) if until and until[:4] != "9999" else [(run.since, until)]
     rows, failed = [], 0
-    for first, last in windows:
+    for n, (first, last) in enumerate(windows):
         try:
             rows += sparql(run, q_questions(first, leg, last), "aic-{0}{1}{2}".format(
                 "" if leg == LEG else "{0}-".format(leg), first,
@@ -588,6 +588,12 @@ def questions(run):
                 first, _cause(exc)[:100]))
             if getattr(exc, "host_skipped", False):
                 break
+            # The endpoint is down for maintenance (503 to everything since 6
+            # December 2026): two months running say so; the other ten are not
+            # asked, and the run is not counted against the period.
+            if "503" in _cause(exc) and failed == n + 1 and (n or len(windows) == 1):
+                run.log("  {0} dati.camera.it's SPARQL answers 503".format(cs.SOURCE_DOWN))
+                return
     if failed == len(windows):
         return
     listed = matched = 0

@@ -165,7 +165,12 @@ def speeches(run):
     term = str(getattr(run, "term", None) or hu_wapi.TERM)
     try:
         root = ask("ulesnap", p_ckl=term)
-    except hu_wapi.Blocked:
+    except hu_wapi.Blocked as exc:
+        if "CAPTCHA" in str(exc):
+            # The public pages are on the same host: they are not asked after
+            # a CAPTCHA (13 December 2026).
+            run.log("  " + cs.SOURCE_DOWN + " www.parlament.hu shows a CAPTCHA")
+            return None
         return felicitas_speeches(run)
     if root is None:
         # The W-API refused (HTTP 401 since 4 November 2026): the same
@@ -289,6 +294,8 @@ def felicitas_speeches(run):
         listed = site.speeches(run.since, until, term=term)
     except (FetchError, ValueError, OSError) as exc:
         run.gap("felicitas speech list {0} to {1} failed: {2}".format(run.since, until, exc))
+        if site.challenged:
+            run.log("  " + cs.SOURCE_DOWN + " www.parlament.hu shows a CAPTCHA")
         return
     rows = [r for r in (hu_felicitas.parse_speech_row(d) for d in listed) if r]
     if not run.dry_run:
@@ -332,6 +339,8 @@ def felicitas_speeches(run):
                 got = site.speech(r["felicitas_id"])
             except (FetchError, ValueError, OSError) as exc:
                 run.gap("felicitas speech {0} failed: {1}".format(file_id, exc))
+                if site.challenged:
+                    return
                 continue
             fetched += 1
             if not got or not got["text"]:

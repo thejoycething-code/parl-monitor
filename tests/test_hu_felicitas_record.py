@@ -237,6 +237,38 @@ class Speeches(unittest.TestCase):
 
 
 
+class Captcha(unittest.TestCase):
+    def test_nothing_more_is_asked_after_a_captcha(self):
+        class Walled(FakeClient):
+            def post_json(self, url, body, feed, slug):
+                self.posts.append((url, json.loads(body)))
+                return json.loads("\n<!DOCTYPE html><title>CAPTCHA Ellen</title>")
+        site = hf.FelicitasRecord(Walled())
+        for _ in range(3):
+            with self.assertRaises(hf.Challenged):
+                site.speeches("2014-05-06", "2018-05-07", term=40)
+        self.assertEqual(len(site.client.posts), 1)
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        lines = []
+        run = cs.Run("hu", conn, Walled(), "2026-11-15", "2026-11-02", drain.Budget(600),
+                     cs.load_taxonomies("hu"), log=lines.append)
+        hu_chamber.felicitas_speeches(run)
+        self.assertEqual(run.gaps, 1)
+        self.assertTrue(any(cs.SOURCE_DOWN in x for x in lines))
+
+    def test_the_w_apis_captcha_leaves_the_public_pages_alone(self):
+        from unittest import mock
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        run = cs.Run("hu", conn, FakeClient(), "2026-11-15", "2026-11-02", drain.Budget(600),
+                     cs.load_taxonomies("hu"), log=lambda *a: None)
+        why = hu_chamber.hu_wapi.is_blocked(b"<html><title>CAPTCHA</title>")
+        with mock.patch.object(hu_chamber.hu_wapi, "Wapi") as wapi:
+            wapi.return_value.token = "t"
+            wapi.return_value.get.side_effect = hu_chamber.hu_wapi.Blocked(why)
+            hu_chamber.speeches(run)
+        self.assertEqual((run.client.posts, run.gaps), ([], 1))
+
+
 class NotTranscribed(unittest.TestCase):
     def test_a_speech_without_its_text_yet_leaves_the_day_part_read(self):
         class Late(FakeClient):
