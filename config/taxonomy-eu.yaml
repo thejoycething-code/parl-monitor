@@ -1,0 +1,61 @@
+# GENERATED FILE - do not hand-edit (handoff section 6 / CLAUDE.md).
+# Source of truth: docs/keyword-taxonomy-eu.md
+# Regenerate: python3 tools/generate_taxonomy.py --lang eu
+version: 0.1
+areas:
+  1_abortion:
+    tier1: ["abortu*", "haurdunaldiaren borondatezko eten*", "haurdunaldiaren eten*", "abortu-pilula*", "jaio gabe*", nasciturus, {term: "bizitzarako eskubide*", with: ["haurdunaldi*", "abortu*", "sorkuntza*", "jaio*"]}, {term: "kontzientzia-eragozpen*", with: ["abortu*", "haurdunaldi*", "osasun*"]}]
+    tier2: ["ugalketa-osasun*", "sexu- eta ugalketa-eskubide*", "antisorgailu*", "antikontzeptibo*", "biharamuneko pilula*", "larrialdiko antisorgailu*", {term: "haurdun dauden emakume*", with: ["laguntz*", "babes*", "zaurgarri*"]}, "diagnostiko prenatal*", "dolu perinatal*", "heriotza perinatal*"]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 1.
+  2_assisted_dying:
+    tier1: ["eutanasi*", "heriotza duin*", "suizidio asistitu*", "hiltzen laguntz*", "hiltzeko laguntza*"]
+    tier2: ["zainketa aringarri*", "sedazio aringarri*", "aurretiazko borondate*", "bizi-testamentu*"]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 2; "hiltzen laguntzeko prestazioa" is the Basque name of the LORE's act.
+  3_gender_medicine_children:
+    tier1: ["pubertate-blokeatzaile*", "genero-disforia*", "genero disforia*", "sexu-esleipen*", "adingabe trans*", "haur trans*", "detransizi*"]
+    tier2: [{term: "genero-identitate*", with: ["adingabe*", "haur*", "nerabe*", "eskola*", "ikastetxe*"]}, {term: "hormona-tratamendu*", with: ["adingabe*", "haur*", "nerabe*"]}]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 3.
+  4_conversion_practices:
+    tier1: ["konbertsio-terapi*", "konbertsio terapi*", "aversio-terapi*"]
+    tier2: [{term: "laguntza espiritual*", with: ["konbertsio*", "orientazio*", "identitate*"]}]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 4.
+  5_sex_based_rights:
+    tier1: ["LGTBI*", "LGBTI*", "genero-identitate*", "genero identitate*", "genero-autodeterminazio*", "genero-ideologia*", "trans lege*", "pertsona trans*", "transexual*", "ez-bitar*"]
+    tier2: ["genero-adierazpen*", "sexu-orientazio*", {term: "genero-ikuspegi*", with: ["hezkuntza*", "eskola*", "adingabe*", "curriculum*", "haur*"]}, "genero-indarkeria*", "indarkeria matxista*", "hizkera inklusibo*"]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 5; gender-violence terms at tier 2 (X11).
+  6_parental_rights_education:
+    tier1: ["itunpeko ikastetxe*", "itunpeko eskola*", "itunpeko hezkuntza*", "pin parental", "gurasoen eskubide*", "irakaskuntza-askatasun*", "hezkuntza bereizi*"]
+    tier2: ["sexu-hezkuntza*", "afektibo-sexual*", "gurasoen baimen*", "guraso-ahal*", {term: "sare sozial*", with: ["adingabe*", "haur*", "nerabe*"]}]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 6; "itunpeko" is the Basque for "concertada".
+  7_free_speech_online_safety:
+    name: "Free speech, privacy and civil liberties"
+    tier1: ["adierazpen-askatasun*", "gorroto-diskurtso*", "gorrotozko diskurtso*", "gorroto-delitu*"]
+    tier2: ["desinformazio*", "prentsa-askatasun*", "informazio-askatasun*", "adin-egiaztapen*", "pornografi*"]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 7; bare "gorroto" is never a term.
+  8_freedom_of_religion:
+    tier1: ["erlijio-askatasun*", "kontzientzia-askatasun*", "kristauen jazarpen*", "erlijio-jazarpen*", "Egoitza Santu*"]
+    tier2: ["Eliza katoliko*", "erlijio-konfesio*", "gurtza-leku*", "erlijio-irakaskuntza*", "kontzientzia-eragozpen*"]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 8; bare eliza is never a term.
+  9_marriage_family:
+    tier1: ["sexu bereko pertsonen arteko ezkontza*", "ezkontza homosexual*", "familiaren babes*", "familia-politika*", "familia ugari*"]
+    tier2: ["familiei laguntz*", "familiari laguntz*", {term: familia, with: ["jaiotza-tasa*", "ugari*", "gurasobakar*", "kontziliazio*"]}, "jaiotza-tasa*", "familia gurasobakar*", "zaintza partekatu*", "amatasun-baimen*", "aitatasun-baimen*", "jaiotzagatiko baimen*", "familia-bizitza eta lan-bizitza bateratze*", {term: "adopzio*", with: ["adingabe*", "haur*", "famili*"]}]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 9; bare familia only guarded.
+  10_surrogacy_embryology:
+    tier1: ["subrogazio bidezko haurdunaldi*", "ordezko haurdunaldi*", "ordezko amatasun*", "alokairuko sabel*"]
+    tier2: ["giza ugalketa lagundu*", "ugalketa lagundu*", "enbrioi*", "in vitro ernalketa*"]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 10.
+  11_migration:
+    tier1: ["immigrazio*", "etorkin*"]
+    tier2: ["migratzaile*", "migrazio*"]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): collated, never campaigned, hidden on every surface, as in the Spanish list for Spain.
+  12_prostitution:
+    name: "Prostitution, trafficking and sexual exploitation"
+    tier1: ["prostituzio*", "proxenetismo*", "proxeneta*", "gizakien salerosketa*"]
+    tier2: ["pertsonen salerosketa*", "esplotazio sexual*", "sexu-esplotazio*", "sexu-langile*"]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 12; bare "salerosketa" is never a term.
+  13_organ_donation:
+    name: Organ donation and transplant ethics
+    tier1: ["organo-emate*", "organo-transplante*", "organoen trafiko*"]
+    tier2: ["organo-emaile*", "garun-heriotza*"]
+    # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 13.
+exclusions_global: [familia, bizitza, genero, sexu, adingabe, ezkontza, askatasun, erlijio, hezkuntza, gorroto, emakume, berdintasun, trans, salerosketa, eliza]

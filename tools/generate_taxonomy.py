@@ -284,6 +284,14 @@ for _lang in ("es", "pt", "it", "nl", "pl", "hr", "sk", "hu", "fr", "atch"):
 MASTERS["ca"] = (os.path.join(ROOT, "docs", "keyword-taxonomy-ca.md"),
                  os.path.join(ROOT, "config", "taxonomy-ca.yaml"))
 
+# Galician and Basque (13 December 2026): unmeasured drafts mirroring the
+# Catalan list, for the Parlamento de Galicia and the Basque/Navarrese
+# parliaments. Generated so they can be reviewed; no reader loads them until
+# Chris approves (docs/keyword-taxonomy-gl.md, -eu.md).
+for _lang in ("gl", "eu"):
+    MASTERS[_lang] = (os.path.join(ROOT, "docs", "keyword-taxonomy-%s.md" % _lang),
+                      os.path.join(ROOT, "config", "taxonomy-%s.yaml" % _lang))
+
 
 def _base_of(text):
     for line in text.splitlines()[:40]:
