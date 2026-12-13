@@ -55,7 +55,7 @@ INTERVAL = 2.5
 SOURCE = "stenografico"
 CUT = "stenografico: {0} name(s) not printed"
 UNTRUSTED = "stenografico: totals differ"
-TOP = {16: 800, 17: 970}        # above each legislature's last sitting
+TOP = dict(st.LAST)
 FAILURES_TO_STOP = 5
 
 
@@ -279,6 +279,9 @@ def run(conn, client, leg, tax, wl, today, budget=None, sittings=None, positions
     """(totals, finished)."""
     total = {"sittings": 0, "votes": 0, "untrusted": 0, "positions": 0, "ground": 0, "gaps": 0}
     members = Members(conn, leg, today)
+    # Numbers past the last sitting, asked before 13 December 2026, are no gap.
+    conn.execute("DELETE FROM it_steno_sittings WHERE legislature=? AND sitting>? AND status='missing'",
+                 (leg, TOP[leg]))
     # A sitting found missing is asked again only once an address is added
     # after the one it was last tried at (the 16th's later sittings).
     last = st.urls(leg, 0)[-1].rsplit("/sed", 1)[0]
