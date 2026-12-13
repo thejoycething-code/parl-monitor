@@ -61,12 +61,14 @@ class RecordTest(unittest.TestCase):
 class FloorTest(unittest.TestCase):
     def ask(self, text):
         with self.assertRaises(ValueError) as e:
-            fc.wls_floor({"text": text}, None, today=datetime.date(2026, 12, 5), get=fake_get)
+            fc.wls_floor({"text": text}, None, today=datetime.date(2026, 12, 5), get=fake_get,
+                         youtube=lambda day, rows: None)
         return str(e.exception)
 
     def test_not_about_the_senedd(self):
         self.assertIsNone(fc.wls_floor({"text": "clip Zaynub Akbar on 2 December, Holyrood"}, None,
-                                       today=datetime.date(2026, 12, 5), get=fake_get))
+                                       today=datetime.date(2026, 12, 5), get=fake_get,
+                                       youtube=lambda day, rows: None))
 
     def test_answered_with_the_link_and_times(self):
         got = self.ask("<@U1> clip Zaynub Akbar on 2 December, Senedd")
@@ -84,3 +86,44 @@ class FloorTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class YouTubeTest(unittest.TestCase):
+    """13 December 2026: the Senedd's own YouTube stream, the Record's second moved by a measured offset."""
+
+    def captions(self, shift):
+        words = []
+        for c in st.contributions(XML):
+            if c["at"] is None:
+                continue
+            for k, w in enumerate(c["text"].split()):
+                words.append((c["at"] + shift + k * 0.4, w))
+        return words
+
+    def test_offset_is_the_median_of_matched_phrases(self):
+        rows = [dict(r, lang="En") for r in st.contributions(XML)]
+        rows = [r for r in rows if r["at"] is not None and len(r["text"].split()) > 20]
+        long = []
+        for i, r in enumerate(rows * 3):
+            long.append(dict(r, at=r["at"] + i * 1000, text=" ".join("w%d_%d" % (i, k) for k in range(60))))
+        words = [(c["at"] + 700 + k * 0.4, w) for c in long for k, w in enumerate(c["text"].split())]
+        got = st.offset(long, words)
+        self.assertAlmostEqual(got, 704, delta=1)
+        self.assertIsNone(st.offset(long[:2], words))
+
+    def test_the_days_english_stream(self):
+        listed = [("a", "Cyfarfod Llawn | Senedd"), ("b", "Plenary | Senedd"), ("c", "Plenary | Senedd")]
+        facts = {"b": (datetime.date(2026, 12, 9), 1.0), "c": (datetime.date(2026, 12, 2), 1.0)}
+        got = st.yt_stream(datetime.date(2026, 12, 2), list_fn=lambda ch: listed, facts_fn=lambda v: facts[v])
+        self.assertEqual(got, ("c", "Plenary | Senedd"))
+        self.assertIsNone(st.yt_stream(datetime.date(2026, 12, 3), list_fn=lambda ch: listed,
+                                       facts_fn=lambda v: facts[v]))
+
+    def test_floor_cuts_from_the_stream(self):
+        req = fc.wls_floor({"text": "clip Zaynub Akbar on 2 December, Senedd"}, None,
+                           today=datetime.date(2026, 12, 5), get=fake_get,
+                           youtube=lambda day, rows: ("vid", "Plenary | Senedd", 700.0))
+        self.assertEqual((req["kind"], req["country"], req["video"]), ("es-youtube", "gb-wls", "vid"))
+        self.assertEqual((req["from_s"], req["to_s"]), (1364, 1431))
+        self.assertIn("youtube.com/watch?v=vid&t=1364s", req["link"])
+        self.assertIn("Video: Senedd Cymru", req["settings"]["credit"])

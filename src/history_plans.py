@@ -111,9 +111,13 @@ VOTES = [
                  first=2010, last=2016, per=900, prefix="hansard-")
          + years("backfill_divisions.py",
                  lambda y, s, e: [s, min(e, "2016-03-08"), "--house", "Lords"],
-                 first=2010, last=2016, per=300, prefix="lords-"),
+                 first=2010, last=2016, per=300, prefix="lords-")
+         # London Assembly (13 December 2026): Plenary votes and questions to
+         # the Mayor from Modern.gov, a year a run (tools/la_pull.py).
+         + years("la_pull.py", lambda y, s, e: ["--year", str(y)], first=2010, per=150,
+                 prefix="la-", hosts=("www.london.gov.uk",)),
          hosts=("commonsvotes-api.parliament.uk", "lordsvotes-api.parliament.uk",
-                "hansard-api.parliament.uk")),
+                "hansard-api.parliament.uk", "www.london.gov.uk")),
     # Scotland: one year of votesmotion a request; the motions dump first
     # (a division is classified only when its motion is in sp_items).
     Plan("sp", "votes", "ready", "Holyrood open data: votesmotion by year (and the motions dump)",

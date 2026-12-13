@@ -36,6 +36,7 @@ import datetime
 import os
 import re
 import subprocess
+import tempfile
 
 import yaml
 
@@ -2418,10 +2419,29 @@ def sct_floor(tag, conn, today=None, find_member=None, src=None, get=None, repor
     return req
 
 
-def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
+def wls_youtube(day, rows, list_fn=None, facts_fn=None, captions_fn=None):
+    """The Senedd's English plenary stream on its own YouTube channel for `day`, with the offset from the
+    Record's Senedd.tv second into it (src/senedd_tv.py) -> (video, title, offset), or None."""
+    from src import es_youtube as yt
+    from src import senedd_tv as st
+    try:
+        stream = st.yt_stream(day, list_fn=list_fn, facts_fn=facts_fn)
+        if stream is None:
+            return None
+        with tempfile.TemporaryDirectory() as folder:
+            words = (captions_fn or yt.captions)(stream[0], "en", folder)
+    except (OSError, yt.CaptionsRefused):
+        return None
+    off = st.offset(rows, words)
+    return None if off is None else (stream[0], stream[1], off)
+
+
+def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None, youtube=None):
     """A Member of the Senedd's speech by name and day: the Record places it to the second on Senedd.tv,
-    whose player can't be fetched, so the answer is the speech's own link and times (src/senedd_tv.py).
-    Always a reply, never a request; None when the message isn't about the Senedd."""
+    whose player can't be fetched. Since 13 December 2026 the same plenary is cut from the Senedd's own
+    YouTube stream, the Record's second moved by the stream's measured offset (wls_youtube) -> the request;
+    where the stream or its captions are missing, the answer is the speech's own Senedd.tv link and times.
+    None when the message isn't about the Senedd."""
     from src import clip_describe as cd
     from src import senedd_tv as st
     text = tag.get("text") or ""
@@ -2452,6 +2472,24 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None):
         raise ValueError("I couldn't find %s speaking in the Senedd's Record for %s."
                          % (member["name"], last.strftime("%-d %B")))
     end = (" to %s" % st.clock(got["end"])) if got["end"] else ""
+    sitting_rows = [r for r in rows if r.get("meeting") == got["meeting"]]
+    on_yt = (youtube or wls_youtube)(last, sitting_rows)
+    if on_yt is not None:
+        video, title, off = on_yt
+        lo = max(0, int(got["at"] + off))
+        hi = int((got["end"] if got["end"] else got["at"] + 300) + off) + 2
+        member_row = {"id": member.get("id", ""), "name": member["name"], "party": "", "seat": "",
+                      "house": "Senedd", "x": ""}
+        req = {"kind": "es-youtube", "country": "gb-wls", "name": member["name"], "member": member_row,
+               "video": video, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+               "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text),
+               "clean": cd.clean(text),
+               "settings": settings("gb-wls", (src if src is not None else sources()).get("gb-wls") or {}),
+               "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (video, lo), "date": last.isoformat()}
+        req["found"] = "%s in the Senedd, %s (%s), %s to %s into the stream%s" % (
+            member["name"], last.strftime("%-d %B %Y"), got["item"] or "plenary", st.clock(lo), st.clock(hi),
+            " (the longest of %d turns)" % got["turns"] if got["turns"] > 1 else "")
+        return req
     raise ValueError("Senedd.tv won't let me fetch its video, so here is the speech to clip there (\"Clip, share and "
                      "download\"): %s, %s, %s%s into the plenary of %s%s.\n%s\nOr attach the video and I'll cut it."
                      % (member["name"], got["item"] or "plenary", st.clock(got["at"]), end, last.strftime("%-d %B"),
