@@ -6478,14 +6478,31 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 1247757,
+      "bytes": 6848006,
       "feeds": [
-        "mx-senate"
+        "bills",
+        "committee",
+        "committees",
+        "consultation",
+        "division",
+        "ec",
+        "edm",
+        "govuk",
+        "hansard",
+        "ministers",
+        "mx-senate",
+        "pq",
+        "si",
+        "stats",
+        "uk",
+        "whatson",
+        "wms"
       ],
-      "files": 104,
+      "files": 1731,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-13T01:29:59Z",
-      "sha256": "a46600eb686e6728a24e0a2790021a194390ff2645d99f1a411601c1ba510930"
+      "published_utc": "2026-12-13T02:36:19Z",
+      "sha256": "1dfa3cc67d367b910674aa2b55682816352e1f420c00371521311a38744b5732"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
