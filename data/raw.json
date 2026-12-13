@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 1241431356,
+      "bytes": 1241581663,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6521,6 +6521,7 @@
         "ministers",
         "mx-chamber",
         "mx-senate",
+        "ni-marshalled",
         "ni-speeches",
         "niassembly",
         "pl-chamber",
@@ -6549,11 +6550,11 @@
         "whatson",
         "wms"
       ],
-      "files": 19800,
-      "parts": 6,
+      "files": 19802,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-13T10:37:19Z",
-      "sha256": "f9abfbc6c11dbc512c9dda6f9b0e432f69f65aebff39e5455508c09e356c5948"
+      "published_utc": "2026-12-13T10:40:28Z",
+      "sha256": "6a33c3c008b43de49b20b42d8802bd697f9371df0f67d116f8ab30650796b0dc"
     },
     "captions": {
       "bytes": 2035476,
