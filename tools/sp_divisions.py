@@ -5,9 +5,12 @@
 
 Two vote classes exist and BOTH are harvested. votesmotion carries motion
 decisions with per-MSP votes; bill AMENDMENT divisions live only in the
-Official Report as aggregates ("For 47, Against 67") with no roll-call
-anywhere in the open data -- in 2026 that second class was 530 of 672 division
-results, including all 215 of the Assisted Dying Stage 3 amendment fight.
+Official Report -- in 2026 that second class was 530 of 672 division results,
+including all 215 of the Assisted Dying Stage 3 amendment fight. Their rolls
+are the names the OR prints before each result (13 Dec 2026; the earlier
+reading that the OR held aggregates only was wrong): matched to sp_members by
+"Surname, Forename" (seat breaks a tie), stored in sp_votes, with
+sp_divisions.roll_status saying how well the roll fitted the printed count.
 OR rows citing a motion reference are skipped as duplicates of votesmotion.
 
 Same rules as every sp_/ni_ tool: its own tables, never items/mp_events, so
@@ -34,6 +37,69 @@ from src.http import FetchError, HttpClient
 from src.ingest import holyrood
 
 FIRST_YEAR = 2024   # matches sp_pull.MOTIONS_SINCE
+
+
+# The OR prints party abbreviations; votesmotion stamps full names.
+PARTIES = {"SNP": "Scottish National Party", "Lab": "Scottish Labour",
+           "Con": "Scottish Conservative and Unionist Party",
+           "LD": "Scottish Liberal Democrats", "Green": "Scottish Green Party",
+           "Ind": "Independent", "Reform": "Reform UK", "Alba": "Alba Party",
+           "SSP": "Scottish Socialist Party", "Sol": "Solidarity",
+           "SSCUP": "Scottish Senior Citizens Unity Party"}
+
+
+_TITLES = {"dr", "mr", "mrs", "ms", "miss", "sir", "lord", "lady", "dame",
+           "professor", "prof", "rev", "reverend", "the", "rt", "hon"}
+
+
+def _norm_name(text):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", text or "")
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = t.replace("\u2019", "'").replace("\u2018", "'").lower()
+    words = t.replace(",", " , ").replace(".", " ").split()
+    # sp_members carries honorifics ("Allan, Dr Alasdair"); the OR does not.
+    return " ".join(w for w in words if w not in _TITLES)
+
+
+def _short(key):
+    """'surname , forename middle' -> 'surname , forename' (first name only)."""
+    head, _sep, tail = key.partition(" , ")
+    return "{0} , {1}".format(head, (tail.split() or [""])[0])
+
+
+def member_index(conn):
+    """'surname , forename' -> [(person_id, constituency)] from sp_members,
+    with each member also under surname + first forename and under surname
+    alone (fallbacks for the OR's other forms of a name)."""
+    index, short, surname = {}, {}, {}
+    for r in conn.execute("SELECT person_id, name, constituency FROM sp_members"):
+        key = _norm_name(r[1])
+        index.setdefault(key, []).append((str(r[0]), r[2] or ""))
+        short.setdefault(_short(key), []).append((str(r[0]), r[2] or ""))
+        surname.setdefault(key.partition(" , ")[0], []).append((str(r[0]), r[2] or ""))
+    return {"full": index, "short": short, "surname": surname}
+
+
+def resolve_msp(index, n):
+    """A printed name -> person_id, or None when absent or ambiguous. Two
+    members of one name are told apart by the printed seat."""
+    key = _norm_name(n.name)
+    seat = _norm_name(n.seat)
+    for hits in (index["full"].get(key) or [], index["short"].get(_short(key)) or []):
+        if len(hits) == 1:
+            return hits[0][0]
+        same = [pid for pid, c in hits if _norm_name(c) == seat]
+        if len(same) == 1:
+            return same[0]
+        if hits:
+            return None          # ambiguous: never guess between members
+    # Last: the surname with the printed seat, when exactly one member of
+    # that surname sat for it ('Smith, Elizabeth (Mid Scotland and Fife)'
+    # is sp_members' 'Smith, Liz').
+    same = [pid for pid, c in index["surname"].get(key.partition(" , ")[0]) or []
+            if c and _norm_name(c) == seat]
+    return same[0] if len(same) == 1 else None
 
 
 def main():
@@ -104,6 +170,16 @@ def main():
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     import json as _json
     or_stored = or_ours = sp_stored = 0
+    roll_counts = {}
+    or_voted = 0
+    index = member_index(conn)
+    # votesmotion divisions by (date, for, against): an OR result with no
+    # motion reference in its own line (the 2010-era layout) can still be a
+    # motion vote votesmotion already holds by name; its roll is not stored
+    # twice.
+    vm = {(r[0], r[1], r[2]) for r in conn.execute(
+        "SELECT dated, vote_for, vote_against FROM sp_divisions "
+        "WHERE source='votesmotion'")}
     for year in years:
         try:
             payload = holyrood.fetch_or_payload(client, year)
@@ -142,6 +218,46 @@ def main():
                  d.amendment_no, "official-report", _json.dumps(areas),
                  _json.dumps(res.matched_terms or []), res.tier, now, now))
             or_stored += 1
+            status = d.names_status
+            if d.names and (d.dated, d.vote_for, d.vote_against) in vm:
+                status = "duplicate"
+            conn.execute("UPDATE sp_divisions SET roll_status=? WHERE key=?",
+                         (status, d.key))
+            roll_counts[status] = roll_counts.get(status, 0) + 1
+            if status in ("exact", "yesno", "short"):
+                unknown = []
+                for vote, names in d.names.items():
+                    for n in names:
+                        pid = resolve_msp(index, n)
+                        if pid is None:
+                            unknown.append(n.name)
+                            continue
+                        conn.execute(
+                            "INSERT OR REPLACE INTO sp_votes (division_key, "
+                            "person_id, vote, party, shares_party) "
+                            "VALUES (?,?,?,?,?)",
+                            (d.key, pid, vote, PARTIES.get(n.party, n.party), None))
+                        or_voted += 1
+                if unknown:
+                    conn.execute(
+                        "INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                        (datetime.date.today().isoformat(), "sp-or-rolls",
+                         "{0} ({1}): {2} name(s) not matched to an MSP: {3}".format(
+                             d.key, d.dated, len(unknown), ", ".join(unknown[:5]))))
+                if status != "exact":
+                    conn.execute(
+                        "INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                        (datetime.date.today().isoformat(), "sp-or-rolls",
+                         "{0} ({1}): roll {2}, names fewer than the count "
+                         "(For {3}, Against {4}, Abstentions {5})".format(
+                             d.key, d.dated, status, d.vote_for, d.vote_against,
+                             d.abstentions)))
+            elif status == "mismatch":
+                conn.execute(
+                    "INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
+                    (datetime.date.today().isoformat(), "sp-or-rolls",
+                     "{0} ({1}): printed roll does not fit the count; no names "
+                     "stored".format(d.key, d.dated)))
         # SPEECHES from the same payload: one 65MB fetch serves both. Stored
         # only when a passage matches -- the ledger is engagement evidence
         # (~0.5% of contributions), never direction.
@@ -166,9 +282,9 @@ def main():
         conn.commit()
         print("OR {0}: {1} bill-amendment division(s), {2} speech event(s) "
               "so far.".format(year, or_stored, sp_stored))
-    print("{0} OR division(s) stored (aggregate only -- the OR prints no "
-          "roll-call, so these place nobody); {1} on our ground by bill "
-          "heading.".format(or_stored, or_ours))
+    print("{0} OR division(s) stored; {1} on our ground by bill heading; "
+          "rolls {2}; {3} named vote(s) from the printed rolls.".format(
+              or_stored, or_ours, roll_counts, or_voted))
     print("{0} speech event(s) in the sp_events ledger (passage-matched; "
           "activity evidence, never direction).".format(sp_stored))
 

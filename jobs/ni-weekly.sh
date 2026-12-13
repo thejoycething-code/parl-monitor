@@ -30,6 +30,11 @@ rc=0
   python3 tools/ni_pull.py
   python3 tools/ni_divisions.py
   python3 tools/ni_classify.py --apply
+  # Member votes for divisions the classifier has just put on our ground
+  # (13 December 2026): the first pass ran before ni_classify, so a division
+  # on an unwatched bill (Marriage and Civil Partnership Bill, 7 December)
+  # never got its MLAs' votes. The window is the weekly's own.
+  python3 tools/ni_divisions.py --classified
 ) || rc=1
 python3 tools/ni_committees.py || rc=1
 # The Assembly's own words (13 November 2026): plenary speeches on our ground

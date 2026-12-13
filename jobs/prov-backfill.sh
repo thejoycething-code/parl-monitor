@@ -81,6 +81,13 @@
 #                         nohup ~/runner/parl-monitor/tools/mini_run.sh prov-backfill \
 #                         >> ~/runner/logs/prov-backfill.log 2>&1 &
 #
+#                       yt-archived  Yukon's owed Hansard days re-read from our
+#                                own archived copies (13 December 2026,
+#                                tools/prov_archived_hansard.py) in
+#                                YT_ARCHIVE_DIR (default
+#                                ~/runner/ca-yt-hansard-kept). Asks the site for
+#                                nothing. Then Yukon's 5CA sheets.
+#
 # A day or session read badly stays owed and is read again by the next run.
 # Runs under the Mini's lock, so it queues behind (and holds up) the
 # scheduled jobs: start long ones when the calendar is quiet.
@@ -95,8 +102,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register) ;;
-  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128 or qc-register, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived) ;;
+  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register or yt-archived, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -144,6 +151,13 @@ elif [ "${ONE_OFF:-}" = "nb-library" ]; then
   echo "one-off nb-library: $(ls "$NB_LIBRARY_DIR"/*.pdf 2>/dev/null | wc -l | tr -d ' ') PDF(s) in $NB_LIBRARY_DIR, ${MINUTES} minutes of clock"
   step python3 tools/nb_library_hansard.py --dir "$NB_LIBRARY_DIR" --budget-seconds $(( MINUTES * 60 - 600 ))
   set -- nb
+elif [ "${ONE_OFF:-}" = "yt-archived" ]; then
+  # Yukon's owed days from the files the site served us in November (tools/prov_archived_hansard.py).
+  YT_ARCHIVE_DIR="${YT_ARCHIVE_DIR:-$HOME/runner/ca-yt-hansard-kept}"
+  [ -d "$YT_ARCHIVE_DIR" ] || { echo "no folder of archived Hansards at $YT_ARCHIVE_DIR"; exit 2; }
+  echo "one-off yt-archived: Yukon's owed Hansard days from $YT_ARCHIVE_DIR"
+  step python3 tools/prov_archived_hansard.py --prov yt --dir "$YT_ARCHIVE_DIR"
+  set -- yt
 elif [ "${ONE_OFF:-}" = "qc-register" ]; then
   # Quebec's untrusted divisions checked against the Assembly's own vote register (8 December 2026,
   # tools/qc_register.py): its record stored beside the PV annex's. The register outranks the annex

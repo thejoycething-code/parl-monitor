@@ -103,11 +103,15 @@ VOTES = [
          "2010-01-01",
          "As the weekly: divisions found by the sweep terms and on our ground; "
          "pull_division_rolls keeps every Commons position since July 2024. Lords before "
-         "2016: none (Hansard path is Commons only).",
+         "March 2016: the Lords Votes API itself (it reaches back before 2016; the Hansard "
+         "path is Commons only), run Lords-only so the Commons years are not swept twice.",
          periods=years("backfill_divisions.py", lambda y, s, e: [max(s, "2016-03-09"), e],
                        first=2016, per=600, prefix="votes-api-")
          + years("backfill_hansard_divisions.py", lambda y, s, e: [s, min(e, "2016-03-08")],
-                 first=2010, last=2016, per=900, prefix="hansard-"),
+                 first=2010, last=2016, per=900, prefix="hansard-")
+         + years("backfill_divisions.py",
+                 lambda y, s, e: [s, min(e, "2016-03-08"), "--house", "Lords"],
+                 first=2010, last=2016, per=300, prefix="lords-"),
          hosts=("commonsvotes-api.parliament.uk", "lordsvotes-api.parliament.uk",
                 "hansard-api.parliament.uk")),
     # Scotland: one year of votesmotion a request; the motions dump first
@@ -235,10 +239,13 @@ VOTES = [
                        ),
          hosts=("ws.parlament.ch", "www.parlament.ch")),
     Plan("it", "votes", "ready",
-         "Senate: dati.senato.it SPARQL; Camera: Openpolis (18th), the sitting records' PDFs (16th, 17th)",
+         "Senate: dati.senato.it SPARQL (18th), its open data files on GitHub (16th, 17th); "
+         "Camera: Openpolis (18th), the sitting records' PDFs (16th, 17th)",
          "2008-04-29",
-         "Each legislature twice: the Senate (--no-camera), paced at 5 s and closed at its first "
-         "refusal, then the Camera (--no-senate). Openpolis lists the 18th's Camera votes and "
+         "Each legislature twice: the Senate, then the Camera. The 18th's Senate votes are asked of "
+         "dati.senato.it (--no-camera), paced at 5 s and closed at its first refusal; the 17th's and "
+         "16th's are in the files the Senate publishes on GitHub (tools/it_senato_dump.py, CC BY 3.0; "
+         "they hold no vote of January to September 2017). Openpolis lists the 18th's Camera votes and "
          "none of the 17th's or 16th's, and dati.camera.it answers 503 (11 December 2026), so "
          "those two are read from the sitting records' vote annexes "
          "(tools/it_stenografici.py).",
@@ -248,7 +255,11 @@ VOTES = [
              for p in (
                  Period("senato-{0}".format(leg), s, e,
                         ("tools/it_rollcalls.py", "--legislature", str(leg), "--no-camera",
-                         "--positions-chamber", "senato", "--budget-seconds", B), 1500),
+                         "--positions-chamber", "senato", "--budget-seconds", B), 1500)
+                 if leg == 18 else
+                 Period("senato-{0}".format(leg), s, e,
+                        ("tools/it_senato_dump.py", "--legislature", str(leg),
+                         "--budget-seconds", B), 600),
                  Period("camera-{0}".format(leg), s, e,
                         ("tools/it_rollcalls.py", "--legislature", str(leg), "--no-senate",
                          "--positions-chamber", "camera", "--budget-seconds", B), 8000)
@@ -256,7 +267,8 @@ VOTES = [
                  Period("camera-{0}".format(leg), s, e,
                         ("tools/it_stenografici.py", "--legislature", str(leg),
                          "--budget-seconds", B), 5000))),
-         hosts=("dati.senato.it", "service.opdm.openpolis.io", "documenti.camera.it"),
+         hosts=("dati.senato.it", "raw.githubusercontent.com", "service.opdm.openpolis.io",
+                "documenti.camera.it"),
          refusals_to_close=1),
     Plan("sk", "votes", "ready",
          "NR SR open data (/opendata/ only): votes, prints and members by term; members' "
@@ -695,12 +707,16 @@ QUESTIONS = [
          "2014-05",
          "The API's history starts in May 2014 (asked live on 23 October 2026: one question "
          "tabled before 2014, 25,195 to the end of 2014); earlier written answers are in "
-         "Hansard only "
-         "(not wired). Stores ledger rows (mp_events) for questions on our ground; "
+         "Hansard only, read from mySociety's parlparse scrape (backfill_wrans_twfy.py, "
+         "13 December 2026; periods twfy-2010 to twfy-2014, to 11 May 2014). Stores ledger "
+         "rows (mp_events) for questions on our ground; "
          "backfill_pq_text.py then reads their text and answers.",
-         periods=years("backfill_mp_ledger.py", lambda y, s, e: [s, e], first=2014, per=1500),
+         periods=years("backfill_mp_ledger.py", lambda y, s, e: [s, e], first=2014, per=1500)
+         + years("backfill_wrans_twfy.py", lambda y, s, e: [s, min(e, "2014-05-11")],
+                 first=2010, last=2014, per=1000, prefix="twfy-"),
          hosts=("questions-statements-api.parliament.uk",
-                "oralquestionsandmotions-api.parliament.uk"),
+                "oralquestionsandmotions-api.parliament.uk", "www.theyworkforyou.com",
+                "raw.githubusercontent.com"),
          after=("tools/backfill_pq_text.py", "--limit", "2000")),
     Plan("sp", "questions", "ready", "Holyrood open data: written questions by year",
          "1999", "Every question kept and classified; answers for those on our ground.",
@@ -1346,7 +1362,14 @@ OTHER += [
          "2026: 235 in 2010, 706 in 2016), classified by the weekly's gate and kept on our ground "
          "in uk_committee_pubs_history, apart from the weekly's items.",
          periods=years("uk_committees_history.py", lambda y, s0, e0: ["--year", str(y)],
-                       last=int(TODAY[:4]) - 1, per=15),
+                       last=int(TODAY[:4]) - 1, per=15)
+         # Hearings and witnesses of earlier Parliaments (13 December 2026):
+         # pull_committees --since/--until lists a year's business (matched on
+         # titles) and reads kept business in full (sessions, witnesses,
+         # transcripts, publications). The store held them from October 2024.
+         + years("pull_committees.py",
+                 lambda y, s0, e0: ["--since", s0, "--until", min(e0, "2024-07-03")],
+                 first=2010, last=2024, per=60, prefix="hearings-"),
          hosts=("committees-api.parliament.uk",)),
     Plan("eu", "committees", "ready", "EP open data committee documents of the watched committees, "
          "by year", "2013",

@@ -854,3 +854,9 @@ Tried on all 149 Senate issues: about 6,150 contributions (some 94% of the acta'
 - **No debate titles.** The acta heads no debates, so a speech is classified on its own words.
 - **Dates** come from the acta heading, or from its opening words ("a los treinta (30) días del mes de julio ...") where the heading has no year.
 - **The lag is the Gaceta's**: 3 to 13 months after the sitting.
+
+## Cámara registers: the votes set aside by date (13 December 2026, branch `co-registers`)
+
+`tools/co_camara_ocr.py` marked every register on or before 25 September 2024 'covered', but the open-data file that date comes from is the Senate's: the Cámara's votes of April to September 2024 are nowhere else. They are now settled like the rest. A register whose start date the OCR lost, or read as an impossible year (one vote was stored as 16 June 7025), takes the date of its issue's other registers when those agree. Tried on the published store: 22 more votes with names stored, one date put right, three repeated sheets set aside.
+
+Most registers still unread are hand-kept sheets (633 of about 1,300, marks in columns the OCR does not keep) or have no readable totals (about 330).

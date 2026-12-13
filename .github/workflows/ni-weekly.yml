@@ -128,6 +128,10 @@ jobs:
         # Idempotent and free: reads data/raw, so a taxonomy regeneration
         # between weeks lands here without any extra fetching.
         run: python3 tools/ni_classify.py --apply | tee /tmp/ni-classify.log
+      - name: Member votes for divisions just classified on our ground
+        # 13 December 2026: the harvest above runs before the classifier, so
+        # an unwatched bill's division on our ground never got its votes.
+        run: python3 tools/ni_divisions.py --classified | tee -a /tmp/ni-divisions.log
       - name: Refresh the committee register
         if: always()
         # Four calls to organisations.asmx, a service this pipeline had never

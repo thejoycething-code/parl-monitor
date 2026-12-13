@@ -550,8 +550,8 @@ def settle(reg, roster):
 # --- the bill a register names ------------------------------------------------
 
 # "PL.510/25 SUBSIDIO ...", "PAL.213/25 MESADA CATORCE ...", OCR'd as
-# "P1.540/25" or "PL.:540/25.": the Cámara's own number and year.
-_REG_BILL = re.compile(r"^\W*P\s*A?\s*[L1l|I]?\s*[.:,]+\s*[.:]?\s*(\d{1,4})\s*/\s*(\d{2}(?:\d{2})?)\b")
+# "P1.540/25" or "PL.:540/25."; in 2024 "PL.233-2023C", "PLE.224-2023C": the Cámara's own number and year.
+_REG_BILL = re.compile(r"^\W*P\s*A?\s*[L1l|I]?\s*[EO0]?\s*[.:,]+\s*[.:]?\s*(\d{1,4})\s*[/-]\s*(\d{2}(?:\d{2})?)(?:C\b|\b)")
 
 
 def register_bill(question):
@@ -566,9 +566,13 @@ def register_bill(question):
 
 def register_division_key(reg):
     """Keyed on the board's start time, which a fresh OCR reads the same
-    way more often than it reads the question."""
+    way more often than it reads the question. A register whose own date line
+    was not read (mend_dates) is keyed on its place in the issue: a sitting
+    can put the same question to the vote twice."""
     from tools.co_rollcalls import division_key
     basis = "register {0}".format(reg["time"]) if reg.get("time") else reg.get("question")
+    if reg.get("mended") and not reg.get("time"):
+        basis = "register {0}".format(reg["register_key"])
     return division_key("camara", reg["date"], basis)
 
 
@@ -647,20 +651,59 @@ def store_register(conn, reg, votes, note, roster_, today):
     return dkey
 
 
+FIRST_SITTING = "2010-07-20"
+
+
+def mend_dates(registers):
+    """A register whose start date the OCR lost, or read as a year that cannot
+    be ('16/06/7025'), takes the date of its issue's other registers when they
+    all agree: an acta is one sitting. Where they do not, or none was read, an
+    impossible date becomes None. Returns the registers changed."""
+    def possible(reg):
+        return bool(reg.get("date")) and FIRST_SITTING <= reg["date"] <= reg["gaceta_key"][:4] + "-12-31"
+    dates = {}
+    for reg in registers:
+        if possible(reg):
+            dates.setdefault(reg["gaceta_key"], set()).add(reg["date"])
+    changed = []
+    for reg in registers:
+        if possible(reg):
+            continue
+        seen = dates.get(reg["gaceta_key"]) or ()
+        new = next(iter(seen)) if len(seen) == 1 else None
+        if new is None and reg["status"] == "stored":
+            continue
+        reg["mended"] = new is not None
+        if new != reg.get("date"):
+            reg["date"] = new
+            changed.append(reg)
+    return changed
+
+
 def settle_all(conn, today, log=print):
     """Settle every register not yet stored against today's roster. Cheap
     (no network, no OCR): run after every read, and again when the roster
     grows. Returns (stored now, still open)."""
-    from tools.co_gaceta import COVERED_UNTIL
     registers = all_registers(conn)
+    for reg in mend_dates(registers):
+        conn.execute("UPDATE co_registers SET date=? WHERE register_key=?", (reg["date"], reg["register_key"]))
+        if reg["status"] == "stored":        # its key keeps the misread date; the date shown is right
+            conn.execute("UPDATE co_divisions SET date=? WHERE division_key=(SELECT division_key FROM "
+                         "co_registers WHERE register_key=?)", (reg["date"], reg["register_key"]))
     ros = roster(conn, registers)
-    stored, still = 0, 0
+    stored, still, printed = 0, 0, set()
     for reg in registers:
+        # One sheet printed again in the same acta (2024/1876 prints an
+        # impedimento's three times) is one vote, not three: without a start
+        # time of its own, the same question and totals are the same sheet.
+        sheet = (reg["gaceta_key"], fold(reg["question"] or ""), json.dumps(reg["totals"], sort_keys=True))
+        repeated = bool(reg["totals"]) and not reg.get("time") and sheet in printed
+        printed.add(sheet)
         if reg["status"] == "stored":
             continue
-        if reg.get("date") and reg["date"] <= COVERED_UNTIL:
-            conn.execute("UPDATE co_registers SET status='covered', note=? WHERE register_key=?",
-                         ("the Senate file era; the Cámara published no names then either", reg["register_key"]))
+        if repeated:
+            conn.execute("UPDATE co_registers SET status='repeat', note='the same question and totals as another "
+                         "register of this issue' WHERE register_key=?", (reg["register_key"],))
             continue
         votes, why = settle(reg, ros)
         if reg.get("attendance"):

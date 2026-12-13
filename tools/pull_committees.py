@@ -117,7 +117,7 @@ def match(tax, wl, title, scope):
     return ok, r
 
 
-def list_business(client, log=print, max_pages=0, known=None):
+def list_business(client, log=print, max_pages=0, known=None, since=None, until=None):
     """(every business since SINCE, pages not read). The API answers a page
     of 100 from some offsets with a 500 after 30 seconds (26 October 2026),
     so pages are PAGE (50), and a page that fails is asked again as two
@@ -132,15 +132,20 @@ def list_business(client, log=print, max_pages=0, known=None):
     while (total is None or skip < total) and not (max_pages and pages >= max_pages):
         pages += 1
         url = "{0}/CommitteeBusiness?DateFrom={1}&SortOrder=DateOpenedNewest&Take={2}&Skip={3}"
+        if until:
+            url += "&DateTo=" + until
+        frm = since or SINCE
         try:
-            payload = client.get_json(url.format(API, SINCE, PAGE, skip), FEED, "business-{0}-{1}".format(skip, PAGE))
+            payload = client.get_json(url.format(API, frm, PAGE, skip), FEED,
+                                      "business-{0}-{1}{2}".format(skip, PAGE, "-" + frm if since else ""))
         except FetchError:
             if total is None:
                 raise
             half = PAGE // 2
             for part in (skip, skip + half):
                 try:
-                    got = client.get_json(url.format(API, SINCE, half, part), FEED, "business-{0}-{1}".format(part, half))
+                    got = client.get_json(url.format(API, frm, half, part), FEED,
+                                          "business-{0}-{1}{2}".format(part, half, "-" + frm if since else ""))
                     out.extend(got.get("items") or [])
                 except FetchError as exc:
                     log("  [gap] committees: business list {0} to {1} not read: {2}".format(part, part + half, str(exc)[:160]))
@@ -311,25 +316,36 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=0, help="kept business to read in full (0: all)")
     ap.add_argument("--detail-minutes", type=float, default=DETAIL_MINUTES,
                     help="time for reading terms of reference this run; the rest waits for the next")
+    # History (13 December 2026): business of earlier Parliaments, a year at
+    # a time (src/history_plans.py, uk committees cmte-<year>). The store held
+    # sessions and witnesses only from October 2024. Matched on titles only
+    # (terms of reference cost ~12 s each, and the API lists 2,000 or so
+    # business 2010-2024); kept business is then read in full as any other.
+    ap.add_argument("--since", help="history: business listed from this date (DateFrom)")
+    ap.add_argument("--until", help="history: ... to this date (DateTo)")
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))     # the committee_ tables are in src/db.py's schema
     if args.if_empty and conn.execute("SELECT 1 FROM committee_business LIMIT 1").fetchone():
         print("committees: already filled; nothing to do")
         return 0
-    titles_only = args.if_empty
+    titles_only = args.if_empty or bool(args.since)
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=1.0)
     today = datetime.date.today()
     known = {r[0]: (r[1], r[2]) for r in conn.execute("SELECT id, scope, detail_read FROM committee_business")}
     try:
-        listed, missed = list_business(client, max_pages=QUICK_PAGES if titles_only else 0, known=set(known))
+        if args.since:
+            listed, missed = list_business(client, since=args.since, until=args.until)
+        else:
+            listed, missed = list_business(client, max_pages=QUICK_PAGES if titles_only else 0,
+                                           known=set(known))
     except FetchError as exc:
         print("  [gap] committees: business list not read: {0}".format(str(exc)[:200]))
         return 1
     seen = {v.get("id") for v in listed}
     stale = [i for (i,) in conn.execute("SELECT id FROM committee_business WHERE kept = 1") if i not in seen]
-    if stale:
+    if stale and not args.since:
         more, missed2 = by_ids(client, stale)
         listed, missed = listed + more, missed + missed2
     deadline = time.monotonic() + args.detail_minutes * 60
@@ -367,6 +383,9 @@ def main(argv=None):
     todo = [tuple(r) for r in conn.execute(
         "SELECT id, committee FROM committee_business WHERE kept = 1 AND (fetched IS NULL OR close_date IS NULL "
         "OR close_date >= ?) ORDER BY COALESCE(close_date, '9999') DESC, id DESC", (recent,))]
+    if args.since:      # history: only this window's kept business, read once
+        mine = {v.get("id") for v in listed}
+        todo = [t for t in todo if t[0] in mine]
     if args.limit:
         todo = todo[:args.limit]
     read_n = n_sess = n_wit = n_pub = 0

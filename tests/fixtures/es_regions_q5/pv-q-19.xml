@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<iniciativas_open_data xsi:noNamespaceSchemaLocation="iniciativas_open_data.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<!--PPIO CODIGO GENERADO-->
+   <iniciativas_expediente>
+      <iniciativas_numero_expediente clave="13\10\05\03\00001">
+         <iniciativas_legislatura>13</iniciativas_legislatura>
+         <iniciativas_seccion>10</iniciativas_seccion>
+         <iniciativas_serie>5</iniciativas_serie>
+         <iniciativas_subserie>3</iniciativas_subserie>
+         <iniciativas_num_correlativo>1</iniciativas_num_correlativo>
+         <iniciativas_expediente_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:RESETBRCRMB,P18_ID:Y,\83733\&p_lang=es
+         ]]></iniciativas_expediente_link>
+      </iniciativas_numero_expediente>
+      <iniciativas_tipo_expediente><![CDATA[
+Pregunta para su respuesta por escrito
+      ]]></iniciativas_tipo_expediente>
+      <iniciativas_titulo><![CDATA[
+Relativa al Servicio de Pediatría de la OSI Tolosaldea
+      ]]></iniciativas_titulo>
+      <iniciativas_alta>
+         <iniciativas_alta_fecha>21.05.2024</iniciativas_alta_fecha>
+      </iniciativas_alta>
+      <iniciativas_baja>
+         <iniciativas_baja_fecha>28.05.2024</iniciativas_baja_fecha>
+      </iniciativas_baja>
+      <iniciativas_proponentes>
+         <iniciativas_proponente>
+            <iniciativas_proponente_persona><![CDATA[
+Ubera Aranzeta, Rebeka
+            ]]></iniciativas_proponente_persona>
+            <iniciativas_proponente_grupo><![CDATA[
+GP EH Bildu
+            ]]></iniciativas_proponente_grupo>
+            <iniciativas_proponente_completo><![CDATA[
+Ubera Aranzeta, Rebeka (GP EH Bildu)
+            ]]></iniciativas_proponente_completo>
+         </iniciativas_proponente>
+      </iniciativas_proponentes>
+      <iniciativas_dirigidas_a>
+         <iniciativas_dirigida_a><![CDATA[
+Departamento de Salud, consejera
+         ]]></iniciativas_dirigida_a>
+      </iniciativas_dirigidas_a>
+      <iniciativas_procedimiento><![CDATA[
+Ordinario
+      ]]></iniciativas_procedimiento>
+      <iniciativas_situacion><![CDATA[
+Cerrado
+      ]]></iniciativas_situacion>
+      <iniciativas_iniciativa_relacionada>
+         <iniciativas_iniciativa_relacionada_num_expediente>13\10\07\02\00017         </iniciativas_iniciativa_relacionada_num_expediente>
+      </iniciativas_iniciativa_relacionada>
+      <iniciativas_descriptores>
+         <iniciativas_descriptor><![CDATA[
+Tolosaldea
+         ]]></iniciativas_descriptor>
+         <iniciativas_descriptor><![CDATA[
+organización sanitaria
+         ]]></iniciativas_descriptor>
+         <iniciativas_descriptor><![CDATA[
+especialidad médica
+         ]]></iniciativas_descriptor>
+         <iniciativas_descriptor><![CDATA[
+pediatría
+         ]]></iniciativas_descriptor>
+      </iniciativas_descriptores>
+      <iniciativas_tramites>
+         <iniciativas_tramite>
+            <iniciativas_tramite_fecha>21.05.2024</iniciativas_tramite_fecha>
+            <iniciativas_tramite_descripcion><![CDATA[
+Presentación de la iniciativa
+            ]]></iniciativas_tramite_descripcion>
+            <iniciativas_tramite_registros>
+               <iniciativas_tramite_registro>
+                  <iniciativas_tramite_registro_tipo>ENTRADA</iniciativas_tramite_registro_tipo>
+                  <iniciativas_tramite_registro_anyo>2024</iniciativas_tramite_registro_anyo>
+                  <iniciativas_tramite_registro_numero>1544</iniciativas_tramite_registro_numero>
+                  <iniciativas_tramite_registro_numero_original></iniciativas_tramite_registro_numero_original>
+                  <iniciativas_tramite_registro_documentos_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:DOCUMENTOS_REGISTRO::::SESSION:RESETBRCRMB,P35_ID:Y,\358174\&p_lang=es
+            ]]></iniciativas_tramite_registro_documentos_link>
+               </iniciativas_tramite_registro>
+            </iniciativas_tramite_registros>
+         </iniciativas_tramite>
+         <iniciativas_tramite>
+            <iniciativas_tramite_fecha>28.05.2024</iniciativas_tramite_fecha>
+            <iniciativas_tramite_descripcion><![CDATA[
+Recalificación de la pregunta escrita como solicitud de información por la Mesa del Parlamento
+            ]]></iniciativas_tramite_descripcion>
+         </iniciativas_tramite>
+      </iniciativas_tramites>
+   </iniciativas_expediente>
+   <iniciativas_expediente>
+      <iniciativas_numero_expediente clave="13\10\05\03\00060">
+         <iniciativas_legislatura>13</iniciativas_legislatura>
+         <iniciativas_seccion>10</iniciativas_seccion>
+         <iniciativas_serie>5</iniciativas_serie>
+         <iniciativas_subserie>3</iniciativas_subserie>
+         <iniciativas_num_correlativo>60</iniciativas_num_correlativo>
+         <iniciativas_expediente_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:INICIATIVA_DETALLE::::SESSION:RESETBRCRMB,P18_ID:Y,\84084\&p_lang=es
+         ]]></iniciativas_expediente_link>
+      </iniciativas_numero_expediente>
+      <iniciativas_tipo_expediente><![CDATA[
+Pregunta para su respuesta por escrito
+      ]]></iniciativas_tipo_expediente>
+      <iniciativas_titulo><![CDATA[
+Relativa a la derivación a clínicas privadas de mujeres para las interrupciones voluntarias del embarazo
+      ]]></iniciativas_titulo>
+      <iniciativas_alta>
+         <iniciativas_alta_fecha>09.07.2024</iniciativas_alta_fecha>
+      </iniciativas_alta>
+      <iniciativas_baja>
+         <iniciativas_baja_fecha>30.07.2024</iniciativas_baja_fecha>
+      </iniciativas_baja>
+      <iniciativas_proponentes>
+         <iniciativas_proponente>
+            <iniciativas_proponente_persona><![CDATA[
+Hernández Hidalgo, Jon
+            ]]></iniciativas_proponente_persona>
+            <iniciativas_proponente_grupo><![CDATA[
+GP Mixto-Sumar
+            ]]></iniciativas_proponente_grupo>
+            <iniciativas_proponente_completo><![CDATA[
+Hernández Hidalgo, Jon (GP Mixto-Sumar)
+            ]]></iniciativas_proponente_completo>
+         </iniciativas_proponente>
+      </iniciativas_proponentes>
+      <iniciativas_dirigidas_a>
+         <iniciativas_dirigida_a><![CDATA[
+Gobierno Vasco
+         ]]></iniciativas_dirigida_a>
+      </iniciativas_dirigidas_a>
+      <iniciativas_procedimiento><![CDATA[
+Ordinario
+      ]]></iniciativas_procedimiento>
+      <iniciativas_situacion><![CDATA[
+Retirado
+      ]]></iniciativas_situacion>
+      <iniciativas_descriptores>
+         <iniciativas_descriptor><![CDATA[
+comadrona
+         ]]></iniciativas_descriptor>
+         <iniciativas_descriptor><![CDATA[
+Osakidetza
+         ]]></iniciativas_descriptor>
+         <iniciativas_descriptor><![CDATA[
+aborto
+         ]]></iniciativas_descriptor>
+         <iniciativas_descriptor><![CDATA[
+medicina privada
+         ]]></iniciativas_descriptor>
+      </iniciativas_descriptores>
+      <iniciativas_tramites>
+         <iniciativas_tramite>
+            <iniciativas_tramite_fecha>09.07.2024</iniciativas_tramite_fecha>
+            <iniciativas_tramite_descripcion><![CDATA[
+Presentación de la iniciativa
+            ]]></iniciativas_tramite_descripcion>
+            <iniciativas_tramite_registros>
+               <iniciativas_tramite_registro>
+                  <iniciativas_tramite_registro_tipo>ENTRADA</iniciativas_tramite_registro_tipo>
+                  <iniciativas_tramite_registro_anyo>2024</iniciativas_tramite_registro_anyo>
+                  <iniciativas_tramite_registro_numero>2039</iniciativas_tramite_registro_numero>
+                  <iniciativas_tramite_registro_numero_original></iniciativas_tramite_registro_numero_original>
+                  <iniciativas_tramite_registro_documentos_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:DOCUMENTOS_REGISTRO::::SESSION:RESETBRCRMB,P35_ID:Y,\359027\&p_lang=es
+            ]]></iniciativas_tramite_registro_documentos_link>
+               </iniciativas_tramite_registro>
+            </iniciativas_tramite_registros>
+         </iniciativas_tramite>
+         <iniciativas_tramite>
+            <iniciativas_tramite_fecha>09.07.2024</iniciativas_tramite_fecha>
+            <iniciativas_tramite_descripcion><![CDATA[
+Presentación de corrección de errores a la iniciativa
+            ]]></iniciativas_tramite_descripcion>
+            <iniciativas_tramite_registros>
+               <iniciativas_tramite_registro>
+                  <iniciativas_tramite_registro_tipo>ENTRADA</iniciativas_tramite_registro_tipo>
+                  <iniciativas_tramite_registro_anyo>2024</iniciativas_tramite_registro_anyo>
+                  <iniciativas_tramite_registro_numero>2048</iniciativas_tramite_registro_numero>
+                  <iniciativas_tramite_registro_numero_original></iniciativas_tramite_registro_numero_original>
+                  <iniciativas_tramite_registro_documentos_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:DOCUMENTOS_REGISTRO::::SESSION:RESETBRCRMB,P35_ID:Y,\359135\&p_lang=es
+            ]]></iniciativas_tramite_registro_documentos_link>
+               </iniciativas_tramite_registro>
+            </iniciativas_tramite_registros>
+         </iniciativas_tramite>
+         <iniciativas_tramite>
+            <iniciativas_tramite_fecha>10.07.2024</iniciativas_tramite_fecha>
+            <iniciativas_tramite_descripcion><![CDATA[
+Presentación de escrito para la retirada de la iniciativa
+            ]]></iniciativas_tramite_descripcion>
+            <iniciativas_tramite_registros>
+               <iniciativas_tramite_registro>
+                  <iniciativas_tramite_registro_tipo>ENTRADA</iniciativas_tramite_registro_tipo>
+                  <iniciativas_tramite_registro_anyo>2024</iniciativas_tramite_registro_anyo>
+                  <iniciativas_tramite_registro_numero>2051</iniciativas_tramite_registro_numero>
+                  <iniciativas_tramite_registro_numero_original></iniciativas_tramite_registro_numero_original>
+                  <iniciativas_tramite_registro_documentos_link><![CDATA[
+http://www.legebiltzarra.eus/ords/f?p=CTP:DOCUMENTOS_REGISTRO::::SESSION:RESETBRCRMB,P35_ID:Y,\359138\&p_lang=es
+            ]]></iniciativas_tramite_registro_documentos_link>
+               </iniciativas_tramite_registro>
+            </iniciativas_tramite_registros>
+         </iniciativas_tramite>
+         <iniciativas_tramite>
+            <iniciativas_tramite_fecha>30.07.2024</iniciativas_tramite_fecha>
+            <iniciativas_tramite_descripcion><![CDATA[
+Toma de conocimiento de la retirada de la iniciativa por la Mesa del Parlamento. Anterior a la publicación de la iniciativa
+            ]]></iniciativas_tramite_descripcion>
+         </iniciativas_tramite>
+      </iniciativas_tramites>
+   </iniciativas_expediente>
+<!--FIN CODIGO GENERADO-->
+</iniciativas_open_data>

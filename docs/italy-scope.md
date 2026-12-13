@@ -821,6 +821,35 @@ winner links to their profile where one member of that chamber in
 print no licence; the pages credit the Ministero dell'Interno (DAIT) and
 cite CAD art. 52 (public data published without a licence are open data).
 
+## The Senate's votes of 2008 to 2018 (13 December 2026)
+
+dati.senato.it refuses us, and Openpolis holds no Senate vote of the 16th or
+17th legislature. The Senate's IT service publishes the same dataset as files:
+github.com/SenatoDellaRepubblica/OpenData (CC BY 3.0, last changed 8 May 2024),
+a folder a legislature, RDF in zips. `tools/it_senato_dump.py` (reading in
+`src/it_senato_dump.py`) takes five files of each: sittings, composition,
+bills, what was debated, votes. Credit: Senato della Repubblica, CC BY 3.0.
+
+- **Keys are the SPARQL collector's**: the files use the same identifiers
+  ('senato-16-183-1', 'S:1121', '16/S.10'), so nothing re-keys.
+- **Counts of the trial run:** 16th: 9,572 bill readings, 6,740 votes, 497 on
+  our ground, 142,776 positions. 17th: 8,004, 16,713, 914 and 255,142. Every
+  senator is named and has a group. Known result checked: the living wills
+  bill, 26 March 2009, 150 to 123.
+- **Trust:** names listed must be as many as the totals printed; 12 votes on our
+  ground are not, and keep the totals only. An open vote up to 12 names short,
+  and short only, stores the names listed and says so. A secret ballot stores
+  who voted, never how. Quorum checks (911) are not votes and are left out.
+- **Holes:** the files have no vote of January to September 2017, and none
+  taken by calling the roll (confidence votes, such as the one that passed the
+  civil unions bill on 25 February 2016): only the electronic votes are there.
+- **Subjects:** TESEO terms are numbers in the files. `config/it-teseo-labels.json`
+  names 2,375 of them, told by comparing 9,056 bills of the 18th and 19th in the
+  files with the labels the store already held (26,798 of 26,826 agreed). It
+  covers over 90% of the terms on the bills of 2008 to 2018.
+- The bills of both chambers come with it, so more of the Camera's votes are on
+  our ground; run `it-stenografici-backfill` after it for the positions owed.
+
 ## The Camera's votes of 2008 to 2018 (11 December 2026)
 
 dati.camera.it answers 503 and Openpolis holds no vote of the 16th or 17th
