@@ -6478,10 +6478,11 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 1330202181,
+      "bytes": 1330604428,
       "feeds": [
         "ar-rollcalls",
         "bills",
+        "bo-chamber",
         "ch-pq-answers",
         "cl-rollcalls",
         "cl-senate-wayback",
@@ -6508,6 +6509,7 @@
         "fr-pq-answers",
         "govuk",
         "hansard",
+        "hn-chamber",
         "hr-transcripts",
         "hu-felicitas",
         "it-pq-answers",
@@ -6552,11 +6554,11 @@
         "whatson",
         "wms"
       ],
-      "files": 27729,
-      "parts": 10,
+      "files": 27742,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-13T10:56:52Z",
-      "sha256": "67163183977bc6a0f3d6ff22638fd241f6adf377702fdb143092b7fd21ac8bb1"
+      "published_utc": "2026-12-13T10:59:26Z",
+      "sha256": "51e5301f7811bfc61b09fa584a52d06b052c7a45ac7d9f770cb73bca7bb3fda1"
     },
     "captions": {
       "bytes": 2035476,
