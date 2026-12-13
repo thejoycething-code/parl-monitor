@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8305418240,
+  "bytes": 8305422336,
   "form": "shards",
   "gz_bytes": 182219968,
-  "gz_total_bytes": 1652575379,
-  "manifest_sha256": "9db6555646209efec3165d01472ca57b441325c325c0f311b598b221b518e034",
+  "gz_total_bytes": 1652575918,
+  "manifest_sha256": "5fbda7324d1ff16e271523aefbd6d8cbeaf43a5d51d6f5e0475af1bc27a2ed86",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-13T11:43:44Z",
-  "sha256": "21a78fe337990830d61fe7b367421123a6c7a4b95d271d3aca8f00d0f70ec3aa",
+  "published_utc": "2026-12-13T11:46:02Z",
+  "sha256": "11f7f1ea5f68d1dac3b16ff5902723bb486c3cd218ef885aa870343b821cdd2b",
   "shards": {
     "ar": {
       "asset": "store-ar-19919bc8282272d5.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "b81e8a0dd0196ce11972e7a099488b564b14bfcf57ae9470be375f304f5749cb"
     },
     "core": {
-      "asset": "store-core-b1e470baafa7c7a2.db.gz",
+      "asset": "store-core-d8b46c122dd8a3d7.db.gz",
       "bytes": 374198272,
-      "gz_bytes": 65130660,
-      "gz_sha256": "b1e470baafa7c7a2b1005d930a091c8744a462fa3e016f110449459d388582cb",
-      "sha256": "0b4701418a9ba7b3fab665e946696316295a80f52b24ae27d8c8754ae558d363"
+      "gz_bytes": 65131068,
+      "gz_sha256": "d8b46c122dd8a3d78a0620c0cedda2d6508ed0d054085f67a7c8e50bd42a13b7",
+      "sha256": "0d6eae5617afa2338143cdfa3c24fea955deceee70731383d3c9b99c745ba4c8"
     },
     "de": {
       "asset": "store-de-750e8c583ece522e.db.gz",
@@ -271,11 +271,11 @@
       "sha256": "8592dcfc920eeb529b8b4b6a379d6949571df4c43b56ccb52447af568948d941"
     },
     "prov": {
-      "asset": "store-prov-180254c9858a76da.db.gz",
+      "asset": "store-prov-ebb935b65b61cdae.db.gz",
       "bytes": 192856064,
-      "gz_bytes": 39409288,
-      "gz_sha256": "180254c9858a76daaac6b6ac8c00cd41be7455f13fa253c00cbdb35cba2aedb8",
-      "sha256": "cfe2a304f596dfdcc1680c4a4f0d940cdc0d3c9030ea3a2257f21226983ef5f2"
+      "gz_bytes": 39409351,
+      "gz_sha256": "ebb935b65b61cdaebbec384234f2852a36180fe0e98ca25d5515edbf10c40c94",
+      "sha256": "10435b53cb859d7e02c603e0b7bd271a062e652a5d757c056ca71ba4b03b7791"
     },
     "pt": {
       "asset": "store-pt-09890e73c54a8e30.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "31b3898b9c59975c411994e830ec3657abe87342b4eba0cb4de00a65bf446e37"
     },
     "runs": {
-      "asset": "store-runs-15d7dcc97ba0499c.db.gz",
+      "asset": "store-runs-bb8e010582fba470.db.gz",
       "bytes": 159744,
-      "gz_bytes": 49661,
-      "gz_sha256": "15d7dcc97ba0499c2ce16d23fa164336b442c05079a382006ea1c460bdad3b4a",
-      "sha256": "0e42b54808beb58ef18d07927ccd9e613a4ad815c4e39e16f25e8af9db541cd8"
+      "gz_bytes": 49729,
+      "gz_sha256": "bb8e010582fba470c72fd6f79866168218f01963ad0edf07d9c34fb8c4f7be70",
+      "sha256": "15cc88d877e7d84f20cbd74903b0408f53b746380f934f66a4d0c7ab65549980"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "b504a5a0ebb2392ce1c3abbc970281fd35531dff37a1e747fee2facc6dbd0079",
+  "store_sha": "3a1828d240ff5e11ab14abc9bbc1e96681ee83ff99dcf12785b78ce551351f01",
   "tables": {
-    "_delta_applied": 1084,
+    "_delta_applied": 1086,
     "ad_spend": 1360,
     "amendment_text": 123562,
     "amendment_text_tries": 6482,
@@ -686,7 +686,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 66454,
+    "gaps": 66455,
     "gov_departments": 27,
     "gov_doc_runs": 837,
     "gov_doc_text_reads": 4922,
@@ -918,7 +918,7 @@
     "prov_division_bills_set_aside": 1,
     "prov_divisions": 25501,
     "prov_divisions_set_aside": 10,
-    "prov_member_terms": 8886,
+    "prov_member_terms": 8887,
     "prov_members": 2985,
     "prov_register_checks": 13,
     "prov_register_votes": 1515,
