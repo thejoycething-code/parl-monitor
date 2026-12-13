@@ -223,6 +223,12 @@ class OntarioReReadDaysTests(unittest.TestCase):
                 ("on", "44", "1", "2026-03-03", "recorded", "Motion for closure on Bill 1", 1, None),
                 ("qc", "43", "3", "2026-06-11", "recorded", "x", 0, "Yea: unresolved"),
             ])
+            db.execute("CREATE TABLE prov_sittings (sitting_key, prov, date, status)")
+            db.executemany("INSERT INTO prov_sittings VALUES (?,?,?,?)", [
+                ("nt-19-2-2022-06-03", "nt", "2022-06-03", "gap"),
+                ("nt-19-2-2022-06-02", "nt", "2022-06-02", "ok"),
+                ("qc-43-3-2026-06-11", "qc", "2026-06-11", "gap"),
+            ])
             db.commit()
             db.close()
             out = subprocess.run([sys.executable, "-c", script], cwd=tmp, check=True,
@@ -239,6 +245,11 @@ class OntarioReReadDaysTests(unittest.TestCase):
     def test_untrusted_in_any_named_province_at_any_date(self):
         self.assertEqual(self.days("untrusted", "qc on"),
                          ["on 43-1 2024-01-10", "on 44-1 2026-10-28", "qc 43-3 2026-06-11"])
+
+    def test_untrusted_takes_a_sitting_that_lost_a_vote(self):
+        """3 June 2022, NWT: a vote called and never read leaves the sitting a
+        gap with no untrusted division to list it by."""
+        self.assertEqual(self.days("untrusted", "nt"), ["nt 19-2 2022-06-03"])
 
     def test_the_mode_is_accepted(self):
         src = open(os.path.join(ROOT, "jobs", "prov-backfill.sh"), encoding="utf-8").read()
