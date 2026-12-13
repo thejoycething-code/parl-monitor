@@ -226,7 +226,7 @@ def count_value(word):
 
 _N = r"(\d{1,2}|[a-z]+)"
 # pypdf splits a word: "abste ntions" (7 October 2015).
-_ABS = r"(?:a\s?b\s?s\s?t\s?e\s?n\s?t\s?i\s?o\s?n\s?s?|abstain\w*)"
+_ABS = r"(?:for\s+)?(?:a\s?b\s?s\s?t\s?e\s?n\s?t\s?i\s?o\s?n\s?s?|abstain\w*)"
 # "The results of the recorded vote are: 15 in favour, zero opposed, and zero
 # abstentions", and the Speaker's shorter "Thank you. 16 in favour. Zero
 # opposed. Zero abstentions." (24 October 2024): the three counts in order.
@@ -320,7 +320,7 @@ def _spoken_results(text, pos):
 
 # The Speaker's result with no "results of the vote" before it: "18 for
 # those in favour, zero opposed, zero abstentions." (28 February 2024).
-_RESULT_BARE = re.compile(r"(?m)^\s*" + _N + r"\s+for\s+those\s+in\s+favou?r\s*,\s*" + _N +
+_RESULT_BARE = re.compile(r"(?m)(?:^|(?<=[.?!])\s)\s*" + _N + r"\s+for\s+those\s+in\s+favou?r\s*,\s*" + _N +
                           r"\s+opposed\s*,\s*" + _N + r"\s+" + _ABS + r"\b")
 
 
@@ -351,8 +351,8 @@ _CLERK = re.compile(r"(?:DEPUTY\s+|LAW\s+|COMMITTEE\s+|PRINCIPAL\s+)?C\s?L\s?E\s
 # "The Member for Sahtu." each in its own sentence (2023 on), or "the Member
 # for Sahtu, the Member for ..." one list (2019, 2022); pypdf may split a word
 # ("Member f or").
-_MEMBER = re.compile(r"(?:[Tt]he\s+)?[Mm]\s?e\s?m\s?b\s?e\s?r\s+(?:f\s?or|f\s?rom)\s+(?:the\s+)?([A-Z][^.,]{1,40}?)"
-                     r"\s*(?:[.,;]|--|(?=\s(?:has|is|indicat\w*|confirm\w*)\b)|(?=\s+(?:and\s+)?the\s+[Mm]ember\s+f))")   # "Nahendeh and the Member for Sahtu" (30 October 2018)
+_MEMBER = re.compile(r"(?:[Tt]he\s+)?[Mm]\s?e\s?m\s?b\s?e\s?r\s+(?:(?:f\s?or|f\s?rom)\s+)?(?:the\s+)?([A-Z][^.,]{1,40}?)"
+                     r"\s*(?:[.,;]|--|(?=\s(?:has|is|indicat\w*|confirm\w*)\b)|(?=\s+(?:and\s+)?the\s+[Mm]ember\s+f)|\s*$)")   # or the list's end, no full stop (30 May 2018); "Nahendeh and the Member for Sahtu" (30 October 2018)
 _LABEL = re.compile(r"(?:\b(?:MR|MS|MRS|HON)\.\s+[A-Z][A-Za-z'’.\-]*(?:\s+[A-Z][A-Za-z'’.\-]*){0,3}|"
                     r"\b(?:DEPUTY\s+)?(?:SPEAKER|CHAIRPERSON|CHAIRMAN)\s*(?:\([^)]*\))?|\bSOME\s+HON\.\s+MEMBERS)\s*:")   # "DEPUTY SPEAKER:" (4 November 2020)
 _HEADING = re.compile(r"(?m)^\s*((?:COMMITTEE\s+)?MOTION\S*\s+\d+-\d+\(\d\)|BILL\s+\d+)\s*:")
@@ -422,7 +422,7 @@ def recorded_votes_called(text):
                if i == 0 or any(heads[i - 1] < r < h for r in results))
 
 
-_REPLY_YEA = re.compile(r"\b(?:in\s+favou?r|yes|yea)\b|^\W*(?:for|agreed)\b(?!\s+(?:the|a|this)\b)", re.I)   # "For." (28 March 2022)
+_REPLY_YEA = re.compile(r"\b(?:in\s+favou?r|yes|yea|(?:I'm|I’m|is)\s+for)\b|^\W*(?:for|favou?r|agreed)\b(?!\s+(?:the|a|this)\b)", re.I)   # "For." (28 March 2022)
 _REPLY_NAY = re.compile(r"\b(?:opposed|against|no|nay)\b", re.I)
 _REPLY_ABS = re.compile(r"\babstain\w*", re.I)
 _CALLED = re.compile(r"(?:[Mm]ember\s+|^\s*)(?:[Ff]\s?or|f\s?rom)\s+(?:the\s+)?([A-Z][A-Za-z'’\- ]{1,40}?)"
@@ -435,6 +435,22 @@ def _reply_side(text):
     return sides[0] if len(sides) == 1 else None
 
 
+# pypdf splits the words a roll call turns on: "The Honourable M ember for
+# Range Lake", "he is opp osed" (28 and 31 March 2022).
+_SPLIT_WORDS = [(re.compile(r"\b" + r"\s?".join(w) + r"\b"), w) for w in
+                ("Member", "favour", "opposed", "Opposed", "against", "Against", "indicated")]
+
+
+# "The Member for Hay River South -- sorry, the Member for Hay River North."
+_CORRECTED = re.compile(r"[Tt]he\s+Member\s+for\s+[A-Z][^.,:]{1,40}?\s*--\s*sorry,\s*(?=the\s+Member\s+for)")
+
+
+def _rejoined(text):
+    for rx, word in _SPLIT_WORDS:
+        text = rx.sub(word, text)
+    return text
+
+
 def _roll_call(window):
     """{side: [constituency]} when the Clerk called each member in turn and
     each answered ("The Member for Frame Lake." / "MR. O'REILLY: Thank you.
@@ -442,28 +458,60 @@ def _roll_call(window):
     the Clerk may give the answer himself ("The Member for Nunakput has
     indicated he is in favour"). None when the window is not such a roll
     call (fewer than three members answering for themselves)."""
+    window = _CORRECTED.sub("", _rejoined(window))
     marks = sorted([(m.start(), m.end(), "clerk") for m in _CLERK.finditer(window)] +
                    [(m.start(), m.end(), "member") for m in _LABEL.finditer(window)
                     if not re.match(r"(?:(?:MR|MS|MRS)\.\s+|DEPUTY\s+)?(?:SPEAKER|CHAIRPERSON)|SOME\s+HON",
                                     m.group(0))])
-    lists, pending, answers = {"Yea": [], "Nay": [], "Abstain": []}, None, 0
+    got, pending, answers = [], None, 0              # got: [(riding, side, who answered)]
     for i, (a, b, kind) in enumerate(marks):
         end = marks[i + 1][0] if i + 1 < len(marks) else len(window)
         body = _flat(window[b:end])
-        if kind == "clerk":
-            pending = None
-            for riding, rest in _CALLED.findall(body):
-                side = _reply_side(rest)
-                if side:
-                    lists[side].append(_flat(riding))
-                else:
-                    pending = _flat(riding)
-        elif pending and len(body) < 120:
-            side = _reply_side(body)
+        calls = list(_CALLED.finditer(body))
+        if kind == "member":
+            # The Clerk's next call printed in the member's own words ("In
+            # favour The Member for Tu Nedhe-Wiilideh.", 31 March 2022).
+            said = body[:calls[0].start()] if calls else body
+            side = _reply_side(said) if pending and len(said) < 120 else None
             if side:
-                lists[side].append(pending)
+                got.append((pending, side, _flat(window[a:b]).rstrip(" :")))
                 answers += 1
-            pending = None
+                pending = None
+            if calls and calls[-1].end() >= len(body) - 2:
+                pending = _flat(calls[-1].group(1))
+            continue
+        if not calls:
+            bare = re.match(r"([A-Z][A-Za-z'’\-]*(?:\s[A-Z][A-Za-z'’\-]*){0,3})\.$", body)
+            if bare:                                  # "Yellowknife North." (31 March 2022)
+                pending = bare.group(1)
+                continue
+        if pending:
+            # The answer not caught, the Clerk's confirmation of it read
+            # ("The Member has indicated she votes in favour").
+            side = _reply_side(body[:calls[0].start()] if calls else body)
+            if side:
+                got.append((pending, side, None))
+                answers += 1
+            elif not calls:
+                continue
+        pending = None
+        for j, c in enumerate(calls):
+            # "The Member for Kam Lake. She wishes to vote in favour of the
+            # bill" (28 March 2022): to the next member called.
+            stop = calls[j + 1].start() if j + 1 < len(calls) else len(body)
+            riding = _flat(c.group(1))
+            side = _reply_side(c.group(2)) or _reply_side(body[c.end(1):stop])
+            if not side:
+                pending = riding
+            elif not (got and got[-1][:2] == (riding, side)):   # not the answer just read, confirmed
+                got.append((riding, side, None))
+    lists = {"Yea": [], "Nay": [], "Abstain": []}
+    for riding, side, who in got:
+        # One constituency called twice and two members answering ("The
+        # Member for Yellowknife South. HON. JULIE GREEN: In favour.", 3 June
+        # 2022): the members who answered, not the constituency.
+        others = {w for r, _s, w in got if r == riding and w}
+        lists[side].append("Hon. " + who.split()[-1].title() if who and len(others) > 1 else riding)
     return lists if answers >= 3 else None
 
 
@@ -521,6 +569,11 @@ def parse_votes(text):
                 call = call[spoke[-1].start():]
             # The first call names no side at times ("All those, please
             # stand.", 5 March 2026): the first list is always those in favour.
+            # Those in favour are never called with another side: the last call
+            # ("All those in favour? All those opposed? ... All those in
+            # favour, please rise.", 30 March 2023).
+            if len(_side(call)) > 1 and "Yea" in _side(call):
+                call = [c for c in re.split(r"(?<=[.?!])\s+", call) if _side(c)][-1]
             sides = _side(call) or (pending[-1] if pending else {"Yea"})
             nxt = _LABEL.search(window, clerk.end())
             body = window[clerk.end():nxt.start() if nxt else len(window)]

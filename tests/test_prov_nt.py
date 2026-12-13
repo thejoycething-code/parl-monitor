@@ -605,3 +605,61 @@ class LongTail1211(unittest.TestCase):
         got = nt._results(text)
         self.assertEqual(len(got), 1)
         self.assertEqual(got[0].counts, ["18", "zero", "zero"])
+
+
+class RollCalls1312(unittest.TestCase):
+    """Roll calls of 2018 to 2024 left untrusted until 13 December 2026."""
+
+    C = "CLERK OF THE HOUSE (Mr. Tim Mercer): "
+
+    def roll(self, *parts):
+        return nt._roll_call("RECORDED VOTE\n" + "\n".join(parts))
+
+    def test_confirmations_split_words_and_bare_constituencies(self):   # 28 and 31 March 2022
+        got = self.roll(
+            self.C + "The Member for Hay River South -- sorry, the Member for Hay River North.", "HON. R.J. SIMPSON: In favour.",
+            self.C + "The Member for Kam Lake. She wishes to vote in favour of the bill. The Honourable M ember for "
+                     "Range Lake. The Member has indicated she votes in favour of the bill. The Member for Monfwi.",
+            "MS. WEYALLON-ARMSTRONG: Against.",
+            self.C + "The Member has indicated that she is opp osed to the motion. The Member for Hay River South. The "
+                     "Member has indicated that he is for third reading of the bill.",
+            self.C + "Yellowknife North.", "MR. JOHNSON: In favour The Member for Tu Nedhe-Wiilideh.",
+            "MR. EDJERICON: Against.", self.C + "Member for Sahtu.", "HON. PAULIE CHINNA: Favour.",
+            self.C + "The Member for Sahtu has indicated she is in favour of the motion.")
+        self.assertEqual(got, {"Yea": ["Hay River North", "Kam Lake", "Range Lake", "Hay River South", "Yellowknife North",
+                                       "Sahtu"], "Nay": ["Monfwi", "Tu Nedhe-Wiilideh"], "Abstain": []})
+
+    def test_one_constituency_called_for_two_members(self):             # 3 June 2022
+        got = self.roll(self.C + "The Member for Yellowknife South.", "HON. CAROLINE WAWZONEK: In favour.",
+                        self.C + "The Member for Sahtu.", "HON. PAULIE CHINNA: In favour.",
+                        self.C + "The Member for Yellowknife South.", "HON. JULIE GREEN: In favour.")
+        self.assertEqual(got["Yea"], ["Hon. Wawzonek", "Sahtu", "Hon. Green"])
+        cover = {"members": [{"key": "caroline-wawzonek", "name": "Caroline Wawzonek", "riding": "Yellowknife South"},
+                             {"key": "julie-green", "name": "Julie Green", "riding": "Yellowknife Centre"}]}
+        self.assertEqual(nt.CoverResolver(cover).resolve("Hon. Green")[0], "julie-green")
+
+    def test_an_answer_not_caught_is_not_guessed(self):                 # 1 June 2022
+        got = self.roll(self.C + "The Member for Deh Cho.", "MR. BONNETROUGE: For.",
+                        self.C + "The Member for Yellowknife South.", "HON. CAROLINE WAWZONEK: (audio).",
+                        self.C + "The Member for Range Lake.", "HON. CAROLINE COCHRANE: Abstain.",
+                        self.C + "The Member for Kam Lake.", "MS. CLEVELAND: For.")
+        self.assertEqual(got, {"Yea": ["Deh Cho", "Kam Lake"], "Nay": [], "Abstain": ["Range Lake"]})
+
+    def vote(self, body):
+        return nt.parse_votes("YELLOWKNIFE, NORTHWEST TERRITORIES\nMR. SPEAKER: " + body)[0]
+
+    def test_results_and_calls(self):
+        d = self.vote("All those in favour? All those opposed? All those in favour, please rise.\nRECORDED VOTE\n" +
+                      self.C + "The Member for Thebacha. The Member Nunakput, the Member for Deh Cho\n"
+                      "MR. SPEAKER: All those opposed, please rise. The results of the recorded vote: three in favour, "
+                      "zero opposed, zero abstentions. The motion is carried.")
+        self.assertEqual((d["yea_labels"], d["problem"]), (["Thebacha", "Nunakput", "Deh Cho"], None))
+        d = self.vote("All those in favour, please stand.\nRECORDED VOTE\n" + self.C + "The Member for Sahtu.\n"
+                      "MR. SPEAKER: All those opposed, please stand. For all those abstaining, please stand.\n" + self.C +
+                      "The Member for Thebacha.\nMR. SPEAKER: The results are 1 in favour, zero opposed, 1 for "
+                      "abstaining. The motion has passed.")                          # 29 February 2024
+        self.assertEqual((d["abstentions"], d["yea_labels"], d["abs_labels"]), (1, ["Sahtu"], ["Thebacha"]))
+        d = self.vote("All those in favour, please stand.\nRECORDED VOTE\n" + self.C + "The Member for Sahtu.\n"
+                      "MR. SPEAKER: Those opposed, please stand. Abstentions, please stand. 1 for those in favour, zero "
+                      "opposed, zero abstentions. The motion is carried.")           # 28 February 2024
+        self.assertEqual((d["yeas"], d["yea_labels"]), (1, ["Sahtu"]))
