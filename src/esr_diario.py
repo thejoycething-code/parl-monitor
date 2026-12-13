@@ -106,3 +106,79 @@ def turns(lines):
     for t in out:
         t["text"] = re.sub(r"-\n(?=[a-záéíóúñ])", "", "\n".join(x for x in t["text"] if x)).strip()
     return [t for t in out if t["text"]]
+
+
+def _join(out):
+    for t in out:
+        t["text"] = re.sub(r"-\n(?=[a-zà-ÿ])", "", "\n".join(x for x in t["text"] if x)).strip()
+    return [t for t in out if t["text"]]
+
+
+# --- Parlamento Vasco (13 December 2026): the verbatim transcript, in both languages as spoken ----------
+#     LEGEBILTZARBURUA (Bakartxo Tejeria Otermin): Egun on guztioi.        the chair, by office in Basque
+#     EKAIN RICO LEZAMA: Muchas gracias, presidenta.                       a member, the whole name
+#     OSASUNEKO SAILBURUAK (Alberto Martínez Ruiz): ...                    the government, by office
+PV_HEAD = re.compile(r"^\s*(?P<name>[" + _UP + r"][" + _UP + r"'’.,\- ]{5,110}?)\s*(?:\((?P<paren>[^)]{5,80})\))?\s*:"
+                     r"\s*(?P<rest>.*)$")
+PV_CHAIR = re.compile(r"LEGE?G?BILTZARBURU|BATZORDEBURU|MAHAIBURU|IDAZKARI|ADIN-?MAHAI")
+PV_GOVERNMENT = re.compile(r"SAILBURU|LEHENDAKARI")
+PV_NOISE = re.compile(r"^\s*(?:[–—-]\s*\d+\s*[–—-]\s*$|Publicación provisional de la transcripción|"
+                      r"Bilkuraren hitzez hitzeko transkripzioaren|Bere garaian behin|Su publicación definitiva)")
+PV_ITEM = re.compile(r"puntua[^:\"“]{0,60}:\s*[\"“](.+?)[\"”]", re.S | re.I)
+
+
+def basque_turns(lines):
+    """Turns of a Parlamento Vasco transcript. The debate is the item the chair last read out."""
+    out, cur = [], None
+    for raw in lines:
+        line = (raw or "").strip()
+        if not line or PV_NOISE.match(line):
+            continue
+        m = PV_HEAD.match(line)
+        if m:
+            name = " ".join(m.group("name").split())
+            role = ("chair" if PV_CHAIR.search(fold(name)) else
+                    "government" if PV_GOVERNMENT.search(fold(name)) else "member")
+            speaker = m.group("paren") if role != "member" and m.group("paren") else name
+            cur = {"speaker": " ".join(speaker.split()), "role": role, "debate": None, "text": [m.group("rest").strip()]}
+            out.append(cur)
+        elif cur is not None:
+            cur["text"].append(line)
+    out, debate = _join(out), None
+    for t in out:
+        if t["role"] == "chair":
+            items = PV_ITEM.findall(t["text"])
+            debate = " ".join(items[-1].split())[:400] if items else debate
+        t["debate"] = debate
+    return out
+
+
+# --- Corts Valencianes (13 December 2026): the head alone on its line, in ordinary case, over two lines
+#     when long ("La senyora vicepresidenta primera i consellera de Vivenda," / "Ocupació, Joventut i Igualtat:")
+VC_HEAD = re.compile(r"^(?:El senyor|La senyora|El señor|La señora) (?P<name>[^.:;¿?¡!]{3,220}):$")
+
+
+def valencian_turns(lines):
+    out, cur, k = [], None, 0
+    lines = [" ".join((x or "").split()) for x in lines]
+    while k < len(lines):
+        line, k = lines[k], k + 1
+        if not line or re.match(r"^(Número \d+\s*¦|Pàg\. \d+|Pág\. \d+)", line):
+            continue
+        head = None
+        if re.match(r"^(?:El senyor|La senyora|El señor|La señora) ", line):
+            for more in range(3):
+                joined = " ".join([line] + lines[k:k + more])
+                if joined.endswith(":"):
+                    head = VC_HEAD.match(joined)
+                    break
+        if head:
+            k += more
+            name = head.group("name")
+            role = ("chair" if re.search(r"(?i)\b(les )?corts\b|secret[aà]ri", name) else
+                    "government" if re.match(r"(?i)(vice)?president|conseller|conseje?r", name) else "member")
+            cur = {"speaker": name, "role": role, "debate": None, "text": []}
+            out.append(cur)
+        elif cur is not None:
+            cur["text"].append(line)
+    return _join(out)

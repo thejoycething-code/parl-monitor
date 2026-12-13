@@ -20,6 +20,8 @@ same night (docs/spain-regions-scope.md, "Members, votes, speeches and questions
                        recognised by the roster (esr_members) and the chair's and government's offices
     md, nc             Madrid and Navarra put a browser check in front of every host: the Wayback Machine's
                        copies only (WAYBACK_ONLY), thin (68 and 9 files)
+    pv  País Vasco     the plenary sittings' list (an APEX report) and each one's verbatim transcript, through
+                       the free Spanish route; in Spanish and Basque as spoken, the Basque turns not classified
     vc                 the Corts Valencianes time out to us: the 5 Diaris of the XI the archive holds
 
 Each transcript is cut into speaker turns (src/esr_diario.py); a turn of the chair is never stored. A turn
@@ -42,6 +44,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -103,7 +106,7 @@ CA_VERSION = "ca-2026-12-11"      # esr_record_reads.version of a read that used
 # region -> the esr_record_reads.version its reads must carry; an older read is read once more. 11 December
 # 2026: the Catalan list (ct, ib, vc); Cantabria's sidebar PDFs (dated 2013) were read into every Diario;
 # Galicia's "O señor"/"A señora" heads and Galician months were not recognised.
-REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": CA_VERSION, "cb": "cb-2026-12-11", "ga": "ga-2026-12-11b"}
+REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": "ga-2026-12-11b"}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
 _CA = []
 
@@ -180,8 +183,9 @@ def _pdf_lines(raw):
     return pdf_text(raw).splitlines()
 
 
-def read_pdfs(ctx, region, items):
-    """items: [(doc_id, url)], newest first. Each unread one fetched, read, noted."""
+def read_pdfs(ctx, region, items, cut=None):
+    """items: [(doc_id, url)], newest first. Each unread one fetched, read, noted. `cut`: the region's own
+    way of cutting lines into turns."""
     todo = [(d, u) for d, u in items if not ctx.done(d)]
     for doc_id, url in todo[:ctx.max_docs]:
         if ctx.budget.exhausted():
@@ -195,7 +199,8 @@ def read_pdfs(ctx, region, items):
         if not lines:
             ctx.gap("{0} {1}: no text in the PDF".format(region, doc_id))
             continue
-        store_doc(ctx, region, doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+        store_doc(ctx, region, doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
+                  turns=cut(lines) if cut else None)
     ctx.left += max(0, len([d for d, _ in todo if not ctx.done(d)]))
 
 
@@ -612,6 +617,9 @@ WAYBACK_ONLY = {
 }
 
 
+WAYBACK_CUT = {"vc": esr_diario.valencian_turns}     # heads in ordinary case, alone on their line
+
+
 def wayback_items(rows, pattern, region):
     best = {}
     for ts, url in rows:
@@ -635,7 +643,7 @@ def wayback_only(ctx, region):
     except FetchError as e:
         ctx.gap("{0}: Wayback index: {1}".format(region, str(e)[:120]))
         return
-    read_pdfs(ctx, region, wayback_items(rows, pattern, region))
+    read_pdfs(ctx, region, wayback_items(rows, pattern, region), WAYBACK_CUT.get(region))
 
 
 # --- Catalonia: the Diari prints each speaker's name alone on a line ---------------------------------
@@ -710,10 +718,93 @@ def catalonia(ctx):
     ctx.left += len([d for d, _ in todo if not ctx.done(d)])
 
 
+# --- País Vasco: the plenary sittings' list, through the free Spanish route (config/geo_routes.yaml) ----
+
+PV_HOST = "https://www.legebiltzarra.eus"
+PV_LEG = 13
+PV_FIRST = 2024
+PV_LIST = (PV_HOST + "/ords/f?p=120:7:::NO:RP,RIR:P7_LEGISLATURA,P7_NUM_SESION,P7_FECHA_DESDE,P7_FECHA_HASTA:"
+           "{leg},,{start},{end}&p_lang=es")
+PV_WAITS = (5, 15, 40)          # an exit drops a long file about every other time
+
+
+def parse_pv_list(page):
+    """([(doc_id, date, url)], complete): the sittings of one page that have a transcript (the last column; the
+    one before it is the minutes or a dash). `complete` is False when the list runs past its 50 rows."""
+    out = []
+    for row in re.findall(r"(?s)<tr[^>]*>(.*?)</tr>", page or ""):
+        cells = re.findall(r"(?s)<td[^>]*>(.*?)</td>", row)
+        if len(cells) < 6 or "P15_SESION_ID" not in htmlmod.unescape(row):
+            continue
+        n, date = re.sub(r"<[^>]+>", "", cells[2]).strip(), re.search(r"(\d{2})\.(\d{2})\.(\d{4})", cells[3])
+        link = re.search(r"/dok/restAPI/pvgune_descargar/default/[0-9a-f-]{36}", cells[-1])
+        if n.isdigit() and date and link:
+            out.append(("pv:{0}-{1}".format(PV_LEG, n), "-".join(reversed(date.groups())), PV_HOST + link.group(0)))
+    m = re.search(r"\b\d+ - (\d+) de (\d+)\b", page or "")
+    return out, bool(m) and m.group(1) == m.group(2)
+
+
+def _letters(name):
+    return re.sub(r"[^A-Z]", "", esr_diario.fold(name))
+
+
+def pais_vasco(ctx, sleep=time.sleep):
+    """Every plenary sitting of the legislature, half a year a page. What is said in Basque is kept as spoken
+    but has no word list, so only turns in Spanish can be found to be on our ground."""
+    def ask(fn, ok):
+        for wait in PV_WAITS + (None,):
+            try:
+                got = fn()
+                if ok(got):
+                    return got
+                err = "the reply was cut short"
+            except FetchError as e:
+                err = str(e)[:120]
+            if wait is None or ctx.budget.exhausted():
+                raise ValueError(err)
+            sleep(wait)
+    items = []
+    year = int(ctx.today[:4])
+    for y in range(year, PV_FIRST - 1, -1):
+        for start, end in (("01.07", "31.12"), ("01.01", "30.06")):
+            if "{0}-{1}".format(y, start[3:]) > ctx.today[:7] or ctx.budget.exhausted():
+                continue
+            url = PV_LIST.format(leg=PV_LEG, start="{0}.{1}".format(start, y), end="{0}.{1}".format(end, y))
+            try:
+                page = ask(lambda: ctx.client.get_text(url, FEED, "pv-plenos-{0}-{1}".format(y, start[3:]), timeout=120),
+                           lambda p: "P7_LEGISLATURA" in p or "P15_SESION_ID" in htmlmod.unescape(p))
+            except ValueError as e:
+                ctx.gap("pv: the sittings of {0} from {1}: {2}".format(y, start, e))
+                continue
+            rows, complete = parse_pv_list(page)
+            if not complete and rows:
+                ctx.gap("pv: the list of {0} from {1} runs past its first page".format(y, start))
+            items += rows
+    roster = {_letters(n): n for (n,) in ctx.conn.execute("SELECT name FROM esr_members WHERE region='es-pv'")}
+    todo = [i for i in items if not ctx.done(i[0])]
+    for doc_id, date, url in todo[:ctx.max_docs]:
+        if ctx.budget.exhausted():
+            break
+        try:
+            raw = ask(lambda: ctx.client.get_bytes(url, FEED, doc_id.replace(":", "-"), timeout=180),
+                      lambda b: b[:5] == b"%PDF-" and b"%%EOF" in b[-2048:])
+        except ValueError as e:
+            ctx.gap("pv {0}: {1}".format(doc_id, e))
+            continue
+        turns = esr_diario.basque_turns(_pdf_lines(raw))
+        if not turns:
+            ctx.gap("pv {0}: no turns in the transcript".format(doc_id))
+            continue
+        for t in turns:               # the PDF breaks some names ("FERN ANDEZ"): the roster's spelling
+            t["speaker"] = roster.get(_letters(t["speaker"]), t["speaker"])
+        store_doc(ctx, "pv", doc_id, date, url, [], turns=turns)
+    ctx.left += len([i for i in todo if not ctx.done(i[0])])
+
+
 READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "cm": castilla_la_mancha, "ri": la_rioja, "cb": cantabria, "ex": extremadura, "ga": galicia, "as": asturias, "ib": balears,
            "md": lambda ctx: wayback_only(ctx, "md"), "nc": lambda ctx: wayback_only(ctx, "nc"),
            "vc": lambda ctx: wayback_only(ctx, "vc"),
-           "ct": catalonia}
+           "ct": catalonia, "pv": pais_vasco}
 
 
 def make_client(raw_dir=None):
