@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 376855028,
+      "bytes": 377051484,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6489,6 +6489,7 @@
         "committees",
         "consultation",
         "division",
+        "do-senate-actas",
         "ec",
         "edm",
         "es-regions",
@@ -6525,11 +6526,11 @@
         "whatson",
         "wms"
       ],
-      "files": 7089,
-      "parts": 16,
+      "files": 7321,
+      "parts": 17,
       "published_by": "local",
-      "published_utc": "2026-12-13T07:49:14Z",
-      "sha256": "a10dac2a31f39802a60e94f1c3ed284e172669ad9a54170cc3054dd6dce0960a"
+      "published_utc": "2026-12-13T07:56:18Z",
+      "sha256": "831c409ea30870d2e15fff9029eeee7a9ac6ffd09932a0a34722c4899d28cb7b"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
