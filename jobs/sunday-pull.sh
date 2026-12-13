@@ -81,6 +81,7 @@ step python3 tools/dg_consultations.py --nation nhse # NHS England's consultatio
 # Official statistics release calendars (GOV.UK, PHS, NRS) on our topics
 # (22 October 2026; config/stats_watch.yaml).
 step python3 tools/stats_watch.py
+step python3 tools/la_pull.py # London Assembly: Members, Plenary votes, questions to the Mayor (13 Dec 2026)
 
 # The archive before the store: a store citing payloads the archive lacks is
 # the worse of the two failures. Both merge, never clobber.

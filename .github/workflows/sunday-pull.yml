@@ -311,6 +311,13 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/stats_watch.py
+      - name: Pull the London Assembly
+        # Members, Plenary motions and recorded votes, and questions to the
+        # Mayor from the Assembly's Modern.gov minutes (tools/la_pull.py,
+        # 13 December 2026). Same failure rule.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/la_pull.py
       - name: Publish the raw archive
         # Before the store: a store that cites payloads the archive lacks
         # is the worse of the two failures. Merges, never clobbers.

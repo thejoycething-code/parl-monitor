@@ -170,7 +170,13 @@ def pull_year(conn, client, year, tax, wl, now):
                         stats["named"] += d.names_status in ("exact", "yesno")
             for k, doc in enumerate(la.answer_docs(docs)):
                 try:
-                    text = fetch_text(client, doc, "answers-{0}-{1}".format(mid, k))
+                    try:
+                        text = fetch_text(client, doc, "answers-{0}-{1}".format(mid, k))
+                    except ValueError:
+                        alt = la.word_sibling(docs, doc)
+                        if alt is None:
+                            raise
+                        text = fetch_text(client, alt, "answers-{0}-{1}w".format(mid, k))
                 except (FetchError, ValueError) as exc:
                     gap(conn, "answers {0} ({1}) {2}: {3}".format(
                         mid, dated, doc.label[:60], getattr(exc, "cause", None) or exc))

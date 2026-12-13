@@ -122,6 +122,16 @@ def answer_docs(docs):
     return out
 
 
+def word_sibling(docs, doc):
+    """The Word copy of a document, where the page lists one (same path)."""
+    stem = _path(doc).rsplit(".", 1)[0]
+    for d in docs:
+        p = _path(d)
+        if d is not doc and p.rsplit(".", 1)[0] == stem and p.lower().endswith((".doc", ".docx")):
+            return d
+    return None
+
+
 # --- members ---------------------------------------------------------------------
 
 @dataclass
@@ -210,7 +220,7 @@ _PARA = re.compile(r"^(\d{1,2}\.\d{1,2})(?:\s+(.*))?$")
 _N = r"(\d+)\s*(?:votes?\s*)?(?:being\s*)?(?:cast\s*)?(?:votes?\s*)?"
 _RESULT = re.compile(
     r"was\s*(not\s*)?(carried|agreed|lost|defeated|approved|passed)"
-    r"(?:\s*,?\s*\(?\s*(?:with\s*)?" + _N + r"in\s*favour\s*(?:,|and)?\s*" + _N + r"against"
+    r"(?:\s*,?\s*\(?\s*(?:with\s*)?" + _N + r"in\s*favour(?:\s*(?:,|and)?\s*" + _N + r"against)?"
     r"(?:\s*(?:,|and)\s*(?:with\s*)?(\d+)\s*(?:abstentions?|votes?\s*(?:being\s*)?(?:cast\s*)?abstaining))?)?",
     re.I)
 _UNANIMOUS = re.compile(r"was\s*(?:carried|agreed)\s*unanimously", re.I)
@@ -290,6 +300,9 @@ def parse_minutes(text):
                 r"(?:substantive )?motion,?\s*as\s*amended[^.]{0,80}$", head, re.I)
             neg = bool(m.group(1)) or m.group(2).lower() in ("lost", "defeated")
             nums = [int(x) if x else None for x in (m.group(3), m.group(4), m.group(5))]
+            if nums[0] is not None and nums[1] is None:
+                nums[1] = 0          # '18 votes being cast in favour and 3 abstentions'
+
             d = Division(para, on_amend, "not carried" if neg else "carried", nums[0], nums[1],
                          nums[2], quote or last_quote,
                          norm_name(prop.group(1)) if prop else last_proposer)
@@ -329,8 +342,10 @@ def parse_answers(text):
     for i, ln in enumerate(ls):
         m = _QNO.match(ln)
         if m:
-            num = "{0}/{1}".format(m.group(1), m.group(2).zfill(4)) if m.group(1) else \
-                "{0}/{1}".format(m.group(4), m.group(3).zfill(4))
+            a, b = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+            if not (1999 <= int(a) <= 2099) and 1999 <= int(b) <= 2099:
+                a, b = b, a          # '3131 / 2010': number first (to 2013)
+            num = "{0}/{1}".format(a, b.zfill(4))
             idx.append((i, num))
     titles = []
     for k, (i, num) in enumerate(idx):
@@ -338,7 +353,8 @@ def parse_answers(text):
         block = ls[i + 2:nxt]
         title, tl = (ls[i - 1], 1) if i >= 1 else ("", 0)
         # A title wrapped over two lines is printed again whole above the answer.
-        if i >= 2 and (ls[i - 2] + " " + title) in [" ".join(block[j:j + 2]) for j in range(len(block))]:
+        both = ls[i - 2] + " " + title if i >= 2 else None
+        if both and (both in block or both in [" ".join(block[j:j + 2]) for j in range(len(block))]):
             title, tl = ls[i - 2] + " " + title, 2
         titles.append((title, tl))
     out = []
