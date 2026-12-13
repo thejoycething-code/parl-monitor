@@ -174,8 +174,8 @@
    },
    "checked": {
     "days": 38,
-    "clean": 37,
-    "broken": 1,
+    "clean": 38,
+    "broken": 0,
     "verified": true,
     "doubtful_tiles": []
    },

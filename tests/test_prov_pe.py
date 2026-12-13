@@ -583,6 +583,21 @@ class SpokenRollCalls(unittest.TestCase):
         self.assertEqual(sp.learn_offices([("2022-05-03", day("Aylward")), ("2022-11-01", day("Deagle"))],
                                           "2022-08-01"), {})
 
+    def test_the_votes_own_day_outweighs_an_acting_minister_near_it(self):      # 9 November 2022
+        from src.ingest import prov_pe_spoken as sp
+        def day(name):
+            return "Speaker: The hon. Minister of Finance.\n\nMr. {0}: Yes.\n\n".format(name)
+        dated = [("2022-11-08", day("Aylward") * 3), ("2022-11-09", day("McLane") * 4), ("2022-11-10", day("Aylward") * 3)]
+        self.assertEqual(sp.learn_offices(dated, "2022-11-09"), {"ministeroffinance": "McLane"})
+
+    def test_two_portfolios_of_one_minister(self):                                # 24 November 2020
+        from src.ingest import prov_pe_spoken as sp
+        text = "Speaker: The hon. Minister of Justice and Public Safety.\n\nMr. Thompson: Yes.\n\n" * 2
+        members = [{"key": "bloyce-thompson", "surname": "Thompson", "name": "Bloyce Thompson", "riding": "Stanhope-Marshfield"}]
+        r = sp.SpokenResolver(members, [("2020-11-26", text)], "2020-11-24")
+        self.assertEqual(r.resolve("Minister of Agriculture and Land and the Minister of Justice and Public Safety")[0],
+                         "bloyce-thompson")
+
     def test_dated_offices(self):
         from src.ingest import prov_pe_spoken as sp
         members = [{"key": "ernie-hudson", "surname": "Hudson", "name": "Ernie Hudson", "riding": "Alberton-Bloomfield"},

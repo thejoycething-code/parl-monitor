@@ -195,11 +195,19 @@ def learn_offices(dated, date, days=3):
     for office, by_day in seen.items():
         away = {d: abs((datetime.date.fromisoformat(d) - at).days) for d in by_day}
         close = [d for d in by_day if away[d] <= 120] or list(by_day)
-        near = sorted(close, key=lambda d: (away[d], d))[:days]
-        counts = sum((by_day[d] for d in near), Counter())
-        surname, n = counts.most_common(1)[0]
-        if n >= 2 and n >= 0.75 * sum(counts.values()):
-            out[office] = surname
+        close = sorted(close, key=lambda d: (away[d], d))
+        # The vote's own day first: who answered to the office in the House
+        # that day is who was called by it (an acting minister on the days
+        # around it hid Mark McLane, Finance, November 2022). Then the
+        # nearest days, then three times as many.
+        for near in ([d for d in close if not away[d]], close[:days], close[:3 * days]):
+            counts = sum((by_day[d] for d in near), Counter())
+            if not counts:
+                continue
+            surname, n = counts.most_common(1)[0]
+            if n >= 2 and n >= 0.75 * sum(counts.values()):
+                out[office] = surname
+                break
     return out
 
 
@@ -254,6 +262,13 @@ class SpokenResolver:
             # Deputy Premier"); the Speaker may recognise only its first part.
             hits = {s for k, s in self.offices.items()
                     if len(k) >= 16 and (want.startswith(k) or k.startswith(want))}
+        if not hits:
+            # Two portfolios of one minister, the Speaker recognising either
+            # ("Minister of Agriculture and Land and the Minister of Justice
+            # and Public Safety", 24 November 2020).
+            parts = re.split(r"(?i)\s+and\s+(?:the\s+)?(?=minister\s+of\b)", flat)
+            if len(parts) > 1:
+                hits = {s for k, s in self.offices.items() if k in {office_key(p) for p in parts}}
         if len(hits) == 1:
             key = self._by("surname", hits.pop())
             if key:

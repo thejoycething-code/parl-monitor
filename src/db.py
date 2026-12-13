@@ -3088,6 +3088,7 @@ TABLES = (
     "pa_agenda",
     "pa_agenda_items",
     "pa_tallies",                   # tools/pa_tallies.py (20 October 2026)
+    "pa_tallies_read",              # how far its backfill has read (tools/pa_tallies.py)
     # The Latam edition's results by electoral area (tools/pull_latam_seat_results.py,
     # 29 October 2026), created by src/latam_constituencies.ensure_schema.
     "latam_seat_results",
@@ -3177,6 +3178,9 @@ TABLES = (
     # Uruguay's, from the Diario de Sesiones (13 December 2026, tools/uy_chamber.py).
     "uy_speeches",
     "uy_record_reads",
+    # Colombia's, from the Gaceta del Congreso (13 December 2026, tools/co_chamber.py).
+    "co_speeches",
+    "co_record_reads",
     "gt_speeches",
     "gt_record_reads",
     "gt_diario_votes",       # the votes the Diario prints, with their texts (tools/gt_chamber.py)

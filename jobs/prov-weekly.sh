@@ -74,6 +74,8 @@ step python3 tools/prov_speeches.py --prov nl --resume --budget-seconds 480
 step python3 tools/prov_speeches.py --prov ns --resume --budget-seconds 600
 step python3 tools/prov_speeches.py --prov qc --resume --budget-seconds 600
 step python3 tools/prov_speeches.py --prov yt --resume --budget-seconds 600
+# Yukon from its broadcast captions when the Hansard can't be read (tools/caption_record.py, 13 Dec 2026)
+step python3 tools/caption_record.py --cc ca-yt --budget-seconds 300
 step python3 tools/prov_speeches.py --prov nt --resume --budget-seconds 300
 step python3 tools/prov_speeches.py --prov nu --resume --budget-seconds 300
 step python3 tools/prov_speeches.py --prov pe --resume --budget-seconds 300

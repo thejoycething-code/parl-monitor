@@ -128,12 +128,14 @@ SOURCES = {
     "pe": "Diario de los Debates (congreso.gob.pe), 2006 to July 2017",
     # Uruguay (13 December 2026, tools/uy_chamber.py).
     "uy": "Diario de Sesiones (diputados.gub.uy), February 2020 on",
+    # Colombia (13 December 2026, tools/co_chamber.py).
+    "co": "plenary actas in the Gaceta del Congreso",
 }
 LANGUAGES = {"nl": "Dutch", "ch": "German, French or Italian", "at": "German", "fr": "French",
              "be": "Dutch or French", "hr": "Croatian", "sk": "Slovak", "pl": "Polish",
              "br": "Portuguese", "it": "Italian", "pt": "Portuguese", "ar": "Spanish",
              "hu": "Hungarian", "ca": "English or French", "do": "Spanish",
-             "gt": "Spanish", "pe": "Spanish", "uy": "Spanish"}
+             "gt": "Spanish", "pe": "Spanish", "uy": "Spanish", "co": "Spanish"}
 CHAMBERS = {"nl": "Tweede Kamer", "ch": "Federal Assembly", "at": "Nationalrat",
             "fr": "Assemblée nationale", "be": "Chamber of Representatives",
             "hr": "Hrvatski sabor", "sk": "Národná rada", "pl": "Sejm",
@@ -141,7 +143,7 @@ CHAMBERS = {"nl": "Tweede Kamer", "ch": "Federal Assembly", "at": "Nationalrat",
             "pt": "Assembleia da República", "ar": "Senado de la Nación", "hu": "Országgyűlés",
             "ca": "House of Commons", "do": "Cámara de Diputados",
             "gt": "Congreso de la República", "pe": "Congreso de la República",
-            "uy": "Cámara de Representantes"}
+            "uy": "Cámara de Representantes", "co": "Congreso de la República"}
 
 QUEUE_MARKER = "<!-- country-debate-report-translations v1 -->"
 PENDING = "[translation pending]"

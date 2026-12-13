@@ -76,6 +76,12 @@ fi
 if [ -z "${PT_LEGISLATURE:-}" ]; then
   bash tools/chamber_step.sh pt "$SECONDS"
 fi
+# The Diário's full text is behind a browser check: the plenary's speeches from the Assembleia's own YouTube
+# captions for days with no full text (tools/caption_record.py, 13 December 2026), provisional, own table.
+if [ -z "${PT_LEGISLATURE:-}" ]; then
+  python3 tools/caption_record.py --cc pt --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
+    || echo "  [gap] pt-captions recorded gaps or failed; the next run retries"
+fi
 # What a vote is ON, not just its title (16 October 2026, tools/amendment_text.py,
 # src/amendtext_pt.py): for votes whose titles only name an amendment, motion or
 # order of the day, the proposals papers among the initiative's annexes in the Iniciativas dump, matched with the country's taxonomy; a tier-1 term in

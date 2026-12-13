@@ -662,6 +662,8 @@ def gather(conn, country, since, until, config_dir=None, dropped=None, review=No
     got = list(country.items(conn, since, until, wl) or [])
     got += chamber_store.edition_items(conn, country.cc, since, until, wl)
     got += petitions.edition_items(conn, country.cc, since, until, wl)
+    from src import caption_record
+    got += caption_record.edition_items(conn, country.cc, since, until)
     # The government's answer under each question (src/pq_answers.py): one
     # line, the key sentence verbatim, never the answer.
     pq_answers.annotate(conn, country.cc, got)

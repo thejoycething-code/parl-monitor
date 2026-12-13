@@ -444,7 +444,9 @@ def pull_register(conn, client, period, today, budget_s=None, log=print):
         if len(got) < 1000 or got[-1][2] >= end:
             break
         at += 1000
-    todo = [r for r in rows if start <= r[2] < end and r[1] not in done]
+    # Newest first (13 December 2026): the first 1,429 proposals gave all who sat
+    # from 2016; those who took a seat in 2018-19 sign only the last ones.
+    todo = [r for r in rows if start <= r[2] < end and r[1] not in done][::-1]
     log("pe-congress-roster 2016: {0} proposal(s) presented {1} to {2}, {3} to read".format(
         sum(1 for r in rows if start <= r[2] < end), start, end, len(todo)))
     names, read, t0 = {}, 0, time.monotonic()        # the clock is the proposals'

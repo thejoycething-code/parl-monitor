@@ -2426,7 +2426,10 @@ there. They are at the 17th's layout instead:
 `documenti.camera.it/leg16/resoconti/assemblea/html/sedNNNN/stenografico.pdf`
 (found in search results, e.g. sed0652, sed0686). tools/it_stenografici.py now
 tries both, and asks again once every sitting it had marked missing at the old
-address.
+address. The Camera's own lists of sittings end at 739 (22 January 2013, 16th)
+and 905 (17 January 2018, 17th): nothing is missing past them. Sitting 496's
+first pages print "6 LULGIO 2011", which hid its 77 votes (all on the living
+wills bill) until the heading was read from a later page.
 
 ## Hungary and Yukon: the CAPTCHA came back because the Mini's address changed (13 December 2026)
 
@@ -2443,3 +2446,13 @@ the first morning the address no longer matches one of them.
 Checked the same day: the Wayback Machine holds only a few parlament.hu bill PDFs from December and none
 of the felicitas or W-API replies (POST queries are not archived), so it cannot fill the votes. The Sejm
 API's `/sejm/term10/proceedings` list, which gave an F5 WAF page on 9 December, answers 200 JSON again.
+
+## Hungary's sitting broadcasts as a stand-in record (13 December 2026)
+
+The Assembly streams every sitting day on its own YouTube channel (@OrszaggyulesELO). YouTube's Hungarian
+captions of the 7 December sitting (tIhCo7HvAEs, 81,000 words) hold every speech (100 handovers, "megadom a
+szót X-nek ... parancsoljon", each speaker's turn ending at the captions' next ">>") and every announced result
+("Az Országgyűlés ... 117 igen, 50 nem szavazattal, nulla tartózkodás mellett elfogadta": 24 on that day, numbers
+in digits or words). `tools/hu_captions.py` keeps them in `hu_caption_record`, provisional and apart from the
+official tables, only for sitting days the official record does not cover; the edition shows them marked as
+from the broadcast. No names of who voted how: those come only from the official record.
