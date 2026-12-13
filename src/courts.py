@@ -21,6 +21,7 @@ them one way:
     kind         'ruling'       a decision (judgment, acórdão, sentencia)
                  'exhortation'  a judgment's order to the legislature
                  'hearing'      a case heard or listed, not yet decided
+                 'challenge'    a constitutional challenge filed, not yet decided (Colombia, 13 Dec 2026)
                  'press'        a court press note that reports none of these
     case_no      the case number as printed ('34-19-IN', 'Proc. 1030/26')
     date         ISO date of the decision (or of the note, for press/hearing)
@@ -80,7 +81,7 @@ KINDS = ("ruling", "exhortation", "hearing", "press")
 # Kinds an edition shows. A press note that reports no decision or hearing
 # (a magistrate's lecture, a book fair) is stored for the record and never
 # shown, whatever its words match.
-SHOWN = ("ruling", "exhortation", "hearing")
+SHOWN = ("ruling", "exhortation", "hearing", "challenge")
 # How long after a decision a late-published ruling still counts as news:
 # Colombia's exhortations file and Portugal's site list rulings weeks after
 # the date they carry.
@@ -328,7 +329,7 @@ def section_lines(conn, cc, since, until, heading="Court rulings", limit=15):
 
 
 KIND_WORDS = {"ruling": "Ruling", "exhortation": "Exhortation to the legislature",
-              "hearing": "Hearing", "press": "Press note"}
+              "hearing": "Hearing", "challenge": "Challenge filed with", "press": "Press note"}
 
 
 def takeaway(r):

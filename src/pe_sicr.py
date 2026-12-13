@@ -33,6 +33,7 @@ from __future__ import annotations
 import csv
 import difflib
 import io
+import itertools
 import re
 import unicodedata
 
@@ -317,6 +318,7 @@ def parse_page(tsv):
             cols[2 if f >= starts[2] else 1 if f >= starts[1] else 0].append(w)
         return cols
     edges = column_edges([columns(ws) for ws in lines[first:last]], width)
+    mark_x = [[], [], []]       # where each column's marks are printed
     for i in range(first, last):
         cols = columns(lines[i])
         parsed = [parse_cell(c, width, edge) for c, edge in zip(cols, edges)]
@@ -348,6 +350,11 @@ def parse_page(tsv):
                     p["position"] = "PRES"      # the header's Presidente, its label under the seal
                 if p["position"] is None or not p["name_raw"]:
                     unread += 1
+                k = next(j for j, q in enumerate(parsed) if q is p)
+                ys = sorted(w["y"] for w in cols[k])
+                p["at"] = (k, ys[len(ys) // 2] / width)
+                if p["position"] and zone_position(cols[k][-1]["text"]) == p["position"]:
+                    mark_x[k].append(cols[k][-1]["x"] / width)
                 cells.append(p)
         elif not cells and not parsed:
             t = texts[i]
@@ -362,17 +369,8 @@ def parse_page(tsv):
     totals, rep_row = {}, False
     if res_at is not None:
         order = TOTALS if kind == "vote" else ATTENDANCE_TOTALS
-        for ws in lines[res_at + 1:]:
-            if not ws or ws[0]["x"] / width >= 0.12:
-                continue
-            label = [w for w in ws if w["x"] / width < TOTAL_X[0] + 0.01]
-            code = total_code(" ".join(w["text"] for w in label))
-            if code not in order or code in totals:
-                continue
-            nums = [w for w in ws if TOTAL_X[0] + 0.01 <= w["x"] / width < TOTAL_X[1] + 0.01
-                    and not w["text"].startswith("(")]
-            totals[code] = _number(nums[0]["text"]) if nums else None
-            rep_row = rep_row or code == "REP"
+        totals = read_totals(lines[res_at + 1:], width, order)
+        rep_row = "REP" in totals
         for code in order:
             totals.setdefault(code, 0 if code in ABSENT_LATER and totals else None)
         if totals.get("LP") is None and rep_row:
@@ -387,7 +385,135 @@ def parse_page(tsv):
             "presiding": pres.group(1).strip() if pres else None,
             "subject": re.sub(r"\s+", " ", " ".join(subject)).strip() or None,
             "cells": cells, "unread": unread, "totals": totals,
+            # where a crop finds the totals and each column's marks, in page
+            # widths (tools/pe_sicr_votes.py, read_crops and settle)
+            "totals_y": lines[res_at][0]["y"] / width if res_at is not None else None,
+            "marks_x": [sorted(xs)[len(xs) // 2] if len(xs) >= 5 else None for xs in mark_x],
+            "head": texts[:6],
             "apart": rep_row}         # the 2006-2016 form: totals without the presiding member
+
+
+def read_totals(lines, width, order):
+    """{code: number or None} for the results table's rows."""
+    totals = {}
+    for ws in lines:
+        if not ws or ws[0]["x"] / width >= 0.12:
+            continue
+        label = [w for w in ws if w["x"] / width < TOTAL_X[0] + 0.01]
+        code = total_code(" ".join(w["text"] for w in label))
+        if code not in order or code in totals:
+            continue
+        nums = [w for w in ws if TOTAL_X[0] + 0.01 <= w["x"] / width < TOTAL_X[1] + 0.01
+                and not w["text"].startswith("(")]
+        totals[code] = _number(nums[0]["text"]) if nums else None
+    return totals
+
+
+def crop_marks(tsv, scale, left, top, column, cells):
+    """{cell index: position} from one column's marks read on their own. The
+    crop's corner is (left, top) and its words' pixels are 1/scale of a page
+    width; a mark goes to the cell on its line, nearer than half a row."""
+    mine = sorted((c["at"][1], i) for i, c in enumerate(cells) if c.get("at") and c["at"][0] == column)
+    if len(mine) < 2:
+        return {}
+    gaps = sorted(b[0] - a[0] for a, b in zip(mine, mine[1:]))
+    row = gaps[len(gaps) // 2]
+    out = {}
+    for ws in read_tsv(tsv)[1]:
+        ys = sorted(w["y"] for w in ws)
+        y, text = top + ys[len(ys) // 2] / scale, [w["text"] for w in ws]
+        near, i = min((abs(y - cy), i) for cy, i in mine)
+        # a long name's end comes into the crop before its mark
+        pos = zone_position(" ".join(text)) or (zone_position(text[-1]) if len(text) > 1 else None)
+        if near < 0.45 * row and pos and i not in out:
+            out[i] = pos
+    return out
+
+
+VOTES = ("SI", "NO", "ABST")
+
+
+def settle(recs, totals, marks):
+    """The vote a page's readings and its crops' (13 December 2026) make
+    together, or None. totals: [{code: number}] and marks: [{cell: position}],
+    one per crop reading, the cells numbered as combine(recs) has them.
+
+    Each member takes the position most readings gave; a total the page lost,
+    or the crops read differently, is the crops'. If that does not add up, one
+    or two members whose readings disagree may take another position READ FOR
+    THEM, when exactly one way of doing so makes every category agree. A
+    dispute between voting yes, no and abstaining is never settled so: the
+    totals are no evidence of which member it was. On the 2006-2016 form the
+    member the header names as presiding does not vote, whatever their '***' was
+    read as."""
+    base = combine(recs)
+    if any("REP" in t for t in totals) or any(r.get("apart") for r in recs):
+        base["apart"] = True        # the 2006-2016 form's own row
+        if base["totals"].get("LP") is None:
+            base["totals"]["LP"] = 0
+    said = {}
+    for r in recs:
+        for c in r["cells"]:
+            if c.get("name_raw") and c.get("position"):
+                said.setdefault(fold(c["name_raw"]).upper(), []).append(c["position"])
+    cells, other = [], []
+    for i, c in enumerate(base["cells"]):
+        got = said.get(fold(c.get("name_raw") or "").upper(), []) + [m[i] for m in marks if m.get(i)]
+        pos = c["position"]
+        if got and pos != "PRES":
+            n = max(got.count(v) for v in got)
+            if pos is None or got.count(pos) < n:
+                pos = next(v for v in got if got.count(v) == n)
+        cells.append(dict(c, position=pos))
+        other += [(i, v) for v in dict.fromkeys(got)
+                  if v != pos and pos != "PRES" and not (v in VOTES and pos in VOTES)]
+    if base.get("apart") and not any(c["position"] == "PRES" for c in cells):
+        seat = _in_the_chair(cells, base.get("head") or [])
+        for i, c in enumerate(cells):
+            if c is seat:
+                cells[i] = dict(c, position="PRES")
+                other = [o for o in other if o[0] != i]
+
+    def made(flips, tot):
+        new = list(cells)
+        for i, v in flips:
+            new[i] = dict(new[i], position=v)
+        return dict(base, cells=new, totals=tot,
+                    unread=sum(1 for c in new if not c["position"] or not c["name_raw"]))
+    crop = {k: [t[k] for t in totals if t.get(k) is not None] for k in base["totals"]}
+    crop = {k: max(v, key=v.count) if v else None for k, v in crop.items()}
+    filled = {k: crop[k] if v is None else v for k, v in base["totals"].items()}
+    reread = {k: v if crop[k] is None else crop[k] for k, v in base["totals"].items()}
+    tables = [filled] + ([reread] if reread != filled else [])
+    # A total read more than one way is the one the members' cells count, if
+    # any reading of it was that: the number was read there, not supposed.
+    mine = [tally(dict(base, cells=cells)), tally(dict(base, cells=[c for c in cells if c["position"] != "PRES"]))]
+    agreed = []
+    for t in mine:
+        ways = {k: [r["totals"].get(k) for r in recs] + [x.get(k) for x in totals] for k in filled}
+        agreed.append({k: t.get(k, 0) if t.get(k, 0) in ways[k] else reread[k] for k in filled})
+    for tot in tables + agreed:
+        rec = made((), tot)
+        if adds_up(rec) or infer_one(rec):
+            return rec
+    for tot in tables:
+        for n in (1, 2):
+            hits = [rec for flips in itertools.combinations(other, n) if len({i for i, _ in flips}) == n
+                    for rec in (made(flips, tot),)
+                    if (not rec["unread"] and _exact(rec)) or (n == 1 and infer_one(rec))]
+            if len(hits) == 1:
+                return hits[0]
+            if hits:
+                break
+    return None
+
+
+def _exact(rec):
+    """Every category equal to its printed total, none lost that a cell is in."""
+    rec = _apart(rec) if rec.get("apart") and _apart(rec) else rec
+    t = tally(rec)
+    return all(rec["totals"].get(code) == t.get(code, 0) or (rec["totals"].get(code) is None and not t.get(code))
+               for code in TOTALS) and sum(t.values()) == len(rec["cells"]) and all(k in TOTALS for k in t)
 
 
 def _in_the_chair(unread, head):

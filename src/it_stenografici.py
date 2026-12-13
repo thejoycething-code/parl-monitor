@@ -191,22 +191,55 @@ def parse_grid(lines, first, last):
             continue
         for side, cols in enumerate(blocks):
             part = [w for w in line if (w[0] < split) == (side == 0)]
-            name, cells = [], {}
             part = [c for w in part for c in (
                 _split(w) if w[0] >= cols[0] - 5 and re.match(r"^[FCAMVTPX-]{2,}$", w[3]) else [w])]
-            for w in part:
-                mid = (w[0] + w[2]) / 2
-                near = min(range(len(cols)), key=lambda i: abs(cols[i] - mid))
-                if len(w[3]) == 1 and w[3] in "FCAMVTPX" and abs(cols[near] - mid) <= 4:
-                    if near < n:
-                        cells[first + near] = w[3]
-                elif w[0] < cols[0] - 5 and w[3] != "-":
-                    name.append(w[3])
+            name, cells = _assign(part, cols, n, first, 0.0)
+            if name and not any(cells.values()):
+                shift = _shift(part, cols)
+                if shift:
+                    name, cells = _assign(part, cols, n, first, shift)
             if name:
                 printed = " ".join(name)
                 if re.search(r"[A-ZÀ-Ý]{2}", printed) and not re.search(r"[a-z]{3}|\d|€", printed):
                     out.append((printed, {first + i: cells.get(first + i) for i in range(n)}))
     return out
+
+
+def _assign(part, cols, n, first, shift):
+    """(name words, {vote: letter}) of one row's half, its letters read
+    `shift` points to the right of where they are printed."""
+    name, cells = [], {}
+    for w in part:
+        mid = (w[0] + w[2]) / 2 - shift
+        near = min(range(len(cols)), key=lambda i: abs(cols[i] - mid))
+        if len(w[3]) == 1 and w[3] in "FCAMVTPX" and abs(cols[near] - mid) <= 4:
+            if near < n:
+                cells[first + near] = w[3]
+        elif w[0] - shift < cols[0] - 5 and w[3] != "-":
+            name.append(w[3])
+    return name, cells
+
+
+def _shift(part, cols):
+    """How far a row's letters all sit off their columns, when every one is
+    off by the same amount (16/674, 13 December 2026: a row whose name holds
+    an accented capital, 'LUCÀ', is printed a character cell to the left), or
+    0.0. Read only for a row none of whose letters met a column."""
+    if len(cols) < 2:
+        return 0.0
+    step = (cols[-1] - cols[0]) / (len(cols) - 1)
+    offs = []
+    for w in part:
+        mid = (w[0] + w[2]) / 2
+        if len(w[3]) == 1 and w[3] in "FCAMVTPX-" and mid > cols[0] - step:
+            offs.append(min((mid - c for c in cols), key=abs))
+    if len(offs) < 2:
+        return 0.0
+    offs.sort()
+    s = offs[len(offs) // 2]
+    if not 4 < abs(s) <= step / 2 + 1 or any(abs(o - s) > 1.5 for o in offs):
+        return 0.0
+    return s
 
 
 def parse_annex(bbox):

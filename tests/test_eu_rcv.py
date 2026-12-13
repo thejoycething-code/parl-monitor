@@ -163,7 +163,10 @@ class OldAnnexTests(unittest.TestCase):
         self.assertTrue(any("1 roll call(s) on a text whose title" in x for x in logs), logs)
 
     def test_a_title_printed_on_an_earlier_vote_is_carried(self):
-        titles = eu_rcv.Titles(client=None)          # never asks the API for a learned text
+        class NoRecord:
+            def get_json(self, url, feed, slug, **kw):
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        titles = eu_rcv.Titles(client=NoRecord())   # the API holds none: the annex's title
         titles.learn("Foreign interference in all democratic processes in the EU \u2013 "
                      "A9-0022/2022 \u2013 Sandra Kalniete \u2013 after \u00a7 1 \u2013 Am 9")
         titles.learn("C9-0050/2021 - Am 2")          # no title: nothing learned
@@ -174,6 +177,12 @@ class OldAnnexTests(unittest.TestCase):
         titles.learn("Abortion and the Council - C9-0050/2021 - Rapporteur - Am 1")
         self.assertTrue(titles.label("C9-0050/2021 - Am 2").startswith("Abortion and the Council - "))
         self.assertEqual(titles.untitled, 0)
+
+    def test_the_api_title_comes_before_the_annex_title(self):
+        c = self.client(title="REPORT on sexual and reproductive health and rights")
+        titles = eu_rcv.Titles(c)
+        titles.learn("Short title - A9-0169/2021 - Predrag Fred Matić - Am 1")
+        self.assertTrue(titles.label("A9-0169/2021 - Am 2").startswith("REPORT on sexual"))
 
     def test_an_unknown_member_is_a_gap_never_a_guess(self):
         xml = self.XML.replace(b'MepId="7089"', b'MepId="999999"')

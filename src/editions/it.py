@@ -153,7 +153,7 @@ def items(conn, since, until, wl):
 REGIONS = (("lom", "Lombardia"), ("laz", "Lazio"), ("cam", "Campania"), ("tos", "Toscana"),
            ("pie", "Piemonte"), ("pug", "Puglia"), ("sar", "Sardegna"), ("mar", "Marche"), ("abr", "Abruzzo"),
            ("emr", "Emilia-Romagna"), ("fvg", "Friuli Venezia Giulia"), ("bas", "Basilicata"),
-           ("vda", "Valle d'Aosta"), ("tn", "Provincia autonoma di Trento"))
+           ("vda", "Valle d'Aosta"), ("sic", "Sicilia"), ("tn", "Provincia autonoma di Trento"))
 REGION_NAMES = dict(REGIONS)
 REGIONS_DOC = ce.REPO + "docs/italy-regions-scope.md"
 

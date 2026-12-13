@@ -96,6 +96,12 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
     python3 tools/country_agenda.py co || echo "  [gap] the week-ahead agenda step failed"
   fi
 fi
+# What was said in both chambers' plenaries (tools/co_chamber.py, 13 December
+# 2026): up to six newly printed actas of the Gaceta ledger above.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/co_chamber.py --only speeches --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 600)" \
+    || [ $? -eq 3 ] || echo "  [gap] co-chamber failed; the next run retries"
+fi
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/co.json (committed with data/). Never stops the run.

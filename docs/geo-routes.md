@@ -93,8 +93,9 @@ wdd.consiglio.vda.it, which answers the UK; the Balearic parliament's agenda com
 and its bills from the monthly bulletin at www.cepc.gob.es (src: tools/es_regions.py, `boparl`), which also covers
 Madrid, Galicia, Navarra, Murcia, Extremadura, Asturias, Aragón, Cataluña and both Castillas a month at a time.
 The Mexican Chamber (gaceta and sitl.diputados.gob.mx) timed out through a working Mexican exit at 09:00 on 11
-December 2026; the Mexico weekly asks again by itself.
-Sicilia's dati.ars.sicilia.it answers, but its database is stopped: a fault, not a block.
+December 2026, and again at 07:02 on 13 December; the Mexico weekly asks again by itself.
+Sicilia's bill search on dati.ars.sicilia.it is stopped, a fault and not a block; its bills are read since 13 December
+2026 from the page each has in "eDemocracy" on the same host (tools/it_regions.py, `sic`).
 
 ## US-only sites that answer GitHub (11 December 2026)
 

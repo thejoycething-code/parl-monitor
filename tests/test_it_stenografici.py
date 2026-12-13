@@ -98,6 +98,24 @@ class Parsing(unittest.TestCase):
         self.assertIsNone(st.motion_subject("Moz. Di Pietro e a 1-36", motions))
 
 
+class ShiftedRow(unittest.TestCase):
+    """16/674: a row whose name holds an accented capital is printed one
+    character cell left of the column heads (synthetic grid, 3 votes)."""
+
+    def test_letters_read_back_into_their_columns(self):
+        y = 100.0
+        head = [(20, y, 60, "DEPUTATI"), (100, y, 104, "1"), (110, y, 114, "2"), (120, y, 124, "3"),
+                (300, y, 340, "DEPUTATI"), (380, y, 384, "1"), (390, y, 394, "2"), (400, y, 404, "3")]
+        plain = [(20, 120, 60, "LOVELLI"), (100, 120, 104, "F"), (110, 120, 114, "C"), (120, 120, 124, "F")]
+        shifted = [(20, 130, 50, "LUCÀ"), (95.2, 130, 99.2, "F"), (105.2, 130, 109.2, "F"),
+                   (115.2, 130, 119.2, "A")]
+        blank = [(20, 140, 60, "ROSSI"), (100, 140, 104, "-"), (110, 140, 114, "-"), (120, 140, 124, "-")]
+        got = dict(st.parse_grid(st.rows_of(head + plain + shifted + blank), 1, 3))
+        self.assertEqual(got["LOVELLI"], {1: "F", 2: "C", 3: "F"})
+        self.assertEqual(got["LUCÀ"], {1: "F", 2: "F", 3: "A"})
+        self.assertEqual(got["ROSSI"], {1: None, 2: None, 3: None})
+
+
 class Store(unittest.TestCase):
     def setUp(self):
         self.conn = db.init_db(db.connect(":memory:"))
