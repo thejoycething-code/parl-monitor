@@ -55,6 +55,15 @@ class RosterTests(unittest.TestCase):
         self.assertEqual(self.key("ROSPIGLIOSI CAPURRO FERNANDO MIGUEL"),
                          "congreso/2021-2026/rospigliosi-capurro-fernando-miguel")
 
+    def test_specks_at_a_names_ends(self):
+        want = "congreso/2021-2026/bazan-narro-sigrid-tesoro"
+        for name in (", BAZÁN NARRO, SIGRID", "BAZÁN NARRO, SIGRID CU", "BAZÁN NARRO, SIGRID TESORO ' comía",
+                     "BAZÁN NARRO, SIGRID OSI", "- BAZÁN NARRO, SIGRID TESORO"):
+            self.assertEqual(self.key(name), want, name)
+        self.assertIsNone(self.key("BAZÁN NARRO, ROSA CU"))             # not her given name
+        self.assertIsNone(self.key("BAZÁN NARRO, SIGRID ELENA"))        # a whole name, not a speck
+        self.assertIsNone(self.key("ACUÑA PERALTA, Zo"))
+
     def test_unique_or_nothing(self):
         self.assertEqual(self.key("ACUÑA PERALTA, M"), "congreso/2021-2026/acuna-peralta-maria-grimaneza")
         self.assertEqual(self.key("ACUÑA PERALTA, SEGUNDO"), "congreso/2021-2026/acuna-peralta-segundo-hector")
