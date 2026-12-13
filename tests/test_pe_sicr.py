@@ -188,6 +188,55 @@ class YearTests(unittest.TestCase):
         self.assertEqual([c.args[0] for c in client.get_bytes.call_args_list], ["2020-06-04", "2020-12-12"])
 
 
+class SettleTests(unittest.TestCase):
+    """13 December 2026: a page's readings and its crops' put together."""
+
+    @staticmethod
+    def rec(marks, totals, **kw):
+        cells = [{"bancada": "F", "name_raw": "APELLIDO{0} X, N".format(chr(65 + i // 26) + chr(65 + i % 26)),
+                  "position": p, "at": (0, 0.2 + i * 0.02)} for i, p in enumerate(marks)]
+        tot = dict({k: 0 for k in pe_sicr.TOTALS}, **totals)
+        return dict({"kind": "vote", "date": None, "time": None, "record": None, "cells": cells, "totals": tot,
+                     "unread": sum(p is None for p in marks), "apart": False, "head": []}, **kw)
+
+    def got(self, *a):
+        r = pe_sicr.settle(*a)
+        return r and [c["position"] for c in r["cells"]]
+
+    def test_a_crop_fills_a_mark_and_a_total(self):
+        r = self.rec(["SI", None, "NO", None], {"SI": 2, "NO": None})
+        self.assertEqual(self.got([r], [{"NO": 2}], [{1: "SI", 3: "NO"}]), ["SI", "SI", "NO", "NO"])
+
+    def test_one_disputed_leave_mark_is_settled_by_the_totals(self):
+        r = self.rec(["SI", "LE", "LE", "NO"], {"SI": 1, "NO": 1, "LE": 1, "LO": 1})
+        self.assertEqual(self.got([r], [], [{2: "LO"}]), ["SI", "LE", "LO", "NO"])
+        # either of two could be the one: not settled
+        self.assertIsNone(self.got([r], [], [{1: "LO", 2: "LO"}, {1: "LE", 2: "LE"}]))
+
+    def test_yes_and_no_are_never_settled_by_the_totals(self):
+        r = self.rec(["SI", "SI", "NO", "AUS"], {"SI": 1, "NO": 2, "AUS": 1})
+        self.assertIsNone(self.got([r], [], [{1: "NO"}]))
+
+    def test_a_position_nobody_read_is_not_supposed(self):
+        r = self.rec(["SI", "SI", "LE", "NO"], {"SI": 2, "NO": 1, "LO": 1})
+        self.assertIsNone(self.got([r], [], [{2: "LE"}]))
+
+    def test_the_president_does_not_vote_on_the_older_form(self):
+        r = self.rec(["SI", "SI", "NO"], {"SI": 1, "NO": 1}, apart=True,
+                     head=["x", "*** Presidente: APELLIDOAA X, N"])
+        r["cells"][1]["name_raw"], r["cells"][2]["name_raw"] = "OTRO ZUÑIGA, LUIS", "QUISPE MAMANI, EVA"
+        self.assertEqual(self.got([r], [], []), ["PRES", "SI", "NO"])
+
+    def test_a_crops_words_go_to_the_cell_on_their_line(self):
+        cells = [{"at": (0, 0.20)}, {"at": (1, 0.20)}, {"at": (0, 0.22)}, {"at": (0, 0.24)}]
+        head = "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext"
+        row = "5\t1\t1\t1\t{0}\t1\t{1}\t{2}\t40\t20\t90\t{3}"
+        tsv = "\n".join([head, "1\t1\t0\t0\t0\t0\t0\t0\t100\t100\t-1\t", row.format(1, 5, 12, "NO---"),
+                         row.format(2, 1, 52, "O"), row.format(2, 9, 52, "SI+++"), row.format(3, 5, 72, "NO---")])
+        # 1000 of the crop's pixels to the page width, its top at 0.19: lines at 0.202, 0.242 and 0.262
+        self.assertEqual(pe_sicr.crop_marks(tsv, 1000, 0.3, 0.19, 0, cells), {0: "NO", 3: "SI"})
+
+
 class RedoTests(unittest.TestCase):
     def test_a_redo_reads_a_file_once_per_reader(self):
         conn = db.init_db(db.connect(":memory:"))

@@ -482,7 +482,10 @@ Andalucía, Aragón, Cantabria, Castilla-La Mancha (PDF). Catalonia gives a rost
 
 ### Valencia and Balears questions (13 December 2026)
 
-Both answer our own user agent, with no challenge; read by tools/esr_questions.py.
+Read by tools/esr_questions.py. Both answer our own user agent with no challenge **from a Spanish address**, and
+time out from the Mini (UK). The Air tested them while its VPN was on in Barcelona; that route is ruled out (Chris,
+10 December: no VPNs). Tor's Spanish exits time out too (five circuits, two exits, 13 December). So both are a gap until a free
+route exists: a run notes one gap each and moves on.
 
 - **vc:** the search page (`/es/consulta_iniciativas`) is a script over a JSON service: POST
   `https://www.cortsvalencianes.es/IniciativasCV/mostrarLista` with `f_legislatura="XI"`, the types, an opening-date
@@ -493,3 +496,16 @@ Both answer our own user agent, with no challenge; read by tools/esr_questions.p
   unchanged. 34,000 written questions in the XI, so the backfill asks for those by word (`IB_WORDS`: the search
   ignores accents and matches inside words); oral ones are read whole. The weekly reads the last 14 days of all.
   Many written titles are only a topic and a number ("Habitatge i territori (11)"): those cannot be classified.
+
+### Navarra questions (13 December 2026)
+
+The site answers us with a browser check, so it is never asked. The Wayback Machine holds 165 of the 11th
+legislature's written and oral questions (`/es/expedientes/11-YYpes|por-NNNNN`, June 2023 to June 2025), each with its
+title, asker and date. `nc` reads each copy once. It is a sample of the legislature, not the list. Petitions for
+information (`pei`) are not questions and are left out. Madrid's archived lists are 47 pages of single deputies'
+questions, nearly all from 2023, and are not read.
+
+### Catalonia in parts
+
+The site is slow (up to a minute and a half a page of 50 on 13 December), and each run starts from the newest.
+`ESRQ_CT_FROM="314:120,310"` with `ESRQ_ONLY=ct` reads on from a page.

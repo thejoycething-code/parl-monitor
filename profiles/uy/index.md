@@ -1,6 +1,6 @@
 # Uruguay: member profiles
 
-Store read 6 December 2026. 355 member(s) listed (sitting, or with a record), 21 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
+Store read 13 December 2026. 355 member(s) listed (sitting, or with a record), 21 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
 1 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |
