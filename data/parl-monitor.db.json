@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8173641728,
+  "bytes": 8174030848,
   "form": "shards",
   "gz_bytes": 182219968,
-  "gz_total_bytes": 1621970509,
-  "manifest_sha256": "d3d1ee890b65ccaf8657eeb45e3226fe81d5ee640efb90dcda49be8a0aa27307",
+  "gz_total_bytes": 1622002186,
+  "manifest_sha256": "2fe03ebaf3bfd807004103cda787f421822fe9b33b49c3c29bb97f10a29163b6",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-13T10:55:19Z",
-  "sha256": "7db2754ca4753b0ee3b9f6493fba63bf898d6c273fb79f28d0adc904486aacfa",
+  "published_utc": "2026-12-13T10:58:53Z",
+  "sha256": "fb94e9f26697ab7624a69fd1083bd3fecc972560054385ecc64075768523b5ba",
   "shards": {
     "ar": {
       "asset": "store-ar-19919bc8282272d5.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "30a115e646773de38335cad6f8d91e0b40c15c97a6ddf337086dd77f4b8c4be5"
     },
     "core": {
-      "asset": "store-core-6f38316188731b65.db.gz",
+      "asset": "store-core-2d5d87fea4d936ea.db.gz",
       "bytes": 331599872,
-      "gz_bytes": 55436234,
-      "gz_sha256": "6f38316188731b653023f28e8099538605dcb6bc11e1a519a9f4e3a09028c4ce",
-      "sha256": "a645ab4200f2f31f85a5b72816084153ead00ed1384fc5691258cb0b5eff45f6"
+      "gz_bytes": 55436571,
+      "gz_sha256": "2d5d87fea4d936ea6393826d01ecc6b632d3505b39e86c2a586c530e1396682d",
+      "sha256": "27a7f0dfbcff2e06a85abc293091f879a06ae25a7fb6285ba7eb7935fefffd39"
     },
     "de": {
       "asset": "store-de-750e8c583ece522e.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "31b3898b9c59975c411994e830ec3657abe87342b4eba0cb4de00a65bf446e37"
     },
     "runs": {
-      "asset": "store-runs-1c6cfe78c533ad80.db.gz",
+      "asset": "store-runs-fb9fc6fe0ca93742.db.gz",
       "bytes": 159744,
-      "gz_bytes": 48753,
-      "gz_sha256": "1c6cfe78c533ad8055ed2eb2e94cbe39d37df1f9ace336d08b4ba299083f14af",
-      "sha256": "b93db9f195e9b2445fef79761d01b269a16bf722c65638bc51d66c065c8c11a4"
+      "gz_bytes": 48809,
+      "gz_sha256": "fb9fc6fe0ca93742fee098b4cdfb41c602907a166a23c138276af609773e61ee",
+      "sha256": "4a7ae1e43dbee4bde684d48f1680e9ce04335a422775764e7471f814465886b4"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -299,11 +299,11 @@
       "sha256": "8e057664dfb13898c0ac13ca1e080690e869f28aba6630734e3afacbd388fac6"
     },
     "sv": {
-      "asset": "store-sv-2512de8066056d68.db.gz",
-      "bytes": 55345152,
-      "gz_bytes": 13049361,
-      "gz_sha256": "2512de8066056d68aa8eb45847d837fbc21ff3d374ac488b8647f11342e701cd",
-      "sha256": "b1d8d1e801ba1d41ed9da11a1e1692bbdd91fea177fe8d8122ba8405cd90ec0d"
+      "asset": "store-sv-7e5c97ddb802bab6.db.gz",
+      "bytes": 55435264,
+      "gz_bytes": 13080645,
+      "gz_sha256": "7e5c97ddb802bab66481e04e5b4dc5b89c54ca4697deadca29c5a5a631b451c9",
+      "sha256": "09e2344616aee225b3c9331032059f68f7687bf19e7115486416ddc569109f37"
     },
     "uk": {
       "asset": "store-uk-1de795abbde3282f.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "040abdb2d6b59520237e8689ec279d58e4cefcc1ad9730c99d2003aef49e2a8a",
+  "store_sha": "1f903de96e5b18c3377f01e8bb0f0c429621b0f0dc80402cda021cd6e1c7851b",
   "tables": {
-    "_delta_applied": 1065,
+    "_delta_applied": 1066,
     "ad_spend": 1360,
     "amendment_text": 123562,
     "amendment_text_tries": 6482,
@@ -686,7 +686,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 64279,
+    "gaps": 64281,
     "gov_departments": 27,
     "gov_doc_runs": 837,
     "gov_doc_text_reads": 4922,
@@ -957,7 +957,7 @@
     "seat_info": 650,
     "seat_results": 46570,
     "sec_leg": 288,
-    "sec_leg_runs": 377,
+    "sec_leg_runs": 378,
     "sec_leg_steps": 597,
     "session_scores": 43066,
     "sitting_calendar": 66,
@@ -990,12 +990,12 @@
     "statements": 1003,
     "stats_releases": 39,
     "sv_dictamenes": 2510,
-    "sv_divisions": 4490,
+    "sv_divisions": 4499,
     "sv_members": 60,
     "sv_piezas": 5116,
     "sv_sessions": 652,
-    "sv_vote_days": 4234,
-    "sv_votes": 322540,
+    "sv_vote_days": 4237,
+    "sv_votes": 323080,
     "sweep_log": 235,
     "target_asks": 59,
     "target_snapshots": 4879,

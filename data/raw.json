@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 1327316563,
+      "bytes": 1330202181,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6545,17 +6545,18 @@
         "pt-rollcalls",
         "si",
         "stats",
+        "sv-rollcalls",
         "uk",
         "uy-rollcalls",
         "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 27694,
-      "parts": 9,
+      "files": 27729,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-13T10:52:59Z",
-      "sha256": "12c7ab4cd18ef49e58efe32ad772b2783292cea6efde8a29d9dfa38c28cdbd06"
+      "published_utc": "2026-12-13T10:56:52Z",
+      "sha256": "67163183977bc6a0f3d6ff22638fd241f6adf377702fdb143092b7fd21ac8bb1"
     },
     "captions": {
       "bytes": 2035476,

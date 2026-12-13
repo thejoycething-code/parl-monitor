@@ -9,14 +9,14 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: NUEVAS IDEAS (first 31 July 2025, last 2 December 2026).
+- Recorded at votes in the store: NUEVAS IDEAS (first 5 May 2021, last 19 March 2024); NUEVAS IDEAS (first 31 July 2025, last 8 December 2026).
 
-## Votes on our ground (39)
+## Votes on our ground (104)
 
-Recorded positions (39): “SI” 39.
-By area (every vote): abortion: “SI” 2; assisted dying: “SI” 2; sex-based rights: “SI” 1; free speech and civil liberties: “SI” 28; religious freedom: “SI” 2; marriage and family: “SI” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 39, against it 0.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 0, against us 16 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (104): “SI” 104.
+By area (every vote): abortion: “SI” 5; assisted dying: “SI” 2; sex-based rights: “SI” 11; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 67; religious freedom: “SI” 6; marriage and family: “SI” 8; organ donation: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 104, against it 0.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 0, against us 22 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +43,7 @@ The latest 20:
 | 26 Mar 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/EB410CEB-AAD8-41AD-8B53-174F6787BBA6.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Mar 2026 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/41524C47-2215-4717-8922-2E204A74B861.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
-19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

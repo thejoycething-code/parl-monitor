@@ -5,11 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (23)
+## Votes on our ground (40)
 
-Recorded positions (23): “SI” 20, “No Votado” 3.
-By area (every vote): sex-based rights: “SI” 2; free speech and civil liberties: “SI” 16, “No Votado” 2; religious freedom: “SI” 2; marriage and family: “No Votado” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (40): “SI” 37, “No Votado” 3.
+By area (every vote): abortion: “SI” 2; sex-based rights: “SI” 5; parental rights and education: “SI” 2; free speech and civil liberties: “SI” 21, “No Votado” 2; religious freedom: “SI” 3; marriage and family: “SI” 3, “No Votado” 1; organ donation: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 37, against it 0.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 0, against us 12 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -37,7 +37,7 @@ The latest 20:
 | 8 Aug 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3122296F-F9C1-41DA-8C11-504483E36A9C.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Jun 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 5A DT: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en el sentido se aprueben reformas a la Ley de Instituto Salvado…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/811E204B-92E8-4A9A-8A1C-714B14191320.pdf) | sex-based rights, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

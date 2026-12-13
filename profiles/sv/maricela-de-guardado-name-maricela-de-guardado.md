@@ -1,16 +1,16 @@
-# Maricela De Guardado
+# Maricela de Guardado
 
 El Salvador. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [El Salvador members](index.md).
 
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (53)
+## Votes on our ground (108)
 
-Recorded positions (53): “SI” 53.
-By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 5; free speech and civil liberties: “SI” 37; religious freedom: “SI” 5; marriage and family: “SI” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 53, against it 0.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 3, against us 28 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (108): “SI” 108.
+By area (every vote): abortion: “SI” 4; assisted dying: “SI” 2; sex-based rights: “SI” 9; parental rights and education: “SI” 6; free speech and civil liberties: “SI” 68; religious freedom: “SI” 11; marriage and family: “SI” 9; organ donation: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 108 vote(s): with their party's majority 108, against it 0.
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 3, against us 34 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/5B1CCF7B-E9CA-42D3-9924-138890DB3067.pdf) | sex-based rights, tier 2 |
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3B47C23A-2903-4B9C-8239-9AEFCA04ECB7.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
-33 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

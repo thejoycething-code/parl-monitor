@@ -9,13 +9,14 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 2 December 2026).
+- Recorded at votes in the store: PCN (first 25 July 2017, last 22 January 2025); PCN (first 24 May 2018, last 10 August 2021); PCN (first 23 July 2025, last 8 December 2026).
 
-## Votes on our ground (55)
+## Votes on our ground (146)
 
-Recorded positions (55): “SI” 54, “No Votado” 1.
-By area (every vote): abortion: “SI” 2; assisted dying: “SI” 4; sex-based rights: “SI” 2; free speech and civil liberties: “SI” 38; religious freedom: “SI” 5; marriage and family: “SI” 4, “No Votado” 1.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 2, against us 26 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (146): “SI” 120, “No Votado” 26.
+By area (every vote): abortion: “SI” 7; assisted dying: “SI” 4; sex-based rights: “No Votado” 9, “SI” 5; parental rights and education: “No Votado” 8, “SI” 5; free speech and civil liberties: “SI” 70, “No Votado” 4; religious freedom: “SI” 17, “No Votado” 5; marriage and family: “SI” 9, “No Votado” 2; organ donation: “SI” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 2, against us 32 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,7 +43,7 @@ The latest 20:
 | 26 Mar 2026 | SI | PCN (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/41524C47-2215-4717-8922-2E204A74B861.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Mar 2026 | SI | PCN (at the vote) | [COMISION POLITICA DICTAMEN #15 FAVORABLE: a la iniciativa del presidente de la República por medio del ministro de Seguridad Pública y Just…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/15D3A87B-7DDF-4890-9052-F8AE9ADCCD0A.pdf) | sex-based rights, tier 2 |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

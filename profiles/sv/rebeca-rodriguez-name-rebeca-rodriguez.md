@@ -5,11 +5,12 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (36)
+## Votes on our ground (103)
 
-Recorded positions (36): “SI” 36.
-By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 5; free speech and civil liberties: “SI” 21; religious freedom: “SI” 4; marriage and family: “SI” 5.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 3, against us 16 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (103): “SI” 101, “No Votado” 2.
+By area (every vote): abortion: “SI” 3; assisted dying: “SI” 2; sex-based rights: “SI” 13; parental rights and education: “SI” 5, “No Votado” 1; free speech and civil liberties: “SI” 59, “No Votado” 1; religious freedom: “SI” 9; marriage and family: “SI” 9; organ donation: “SI” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 3, against us 22 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +37,7 @@ The latest 20:
 | 5 Dec 2024 | SI | PCN (at the vote) | [PIEZA 5A FS: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/08C88344-8D71-4E80-B231-CA361931B1C6.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 12 Nov 2024 | SI | PCN (at the vote) | [SEGURIDAD NACIONAL Y JUSTICIA DICTAMEN #11 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Justicia y…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/100290B2-4B7C-4122-846F-851AA447D869.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
-16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

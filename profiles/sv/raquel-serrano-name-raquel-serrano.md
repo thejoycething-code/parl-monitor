@@ -5,10 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (16)
+## Votes on our ground (17)
 
-Recorded positions (16): “No Votado” 10, “ABST” 3, “SI” 3.
-By area (every vote): free speech and civil liberties: “No Votado” 9, “ABST” 3; religious freedom: “SI” 3; marriage and family: “No Votado” 1.
+Recorded positions (17): “No Votado” 10, “ABST” 3, “SI” 3, “NO” 1.
+By area (every vote): free speech and civil liberties: “No Votado” 9, “ABST” 3, “NO” 1; religious freedom: “SI” 3; marriage and family: “No Votado” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -31,6 +32,7 @@ Every vote:
 | 3 Oct 2024 | ABST | ARENA (at the vote) | [PIEZA 4A FS: Iniciativa del presidente de la República, por medio del Consejo de Ministros, en el sentido se prolongue en todo el territori…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/089746CD-C0A8-42A6-BC72-5C1F834B5065.pdf) | free speech and civil liberties, tier 2 |
 | 3 Sep 2024 | No Votado | ARENA (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/B9ED063A-DC69-4B54-930D-A2639E55C2CD.pdf) | free speech and civil liberties, tier 2 |
 | 3 Sep 2024 | ABST | ARENA (at the vote) | [PIEZA 1A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/4270C45C-35D3-4BA3-995E-5516DCD8A03B.pdf) | free speech and civil liberties, tier 2 |
+| 25 May 2021 | NO | ARENA (at the vote) | [SEGURIDAD PUBLICA DICTAMEN #1 ARCHIVO: Se refiere a los Expedientes, los que en su orden contienen: 613-2-2016-1 Iniciativa de Diputados de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/681948BE-0E87-44C4-AD8F-80DA558F7ADA.pdf) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

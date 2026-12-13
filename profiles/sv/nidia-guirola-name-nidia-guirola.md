@@ -5,11 +5,11 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (8)
+## Votes on our ground (19)
 
-Recorded positions (8): “SI” 8.
-By area (every vote): free speech and civil liberties: “SI” 6; religious freedom: “SI” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+Recorded positions (19): “SI” 18, “No Votado” 1.
+By area (every vote): abortion: “SI” 1; free speech and civil liberties: “SI” 10, “No Votado” 1; religious freedom: “SI” 5; marriage and family: “SI” 1; organ donation: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -24,6 +24,17 @@ Every vote:
 | 5 Dec 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 5A FS: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/08C88344-8D71-4E80-B231-CA361931B1C6.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 3 Oct 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Iniciativa del presidente de la República, por medio del Consejo de Ministros, en el sentido se prolongue en todo el territori…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/11230AB9-8D8B-4B34-A09C-8B8D9534F1E0.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 3 Oct 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A FS: Iniciativa del presidente de la República, por medio del Consejo de Ministros, en el sentido se prolongue en todo el territori…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/089746CD-C0A8-42A6-BC72-5C1F834B5065.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 16 Jan 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se autorice que al ocurrir el fallecimiento del Sac…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/BABD2C77-4E33-4E99-BBF5-5875004F3C21.pdf) | religious freedom, tier 2 |
+| 16 Jan 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se autorice que al ocurrir el fallecimiento del Sac…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/61E3CA78-25CF-4DD2-93A6-D5CC75482E80.pdf) | religious freedom, tier 2 |
+| 12 Sep 2023 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/AA4468C3-4BA9-4D50-86F8-8B0ED4413CBB.pdf) | free speech and civil liberties, tier 2 |
+| 12 Sep 2023 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN DE EXCEPCION: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6B84E544-AAB4-48BC-974E-A904301256D1.pdf) | free speech and civil liberties, tier 2 |
+| 21 Jun 2022 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del ministro de Justicia y Seguridad Pública, en el sentido se aprueben Re…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/A0A0F661-6406-4497-9C20-1276BFE284E3.pdf) | free speech and civil liberties, tier 2 |
+| 21 Jun 2022 | No Votado | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República por medio del ministro de Justicia y Seguridad Pública, en el sentido se aprueben Re…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6E3FBAAE-F1D5-408D-A008-48448EEE6409.pdf) | free speech and civil liberties, tier 2 |
+| 21 Jun 2022 | SI | NUEVAS IDEAS (at the vote) | [HACIENDA DICTAMEN #145 FAVORABLE: a la iniciativa del presidente de la República, por medio del ministro de Hacienda, en el sentido se refo…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/503D0129-64EE-42C6-ACA1-7592B83586CB.pdf) | free speech and civil liberties, tier 2 |
+| 7 Jun 2022 | SI | NUEVAS IDEAS (at the vote) | [LA FAMILIA DICTAMEN #5 FAVORABLE.: Dictamen favorable a la iniciativa del Presidente de la República por medio del Ministro de Justicia y S…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/9B68AAAA-F896-41AF-A3E7-CE8AD4B2A983.pdf) | marriage and family, tier 2 |
+| 7 Jun 2022 | SI | NUEVAS IDEAS (at the vote) | [CULTURA Y EDUCACION DICTAMEN #20: Iniciativa de la diputada Suecy Beverley Callejas Estrada, en el sentido se autorice que al ocurrir el fa…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/6CF607E6-AC53-41B9-9531-D631B54C99D3.pdf) | religious freedom, tier 2 |
+| 5 Apr 2022 | SI | NUEVAS IDEAS (at the vote) | [SALUD DICTAMEN #9 FAVORABLE.: a la iniciativa del diputado José Asunción Urbina Alvarenga y de los diputados Rodil Amilcar Ayala Nerio, Edw…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/151092FB-65EC-4595-9AA9-7DE0CCC089C4.pdf) | organ donation, tier 2 |
+| 17 Aug 2021 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE SALUD DICTAMEN #5 FAVORABLE LEY NACER CON CARIÑO: a la iniciativa de diputados y diputadas del grupo parlamentario Nuevas Ideas…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/2DFBE835-BF80-4F2E-A1C4-3C7A5667108B.pdf) | abortion, tier 2 |
 
 ## Notes
 

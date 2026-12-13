@@ -5,14 +5,14 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (12)
+## Votes on our ground (29)
 
-Recorded positions (12): “SI” 12.
-By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; free speech and civil liberties: “SI” 7; religious freedom: “SI” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 2, against us 7 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (29): “SI” 29.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 6; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 13; religious freedom: “SI” 4; organ donation: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 29, against it 0.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 2, against us 11 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -28,6 +28,16 @@ Every vote:
 | 5 Dec 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 5A FS: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/08C88344-8D71-4E80-B231-CA361931B1C6.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 3 Oct 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Iniciativa del presidente de la República, por medio del Consejo de Ministros, en el sentido se prolongue en todo el territori…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/11230AB9-8D8B-4B34-A09C-8B8D9534F1E0.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 3 Oct 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A FS: Iniciativa del presidente de la República, por medio del Consejo de Ministros, en el sentido se prolongue en todo el territori…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/089746CD-C0A8-42A6-BC72-5C1F834B5065.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 8 Mar 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Nota del Consejo de Ministros, en el sentido se prolongue en todo el territorio nacional, por el término de 30 días, el Régime…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/D379820B-7F78-447B-9633-5BA6D455348D.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 8 Mar 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A FS REGIMEN DE EXCEPCION: Nota del Consejo de Ministros, en el sentido se prolongue en todo el territorio nacional, por el término…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/03114B2E-DC3A-4BF6-A66F-67A703ED41A5.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 9 Feb 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Nota del Consejo de Ministros, en el sentido se prolongue en todo el territorio nacional, por el término de 30 días, el Régime…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/48051AE5-A44C-4B8D-94A3-D23AB7398247.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 9 Feb 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN DE EXCEPCION: Nota del Consejo de Ministros, en el sentido se prolongue en todo el territorio nacional, por el término…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/45A9A5CE-EC47-4483-946F-2F5D5ED87067.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 16 Jan 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se autorice que al ocurrir el fallecimiento del Sac…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/BABD2C77-4E33-4E99-BBF5-5875004F3C21.pdf) | religious freedom, tier 2 |
+| 16 Jan 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se autorice que al ocurrir el fallecimiento del Sac…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/61E3CA78-25CF-4DD2-93A6-D5CC75482E80.pdf) | religious freedom, tier 2 |
+| 3 Jan 2024 | SI | NUEVAS IDEAS (at the vote) | [LA FAMILIA DICTAMEN #15 FAVORABLE: a iniciativa de la designada por el presidente de la República, Encargada de Despacho, por medio del min…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/08DB9B02-AA0C-4190-8CE3-84326AC63D99.pdf) | parental rights and education, tier 2 |
+| 21 Nov 2023 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A DT: Solicitud de diputados del Grupo Parlamentario Nuevas Ideas, en el sentido se emita Pronunciamiento Público por conmemorarse e…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/BDFDFFDA-EAB6-4585-A620-361E6F2D9C24.pdf) | sex-based rights, tier 2 |
+
+9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

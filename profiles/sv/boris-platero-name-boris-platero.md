@@ -5,12 +5,12 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (39)
+## Votes on our ground (82)
 
-Recorded positions (39): “SI” 38, “No Votado” 1.
-By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 3; free speech and civil liberties: “SI” 28; religious freedom: “SI” 3; marriage and family: “SI” 2, “No Votado” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 0, against us 20 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (82): “SI” 81, “No Votado” 1.
+By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 10; parental rights and education: “SI” 2; free speech and civil liberties: “SI” 50; religious freedom: “SI” 10; marriage and family: “SI” 4, “No Votado” 1; organ donation: “SI” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 81, against it 0.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 0, against us 26 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/32017779-0600-4A3A-BA84-98E69CF5CB20.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 25 Nov 2025 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 4A FS: Solicitud de la diputada Suecy Callejas, en el sentido se emita pronunciamiento público por conmemorarse el 25 de noviembre de…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/0F208F3A-5A70-4554-B1AE-E8EDFC2D6E4E.pdf) | sex-based rights, tier 2 |
 
-19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

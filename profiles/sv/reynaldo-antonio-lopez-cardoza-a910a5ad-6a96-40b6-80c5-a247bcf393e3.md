@@ -9,12 +9,13 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: PCN (first 9 May 2024, last 22 January 2025); PCN (first 23 July 2025, last 2 December 2026).
+- Recorded at votes in the store: PCN (first 25 July 2017, last 22 January 2025); PCN (first 23 July 2025, last 2 December 2026).
 
-## Votes on our ground (34)
+## Votes on our ground (91)
 
-Recorded positions (34): “SI” 31, “No Votado” 3.
-By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “No Votado” 2; free speech and civil liberties: “SI” 25, “No Votado” 1; religious freedom: “SI” 2; marriage and family: “SI” 1.
+Recorded positions (91): “SI” 57, “No Votado” 33, “NO” 1.
+By area (every vote): abortion: “SI” 3; assisted dying: “SI” 2; sex-based rights: “No Votado” 6, “SI” 5; parental rights and education: “No Votado” 10, “SI” 3; free speech and civil liberties: “SI” 33, “No Votado” 9; religious freedom: “SI” 8, “No Votado” 7; marriage and family: “No Votado” 2, “SI” 2; organ donation: “NO” 1, “No Votado” 1, “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 0, against us 17 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -42,7 +43,7 @@ The latest 20:
 | 25 Nov 2025 | SI | PCN (at the vote) | [PIEZA 1A DT REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/3B47C23A-2903-4B9C-8239-9AEFCA04ECB7.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 25 Nov 2025 | SI | PCN (at the vote) | [PIEZA 1A FS REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el te…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/32017779-0600-4A3A-BA84-98E69CF5CB20.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
-14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

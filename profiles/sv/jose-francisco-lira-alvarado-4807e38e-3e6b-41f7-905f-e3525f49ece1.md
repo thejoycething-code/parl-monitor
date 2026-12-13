@@ -9,12 +9,13 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 31 July 2025, last 2 December 2026).
+- Recorded at votes in the store: ARENA (first 5 May 2021, last 22 January 2025); ARENA (first 17 August 2021, last 17 August 2021); ARENA (first 31 July 2025, last 8 December 2026).
 
-## Votes on our ground (33)
+## Votes on our ground (82)
 
-Recorded positions (33): “No Votado” 17, “SI” 9, “ABST” 6, “NO” 1.
-By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “No Votado” 3, “NO” 1; free speech and civil liberties: “No Votado” 10, “ABST” 6; religious freedom: “SI” 3; marriage and family: “No Votado” 2, “SI” 2, “NO” 1.
+Recorded positions (82): “No Votado” 46, “SI” 19, “ABST” 10, “NO” 7.
+By area (every vote): abortion: “No Votado” 3, “SI” 3; assisted dying: “SI” 4; sex-based rights: “No Votado” 10, “NO” 1; parental rights and education: “No Votado” 2, “NO” 1, “SI” 1; free speech and civil liberties: “No Votado” 25, “ABST” 9, “NO” 5; religious freedom: “SI” 7, “No Votado” 2; marriage and family: “No Votado” 4, “SI” 4, “ABST” 1, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
 
 The latest 20:
 
@@ -41,7 +42,7 @@ The latest 20:
 | 5 Nov 2024 | ABST | ARENA (at the vote) | [PIEZA 2A FS: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/E1104BFA-7C46-424A-8984-1D05A29B1C4F.pdf) | free speech and civil liberties, tier 2 |
 | 5 Nov 2024 | No Votado | ARENA (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/98097BA2-62BA-4D93-A7FD-10FEF461FD29.pdf) | free speech and civil liberties, tier 2 |
 
-13 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -5,14 +5,14 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (20)
+## Votes on our ground (34)
 
-Recorded positions (20): “SI” 20.
-By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 2; free speech and civil liberties: “SI” 12; religious freedom: “SI” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (34): “SI” 34.
+By area (every vote): assisted dying: “SI” 2; sex-based rights: “SI” 7; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 19; religious freedom: “SI” 4; organ donation: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 34, against it 0.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 0, against us 10 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -36,6 +36,8 @@ Every vote:
 | 9 Jul 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se prolongue en todo el territorio…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/1C22E551-FD5D-4AEB-9EE7-C36F7447DF0E.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 16 Jun 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A FS: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en el sentido se exonere a la Iglesia Católica, Apostólica y Rom…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/1FCB1052-D289-4158-864C-91471B5E7E14.pdf) | religious freedom, tier 2 |
 | 16 Jun 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 1A DT: Iniciativa de diputados del Grupo Parlamentario Nuevas Ideas, en el sentido se exonere a la Iglesia Católica, Apostólica y Rom…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/0919F662-BAF5-48F2-8DC4-AD498EBA602E.pdf) | religious freedom, tier 2 |
+
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

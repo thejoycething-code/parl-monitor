@@ -9,12 +9,13 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: ARENA (first 9 May 2024, last 22 January 2025); ARENA (first 23 July 2025, last 2 December 2026).
+- Recorded at votes in the store: ARENA (first 23 August 2018, last 22 January 2025); ARENA (first 23 July 2025, last 8 December 2026).
 
-## Votes on our ground (38)
+## Votes on our ground (117)
 
-Recorded positions (38): “No Votado” 16, “SI” 13, “ABST” 6, “NO” 3.
-By area (every vote): abortion: “No Votado” 2; assisted dying: “SI” 4; sex-based rights: “NO” 3, “No Votado” 3, “SI” 1; free speech and civil liberties: “No Votado” 10, “ABST” 6; religious freedom: “SI” 6; marriage and family: “No Votado” 2, “SI” 2, “NO” 1.
+Recorded positions (117): “No Votado” 51, “SI” 47, “ABST” 13, “NO” 6.
+By area (every vote): abortion: “No Votado” 2, “SI” 2; assisted dying: “SI” 4; sex-based rights: “SI” 9, “No Votado” 8, “NO” 3; parental rights and education: “SI” 8, “No Votado” 6; free speech and civil liberties: “No Votado” 24, “ABST” 13, “SI” 4, “NO” 2; religious freedom: “SI” 16, “No Votado” 5; marriage and family: “No Votado” 5, “SI” 2, “NO” 1; organ donation: “No Votado” 2, “SI” 2, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 35, against it 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -42,7 +43,7 @@ The latest 20:
 | 5 Dec 2024 | ABST | ARENA (at the vote) | [PIEZA 1A FONDO DE LO SOLICITADO REGIMEN: Iniciativa del presidente de la República por medio del Consejo de Ministros, en el sentido se pro…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/DF5897A6-12CB-44C0-B022-24A14C2347F8.pdf) | free speech and civil liberties, tier 2 |
 | 5 Dec 2024 | SI | ARENA (at the vote) | [PIEZA 5A DT: Solicitud de diputados del grupo parlamentario Nuevas Ideas, en el sentido se emita pronunciamiento público en el marco de cel…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/940FB044-DFF4-457B-B715-08833AAA9698.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

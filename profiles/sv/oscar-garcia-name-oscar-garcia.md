@@ -5,12 +5,12 @@ El Salvador. From the parliamentary monitor's store; positions are as the record
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (25)
+## Votes on our ground (47)
 
-Recorded positions (25): “SI” 24, “No Votado” 1.
-By area (every vote): assisted dying: “SI” 2, “No Votado” 1; sex-based rights: “SI” 5; free speech and civil liberties: “SI” 13; religious freedom: “SI” 3; marriage and family: “SI” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 1, against us 8 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (47): “SI” 46, “No Votado” 1.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2, “No Votado” 1; sex-based rights: “SI” 9; parental rights and education: “SI” 2; free speech and civil liberties: “SI” 23; religious freedom: “SI” 6; marriage and family: “SI” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 1, against us 12 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 23 Sep 2024 | SI | NUEVAS IDEAS (at the vote) | [COMISION DE LA NIÑEZ E INTEGRACION SOCIAL DICTAMEN #6 ACEPTANDO OBSERVACIONES: Aceptando Observaciones del presidente de la República al De…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/0A9EE925-2D24-402D-BA03-22610874D3D4.pdf) | sex-based rights, marriage and family, tier 2 |
 | 10 Sep 2024 | SI | NUEVAS IDEAS (at the vote) | [PIEZA 2A DT: Solicitud de los diputados Marcela Villatoro y Francisco Lira, en el sentido se emita pronunciamiento público por conmemorarse…](https://www.asamblea.gob.sv/sites/default/files/documents/votaciones/7A7B374A-5F24-4713-997B-93EDA2A5AEC9.pdf) | assisted dying, tier 2 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
