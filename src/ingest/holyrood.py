@@ -307,6 +307,7 @@ class OrName:
     party: str               # 'SNP'
 
 
+SHORT_MAX = 5           # unnamed Yes/No votes a 'short' roll may leave
 _OR_HEADS = (("For", "Yes"), ("Against", "No"), ("Abstentions", "Abstain"))
 # 'Surname, Forename (Seat) (Party)'. The comma is required (it keeps the
 # Presiding Officer's sentences out); the party may be missing and a stray
@@ -394,6 +395,10 @@ def match_or_roll(groups, vote_for, vote_against, abstentions):
     if all(len(out[v]) == counts[v] for v in out):
         return out, "exact"
     if any(len(out[v]) > counts[v] for v in out):
+        return None, "mismatch"
+    # More than SHORT_MAX unnamed votes and the roll is more likely another
+    # division's (or a misprint) than this one's: attach nothing.
+    if sum(counts[v] - len(out[v]) for v in ("Yes", "No")) > SHORT_MAX:
         return None, "mismatch"
     # Every list is at most its count: each printed name is a recorded vote,
     # and the rest are members the roll does not name (a remote vote the
