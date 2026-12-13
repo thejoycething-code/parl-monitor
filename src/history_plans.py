@@ -239,10 +239,13 @@ VOTES = [
                        ),
          hosts=("ws.parlament.ch", "www.parlament.ch")),
     Plan("it", "votes", "ready",
-         "Senate: dati.senato.it SPARQL; Camera: Openpolis (18th), the sitting records' PDFs (16th, 17th)",
+         "Senate: dati.senato.it SPARQL (18th), its open data files on GitHub (16th, 17th); "
+         "Camera: Openpolis (18th), the sitting records' PDFs (16th, 17th)",
          "2008-04-29",
-         "Each legislature twice: the Senate (--no-camera), paced at 5 s and closed at its first "
-         "refusal, then the Camera (--no-senate). Openpolis lists the 18th's Camera votes and "
+         "Each legislature twice: the Senate, then the Camera. The 18th's Senate votes are asked of "
+         "dati.senato.it (--no-camera), paced at 5 s and closed at its first refusal; the 17th's and "
+         "16th's are in the files the Senate publishes on GitHub (tools/it_senato_dump.py, CC BY 3.0; "
+         "they hold no vote of January to September 2017). Openpolis lists the 18th's Camera votes and "
          "none of the 17th's or 16th's, and dati.camera.it answers 503 (11 December 2026), so "
          "those two are read from the sitting records' vote annexes "
          "(tools/it_stenografici.py).",
@@ -252,7 +255,11 @@ VOTES = [
              for p in (
                  Period("senato-{0}".format(leg), s, e,
                         ("tools/it_rollcalls.py", "--legislature", str(leg), "--no-camera",
-                         "--positions-chamber", "senato", "--budget-seconds", B), 1500),
+                         "--positions-chamber", "senato", "--budget-seconds", B), 1500)
+                 if leg == 18 else
+                 Period("senato-{0}".format(leg), s, e,
+                        ("tools/it_senato_dump.py", "--legislature", str(leg),
+                         "--budget-seconds", B), 600),
                  Period("camera-{0}".format(leg), s, e,
                         ("tools/it_rollcalls.py", "--legislature", str(leg), "--no-senate",
                          "--positions-chamber", "camera", "--budget-seconds", B), 8000)
@@ -260,7 +267,8 @@ VOTES = [
                  Period("camera-{0}".format(leg), s, e,
                         ("tools/it_stenografici.py", "--legislature", str(leg),
                          "--budget-seconds", B), 5000))),
-         hosts=("dati.senato.it", "service.opdm.openpolis.io", "documenti.camera.it"),
+         hosts=("dati.senato.it", "raw.githubusercontent.com", "service.opdm.openpolis.io",
+                "documenti.camera.it"),
          refusals_to_close=1),
     Plan("sk", "votes", "ready",
          "NR SR open data (/opendata/ only): votes, prints and members by term; members' "
