@@ -11,6 +11,10 @@
 # three-hour clock, in READERS' order: on 11 December 2026 it ran out in Castilla
 # y Leon, and the three after it were never asked.
 #
+# ESRQ_CT_FROM="314:120,310" (13 December 2026), with ESRQ_ONLY=ct: only those
+# Catalan types, each from that page of 50. The site took a minute and a half a
+# page that day, 200 pages of written questions: too many for one run's clock.
+#
 # The raw archive, then the store.
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
@@ -23,7 +27,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Spain regional questions backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-python3 tools/esr_questions.py --pages 1500 --max-items 3000 --budget-seconds 10800 ${ESRQ_ONLY:+--only "$ESRQ_ONLY"}
+python3 tools/esr_questions.py --pages 1500 --max-items 3000 --budget-seconds 10800 ${ESRQ_ONLY:+--only "$ESRQ_ONLY"} ${ESRQ_CT_FROM:+--ct-from "$ESRQ_CT_FROM"}
 case $? in
   0) ;;
   3) echo "  [gap] some question lists or items were not read or are left (lines above); run it again. Not a failure." ;;

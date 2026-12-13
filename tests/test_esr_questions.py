@@ -222,6 +222,25 @@ class Reader(unittest.TestCase):
         self.assertTrue(all(int(u.rsplit("=", 1)[1]) >= 4 for u in Client.asked if "CodigoIniciativa=PE" in u))
 
 
+class CatalanParts(unittest.TestCase):
+    def test_parts(self):
+        self.assertEqual(q.ct_parts("314:120,310"), [("314-", 120), ("310-", 0)])
+        self.assertIsNone(q.ct_parts(""))
+        with self.assertRaises(ValueError):
+            q.ct_parts("999")
+
+    def test_reads_from_the_page_asked(self):
+        asked = []
+        c = q.Ctx(None, None, [], "2026-12-13", drain.Budget(60), 1500, 5, dry_run=True, log=lambda *_: None)
+        c.ct_from = [("314-", 120)]
+        real, q.ct_page = q.ct_page, lambda ctx, prefix, p: asked.append((prefix, p)) or ""
+        try:
+            q.catalonia(c)
+        finally:
+            q.ct_page = real
+        self.assertEqual(asked, [("314-", 120)])
+
+
 class ValenciaBalears(unittest.TestCase):
     """13 December 2026: Les Corts's JSON search and the Balearic Parlament's webGTP."""
     Q4 = os.path.join(ROOT, "tests", "fixtures", "es_regions_q4")
@@ -290,6 +309,53 @@ class ValenciaBalears(unittest.TestCase):
         q.ib_search(c, "PREE", "written", "ib-q-x")
         self.assertEqual((c.listed, c.gaps), (20, 1))
         self.assertEqual(Client.calls, ["ib-q-x-p1", "ib-q-x-p2"] + ["ib-q-x-p3"] * 3)
+
+    def test_a_site_that_does_not_answer_is_one_gap(self):
+        class Client:
+            def post_form(self, url, fields, feed, slug, **kw):
+                raise q.FetchError(url, feed, slug, 1, "timed out")
+        for reader in (q.valencia, q.balears):
+            for pages in (3, 1500):
+                c = self.ctx(Client(), pages)
+                reader(c)
+                self.assertEqual((reader.__name__, c.gaps), (reader.__name__, 1))
+
+
+class Navarra(unittest.TestCase):
+    """13 December 2026: the Wayback Machine's copies of the item pages; the site itself is never asked."""
+    Q5 = os.path.join(ROOT, "tests", "fixtures", "es_regions_q5")
+
+    def test_items(self):
+        self.assertEqual(q.parse_nc_item(text("nc-q-written.html", where=self.Q5)),
+                         ("Pregunta Escrita sobre relación contractual entre el Departamento de Salud y TEVA",
+                          "Irati Jiménez Aragón", "2025-05-22"))
+        self.assertEqual(q.parse_nc_item(text("nc-q-oral.html", where=self.Q5))[1:],
+                         ("Miguel Bujanda Cirauqui", "2025-05-23"))
+        self.assertIsNone(q.parse_nc_item("<html>Just a moment...</html>"))
+
+    def test_reads_archive_copies_once(self):
+        page = text("nc-q-written.html", where=self.Q5).replace("relación contractual", "el aborto: relación")
+        base = "https://parlamentodenavarra.es/es/expedientes/"
+        cdx = "\n".join(["20240101000000 " + base + "11-25pes-00215", "20250618181550 " + base + "11-25pes-00215",
+                         "20250618181550 " + base + "11-25pei-00009", "20250618181550 " + base + "11-25ley-00001"])
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(url)
+                return cdx if "/cdx/" in url else page
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        for _ in range(2):
+            c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50,
+                      log=lambda *_: None)
+            q.navarra(c)
+            self.assertEqual(c.gaps, 0)
+        self.assertEqual(len(asked), 3)                     # the index twice, the page once
+        self.assertTrue(all(u.startswith("https://web.archive.org/") for u in asked))
+        self.assertIn("/web/20250618181550id_/", asked[1])
+        self.assertEqual(conn.execute("SELECT question_id, kind, asker, url FROM esr_questions").fetchall(),
+                         [("nc:11-25/PES-00215", "written", "Irati Jiménez Aragón",
+                           "https://web.archive.org/web/20250618181550/" + base + "11-25pes-00215")])
 
 
 if __name__ == "__main__":
