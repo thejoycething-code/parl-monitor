@@ -173,6 +173,21 @@ class ListTests(unittest.TestCase):
 
 
 
+class YearTests(unittest.TestCase):
+    def test_only_the_year_asked_for_is_read(self):
+        from unittest import mock
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        files = [{"period": 2016, "date": d, "title": "", "url": d} for d in
+                 ("2021-02-04", "2020-12-12", "2020-06-04", "2019-09-12")]
+        client = mock.Mock()
+        client.get_bytes.return_value = b"%PDF"
+        with mock.patch.object(tool, "list_files", return_value=files), \
+                mock.patch.object(tool, "read_pdf", return_value=[]):
+            tool.run(conn, client, 2016, "2026-12-13", log=lambda *a: None, year=2020, oldest_first=True)
+        self.assertEqual([c.args[0] for c in client.get_bytes.call_args_list], ["2020-06-04", "2020-12-12"])
+
+
 class MarkMisreadTests(unittest.TestCase):
     """10 December 2026: marks misread in the 2021-26 votes that did not add up."""
 
