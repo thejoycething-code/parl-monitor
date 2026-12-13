@@ -6477,6 +6477,16 @@
       "published_utc": "2026-12-12T23:29:59Z",
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
+    "2026-12-13": {
+      "bytes": 1247757,
+      "feeds": [
+        "mx-senate"
+      ],
+      "files": 104,
+      "published_by": "local",
+      "published_utc": "2026-12-13T01:29:59Z",
+      "sha256": "a46600eb686e6728a24e0a2790021a194390ff2645d99f1a411601c1ba510930"
+    },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
       "feeds": [
