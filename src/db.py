@@ -3707,7 +3707,14 @@ def init_db(conn):
     # sp_divisions.roll_status (13 Dec 2026): Official Report rolls read.
     spd_cols = {r[1] for r in conn.execute("PRAGMA table_info(sp_divisions)")}
     if spd_cols and "roll_status" not in spd_cols:
-        conn.execute("ALTER TABLE sp_divisions ADD COLUMN roll_status TEXT")
+        try:
+            conn.execute("ALTER TABLE sp_divisions ADD COLUMN roll_status TEXT")
+        except sqlite3.OperationalError as exc:
+            # Two collectors of one backfill pool opened the same new store
+            # at once (13 December 2026): the second one's ALTER found the
+            # column the first had just added. That is success, not a fault.
+            if "duplicate column" not in str(exc):
+                raise
     # eu_divisions.outcome (17 Sept 2026): the Parliament's own verdict on a
     # division, so nothing has to infer one from the tallies. A second-reading
     # rejection needs a majority of COMPONENT members, so 314 for against 276
