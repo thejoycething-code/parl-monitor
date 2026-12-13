@@ -219,6 +219,7 @@ FEEDS = [
     ("sp_agenda", "last_seen", 7, 4, "Holyrood forward agenda (Chamber and committees)"),
     ("sd_agenda", "last_seen", 7, 4, "Senedd forward agenda (Plenary and committees)"),
     ("ni_committees", "last_seen", 7, 4, "NI committees"),
+    ("la_members", "last_seen", 7, 4, "London Assembly members (Sunday pull)"),
     ("eu_cmte_meetings", "last_seen", 7, 3, "EP committee meetings"),
     ("dv_post", "last_seen", 31, 7, "devolved members' posts"),   # Member profiles is monthly
     ("dv_contact", "last_seen", 31, 7, "devolved members' contacts"),   # Member profiles is monthly
@@ -1321,6 +1322,16 @@ AWAITING_FIRST_RUN.update({
 # is exactly how EU weekly stayed off the failure alert from the day it
 # was written, and how Member profiles was missing from this file.
 EXEMPT = {
+    # 13 December 2026 (thread "Fill all remaining UK gaps"): written once per
+    # meeting, question or amendment; a quiet week (recess) adds nothing, so a
+    # date check would cry wolf. la_members above is the London heartbeat.
+    "la_items": "London Assembly written answers, one row per question when a Mayor's Question Time report is "
+                "published; recess weeks add none (la_members is the heartbeat)",
+    "la_divisions": "London Assembly plenary votes, one row per vote read from published minutes; weeks "
+                    "without a plenary add none (la_members is the heartbeat)",
+    "la_votes": "members' names on London Assembly votes, written with their la_divisions row",
+    "ni_marshalled": "Stormont Marshalled Lists of Amendments, one row per amendment, written once when a list "
+                     "is published (ni-weekly); weeks without a Bill's amending stage add none",
     # 11 December 2026 (src/votes_set_aside.py): nothing reads a source into it.
     "prov_divisions_set_aside": "Prince Edward Island's leftover halves of page-split divisions, moved out of the "
                                 "live table by hand (jobs/votes-set-aside.sh) and kept; their dates are those of "
@@ -1815,6 +1826,9 @@ ON_DEMAND = {
                      "12 October 2026): the vote tables rebuilt WITHOUT ROWID "
                      "and the store vacuumed (docs/store-split-plan.md Stage 1); "
                      "no cadence is expected.",
+    "London Assembly backfill": "run by hand on the Mac Mini (jobs/la-backfill.sh, "
+                                "13 December 2026): London Assembly votes, questions and "
+                                "members back to autumn 2010; no cadence is expected.",
     "UK fill backfill": "run by hand on the Mac Mini (jobs/uk-fill-backfill.sh, "
                         "12 November 2026): the UK tables the Sunday pull has "
                         "not filled yet, --if-empty; no cadence is expected.",
