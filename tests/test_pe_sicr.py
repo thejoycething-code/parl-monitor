@@ -274,6 +274,25 @@ class RedoTests(unittest.TestCase):
                           if not tool.file_done(conn, u, redo_untrusted=True)], ["old", "old-none", "unseen"])
         self.assertTrue(tool.now() > tool.READER_SINCE)
 
+    def test_the_virtual_sessions_are_read_once_more_whole(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        for url, day, read_at in (("v", "2020-12-02", "2026-12-13T09:50"), ("v-again", "2020-12-02", "2099-01-01T08:00"),
+                                  ("later", "2021-04-01", "2026-12-13T09:50")):
+            conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded, divisions, read_at) "
+                         "VALUES (?,'congreso',?,3,?)", (url, day, read_at))
+        self.assertEqual([tool.file_done(conn, u, redo_untrusted=True) for u in ("v", "v-again", "later")],
+                         [False, True, True])
+        self.assertTrue(tool.file_done(conn, "v"))
+
+    def test_a_sheet_with_no_table_found_is_not_passed_over(self):
+        from unittest import mock
+        with mock.patch.object(tool.ocr, "image_tsv", return_value="x"), \
+                mock.patch.object(tool.pe_sicr, "parse_page", return_value=None), \
+                mock.patch.object(tool.pe_nominal, "is_nominal", return_value=True), \
+                mock.patch.object(tool.pe_nominal, "parse", return_value=None):
+            self.assertEqual(tool.read_page(b"x", "p.jpg"), {"kind": "lost"})
+
 
 class MarkMisreadTests(unittest.TestCase):
     """10 December 2026: marks misread in the 2021-26 votes that did not add up."""
