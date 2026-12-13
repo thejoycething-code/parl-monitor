@@ -24,6 +24,7 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
         (ib-bopib: its archived bulletins, June 2023 to June 2026, since webGTP does not answer the Mini)
         (vc-archive: the archived lists of the group leaders' questions to the Valencian president)
     ga  Galicia        its archived bulletins (the parliament refuses us): March 2024 to October 2026
+    md  Madrid         the same: 68 archived bulletins, 2024 to January 2026
     nc  Navarra      the Wayback Machine's copies of the item pages (the site itself refuses us): a sample
 
 Stored in esr_questions
@@ -1435,17 +1436,22 @@ def parse_ga_bulletin(lines):
 def galicia_bulletins(ctx):
     """The Parlamento refuses us (Akamai, 403), and no Galician host is asked: the Wayback Machine keeps its
     bulletins of the XII, 648 fascicles of 378 of the 446 numbers on 13 December 2026, to 15 October; most of
-    May to September 2026 is missing, though a question answered since is listed again with its answer. The
-    PDFs (about 5 MB each, over 3 GB in all) are not copied into our raw archive: each row names its copy."""
-    q = urllib.parse.urlencode([("url", GA_BULLETINS), ("matchType", "prefix"), ("filter", "statuscode:200"),
+    May to September 2026 is missing, though a question answered since is listed again with its answer."""
+    archived_bulletins(ctx, "ga", GA_BULLETINS, r"/B(12\d{4}(?:_\d+)?)\.pdf$", ga_summary_lines, parse_ga_bulletin)
+
+
+def archived_bulletins(ctx, region, prefix, pattern, read, parse):
+    """Every bulletin the Wayback Machine holds under `prefix`, newest first, each read once. The PDFs (several
+    GB in all) are not copied into our raw archive: each row names its copy there."""
+    q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("filter", "statuscode:200"),
                                 ("collapse", "urlkey"), ("fl", "timestamp,original")])
     try:
-        rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED, "ga-bulletins-wayback-cdx",
-                                                         timeout=180))
+        rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED,
+                                                         region + "-bulletins-wayback-cdx", timeout=180))
     except FetchError as e:
-        ctx.gap("ga bulletins: Wayback index: {0}".format(str(e)[:120]))
+        ctx.gap("{0} bulletins: Wayback index: {1}".format(region, str(e)[:120]))
         return
-    for doc, url in esr_chamber.wayback_items(rows, r"/B(12\d{4}(?:_\d+)?)\.pdf$", "ga-q"):
+    for doc, url in esr_chamber.wayback_items(rows, pattern, region + "-q"):
         if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
             continue
         if ctx.budget.exhausted():
@@ -1464,14 +1470,14 @@ def galicia_bulletins(ctx):
         if raw is None:
             continue
         try:
-            lines = ga_summary_lines(raw)
+            lines = read(raw)
         except Exception as e:                            # pypdf's many errors: a copy cut short
             ctx.gap("{0}: the PDF cannot be read ({1})".format(doc, type(e).__name__))
             continue
         if not any(x.strip() for x in lines):
             ctx.gap("{0}: no text in the copy".format(doc))
             continue
-        date, questions = parse_ga_bulletin(lines)
+        date, questions = parse(lines)
         kept = 0
         for r in questions:
             if r["date"] is None and ctx.have(r["question_id"]):
@@ -1483,9 +1489,72 @@ def galicia_bulletins(ctx):
             ctx.conn.commit()
 
 
+# --- Madrid, from the archived bulletins ----------------------------------------------------------------
+
+MD_BULLETINS = "asambleamadrid.es/static/doc/publicaciones/BOAM_13_"
+MD_KINDS = {"PE": "written", "PCOP": "oral", "PCOC": "oral-committee"}
+MD_ENTRY = re.compile(r"(?s)^(P[A-Z]{1,3}) ?- ?(\d+)/(\d{4}) RGEP[ .]*\d+\. (?:De la|Del|De los|De las) (.+?), del? (?:la |los )?"
+                      r"(G[A-Z]+)\b.*?con el siguiente objeto: ?(.+)$")
+
+
+def md_summary_lines(raw):
+    """The bulletin's first pages, to the first whole text ('──── PE-1329/2024 RGEP.15106 ────')."""
+    import pypdf
+    out = []
+    for page in pypdf.PdfReader(io.BytesIO(raw)).pages:
+        text = page.extract_text() or ""
+        out += text.splitlines()
+        if "────" in text:
+            break
+    return out
+
+
+def parse_md_bulletin(lines):
+    """(date, rows): the questions the summary of one Boletín Oficial lists ('─ PE-1329/2024 RGEP.15106. De la
+    Diputada Sra. X, del GPS, al Gobierno, con el siguiente objeto: ... .... 11632'). Requests for
+    information (PI), several hundred a number, are not questions. Answered ones carry no date."""
+    lines = [" ".join((x or "").split()) for x in lines]
+    head = re.search(r"Número \d+ (\d{1,2} de [a-z]+ de \d{4})", " ".join(lines[:30]))
+    date = esr_diario.first_date(head.group(1)) if head else None
+    out, seen, answered, entry = [], set(), False, None
+
+    def close():
+        m = MD_ENTRY.match(" ".join(entry)) if entry else None
+        if not m or m.group(1) not in MD_KINDS:
+            return
+        qid = "md:{0}-{1}/{2}".format(*m.groups()[:3])
+        title = re.sub(r"[ .…]*(?:\.{3,}|…)[ .…]*[\d -]*$", "", m.group(6)).strip()
+        if qid not in seen and title:
+            seen.add(qid)
+            out.append({"question_id": qid, "kind": MD_KINDS[m.group(1)], "date": None if answered else date,
+                        "title": title, "asker": re.sub(r"^Diputad[oa]s? Sra?e?s?\. ", "", m.group(4)),
+                        "party": m.group(5)})
+    for x in lines:
+        if x.startswith("────"):
+            break
+        if x.startswith("─") or re.match(r"\d\.\d", x):
+            close()
+            entry = [x.lstrip("─ ")] if x.startswith("─") else None
+            if entry is None:
+                answered = x.upper().find("RESPUESTAS A PREGUNTAS") >= 0
+        elif not x:
+            close()
+            entry = None
+        elif entry and "BOLETÍN OFICIAL DE LA ASAMBLEA" not in x:
+            entry.append(x)
+    close()
+    return date, out
+
+
+def madrid_bulletins(ctx):
+    """The Asamblea puts a browser check in front of every page, which is never answered: the Wayback Machine
+    keeps 68 of some 140 numbers of the XIII's BOAM, January 2024 to January 2026 (13 December 2026)."""
+    archived_bulletins(ctx, "md", MD_BULLETINS, r"/BOAM_(13_\d{5})\.pdf$", md_summary_lines, parse_md_bulletin)
+
+
 READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
            "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra, "pv": pais_vasco, "ib-bopib": balears_bulletins,
-           "vc-archive": valencia_archived, "ga": galicia_bulletins}
+           "vc-archive": valencia_archived, "ga": galicia_bulletins, "md": madrid_bulletins}
 
 
 def main(argv=None):
