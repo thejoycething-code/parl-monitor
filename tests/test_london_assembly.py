@@ -47,6 +47,8 @@ Alex Wilson AM proposed and Keith Prince AM seconded the following motion:
 fundamental to London's economic future.”
 7.23
 Upon being put to the vote, the motion was agreed (12 cast votes in favour and 4 votes cast against).
+7.26
+The motion was agreed (15 votes cast in favour and 6 voted, against), with the voting as follows:
 7.24
 The motion was carried unanimously.
 7.25
@@ -121,6 +123,9 @@ class MinutesTests(unittest.TestCase):
     def test_abstentions_without_votes_against(self):
         d = self.divs["7.25"]
         self.assertEqual((d.for_n, d.against_n, d.abstain_n, d.names_status), (2, 0, 1, "exact"))
+
+    def test_a_clerks_slip_in_the_totals(self):
+        self.assertEqual((self.divs["7.26"].for_n, self.divs["7.26"].against_n), (15, 6))
 
     def test_unanimous(self):
         self.assertEqual(self.divs["7.24"].result, "unanimous")

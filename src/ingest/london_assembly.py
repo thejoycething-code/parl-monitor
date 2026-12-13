@@ -217,7 +217,7 @@ class Division:
 
 
 _PARA = re.compile(r"^(\d{1,2}\.\d{1,2})(?:\s+(.*))?$")
-_N = r"(\d+)\s*(?:votes?\s*)?(?:being\s*)?(?:cast\s*)?(?:votes?\s*)?"
+_N = r"(\d+)\s*(?:votes?\s*)?(?:being\s*)?(?:cast\s*|voted\s*,?\s*)?(?:votes?\s*)?"
 _RESULT = re.compile(
     r"was\s*(not\s*)?(carried|agreed|lost|defeated|approved|passed)"
     r"(?:\s*,?\s*\(?\s*(?:with\s*)?" + _N + r"in\s*favour(?:\s*(?:,|and)?\s*" + _N + r"against)?"

@@ -25,6 +25,18 @@ INDEX = "https://record.senedd.wales/XMLExport/?committee=908&page={0}"
 TRANSCRIPT = "https://record.senedd.wales/XMLExport/Download?meetingID={0}&xmlDownloadType=EnglishTranscript"
 TV = "https://www.senedd.tv/en/{0}?startPos={1}"
 
+# The Senedd's own YouTube channel (13 December 2026, the UK gaps thread): every
+# plenary is streamed there twice, "Plenary | Senedd" (English, with the
+# interpretation) and "Cyfarfod Llawn | Senedd" (Welsh). Titles carry no date,
+# so the stream's own date places it. The stream starts some minutes before
+# Senedd.tv's recording (about 700 seconds on 9 December 2026), so the Record's
+# second is moved by an offset measured each sitting: the same five words in
+# the Record and in YouTube's captions, the median over the sitting.
+YT_CHANNEL = "UCfFbE37IX0a-XAKE9yw-CPQ"
+YT_SITTING = r"^\s*plenary\s*\|\s*senedd\b"
+YT_LOOKS = 12           # the newest streams looked at for the day
+MIN_MATCHES = 3
+
 
 def user_agent():
     from src import http
@@ -83,3 +95,52 @@ def speech(rows, name):
 def clock(s):
     s = int(s)
     return "%d:%02d:%02d" % (s // 3600, s % 3600 // 60, s % 60) if s >= 3600 else "%d:%02d" % (s // 60, s % 60)
+
+
+def _fold(w):
+    return re.sub(r"[^a-z0-9']", "", w.lower().replace("\u2019", "'"))
+
+
+def offset(rows, words, span=5, step=12):
+    """Seconds to add to the Record's second to land in the YouTube stream: the median of
+    (caption time - Record second) over English phrases found in the captions; None when fewer than
+    MIN_MATCHES agree (a stream that is not this sitting, or no captions)."""
+    seq = [_fold(w) for _t, w in words]
+    at = {}
+    for i in range(len(seq) - span + 1):
+        at.setdefault(tuple(seq[i:i + span]), words[i][0])
+    got = []
+    for c in rows:
+        if c.get("at") is None or not str(c.get("lang", "")).lower().startswith("en"):
+            continue
+        ws = [_fold(w) for w in c["text"].split()]
+        for k in range(10, min(len(ws) - span, 200), step):
+            key = tuple(ws[k:k + span])
+            if "" in key or key not in at:
+                continue
+            got.append(at[key] - c["at"])
+            break
+    if len(got) < MIN_MATCHES:
+        return None
+    got.sort()
+    mid = got[len(got) // 2]
+    near = [g for g in got if abs(g - mid) <= 60]     # a phrase said twice is an outlier, not a vote
+    if len(near) < MIN_MATCHES:
+        return None
+    near.sort()
+    return near[len(near) // 2]
+
+
+def yt_stream(day, list_fn=None, facts_fn=None):
+    """The day's English plenary stream on the Senedd's channel -> (video, title), or None."""
+    from src import es_youtube as yt
+    listed = (list_fn or yt.listing)(YT_CHANNEL)
+    looks = [(i, t) for i, t in listed if re.search(YT_SITTING, t, re.I)][:YT_LOOKS]
+    for video, title in looks:
+        try:
+            when = (facts_fn or yt.video_facts)(video)[0]
+        except OSError:
+            continue
+        if when == day:
+            return video, title
+    return None

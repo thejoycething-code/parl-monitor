@@ -2109,13 +2109,19 @@ gb-wls:
   route: attached-file
   # by name and day (5 December 2026, src/senedd_tv.py): link and times only. The Record places the speech to
   # the second on Senedd.tv; its player refuses direct requests, so the reply is the speech's own link
-  fetch: link-and-times
   # Chris, 7 December 2026 (07:21): "Ignore robots for senedd.tv". Tried the same day: robots aside, the
   # player (player.senedd.tv) still sends a direct request to /Player/Error, and the site's own download asks
-  # for a reCAPTCHA, an email address and the terms ticked. Neither is got round, so it stays link and times.
+  # for a reCAPTCHA, an email address and the terms ticked. Neither is got round.
+  # 13 December 2026: the Senedd streams every plenary on its own YouTube channel ("Plenary | Senedd",
+  # English; "Cyfarfod Llawn | Senedd", Welsh), so a speech asked for by name is cut from the English stream:
+  # the Record's second, moved by the stream's offset measured from the captions (file_clips.wls_youtube).
+  # Link and times stay the answer when the day's stream or its captions are missing.
+  fetch: youtube
+  channel: UCfFbE37IX0a-XAKE9yw-CPQ
   edits: trim-only        # captions allowed, nothing else altered
   logo: false
-  credit: "Video: Senedd Cymru / Welsh Parliament (senedd.tv)"
+  credit: "Video: Senedd Cymru / Welsh Parliament"
+  post_credit: "Video: Senedd Cymru / Welsh Parliament (YouTube)"
   language: [cy, en]      # Welsh or English: the likelier
   decision: "Chris, 4 December 2026: wire it into James Bot (attached file)."
   source: "Senedd.tv (its clip and download tool)"
