@@ -22,6 +22,20 @@
 #   2023 (13 December 2026): Hal Perry, interim Liberal leader and Leader of
 #   the Opposition from 12 April 2023 (CBC; closed at the end of the year
 #   only because no later roll call names the office).
+#   Leader of the Opposition, 13 December 2026, for the speeches: every listed
+#   Hansard was read for who speaks under their own name. In 2011 each
+#   opposition member but Olive Crane does, and from 27 March 2013 to 30 June
+#   2015 each but Steven Myers, so the spans above reach those days and stop
+#   at the last one read.
+# `sat` tells members of one surname apart (src/ingest/prov_pe_hansard.py): the
+# days each sat, and the title the Hansard prints. Elections of 3 October
+# 2011, 4 May 2015, 23 April 2019 and 3 April 2023; Doug Currie resigned 19
+# October 2017, Hannah Bell elected 27 November 2017, Zack Bell 2 November
+# 2020 (Elections PEI and CBC). The titles: "... Charlottetown-Belvedere. Ms.
+# Bell:" and "... Charlottetown-Winsloe to close debate. Mr. Bell:", Hansard
+# of 23 March 2021. Michael Currie speaks as "Mr. M. Currie" beside "Mr. D.
+# Currie" on 29 April 2010 and in no Hansard read since; Jordan and Richard
+# Brown are printed with initials from 4 June 2015.
 # `offices` are ministers a roll call names whom too few listed Hansards show
 # answering to the office: Darlene Compton, Deputy Premier 9 May 2019 to 14
 # April 2023; Bloyce Thompson (Agriculture), Gilles
@@ -42,8 +56,8 @@ roles:
     - {from: 2015-02-23, to: 2019-05-09, name: Wade MacLauchlan}
     - {from: 2019-05-09, to: 2025-02-21, name: Dennis King}
   leader_of_the_opposition:
-    - {from: 2007-09-04, to: 2010-05-26, name: Olive Crane}
-    - {from: 2013-10-03, to: 2015-02-28, name: Steven Myers}
+    - {from: 2007-09-04, to: 2011-12-01, name: Olive Crane}
+    - {from: 2013-03-27, to: 2015-07-01, name: Steven Myers}
     - {from: 2015-10-15, to: 2017-10-20, name: Jamie Fox}
     - {from: 2017-10-20, to: 2019-04-23, name: James Aylward}
     - {from: 2019-04-23, to: 2023-04-03, name: Peter Bevan-Baker}
@@ -66,3 +80,10 @@ offices:
   - {office: "Minister of Community Services, Seniors and Labour", from: 2010-04-01, to: 2010-05-26, name: Janice Sherry}
   - {office: Minister of Workforce and Advanced Learning, from: 2015-05-20, to: 2016-05-31, name: Richard Brown}
   - {office: Minister of Economic Development and Tourism, from: 2015-05-20, to: 2016-05-31, name: Heath MacDonald}
+sat:
+  - {name: Michael Currie, to: 2011-10-03, title: Mr.}
+  - {name: Doug Currie, to: 2017-10-19, title: Mr.}
+  - {name: Richard Brown, to: 2019-04-23, title: Mr.}
+  - {name: Jordan Brown, from: 2015-05-04, to: 2019-04-23, title: Mr.}
+  - {name: Hannah Bell, from: 2017-11-27, to: 2023-04-03, title: Ms.}
+  - {name: Zack Bell, from: 2020-11-02, title: Mr.}
