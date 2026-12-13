@@ -7,7 +7,10 @@ import gzip
 import importlib.util
 import json
 import os
+import shutil
+import subprocess
 import sys
+import tempfile
 import unittest
 from unittest import mock
 
@@ -147,6 +150,14 @@ class Store(unittest.TestCase):
         self.assertEqual({r[0] for r in self.conn.execute("SELECT positions_source FROM it_divisions")},
                          {tool.UNTRUSTED})
 
+    def test_read_again_and_adds_up_is_no_longer_untrusted(self):
+        with mock.patch.object(st, "adds_up", return_value=False), \
+                mock.patch.object(st, "cut_short", return_value=0):
+            self.store(16, 171, "leg16-171")
+        self.assertEqual(self.store(16, 171, "leg16-171")["untrusted"], 0)
+        self.assertEqual({tuple(r) for r in self.conn.execute(
+            "SELECT positions_source, positions_fetched FROM it_divisions")}, {(None, 0)})
+
     def test_members(self):
         self.conn.execute("INSERT INTO it_members (member_key, chamber, name, camera_id) VALUES "
                           "('C:1','camera','Ivan Scalfarotto','305933')")
@@ -252,6 +263,42 @@ class Walk(unittest.TestCase):
                 else:
                     with self.assertRaises(wanted):
                         tool.fetch(Client(FetchError("u", "f", "s", 1, Exception("x"))), 17, 1)
+
+
+class JobScript(unittest.TestCase):
+    """jobs/it-stenografici-backfill.sh, run beside stubs that only say how they were called."""
+
+    def _run(self, **env):
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        with tempfile.TemporaryDirectory() as tmp:
+            for d in ("jobs", "tools"):
+                os.mkdir(os.path.join(tmp, d))
+            shutil.copy(os.path.join(root, "jobs", "it-stenografici-backfill.sh"), os.path.join(tmp, "jobs"))
+            for name in ("raw_state", "db_state", "it_stenografici"):
+                with open(os.path.join(tmp, "tools", name + ".py"), "w") as fh:
+                    fh.write("import sys; print('CALL {0}', *sys.argv[1:])\n".format(name))
+            base = {k: v for k, v in os.environ.items() if k not in ("LEGS", "SITTINGS", "MINUTES")}
+            done = subprocess.run(["bash", os.path.join(tmp, "jobs", "it-stenografici-backfill.sh")],
+                                  env=dict(base, **env), capture_output=True, text=True)
+        calls = [line for line in done.stdout.splitlines() if line.startswith("CALL it_stenografici")]
+        return done, calls
+
+    def test_whole_legislatures_by_default(self):
+        done, calls = self._run()
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertEqual([c.split()[3] for c in calls], ["17", "16"])
+        self.assertFalse(any("--sittings" in c for c in calls))
+
+    def test_only_the_sittings_named(self):
+        done, calls = self._run(SITTINGS="16:10,674 17:320")
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertEqual([(c.split()[3], c.split()[-2:]) for c in calls],
+                         [("16", ["--sittings", "10,674"]), ("17", ["--sittings", "320"])])
+        self.assertIn("CALL db_state --push", done.stdout)
+
+    def test_a_malformed_list_reads_nothing(self):
+        done, calls = self._run(SITTINGS="674")
+        self.assertEqual((done.returncode, calls), (2, []))
 
 
 if __name__ == "__main__":

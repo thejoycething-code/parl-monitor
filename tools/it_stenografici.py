@@ -223,6 +223,9 @@ def store_sitting(conn, leg, sitting, parts, members, tax, wl, today, positions=
             conn.execute("UPDATE it_divisions SET positions_source=? WHERE division_key=? "
                          "AND positions_fetched=0", (UNTRUSTED, d["key"]))
             continue
+        # Read again and adds up now: no longer marked, so owed() can find it.
+        conn.execute("UPDATE it_divisions SET positions_source=NULL WHERE division_key=? "
+                     "AND positions_fetched=0 AND positions_source=?", (d["key"], UNTRUSTED))
         if not (ours or positions == "all"):
             continue
         rows = []
