@@ -35,7 +35,7 @@ import re
 from src import courts_page as cp
 
 SHOWN = {"ruling": ("judgment", "Ruling"), "exhortation": ("judgment", "Exhortation to the legislature"),
-         "hearing": ("pending", "Hearing")}
+         "hearing": ("pending", "Hearing"), "challenge": ("pending", "Challenge filed")}
 CLIP = 420
 
 
