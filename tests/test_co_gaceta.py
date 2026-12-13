@@ -204,6 +204,21 @@ class NameTests(unittest.TestCase):
         self.assertEqual(s.resolve("senado/perez giraldo carlos"), "senado/perez giraldo carlos")
 
 
+class ListTests(unittest.TestCase):
+    def test_what_a_page_puts_inside_a_list(self):
+        text = ("Por el Sí:\n 6\nPor el No:\n 1\nT\nOTAL:\n 7 votos.\nV\notación nominal a la proposición eliminando\nel artículo 9º\n"
+                "Honorables Senadores\nPor el Sí\nBarrera Rodr íguez Josué Alirio\n10.XII.2024\nFlórez Schneider Gloria Iné s\n"
+                "Gൺർൾඍൺ ൽൾඅ 1125 Miércoles, 2 de julio de 2025 Página 43\nPeralta Epiey ú Martha Isabel\nANEXO No. 27\n"
+                "Amín Saleme Fabio\nCastro José de la Espriella\nEstrada Cordero Julio C ésar\n"
+                "Votación nominal a la proposición eliminando\nel artículo 9º\nHonorables Senadores\nPor el No\nBlel Scaff Nadia\n28.V .2025\n"
+                "En consecuencia, ha sido aprobada.\n")
+        votes = g.votes_in(text)
+        self.assertEqual([(v["yes"], v["no"], v["said_yes"], v["said_no"]) for v in votes], [(
+            ["Barrera Rodríguez Josué Alirio", "Flórez Schneider Gloria Inés", "Peralta Epieyú Martha Isabel",
+             "Amín Saleme Fabio", "Castro José de la Espriella", "Estrada Cordero Julio César"], ["Blel Scaff Nadia"], 6, 1)])
+        self.assertEqual(g._whole_name("Giraldo Hernández óscar Mauricio"), "Giraldo Hernández óscar Mauricio")
+
+
 class HeadingTests(unittest.TestCase):
     def test_every_way_a_sitting_is_dated(self):
         for words, want in (
@@ -220,21 +235,21 @@ class HeadingTests(unittest.TestCase):
         conn, text, lines = store(), fixture(769), []
         undated = re.sub(r"(?i)(Acta\s+(?:de\s+Plenaria\s+)?n[uú]mero)", "Nota", text)
         g.store_text(conn, undated, 2026, 769, TODAY, log=lambda *_: None)
-        conn.execute("UPDATE co_gacetas SET note=REPLACE(note, ?, '')", (g.HEADINGS_V2,))      # as they were stored
+        conn.execute("UPDATE co_gacetas SET note=REPLACE(note, ?, '')", (g.NOTE_MARK,))      # as they were stored
         self.assertEqual(conn.execute("SELECT divisions, stored FROM co_gacetas").fetchone()[:], (10, 0))
         with tempfile.TemporaryDirectory() as raw:
             client = FakeClient({})
             client.raw_dir = raw
-            self.assertEqual(g.redate(conn, client, TODAY, drain.Budget(60), log=lines.append), 1)  # not here: said
+            self.assertEqual(g.reread_archived(conn, client, TODAY, drain.Budget(60), log=lines.append), 1)  # not here: said
             os.makedirs(os.path.join(raw, "2026-11-14"))
             path = os.path.join(raw, "2026-11-14", "co-gaceta_gc-2026-0769-text.json.gz")
             for body, stored in ((undated, 0), (text, 0)):                                  # still none: once only
                 with open(path, "wb") as fh:
                     fh.write(gzip.compress(body.encode("utf-8")))
-                g.redate(conn, client, TODAY, drain.Budget(60), log=lines.append)
+                g.reread_archived(conn, client, TODAY, drain.Budget(60), log=lines.append)
                 self.assertEqual(conn.execute("SELECT stored FROM co_gacetas").fetchone()[0], stored)
-            conn.execute("UPDATE co_gacetas SET note=REPLACE(note, ?, '')", (g.HEADINGS_V2,))
-            g.redate(conn, client, TODAY, drain.Budget(60), log=lines.append)
+            conn.execute("UPDATE co_gacetas SET note=REPLACE(note, ?, '')", (g.NOTE_MARK,))
+            g.reread_archived(conn, client, TODAY, drain.Budget(60), log=lines.append)
         self.assertEqual(conn.execute("SELECT stored, note FROM co_gacetas").fetchone()[0], 10)
         self.assertEqual(client.sent, [])
 
