@@ -1362,7 +1362,14 @@ OTHER += [
          "2026: 235 in 2010, 706 in 2016), classified by the weekly's gate and kept on our ground "
          "in uk_committee_pubs_history, apart from the weekly's items.",
          periods=years("uk_committees_history.py", lambda y, s0, e0: ["--year", str(y)],
-                       last=int(TODAY[:4]) - 1, per=15),
+                       last=int(TODAY[:4]) - 1, per=15)
+         # Hearings and witnesses of earlier Parliaments (13 December 2026):
+         # pull_committees --since/--until lists a year's business (matched on
+         # titles) and reads kept business in full (sessions, witnesses,
+         # transcripts, publications). The store held them from October 2024.
+         + years("pull_committees.py",
+                 lambda y, s0, e0: ["--since", s0, "--until", min(e0, "2024-07-03")],
+                 first=2010, last=2024, per=60, prefix="hearings-"),
          hosts=("committees-api.parliament.uk",)),
     Plan("eu", "committees", "ready", "EP open data committee documents of the watched committees, "
          "by year", "2013",
