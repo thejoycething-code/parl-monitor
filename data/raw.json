@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 287322528,
+      "bytes": 288908946,
       "feeds": [
         "bills",
         "ch-pq-answers",
@@ -6515,11 +6515,11 @@
         "whatson",
         "wms"
       ],
-      "files": 5736,
-      "parts": 5,
+      "files": 5938,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-13T04:39:15Z",
-      "sha256": "0beb9e108018de5ed1195ba16ee95a5f0d6842db2efb13409985636a13900563"
+      "published_utc": "2026-12-13T05:43:45Z",
+      "sha256": "0dcc6a87f18f30f312e2b922992b51146b304b97ce237f0fc7d843df9bc424a2"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
