@@ -277,6 +277,14 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
           *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-4}" ;;
           *) pool=collect; lanes="${MINI_COLLECT_LANES:-2}" ;;
         esac
+        # A lane of its own (13 December 2026): a short, frequent backfill
+        # whose source sets the pace, not our lanes. mx-senate-backfill reads
+        # about 100 SIL pages every two hours; behind four-hour backfills its
+        # 01:20 slot did not start until 07:17 and the slots between were lost.
+        # "# mini_run: lane-pool NAME" gives the job one lane, NAME-1, that no
+        # other job shares.
+        own_pool=$(sed -n 's/^# mini_run: lane-pool \([a-z][a-z0-9]*\)$/\1/p' "$CLONE/jobs/$JOB.sh" 2>/dev/null | head -n 1)
+        [ -n "$own_pool" ] && { pool="$own_pool"; lanes=1; }
         # A re-exec (step 2) already holds its lane: the same PID, the same lane.
         best=1; best_load=
         for i in $(seq 1 "$lanes"); do
