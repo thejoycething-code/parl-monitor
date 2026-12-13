@@ -12,6 +12,7 @@ import sqlite3
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -662,6 +663,18 @@ class SpokenRollCalls(unittest.TestCase):
         self.assertEqual(len(got["members"]), 27)
         self.assertEqual(pe.with_roster(cover, 66, "2020-06-30")["members"][0]["key"], "sonny-gallant")
         self.assertIn("robert-mitchell", {m["key"] for m in pe.with_roster(cover, 66, "2020-06-30")["members"]})
+
+    def test_the_days_own_hansard_is_counted_once(self):
+        """The session's list is made from the first day read, so it holds
+        every other day's Hansard already."""
+        days = [{"date": d} for d in ("2021-11-04", "2021-11-16", "2021-11-17")]
+        ctx = type("Ctx", (), {})()
+        with mock.patch.object(pe, "listed_days", lambda lo, hi: days), \
+                mock.patch.object(pe, "fetch_day", lambda ctx, d: ("text " + d["date"], None, 66, 2)):
+            for day in ("2021-11-04", "2021-11-16"):
+                got = pe.session_texts(ctx, 66, 2, day, "text " + day)
+                self.assertEqual(sorted(d for d, _ in got).count(day), 1, day)
+        self.assertEqual(got[-1], ("2021-11-16", "text 2021-11-16"))
 
     def test_a_stored_member_who_had_left_does_not_keep_the_seat(self):
         """The stored cover nearest 2022 is of July 2019: Heath MacDonald's
