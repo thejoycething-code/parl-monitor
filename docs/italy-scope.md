@@ -821,6 +821,28 @@ winner links to their profile where one member of that chamber in
 print no licence; the pages credit the Ministero dell'Interno (DAIT) and
 cite CAD art. 52 (public data published without a licence are open data).
 
+## The Camera's questions from the Allegato B (13 December 2026)
+
+dati.camera.it's SPARQL has answered 503 since 6 December 2026, so the weekly
+read no question after 5 November, and the history periods of 2021 and 2022
+failed. Every question is also printed in the Allegato B of the sitting it was
+announced at, an HTML page on documenti.camera.it (robots.txt allows it;
+aic.camera.it disallows everything and is never asked). `tools/it_allegato_b.py`
+(parsing in `src/it_allegato_b.py`) reads them from 2008 to now, under the
+same keys.
+
+- **Checked against the store:** of the 116 questions the SPARQL gave for 9
+  September to 5 November 2026, all 116 are found, with the same kind and date.
+  It finds 7 more in those weeks (question time, mostly) and 61 after them.
+- **Not given:** the signatory's parliamentary group. Co-signatories are those
+  printed that day; the SPARQL also counts later ones. A row the SPARQL gave
+  is never overwritten.
+- **Answers:** a written answer received is printed under its question's
+  number; its date fills `answered`.
+- **The weekly** (`tools/it_chamber.py`) still asks the SPARQL first and reads
+  here when it does not answer. `jobs/it-allegato-b-backfill.sh` reads the past
+  by hand; `src/history_plans.py` has it as allegato-16 to allegato-19.
+
 ## The Senate's votes of 2008 to 2018 (13 December 2026)
 
 dati.senato.it refuses us, and Openpolis holds no Senate vote of the 16th or

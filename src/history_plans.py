@@ -836,21 +836,20 @@ QUESTIONS = [
                                     (7, "2011-11-08", "2015-11-11", 200))),
          hosts=("api.sejm.gov.pl",), after=answers("pl")),
     Plan("it", "questions", "ready",
-         "dati.camera.it SPARQL: the Camera's sindacato ispettivo, a year at a time per legislature",
+         "documenti.camera.it: the Allegato B of each sitting, the Camera's sindacato ispettivo",
          "2008",
-         "it_chamber --only questions --term L --since/--until: a year per query keeps each "
-         "answer under the SPARQL cap; keys '<L>/<n>'; the answers by pq_answers_it (16th-19th). "
-         "The Senate's questions are not read.",
+         "tools/it_allegato_b.py, a page a sitting, a legislature a period; keys '<L>/<n>' as the "
+         "weekly's. dati.camera.it's SPARQL, asked until 13 December 2026, answers 503. The answers "
+         "by pq_answers_it (16th-19th). The Senate's questions are not read.",
          periods=tuple(
-             Period("{0}-{1}".format(leg, y), max(s0, "{0}-01-01".format(y)),
-                    min(e0, "{0}-12-31".format(y)),
-                    ("tools/it_chamber.py", "--only", "questions", "--term", str(leg), "--since",
-                     max(s0, "{0}-01-01".format(y)), "--until", min(e0, "{0}-12-31".format(y)),
-                     "--budget-seconds", B), 2)
-             for leg, s0, e0 in ((18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22"),
-                                 (16, "2008-04-29", "2013-03-14"))
-             for y in range(int(e0[:4]), int(s0[:4]) - 1, -1)),
-         hosts=("dati.camera.it", "www.camera.it"), after=answers("it")),
+             Period("allegato-{0}".format(leg), s0, e0,
+                    ("tools/it_allegato_b.py", "--legislature", str(leg), "--to", str(last),
+                     "--budget-seconds", B), last)
+             for leg, s0, e0, last in ((19, "2022-10-13", "2026-12-11", 760),
+                                       (18, "2018-03-23", "2022-10-12", 758),
+                                       (17, "2013-03-15", "2018-03-22", 905),
+                                       (16, "2008-04-29", "2013-03-14", 739))),
+         hosts=("documenti.camera.it",), after=answers("it")),
     Plan("pt", "questions", "ready", "Dados Abertos PerguntasRequerimentos, a legislature at a time",
          "2009",
          "pt_chamber --only questions --term XV ...: that legislature's file (one request "

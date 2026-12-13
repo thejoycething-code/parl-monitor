@@ -569,6 +569,28 @@ def month_windows(since, until):
     return out
 
 
+ALLEGATO_BACK = 40    # sittings before the newest speech read, for a store that has read no Allegato B
+
+
+def allegato_b(run):
+    """The current legislature's questions from the sittings not read yet
+    (tools/it_allegato_b.py)."""
+    if run.dry_run:
+        run.log("  [allegato B] a dry run reads nothing here")
+        return
+    import it_allegato_b as ta
+    pages = ta.known(run.conn, LEG)
+    first = min(pages) if pages else max(1, max(list(known_sittings(run.conn)) or [1]) - ALLEGATO_BACK)
+    n = ta.walk(run.conn, run.client, run.taxes, LEG, run.today, run.budget, first=first, log=run.log)
+    run.docs += n["read"]
+    run.segments += n["questions"]
+    run.questions += n["new"]
+    run.gaps += n["gaps"]
+    run.stopped = run.stopped or bool(n["left"])
+    run.log("  [allegato B] {read} sitting(s) read, {questions} question(s), {new} new on our ground, "
+            "{answers} answer(s) dated".format(**n))
+
+
 def questions(run):
     leg = int(getattr(run, "term", None) or LEG)
     until = getattr(run, "until", None)
@@ -584,13 +606,21 @@ def questions(run):
                 "" if len(windows) == 1 else "-" + last))
         except (FetchError, ValueError) as exc:
             failed += 1
+            down = "503" in _cause(exc) or getattr(exc, "host_skipped", False)
+            if down and len(windows) == 1 and leg == LEG and not until:
+                # The weekly, while dati.camera.it is down (503 to everything
+                # since 6 December 2026): the same questions are in each
+                # sitting's Allegato B.
+                run.log("  dati.camera.it's SPARQL does not answer ({0}); read from the sittings' "
+                        "Allegato B instead".format(_cause(exc)[:60]))
+                allegato_b(run)
+                return
             run.gap("dati.camera.it questions since {0} unreadable: {1}".format(
                 first, _cause(exc)[:100]))
             if getattr(exc, "host_skipped", False):
                 break
-            # The endpoint is down for maintenance (503 to everything since 6
-            # December 2026): two months running say so; the other ten are not
-            # asked, and the run is not counted against the period.
+            # A history period: two months running say so; the other ten are
+            # not asked, and the run is not counted against the period.
             if "503" in _cause(exc) and failed == n + 1 and (n or len(windows) == 1):
                 run.log("  {0} dati.camera.it's SPARQL answers 503".format(cs.SOURCE_DOWN))
                 return
