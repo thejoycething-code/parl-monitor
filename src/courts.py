@@ -255,9 +255,10 @@ def news_rows(conn, cc, since, until, late_days=LATE_DAYS):
     until inclusive): decided in it, or first seen in it when decided at most
     `late_days` before it (a ruling the court published late). The first run
     of a collector seeds years of rulings with first_seen = that day: rows
-    first seen on the table's first day count only by their own date, so
-    switching a court on never floods an edition or the alerts. Shown kinds
-    only."""
+    first seen on their SOURCE's first day count only by their own date, so
+    switching a court on, or a second source for it (Colombia's list of every
+    ruling, 13 December 2026), never floods an edition or the alerts. Shown
+    kinds only."""
     import sqlite3
     conn.row_factory = sqlite3.Row
     try:
@@ -265,18 +266,19 @@ def news_rows(conn, cc, since, until, late_days=LATE_DAYS):
     except ValueError:
         floor = since
     try:
-        seed = conn.execute("SELECT MIN(substr(first_seen,1,10)) FROM {0}".format(
-            table(cc))).fetchone()[0] or ""
+        seeds = {r[0]: r[1] or "" for r in conn.execute(
+            "SELECT source, MIN(substr(first_seen,1,10)) FROM {0} GROUP BY source".format(table(cc)))}
         got = conn.execute(
             "SELECT * FROM {0} WHERE kind IN ({1}) AND ("
             "(substr(date,1,10) > ? AND substr(date,1,10) <= ?) OR "
             "(substr(first_seen,1,10) > ? AND substr(first_seen,1,10) <= ? "
-            " AND substr(first_seen,1,10) != ? AND substr(date,1,10) > ?)) "
+            " AND substr(date,1,10) > ?)) "
             "ORDER BY date DESC".format(table(cc), ",".join("?" * len(SHOWN))),
-            SHOWN + (since, until, since, until, seed, floor)).fetchall()
+            SHOWN + (since, until, since, until, floor)).fetchall()
     except sqlite3.OperationalError:
         return []
-    return [r for r in got if on_ground(r["areas"])]
+    return [r for r in got if on_ground(r["areas"]) and (
+        since < (r["date"] or "")[:10] <= until or (r["first_seen"] or "")[:10] != seeds.get(r["source"]))]
 
 
 def items(conn, cc, since, until):
