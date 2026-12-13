@@ -114,7 +114,7 @@ class MarshalledList:
 
 
 _HEAD = re.compile(r"^(.*?\bBill)\b.*?Marshalled List of Amendments\s*(.*)$", re.I)
-_AMD = re.compile(r"^Amendment\s+(\d+)\s*$", re.I)
+_AMD = re.compile(r"^Amendment\s+(\d+)\b\s*(?:\[[^\]]*\])?\s*$", re.I)
 _TABLER = re.compile(r"^(Mr|Mrs|Ms|Miss|Dr|Lord|Sir|Dame|The Minister|Minister)\b")
 
 
@@ -134,9 +134,15 @@ def parse_amendments(lines):
             close()
             cur, buf, started = int(a.group(1)), [], True
             continue
+        if not started and re.match(r"^Amendment\s*$", ln, re.I):
+            # A stage with one amendment prints it unnumbered (the Criminal Justice Bill's new clause
+            # 11A, 5 March 2013); the Record calls it "the amendment", the division "Amendment 1".
+            cur, buf, started = 1, [], True
+            continue
         if not started:
             continue
-        if re.match(r"^(Back to top|Related Links|Contact us|Accessibility|Privacy)", ln, re.I):
+        if re.match(r"^(Back to top|Related Links|Contact us|Accessibility|Privacy|Find MLAs|Locate MLAs|"
+                    r"News and Media Centre)", ln, re.I):
             break
         buf.append(ln)
     close()
@@ -152,7 +158,9 @@ def parse_list(page):
     m = _HEAD.match(head)
     bill, rest = m.group(1), m.group(2)
     stage = stage_of(rest) or stage_of(head)
-    return MarshalledList(bill_key(bill), stage, _date(rest) or _date(head), parse_amendments(lines))
+    k = lines.index(head)
+    sitting = _date(rest) or _date(head) or _date(" ".join(lines[k + 1:k + 3]))
+    return MarshalledList(bill_key(bill), stage, sitting, parse_amendments(lines))
 
 
 def parse_pdf_text(text):

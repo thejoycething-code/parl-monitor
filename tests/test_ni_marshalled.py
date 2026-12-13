@@ -18,11 +18,11 @@ PAGE = """<html><head><title>x</title></head><body>
 <p>Amendment 1</p><p>Clause 10</p><p>, Page 4, Line 38</p><p>At end insert -</p>
 <p>&lsquo;(3A) the lower rate shall be no less than two thirds of the higher rate.&rsquo;</p>
 <p>Mr Steven Agnew</p>
-<p>Amendment 2</p><p>Clause 26</p><p>At end insert - &lsquo;(c) abortion services shall not be commissioned.&rsquo;</p>
+<p>Amendment 2  [Made]</p><p>Clause 26</p><p>At end insert - &lsquo;(c) abortion services shall not be commissioned.&rsquo;</p>
 <p>Mrs Dolores Kelly</p><p> Mr Alex Attwood</p>
 <p><span>Amendment 3 </span><span> [Negatived on a cross community vote] </span><span>Clause 2</span>
 <span>At end insert - &lsquo;(2B) to promote <em>Irish-medium</em> education.&rsquo;</span></p><p>Mr Trevor Lunn</p>
-<p>Back to top</p><p>Contact us</p></body></html>"""
+<p>Find MLAs</p><p>Locate MLAs</p><p>Back to top</p><p>Contact us</p></body></html>"""
 
 
 class ParseTests(unittest.TestCase):
@@ -37,6 +37,15 @@ class ParseTests(unittest.TestCase):
         self.assertNotIn("Agnew", ml.amendments[1])
         self.assertNotIn("Attwood", ml.amendments[2])
         self.assertNotIn("Contact", ml.amendments[2])
+
+    def test_a_lone_unnumbered_amendment_is_number_one(self):
+        page = ("<p><strong>Criminal Justice Bill Marshalled List of Amendments Further Consideration Stage<br>"
+                "Tuesday 5 March 2013</strong></p><p><strong>Amendment</strong></p><p>New Clause</p>"
+                "<p>After Clause 11 insert - Ending the life of an unborn child</p><p>Mr Paul Givan</p>")
+        ml = nm.parse_list(page)
+        self.assertEqual(ml.sitting, datetime.date(2013, 3, 5))
+        self.assertEqual(list(ml.amendments), [1])
+        self.assertIn("unborn child", ml.amendments[1])
 
     def test_not_a_list(self):
         self.assertIsNone(nm.parse_list("<h1>Welfare Reform Bill</h1>"))
