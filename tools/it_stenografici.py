@@ -395,6 +395,8 @@ def main():
     sittings = [int(s) for s in args.sittings.split(",")] if args.sittings else None
     total, finished = run(conn, client, leg, tax, rc.empty_watchlist(), today,
                           drain.Budget(args.budget_seconds), sittings, args.positions)
+    from src import it_people
+    it_people.link(conn)
     absent = missing_inside(conn, leg)
     if absent and finished:
         print("  {0} sitting(s) of the {1}th have no record at their address: {2}".format(

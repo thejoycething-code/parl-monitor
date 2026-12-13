@@ -2080,8 +2080,9 @@ def row_text(row):
 ABSENT, EXCUSED, PRESENT, OTHER = "absent", "excused", "present", "other"
 
 VOTE_RECORDS = {
-    "it": ("SELECT v.member_key, m.name, v.position, d.date FROM it_votes v JOIN it_divisions d "
-           "USING (division_key) LEFT JOIN it_members m USING (member_key)",
+    "it": ("SELECT COALESCE(m.person_key, v.member_key), COALESCE(p.name, m.name), v.position, d.date "
+           "FROM it_votes v JOIN it_divisions d USING (division_key) LEFT JOIN it_members m "
+           "USING (member_key) LEFT JOIN it_members p ON p.member_key = m.person_key",
            {"absent": ABSENT, "mission": EXCUSED, "present": PRESENT},
            "the Camera's and the Senate's records list 'assente', 'in missione' and 'presente "
            "non votante'"),

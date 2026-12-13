@@ -1350,7 +1350,20 @@ def camera_positions_openpolis(conn, client, today, key, leg, log=print):
     for member, name, grp, position in plist:
         upsert_member(conn, member, "camera", name, grp, None, today)
         positions.append((member, position, grp))
+    note_op_persons(conn, rec)
     return positions, counts
+
+
+def note_op_persons(conn, rec):
+    """Keep each membership's Openpolis person ID (it_members.op_person), the
+    link between one deputy's memberships of two legislatures (it_people)."""
+    from src.it_people import op_person
+    for mv in rec.get("members_votes") or []:
+        m = mv.get("membership") or {}
+        pid = op_person(m)
+        if m.get("id") is not None and pid:
+            conn.execute("UPDATE it_members SET op_person=? WHERE member_key=? AND "
+                         "(op_person IS NULL OR op_person<>?)", (pid, "C:{0}".format(m["id"]), pid))
 
 
 def camera_positions_sparql(conn, client, today, key, names, log=print):
@@ -1637,6 +1650,8 @@ def main():
                                     chamber=args.positions_chamber)
         gaps += g
         print("it-rollcalls: positions for {0} division(s), {1} gap(s)".format(fetched, g))
+    from src import it_people
+    it_people.link(conn)
     gate = senato_gate(client)
     if gate.closed:
         _gap(conn, today, "Senate open data: " + gate.summary())

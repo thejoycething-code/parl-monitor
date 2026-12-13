@@ -26,6 +26,10 @@ KEYS.
     schemes; a member who moves chamber has two keys. The Openpolis slug is
     not used: it carries the birth date and reads '...-none' until Openpolis
     has one, so it can change under a stored vote.
+  * A Camera membership is one legislature's: the same deputy is C:591 in
+    the 19th and C:718 in the 18th, or 'CD:<Camera ID>' before. The keys
+    stay as written; `it_members.person_key` joins one person's keys
+    (src/it_people.py, 13 December 2026) and readers group by it.
 
 GROUP IS STORED PER VOTE, as party is in Canada and the US: Italian members
 change parliamentary group often. `it_votes.grp` is the group at the vote;
@@ -315,6 +319,11 @@ TABLES = TABLES + ("it_steno_sittings",)
 ADDED_COLUMNS = (
     ("it_members", "camera_id", "TEXT"),            # the Camera's deputy ID, '302422'
     ("it_divisions", "positions_source", "TEXT"),   # 'openpolis' / 'camera' / 'senato'
+    # One deputy, one person (13 December 2026, src/it_people.py): the
+    # Openpolis person behind a membership, and the person's canonical key.
+    ("it_members", "op_person", "TEXT"),            # '822250'
+    ("it_members", "person_key", "TEXT"),           # the person's key; NULL: their own
+    ("it_members", "person_via", "TEXT"),           # 'camera_id', 'openpolis', 'name', ...
 )
 
 

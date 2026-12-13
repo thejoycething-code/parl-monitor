@@ -966,12 +966,17 @@ SPECS = {
                      "pl_votes v JOIN pl_divisions d USING (division_key) GROUP BY 1, 3",
         party_note="The club the Sejm's vote record names at each vote."),
     "it": Spec(
+        # One profile per person (src/it_people.py, 13 December 2026): a
+        # deputy's keys of several legislatures read as their person_key.
         "it", "SELECT member_key, name, grp, chamber, NULL, CASE WHEN member_key LIKE 'CD:%' "
-              "AND last_seen < date('now', '-400 days') THEN 0 END FROM it_members",
-        sql_positions("SELECT v.member_key, m.name, v.grp, v.position FROM it_votes v LEFT JOIN "
-                      "it_members m USING (member_key) WHERE v.division_key = ?"),
-        vote_parties="SELECT v.member_key, NULL, v.grp, MIN(d.date), MAX(d.date) FROM it_votes v "
-                     "JOIN it_divisions d USING (division_key) WHERE v.grp IS NOT NULL "
+              "AND last_seen < date('now', '-400 days') THEN 0 END FROM it_members "
+              "WHERE person_key IS NULL OR person_key = member_key",
+        sql_positions("SELECT COALESCE(m.person_key, v.member_key), COALESCE(p.name, m.name), v.grp, "
+                      "v.position FROM it_votes v LEFT JOIN it_members m USING (member_key) "
+                      "LEFT JOIN it_members p ON p.member_key = m.person_key WHERE v.division_key = ?"),
+        vote_parties="SELECT COALESCE(m.person_key, v.member_key), NULL, v.grp, MIN(d.date), "
+                     "MAX(d.date) FROM it_votes v JOIN it_divisions d USING (division_key) "
+                     "LEFT JOIN it_members m USING (member_key) WHERE v.grp IS NOT NULL "
                      "GROUP BY 1, 3",
         history=_it_history,
         party_note="The group the vote record names at each vote; the Senate's group spells "

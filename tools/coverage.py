@@ -1546,6 +1546,9 @@ ON_DEMAND = {
     "Italy questions backfill": "Mac Mini only, by hand (jobs/it-allegato-b-backfill.sh, 13 December 2026): "
                                 "the Camera's questions of 2008 to now from its sittings' Allegato B "
                                 "(tools/it_allegato_b.py)",
+    "Italy deputy persons backfill": "Mac Mini only, by hand (jobs/it-people-backfill.sh, 13 December "
+                                     "2026): the Openpolis person behind each Camera membership, joining "
+                                     "a deputy's keys across legislatures (tools/it_people.py)",
     "Italy sitting records backfill": "Mac Mini only, by hand (jobs/it-stenografici-backfill.sh, "
                                       "11 December 2026): the Camera's roll calls of 2008 to 2018 from "
                                       "its sitting records (tools/it_stenografici.py)",
