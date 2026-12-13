@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 6848006,
+      "bytes": 7203160,
       "feeds": [
         "bills",
         "committee",
@@ -6498,11 +6498,11 @@
         "whatson",
         "wms"
       ],
-      "files": 1731,
-      "parts": 2,
+      "files": 1819,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-13T02:36:19Z",
-      "sha256": "1dfa3cc67d367b910674aa2b55682816352e1f420c00371521311a38744b5732"
+      "published_utc": "2026-12-13T03:54:56Z",
+      "sha256": "2985a17c113018c083d5a8789317bf18aabdbc2f70ad7c36befc02588520bacd"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
