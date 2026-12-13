@@ -111,6 +111,14 @@ class ListAndRead(unittest.TestCase):
                 h.read_day(ctx, day)
 
 
+class HowTheHouseAdjourned(unittest.TestCase):
+    def test_the_printed_forms(self):                # complete PDFs stored unreadable until 13 December 2026
+        for line in ("The House adjourned at 5:30 p.m.", "The House adjourned 5:29 p.m.", "The house adjourned at 5:30 p.m.",
+                     "The Housed adjourned at 5:22 p.m."):
+            self.assertTrue(h._ADJOURNED.match(line), line)
+        self.assertFalse(h._ADJOURNED.match("The House adjourned debate on Motion No. 5."))
+
+
 class StoreDay(unittest.TestCase):
     def test_every_member_turn_resolves(self):
         conn = roster_conn()

@@ -66,7 +66,9 @@ _POLL = re.compile(r"^(?:Agree|Disagree|Désaccord|D’accord|D'accord)\.?\s*$",
 _TERMINAL = re.compile(r"[.?!:”\"')\]—]\s*$")
 _FUNCTION_END = re.compile(r"\b(?:of|the|and|in|on|for|to|a|an|with|re)\s*$", re.I)
 _FRONT_END = re.compile(r"^Published under the authority of the Speaker", re.I)
-_ADJOURNED = re.compile(r"^The House adjourned at\b", re.I)
+# "The House adjourned 5:29 p.m." (8 December 2011), "The Housed adjourned at"
+# (13 December 2012), "The house adjourned at" (27 March 2014): complete PDFs.
+_ADJOURNED = re.compile(r"^The Housed? adjourned (?:at\b|\d)", re.I)
 _TITLED = re.compile(r"^(Hon\.\s+)?(?:Mr|Ms|Mrs|Miss|Dr)\.\s+(.+)$")
 _NAME = r"[A-Z][A-Za-z'’\-]+"
 
@@ -199,7 +201,7 @@ def read_day(ctx, day):
     # "The House adjourned at 5:30 p.m." on a line of its own; in the 2010
     # layout "House adjourned at 5:28 p.m." after the Speaker's words, mid-line
     # (32-1-252, 8 November 2010).
-    if not re.search(r"(?m)^\s*The House adjourned at\b|\bHouse adjourned at\s+\d", text):
+    if not re.search(r"(?mi)^\s*The Housed? adjourned (?:at\b|\d)|\bHouse adjourned at\s+\d", text):
         raise Unreadable("the Hansard PDF ends before the House adjourned")
     return parse_day(text), []
 
