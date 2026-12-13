@@ -1016,6 +1016,15 @@ QUESTIONS = [
                        for a, b in [("2026-01-01", "2026-12-12"), ("2025-01-01", "2025-12-31"),
                                     ("2023-11-01", "2024-12-31")]),
          hosts=("diputados.gob.bo",)),
+    Plan("hn", "speeches", "ready", "The Congreso's actas, as C-Libre published them", "2011",
+         "hn_chamber: 402 actas, 2011 to 2021; those of 2011 to 2018 give each contribution in full, the later "
+         "ones are extracts. Under 2 MB each, a few seconds an acta.",
+         periods=tuple(Period("year-" + a[:4], a, b,
+                              ("tools/hn_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), 235)
+                       for a, b in [("2017-01-01", "2021-12-31"), ("2014-01-01", "2016-12-31"),
+                                    ("2011-01-01", "2013-12-31")]),
+         hosts=("clibrehonduras.com",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),
     Plan("pe", "questions", "ready", "Congreso pedidos API, 2021-2026 single chamber", "2021",

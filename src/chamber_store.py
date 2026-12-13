@@ -134,6 +134,9 @@ COUNTRIES["ec"] = ("speeches",)
 # Bolivia (13 December 2026): the Diputados' verbatim record, El Redactor
 # (tools/bo_chamber.py).
 COUNTRIES["bo"] = ("speeches",)
+# Honduras (13 December 2026): the Congreso's actas of 2011 to 2021, as C-Libre
+# published them (tools/hn_chamber.py).
+COUNTRIES["hn"] = ("speeches",)
 # Countries with no src/editions/<cc>.py: the taxonomy files their chamber
 # collector reads (as their vote collector does).
 NO_EDITION_TAXONOMIES = {"do": (("taxonomy-es.yaml", "do"),),
@@ -144,7 +147,8 @@ NO_EDITION_TAXONOMIES = {"do": (("taxonomy-es.yaml", "do"),),
                          "pa": (("taxonomy-es.yaml", "pa"),),
                          "cl": (("taxonomy-es.yaml", "cl"),),
                          "ec": (("taxonomy-es.yaml", "ec"),),
-                         "bo": (("taxonomy-es.yaml", "bo"),)}
+                         "bo": (("taxonomy-es.yaml", "bo"),),
+                         "hn": (("taxonomy-es.yaml", "hn"),)}
 
 
 def heartbeat(cc):
