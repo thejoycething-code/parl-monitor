@@ -2434,3 +2434,12 @@ Checked the same day: the Wayback Machine holds only a few parlament.hu bill PDF
 of the felicitas or W-API replies (POST queries are not archived), so it cannot fill the votes. The Sejm
 API's `/sejm/term10/proceedings` list, which gave an F5 WAF page on 9 December, answers 200 JSON again.
 
+## Hungary's sitting broadcasts as a stand-in record (13 December 2026)
+
+The Assembly streams every sitting day on its own YouTube channel (@OrszaggyulesELO). YouTube's Hungarian
+captions of the 7 December sitting (tIhCo7HvAEs, 81,000 words) hold every speech (100 handovers, "megadom a
+szót X-nek ... parancsoljon", each speaker's turn ending at the captions' next ">>") and every announced result
+("Az Országgyűlés ... 117 igen, 50 nem szavazattal, nulla tartózkodás mellett elfogadta": 24 on that day, numbers
+in digits or words). `tools/hu_captions.py` keeps them in `hu_caption_record`, provisional and apart from the
+official tables, only for sitting days the official record does not cover; the edition shows them marked as
+from the broadcast. No names of who voted how: those come only from the official record.

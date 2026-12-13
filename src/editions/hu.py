@@ -294,6 +294,64 @@ def votes(conn, since, until, wl):
     return out
 
 
+CAPTION_NOTE = ("Provisional: the result as the chair announced it on the sitting's broadcast "
+                "(parlament.hu could not be read). Who voted how follows once the official record is read.")
+
+
+def caption_votes(conn, since, until):
+    """Votes on our ground from the sitting broadcasts' captions (src/hu_captions.py, 13 December 2026), only for
+    days the official record does not cover yet."""
+    try:
+        rows = ce.rows(conn, "SELECT * FROM hu_caption_record WHERE kind = 'vote' AND areas IS NOT NULL AND "
+                             + ce.window_sql("date") + " AND date NOT IN (SELECT DISTINCT date FROM hu_divisions "
+                             "WHERE date IS NOT NULL) ORDER BY date, video, seq", (since, until))
+    except Exception:                                       # noqa: BLE001  (no captions table in this store)
+        return []
+    out = []
+    for r in rows:
+        result = "passed" if r["passed"] == 1 else ("not passed" if r["passed"] == 0 else None)
+        text = ce.clean(r["text"] or "")
+        lines = [ce.tally_line(r["yes"], r["no"], r["abstain"], result=result), CAPTION_NOTE]
+        url = "https://www.youtube.com/watch?v={0}&t={1}s".format(r["video"], int(r["at_s"] or 0))
+        out.append(ce.vote("hu", "caption {0}#{1}".format(r["video"], r["seq"]), r["date"],
+                           "Announced at the sitting", ce.areas_of(r["areas"]), r["tier"], False, lines,
+                           terms=r["matched_terms"], url=url,
+                           takeaway="As put in the chamber: " + text[-300:]))
+    return out
+
+
+def caption_speeches(conn, since, until):
+    """One item per sitting day: the speeches on our ground heard on the broadcast, for days with no official
+    speeches stored yet (src/hu_captions.py)."""
+    try:
+        rows = ce.rows(conn, "SELECT * FROM hu_caption_record WHERE kind = 'speech' AND areas IS NOT NULL AND "
+                             + ce.window_sql("date") + " AND date NOT IN (SELECT DISTINCT date FROM hu_speeches "
+                             "WHERE date IS NOT NULL) ORDER BY date, video, seq", (since, until))
+    except Exception:                                       # noqa: BLE001
+        return []
+    days = {}
+    for r in rows:
+        days.setdefault(r["date"], []).append(r)
+    out = []
+    for day, rs in sorted(days.items()):
+        areas = sorted({a for r in rs for a in ce.areas_of(r["areas"])})
+        lines = ["{0}: “{1}”".format(r["speaker"] or "A speaker the captions did not name",
+                                    ce.clip(ce.clean(r["excerpt"] or ""), 220)) for r in rs[:8]]
+        if len(rs) > 8:
+            lines.append("And {0} more on our ground, in the store.".format(len(rs) - 8))
+        lines.append("Provisional: heard on the sitting's broadcast captions (parlament.hu could not be read); "
+                     "names and wording follow from the official record.")
+        first = rs[0]
+        out.append(ce.item("hu", "speech", "captions-" + day, day, "Speeches at the sitting of " + day, areas,
+                           min([r["tier"] for r in rs if r["tier"]] or [None]) if any(r["tier"] for r in rs)
+                           else None, False, lines=lines,
+                           url="https://www.youtube.com/watch?v={0}&t={1}s".format(first["video"],
+                                                                                 int(first["at_s"] or 0)),
+                           takeaway="{0} speech{1} on our ground at the sitting, from its broadcast".format(
+                               len(rs), "" if len(rs) == 1 else "es")))
+    return out
+
+
 def paper_takeaway(r):
     kind = PAPER_KINDS.get(r["kind"], "paper")
     subs = json.loads(r["submitters"] or "[]")
@@ -368,6 +426,7 @@ def items(conn, since, until, wl):
     """The gazette's laws and notices, and (from karzat, HU7) the votes and
     papers dated in the window."""
     return gazette(conn, since, until, wl) + votes(conn, since, until, wl) \
+        + caption_votes(conn, since, until) + caption_speeches(conn, since, until) \
         + papers(conn, since, until, wl)
 
 

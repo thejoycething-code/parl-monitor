@@ -104,6 +104,15 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
     echo "  [gap] hu-felicitas failed (exit $r); the votes stored so far stand"
   fi
 fi
+# The sitting broadcasts' captions (tools/hu_captions.py, 13 December 2026): speeches and announced vote totals,
+# provisional, for sitting days the official record does not cover (parlament.hu behind its CAPTCHA). YouTube only.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  r=0
+  python3 tools/hu_captions.py --budget-seconds "$(bash tools/collector_budget.sh 900 "$SECONDS")" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] hu-captions failed (exit $r); the official record stands"
+  fi
+fi
 # What an amendment vote is ON (tools/amendment_text.py, src/amendtext_hu.py):
 # the amendment's PDF beside its paper (the link the W-API gives), its
 # purpose from "Módosító javaslat" to "Indokolás", matched with taxonomy-hu;
