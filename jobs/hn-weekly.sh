@@ -46,6 +46,14 @@ rc=0
 # the later steps, at most 40 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
 python3 tools/hn_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2400 "$SECONDS")" || rc=$?
+# The minutes of debate (tools/hn_chamber.py, 13 December 2026): 2011 to 2021
+# are read by the history backfill; this asks whether a later year is up. Its
+# failure is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/hn_chamber.py --only speeches \
+    --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || [ $? -eq 3 ] || echo "  [gap] hn-chamber failed; the next run retries"
+fi
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/hn.json (committed with data/). Never stops the run.

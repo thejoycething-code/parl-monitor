@@ -509,3 +509,14 @@ Phase list: **done**. A same-day alert for new items on our ground, a step of th
   of plenary session 175 has `resultado: null`; no actas or Diario de
   Debates are published. portalunico.iaip.gob.hn answers 403 to our UA.
   Tallies appear only in press releases.
+
+## Plenary speeches, 2011 to 2018 (13 December 2026, branch `hn-actas`)
+
+This corrects "no actas are published" above. The Congreso's own site has none and the transparency portal (portalunico.iaip.gob.hn) answers us with a bot check, which we leave alone; but the free-expression committee **C-Libre** put the Congreso's actas of 2011 to 2021 on its own site, clibrehonduras.com: 402 files, one page a year, each a PDF with its text, open to robots.
+
+`tools/hn_chamber.py` reads them into `hn_speeches` and `hn_record_reads` through the history plan `hn speeches`. The weekly only asks whether a later year has been put up.
+
+- The actas of 2011 to 2018 (328 files) set each contribution down in full ("El Honorable Diputado X expresó: ..."). Those of 2019 to 2021 are two to six page extracts of what was moved and approved, with no words of any member in the five sampled; the January 2021 debate on the constitutional ban on abortion is not there.
+- An acta covers several days; each contribution carries the day the sitting was resumed on.
+- The roster holds today's members only. One who sat then and sits now is joined by name (three names at least); no party is given, because the party of the day is not known.
+- The chair and the secretaries are not stored. The minutes print no member's vote.

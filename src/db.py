@@ -3260,6 +3260,9 @@ TABLES = (
     # Bolivia's, from El Redactor (13 December 2026, tools/bo_chamber.py).
     "bo_speeches",
     "bo_record_reads",
+    # Honduras's, from the actas C-Libre published (13 December 2026, tools/hn_chamber.py).
+    "hn_speeches",
+    "hn_record_reads",
     "cl_record_reads",
     "uy_record_reads",
     # Colombia's, from the Gaceta del Congreso (13 December 2026, tools/co_chamber.py).

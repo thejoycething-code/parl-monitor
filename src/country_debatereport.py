@@ -138,6 +138,8 @@ SOURCES = {
     "ec": "Actas of the Pleno (archivo.asambleanacional.gob.ec)",
     # Bolivia (13 December 2026, tools/bo_chamber.py).
     "bo": "El Redactor of the Cámara de Diputados (diputados.gob.bo)",
+    # Honduras (13 December 2026, tools/hn_chamber.py).
+    "hn": "Actas of the Congreso Nacional, 2011 to 2021 (clibrehonduras.com)",
 }
 LANGUAGES = {"nl": "Dutch", "ch": "German, French or Italian", "at": "German", "fr": "French",
              "be": "Dutch or French", "hr": "Croatian", "sk": "Slovak", "pl": "Polish",
