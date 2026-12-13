@@ -52,17 +52,19 @@ rc=0
 # The collector's budget is what the job's limit leaves after the publish and
 # the later steps, at most 45 minutes (tools/collector_budget.sh): a fixed
 # budget plus the Mini's 15-minute store upload overran the hour (10 October).
-# The third argument keeps the regional councils' 5 minutes and the Senate
-# amendment texts' 5 minutes (below) out of it.
-python3 tools/it_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 1500)" || rc=$?
+# The third argument keeps the regional councils' 25 minutes and the later
+# steps' 20 (below) out of it; the plist gives the job 90 minutes.
+python3 tools/it_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 2700)" || rc=$?
 # The regional councils (IT3, tools/it_regions.py, docs/italy-regions-scope.md):
 # Lombardia, Lazio, Campania, Toscana, Marche and the Provincia autonoma di
 # Trento into it_reg_acts, before the edition, which shows them in a section of
-# their own. About sixty requests. Its failure (exit other than 0 or 3) is a [gap] line,
+# their own. Twenty-five minutes since 13 December 2026: with five, the run of
+# 12 December stopped after seven councils, and five had never been read.
+# Its failure (exit other than 0 or 3) is a [gap] line,
 # never the run's.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   r=0
-  python3 tools/it_regions.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" || r=$?
+  python3 tools/it_regions.py --budget-seconds "$(bash tools/collector_budget.sh 1500 "$SECONDS" 900)" || r=$?
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
     echo "  [gap] the regional councils step failed (exit $r); last week's acts stand"
   fi
