@@ -43,15 +43,18 @@ Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
 
 from __future__ import annotations
 
+import contextlib
 import datetime
 import difflib
 import html
 import os
 import re
 import shutil
+import signal
 import subprocess
 import sys
 import tempfile
+import threading
 import unicodedata
 import urllib.parse
 
@@ -67,6 +70,9 @@ READER = "ec-1"
 HOST = "archivo.asambleanacional.gob.ec"
 BASE = "https://" + HOST
 TIMEOUT = 300
+SLOW = 900                     # seconds a file may take in all: the archive sometimes trickles 2 KB a second,
+#                                which no read timeout notices (13 December 2026: 22 minutes for 2 MB)
+SLOW_STOP = 2                  # files in a row that slow: the rest wait for another day
 PAGE = 100
 MAX_PAGES = 600
 CHAMBER = "Asamblea Nacional"
@@ -455,19 +461,51 @@ def speeches(run):
         len(listed), since, until, len(todo), closed))
     if not run.until:
         todo = todo[:WEEKLY_MAX]
-    roll = Roll(run.conn)
+    roll, slow = Roll(run.conn), 0
     for i, e in enumerate(todo):
         if run.out_of_time("plenary minutes", len(todo) - i):
             return
         try:
             process(run, e, roll)
+            slow = 0
+        except TooSlow as exc:
+            slow += 1
+            run.gap("acta {0} of {1} ({2}): {3}".format(e["acta"] or "?", e["date"], e["slug"], exc))
+            if slow == SLOW_STOP:
+                run.gap("the archive is too slow today: {0} set(s) of minutes left for the next run".format(
+                    len(todo) - i - 1))
+                return
         except (FetchError, subprocess.SubprocessError, OSError) as exc:
             run.gap("acta {0} of {1} ({2}): {3}: {4}".format(e["acta"] or "?", e["date"], e["slug"],
                                                              type(exc).__name__, str(exc)[:120]))
 
 
+class TooSlow(Exception):
+    """Not an OSError: the client would take one for a failure to retry."""
+
+
+@contextlib.contextmanager
+def within(seconds):
+    """Raise TooSlow when the block takes longer; no limit off the main thread."""
+    if threading.current_thread() is not threading.main_thread():
+        yield
+        return
+
+    def late(_signum, _frame):
+        raise TooSlow("not read in {0} seconds".format(seconds))
+    before = signal.signal(signal.SIGALRM, late)
+    signal.setitimer(signal.ITIMER_REAL, seconds)
+    try:
+        yield
+    finally:
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        signal.signal(signal.SIGALRM, before)
+
+
 def process(run, entry, roll):
-    raw = run.client.get_bytes(BASE + entry["pdf"], FEED, "acta-" + entry["slug"][:60], archive=False, timeout=TIMEOUT)
+    with within(SLOW):
+        raw = run.client.get_bytes(BASE + entry["pdf"], FEED, "acta-" + entry["slug"][:60], archive=False,
+                                   timeout=TIMEOUT)
     doc_id, url = entry["id"], BASE + "/index.php/" + entry["slug"]
     if not raw.startswith(b"%PDF"):
         run.gap("acta {0} of {1} ({2}): the file is not a PDF".format(entry["acta"] or "?", entry["date"],

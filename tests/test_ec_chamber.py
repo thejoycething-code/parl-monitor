@@ -3,6 +3,7 @@
 import json
 import os
 import sys
+import time
 import unittest
 from types import SimpleNamespace
 from unittest import mock
@@ -142,6 +143,29 @@ class RunTests(unittest.TestCase):
             ("Perez Lopez Juan", None, "member")])
         self.assertEqual(rows[0][3:], ("2024-02-08", "https://archivo.asambleanacional.gob.ec/index.php/acta-a"))
         self.assertIn(1, json.loads(conn.execute("SELECT areas FROM ec_speeches").fetchone()[0]))
+
+
+class SlowTests(unittest.TestCase):
+    def test_a_trickling_file_is_left_for_another_day(self):
+        conn, asked, gaps = db.init_db(db.connect(":memory:")), [], []
+        ec_store.ensure_schema(conn)
+
+        class Client:
+            def get_bytes(self, url, *a, **k):
+                if "browse" in url:
+                    return PAGE.encode("utf-8")
+                asked.append(url)
+                time.sleep(5)
+        run = cs.Run("ec", conn, Client(), "2026-12-13", "2009-01-01", SimpleNamespace(exhausted=lambda: False),
+                     cs.load_taxonomies("ec"), log=lambda *_: None)
+        run.until = "2024-12-31"
+        run.gap = lambda detail, permanent=False: gaps.append(detail)
+        began = time.time()
+        with mock.patch.object(ec, "SLOW", 0.05):
+            ec.speeches(run)
+        self.assertLess(time.time() - began, 4)
+        self.assertEqual(len(asked), ec.SLOW_STOP)
+        self.assertIn("too slow today: 1 set(s)", gaps[-1])
 
 
 if __name__ == "__main__":
