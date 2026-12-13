@@ -79,6 +79,8 @@ DOCUMENT = HOST + "api/v2/documents/{0}?format=application%2Fld%2Bjson"
 MEP_IDS = os.path.join(ROOT, "config", "eu-mep-ids.json")
 # A label that opens with its document's reference has no title.
 REFERENCE = re.compile(r"^(RC-)?([ABC])(\d+)-(\d{4})/(\d{4})\b")
+# A label with its title: 'Foreign interference ... – A9-0022/2022 – Sandra Kalniete – § 3'.
+TITLED = re.compile(r"^(.+?)\s+[-\u2013]\s+((?:RC-)?[ABC]\d+-\d{4}/\d{4})\b")
 STAMP = re.compile(r"\s*\d{2}/\d{2}/\d{4} \d{2}:\d{2}:\d{2}(?:\.\d+)?\s*$")
 POSITIONS = (("Result.For", "favor"), ("Result.Against", "against"),
              ("Result.Abstention", "abstention"))
@@ -137,10 +139,22 @@ def document_id(label):
 
 
 class Titles:
-    """English titles of the texts voted on, each asked once."""
+    """English titles of the texts voted on: from the annex itself first (the
+    first vote on a text prints its title, later ones drop it; 409 roll calls
+    of 2020-24 were left untitled before this, mostly C9- proposals the
+    documents API does not hold), else asked of the API once a text."""
 
     def __init__(self, client):
         self.client, self.cache, self.untitled = client, {}, 0
+
+    def learn(self, label):
+        """Note the title a titled label prints for its reference."""
+        m = TITLED.match(label)
+        if m and not REFERENCE.match(label):
+            doc = document_id(m.group(2))
+            title = " ".join(m.group(1).split())
+            if doc and title and not self.cache.get(doc):
+                self.cache[doc] = title
 
     def get(self, doc):
         if doc not in self.cache:
@@ -266,6 +280,8 @@ def pull(conn, client, sittings, today, tax=None, wl=None, budget=None, log=prin
             if any(v["unknown"] for v in votes) and french and french != url:
                 learn_mep_ids(client.get_bytes(french, FEED, "rcv-fr-" + date, archive=False), ids)
                 votes = parse_rcv(raw, ids)
+            for v in votes:
+                titles.learn(v["label"])
             for v in votes:
                 v["label"] = titles.label(v["label"])
         except FetchError as exc:
