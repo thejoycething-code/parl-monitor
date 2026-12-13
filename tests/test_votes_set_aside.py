@@ -125,6 +125,39 @@ class PeruTests(Base):
         self.assertEqual(vsa.restore(self.conn, "pe"), (1, 1))
 
 
+class PeruRecordTests(Base):
+    store = pe_store
+
+    def record(self, key, time, match, votes=0, date="2017-03-08", seen="2026-12-10", url="u"):
+        self.conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, time, source_url, yes, "
+                          "counts_match, last_seen) VALUES (?,'congreso',?,?,?,5,?,?)", (key, date, time, url, match, seen))
+        self.conn.executemany("INSERT INTO pe_votes (division_key, name_raw, position) VALUES (?,?,'SI')",
+                              [(key, "M%d" % i) for i in range(votes)])
+
+    def test_only_the_totals_only_copy_moves_and_it_comes_back(self):
+        now = "2026-12-13"
+        self.record("old", "10:11", 0)
+        self.record("new", "10:11", 1, 3, seen=now)
+        self.record("old-votes", "10:20", 0, 1)                 # holds a member's vote
+        self.record("new-votes", "10:20", 1, 3, seen=now)
+        self.record("alone", "10:30", 0)
+        self.record("old-18", "10:11", 0, date="2018-03-08")     # not 2017
+        self.record("new-18", "10:11", 1, 3, date="2018-03-08", seen=now)
+        self.record("old-two", "10:40", 0)                      # two to choose from
+        self.record("new-a", "10:40", 1, 3, seen=now)
+        self.record("new-b", "10:40", 1, 3, seen=now)
+        self.record("elsewhere", "10:30", 1, 3, seen=now, url="v")
+        before = rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1")
+        votes = rows(self.conn, "SELECT * FROM pe_votes ORDER BY 1, 2")
+        self.assertEqual(vsa.move(self.conn, "pediv", TODAY)["moved"], 1)
+        self.assertEqual(rows(self.conn, "SELECT division_key, yes, kept FROM pe_divisions_set_aside"),
+                         [("old", 5, "new")])
+        self.assertEqual(rows(self.conn, "SELECT * FROM pe_votes ORDER BY 1, 2"), votes)
+        self.assertEqual(vsa.restore(self.conn, "pediv"), (1, 0))
+        self.assertEqual(rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1"), before)
+        self.assertEqual(vsa.APPROVED["pediv"], 23)
+
+
 class ChileTests(Base):
     store = cl_store
 
