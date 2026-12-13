@@ -9,16 +9,17 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68946`
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “yes” 3, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no\_show” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (6): “yes” 4, “no” 1, “no\_show” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no\_show” 1; organ donation: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) | organ donation, tier 1 |
 | 12 Nov 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
@@ -31,18 +32,19 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (6)
+## Declared interests (7)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | Mitglied des Aufsichtsrates, Lüneburger Wohnungsbau GmbH (LüWoBau) |  |  |  |
 |  | Mitglied des Beirates, ehrenamtlich, Deutsche Unternehmensinitiative Energieeffizienz e.V. (DENEFF) |  |  |  |
+|  | Mitglied des Kreistages (ab 01.11.2026), Landkreis Lüneburg |  |  |  |
 |  | Mitglied des Stadtrates (bis 04.11.2026), Hansestadt Lüneburg |  |  |  |
 |  | Wissenschaftliche Angestellte (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Umweltbundesamt |  |  |  |
 | Einkommen im Jahr 2025 | Mitglied des Stadtrates (bis 04.11.2026), Hansestadt Lüneburg |  |  |  |
 | Einkommen im Jahr 2026 | Mitglied des Stadtrates (bis 04.11.2026), Hansestadt Lüneburg |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 6 November 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 December 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

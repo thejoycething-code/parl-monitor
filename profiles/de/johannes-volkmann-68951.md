@@ -9,17 +9,18 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68951`
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “yes” 3, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1, “yes” 1; marriage and family: “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (6): “yes” 3, “no” 2, “no\_show” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no\_show” 1, “yes” 1; marriage and family: “no” 1; organ donation: “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 4, against it 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) · **against their party's majority** (derived from the roll call) | organ donation, tier 1 |
 | 12 Nov 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
@@ -45,7 +46,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |---|---|---|---|---|
 |  | Beisitzer des Bundesvorstandes, ehrenamtlich, Paneuropa-Union Deutschland e.V. |  |  |  |
 |  | Beisitzer des Vorstandes (ab 04.05.2026), Deutsch-Koreanisches Forum e.V. |  |  |  |
-|  | Lektor (ab 01.03.2026), Universität Graz |  |  |  |
+|  | Lektor (01.03. bis 31.08.2026), Universität Graz |  |  |  |
 |  | Mitglied der Gemeindevertretung, ehrenamtlich (bis 17.04.2026), Gemeinde Lahnau |  |  |  |
 |  | Mitglied des Aufsichtsrates, ehrenamtlich (bis 01.06.2026), Gesellschaft für Wirtschaftsförderung, Ausbildungs- und Beschäftigungsinitiativen mbH |  |  |  |
 |  | Mitglied des Kreistages, ehrenamtlich (ab 15.03.2026), Lahn-Dill-Kreis |  |  |  |
@@ -58,7 +59,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Stellv. Mitglied des Kuratoriums, ehrenamtlich (ab 01.09.2025), Bundeskanzler-Helmut-Kohl-Stiftung |  |  |  |
 |  | Vorsitzender des Kreistages (bis 15.03.2026), Lahn-Dill-Kreis |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 11 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 December 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

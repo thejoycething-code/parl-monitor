@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 2013281544,
+      "bytes": 2019940524,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6494,6 +6494,9 @@
         "committee",
         "committees",
         "consultation",
+        "de-agenda",
+        "de-govdocs",
+        "de-ministers",
         "division",
         "do-agenda",
         "do-amendment-text",
@@ -6562,11 +6565,11 @@
         "whatson",
         "wms"
       ],
-      "files": 43296,
-      "parts": 9,
+      "files": 43458,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-13T19:30:08Z",
-      "sha256": "7a792d676a867e78aa1d0b1e8a438e356f07b4a1d9f71d2f1e7c01b72b0e37af"
+      "published_utc": "2026-12-13T20:33:55Z",
+      "sha256": "543d7ec8c013259bc6d424ac4a37f0d3c7f679a311046aaf1b5ffa47149afd77"
     },
     "captions": {
       "bytes": 2035476,

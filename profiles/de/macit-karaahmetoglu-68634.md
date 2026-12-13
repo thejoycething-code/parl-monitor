@@ -9,10 +9,10 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68634`
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “yes” 3, “no” 2.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1.
+Recorded positions (6): “yes” 3, “no” 2, “no\_show” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1; organ donation: “no\_show” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -20,16 +20,17 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) | organ donation, tier 1 |
 | 12 Nov 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | SPD (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 | 6 Nov 2025 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
-## Committees and groups (10)
+## Committees and groups (9)
 
 - **Committees:** **Ausschuss für Recht und Verbraucherschutz (stellvertretendes Mitglied)** (on our ground: the legal affairs committee (sex-based rights, free speech, family law, surrogacy)); Ausschuss für die Angelegenheiten der Europäischen Union (ordentliches Mitglied); Ausschuss für Wahlprüfung, Immunität und Geschäftsordnung (Vorsitzender; ordentliches Mitglied); Auswärtiger Ausschuss (stellvertretendes Mitglied); Gemeinsamer Ausschuss (stellvertretendes Mitglied); Unterausschuss Internationale Ordnung, Vereinte Nationen und internationale Organisationen (Obmann; ordentliches Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied); Wahlprüfungsausschuss (Vorsitzender; ordentliches Mitglied).
-- **Cross-party groups:** Deutsch-Südkaukasische Parlamentariergruppe (Vorstand); Parlamentariergruppe Arabischsprachige Staaten des Nahen und Mittleren Ostens (Vorstand).
+- **Cross-party groups:** Deutsch-Südkaukasische Parlamentariergruppe (Vorstand).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -9,17 +9,18 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68894`
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “yes” 3, “no” 2.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+Recorded positions (6): “yes” 4, “no” 2.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1; organ donation: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) | organ donation, tier 1 |
 | 12 Nov 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
@@ -32,7 +33,7 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (23)
+## Declared interests (25)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -49,6 +50,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 174, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 | Einkommen im Jahr 2025 | Rechtsanwalt - Mandant 175, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 | Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 153, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 3 |  |
+| Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 173, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 | Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 176, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 | Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 177, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 | Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 178, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 1 |  |
@@ -59,8 +61,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 183, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 | Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 184, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 | Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 185, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 2 |  |
+| Einkommen im Jahr 2026 | Rechtsanwalt - Mandant 186, Privatkundenbereich, Rechtsanwalt - freiberuflich |  | income level 1 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 17 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 11 December 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

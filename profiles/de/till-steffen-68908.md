@@ -9,10 +9,10 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68908`
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “yes” 3, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “no\_show” 1; marriage and family: “yes” 1.
+Recorded positions (6): “yes” 3, “no\_show” 2, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “no\_show” 1; marriage and family: “yes” 1; organ donation: “no\_show” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -20,6 +20,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) | organ donation, tier 1 |
 | 12 Nov 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
@@ -33,20 +34,21 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (8)
+## Declared interests (9)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-|  | Beisitzer des Vorstandes, Deutsche Vereinigung für Parlamentsfragen e.V. |  |  |  |
+|  | Beisitzer des Vorstandes (bis 14.10.2025), Deutsche Vereinigung für Parlamentsfragen e.V. |  |  |  |
 |  | Mitglied der Akademie, ehrenamtlich, Heinrich-Böll-Stiftung e.V. |  |  |  |
 |  | Mitglied des Kuratoriums (ab 27.08.2025), Deutsche Stiftung Verbraucherschutz |  |  |  |
 |  | Mitglied des Vorstandes, ehrenamtlich, Deutsch-Taiwanische Gesellschaft e.V. |  |  |  |
 |  | Rechtsanwalt, Rechtsanwalt - freiberuflich |  |  |  |
 |  | Rechtsanwalt, Rechtsanwalt - Hamburg |  |  |  |
-|  | Stellv. Mitglied des Kuratoriums, ehrenamtlich, Stiftung Forum Recht |  |  |  |
+|  | Stellv. Mitglied des Kuratoriums, ehrenamtlich (bis 04.11.2025), Stiftung Forum Recht |  |  |  |
+|  | Vorsitzender (ab 02.10.2026), RechtGrün - Verein grüner und grünnaher JuristInnen e.V. |  |  |  |
 | Einkommen im Jahr 2026 | Übernahme Reisekosten, Ministry of Foreign Affairs (MOFA) |  | income level 3 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 September 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 December 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

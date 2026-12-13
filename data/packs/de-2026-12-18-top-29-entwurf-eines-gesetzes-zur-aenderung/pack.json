@@ -1,0 +1,35 @@
+{
+ "cc": "de",
+ "date": "2026-12-18",
+ "built": "2026-12-13",
+ "sample": false,
+ "subject": "BR 675/26",
+ "title": "TOP 29: Entwurf eines Gesetzes zur Änderung des Bundeselterngeld- und Elternzeitgesetzes zur Weiterentwicklung und Vereinfachung des Elterngeldes sowie des Mutterschutzgesetzes",
+ "ids": [
+  "BR 675/26",
+  "agenda:br:1071:TOP 29"
+ ],
+ "areas": [
+  9
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [],
+ "own_votes": [],
+ "agenda": [
+  "br:1071:TOP 29"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 0,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "BUNDESRAT",
+  "matched_by": "BR 675/26"
+ }
+}

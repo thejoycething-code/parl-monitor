@@ -9,16 +9,17 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68514`
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “no\_show” 4, “no” 1.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “no\_show” 1; marriage and family: “no\_show” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (6): “no\_show” 4, “no” 1, “yes” 1.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “no\_show” 1; marriage and family: “no\_show” 1; organ donation: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | yes | SPD (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) | organ donation, tier 1 |
 | 12 Nov 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | SPD (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
@@ -32,7 +33,7 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (16)
+## Declared interests (18)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -46,14 +47,16 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Mitglied des Kuratoriums, ENTEGA Stiftung |  |  |  |
 |  | Mitglied des Kuratoriums, Förderverein für die Anlaufstelle für straffällig gewordene Frauen e.V. |  |  |  |
 |  | Mitglied des Kuratoriums, Gesellschaft der Freunde und Förderer des hr-Sinfonieorchesters e.V. |  |  |  |
+|  | Mitglied des Stiftungsrates (ab 15.10.2026), Stiftung Orte der deutschen Demokratiegeschichte |  |  |  |
 |  | Rechtsanwältin, freiberuflich |  |  |  |
 |  | Rechtsanwältin, Rückkehrrecht (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), GÖRG Partnerschaft von Rechtsanwälten mbB |  |  |  |
-|  | Stellv. Mitglied des Stiftungsrates (ab 03.03.2026), Stiftung Orte der deutschen Demokratiegeschichte |  |  |  |
+|  | Stellv. Mitglied des Stiftungsrates (03.03. bis 14.10.2026), Stiftung Orte der deutschen Demokratiegeschichte |  |  |  |
 |  | Stellv. Mitglied des Stiftungsrates (ab 09.06.2026), Stiftung Humboldt Forum im Berliner Schloss |  |  |  |
 |  | Stellv. Mitglied des Verwaltungsrates (ab 18.09.2025), Filmförderungsanstalt (FFA) |  |  |  |
+|  | Stellv. Vorsitzende des Stiftungsrates (ab 03.11.2026), Stiftung Orte der deutschen Demokratiegeschichte |  |  |  |
 |  | Vorsitzende des Beirates (ab 16.03.2026), Deutscher Feuerwehrverband e.V. (DFV) |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 14 October 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 10 December 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

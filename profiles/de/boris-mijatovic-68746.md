@@ -9,17 +9,18 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68746`
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “no\_show” 2, “yes” 2, “no” 1.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “yes” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (6): “yes” 3, “no\_show” 2, “no” 1.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “yes” 1; organ donation: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) | organ donation, tier 1 |
 | 12 Nov 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
@@ -33,17 +34,18 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (5)
+## Declared interests (6)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | Mitarbeiter von Martin Häusling, MdEP (Tätigkeit vor Mitgliedschaft im Bundestag), Martin Häusling, MdEP |  |  |  |
 |  | Mitglied des Aufsichtsrates, ehrenamtlich (ab 15.10.2025), Zentrum für Internationale Friedenseinsätze gemeinnützige GmbH (ZIF) |  |  |  |
+|  | Mitglied des Präsidiums, ehrenamtlich (ab 14.11.2026), Deutsche Gesellschaft für die Vereinten Nationen e.V. |  |  |  |
 |  | Vizepräsident, ehrenamtlich (ab 27.02.2026), Südosteuropa-Gesellschaft e.V. |  |  |  |
 |  | Vorsitzender des Unterausschusses Internationale Ordnung, Vereinte Nationen und internationale Organisationen, von Amts wegen (ab 04.12.2025), Deutsche UNESCO-Kommission e.V. |  |  |  |
 |  | Vorsitzender, ehrenamtlich, Streetbolzer e.V. |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 13 July 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 11 December 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

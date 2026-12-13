@@ -9,16 +9,17 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68624`
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “yes” 3, “no” 1, “no\_show” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no\_show” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+Recorded positions (6): “yes” 4, “no” 1, “no\_show” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no\_show” 1; organ donation: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) | organ donation, tier 1 |
 | 12 Nov 2026 | no\_show | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | BÜNDNIS 90/DIE GRÜNEN (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
@@ -32,25 +33,27 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (13)
+## Declared interests (15)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 |  | Mitglied des Kreistages, Rhein-Hunsrück-Kreis |  |  |  |
 |  | Mitglied des Kuratoriums der Fridtjof-Nansen-Akademie, ehrenamtlich (ab 11.12.2025), Weiterbildungszentrum Ingelheim gemeinnützige GmbH |  |  |  |
 |  | Mitglied des Kuratoriums, ehrenamtlich (ab 01.07.2025), Stiftung Kick for Help |  |  |  |
-|  | Mitglied des Verwaltungsrates, Kreissparkasse Rhein-Hunsrück |  |  |  |
+|  | Mitglied des Verwaltungsrates (bis 31.10.2026), Kreissparkasse Rhein-Hunsrück |  |  |  |
 |  | Senior Manager Climate Strategy (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), 1.5° Ventures GmbH |  |  |  |
+|  | Stellv. Mitglied des Verwaltungsrates (ab 01.11.2026), Kreissparkasse Rhein-Hunsrück |  |  |  |
 |  | Vizepräsident, ehrenamtlich (ab 22.06.2026), Europäische Bewegung Deutschland e.V. |  |  |  |
-| Einkommen ab 01.01.2026 | Mitglied des Kreditausschusses, Kreissparkasse Rhein-Hunsrück |  | income level 1 |  |
-| Einkommen bis 31.12.2025 | Mitglied des Kreditausschusses, Kreissparkasse Rhein-Hunsrück |  | income level 1 |  |
-| Einkommen im Jahr 2025 | Mitglied des Kreditausschusses, Kreissparkasse Rhein-Hunsrück |  |  |  |
+| Einkommen ab 01.01.2026 bis 31.10.2026 | Mitglied des Kreditausschusses (bis 31.10.2026), Kreissparkasse Rhein-Hunsrück |  | income level 1 |  |
+| Einkommen bis 31.12.2025 | Mitglied des Kreditausschusses (bis 31.10.2026), Kreissparkasse Rhein-Hunsrück |  | income level 1 |  |
+| Einkommen im Jahr 2025 | Mitglied des Kreditausschusses (bis 31.10.2026), Kreissparkasse Rhein-Hunsrück |  |  |  |
 | Einkommen im Jahr 2026 | Einsatz einer Stipendiatin der Stiftung im Zeitraum 16.02. bis 11.04.2026, DSI Deutschlandstiftung Integration gemeinnützige GmbH |  | income level 1 |  |
 | Einkommen im Jahr 2026 | Einsatz einer Stipendiatin der Stiftung im Zeitraum 31.08. bis 16.10.2026, DSI Deutschlandstiftung Integration gemeinnützige GmbH |  | income level 1 |  |
 | Einkommen im Jahr 2026 | Einsatz eines Stipendiaten der Stiftung im Zeitraum 15.03. bis 15.06.2026 (Zuwendung fließt direkt an den Stipendiaten), Wilhelm und Else Heraeus-Stiftung |  | income level 3 |  |
+| Einkommen im Jahr 2026 | Mitglied des Kreditausschusses (bis 31.10.2026), Kreissparkasse Rhein-Hunsrück |  |  |  |
 | Einkommen im Jahr 2026 | Übernahme Reisekosten, Atlantik-Brücke e.V. |  | income level 2 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 13 November 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 9 December 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

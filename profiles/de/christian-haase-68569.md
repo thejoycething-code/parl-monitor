@@ -8,17 +8,18 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68569`
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “yes” 3, “no” 2.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+Recorded positions (6): “yes” 4, “no” 2.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “no” 1; organ donation: “yes” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) | organ donation, tier 1 |
 | 12 Nov 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
@@ -42,27 +43,27 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-|  | Bundesvorsitzender, Kommunalpolitische Vereinigung der CDU und CSU Deutschlands (KPV) |  |  |  |
+|  | Bundesvorsitzender (bis 07.11.2026), Kommunalpolitische Vereinigung der CDU und CSU Deutschlands (KPV) |  |  |  |
 |  | Bürgermeister (Tätigkeit vor der Mitgliedschaft im Deutschen Bundestag), Stadt Beverungen |  |  |  |
-|  | Gründungsmitglied des Expertenkreises Kommunalpolitik, Konrad-Adenauer-Stiftung e.V. (KAS) |  |  |  |
-|  | Mitglied der Arbeitsgruppe für ökologische Fragen, ehrenamtlich, Deutsche Bischofskonferenz |  |  |  |
+|  | Gründungsmitglied des Expertenkreises Kommunalpolitik (bis 07.11.2026), Konrad-Adenauer-Stiftung e.V. (KAS) |  |  |  |
+|  | Mitglied der Arbeitsgruppe für ökologische Fragen, ehrenamtlich (bis 30.09.2026), Deutsche Bischofskonferenz |  |  |  |
 |  | Mitglied der Gesellschafterversammlung, ehrenamtlich, Bürger Windpark Trendelburg GmbH & Co. KG |  |  |  |
 |  | Mitglied der Gesellschafterversammlung, ehrenamtlich, Bürgerenergie Verwaltungsgesellschaft Trendelburg GmbH, |  |  |  |
 |  | Mitglied der Gesellschafterversammlung, ehrenamtlich, Energieverbund Marienmünster GmbH & Co.KG |  |  |  |
 |  | Mitglied der Gesellschafterversammlung, ehrenamtlich, Energieverbund Marienmünster Verwaltungs GmbH |  |  |  |
 |  | Mitglied der Gesellschafterversammlung, Photovoltaikanlage Grüner Weg GbR |  |  |  |
 |  | Mitglied des Deutschen Forstzertifizierungsrates (DFZR) (ab 02.07.2025), PEFC Deutschland e.V. |  |  |  |
-|  | Mitglied des Innovators Club, Deutscher Städte- und Gemeindebund e.V. |  |  |  |
+|  | Mitglied des Innovators Club (bis 30.06.2025), Deutscher Städte- und Gemeindebund e.V. |  |  |  |
 |  | Mitglied des Präsidiums (bis 30.06.2025), Deutscher Städte- und Gemeindebund e.V. |  |  |  |
 |  | Sprecher der Plattform Forst und Holz (ab 09.07.2025), Der Deutsche Forstwirtschaftsrat (DFWR) e.V. |  |  |  |
 |  | Stellv. Mitglied des Präsidiums, Städte- und Gemeindebund Nordrhein-Westfalen e.V. (StGB NRW) |  |  |  |
 |  | Stellv. Vorsitzender, ehrenamtlich, Verein der Freunde und Förderer der Benediktinerinnenabtei vom Hl. Kreuz Herstelle e.V. |  |  |  |
-|  | Vorsitzender der Gesellschafterversammlung, ehrenamtlich, Kommunal-Verlag GmbH |  |  |  |
+|  | Vorsitzender der Gesellschafterversammlung, ehrenamtlich (bis 07.11.2026), Kommunal-Verlag GmbH |  |  |  |
 |  | Vorsitzender des Vorstandes, ehrenamtlich, Energie für den Kreis Höxter eG |  |  |  |
 | Einkommen ab Januar 2026 | Präsident (ab 17.06.2025), Der Deutsche Forstwirtschaftsrat (DFWR) e.V. |  | income level 3 |  |
 | Einkommen im Jahr 2025 | Präsident (ab 17.06.2025), Der Deutsche Forstwirtschaftsrat (DFWR) e.V. |  | income level 2 |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 17 June 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 10 December 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 
