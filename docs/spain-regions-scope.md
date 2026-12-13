@@ -514,6 +514,18 @@ tools/esr_questions.py through the free Spanish route. A long file is cut off ab
 its closing tag is asked again. The sessions' business in these files links to minutes (`acta`) and to verbatim
 committee transcripts with "NAME SURNAME:" heads.
 
+### País Vasco speeches (13 December 2026)
+
+The plenary sittings' report (`/ords/f?p=120:7:...P7_LEGISLATURA,...,P7_FECHA_DESDE,P7_FECHA_HASTA:13,,01.07.2026,31.12.2026`)
+answers a plain GET, 50 rows a page; 118 sittings of the XIII from May 2024, every one with a verbatim transcript in
+PDF (last column), up to nine days old. `pv` in tools/esr_chamber.py reads each once through the Spanish route.
+Heads are whole names in capitals, the chair and the government by their office in Basque. The debate is the item the
+chair reads out, usually in Basque. Turns in Basque have no word list and are never found; the gap is the same as for
+Basque bill titles. Committees have transcripts too (`/ultimos/c_ultimos_com.html`), not read.
+
+The Corts Valencianes' heads are in ordinary case, alone on their line, so the archived Diaris gave no turns before;
+`esr_diario.valencian_turns` cuts them and the few the archive holds are read once more.
+
 ### Catalonia in parts
 
 The site is slow (up to a minute and a half a page of 50 on 13 December), and each run starts from the newest.
