@@ -363,7 +363,7 @@ class CheckTests(unittest.TestCase):
         # MX since its speeches (29 October 2026).
         self.assertEqual(set(cdr.COUNTRIES), {"nl", "ch", "at", "fr", "be", "hr", "sk", "pl",
                                               "br", "it", "pt", "ar", "hu", "mx", "ca", "do", "gt", "pe", "uy", "co",
-                                              "pa"})
+                                              "pa", "cl"})
 
 
 if __name__ == "__main__":

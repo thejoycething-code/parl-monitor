@@ -982,6 +982,15 @@ QUESTIONS = [
                                     ("2014-07-01", "2019-06-30"), ("2009-07-01", "2014-06-30"),
                                     ("2004-07-01", "2009-06-30"), ("1999-07-01", "2004-06-30"))),
          hosts=("legispan.asamblea.gob.pa",)),
+    Plan("cl", "speeches", "ready", "Diarios de Sesión, datos.bcn.cl", "1990",
+         "cl_chamber: the Cámara's and the Senate's session diaries, some 230 a year, half a megabyte "
+         "each, 10 s apart as robots.txt asks: about 50 minutes a year.",
+         periods=tuple(Period("year-" + a[:4], a, b,
+                              ("tools/cl_chamber.py", "--only", "speeches", "--since", a,
+                               "--until", b, "--budget-seconds", B), 235)
+                       for a, b in [("2026-01-01", "2026-12-12")] + [
+                           ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2025, 1989, -1)]),
+         hosts=("datos.bcn.cl",)),
     Plan("uy", "questions", "na", "DApedidosInformes.json", "2020",
          "The file holds the current legislature only."),
     Plan("pe", "questions", "ready", "Congreso pedidos API, 2021-2026 single chamber", "2021",

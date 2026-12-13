@@ -132,13 +132,15 @@ SOURCES = {
     "co": "plenary actas in the Gaceta del Congreso",
     # Panama (13 December 2026, tools/pa_chamber.py).
     "pa": "plenary and committee actas (legispan.asamblea.gob.pa)",
+    # Chile (13 December 2026, tools/cl_chamber.py).
+    "cl": "Diarios de Sesión of both chambers (datos.bcn.cl)",
 }
 LANGUAGES = {"nl": "Dutch", "ch": "German, French or Italian", "at": "German", "fr": "French",
              "be": "Dutch or French", "hr": "Croatian", "sk": "Slovak", "pl": "Polish",
              "br": "Portuguese", "it": "Italian", "pt": "Portuguese", "ar": "Spanish",
              "hu": "Hungarian", "ca": "English or French", "do": "Spanish",
              "gt": "Spanish", "pe": "Spanish", "uy": "Spanish", "co": "Spanish",
-             "pa": "Spanish"}
+             "pa": "Spanish", "cl": "Spanish"}
 CHAMBERS = {"nl": "Tweede Kamer", "ch": "Federal Assembly", "at": "Nationalrat",
             "fr": "Assemblée nationale", "be": "Chamber of Representatives",
             "hr": "Hrvatski sabor", "sk": "Národná rada", "pl": "Sejm",
@@ -147,7 +149,7 @@ CHAMBERS = {"nl": "Tweede Kamer", "ch": "Federal Assembly", "at": "Nationalrat",
             "ca": "House of Commons", "do": "Cámara de Diputados",
             "gt": "Congreso de la República", "pe": "Congreso de la República",
             "uy": "Cámara de Representantes", "co": "Congreso de la República",
-            "pa": "Asamblea Nacional"}
+            "pa": "Asamblea Nacional", "cl": "Congreso Nacional"}
 
 QUEUE_MARKER = "<!-- country-debate-report-translations v1 -->"
 PENDING = "[translation pending]"
