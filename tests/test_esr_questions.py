@@ -411,6 +411,47 @@ class PaisVasco(unittest.TestCase):
         self.assertTrue(urllib.parse.urlsplit(q.PV_FILE).netloc.endswith("legebiltzarra.eus"))
 
 
+class BalearBulletins(unittest.TestCase):
+    """13 December 2026: the Balearic questions from the Wayback Machine's copies of the BOPIB."""
+    LINES = text("ib-bopib-124.txt", where=os.path.join(ROOT, "tests", "fixtures", "es_regions_q5")).split("\n")
+
+    def test_questions_with_their_own_words(self):
+        rows, summary = q.parse_bopib(self.LINES)
+        self.assertEqual([r["question_id"] for r in rows],
+                         ["ib:2026/PREE-347", "ib:2026/PREE-348", "ib:2026/PREE-349", "ib:2026/PROP-511"])
+        self.assertEqual(summary, 3)                      # the motions are not counted
+        r = rows[2]
+        self.assertEqual((r["kind"], r["date"], r["asker"], r["party"], r["title"]),
+                         ("written", "2026-01-26", "Marta Carrió i Palou", "GRUP PARLAMENTARI MÉS PER MALLORCA",
+                          "baixa a la UTASI"))
+        self.assertTrue(r["text"].startswith("S'ha cobert la baixa"))      # the form of words is left out
+        self.assertNotIn("BOPIB", r["text"])
+        self.assertEqual(rows[3]["text"], "Quan pagarà els seus compromisos salarials?")
+
+    def test_a_cut_copy_gives_way_to_an_older_one_and_a_number_is_read_once(self):
+        base = "https://web.parlamentib.es/repositori/PUBLICACIONS/11/bopibs/bopib-11-124.pdf"
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                return "20260301000000 " + base + "\n20260401000000 " + base
+
+            def get_bytes(self, url, feed, slug, **kw):
+                asked.append(url)
+                return b"cut" if "20260401" in url else b"whole"
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        real, esr_chamber._pdf_lines = esr_chamber._pdf_lines, lambda raw: self.LINES if raw == b"whole" else []
+        try:
+            for _ in range(2):
+                c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50,
+                          log=lambda *_: None)
+                q.balears_bulletins(c)
+                self.assertEqual(c.gaps, 0)
+        finally:
+            esr_chamber._pdf_lines = real
+        self.assertEqual([u[28:36] for u in asked], ["20260401", "20260301"])
+
+
 if __name__ == "__main__":
     unittest.main()
 
