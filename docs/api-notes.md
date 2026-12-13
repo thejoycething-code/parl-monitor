@@ -2414,3 +2414,19 @@ there. They are at the 17th's layout instead:
 (found in search results, e.g. sed0652, sed0686). tools/it_stenografici.py now
 tries both, and asks again once every sitting it had marked missing at the old
 address.
+
+## Hungary and Yukon: the CAPTCHA came back because the Mini's address changed (13 December 2026)
+
+From about 7 December every parlament.hu request from the Mini (W-API, felicitas, PDFs) answered the
+bot-management CAPTCHA page or reset the TLS handshake (`UNEXPECTED_EOF_WHILE_READING`). Cause: the Mini's
+home broadband address moved from 31.51.160.193 (last seen 5 December) to 31.51.160.217 (seen 12-13
+December). The Office of the National Assembly's exception list, like the Yukon Assembly's Cloudflare
+allowlist (yukonassembly.ca now answers 403 "Just a moment" again), names the old address. This is the
+same thing that happened on 28 October (.254 to .193). Nothing is routed round either challenge: replies
+with the new address are drafted in the two Gmail threads for Chris to send. `config/ip_allowlists.yaml`
+lists every site that allowlisted the Mini, and `tools/ip_watch.py` puts a line in the 07:30 health DM
+the first morning the address no longer matches one of them.
+
+Checked the same day: the Wayback Machine holds only a few parlament.hu bill PDFs from December and none
+of the felicitas or W-API replies (POST queries are not archived), so it cannot fill the votes. The Sejm
+API's `/sejm/term10/proceedings` list, which gave an F5 WAF page on 9 December, answers 200 JSON again.

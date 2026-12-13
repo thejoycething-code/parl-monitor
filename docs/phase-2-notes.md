@@ -28,3 +28,7 @@ places and packs each file. More lanes at once make all of it slower.
 Not built. Ways to cut it: a lane that starts with only the dates and sources
 its job reads; old dates kept packed, unpacked on request; the pull's check
 kept per folder (a count and a newest time) rather than per file.
+
+- (13 December 2026) A fixed outbound address for the Mac Mini would end the re-allowlisting emails each
+  time the home broadband address moves (Hungary W-API, Yukon). Free routes only for now (Chris, 10 Dec):
+  ask the sites to tie the exception to our token or user agent instead.
