@@ -251,9 +251,28 @@ def mend_totals(conn):
     return mended
 
 
-def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched):
+def stored_key(conn, rec, key, url, others=()):
+    """The key this vote is already stored under, or its own. The record number
+    is read off the scan, so a better reading may print another ('01114-09760'
+    then '07114-09760'): 23 votes of 2017 stood twice after the re-read of 13
+    December 2026, the old row with totals only. The same sheet, date and minute
+    is the same vote, unless that row belongs to another page of this reading
+    (others) or both its YES and its NO are different numbers."""
+    if not (rec.get("date") and rec.get("time")) or \
+            conn.execute("SELECT 1 FROM pe_divisions WHERE division_key=?", (key,)).fetchone():
+        return key
+    t = rec["totals"]
+    rows = [k for k, yes, no in conn.execute(
+                "SELECT division_key, yes, no FROM pe_divisions WHERE chamber=? AND source_url=? AND date=? "
+                "AND time=?", (CHAMBER, url, rec["date"], rec["time"]))
+            if k not in others and not (None not in (yes, no, t.get("SI"), t.get("NO"))
+                                        and yes != t["SI"] and no != t["NO"])]
+    return rows[0] if len(rows) == 1 else key
+
+
+def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched, others=()):
     """Store one vote record; (key, trusted)."""
-    key = division_key(rec, page)
+    key = stored_key(conn, rec, division_key(rec, page), url, others)
     t = rec["totals"]
     trusted = pe_sicr.adds_up(rec)
     inferred = None
@@ -363,6 +382,12 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
         pages = read_pdf(raw, workers)
         n_div = untrusted = 0
         inferred = []
+        keys = {}           # every page's own, before any is stored
+        for n, rec in pages:
+            if rec and rec["kind"] != "attendance":
+                if not rec.get("date"):
+                    rec["date"] = f["date"]     # the header went unread: the session's own date
+                keys[n] = division_key(rec, n)
         for n, rec in pages:
             stats["pages"] += 1
             if not rec:
@@ -371,9 +396,9 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
                 stats["attendance"] += 1
                 stats["attendance_ok"] += int(pe_sicr.adds_up(rec))
                 continue
-            if not rec.get("date"):
-                rec["date"] = f["date"]     # the header went unread: the session's own date
-            key, ok = store_vote(conn, rec, n, f["url"], period, tax, wl, members, today, unmatched)
+            key, ok = store_vote(conn, rec, n, f["url"], period, tax, wl, members, today, unmatched,
+                                 others=set(keys.values()) - {keys[n]})
+            keys[n] = key
             n_div += 1
             stats["votes"] += 1
             stats["trusted" if ok else "untrusted"] += 1
