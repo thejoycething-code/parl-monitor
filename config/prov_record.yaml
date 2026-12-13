@@ -2157,7 +2157,65 @@ provinces:
         why: >-
           With "Dendys", the misprint left yt-34-2-2018-03-28-1 untrusted
           (15 November 2026 re-read).
+    added_members:
+      - division: yt-33-1-2016-04-20-2
+        position: Yea
+        member: doug-graham
+        document: https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2016-04-07-2016-05-26.pdf
+        record: Yukon Hansard, 20 April 2016 (https://yukonassembly.ca/sites/default/files/hansard/33-1-257.pdf)
+        quoted: "Hon. Mr. Graham: Agree."
+        why: >-
+          Motion No. 1142 as amended, 20 April 2016. The Journals print 14 for YEA;
+          thirteen names are read. The Hansard poll of the same division reads the
+          same thirteen and Mr. Graham, "Agree", and the Clerk announces 14 yea,
+          nil nay (read 13 December 2026 in our archived copy).
+      - division: yt-35-1-2025-04-07-1
+        position: Yea
+        member: geraldine-van-bibber
+        document: https://yukonassembly.ca/sites/default/files/2025-07/Journals-35-1-2025-03-06-2025-05-01.pdf
+        record: Yukon Hansard, 7 April 2025 (https://yukonassembly.ca/sites/default/files/hansard/35-1-241.pdf)
+        quoted: "Ms. Van Bibber: Agree."
+        why: >-
+          Second Reading of Bill No. 47, 7 April 2025. The Journals print 17 for
+          YEA; sixteen names are read. The Hansard poll reads the same sixteen
+          and Ms. Van Bibber, "Agree", and the Clerk announces 17 yea, nil nay
+          (read 13 December 2026 in our archived copy).
+      - division: yt-35-1-2025-04-08-1
+        position: Yea
+        member: geraldine-van-bibber
+        document: https://yukonassembly.ca/sites/default/files/2025-07/Journals-35-1-2025-03-06-2025-05-01.pdf
+        record: Yukon Hansard, 8 April 2025 (https://yukonassembly.ca/sites/default/files/hansard/35-1-242.pdf)
+        quoted: "Ms. Van Bibber: Agree."
+        why: >-
+          Second Reading of Bill No. 49, 8 April 2025. The Journals print 18 for
+          YEA; seventeen names are read. The Hansard poll reads the same
+          seventeen and Ms. Van Bibber, "Agree", and the Clerk announces 18
+          yea, nil nay (read 13 December 2026 in our archived copy).
     hansard_totals:
+      - division: yt-33-1-2016-05-24-1
+        position: Yea
+        total: 16
+        replaces: 17
+        document: https://yukonassembly.ca/sites/default/files/inline-files/Journals-33-1-2016-04-07-2016-05-26.pdf
+        hansard: https://yukonassembly.ca/sites/default/files/hansard/33-1-275.pdf
+        quoted: "Clerk: Madam Speaker, the results are 16 yea, nil nay."
+        why: >-
+          Second Reading of Bill No. 203, 24 May 2016. The Journals print a YEA
+          total of 17 over sixteen names. The Hansard poll reads the same
+          sixteen "Agree", Pasloski to Laxton, and the Clerk announces 16 yea,
+          nil nay (read 13 December 2026 in our archived copy).
+      - division: yt-34-3-2020-12-01-1
+        position: Yea
+        total: 17
+        replaces: 18
+        document: https://yukonassembly.ca/sites/default/files/inline-files/Journals-34-3-2020-10-01-2020-12-22.pdf
+        hansard: https://yukonassembly.ca/sites/default/files/hansard/34-3-71.pdf
+        quoted: "Clerk: Mr. Speaker, the results are 17 yea, nil nay."
+        why: >-
+          Third Reading of Bill No. 11, 1 December 2020. The Journals print a
+          YEA total of 18 over seventeen names. The Hansard poll reads the same
+          seventeen "Agree", Silver to Hanson, and the Clerk announces 17 yea,
+          nil nay (read 13 December 2026 in our archived copy).
       - division: yt-35-1-2023-11-08-1
         position: Yea
         total: 11

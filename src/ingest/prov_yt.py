@@ -623,6 +623,11 @@ def resolve_division(raw, resolver, date, legislature, document=None, reviewed=N
             votes.append({"position": position, "ordinal": k, "raw_label": label,
                           "member_key": key, "how": how,
                           "party_at_vote": resolver.party_at(key, date, legislature) if key else None})
+    if reviewed is not None and division_key:
+        # A member the Journals count and leave out, whom the Hansard poll of
+        # the same division names ("Hon. Mr. Graham: Agree.", 20 April 2016).
+        notes += reviewed.add(division_key, votes, {"Yea": raw["yeas"], "Nay": raw["nays"]},
+                              getattr(resolver, "base", resolver), date, legislature)
     ok, note = ps.tally({"Yea": raw["yeas"], "Nay": raw["nays"]}, votes)
     if raw.get("problem"):
         ok, note = False, "; ".join(x for x in (raw["problem"], note) if x)
