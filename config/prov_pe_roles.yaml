@@ -19,6 +19,23 @@
 #   Lantz's election as PC leader (28 February 2015); Sonny Gallant, interim
 #   Liberal leader, 16 September 2019 to 19 November 2022. (Wikipedia pages
 #   of each, and CBC.)
+#   2023 (13 December 2026): Hal Perry, interim Liberal leader and Leader of
+#   the Opposition from 12 April 2023 (CBC; closed at the end of the year
+#   only because no later roll call names the office).
+# `offices` are ministers a roll call names whom too few listed Hansards show
+# answering to the office: Darlene Compton, Deputy Premier 9 May 2019 to 14
+# April 2023; Bloyce Thompson (Agriculture), Gilles
+# Arsenault (Economic Development; he answers to it in the Hansards of May and
+# November 2023) and Ernie Hudson (Transportation
+# and Infrastructure) in the cabinet sworn in on 14 April 2023 (the
+# Government's news releases of 15 July 2022 and 14 April 2023, and CBC).
+# 2010-14: who answered to the office in the Hansard of 29 April 2010 (one
+# listed day of its session, so too few to be learned), and Sonny Gallant as
+# Government House Leader in every Hansard read from then to November 2014.
+# Opposition House Leader in spring 2010: Jim Bagnall (the Assembly's
+# biography of him; the other two Opposition members are named otherwise in
+# the same roll call). 2015: Richard Brown and Heath MacDonald, so named with
+# these portfolios in the Assembly's Journals of the 65th Assembly.
 roles:
   premier:
     - {from: 2007-06-12, to: 2015-02-23, name: Robert Ghiz}
@@ -30,7 +47,21 @@ roles:
     - {from: 2015-10-15, to: 2017-10-20, name: Jamie Fox}
     - {from: 2017-10-20, to: 2019-04-23, name: James Aylward}
     - {from: 2019-04-23, to: 2023-04-03, name: Peter Bevan-Baker}
+    - {from: 2023-04-12, to: 2024-01-01, name: Hal Perry}
   leader_of_the_third_party:
     - {from: 2015-05-04, to: 2019-04-23, name: Peter Bevan-Baker}
     - {from: 2019-04-23, to: 2019-09-01, name: Robert Mitchell}
     - {from: 2019-09-16, to: 2022-11-19, name: Sonny Gallant}
+offices:
+  - {office: Deputy Premier, from: 2019-05-09, to: 2023-04-14, name: Darlene Compton}
+  - {office: Minister of Agriculture, from: 2023-04-14, to: 2024-01-01, name: Bloyce Thompson}
+  - {office: Minister of Transportation and Infrastructure, from: 2023-04-14, to: 2024-01-01, name: Ernie Hudson}
+  - {office: "Minister of Economic Development, Innovation and Trade", from: 2023-04-14, to: 2024-01-01, name: Gilles Arsenault}
+  - {office: Government House Leader, from: 2010-04-01, to: 2015-02-23, name: Sonny Gallant}
+  - {office: Opposition House Leader, from: 2010-04-01, to: 2010-05-26, name: Jim Bagnall}
+  - {office: "Minister of Environment, Energy and Forestry", from: 2010-04-01, to: 2010-05-26, name: Richard Brown}
+  - {office: Minister of Education and Early Childhood Development and Attorney General, from: 2010-04-01, to: 2010-05-26, name: Doug Currie}
+  - {office: Minister of Tourism and Culture, from: 2010-04-01, to: 2010-05-26, name: Robert Vessey}
+  - {office: "Minister of Community Services, Seniors and Labour", from: 2010-04-01, to: 2010-05-26, name: Janice Sherry}
+  - {office: Minister of Workforce and Advanced Learning, from: 2015-05-20, to: 2016-05-31, name: Richard Brown}
+  - {office: Minister of Economic Development and Tourism, from: 2015-05-20, to: 2016-05-31, name: Heath MacDonald}

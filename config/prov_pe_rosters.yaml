@@ -1,9 +1,9 @@
-# Prince Edward Island: members of the 63rd (2007-11), 64th (2011-15) and
-# 66th (2019-23) General Assemblies, by district, for the Hansards of those
+# Prince Edward Island: members of the 63rd (2007-11), 64th (2011-15),
+# 65th (2015-19) and 66th (2019-23) General Assemblies, by district, for the Hansards of those
 # years whose roll calls name members by riding or office ("the hon. Member
 # from Souris-Elmira", src/ingest/prov_pe_spoken.py) and print no members
 # table. From the Wikipedia pages of each General Assembly (read 11
-# December 2026), keys as the store already holds them. `from` inclusive,
+# and 13 December 2026), keys as the store already holds them. `from` inclusive,
 # `to` exclusive; no date = the whole Assembly. A by-election member not
 # listed leaves the seat unknown; nothing is guessed.
 
@@ -63,6 +63,36 @@ members:
   - {legislature: 64, key: alan-mcisaac, name: Alan McIsaac, given: Alan, surname: McIsaac, riding: Vernon River-Stratford, party: Liberal}
   - {legislature: 64, key: bush-dumville, name: Bush Dumville, given: Bush, surname: Dumville, riding: West Royalty-Springvale, party: Liberal}
   - {legislature: 64, key: robert-vessey, name: Robert Vessey, given: Robert, surname: Vessey, riding: York-Oyster Bed, party: Liberal, to: '2015-02-23'}
+  - {legislature: 65, key: pat-murphy, name: Pat Murphy, given: Pat, surname: Murphy, riding: Alberton-Roseville, party: Liberal}
+  - {legislature: 65, key: darlene-compton, name: Darlene Compton, given: Darlene, surname: Compton, riding: Belfast-Murray River, party: PC}
+  - {legislature: 65, key: jamie-fox, name: Jamie Fox, given: Jamie, surname: Fox, riding: Borden-Kinkora, party: PC}
+  - {legislature: 65, key: jordan-brown, name: Jordan Brown, given: Jordan, surname: Brown, riding: Charlottetown-Brighton, party: Liberal}
+  - {legislature: 65, key: kathleen-casey, name: Kathleen Casey, given: Kathleen, surname: Casey, riding: Charlottetown-Lewis Point, party: Liberal}
+  - {legislature: 65, key: doug-currie, name: Doug Currie, given: Doug, surname: Currie, riding: Charlottetown-Parkdale, party: Liberal, to: '2017-10-19'}
+  - {legislature: 65, key: hannah-bell, name: Hannah Bell, given: Hannah, surname: Bell, riding: Charlottetown-Parkdale, party: Green, from: '2017-11-27'}
+  - {legislature: 65, key: robert-mitchell, name: Robert Mitchell, given: Robert, surname: Mitchell, riding: Charlottetown-Sherwood, party: Liberal}
+  - {legislature: 65, key: richard-brown, name: Richard Brown, given: Richard, surname: Brown, riding: Charlottetown-Victoria Park, party: Liberal}
+  - {legislature: 65, key: heath-macdonald, name: Heath MacDonald, given: Heath, surname: MacDonald, riding: Cornwall-Meadowbank, party: Liberal}
+  - {legislature: 65, key: sonny-gallant, name: Sonny Gallant, given: Sonny, surname: Gallant, riding: Evangeline-Miscouche, party: Liberal}
+  - {legislature: 65, key: steven-myers, name: Steven Myers, given: Steven, surname: Myers, riding: Georgetown-St. Peters, party: PC}
+  - {legislature: 65, key: peter-bevan-baker, name: Peter Bevan-Baker, given: Peter, surname: Bevan-Baker, riding: Kellys Cross-Cumberland, party: Green}
+  - {legislature: 65, key: matthew-mackay, name: Matthew MacKay, given: Matthew, surname: MacKay, riding: Kensington-Malpeque, party: PC}
+  - {legislature: 65, key: allen-roach, name: Allen Roach, given: Allen, surname: Roach, riding: Montague-Kilmuir, party: Liberal}
+  - {legislature: 65, key: sidney-macewen, name: Sidney MacEwen, given: Sidney, surname: MacEwen, riding: Morell-Mermaid, party: PC}
+  - {legislature: 65, key: robert-henderson, name: Robert Henderson, given: Robert, surname: Henderson, riding: O'Leary-Inverness, party: Liberal}
+  - {legislature: 65, key: brad-trivers, name: Brad Trivers, given: Brad, surname: Trivers, riding: Rustico-Emerald, party: PC}
+  - {legislature: 65, key: colin-lavie, name: Colin LaVie, given: Colin, surname: LaVie, riding: Souris-Elmira, party: PC}
+  - {legislature: 65, key: james-aylward, name: James Aylward, given: James, surname: Aylward, riding: Stratford-Kinlock, party: PC}
+  - {legislature: 65, key: tina-mundy, name: Tina Mundy, given: Tina, surname: Mundy, riding: Summerside-St. Eleanors, party: Liberal}
+  - {legislature: 65, key: janice-sherry, name: Janice Sherry, given: Janice, surname: Sherry, riding: Summerside-Wilmot, party: Liberal, to: '2016-08-01'}
+  - {legislature: 65, key: chris-palmer, name: Chris Palmer, given: Chris, surname: Palmer, riding: Summerside-Wilmot, party: Liberal, from: '2016-10-17'}
+  - {legislature: 65, key: hal-perry, name: Hal Perry, given: Hal, surname: Perry, riding: Tignish-Palmer Road, party: Liberal}
+  - {legislature: 65, key: buck-watts, name: Buck Watts, given: Buck, surname: Watts, riding: Tracadie-Hillsborough Park, party: Liberal}
+  - {legislature: 65, key: paula-biggar, name: Paula Biggar, given: Paula, surname: Biggar, riding: Tyne Valley-Linkletter, party: Liberal}
+  - {legislature: 65, key: alan-mcisaac, name: Alan McIsaac, given: Alan, surname: McIsaac, riding: Vernon River-Stratford, party: Liberal}
+  - {legislature: 65, key: bush-dumville, name: Bush Dumville, given: Bush, surname: Dumville, riding: West Royalty-Springvale, party: Liberal, to: '2018-01-31'}
+  - {legislature: 65, key: bush-dumville, name: Bush Dumville, given: Bush, surname: Dumville, riding: West Royalty-Springvale, party: Independent, from: '2018-01-31'}
+  - {legislature: 65, key: wade-maclauchlan, name: Wade MacLauchlan, given: Wade, surname: MacLauchlan, riding: York-Oyster Bed, party: Liberal}
   - {legislature: 66, key: ernie-hudson, name: Ernie Hudson, given: Ernie, surname: Hudson, riding: Alberton-Bloomfield, party: PC}
   - {legislature: 66, key: darlene-compton, name: Darlene Compton, given: Darlene, surname: Compton, riding: Belfast-Murray River, party: PC}
   - {legislature: 66, key: jamie-fox, name: Jamie Fox, given: Jamie, surname: Fox, riding: Borden-Kinkora, party: PC}

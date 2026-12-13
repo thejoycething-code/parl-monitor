@@ -569,7 +569,35 @@ class SpokenRollCalls(unittest.TestCase):
                "Speaker: The hon. Minister of Finance.\n\nMs. Compton: Yes.\n\n"
                "Speaker: The hon. Minister of Health and Wellness.\n\nMr. Aylward: Acting.\n\n"
                "Speaker: The hon. Minister of Fisheries and Communities speaking to the bill.\n\nMr. Fox: x\n")
-        self.assertEqual(sp.learn_offices([day]), {"ministeroffinance": "Compton"})
+        self.assertEqual(sp.learn_offices([("2020-06-30", day)], "2020-06-30"), {"ministeroffinance": "Compton"})
+
+    def test_an_office_that_changed_hands_in_the_session(self):
+        from src.ingest import prov_pe_spoken as sp
+        def day(name):
+            return "Speaker: The hon. Minister of Transportation and Infrastructure.\n\nMr. {0}: Yes.\n\n".format(name)
+        dated = [("2021-10-22", day("Aylward") * 6), ("2022-04-28", day("Aylward")), ("2022-05-03", day("Aylward")),
+                 ("2022-11-01", day("Deagle") * 3), ("2022-11-09", day("Deagle") * 6), ("2022-11-17", day("Deagle"))]
+        key = "ministeroftransportationandinfrastructure"
+        self.assertEqual(sp.learn_offices(dated, "2022-05-06"), {key: "Aylward"})
+        self.assertEqual(sp.learn_offices(dated, "2022-11-30"), {key: "Deagle"})
+        self.assertEqual(sp.learn_offices([("2022-05-03", day("Aylward")), ("2022-11-01", day("Deagle"))],
+                                          "2022-08-01"), {})
+
+    def test_dated_offices(self):
+        from src.ingest import prov_pe_spoken as sp
+        members = [{"key": "ernie-hudson", "surname": "Hudson", "name": "Ernie Hudson", "riding": "Alberton-Bloomfield"},
+                   {"key": "hal-perry", "surname": "Perry", "name": "Hal Perry", "riding": "Tignish-Palmer Road"}]
+        want = ["Minister of Transportation and Infrastructure", "Leader of the Opposition"]
+        got = sp.SpokenResolver(members, [], "2023-06-02").resolve_all(want)
+        self.assertEqual([k for k, _ in got], ["ernie-hudson", "hal-perry"])
+        got = sp.SpokenResolver(members, [], "2022-05-06").resolve_all(want)
+        self.assertEqual([k for k, _ in got], [None, None])
+
+    def test_a_premier_with_a_portfolio(self):                     # 27 November 2015
+        from src.ingest import prov_pe_spoken as sp
+        members = [{"key": "wade-maclauchlan", "surname": "MacLauchlan", "name": "Wade MacLauchlan", "riding": "York-Oyster Bed"}]
+        r = sp.SpokenResolver(members, [], "2015-11-27")
+        self.assertEqual(r.resolve("Premier and Minister of Justice and Public Safety")[0], "wade-maclauchlan")
 
     def test_resolution_by_riding_office_and_roles(self):
         from src.ingest import prov_pe_spoken as sp
@@ -578,12 +606,20 @@ class SpokenRollCalls(unittest.TestCase):
                     "riding": "Belfast-Murray River"},
                    {"key": "dennis-king", "surname": "King", "name": "Dennis King", "riding": "Brackley-Hunter River"}]
         day = "Speaker: The hon. Minister of Finance.\n\nMs. Compton: a\n\nSpeaker: The hon. Minister of Finance.\n\nMs. Compton: b\n"
-        r = sp.SpokenResolver(members, [day], "2020-06-30")
+        r = sp.SpokenResolver(members, [("2020-06-30", day)], "2020-06-30")
         got = r.resolve_all(["Member from Montague- Kilmuir".replace("- ", "-"), "Minister of Finance and Deputy Premier",
                              "Premier", "Minister of Health and Wellness"])
         self.assertEqual([k for k, _ in got], ["cory-deagle", "darlene-compton", "dennis-king", None])
         dup = r.resolve_all(["Member from Belfast-Murray River", "Minister of Finance"])
         self.assertEqual([k for k, _ in dup], [None, None])
+
+    def test_roster_district_stands_over_a_misprint(self):
+        cover = {"speaker": None, "members": [{"key": "brad-trivers", "riding": "Rustico-Emeraly", "name": "Brad Trivers",
+                                               "given": "Brad", "surname": "Trivers", "party": "PC", "role": ""}]}
+        got = pe.with_roster(cover, 65, "2015-06-30")["members"]
+        self.assertEqual([m["key"] for m in got if m["riding"] == "Rustico-Emerald"], ["brad-trivers"])
+        self.assertEqual(len(got), 27)
+        self.assertEqual(len(pe.with_roster(cover, 65, "2018-06-12")["members"]), 27)
 
     def test_roster_fills_seats_the_cover_lacks(self):
         cover = {"speaker": None, "members": [{"key": "sonny-gallant", "riding": "Evangeline-Miscouche",
