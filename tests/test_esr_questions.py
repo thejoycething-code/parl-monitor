@@ -452,6 +452,40 @@ class BalearBulletins(unittest.TestCase):
         self.assertEqual([u[28:36] for u in asked], ["20260401", "20260301"])
 
 
+class ValenciaArchive(unittest.TestCase):
+    """13 December 2026: the group leaders' questions to the president, from the Wayback Machine's copies."""
+    PAGE = text("vc-archive.html", where=os.path.join(ROOT, "tests", "fixtures", "es_regions_q5"))
+
+    def test_only_this_legislature_with_the_date_it_was_answered(self):
+        rows = q.parse_vc_archived(self.PAGE, "u")
+        self.assertEqual([r["question_id"] for r in rows], ["vc:XI/PIG/45448", "vc:XI/PIG/44443"])
+        self.assertEqual((rows[0]["date"], rows[0]["kind"], rows[0]["party"]),
+                         ("2025-04-10", "oral-president", "Grupo Parlamentario VOX Cortes Valencianas"))
+        self.assertIn("la inmigración regular y legal", rows[0]["title"])
+
+    def test_reads_the_lists_that_can_hold_them_once_each(self):
+        es = "https://www.cortsvalencianes.es/es/actividad/pregunta"
+        ca = "https://www.cortsvalencianes.es/ca-va/activitat/pregunta"
+        asked, page = [], self.PAGE
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                if "cdx" in url:
+                    return ("20260514000000 {0}?field_year_value=2025\n20260514000001 {0}?field_year_value=2012\n"
+                            "20260514000002 {0}?field_taxon_matter_mult_target_id=9".format(es) if "actividad" in url
+                            else "20260614000000 {0}?page=4".format(ca))
+                asked.append(slug)
+                return page if slug.endswith("-es") else "<p>down</p>"
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        for gaps in (1, 1):                            # the page that is no list is asked for again next time
+            c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50,
+                      log=lambda *_: None)
+            q.valencia_archived(c)
+            self.assertEqual(c.gaps, gaps)
+        self.assertEqual(asked, ["vc-q-20260514000000-es"] + ["vc-q-20260614000000-ca"] * 2)
+        self.assertEqual(conn.execute("SELECT question_id FROM esr_questions").fetchall(), [("vc:XI/PIG/45448",)])
+
+
 if __name__ == "__main__":
     unittest.main()
 

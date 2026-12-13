@@ -22,6 +22,7 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
     ib  Balears      webGTP, the Parlament's file search, ten a page with the asker
     pv  País Vasco   its open data, a file per type with everything, through the Spanish route
         (ib-bopib: its archived bulletins, June 2023 to June 2026, since webGTP does not answer the Mini)
+        (vc-archive: the archived lists of the group leaders' questions to the Valencian president)
     nc  Navarra      the Wayback Machine's copies of the item pages (the site itself refuses us): a sample
 
 Stored in esr_questions
@@ -1283,8 +1284,90 @@ def balears_bulletins(ctx):
             ctx.conn.commit()
 
 
+# --- Comunitat Valenciana, from the archived pages of the questions to the president -------------------
+
+VC_ARCHIVE = ("www.cortsvalencianes.es/es/actividad/pregunta", "www.cortsvalencianes.es/ca-va/activitat/pregunta")
+VC_ARCHIVE_FROM = "20230915"
+# Of some 2,900 copies, the lists the XI's questions are on: no filter, the XI, its years, the first pages.
+VC_ARCHIVE_PAGE = re.compile(r"/pregunta/?(?:\?(?:field_taxon_legislature_target_id=1133|field_year_value=202[3-9]|"
+                             r"page=(?:\d|1\d)))?$")
+
+
+def parse_vc_archived(page, url):
+    """The questions of the XI on one 'Preguntas de interés general' page (es or ca): the question, the
+    group that asked it, its number, and the plenary it was answered in, whose date is the one kept."""
+    out = []
+    for item in re.split(r'<div class="item-group-date">', page or "")[1:]:
+        field = lambda n: (lambda m: _text(m.group(1)) if m else "")(
+            re.search(r'(?s)views-field-field-' + n + r' .*?<div class="field-content">(.*?)</div>', item))
+        title = re.search(r'(?s)<p class="item-title-simple">(.*?)</p>', item)
+        num, leg = field("number"), field("taxon-legislature").split(" ")[0]
+        date = re.search(r"\d{1,2}/\d{1,2}/\d{4}", field("newsletter-date"))
+        if not (title and num.isdigit() and leg == VC_LEG):
+            continue
+        out.append({"question_id": "vc:{0}/PIG/{1}".format(leg, num), "kind": "oral-president",
+                    "date": _dmy(date.group(0)) if date else None, "title": _text(title.group(1)),
+                    "asker": field("author") or None, "party": field("author") or None, "url": url})
+    return out
+
+
+def valencia_archived(ctx):
+    """The Corts do not answer the Mini, but the Wayback Machine keeps their lists of the group leaders'
+    questions to the president ('de interés general'), September 2023 to October 2026. The written and other
+    oral questions are only in the search form (`valencia`), which it does not hold."""
+    copies = []
+    for prefix in VC_ARCHIVE:
+        q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("from", VC_ARCHIVE_FROM),
+                                    ("filter", "statuscode:200"), ("collapse", "digest"),
+                                    ("fl", "timestamp,original"), ("limit", "5000")])
+        try:
+            rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED,
+                                                             "vc-archive-cdx-" + prefix.split("/")[1], timeout=180))
+        except FetchError as e:
+            ctx.gap("vc archive: Wayback index: {0}".format(str(e)[:120]))
+            continue
+        # Castilian first: a question is kept as first read, and only its Valencian copy may be archived.
+        copies += sorted((r for r in rows if VC_ARCHIVE_PAGE.search(r[1])), reverse=True)
+    seen = set()
+    for ts, url in copies:
+        doc = "vc-q:{0}-{1}".format(ts, "es" if "/es/" in url else "ca")
+        if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
+            continue
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        page = None
+        for wait in NC_WAITS + (None,):
+            try:
+                page = ctx.client.get_text(esr_chamber.RAW.format(ts=ts, url=url), FEED, doc.replace(":", "-"),
+                                           timeout=120)
+                break
+            except FetchError as e:
+                if wait is None or ctx.budget.exhausted():
+                    ctx.gap("{0}: {1}".format(doc, str(e)[:120]))
+                    break
+                ctx.sleep(wait)
+        if page is None:
+            continue
+        rows = parse_vc_archived(page, "https://web.archive.org/web/{0}/{1}".format(ts, url))
+        if 'class="view-results"' not in page:
+            ctx.gap("{0}: the page is not a list of questions".format(doc))
+            continue
+        kept = 0
+        for r in rows:
+            if r["question_id"] in seen or ctx.have(r["question_id"]):
+                continue
+            seen.add(r["question_id"])
+            kept += consider(ctx, r)
+        if not ctx.dry_run:
+            cs.mark_read(ctx.conn, CC, doc, "questions", "-".join((ts[:4], ts[4:6], ts[6:8])), url, len(rows), kept, 0,
+                         ctx.today)
+            ctx.conn.commit()
+
+
 READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
-           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra, "pv": pais_vasco, "ib-bopib": balears_bulletins}
+           "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra, "pv": pais_vasco, "ib-bopib": balears_bulletins,
+           "vc-archive": valencia_archived}
 
 
 def main(argv=None):
