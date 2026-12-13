@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8133922816,
+  "bytes": 8134258688,
   "form": "shards",
   "gz_bytes": 182219968,
-  "gz_total_bytes": 1614586328,
-  "manifest_sha256": "af32807cd7fb732cfebbe04cd248a03a0b5bcfd1312ed69c75827e03fd9ee0cf",
+  "gz_total_bytes": 1614622947,
+  "manifest_sha256": "d72c46bd13235539cb9b48ada580a6c3345b910e346011724cd523e03223db90",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-13T09:58:08Z",
-  "sha256": "663f5874ff673e6951075594e7b8530790fafe98f145d8290796479096a72d5b",
+  "published_utc": "2026-12-13T10:14:13Z",
+  "sha256": "f29653f0ffcfcc8d5678a3c6aab7e08e6d40070a8d12193fcf29402f68736089",
   "shards": {
     "ar": {
       "asset": "store-ar-19919bc8282272d5.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "30a115e646773de38335cad6f8d91e0b40c15c97a6ddf337086dd77f4b8c4be5"
     },
     "core": {
-      "asset": "store-core-3b8f372cbaba05ae.db.gz",
+      "asset": "store-core-1a73e2cc731b0d0b.db.gz",
       "bytes": 331571200,
-      "gz_bytes": 55432549,
-      "gz_sha256": "3b8f372cbaba05aecca88cbda277ab270061b5a824d41ce9e91d11a5bb4c4a7c",
-      "sha256": "870d6016cab41171375c5897f4e3a5b353dcfa7209cdba5218ee0738ab0eae56"
+      "gz_bytes": 55432409,
+      "gz_sha256": "1a73e2cc731b0d0b4a15d57466b38b683ad05b3679238da14cbe59e92f13f325",
+      "sha256": "7dfd5181be1303ad3dcfb5dbcfba421112ea7ec9acfc744d2b3fb1b6e4f6ed70"
     },
     "de": {
       "asset": "store-de-750e8c583ece522e.db.gz",
@@ -215,11 +215,11 @@
       "sha256": "64ffa2f5dafef8dcee661018b159976e52af84e057ceeb46f9b0ec820d3e3226"
     },
     "mx": {
-      "asset": "store-mx-bd6258fd28d2587c.db.gz",
-      "bytes": 286478336,
-      "gz_bytes": 47577944,
-      "gz_sha256": "bd6258fd28d2587cf0b8d6fc0e1a6447f5f9e6ac5adbf96ac1fba3d23bdd9434",
-      "sha256": "5e68ced36411c6537ec18542f2f1a23c0508c556e5e6683cd0d7a2917fca585d"
+      "asset": "store-mx-9690424ce205fdfc.db.gz",
+      "bytes": 286756864,
+      "gz_bytes": 47614659,
+      "gz_sha256": "9690424ce205fdfc5d1eefb3267ca7ca3fad6ccc7c11003260983bb1108abd25",
+      "sha256": "b36c154e765cd8ffb2c32626ecbd7d5fcc97fd88a48ce101ebb5bbce8d21ae35"
     },
     "mxs": {
       "asset": "store-mxs-352f646f722ed70f.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "31b3898b9c59975c411994e830ec3657abe87342b4eba0cb4de00a65bf446e37"
     },
     "runs": {
-      "asset": "store-runs-be905a2d5a7cc0cf.db.gz",
+      "asset": "store-runs-b2328f4f354298c8.db.gz",
       "bytes": 159744,
-      "gz_bytes": 48045,
-      "gz_sha256": "be905a2d5a7cc0cfb0d5b63cb682ae11df7111a1b5d3a13061396df295a2618f",
-      "sha256": "aec349dc3734bee1dcf57257935b67678ca2449adfd235440a5df3c9379212bb"
+      "gz_bytes": 48089,
+      "gz_sha256": "b2328f4f354298c86a2af7e730e6b579d6c1b635df3cf340acf68d1d9ab7db75",
+      "sha256": "de09db0f892c2b7a853c3f2d3825467248a1f65bbfeee7e56929f5e3bce71784"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "d40284c02947df0f975dc54c28322879f0a52c159b14a15d304b2d63d803527b",
+  "store_sha": "1ae7d7a4bfb46a8892e434f2de55a9226399d70fd17c7367ea3efc503f1127aa",
   "tables": {
-    "_delta_applied": 1047,
+    "_delta_applied": 1048,
     "ad_spend": 1360,
     "amendment_text": 123561,
     "amendment_text_tries": 6413,
@@ -682,7 +682,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 64210,
+    "gaps": 64211,
     "gov_departments": 27,
     "gov_doc_runs": 835,
     "gov_doc_text_reads": 4922,
@@ -824,10 +824,10 @@
     "mx_reservas": 4678,
     "mx_rulings": 67,
     "mx_seat_events": 12,
-    "mx_sen_divisions": 1591,
+    "mx_sen_divisions": 1605,
     "mx_sen_members": 693,
-    "mx_sen_reads": 714,
-    "mx_sen_votes": 201876,
+    "mx_sen_reads": 723,
+    "mx_sen_votes": 203668,
     "mx_speeches": 5493,
     "mx_votes": 1875077,
     "mxs_items": 11088,
