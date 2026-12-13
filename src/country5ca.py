@@ -337,12 +337,16 @@ SPECS = {
         "b.title AS subject, d.areas, d.tier, d.bill_key, d.bill_keys, d.is_final, "
         "d.outcome AS result, d.ayes AS yes, d.noes AS no, d.abstentions AS abstain "
         "FROM it_divisions d LEFT JOIN it_bills b USING (bill_key)",
-        "SELECT v.member_key AS member_id, COALESCE(m.name, v.member_key) AS name, v.grp AS party, "
-        "v.position FROM it_votes v LEFT JOIN it_members m USING (member_key) WHERE v.division_key=?",
+        # One row per person (src/it_people.py, 13 December 2026).
+        "SELECT COALESCE(m.person_key, v.member_key) AS member_id, "
+        "COALESCE(p.name, m.name, v.member_key) AS name, v.grp AS party, v.position FROM it_votes v "
+        "LEFT JOIN it_members m USING (member_key) LEFT JOIN it_members p ON p.member_key = m.person_key "
+        "WHERE v.division_key=?",
         # Deputies of 2008 to 2018 (tools/it_stenografici.py, 11 December 2026)
         # carry their mandate's last day as last_seen: never sitting.
         "SELECT member_key AS member_id, name, grp AS party, chamber, CASE WHEN member_key LIKE 'CD:%' "
-        "AND last_seen < date('now', '-400 days') THEN 0 ELSE 1 END AS sitting FROM it_members",
+        "AND last_seen < date('now', '-400 days') THEN 0 ELSE 1 END AS sitting FROM it_members "
+        "WHERE person_key IS NULL OR person_key = member_key",
         ("aye",), ("no",), ("abstain",), refs=_it_refs,
         hint=lambda r: "final" if r["is_final"] else None, labels=("Favorevole", "Contrario"),
         watchlist=_edition_watchlist("it"), chambers={"camera": "Camera", "senato": "Senato"}),

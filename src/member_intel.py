@@ -3263,7 +3263,8 @@ def fetch_it_groups(conn, client, today, log=print):
     if not link:
         raise ValueError("the IPU group's page links no list of sections")
     camera = _name_index(_rows_or_empty(conn, "SELECT member_key, name FROM it_members "
-                                              "WHERE chamber = 'camera'"), _it_words)
+                                              "WHERE chamber = 'camera' AND (person_key IS NULL "
+                                              "OR person_key = member_key)"), _it_words)
     senato = _name_index(_rows_or_empty(conn, "SELECT member_key, name FROM it_members "
                                               "WHERE chamber = 'senato'"), _it_words)
     rows, rev = parse_it_uip_sections(pdf_layout_pages(g.get_bytes(link, FEED, "it-uip-sezioni-pdf",
