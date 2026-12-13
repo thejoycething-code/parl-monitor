@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 745495563,
+      "bytes": 760979443,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6492,6 +6492,7 @@
         "do-senate-actas",
         "ec",
         "edm",
+        "es-pq-answers",
         "es-regions",
         "es-senado",
         "esr-questions",
@@ -6541,11 +6542,11 @@
         "whatson",
         "wms"
       ],
-      "files": 16059,
-      "parts": 3,
+      "files": 16910,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-13T09:50:36Z",
-      "sha256": "49749e899ba6f87a1b93d72d623e7dfb5acc76d08bdc0089aaad7f7e6fc611a4"
+      "published_utc": "2026-12-13T09:53:21Z",
+      "sha256": "a7c4eac7ac5e06c6965cbc324bab6fb27c55f40119b88cff42a8ee721f0f1f16"
     },
     "captions": {
       "bytes": 2035476,
