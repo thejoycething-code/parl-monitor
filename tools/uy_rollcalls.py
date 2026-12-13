@@ -432,6 +432,7 @@ def pull_laws(conn, client, today, tax=None, start=None, budget=None, log=print)
             if law:
                 ours += on_our_ground(store_law(conn, law, tax, today))
                 stored += 1
+                conn.commit()
         misses = 0
         while misses < MAX_MISSES:
             if budget is not None and budget.exhausted():
