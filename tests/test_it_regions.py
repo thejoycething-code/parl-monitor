@@ -1100,5 +1100,60 @@ class EditionTests(unittest.TestCase):
             self.assertIn(name, line)
 
 
+class Sicilia(unittest.TestCase):
+    """One page a bill (eDemocracy), read on 13 December 2026: the texts cut to their first lines."""
+
+    class Client(FakeClient):
+        def get_text(self, url, feed, slug, **kw):
+            n = int(url.rsplit("=", 1)[-1])
+            self.urls.append(n)
+            if n in self.pages:
+                return self.pages[n]
+            raise R.FetchError(url, feed, slug, 1, urllib.error.HTTPError(url, self.code, "Error", {}, None))
+        code = 500
+
+    def pages(self):
+        return {n: fixture("sicilia_{0}.html".format(n)) for n in (8400, 8939, 9300, 9550)}
+
+    def test_a_bill(self):
+        a = {n: R.parse_sicilia(p, n) for n, p in self.pages().items()}
+        self.assertEqual(("sic/XVIII/8400", "110", "2022-12-01", "Assegnato per esame", "2022-12-05", "I"),
+                         tuple(a[8400][k] for k in ("key", "number", "presented", "status", "status_date", "committee")))
+        self.assertIn("LGBT", a[8400]["title"])
+        self.assertTrue(a[9550]["initiative"].startswith("Campo, Adorno"))
+        self.assertEqual("III", a[9550]["committee"])
+        self.assertEqual("Approvato dall'Assemblea", a[8939]["status"])
+        # its heading says "n. 0 del": the number and day come from its texts
+        self.assertEqual(("Disegno di legge n. 976 stralcio", "2025-07-30", "Concluso: legge approvata il 7 agosto 2025"),
+                         (a[9300]["label"], a[9300]["presented"], a[9300]["status"]))
+        self.assertIsNone(R.parse_sicilia("<html><title>Error report</title></html>", 1))
+
+    def test_the_walk(self):
+        client = self.Client(self.pages())
+        with mock.patch.object(R, "SIC_MISSES", 5), mock.patch.object(R, "SIC_LATE", 3):
+            acts, gaps = R.fetch_sicilia(client, known=[(8400, False), (9298, True), (8939, False)])
+        self.assertEqual(0, gaps)
+        self.assertEqual([9295, 9296, 9297, 9299, 9300, 9301, 9302, 9303, 9304, 9305, 8400, 8939], client.urls)
+        self.assertEqual([9300, 8400, 8939], [int(a["key"].rsplit("/")[-1]) for a in acts])
+
+    def test_a_host_that_refuses_is_not_a_missing_page(self):
+        client = self.Client({})
+        client.code = 503
+        with self.assertRaises(R.FetchError):
+            R.fetch_sicilia(client, known=[(9300, False)])
+        client.code = 500
+        with self.assertRaises(ValueError):
+            R.fetch_sicilia(client)
+
+    def test_ours_are_read_again_first(self):
+        conn = db.init_db(db.connect(":memory:"))
+        tax = filt.load_taxonomy(R.TAXONOMY_IT, country="it")
+        acts = [R.parse_sicilia(p, n) for n, p in self.pages().items()]
+        R.store_all(conn, acts, tax, R.empty_watchlist(), "2026-12-13")
+        known = R.sicilia_known(conn)
+        self.assertEqual(8400, known[0][0])
+        self.assertEqual({8400: False, 8939: False, 9300: True, 9550: False}, dict(known))
+
+
 if __name__ == "__main__":
     unittest.main()

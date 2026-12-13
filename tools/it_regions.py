@@ -104,6 +104,16 @@ search forms only).
        the legislature, dated, with its stage. The eight newest bills are
        opened for their own address and, once law, their number.
 
+  sic  Sicilia (13 December 2026). The Assembly's bill search is stopped on
+       its side, but each bill keeps a page of its own in "eDemocracy"
+       (dati.ars.sicilia.it/edem/ddl.jsp?idCed=N), numbered in order of
+       arrival: title, stage with its date, signatories and the history of
+       its texts. A run walks up from the newest bill it holds until
+       SIC_MISSES numbers in a row have no page, then re-reads SIC_REREAD
+       bills not yet concluded, those on our ground first. The first read
+       (some 1,290 numbers) is by hand: --region sic --budget-seconds 5400.
+       Bills only: motions are in the stopped search.
+
 CLASSIFICATION as the national collector does it (tools/it_rollcalls.py):
 config/taxonomy-it.yaml for "it" on the title (plus Trento's subject heading
 and Campania's categories), and config/watchlist-it.yaml's `regional`
@@ -147,7 +157,7 @@ sys.path.insert(0, ROOT)
 
 from src import db, drain, filter as filt, it_store, rotation  # noqa: E402
 from src.regional_agenda import iso as iso_named  # noqa: E402
-from src.http import FetchError, HttpClient, tls_context  # noqa: E402
+from src.http import FetchError, HttpClient, _single_attempts, tls_context  # noqa: E402
 from src.robots_guard import GuardedClient  # noqa: E402
 
 FEED = "it-regions"
@@ -170,8 +180,9 @@ REGIONS = {
     "fvg": "Friuli Venezia Giulia",
     "emr": "Emilia-Romagna",
     "vda": "Valle d'Aosta",
+    "sic": "Sicilia",
 }
-ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "emr", "fvg", "bas", "vda", "tn")
+ORDER = ("lom", "laz", "cam", "pie", "pug", "tos", "sar", "mar", "abr", "emr", "fvg", "bas", "vda", "sic", "tn")
 
 # --- Lombardia ---------------------------------------------------------------
 LOM_LEGISLATURE = "XII"
@@ -1678,7 +1689,120 @@ def fetch_valledaosta(client, log=print, budget=None):
     return acts, 0
 
 
-FETCH = {"vda": fetch_valledaosta, "emr": fetch_emilia, "fvg": fetch_friuli, "bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
+# --- Sicilia -----------------------------------------------------------------
+
+SIC_LEGISLATURE = "XVIII"       # elected September 2022; the next one needs its own number and first page
+SIC_PAGE = "https://dati.ars.sicilia.it/edem/ddl.jsp?idCed={0}"
+SIC_HOST, SIC_INTERVAL = "dati.ars.sicilia.it", 1.0
+SIC_FIRST = 8288                # bill 3 is page 8292; the last legislature ends below
+SIC_MISSES, SIC_LATE, SIC_REREAD = 25, 30, 40     # the longest run of missing pages seen was seven
+SIC_MONTHS = {m[:3]: "%02d" % (i + 1) for i, m in enumerate(
+    "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split())}
+SIC_COMMITTEES = {"PRIMA": "I", "SECONDA": "II", "TERZA": "III", "QUARTA": "IV", "QUINTA": "V", "SESTA": "VI"}
+
+
+def parse_sicilia(page, ced):
+    """The act of a bill's own page, or None when the page holds no bill."""
+    blocks = re.findall(r'<h3 class="edemocracy">(Titolo|Iter)</h3>.*?<div class="testo_gestionale">(.*?)</div>',
+                        page or "", re.S)
+    blocks = dict(reversed(blocks))
+    title = text(blocks.get("Titolo") or "")
+    if not title:
+        return None
+    head = re.search(r"Disegno di Legge n\. (\d+) del\s*(\d\d-\d\d-\d{4})?", text(page))
+    pres = re.findall(r"<pre>(.*?)</pre>", page, re.S)
+    body = text(pres[0])[:900] if pres else ""
+    first = re.search(r"\((\d\d)\.(\d\d)\.(\d{4})[^)]*\) Testo presentato", text(" ".join(pres[1:])))
+    n = head.group(1) if head and head.group(1) != "0" else None
+    stralcio = re.search(r"(?i)(?:disegno di legge|ddl) n\. ?(\d+)(?: ?[-/]?stralcio\b ?([IVX]+\b)?)?", body)
+    if not n and stralcio:
+        n = stralcio.group(1) + (" stralcio" if "stralcio" in stralcio.group(0).lower() else "") + (
+            " " + stralcio.group(2).upper() if stralcio.group(2) else "")
+    presented = None
+    if head and head.group(2):
+        presented = "-".join(reversed(head.group(2).split("-")))
+    elif first:
+        presented = "{2}-{1}-{0}".format(*first.groups())
+    now = re.split(r"<strong>Storico", blocks.get("Iter") or "")[0]
+    steps = []
+    for line in re.split(r"<br ?/?>|</p>", now):
+        m = re.match(r"(\d\d) (\w{3})\w* (\d{4}) (.+)", text(line))
+        if m and m.group(2).lower() in SIC_MONTHS:
+            steps.append(("{0}-{1}-{2}".format(m.group(3), SIC_MONTHS[m.group(2).lower()], m.group(1)), m.group(4)))
+    step = next((s for s in steps if "per esame" in s[1]), steps[0] if steps else (None, ""))
+    committee = re.search(r"Commissione\s+([A-Z]+)", step[1])
+    committee = SIC_COMMITTEES.get(committee.group(1)) if committee else None
+    status = re.sub(r"\s*(Seduta n\.|\d{4} Commissione|Commissione\s+[A-Z]{4,}).*$", "", step[1]).strip() or None
+    passed = re.search(r"LEGGE APPROVATA IL (\d{1,2})\S* (\w+) (\d{4})", body)
+    if status == "Concluso" and passed:
+        status = "Concluso: legge approvata il {0} {1} {2}".format(passed.group(1), passed.group(2).lower(), passed.group(3))
+    by = re.search(r"(?i)presentat[oi] (?:dall['a]|dal|dai|da) ?(?:deputat[oi]\s*:?)? ?(.{3,400}?)\.? (?:in data |il |l')\d", body)
+    return {"key": "sic/{0}/{1}".format(SIC_LEGISLATURE, ced), "region": "sic", "kind": "DDL",
+            "legislature": SIC_LEGISLATURE, "number": n,
+            "label": "Disegno di legge n. " + n if n else "Disegno di legge", "title": title,
+            "presented": presented, "status": status, "status_date": step[0],
+            "initiative": by.group(1).strip(" :") if by else None, "committee": committee, "law": None,
+            "subject": None, "url": SIC_PAGE.format(ced)}
+
+
+def sicilia_known(conn):
+    """[(page number, concluded)] of the bills held, in the order to read them again: ours first, then the
+    longest unread."""
+    rows = conn.execute("SELECT act_key, status FROM it_reg_acts WHERE region='sic' ORDER BY "
+                        "CASE WHEN areas NOT IN ('[]','[11]') THEN 0 ELSE 1 END, last_seen, act_key").fetchall()
+    return [(int(k.rsplit("/", 1)[-1]), (s or "").startswith(("Concluso", "Respinto", "Ritirato")))
+            for k, s in rows]
+
+
+def fetch_sicilia(client, log=print, budget=None, known=()):
+    throttle = getattr(client, "set_host_throttle", None)
+    if throttle:
+        throttle(SIC_HOST, SIC_INTERVAL)
+
+    def read(ced):
+        return parse_sicilia(client.get_text(SIC_PAGE.format(ced), FEED, "sicilia-{0}".format(ced),
+                                             headers={"Accept": "text/html"}), ced)
+    held = {n for n, _ in known}
+    top = max(held, default=SIC_FIRST - 1)
+    late = [n for n in range(max(SIC_FIRST, top - SIC_LATE), top) if n not in held]  # a page that came after its turn
+    acts, misses, n = [], 0, top
+    while late or misses < SIC_MISSES:
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("Sicilia bills", len(acts)))
+            return acts, 1
+        past = bool(late)
+        if past:
+            ced = late.pop(0)
+        else:
+            n += 1
+            ced = n
+        a = None
+        try:
+            with _single_attempts(client):      # a number with no page answers 500, which the client would ask again
+                a = read(ced)
+        except FetchError as e:
+            if getattr(e.cause, "code", None) != 500:
+                raise
+        if a:
+            acts.append(a)
+        if not past:
+            misses = 0 if a else misses + 1
+    if not held and not acts:
+        raise ValueError("Sicilia: no bill page answers")
+    for ced in [k for k, done in known if not done][:SIC_REREAD]:
+        if budget is not None and budget.exhausted():
+            break
+        try:
+            a = read(ced)
+        except FetchError as e:
+            log("  [gap] Sicilia: bill page {0} not read again ({1})".format(ced, str(e.cause)[:80]))
+            return acts, 1
+        if a:
+            acts.append(a)
+    return acts, 0
+
+
+FETCH = {"sic": fetch_sicilia, "vda": fetch_valledaosta, "emr": fetch_emilia, "fvg": fetch_friuli, "bas": fetch_basilicata, "pug": fetch_puglia, "pie": fetch_piemonte, "lom": fetch_lombardia, "tn": fetch_trento, "cam": fetch_campania,
          "mar": fetch_marche, "laz": fetch_lazio, "tos": fetch_toscana, "abr": fetch_abruzzo,
          "sar": fetch_sardegna}
 
@@ -1762,7 +1886,8 @@ def main(argv=None):
             continue
         rotation.tried(conn, FEED, region, today)
         try:
-            acts, g = FETCH[region](client, budget=budget)
+            more = {"known": sicilia_known(conn)} if region == "sic" else {}
+            acts, g = FETCH[region](client, budget=budget, **more)
         except (FetchError, ValueError, KeyError, TypeError, ET.ParseError) as e:
             _gap(conn, today, "{0}: not read ({1})".format(REGIONS[region], str(e)[:200]))
             gaps += 1
@@ -1770,7 +1895,7 @@ def main(argv=None):
         if g:
             _gap(conn, today, "{0}: read in part (time budget, or a page that did not answer)".format(REGIONS[region]))
         gaps += g
-        if not acts:
+        if not acts and not (region == "sic" and more["known"]):      # nothing new, and nothing left open
             _gap(conn, today, "{0}: the source answered with no acts".format(REGIONS[region]))
             gaps += 1
             continue
