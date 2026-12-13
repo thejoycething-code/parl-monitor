@@ -75,6 +75,13 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
     echo "  [gap] cl-resolutions failed (exit $r); last week's resolutions stand"
   fi
 fi
+# What was said in both chambers (tools/cl_chamber.py, 13 December 2026): up to
+# 15 session diaries the BCN has published since last week; the years before by
+# the history backfill. Its failure is a [gap] line, never the run's.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  $STEP speeches 300 --keep 1500 -- python3 tools/cl_chamber.py --only speeches --budget-seconds 240 \
+    || [ $? -eq 3 ] || echo "  [gap] cl-chamber failed; the next run retries"
+fi
 # Same-day vote briefs (tools/country_vote_briefs.py, src/country_vote_brief.py):
 # this country's watched and tier-1 votes not briefed yet, written to
 # data/briefs/ and sent in one DM to Chris alone, de-duplicated in
