@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 2020339616,
+      "bytes": 2022069923,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6538,6 +6538,7 @@
         "ni-marshalled",
         "ni-speeches",
         "niassembly",
+        "pe-congress-roster",
         "pl-chamber",
         "pl-govdocs",
         "pl-ministers",
@@ -6565,11 +6566,11 @@
         "whatson",
         "wms"
       ],
-      "files": 43527,
-      "parts": 11,
+      "files": 43676,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-13T21:29:59Z",
-      "sha256": "5fcd9872d7da3ca5514128272268bc1a250df9f58d6ecb6c187f23cf36a56d11"
+      "published_utc": "2026-12-13T22:29:46Z",
+      "sha256": "838a959a3e5838326606374a49e9fa6d1a7a06321783d864d206344d95ed3c1a"
     },
     "captions": {
       "bytes": 2035476,
