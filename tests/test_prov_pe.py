@@ -662,3 +662,17 @@ class SpokenRollCalls(unittest.TestCase):
         self.assertEqual(len(got["members"]), 27)
         self.assertEqual(pe.with_roster(cover, 66, "2020-06-30")["members"][0]["key"], "sonny-gallant")
         self.assertIn("robert-mitchell", {m["key"] for m in pe.with_roster(cover, 66, "2020-06-30")["members"]})
+
+    def test_a_stored_member_who_had_left_does_not_keep_the_seat(self):
+        """The stored cover nearest 2022 is of July 2019: Heath MacDonald's
+        Cornwall-Meadowbank was Mark McLane's from 15 November 2021."""
+        cover = {"speaker": None, "members": [
+            {"key": "heath-macdonald", "name": "Heath MacDonald", "given": "Heath", "surname": "MacDonald",
+             "riding": "Cornwall-Meadowbank", "party": None, "role": ""}]}
+
+        def holder(date):
+            return [m["key"] for m in pe.with_roster(cover, 66, date)["members"]
+                    if m["riding"] == "Cornwall-Meadowbank"]
+        self.assertEqual(holder("2020-06-30"), ["heath-macdonald"])
+        self.assertEqual(holder("2021-10-01"), [])
+        self.assertEqual(holder("2022-05-06"), ["mark-mclane"])
