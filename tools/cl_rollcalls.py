@@ -97,6 +97,7 @@ BILL = CAM + "WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin={0}"
 MOTIONS = CAM + "WSLegislativo.asmx/retornarMocionesXAnno?prmAnno={0}"
 MESSAGES = CAM + "WSLegislativo.asmx/retornarMensajesXAnno?prmAnno={0}"
 DEPUTIES = CAM + "WSDiputado.asmx/retornarDiputadosPeriodoActual"
+ALL_DEPUTIES = CAM + "WSDiputado.asmx/retornarDiputados"     # everyone since 1990, with dated parties
 SEN = "https://tramitacion.senado.cl/wspublico/"
 SEN_SINCE = SEN + "tramitacion.php?fecha={0}"
 SEN_VOTES = SEN + "votaciones.php?boletin={0}"
@@ -284,13 +285,13 @@ def parse_bill_list(raw):
 
 
 def parse_deputies(raw):
-    """retornarDiputadosPeriodoActual -> [deputy dict with party spells], or None."""
+    """retornarDiputadosPeriodoActual or retornarDiputados -> [deputy dict with
+    party spells], or None."""
     root = _parse_xml(raw)
-    if root is None or root.tag != NS + "DiputadosPeriodoColeccion":
+    if root is None or root.tag not in (NS + "DiputadosPeriodoColeccion", NS + "DiputadosColeccion"):
         return None
     out = []
-    for dp in root.findall(NS + "DiputadoPeriodo"):
-        d = dp.find(NS + "Diputado")
+    for d in root.iter(NS + "Diputado"):
         did = _c(d, "Id")
         if not did:
             continue
@@ -628,6 +629,84 @@ def pull_members(conn, client, today, log=print):
         store_member(conn, s, "senado", today)
     conn.commit()
     return len(deputies), len(senators), senators, gaps
+
+
+# PAST DEPUTIES (13 December 2026). A deputy of an earlier period was stored
+# under the name of the first vote that met the id, with no party. 64 of those
+# names were another deputy's (D-972, Gabriel Boric, stood as "Ximena Vidal
+# Lázaro", who is D-916): in mid-November the open data gave other names with
+# these ids. The votes were not touched by it: 16,214 positions in 130 votes of
+# 2010 to 2026, read again on 13 December, are the ones stored. The Cámara's
+# list of every deputy (one request, 600 KB) settles who each id is, and gives
+# the dated parties the votes lacked.
+
+def _names(text):
+    norm = unicodedata.normalize("NFKD", text or "")
+    return set(re.findall(r"[a-z]+", "".join(ch for ch in norm if not unicodedata.combining(ch)).lower()))
+
+
+def past_deputies(conn, client, today, log=print):
+    """Names, sex and party spells of the stored deputies who no longer sit,
+    from the list of every deputy. Returns (read, names put right, gaps). A name
+    is replaced only when it is another person's: a fuller or shorter spelling of
+    the same one stays (see MEMBER_UPSERT). as_of and last_seen are left alone:
+    they say who sits now."""
+    try:
+        everyone = parse_deputies(client.get_bytes(ALL_DEPUTIES, FEED, "all-deputies"))
+    except FetchError as exc:
+        everyone = None
+        log("  [gap] past deputies: {0}".format(str(exc)[:80]))
+    if not everyone:
+        _gap(conn, today, "past deputies: the Cámara's full list was not read")
+        conn.commit()
+        return 0, 0, 1
+    stored = {r[0]: r[1] for r in conn.execute("SELECT member_key, name FROM cl_members WHERE chamber='camara'")}
+    fixed = 0
+    for d in everyone:
+        key, name = d["member_key"], squash(d["name"])
+        if key not in stored or not name:
+            continue
+        was, now = _names(stored[key]), _names(name)
+        if not (was and (was <= now or now <= was)):
+            conn.execute("UPDATE cl_members SET name=?, sex=?, party=NULL WHERE member_key=?",
+                         (name, d["sex"], key))
+            conn.execute("DELETE FROM cl_party_spells WHERE member_key=?", (key,))
+            log("  [name] {0}: {1} -> {2}".format(key, stored[key], name))
+            fixed += 1
+        conn.execute("UPDATE cl_members SET sex=COALESCE(sex, ?), party=COALESCE(party, ?) WHERE member_key=?",
+                     (d["sex"], d["party"], key))
+        for s in d["spells"]:
+            conn.execute("INSERT OR IGNORE INTO cl_party_spells (member_key, party, party_name, start, end) "
+                         "VALUES (?,?,?,?,?)", (key, s["party"], s["party_name"], s["start"], s["end"]))
+    conn.commit()
+    return len(everyone), fixed, 0
+
+
+def fill_parties(conn, since, until):
+    """The party each deputy held on the day, on the stored Cámara votes that
+    have none. A position is never touched, nor a party already there. Returns
+    the number of votes filled."""
+    packed = conn.execute("SELECT 1 FROM sqlite_master WHERE name='cl_votes_n' AND type='table'").fetchone()
+    n = 0
+    for key, party, start, end in conn.execute(
+            "SELECT member_key, party, start, end FROM cl_party_spells WHERE member_key LIKE 'D-%' "
+            "AND party IS NOT NULL AND start <= ? AND COALESCE(end, '9999') >= ? ORDER BY member_key, start",
+            (until, since)).fetchall():
+        window = (max(start, since), min(end or "9999", until))
+        if packed:                                     # src/vote_intern.py: numbers, not strings
+            conn.execute("INSERT OR IGNORE INTO cl_vote_keys (k) VALUES (?)", (party,))
+            n += conn.execute(
+                "UPDATE cl_votes_n SET party=(SELECT id FROM cl_vote_keys WHERE k=?) WHERE party IS NULL "
+                "AND member_key=(SELECT id FROM cl_vote_keys WHERE k=?) AND division_key IN "
+                "(SELECT k.id FROM cl_divisions d JOIN cl_vote_keys k ON k.k=d.division_key "
+                "WHERE d.chamber='camara' AND substr(d.date,1,10) BETWEEN ? AND ?)", (party, key) + window).rowcount
+        else:
+            n += conn.execute(
+                "UPDATE cl_votes SET party=? WHERE party IS NULL AND member_key=? AND division_key IN "
+                "(SELECT division_key FROM cl_divisions WHERE chamber='camara' AND substr(date,1,10) "
+                "BETWEEN ? AND ?)", (party, key) + window).rowcount
+    conn.commit()
+    return n
 
 
 # THE BCN'S OPEN DATA (15 November 2026). www.senado.cl answers the Mini (and
@@ -1001,6 +1080,10 @@ def main(argv=None):
     ap.add_argument("--senate-backfill", action="store_true",
                     help="also read the Senate votes of every bill on our ground")
     ap.add_argument("--no-members", action="store_true")
+    ap.add_argument("--past-members", action="store_true",
+                    help="only put right the names and parties of past deputies, and fill the party on "
+                         "the Cámara votes from --since to --until that have none")
+    ap.add_argument("--until", default="9999-12-31", help="with --past-members: last vote date (ISO)")
     ap.add_argument("--no-bills", action="store_true")
     ap.add_argument("--no-camara", action="store_true")
     ap.add_argument("--no-senate", action="store_true")
@@ -1037,6 +1120,13 @@ def main(argv=None):
         summary(conn)
         conn.close()
         return 0
+    if args.past_members:
+        read, fixed, gaps = past_deputies(conn, client, today)
+        filled = fill_parties(conn, args.since, args.until) if read else 0
+        print("cl-rollcalls: {0} deputies listed, {1} name(s) put right, a party put on {2} "
+              "position(s)".format(read, fixed, filled))
+        conn.close()
+        return 1 if gaps else 0
     budget = drain.Budget(args.budget_seconds)
     gaps = 0
     senators = []
@@ -1045,6 +1135,10 @@ def main(argv=None):
         nd, ns, senators, g = pull_members(conn, client, today)
         gaps += g
         print("cl-rollcalls: {0} deputies, {1} senators".format(nd, ns))
+        _read, fixed, g = past_deputies(conn, client, today)
+        gaps += g
+        if fixed:
+            print("cl-rollcalls: {0} past deputies' name(s) put right".format(fixed))
     elif not args.no_senate:
         # Senate votes name senators by printed name: the list's name parts
         # are needed to resolve them, and the store keeps only the full name.

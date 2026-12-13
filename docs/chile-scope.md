@@ -606,3 +606,11 @@ The reading of 21 October left this source because its 2026 files mark up no spe
 ## Written requests (oficios de fiscalización): blocked (23 October 2026, branch `tier2-pq-secleg`)
 
 The Cámara's oficios de fiscalización and their answers are on www.camara.cl, which answers us with a Cloudflare challenge (403 to the pages; its robots.txt is Cloudflare's managed file); opendata.camara.cl offers no oficios service. Not worked round; Chris's access request to the Cámara covers it. See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Past deputies' names and parties (13 December 2026, branch `cl-names`)
+
+64 of the 463 deputies with stored votes stood under another deputy's name: D-972, Gabriel Boric, as "Ximena Vidal Lázaro", who is D-916. They were stored in mid-November from vote details that then gave those names; the same details give the right ones now. The votes themselves are right: 16,214 positions in 130 votes of 2010 to 2026, read again, match the store exactly.
+
+`tools/cl_rollcalls.py` now reads `WSDiputado.asmx/retornarDiputados` (every deputy since 1990, with dated parties, one request of 600 KB) each week and replaces a name only when it is another person's. The same list gives the party held on the day: on a copy of the store it put a party on 1,783,892 Cámara positions that had none, taking the share with a party from 31% to 99%. The stored votes are filled once by the history plan `cl members`; no position is changed.
+
+Left as they are: 155 rows of deputies under ids 1487 to 1641 (stored 19 November 2026, no votes), which repeat members held under their own ids.
