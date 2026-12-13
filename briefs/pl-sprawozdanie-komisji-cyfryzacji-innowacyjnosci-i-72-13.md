@@ -35,13 +35,13 @@ Political Impact: a named deciding body and a key date in the record.
 
 What: Sprawozdanie Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii oraz Komisji do Spraw Dzieci i Młodzieży o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697 i ). Who: [CAMPAIGNER: who brought it]. The decision lies with the Sejm. Where it stands: May be added to the agenda (last recorded event: 2026-12-17). What's next: on the agenda of the Sejm on 2026-12-17. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 446 with us, 7 against, 7 undecided or with no record (Sejm). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 438 with us, 9 against, 13 undecided or with no record (Sejm). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Sprawozdanie Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii oraz Komisji do Spraw Dzieci i Młodzieży o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697 i ) (72-13)
 - Who: [CAMPAIGNER: who brought it]; Sejm
 - Stage: May be added to the agenda (2026-12-17)
 - Next date: 2026-12-17
-- 5CA summary: 446 with us, 7 against, 7 undecided or with no record (Sejm).
+- 5CA summary: 438 with us, 9 against, 13 undecided or with no record (Sejm).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 459; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 446 with us, 7 against, 7 undecided or with no record (Sejm).
+1. **Vote arithmetic:** 438 with us, 9 against, 13 undecided or with no record (Sejm).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -155,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sejm): ++ x1  + x445  0 x7  - x7  -- x0. Targets (Y): 459. The sheet is beside this file: pl-sprawozdanie-komisji-cyfryzacji-innowacyjnosci-i-72-13-5ca.csv.
+Five Column Analysis (Sejm): ++ x1  + x437  0 x13  - x9  -- x0. Targets (Y): 459. The sheet is beside this file: pl-sprawozdanie-komisji-cyfryzacji-innowacyjnosci-i-72-13-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -171,7 +171,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-12-09, latest 2026-12-01; delivery 2026-12-15. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `72-13`. Add a `bill_directions` line (direction with/against, why) to config/pl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pl --confirm-direction 72-13 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: sejm parental rights and education, from CONFIRMED readings only. Readings for area 6: 3 signed, 21 unsigned; 17 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: sejm parental rights and education, from CONFIRMED readings only. Readings for area 6: 3 signed, 22 unsigned; 18 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Polish.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -180,3 +180,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-06 tools/country_briefs.py drafted every cell
+- 2026-12-13 tools/country_briefs.py refreshed by the builder

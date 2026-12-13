@@ -1,6 +1,6 @@
 # Rządowy projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie
 
-Debate pack for Poland, debate date 2026-12-17, built 2026-12-10 by
+Debate pack for Poland, debate date 2026-12-17, built 2026-12-13 by
 tools/country_debate_pack.py from the store alone (no network, no AI call).
 
   pack.md       for campaigners, in Polish: the item and its bill, the

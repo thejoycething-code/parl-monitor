@@ -9,7 +9,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## Length of service
 
-- Not in the service source read (pl-sejm-terms, 15 November 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
+- Not in the service source read (pl-sejm-terms, 13 December 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
 
 ## 5CA placement
 

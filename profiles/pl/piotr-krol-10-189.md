@@ -20,12 +20,12 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: PiS (first 13 November 2023, last 4 December 2026).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “NO” 211, “YES” 142, “ABSTAIN” 63, “ABSENT” 11.
-By area (every vote): abortion: “NO” 15, “YES” 10; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 10, “YES” 3; parental rights and education: “NO” 50, “YES” 50, “ABSTAIN” 35, “ABSENT” 1; free speech and civil liberties: “NO” 64, “YES” 40, “ABSTAIN” 24, “ABSENT” 7; religious freedom: “YES” 11, “NO” 4, “ABSTAIN” 1; marriage and family: “NO” 80, “YES” 45, “ABSENT” 3, “ABSTAIN” 3; surrogacy and embryology: “YES” 3, “ABSTAIN” 2, “NO” 1; organ donation: “YES” 1; watched only: “YES” 5, “ABSENT” 1, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 353 vote(s): with their party's majority 353, against it 0.
-With us or against us, on the 112 recorded vote(s) with a verdict: with us 100, against us 12 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (428): “NO” 211, “YES” 143, “ABSTAIN” 63, “ABSENT” 11.
+By area (every vote): abortion: “NO” 15, “YES” 10; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 10, “YES” 3; parental rights and education: “NO” 50, “YES” 50, “ABSTAIN” 35, “ABSENT” 1; free speech and civil liberties: “NO” 64, “YES” 40, “ABSTAIN” 24, “ABSENT” 7; religious freedom: “YES” 11, “NO” 4, “ABSTAIN” 1; marriage and family: “NO” 80, “YES” 46, “ABSENT” 3, “ABSTAIN” 3; surrogacy and embryology: “YES” 3, “ABSTAIN” 2, “NO” 1; organ donation: “YES” 1; watched only: “YES” 5, “ABSENT” 1, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 354 vote(s): with their party's majority 354, against it 0.
+With us or against us, on the 113 recorded vote(s) with a verdict: with us 101, against us 12 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,12 +52,12 @@ The latest 20:
 | 22 Oct 2026 | NO | PiS (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | PiS (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (8)
 
 - **Committees:** Komisja Infrastruktury (członek, since 21 November 2023); Komisja Odpowiedzialności Konstytucyjnej (zastępca przewodniczącego, since 26 April 2024).
-- **Cross-party groups:** Grupa Parlamentarna Polska-RPA (członek, since 2 December 2026); Polsko-Czarnogórska Grupa Parlamentarna (członek, since 11 April 2024); Polsko-Portugalska Grupa Parlamentarna (członek, since 7 March 2024); Polsko-Słowacka Grupa Parlamentarna (członek, since 7 March 2024); Polsko-Tajwański Zespół Parlamentarny (członek, since 6 March 2024); Polsko-Turecka Grupa Parlamentarna (członek, since 21 November 2024); Polsko-Włoska Grupa Parlamentarna (członek, since 21 November 2024).
+- **Cross-party groups:** Grupa Parlamentarna Polska-RPA (członek, since 2 December 2026); Polsko-Czarnogórska Grupa Parlamentarna (członek, since 11 April 2024); Polsko-Portugalska Grupa Parlamentarna (członek, since 7 March 2024); Polsko-Słowacka Grupa Parlamentarna (członek, since 7 March 2024); Polsko-Tajwański Zespół Parlamentarny (członek, since 6 March 2024); Polsko-Turecka Grupa Parlamentarna (członek, since 21 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

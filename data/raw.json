@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 284445602,
+      "bytes": 287322528,
       "feeds": [
         "bills",
         "ch-pq-answers",
@@ -6497,9 +6497,17 @@
         "hu-felicitas",
         "it-pq-answers",
         "it-rollcalls",
+        "member-intel",
+        "member-service",
         "ministers",
         "mx-senate",
         "pl-chamber",
+        "pl-govdocs",
+        "pl-ministers",
+        "pl-pq-answers",
+        "pl-regional-agenda",
+        "pl-regions",
+        "pl-rollcalls",
         "pq",
         "si",
         "stats",
@@ -6507,11 +6515,11 @@
         "whatson",
         "wms"
       ],
-      "files": 5535,
-      "parts": 4,
+      "files": 5736,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-13T04:19:15Z",
-      "sha256": "6fd9e9c54d052e3a52a1c2cf096e4fe33479941a81a9ccdb2ab2a108c1db0a3e"
+      "published_utc": "2026-12-13T04:39:15Z",
+      "sha256": "0beb9e108018de5ed1195ba16ee95a5f0d6842db2efb13409985636a13900563"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,

@@ -29,12 +29,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - Recorded at votes in the store: Nowa\_Lewica (first 13 November 2023, last 13 November 2023); Lewica (first 14 November 2023, last 4 December 2026).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “YES” 223, “NO” 177, “ABSENT” 20, “ABSTAIN” 7.
-By area (every vote): abortion: “YES” 13, “NO” 12; assisted dying: “YES” 2; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 10, “NO” 3; parental rights and education: “NO” 66, “YES” 51, “ABSENT” 14, “ABSTAIN” 5; free speech and civil liberties: “YES” 82, “NO” 51, “ABSENT” 2; religious freedom: “NO” 8, “YES” 8; marriage and family: “YES” 69, “NO” 57, “ABSENT” 4, “ABSTAIN” 1; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “ABSTAIN” 1, “YES” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 399 vote(s): with their party's majority 396, against it 3.
-With us or against us, on the 124 recorded vote(s) with a verdict: with us 34, against us 90 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (428): “YES” 224, “NO” 177, “ABSENT” 20, “ABSTAIN” 7.
+By area (every vote): abortion: “YES” 13, “NO” 12; assisted dying: “YES” 2; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 10, “NO” 3; parental rights and education: “NO” 66, “YES” 51, “ABSENT” 14, “ABSTAIN” 5; free speech and civil liberties: “YES” 82, “NO” 51, “ABSENT” 2; religious freedom: “NO” 8, “YES” 8; marriage and family: “YES” 70, “NO” 57, “ABSENT” 4, “ABSTAIN” 1; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “ABSTAIN” 1, “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 400 vote(s): with their party's majority 397, against it 3.
+With us or against us, on the 125 recorded vote(s) with a verdict: with us 34, against us 91 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 | 22 Oct 2026 | YES | Lewica (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | Lewica (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

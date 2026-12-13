@@ -20,12 +20,12 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: PiS (first 13 November 2023, last 4 December 2026).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “NO” 201, “YES” 131, “ABSENT” 63, “ABSTAIN” 32.
-By area (every vote): abortion: “NO” 15, “YES” 10; assisted dying: “ABSENT” 1, “YES” 1; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 10, “YES” 3; parental rights and education: “NO” 52, “YES” 48, “ABSENT” 20, “ABSTAIN” 16; free speech and civil liberties: “NO” 53, “ABSENT” 36, “YES” 32, “ABSTAIN” 14; religious freedom: “YES” 11, “NO” 3, “ABSENT” 1, “ABSTAIN” 1; marriage and family: “NO” 79, “YES” 46, “ABSENT” 4, “ABSTAIN” 2; surrogacy and embryology: “YES” 3, “NO” 2, “ABSTAIN” 1; organ donation: “YES” 1; watched only: “YES” 5, “ABSENT” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 330 vote(s): with their party's majority 329, against it 1.
-With us or against us, on the 109 recorded vote(s) with a verdict: with us 99, against us 10 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (428): “NO” 201, “YES” 132, “ABSENT” 63, “ABSTAIN” 32.
+By area (every vote): abortion: “NO” 15, “YES” 10; assisted dying: “ABSENT” 1, “YES” 1; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 10, “YES” 3; parental rights and education: “NO” 52, “YES” 48, “ABSENT” 20, “ABSTAIN” 16; free speech and civil liberties: “NO” 53, “ABSENT” 36, “YES” 32, “ABSTAIN” 14; religious freedom: “YES” 11, “NO” 3, “ABSENT” 1, “ABSTAIN” 1; marriage and family: “NO” 79, “YES” 47, “ABSENT” 4, “ABSTAIN” 2; surrogacy and embryology: “YES” 3, “NO” 2, “ABSTAIN” 1; organ donation: “YES” 1; watched only: “YES” 5, “ABSENT” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 331 vote(s): with their party's majority 330, against it 1.
+With us or against us, on the 110 recorded vote(s) with a verdict: with us 100, against us 10 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,12 +52,12 @@ The latest 20:
 | 22 Oct 2026 | NO | PiS (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | PiS (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (7)
+## Committees and groups (6)
 
 - **Committees:** Komisja Regulaminowa, Spraw Poselskich i Immunitetowych (członek, since 14 November 2023).
-- **Cross-party groups:** Polsko-Algierska Grupa Parlamentarna (członek, since 17 September 2026); Polsko-Filipińska Grupa Parlamentarna (członek, since 11 April 2024); Polsko-Hiszpańska Grupa Parlamentarna (członek, since 7 March 2024); Polsko-Indyjska Grupa Parlamentarna (członek, since 27 June 2024); Polsko-Japońska Grupa Parlamentarna (członek, since 7 March 2024); Polsko-Szwajcarska Grupa Parlamentarna (członek, since 22 February 2024).
+- **Cross-party groups:** Polsko-Algierska Grupa Parlamentarna (członek, since 17 September 2026); Polsko-Filipińska Grupa Parlamentarna (członek, since 11 April 2024); Polsko-Hiszpańska Grupa Parlamentarna (członek, since 7 March 2024); Polsko-Indyjska Grupa Parlamentarna (członek, since 27 June 2024); Polsko-Szwajcarska Grupa Parlamentarna (członek, since 22 February 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

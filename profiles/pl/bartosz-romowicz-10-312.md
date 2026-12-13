@@ -29,12 +29,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - Recorded at votes in the store: Polska2050 (first 13 November 2023, last 4 December 2026); Polska2050-TD (first 14 November 2023, last 9 October 2025).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “YES” 172, “NO” 152, “ABSENT” 85, “ABSTAIN” 18.
-By area (every vote): abortion: “YES” 13, “NO” 12; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “YES” 8, “NO” 5; parental rights and education: “YES” 48, “NO” 43, “ABSENT” 27, “ABSTAIN” 18; free speech and civil liberties: “YES” 72, “NO” 56, “ABSENT” 7; religious freedom: “NO” 9, “YES” 6, “ABSENT” 1; marriage and family: “ABSENT” 51, “NO” 46, “YES” 33, “ABSTAIN” 1; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 324 vote(s): with their party's majority 322, against it 2.
-With us or against us, on the 81 recorded vote(s) with a verdict: with us 23, against us 58 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (428): “YES” 173, “NO” 152, “ABSENT” 85, “ABSTAIN” 18.
+By area (every vote): abortion: “YES” 13, “NO” 12; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “YES” 8, “NO” 5; parental rights and education: “YES” 48, “NO” 43, “ABSENT” 27, “ABSTAIN” 18; free speech and civil liberties: “YES” 72, “NO” 56, “ABSENT” 7; religious freedom: “NO” 9, “YES” 6, “ABSENT” 1; marriage and family: “ABSENT” 51, “NO” 46, “YES” 34, “ABSTAIN” 1; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 325 vote(s): with their party's majority 323, against it 2.
+With us or against us, on the 82 recorded vote(s) with a verdict: with us 23, against us 59 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,11 +61,10 @@ The latest 20:
 | 22 Oct 2026 | YES | Polska2050 (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | Polska2050 (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (7)
 
-- **Committees:** Komisja Administracji i Spraw Wewnętrznych (zastępca przewodniczącego, since 21 November 2023); Komisja Samorządu Terytorialnego i Polityki Regionalnej (członek, since 27 February 2026).
 - **Cross-party groups:** Grupa Parlamentarna Polska-Macedonia Północna (członek, since 21 January 2026); Polsko-Albańska Grupa Parlamentarna (przewodniczący, since 9 January 2025); Polsko-Chorwacka Grupa Parlamentarna (członek, since 7 March 2024); Polsko-Kosowski Zespół Parlamentarny (członek, since 21 January 2026); Polsko-Słowacka Grupa Parlamentarna (członek, since 7 March 2024); Polsko-Ukraińska Grupa Parlamentarna (wiceprzewodniczący, since 22 February 2024).
 - **Inquiries:** Komisja Śledcza do zbadania legalności, prawidłowości oraz celowości działań podjętych w celu przygotowania i przeprowadzenia wyborów Prezydenta Rzeczypospolitej Polskiej w 2020 r. w formie głosowania korespondencyjnego (zastępca przewodniczącego, since 12 December 2023).
 

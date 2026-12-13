@@ -9,7 +9,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## Length of service
 
-- Not in the service source read (pl-sejm-terms, 15 November 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
+- Not in the service source read (pl-sejm-terms, 13 December 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,11 +19,11 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: PiS (first 12 November 2019, last 16 November 2022).
 
-## Votes on our ground (233)
+## Votes on our ground (240)
 
-Recorded positions (233): “NO” 147, “YES” 84, “ABSTAIN” 1, “VOTE\_VALID” 1.
-By area (every vote): abortion: “NO” 7, “YES” 1; sex-based rights: “NO” 7, “YES” 1; parental rights and education: “NO” 79, “YES” 36; free speech and civil liberties: “YES” 18, “NO” 17, “VOTE\_VALID” 1; religious freedom: “YES” 10, “NO” 7, “ABSTAIN” 1; marriage and family: “NO” 27, “YES” 15; surrogacy and embryology: “NO” 3, “YES” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 231 vote(s): with their party's majority 230, against it 1.
+Recorded positions (240): “NO” 151, “YES” 87, “ABSTAIN” 1, “VOTE\_VALID” 1.
+By area (every vote): abortion: “NO” 9, “YES” 1; sex-based rights: “NO” 8, “YES” 1; parental rights and education: “NO” 79, “YES” 37; free speech and civil liberties: “YES” 18, “NO” 17, “VOTE\_VALID” 1; religious freedom: “YES” 11, “NO” 7, “ABSTAIN” 1; marriage and family: “NO” 28, “YES” 15; surrogacy and embryology: “YES” 4, “NO” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 238 vote(s): with their party's majority 237, against it 1.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 4 Nov 2022 | NO | PiS (at the vote) | [poprawka 4; on: Pkt. 6 Sprawozdanie Komisji o: - przedstawionym przez Prezydenta Rzeczypospolitej Polskiej projekcie ustawy o zmianie ustaw…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=65&NrGlosowania=15) | parental rights and education, tier 2 |
 | 4 Nov 2022 | NO | PiS (at the vote) | [poprawka 3; on: Pkt. 6 Sprawozdanie Komisji o: - przedstawionym przez Prezydenta Rzeczypospolitej Polskiej projekcie ustawy o zmianie ustaw…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=65&NrGlosowania=14) | parental rights and education, tier 2 |
 
-213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+220 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

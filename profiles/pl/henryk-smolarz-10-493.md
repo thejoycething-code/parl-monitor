@@ -21,12 +21,12 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: PSL-TD (first 23 July 2024, last 4 December 2026).
 
-## Votes on our ground (376)
+## Votes on our ground (377)
 
-Recorded positions (376): “NO” 154, “YES” 146, “ABSENT” 74, “ABSTAIN” 2.
-By area (every vote): abortion: “NO” 8, “YES” 8, “ABSTAIN” 1; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “YES” 6, “NO” 5; parental rights and education: “NO” 64, “YES” 49, “ABSENT” 14, “ABSTAIN” 1; free speech and civil liberties: “YES” 63, “NO” 49, “ABSENT” 8; religious freedom: “NO” 5, “YES” 2; marriage and family: “ABSENT” 52, “NO” 41, “YES” 24; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 300 vote(s): with their party's majority 298, against it 2.
-With us or against us, on the 61 recorded vote(s) with a verdict: with us 22, against us 39 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (377): “NO” 154, “YES” 147, “ABSENT” 74, “ABSTAIN” 2.
+By area (every vote): abortion: “NO” 8, “YES” 8, “ABSTAIN” 1; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “YES” 6, “NO” 5; parental rights and education: “NO” 64, “YES” 49, “ABSENT” 14, “ABSTAIN” 1; free speech and civil liberties: “YES” 63, “NO” 49, “ABSENT” 8; religious freedom: “NO” 5, “YES” 2; marriage and family: “ABSENT” 52, “NO” 41, “YES” 25; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 301 vote(s): with their party's majority 299, against it 2.
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 22, against us 40 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +53,7 @@ The latest 20:
 | 22 Oct 2026 | YES | PSL-TD (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | PSL-TD (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-356 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+357 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

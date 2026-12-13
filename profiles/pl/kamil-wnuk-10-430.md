@@ -29,11 +29,11 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - Recorded at votes in the store: Polska2050 (first 13 November 2023, last 4 December 2026); Polska2050-TD (first 14 November 2023, last 9 October 2025).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “YES” 221, “NO” 168, “ABSENT” 27, “ABSTAIN” 11.
-By area (every vote): abortion: “YES” 15, “NO” 10; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “YES” 8, “NO” 5; parental rights and education: “YES” 60, “NO” 50, “ABSENT” 15, “ABSTAIN” 11; free speech and civil liberties: “YES” 73, “NO” 61, “ABSENT” 1; religious freedom: “NO” 11, “YES” 5; marriage and family: “YES” 66, “NO” 51, “ABSENT” 12, “ABSTAIN” 2; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 389 vote(s): with their party's majority 384, against it 5.
+Recorded positions (428): “YES” 222, “NO” 168, “ABSENT” 27, “ABSTAIN” 11.
+By area (every vote): abortion: “YES” 15, “NO” 10; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “YES” 8, “NO” 5; parental rights and education: “YES” 60, “NO” 50, “ABSENT” 15, “ABSTAIN” 11; free speech and civil liberties: “YES” 73, “NO” 61, “ABSENT” 1; religious freedom: “NO” 11, “YES” 5; marriage and family: “YES” 67, “NO” 51, “ABSENT” 12, “ABSTAIN” 2; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 390 vote(s): with their party's majority 385, against it 5.
 With us or against us, on the 125 recorded vote(s) with a verdict: with us 30, against us 95 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 22 Oct 2026 | YES | Polska2050 (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | Polska2050 (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (11)
 

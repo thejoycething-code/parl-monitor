@@ -21,12 +21,12 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: Konfederacja (first 13 November 2023, last 4 December 2026).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “YES” 129, “NO” 116, “ABSENT” 109, “ABSTAIN” 73.
-By area (every vote): abortion: “YES” 15, “NO” 7, “ABSENT” 3; assisted dying: “ABSTAIN” 1, “NO” 1; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 6, “ABSENT” 5, “YES” 2; parental rights and education: “NO” 49, “YES” 34, “ABSENT” 33, “ABSTAIN” 20; free speech and civil liberties: “YES” 49, “NO” 39, “ABSTAIN” 37, “ABSENT” 10; religious freedom: “YES” 9, “ABSTAIN” 3, “NO” 3, “ABSENT” 1; marriage and family: “ABSENT” 56, “YES” 36, “NO” 21, “ABSTAIN” 18; surrogacy and embryology: “YES” 4, “ABSTAIN” 1, “NO” 1; organ donation: “ABSTAIN” 1; watched only: “ABSENT” 2, “NO” 2, “YES” 2, “ABSTAIN” 1.
+Recorded positions (428): “YES” 129, “NO” 116, “ABSENT” 109, “ABSTAIN” 74.
+By area (every vote): abortion: “YES” 15, “NO” 7, “ABSENT” 3; assisted dying: “ABSTAIN” 1, “NO” 1; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 6, “ABSENT” 5, “YES” 2; parental rights and education: “NO” 49, “YES” 34, “ABSENT” 33, “ABSTAIN” 20; free speech and civil liberties: “YES” 49, “NO” 39, “ABSTAIN” 37, “ABSENT” 10; religious freedom: “YES” 9, “ABSTAIN” 3, “NO” 3, “ABSENT” 1; marriage and family: “ABSENT” 56, “YES” 36, “NO” 21, “ABSTAIN” 19; surrogacy and embryology: “YES” 4, “ABSTAIN” 1, “NO” 1; organ donation: “ABSTAIN” 1; watched only: “ABSENT” 2, “NO” 2, “YES” 2, “ABSTAIN” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 242 vote(s): with their party's majority 236, against it 6.
-With us or against us, on the 59 recorded vote(s) with a verdict: with us 43, against us 16 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 60 recorded vote(s) with a verdict: with us 44, against us 16 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +53,7 @@ The latest 20:
 | 22 Oct 2026 | NO | Konfederacja (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | ABSTAIN | Konfederacja (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

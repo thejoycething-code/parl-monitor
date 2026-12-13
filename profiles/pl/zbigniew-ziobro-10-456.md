@@ -21,10 +21,10 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: PiS (first 13 November 2023, last 4 December 2026).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “ABSENT” 408, “YES” 10, “NO” 9.
-By area (every vote): abortion: “ABSENT” 25; assisted dying: “ABSENT” 2; conversion practices: “ABSENT” 6; sex-based rights: “ABSENT” 13; parental rights and education: “ABSENT” 135, “NO” 1; free speech and civil liberties: “ABSENT” 129, “NO” 6; religious freedom: “ABSENT” 14, “YES” 2; marriage and family: “ABSENT” 131; surrogacy and embryology: “YES” 3, “NO” 2, “ABSENT” 1; organ donation: “ABSENT” 1; watched only: “YES” 5, “ABSENT” 2.
+Recorded positions (428): “ABSENT” 409, “YES” 10, “NO” 9.
+By area (every vote): abortion: “ABSENT” 25; assisted dying: “ABSENT” 2; conversion practices: “ABSENT” 6; sex-based rights: “ABSENT” 13; parental rights and education: “ABSENT” 135, “NO” 1; free speech and civil liberties: “ABSENT” 129, “NO” 6; religious freedom: “ABSENT” 14, “YES” 2; marriage and family: “ABSENT” 132; surrogacy and embryology: “YES” 3, “NO” 2, “ABSENT” 1; organ donation: “ABSENT” 1; watched only: “YES” 5, “ABSENT” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 19, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0.
 
@@ -53,7 +53,7 @@ The latest 20:
 | 22 Oct 2026 | ABSENT | PiS (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | ABSENT | PiS (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

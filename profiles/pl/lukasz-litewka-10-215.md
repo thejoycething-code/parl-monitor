@@ -29,12 +29,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - Recorded at votes in the store: Nowa\_Lewica (first 13 November 2023, last 13 November 2023); Lewica (first 14 November 2023, last 17 April 2026).
 
-## Votes on our ground (251)
+## Votes on our ground (252)
 
-Recorded positions (251): “YES” 117, “NO” 111, “ABSENT” 15, “ABSTAIN” 8.
-By area (every vote): abortion: “NO” 8, “YES” 6, “ABSENT” 3; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 6, “NO” 2; parental rights and education: “YES” 36, “NO” 33, “ABSTAIN” 8, “ABSENT” 4; free speech and civil liberties: “YES” 48, “NO” 40, “ABSENT” 6; religious freedom: “NO” 6, “YES” 6; marriage and family: “NO” 39, “YES” 26, “ABSENT” 4; surrogacy and embryology: “NO” 4, “YES” 2; watched only: “NO” 5, “YES” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 228 vote(s): with their party's majority 228, against it 0.
-With us or against us, on the 51 recorded vote(s) with a verdict: with us 10, against us 41 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (252): “YES” 118, “NO” 111, “ABSENT” 15, “ABSTAIN” 8.
+By area (every vote): abortion: “NO” 8, “YES” 6, “ABSENT” 3; conversion practices: “YES” 4, “NO” 2; sex-based rights: “YES” 6, “NO” 2; parental rights and education: “YES” 36, “NO” 33, “ABSTAIN” 8, “ABSENT” 4; free speech and civil liberties: “YES” 48, “NO” 40, “ABSENT” 6; religious freedom: “NO” 6, “YES” 6; marriage and family: “NO” 39, “YES” 27, “ABSENT” 4; surrogacy and embryology: “NO” 4, “YES” 2; watched only: “NO” 5, “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 229 vote(s): with their party's majority 229, against it 0.
+With us or against us, on the 52 recorded vote(s) with a verdict: with us 10, against us 42 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Feb 2026 | NO | Lewica (at the vote) | [poprawka 26; on: Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo oświatowe oraz niektórych innych ustaw (d…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=51&NrGlosowania=49) | parental rights and education, marriage and family, tier 2 |
 | 13 Feb 2026 | YES | Lewica (at the vote) | [poprawki nr 25 i 28; on: Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo oświatowe oraz niektórych innych…](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=51&NrGlosowania=48) | parental rights and education, marriage and family, tier 2 |
 
-231 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+232 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

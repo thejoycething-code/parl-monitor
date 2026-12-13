@@ -21,12 +21,12 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: PiS (first 13 November 2023, last 13 November 2023); Kukiz15 (first 14 November 2023, last 16 October 2024); Republikanie (first 18 October 2024, last 21 January 2026); Demokracja (first 23 January 2026, last 23 January 2026); niez. (first 10 February 2026, last 29 July 2026); RozwojPlus (first 31 July 2026, last 4 December 2026).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “NO” 200, “YES” 145, “ABSTAIN” 57, “ABSENT” 25.
-By area (every vote): abortion: “NO” 11, “YES” 7, “ABSTAIN” 4, “ABSENT” 3; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 10, “YES” 3; parental rights and education: “YES” 53, “NO” 48, “ABSTAIN” 32, “ABSENT” 3; free speech and civil liberties: “NO” 64, “YES” 43, “ABSTAIN” 19, “ABSENT” 9; religious freedom: “YES” 10, “NO” 4, “ABSTAIN” 2; marriage and family: “NO” 70, “YES” 46, “ABSENT” 10, “ABSTAIN” 5; surrogacy and embryology: “YES” 3, “NO” 2, “ABSTAIN” 1; organ donation: “NO” 1; watched only: “YES” 5, “ABSENT” 1, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 197 vote(s): with their party's majority 190, against it 7.
-With us or against us, on the 111 recorded vote(s) with a verdict: with us 93, against us 18 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (428): “NO” 200, “YES” 146, “ABSTAIN” 57, “ABSENT” 25.
+By area (every vote): abortion: “NO” 11, “YES” 7, “ABSTAIN” 4, “ABSENT” 3; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 10, “YES” 3; parental rights and education: “YES” 53, “NO” 48, “ABSTAIN” 32, “ABSENT” 3; free speech and civil liberties: “NO” 64, “YES” 43, “ABSTAIN” 19, “ABSENT” 9; religious freedom: “YES” 10, “NO” 4, “ABSTAIN” 2; marriage and family: “NO” 70, “YES” 47, “ABSENT” 10, “ABSTAIN” 5; surrogacy and embryology: “YES” 3, “NO” 2, “ABSTAIN” 1; organ donation: “NO” 1; watched only: “YES” 5, “ABSENT” 1, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 198 vote(s): with their party's majority 191, against it 7.
+With us or against us, on the 112 recorded vote(s) with a verdict: with us 94, against us 18 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +53,7 @@ The latest 20:
 | 22 Oct 2026 | NO | RozwojPlus (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | RozwojPlus (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

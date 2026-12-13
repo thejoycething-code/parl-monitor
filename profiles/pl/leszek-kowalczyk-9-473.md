@@ -9,7 +9,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## Length of service
 
-- Not in the service source read (pl-sejm-terms, 15 November 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
+- Not in the service source read (pl-sejm-terms, 13 December 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -23,11 +23,11 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - Recorded at votes in the store: PiS (first 30 November 2022, last 30 August 2023).
 
-## Votes on our ground (86)
+## Votes on our ground (90)
 
-Recorded positions (86): “YES” 44, “NO” 42.
-By area (every vote): abortion: “YES” 1; parental rights and education: “YES” 26, “NO” 21; free speech and civil liberties: “YES” 8, “NO” 4; religious freedom: “NO” 1; marriage and family: “NO” 17, “YES” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 86 vote(s): with their party's majority 86, against it 0.
+Recorded positions (90): “NO” 45, “YES” 45.
+By area (every vote): abortion: “YES” 1; parental rights and education: “YES” 26, “NO” 23; free speech and civil liberties: “YES” 8, “NO” 4; religious freedom: “NO” 1; marriage and family: “NO” 18, “YES” 9; prostitution and trafficking: “YES” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 90, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -41,7 +41,7 @@ The latest 20:
 | 17 Aug 2023 | YES | PiS (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druk…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=157) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 17 Aug 2023 | YES | PiS (at the vote) | [poprawka 5; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i 3587-…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=156) | parental rights and education, tier 2 |
 | 17 Aug 2023 | NO | PiS (at the vote) | [poprawki nr 2-4; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=155) | parental rights and education, tier 2 |
-| 17 Aug 2023 | NO | PiS (at the vote) | [poprawka 1; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i 3587-…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=154) | parental rights and education, tier 2 |
+| 17 Aug 2023 | NO | PiS (at the vote) | [poprawka 1; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i 3587-…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=154) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 17 Aug 2023 | NO | PiS (at the vote) | [wniosek o odrzucenie w całości projektu.; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatow…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=153) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 28 Jul 2023 | NO | PiS (at the vote) | [poprawka 15; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektó…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=99) | marriage and family, tier 2 |
 | 28 Jul 2023 | NO | PiS (at the vote) | [poprawka 13; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektó…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=98) | marriage and family, tier 2 |
@@ -55,7 +55,7 @@ The latest 20:
 | 28 Jul 2023 | YES | PiS (at the vote) | [poprawki nr 18-20; on: Pkt. 11 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Karta Nauczyciela oraz niektórych…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=69) · bill's areas | parental rights and education, tier 2 |
 | 28 Jul 2023 | YES | PiS (at the vote) | [poprawka 17; on: Pkt. 11 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Karta Nauczyciela oraz niektórych innych…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=68) · bill's areas | parental rights and education, tier 2 |
 
-66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

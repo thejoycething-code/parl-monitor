@@ -21,11 +21,11 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: PiS (first 13 November 2023, last 4 December 2026).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “NO” 201, “YES” 118, “ABSENT” 61, “ABSTAIN” 47.
-By area (every vote): abortion: “NO” 15, “YES” 10; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 10, “YES” 3; parental rights and education: “NO” 45, “ABSENT” 34, “YES” 34, “ABSTAIN” 23; free speech and civil liberties: “NO” 61, “YES” 43, “ABSTAIN” 20, “ABSENT” 11; religious freedom: “YES” 10, “NO” 3, “ABSENT” 2, “ABSTAIN” 1; marriage and family: “NO” 77, “YES” 28, “ABSENT” 25, “ABSTAIN” 1; surrogacy and embryology: “ABSTAIN” 3, “YES” 2, “NO” 1; organ donation: “YES” 1; watched only: “ABSENT” 6, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 318 vote(s): with their party's majority 316, against it 2.
+Recorded positions (428): “NO” 201, “YES” 119, “ABSENT” 61, “ABSTAIN” 47.
+By area (every vote): abortion: “NO” 15, “YES” 10; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 10, “YES” 3; parental rights and education: “NO” 45, “ABSENT” 34, “YES” 34, “ABSTAIN” 23; free speech and civil liberties: “NO” 61, “YES” 43, “ABSTAIN” 20, “ABSENT” 11; religious freedom: “YES” 10, “NO” 3, “ABSENT” 2, “ABSTAIN” 1; marriage and family: “NO” 77, “YES” 29, “ABSENT” 25, “ABSTAIN” 1; surrogacy and embryology: “ABSTAIN” 3, “YES” 2, “NO” 1; organ donation: “YES” 1; watched only: “ABSENT” 6, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 319 vote(s): with their party's majority 317, against it 2.
 With us or against us, on the 111 recorded vote(s) with a verdict: with us 98, against us 13 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 22 Oct 2026 | NO | PiS (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | PiS (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

@@ -29,12 +29,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - Recorded at votes in the store: Polska2050 (first 13 November 2023, last 13 February 2026); Polska2050-TD (first 14 November 2023, last 9 October 2025); Centrum (first 25 February 2026, last 4 December 2026).
 
-## Votes on our ground (427)
+## Votes on our ground (428)
 
-Recorded positions (427): “YES” 229, “NO” 187, “ABSENT” 11.
-By area (every vote): abortion: “YES” 13, “NO” 12; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “ABSENT” 5, “NO” 4, “YES” 4; parental rights and education: “YES” 68, “NO” 64, “ABSENT” 4; free speech and civil liberties: “YES” 73, “NO” 61, “ABSENT” 1; religious freedom: “NO” 10, “YES” 5, “ABSENT” 1; marriage and family: “YES” 71, “NO” 60; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 416 vote(s): with their party's majority 413, against it 3.
-With us or against us, on the 123 recorded vote(s) with a verdict: with us 30, against us 93 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (428): “YES” 230, “NO” 187, “ABSENT” 11.
+By area (every vote): abortion: “YES” 13, “NO” 12; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “ABSENT” 5, “NO” 4, “YES” 4; parental rights and education: “YES” 68, “NO” 64, “ABSENT” 4; free speech and civil liberties: “YES” 73, “NO” 61, “ABSENT” 1; religious freedom: “NO” 10, “YES” 5, “ABSENT” 1; marriage and family: “YES” 72, “NO” 60; surrogacy and embryology: “NO” 4, “YES” 2; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 417 vote(s): with their party's majority 414, against it 3.
+With us or against us, on the 124 recorded vote(s) with a verdict: with us 30, against us 94 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,11 +61,10 @@ The latest 20:
 | 22 Oct 2026 | YES | Centrum (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | Centrum (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (7)
 
-- **Committees:** Komisja Finansów Publicznych (zastępca przewodniczącego, since 29 November 2023); Komisja Infrastruktury (członek, since 21 November 2023).
 - **Cross-party groups:** Polsko-Brytyjska Grupa Parlamentarna (wiceprzewodniczący, since 7 March 2024); Polsko-Estońska Grupa Parlamentarna (członek, since 25 June 2025); Polsko-Hiszpańska Grupa Parlamentarna (przewodniczący, since 7 March 2024); Polsko-Tajwański Zespół Parlamentarny (członek, since 22 February 2024); Polsko-Tunezyjska Grupa Parlamentarna (wiceprzewodniczący, since 20 November 2024); Polsko-Turecka Grupa Parlamentarna (członek, since 9 February 2025); Polsko-Włoska Grupa Parlamentarna (członek, since 9 May 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

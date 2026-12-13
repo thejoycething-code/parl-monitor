@@ -9,7 +9,7 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 ## Length of service
 
-- Not in the service source read (pl-sejm-terms, 15 November 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
+- Not in the service source read (pl-sejm-terms, 13 December 2026: every Sejm term with a member list in the API (from term 3, 20 October 1997)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -19,11 +19,11 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: KO (first 12 November 2019, last 30 August 2023).
 
-## Votes on our ground (319)
+## Votes on our ground (330)
 
-Recorded positions (319): “YES” 145, “NO” 90, “ABSENT” 79, “ABSTAIN” 4, “VOTE\_VALID” 1.
-By area (every vote): abortion: “YES” 5, “ABSENT” 2, “NO” 2; sex-based rights: “YES” 6, “NO” 2; parental rights and education: “YES” 90, “ABSENT” 39, “NO” 32, “ABSTAIN” 1; free speech and civil liberties: “YES” 18, “NO” 17, “ABSENT” 10, “ABSTAIN” 2, “VOTE\_VALID” 1; religious freedom: “NO” 13, “YES” 6; marriage and family: “ABSENT” 28, “NO” 20, “YES” 19, “ABSTAIN” 1; surrogacy and embryology: “NO” 4, “ABSENT” 1, “YES” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 235 vote(s): with their party's majority 235, against it 0.
+Recorded positions (330): “YES” 149, “NO” 95, “ABSENT” 81, “ABSTAIN” 4, “VOTE\_VALID” 1.
+By area (every vote): abortion: “YES” 7, “ABSENT” 2, “NO” 2; sex-based rights: “YES” 7, “NO” 2; parental rights and education: “YES” 90, “ABSENT” 41, “NO” 33, “ABSTAIN” 1; free speech and civil liberties: “YES” 18, “NO” 17, “ABSENT” 10, “ABSTAIN” 2, “VOTE\_VALID” 1; religious freedom: “NO” 14, “YES” 6; marriage and family: “ABSENT” 28, “NO” 21, “YES” 20, “ABSTAIN” 1; surrogacy and embryology: “NO” 5, “ABSENT” 1, “YES” 1; prostitution and trafficking: “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 244 vote(s): with their party's majority 244, against it 0.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 4, against us 9 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -37,7 +37,7 @@ The latest 20:
 | 17 Aug 2023 | ABSENT | KO (at the vote) | [głosowanie nad całością projektu.; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druk…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=157) | parental rights and education, tier 2 |
 | 17 Aug 2023 | ABSENT | KO (at the vote) | [poprawka 5; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i 3587-…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=156) | parental rights and education, tier 2 |
 | 17 Aug 2023 | ABSENT | KO (at the vote) | [poprawki nr 2-4; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=155) | parental rights and education, tier 2 |
-| 17 Aug 2023 | ABSENT | KO (at the vote) | [poprawka 1; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i 3587-…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=154) | parental rights and education, tier 2 |
+| 17 Aug 2023 | ABSENT | KO (at the vote) | [poprawka 1; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatowe (druki nr 3520, 3587 i 3587-…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=154) | parental rights and education, tier 1 |
 | 17 Aug 2023 | ABSENT | KO (at the vote) | [wniosek o odrzucenie w całości projektu.; on: Pkt. 9 Sprawozdanie Komisji o obywatelskim projekcie ustawy o zmianie ustawy - Prawo oświatow…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=81&NrGlosowania=153) | parental rights and education, tier 2 |
 | 28 Jul 2023 | NO | KO (at the vote) | [poprawka 15; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektó…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=99) | marriage and family, tier 2 |
 | 28 Jul 2023 | NO | KO (at the vote) | [poprawka 13; on: Pkt. 15 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz niektó…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=98) | marriage and family, tier 2 |
@@ -51,7 +51,7 @@ The latest 20:
 | 28 Jul 2023 | NO | KO (at the vote) | [poprawki nr 18-20; on: Pkt. 11 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Karta Nauczyciela oraz niektórych…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=69) · bill's areas | parental rights and education, tier 2 |
 | 28 Jul 2023 | NO | KO (at the vote) | [poprawka 17; on: Pkt. 11 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Karta Nauczyciela oraz niektórych innych…](https://www.sejm.gov.pl/Sejm9.nsf/agent.xsp?symbol=glosowania&NrKadencji=9&NrPosiedzenia=80&NrGlosowania=68) · bill's areas | parental rights and education, tier 2 |
 
-299 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+310 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

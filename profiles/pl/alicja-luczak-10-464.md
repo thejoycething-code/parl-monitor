@@ -28,12 +28,12 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - Recorded at votes in the store: KO (first 26 April 2024, last 4 December 2026).
 
-## Votes on our ground (402)
+## Votes on our ground (403)
 
-Recorded positions (402): “YES” 220, “NO” 181, “ABSENT” 1.
-By area (every vote): abortion: “YES” 11, “NO” 8; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “YES” 6, “NO” 5; parental rights and education: “NO” 66, “YES” 65; free speech and civil liberties: “YES” 71, “NO” 59, “ABSENT” 1; religious freedom: “NO” 6, “YES” 4; marriage and family: “YES” 71, “NO” 55; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 401 vote(s): with their party's majority 400, against it 1.
-With us or against us, on the 116 recorded vote(s) with a verdict: with us 30, against us 86 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (403): “YES” 221, “NO” 181, “ABSENT” 1.
+By area (every vote): abortion: “YES” 11, “NO” 8; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “YES” 6, “NO” 5; parental rights and education: “NO” 66, “YES” 65; free speech and civil liberties: “YES” 71, “NO” 59, “ABSENT” 1; religious freedom: “NO” 6, “YES” 4; marriage and family: “YES” 72, “NO” 55; organ donation: “YES” 1; watched only: “NO” 5, “YES” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 402 vote(s): with their party's majority 401, against it 1.
+With us or against us, on the 117 recorded vote(s) with a verdict: with us 30, against us 87 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 22 Oct 2026 | YES | KO (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | KO (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-382 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+383 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

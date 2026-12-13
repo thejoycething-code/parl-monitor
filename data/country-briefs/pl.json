@@ -82,13 +82,14 @@
  },
  "pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697": {
   "changelog": [
-   "2026-12-10 tools/country_briefs.py drafted every cell"
+   "2026-12-10 tools/country_briefs.py drafted every cell",
+   "2026-12-13 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "eb40f98b0394df7f10425e271d80243084c8b9e31912ba169cc0fe1714e1ec78",
+  "content": "3f47d9850571799c99e5d9e8afb4ff5576560f136d45753b622b07eff47562cb",
   "generated": "2026-12-10",
   "key": "10/2697",
   "ready": false,
-  "sha": "14c5f449611629a5cc39f6cd8a6729d2d82e677431ca5edb164068d8530379e4",
+  "sha": "53b42dc4f83d4e942b2be9ab732fcc8df475966752034a004c259e5ca0d49c12",
   "title": "Rządowy projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie"
  },
  "pl-rzadowy-projekt-ustawy-o-statusie-osoby-najblizs-10-2110": {
@@ -125,13 +126,14 @@
  },
  "pl-sprawozdanie-komisji-cyfryzacji-innowacyjnosci-i-72-13": {
   "changelog": [
-   "2026-12-06 tools/country_briefs.py drafted every cell"
+   "2026-12-06 tools/country_briefs.py drafted every cell",
+   "2026-12-13 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0bbebc55919098cfcfadf23f23fccb22527bb2be42d510ca109b0f0e26ff2161",
+  "content": "d6bc5f879d87c245730f921ebb61420033c3799b54661db2cd8ea7899a8f2836",
   "generated": "2026-12-06",
   "key": "72-13",
   "ready": false,
-  "sha": "a0440d66298cee69bf911635cbb8a125d81a8bbf988851393f69436fe049026a",
+  "sha": "e0004eda468a8ca9b0ac41182608200f75428b17c182f107547d152104fed845",
   "title": "Sprawozdanie Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii oraz Komisji do Spraw Dzieci i Młodzieży o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697 i )"
  },
  "pl-sprawozdanie-komisji-nadzwyczajnej-o-poselskim-p-67-13": {

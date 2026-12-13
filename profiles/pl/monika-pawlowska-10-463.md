@@ -21,11 +21,11 @@ Not placed on any 5CA sheet (data/5ca/pl-5ca-*.csv).
 
 - Recorded at votes in the store: niez. (first 6 March 2024, last 28 June 2024); PiS (first 11 July 2024, last 29 July 2026); RozwojPlus (first 31 July 2026, last 4 December 2026).
 
-## Votes on our ground (408)
+## Votes on our ground (409)
 
-Recorded positions (408): “ABSENT” 247, “NO” 79, “YES” 50, “ABSTAIN” 32.
-By area (every vote): abortion: “NO” 9, “ABSTAIN” 7, “ABSENT” 6, “YES” 3; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 8, “YES” 3; parental rights and education: “ABSENT” 64, “NO” 28, “YES” 21, “ABSTAIN” 18; free speech and civil liberties: “ABSENT” 90, “NO” 24, “YES” 11, “ABSTAIN” 6; religious freedom: “ABSENT” 6, “NO” 6, “ABSTAIN” 1, “YES” 1; marriage and family: “ABSENT” 101, “NO” 17, “YES” 11, “ABSTAIN” 1; organ donation: “YES” 1; watched only: “ABSENT” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 100 vote(s): with their party's majority 100, against it 0.
+Recorded positions (409): “ABSENT” 247, “NO” 79, “YES” 51, “ABSTAIN” 32.
+By area (every vote): abortion: “NO” 9, “ABSTAIN” 7, “ABSENT” 6, “YES” 3; assisted dying: “YES” 2; conversion practices: “NO” 4, “YES” 2; sex-based rights: “NO” 8, “YES” 3; parental rights and education: “ABSENT” 64, “NO” 28, “YES” 21, “ABSTAIN” 18; free speech and civil liberties: “ABSENT” 90, “NO” 24, “YES” 11, “ABSTAIN” 6; religious freedom: “ABSENT” 6, “NO” 6, “ABSTAIN” 1, “YES” 1; marriage and family: “ABSENT” 101, “NO” 17, “YES” 12, “ABSTAIN” 1; organ donation: “YES” 1; watched only: “ABSENT” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 101, against it 0.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 21, against us 7 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 22 Oct 2026 | NO | RozwojPlus (at the vote) | [poprawka 4; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=239) | parental rights and education, tier 2 |
 | 22 Oct 2026 | NO | RozwojPlus (at the vote) | [poprawki nr 3, 5 i 9; on: Pkt. 35 Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o wychowaniu patriotycznym (druki nr 3211 i 3223)](https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=glosowania&NrKadencji=10&NrPosiedzenia=67&NrGlosowania=238) | parental rights and education, tier 2 |
 
-388 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+389 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

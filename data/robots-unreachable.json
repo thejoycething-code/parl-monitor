@@ -11,7 +11,7 @@
  },
  "https://bip.sejmik.kielce.pl": {
   "first": "2026-11-15",
-  "last": "2026-12-10",
+  "last": "2026-12-13",
   "reason": "<urlopen error timed out>"
  },
  "https://brasilparticipativo.presidencia.gov.br": {
@@ -28,6 +28,16 @@
   "first": "2026-11-15",
   "last": "2026-12-13",
   "reason": "502"
+ },
+ "https://edziennik.gdansk.uw.gov.pl": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
+ "https://edziennik.rzeszow.uw.gov.pl": {
+  "first": "2026-12-13",
+  "last": "2026-12-13",
+  "reason": "500"
  },
  "https://legis-api-portal-prd.al.sp.gov.br": {
   "first": "2026-11-22",
