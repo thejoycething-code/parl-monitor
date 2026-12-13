@@ -935,7 +935,7 @@ QUESTIONS = [
          "The file holds the current legislature only."),
     Plan("pe", "questions", "ready", "Congreso pedidos API, 2021-2026 single chamber", "2021",
          "tools/pe_questions.py --period 2021: the register's `/pedidos` listing (60 pages of 200, "
-         "11,876 requests, nothing after March 2025: asked live 9 December 2026), keyed "
+         "11,876 requests; '/2025' is the legislative year 2025-26, so it runs to mid-2026), keyed "
          "'congreso/PI <n>/<year>', the detail read for those on our ground; pq_answers_pe reads "
          "their answers (2025's are readable, the migrated ones' host no longer resolves).",
          periods=(Period("congreso-2021", "2021-07-26", "2026-07-26",
