@@ -17,7 +17,9 @@
 #              register answers a proposal in ~25 s, so it fills over runs
 #     REDO=1   read again the files with a vote that did not add up, or with
 #              no vote read at all (the sideways 2022-23 scans) (after a
-#              reader fix); a vote that added up is never undone
+#              reader fix: READER_SINCE in tools/pe_sicr_votes.py; a file
+#              this reader has read is not read again, so run it until it
+#              says 0 to read); a vote that added up is never undone
 #     ORDER=oldest  read the oldest files first (a redo's tail, which a
 #              newest-first run's clock never reaches)
 #     YEAR=2020  only that year's sessions (13 December 2026: the virtual

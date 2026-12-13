@@ -69,6 +69,11 @@ LIST_URL = BASE + "new_asistenciavotacion?OpenForm&ExpandView&Seq=1"
 PERIODS = (2021, 2016, 2011, 2006)
 THROTTLE_S = 2.0
 FILE_TIMEOUT_S = 300
+# When the reader last learned something (UTC). A redo reads again only files
+# last read before it, so it comes to an end: what this reader could not read
+# it will not read the second time. Move it on with every reader fix. (read_at
+# was a bare date to 13 December 2026, which sorts before any time of that day.)
+READER_SINCE = "2026-12-13T07:40"
 
 
 def list_files(page):
@@ -93,14 +98,20 @@ def list_files(page):
     return out
 
 
+def now():
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M")
+
+
 def file_done(conn, url, redo_untrusted=False):
     """True for a file read before; with redo_untrusted, not when any of its
     votes is still untrusted, or none was read from it (a reader that has
-    learned to read more)."""
+    learned to read more) and the reader has changed since (READER_SINCE)."""
     row = conn.execute("SELECT read_at, divisions FROM pe_vote_files WHERE url=?", (url,)).fetchone()
     if not (row and row[0]):
         return False
     if redo_untrusted:
+        if row[0] >= READER_SINCE:
+            return True         # this reader has had its turn
         if not row[1]:
             return False        # no vote read from it at all: the sideways scans (10 December 2026)
         return not conn.execute("SELECT 1 FROM pe_divisions WHERE source_url=? AND counts_match=0 "
@@ -356,7 +367,7 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
                               f["date"], len(inferred), "; ".join(inferred[:20]), f["url"]), today)
         conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded, text_layer, divisions, read_at) "
                      "VALUES (?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET divisions=excluded.divisions, "
-                     "read_at=excluded.read_at", (f["url"], CHAMBER, f["date"], 0, n_div, today))
+                     "read_at=excluded.read_at", (f["url"], CHAMBER, f["date"], 0, n_div, now()))
         conn.commit()
         stats["files"] += 1
         log("  [sicr] {0}: {1} page(s), {2} vote(s), {3} trusted{4}".format(
