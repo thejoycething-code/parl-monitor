@@ -195,7 +195,7 @@ def parse_grid(lines, first, last):
                 _split(w) if w[0] >= cols[0] - 5 and re.match(r"^[FCAMVTPX-]{2,}$", w[3]) else [w])]
             name, cells = _assign(part, cols, n, first, 0.0)
             if name and not any(cells.values()):
-                shift = _shift(part, cols)
+                shift = _shift(part, cols, n)
                 if shift:
                     name, cells = _assign(part, cols, n, first, shift)
             if name:
@@ -220,26 +220,34 @@ def _assign(part, cols, n, first, shift):
     return name, cells
 
 
-def _shift(part, cols):
+def _shift(part, cols, n=None):
     """How far a row's letters all sit off their columns, when every one is
     off by the same amount (16/674, 13 December 2026: a row whose name holds
-    an accented capital, 'LUCÀ', is printed a character cell to the left), or
-    0.0. Read only for a row none of whose letters met a column."""
+    an accented capital, 'LUCÀ', 'LIBÈ', is printed a character cell, half a
+    column, to the left), or 0.0. Read only for a row none of whose letters
+    met a column. Half a column could be either way: the shift that seats
+    the most letters in distinct columns wins, leftward on a tie."""
     if len(cols) < 2:
         return 0.0
+    n = n or len(cols)
     step = (cols[-1] - cols[0]) / (len(cols) - 1)
-    offs = []
-    for w in part:
-        mid = (w[0] + w[2]) / 2
-        if len(w[3]) == 1 and w[3] in "FCAMVTPX-" and mid > cols[0] - step:
-            offs.append(min((mid - c for c in cols), key=abs))
-    if len(offs) < 2:
+    mids = [(w[0] + w[2]) / 2 for w in part
+            if len(w[3]) == 1 and w[3] in "FCAMVTPX-" and (w[0] + w[2]) / 2 > cols[0] - step]
+    if len(mids) < 2:
         return 0.0
-    offs.sort()
-    s = offs[len(offs) // 2]
-    if not 4 < abs(s) <= step / 2 + 1 or any(abs(o - s) > 1.5 for o in offs):
+    offs = sorted(abs(min((m - c for c in cols), key=abs)) for m in mids)
+    d = offs[len(offs) // 2]
+    if not 4 < d <= step / 2 + 1 or any(abs(o - d) > 1.5 for o in offs):
         return 0.0
-    return s
+
+    def seated(s):
+        taken = set()
+        for m in mids:
+            near = min(range(len(cols)), key=lambda i: abs(cols[i] - (m - s)))
+            if abs(cols[near] - (m - s)) <= 1.5 and near < n:
+                taken.add(near)
+        return len(taken)
+    return max((-d, d), key=seated)
 
 
 def parse_annex(bbox):
