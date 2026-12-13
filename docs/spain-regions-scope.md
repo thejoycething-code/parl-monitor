@@ -521,6 +521,10 @@ the XIII's BOAM (1 to 138, January 2026 the latest; about half are missing). The
 and subject of every written (PE), plenary (PCOP) and committee (PCOC) question; requests for information (PI) are
 not questions and are left out.
 
+**Navarra questions from the bulletins (13 December 2026).** The same way, `nc-b`: 112 numbers of the bulletin from
+January 2023 to early 2025 (the XI begins in June 2023). Number, subject and asker of every question; an answered one
+is listed without asker or date. A question already read from its own archived page keeps that date and link.
+
 ### Navarra questions (13 December 2026)
 
 The site answers us with a browser check, so it is never asked. The Wayback Machine holds 165 of the 11th

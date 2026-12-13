@@ -25,6 +25,7 @@ asker or the date. So a full backfill costs the lists plus a handful of item pag
         (vc-archive: the archived lists of the group leaders' questions to the Valencian president)
     ga  Galicia        its archived bulletins (the parliament refuses us): March 2024 to October 2026
     md  Madrid         the same: 68 archived bulletins, 2024 to January 2026
+        (nc-b: Navarra's archived bulletins, 2023 to early 2025)
     nc  Navarra      the Wayback Machine's copies of the item pages (the site itself refuses us): a sample
 
 Stored in esr_questions
@@ -160,9 +161,11 @@ MONTHS = esr_diario.MONTHS
 # Navarra (13 December 2026): only the Wayback Machine's copies, never the site.
 NC_PREFIX = "parlamentodenavarra.es/es/expedientes/11-"
 NC_PATTERN = r"/es/expedientes/(11-\d{2}(?:pes|por)-\d{5})/?$"
+# Read on 13 December 2026 by a parser that missed the numbers written with a four-figure year: once more.
+IB_AGAIN = ("ib-q:070",)
 IB_BOPIB = "web.parlamentib.es/repositori/PUBLICACIONS/11/bopibs/bopib-11-"
 NC_WAITS = (60, 180)
-NC_KINDS = {"PES": "written", "POR": "oral"}
+NC_KINDS = {"PES": "written", "POR": "oral", "POC": "oral-committee"}
 
 # País Vasco (13 December 2026): es_regions.py reads the bills from the same open-data page. One file per type.
 PV_FILE = es_regions.SOURCES["pv"][0].replace("_13_02.xml", "_13_{0}.xml")
@@ -1215,7 +1218,7 @@ def parse_bopib(lines):
         kind = IB_TYPES[code]
         summary += len(re.findall(r"(?m)^[A-Z]{1,3}\) RGE núm\.", part))
         for item in re.split(r"\n[A-Z]{1,3}\)\n(?=RGE núm\.)", part)[1:]:
-            h = re.match(r"(?s)RGE núm\. (\d+)/(\d{2}), (.+?)[,;]\srelativ[ae]s?\s(?:a|al|als)\s(.+?)\.\n", item)
+            h = re.match(r"(?s)RGE núm\. (\d+)/(?:20)?(\d{2}), (.+?)[,;]\srelativ[ae]s?\s(?:a|al|als)\s(.+?)\.\n", item)
             if not h:
                 continue
             who, title = " ".join(h.group(3).split()), " ".join(h.group(4).split())
@@ -1253,7 +1256,8 @@ def balears_bulletins(ctx):
         if m:
             copies.setdefault("ib-q:" + m.group(1), []).append(esr_chamber.RAW.format(ts=ts, url=url))
     for doc in sorted(copies, reverse=True):
-        if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
+        held = ctx.conn.execute("SELECT status FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone()
+        if held and not (doc in IB_AGAIN and held[0] == "read"):
             continue
         if ctx.budget.exhausted():
             ctx.left += 1
@@ -1283,7 +1287,8 @@ def balears_bulletins(ctx):
             r["date"], r["url"] = r["date"] or issue, url.replace("id_/", "/", 1)
             kept += consider(ctx, r)
         if not ctx.dry_run:
-            cs.mark_read(ctx.conn, CC, doc, "questions", issue, url, len(questions), kept, 0, ctx.today)
+            cs.mark_read(ctx.conn, CC, doc, "questions", issue, url, len(questions), kept, 0, ctx.today,
+                         status="read again" if doc in IB_AGAIN else "read")
             ctx.conn.commit()
 
 
@@ -1480,7 +1485,8 @@ def archived_bulletins(ctx, region, prefix, pattern, read, parse):
         date, questions = parse(lines)
         kept = 0
         for r in questions:
-            if r["date"] is None and ctx.have(r["question_id"]):
+            held = ctx.conn.execute("SELECT date FROM esr_questions WHERE question_id=?", (r["question_id"],)).fetchone()
+            if held and (held[0] or not r["date"]):
                 continue                                  # its answer: what was read when it was asked stays
             r["url"] = url.replace("id_/", "/", 1)
             kept += consider(ctx, r)
@@ -1552,9 +1558,50 @@ def madrid_bulletins(ctx):
     archived_bulletins(ctx, "md", MD_BULLETINS, r"/BOAM_(13_\d{5})\.pdf$", md_summary_lines, parse_md_bulletin)
 
 
+# --- Navarra, from the archived bulletins ---------------------------------------------------------------
+
+NC_BULLETINS = "parlamentodenavarra.es/sites/default/files/boletines/B202"
+NC_ENTRY = re.compile(r"^(11-\d{2}/(PES|POR|POC)-\d{5})\. (?:Pregunta )?(.+?) ?\((?:Pág|pág)s?\.? ?[\d y-]+\)")
+
+
+def parse_nc_bulletin(lines):
+    """(date, rows): the questions in the summary of one Boletín Oficial ('— 11-24/PES-00401. Pregunta sobre
+    ..., formulada por la Ilma. Sra. D.ª X (Pág. 15).'), or answered ('. Contestación de la Diputación Foral'),
+    those without a date or an asker. The full text repeats the number without the dash or the page."""
+    lines = [" ".join((x or "").split()) for x in lines]
+    head = re.search(r"Pamplona, (\d{1,2} de [a-z]+ de \d{4}) NÚM", " ".join(lines))
+    date = esr_diario.first_date(head.group(1)) if head else None
+    entries = []
+    for x in lines:
+        if re.match(r"—|SERIE ", x):
+            entries.append(re.sub(r"^— ?", "", x))
+        elif entries and x and not x.isdigit() and "(Pág" not in entries[-1]:
+            entries[-1] += x if re.search(r"[a-zà-ÿ] ?-$", entries[-1]) else " " + x
+    out, seen = [], set()
+    for e in entries:
+        e = re.sub(r"(?<=[a-zà-ÿ]) ?-(?=[a-zà-ÿ])", "", e)       # words split at the end of a line
+        m = NC_ENTRY.match(re.sub(r"^11 -", "11-", e))
+        if not m or m.group(1) in seen:
+            continue
+        seen.add(m.group(1))
+        title, asked, asker = re.sub(r" ([,.])", r"\1", m.group(3)).partition(", formulada por ")
+        title, answered, _ = title.partition(". Contestación")
+        out.append({"question_id": "nc:" + m.group(1), "kind": NC_KINDS[m.group(2)], "date": None if answered else date,
+                    "title": title.strip(" ."), "url": None,
+                    "asker": re.sub(r"(?:el|la|los|las|l[oa]s)? ?Ilm[oa]s?\. ?Sra?e?s?\. ?D\.?ª?\.? ?", "", asker).strip(" .")
+                    or None})
+    return date, out
+
+
+def navarra_bulletins(ctx):
+    """Navarra's site shows a browser check, which is never answered: the Wayback Machine keeps 112 numbers of
+    its bulletin, January 2023 to early 2025 (13 December 2026), beside the 165 question pages `nc` reads."""
+    archived_bulletins(ctx, "nc-b", NC_BULLETINS, r"/B(202[3-9]\d{3})\.pdf$", esr_chamber._pdf_lines, parse_nc_bulletin)
+
+
 READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn": canarias, "cn-oral": canarias_oral, "ar": aragon, "ex": extremadura, "cl": castilla_leon,
            "cm": castilla_la_mancha, "as": asturias, "ct": catalonia, "ib": balears, "nc": navarra, "pv": pais_vasco, "ib-bopib": balears_bulletins,
-           "vc-archive": valencia_archived, "ga": galicia_bulletins, "md": madrid_bulletins}
+           "vc-archive": valencia_archived, "ga": galicia_bulletins, "md": madrid_bulletins, "nc-b": navarra_bulletins}
 
 
 def main(argv=None):
