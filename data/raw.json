@@ -6478,7 +6478,7 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 357754169,
+      "bytes": 358525164,
       "feeds": [
         "ar-rollcalls",
         "bills",
@@ -6513,6 +6513,7 @@
         "pl-rollcalls",
         "pq",
         "prov-nt",
+        "prov-nu",
         "pt-pq-answers",
         "pt-rollcalls",
         "si",
@@ -6521,11 +6522,11 @@
         "whatson",
         "wms"
       ],
-      "files": 6141,
-      "parts": 12,
+      "files": 6142,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-12-13T07:33:51Z",
-      "sha256": "01f9d897996385643b3ff520ef7d3508cfefe0a682b29655c96b4b531888969e"
+      "published_utc": "2026-12-13T07:36:52Z",
+      "sha256": "0ff5be6b5ce0c7579eee3262f36954f9427274af89eb6447dec927d1895b018b"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
