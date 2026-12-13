@@ -113,6 +113,96 @@ class ColombiaTests(unittest.TestCase):
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM gaps").fetchone()[0], 1)
 
 
+class ColombiaRelatoriaTests(unittest.TestCase):
+    """tools/co_rulings.py: every ruling by the Court's own headings (13 December 2026).
+    Two real pages' tops, Word's inline styles dropped."""
+
+    def setUp(self):
+        self.mod = tool("co_rulings")
+        self.conn = store()
+        self.tax = courts.load_taxonomy("co")
+
+    def page(self, name):
+        with open(os.path.join(FIX, name), "rb") as fh:
+            return fh.read()
+
+    def pull(self, records, pages, **kw):
+        from src.http import FetchError
+        asked = []
+
+        class Client:
+            def get_json(self, url, feed, slug, **k):
+                return records
+
+            def get_bytes(self, url, feed, slug, first_bytes=None, **k):
+                asked.append((url, first_bytes))
+                got = pages.get(slug)
+                if got is None:
+                    raise FetchError(url, feed, slug, 1, "HTTP Error 404")
+                return got
+        return asked, self.mod.pull(self.conn, Client(), TODAY, self.tax, "2010-01-01",
+                                    log=lambda *a: None, **kw)
+
+    def test_addresses(self):
+        from src import co_relatoria as cr
+        self.assertTrue(cr.url_of("T-356/26").endswith("/2026/T-356-26.htm"))
+        self.assertTrue(cr.url_of("SU-313/26").endswith("/2026/SU313-26.htm"))
+        self.assertTrue(cr.url_of("C-221/97").endswith("/1997/C-221-97.htm"))
+        self.assertTrue(cr.url_of("T-004A/10").endswith("/2010/T-004A-10.htm"))
+        self.assertIsNone(cr.url_of("A-100/21"))
+
+    def test_only_the_headings_are_read(self):
+        from src import co_relatoria as cr
+        heads, whole = cr.headings(cr.decode(self.page("co_relatoria_T-603-13.htm")))
+        self.assertTrue(whole)
+        self.assertEqual(len(heads), 10)
+        self.assertIn("ESTUDIANTE EMBARAZADA-Protección durante el embarazo y después del parto", heads)
+        heads, whole = cr.headings(cr.decode(self.page("co_relatoria_T-495-23.htm")))
+        self.assertTrue(whole)
+        self.assertGreater(len(heads), 1)
+        self.assertFalse([h for h in heads if "SUBTEMAS" in h or "Magistrad" in h])
+
+    def test_stored_once_beside_the_exhortation(self):
+        courts.upsert(self.conn, "co", {"ruling_key": "T-603/13", "court": "c", "kind": "exhortation",
+                                        "title": "x", "date": "2013-08-30"}, self.tax, TODAY)
+        recs = [{"sentencia": "T-603/13", "fecha_sentencia": "2013-08-30T00:00:00.000", "sala": "Salas de Revisión"},
+                {"sentencia": "T-9/10", "fecha_sentencia": "2010-01-12T00:00:00.000"}]
+        asked, got = self.pull(recs, {"T-603/13": self.page("co_relatoria_T-603-13.htm")})
+        self.assertEqual((got["read"], got["ours"], got["gaps"], got["left"]), (1, 1, 1, 0))
+        self.assertEqual(asked[0][1], 262144)
+        row = self.conn.execute("SELECT kind, title, areas, formation FROM co_rulings WHERE "
+                                "ruling_key='sentencia:T-603/13'").fetchone()
+        self.assertEqual(row[0], "ruling")
+        self.assertTrue(courts.on_ground(courts.classify(self.tax, row[1])[0]))      # a heading on our ground
+        self.assertEqual(row[3], "Salas de Revisión (tutela)")
+        self.assertEqual(self.conn.execute("SELECT kind FROM co_rulings WHERE ruling_key='T-603/13'")
+                         .fetchone()[0], "exhortation")
+        asked, got = self.pull(recs[:1], {})
+        self.assertEqual((asked, got["read"]), ([], 0))
+
+    def test_a_new_ruling_without_headings_waits(self):
+        page = b"<body><p>Sentencia T-1/26</p><p>Referencia: expediente</p></body>"
+        new = [{"sentencia": "T-1/26", "fecha_sentencia": TODAY}]
+        _a, got = self.pull(new, {"T-1/26": page})
+        self.assertEqual((got["bare"], got["read"]), (1, 0))
+        shell = b'<!DOCTYPE html><html><head><base href="/"></head></html>'
+        _a, got = self.pull(new, {"T-1/26": shell})
+        self.assertEqual((got["untexted"], got["read"], got["gaps"]), (1, 0, 0))
+        _a, got = self.pull([{"sentencia": "T-2/11", "fecha_sentencia": "2011-01-01"}], {"T-2/11": shell})
+        self.assertEqual((got["untexted"], got["read"], got["gaps"]), (1, 0, 1))
+        _a, got = self.pull([{"sentencia": "T-1/11", "fecha_sentencia": "2011-01-01"}], {"T-1/11": page})
+        self.assertEqual((got["bare"], got["read"]), (1, 1))
+
+    def test_a_second_source_seeds_without_flooding(self):
+        ins = ("INSERT INTO co_rulings (ruling_key, court, kind, date, title, areas, tier, source, first_seen) "
+               "VALUES (?,'c','ruling',?,'t','[1]',1,?,?)")
+        self.conn.execute(ins, ("a", "2026-01-01", "old", "2026-01-01"))
+        self.conn.execute(ins, ("sentencia:b", "2026-11-01", "new", "2026-12-13"))     # seeded: history
+        self.conn.execute(ins, ("sentencia:c", "2026-11-02", "new", "2026-12-14"))     # published late: news
+        got = [r["ruling_key"] for r in courts.news_rows(self.conn, "co", "2026-12-10", "2026-12-17")]
+        self.assertEqual(got, ["sentencia:c"])
+
+
 class EcuadorTests(unittest.TestCase):
     def setUp(self):
         self.mod = tool("ec_courts")

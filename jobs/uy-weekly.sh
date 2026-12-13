@@ -51,6 +51,10 @@ python3 tools/uy_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/uy_diario.py \
     || echo "  [gap] uy-diario recorded gaps or failed; the next run retries"
+  # What was said in those Diarios (tools/uy_chamber.py, 13 December 2026), up
+  # to four a run; the years before by the history backfill.
+  python3 tools/uy_chamber.py --only speeches --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS" 600)" \
+    || [ $? -eq 3 ] || echo "  [gap] uy-chamber failed; the next run retries"
 fi
 # The executive's replies to the pedidos de informes on our ground (23
 # October 2026: Chris, "source the data where we are short";

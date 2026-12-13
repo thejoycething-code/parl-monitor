@@ -33,7 +33,8 @@ Measured on 20 October 2026: 398 Diputados' and 104 Senators' requests since
 the bicameral Congress was installed (27 July 2026), three listing pages a
 week. The 2021-2026 Congress's requests (`/pedidos`, 11,876, chamber 'congreso')
 are read once with --period 2021 by the history backfill (9 December 2026):
-the register holds nothing after March 2025, and the answers migrated from
+the number's year is the LEGISLATIVE year (July to July), so '/2025' runs from
+July 2025 to mid-2026 and the register covers the whole period; the answers migrated from
 the old system sit on a host that no longer resolves (pq_answers_pe says so
 per request); 2025's own answers are readable.
 
@@ -78,7 +79,15 @@ KINDS = (("diputado", "diputados"), ("senador", "senado"))
 # The 2021-2026 single chamber's register: one listing (`/pedidos`) and its
 # own detail (`/pedidos-web-detail/<id>`); keys 'congreso/PI 02924/2025'.
 # Read once by the history backfill (--period 2021): 11,876 requests, 60
-# pages of 200, nothing after March 2025 (9 December 2026).
+# pages of 200. The label's year is the legislative year's start, not the
+# calendar's: '00169/2025' is of 16 July 2025 and '/2025' requests run to May
+# 2026. Checked 13 December 2026 against Congress's own 'reiterativos' reports
+# (www2 SICR DesParla, July 2021 to 30 June 2026): 1,524 of their 1,535
+# requests are here, 569 of the 572 of April 2025 on. No gap to fill.
+# NO OLDER PERIOD TO ADD (asked live 13 December 2026): the service ignores
+# periodoParlamentarioId. 2001, 2006, 2011, 2016 and 2020 each answer the same
+# 2021-2026 register (2,376 pages of 5, '02924/2025' first, '00001/2021' the
+# oldest), so a period added here would store it again under a wrong label.
 PERIOD_KINDS = {2026: KINDS, 2021: (("", "congreso"),)}
 
 

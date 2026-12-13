@@ -540,3 +540,11 @@ Phase list: **done**. A same-day alert for new items on our ground, a step of th
 ## The pedidos de informes' answers (23 October 2026: Chris, "source the data where we are short"; branch `tier2-pq-secleg`)
 
 `src/pq_answers_uy.py` (a step of jobs/uy-weekly.sh) reads the answer PDF the open data links for each pedido on our ground (`url_respuesta`, documentos.diputados.gub.uy, robots.txt 404), dated by the reply's own "Montevideo, <d> de <mes> de <yyyy>"; the Estado decides the status (CONTESTADO answered, SIN CONTESTAR / NO ENTREGADO / VENCIDO unanswered). The questions page also takes CONTESTADO as answered before the words are read (`country_home.LATAM_ANSWERED`). On store 8a50c1681d20: 63 pedidos on our ground, 51 CONTESTADO, 45 with an answer PDF; dry run read 4 (MSP: "no tiene entre sus competencias fomentar la natalidad"), the rest drain on the Mini. See docs/country-parity-handover.md, "Source the data where we are short".
+
+## Speeches from the Diario de Sesiones (13 December 2026, branch `uy-speeches`)
+
+`tools/uy_chamber.py` (shared chamber layer, tables `uy_speeches`, `uy_record_reads`) reads the transcript in the same Diario PDFs `tools/uy_diario.py` reads the vote totals from: a weekly step of up to four, and history-backfill plans for the L legislature (95 listed) and the XLIX (283, from February 2020). Older files are 404s. Tried on five Diarios of 2021 to 2025: 668 contributions, 84 on our ground, 70 of them in the euthanasia debate of 12 August 2025.
+
+- **Two layouts.** Two columns in March 2021, one by November 2022. pypdf's plain text puts stray spaces inside words, so pieces are joined only where its layout text of the same Diario shows the whole word.
+- **Who spoke.** Joined to the current roll from 15 February 2025 only. Before that the Diario's own name is kept, with no party.
+- **The Senate** is not read (403).

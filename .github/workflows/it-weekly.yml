@@ -79,7 +79,7 @@ jobs:
     # ground at about 2.7 s each (377 took 17 minutes). The collector's
     # 45-minute budget stops it cleanly and the next run carries on. Later
     # weeks read two Senate sittings and 14 Camera days back.
-    timeout-minutes: 60
+    timeout-minutes: 100
     env:
       PYTHONUNBUFFERED: "1"
     steps:

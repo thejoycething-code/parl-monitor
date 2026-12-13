@@ -69,6 +69,11 @@ LIST_URL = BASE + "new_asistenciavotacion?OpenForm&ExpandView&Seq=1"
 PERIODS = (2021, 2016, 2011, 2006)
 THROTTLE_S = 2.0
 FILE_TIMEOUT_S = 300
+# When the reader last learned something (UTC). A redo reads again only files
+# last read before it, so it comes to an end: what this reader could not read
+# it will not read the second time. Move it on with every reader fix. (read_at
+# was a bare date to 13 December 2026, which sorts before any time of that day.)
+READER_SINCE = "2026-12-13T07:40"
 
 
 def list_files(page):
@@ -93,14 +98,20 @@ def list_files(page):
     return out
 
 
+def now():
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M")
+
+
 def file_done(conn, url, redo_untrusted=False):
     """True for a file read before; with redo_untrusted, not when any of its
     votes is still untrusted, or none was read from it (a reader that has
-    learned to read more)."""
+    learned to read more) and the reader has changed since (READER_SINCE)."""
     row = conn.execute("SELECT read_at, divisions FROM pe_vote_files WHERE url=?", (url,)).fetchone()
     if not (row and row[0]):
         return False
     if redo_untrusted:
+        if row[0] >= READER_SINCE:
+            return True         # this reader has had its turn
         if not row[1]:
             return False        # no vote read from it at all: the sideways scans (10 December 2026)
         return not conn.execute("SELECT 1 FROM pe_divisions WHERE source_url=? AND counts_match=0 "
@@ -272,7 +283,7 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched)
 
 
 def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, log=print,
-        redo_untrusted=False, oldest_first=False):
+        redo_untrusted=False, oldest_first=False, year=None):
     """{'files', 'votes', 'trusted', 'untrusted', 'attendance', 'attendance_ok'}, gaps, finished."""
     t0 = time.monotonic()
     page = client.get_text(LIST_URL, FEED, "sicr-list", archive=False, timeout=120)
@@ -296,6 +307,8 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
     stats = dict(files=0, votes=0, trusted=0, untrusted=0, attendance=0, attendance_ok=0, pages=0)
     gaps, unmatched = 0, {}
     todo = [f for f in files if not file_done(conn, f["url"], redo_untrusted)]
+    if year:
+        todo = [f for f in todo if f["date"].startswith("{0}-".format(year))]
     if oldest_first:
         todo.reverse()
     log("pe-sicr-votes {0}: {1} file(s) listed, {2} to read".format(period, len(files), len(todo)))
@@ -354,7 +367,7 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
                               f["date"], len(inferred), "; ".join(inferred[:20]), f["url"]), today)
         conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded, text_layer, divisions, read_at) "
                      "VALUES (?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET divisions=excluded.divisions, "
-                     "read_at=excluded.read_at", (f["url"], CHAMBER, f["date"], 0, n_div, today))
+                     "read_at=excluded.read_at", (f["url"], CHAMBER, f["date"], 0, n_div, now()))
         conn.commit()
         stats["files"] += 1
         log("  [sicr] {0}: {1} page(s), {2} vote(s), {3} trusted{4}".format(
@@ -382,6 +395,7 @@ def main(argv=None):
     ap.add_argument("--list", action="store_true", help="count the listed files and stop")
     ap.add_argument("--redo-untrusted", action="store_true",
                     help="read again the files with a vote that did not add up (after a reader fix)")
+    ap.add_argument("--year", type=int, default=None, help="only the files of this year's sessions")
     ap.add_argument("--oldest-first", action="store_true",
                     help="read the oldest files first (a redo's tail)")
     args = ap.parse_args(argv)
@@ -401,7 +415,7 @@ def main(argv=None):
     pe_store.ensure_schema(conn)
     stats, gaps, finished = run(conn, client, args.period, today, args.workers,
                                 args.budget_seconds, args.max_files, redo_untrusted=args.redo_untrusted,
-                                oldest_first=args.oldest_first)
+                                oldest_first=args.oldest_first, year=args.year)
     conn.close()
     print("pe-sicr-votes {0}: {1} file(s) read, {2} page(s); {3} vote(s): {4} trusted ({9} with one "
           "position inferred), {5} flagged (totals only); attendance {6}, {7} adding up{8}.".format(

@@ -190,7 +190,7 @@ SCHEMA = SCHEMA + (
 # number ('diputados/PI 00058/2026', 'senado/PI 00104/2026'); numbers restart
 # per chamber and year. A request of the 2021-2026 single chamber would be
 # 'congreso/PI 02924/2025' (read once by the history backfill, --period 2021;
-# the system holds nothing after March 2025).
+# its year is the legislative year's start, so '/2025' runs to mid-2026).
 SCHEMA = SCHEMA + (
     """CREATE TABLE IF NOT EXISTS pe_questions (
         question_key TEXT PRIMARY KEY,   -- 'diputados/PI 00058/2026'

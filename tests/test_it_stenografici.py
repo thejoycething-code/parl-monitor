@@ -47,6 +47,11 @@ class Parsing(unittest.TestCase):
                          (31, 367, "Respinta", False))
         self.assertEqual(rec["label"], "Pdl 3634 - ques. preg. cost. 1 e 2")
 
+    def test_a_misprinted_month_is_passed_over(self):
+        line = "XVI LEGISLATURA — DISCUSSIONI — SEDUTA DEL 6 {0} 2011 — N. 496\n"
+        self.assertEqual(st.sitting_header(line.format("LULGIO") + line.format("LUGLIO")), ("2011-07-06", 496))
+        self.assertEqual(st.sitting_header(line.format("LULGIO")), (None, None))
+
     def test_every_name_is_one_deputy(self):
         for leg, name in ((16, "leg16-171"), (17, "leg17-621")):
             parts = record(name)
@@ -91,6 +96,24 @@ class Parsing(unittest.TestCase):
         self.assertEqual(bills["1142"], "Norme in materia di consenso informato")
         self.assertEqual(st.motion_subject("Moz. Di Pietro e a 1-336", motions), "misure contro la crisi")
         self.assertIsNone(st.motion_subject("Moz. Di Pietro e a 1-36", motions))
+
+
+class ShiftedRow(unittest.TestCase):
+    """16/674: a row whose name holds an accented capital is printed one
+    character cell left of the column heads (synthetic grid, 3 votes)."""
+
+    def test_letters_read_back_into_their_columns(self):
+        y = 100.0
+        head = [(20, y, 60, "DEPUTATI"), (100, y, 104, "1"), (110, y, 114, "2"), (120, y, 124, "3"),
+                (300, y, 340, "DEPUTATI"), (380, y, 384, "1"), (390, y, 394, "2"), (400, y, 404, "3")]
+        plain = [(20, 120, 60, "LOVELLI"), (100, 120, 104, "F"), (110, 120, 114, "C"), (120, 120, 124, "F")]
+        shifted = [(20, 130, 50, "LUCÀ"), (95.2, 130, 99.2, "F"), (105.2, 130, 109.2, "F"),
+                   (115.2, 130, 119.2, "A")]
+        blank = [(20, 140, 60, "ROSSI"), (100, 140, 104, "-"), (110, 140, 114, "-"), (120, 140, 124, "-")]
+        got = dict(st.parse_grid(st.rows_of(head + plain + shifted + blank), 1, 3))
+        self.assertEqual(got["LOVELLI"], {1: "F", 2: "C", 3: "F"})
+        self.assertEqual(got["LUCÀ"], {1: "F", 2: "F", 3: "A"})
+        self.assertEqual(got["ROSSI"], {1: None, 2: None, 3: None})
 
 
 class Store(unittest.TestCase):
@@ -201,6 +224,15 @@ class Walk(unittest.TestCase):
         self.assertEqual(asked, ["https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed700/SINTERO.pdf",
                                  "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed0700/stenografico.pdf"])
         self.assertEqual(parts["url"], asked[-1])
+
+    def test_numbers_past_the_last_sitting_are_forgotten(self):
+        conn = db.init_db(db.connect(":memory:"))
+        conn.executemany("INSERT INTO it_steno_sittings (legislature, sitting, votes, status, url, read_at) "
+                         "VALUES (17,?,0,'missing',?,'2026-12-11')",
+                         [(n, st.urls(17, n)[-1]) for n in (2, 3)])
+        with mock.patch.object(tool, "fetch", lambda *_a: None), mock.patch.dict(tool.TOP, {17: 2}):
+            tool.run(conn, None, 17, TAX, WL, "2026-12-13")
+        self.assertEqual([n for (n,) in conn.execute("SELECT sitting FROM it_steno_sittings ORDER BY 1")], [1, 2])
 
     def test_fetch(self):
         class Client:

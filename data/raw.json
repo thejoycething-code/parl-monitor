@@ -6478,20 +6478,23 @@
       "sha256": "1c3e93211233e37cf224f9605bf35c36218144afecfe84d30f7e3a5ac9a0c436"
     },
     "2026-12-13": {
-      "bytes": 357196891,
+      "bytes": 512170204,
       "feeds": [
         "ar-rollcalls",
         "bills",
         "ch-pq-answers",
         "cl-senate-wayback",
+        "co-rulings",
         "committee",
         "committees",
         "consultation",
         "division",
+        "do-senate-actas",
         "ec",
         "edm",
         "es-regions",
         "es-senado",
+        "esr-questions",
         "fr-chamber",
         "fr-pq-answers",
         "govuk",
@@ -6503,6 +6506,7 @@
         "member-intel",
         "member-service",
         "ministers",
+        "mx-chamber",
         "mx-senate",
         "pl-chamber",
         "pl-govdocs",
@@ -6513,6 +6517,8 @@
         "pl-rollcalls",
         "pq",
         "prov-nt",
+        "prov-nu",
+        "prov-pe",
         "pt-pq-answers",
         "pt-rollcalls",
         "si",
@@ -6521,11 +6527,11 @@
         "whatson",
         "wms"
       ],
-      "files": 6048,
-      "parts": 11,
+      "files": 7736,
+      "parts": 18,
       "published_by": "local",
-      "published_utc": "2026-12-13T07:28:48Z",
-      "sha256": "ab60b1d8373d20dba9bfdef6cf21aa8f5a4e69b4fb480f8cc1ad9cb53c854f13"
+      "published_utc": "2026-12-13T07:58:54Z",
+      "sha256": "9182da7a4a879bc5028d0c437d8002eaa700dc141e5e9f967ff50d83562cfcfc"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
