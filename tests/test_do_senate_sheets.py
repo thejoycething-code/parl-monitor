@@ -113,12 +113,12 @@ class ReaderTest(unittest.TestCase):
 
     def test_a_document_we_cannot_place_is_not_an_alarm(self):
         """The archive item named acta 0096 of 18 December 2025 holds acta 026
-        of 7 January 2021, whose header the parser does not read: 25 KB of
-        prose with no signature heading. It raised a false alarm on the
-        29 November weekly; only a real sheet table may do that."""
+        of 7 January 2021, set in the older form: 25 KB of prose with no
+        signature heading. It raised a false alarm on the 29 November
+        weekly; only a real sheet table may do that."""
         with open(os.path.join(FIX, "sheets", "misfiled-0096-holds-2021-acta-026.txt"), encoding="utf-8") as f:
             t = f.read()
-        self.assertIsNone(sa.parse(t).get("acta"))
+        self.assertEqual(sa.parse(t).get("acta"), "26")          # the older form, read since 13 December 2026
         got = sa.read_sheets(t, votes=[])
         self.assertFalse(got["found"])
         self.assertTrue(sa.read_sheets(t + sheet("002"), votes=[])["found"])

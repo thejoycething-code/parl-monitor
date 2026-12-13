@@ -54,7 +54,8 @@ FEED = "do-senate-actas"
 HOST = "memoriahistorica.senadord.gob.do"
 API = "https://memoriahistorica.senadord.gob.do/server/api/"
 COMMUNITY = "3107e7f1-581e-4c21-b667-62458fa3d03a"   # Actas Sesiones del Senado
-FIRST_YEAR = 2022            # the electronic voting system dates from April 2022
+FIRST_YEAR = 2020            # the 2020-2024 Senate sat from 16 August 2020 (13 December 2026; was 2022)
+FIRST_DATE = "2020-08-16"
 HOST_THROTTLE_S = 2.0
 DISSENT = os.path.join(ROOT, "config", "do-senate-named-dissent.yaml")
 # the broadcast vote board read senator by senator (5 December 2026): one
@@ -544,6 +545,18 @@ def report_sheets(conn, it, acta, today, notify, log=print):
     return True
 
 
+def misfiled(it, acta):
+    """'0026 del 2021-01-07' when the file parsed is another acta than its
+    item says: both the number and the date differ. One alone is a slip in
+    the archive's label (acta 0042 is dated 27 March for 27 April 2021)."""
+    m = re.search(r"Acta\s+n[úu]m\.\s*0*(\d+)", it.get("name") or "")
+    if not (m and acta.get("acta") and acta.get("date") and it.get("date")):
+        return None
+    if int(m.group(1)) == int(acta["acta"]) or it["date"][:10] == acta["date"]:
+        return None
+    return "{0:04d} del {1}".format(int(acta["acta"]), acta["date"])
+
+
 def read_item(conn, client, it, today, dissent, notify, log=print):
     """Fetch, parse, watch and store one acta. Returns (votes, proven, rows)
     or None on a fetch failure (already a gap)."""
@@ -558,11 +571,23 @@ def read_item(conn, client, it, today, dissent, notify, log=print):
         _gap(conn, today, "acta {0}: {1}".format(it.get("name") or it["uuid"], exc))
         return None
     acta = sa.parse(text)
+    other = misfiled(it, acta)
+    if other:
+        # The file is another sitting's acta (item 0096 of 18 December 2025
+        # holds acta 0026 of 7 January 2021): its votes belong to that item.
+        _gap(conn, today, "{0}: the archive's file is acta {1}; nothing stored from it".format(
+            it.get("name") or it["uuid"], other))
+        acta = {"acta": None, "date": None, "opening": [], "late": [], "final": [], "votes": [],
+                "misfiled": other, "parser": sa.PARSER_VERSION}
     try:
-        watch_sheets(acta, text, raw)
+        if not acta.get("old_form") and not other:      # the 2020-21 actas promise no sheets
+            watch_sheets(acta, text, raw)
     except Exception as exc:                # noqa: BLE001 -- the watch never costs the acta
         _gap(conn, today, "vote-sheet watch failed on {0}: {1}".format(it.get("name") or it["uuid"], exc))
-    got = store_acta(conn, acta, it, today, dissent)
+    got = (0, 0, 0) if other else store_acta(conn, acta, it, today, dissent)
+    if other:
+        conn.execute("UPDATE do_senate_actas SET parsed=?, read_on=? WHERE item_uuid=?",
+                     (json.dumps(acta, ensure_ascii=False), today, it["uuid"]))
     if not acta.get("acta"):
         # no acta number (a sheet uploaded on its own?): keep a row so the
         # watch can record it and the next run does not read it again
@@ -584,6 +609,7 @@ def run(conn, client, today, budget_s, log=print, notify=None):
     dissent = load_dissent()
     apply_config_rows(conn, today, dissent, log=log)
     apply_boards(conn, today, dissent, log=log)
+    split_repeats(conn, today, dissent, log=log)
     # Read already: everything parsed by the present parser. An acta parsed by
     # an older one (src/do_senate_actas.PARSER_VERSION) is read again: parser 3
     # (11 December 2026) finds votes the older ones missed, in complete actas
@@ -591,14 +617,17 @@ def run(conn, client, today, budget_s, log=print, notify=None):
     seen, known = set(), {}
     for uuid, complete, parsed, lm, ck in conn.execute(
             "SELECT item_uuid, complete, parsed, last_modified, pdf_checksum FROM do_senate_actas").fetchall():
-        old = (json.loads(parsed or "{}").get("parser") or 1) < sa.PARSER_VERSION
+        by = json.loads(parsed or "{}").get("parser") or 1
+        # parser 4 changes nothing for a complete acta parser 3 read: it adds
+        # the 2020-21 form and mends incomplete rolls (13 December 2026)
+        old = by < (3 if complete else sa.PARSER_VERSION)
         if not old:
             seen.add(uuid)
         known[uuid] = (lm, ck)
     todo, changed = [], []
     for coll, name in collections(client):
         for it in items(client, coll):
-            if not it["uuid"]:
+            if not it["uuid"] or (it.get("date") or FIRST_DATE) < FIRST_DATE:
                 continue
             if it["uuid"] not in seen:
                 todo.append(it)
@@ -686,6 +715,28 @@ def apply_boards(conn, today, dissent, boards=None, log=print):
     conn.commit()
     if n:
         log("do-senate-actas: applied vote-board rows to {0} stored actas".format(n))
+    return n
+
+
+def split_repeats(conn, today, dissent, log=print):
+    """Store the votes an already-read acta holds under a number it used
+    twice (sa.numbered): only the last of them was stored before 13 December
+    2026. Nothing is downloaded."""
+    n = 0
+    for uuid, num, name, d, parsed in conn.execute(
+            "SELECT item_uuid, acta, name, date, parsed FROM do_senate_actas WHERE parsed IS NOT NULL "
+            "AND acta IS NOT NULL").fetchall():
+        acta = json.loads(parsed)
+        extra = [v["n"] for v in sa.numbered(acta.get("votes") or []) if not v["n"].isdigit()]
+        date = acta.get("date") or d
+        if not extra or all(conn.execute("SELECT 1 FROM do_divisions WHERE division_key=?",
+                                         (division_key(date, str(int(num)), x),)).fetchone() for x in extra):
+            continue
+        store_acta(conn, acta, {"uuid": uuid, "name": name, "date": d}, today, dissent)
+        n += 1
+    conn.commit()
+    if n:
+        log("do-senate-actas: {0} stored actas gave one number to two votes; both stored now".format(n))
     return n
 
 

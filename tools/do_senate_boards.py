@@ -464,8 +464,7 @@ def day_votes(conn, date):
             rolled.setdefault(sa.member_key(n), n)
         # One vote taken on nine contracts is printed nine times under one
         # number: one vote. Two counts under one number is the clerk's slip
-        # (acta 0122 of 2022, vote 005): the store holds only one of them, so
-        # "005?" keeps its place in the order and is never stored.
+        # (acta 0122 of 2022, vote 005): resolve() makes the first "005a".
         boxes = []
         for v in sa.resolve(a):
             box = (v["n"], v["yes"], v.get("present"))

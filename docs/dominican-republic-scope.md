@@ -607,6 +607,20 @@ route (thread "Find another route to Dominican Senate votes"):
   writes 702 positions, 450 new and 252 confirming deduced rows, with none
   contradicted (487, 307 and 180 before the last 8 tiles were named). A contradiction, or a name off the day's roll calls, would
   be a gap.
+- **The 2020-21 actas and the last board gaps** (13 December 2026).
+  Parser 4 reads the capital-letter form the Senate used from August 2020
+  ("ACTA NO. 026 DEL JUEVES 07 DE ENERO DE 2021, PÁGINA NO. 4 DE 14"), so the
+  archive is now read from 16 August 2020, the start of the 2020-2024 Senate,
+  not from 2022. One vote taken on several initiatives prints its box once
+  for each and is stored once; a vote number the clerks used for two votes
+  becomes 024a and 024, in the later actas too. These actas promise no vote sheets, so the sheet
+  watch skips them. A file that is another sitting's acta (item 0096 of 18
+  December 2025 holds acta 0026 of 7 January 2021, and the archive has no
+  other copy of 0096) is a gap and stores nothing. A senator the clerks spell
+  two ways has one key (ALIASES). Vote boards: where as many boards as votes
+  sit between two sure matches with no vote number missing, each board goes
+  to its vote though the acta counts up to two yes votes more (the late
+  voters); if the board is short of the acta, only its Sí tiles are stored.
 - **Every sitting's vote board** (10 December 2026; Chris: "keep going
   across all threads to solve gaps"). tools/do_senate_boards.py, run by hand
   on the Mini (jobs/do-senate-boards.sh), scales the 22 July read to every
