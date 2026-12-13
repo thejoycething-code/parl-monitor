@@ -55,7 +55,7 @@ INTERVAL = 2.5
 SOURCE = "stenografico"
 CUT = "stenografico: {0} name(s) not printed"
 UNTRUSTED = "stenografico: totals differ"
-TOP = {16: 760, 17: 970}        # above each legislature's last sitting
+TOP = {16: 800, 17: 970}        # above each legislature's last sitting
 FAILURES_TO_STOP = 5
 
 
@@ -88,20 +88,26 @@ def read_pdf(raw):
 
 
 def fetch(client, leg, sitting):
-    """The record's parts, or None when there is none (404). Raises Refused, FetchError."""
-    url = st.URLS[leg].format(sitting)
-    try:
-        raw = client.get_bytes(url, FEED, "leg{0}-{1}".format(leg, sitting), archive=False)
-    except FetchError as exc:
-        status = rc._status(exc)
-        if status == 404:
-            return None
-        if status in rc.REFUSAL_STATUS or getattr(exc, "host_skipped", False):
-            raise Refused(str(exc))
-        raise
+    """The record's parts (with the 'url' it came from), or None when no
+    address has one (404 at each). Raises Refused, FetchError."""
+    raw = None
+    for url in st.urls(leg, sitting):
+        try:
+            raw = client.get_bytes(url, FEED, "leg{0}-{1}".format(leg, sitting), archive=False)
+            break
+        except FetchError as exc:
+            status = rc._status(exc)
+            if status == 404:
+                continue
+            if status in rc.REFUSAL_STATUS or getattr(exc, "host_skipped", False):
+                raise Refused(str(exc))
+            raise
+    if raw is None:
+        return None
     if not raw.startswith(b"%PDF"):
         raise Refused("{0} answered a page, not a PDF".format(url))
     parts = read_pdf(raw)
+    parts["url"] = url
     client.archive(json.dumps({"url": url, "sha256": hashlib.sha256(raw).hexdigest(),
                                **parts}, ensure_ascii=False).encode("utf-8"),
                    FEED, "leg{0}-{1}".format(leg, sitting))
@@ -164,7 +170,7 @@ def store_bills(conn, leg, numbers, titles, tax, wl, today):
 def store_sitting(conn, leg, sitting, parts, members, tax, wl, today, positions="ground"):
     """{'votes', 'untrusted', 'positions', 'ground', 'gaps'} of one record."""
     n = {"votes": 0, "untrusted": 0, "positions": 0, "ground": 0, "gaps": 0}
-    url = st.URLS[leg].format(sitting)
+    url = parts.get("url") or st.urls(leg, sitting)[0]
     date, printed = parts["header"]
     votes, notes = st.parse_annex(parts["bbox"]) if parts["bbox"] else ({}, [])
     if votes and (not date or printed != sitting):
@@ -273,7 +279,12 @@ def run(conn, client, leg, tax, wl, today, budget=None, sittings=None, positions
     """(totals, finished)."""
     total = {"sittings": 0, "votes": 0, "untrusted": 0, "positions": 0, "ground": 0, "gaps": 0}
     members = Members(conn, leg, today)
-    held = {s for (s,) in conn.execute("SELECT sitting FROM it_steno_sittings WHERE legislature=?", (leg,))}
+    # A sitting found missing is asked again only once an address is added
+    # after the one it was last tried at (the 16th's later sittings).
+    last = st.urls(leg, 0)[-1].rsplit("/sed", 1)[0]
+    held = {s for (s, status, url) in conn.execute(
+        "SELECT sitting, status, url FROM it_steno_sittings WHERE legislature=?", (leg,))
+        if status != "missing" or (url or "").startswith(last)}
     if sittings:
         rounds = [list(sittings)]
     else:
@@ -313,7 +324,7 @@ def run(conn, client, leg, tax, wl, today, budget=None, sittings=None, positions
                 if sitting not in held:
                     conn.execute("INSERT OR REPLACE INTO it_steno_sittings (legislature, sitting, votes, "
                                  "status, url, read_at) VALUES (?,?,0,'missing',?,?)",
-                                 (leg, sitting, st.URLS[leg].format(sitting), today))
+                                 (leg, sitting, st.urls(leg, sitting)[-1], today))
                 continue
             n = store_sitting(conn, leg, sitting, parts, members, tax, wl, today, positions)
             conn.commit()
