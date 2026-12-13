@@ -3088,6 +3088,7 @@ TABLES = (
     "pa_agenda",
     "pa_agenda_items",
     "pa_tallies",                   # tools/pa_tallies.py (20 October 2026)
+    "pa_tallies_read",              # how far its backfill has read (tools/pa_tallies.py)
     # The Latam edition's results by electoral area (tools/pull_latam_seat_results.py,
     # 29 October 2026), created by src/latam_constituencies.ensure_schema.
     "latam_seat_results",
