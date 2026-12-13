@@ -31,6 +31,7 @@ does not match exactly one member is stored as printed with no member_key.
 from __future__ import annotations
 
 import csv
+import difflib
 import io
 import re
 import unicodedata
@@ -50,6 +51,7 @@ TOTAL_LABELS = (
 COLUMN_STARTS = (0.0, 0.338, 0.634)     # fractions of the page width
 TOTAL_X = (0.25, 0.34)                  # where the totals' numbers sit (to 0.35 in 2026)
 ABSENT_LATER = ("L25A", "COM", "CEI", "JP", "BAN", "REP")   # categories a year's form may not print: 0
+SIZES = (129, 130, 131, 119, 120)       # members printed: the Congress's size, one out
 CODE = re.compile(r"^[A-Z][A-Z0-9-]{0,9}$")
 
 
@@ -135,6 +137,7 @@ def zone_position(text):
     AUS, 'tE' LE): a wrong one cannot pass the guard, which counts every
     category against its printed total."""
     t = re.sub(r"\s+", "", fold(text or "")).lstrip("\"'`.,:;")
+    t = re.sub(r"^\$(?=[1IRi4+])", "S", t)         # '$I+++', '$144.'
     if re.fullmatch(r"[iI]?[+4H]{2,3}\W*", t) and "+" in t:
         return "SI"                                  # 'i++', '+44': the marks alone
     t = re.sub(r"^[\W_]+(?=\w)", "", t)          # '—5I+++': a rule's dash before the mark
@@ -145,8 +148,8 @@ def zone_position(text):
         return "SR"
     if re.fullmatch(r"SUS\W*", u):
         return "SUS"
-    if u.rstrip(".,:;-") == "REP":
-        return "REP"                                 # on representation (2006-2016)
+    if u.rstrip(".,:;-") in ("REP", "LR"):
+        return "REP"                                 # on representation (2006-2016; 'LR' from 2016)
     if re.fullmatch(r"AD.?ST\W*", u):
         return "ABST"
     if re.fullmatch(r"S[I1][+4HMT7»]*\+[+4HMT7»]*", u) and len(u) >= 4:
@@ -190,29 +193,59 @@ def zone_position(text):
         return "L25A"
     if u in ("COM", "CEI", "JP", "BAN", "PRE"):
         return u
+    if re.match(r"[^\W\d_]{3,}\s", (text or "").strip()) and (text or "").strip()[:3].isupper():
+        return None                                  # 'SOL SI+++': a name's word first (parse_cell)
+    return _loose_mark(u)
+
+
+def _loose_mark(u):
+    """The 2010-2013 forms' small typewriter marks, a letter or two misread
+    (13 December 2026): 'HO=--', 'KO===', 'WNO-=-' NO; 'SIr++', 'S51+++',
+    'Sie.»' SI; 'SNIReS', '5nRes', 'SKRES' SinRes; '2us', 'nus' AUS. Each kind
+    keeps the one feature the others lack (dashes, pluses, 'RE', 'US'), and
+    what it says still has to add up, category by category."""
+    if len(u) > 9:
+        return None
+    if re.fullmatch(r"[35][1I]\W*[+4]{2,3}", u):
+        return "SI"                                  # '31 +++'
+    if re.fullmatch(r"[S5$]{1,2}[A-Z0-9]{0,3}RE\w{0,3}\W*", u):
+        return "SR"
+    if "+" not in u and re.match(r"W?[NHKWRM]\W?[OQ0DG]", u) and len(re.findall(r"[-=~_<>»”]", u)) >= 2:
+        return "NO"
+    if re.match(r"[S5$]{1,2}[I1LTHE!|+4]", u) and len(re.findall(r"[+]", u)) >= 1 and len(u) >= 3 \
+            and not re.search(r"[-=]{2}", u):
+        return "SI"
+    if re.fullmatch(r"[S$][5S$]?[I1L]\w{0,3}[\W]*|SH\W*", u) and len(u) <= 6 and u not in ("SIN", "SL", "S1"):
+        return "SI"
+    if re.fullmatch(r"[^S5$\W]?U[S5]\W*", u):
+        return "AUS"
     return None
 
 
-def parse_cell(words, width=None):
+def parse_cell(words, width=None, edge=None):
     """One column's words of one line -> {bancada, name_raw, position}, a
     dict with position None (a cell not read), or None (an empty cell).
     With the page width, the position is what lies POSITION_OFFSET right of
-    the bancada; without it (or with no bancada), the last tokens."""
+    the bancada; without it (or with no bancada), the last tokens. With the
+    x its column's bancadas start at (edge), a first word too far right of it
+    is the name's, its group not read ('SALGADO RUBIANES, LUZ')."""
     if not words:
         return None
     toks = [w["text"] for w in words]
     bancada = None
     while len(words) > 2 and re.fullmatch(r"[\W_]{1,3}", toks[0]):
         words, toks = words[1:], toks[1:]          # '|', '—': a rule's ink before the group
-    first = toks[0].strip(".:;,'")
+    first = re.sub(r"^[\W_]+|[\W_]+$", "", toks[0])    # 'NGP.—', 'GPFP.' (13 December 2026)
     if len(first) <= 3 and first.isalpha() and first != first.upper():
         first = first.upper()                      # 'sP', 'pp' (10 December 2026)
-    if CODE.match(first) and len(words) > 1:
+    lost = bool(width and edge is not None and words[0]["x"] - edge > 0.025 * width)
+    if CODE.match(first) and len(words) > 1 and not lost:
         bancada = first
-    if width and bancada:
-        cut = words[0]["x"] + POSITION_OFFSET * width
-        name_toks = [w["text"] for w in words[1:] if w["x"] < cut]
-        zone_words = [w["text"] for w in words[1:] if w["x"] >= cut]
+    if width and (bancada or lost):
+        cut = (edge if lost else words[0]["x"]) + POSITION_OFFSET * width
+        named = words if lost else words[1:]
+        name_toks = [w["text"] for w in named if w["x"] < cut]
+        zone_words = [w["text"] for w in named if w["x"] >= cut]
         pos = zone_position(" ".join(zone_words))
         # a long name can run past the cut ('JUAN C.', 'GLADYS M.'): a name
         # initial leading the zone moves back to the name
@@ -270,19 +303,27 @@ def parse_page(tsv):
     presiding_name = fold(pres.group(1)).upper().replace(",", "").split() if pres else None
     header_top = fold("\n".join(texts[:4])).upper()
     res_at = next((i for i, t in enumerate(texts) if re.match(r"\s*Resultados\s+de", fold(t))), None)
+    if res_at is None:      # its first words lost: the group table's head is on the same line
+        res_at = next((i for i, t in enumerate(texts) if i > 8 and re.search(r"Grupo\s+Parlam", fold(t))), None)
     first = next((i for i, t in enumerate(texts) if re.search(r"(VOTACI|ASISTENCIA)", fold(t).upper())), 0) + 1
     subject, cells, unread = [], [], 0
     starts = column_starts(lines, first, res_at, width)
-    for i in range(first, res_at if res_at is not None else len(lines)):
-        ws = lines[i]
+    last = res_at if res_at is not None else len(lines)
+
+    def columns(ws):
         cols = [[], [], []]
         for w in ws:
             f = w["x"] / width
             cols[2 if f >= starts[2] else 1 if f >= starts[1] else 0].append(w)
-        parsed = [parse_cell(c, width) for c in cols]
+        return cols
+    edges = column_edges([columns(ws) for ws in lines[first:last]], width)
+    for i in range(first, last):
+        cols = columns(lines[i])
+        parsed = [parse_cell(c, width, edge) for c, edge in zip(cols, edges)]
         # The table starts at the first line with two cells read whole; the
         # subject above it has commas and capitals too ('LEY 4218, 4954, ...').
-        if not cells and sum(1 for p in parsed if p and p["position"] and p["bancada"]) < 2:
+        if not cells and sum(1 for p in parsed if p and p["position"] and p["bancada"]) < 2 \
+                and sum(1 for c, p in zip(cols, parsed) if _laid_out(c, p, width)) < 2:
             parsed = []
         if any(p and p["name_raw"] and "," in p["name_raw"] and p["bancada"] for p in parsed):
             for p in parsed:
@@ -313,6 +354,11 @@ def parse_page(tsv):
             if not re.match(r"\s*Asunto\s*:?\s*$", t):
                 subject.append(re.sub(r"^\s*Asunto\s*:\s*", "", t))
     _mend_bancadas(cells)
+    if kind == "vote" and not any(c["position"] == "PRES" for c in cells):
+        chair = _in_the_chair([c for c in cells if not c["position"]], texts[:6])
+        if chair:
+            chair["position"] = "PRES"
+            unread -= 1
     totals, rep_row = {}, False
     if res_at is not None:
         order = TOTALS if kind == "vote" else ATTENDANCE_TOTALS
@@ -342,6 +388,50 @@ def parse_page(tsv):
             "subject": re.sub(r"\s+", " ", " ".join(subject)).strip() or None,
             "cells": cells, "unread": unread, "totals": totals,
             "apart": rep_row}         # the 2006-2016 form: totals without the presiding member
+
+
+def _in_the_chair(unread, head):
+    """The one unread cell whose member the header's 'Presidente:' names, read
+    through the seal that covers it ('*** Piso ENROARA E 'ONUNEZ, LUIS'), or
+    None: the name must end a header line at least two thirds alike and no
+    other unread cell come near. The presiding member's '***' reads as
+    anything ('ERA', 'told'); the totals still have to agree."""
+    scores = []
+    for c in unread:
+        name = fold(c["name_raw"] or "").upper()
+        if "," not in name:
+            continue
+        best = max([difflib.SequenceMatcher(None, name, fold(t).upper()[-k:]).ratio()
+                    for t in head for k in (len(name) - 3, len(name), len(name) + 2)] or [0])
+        scores.append((best, c))
+    scores.sort(key=lambda x: -x[0])
+    if scores and scores[0][0] >= 0.66 and (len(scores) == 1 or scores[1][0] <= scores[0][0] - 0.15):
+        return scores[0][1]
+    return None
+
+
+def column_edges(rows, width):
+    """The x each column's bancadas start at: the middle one of the cells set
+    out as bancada, gap, name; None for a column with fewer than five."""
+    out = []
+    for k in range(3):
+        xs = sorted(r[k][0]["x"] for r in rows if len(r[k]) > 2
+                    and CODE.match(re.sub(r"^[\W_]+|[\W_]+$", "", r[k][0]["text"]))
+                    and 0.03 <= (r[k][1]["x"] - r[k][0]["x"]) / width <= 0.06
+                    and any("," in w["text"] for w in r[k][1:]))
+        out.append(xs[len(xs) // 2] if len(xs) >= 5 else None)
+    return out
+
+
+def _laid_out(words, parsed, width):
+    """True for a cell set out as the table's cells are, whatever its mark
+    reads as: a group's code, the name about 0.04 of the width after it, a
+    comma in it and something where the mark is printed."""
+    if not parsed or not parsed["bancada"] or "," not in (parsed["name_raw"] or ""):
+        return False
+    words = [w for w in words if re.search(r"\w", w["text"])]
+    return len(words) > 2 and 0.03 <= (words[1]["x"] - words[0]["x"]) / width <= 0.06 \
+        and 0.23 <= (words[-1]["x"] - words[0]["x"]) / width <= 0.30
 
 
 def total_code(label):
@@ -425,7 +515,7 @@ def _apart(rec):
     Congresista que ejerce la Presidencia'); the later ones count them in
     SinRes."""
     cells = [c for c in rec["cells"] if c["position"] != "PRES"]
-    return dict(rec, cells=cells) if len(cells) == len(rec["cells"]) - 1 else None
+    return dict(rec, cells=cells, less_chair=True) if len(cells) == len(rec["cells"]) - 1 else None
 
 
 def infer_one(rec):
@@ -449,11 +539,15 @@ def infer_one(rec):
         # 2006-2016: one member presides, never in the totals. All others read
         # and adding up, with nobody read as presiding: the unread one is.
         rest = [c for i, c in enumerate(rec["cells"]) if i != unread[0]]
-        if _matches(dict(rec, cells=rest)):
+        if _matches(dict(rec, cells=rest, less_chair=True)):
             return unread[0], "PRES"
     printed = rec["totals"]
     if any(printed.get(code) is None for code in TOTALS):
-        return None
+        # A blank total is a proven 0 when the others already count every
+        # member (the 2016-2021 form prints no personal leave); otherwise lost.
+        printed = _blanks_proven(rec)
+        if printed is None:
+            return None
     want = sum(printed[code] for code in TOTALS)
     if len(rec["cells"]) == want:
         t = tally(rec)
@@ -467,6 +561,18 @@ def infer_one(rec):
     if len(short) != 1 or printed[short[0]] - t.get(short[0], 0) != 1:
         return None
     return unread[0], short[0]
+
+
+def _blanks_proven(rec):
+    """The totals with each unread one as 0, when the read ones already number
+    the members (less the one presiding, on the forms that leave them out);
+    else None."""
+    printed = {code: rec["totals"].get(code) for code in TOTALS}
+    known = sum(v for v in printed.values() if v is not None)
+    n = len(rec["cells"])
+    if known == n or (known == n - 1 and rec.get("apart") and _apart(rec)):
+        return {code: v or 0 for code, v in printed.items()}
+    return None
 
 
 def combine(recs):
@@ -513,31 +619,37 @@ def adds_up(rec):
 
 
 def _matches(rec):
+    """Every category's cells against its printed total. With every member's
+    cell read (SIZES), a total that is blank or a stray digit ('Bancada 2')
+    for a category no cell is in proves nothing is missing: whoever it counted
+    would be one too many in a category that agrees (13 December 2026)."""
     t = tally(rec)
     order = TOTALS if rec["kind"] == "vote" else ATTENDANCE_TOTALS
-    printed = rec["totals"]
-    if any(k not in order for k in t):
+    printed = {code: rec["totals"].get(code) for code in order}
+    n = len(rec["cells"])
+    whole = n + bool(rec.get("less_chair")) in SIZES
+    if any(k not in order for k in t) or sum(t.values()) != n:
         return False
-    unknown = [code for code in order if printed.get(code) is None]
-    wrong = [code for code in order if printed.get(code) is not None and t.get(code, 0) != printed[code]]
+    blank = [code for code in order if printed[code] is None and not t.get(code)]
+    if whole:
+        printed = {code: 0 if v is None and not t.get(code) else v for code, v in printed.items()}
+    unknown = [code for code in order if printed[code] is None]
+    wrong = [code for code in order if printed[code] is not None and t.get(code, 0) != printed[code]]
+    if whole and not unknown and wrong and not any(t.get(code) for code in wrong):
+        return True
     if wrong:
         # One total misread ('16' for a 93) is checked by the member count
         # instead, like a lost one; a second disagreement is never trusted.
-        if len(wrong) > 1 or unknown:
-            return False
         # The count is the Congress's size (130 since July 2011, 120 before),
         # or the total is one out: 11 December 2026, for until then a column
         # of cells lost from the biggest total passed.
-        if len(rec["cells"]) not in (129, 130, 131, 119, 120) and \
-                abs(t.get(wrong[0], 0) - printed[wrong[0]]) > 1:
-            return False
-        printed = dict(printed, **{wrong[0]: None})
-        unknown = wrong
-    known = sum(v for v in printed.values() if v is not None)
+        # Nor beside a blank total: 84 SI for a printed 83 may be the one
+        # member the blank counted.
+        return len(wrong) == 1 and not unknown and not blank and \
+            (whole or abs(t.get(wrong[0], 0) - printed[wrong[0]]) <= 1)
     if not unknown:
-        return len(rec["cells"]) == known
-    # One total the scan lost ('>' for a 3): it is what the member count
-    # leaves, and the cells must say the same; two lost totals are not trusted.
-    if len(unknown) > 2:
-        return False
-    return len(rec["cells"]) - known == sum(t.get(c, 0) for c in unknown)
+        return n == sum(printed.values())
+    # Up to two totals the scan lost ('>' for a 3): what the member count
+    # leaves, so every member must have been read (13 December 2026: a cell
+    # lost from the very column whose total was lost used to pass).
+    return len(unknown) <= 2 and whole

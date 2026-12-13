@@ -304,7 +304,7 @@ class OlderFormTests(unittest.TestCase):
         self.assertTrue(pe_sicr.adds_up(r))
 
     def test_the_one_mark_unread_is_the_presiding_member(self):
-        r = page("vote-2015-06-18-p8")
+        r = self.headless()
         self.assertFalse(pe_sicr.adds_up(r))
         at, pos = pe_sicr.infer_one(r)
         self.assertEqual((r["cells"][at]["name_raw"], pos), ("SOLÓRZANO FLORES, ANA MARIA", "PRES"))
@@ -313,18 +313,92 @@ class OlderFormTests(unittest.TestCase):
         self.assertEqual(cells["PÉREZ TELLO DE RODRÍGUEZ, MARÍA SOL"], "SI")
         self.assertEqual(cells["SARMIENTO BETANCOURT, FREDDY FERNAN"], "NO")
 
-    def test_not_inferred_when_another_mark_does_not_add_up(self):
+    def test_the_header_names_the_one_in_the_chair(self):
+        # 13 December 2026: read through the seal, so the vote adds up as read
         r = page("vote-2015-06-18-p8")
+        self.assertEqual([c["name_raw"] for c in r["cells"] if c["position"] == "PRES"],
+                         ["SOLÓRZANO FLORES, ANA MARIA"])
+        self.assertTrue(pe_sicr.adds_up(r))
+
+    def headless(self):
+        """The 2015 page with nobody read as presiding."""
+        from unittest import mock
+        with mock.patch.object(pe_sicr, "_in_the_chair", return_value=None):
+            return page("vote-2015-06-18-p8")
+
+    def test_not_inferred_when_another_mark_does_not_add_up(self):
+        r = self.headless()
         next(c for c in r["cells"] if c["position"] == "SI")["position"] = "NO"
         self.assertIsNone(pe_sicr.infer_one(r))
 
     def test_not_inferred_on_the_later_form(self):
-        r = page("vote-2015-06-18-p8")
+        r = self.headless()
         r["apart"] = False
         self.assertIsNone(pe_sicr.infer_one(r))
 
     def test_representation_is_a_mark(self):
         self.assertEqual(pe_sicr.zone_position("Rep"), "REP")
+
+
+class FormsOf2011To2017Tests(unittest.TestCase):
+    """13 December 2026: why 2 votes in 100 of 2016-17, and none of 2011, added up."""
+
+    def rec(self, totals, n=130, **cells):
+        got = [p for p, k in cells.items() for _ in range(k)]
+        got += [None] * (n - len(got))
+        t = {code: 0 for code in pe_sicr.TOTALS}
+        t.update(totals)
+        return {"kind": "vote", "totals": t, "unread": got.count(None),
+                "cells": [{"bancada": "FP", "name_raw": "SOCIO{0}, ANA".format(i), "position": p}
+                          for i, p in enumerate(got)]}
+
+    def test_2016_prints_leave_on_representation_as_LR(self):
+        r = page("vote-2016-03-10-p4")
+        self.assertEqual((r["kind"], r["date"], len(r["cells"]), r["unread"]), ("vote", "2016-03-10", 130, 0))
+        self.assertEqual((r["totals"]["REP"], pe_sicr.tally(r)["REP"]), (13, 13))
+        self.assertTrue(pe_sicr.adds_up(r))
+        cells = {c["name_raw"]: c["position"] for c in r["cells"]}
+        self.assertEqual(cells["GALARRETA VELARDE, LUIS"], "REP")
+
+    def test_2012_group_codes_with_a_dash_and_the_first_row(self):
+        r = page("vote-2012-03-15-p5")
+        self.assertEqual(len(r["cells"]), 130)              # 122 before: 'NGP—' dropped its cell
+        cells = {c["name_raw"]: c for c in r["cells"]}
+        self.assertEqual((cells["ACHA ROMANÍ, WALTER"]["bancada"], cells["ACHA ROMANÍ, WALTER"]["position"]),
+                         ("NGP", "SI"))
+        self.assertTrue(pe_sicr.adds_up(r))
+
+    def test_marks(self):
+        z = pe_sicr.zone_position
+        for text, want in (("LR", "REP"), ("HO-==", "NO"), ("KO===", "NO"), ("WNO-=-", "NO"), ("SIr++", "SI"),
+                           ("$I+++", "SI"), ("S51+++", "SI"), ("Sie.»", "SI"), ("SNIReS", "SR"), ("5nRes", "SR"),
+                           ("2us", "AUS"), ("Sus", "SUS")):
+            self.assertEqual(z(text), want, text)
+        for text in ("SOL SI+++", "Eñz", "o)", "REF", "DE LEY", "SOL"):
+            self.assertIsNone(z(text), text)
+
+    def test_a_group_not_read_is_not_the_surname(self):
+        words = [{"text": t, "x": x} for t, x in (("SALGADO", 2370), ("RUBIANES,", 2500), ("LUZ", 2680),
+                                                  ("SI+++", 3080))]
+        cell = pe_sicr.parse_cell(words, width=3300, edge=2215)
+        self.assertEqual((cell["bancada"], cell["name_raw"], cell["position"]),
+                         (None, "SALGADO RUBIANES, LUZ", "SI"))
+
+    def test_blank_and_stray_totals_nobody_is_in(self):
+        self.assertTrue(pe_sicr.adds_up(self.rec({"SI": 91, "AUS": 39, "LP": None, "BAN": 2}, SI=91, AUS=39)))
+        # one unread cell, every other category agreeing, a blank the rest prove to be 0
+        r = self.rec({"SI": 91, "AUS": 39, "LP": None}, SI=90, AUS=39)
+        self.assertEqual(pe_sicr.infer_one(r), (129, "SI"))
+
+    def test_what_still_is_not_trusted(self):
+        for totals, n, cells in (
+                ({"SI": 90, "AUS": 39, "LP": None}, 130, dict(SI=91, AUS=39)),     # the blank may be the 91st
+                ({"SI": 90, "AUS": 39, "BAN": 1}, 130, dict(SI=91, AUS=39)),       # two disagree
+                ({"SI": None, "AUS": 39}, 110, dict(SI=71, AUS=39)),               # cells lost from a lost total
+                ({"SI": 91, "AUS": 39, "LP": None, "BAN": 2}, 130, dict(SI=90, AUS=39))):   # a cell not read
+            r = self.rec(totals, n, **cells)
+            self.assertFalse(pe_sicr.adds_up(r), totals)
+        self.assertIsNone(pe_sicr.infer_one(self.rec({"SI": 90, "AUS": 39, "LP": None}, SI=90, AUS=39)))
 
 
 if __name__ == "__main__":
