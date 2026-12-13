@@ -207,6 +207,15 @@ def migrate_keys(conn, log=print):
     if n:
         conn.commit()
         log("do-senate-actas: renamed {0} vote keys to the dated form".format(n))
+    # Rows stored under another spelling of a senator (sa.ALIASES), moved to
+    # the one key; a vote that already has the senator there is left alone.
+    moved = 0
+    for old, new in sa.ALIASES.items():
+        moved += conn.execute("UPDATE OR IGNORE do_votes SET member_key=? WHERE member_key=?",
+                              ("sen/" + new.replace(" ", "-"), "sen/" + old.replace(" ", "-"))).rowcount
+    if moved:
+        conn.commit()
+        log("do-senate-actas: moved {0} row(s) to the senator's one key".format(moved))
     return n
 
 

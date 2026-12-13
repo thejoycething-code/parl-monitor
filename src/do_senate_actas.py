@@ -67,12 +67,29 @@ INICIATIVA = re.compile(r"Iniciativa\s+n[úu]m\.\s*(?:Iniciativa\s+n[úu]m\.\s*)
 NAME_LINE = re.compile(r"^[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚÑáéíóúñü.' -]+$")
 
 
+# The same senator under another spelling, or a name the clerks cut short or
+# ran together (13 December 2026: two spellings in one acta made 33 or 34
+# names of 32 seats, so nothing in it could be proven).
+ALIASES = {
+    "cristobal venerado castillo liriano": "cristobal venerado antonio castillo liriano",
+    "ginnette alt bournigal socias de jimenes": "ginnette altagracia bournigal socias de jimenes",
+    "julito furcal encarnacion": "julito fulcar encarnacion",
+    "melania salvador de jimenes": "melania salvador jimenes",
+    "milciades aneudi ortis sajiun": "milciades aneudy ortis sajiun",
+    "milciades aneudyortis sajiun": "milciades aneudy ortis sajiun",
+    "moises ayala p eres": "moises ayala peres",
+    "odalis rafael rodrigues": "odalis rafael rodrigues rodrigues",
+    "rafael baron duluc": "rafael baron duluc rijo",
+}
+
+
 def member_key(name):
     """Accent-, case- and spelling-tolerant key: the actas spell the same
     senator 'Velásquez' and 'Velázquez', 'Johnson' and 'Jonhson'."""
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"[^a-z ]", " ", s).replace("z", "s").replace("nh", "hn")
-    return " ".join(s.split())
+    s = " ".join(s.split())
+    return ALIASES.get(s, s)
 
 
 def _names(block):
@@ -83,6 +100,8 @@ def _names(block):
             continue
         line = re.sub(r"^Senadora?\s+", "", line)
         line = re.split(r"\s{2,}|\s+:\s*", line)[0].strip()
+        if re.match(r"(?i)rep[úu]blica\s+dominicana$", line):
+            continue                    # a page heading the footer pattern left (acta 0109 of 2026)
         if NAME_LINE.match(line) and len(line.split()) >= 2:
             out.append(line)
     return out

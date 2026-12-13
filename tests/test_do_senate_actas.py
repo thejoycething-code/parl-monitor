@@ -304,5 +304,21 @@ class StoreTest(unittest.TestCase):
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM do_votes").fetchone()[0], before)
 
 
+class NameVariantTest(unittest.TestCase):
+    """13 December 2026: one senator, two spellings in one acta (0046 of 2025,
+    0097 and 0109 of 2026) made more than 32 names, so nothing was proven."""
+
+    def test_every_alias_lands_on_a_key_of_its_own(self):
+        for old, new in sa.ALIASES.items():
+            self.assertEqual(sa.member_key(old), new)
+            self.assertNotIn(new, sa.ALIASES)
+        self.assertEqual(sa.member_key("Milciades AneudyOrtiz Sajiun"), sa.member_key("Milcíades Aneudi Ortíz Sajiun"))
+        self.assertEqual(sa.member_key("Moisés Ayala P érez"), sa.member_key("Moisés Ayala Pérez"))
+
+    def test_a_page_heading_is_no_senator(self):
+        self.assertEqual(sa._names("Antonio Manuel Taveras Guzmán\n   SENADO\n  REPÚBLICA DOMINICANA\nAlexis Victoria Yeb"),
+                         ["Antonio Manuel Taveras Guzmán", "Alexis Victoria Yeb"])
+
+
 if __name__ == "__main__":
     unittest.main()
