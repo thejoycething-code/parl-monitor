@@ -5,7 +5,7 @@
 #   cd ~ && CC=be,pe nohup ~/runner/parl-monitor/tools/mini_run.sh \
 #     votes-set-aside >> ~/runner/logs/votes-set-aside.log 2>&1 &
 #
-#     CC        be (Bern), pe (Peru), cl (Chile's Senate), ca (PEI), comma-separated
+#     CC        be (Bern), pe (Peru), pediv (Peru's vote records), cl (Chile's Senate), ca (PEI), comma-separated
 #     RESTORE   1: put every row back instead
 #
 # No network and no raw files, so it runs under the writers' lock, not in a lane.
@@ -15,7 +15,7 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Votes set aside}"
 export PYTHONUNBUFFERED=1
 CC="${CC:-}"
-[[ "$CC" =~ ^(be|pe|cl|ca)(,(be|pe|cl|ca))*$ ]] || { echo "CC must be be, pe, cl or ca, not '$CC'"; exit 2; }
+[[ "$CC" =~ ^(be|pe|pediv|cl|ca)(,(be|pe|pediv|cl|ca))*$ ]] || { echo "CC must be be, pe, pediv, cl or ca, not '$CC'"; exit 2; }
 args=()
 [ "${RESTORE:-0}" = 1 ] && args+=(--restore)
 rc=0

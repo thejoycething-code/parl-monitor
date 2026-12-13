@@ -230,6 +230,7 @@ def ensure_schema(conn):
     if "inferred" not in {r[1] for r in conn.execute("PRAGMA table_info(pe_votes)")}:
         conn.execute("ALTER TABLE pe_votes ADD COLUMN inferred INTEGER")
     votes_set_aside.ensure_schema(conn, 'pe')
+    votes_set_aside.ensure_schema(conn, 'pediv')
     conn.commit()
     return conn
 

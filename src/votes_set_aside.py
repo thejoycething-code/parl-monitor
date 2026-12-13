@@ -20,6 +20,11 @@ Only these, and nothing else:
       senators stand under two ids. Same vote, same person, same position: the
       first id stays.
 
+  pediv  Peru's vote records (Chris, 13 December 2026). The re-read of 2017
+      read 23 votes' record numbers another way and stored each a second time.
+      Same scan, date and minute: the old row, which holds totals and no
+      member's vote, moves; the one that adds up stays.
+
   ca  Canada. Until 11 December 2026 a page break in a Prince Edward Island
       Journal split one division into two; the re-read makes it whole and
       src/ingest/prov_pe.mark_leftovers marks the old second half. It moves
@@ -33,7 +38,7 @@ import difflib
 import re
 import unicodedata
 
-APPROVED = {"be": 26375, "pe": 3080, "cl": 412, "ca": 10}
+APPROVED = {"be": 26375, "pe": 3080, "cl": 412, "ca": 10, "pediv": 23}
 
 SCHEMA = {
     "be": """CREATE TABLE IF NOT EXISTS ch_canton_divisions_set_aside (
@@ -54,6 +59,15 @@ SCHEMA = {
         kept         TEXT,               -- the name_raw of the row that stayed
         PRIMARY KEY (division_key, name_raw)
     ) WITHOUT ROWID""",
+    "pediv": """CREATE TABLE IF NOT EXISTS pe_divisions_set_aside (
+        division_key TEXT PRIMARY KEY, chamber TEXT NOT NULL, date TEXT, time TEXT, subject TEXT,
+        bill_refs TEXT, source_url TEXT, provisional INTEGER, yes INTEGER, no INTEGER,
+        abstain INTEGER, no_answer INTEGER, absent INTEGER, on_leave INTEGER, counts_match INTEGER,
+        own_areas TEXT, areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT, last_seen TEXT,
+        reason       TEXT NOT NULL,
+        set_aside_on TEXT NOT NULL,
+        kept         TEXT                -- the division_key of the row that stayed
+    )""",
     "cl": """CREATE TABLE IF NOT EXISTS cl_votes_set_aside (
         division_key TEXT NOT NULL, member_key TEXT NOT NULL, position TEXT, party TEXT,
         reason       TEXT NOT NULL,
@@ -88,7 +102,7 @@ CHILDREN = {
         )""", ("division_key", "bill_key", "is_primary")),
     },
 }
-TABLES = ("ch_canton_divisions_set_aside", "pe_votes_set_aside", "cl_votes_set_aside",
+TABLES = ("ch_canton_divisions_set_aside", "pe_votes_set_aside", "pe_divisions_set_aside", "cl_votes_set_aside",
           "prov_divisions_set_aside", "prov_votes_set_aside", "prov_division_bills_set_aside")
 
 # country: (table, key columns, every column)
@@ -99,6 +113,10 @@ SPEC = {
             "counts_from")),
     "pe": ("pe_votes", ("division_key", "name_raw"),
            ("division_key", "name_raw", "member_key", "bancada", "position", "inferred")),
+    "pediv": ("pe_divisions", ("division_key",),
+              ("division_key", "chamber", "date", "time", "subject", "bill_refs", "source_url",
+               "provisional", "yes", "no", "abstain", "no_answer", "absent", "on_leave", "counts_match",
+               "own_areas", "areas", "matched_terms", "tier", "first_seen", "last_seen")),
     "cl": ("cl_votes", ("division_key", "member_key"),
            ("division_key", "member_key", "position", "party")),
     "ca": ("prov_divisions", ("division_key",),
@@ -172,6 +190,25 @@ def find_pe(conn):
     return out
 
 
+def find_pediv(conn):
+    """The single-chamber Congress's votes of 2017 stored again by the re-read
+    of 13 December 2026. A row with any member's vote is never one; nor is one
+    with two full copies to choose from."""
+    out = []
+    for key, url, date, time in conn.execute(
+            "SELECT division_key, source_url, date, time FROM pe_divisions d WHERE chamber='congreso' "
+            "AND counts_match=0 AND date LIKE '2017-%' AND time IS NOT NULL AND source_url IS NOT NULL "
+            "AND last_seen < '2026-12-13' AND NOT EXISTS (SELECT 1 FROM pe_votes v WHERE "
+            "v.division_key=d.division_key) ORDER BY division_key").fetchall():
+        full = conn.execute(
+            "SELECT division_key FROM pe_divisions d WHERE chamber='congreso' AND source_url=? AND date=? "
+            "AND time=? AND division_key<>? AND counts_match=1 AND EXISTS (SELECT 1 FROM pe_votes v "
+            "WHERE v.division_key=d.division_key)", (url, date, time, key)).fetchall()
+        if len(full) == 1:
+            out.append(((key,), "the same vote under another reading of its number", full[0][0]))
+    return out
+
+
 # José Manuel Rojo Edwards Silva, whom the Senate prints with no second surname.
 PRINTED = {"S-?edwards ., rojo": "S-1328"}
 
@@ -237,7 +274,7 @@ def find_ca(conn):
             if conn.execute("SELECT 1 FROM prov_divisions WHERE division_key=?", (note[len(LEFTOVER):],)).fetchone()]
 
 
-FIND = {"be": find_be, "pe": find_pe, "cl": find_cl, "ca": find_ca}
+FIND = {"be": find_be, "pe": find_pe, "pediv": find_pediv, "cl": find_cl, "ca": find_ca}
 
 
 # --- the move and the way back ------------------------------------------------
