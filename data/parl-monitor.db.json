@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8044564480,
+  "bytes": 8050241536,
   "form": "shards",
   "gz_bytes": 182219968,
-  "gz_total_bytes": 1597457376,
-  "manifest_sha256": "2d6134e935be10ef836a2485ef869a6cd4ba8cdb412bb8069e3ef024441242d8",
+  "gz_total_bytes": 1598748366,
+  "manifest_sha256": "b6fb881abe7ea79d736df1e854dff61aea03308b239505434d50a18d81633726",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-13T08:18:56Z",
-  "sha256": "413044b8417caebbda58b7bcb5c61426d62a220c36c3cf99bfdb655dce3ee435",
+  "published_utc": "2026-12-13T08:23:59Z",
+  "sha256": "ca3efd9ab968a047bb0ffacc9f0e5876c3881934e3d899d2bdbf42613b7bc0de",
   "shards": {
     "ar": {
       "asset": "store-ar-19919bc8282272d5.db.gz",
@@ -110,11 +110,11 @@
       "sha256": "82f019e68f9eac2c6bcfdc10eb7d0d499b77db0302f24fb0106fdf639397353e"
     },
     "co": {
-      "asset": "store-co-e57a9f7e0dc8f2f6.db.gz",
-      "bytes": 19107840,
-      "gz_bytes": 3137225,
-      "gz_sha256": "e57a9f7e0dc8f2f683853111c11f5a9ed6f33d1731899210d6ec66377e18eda3",
-      "sha256": "4ecadd20142e20564f62cdfd72f9a52744f2e23b08953109ee0f313326c9107f"
+      "asset": "store-co-3d2b9b289f9b1a89.db.gz",
+      "bytes": 19132416,
+      "gz_bytes": 3138250,
+      "gz_sha256": "3d2b9b289f9b1a8979a8e0b3c9559a46c548f47ba677ab88d9c8db3ebd8a01ea",
+      "sha256": "30a115e646773de38335cad6f8d91e0b40c15c97a6ddf337086dd77f4b8c4be5"
     },
     "core": {
       "asset": "store-core-152af94cff81abf8.db.gz",
@@ -166,11 +166,11 @@
       "sha256": "a03dc189196832c6e800c627d265f00a922d89868b1c53cdfce00069dd5ca290"
     },
     "fr": {
-      "asset": "store-fr-0845a963cb221a4e.db.gz",
-      "bytes": 370737152,
-      "gz_bytes": 75673035,
-      "gz_sha256": "0845a963cb221a4e503bf0717cc269ad378e95b051752ebf50a3d02b67092640",
-      "sha256": "981a354a751c83d7d2ff716651583e39019ea00ed80378d8c0f730a4b0696800"
+      "asset": "store-fr-4b6bcdb49880fb2b.db.gz",
+      "bytes": 376381440,
+      "gz_bytes": 76962970,
+      "gz_sha256": "4b6bcdb49880fb2b41870070b857bc1f3549ba41012ae4a9126c2b68a55ee495",
+      "sha256": "919857fc024f3054be17cfdc1b6ad110ad3da6e0937994cbd00f68308a3eb7c6"
     },
     "gt": {
       "asset": "store-gt-70483cbbec81c18e.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "0ea2650902327e0b8a937922067c86358f21de08079992d6c26434d2a0e94eda"
     },
     "runs": {
-      "asset": "store-runs-fd71a16cd1899755.db.gz",
+      "asset": "store-runs-6d3d35a45e0552d4.db.gz",
       "bytes": 151552,
-      "gz_bytes": 47041,
-      "gz_sha256": "fd71a16cd1899755ea0c032e56ffa168e9c8b258a8beaee51ea8feffa6aec762",
-      "sha256": "2bc8e509b4f3f7b2af22936ecb4b5acb2edfa515ded8b58c29ff0fc25f1e10d8"
+      "gz_bytes": 47071,
+      "gz_sha256": "6d3d35a45e0552d431d8a5fdb1f6d73b5f1a7f5b32e96a452dc88c55b86ad4a4",
+      "sha256": "c14aadd0c93b883ad5c0607351875486be49b9f3a383a1bbcf63862abfbf9b48"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "18af990125a911b48a02267861677b6eb0c48e8f2e5dc0f4a99d2fff0fb42711",
+  "store_sha": "363e83334a6eaec9ce0b1ce4aea3aea7efad11fcac6b2e67594f3e8c28f48b2d",
   "tables": {
-    "_delta_applied": 1023,
+    "_delta_applied": 1024,
     "ad_spend": 1360,
     "amendment_text": 123561,
     "amendment_text_tries": 6413,
@@ -545,8 +545,10 @@
     "co_divisions": 807,
     "co_gacetas": 5200,
     "co_members": 670,
+    "co_record_reads": 0,
     "co_registers": 1435,
     "co_rulings": 203,
+    "co_speeches": 0,
     "co_votes": 55014,
     "committee_attendance": 812,
     "committee_business": 1638,
@@ -663,14 +665,14 @@
     "fr_groups": 91,
     "fr_members": 3625,
     "fr_questions": 3686,
-    "fr_record_reads": 4040,
+    "fr_record_reads": 4160,
     "fr_rulings": 76,
     "fr_seat_events": 3,
     "fr_seat_results": 21564,
     "fr_seat_totals": 3377,
     "fr_senat_dossiers": 6403,
     "fr_senat_dump": 1,
-    "fr_speeches": 23220,
+    "fr_speeches": 25849,
     "fr_vote_keys": 28043,
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
