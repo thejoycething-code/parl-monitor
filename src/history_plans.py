@@ -103,11 +103,15 @@ VOTES = [
          "2010-01-01",
          "As the weekly: divisions found by the sweep terms and on our ground; "
          "pull_division_rolls keeps every Commons position since July 2024. Lords before "
-         "2016: none (Hansard path is Commons only).",
+         "March 2016: the Lords Votes API itself (it reaches back before 2016; the Hansard "
+         "path is Commons only), run Lords-only so the Commons years are not swept twice.",
          periods=years("backfill_divisions.py", lambda y, s, e: [max(s, "2016-03-09"), e],
                        first=2016, per=600, prefix="votes-api-")
          + years("backfill_hansard_divisions.py", lambda y, s, e: [s, min(e, "2016-03-08")],
-                 first=2010, last=2016, per=900, prefix="hansard-"),
+                 first=2010, last=2016, per=900, prefix="hansard-")
+         + years("backfill_divisions.py",
+                 lambda y, s, e: [s, min(e, "2016-03-08"), "--house", "Lords"],
+                 first=2010, last=2016, per=300, prefix="lords-"),
          hosts=("commonsvotes-api.parliament.uk", "lordsvotes-api.parliament.uk",
                 "hansard-api.parliament.uk")),
     # Scotland: one year of votesmotion a request; the motions dump first
