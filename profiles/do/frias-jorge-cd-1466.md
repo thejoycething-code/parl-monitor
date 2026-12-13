@@ -7,7 +7,7 @@ Dominican Republic. From the parliamentary monitor's store; positions are as the
 
 ## Length of service
 
-- Not in the service source read (do-roster, 6 December 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
+- Not in the service source read (do-roster, 13 December 2026: the current period on the SIL's member list only; earlier periods are not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -51,7 +51,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 12 of 81 recorded vote(s) (69 absent), 2026-03-04 to 2026-10-21.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-12-09. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

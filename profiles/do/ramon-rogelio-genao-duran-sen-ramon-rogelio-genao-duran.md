@@ -10,10 +10,10 @@ Dominican Republic, Senador. From the parliamentary monitor's store; positions a
 - **Terms in the source:** 2020-2024 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the SIL's member list only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (11)
+## Votes on our ground (18)
 
-Recorded positions (11): “No (tablero de votación)” 4, “Sí (deducido del acta)” 4, “Sí (tablero de votación)” 3.
-By area (every vote): abortion: “No (tablero de votación)” 4, “Sí (tablero de votación)” 3, “Sí (deducido del acta)” 2; sex-based rights: “Sí (deducido del acta)” 1; free speech and civil liberties: “No (tablero de votación)” 2; marriage and family: “No (tablero de votación)” 1; prostitution and trafficking: “Sí (deducido del acta)” 1.
+Recorded positions (18): “Sí (tablero de votación)” 10, “No (tablero de votación)” 4, “Sí (deducido del acta)” 4.
+By area (every vote): abortion: “No (tablero de votación)” 4, “Sí (tablero de votación)” 4, “Sí (deducido del acta)” 2; sex-based rights: “Sí (deducido del acta)” 1, “Sí (tablero de votación)” 1; free speech and civil liberties: “No (tablero de votación)” 2; religious freedom: “Sí (tablero de votación)” 6; marriage and family: “No (tablero de votación)” 1, “Sí (tablero de votación)” 1; prostitution and trafficking: “Sí (deducido del acta)” 1, “Sí (tablero de votación)” 1.
 
 Every vote:
 
@@ -26,6 +26,13 @@ Every vote:
 | 22 Jul 2026 | No (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificaciones del Senador Antonio Manuel Taveras Guzmán, referente a la Iniciativa núm. 01717-2026, Pr… | abortion, free speech and civil liberties, marriage and family, tier 1 |
 | 22 Jul 2026 | No (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificaciones del senador Félix Ramón Bautista Rosario, referente a la Iniciativa núm. 01717-2026, Pro… | abortion, tier 2 |
 | 22 Jul 2026 | No (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificaciones del senador Omar Leonel Fernández Domínguez, referente a la Iniciativa núm. 01717-2026,… | abortion, free speech and civil liberties, tier 1 |
+| 24 Mar 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas:… | religious freedom, tier 2 |
+| 18 Mar 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. 01357-2026, Proyecto de ley que declara La Procesión de la Divina Pastora como Patrimonio Cultural I… | religious freedom, tier 2 |
+| 18 Mar 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas:… | religious freedom, tier 2 |
+| 18 Mar 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas:… | religious freedom, tier 2 |
+| 11 Mar 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. 01357-202, Proyecto de ley que declara la Procesión de la Divina Pastora como patrimonio cultural in… | religious freedom, tier 2 |
+| 11 Mar 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas:… | religious freedom, tier 2 |
+| 16 Oct 2025 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Rafael Barón Duluc Rijo, correspondiente a la Iniciativa núm. 00987-2025, Ley… | abortion, sex-based rights, marriage and family, prostitution and trafficking, tier 2 |
 | 22 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Pedro Manuel Catrain Bonilla con respecto a la Iniciativa 00218-2024, que modi… | sex-based rights, tier 1 |
 | 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación senador Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné y Milciad… | abortion, tier 2 |
 | 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación de los senadores Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné… | abortion, tier 2 |
@@ -33,9 +40,9 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 38 of 38 recorded vote(s), 2025-11-19 to 2026-09-02.
+- **Plenary votes** (derived): cast a vote in 353 of 353 recorded vote(s), 2025-12-09 to 2026-09-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-12-09. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

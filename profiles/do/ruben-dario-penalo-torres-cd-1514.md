@@ -13,7 +13,7 @@ Dominican Republic, Diputado. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PRM (first 26 August 2024, last 19 November 2026).
+- Recorded at votes in the store: PRM (first 26 August 2024, last 9 December 2026).
 
 ## Votes on our ground (145)
 
@@ -51,9 +51,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 75 of 101 recorded vote(s) (10 absent, 16 present, not voting), 2026-03-04 to 2026-11-19.
+- **Plenary votes** (derived): cast a vote in 99 of 125 recorded vote(s) (10 absent, 16 present, not voting), 2026-03-04 to 2026-12-09.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-11-19. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-12-09. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
