@@ -45,9 +45,13 @@ an alert.
 TRUST. A list is stored only when the names under "Por el Sí" and "Por el No"
 add up to the totals the Secretaría read out, or fall exactly one name short
 (the one-member-unknown rule, Chris 12 November 2026: stored with a
-`tally_note` starting '*'); otherwise the vote is a [gap] line and the
-issue's `note`. SENATE sittings on or before 25 September 2024 are
-skipped: ucmr-52df already holds them, keyed differently.
+`tally_note` starting '*'), or add up exactly but print a senator on both
+sides (Chris, 13 December 2026: the vote is stored, that senator's vote
+unknown, so left out and named in the `tally_note`); otherwise the vote is a
+[gap] line and the issue's `note`. ucmr-52df holds some votes up to 25
+September 2024, keyed differently, but not all: of 217 printed for March to
+September 2024, 142 fell on days it does not hold. One it does hold is
+skipped (held_already); the rest are stored (13 December 2026).
 
 Writes co_divisions / co_votes / co_members (source 'gaceta/<year>/<NNNN>')
 and co_gacetas, plus the shared gaps table. ONE WRITER AT A TIME on the store.
@@ -85,7 +89,7 @@ MAX_PDF = 220 * 1024 * 1024      # the largest seen was 130 MB (Gaceta 815 of 20
 # from about September on (2024 ran to 2,269) and every later year in full.
 START = {2024: 1500}
 FIRST_YEAR = 2024
-COVERED_UNTIL = "2024-09-25"     # ucmr-52df's last sitting: older votes are skipped
+COVERED_UNTIL = "2024-09-25"     # ucmr-52df's last sitting: up to here it may hold a vote already
 MISS_RUN = 25                    # consecutive 404s that mean "the year ends here (for now)"
 BUDGET_S = 600
 GAPS_EXIT = 3
@@ -332,7 +336,7 @@ def tally(v):
     of 83 for the omission vote on Acto Legislativo 27 of 2025."""
     if not (v["yes"] or v["no"]):
         return None
-    if set(v["yes"]) & set(v["no"]):
+    if doubled(v):
         return None                            # someone on both sides
     # A name printed twice on one side stands for one member printed twice
     # and another left out (Gaceta 778 of 2026 prints 'Farelo Daza Carlos
@@ -354,6 +358,26 @@ def tally(v):
     return "ok" if short == 0 else ("partial" if short == 1 else None)
 
 
+def doubled(v):
+    """The names printed under both 'Por el Sí' and 'Por el No' of one vote,
+    accents and capitals aside ('Gómez Amín' / 'Gomez Amín')."""
+    from tools.co_rollcalls import name_key
+    no = {name_key("senado", n) for n in v["no"]}
+    return sorted(n for n in set(v["yes"]) if name_key("senado", n) in no)
+
+
+def on_both_sides(v):
+    """Those names, when they are the vote's only fault: each side's names,
+    these included, add up exactly to the total read out. Chris, 13 December
+    2026: store the vote, those senators unknown, marked as the Gaceta's
+    error. An eighth of the names at most: beyond that the two lists were not
+    read apart."""
+    yes, no, both = set(v["yes"]), set(v["no"]), doubled(v)
+    if len(both) * 8 > len(yes | no) or (len(yes), len(no)) != (v["said_yes"] or 0, v["said_no"] or 0):
+        return []
+    return both
+
+
 def agrees(v):
     return tally(v) == "ok"
 
@@ -361,10 +385,13 @@ def agrees(v):
 NO_HEADING = "vote with no acta heading above it: "
 # In the note of an issue that still leaves votes out, so it is read again once
 # when the reader learns something, not at every run. Raise it then.
-NOTE_MARK = "[reader 3] "
+NOTE_MARK = "[reader 4] "
 
 PARTIAL_NOTE = ("* one member's vote unknown, the printed names trusted: the Gaceta prints "
                 "{0} name(s) under the Secretaría's totals of {1} Sí, {2} No")
+
+BOTH_NOTE = ("* the Gaceta prints {0} under both Sí and No (its error): vote unknown, left out here; "
+             "the Secretaría's totals are {1} Sí, {2} No")
 
 
 def divisions_of(text, year, number):
@@ -379,10 +406,8 @@ def divisions_of(text, year, number):
             notes.append(NO_HEADING + v["question"][:60])
             continue
         _, acta, date = above[-1]
-        if date <= COVERED_UNTIL:
-            continue
-        verdict = tally(v)
-        if verdict is None:
+        verdict, both = tally(v), on_both_sides(v)
+        if verdict is None and not both:
             notes.append("acta {0} ({1}): names {2}/{3} against totals {4}/{5}: {6}".format(
                 acta, date, len(v["yes"]), len(v["no"]), v["said_yes"], v["said_no"],
                 v["question"][:60]))
@@ -395,9 +420,12 @@ def divisions_of(text, year, number):
         other = camara if camara and camara != bill else None
         positions = {}
         names = {}
+        unknown = {name_key("senado", n) for n in both}
         for side in ("yes", "no"):
             for name in v[side]:
                 mk = name_key("senado", name)
+                if mk in unknown:
+                    continue
                 positions[mk] = side
                 names[mk] = name
         out.append({"division_key": key, "date": date, "acta": acta, "question": question,
@@ -405,7 +433,8 @@ def divisions_of(text, year, number):
                     "source": "gaceta/{0}/{1:04d}".format(year, number),
                     "tally_note": PARTIAL_NOTE.format(
                         len(positions), v["said_yes"] or 0, v["said_no"] or 0)
-                    if verdict == "partial" else None})
+                    if verdict == "partial" else BOTH_NOTE.format(
+                        ", ".join(both), v["said_yes"] or 0, v["said_no"] or 0) if both else None})
     return out, notes
 
 
@@ -451,9 +480,11 @@ def _given(a, b):
 class Senators:
     """The stored senators, to resolve a printed name to the key it already has."""
 
-    def __init__(self, conn):
-        self.keys = [r[0] for r in conn.execute(
-            "SELECT member_key FROM co_members WHERE chamber='senado'")]
+    def __init__(self, conn, division_key=None):
+        self.keys = [r[0] for r in (
+            conn.execute("SELECT member_key FROM co_votes WHERE division_key=?", (division_key,))
+            if division_key else
+            conn.execute("SELECT member_key FROM co_members WHERE chamber='senado'"))]
         self.exact = {}
         for k in self.keys:
             self.exact.setdefault(" ".join(_plain(k)), k)
@@ -481,14 +512,20 @@ class Senators:
 
 
 def resolve_names(conn, divisions):
-    """Rewrite each division's member keys to the stored senator's key."""
+    """Rewrite each division's member keys to the stored senator's key. A vote
+    read again keeps the keys it was stored under: by then the store knows
+    more spellings, a name can resolve to another of them, and the senator
+    would hold two rows in one vote (69 votes by 13 December 2026)."""
     senators = Senators(conn)
     for d in divisions:
+        held = Senators(conn, d["division_key"])
         votes, names = {}, {}
         for mk, pos in d["votes"].items():
-            key = senators.resolve(mk)
-            if key in votes:                   # two printed names, one senator: keep both as printed
-                key = mk
+            key = held.resolve(mk)
+            if key not in held.keys:
+                key = senators.resolve(mk)
+            if key in votes or (key != mk and key in d["votes"]):
+                key = mk                       # two printed names, one senator: keep both as printed
             senators.add(key)
             votes[key] = pos
             names[key] = d["names"][mk]
@@ -497,6 +534,26 @@ def resolve_names(conn, divisions):
 
 
 # --- storing ------------------------------------------------------------------
+
+def held_already(conn, d):
+    """Does the open data hold this vote? It names the bill and not the
+    question, and its totals differ from the acta's by a late vote or two. So:
+    the same bill on the same day, the same side winning, the losing side
+    within three. Leaning this way leaves a second near-identical vote on the
+    bill out rather than storing one vote twice."""
+    if d["date"] > COVERED_UNTIL:
+        return False
+    said = list(d["votes"].values())
+    yes, no = said.count("yes"), said.count("no")
+    bills = [b for b in (d["bill_key"], d["other_key"]) if b]
+    for row in conn.execute("SELECT yes, no, bill_key, other_key FROM co_divisions WHERE "
+                            "chamber='senado' AND date=? AND source NOT LIKE 'gaceta/%'", (d["date"],)):
+        # A vote whose question names no bill can't be told apart: leave it out.
+        same = not bills or row[2] in bills or (row[3] and row[3] in bills)
+        if same and (row[0] > row[1]) == (yes > no) and abs(min(row[0], row[1]) - min(yes, no)) <= 3:
+            return True
+    return False
+
 
 def store_divisions(conn, divisions, today):
     from tools.co_rollcalls import _bill_areas
@@ -702,13 +759,17 @@ def read_camara(conn, client, year, number, today, log=print, image_text=None):
 
 
 def store_text(conn, text, year, number, today, size=None, log=print):
-    divisions, notes = divisions_of(text, year, number)
+    found, notes = divisions_of(text, year, number)
+    divisions = [d for d in found if not held_already(conn, d)]
     store_divisions(conn, divisions, today)
     total = len(votes_in(text))
+    said = list(notes)
+    if len(found) > len(divisions):
+        said.append("{0} vote(s) the open data holds already".format(len(found) - len(divisions)))
     ledger(conn, year, number, "senado_acta", today, size=size,
            actas=json.dumps([[a, d] for _, a, d in actas_in(text)][:20]),
            divisions=total, stored=len(divisions),
-           note=(NOTE_MARK + "; ".join(notes))[:2000] if notes else None,
+           note=(NOTE_MARK + "; ".join(said))[:2000] if said else None,
            read_at=today)
     for n in notes:
         _gap(conn, today, "gaceta {0}: {1}".format(gaceta_key(year, number), n)[:300])
@@ -842,7 +903,8 @@ def reread_archived(conn, client, today, budget, log=print):
     as any other, and one already stored keeps its key."""
     todo = conn.execute(
         "SELECT year, number, size FROM co_gacetas WHERE kind='senado_acta' AND read_at IS NOT NULL "
-        "AND note IS NOT NULL AND substr(note, 1, ?) != ? ORDER BY year, number",
+        "AND COALESCE(divisions, 0) > COALESCE(stored, 0) AND substr(COALESCE(note, ''), 1, ?) != ? "
+        "ORDER BY year, number",
         (len(NOTE_MARK), NOTE_MARK)).fetchall()
     if not todo:
         return 0
