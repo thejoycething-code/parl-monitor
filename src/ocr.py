@@ -316,6 +316,42 @@ def _upscaled(path, min_width, run=subprocess.run):
         return None
 
 
+def cropped(data, boxes, name="page.png", run=subprocess.run):
+    """[(PNG bytes, scale)] for parts of one page image, each enlarged (sips).
+    boxes: [(left, top, width, height, times)] in page widths; scale: how many
+    of the crop's pixels make a page width. [] without sips. Peru's vote
+    sheets: a total or a mark lost among its neighbours reads right on its own
+    (13 December 2026)."""
+    sips = shutil.which("sips") or ("/usr/bin/sips" if os.path.exists("/usr/bin/sips") else None)
+    if not sips:
+        return []
+    out = []
+    with tempfile.TemporaryDirectory(dir=os.path.realpath(tempfile.gettempdir())) as d:
+        path = os.path.join(d, "page" + (os.path.splitext(name or "")[1] or ".png"))
+        with open(path, "wb") as fh:
+            fh.write(data)
+        try:
+            got = run([sips, "-g", "pixelWidth", "-g", "pixelHeight", path], capture_output=True, timeout=60)
+            w, h = (int(m) for m in re.findall(rb"pixel(?:Width|Height):\s*(\d+)", got.stdout or b""))
+            for n, (left, top, width, height, times) in enumerate(boxes):
+                x, y = max(1, int(left * w)), max(1, int(top * w))     # sips ignores an offset of 0
+                cw, ch = min(int(width * w), w - x), min(int(height * w), h - y)
+                if cw < 10 or ch < 10:
+                    out.append((b"", 1))
+                    continue
+                cut = os.path.join(d, "cut{0}.png".format(n))
+                big = os.path.join(d, "big{0}.png".format(n))
+                run([sips, "-s", "format", "png", "--cropToHeightWidth", str(ch), str(cw), "--cropOffset",
+                     str(y), str(x), path, "--out", cut], capture_output=True, timeout=60)
+                run([sips, "--resampleWidth", str(cw * times), cut, "--out", big],
+                    capture_output=True, timeout=60)
+                with open(big, "rb") as fh:
+                    out.append((fh.read(), w * times))
+        except (OSError, subprocess.SubprocessError, ValueError):
+            return []
+    return out
+
+
 def rotated(data, name="page.png", degrees=270, run=subprocess.run):
     """The image turned clockwise by `degrees` as PNG bytes (macOS sips), or
     None without sips. Peru's SICR scans of 2022-2023 are often landscape
