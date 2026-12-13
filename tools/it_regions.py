@@ -1694,8 +1694,8 @@ def fetch_valledaosta(client, log=print, budget=None):
 SIC_LEGISLATURE = "XVIII"       # elected September 2022; the next one needs its own number and first page
 SIC_PAGE = "https://dati.ars.sicilia.it/edem/ddl.jsp?idCed={0}"
 SIC_HOST, SIC_INTERVAL = "dati.ars.sicilia.it", 1.0
-SIC_FIRST = 8301                # 8290 and 8300 have no page, 8200 is of March 2022
-SIC_MISSES, SIC_LATE, SIC_REREAD = 40, 30, 40
+SIC_FIRST = 8288                # bill 3 is page 8292; the last legislature ends below
+SIC_MISSES, SIC_LATE, SIC_REREAD = 25, 30, 40     # the longest run of missing pages seen was seven
 SIC_MONTHS = {m[:3]: "%02d" % (i + 1) for i, m in enumerate(
     "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split())}
 SIC_COMMITTEES = {"PRIMA": "I", "SECONDA": "II", "TERZA": "III", "QUARTA": "IV", "QUINTA": "V", "SESTA": "VI"}
