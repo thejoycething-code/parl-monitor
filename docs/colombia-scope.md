@@ -849,11 +849,14 @@ Also 75 hand-kept sheets, never stored. About 2.5 minutes of OCR an acta.
 
 `tools/co_chamber.py` (shared chamber layer, tables `co_speeches`, `co_record_reads`) reads what was said in both chambers' plenaries from the same Gaceta issues `tools/co_gaceta.py` takes the votes from: 149 Senate and 146 Cámara actas since September 2024 in `co_gacetas`. The Senate's text is already in our raw archive, so those need no download; a Cámara issue is fetched from redjurista.com. Weekly, up to six; the rest by the history-backfill plan `co speeches`, one period a year of Gacetas.
 
-Tried on all 149 Senate issues: about 6,150 contributions (some 94% of the acta's speaker headings), 96% of them joined to a roster member, 276 on our ground. Not read: guests who are neither member nor minister, and headings that lost their closing colon in print.
+Tried on all 149 Senate issues: about 6,760 contributions, 96% of them joined to a roster member, 288 on our ground (second reading, with the headings of those who interrupt a speaker or take the floor again). Not read: guests who are neither member nor minister, and headings that lost their closing colon in print.
 
 - **No debate titles.** The acta heads no debates, so a speech is classified on its own words.
 - **Dates** come from the acta heading, or from its opening words ("a los treinta (30) días del mes de julio ...") where the heading has no year.
 - **The lag is the Gaceta's**: 3 to 13 months after the sitting.
+- **Before September 2024.** redjurista.com holds the Gacetas back to 2013 (2012 and earlier are 404s). The history plan's periods 2023 to 2013 list a year's issues in `co_gacetas`, then read its actas' speeches. The votes printed in those actas are not read (`tools/co_gaceta.py` owes none before 2024).
+- **Two fixes to reading page 1** (`tools/co_gaceta.py`). An issue of 256 to 768 KB was joined from two overlapping pieces and read as no text, so a small acta could be listed as 'other'. And some issues of about 2016 and 2017 print glyph numbers for letters ('6(1$'2' for 'SENADO'); lines that read as Spanish once put back are put back, though some lose the spaces between words.
+- **January to August 2024** (Gacetas 1 to 1,499) was never listed: a period of its own.
 
 ## Cámara registers: the votes set aside by date (13 December 2026, branch `co-registers`)
 

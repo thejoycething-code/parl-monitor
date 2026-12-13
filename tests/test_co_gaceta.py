@@ -20,6 +20,7 @@ import os
 import re
 import sys
 import unittest
+from types import SimpleNamespace
 import urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -223,6 +224,31 @@ class FakeClient:
 
     def archive(self, raw, feed, slug):
         self.archived.append(slug)
+
+
+class PageOneTests(unittest.TestCase):
+    def test_glyph_numbers_are_put_back(self):
+        for raw, want in (("6(1$'2'(/$5(3Ò%/,&$", "SENADODELAREPÚBLICA"),
+                          ("6 ( 1 $ ' 2 ' ( / $ 5 ( 3 Ò % / , & $", "S E N A D O D E L A R E P Ú B L I C A"),
+                          ("(Q %RJRWi ' & D ORV VHLV GtDV GHO PHV GH", "En Bogotá D C a los seis días del mes de"),
+                          ("S~EOLFDORVPLHPEURVGHOPLVPR", "públicalosmiembrosdelmismo"),
+                          ("UDEOH6HQDGRU:LOOLDP-LPP\\&KDPRUUR&UX]", "rable Senador William Jimmy Chamorro Cruz")):
+            self.assertEqual(g.unshift(raw), want)
+        for same in ("Acta número 59 de la Sesión", "Por el Sí: 70", "BLANCO SÍ 12:30", "www.camara.gov.co",
+                     "I S S N  0 1 2 3  -  9 0 6 6", "1.234.567 - 8.900", "02/02/2024",
+                     "2022-06-19", "29. X. 2025", "NÚMERO: RES ORD 001-2023"):
+            self.assertEqual(g.unshift(same), same)
+
+    def test_head_and_tail_that_overlap_are_one_file(self):
+        seen = []
+        real = g.pdf_pages
+        self.addCleanup(setattr, g, "pdf_pages", real)
+        g.pdf_pages = lambda raw: seen.append(raw) or SimpleNamespace(
+            pages=[SimpleNamespace(extract_text=lambda: "x")])
+        for size in (g.HEAD_BYTES + 9, g.TAIL_BYTES + 5000):
+            whole = b"".join(b"%08d" % i for i in range(size // 8))
+            g.page1_text(whole[:g.HEAD_BYTES], whole[-g.TAIL_BYTES:])
+            self.assertEqual(seen[-1], whole)
 
 
 class ScanTests(unittest.TestCase):

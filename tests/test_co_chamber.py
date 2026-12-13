@@ -51,6 +51,17 @@ class ActaTests(unittest.TestCase):
                            "Ministro de Salud y Protección Social", "Gracias, Tiene razón.")])
 
 
+    def test_older_headings_broken_words_and_interpellations(self):
+        text = cc.tidy("Con la venia de la Presidencia hace uso de la pa-\nlabra la honorable Senadora Maritza Martínez "
+                       "Aristi-\nzábal, quien da lectura a la siguiente constancia:\nGracias.\n"
+                       "Con la venia de la Presidencia y del orador, in-\nterpela la honorable Senadora María del Rosario\n"
+                       "Guerra de la Espriella:\nLe quiero pedir.\nRecobra el uso de la palabra el honorable Se-\nnador "
+                       "Juan Carlos Restrepo Escobar:\nDe la o¿cina.")
+        self.assertEqual([(t["name"], t["text"]) for t in cc.contributions(text, "senado_acta")],
+                         [("Maritza Martínez Aristizábal", "Gracias."),
+                          ("María del Rosario Guerra de la Espriella", "Le quiero pedir."),
+                          ("Juan Carlos Restrepo Escobar", "De la oficina.")])
+
     def test_dates(self):
         for text, want in (
                 ("Acta número 70 de la sesión plenaria presencial del miércoles 14\nde mayo de 2025", (0, 70, "2025-05-14")),
@@ -103,6 +114,39 @@ class RunTests(unittest.TestCase):
                                                          "Senado de la República")])
         self.assertIn(1, json.loads(rows[0][4]))
         self.assertEqual(len([l for l in lines if "contribution(s)" in l]), 1)
+
+    def test_an_older_year_is_listed_first_and_its_votes_are_not_owed(self):
+        real = cc.gaceta.peek
+        self.addCleanup(setattr, cc.gaceta, "peek", real)
+        cc.gaceta.peek = lambda client, year, number: (
+            {3: "senado_acta", 4: "other"}.get(number), "") if year == 2019 else self.fail(year)
+        read = []
+        real_text = cc.issue_text
+        self.addCleanup(setattr, cc, "issue_text", real_text)
+        cc.issue_text = lambda run, year, number: read.append((year, number)) or fix("senado-1959.txt")
+        run = cs.Run("co", self.conn, SimpleNamespace(), "2026-12-13", "2026-01-01",
+                     SimpleNamespace(exhausted=lambda: False), cs.load_taxonomies("co"), log=lambda *_: None)
+        run.term = "2019"
+        cc.speeches(run)
+        self.assertEqual(read, [(2019, 3)])
+        self.assertNotIn(2019, [y for y, _n, _k in cc.gaceta.owed(self.conn, camara=True)])
+
+    def test_the_first_part_of_2024(self):
+        self.addCleanup(setattr, cc.gaceta, "peek", cc.gaceta.peek)
+        self.addCleanup(setattr, cc, "issue_text", cc.issue_text)
+        self.addCleanup(cc.gaceta.START.update, dict(cc.gaceta.START))
+        cc.gaceta.START[2024] = 4
+        asked = []
+        cc.gaceta.peek = lambda client, year, number: asked.append(number) or (
+            {2: "camara_acta", 3: "other"}.get(number), "")
+        cc.issue_text = lambda run, year, number: fix("camara-464.txt")
+        run = cs.Run("co", self.conn, SimpleNamespace(), "2026-12-13", "2026-01-01",
+                     SimpleNamespace(exhausted=lambda: False), cs.load_taxonomies("co"), log=lambda *_: None)
+        run.term = "2024"
+        cc.speeches(run)
+        cc.speeches(run)
+        self.assertEqual(asked, [3, 2, 1])               # each number once
+        self.assertEqual(self.conn.execute("SELECT segments FROM co_record_reads").fetchall()[0][0], 2)
 
 
 if __name__ == "__main__":
