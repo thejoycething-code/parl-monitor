@@ -46,7 +46,7 @@ TRUST. A list is stored only when the names under "Por el Sí" and "Por el No"
 add up to the totals the Secretaría read out, or fall exactly one name short
 (the one-member-unknown rule, Chris 12 November 2026: stored with a
 `tally_note` starting '*'); otherwise the vote is a [gap] line and the
-issue's `note`. Sittings on or before 25 September 2024 are
+issue's `note`. SENATE sittings on or before 25 September 2024 are
 skipped: ucmr-52df already holds them, keyed differently.
 
 Writes co_divisions / co_votes / co_members (source 'gaceta/<year>/<NNNN>')

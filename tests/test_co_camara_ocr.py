@@ -126,7 +126,8 @@ class ParseTests(unittest.TestCase):
 
     def test_bill(self):
         for q, want in (("PL.510/25 SUBSIDIO", "camara/2025/510"), ("PAL.213/25 MESADA", "camara/2025/213"),
-                        ("P1.540/25 SUBSIDIO", "camara/2025/540"), ("PL.:540/25.SUBSIDIO", "camara/2025/540"),
+                        ("P1.540/25 SUBSIDIO", "camara/2025/540"), ("PL.233-2023C MOVILIDAD", "camara/2023/233"),
+                        ("PLE.224-2023C REFORMA", "camara/2023/224"), ("PL.:540/25.SUBSIDIO", "camara/2025/540"),
                         ("Proposiciones modificación orden del día", None)):
             self.assertEqual(cam.register_bill(q), want, q)
 
@@ -223,20 +224,50 @@ class StoreTests(unittest.TestCase):
         regs = cam.parse_registers([(5, clean_register(rows, 3, 3))])
         old = cam.parse_registers([(6, clean_register(rows, 3, 3, date="02/09/2024"))])
         cam.save_registers(conn, "2026/0100", regs + old, TODAY)
-        self.assertEqual(cam.settle_all(conn, TODAY, log=lambda *_: None), (1, 0))
+        self.assertEqual(cam.settle_all(conn, TODAY, log=lambda *_: None), (2, 0))
+        # The Cámara's votes before 25 September 2024 are nowhere else (the open-data file is the Senate's).
         div = conn.execute("SELECT division_key, chamber, date, bill_key, yes, no, source, tally_note "
-                           "FROM co_divisions").fetchall()
-        self.assertEqual(len(div), 1)
+                           "FROM co_divisions ORDER BY date DESC").fetchall()
+        self.assertEqual([d[2] for d in div], ["2025-12-16", "2024-09-02"])
         dkey, chamber, date, bill, yes, no, source, note = div[0]
         self.assertEqual((chamber, date, bill, yes, no, source, note),
                          ("camara", "2025-12-16", "camara/2025/100", 3, 3, "gaceta/2026/0100", None))
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_votes WHERE division_key=?", (dkey,)).fetchone()[0], 6)
         status = dict(conn.execute("SELECT register_key, status FROM co_registers").fetchall())
-        self.assertEqual(status, {"2026/0100#1": "stored", "2026/0100#2": "covered"})
+        self.assertEqual(status, {"2026/0100#1": "stored", "2026/0100#2": "stored"})
         # Again: nothing changes, and a re-read never unsets a stored register.
         cam.save_registers(conn, "2026/0100", regs + old, TODAY)
         self.assertEqual(cam.settle_all(conn, TODAY, log=lambda *_: None), (0, 0))
-        self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_votes").fetchone()[0], 6)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_votes").fetchone()[0], 12)
+
+    def test_a_lost_or_impossible_date_takes_the_sittings(self):
+        conn = store()
+        rows = [(n, "Si" if i % 2 else "No") for i, n in enumerate(NAMES)]
+        good = cam.parse_registers([(5, clean_register(rows, 3, 3))])[0]
+        lost, again = (dict(good, date=None, time=None, question="Otra") for _ in range(2))
+        odd = dict(good, date="7025-12-16", time="23:11:00")
+        cam.save_registers(conn, "2026/0100", [good, lost, again, odd], TODAY)
+        cam.save_registers(conn, "2026/0101", [dict(good, date="7025-12-16")], TODAY)      # nothing to go by
+        self.assertEqual(cam.settle_all(conn, TODAY, log=lambda *_: None), (3, 1))
+        self.assertEqual([r[0] for r in conn.execute("SELECT date FROM co_divisions")], ["2025-12-16"] * 3)
+        self.assertEqual([r[0] for r in conn.execute("SELECT status FROM co_registers WHERE gaceta_key='2026/0100' "
+                                                     "ORDER BY ordinal")], ["stored", "stored", "repeat", "stored"])
+        before = conn.execute("SELECT COUNT(*) FROM co_votes").fetchone()[0]
+        self.assertEqual(cam.settle_all(conn, TODAY, log=lambda *_: None), (0, 1))          # and again: no change
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_votes").fetchone()[0], before)
+        self.assertEqual(conn.execute("SELECT date, note FROM co_registers WHERE gaceta_key='2026/0101'")
+                         .fetchone()[:], (None, "no start date read"))
+
+    def test_a_stored_votes_impossible_date_is_put_right(self):
+        conn = store()
+        rows = [(n, "Si" if i % 2 else "No") for i, n in enumerate(NAMES)]
+        good = cam.parse_registers([(5, clean_register(rows, 3, 3))])[0]
+        cam.save_registers(conn, "2026/0100", [good, dict(good, date="7025-12-16", time="10:00:00")], TODAY)
+        conn.execute("UPDATE co_registers SET status='stored', division_key='k' WHERE ordinal=2")
+        conn.execute("INSERT INTO co_divisions (division_key, chamber, date) VALUES ('k','camara','7025-12-16')")
+        cam.settle_all(conn, TODAY, log=lambda *_: None)
+        self.assertEqual(conn.execute("SELECT date FROM co_divisions WHERE division_key='k'").fetchone()[0],
+                         "2025-12-16")
 
     def test_learned_members_are_added(self):
         conn = store()
