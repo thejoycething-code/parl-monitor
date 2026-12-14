@@ -396,6 +396,15 @@ class RedoTests(unittest.TestCase):
             self.assertEqual(tool.read_page(b"x", "p.jpg"), {"kind": "lost"})
 
 
+class HalvesTests(unittest.TestCase):
+    def test_two_pages_become_one_record_and_a_half_alone_is_lost(self):
+        from unittest import mock
+        half, vote = {"kind": "half"}, {"kind": "vote"}
+        with mock.patch.object(tool.pe_nominal, "joined", side_effect=[vote, None]):
+            self.assertEqual(tool.join_halves([(1, None), (2, half), (3, half), (4, half), (5, half), (6, vote)]),
+                             [(1, None), (2, vote), (3, None), (4, {"kind": "lost"}), (5, {"kind": "lost"}), (6, vote)])
+
+
 class MarkMisreadTests(unittest.TestCase):
     """10 December 2026: marks misread in the 2021-26 votes that did not add up."""
 

@@ -82,8 +82,9 @@ READER_SINCE = "2026-12-13T08:08"
 VIRTUAL = ("2020-04-01", "2021-03-01")
 VIRTUAL_SINCE = "2026-12-13T10:30"
 # The same sessions' files with a vote still untrusted, once more: the sheets of
-# May 2020 (group before number, a wider results' box, a pen across the marks).
-VIRTUAL_READER = "2026-12-14T21:30"
+# May 2020 (group before number, a wider results' box, a pen across the marks;
+# on the 7th, each vote over two pages).
+VIRTUAL_READER = "2026-12-14T22:10"
 # And the typewriter forms' files with one, for the lines read alone (read_rows).
 TYPED = ("2011-01-01", "2020-04-01")
 TYPED_READER = "2026-12-14T21:55"
@@ -258,7 +259,26 @@ def read_pdf(raw, workers=4):
                     break
         return n, rec
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
-        return sorted(pool.map(one, pages), key=lambda x: x[0])
+        return join_halves(sorted(pool.map(one, pages), key=lambda x: x[0]))
+
+
+def join_halves(pages):
+    """The pages with each vote printed over two (7 May 2020) as one record at
+    the first; a half without its other is a sheet lost."""
+    out, i = [], 0
+    while i < len(pages):
+        n, rec = pages[i]
+        if rec and rec["kind"] == "half":
+            after = pages[i + 1][1] if i + 1 < len(pages) else None
+            whole = pe_nominal.joined(rec, after) if after and after["kind"] == "half" else None
+            out.append((n, whole or {"kind": "lost"}))
+            if whole:
+                out.append((pages[i + 1][0], None))
+                i += 1
+        else:
+            out.append((n, rec))
+        i += 1
+    return out
 
 
 def member_index(conn, period=None):
@@ -410,9 +430,11 @@ def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched,
         return key, True        # a re-read never undoes a record that added up before
     if trusted:
         t = rec["totals"] = settled_totals(rec)
+    if rec.get("three"):
+        t = dict(t, AUS=None)       # the sheet prints no count of the absent
     refs = rc.resolve_bills(conn, CHAMBER, rec.get("subject"), period=period)
     own, areas = rc.classify_division(tax, wl, rec, rc._bill_areas(conn, refs))
-    on_leave = sum(t.get(k) or 0 for k in ("LO", "LE", "LP")) if t else None
+    on_leave = sum(t.get(k) or 0 for k in ("LO", "LE", "LP")) if t and not rec.get("three") else None
     conn.execute(
         "INSERT INTO pe_divisions (division_key, chamber, date, time, subject, bill_refs, "
         "source_url, provisional, yes, no, abstain, no_answer, absent, on_leave, counts_match, "

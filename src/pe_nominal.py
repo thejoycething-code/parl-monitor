@@ -146,10 +146,14 @@ def grid(np, dark):
     top, bottom = int(ys[0]), int(ys[-1])
     rules = long_runs(np, up[:, top:bottom], int(0.05 * h)).any(axis=1)
     xs = [(a + b) // 2 for a, b in groups(np, rules, int(10 * u))]
-    if len(xs) != 13:
+    if len(xs) not in (7, 13):
+        # A pen's stroke in the margin runs long too; a rule runs down the table.
+        near = int(5 * u)
+        xs = [x for x in xs if up[max(0, x - near):x + near, top:bottom].any(axis=0).mean() > 0.5]
+    if len(xs) not in (7, 13):
         return None
     halves = []
-    for k in (2, 8):
+    for k in (2, 8)[:len(xs) // 6]:         # 7: one half alone, the other on the next page
         pad = int(14 * u)
         strip = widened(np, dark[top:bottom + int(8 * u), xs[k] + pad:xs[k + 1] - pad],
                         max(1, int(2 * u)), 0)
@@ -174,7 +178,7 @@ def grid(np, dark):
             rows.pop(0)                     # lines read in the head's grey
             shade.pop(0)
         halves.append(rows)
-    return xs, halves[0], halves[1], top
+    return xs, halves[0], halves[1] if len(halves) > 1 else [], top
 
 
 def tilt(np, dark):
@@ -251,9 +255,9 @@ def results_box(np, dark, ink, foot, right):
     flat = long_runs(np, widened(np, part, max(1, int(2 * u)), 0), int(300 * u)).any(axis=1)
     ys = [(a + b) // 2 for a, b in groups(np, flat, int(8 * u))]
     rows = [(a, b) for a, b in zip(ys, ys[1:]) if 20 * u < b - a < 60 * u]
-    if not 5 <= len(rows) <= 8:
+    if not 4 <= len(rows) <= 8:
         return []
-    rows = rows[-5:]
+    rows = rows[-5:] if len(rows) > 4 else rows[-3:]    # 7 May 2020 prints the three votes only
     body = widened(np, part[rows[0][0]:rows[-1][1]], max(1, int(2 * u)), 1)
     xs = [(a + b) // 2 for a, b in groups(np, body.mean(axis=0) > 0.8, int(10 * u))]
     if len(xs) != 3:
@@ -304,6 +308,13 @@ def parse(data, name="page.jpg"):
     if dark.shape[1] < 1900:                    # 200 dpi: as 400, for the rules and Tesseract
         dark = np.repeat(np.repeat(dark, 2, 0), 2, 1)
     rec = read_sheet(np, dark)
+    if rec and rec.get("kind") == "half":
+        k = tilt(np, dark)
+        again = read_sheet(np, straightened(np, dark, k)) if abs(k) >= 0.001 else None
+
+        def read(half):
+            return len(half["cells"]), sum(1 for c in half["cells"] if c["position"] and c["name_raw"])
+        return again if again and again.get("kind") == "half" and read(again) > read(rec) else rec
     if rec is None or not pe_sicr.adds_up(rec):
         # A sheet scanned crooked loses rows, its rules drifting out of line
         # (2 December 2020: half a degree, 97 of 130 members read).
@@ -326,7 +337,7 @@ def read_sheet(np, dark):
     # May 2020: the group stands before the number, and the results' box is
     # wider than the names' column.
     group_first = xs[1] - xs[0] > xs[2] - xs[1]
-    for rows, k in ((left, 0), (right, 6)):
+    for rows, k in ((left, 0), (right, 6)) if right else ((left, 0),):
         names = _column(np, ink, rows, xs[k + 2] + int(3 * u), xs[k + 3] - pad)
         g = k if group_first else k + 1
         bloc = _column(np, ink, rows, xs[g] + pad, xs[g + 1] - pad)
@@ -362,14 +373,31 @@ def read_sheet(np, dark):
     heads = [" ".join(w["text"] for ws in _words(np, ink[rows[0][0] - int(50 * u):rows[0][0] - int(3 * u),
                                                          xs[k + 3] + pad:xs[k + 6] - pad]) for w in ws)
              for rows, k in ((left, 0), (right, 6)) if rows]
-    foot = max(left[-1][1], right[-1][1]) if left and right else dark.shape[0] // 2
-    right = xs[4] + pad if group_first else xs[3]
-    return record(cells, _words(np, ink[:top + int(0.05 * dark.shape[0])]),
-                  _words(np, ink[foot:, :right], 4) +
-                  results_box(np, dark, ink, foot, right + int(60 * u)), heads)
+    foot = max(rows[-1][1] for rows in (left, right) if rows) if left or right else dark.shape[0] // 2
+    edge = xs[4] + pad if group_first else xs[3]
+    above = _words(np, ink[:top + int(0.05 * dark.shape[0])])
+    below = _words(np, ink[foot:, :edge], 4) + results_box(np, dark, ink, foot, edge + int(60 * u))
+    if not right:
+        return {"kind": "half", "cells": cells, "head": above, "foot": below, "heads": heads}
+    return record(cells, above, below, heads)
 
 
-def record(cells, head, foot, heads=()):
+def joined(first, second):
+    """One vote's record from its two pages (7 May 2020: members 1 to 70, then
+    71 to 130 and the results), or None when they are not such a pair: the
+    results stand under the second only, and together they list the Congress."""
+    def results(half):
+        return any(re.search(r"RESULTADO", pe_sicr.fold(pe_sicr.line_text(ws)).upper()) for ws in half["foot"])
+    if results(first) or not results(second) or \
+            len(first["cells"]) + len(second["cells"]) not in pe_sicr.SIZES:
+        return None
+    return record(first["cells"] + second["cells"], first["head"], second["foot"],
+                  first["heads"] + second["heads"],
+                  three=not any(re.search(r"AUSENT|LICENC", pe_sicr.fold(pe_sicr.line_text(ws)).upper())
+                                for ws in second["foot"]))
+
+
+def record(cells, head, foot, heads=(), three=False):
     """The parse_page record from the cells and the words above and below."""
     up = [pe_sicr.line_text(ws) for ws in head]
     top = pe_sicr.fold("\n".join(up))
@@ -378,10 +406,15 @@ def record(cells, head, foot, heads=()):
     if m and m.group(2).lower() in MONTHS:
         date = "{0}-{1:02d}-{2:02d}".format(m.group(3), MONTHS[m.group(2).lower()], int(m.group(1)))
     pres = re.search(r"President[ea]\s*:\s*([^\n]+)", "\n".join(up))
-    subject, on = [], False
+    subject, on, dated = [], False, False
     for t in up:
         if re.match(r"\W*ASUNTO", pe_sicr.fold(t).upper()):
             on, t = True, re.sub(r"^\W*ASUNTO\W*", "", t, flags=re.I)
+        elif not on and re.search(r"PERIODO\s+DE\s+SES|SESI.N\s.*\sDE\s+20\d\d",
+                                     pe_sicr.fold(t).upper()):
+            dated, subject = True, []
+        elif not on and dated:
+            subject.append(t)       # 'ASUNTO:' stands beside the middle of three lines (May 2020)
         elif on and re.search(r"GRUPO|CONGRESISTA|ABST|PARLAMENTARIO", pe_sicr.fold(t).upper()):
             break
         if on:
@@ -406,12 +439,15 @@ def record(cells, head, foot, heads=()):
         elif said and code not in totals:
             totals[code] = said[0]
     tail = "\n".join(pe_sicr.line_text(ws) for ws in foot)
+    if three:
+        # No row for the absent or on leave: one marked so would not add up.
+        totals.update(AUS=0, LIC=0)
     hour = re.search(r"(\d{1,2})[:.](\d{2})\s*h", tail)
     return settle({"kind": "vote", "date": date, "record": None,
                    "time": "{0:02d}:{1}".format(int(hour.group(1)), hour.group(2)) if hour else None,
                    "presiding": pres.group(1).strip() if pres else None,
                    "subject": re.sub(r"\s+", " ", " ".join(subject)).strip() or None,
-                   "cells": cells, "unread": 0, "totals": totals, "apart": False, "nominal": True})
+                   "cells": cells, "unread": 0, "totals": totals, "apart": False, "nominal": True, "three": three})
 
 
 def settle(rec):
