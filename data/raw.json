@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 293725920,
+      "bytes": 293842992,
       "feeds": [
         "bills",
         "cl-senate-wayback",
@@ -6592,17 +6592,18 @@
         "pe-congress-roster",
         "pga",
         "pl-chamber",
+        "prov-mb",
         "scotland",
         "si",
         "uncal",
         "undocs",
         "whatson"
       ],
-      "files": 8770,
-      "parts": 3,
+      "files": 8772,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-14T09:50:32Z",
-      "sha256": "88ccd4540376ed991bd14211304ae7aa9630408c0ed10ff8a4cd0f179dd9a8d6"
+      "published_utc": "2026-12-14T10:18:04Z",
+      "sha256": "78173f78a4c7f92432acb90ad9732fdefaeb43855f5a8396037f80cabe7e9256"
     },
     "captions": {
       "bytes": 2035476,

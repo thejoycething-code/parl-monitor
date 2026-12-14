@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8475451392,
+  "bytes": 8475561984,
   "form": "shards",
   "gz_bytes": 182219970,
-  "gz_total_bytes": 1673587764,
-  "manifest_sha256": "29a675fa5b0e46064b3f4bde50f36ed27edc86126628590dce76ea69132ec74c",
+  "gz_total_bytes": 1673586950,
+  "manifest_sha256": "851cb88fd396dbffb933416b06b4eddeabe0cff771d3b579024e3b10fa7c76f9",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-14T10:15:12Z",
-  "sha256": "befbc972aa49e17cdd139b44b2f01ffa1b688cfbb728b522b2ab5d1414b8b895",
+  "published_utc": "2026-12-14T10:24:34Z",
+  "sha256": "db2d2f619cb2c9dfe43f04d66c416ca77daec3b9562d98c9fc78df475631b9fe",
   "shards": {
     "ar": {
       "asset": "store-ar-03783e3fb841decb.db.gz",
@@ -271,11 +271,11 @@
       "sha256": "8592dcfc920eeb529b8b4b6a379d6949571df4c43b56ccb52447af568948d941"
     },
     "prov": {
-      "asset": "store-prov-cba01253bc389255.db.gz",
-      "bytes": 192847872,
-      "gz_bytes": 39405731,
-      "gz_sha256": "cba01253bc3892558bff05c1495e9a6549a9b2f22ff2cf6b3c2d7ec329800ec7",
-      "sha256": "6f8ecb896df3b439e97478411d2bdc802105a0351ef4e2c69623db85e0e15ba6"
+      "asset": "store-prov-faa8391f4b5b932b.db.gz",
+      "bytes": 192851968,
+      "gz_bytes": 39404889,
+      "gz_sha256": "faa8391f4b5b932b69c1726721414bea3d86e18cdaa90d1c069f3acfa119db73",
+      "sha256": "69fcd754a2561fe9304835c8f07846a6721b86b6ade114151a87fdd2e910f601"
     },
     "pt": {
       "asset": "store-pt-9b46ef06ff5247b1.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "c42c6f7fac610c0bcbad3919f49842680e6e29f5ab4f3fc20975be56a416ad39"
     },
     "runs": {
-      "asset": "store-runs-d79e591f1ba7580a.db.gz",
+      "asset": "store-runs-e655b3b7356750d0.db.gz",
       "bytes": 163840,
-      "gz_bytes": 51427,
-      "gz_sha256": "d79e591f1ba7580a5f6c43b5cd649bfebc8d2b9fa2887e9ff1c999d59bbe34b8",
-      "sha256": "147e61a58fab7b2e885f497cb5258648da86f20aa57fb7cc226803c007b0dab9"
+      "gz_bytes": 51507,
+      "gz_sha256": "e655b3b7356750d0366a929755e62660330c110a1dd261fcc75cd4d24e03e470",
+      "sha256": "55b878feb5700801b360745724abb06c0558acedd514b821aba9a3d867881e36"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -306,11 +306,11 @@
       "sha256": "48dbf8b909291ac7a6d0369464037787138781883d8c431593aa8065f842babb"
     },
     "uk": {
-      "asset": "store-uk-23ee36f05ad491bf.db.gz",
-      "bytes": 232112128,
-      "gz_bytes": 55086142,
-      "gz_sha256": "23ee36f05ad491bf8c500e566981aab5b900f9076dfd7af1547788d70608874d",
-      "sha256": "f0366ed764b5805d3d6158653fbc181595cf016b86c9d6ebe684c476b5efc8dc"
+      "asset": "store-uk-3c796acad96df1c3.db.gz",
+      "bytes": 232124416,
+      "gz_bytes": 55086090,
+      "gz_sha256": "3c796acad96df1c36624e0040c2a20ceafb6552f13d3df1db2585401fd763a21",
+      "sha256": "3894858c4c99d9e83cb23db6cfd9d68f860282c98a06f13009f6e0bc72ad2114"
     },
     "un": {
       "asset": "store-un-23f5fa0764ef5d2a.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "346e525ee68e6236f41bf795735ccbce8dd0ad73ddd1eccca5a9558a8f8d35fa",
+  "store_sha": "ae0fbe4ba17cf0239de7dbd9d09c5b65286129ec3838bcb71ea0c144f2e574bf",
   "tables": {
-    "_delta_applied": 1131,
+    "_delta_applied": 1133,
     "ad_spend": 1360,
     "amendment_text": 123565,
     "amendment_text_tries": 6583,
@@ -926,9 +926,9 @@
     "prov_register_votes": 1515,
     "prov_scores": 553,
     "prov_sittings": 12214,
-    "prov_speech_sittings": 13167,
+    "prov_speech_sittings": 13168,
     "prov_speeches": 14739,
-    "prov_votes": 663635,
+    "prov_votes": 663651,
     "prov_votes_set_aside": 116,
     "pt_authors": 151007,
     "pt_divisions": 19181,
@@ -1007,6 +1007,7 @@
     "uk_bills_history": 76,
     "uk_civic_runs": 29,
     "uk_committee_pubs_history": 142,
+    "uk_court_rulings": 0,
     "uk_petition_counts": 2634,
     "uk_petitions": 1193,
     "uk_sis": 80,
