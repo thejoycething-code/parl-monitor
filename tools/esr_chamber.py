@@ -77,7 +77,9 @@ RI_BASE = "https://www.parlamento-larioja.org/recursos-de-informacion/publicacio
 RI_LEG = 11
 CB_HOST = "https://parlamento-cantabria.es"
 CB_LIST = CB_HOST + "/actividad/publicaciones/diarios-de-sesiones?page={0}"
-CB_PAGES = 6
+CB_PAGES = 30      # the XI legislature began on page 22 on 14 December 2026; the X's first page stops the reading
+CB_COMMITTEE = re.compile(r"-b(?:-?fasc-?\d*)?-?\d+(?:-\d+)?$")
+CB_OLD = re.compile(r"(?:a|b|c|supl|extra|fasc)-?\d?10$")
 EX_BASE = "https://www.asambleaex.es/publicacionesxii/"
 EX_LIST = EX_BASE + "?cat=21&paged={0}"
 EX_PAGES = 5
@@ -424,11 +426,13 @@ def la_rioja(ctx, leg=RI_LEG, first=1, last=300):
 
 def parse_cb_list(page):
     """[(doc_id, url)] of the plenary Diarios (Serie A) on the Parlamento de Cantabria's list; the
-    committee series (Serie B, "-b11") is left out. Newest first, as listed."""
+    committee series (Serie B, "-b11", "-b-fasc211") and the legislature before this one ("-a10") are left
+    out. Newest first, as listed."""
     out, seen = [], set()
-    for m in re.finditer(r'href="(/publicaciones/diariodesesion/(diario-de-sesion-no-[^"/?#]+))"', page or ""):
-        slug = m.group(2)
-        if re.search(r"-b\d+$", slug) or slug in seen:
+    for m in re.finditer(r'href="(/publicaciones/diariodesesion/(diario-de-sesion-n(?:o|º|%C2%BA)-[^"/?#]+))"',
+                         page or "", re.I):
+        slug = re.sub(r"-n(?:º|%C2%BA)-", "-no-", m.group(2), flags=re.I)
+        if CB_COMMITTEE.search(slug) or CB_OLD.search(slug) or slug in seen:
             continue
         seen.add(slug)
         out.append(("cb:" + slug, CB_HOST + m.group(1)))
@@ -453,12 +457,13 @@ def cantabria(ctx, pages=CB_PAGES):
     items = []
     for n in range(pages):
         try:
-            got = parse_cb_list(ctx.client.get_text(CB_LIST.format(n), FEED, "cb-diarios-{0}".format(n)))
+            page = ctx.client.get_text(CB_LIST.format(n), FEED, "cb-diarios-{0}".format(n))
         except FetchError as e:
             ctx.gap("cb: the Diarios list page {0} did not answer ({1})".format(n, str(e)[:120]))
             break
-        if not got:
-            break
+        got = parse_cb_list(page)
+        if not got and not re.search(r'/diario-de-sesion-[^"]*-b(?:-?fasc-?\d*)?11\b', page):
+            break       # a page of committees only is passed over; one of the legislature before ends it
         items += [i for i in got if i not in items]
     todo = [(d, u) for d, u in items if not ctx.done(d)]
     for doc_id, url in todo[:ctx.max_docs]:

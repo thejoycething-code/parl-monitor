@@ -568,3 +568,16 @@ The Corts Valencianes' heads are in ordinary case, alone on their line, so the a
 
 The site is slow (up to a minute and a half a page of 50 on 13 December), and each run starts from the newest.
 `ESRQ_CT_FROM="314:120,310"` with `ESRQ_ONLY=ct` reads on from a page.
+
+**Cantabria's debates go back to June 2023 (14 December 2026).** The reader took the first 6 pages of the
+Diarios list, which reached only December 2025. The legislature starts on page 22. It now reads until the first
+page that holds only the legislature before. Committee sittings printed in parts (`-b-fasc211`) are left out, and
+the three Diarios of plenary 36, whose links spell "nº" instead of "no", are read. The lists of Andalucía, Aragón, Castilla y León and
+Extremadura were checked the same evening and do not stop short.
+
+**Common Crawl (14 December 2026).** The index was read for CC-MAIN-2026-47 (all five parliaments) and, for Valencia,
+also 2026-43, 2026-39 and 2026-34; older crawls were not read, the index being slow. It is refused where we are: every capture of Murcia and Galicia in
+CC-MAIN-2026-47 is a 400 or 403, Madrid's are of its transparency council, and Navarra's and the Balearics' are
+of their e-offices. Valencia let it in (about 3,000 page captures in three crawls), but the pages hold the list of
+leaders' questions to the president, which the Wayback Machine already gives, and no Diario of this legislature is listed. Seven of those lists were opened: 20 questions of
+the XI, none on our ground.
