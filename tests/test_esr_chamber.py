@@ -174,6 +174,30 @@ class Reader(unittest.TestCase):
                        "https://parlamento-cantabria.es/publicaciones/diariodesesion/diario-de-sesion-no-113-fasc-211"),
                       items)
 
+    def test_cantabria_list_back_to_the_start_of_the_legislature(self):
+        page = "".join('<a href="/publicaciones/diariodesesion/diario-de-sesion-{0}">x</a>'.format(s) for s in (
+            "no-120-2", "no-202-b11-0", "no-86-b-fasc211", "n%C2%BA-36-fasc311", "no-32-asupl11", "no-37-extra11",
+            "no-110-a11", "no-1-a11", "no-134-a10", "no-134-fasc210", "no-251-b10"))
+        self.assertEqual([d[len("cb:diario-de-sesion-"):] for d, _ in ch.parse_cb_list(page)],
+                         ["no-120-2", "no-36-fasc311", "no-32-asupl11", "no-37-extra11", "no-110-a11", "no-1-a11"])
+        self.assertTrue(dict(ch.parse_cb_list(page))["cb:diario-de-sesion-no-36-fasc311"].endswith(
+            "/diario-de-sesion-n%C2%BA-36-fasc311"))
+
+    def test_cantabria_reading_stops_at_the_legislature_before(self):
+        link = '<a href="/publicaciones/diariodesesion/diario-de-sesion-no-{0}">x</a>'
+        pages = [link.format("2-a11"), link.format("9-b11") + link.format("8-b-fasc211"), link.format("1-a11"),
+                 link.format("134-a10") + link.format("262-b10"), link.format("133-a10")]
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                if "?page=" in url:
+                    asked.append(slug)
+                    return pages[int(url.split("=")[1])]
+                return ""
+        ch.cantabria(self.ctx(Client()))
+        self.assertEqual(asked, ["cb-diarios-0", "cb-diarios-1", "cb-diarios-2", "cb-diarios-3"])
+
     def test_rioja_and_cantabria_turns(self):
         ri = d.turns(text("ri-votes.txt").splitlines())
         self.assertIn("COTELO BALMASEDA", [t["speaker"] for t in ri if t["role"] == "member"])
