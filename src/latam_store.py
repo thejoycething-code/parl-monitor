@@ -12,9 +12,13 @@
     (tools/nic_gaceta.py). The prefix is `nic`, never `ni`: `ni_` is
     Northern Ireland.
 
+  * Venezuela's Sala Constitucional (14 December 2026): its rulings as the
+    Wayback Machine holds them, in src/courts.py's shape (`ve_rulings`,
+    written by tools/ve_rulings.py alone).
+
 Own module, as for every country: idempotent statements, created by
 db.init_db so every store carries them and db.TABLES stays true. Nothing
-outside tools/ve_news.py and tools/nic_gaceta.py writes these tables.
+outside tools/ve_news.py, tools/ve_rulings.py and tools/nic_gaceta.py writes these tables.
 """
 
 from __future__ import annotations
@@ -57,7 +61,11 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS nic_gazette_items_date ON nic_gazette_items (date)",
 )
 
-TABLES = ("ve_news", "nic_gazette_issues", "nic_gazette_items")
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = SCHEMA + _courts.schema("ve")
+
+TABLES = ("ve_news", "ve_rulings", "nic_gazette_issues", "nic_gazette_items")
 
 
 def ensure_schema(conn):

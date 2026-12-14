@@ -858,7 +858,7 @@ def country_items(conn, cc, since, until, ledger=None, config_dir=None, dropped=
     with its reason under "dropped"."""
     from src import latam_noise
     if cc == "ve":
-        got = ve_items(conn, since, until, config_dir)
+        got = ve_items(conn, since, until, config_dir) + items_rulings(conn, cc, since, until)
     elif cc == "nic":
         got = nic_items(conn, since, until)
     elif cc not in ADAPTERS:
