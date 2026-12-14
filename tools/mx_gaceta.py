@@ -422,7 +422,8 @@ def read_proposiciones(run, client, issues, wl=None):
                 run.gap("proposiciones {0} of {1} unreadable: {2}".format(sub_code, iso, str(exc)[:100]))
         n = matched = chars = 0
         for purl, p in pages:
-            for prop in proposiciones(p, iso, purl):
+            pdate = anexo_date(purl, iso)
+            for prop in proposiciones(p, pdate, purl):
                 n += 1
                 chars += len(prop["text"])
                 m = cs.classify_question(run.taxes, prop["title"], prop["text"][:cs.QUESTION_TEXT_CAP])
@@ -431,7 +432,7 @@ def read_proposiciones(run, client, issues, wl=None):
                 matched += 1
                 anchor = purl.rsplit("/", 1)[-1].replace(".html", "")
                 run.question({"question_id": "{0}/prop/{1}#{2}".format(mxa.leg_of(iso), anchor, prop["n"]),
-                              "kind": "proposicion", "date": iso, "title": prop["title"],
+                              "kind": "proposicion", "date": pdate, "title": prop["title"],
                               "text": prop["text"], "asker": prop["asker"], "party": prop["party"],
                               "addressee": None, "answered": "untracked", "url": prop["url"]}, m)
         # A group page that would not download leaves the day 'partial', still
@@ -441,6 +442,43 @@ def read_proposiciones(run, client, issues, wl=None):
         run.read(doc_id, "questions", iso, "Anexo III, all pages", n, matched, chars, status)
         run.log("  mx-gaceta: proposiciones of {0}: {1} read in {2} page(s), {3} on our ground"
                 .format(iso, n, len(pages), matched))
+
+
+# A PROPOSICIÓN'S DATE IS ITS ANEXO'S (14 December 2026): two neighbouring
+# issues can link the same anexo (20140115-III.html from the issues of 14 and
+# 15 January 2014); the rows are one (the id is the anexo's), but each read
+# stamped its own issue's date, so the last save won and some dates were a
+# day or more out. The anexo's file name carries the date of the issue it
+# belongs to.
+ANEXO_DATE = re.compile(r"/(\d{4})(\d{2})(\d{2})-[^/]*\.html?(?:#.*)?$")
+
+
+def anexo_date(url, iso):
+    m = ANEXO_DATE.search(url or "")
+    if m:
+        try:
+            return datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isoformat()
+        except ValueError:
+            pass
+    return iso
+
+
+def fix_dates(conn):
+    """Stored proposiciones whose date is not their anexo's: re-dated in place
+    (offline, every run; nothing else changes). Returns how many."""
+    try:
+        rows = conn.execute("SELECT question_id, date, url FROM mx_questions WHERE kind = 'proposicion'").fetchall()
+    except Exception:                               # noqa: BLE001
+        return 0
+    fixed = 0
+    for qid, date, url in rows:
+        want = anexo_date((url or "").split("#")[0], date)
+        if want != date:
+            conn.execute("UPDATE mx_questions SET date = ? WHERE question_id = ?", (want, qid))
+            fixed += 1
+    if fixed:
+        conn.commit()
+    return fixed
 
 
 # Days marked read (version "Anexo III") before a missing group page kept a
@@ -688,6 +726,10 @@ def main(argv=None):
     mx_store.ensure_schema(conn)
     cs.ensure_schema(conn, (CC,))
     client = make_client(args.raw_dir)
+    if not args.dry_run:
+        fixed = fix_dates(conn)
+        if fixed:
+            print("mx-gaceta: {0} proposición(es) re-dated to their anexo's issue".format(fixed))
     run = cs.Run(CC, conn, client, today, today, drain.Budget(args.budget_seconds),
                  cs.load_taxonomies(CC), dry_run=args.dry_run)
     if args.backlog_only:
