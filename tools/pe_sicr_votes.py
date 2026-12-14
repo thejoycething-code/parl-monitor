@@ -80,6 +80,9 @@ READER_SINCE = "2026-12-13T08:08"
 # votes of 2 December 2020).
 VIRTUAL = ("2020-04-01", "2021-03-01")
 VIRTUAL_SINCE = "2026-12-13T10:30"
+# The same sessions' files with a vote still untrusted, once more: the sheets of
+# May 2020 (group before number, a wider results' box, a pen across the marks).
+VIRTUAL_READER = "2026-12-14T21:30"
 
 
 def list_files(page):
@@ -118,7 +121,8 @@ def file_done(conn, url, redo_untrusted=False):
     if redo_untrusted:
         if VIRTUAL[0] <= (row[2] or "") < VIRTUAL[1] and row[0] < VIRTUAL_SINCE:
             return False
-        if row[0] >= READER_SINCE:
+        virtual = VIRTUAL[0] <= (row[2] or "") < VIRTUAL[1]
+        if row[0] >= (VIRTUAL_READER if virtual else READER_SINCE):
             return True         # this reader has had its turn
         if not row[1]:
             return False        # no vote read from it at all: the sideways scans (10 December 2026)
