@@ -8,10 +8,9 @@
 # site confirms the new one. Never route round a challenge instead.
 allowlists:
   - name: Hungary W-API (Országgyűlés Hivatala)
-    address: 31.51.160.193
+    address: 31.51.160.217   # confirmed by the webmaster 14 Dec 2026
     contact: api-reg2@parlament.hu
     thread: "Gmail thread 'W-API: CAPTCHA again since 28 October (IP exception)'"
-    pending: 31.51.160.217   # draft reply with the new address, 13 Dec 2026
   - name: Yukon Legislative Assembly (Cloudflare allowlist)
     address: 31.51.160.193
     contact: Dave.Rogers@yukon.ca (cc Logan.Ockenden@yukonassembly.ca), who allowlisted us on 30 October 2026
