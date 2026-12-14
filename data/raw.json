@@ -6573,12 +6573,13 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 342731841,
+      "bytes": 349690665,
       "feeds": [
         "bills",
         "cl-senate-wayback",
         "consultation",
         "division",
+        "es-pq-answers",
         "esr-chamber",
         "esr-questions",
         "fr-chamber",
@@ -6607,11 +6608,11 @@
         "undocs",
         "whatson"
       ],
-      "files": 9351,
-      "parts": 9,
+      "files": 9737,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-14T10:56:20Z",
-      "sha256": "f4f139dc61a0e28361fa7c106c2aa648f75cf7cce07e5fcb8eebdee624e55fc4"
+      "published_utc": "2026-12-14T11:17:21Z",
+      "sha256": "b784c65d2d202a8a5310a9f818dd18986d3a22bd5ff4c27f571ad4d8e2bcfbd7"
     },
     "captions": {
       "bytes": 2035476,
