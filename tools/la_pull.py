@@ -135,6 +135,7 @@ def pull_year(conn, client, year, tax, wl, now):
                 client.get_text(la.meetings_url(cid, year), FEED, "meetings-{0}-{1}".format(cid, year)), cid)
         except FetchError as exc:
             gap(conn, "meetings list {0} {1}: {2}".format(cid, year, exc.cause))
+            conn.commit()
             stats["unread"] += 1
             continue
         for mid, dated in meetings:
@@ -146,6 +147,7 @@ def pull_year(conn, client, year, tax, wl, now):
                                                           "docs-{0}".format(mid)))
             except FetchError as exc:
                 gap(conn, "meeting {0} ({1}): {2}".format(mid, dated, exc.cause))
+                conn.commit()
                 stats["unread"] += 1
                 continue
             if cid == la.PLENARY:
@@ -168,6 +170,7 @@ def pull_year(conn, client, year, tax, wl, now):
                         store_division(conn, mid, dated, d, src.url, tax, wl, now)
                         stats["votes"] += 1
                         stats["named"] += d.names_status in ("exact", "yesno")
+                conn.commit()          # no write is held across the next request
             for k, doc in enumerate(la.answer_docs(docs)):
                 try:
                     try:
@@ -180,6 +183,7 @@ def pull_year(conn, client, year, tax, wl, now):
                 except (FetchError, ValueError) as exc:
                     gap(conn, "answers {0} ({1}) {2}: {3}".format(
                         mid, dated, doc.label[:60], getattr(exc, "cause", None) or exc))
+                    conn.commit()
                     stats["unread"] += 1
                     continue
                 # The report is published with the NEXT meeting's papers;
@@ -188,7 +192,7 @@ def pull_year(conn, client, year, tax, wl, now):
                 for q in la.parse_answers(text):
                     stats["questions"] += 1
                     stats["ours"] += store_question(conn, mid, put, q, doc.url, tax, wl, now)
-            conn.commit()
+                conn.commit()
     return stats
 
 
