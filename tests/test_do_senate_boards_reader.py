@@ -158,7 +158,7 @@ class PortraitTest(unittest.TestCase):
         p = maps["periods"][1]
         self.assertEqual(p["tiles"]["0"]["name"], refs[9]["name"])
         self.assertEqual(p["tiles"]["1"]["name"], refs[4]["name"])
-        self.assertEqual(len(p["portraits"]), 32)
+        self.assertEqual(len({t["name"] for t in p["tiles"].values()}), 32)
 
     def test_only_a_checked_senate_s_map_stores(self):
         with open(B.MAPS, encoding="utf-8") as fh:
@@ -367,6 +367,82 @@ class BesideTest(unittest.TestCase):
         self.assertEqual((b["no_vote"], b["undecided"]), ([], ["Dos B", "Tres C"]))
 
 
+    def test_senators_who_never_pressed_show_no_bar(self):
+        """6 July 2022, 119/004: 21 Sí and one No on the board, 25 present."""
+        self.assertTrue(B.near(self.board(21, 1)[1], ("119", "004", 21, 25)))
+        self.assertTrue(B.near(self.board(21)[1], ("119", "006", 22, 24)))
+        self.assertFalse(B.near(self.board(21)[1], ("119", "006", 21, 26)))
+
+    def test_a_board_still_filling_is_set_aside(self):
+        """13 September 2023: the board was caught as the votes came in."""
+        votes = [("187", "008", 25, 27), ("187", "009", 26, 26), ("187", "011", 24, 26)]
+        at = lambda t, g, r=0, y=0: (t, self.board(g, r, y)[1])
+        boards = [at(100, 25, 2), at(130, 2, 0, 24), at(131, 9, 0, 17), at(140, 26), at(200, 24, 2)]
+        self.assertEqual(B.filling(boards), {1, 2})
+        self.assertEqual(B.pair(boards, votes), {0: (0, 2), 3: (1, 2), 4: (2, 2)})
+
+    def test_two_votes_in_quick_succession_are_both_kept(self):
+        self.assertEqual(B.filling([(100, self.board(26)[1]), (120, self.board(26)[1])]), set())
+        self.assertEqual(B.filling([(100, self.board(2, 20, 4)[1]), (120, self.board(26)[1])]), set())
+
+
+class ReseatTest(unittest.TestCase):
+    """25 August to 22 November 2023: six of 32 pictures fell between two crops."""
+
+    def reads(self, gap_day):
+        mk = lambda d, seats: {"date": d, "seats": seats, "boards": [{"board": "G" * 31 + "R", "tiles": ""}]}
+        seats = list(range(32))
+        moved = [31] + seats[1:31] + [0]
+        return {"2023-08-08": mk("2023-08-08", moved), "2023-09-26": mk("2023-09-26", gap_day),
+                "2023-11-28": mk("2023-11-28", seats)}
+
+    def period(self):
+        return {"from": "2022-04-01", "to": "2024-08-15", "portraits": ["00"] * 32,
+                "tiles": {str(i): {"name": "S %d" % i} for i in range(32)}}
+
+    def test_the_sitting_that_seats_the_rest_alike_fills_the_gaps(self):
+        r = self.reads([0, 1, None, None] + list(range(4, 32)))
+        self.assertEqual(B.reseat(r, self.period()), ["2023-09-26"])
+        self.assertEqual(r["2023-09-26"]["seats"], list(range(32)))
+        self.assertEqual(r["2023-09-26"]["seated_as"], ["2023-11-28"])
+        self.assertEqual(r["2023-09-26"]["boards"][0]["tiles"], "G" * 31 + "R")
+
+    def test_neighbours_that_disagree_fill_nothing(self):
+        r = self.reads([None] + list(range(1, 31)) + [None])
+        self.assertEqual(B.reseat(r, self.period()), [])
+
+    def test_too_few_identified_tiles_fill_nothing(self):
+        r = self.reads(list(range(20)) + [None] * 12)
+        self.assertEqual(B.reseat(r, self.period()), [])
+
+    def test_the_twelve_sittings_of_autumn_2023_are_all_filled(self):
+        maps, reads = B.load_maps(), B.load_reads()
+        B.add_names(maps)
+        p = maps["periods"][1]
+        B.reseat(reads, p)
+        for d, r in reads.items():
+            if "2022-06-01" <= d <= "2024-08-15" and r.get("seats"):
+                names = {(p["tiles"].get(str(k)) or {}).get("name") for k in r["seats"]}
+                self.assertEqual((len(names), None in names), (32, False), d)
+
+
+class PressConflictTest(unittest.TestCase):
+    """8 February 2023, 156/012: one outlet had Sánchez voting No, the board
+    shows Sí. One press row doesn't hold back the Senate's own board."""
+
+    def broken(self, known):
+        names = {str(i): {"name": n, "confidence": "high"} for i, n in enumerate(("Uno A", "Dos B"))}
+        rolled, tl = {B._mk(n): n for n in ("Uno A", "Dos B")}, "GG" + "." * 30
+        days = [({"date": "2023-02-%02d" % d, "seats": list(range(32)), "boards": [
+            {"t": 1, "board": tl, "tiles": tl, "acta": "156", "vote": "012", "fit": 2}]}, rolled) for d in range(1, 13)]
+        return list(B.verify({"tiles": names, "portraits": ["00"] * 32}, days, known)[2])
+
+    def test_press_alone_gives_way_and_the_acta_does_not(self):
+        at = ("sen/2023-02-08/156/012", "sen/dos-b")
+        self.assertEqual(self.broken({at: "NO"}), ["2023-02-08"])
+        self.assertEqual(self.broken({at: "NO", ("press",) + at: True}), [])
+
+
 class OffTheRollTest(unittest.TestCase):
     """18 May 2026: the acta lists Taveras absent, the board shows that tile
     voting twice. The other 31 tiles still stand."""
@@ -493,7 +569,8 @@ class ApplyTest(StoreBase):
         maps = copy.deepcopy(self.maps_copy())
         p = maps["periods"][0]
         self.assertEqual(p["tiles"].pop("3")["name"], "Aracelis Villanueva Figueroa")
-        p["tiles"].pop("32")                   # her earlier picture
+        for k in [k for k, t in p["tiles"].items() if t["name"] == "Aracelis Villanueva Figueroa"]:
+            p["tiles"].pop(k)                  # the same senator's other pictures
         saved, B.REFS = B.REFS, os.path.join(self.tmp, "no-names.json")      # no hand-read names here
         try:
             st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps, write=False, log=lambda *_: None)

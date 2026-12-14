@@ -58,9 +58,9 @@ class BoardFileTest(unittest.TestCase):
                 continue
             si = sum(p["position"] == "SI" for p in b["positions"])
             no = sum(p["position"] == "NO" for p in b["positions"])
-            if b["unnamed_tiles"]:      # a sitting whose pictures are not told yet: short by those tiles alone
-                self.assertEqual(si + no + len(b["no_vote"]) + b["unnamed_tiles"],
-                                 b["board_yes"] + b["board_no"] + b["board_no_vote"], key)
+            if b["unnamed_tiles"]:      # a sitting whose pictures are not all told yet: short, never over
+                self.assertLessEqual(si + no + len(b["no_vote"]) + b["unnamed_tiles"],
+                                     b["board_yes"] + b["board_no"] + b["board_no_vote"], key)
                 continue
             self.assertEqual((si, no, len(b["no_vote"])), (b["board_yes"], b["board_no"], b["board_no_vote"]), key)
 

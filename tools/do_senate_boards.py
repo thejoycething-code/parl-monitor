@@ -102,6 +102,10 @@ LAYOUTS = [{"x0": 38, "pitch": 229.6, "bar": 95, "ys": YS},
            {"x0": 31.5, "pitch": 238.4, "bar": 94, "ys": [376, 585, 794, 1003]}]
 READER = 2                                    # 2 (11 December 2026): the second design
 LIVE = "GRY"
+SEATED = 24                                   # tiles that must agree before another sitting's seating fills the rest
+QUIET = 4                                      # senators in the room who never pressed: no bar on the board
+FILLING_S = 30                                # a board this soon before a fuller one was still filling
+PRESS = " (press)"                            # a conflict with a row that rests on the press alone
 RUN_GAP_S = 60                                # grid frames further apart start a new board
 MIN_CLEAN_DAYS = 3
 
@@ -528,16 +532,45 @@ def near(board, vote):
     """True when a board one step short of its vote's printed totals can still
     be that vote: the acta counts a senator or two who pressed as it closed
     (81/004: 20 Sí and two not voted on the board, 21 of 22 in the acta), or
-    one more or fewer present. Never more Sí than the acta, nor more No than
-    it leaves room for."""
+    one more or fewer present. The acta counts everyone in the room, and a
+    senator there who never pressed shows no bar (in 2022 and 2023, 70 boards
+    with the acta's own Sí count were one to four tiles short of its present),
+    so up to QUIET fewer. Never more Sí than the acta, nor more No than it
+    leaves room for."""
     c = counts(board)
     yes, present = vote[2], vote[3]
     if not present or yes > present:
         return False
     apart = present - (c["yes"] + c["no"] + c["no_vote"] + c["unread"])
     more = yes - c["yes"]
-    return (abs(apart) <= 1 and 0 <= more <= min(2, c["no_vote"] + c["unread"] + max(apart, 0))
+    return (-1 <= apart <= QUIET and 0 <= more <= min(2, c["no_vote"] + c["unread"] + max(apart, 0))
             and c["no"] <= present - yes)
+
+
+def filling(boards):
+    """Indexes of the boards caught while the vote was still open: within
+    FILLING_S another board follows on which every vote cast here still
+    stands and fewer are left to vote (13 September 2023: 28 such boards
+    between 35 votes, and nothing after them could be paired)."""
+    out = set()
+    for i, (a, b) in enumerate(zip(boards, boards[1:])):
+        ca, cb = counts(a[1]), counts(b[1])
+        if (b[0] - a[0] <= FILLING_S
+                and ca["no_vote"] + ca["unread"] > cb["no_vote"] + cb["unread"]
+                and ca["yes"] + ca["no"] <= cb["yes"] + cb["no"]
+                and all(x not in "GR" or y in (x, "?") for x, y in zip(a[1], b[1]))):
+            out.add(i)
+    return out
+
+
+def pair(boards, votes):
+    """{board index: (vote index, fit)}: match(), then beside(), with the
+    boards still filling set aside unless one is surely its vote as it is."""
+    first = match(boards, votes)
+    skip = {i for i in filling(boards) if first.get(i, (0, 0))[1] != 2}
+    keep = [i for i in range(len(boards)) if i not in skip]
+    kept = [boards[i] for i in keep]
+    return {keep[i]: v for i, v in beside(kept, votes, match(kept, votes) if skip else first).items()}
 
 
 def beside(boards, votes, pairs):
@@ -628,13 +661,16 @@ def load_reads(path=None):
 
 def known_positions(conn):
     """{(division key, member key): 'SI'|'NO'} the store holds by name from
-    anything but a board."""
+    anything but a board. A row that rests on the press alone is marked by a
+    second key, ("press", division key, member key)."""
     out = {}
     for key, mk, pos, label in conn.execute(
             "SELECT division_key, member_key, position, label FROM do_votes WHERE division_key LIKE 'sen/%'"):
         if "tablero" in (label or "") or pos not in ("SI", "NO", "NOT_YES"):
             continue
         out[(key, mk)] = "SI" if pos == "SI" else "NO"
+        if "según la prensa" in label:
+            out[("press", key, mk)] = True
     return out
 
 
@@ -661,7 +697,8 @@ def day_conflicts(read, tilemap, rolled, known):
                 bad.append("tile %d (%s) live, not on the roll calls" % (i, name))
             k = known.get((key, senator_key(name)))
             if c in "GR" and k and (k == "SI") != (c == "G"):
-                bad.append("tile %d (%s) %s, the store has %s on %s" % (i, name, c, k, key))
+                bad.append("tile %d (%s) %s, the store has %s on %s%s" % (
+                    i, name, c, k, key, PRESS if known.get(("press", key, senator_key(name))) else ""))
     return sorted(set(bad))
 
 
@@ -737,7 +774,11 @@ def verify(period, days, known):
         # 2026, Taveras, two votes): the tiles are told by their portraits, so
         # it says nothing of the other 31. store_board reports that one and
         # stores no row for them.
-        if len(bad) == 1 and bad[0].endswith("live, not on the roll calls") and seated.get(d):
+        # The same for one senator the press alone places on the other side (8
+        # February 2023, the Penal Code's first reading: the board's four No
+        # are not Dionis Sánchez): the Senate's own board is the better
+        # source, and store_board says so when it overwrites the press row.
+        if len(bad) == 1 and bad[0].endswith(("live, not on the roll calls", PRESS)) and seated.get(d):
             bad = []
         if bad:
             broken[d] = bad
@@ -816,7 +857,7 @@ def rematch(conn, reads):
     for d, r in reads.items():
         votes = day_votes(conn, d)[0]
         boards = [(b["t"], b.get("board") or b["tiles"]) for b in r["boards"]]
-        pairs = beside(boards, votes, match(boards, votes))
+        pairs = pair(boards, votes)
         for i, b in enumerate(r["boards"]):
             for k in ("acta", "vote", "fit", "acta_yes"):
                 b.pop(k, None)
@@ -825,6 +866,35 @@ def rematch(conn, reads):
                 b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})
                 if f == NEAR:
                     b["acta_yes"] = votes[j][2]
+
+
+def reseat(reads, period):
+    """Fill the tiles a sitting's pictures did not identify (25 August to 22
+    November 2023: five or six of 32, drawn between two crops) from the
+    nearest fully named sittings before and after it. A neighbour speaks only
+    when it seats the same senator as every tile this sitting did identify, at
+    least SEATED of them; two that speak must agree. Returns the dates filled."""
+    named = {int(k): v["name"] for k, v in (period.get("tiles") or {}).items()}
+    days = [r for d, r in sorted(reads.items()) if period["from"] <= d <= period["to"] and r.get("seats")]
+    full = [len({named[k] for k in r["seats"] if k in named}) == 32 for r in days]
+    out = []
+    for n, r in enumerate(days):
+        if None not in r["seats"]:
+            continue
+        here = {i: named.get(k) for i, k in enumerate(r["seats"]) if k is not None}
+        near_by = [next((days[i] for i in range(n - 1, -1, -1) if full[i]), None),
+                   next((days[i] for i in range(n + 1, len(days)) if full[i]), None)]
+        say = [x for x in near_by if x and len(here) >= SEATED
+               and all(named[x["seats"][i]] == who for i, who in here.items())]
+        if not say or len({tuple(named[k] for k in x["seats"]) for x in say}) != 1:
+            continue
+        r["seats"] = [say[0]["seats"][i] if k is None else k for i, k in enumerate(r["seats"])]
+        r["seated_as"] = [x["date"] for x in say]
+        seats = dict(enumerate(r["seats"]))
+        for x in r["boards"]:
+            x["tiles"] = by_portrait(x["board"], seats, len(period["portraits"]))
+        out.append(r["date"])
+    return out
 
 
 def apply(conn, today, reads=None, maps=None, log=print, write=True):
@@ -839,6 +909,7 @@ def apply(conn, today, reads=None, maps=None, log=print, write=True):
     stats = {"named": 0, "verified": [], "days_written": 0, "broken": 0}
     written = {}
     for p in maps["periods"]:
+        reseat(reads, p)
         days = []
         for d, r in sorted(reads.items()):
             if p["from"] <= d <= p["to"]:
@@ -892,7 +963,7 @@ def read_day(conn, today, date, videos, read_video_=read_video, download_=downlo
         finally:
             if os.path.exists(path):
                 os.remove(path)
-    pairs = beside(boards, votes, match(boards, votes))
+    pairs = pair(boards, votes)
     prints = [b[2] for b in boards if len(b) > 2]
     seats = None
     if prints and portraits is not None:
