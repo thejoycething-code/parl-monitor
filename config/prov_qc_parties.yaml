@@ -1,0 +1,60 @@
+# Quebec, 39th Legislature (2008-12): every change of party during it, dated.
+# Until autumn 2012 the procès-verbal's annex prints surnames and no party, so
+# the party at the vote is the one the member was ELECTED under (depcir, the
+# Assembly's own results page) until a change listed here
+# (prov_qc.fill_elected_parties). Nothing here is guessed: each change is
+# quoted from the Assembly's parliamentary chronology
+# (https://www.assnat.qc.ca/fr/patrimoine/chronologie/chrono99.html for 2009,
+# chrono100 for 2010, chrono101 for 2011, chrono102 for 2012) or from the
+# member's official biography (/fr/deputes/<name>-<id>/biographie.html). Read
+# 14 December 2026.
+#
+# The list is complete: with it the store's members add up to the composition
+# the chronology prints at the dissolution of 1 August 2012 (`composition`
+# below, checked by tools/prov_apply_reviewed.py before anything is written).
+# A vote cast on the very day of a change is left without a party: the source
+# dates the day, not the hour.
+
+legislature: 39
+
+changes:
+  - {member: '485', name: Éric Caire, date: '2009-11-06', party: IND, quoted: "quittent l'Action démocratique. Ils siègent désormais comme indépendants", source: chrono99}
+  - {member: '655', name: Marc Picard, date: '2009-11-06', party: IND, quoted: "quittent l'Action démocratique. Ils siègent désormais comme indépendants", source: chrono99}
+  - {member: '1317', name: Tony Tomassi, date: '2010-05-05', party: IND, quoted: "Siégea comme député indépendant du 5 mai 2010 au 3 mai 2012", source: biographie}
+  - {member: '293', name: Louise Beaudoin, date: '2011-06-06', party: IND, quoted: "Siégea comme indépendante à partir du 6 juin 2011", source: biographie}
+  - {member: '1135', name: Pierre Curzi, date: '2011-06-06', party: IND, quoted: "6 juin 2011, date à partir de laquelle il siégea comme indépendant", source: biographie}
+  - {member: '45', name: Lisette Lapointe, date: '2011-06-06', party: IND, quoted: "Siégea comme indépendante à partir du 6 juin 2011", source: biographie}
+  - {member: '509', name: Jean-Martin Aussant, date: '2011-06-07', party: IND, quoted: "Siégea comme indépendant à partir du 7 juin 2011", source: biographie}
+  - {member: '195', name: Benoit Charette, date: '2011-06-21', party: IND, quoted: "Siégea comme indépendant à partir du 21 juin 2011", source: biographie}
+  - {member: '1227', name: René Gauvreau, date: '2011-06-21', party: IND, quoted: "Se retira du caucus le 21 juin 2011, le réintégra le 5 avril 2012", source: biographie}
+  # Option nationale: the party the Directeur général des élections recognised
+  # that day, with Aussant its leader; the chronology counts it apart from the
+  # independents at the dissolution.
+  - {member: '509', name: Jean-Martin Aussant, date: '2011-10-31', party: 'ON', quoted: "Jean-Martin Aussant, député de Nicolet-Yamaska, en devient le chef", source: chrono101}
+  - {member: '157', name: Daniel Ratthé, date: '2011-11-24', party: IND, quoted: "Siégea comme indépendant du 24 novembre 2011", source: biographie}
+  # The House rose on 9 December 2011 and sat again in February 2012, so no
+  # vote falls between the dates printed for those who joined the CAQ. The
+  # biography's "19 décembre 2012" for Ratthé is a misprint for 2011: he is in
+  # the nine CAQ members of 1 August 2012.
+  - {member: '195', name: Benoit Charette, date: '2011-12-19', party: CAQ, quoted: "Se joignit à la Coalition avenir Québec le 19 décembre 2011", source: biographie}
+  - {member: '1337', name: Janvier Grondin, date: '2011-12-19', party: CAQ, quoted: "Se joignit à la Coalition avenir Québec le 19 décembre 2011", source: biographie}
+  - {member: '157', name: Daniel Ratthé, date: '2011-12-19', party: CAQ, quoted: "date où il intégra la Coalition Avenir Québec (CAQ)", source: biographie}
+  - {member: '485', name: Éric Caire, date: '2011-12-20', party: CAQ, quoted: "date à partir de laquelle il siégea sous la bannière de la Coalition avenir Québec", source: biographie}
+  - {member: '81', name: François Rebello, date: '2012-01-10', party: CAQ, quoted: "Siégea à partir du 10 janvier 2012 comme député de la Coalition avenir Québec", source: biographie}
+  # No page dates Picard's joining, nor that of the last three ADQ members;
+  # the merger of the ADQ and the CAQ was confirmed on 14 February 2012, before
+  # the first vote of the year (16 February), and the nine CAQ members at the
+  # dissolution include all four.
+  - {member: '655', name: Marc Picard, date: '2012-02-14', party: CAQ, quoted: "confirme la fusion de l'Action démocratique du Québec et de la Coalition avenir Québec", source: chrono102}
+  - {member: '17', name: Gérard Deltell, date: '2012-02-14', party: CAQ, quoted: "confirme la fusion de l'Action démocratique du Québec et de la Coalition avenir Québec", source: chrono102}
+  - {member: '11', name: François Bonnardel, date: '2012-02-14', party: CAQ, quoted: "confirme la fusion de l'Action démocratique du Québec et de la Coalition avenir Québec", source: chrono102}
+  - {member: '1201', name: Sylvie Roy, date: '2012-02-14', party: CAQ, quoted: "confirme la fusion de l'Action démocratique du Québec et de la Coalition avenir Québec", source: chrono102}
+  - {member: '293', name: Louise Beaudoin, date: '2012-04-03', party: PQ, quoted: "réintégra le caucus le 3 avril 2012", source: biographie}
+  - {member: '1227', name: René Gauvreau, date: '2012-04-05', party: PQ, quoted: "Se retira du caucus le 21 juin 2011, le réintégra le 5 avril 2012", source: biographie}
+
+# "À la prise du décret, la composition de la Chambre est la suivante : Parti
+# libéral, 64 députés; Parti québécois, 47; Coalition avenir Québec, 9; Option
+# nationale, 1; Québec solidaire, 1; et 2 députés indépendants. Le siège de
+# Bourassa-Sauvé est vacant." (chrono102)
+composition:
+  - {date: '2012-08-01', PLQ: 64, PQ: 47, CAQ: 9, 'ON': 1, QS: 1, IND: 2}
