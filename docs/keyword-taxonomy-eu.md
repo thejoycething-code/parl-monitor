@@ -1,6 +1,6 @@
 # Parliamentary Monitor: Basque keyword taxonomy
 
-**Version 0.1 | 13 December 2026 | Owner: Christopher | Status: UNMEASURED DRAFT, SWITCHED ON BY CHRIS 14 DEC 2026, NOT YET READ BY A NATIVE READER**
+**Version 0.1 | 13 December 2026 | Owner: Christopher | Status: MEASURED DRAFT, SWITCHED ON BY CHRIS 14 DEC 2026, NOT YET READ BY A NATIVE READER**
 
 ## Purpose
 
@@ -18,7 +18,7 @@ A mirror of the Catalan/Valencian list (`docs/keyword-taxonomy-ca.md`, Chris app
 
 **Lower confidence than the Galician list.** Basque is agglutinative: a noun takes its case ending at the end of the whole phrase ("abortuaren", "genero-identitatearen"), so most terms end in `*`, and compounds are written both hyphenated and open ("genero-identitate" and "genero identitate"); both forms are listed where they matter. A native reader must check every term before this goes live.
 
-**Unmeasured draft.** No term here has a measured hit or false positive yet.
+**Measured on 14 December 2026** over the 114 plenary transcripts of the XIII legislature (5,211 turns): 570 speeches on our ground with the Spanish list, 595 with this one beside it. `itunpeko ikastetxe*` brought 8, `familia ugari*` 4, immigration 4. One false pattern: `etorkin*` also caught Etorkintza, an organisation's name, so the word is now listed by its endings. No native reader has checked the list yet.
 
 ## Issue areas
 
@@ -85,7 +85,7 @@ A mirror of the Catalan/Valencian list (`docs/keyword-taxonomy-ca.md`, Chris app
 
 ### 11. Migration {#11_migration}
 
-- **Tier 1:** immigrazio*; etorkin*
+- **Tier 1:** immigrazio*; etorkin; etorkina*; etorkine*; etorkini*
 - **Tier 2:** migratzaile*; migrazio*
 - **Notes:** Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): collated, never campaigned, hidden on every surface, as in the Spanish list for Spain.
 
