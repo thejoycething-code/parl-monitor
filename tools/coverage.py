@@ -1835,6 +1835,9 @@ ON_DEMAND = {
     "UK courts backfill": "run by hand on the Mac Mini (jobs/uk-courts-backfill.sh, "
                           "14 December 2026): Scottish and NI court rulings back to 2010; "
                           "no cadence is expected.",
+    "NI speeches archive backfill": "run by hand on the Mac Mini (jobs/ni-archive-backfill.sh, "
+                                    "14 December 2026): Assembly speeches 2010 to Sep 2012 from "
+                                    "the archived Official Reports; no cadence is expected.",
     "Senedd Wayback backfill": "run by hand on the Mac Mini (jobs/sd-wayback-backfill.sh, "
                                "14 December 2026): Fourth Assembly speeches from Wayback "
                                "copies of the Record; no cadence is expected.",
