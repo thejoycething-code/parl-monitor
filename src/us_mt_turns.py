@@ -38,14 +38,22 @@ def _raw(words, i):
     return words[i][1].strip() if 0 <= i < len(words) else ""
 
 
+NEVER_CALLED = {"by", "of", "to", "from", "signed", "with", "for"}
+
+
 def call_at(words, i):
-    """(index after the name, [name words]) when word i is the title of a chair's call, else None."""
+    """(index after the name, [name words]) when word i is the title of a chair's call, else None. After "Thank
+    you, Senator" or "Mr. Chair, Senator" it is a call only if the member then starts with their own thanks."""
+    prev, raw = _w(words, i - 1), _raw(words, i - 1)[-1:]
+    doubtful = raw == "," and prev != "pleasure" or raw not in tuple(".?!,") and prev in NOT_CALLED
+    got = None if doubtful and prev in NEVER_CALLED else _named(words, i)
+    return got if got and (not doubtful or _w(words, got[0]) in ("thank", "thanks")) else None
+
+
+def _named(words, i):
+    """(index after the name, [name words]) when word i is a title and a name that stands alone, else None."""
     if _w(words, i) not in TITLES or _raw(words, i)[-1:] in ",;:?!" or (
             _raw(words, i)[-1:] == "." and _w(words, i) not in ("rep", "sen")):
-        return None
-    if _raw(words, i - 1)[-1:] not in tuple(".?!,") and _w(words, i - 1) in NOT_CALLED:
-        return None
-    if _raw(words, i - 1)[-1:] == "," and _w(words, i - 1) != "pleasure":
         return None
     name = []
     for k in range(i + 1, min(i + 5, len(words))):
@@ -74,6 +82,9 @@ def _ends(words, i):
         return "chair"
     if w[0] in TITLES and _raw(words, i)[-1:] == "," and _w(words, i - 1) in ("chair", "chairman", "speaker", "president"):
         return "answer"
+    if w[0] == "good" and w[1] in TITLES and _raw(words, i + 1)[-1:] == "," and _w(words, i - 1) in (
+            "chair", "chairman", "speaker", "president"):
+        return "answer"                 # "Mr. Chair, good senator, thank you for that question"
     return None
 
 
@@ -110,6 +121,17 @@ def surname(full):
     return _letters(parts[-1]) if parts else ""
 
 
+def surnames(full):
+    """The surname, and the last two names run together: "Jonathan Windy Boy" -> {"boy", "windyboy"}."""
+    parts = [_letters(p) for p in re.split(r"[\s,]+", full.strip())]
+    parts = [p for p in parts if p not in ("jr", "sr", "ii", "iii", "iv", "")]
+    return {parts[-1]} | ({parts[-2] + parts[-1]} if len(parts) > 2 else set()) if parts else set()
+
+
+def _near(heard, full):
+    return max([_score(heard, s) for s in surnames(full)] or [0])
+
+
 def _score(heard, sur):
     """How near the heard words are to a surname, trying their endings ("Jay Fitzpatrick", "Seekins Crow")."""
     best = 0.0
@@ -135,13 +157,13 @@ def turns(words, name, roster):
         raise ValueError("Which one: %s?" % " or ".join(sorted(same)))
     who = (full or same or [name])[0]
     sur, others = surname(who), [r for r in same if r != who]
-    rivals = {surname(r) for r in roster} - {sur}
+    rivals = [r for r in roster if surname(r) != sur]
     found, clear, ms = [], False, marks(words)
     for n, (i, start, heard, kind) in enumerate(ms):
         if kind != "call":
             continue
-        mine = _score(heard, sur)
-        best = max([_score(heard, r) for r in rivals] or [0])
+        mine = _near(heard, who)
+        best = max([_near(heard, r) for r in rivals] or [0])
         if mine < ENOUGH or best > mine or (best == mine and mine >= FAIR):
             continue
         letter = next((LETTERS.get(h, h) for h in heard[:-1] if len(LETTERS.get(h, h)) == 1), "")

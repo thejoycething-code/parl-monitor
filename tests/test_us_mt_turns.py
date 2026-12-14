@@ -65,6 +65,19 @@ class Turns(unittest.TestCase):
             got, who, _o = mt.turns(w, asked, ROSTER)
             self.assertEqual((1, "Kerri Seekins-Crowe"), (len(got), who))
 
+    def test_the_senate_chair_thanks_one_and_calls_the_next(self):
+        roster = ["Shane Morigeau", "Jeremy Trebas", "Jonathan Windy Boy", "Bruce Gillespie", "John Fuller"]
+        w = said("Senator Morigeau? Thank you, Mr. Chair. " + TALK + "Thank you, Senator Trebus. Thank you, Mr. Chair. Since nurses "
+                 "were mentioned. " + TALK + "Senator Windyboy. Thank you, Mr. Chairman. " + TALK + "Senator Gillespie. Thank you, "
+                 "Mr. Chair. A question for the sponsor about this bill and what it does for our schools? Senator Fuller, do you "
+                 "yield? Why did you bring it here? Mr. Chair, good senator, thank you for that question. " + TALK)
+        said_by = {n: [text_of(w, t) for t in mt.turns(w, n, roster)[0]] for n in roster}
+        self.assertNotIn("nurses", said_by["Shane Morigeau"][0])
+        self.assertTrue(said_by["Jeremy Trebas"][0].startswith("Thank you, Mr. Chair. Since nurses"))
+        self.assertEqual(1, len(said_by["Jonathan Windy Boy"]))
+        self.assertTrue(said_by["Bruce Gillespie"][0].endswith("bring it here?"), said_by["Bruce Gillespie"])
+        self.assertEqual([], said_by["John Fuller"])
+
     def test_named_in_passing(self):
         w = said("William is sponsored by Representative Gist. " + TALK + "Thank you, Representative Falk. " + TALK
                  + "I think that representative from Billings makes good arguments. " + TALK)
