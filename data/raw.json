@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 628398162,
+      "bytes": 638334231,
       "feeds": [
         "bills",
         "cl-senate-wayback",
@@ -6606,17 +6606,18 @@
         "prov-mb",
         "pt-rollcalls",
         "scotland",
+        "sd-speeches",
         "si",
         "uk-courts",
         "uncal",
         "undocs",
         "whatson"
       ],
-      "files": 18000,
-      "parts": 29,
+      "files": 18049,
+      "parts": 30,
       "published_by": "local",
-      "published_utc": "2026-12-14T21:31:12Z",
-      "sha256": "19ad7bc34755e60112f3c177d4862b9dd519a12a5d18325fa21780cecd022b81"
+      "published_utc": "2026-12-14T21:39:37Z",
+      "sha256": "a84ce841f49705c4f885fb0369ea95ffcfcd409976e547d4f34ef6451bbade07"
     },
     "captions": {
       "bytes": 2035476,
