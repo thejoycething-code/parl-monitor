@@ -398,6 +398,8 @@ def html_pass(conn, client, tax, wl, now, started, budget, gaps):
         return 0, 0, 0
     held = {r[0].split("-")[0][3:] for r in conn.execute("SELECT key FROM sd_events WHERE key LIKE 'sdh%'")}
     held &= {r[0].split("-")[0][3:] for r in conn.execute("SELECT key FROM sd_divisions WHERE key LIKE 'sdw%'")}
+    if os.environ.get("SD_WAYBACK_REDO") == "1":    # re-read every page after a reader fix
+        held = set()
     todo = sorted((p for p in pages if p not in held), key=int, reverse=True)
     print("sd-speeches-wayback: {0} archived Record page(s), {1} to read".format(len(pages), len(todo)))
     idx, read, ours, unplaced = name_index(conn), 0, 0, 0
