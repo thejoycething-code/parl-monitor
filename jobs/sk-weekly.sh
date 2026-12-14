@@ -98,6 +98,14 @@ if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
     fi
   fi
 fi
+# Positions the Kancelária NR SR sends us under the FOI Act (14 December 2026,
+# tools/sk_foi_supplied.py): the PDFs committed under data/sk/foi-supplied/,
+# checked against the open data's totals and stored as official supplied votes.
+# It reads files only; nothing is asked of nrsr.sk. Never fatal.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/sk_foi_supplied.py \
+    || echo "  [gap] sk-foi-supplied recorded gaps or failed; the next weekly reads again"
+fi
 # Positions owed since the vote pages closed (13 November 2026): the public
 # mirror github.com/zltastopa/nrsr-dochadzka holds 765 of them but declares no
 # licence (asked 7 November, its issue #1). --if-licensed asks GitHub for the
