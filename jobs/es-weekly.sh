@@ -76,8 +76,9 @@ fi
 # Their questions on our ground (tools/esr_questions.py, 11 December 2026): the
 # newest list pages of each type in Cantabria, Andalucía, La Rioja, Canarias,
 # Aragón, Extremadura and Castilla y León; item pages only for questions on our ground.
+# Ten minutes (14 December 2026): Castilla-La Mancha's list can't be sorted, so its whole year is read.
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
-  python3 tools/esr_questions.py --pages 2 --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  python3 tools/esr_questions.py --pages 2 --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
     || echo "  [gap] esr-questions: some regional question lists were not read; next run"
 fi
 # Forward regional agendas (tools/regional_agenda_step.sh, 16 October 2026):

@@ -581,3 +581,12 @@ CC-MAIN-2026-47 is a 400 or 403, Madrid's are of its transparency council, and N
 of their e-offices. Valencia let it in (about 3,000 page captures in three crawls), but the pages hold the list of
 leaders' questions to the president, which the Wayback Machine already gives, and no Diario of this legislature is listed. Seven of those lists were opened: 20 questions of
 the XI, none on our ground.
+
+**Castilla-La Mancha's weekly questions (14 December 2026).** The question search has no order, so the weekly
+run's two pages could miss a new question. It now reads every page of the current year (89 pages in December
+2026, about three minutes), and last year's too in January. All 2,225 of the 2026 questions were compared with the
+store that evening: none on our ground was missing. The newest questions have no date until the bulletin prints
+them (19 that evening); they are asked again until they have one.
+
+**Canarias (14 December 2026).** The parliament has published no plenary transcript after number 118 (12 May
+2026): its API, its index page and its home page all stop there.
