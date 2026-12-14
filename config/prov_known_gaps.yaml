@@ -19,15 +19,17 @@ nb:
       The 2010 general election report is not among the tabled documents of
       57-1 to 57-4 on legnb.ca (57-3 holds only the 2013 Kent by-election
       report), and Elections NB (electionsnb.ca and its gnb.ca pages) answers
-      our honest client 403, which is not worked around. The 57th Legislature's
-      votes carry no party (Christopher, 7 October 2026: "the 57th stays NULL").
+      our honest client 403, which is not worked around. The parties
+      come instead from the member lists in the Legislative Library's PDFs
+      (tools/nb_library_hansard.py, 14 December 2026).
   - contains: "the Hansard listing names no transcript for the session"
     reviewed: 2026-10-02
     why: >-
       legnb.ca publishes Hansard from the 58th Legislature's third session
       (November 2016); 56-4 to 58-2 list none ("available upon request through
-      the Legislative Library"), so those sessions' votes carry no party at
-      the vote. One gap per session.
+      the Legislative Library"), so the site gives no party at the
+      vote for those sessions. 56-4 and the 57th have theirs from the Library's
+      PDFs, the 58th from the election reports. One gap per session.
   # 58-4's Hansard listing (legnb.ca/en/house-business/hansard/58/4) links two
   # PDFs for the whole session, "03 2017-10-26b.pdf" and "30 2018-02-01b.pdf"
   # (fetched from the Mac Mini, 9 October 2026). The Legislative Library sent

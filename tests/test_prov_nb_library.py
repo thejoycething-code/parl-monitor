@@ -244,8 +244,46 @@ class Parties(unittest.TestCase):
         read, party = self.votes(58)
         self.assertEqual((read, party), (1, "Progressive Conservative Party of New Brunswick"))
 
-    def test_the_57th_is_left_without_one(self):
-        self.assertEqual(self.votes(57), (0, None))
+
+
+class OldMemberList(unittest.TestCase):
+    """2009 to 2014: the list is drawn a column at a time, in Corel's spaced
+    type, so only the place on the page pairs a name with its party."""
+
+    @staticmethod
+    def page():
+        row = lambda y, riding, code, name: [(6, 108.0, y, riding, 200.0), (6, 302.0, y, code, 320.0),  # noqa: E731
+                                             (6, 410.0, y, name, 500.0)]
+        rows = [row(624.0, "Dalhousi e-Rest igouche E ast", "(L)", "Hon. D onald A rseneault"),
+                row(615.0, "M onct on W est", "(L)", "L. Joan M Alpine- Stiles"),
+                row(606.0, "Fun dy-River  V alley", "(IND)", "Dr. Jim  P arrott"),
+                row(597.0, "M onct on N orth", "(PC )", "Ho n. M arie-Claude Bl ais, Q. C.")]
+        head = [(6, 210.0, 711.0, "LIST OF M EMBE RS  BY CONS TITUE NCY", 400.0),
+                (6, 206.0, 690.0, "Third S ession of t he 57t h L egi slative A ssem bly, 2012- 2013", 400.0)]
+        vacant = [(6, 108.0, 588.0, "Kent", 130.0)]
+        # column by column, as drawn
+        return head + [r[i] for i in range(3) for r in rows] + vacant
+
+    MEMBERS = {"donald-arseneault": ("Donald", "Arseneault"), "joan": ("Joan", "MacAlpine-Stiles"),
+               "jim-parrott": ("Jim", "Parrott"), "marie-claude-blais": ("Marie-Claude", "Blais"),
+               "claude-landry": ("Claude", "Landry"), "denis-landry": ("Denis", "Landry")}
+
+    def test_names_and_parties_are_paired_by_their_line(self):
+        session, rows = lib.member_list(self.page())
+        self.assertEqual(session, (57, 3))
+        self.assertEqual([c for c, _n in rows], ["L", "L", "IND", "PC"])
+        found, problems = lib.match_members(rows, self.MEMBERS)
+        self.assertEqual(problems, [])
+        self.assertEqual({k: p.split()[0] for k, p in found.items()},
+                         {"donald-arseneault": "Liberal", "joan": "Liberal", "jim-parrott": "Independent",
+                          "marie-claude-blais": "Progressive"})
+
+    def test_two_of_a_surname_are_told_apart_or_left(self):
+        found, _ = lib.match_members([("PC", "Dr. C laude Lan dry"), ("L", "Denis Lan dry")], self.MEMBERS)
+        self.assertEqual({k: p.split()[0] for k, p in found.items()},
+                         {"claude-landry": "Progressive", "denis-landry": "Liberal"})
+        found, problems = lib.match_members([("L", "Lan dry")], self.MEMBERS)
+        self.assertEqual((found, len(problems)), ({}, 1))
 
 
 if __name__ == "__main__":

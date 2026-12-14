@@ -1315,8 +1315,8 @@ pieces was taken for two columns and its lines cut in half, which had also
 scrambled pages of days already read from February 2015 on. To read days
 again after a reader fix, add `NB_LIBRARY_REREAD="2015-02-13 2016-11-02"`
 (first and last day). The same run reads the list of members at the front of
-a PDF when a division of the 58th Legislature or later has votes with no
-party at the vote (8 and 9 February 2018).
+a PDF when a division on that day has votes with no party at the vote (8 and 9
+February 2018, and every division of 56-4 and the 57th, 2009 to 2014).
 
 The reader (`src/ingest/prov_nb_library.py`) keeps
 each turn in the language it was spoken: 15,372 of the 71,375 turns are
