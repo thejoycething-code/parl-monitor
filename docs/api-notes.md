@@ -2457,3 +2457,10 @@ szót X-nek ... parancsoljon", each speaker's turn ending at the captions' next 
 in digits or words). `tools/hu_captions.py` keeps them in `hu_caption_record`, provisional and apart from the
 official tables, only for sitting days the official record does not cover; the edition shows them marked as
 from the broadcast. No names of who voted how: those come only from the official record.
+
+## Italian Senate's GitHub open data holds the 18th legislature too (14 December 2026)
+
+SenatoDellaRepubblica/OpenData at commit 1d7714d1 has Leg18/dump-{sedute,composizione,ddl,oggetti_trattazione,
+votazioni}-18.zip, the same layout as the 16th and 17th. Read from the cloud on 14 December: 6,478 bill
+readings, 7,683 votes, 11 quorum checks, every open vote's names adding up to its totals. dati.senato.it has
+refused us since 19 November, so the history plan's senato-18 period now reads these files ("senato-18-dump").

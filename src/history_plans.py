@@ -243,12 +243,12 @@ VOTES = [
                        ),
          hosts=("ws.parlament.ch", "www.parlament.ch")),
     Plan("it", "votes", "ready",
-         "Senate: dati.senato.it SPARQL (18th), its open data files on GitHub (16th, 17th); "
+         "Senate: its open data files on GitHub (16th to 18th); "
          "Camera: Openpolis (18th), the sitting records' PDFs (16th, 17th)",
          "2008-04-29",
-         "Each legislature twice: the Senate, then the Camera. The 18th's Senate votes are asked of "
-         "dati.senato.it (--no-camera), paced at 5 s and closed at its first refusal; the 17th's and "
-         "16th's are in the files the Senate publishes on GitHub (tools/it_senato_dump.py, CC BY 3.0; "
+         "Each legislature twice: the Senate, then the Camera. dati.senato.it refuses us (19 November "
+         "2026), so every legislature's Senate votes are read from the files the Senate publishes "
+         "on GitHub (tools/it_senato_dump.py, CC BY 3.0; "
          "they hold no vote of January to September 2017). Openpolis lists the 18th's Camera votes and "
          "none of the 17th's or 16th's, and dati.camera.it answers 503 (11 December 2026), so "
          "those two are read from the sitting records' vote annexes "
@@ -257,11 +257,9 @@ VOTES = [
              p for leg, s, e in ((18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22"),
                                  (16, "2008-04-29", "2013-03-14"))
              for p in (
-                 Period("senato-{0}".format(leg), s, e,
-                        ("tools/it_rollcalls.py", "--legislature", str(leg), "--no-camera",
-                         "--positions-chamber", "senato", "--budget-seconds", B), 1500)
-                 if leg == 18 else
-                 Period("senato-{0}".format(leg), s, e,
+                 # 14 December 2026: dati.senato.it refused the 18th from 19 November
+                 # (3,423 requests never sent); the GitHub files hold the 18th whole.
+                 Period("senato-{0}{1}".format(leg, "-dump" if leg == 18 else ""), s, e,
                         ("tools/it_senato_dump.py", "--legislature", str(leg),
                          "--budget-seconds", B), 600),
                  Period("camera-{0}".format(leg), s, e,

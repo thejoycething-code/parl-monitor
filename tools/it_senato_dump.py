@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""The Senate's bills, votes and senators' positions of the 16th and 17th
-legislatures (2008 to 2018), from its open data files on GitHub
-(src/it_senato_dump.py, 13 December 2026).
+"""The Senate's bills, votes and senators' positions of the 16th to 18th
+legislatures (2008 to 2022), from its open data files on GitHub
+(src/it_senato_dump.py, 13 December 2026; the 18th, 2018 to 2022, added 14 December).
 
     python3 tools/it_senato_dump.py --legislature 17 [--db PATH] [--files DIR]
 
@@ -173,7 +173,7 @@ def silent_months(sittings, voted):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--legislature", type=int, choices=(16, 17), required=True)
+    ap.add_argument("--legislature", type=int, choices=(16, 17, 18), required=True)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--files", help="a folder of zips already downloaded (kept)")
     ap.add_argument("--budget-seconds", type=float, help="accepted for the history backfill; one read is whole")
