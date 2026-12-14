@@ -1192,7 +1192,17 @@ SPEECHES += [
          "it_chamber --term N walks the legislature's sittings (MAX_WALK a run) from its first "
          "with a vote on dati.camera.it.",
          periods=chamber_terms("it", [(18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22"),
-                                      (16, "2008-04-29", "2013-03-14")], "www.camera.it", 1500),
+                                      (16, "2008-04-29", "2013-03-14")], "www.camera.it", 1500)
+         # 14 December 2026: each period above read 60 sittings and was marked done; "-r2"
+         # reads the rest (the cap is the budget now), and "term-19" is the sitting
+         # legislature before the weekly's window, which no period covered.
+         + tuple(Period("term-{0}-r2".format(t), s0, e0,
+                        ("tools/it_chamber.py", "--only", "speeches", "--term", str(t),
+                         "--since", s0, "--until", e0, "--budget-seconds", B), 1500)
+                 for t, s0, e0 in ((18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22")))
+         + (Period("term-19", "2022-10-13", WEEKLIES_FROM,
+                   ("tools/it_chamber.py", "--only", "speeches", "--term", "19", "--since",
+                    "2022-10-13", "--until", WEEKLIES_FROM, "--budget-seconds", B), 1500),),
          hosts=("www.camera.it", "dati.camera.it")),
 ]
 SPEECHES.append(

@@ -53,5 +53,29 @@ class ItalyTests(unittest.TestCase):
         self.assertEqual(list(it_chamber.known_sittings(conn)), [10])
 
 
+    def test_a_history_period_is_not_capped_at_the_weeklys_sixty_and_a_cap_leaves_it_partial(self):
+        # 14 December 2026: each legislature's period read 60 sittings and was marked done.
+        def run_walk(until, sittings):
+            asked = []
+            client = mock.Mock()
+            client.get_text.side_effect = lambda url, feed, slug, **kw: asked.append(slug) or slug
+            run = mock.Mock(term="17", since="2013-03-15", until=until, today="2026-12-14",
+                            client=client, dry_run=True, stopped=False)
+            run.out_of_time.return_value = False
+            with mock.patch.object(it_chamber, "known_sittings", return_value={}), \
+                    mock.patch.object(it_chamber, "walk_start",
+                                      return_value=(1, list(range(1, sittings + 1)))), \
+                    mock.patch.object(it_chamber, "turns_of",
+                                      side_effect=lambda page: [{"x": 1}]
+                                      if int(page.rsplit("-", 1)[1]) <= sittings else []), \
+                    mock.patch.object(it_chamber, "page_date", return_value="2014-01-01"), \
+                    mock.patch.object(it_chamber, "process"):
+                it_chamber.speeches(run)
+            return len(asked), run.stopped
+        self.assertEqual(run_walk("2018-03-22", 90)[0], 90 + it_chamber.EMPTY_STOP)
+        with mock.patch.object(it_chamber, "MAX_WALK_HISTORY", 30):
+            self.assertEqual(run_walk("2018-03-22", 90), (30, True))
+        self.assertEqual(run_walk(None, 90), (60, True))
+
 if __name__ == "__main__":
     unittest.main()
