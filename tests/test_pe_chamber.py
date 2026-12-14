@@ -148,6 +148,31 @@ class RunTests(unittest.TestCase):
         pc.process(run, "diario/b", "2016-06-14", "13.ª Sesión", "https://x", [], {})
         self.assertTrue(run.only_permanent_gaps())
 
+    def test_the_two_chambers(self):
+        page = ('<tr><td>12/12/2026</td><td><a href="https://s/2026/12/16_ctt_12.dic_.2026Senado.pdf">x</a></td></tr>'
+                '<tr><td data-search="02/12/2026">02/12/2026</td><td><span class="snp26-sesion-texto">Sesión del '
+                'miércoles</span></td><td><a href="https://s/2026/12/PLO-2026-15-SENADO-1.pdf">x</a></td></tr>')
+        rows = pc.chamber_sittings(page)                # the 12 December sitting has no transcript yet
+        self.assertEqual(rows, [("2026-12-02", "PLO-2026-15-SENADO", "Sesión del miércoles",
+                                 "https://s/2026/12/PLO-2026-15-SENADO-1.pdf")])
+        self.conn.execute("INSERT INTO pe_members (member_key, chamber, name, period, first_seen, last_seen) "
+                          "VALUES ('senado/lopez', 'senado', 'López Chau Nava, Pablo Alfonso', '2026-2031', 'x', 'x')")
+        asked, old = [], pc.pdf_text
+        client = SimpleNamespace(get_bytes=lambda url, *a, **k: asked.append(url) or page.encode("utf-8"))
+        run = cs.Run("pe", self.conn, client, "2026-12-14", "2026-10-15",
+                     SimpleNamespace(exhausted=lambda: False), cs.load_taxonomies("pe"), log=lambda *_: None)
+        run.until = None
+        pc.pdf_text = lambda raw: "El señor LÓPEZ CHAU NAVA (AN).— El aborto no es un derecho.\n"
+        try:
+            pc.speeches(run)
+        finally:
+            pc.pdf_text = old
+        self.assertFalse([u for u in asked if pc.HOST in u])            # the old Congress is not asked
+        row = self.conn.execute("SELECT chamber, debate, speaker, party, person_id, date FROM pe_speeches "
+                                "WHERE doc_id='senado/PLO-2026-15-SENADO'").fetchone()
+        self.assertEqual(tuple(row), ("Senado", "Senado, Sesión del miércoles", "Pablo Alfonso López Chau Nava", "AN",
+                               "senado/lopez", "2026-12-02"))
+
     def test_the_run_keeps_to_its_window(self):
         asked = []
 

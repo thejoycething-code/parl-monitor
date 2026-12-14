@@ -82,6 +82,13 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/pq_answers.py --cc pe --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
     || [ $? -eq 3 ] || echo "  [gap] pe-pq-answers failed; last week's answers stand"
 fi
+# What was said in the two chambers (tools/pe_chamber.py, 14 December 2026):
+# the Senate's and the Diputados' new transcripts, two pages and the PDFs not
+# read yet; the years before by the history backfill. Never stops the run.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/pe_chamber.py --only speeches --budget-seconds "$(bash tools/collector_budget.sh 240 "$SECONDS" 300)" \
+    || [ $? -eq 3 ] || echo "  [gap] pe-chamber failed; the next run retries"
+fi
 # Ministers (29 October 2026, tools/pull_latam_ministers.py) for the Latam
 # edition's Ministers page (src/country_ministers_page.py): gob.pe's list and each minister's page (20 requests), at least
 # 3 s apart through src/robots_guard. Name, post, start date and appointing

@@ -125,7 +125,7 @@ SOURCES = {
     # Guatemala (19 November 2026, tools/gt_chamber.py).
     "gt": "Diario de Sesiones of the Congreso (PDFs sent under LAIP request 727-2026)",
     # Peru (10 December 2026, tools/pe_chamber.py).
-    "pe": "Diario de los Debates (congreso.gob.pe), 1993 to July 2026",
+    "pe": "Diario de los Debates (congreso.gob.pe), 1992 on",
     # Uruguay (13 December 2026, tools/uy_chamber.py).
     "uy": "Diario de Sesiones (diputados.gub.uy), February 2020 on",
     # Colombia (13 December 2026, tools/co_chamber.py).
