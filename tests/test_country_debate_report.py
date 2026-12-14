@@ -360,10 +360,10 @@ class CheckTests(unittest.TestCase):
         # HR, SK, PL and BR since their speeches (11 October 2026, gaps-speeches);
         # IT, PT, AR and HU since theirs (21 October 2026, speeches-questions);
         # Canada through its own source (22 October 2026, ca-debate-report);
-        # MX since its speeches (29 October 2026).
+        # MX since its speeches (29 October 2026); BO, EC and HN since theirs.
         self.assertEqual(set(cdr.COUNTRIES), {"nl", "ch", "at", "fr", "be", "hr", "sk", "pl",
                                               "br", "it", "pt", "ar", "hu", "mx", "ca", "do", "gt", "pe", "uy", "co",
-                                              "pa", "cl"})
+                                              "pa", "cl", "bo", "ec", "hn"})
 
 
 if __name__ == "__main__":

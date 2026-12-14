@@ -175,6 +175,7 @@ def speeches(run):
         if status == "read" and (old == READER or not getattr(run, "until", None)):
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
+                run.conn.commit()      # no write is held across the next request
             continue
         if run.out_of_time("speeches", fetched):
             return
@@ -230,6 +231,7 @@ def speeches(run):
             if not run.dry_run:
                 cs.mark_read(run.conn, CC, file_id, "speech-file", date, None, 1,
                              1 if hit else 0, len(text), run.today)
+                run.conn.commit()      # a speech and its mark together, before the next request
         complete = done >= len(items)
         prior = run.conn.execute("SELECT matched FROM at_record_reads WHERE doc_id=?",
                                  (doc_id,)).fetchone()
