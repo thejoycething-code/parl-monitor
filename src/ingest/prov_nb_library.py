@@ -1,4 +1,4 @@
-"""New Brunswick Hansard 2009-2016, from the Legislative Library's PDFs.
+"""New Brunswick Hansard 2009-2019, from the Legislative Library's PDFs.
 
 THE SOURCE (16 November 2026): legnb.ca publishes Hansard from session 58-3
 (November 2016) on; earlier transcripts are "available upon request through
@@ -6,6 +6,9 @@ the Legislative Library" (prov_nb_hansard.list_days). Chris asked; the
 Library (Tom Stillwell, leglibbib@legnb.ca) emailed every House transcript
 from November 2009 (56-4) to November 2016 as PDFs, about ten to an email,
 named "<sitting> <date>c.pdf" ("54 2013-06-18c.pdf", "13 2009-12-08 c.pdf").
+On 14 December 2026 it (Jessica Larocque) sent the 89 sitting days legnb.ca
+lists no transcript for after that: 3 November 2016 to 16 March 2018, and
+eight days between 14 December 2018 and 13 June 2019.
 They are not online anywhere, so they are read from a folder
 (tools/nb_library_hansard.py --dir), never fetched.
 
@@ -43,6 +46,8 @@ LANGUAGE = "en"
 TOP, BOTTOM = 700.0, 40.0
 PARA_GAP = 20.0
 COLUMN_CUT = 300.0
+GUTTER = 8.0
+REACH = 30.0
 SUPER_RISE = 8
 
 _ORD = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6}
@@ -79,6 +84,7 @@ _NARRATED = re.compile(
 _NARRATED_FR = re.compile(
     r"^(?P<l>(?:" + _HON + r"\s*(?:" + _TITLE + r"\s*)?|" + _TITLE + r"\s*)[^,:]{1,50}?)\s+"
     r"(?:reprend|prend la parole|propose)\b[^:]{0,300}?\ben ces termes\s*:\s*(?P<r>.*)$", re.S)
+_INITIAL_M = re.compile(r"^Hon\.\s*M\. [A-ZÀ-Þ][\w’'\-]+$")
 # The record opens on "Daily Sitting 54 / Assembly Chamber," or, on a day
 # whose first words were French, "Jour de séance 03 / Chambre de
 # l'Assemblée législative le jeudi 7 novembre 2013".
@@ -119,13 +125,9 @@ def paragraphs(frags):
     lines, in reading order; running heads and clock lines dropped."""
     frags = [f for f in frags if not ((f[1] <= 1 and f[2] <= 1) or f[2] > TOP or f[2] < BOTTOM)]
     # A few days came as the "b" edition, two columns of the same as-spoken
-    # text (25 November 2010: lines start at x 72 and x 324). A page where a
-    # third or more of the line starts are past the middle is read left
-    # column, then right.
-    starts = collections.defaultdict(lambda: [0, 0])
-    for page, x, y, t, x_end in frags:
-        starts[page][x >= COLUMN_CUT] += 1
-    two = {p for p, (left, right) in starts.items() if right * 2 >= left and right >= 10}
+    # text (25 November 2010: lines start at x 72 and x 324). Such a page is
+    # read left column, then right.
+    two = two_column_pages(frags)
     lines = collections.defaultdict(list)
     for page, x, y, t, x_end in frags:
         col = 1 if page in two and x >= COLUMN_CUT else 0
@@ -186,7 +188,8 @@ def parse_paragraphs(paras):
             continue
         m = _narrated(p) or _LABEL.match(p)
         if m and len(m.group("l").split()) <= 7:
-            blocks.append(("label", fix_label(m.group("l").strip()), m.group("r").strip()))
+            label = m.group("l").strip()
+            blocks.append(("label", label if _INITIAL_M.match(label) else fix_label(label), m.group("r").strip()))
         elif p.startswith("(") or p.startswith("["):
             blocks.append(("proc", p))
         else:
@@ -195,6 +198,26 @@ def parse_paragraphs(paras):
     for t in turns:
         t["language"] = language_of(" ".join(t["paras"])) if t["paras"] else "en"
     return turns
+
+
+class InitialM:
+    """'Hon. M. Wilson' in an English paragraph is Mary Wilson by her initial
+    (2019, beside Sherry Wilson), not 'Hon. Mr. Wilson'. The label is asked
+    as printed first, and as 'Mr.' only when no minister has that initial
+    ('Hon. M. Williams', 2011). "L'hon. M. ..." is French for 'Hon. Mr.' and
+    never comes here as 'M.' (fix_label)."""
+
+    def __init__(self, inner):
+        self.inner = inner
+
+    def __getattr__(self, name):
+        return getattr(self.__dict__["inner"], name)
+
+    def resolve(self, raw, date, legislature=None, document=None):
+        key, how = self.inner.resolve(raw, date, legislature, document=document)
+        if key or not _INITIAL_M.match(raw or ""):
+            return key, how
+        return self.inner.resolve(fix_label(raw), date, legislature, document=document)
 
 
 def fix_label(label):
@@ -239,14 +262,35 @@ def heading(p, nxt):
         and bool(_LABEL.match(nxt) or _narrated(nxt)))
 
 
+def two_column_pages(frags):
+    """The pages set in two columns: those where most of the lines reaching
+    the right half of the page BEGIN there, after a gutter (or with nothing
+    to their left), instead of running on from the left half.
+
+    Where a fragment starts is not enough (14 December 2026). Word draws a
+    line in several pieces, and on 24 March, 1 and 17 November 2017 so many
+    pieces started past the middle that the old test (a third of the
+    fragments) took a one-column record for two and cut each line in half:
+    "I sat a room. Now, I sit at the back"."""
+    rows = collections.defaultdict(list)
+    for page, x, y, t, x_end in frags:
+        if BOTTOM <= y <= TOP and t.strip():
+            rows[(page, round(y))].append((x, x_end))
+    count = collections.defaultdict(lambda: [0, 0])
+    for (page, _y), row in rows.items():
+        if max(x_end for _x, x_end in row) < COLUMN_CUT + REACH:
+            continue                     # a short line says nothing
+        left = [x_end for x, x_end in row if x < COLUMN_CUT]
+        right = [x for x, _x_end in row if x >= COLUMN_CUT]
+        split = bool(right) and (not left or min(right) - max(left) >= GUTTER)
+        count[page][split] += 1
+    return {p for p, (whole, split) in count.items() if split >= 10 and split > whole}
+
+
 def two_column(frags):
     """True for the "b" edition: most pages carry a second column."""
-    starts = collections.defaultdict(lambda: [0, 0])
-    for page, x, y, t, x_end in frags:
-        if BOTTOM <= y <= TOP:
-            starts[page][x >= COLUMN_CUT] += 1
-    two = sum(1 for left, right in starts.values() if right * 2 >= left and right >= 10)
-    return two * 2 > len(starts)
+    pages = {f[0] for f in frags if BOTTOM <= f[2] <= TOP}
+    return len(two_column_pages(frags)) * 2 > len(pages)
 
 
 def parse_pdf(raw):

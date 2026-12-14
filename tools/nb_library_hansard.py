@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""New Brunswick Hansard 2009-2016 from the Legislative Library's PDFs.
+"""New Brunswick Hansard 2009-2019 from the Legislative Library's PDFs.
 
     python3 tools/nb_library_hansard.py --dir ~/runner/nb-library-hansard
     python3 tools/nb_library_hansard.py --dir DIR --dry-run       # list, store nothing
     python3 tools/nb_library_hansard.py --dir DIR --refresh       # re-read days read cleanly
 
 legnb.ca publishes Hansard from session 58-3 (November 2016) on; the Library
-emailed everything before that as PDFs on 16 November 2026 (the reader,
+emailed everything before that as PDFs on 16 November 2026, and the 89 days
+missing from the site after it on 14 December 2026 (the reader,
 src/ingest/prov_nb_library.py, says what they look like). This reads every
 PDF in --dir into the same tables the weekly's NB reader writes
 (prov_speeches, prov_speech_sittings, gaps feed prov-nb-speeches), keyed
@@ -32,11 +33,53 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, prov_classify as pc, prov_speeches as sp  # noqa: E402
-from src.ingest import prov_nb_hansard as nbh, prov_nb_library as lib  # noqa: E402
-from src.prov_fetch import Context  # noqa: E402
+from src import db, drain, prov_classify as pc, prov_names as pn, prov_speeches as sp, prov_store as ps  # noqa: E402
+from src.ingest import prov_nb as nb, prov_nb_hansard as nbh, prov_nb_library as lib  # noqa: E402
+from src.prov_fetch import Context, Unreadable, pdf_text  # noqa: E402
 
 PROV = "nb"
+
+# The 57th Legislature and 56-4 stay without a party at the vote until Chris
+# says otherwise (7 October 2026), though these PDFs print the lists too.
+PARTY_FROM = 58
+
+
+def read_parties(ctx, days, log=print):
+    """Party at the vote from the "List of Members by Constituency" in the
+    Library's copy of a division day whose votes have none (8 and 9 February
+    2018: legnb.ca lists no Hansard for either). Stored as the same dated
+    terms the weekly's reader makes from a list online (prov_nb.
+    fetch_party_lists), then written onto the votes. Returns days read."""
+    conn, read = ctx.conn, 0
+    owed = {r[0] for r in conn.execute(
+        "SELECT DISTINCT d.date FROM prov_divisions d JOIN prov_votes v USING (division_key) "
+        "WHERE d.prov=? AND d.legislature>=? AND v.member_key IS NOT NULL AND v.party_at_vote IS NULL",
+        (PROV, PARTY_FROM))}
+    for day in days:
+        if day["date"] not in owed or day["legislature"] < PARTY_FROM:
+            continue
+        with open(day["path"], "rb") as f:
+            raw = f.read()
+        try:
+            parsed = nb.parse_member_list(pdf_text(raw, pages=range(10)))
+        except Unreadable as exc:
+            ctx.gap("nb library {0}: {1}; no member list read".format(day["date"], exc))
+            continue
+        here = (day["legislature"], day["session"])
+        if not parsed or not parsed["rows"] or (parsed["session"] and parsed["session"] != here):
+            ctx.gap("nb library {0}: no list of members for {1}-{2}".format(day["date"], *here))
+            continue
+        pairs, problems = nb.resolve_member_list(parsed, pn.Resolver.from_conn(conn, PROV), day["date"], here[0])
+        for p in problems:
+            ctx.gap("nb library {0}: member list: {1}".format(day["date"], p))
+        for key, party in pairs:
+            ps.extend_term(conn, PROV, key, here[0], party, None, day["date"], nb.PARTY_SOURCE, party_dated=True)
+        n, with_party = ps.refresh_party(conn, PROV, pn.Resolver.from_conn(conn, PROV), *here)
+        conn.commit()
+        read += 1
+        log("  nb {0}: party of {1} member(s) read; {2}/{3} votes of {4}-{5} now carry one".format(
+            day["date"], len(pairs), with_party, n, *here))
+    return read
 
 
 def run(conn, folder, limit=None, budget_seconds=drain.DEFAULT_S, dry_run=False, refresh=False,
@@ -54,16 +97,17 @@ def run(conn, folder, limit=None, budget_seconds=drain.DEFAULT_S, dry_run=False,
         len(days), folder, len(good), " ".join(sessions) or "none",
         ", {0} unreadable".format(len(bad)) if bad else ""))
     tax, fr_tax, wl = pc.load_taxonomy(), pc.load_french_taxonomy("qc"), pc.load_watchlist(PROV)
-    stats = sp.collect_days(ctx, good, lib.read_day, lambda day: nbh.resolver(ctx), tax, wl,
+    stats = sp.collect_days(ctx, good, lib.read_day, lambda day: lib.InitialM(nbh.resolver(ctx)), tax, wl,
                             language="en", fr_tax=fr_tax)
     if not dry_run:
+        read_parties(ctx, good, log)
         db.record_gaps(conn, ctx.feed, ctx.gaps)
         conn.commit()
         n_fr = conn.execute("SELECT COUNT(*) FROM prov_speeches WHERE prov='nb' AND language='fr' "
-                            "AND date < '2016-11-01'").fetchone()[0]
-        n = conn.execute("SELECT COUNT(*) FROM prov_speeches WHERE prov='nb' AND date < '2016-11-01'").fetchone()[0]
+                            "AND source_url IS NULL").fetchone()[0]
+        n = conn.execute("SELECT COUNT(*) FROM prov_speeches WHERE prov='nb' AND source_url IS NULL").fetchone()[0]
         log("nb library: this run {0}".format(", ".join("{0}={1}".format(k, v) for k, v in sorted(stats.items()))))
-        log("  store: {0} NB speech(es) on our ground before November 2016, {1} of them in French".format(n, n_fr))
+        log("  store: {0} NB speech(es) on our ground from the Library's PDFs, {1} of them in French".format(n, n_fr))
     return stats, ctx.gaps
 
 
