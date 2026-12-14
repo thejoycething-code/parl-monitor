@@ -664,6 +664,28 @@ class SpokenRollCalls(unittest.TestCase):
         self.assertEqual(pe.with_roster(cover, 66, "2020-06-30")["members"][0]["key"], "sonny-gallant")
         self.assertIn("robert-mitchell", {m["key"] for m in pe.with_roster(cover, 66, "2020-06-30")["members"]})
 
+    def test_a_stored_member_without_a_party_takes_the_listed_one_of_the_day(self):
+        cover = {"speaker": None, "members": [{"key": "bush-dumville", "riding": "West Royalty-Springvale",
+                                               "name": "Bush Dumville", "given": "Bush", "surname": "Dumville",
+                                               "party": None, "role": ""}]}
+        party = lambda d: {m["key"]: m["party"] for m in pe.with_roster(cover, 65, d)["members"]}["bush-dumville"]  # noqa: E731
+        self.assertEqual([party("2017-12-20"), party("2018-05-02")], ["Liberal", "Independent"])
+
+    def test_stored_votes_are_filled_and_a_stored_party_is_left(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE prov_divisions (division_key, prov, legislature, date)")
+        conn.execute("CREATE TABLE prov_votes (division_key, member_key, party_at_vote)")
+        conn.executemany("INSERT INTO prov_divisions VALUES (?,?,?,?)", [
+            ("a", "pe", 65, "2017-12-20"), ("b", "pe", 65, "2018-05-02"), ("c", "pe", 64, "2014-05-13"),
+            ("d", "yt", 65, "2018-05-02")])
+        conn.executemany("INSERT INTO prov_votes VALUES (?,?,?)", [
+            ("a", "bush-dumville", None), ("b", "bush-dumville", None), ("b", "nobody-listed", None),
+            ("c", "colin-lavie", "kept"), ("d", "bush-dumville", None)])
+        self.assertEqual(pe.fill_listed_parties(conn), 2)
+        self.assertEqual([p for (p,) in conn.execute("SELECT party_at_vote FROM prov_votes ORDER BY rowid")],
+                         ["Liberal", "Independent", None, "kept", None])
+        self.assertEqual(pe.fill_listed_parties(conn), 0)
+
     def test_the_days_own_hansard_is_counted_once(self):
         """The session's list is made from the first day read, so it holds
         every other day's Hansard already."""

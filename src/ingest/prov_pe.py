@@ -564,13 +564,32 @@ def with_roster(cover, legislature, date, roster=None):
     cover = dict(cover, members=[m for m in cover["members"] if m["key"] not in away])
     # The listed district stands over a stored one: a Journal's misprint
     # ("Rustico-Emeraly") can be the one the store holds.
-    members = [dict(m, riding=sitting[m["key"]]["riding"]) if m["key"] in sitting else m for m in cover["members"]]
+    # So does its party where the stored cover has none: a Journal's members
+    # print none, and the stored blank hid the listed party on 855 votes of
+    # 2015 to 2022 (14 December 2026).
+    members = [dict(m, riding=sitting[m["key"]]["riding"], party=m.get("party") or sitting[m["key"]]["party"])
+               if m["key"] in sitting else m for m in cover["members"]]
     held = {pn.fold(m.get("riding") or "") for m in members}
     keys = {m["key"] for m in members}
     add = [{"key": r["key"], "name": r["name"], "given": r["given"], "surname": r["surname"],
             "riding": r["riding"], "party": r["party"], "role": ""}
            for r in sitting.values() if pn.fold(r["riding"]) not in held and r["key"] not in keys]
     return {"speaker": cover["speaker"], "members": members + add}
+
+
+def fill_listed_parties(conn, roster=None):
+    """Give the stored votes that name a member and no party the party the
+    hand-listed roster dates to that day. A party already stored is never
+    touched. Returns the votes filled."""
+    n = 0
+    for r in roster if roster is not None else load_rosters():
+        if r.get("party"):
+            n += conn.execute(
+                "UPDATE prov_votes SET party_at_vote=? WHERE member_key=? AND party_at_vote IS NULL AND division_key IN "
+                "(SELECT division_key FROM prov_divisions WHERE prov=? AND legislature=? AND date>=? AND date<?)",
+                (r["party"], r["key"], PROV, int(r["legislature"]), str(r.get("from") or ""),
+                 str(r.get("to") or "9"))).rowcount
+    return n
 
 
 def session_texts(ctx, legislature, session, date, text):
@@ -932,4 +951,6 @@ def collect(ctx, session=None, roster=True, bills=True):
         stats["leftovers_marked"] = len(left)
     ctx.conn.commit()
     stats["merged_keys"] = len(ps.merge_split_members(ctx.conn, PROV, log=ctx.log))
+    stats["parties_filled"] = fill_listed_parties(ctx.conn)
+    ctx.conn.commit()
     return stats

@@ -14,6 +14,10 @@ resolve_division, the tally check included. Nothing is fetched. Only a
 division that has a reviewed fact AND is stored untrusted or with a member
 unknown is looked at, and it is written only when the check then passes in
 full; otherwise it stays exactly as it was.
+
+--prov pe is the same idea for Prince Edward Island's listed members: the
+stored votes with no party take the one config/prov_pe_rosters.yaml dates to
+the day (prov_pe.fill_listed_parties).
 """
 
 from __future__ import annotations
@@ -39,6 +43,11 @@ def owed(conn, prov):
 
 def run(conn, prov, dry_run=False, log=print):
     reader = importlib.import_module("src.ingest.prov_{0}".format(prov))
+    if prov == "pe":
+        filled = reader.fill_listed_parties(conn)
+        log("pe: {0} vote(s) given the listed member's party".format(filled))
+        conn.rollback() if dry_run else conn.commit()
+        return filled
     reviewed = pn.ReviewedDivisions.load(prov)
     base = reader.make_resolver(conn)
     resolver = pn.Aliased(base, pn.load_aliases(prov), base=base)
@@ -84,7 +93,7 @@ def run(conn, prov, dry_run=False, log=print):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--prov", required=True, choices=("yt",))
+    ap.add_argument("--prov", required=True, choices=("yt", "pe"))
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
