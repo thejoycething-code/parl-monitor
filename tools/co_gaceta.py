@@ -705,7 +705,9 @@ def peek(client, year, number):
     try:
         head = client.get_bytes(url, FEED, slug + "-head", first_bytes=HEAD_BYTES, archive=False)
     except FetchError as exc:
-        if _status(exc) == 404:
+        # 416: the copy is an empty file (Gaceta 84 of 2023). A hole like a 404,
+        # asked again with the holes, not an error that ends the year's scan.
+        if _status(exc) in (404, 416):
             return None, ""
         raise
     if not head.startswith(b"%PDF"):
