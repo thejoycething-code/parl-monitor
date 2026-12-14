@@ -183,6 +183,31 @@ class Reader(unittest.TestCase):
         self.assertTrue(dict(ch.parse_cb_list(page))["cb:diario-de-sesion-no-36-fasc311"].endswith(
             "/diario-de-sesion-n%C2%BA-36-fasc311"))
 
+    def test_andalucia_asks_for_every_diario_of_the_legislature(self):
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(url)
+                return ""
+        c = self.ctx(Client())
+        ch.andalucia(c)
+        self.assertIn("legislatura=13&desderango=1&hastarango=999", asked[0])
+        self.assertIn("sinpaginacion=1", asked[0])
+        self.assertEqual(c.gaps, 1)          # an empty list is said, never taken for "nothing new"
+
+    def test_the_legislature_before_is_read_only_when_asked_for(self):
+        self.assertFalse(set(ch.PAST) & set(ch.READERS))
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(url)
+                return ""
+        for fn in ch.PAST.values():
+            fn(self.ctx(Client()))
+        self.assertIn("legislatura=12&", asked[0])
+
     def test_cantabria_reading_stops_at_the_legislature_before(self):
         link = '<a href="/publicaciones/diariodesesion/diario-de-sesion-no-{0}">x</a>'
         pages = [link.format("2-a11"), link.format("9-b11") + link.format("8-b-fasc211"), link.format("1-a11"),
