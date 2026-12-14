@@ -1,5 +1,5 @@
 """Peru's plenary speeches from the Diario de los Debates (tools/pe_chamber.py,
-10 December 2026). Fixtures: three rows of the sittings' list and a passage of
+10 December 2026). Fixtures: three rows of the sittings' list (ReadViewEntries) and a passage of
 the sitting of 14 June 2016, as the Congress serves them. No network."""
 import json
 import os
@@ -23,12 +23,44 @@ def fix(name):
 
 class ParseTests(unittest.TestCase):
     def test_the_list(self):
-        rows = pc.sittings(fix("list.html"))
-        self.assertGreaterEqual(len(rows), 2)
-        date, unid, title, url = rows[0]
-        self.assertRegex(date, r"^20\d\d-\d\d-\d\d$")
-        self.assertIn("Sesión", title)
+        rows, last, n = pc.list_page(fix("list.xml"))
+        self.assertEqual((last, n, len(rows)), ("5.1.1.2.8", 4, 2))     # a heading and a conflict are no sitting
+        date, unid, title, url, pdf = rows[0]
+        self.assertEqual((date, title), ("2000-05-03", "Sesión Nro 3"))
         self.assertTrue(url.endswith(unid + "?OpenDocument"))
+        self.assertTrue(pdf.endswith("05256D6E0073DFE9052576CE0077E0FD/$FILE/SLO-1999-3.pdf"))
+        self.assertEqual((rows[1][2], rows[1][4]), ("Constancia", None))
+
+    def test_the_list_is_asked_again_from_its_last_row(self):
+        asked = []
+
+        def get(url, *a, **k):
+            asked.append(url.split("start=")[1].split("&")[0])
+            return fix("list.xml").encode("utf-8")
+        self.assertEqual(len(pc.sittings(SimpleNamespace(get_bytes=get))), 2)
+        self.assertEqual(asked, ["1", "5.1.1.2.8"])
+
+    def test_a_pdfs_turns(self):
+        t = pc.pdf_turns(
+            "El RELATOR da lectura:\n\nEl señor PRESIDENTE. Sólo quería hacer\nuna precisión, doctor Alva Orlandini.\n"
+            "El señor ALVA\nORLANDINI (CODE-AP).\nEs sobre las dos votaciones.\n\nLo dice el señor Pérez.\n"
+            "La señora CHÁVEZ COSSÍO.\x97 Presidente: gracias.\n")
+        self.assertEqual([(x["label"], x["bracket"], x["role"]) for x in t],
+                         [("PRESIDENTE", "", "chair"), ("ALVA ORLANDINI", "CODE-AP", "member"),
+                          ("CHÁVEZ COSSÍO", "", "member")])
+        self.assertEqual(t[1]["text"], "Es sobre las dos votaciones.\nLo dice el señor Pérez.")
+        self.assertEqual(t[2]["text"], "Presidente: gracias.")
+
+    def test_an_empty_page_is_read_from_its_pdf(self):
+        asked, old = [], pc.pdf_text
+        client = SimpleNamespace(get_bytes=lambda url, *a, **k: asked.append(url) or b"<html></html>")
+        pc.pdf_text = lambda raw: "El señor ALVA ORLANDINI (CODE-AP).\nUno.\n"
+        try:
+            said, at = pc.transcript(client, "u", "page", "pdf")
+            self.assertEqual((at, asked, said[0]["text"]), ("pdf", ["page", "pdf"], "Uno."))
+            self.assertEqual(pc.transcript(client, "u", "page", None), ([], "page"))
+        finally:
+            pc.pdf_text = old
 
     def test_the_turns(self):
         t = pc.turns(fix("transcript.html"))
@@ -40,6 +72,17 @@ class ParseTests(unittest.TestCase):
         # the record's own note is nobody's words
         self.assertFalse([x for x in t if "Representación Nacional, puesta de pie" in x["text"]])
         self.assertEqual(by["PRESIDENTE"]["role"], "chair")
+
+    def test_how_the_record_prints_a_speaker(self):
+        for line, label, bracket, role in (
+                ("El señor CÁCERES VELÁSQUEZ, Róger (FNTC).— Sí.", "CÁCERES VELÁSQUEZ, Róger", "FNTC", "member"),
+                ("El señor ABOGADO DEFENSOR, doctor Luis Corvetto Cabrera.— Sí.",
+                 "ABOGADO DEFENSOR, doctor Luis Corvetto Cabrera", "", "member"),
+                ("La señora PABLO MEDINA (ID) — Sí.", "PABLO MEDINA", "ID", "member"),
+                ("La señora PRESIDENTA (Lady Camones Soriano.— Sí.", "PRESIDENTA", "Lady Camones Soriano", "chair")):
+            t, = pc.turns("<p>" + line)
+            self.assertEqual((t["label"], t["bracket"], t["role"], t["text"]), (label, bracket, role, "Sí."))
+        self.assertEqual(pc.turns("<p>El señor Pérez.— No."), [])
 
     def test_roles(self):
         self.assertEqual(pc.role_of("PRESIDENTA"), "chair")
@@ -73,6 +116,32 @@ class RunTests(unittest.TestCase):
         self.assertTrue(json.loads(rows[0][3]))
         self.assertEqual(len(rows), 2)
         self.assertFalse(pc.due(self.conn, "diario/a"))
+        self.conn.execute("UPDATE pe_record_reads SET version='pe-1'")
+        self.assertTrue(pc.due(self.conn, "diario/a"))
+
+    def test_a_reread_parts_two_speakers_and_keeps_the_ids(self):
+        run = cs.Run("pe", self.conn, None, "2026-12-14", "2011-07-27", None,
+                     cs.load_taxonomies("pe"), log=lambda *_: None)
+        page = ("<p>El señor LEÓN RIVERA (PP).— Gracias, ministra.</p>"
+                "<p>La señora MINISTRA DE SALUD, Midori de Habich Rospigliosi.— No al aborto.</p>"
+                "<p>La señora TAIT VILLACORTA.— El aborto es un crimen.</p>")
+        said = pc.turns(page)
+        self.assertEqual([i for i, _ in pc.numbered("d", said)], ["d#1", "d#1.1", "d#2"])
+        self.conn.execute("INSERT INTO pe_speeches (speech_id, doc_id, text, areas) VALUES "
+                          "('d#1', 'd', 'Gracias, ministra. La señora MINISTRA: No al aborto.', '[1]')")
+        pc.process(run, "d", "2014-06-14", "13.ª Sesión", "https://x", said, pc.rosters(self.conn))
+        rows = self.conn.execute("SELECT speech_id, speaker, text, areas='[]' FROM pe_speeches "
+                                 "ORDER BY speech_id").fetchall()
+        self.assertEqual(rows[0][0::2] + rows[0][3:], ("d#1", "Gracias, ministra.", 1))
+        self.assertEqual(rows[1][:2], ("d#1.1", "MINISTRA DE SALUD, Midori de Habich Rospigliosi"))
+        self.assertEqual([r[0] for r in rows], ["d#1", "d#1.1", "d#2"])
+
+    def test_a_given_name_tells_two_members_apart(self):
+        roster.store_roster(self.conn, 2006, {"CÁCERES VELÁSQUEZ, RÓGER": 1,
+                                              "CÁCERES VELÁSQUEZ, PEDRO": 1}, "2026-12-10")
+        rolls = pc.rosters(self.conn)
+        self.assertIsNone(pc.resolve("CÁCERES VELÁSQUEZ", "2007-05-01", rolls))
+        self.assertIn("pedro", pc.resolve("CÁCERES VELÁSQUEZ, Pedro", "2007-05-01", rolls)[0])
 
     def test_a_page_with_no_transcript_is_a_permanent_gap(self):
         run = cs.Run("pe", self.conn, None, "2026-12-10", "2011-07-27", None, [], log=lambda *_: None)
@@ -85,12 +154,12 @@ class RunTests(unittest.TestCase):
         class Client:
             def get_bytes(self, url, *a, **k):
                 asked.append(url)
-                return fix("list.html").encode() if "ExpandView" in url else b"<p>nada"
+                return fix("list.xml").encode() if "ExpandView" in url else b"<p>nada"
         run = cs.Run("pe", self.conn, Client(), "2026-12-10", "1990-01-01",
                      SimpleNamespace(exhausted=lambda: False), [], log=lambda *_: None)
         run.until = "1990-12-31"
         pc.speeches(run)
-        self.assertEqual(len(asked), 1)
+        self.assertEqual(len(asked), 2)                 # the list, to its end
 
 
 if __name__ == "__main__":
