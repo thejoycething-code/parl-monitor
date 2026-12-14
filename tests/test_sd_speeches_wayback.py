@@ -41,3 +41,41 @@ class WaybackTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+PAGE = """<p>Dydd Mawrth, 24 Ionawr 2012<br/>Tuesday, 24 January 2012</p>
+<h2>Cwestiynau i’r Prif Weinidog<br/>Questions to the First Minister<a name="q1"></a></h2>
+<table><tr><td><p><strong>Y Llywydd: </strong>Galwaf ar.</p></td><td><p><strong>The Presiding Officer: </strong>I call.</p></td></tr>
+<tr><td><p><strong>Y Prif Weinidog (Carwyn Jones): </strong>Diolch am hynny. Yn gyntaf, yr wyf wedi mynegi fy marn yn gyhoeddus mai rhywbeth i bobl yr Alban yw dyfodol.</p></td>
+<td><p><strong>The First Minister (Carwyn Jones): </strong>Thank you for that. First, I have made public my view that the future of Scotland is for its people.</p></td></tr>
+<tr><td><p><strong>Julie Morgan: </strong>Does the First Minister agree that voters should consider this?</p></td>
+<td><p><strong>Julie Morgan:</strong> A yw’r Prif Weinidog yn cytuno y dylai pleidleiswyr yn yr Alban ystyried hyn?</p></td></tr>
+<tr><td><p><strong>The First Minister: </strong>I very much hope so.</p></td><td><p><strong>Y Prif Weinidog: </strong>Rwyf yn gobeithio hynny yn fawr.</p></td></tr></table>"""
+
+HTML_CDX = """20120908074036 http://www.assemblywales.org/bus-home/bus-chamber-fourth-assembly-rop.htm?act=dis&id=229789&ds=1/2012
+20131111030255 http://www.assemblywales.org/bus-home/bus-chamber-fourth-assembly-rop.htm?act=dis&id=229789&ds=1%2F2012
+20110714052105 http://www.assemblywales.org:80/bus-home/bus-chamber-fourth-assembly-rop.htm?"""
+
+
+class HtmlTests(unittest.TestCase):
+    def test_parse_rop_html(self):
+        day, got = w.parse_rop_html(PAGE)
+        self.assertEqual(day, "2012-01-24")
+        self.assertEqual([g[1] for g in got], ["The First Minister (Carwyn Jones)", "Julie Morgan", "The First Minister"])
+        self.assertTrue(got[0][3].startswith("Thank you for that"))
+        self.assertTrue(got[1][3].startswith("Does the First Minister"))
+        self.assertEqual(got[0][2], "Questions to the First Minister")
+
+    def test_resolve_name(self):
+        idx = {"carwyn jones": "102", "julie morgan": "200", "dafydd elis-thomas": "150", "mark drakeford": "300"}
+        titles = {}
+        self.assertEqual(w.resolve_name("The First Minister (Carwyn Jones)", idx, titles), "102")
+        self.assertEqual(w.resolve_name("The First Minister", idx, titles), "102")
+        self.assertEqual(w.resolve_name("Lord Elis-Thomas", idx, titles), "150")
+        self.assertEqual(w.resolve_name("Julie Morgan", idx, titles), "200")
+        self.assertIsNone(w.resolve_name("Someone Else", idx, titles))
+
+    def test_parse_html_cdx(self):
+        got = w.parse_html_cdx(HTML_CDX)
+        self.assertEqual(list(got), ["229789"])
+        self.assertEqual(len(got["229789"]), 2)
