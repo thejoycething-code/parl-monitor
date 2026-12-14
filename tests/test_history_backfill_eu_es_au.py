@@ -24,6 +24,15 @@ class Client:
 
 
 class EuTests(unittest.TestCase):
+    def test_the_sitting_year_has_a_period(self):
+        from src import history_plans as hp
+        plan = [p for p in hp.VOTES if p.cc == "eu" and p.kind == "votes"][0]
+        labels = {p.label: p for p in plan.periods}
+        this_year = hp.TODAY[:4]
+        self.assertIn(this_year, labels)
+        self.assertEqual(labels[this_year].end, "")
+        self.assertIn(str(int(this_year) - 1), labels)
+
     def test_a_years_term_and_roster(self):
         self.assertEqual((eu.term_of(2019), eu.term_of(2023), eu.term_of(2024), eu.term_of(2026)),
                          (9, 9, 10, 10))
