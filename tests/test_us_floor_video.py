@@ -86,7 +86,7 @@ class TexasHouse(unittest.TestCase):
         rows = json.loads(read("tx-house-events.json"))
         self.assertTrue(url.startswith("https://www.house.texas.gov/api/GetVideoEvents/89/"), url)
         if called not in rows:
-            raise OSError("HTTP Error 400: Bad Request")
+            return ""
         return json.dumps(rows[called])
 
     def test_two_sittings_in_a_day_by_the_clock(self):

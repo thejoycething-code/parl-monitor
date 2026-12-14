@@ -236,15 +236,9 @@ def txh_sitting(day, get):
     legislature's floor videos is read by a GitHub runner (src/us_relay.py); the recordings answer the UK. A
     special session that was never called answers 400 and is left out."""
     urls = [TXH_LIST % (tx_legislature(day), s) for s in TXH_CALLED]
-    read, out = _relayed(urls, "", get), {}
-    for n, url in enumerate(urls):
-        try:
-            rows = json.loads(read(url))
-        except OSError:
-            if n == 0:
-                raise
-            continue
-        for r in rows:
+    read, out = _relayed(urls, "", get, optional=urls[1:]), {}
+    for url in urls:
+        for r in json.loads(read(url) or "[]"):
             m = re.match(r"(\d\d?)/(\d\d)/(\d\d)$", r.get("date") or "")
             if not m or not r.get("videoUrl"):
                 continue
@@ -502,12 +496,12 @@ def ri_sitting(cc, day, get):
 
 # --- Massachusetts and Nebraska: the day's list through GitHub's US runners (src/us_relay.py) --------------------
 
-def _relayed(urls, follow, get):
+def _relayed(urls, follow, get, optional=()):
     """A reader of the pages: the relay's, or the one given (tests, and anything that reaches the site itself)."""
     if get is not _get:
         return get
     from src import us_relay
-    pages = us_relay.fetch(urls, follow)
+    pages = us_relay.fetch(urls, follow, **({"optional": optional} if optional else {}))
 
     def read(url):
         if url not in pages:

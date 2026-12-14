@@ -47,6 +47,22 @@ class OnTheRunner(unittest.TestCase):
                 ur.read(tmp)
 
 
+    def test_an_optional_page_that_does_not_exist(self):
+        one, two = "https://www.house.texas.gov/a", "https://www.house.texas.gov/b"
+        with tempfile.TemporaryDirectory() as tmp:
+            def index(error):
+                with open(os.path.join(tmp, "000"), "w") as fh:
+                    fh.write("[]")
+                with open(os.path.join(tmp, "index.json"), "w") as fh:
+                    json.dump({one: {"file": "000"}, two: {"error": error}}, fh)
+            index("HTTP Error 400: Bad Request")
+            self.assertEqual({one: "[]", two: ""}, ur.read(tmp, optional=[two]))
+            with self.assertRaises(OSError):
+                ur.read(tmp)
+            index("HTTP Error 403: Forbidden")
+            with self.assertRaises(OSError):
+                ur.read(tmp, optional=[two])
+
     def test_a_slow_page_is_asked_twice(self):
         answers = [OSError("The read operation timed out"), "late"]
 
