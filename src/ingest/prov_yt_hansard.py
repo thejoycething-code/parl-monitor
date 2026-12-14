@@ -37,6 +37,7 @@ text layer, so a turn is one paragraph.
 
 from __future__ import annotations
 
+import os
 import re
 
 from src import prov_names as pn, prov_speeches as sp, prov_store as ps
@@ -44,6 +45,7 @@ from src.ingest import prov_yt as base
 from src.prov_fetch import Unreadable, pdf_text
 
 PROV = "yt"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LANGUAGE = "en"
 CURRENT_SESSION = base.CURRENT_SESSION
 LISTING = base.BASE + "/house-business/hansard/recent-hansard-date"
@@ -178,7 +180,8 @@ def parse_day(text):
 # the cabinet under CABINET MINISTERS, then each caucus under its party's
 # name. It is printed for the day, so it DATES a party, which the roster and
 # the past-members page (a caucus list at dissolution) do not. Before it the
-# Hansard prints no list, and those votes stay without a party.
+# Hansard prints no list: those votes take theirs from
+# config/prov_yt_parties.yaml (fill_reviewed_parties).
 
 PARTY_SOURCE = "party-hansard"
 PARTIES = {"yukon party": "Yukon Party", "liberal party": "Yukon Liberal Party",
@@ -271,6 +274,42 @@ def store_party_list(conn, text, date, legislature, session, refresh=True):
     if found and refresh:
         ps.refresh_party(conn, PROV, pn.Resolver.from_conn(conn, PROV), legislature, session)
     return len(found), problems
+
+
+REVIEWED_SOURCE = "party-reviewed"
+
+
+def load_reviewed_parties(path=None):
+    import yaml
+    with open(path or os.path.join(ROOT, "config", "prov_yt_parties.yaml"), encoding="utf-8") as fh:
+        return yaml.safe_load(fh)["legislatures"]
+
+
+def fill_reviewed_parties(conn, reviewed=None):
+    """Date a party for the days before the Hansard listed the members by
+    caucus: the party at the dissolution (past-members) and the reviewed
+    spells of those who changed. Stored as dated terms of their own source,
+    then written onto the votes. Returns the votes that gained a party."""
+    count = lambda: conn.execute(  # noqa: E731
+        "SELECT COUNT(*) FROM prov_votes v JOIN prov_divisions d USING (division_key) "
+        "WHERE d.prov=? AND v.party_at_vote IS NOT NULL", (PROV,)).fetchone()[0]
+    before = count()
+    for block in load_reviewed_parties() if reviewed is None else reviewed:
+        leg, first, last = int(block["legislature"]), str(block["from"]), str(block["to"])
+        spells = {}
+        for row in block["spells"]:
+            spells.setdefault(row["member"], []).append(
+                (row["party"], str(row.get("from") or first), str(row.get("to") or last)))
+        for key, party in conn.execute(
+                "SELECT DISTINCT member_key, party FROM prov_member_terms WHERE prov=? AND legislature=? "
+                "AND source='past-members' AND party IS NOT NULL", (PROV, leg)).fetchall():
+            spells.setdefault(key, [(PARTIES.get(party.lower(), party), first, last)])
+        for key, rows in sorted(spells.items()):
+            ps.replace_terms(conn, PROV, key, [
+                {"legislature": leg, "party": party, "riding": None, "start": start, "end": end, "party_dated": 1}
+                for party, start, end in rows], REVIEWED_SOURCE, legislature=leg)
+        ps.refresh_party(conn, PROV, pn.Resolver.from_conn(conn, PROV), leg)
+    return count() - before
 
 
 def list_days(ctx, session):
