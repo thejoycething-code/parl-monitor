@@ -84,7 +84,7 @@ import os
 import re
 from urllib.parse import quote, urljoin
 
-from src import prov_classify as pc, prov_names as pn, prov_store as ps
+from src import cut_pdf, prov_classify as pc, prov_names as pn, prov_store as ps
 from src.prov_fetch import (Unreadable, rebuild_cut_xref, html_text, join_fragments, pdf_rows, pdf_text, sessions_sorted, slug,
                             split_columns, year_span)
 
@@ -1989,7 +1989,13 @@ def journal_text(raw):
     except Unreadable as exc:
         fixed = rebuild_cut_xref(raw) if "truncated" in str(exc) else None
         if fixed is None:
-            raise
+            # Cut past its last page but before that table (5 and 17 November
+            # 2026): mended only when every page the file declares is there.
+            mended = cut_pdf.mend_whole(raw) if "truncated" in str(exc) else None
+            text = pdf_text(mended) if mended else ""
+            if not _JOURNAL_CLOSE.search(text):
+                raise
+            return text
         text = pdf_text(fixed)
         if not _JOURNAL_CLOSE.search(text[-1500:]):
             raise Unreadable("{0}; cross-reference rebuilt, but the text does not reach the "

@@ -11,7 +11,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src.ingest import prov_nb_hansard as h  # noqa: E402
+from src.ingest import prov_nb as nb, prov_nb_hansard as h  # noqa: E402
 from src.prov_fetch import Unreadable, rebuild_cut_xref  # noqa: E402
 
 
@@ -54,6 +54,18 @@ class RebuildTests(unittest.TestCase):
         with self.assertRaises(Unreadable) as ctx:
             h.fragments(whole[:len(body) + 2000])
         self.assertIn("do not reach the adjournment", str(ctx.exception))
+
+    def test_a_journal_cut_after_its_last_page_is_read_and_one_missing_a_page_is_not(self):
+        body, _ = pdf("And then, 6 p.m., the House adjourned.")
+        tail = b"8 0 obj\n<< /Type /Metadata /Length 3317 >>\nstream\n<?xpacket begin"
+        self.assertIsNone(rebuild_cut_xref(body + tail))
+        self.assertIn("the House adjourned", nb.journal_text(body + tail))
+        with self.assertRaises(Unreadable):              # no font arrived: the text cannot be trusted
+            nb.journal_text(body[:body.index(b"7 0 obj")])
+        with self.assertRaises(Unreadable):              # the second page is missing
+            nb.journal_text(body[:body.index(b"5 0 obj")])
+        with self.assertRaises(Unreadable):              # whole, but the House never adjourns
+            nb.journal_text(pdf("Prayers.")[0] + tail)
 
     def test_a_file_cut_inside_its_text_is_not_rebuilt(self):
         body, _ = pdf("(The House adjourned at 6 p.m.)")
