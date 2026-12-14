@@ -1,0 +1,2532 @@
+{
+ "source": "https://www.youtube.com/watch?v=XQBcxAc4Mvo",
+ "date": "2023-10-11",
+ "read_on": "2026-12-14",
+ "generated_by": "tools/do_senate_boards.py",
+ "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
+ "boards": {
+  "sen/2023-10-11/192/001": {
+   "video_time": "0:08:33",
+   "board_yes": 18,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Carlos Manuel Gómez Ureña"
+   ],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/002": {
+   "video_time": "0:09:47",
+   "board_yes": 19,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/004": {
+   "video_time": "2:04:11",
+   "board_yes": 19,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/005": {
+   "video_time": "2:17:09",
+   "board_yes": 18,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/006": {
+   "video_time": "2:18:00",
+   "board_yes": 19,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/007": {
+   "video_time": "2:18:43",
+   "board_yes": 19,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/008": {
+   "video_time": "2:19:36",
+   "board_yes": 17,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/009": {
+   "video_time": "2:20:22",
+   "board_yes": 17,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/010": {
+   "video_time": "2:21:09",
+   "board_yes": 16,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/012": {
+   "video_time": "2:22:38",
+   "board_yes": 16,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/013": {
+   "video_time": "2:23:06",
+   "board_yes": 19,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/014": {
+   "video_time": "2:24:08",
+   "board_yes": 18,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Santiago José Zorrilla"
+   ],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/015": {
+   "video_time": "2:24:40",
+   "board_yes": 18,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/016": {
+   "video_time": "2:25:23",
+   "board_yes": 18,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/017": {
+   "video_time": "2:26:07",
+   "board_yes": 19,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/018": {
+   "video_time": "2:27:01",
+   "board_yes": 17,
+   "board_no": 0,
+   "board_no_vote": 2,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Franklin Martín Romero Morillo",
+    "David Rafael Sosa Cerda"
+   ],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/019": {
+   "video_time": "2:27:48",
+   "board_yes": 17,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/020": {
+   "video_time": "2:28:49",
+   "board_yes": 18,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/021": {
+   "video_time": "2:30:32",
+   "board_yes": 17,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/022": {
+   "video_time": "2:31:25",
+   "board_yes": 14,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/023": {
+   "video_time": "2:32:13",
+   "board_yes": 18,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/024": {
+   "video_time": "2:33:13",
+   "board_yes": 17,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/025": {
+   "video_time": "2:34:05",
+   "board_yes": 16,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/026": {
+   "video_time": "2:34:56",
+   "board_yes": 16,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "NO",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/027": {
+   "video_time": "2:35:45",
+   "board_yes": 16,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/028": {
+   "video_time": "2:36:31",
+   "board_yes": 17,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Santiago José Zorrilla"
+   ],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/030": {
+   "video_time": "2:38:07",
+   "board_yes": 18,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/031": {
+   "video_time": "2:38:53",
+   "board_yes": 17,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/032": {
+   "video_time": "2:39:56",
+   "board_yes": 17,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/033": {
+   "video_time": "2:40:48",
+   "board_yes": 19,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/034": {
+   "video_time": "2:41:41",
+   "board_yes": 18,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5,
+   "near": true,
+   "acta_yes": 19,
+   "undecided": [
+    "Franklin Martín Romero Morillo"
+   ]
+  },
+  "sen/2023-10-11/192/035": {
+   "video_time": "2:42:33",
+   "board_yes": 19,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/036": {
+   "video_time": "2:43:23",
+   "board_yes": 19,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  },
+  "sen/2023-10-11/192/037": {
+   "video_time": "2:44:11",
+   "board_yes": 19,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 5
+  }
+ }
+}

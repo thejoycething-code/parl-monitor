@@ -1,0 +1,2515 @@
+{
+ "source": "https://www.youtube.com/watch?v=Sk_rByHvgew",
+ "date": "2022-11-23",
+ "read_on": "2026-12-14",
+ "generated_by": "tools/do_senate_boards.py",
+ "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
+ "boards": {
+  "sen/2022-11-23/142/001": {
+   "video_time": "0:15:59",
+   "board_yes": 21,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/002": {
+   "video_time": "0:21:25",
+   "board_yes": 20,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/003": {
+   "video_time": "2:59:16",
+   "board_yes": 20,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/004": {
+   "video_time": "3:00:53",
+   "board_yes": 18,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/005": {
+   "video_time": "3:02:11",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/006": {
+   "video_time": "3:03:17",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/007": {
+   "video_time": "3:04:08",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/008": {
+   "video_time": "3:04:59",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/009": {
+   "video_time": "3:11:49",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/010": {
+   "video_time": "3:13:05",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/011": {
+   "video_time": "3:14:21",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/012": {
+   "video_time": "3:21:03",
+   "board_yes": 21,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/013": {
+   "video_time": "3:22:30",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/014": {
+   "video_time": "3:24:15",
+   "board_yes": 19,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/015": {
+   "video_time": "3:25:39",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/016": {
+   "video_time": "3:26:58",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/017": {
+   "video_time": "3:28:27",
+   "board_yes": 19,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/018": {
+   "video_time": "3:29:49",
+   "board_yes": 20,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/019": {
+   "video_time": "3:30:53",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/020": {
+   "video_time": "3:32:07",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2022-11-23/142/021": {
+   "video_time": "3:32:59",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  }
+ }
+}

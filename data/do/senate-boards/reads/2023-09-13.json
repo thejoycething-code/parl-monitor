@@ -1,0 +1,474 @@
+{
+ "date": "2023-09-13",
+ "videos": [
+  "DVedC-tl-iU"
+ ],
+ "read_on": "2026-12-14",
+ "reader": 2,
+ "seats": [
+  32,
+  12,
+  null,
+  null,
+  4,
+  2,
+  6,
+  5,
+  3,
+  9,
+  10,
+  11,
+  13,
+  54,
+  17,
+  18,
+  1,
+  19,
+  20,
+  null,
+  null,
+  23,
+  55,
+  56,
+  26,
+  27,
+  28,
+  29,
+  null,
+  null,
+  15,
+  57
+ ],
+ "boards": [
+  {
+   "t": 784.4,
+   "board": "YGYGYY..GG?G..YYG?.YY?GG..Y?.GYG",
+   "tiles": ".GYGY....G?GG..Y.YY?...?....Y?..Y......................GGG"
+  },
+  {
+   "t": 785.4,
+   "board": "YGYGYY..GGYG..YYGG.GYGGG..YY.GYG",
+   "tiles": ".GYGY....GYGG..Y.YYG...G....YY..Y......................GGG"
+  },
+  {
+   "t": 787.4,
+   "board": "YGYGYY..GGYG..??GG.GYGGG..YY.GYG",
+   "tiles": ".GYGY....GYGG..Y.??G...G....YY..Y......................GGG"
+  },
+  {
+   "t": 788.4,
+   "board": "YGGGYY..GGYG..?GGG.GYGGG..YY.G?G",
+   "tiles": ".GYGY....GYGG..?.?GG...G....YY..Y......................GGG"
+  },
+  {
+   "t": 789.4,
+   "board": "?GGGYY..GG?G..YGGG.GYGGG..?Y.G?G",
+   "tiles": ".GYGY....G?GG..?.YGG...G....?Y..?......................GGG"
+  },
+  {
+   "t": 790.4,
+   "board": "?GGGYY..GGYG..?GGG.GYGGG..?Y.GYG",
+   "tiles": ".GYGY....GYGG..Y.?GG...G....?Y..?......................GGG"
+  },
+  {
+   "t": 791.4,
+   "board": "GGGGYY..GG?G..?GGG.GYGGG..?Y.G?G",
+   "tiles": ".GYGY....G?GG..?.?GG...G....?Y..G......................GGG"
+  },
+  {
+   "t": 794.9,
+   "board": "GGGG....GG.G...GGG.G?GGG.....G.G",
+   "tiles": ".G.G.....G.GG.....GG...G........G......................GGG"
+  },
+  {
+   "t": 797.4,
+   "board": "GGGGRR..GGRG..RGGG.GRGGG..RR.GGG",
+   "tiles": ".GRGR....GRGG..G.RGG...G....RR..G......................GGG",
+   "acta": "187",
+   "vote": "001",
+   "fit": 2
+  },
+  {
+   "t": 3208.7,
+   "board": "GGGGGG..GGGGY.GGGGYYGGGG.YGG.GGG",
+   "tiles": ".GGGG....GGGGY.G.GGGY..G...YGG..G......................GGG",
+   "acta": "187",
+   "vote": "002a",
+   "fit": 2
+  },
+  {
+   "t": 4629.5,
+   "board": "GGGGGG.GGGGGG.GGGGGGGGRG.GGGGGGG",
+   "tiles": ".GGGGG...GGGGG.G.GGGG..G...GGG..G......................RGG"
+  },
+  {
+   "t": 7312.3,
+   "board": "GGGGGG.GG.GG....G.G..GGG.GG.GG.G",
+   "tiles": ".GGGGG....GGG.......G..G...GG...G......................GGG",
+   "acta": "187",
+   "vote": "004",
+   "fit": 1
+  },
+  {
+   "t": 12223.7,
+   "board": "GGGGGG.G.GG.G.GGGGGGG.GG.GGGGGGG",
+   "tiles": ".GG.GG...GG.GG.G.GGGG......GGG..G......................GGG",
+   "acta": "187",
+   "vote": "005",
+   "fit": 2
+  },
+  {
+   "t": 12296.4,
+   "board": "GGGGGG.GGGG.G.GGGGGGG.GG.GG.GGGG",
+   "tiles": ".GGGGG...GG.GG.G.GGGG......GG...G......................GGG",
+   "acta": "187",
+   "vote": "006",
+   "fit": 2
+  },
+  {
+   "t": 12332.9,
+   "board": "GGGGGG.GGGG.G.GGGGGGG.GG.G.GGGGG",
+   "tiles": ".GGGGG...GG.GG.G.GGGG......G.G..G......................GGG",
+   "acta": "187",
+   "vote": "007",
+   "fit": 2
+  },
+  {
+   "t": 12395.4,
+   "board": "GGGGGG.GGGG.G.GGG.GGG.GG.G.GGGGG",
+   "tiles": ".GGGGG...GG.GG.G.GG.G......G.G..G......................GGG",
+   "acta": "187",
+   "vote": "008",
+   "fit": 1
+  },
+  {
+   "t": 12428.4,
+   "board": "YYGYYG.YYYY.Y.YYYYYYY.YY.YYYYYYY",
+   "tiles": ".YGYYY...YY.YY.Y.YYYY......YYY..Y......................YYY"
+  },
+  {
+   "t": 12429.4,
+   "board": "GGGYGG.GYYG.Y.GYYYYYY.YY.YYYYGYY",
+   "tiles": ".YGYGG...YG.GY.Y.GYYY......YYY..G......................YYY"
+  },
+  {
+   "t": 12438.4,
+   "board": "GGGGGG.GGGG.G.GGGYGGG.GG.GGGGGGG",
+   "tiles": ".GGGGG...GG.GG.G.GGYG......GGG..G......................GGG",
+   "acta": "187",
+   "vote": "009",
+   "fit": 1
+  },
+  {
+   "t": 12476.9,
+   "board": "YYYYYY.YYYY.Y.YYYYYYY.YY.YYYYYYY",
+   "tiles": ".YYYYY...YY.YY.Y.YYYY......YYY..Y......................YYY"
+  },
+  {
+   "t": 12477.9,
+   "board": "YYYYYY.YGYY.Y.YYYYYYY.YY.YYYYYYY",
+   "tiles": ".YYGYY...YY.YY.Y.YYYY......YYY..Y......................YYY"
+  },
+  {
+   "t": 12494.4,
+   "board": "GGGGGG.GGGG.G.GGG.GG..GG.GG.GGGG",
+   "tiles": ".GGGGG...GG.GG.G.GG.G......GG...G......................GGG",
+   "acta": "187",
+   "vote": "010",
+   "fit": 1
+  },
+  {
+   "t": 12538.9,
+   "board": "GGGGGG.GGGG.G.GGGGGGG.GG.GG?GGGG",
+   "tiles": ".GGGGG...GG.GG.G.GGGG......GG?..G......................GGG",
+   "acta": "187",
+   "vote": "011",
+   "fit": 2
+  },
+  {
+   "t": 12567.4,
+   "board": "GYYYYY.GGYY.Y.?YYYYGY.YY.YYYYYGY",
+   "tiles": ".YYGYG...YY.YY.G.?YYY......YYY..G......................YYY"
+  },
+  {
+   "t": 12571.9,
+   "board": "GGGGGG.GGG?.G.GGGGGGG.GG.??.?GGG",
+   "tiles": ".GGGGG...G?.GG.G.GGGG......??...G......................GGG"
+  },
+  {
+   "t": 12581.4,
+   "board": "GGGGGG.GGGG.G.GGGGGGG.GG.G?YGGGG",
+   "tiles": ".GGGGG...GG.GG.G.GGGG......G?Y..G......................GGG",
+   "acta": "187",
+   "vote": "012",
+   "fit": 1
+  },
+  {
+   "t": 12604.4,
+   "board": "GGGGGG.GG.G.G.GGGGGG?.GG.....GRG",
+   "tiles": ".GGGGG....G.GG.R.GGGG...........G......................GGG"
+  },
+  {
+   "t": 12617.9,
+   "board": "GGGGGG.GGGG.G.GGGGGGR.GG.GGRGGRG",
+   "tiles": ".GGGGG...GG.GG.R.GGGG......GGR..G......................GGG",
+   "acta": "187",
+   "vote": "013",
+   "fit": 2
+  },
+  {
+   "t": 12666.9,
+   "board": ".GGGG..GGGG.G.GGGGGGG.GG.G.GG..G",
+   "tiles": ".G.GGG...GG.GG...GGGG......G.G.........................GGG",
+   "acta": "187",
+   "vote": "014",
+   "fit": 2
+  },
+  {
+   "t": 12695.9,
+   "board": "YYYGGY.YYYY.Y.GYYYYYY.YY.YYYYYG.",
+   "tiles": ".YYYGY...YY.YY.G.GYYY......YYY..Y......................YY."
+  },
+  {
+   "t": 12696.9,
+   "board": "YYYGGY.YYYY.Y.GGYYYYY.YY.YYYGYG.",
+   "tiles": ".YYYGY...YY.YY.G.GGYY......YYY..Y......................YY."
+  },
+  {
+   "t": 12708.4,
+   "board": "GGGGGG.GGGG.G.GGGGGGG.GG.GGGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG......GGG..G......................GG.",
+   "acta": "187",
+   "vote": "015",
+   "fit": 2
+  },
+  {
+   "t": 12745.9,
+   "board": "GYYGYY.YYYY.Y.YGYYYYY.YY.YGYYYG.",
+   "tiles": ".YYYYY...YY.YY.G.YGYY......YGY..G......................YY."
+  },
+  {
+   "t": 12763.4,
+   "board": "GGGGGG.GGGG.G.GGGGGGG..G.GG.GGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG......GG...G.......................G.",
+   "acta": "187",
+   "vote": "016",
+   "fit": 1
+  },
+  {
+   "t": 12794.9,
+   "board": "YYYYYY.YYYY.Y.YYYYYYY.YY.YYYYYY.",
+   "tiles": ".YYYYY...YY.YY.Y.YYYY......YYY..Y......................YY."
+  },
+  {
+   "t": 12808.4,
+   "board": "GGGGGG.GGGG.G.GGGGGGG.GG.GGGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG......GGG..G......................GG.",
+   "acta": "187",
+   "vote": "017",
+   "fit": 2
+  },
+  {
+   "t": 12858.4,
+   "board": "GGGGG..GGGG.G.GGGGGGG.GG.GGGGGG.",
+   "tiles": ".G.GGG...GG.GG.G.GGGG......GGG..G......................GG.",
+   "acta": "187",
+   "vote": "018",
+   "fit": 1
+  },
+  {
+   "t": 12884.9,
+   "board": "YYYYGY.YYYY.Y.YGYYYYY.YY.YGYYYY.",
+   "tiles": ".YYYGY...YY.YY.Y.YGYY......YGY..Y......................YY."
+  },
+  {
+   "t": 12885.9,
+   "board": "YYYYGY.YYYY.Y.YGYYGYY.YY.YGYYGG.",
+   "tiles": ".YYYGY...YY.YY.G.YGYG......YGY..Y......................YY."
+  },
+  {
+   "t": 12886.9,
+   "board": "YYYGGY.YYYY.Y.YGYYGYY.YY.YGYGGG.",
+   "tiles": ".YYYGY...YY.YY.G.YGYG......YGY..Y......................YY."
+  },
+  {
+   "t": 12900.9,
+   "board": "GGGGGG.GGGG.G.GGGGGGG.GG.GGYGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG......GGY..G......................GG.",
+   "acta": "187",
+   "vote": "019",
+   "fit": 2
+  },
+  {
+   "t": 12988.8,
+   "board": "GGGGGG.GGGG.G.RGGRGGGGGG.GGGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.RGRG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "020",
+   "fit": 2
+  },
+  {
+   "t": 13006.3,
+   "board": "YGGYGG.YGYY.G.YYGYYYYYYG.?GYYYY.",
+   "tiles": ".GGGGY...YY.GG.Y.YYYY..Y...?GY..Y......................YG."
+  },
+  {
+   "t": 13020.8,
+   "board": "GGGGGG.GGGG.G.GGGGGGGGGG.GG?GGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG..G...GG?..G......................GG.",
+   "acta": "187",
+   "vote": "021",
+   "fit": 2
+  },
+  {
+   "t": 13401.1,
+   "board": "GGGGGG.GGGG.G.GGGGGGGGGG.GGGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "022",
+   "fit": 2
+  },
+  {
+   "t": 13461.1,
+   "board": "YYYYYY.YYYY.Y..YYYYYYYYY.YYYYYY.",
+   "tiles": ".YYYYY...YY.YY.Y..YYY..Y...YYY..Y......................YY."
+  },
+  {
+   "t": 13462.1,
+   "board": "GYYYYG.YYYY.Y..YYYYYYYGY.YYYYYY.",
+   "tiles": ".YGYYY...YY.YY.Y..YYY..Y...YYY..G......................GY."
+  },
+  {
+   "t": 13463.1,
+   "board": "GYGGYG.YYYY.Y..GYYYYYYGY.YGYYYY.",
+   "tiles": ".YGYYY...YY.YY.Y..GYY..Y...YGY..G......................GY."
+  },
+  {
+   "t": 13480.1,
+   "board": "GGGGGG.GGGG.G..GRGGGGGGG.GGGRGG.",
+   "tiles": ".RGGGG...GG.GG.G..GGG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "023",
+   "fit": 2
+  },
+  {
+   "t": 13526.1,
+   "board": "GG.GGG.GGGG...GGGGGG.GGG.GGGGGG.",
+   "tiles": ".GGGGG...GG.G..G.GGGG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "024",
+   "fit": 1
+  },
+  {
+   "t": 13563.6,
+   "board": "GG.GGG.GGGG.G.GGGGGGGGRG.GGGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG..G...GGG..G......................RG."
+  },
+  {
+   "t": 13606.6,
+   "board": "GY.GGG.GGGG.G.GGGGGGGGYG.GGYGGG.",
+   "tiles": ".GGGGG...GG.YG.G.GGGG..G...GGY..G......................YG.",
+   "acta": "187",
+   "vote": "026",
+   "fit": 2
+  },
+  {
+   "t": 13646.1,
+   "board": "GG.GGG.GGGG.G.GGGGGGGGGG.GGGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "027",
+   "fit": 2
+  },
+  {
+   "t": 13689.6,
+   "board": "GG.GGG.GGGG...GGGGGGGGGG.GGGGGG.",
+   "tiles": ".GGGGG...GG.G..G.GGGG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "028",
+   "fit": 3,
+   "acta_yes": 25
+  },
+  {
+   "t": 13734.6,
+   "board": "GG.GGG.GGGG.G.GGGGGGGGGG.GGGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "029",
+   "fit": 2
+  },
+  {
+   "t": 13778.1,
+   "board": "GG.GGG.GGGG.G.GGGGGGGGGG.GRGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG..G...GRG..G......................GG.",
+   "acta": "187",
+   "vote": "030",
+   "fit": 2
+  },
+  {
+   "t": 13806.6,
+   "board": "YY.YGY.YYYY.Y.YYYYYYYYYY.YYYYYG.",
+   "tiles": ".YYYGY...YY.YY.G.YYYY..Y...YYY..Y......................YY."
+  },
+  {
+   "t": 13824.1,
+   "board": "GG..G..GGGG.G.GGGGGGGGGG..GG.GG.",
+   "tiles": ".G.GGG...GG.GG.G.GGGG..G....GG..G......................GG.",
+   "acta": "187",
+   "vote": "031",
+   "fit": 1
+  },
+  {
+   "t": 13864.6,
+   "board": "GG.GGG.GGGG...GGGGGGGGGG.GG.GGG.",
+   "tiles": ".GGGGG...GG.G..G.GGGG..G...GG...G......................GG.",
+   "acta": "187",
+   "vote": "032",
+   "fit": 1
+  },
+  {
+   "t": 13926.6,
+   "board": "GG.GGG.GGGG.G.GGGGGGGGGG.GGGRGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "033",
+   "fit": 2
+  },
+  {
+   "t": 13948.1,
+   "board": "YY.YYY.YYYY.Y.YYYYYYYYYY.YYYYYY.",
+   "tiles": ".YYYYY...YY.YY.Y.YYYY..Y...YYY..Y......................YY."
+  },
+  {
+   "t": 13949.1,
+   "board": "YY.YYY.YYYY.Y.GYYYYYGYYY.YYYYYY.",
+   "tiles": ".YYYYY...YY.YY.Y.GYYY..Y...YYY..Y......................YY."
+  },
+  {
+   "t": 13950.1,
+   "board": "GG.YYG.YGYY.Y.GYGGGYGYYY.YYYYYY.",
+   "tiles": ".GGGYY...YY.GY.Y.GYGG..Y...YYY..G......................YY."
+  },
+  {
+   "t": 13961.1,
+   "board": "GG.GGG.GGGG.G.GGGGGGGGGG.GGGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "034",
+   "fit": 2
+  },
+  {
+   "t": 14166.0,
+   "board": "YY.YGY.YYYY.Y.YYYYYYYYGY.YYYYYY.",
+   "tiles": ".YYYGY...YY.YY.Y.YYYY..Y...YYY..Y......................GY."
+  },
+  {
+   "t": 14179.5,
+   "board": "GG.GGG.GGGG.G.GGGGGGGGGG.GGGGGG.",
+   "tiles": ".GGGGG...GG.GG.G.GGGG..G...GGG..G......................GG.",
+   "acta": "187",
+   "vote": "035",
+   "fit": 2
+  }
+ ]
+}
