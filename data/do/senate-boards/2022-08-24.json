@@ -140,11 +140,16 @@
      "name": "Casimiro Antonio Marte Familia",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 1
+   "unnamed_tiles": 0
   },
   "sen/2022-08-24/128/002": {
    "video_time": "0:26:15",
@@ -281,11 +286,16 @@
      "name": "Casimiro Antonio Marte Familia",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 1
+   "unnamed_tiles": 0
   },
   "sen/2022-08-24/128/003": {
    "video_time": "0:44:55",

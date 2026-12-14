@@ -32,6 +32,11 @@
      "confidence": "high"
     },
     {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
      "name": "Carlos Manuel Gómez Ureña",
      "position": "SI",
      "confidence": "high"
@@ -85,11 +90,51 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
   },
   "sen/2023-09-13/187/002a": {
    "video_time": "0:53:28",
@@ -118,6 +163,11 @@
      "confidence": "high"
     },
     {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
      "name": "Carlos Manuel Gómez Ureña",
      "position": "SI",
      "confidence": "high"
@@ -171,15 +221,51 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Franklin Martín Romero Morillo",
     "Franklin Alberto Rodríguez Garabitos",
-    "José Manuel del Castillo Saviñón"
+    "José Manuel del Castillo Saviñón",
+    "Félix Ramón Bautista Rosario"
    ],
    "unread": [],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
   },
   "sen/2023-09-13/187/005": {
    "video_time": "3:23:43",
@@ -204,6 +290,11 @@
     },
     {
      "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
      "position": "SI",
      "confidence": "high"
     },
@@ -266,11 +357,56 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
   },
   "sen/2023-09-13/187/006": {
    "video_time": "3:24:56",
@@ -304,6 +440,11 @@
      "confidence": "high"
     },
     {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
      "name": "Carlos Manuel Gómez Ureña",
      "position": "SI",
      "confidence": "high"
@@ -357,11 +498,56 @@
      "name": "Aris Yván Lorenzo Suero",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
   },
   "sen/2023-09-13/187/007": {
    "video_time": "3:25:32",
@@ -395,6 +581,11 @@
      "confidence": "high"
     },
     {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
      "name": "Carlos Manuel Gómez Ureña",
      "position": "SI",
      "confidence": "high"
@@ -448,11 +639,475 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/008": {
+   "video_time": "3:26:35",
+   "board_yes": 25,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0,
+   "near": true,
+   "acta_yes": 25,
+   "undecided": []
+  },
+  "sen/2023-09-13/187/009": {
+   "video_time": "3:27:18",
+   "board_yes": 26,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "José Antonio Castillo Casado"
+   ],
+   "unread": [],
+   "unnamed_tiles": 0,
+   "near": true,
+   "acta_yes": 26,
+   "undecided": []
+  },
+  "sen/2023-09-13/187/010": {
+   "video_time": "3:28:14",
+   "board_yes": 24,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0,
+   "near": true,
+   "acta_yes": 24,
+   "undecided": []
   },
   "sen/2023-09-13/187/011": {
    "video_time": "3:28:58",
@@ -486,6 +1141,11 @@
      "confidence": "high"
     },
     {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
      "name": "Carlos Manuel Gómez Ureña",
      "position": "SI",
      "confidence": "high"
@@ -539,13 +1199,58 @@
      "name": "Aris Yván Lorenzo Suero",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [
     "Valentín Medrano Pérez"
    ],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
   },
   "sen/2023-09-13/187/013": {
    "video_time": "3:30:17",
@@ -575,6 +1280,11 @@
     },
     {
      "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
      "position": "SI",
      "confidence": "high"
     },
@@ -637,14 +1347,2141 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
   },
   "sen/2023-09-13/187/014": {
    "video_time": "3:31:06",
+   "board_yes": 22,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Rafael Eduardo Estrella Virella",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/015": {
+   "video_time": "3:31:48",
+   "board_yes": 26,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/016": {
+   "video_time": "3:32:43",
+   "board_yes": 24,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0,
+   "near": true,
+   "acta_yes": 24,
+   "undecided": []
+  },
+  "sen/2023-09-13/187/017": {
+   "video_time": "3:33:28",
+   "board_yes": 26,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/018": {
+   "video_time": "3:34:18",
+   "board_yes": 25,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0,
+   "near": true,
+   "acta_yes": 25,
+   "undecided": []
+  },
+  "sen/2023-09-13/187/019": {
+   "video_time": "3:35:00",
+   "board_yes": 25,
+   "board_no": 0,
+   "board_no_vote": 1,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Valentín Medrano Pérez"
+   ],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/020": {
+   "video_time": "3:36:28",
+   "board_yes": 25,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/021": {
+   "video_time": "3:37:00",
+   "board_yes": 26,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [
+    "Valentín Medrano Pérez"
+   ],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/022": {
+   "video_time": "3:43:21",
+   "board_yes": 27,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/023": {
+   "video_time": "3:44:40",
+   "board_yes": 24,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/026": {
+   "video_time": "3:46:46",
+   "board_yes": 23,
+   "board_no": 0,
+   "board_no_vote": 3,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Faride Virginia Raful Soriano",
+    "Valentín Medrano Pérez",
+    "Virgilio Cedano Cedano"
+   ],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/027": {
+   "video_time": "3:47:26",
+   "board_yes": 26,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/028": {
+   "video_time": "3:48:09",
+   "board_yes": 25,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0,
+   "near": true,
+   "acta_yes": 25,
+   "undecided": []
+  },
+  "sen/2023-09-13/187/029": {
+   "video_time": "3:48:54",
+   "board_yes": 26,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/030": {
+   "video_time": "3:49:38",
+   "board_yes": 25,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0
+  },
+  "sen/2023-09-13/187/031": {
+   "video_time": "3:50:24",
    "board_yes": 22,
    "board_no": 0,
    "board_no_vote": 0,
@@ -690,478 +3527,6 @@
      "confidence": "high"
     },
     {
-     "name": "Lenin Valdez López",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Valentín Medrano Pérez",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [],
-   "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/015": {
-   "video_time": "3:31:48",
-   "board_yes": 26,
-   "board_no": 0,
-   "board_no_vote": 0,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lenin Valdez López",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Valentín Medrano Pérez",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [],
-   "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/017": {
-   "video_time": "3:33:28",
-   "board_yes": 26,
-   "board_no": 0,
-   "board_no_vote": 0,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lenin Valdez López",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Valentín Medrano Pérez",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [],
-   "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/019": {
-   "video_time": "3:35:00",
-   "board_yes": 25,
-   "board_no": 0,
-   "board_no_vote": 1,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lenin Valdez López",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [
-    "Valentín Medrano Pérez"
-   ],
-   "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/020": {
-   "video_time": "3:36:28",
-   "board_yes": 25,
-   "board_no": 2,
-   "board_no_vote": 0,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lenin Valdez López",
-     "position": "NO",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "NO",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Dionis Alfonso Sánchez Carrasco",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Valentín Medrano Pérez",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [],
-   "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/021": {
-   "video_time": "3:37:00",
-   "board_yes": 26,
-   "board_no": 0,
-   "board_no_vote": 0,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
      "name": "Iván José Silva Fernández",
      "position": "SI",
      "confidence": "high"
@@ -1192,109 +3557,6 @@
      "confidence": "high"
     },
     {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [],
-   "unread": [
-    "Valentín Medrano Pérez"
-   ],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/022": {
-   "video_time": "3:43:21",
-   "board_yes": 27,
-   "board_no": 0,
-   "board_no_vote": 0,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lenin Valdez López",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Dionis Alfonso Sánchez Carrasco",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
      "name": "Aris Yván Lorenzo Suero",
      "position": "SI",
      "confidence": "high"
@@ -1303,405 +3565,48 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
-    }
-   ],
-   "no_vote": [],
-   "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/023": {
-   "video_time": "3:44:40",
-   "board_yes": 24,
-   "board_no": 2,
-   "board_no_vote": 0,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "NO",
-     "confidence": "high"
     },
     {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "name": "Ricardo de los Santos Polanco",
      "position": "SI",
      "confidence": "high"
     },
     {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "name": "Félix Ramón Bautista Rosario",
      "position": "SI",
      "confidence": "high"
     },
     {
-     "name": "Héctor Elpidio Acosta Restituyo",
+     "name": "Franklin Ysaías Peña Villalona",
      "position": "SI",
      "confidence": "high"
     },
     {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "name": "Casimiro Antonio Marte Familia",
      "position": "SI",
      "confidence": "high"
     },
     {
-     "name": "Carlos Manuel Gómez Ureña",
+     "name": "Virgilio Cedano Cedano",
      "position": "SI",
      "confidence": "high"
     },
     {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Dionis Alfonso Sánchez Carrasco",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Valentín Medrano Pérez",
+     "name": "Bautista Antonio Rojas Gómez",
      "position": "SI",
      "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/026": {
-   "video_time": "3:46:46",
-   "board_yes": 23,
-   "board_no": 0,
-   "board_no_vote": 3,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lenin Valdez López",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Dionis Alfonso Sánchez Carrasco",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [
-    "Faride Virginia Raful Soriano",
-    "Valentín Medrano Pérez"
-   ],
-   "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/027": {
-   "video_time": "3:47:26",
-   "board_yes": 26,
-   "board_no": 0,
-   "board_no_vote": 0,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lenin Valdez López",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Dionis Alfonso Sánchez Carrasco",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Valentín Medrano Pérez",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [],
-   "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/028": {
-   "video_time": "3:48:09",
-   "board_yes": 25,
-   "board_no": 0,
-   "board_no_vote": 0,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lenin Valdez López",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Dionis Alfonso Sánchez Carrasco",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Valentín Medrano Pérez",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [],
-   "unread": [],
-   "unnamed_tiles": 3,
+   "unnamed_tiles": 0,
    "near": true,
-   "acta_yes": 25,
+   "acta_yes": 22,
    "undecided": []
   },
-  "sen/2023-09-13/187/029": {
-   "video_time": "3:48:54",
-   "board_yes": 26,
+  "sen/2023-09-13/187/032": {
+   "video_time": "3:51:04",
+   "board_yes": 24,
    "board_no": 0,
    "board_no_vote": 0,
    "positions": [
@@ -1731,6 +3636,11 @@
      "confidence": "high"
     },
     {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
      "name": "Carlos Manuel Gómez Ureña",
      "position": "SI",
      "confidence": "high"
@@ -1742,11 +3652,6 @@
     },
     {
      "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
      "position": "SI",
      "confidence": "high"
     },
@@ -1791,115 +3696,47 @@
      "confidence": "high"
     },
     {
-     "name": "Valentín Medrano Pérez",
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
      "position": "SI",
      "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 3
-  },
-  "sen/2023-09-13/187/030": {
-   "video_time": "3:49:38",
-   "board_yes": 25,
-   "board_no": 1,
-   "board_no_vote": 0,
-   "positions": [
-    {
-     "name": "Santiago José Zorrilla",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lía Ynocencia Díaz Santana de Díaz",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Héctor Elpidio Acosta Restituyo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Cristóbal Venerado Antonio Castillo Liriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Carlos Manuel Gómez Ureña",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Martín Edilberto Nolasco Vargas",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Faride Virginia Raful Soriano",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Iván José Silva Fernández",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Lenin Valdez López",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Alexis Victoria Yeb",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Antonio Castillo Casado",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Franklin Alberto Rodríguez Garabitos",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Dionis Alfonso Sánchez Carrasco",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "José Manuel del Castillo Saviñón",
-     "position": "SI",
-     "confidence": "high"
-    },
-    {
-     "name": "Aris Yván Lorenzo Suero",
-     "position": "NO",
-     "confidence": "high"
-    },
-    {
-     "name": "Valentín Medrano Pérez",
-     "position": "SI",
-     "confidence": "high"
-    }
-   ],
-   "no_vote": [],
-   "unread": [],
-   "unnamed_tiles": 3
+   "unnamed_tiles": 0,
+   "near": true,
+   "acta_yes": 24,
+   "undecided": []
   },
   "sen/2023-09-13/187/033": {
    "video_time": "3:52:06",
@@ -1933,6 +3770,11 @@
      "confidence": "high"
     },
     {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
      "name": "Carlos Manuel Gómez Ureña",
      "position": "SI",
      "confidence": "high"
@@ -1996,11 +3838,46 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 3
+   "unnamed_tiles": 0
   },
   "sen/2023-09-13/187/034": {
    "video_time": "3:52:41",
@@ -2034,6 +3911,11 @@
      "confidence": "high"
     },
     {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
      "name": "Carlos Manuel Gómez Ureña",
      "position": "SI",
      "confidence": "high"
@@ -2097,11 +3979,46 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 3
+   "unnamed_tiles": 0
   },
   "sen/2023-09-13/187/035": {
    "video_time": "3:56:19",
@@ -2135,6 +4052,11 @@
      "confidence": "high"
     },
     {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
      "name": "Carlos Manuel Gómez Ureña",
      "position": "SI",
      "confidence": "high"
@@ -2198,11 +4120,46 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bautista Antonio Rojas Gómez",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 3
+   "unnamed_tiles": 0
   }
  }
 }

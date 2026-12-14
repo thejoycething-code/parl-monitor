@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8528592896,
+  "bytes": 8530481152,
   "form": "shards",
   "gz_bytes": 182219970,
-  "gz_total_bytes": 1684683828,
-  "manifest_sha256": "c3511d798298403ab9c138420258bf72fce2cb131dc916163196515ca9314327",
+  "gz_total_bytes": 1684781426,
+  "manifest_sha256": "db24bf6fdb96d6ef1884ceb26041889def46bdbd2b1d0b7df42bd654a57903f2",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-14T21:23:02Z",
-  "sha256": "e65643ea8606f239ec9258f1c07c49319ba87ad3333a1f32c342ea83d4cf1a7f",
+  "published_utc": "2026-12-14T21:26:59Z",
+  "sha256": "592d259d3a70688c5e822fe3e29acf3a890088760b1dc434ecb63c918ec17fb5",
   "shards": {
     "ar": {
       "asset": "store-ar-03783e3fb841decb.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "1e6066ea41c978c79b86c3800139b2755f253fe8a955544d7001330e37bb45c3"
     },
     "core": {
-      "asset": "store-core-183066b01da285af.db.gz",
+      "asset": "store-core-9b2301031217734d.db.gz",
       "bytes": 390119424,
-      "gz_bytes": 68904651,
-      "gz_sha256": "183066b01da285afe8fdcce344139baa017389fbfd3c497351fa4ade1d3d7fcb",
-      "sha256": "90eaf6d208bcbddcebbf6342bab11050c3a8cd958a104621c401f67606b71145"
+      "gz_bytes": 68904602,
+      "gz_sha256": "9b2301031217734dc85b61e0aba0c58b4fed42feed7b533ab3de857ba583cb47",
+      "sha256": "a9139496ad55f248f47933b6dc2d926fb65496a54afaae0c1c9ccf5d56149ea1"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -131,11 +131,11 @@
       "sha256": "1a24a94c697df0d621ccd30df55c586ee98350680f9256481d049643c3d3c8c0"
     },
     "do": {
-      "asset": "store-do-d5f71237f859b7da.db.gz",
-      "bytes": 52273152,
-      "gz_bytes": 6766123,
-      "gz_sha256": "d5f71237f859b7daf162955fff0eaf1635f43f33798f24fb8a9a18171818cb90",
-      "sha256": "6f28cb130b367ed3c3bb78c2ba07e44cb61f43505823a4b9bf3b37c5a7c58efb"
+      "asset": "store-do-abd9e6cbb6f42e41.db.gz",
+      "bytes": 53702656,
+      "gz_bytes": 6863732,
+      "gz_sha256": "abd9e6cbb6f42e416f3a8189aa3b6d7786a94b8d742ded468e35b13aed7c4097",
+      "sha256": "f36ed8c934cecb7d8050bc8b52e1049abb12c9197aa5dde6cee29b2bb0ce0a1d"
     },
     "ec": {
       "asset": "store-ec-6ac6bcef5e9e47d8.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "efb735197a8d30d8a65300da16f5725adb5b34ba09d2cbab96bdaac4a58415a3"
     },
     "runs": {
-      "asset": "store-runs-c418bab306b2ced8.db.gz",
+      "asset": "store-runs-fa0f42f47b4cc7bc.db.gz",
       "bytes": 172032,
-      "gz_bytes": 53036,
-      "gz_sha256": "c418bab306b2ced811290cb9843ef268c830e213a7edeb022fca47989a6781ff",
-      "sha256": "779ea9cfcc73ad8d85504a7f2022831b0cb60e1cffe1a3b3239a378cd2caf13f"
+      "gz_bytes": 53074,
+      "gz_sha256": "fa0f42f47b4cc7bc538db439a2b61383b0e78eecb2eb8823dd953a1d0a6923f7",
+      "sha256": "b45505cf4d4f6914ca3bac096a12f4812cf7e6af5f538a41a6d29a04937d9b3a"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "00956453b73e7a5b26ca5837e007dd58876e632104fdb7fbecd984423cea088f",
+  "store_sha": "3bf8b5be7f33e5f717ceee33ffe2345e8c07768f4ef6533a0b4c225fd386743a",
   "tables": {
-    "_delta_applied": 1169,
+    "_delta_applied": 1170,
     "ad_spend": 1360,
     "amendment_text": 123573,
     "amendment_text_tries": 6583,
@@ -613,7 +613,7 @@
     "do_senate_actas": 360,
     "do_sessions": 600,
     "do_speeches": 230,
-    "do_votes": 150765,
+    "do_votes": 157979,
     "dv_contact": 281,
     "dv_petition_snapshots": 211,
     "dv_petitions": 25,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 67925,
+    "gaps": 67926,
     "gov_departments": 27,
     "gov_doc_runs": 843,
     "gov_doc_text_reads": 4961,

@@ -60,17 +60,38 @@
      "name": "Aris Yván Lorenzo Suero",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5,
+   "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 15,
    "undecided": [
     "Ginnette Altagracia Bournigal Socías de Jiménez",
     "Lía Ynocencia Díaz Santana de Díaz",
-    "Valentín Medrano Pérez"
+    "Valentín Medrano Pérez",
+    "Dionis Alfonso Sánchez Carrasco"
    ]
   },
   "sen/2023-11-28/201/002": {
@@ -143,13 +164,38 @@
      "name": "Aris Yván Lorenzo Suero",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Valentín Medrano Pérez"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/003": {
    "video_time": "1:28:27",
@@ -226,11 +272,41 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/004": {
    "video_time": "1:39:47",
@@ -302,13 +378,48 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "José Manuel del Castillo Saviñón"
    ],
    "unread": [],
-   "unnamed_tiles": 7
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/005": {
    "video_time": "1:41:55",
@@ -390,13 +501,48 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "José Manuel del Castillo Saviñón"
    ],
    "unread": [],
-   "unnamed_tiles": 7
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/006": {
    "video_time": "1:42:38",
@@ -468,6 +614,41 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -476,7 +657,7 @@
     "Aris Yván Lorenzo Suero"
    ],
    "unread": [],
-   "unnamed_tiles": 7
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/007": {
    "video_time": "1:43:46",
@@ -543,16 +724,43 @@
      "name": "David Rafael Sosa Cerda",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Antonio Manuel Taveras Guzmán",
     "José Manuel del Castillo Saviñón",
     "Aris Yván Lorenzo Suero",
-    "Valentín Medrano Pérez"
+    "Valentín Medrano Pérez",
+    "Dionis Alfonso Sánchez Carrasco",
+    "Iván José Silva Fernández"
    ],
    "unread": [],
-   "unnamed_tiles": 7
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/009": {
    "video_time": "1:45:40",
@@ -624,6 +832,41 @@
      "name": "José Manuel del Castillo Saviñón",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "NO",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -632,7 +875,7 @@
     "Valentín Medrano Pérez"
    ],
    "unread": [],
-   "unnamed_tiles": 7
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/010": {
    "video_time": "1:46:21",
@@ -719,11 +962,46 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 7
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/011": {
    "video_time": "1:48:19",
@@ -805,11 +1083,46 @@
      "name": "Aris Yván Lorenzo Suero",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 7
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/012": {
    "video_time": "1:49:04",
@@ -886,11 +1199,43 @@
      "name": "Aris Yván Lorenzo Suero",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "NO",
+     "confidence": "high"
     }
    ],
-   "no_vote": [],
+   "no_vote": [
+    "Ramón Rogelio Genao Durán"
+   ],
    "unread": [],
-   "unnamed_tiles": 7,
+   "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 19,
    "undecided": []
@@ -975,11 +1320,46 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "NO",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 7
+   "unnamed_tiles": 0
   },
   "sen/2023-11-28/201/014": {
    "video_time": "1:50:43",
@@ -1061,11 +1441,46 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "NO",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 7
+   "unnamed_tiles": 0
   }
  }
 }

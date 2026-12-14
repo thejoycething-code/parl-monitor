@@ -90,13 +90,38 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Iván José Silva Fernández",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Rafael Eduardo Estrella Virella"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/004": {
    "video_time": "0:41:09",
@@ -188,11 +213,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/005": {
    "video_time": "1:25:07",
@@ -284,11 +334,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/006": {
    "video_time": "1:25:44",
@@ -375,13 +450,34 @@
      "name": "José Manuel del Castillo Saviñón",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
-    "Valentín Medrano Pérez"
+    "Valentín Medrano Pérez",
+    "Ramón Rogelio Genao Durán"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/007": {
    "video_time": "1:26:17",
@@ -468,13 +564,34 @@
      "name": "José Manuel del Castillo Saviñón",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
-    "Valentín Medrano Pérez"
+    "Valentín Medrano Pérez",
+    "Ramón Rogelio Genao Durán"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/008": {
    "video_time": "1:26:58",
@@ -556,6 +673,26 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -563,7 +700,7 @@
     "Faride Virginia Raful Soriano"
    ],
    "unread": [],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/009": {
    "video_time": "1:27:43",
@@ -635,6 +772,26 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -644,7 +801,7 @@
     "José Manuel del Castillo Saviñón"
    ],
    "unread": [],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/010": {
    "video_time": "1:28:32",
@@ -731,13 +888,33 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Rafael Eduardo Estrella Virella"
    ],
    "unread": [],
-   "unnamed_tiles": 4
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/011": {
    "video_time": "1:38:15",
@@ -814,11 +991,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/012": {
    "video_time": "1:38:58",
@@ -900,11 +1102,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/013": {
    "video_time": "1:39:41",
@@ -981,13 +1208,38 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Virgilio Cedano Cedano"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/014": {
    "video_time": "1:40:16",
@@ -1059,13 +1311,30 @@
      "name": "José Manuel del Castillo Saviñón",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
-    "Valentín Medrano Pérez"
+    "Valentín Medrano Pérez",
+    "Ramón Rogelio Genao Durán",
+    "Casimiro Antonio Marte Familia"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/015": {
    "video_time": "1:40:51",
@@ -1147,11 +1416,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/016": {
    "video_time": "1:41:26",
@@ -1218,15 +1512,36 @@
      "name": "José Manuel del Castillo Saviñón",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Ginnette Altagracia Bournigal Socías de Jiménez",
     "Franklin Alberto Rodríguez Garabitos",
-    "Valentín Medrano Pérez"
+    "Valentín Medrano Pérez",
+    "Ramón Rogelio Genao Durán"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/017": {
    "video_time": "1:42:06",
@@ -1288,6 +1603,31 @@
      "name": "José Manuel del Castillo Saviñón",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -1297,7 +1637,7 @@
     "Valentín Medrano Pérez"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/018": {
    "video_time": "1:42:48",
@@ -1379,11 +1719,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/019": {
    "video_time": "1:43:25",
@@ -1460,13 +1825,38 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Bautista Antonio Rojas Gómez"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/020": {
    "video_time": "1:43:56",
@@ -1548,11 +1938,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/021": {
    "video_time": "1:44:30",
@@ -1629,13 +2044,38 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Rafael Eduardo Estrella Virella"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/022": {
    "video_time": "1:45:03",
@@ -1712,11 +2152,41 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/023": {
    "video_time": "1:45:58",
@@ -1793,11 +2263,41 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/024": {
    "video_time": "1:46:46",
@@ -1864,15 +2364,41 @@
      "name": "José Manuel del Castillo Saviñón",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Cristóbal Venerado Antonio Castillo Liriano",
     "Bautista Antonio Rojas Gómez",
-    "Valentín Medrano Pérez"
+    "Valentín Medrano Pérez",
+    "Franklin Ysaías Peña Villalona"
    ],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/025": {
    "video_time": "1:47:30",
@@ -1949,13 +2475,43 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Cristóbal Venerado Antonio Castillo Liriano"
    ],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/026": {
    "video_time": "1:48:59",
@@ -2022,15 +2578,41 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Cristóbal Venerado Antonio Castillo Liriano",
     "Franklin Martín Romero Morillo",
-    "José Antonio Castillo Casado"
+    "José Antonio Castillo Casado",
+    "Ramón Rogelio Genao Durán"
    ],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/027": {
    "video_time": "1:50:13",
@@ -2097,6 +2679,31 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -2105,7 +2712,7 @@
     "José Antonio Castillo Casado"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/028": {
    "video_time": "1:51:27",
@@ -2182,11 +2789,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/029": {
    "video_time": "1:53:01",
@@ -2263,11 +2895,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/030": {
    "video_time": "1:54:24",
@@ -2334,6 +2991,31 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -2341,7 +3023,7 @@
     "José Antonio Castillo Casado"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/031": {
    "video_time": "1:55:53",
@@ -2403,6 +3085,31 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -2411,7 +3118,7 @@
     "José Antonio Castillo Casado"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/032": {
    "video_time": "1:57:11",
@@ -2468,6 +3175,31 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -2477,7 +3209,7 @@
     "José Antonio Castillo Casado"
    ],
    "unread": [],
-   "unnamed_tiles": 5
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/033": {
    "video_time": "1:58:38",
@@ -2554,11 +3286,41 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/034": {
    "video_time": "1:59:59",
@@ -2620,6 +3382,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -2628,7 +3420,7 @@
     "José Antonio Castillo Casado"
    ],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/035": {
    "video_time": "2:01:08",
@@ -2685,6 +3477,36 @@
      "name": "José Manuel del Castillo Saviñón",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -2694,7 +3516,7 @@
     "Valentín Medrano Pérez"
    ],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/036": {
    "video_time": "2:02:33",
@@ -2756,15 +3578,41 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
     "Rafael Eduardo Estrella Virella",
     "Cristóbal Venerado Antonio Castillo Liriano",
-    "José Antonio Castillo Casado"
+    "José Antonio Castillo Casado",
+    "Franklin Ysaías Peña Villalona"
    ],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/037": {
    "video_time": "2:03:51",
@@ -2826,6 +3674,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -2834,7 +3712,7 @@
     "José Antonio Castillo Casado"
    ],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/038": {
    "video_time": "2:04:58",
@@ -2896,6 +3774,36 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [
@@ -2904,7 +3812,7 @@
     "José Antonio Castillo Casado"
    ],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/039": {
    "video_time": "2:06:19",
@@ -2981,11 +3889,41 @@
      "name": "Valentín Medrano Pérez",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   },
   "sen/2024-07-23/229/040": {
    "video_time": "2:07:33",
@@ -3062,11 +4000,41 @@
      "name": "Valentín Medrano Pérez",
      "position": "NO",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 6
+   "unnamed_tiles": 0
   }
  }
 }

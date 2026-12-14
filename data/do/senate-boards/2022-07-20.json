@@ -110,11 +110,16 @@
      "name": "Ramón Rogelio Genao Durán",
      "position": "SI",
      "confidence": "high"
+    },
+    {
+     "name": "Ricardo de los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
     }
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 1
+   "unnamed_tiles": 0
   },
   "sen/2022-07-20/122/003": {
    "video_time": "0:53:36",

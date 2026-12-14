@@ -495,6 +495,41 @@
      "name": "Aracelis Villanueva Figueroa",
      "confidence": "high",
      "how": "2 September 2025: the other 31 tiles matched their known pictures, this one sits in Aracelis's seat, and the nearest known picture is Aracelis's"
+    },
+    "123": {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "confidence": "high",
+     "how": "a first picture used 20 August to 18 September 2024, in this senator's seat: the other 25 tiles matched their known pictures in the same seats as on 27 September 2024, and these seven are the seven left"
+    },
+    "124": {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "confidence": "high",
+     "how": "a first picture used 20 August to 18 September 2024, in this senator's seat: the other 25 tiles matched their known pictures in the same seats as on 27 September 2024, and these seven are the seven left"
+    },
+    "125": {
+     "name": "Héctor Elpidio Acosta Restituyo",
+     "confidence": "high",
+     "how": "a first picture used 20 August to 18 September 2024, in this senator's seat: the other 25 tiles matched their known pictures in the same seats as on 27 September 2024, and these seven are the seven left"
+    },
+    "126": {
+     "name": "Carlos Manuel Gómez Ureña",
+     "confidence": "high",
+     "how": "a first picture used 20 August to 18 September 2024, in this senator's seat: the other 25 tiles matched their known pictures in the same seats as on 27 September 2024, and these seven are the seven left"
+    },
+    "129": {
+     "name": "Daniel Enrique de Jesús Rivera Reyes",
+     "confidence": "high",
+     "how": "a first picture used 20 August to 18 September 2024, in this senator's seat: the other 25 tiles matched their known pictures in the same seats as on 27 September 2024, and these seven are the seven left"
+    },
+    "127": {
+     "name": "Franklin Martín Romero Morillo",
+     "confidence": "high",
+     "how": "a first picture used 20 August to 18 September 2024, in this senator's seat: the other 25 tiles matched their known pictures in the same seats as on 27 September 2024, and these seven are the seven left"
+    },
+    "128": {
+     "name": "Santiago José Zorrilla",
+     "confidence": "high",
+     "how": "a first picture used 20 August to 18 September 2024, in this senator's seat: the other 25 tiles matched their known pictures in the same seats as on 27 September 2024, and these seven are the seven left"
     }
    },
    "checked": {
@@ -802,6 +837,141 @@
      "name": "Casimiro Antonio Marte Familia",
      "confidence": "high",
      "how": "the Senate's own captioned portrait (senadord.gob.do, Wayback Machine, 2020) is the same picture"
+    },
+    "32": {
+     "name": "Ricardo de los Santos Polanco",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.983; the next senator's 0.772)"
+    },
+    "33": {
+     "name": "Melania Salvador Jiménez",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.969; the next senator's 0.880)"
+    },
+    "34": {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.976; the next senator's 0.919)"
+    },
+    "35": {
+     "name": "Félix Ramón Bautista Rosario",
+     "confidence": "high",
+     "how": "a new picture in this senator's seat; the other 31 tiles matched their known pictures and no other senator is left"
+    },
+    "36": {
+     "name": "Franklin Ysaías Peña Villalona",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.980; the next senator's 0.931)"
+    },
+    "37": {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.980; the next senator's 0.914)"
+    },
+    "38": {
+     "name": "Ramón Rogelio Genao Durán",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.984; the next senator's 0.844)"
+    },
+    "39": {
+     "name": "Casimiro Antonio Marte Familia",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.973; the next senator's 0.927)"
+    },
+    "40": {
+     "name": "Iván José Silva Fernández",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.981; the next senator's 0.936)"
+    },
+    "41": {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.973; the next senator's 0.942)"
+    },
+    "42": {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.975; the next senator's 0.871)"
+    },
+    "43": {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.977; the next senator's 0.934)"
+    },
+    "44": {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.988; the next senator's 0.916)"
+    },
+    "45": {
+     "name": "Franklin Martín Romero Morillo",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.980; the next senator's 0.937)"
+    },
+    "46": {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.971; the next senator's 0.908)"
+    },
+    "47": {
+     "name": "Lenin Valdez López",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.990; the next senator's 0.924)"
+    },
+    "48": {
+     "name": "Alexis Victoria Yeb",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.993; the next senator's 0.909)"
+    },
+    "49": {
+     "name": "Félix Ramón Bautista Rosario",
+     "confidence": "high",
+     "how": "a new picture in this senator's seat; the other 31 tiles matched their known pictures and no other senator is left"
+    },
+    "50": {
+     "name": "Virgilio Cedano Cedano",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.984; the next senator's 0.910)"
+    },
+    "51": {
+     "name": "Bautista Antonio Rojas Gómez",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.992; the next senator's 0.923)"
+    },
+    "52": {
+     "name": "Iván José Silva Fernández",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.977; the next senator's 0.920)"
+    },
+    "53": {
+     "name": "Rafael Eduardo Estrella Virella",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.979; the next senator's 0.895)"
+    },
+    "54": {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.975; the next senator's 0.941)"
+    },
+    "55": {
+     "name": "Virgilio Cedano Cedano",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.975; the next senator's 0.942)"
+    },
+    "56": {
+     "name": "Bautista Antonio Rojas Gómez",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.984; the next senator's 0.944)"
+    },
+    "57": {
+     "name": "Rafael Eduardo Estrella Virella",
+     "confidence": "high",
+     "how": "the same picture as this senator's known one at a slightly different crop (0.962; the next senator's 0.916)"
+    },
+    "58": {
+     "name": "Ricardo de los Santos Polanco",
+     "confidence": "high",
+     "how": "an earlier picture in this senator's seat, June to September 2022; the other 31 tiles matched their known pictures and no other senator is left"
     }
    },
    "portraits": [
@@ -868,8 +1038,8 @@
    "store": true,
    "checked": {
     "days": 100,
-    "clean": 99,
-    "broken": 1,
+    "clean": 100,
+    "broken": 0,
     "verified": true,
     "doubtful_tiles": []
    }
