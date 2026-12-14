@@ -526,6 +526,11 @@ the XIII's BOAM (1 to 138, January 2026 the latest; about half are missing). The
 and subject of every written (PE), plenary (PCOP) and committee (PCOC) question; requests for information (PI) are
 not questions and are left out.
 
+**Bulletins cut short in the archive (14 December 2026).** The archive keeps some large bulletins only to their first
+1 or 5 MB, and we asked only for the first copy of each: 22 Galician and 2 Madrid numbers could not be opened. Now up
+to three copies of each are tried, the fullest first; when all are cut, `src/cut_pdf.py` rebuilds a PDF from the pages
+that arrived (the summary is at the front) and the read is marked `partial`.
+
 **Navarra questions from the bulletins (13 December 2026).** The same way, `nc-b`: 112 numbers of the bulletin from
 January 2023 to early 2025 (the XI begins in June 2023). Number, subject and asker of every question; an answered one
 is listed without asker or date. A question already read from its own archived page keeps that date and link.

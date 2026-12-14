@@ -50,7 +50,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from src import chamber_store as cs, db, drain, es_regions_store, esr_diario  # noqa: E402
+from src import chamber_store as cs, cut_pdf, db, drain, es_regions_store, esr_diario  # noqa: E402
 from src.http import FetchError  # noqa: E402
 from src.pq_answers_ca import cookie_header  # noqa: E402
 import es_regions  # noqa: E402
@@ -1459,42 +1459,80 @@ def galicia_bulletins(ctx):
     archived_bulletins(ctx, "ga", GA_BULLETINS, r"/B(12\d{4}(?:_\d+)?)\.pdf$", ga_summary_lines, parse_ga_bulletin)
 
 
+COPIES = 3                 # copies of one bulletin tried, the fullest first
+
+
+def bulletin_copies(text, pattern):
+    """{number: [each archived copy's url, the fullest first]}. Until 14 December 2026 only the first copy was
+    asked for, and the archive's first copy of a large bulletin is often cut at 1 or 5 MB."""
+    out = {}
+    for line in (text or "").splitlines():
+        parts = line.split()
+        m = re.search(pattern, parts[1], re.I) if len(parts) >= 2 and re.match(r"^\d{14}$", parts[0]) else None
+        if m:
+            size = int(parts[2]) if len(parts) > 2 and parts[2].isdigit() else 0
+            out.setdefault(m.group(1), []).append((size, parts[0], parts[1]))
+    return {k: [esr_chamber.RAW.format(ts=ts, url=url) for _, ts, url in sorted(v, reverse=True)] for k, v in out.items()}
+
+
+def fetch_copy(ctx, url, doc):
+    for wait in NC_WAITS + (None,):
+        try:
+            return ctx.client.get_bytes(url, FEED, doc.replace(":", "-"), timeout=240, archive=False)
+        except FetchError:
+            if wait is None or ctx.budget.exhausted():
+                return None
+            ctx.sleep(wait)
+
+
+def read_copy(read, raw):
+    """(lines, None), or (None, why not)."""
+    try:
+        lines = read(raw)
+    except Exception as e:                                # pypdf's many errors: a copy cut short
+        return None, "the PDF cannot be read ({0})".format(type(e).__name__)
+    return (lines, None) if any(x.strip() for x in lines) else (None, "no text in the copy")
+
+
 def archived_bulletins(ctx, region, prefix, pattern, read, parse):
     """Every bulletin the Wayback Machine holds under `prefix`, newest first, each read once. The PDFs (several
     GB in all) are not copied into our raw archive: each row names its copy there."""
     q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("filter", "statuscode:200"),
-                                ("collapse", "urlkey"), ("fl", "timestamp,original")])
+                                ("fl", "timestamp,original,length")])
     try:
-        rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED,
-                                                         region + "-bulletins-wayback-cdx", timeout=180))
+        copies = bulletin_copies(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED,
+                                                     region + "-bulletins-wayback-cdx", timeout=180), pattern)
     except FetchError as e:
         ctx.gap("{0} bulletins: Wayback index: {1}".format(region, str(e)[:120]))
         return
-    for doc, url in esr_chamber.wayback_items(rows, pattern, region + "-q"):
+    for key in sorted(copies, reverse=True):
+        doc = "{0}-q:{1}".format(region, key)
         if already_read(ctx, doc, region):
             continue
         if ctx.budget.exhausted():
             ctx.left += 1
             return
-        raw = None
-        for wait in NC_WAITS + (None,):
-            try:
-                raw = ctx.client.get_bytes(url, FEED, doc.replace(":", "-"), timeout=240, archive=False)
+        url, date, questions, why = None, None, [], None
+        longest, missed = None, False
+        for copy in copies[key][:COPIES]:
+            raw = fetch_copy(ctx, copy, doc)
+            if raw is None:
+                why, missed = "fetch failed", True
+                continue
+            if longest is None or len(raw) > len(longest[1]):
+                longest = (copy, raw)
+            lines, why = read_copy(read, raw)
+            if lines:
+                url = copy
                 break
-            except FetchError as e:
-                if wait is None or ctx.budget.exhausted():
-                    ctx.gap("{0}: {1}".format(doc, str(e)[:120]))
-                    break
-                ctx.sleep(wait)
-        if raw is None:
-            continue
-        try:
-            lines = read(raw)
-        except Exception as e:                            # pypdf's many errors: a copy cut short
-            ctx.gap("{0}: the PDF cannot be read ({1})".format(doc, type(e).__name__))
-            continue
-        if not any(x.strip() for x in lines):
-            ctx.gap("{0}: no text in the copy".format(doc))
+        status = "read"
+        if url is None and longest and not missed and cut_pdf.is_cut(longest[1]):       # every copy is cut short
+            whole, _ = cut_pdf.mend(longest[1])
+            lines, _ = read_copy(read, whole) if whole else (None, None)
+            if lines and parse(lines)[0]:
+                url, status = longest[0], "partial"
+        if url is None:
+            ctx.gap("{0}: {1}".format(doc, why))
             continue
         date, questions = parse(lines)
         kept = 0
@@ -1505,7 +1543,7 @@ def archived_bulletins(ctx, region, prefix, pattern, read, parse):
             r["url"] = url.replace("id_/", "/", 1)
             kept += consider(ctx, r)
         if not ctx.dry_run:
-            cs.mark_read(ctx.conn, CC, doc, "questions", date, url, len(questions), kept, 0, ctx.today)
+            cs.mark_read(ctx.conn, CC, doc, "questions", date, url, len(questions), kept, 0, ctx.today, status=status)
             ctx.conn.commit()
 
 

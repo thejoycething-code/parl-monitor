@@ -45,7 +45,7 @@ areas:
     tier2: ["giza ugalketa lagundu*", "ugalketa lagundu*", "enbrioi*", "in vitro ernalketa*"]
     # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): mirror of the Catalan area 10.
   11_migration:
-    tier1: ["immigrazio*", "etorkin*"]
+    tier1: ["immigrazio*", etorkin, "etorkina*", "etorkine*", "etorkini*"]
     tier2: ["migratzaile*", "migrazio*"]
     # note: Basque v0.1 (13 December 2026, unmeasured draft, awaiting Chris and a native reader): collated, never campaigned, hidden on every surface, as in the Spanish list for Spain.
   12_prostitution:

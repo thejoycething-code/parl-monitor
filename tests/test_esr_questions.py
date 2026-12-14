@@ -579,6 +579,83 @@ if __name__ == "__main__":
     unittest.main()
 
 
+def small_pdf(pages):
+    """A PDF of one line a page, its objects in file order and its index at the end."""
+    out, at = b"%PDF-1.4\n", []
+    objs = [b"<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>"]
+    for k, line in enumerate(pages):
+        stream = b"BT /F1 12 Tf 50 700 Td (" + line.encode("latin-1") + b") Tj ET"
+        objs.append(b"<</Length %d>>stream\n%s\nendstream" % (len(stream), stream))
+        objs.append(b"<</Type/Page/Parent 90 0 R/MediaBox[0 0 612 792]/Resources<</Font<</F1 1 0 R>>>>"
+                    b"/Contents %d 0 R>>" % (2 * k + 2))
+    for n, body in enumerate(objs, 1):
+        at.append(len(out))
+        out += b"%d 0 obj\n%s\nendobj\n" % (n, body)
+    kids = b" ".join(b"%d 0 R" % (2 * k + 3) for k in range(len(pages)))
+    for body in (b"90 0 obj\n<</Type/Pages/Count %d/Kids[%s]>>\nendobj\n" % (len(pages), kids),
+                 b"91 0 obj\n<</Type/Catalog/Pages 90 0 R>>\nendobj\n"):
+        at.append(len(out))
+        out += body
+    xref = len(out)
+    out += b"xref\n" + b"".join(b"%d 1\n%010d 00000 n \n" % (n, x) for n, x in
+                               zip(list(range(1, len(objs) + 1)) + [90, 91], at))
+    return out + b"trailer\n<</Size 92/Root 91 0 R>>\nstartxref\n%d\n%%%%EOF\n" % xref
+
+
+class CutCopies(unittest.TestCase):
+    """14 December 2026: the Wayback Machine keeps some large bulletins only to their first 1 or 5 MB."""
+
+    def text_of(self, raw):
+        import io
+        import pypdf
+        return [p.extract_text().strip() for p in pypdf.PdfReader(io.BytesIO(raw)).pages]
+
+    def test_the_pages_that_arrived_are_read(self):
+        raw = small_pdf(["uno", "dos", "tres"])
+        cut = raw[:raw.index(b"(tres)")]
+        self.assertFalse(q.cut_pdf.is_cut(raw))
+        self.assertTrue(q.cut_pdf.is_cut(cut))
+        whole, pages = q.cut_pdf.mend(cut)
+        self.assertEqual((pages, self.text_of(whole)), (2, ["uno", "dos"]))
+
+    def test_nothing_whole(self):
+        self.assertEqual(q.cut_pdf.mend(b"%PDF-1.4\n1 0 obj\n<</Type/Page"), (None, 0))
+
+    def test_the_fullest_copy_first(self):
+        got = q.bulletin_copies("20240101000000 http://x/B120001.pdf 900\n20250101000000 http://x/B120001.pdf 5000\n"
+                                "20240101000000 http://x/other.pdf 9\n", r"/B(12\d{4})\.pdf$")
+        self.assertEqual(list(got), ["120001"])
+        self.assertIn("20250101000000id_", got["120001"][0])
+        self.assertEqual(len(got["120001"]), 2)
+
+    def run_one(self, copies):
+        """copies: {size: bytes, or None where the archive does not answer} -> [(url's size, status, questions)]."""
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                return "".join("2024010100{0:04d} http://x/B120001.pdf {0}\n".format(n) for n in copies)
+
+            def get_bytes(self, url, feed, slug, **kw):
+                got = copies[int(url.split("2024010100")[1][:4])]
+                if got is None:
+                    raise q.FetchError(url, feed, slug, 1, "no answer")
+                return got
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-14", drain.Budget(600), 3, 50,
+                  log=lambda *_: None)
+        c.sleep = lambda *_: None
+        q.archived_bulletins(c, "ga", "x/B12", r"/B(12\d{4})\.pdf$", self.text_of,
+                             lambda lines: ("2024-01-01", [None][:0]))
+        return [(int(v.split("2024010100")[1][:4]), s) for v, s in conn.execute(
+            "SELECT version, status FROM esr_record_reads")]
+
+    def test_a_cut_copy_is_mended_only_when_no_copy_is_whole(self):
+        raw = small_pdf(["uno", "dos", "tres"])
+        cut = raw[:raw.index(b"(tres)")]
+        self.assertEqual(self.run_one({100: raw, 900: cut}), [(100, "read")])
+        self.assertEqual(self.run_one({900: cut}), [(900, "partial")])
+        self.assertEqual(self.run_one({100: None, 900: cut}), [])          # the other copy may be whole: next run
+
+
 class CatalanWording(unittest.TestCase):
     def test_catalan_regions_also_read_the_catalan_list(self):
         from src import chamber_store as cs
