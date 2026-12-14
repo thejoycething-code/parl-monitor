@@ -410,6 +410,16 @@ parse_question = pqa_hr.parse_question     # one card -> record (src/pq_answers_
 # tabled before --since. Cards tabled after --until are walked, not stored.
 Q_MAX_BACKFILL = 3000
 Q_FLOOR_DOC = "pitanja-floor"
+# The ids are not in date order all the way down (14 December 2026): below
+# 10,889 (September 2020) the 9th Sabor's cards run back to 2012, but blocks
+# of 2000-2001 cards sit among them (ids near 10,200 and 10,826), and the
+# 25-in-a-row stop ended the walk at the first such block with nothing
+# before 2020 stored. A history walk stops only after this many.
+Q_OLD_STREAK_HISTORY = 600
+# A second history window walks from the top again with a floor of its own
+# (HR_Q_FLOOR names it), e.g. the 11th Sabor's questions, which the first
+# window walked past as tabled after its --until.
+Q_FLOOR_ENV = "HR_Q_FLOOR"
 
 
 def q_frontier(page):
@@ -439,13 +449,14 @@ def questions(run):
         return
     walked, stored, matched, old, top = 0, 0, 0, 0, newest + Q_LOOKAHEAD
     until = getattr(run, "until", None)
-    cap = Q_MAX
+    cap, streak, floor_doc = Q_MAX, Q_OLD_STREAK, Q_FLOOR_DOC
     if until:
+        floor_doc = os.environ.get(Q_FLOOR_ENV) or Q_FLOOR_DOC
         row = run.conn.execute("SELECT segments FROM hr_record_reads WHERE doc_id=?",
-                               (Q_FLOOR_DOC,)).fetchone()
+                               (floor_doc,)).fetchone()
         if row and row[0]:
             top = int(row[0]) - 1
-        cap = Q_MAX_BACKFILL
+        cap, streak = Q_MAX_BACKFILL, Q_OLD_STREAK_HISTORY
     low = top + 1
     for qid in range(top, max(0, top - cap), -1):
         if run.out_of_time("questions", walked):
@@ -464,7 +475,7 @@ def questions(run):
             continue
         if q["date"] and q["date"] < run.since:
             old += 1
-            if old >= Q_OLD_STREAK:
+            if old >= streak:
                 break
             continue
         old = 0
@@ -479,10 +490,11 @@ def questions(run):
         if not run.dry_run:
             run.conn.commit()           # never hold the store's write lock across the walk
     if until and not run.dry_run:
-        cs.mark_read(run.conn, CC, Q_FLOOR_DOC, "questions", run.today, None, low, 0, 0,
+        cs.mark_read(run.conn, CC, floor_doc, "questions", run.today, None, low, 0, 0,
                      run.today)
-        if old < Q_OLD_STREAK and low > 1:
+        if old < streak and low > 1:
             run.log("  [pitanja] walked down to id {0}; the rest next run".format(low))
+            run.stopped = True          # the period is partial, not done
     run.read("pitanja:{0}:{1}".format(run.since, run.today), "questions", run.today, None,
              stored, matched, 0)
     run.log("  [pitanja] ids {0} down: {1} card(s) read, {2} tabled since {3}, {4} on our "

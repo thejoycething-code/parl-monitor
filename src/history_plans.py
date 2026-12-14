@@ -920,7 +920,16 @@ QUESTIONS = [
          "edoc.sabor.hr has no robots.txt; 2 s a card.",
          periods=once("since-2010", "2010-01-01", ["tools/hr_chamber.py", "--only", "questions",
                                                    "--since", "2010-01-01", "--until", "2024-05-15",
-                                                   "--budget-seconds", B], 20000),
+                                                   "--budget-seconds", B], 20000)
+         # 14 December 2026: the 11th Sabor's questions (May 2024 to the
+         # weeklies) were walked past as tabled after since-2010's --until and
+         # never stored; this walk from the top has a floor of its own. And
+         # since-2010 had stopped at 2001 cards among the 2020 ids (re-run it
+         # with HB_REDO=1: tools/hr_chamber.Q_OLD_STREAK_HISTORY).
+         + (Period("sabor-11", "2024-05-15", WEEKLIES_FROM,
+                   ("tools/hr_chamber.py", "--only", "questions", "--since", "2024-05-15",
+                    "--until", WEEKLIES_FROM, "--budget-seconds", B), 5000,
+                   env={"HR_Q_FLOOR": "pitanja-floor-sabor-11"}),),
          hosts=("edoc.sabor.hr",), after=answers("hr")),
     Plan("hu", "questions", "na", "W-API iromanyok (K and I papers)", "1990",
          note="Current term only (23 October 2026): the written questions and interpellations "
