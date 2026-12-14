@@ -3578,7 +3578,11 @@ us-mt-sen:
   name: Montana Senate
   status: manual
   route: attached-file
-  host: as House
+  fetch: us-floor-video
+  # Chris, 14 December 2026: the video needs no login
+  host: the Legislature's own keyless API (bearbeta.legmt.gov) lists the floor's and the committees' recordings by
+    day, and streaming-api.legmt.gov gives each one's HLS; heard on the Mini on request and found by the chair's
+    call (src/us_floor_video.py)
   credit: 'Source: Montana Senate'
   post_credit: 'Video: Montana Senate'
   logo: true
@@ -3588,7 +3592,11 @@ us-mt-house:
   name: Montana House
   status: manual
   route: attached-file
-  host: leg.mt.gov via Sliq Harmony; MPAN. Route DL? (HLS)
+  fetch: us-floor-video
+  # Chris, 14 December 2026: the video needs no login
+  host: the Legislature's own keyless API (bearbeta.legmt.gov) lists the floor's and the committees' recordings by
+    day, and streaming-api.legmt.gov gives each one's HLS; heard on the Mini on request and found by the chair's
+    call (src/us_floor_video.py)
   credit: 'Source: Montana House'
   post_credit: 'Video: Montana House'
   logo: true

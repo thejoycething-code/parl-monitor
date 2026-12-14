@@ -296,7 +296,7 @@ def us_chamber(text):
     """The US state or territorial chamber a message names with a legislative word ("Michigan House", "Georgia
     State Senate", "Guam Legislature") -> 'us-mi-house', 'us-ga-sen', 'us-gu', or None."""
     t = text or ""
-    if not re.search(US_CUE, t, re.I):
+    if not re.search(US_CUE, t, re.I) and not re.search(r"\bmontana\b.*\b(?:sub)?committee\b", t, re.I | re.S):
         return None
     for code, pattern in US_STATES:
         if code == "va" and re.search(r"west virginia", t, re.I):
@@ -2082,20 +2082,34 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     first, last = cd.when(text, today)
     if first != last:
         raise ValueError("Which day? Give the floor session's date (\"clip %s in the %s on 5 May\")." % (name, house))
+    committee = ""                  # Montana's archive has its committees too, under one API
     try:
-        parts = mod.sitting(cc, last, get=get or mod._get)
-    except (OSError, ValueError) as e:
+        if mod is uv and cc in uv.MT_FLOOR:
+            committee, code, parts = uv.mt_sitting(cc, last, text.replace(name, " "), **({"call": get} if get else {}))
+        else:
+            parts = mod.sitting(cc, last, get=get or mod._get)
+    except OSError as e:
         raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
+    except uv.Told:
+        raise
+    except ValueError as e:
+        raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
+    if committee:
+        if not parts:
+            raise ValueError("Montana's video archive has no recording of the %s on %s." % (
+                committee, last.strftime("%-d %B")))
+        house = "Montana " + committee
     if not parts:
         raise ValueError("The %s has no floor session on %s in its video archive." % (house, last.strftime("%-d %B")))
-    label = "the %s's %s of %s" % (house, "sitting" if mod is av else "floor session", last.strftime("%-d %B"))
+    label = "the %s's %s of %s" % (house, "sitting" if mod is av else "meeting" if committee else "floor session",
+                                   last.strftime("%-d %B"))
     given = _times_given(text, len(parts))      # "from 1:02:10 to 1:05:00": cut without hearing the session
     hour = uv.hour_asked(text) if mod is uv and cc in uv.BY_HOUR else None     # Idaho: an hour at a time
     if hour:
         label += " (hour %d)" % hour
     heard_all, queued = [], None
     for n, (url, secs, _title) in enumerate([] if given else parts):
-        k = mod.key(cc, last, n) + ("-h%d" % hour if hour else "")
+        k = mod.key(cc + ("-" + code if committee else ""), last, n) + ("-h%d" % hour if hour else "")
         words = (heard_words or heard.words)(k)
         if words is None:
             try:
@@ -2125,10 +2139,23 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
                              "the times of the one you want: %s." % (house, name, "; ".join(
                                  "%s%s to %s" % ("part %d, " % (n + 1) if len(parts) > 1 else "", at(a), at(b))
                                  for n, (a, b) in perhaps[:12])))
+    montana = mod is uv and cc in uv.MT_FLOOR
+    party, note = "", ""
+    if montana:                             # called by name; a sponsor's answer is called by nobody
+        from src import us_mt_turns as mt
+        call = get or uv._mt_call
+        roster = uv.mt_members(last, call)
+        turns, others, heard_as = [], [], {}
+        for n, url, words in heard_all:
+            mine, who, others = mt.turns(words, name, [m["name"] for m in roster])
+            turns += [(n, url, words, t[:2]) for t in mine]
+            heard_as.update({(n,) + t[:2]: t[2] for t in mine})
+            name = who
+        party = next((PARTY_US.get(m["party"], m["party"]) for m in roster if m["name"] == name), "")
     marker = yt.mark_facolta if mod is av else getattr(mod, "marker", lambda _cc: None)(cc)
     if given:
         turns = [(given[0], parts[given[0]][0], [], given[1:])]
-    elif not (mod is uv and cc in up.HOUSES):
+    elif not (mod is uv and cc in up.HOUSES) and not montana:
         turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
     if mod is av and not given:      # ended at the chair's thanks, before the Assessore answers
         turns = [(n, url, words, (lo_, av.thanked(words, name, lo_, hi_))) for n, url, words, (lo_, hi_) in turns]
@@ -2138,8 +2165,14 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
                          "1:05:00\")." % (name, label))
     _len, (lo, hi), part, url = max(got, key=lambda g: g[0])
     cfg = (src if src is not None else sources()).get(cc) or {}
+    if montana and not given:
+        if heard_as.get((part, lo, hi)):
+            note += ". The name was heard as \"%s\": check it's the right member" % heard_as[(part, lo, hi)]
+        if others:
+            note += ". %s sat in that session too, and the chair often gives the surname alone: check it's the " \
+                    "right one" % " and ".join(others)
     try:
-        party = (_ars_party(last, name, get or av._get) if mod is av
+        party = (party if montana else _ars_party(last, name, get or av._get) if mod is av
                  else _us_state_party(conn, cc, name) if conn is not None else "")
     except Exception:                                       # noqa: BLE001 - a store without the roster
         party = ""
@@ -2148,12 +2181,13 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     req = {"kind": "isilive", "country": cc, "name": name, "member": member,
            "source": {"mp4": url}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
            "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
-           "settings": settings(cc, cfg), "link": url, "date": last.isoformat()}
+           "settings": settings(cc, cfg), "date": last.isoformat(),
+           "link": uv.mt_page(url) if mod is uv and cc in uv.MT_FLOOR else url}
     req["found"] = "%s in the %s, %s, %s to %s into the %s%s" % (
         name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
         ("sitting" if mod is av else "session") if len(parts) == 1
         else "%s's part %d" % ("sitting" if mod is av else "session", part + 1),
-        " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
+        " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + note + warned(terms_warning(cfg))
     return req
 
 
