@@ -76,6 +76,20 @@ def list_days(ctx, session):
         out.append({"key": "mb-{0}-{1}-{2}".format(leg, sess, date) + ("-" + part if part else ""),
                     "date": date, "part": part, "legislature": leg, "session": sess,
                     "summary": url, "url": url, "pdfs": pdfs})
+    # A volume printed in parts has no summary of its own: the calendar's
+    # "vol_56/summary.html" beside vol_56a and vol_56b is a dead link, and it
+    # stood on 13 May 2024, whose transcript (vol_55) it marked unread.
+    in_parts = {_VOL.search(d["summary"]).group(1) for d in out if d["part"]}
+    out = [d for d in out if d["part"] or _VOL.search(d["summary"]).group(1) not in in_parts]
+    # Two volumes of one date and part letter (17 May 2011: vol_46b, the sitting
+    # carried over from the 16th, and vol_47b, the afternoon's) are two records:
+    # the later one's key carries its volume, or it would overwrite the first.
+    keys = set()
+    for d in out:
+        if d["key"] in keys:
+            m = _VOL.search(d["summary"])
+            d["key"] = "mb-{0}-{1}-{2}-{3}{4}".format(leg, sess, d["date"], m.group(1), m.group(2))
+        keys.add(d["key"])
     if not out:
         ctx.gap("mb Hansard {0}: no day summaries parsed from {1}".format(session, h_url))
     return sorted(out, key=lambda d: d["key"])
