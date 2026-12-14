@@ -35,6 +35,7 @@ from __future__ import annotations
 import collections
 import os
 import re
+import unicodedata
 
 from src import prov_speeches as sp
 from src.ingest import prov_nb_hansard as nbh
@@ -260,6 +261,77 @@ def heading(p, nxt):
         len(p) <= 90 and len(p.split()) <= 12 and p[:1].isupper()
         and not re.search(r"[.?!:;,”\"’)\]—–-]$", p) and not re.match(r"^\d", p)
         and bool(_LABEL.match(nxt) or _narrated(nxt)))
+
+
+_CODE = re.compile(r"^\((PC|L|G|I|IND|NDP|PA)\)$")
+PARTIES = {"PC": "Progressive Conservative Party of New Brunswick", "L": "Liberal Party of New Brunswick",
+           "IND": "Independent", "I": "Independent", "NDP": "New Democratic Party of New Brunswick"}
+
+
+def member_list(frags, pages=12):
+    """The List of Members by Constituency at the front of a PDF, read by
+    position: [(party code, name)], and the session its heading prints. Before
+    2014 the page is drawn a column at a time (every riding, then every code,
+    then every name), so its plain text pairs nothing up; on the page each
+    member's code and name stand on one line. A vacant seat has no name."""
+    lines = collections.defaultdict(list)
+    for page, x, y, t, x_end in frags:
+        if page < pages:
+            lines[(page, round(y))].append((x, t, x_end))
+    heads = {p: y for (p, y), row in lines.items()
+             if "LISTOFMEMBERSBYCONSTITUENCY" in re.sub(r"\s+", "", nbh._join(row)).upper()}
+    if not heads:
+        return None, []
+    page = min(heads)
+    session, rows = None, []
+    for (p, y) in sorted((k for k in lines if k[0] == page), key=lambda k: -k[1]):
+        row = sorted(lines[(p, y)])
+        m = re.search(r"(first|second|third|fourth|fifth|sixth)sessionofthe(\d{2})",
+                      re.sub(r"\s+", "", nbh._join(row)), re.I)
+        if m and session is None:
+            session = (int(m.group(2)), _ORD[m.group(1).lower()])
+        for i, (_x, t, _e) in enumerate(row):
+            code = _CODE.match(re.sub(r"\s+", "", t))
+            name = nbh._join(row[i + 1:]) if code else ""
+            if name:
+                rows.append((code.group(1), name))
+    return session, rows
+
+
+def match_members(rows, members):
+    """({member_key: party}, problems). `members`: {key: full name} of those
+    sitting that day. Corel scatters spaces through the names ('Hon. K elly
+    Lam rock', 'L. Joan M Alpine- Stiles') and prints short forms, so a row is
+    matched on letters only: the surname closes it and the given name's first
+    letter opens it, for exactly one member -- unique or nothing."""
+    def letters(s):
+        s = unicodedata.normalize("NFKD", s or "")
+        return "".join(c for c in s if c.isalpha() and not unicodedata.combining(c)).lower()
+    out, problems = {}, []
+    for code, name in rows:
+        bare = re.sub(r"^H\s*o\s*n\s*\.\s*", "", name.strip())
+        bare = re.sub(r"^D\s*r\s*\.\s*", "", bare)
+        bare = letters(re.sub(r",\s*(?:Q\s*\.\s*C\s*\.|K\s*\.\s*C\s*\.)?\s*$", "", bare))
+        hits = []
+        for key, (given, surname) in members.items():
+            sur = letters(surname)
+            if not (bare.endswith(sur) or sur.startswith("mac") and bare.endswith("m" + sur[3:])):
+                continue
+            if letters(given) and bare[:-len(sur)] and bare.startswith(letters(given)):
+                hits.append((2, key))
+            elif letters(given)[:1] and bare[:-len(sur)][:1] == letters(given)[:1]:
+                hits.append((1, key))
+            else:
+                hits.append((0, key))
+        best = [k for s, k in hits if s == max(h[0] for h in hits)]
+        if len(best) != 1 or PARTIES.get(code) is None:
+            problems.append("{0!r} ({1}): {2}".format(name, code, ", ".join(sorted(best)) or "nobody sitting"))
+        elif best[0] in out:
+            problems.append("{0} matched more than one row; no party stored".format(best[0]))
+            out[best[0]] = None
+        else:
+            out[best[0]] = PARTIES[code]
+    return {k: p for k, p in out.items() if p}, problems
 
 
 def two_column_pages(frags):

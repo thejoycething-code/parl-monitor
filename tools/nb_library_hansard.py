@@ -39,9 +39,15 @@ from src.prov_fetch import Context, Unreadable, pdf_text  # noqa: E402
 
 PROV = "nb"
 
-# The 57th Legislature and 56-4 stay without a party at the vote until Chris
-# says otherwise (7 October 2026), though these PDFs print the lists too.
-PARTY_FROM = 58
+
+
+def sitting_members(conn, legislature, date):
+    """{member_key: (given names, surname)} of those the Journals' rosters
+    have sitting that day."""
+    return {k: (name[:-len(sur)] if sur and name.endswith(sur) else name, sur) for k, name, sur in conn.execute(
+        "SELECT DISTINCT m.member_key, m.name, m.surname FROM prov_members m JOIN prov_member_terms t "
+        "USING (prov, member_key) WHERE m.prov=? AND t.legislature=? AND t.source NOT LIKE 'party%' "
+        "AND (t.start IS NULL OR t.start<=?) AND (t.end IS NULL OR t.end>=?)", (PROV, legislature, date, date))}
 
 
 def read_parties(ctx, days, log=print):
@@ -49,19 +55,26 @@ def read_parties(ctx, days, log=print):
     Library's copy of a division day whose votes have none (8 and 9 February
     2018: legnb.ca lists no Hansard for either). Stored as the same dated
     terms the weekly's reader makes from a list online (prov_nb.
-    fetch_party_lists), then written onto the votes. Returns days read."""
+    fetch_party_lists), then written onto the votes. Returns days read.
+
+    56-4 and the 57th (2009-2014, 1,777 votes) stayed without a party on
+    Chris's word of 7 October 2026, for want of a source; these PDFs, which
+    came five weeks later, are one (December 2026)."""
     conn, read = ctx.conn, 0
     owed = {r[0] for r in conn.execute(
         "SELECT DISTINCT d.date FROM prov_divisions d JOIN prov_votes v USING (division_key) "
-        "WHERE d.prov=? AND d.legislature>=? AND v.member_key IS NOT NULL AND v.party_at_vote IS NULL",
-        (PROV, PARTY_FROM))}
+        "WHERE d.prov=? AND v.member_key IS NOT NULL AND v.party_at_vote IS NULL", (PROV,))}
     for day in days:
-        if day["date"] not in owed or day["legislature"] < PARTY_FROM:
+        if day["date"] not in owed:
             continue
         with open(day["path"], "rb") as f:
             raw = f.read()
         try:
-            parsed = nb.parse_member_list(pdf_text(raw, pages=range(10)))
+            if day["legislature"] < 58:
+                session, rows = lib.member_list(nbh.fragments(raw))
+                parsed = {"session": session, "rows": rows}
+            else:
+                parsed = nb.parse_member_list(pdf_text(raw, pages=range(10)))
         except Unreadable as exc:
             ctx.gap("nb library {0}: {1}; no member list read".format(day["date"], exc))
             continue
@@ -69,7 +82,11 @@ def read_parties(ctx, days, log=print):
         if not parsed or not parsed["rows"] or (parsed["session"] and parsed["session"] != here):
             ctx.gap("nb library {0}: no list of members for {1}-{2}".format(day["date"], *here))
             continue
-        pairs, problems = nb.resolve_member_list(parsed, pn.Resolver.from_conn(conn, PROV), day["date"], here[0])
+        if day["legislature"] < 58:
+            found, problems = lib.match_members(rows, sitting_members(conn, here[0], day["date"]))
+            pairs = sorted(found.items())
+        else:
+            pairs, problems = nb.resolve_member_list(parsed, pn.Resolver.from_conn(conn, PROV), day["date"], here[0])
         for p in problems:
             ctx.gap("nb library {0}: member list: {1}".format(day["date"], p))
         for key, party in pairs:
