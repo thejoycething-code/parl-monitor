@@ -19,6 +19,15 @@ from src.ingest import prov_nb_library as lib  # noqa: E402
 FIX = os.path.join(ROOT, "tests", "fixtures", "prov", "nb_library_2014-02-05c.pdf")
 
 
+def _tool():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "nb_library_hansard", os.path.join(ROOT, "tools", "nb_library_hansard.py"))
+    tool = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(tool)
+    return tool
+
+
 def raw():
     with open(FIX, "rb") as f:
         return f.read()
@@ -82,6 +91,57 @@ class Paragraphs(unittest.TestCase):
         self.assertNotIn("015 13:55", " ".join(lib.paragraphs(frags)))
 
 
+def _rows(page, n, draw):
+    return [f for i in range(n) for f in draw(page, 680.0 - 14 * i)]
+
+
+class Columns(unittest.TestCase):
+    """24 March, 1 and 17 November 2017: one column, which Word draws in
+    pieces that start past the middle of the page."""
+
+    @staticmethod
+    def pieces(page, y):
+        return [(page, 72.0, y, "When I was Minister, I sat in the front of the", 303.9),
+                (page, 306.9, y, "room.", 331.0), (page, 334.0, y, "Now, I sit", 400.0),
+                (page, 403.0, y, "at the back", 470.0)]
+
+    @staticmethod
+    def pair(page, y):
+        return [(page, 72.0, y, "The House met at one", 290.0), (page, 324.0, y, "La séance est ouverte", 540.0)]
+
+    def test_one_column_drawn_in_pieces_is_not_cut_in_half(self):
+        frags = _rows(0, 20, self.pieces)
+        self.assertFalse(lib.two_column(frags))
+        self.assertEqual(lib.two_column_pages(frags), set())
+        self.assertTrue(lib.paragraphs(frags)[0].startswith(
+            "When I was Minister, I sat in the front of the room. Now, I sit at the back When I was"))
+
+    def test_two_columns_are_still_told_apart(self):
+        frags = _rows(0, 20, self.pair) + _rows(1, 20, self.pieces)
+        self.assertEqual(lib.two_column_pages(frags), {0})
+        self.assertTrue(lib.two_column(_rows(0, 20, self.pair)))
+
+
+class MaryWilson(unittest.TestCase):
+    class Roster:
+        def __init__(self, known):
+            self.known = known
+
+        def resolve(self, raw, date, legislature=None, document=None):
+            return (self.known.get(raw), "initial" if raw in self.known else "unknown on " + date)
+
+    def test_an_english_m_is_an_initial_before_it_is_monsieur(self):
+        turns = lib.parse_paragraphs(["(The House met at 1 p.m.)", "Hon. M. Wilson: Thank you, Mr. Speaker.",
+                                      "L’hon. M. Higgs : Merci, monsieur le président."])
+        self.assertEqual([t["label"] for t in turns], ["Hon. M. Wilson", "Hon. Mr. Higgs"])
+        r = lib.InitialM(self.Roster({"Hon. M. Wilson": "mary-wilson"}))
+        self.assertEqual(r.resolve("Hon. M. Wilson", "2019-03-26")[0], "mary-wilson")
+
+    def test_nobody_with_that_initial_means_monsieur(self):
+        r = lib.InitialM(self.Roster({"Hon. Mr. Williams": "a-williams"}))
+        self.assertEqual(r.resolve("Hon. M. Williams", "2011-05-10")[0], "a-williams")
+
+
 class Day(unittest.TestCase):
     def test_each_turn_keeps_its_own_language(self):
         turns = lib.parse_pdf(raw())
@@ -132,11 +192,7 @@ class Folder(unittest.TestCase):
         self.assertTrue(bad[0]["problem"])
 
     def test_the_tool_stores_nothing_on_a_dry_run(self):
-        import importlib.util
-        spec = importlib.util.spec_from_file_location(
-            "nb_library_hansard", os.path.join(ROOT, "tools", "nb_library_hansard.py"))
-        tool = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(tool)
+        tool = _tool()
         shutil.copy(FIX, os.path.join(self.dir, "26 2014-02-05c.pdf"))
         conn = db.init_db(db.connect(":memory:"))
         lines = []
@@ -144,6 +200,52 @@ class Folder(unittest.TestCase):
         self.assertEqual(gaps, [])
         self.assertIn("sessions 57-4", lines[0])
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM prov_speeches").fetchone()[0], 0)
+
+
+class Parties(unittest.TestCase):
+    """8 and 9 February 2018: votes stored with no party, for want of a
+    Hansard online; the Library's copy prints the list of members."""
+
+    LIST = ("LIST OF MEMBERS BY CONSTITUENCY\nFourth Session of the 5{0}th Legislative Assembly, 2017-2018\n"
+            "Albert (PC) Brian Keirstead\n(PC) Progressive Conservative Party of New Brunswick\n")
+
+    def votes(self, legislature):
+        tool = _tool()
+        conn = db.init_db(db.connect(":memory:"))
+        from src import prov_store as ps
+        ps.ensure_schema(conn)
+        day = "2018-02-08"
+        conn.execute("INSERT INTO prov_members (prov, member_key, name, surname) VALUES ('nb','brian-keirstead',"
+                     "'Brian Keirstead','Keirstead')")
+        ps.extend_term(conn, "nb", "brian-keirstead", legislature, None, "Albert", day, "journal", party_dated=False)
+        conn.execute("INSERT INTO prov_divisions (division_key, prov, legislature, session, date, kind) "
+                     "VALUES ('d1','nb',?,4,?,'recorded')", (legislature, day))
+        conn.execute("INSERT INTO prov_votes (division_key, position, ordinal, raw_label, member_key) "
+                     "VALUES ('d1','Yea',1,'Mr. Keirstead','brian-keirstead')")
+        path = os.path.join(tempfile.mkdtemp(), "x.pdf")
+        self.addCleanup(shutil.rmtree, os.path.dirname(path))
+        open(path, "wb").close()
+
+        class Ctx:
+            gaps = []
+
+            def gap(self, text):
+                self.gaps.append(text)
+        ctx = Ctx()
+        ctx.conn = conn
+        from unittest import mock
+        with mock.patch.object(tool, "pdf_text", lambda raw, pages=None: self.LIST.format(legislature - 50)):
+            read = tool.read_parties(ctx, [{"date": day, "legislature": legislature, "session": 4, "path": path}],
+                                     log=lambda *_: None)
+        self.assertEqual(ctx.gaps, [])
+        return read, conn.execute("SELECT party_at_vote FROM prov_votes").fetchone()[0]
+
+    def test_the_list_gives_the_votes_their_party(self):
+        read, party = self.votes(58)
+        self.assertEqual((read, party), (1, "Progressive Conservative Party of New Brunswick"))
+
+    def test_the_57th_is_left_without_one(self):
+        self.assertEqual(self.votes(57), (0, None))
 
 
 if __name__ == "__main__":

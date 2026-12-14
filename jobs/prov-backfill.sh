@@ -156,11 +156,18 @@ if [ "${ONE_OFF:-}" = "nb-56-4" ]; then
     --budget-seconds 300
   set -- nb nl mb
 elif [ "${ONE_OFF:-}" = "nb-library" ]; then
-  # New Brunswick 2009-2016 from the Library's PDFs (tools/nb_library_hansard.py).
+  # New Brunswick 2009-2019 from the Library's PDFs (tools/nb_library_hansard.py).
   NB_LIBRARY_DIR="${NB_LIBRARY_DIR:-$HOME/runner/nb-library-hansard}"
   [ -d "$NB_LIBRARY_DIR" ] || { echo "no folder of Library PDFs at $NB_LIBRARY_DIR"; exit 2; }
   [ "$MINUTES" -ge 20 ] || { echo "ONE_OFF=nb-library needs MINUTES of at least 20"; exit 2; }
   echo "one-off nb-library: $(ls "$NB_LIBRARY_DIR"/*.pdf 2>/dev/null | wc -l | tr -d ' ') PDF(s) in $NB_LIBRARY_DIR, ${MINUTES} minutes of clock"
+  if [ -n "${NB_LIBRARY_REREAD:-}" ]; then
+    # Days already read, read again from the same PDFs (a reader fix): "FROM TO", both inclusive.
+    read -r reread_since reread_until <<< "$NB_LIBRARY_REREAD"
+    [ -n "$reread_until" ] || { echo "NB_LIBRARY_REREAD needs two dates: FROM TO"; exit 2; }
+    step python3 tools/nb_library_hansard.py --dir "$NB_LIBRARY_DIR" --refresh --since "$reread_since" \
+      --until "$reread_until" --budget-seconds $(( MINUTES * 60 - 600 ))
+  fi
   step python3 tools/nb_library_hansard.py --dir "$NB_LIBRARY_DIR" --budget-seconds $(( MINUTES * 60 - 600 ))
   set -- nb
 elif [ "${ONE_OFF:-}" = "yt-archived" ]; then

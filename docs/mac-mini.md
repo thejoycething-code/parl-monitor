@@ -1305,7 +1305,20 @@ runs `tools/nb_library_hansard.py --dir ~/runner/nb-library-hansard`
 (`NB_LIBRARY_DIR` to point elsewhere), then New Brunswick's 5CA sheets. Days
 are keyed as the weekly keys them (`nb-<legislature>-<session>-<date>`), so a
 day is never stored twice; a later email's PDFs are added by copying them in
-and running it again. The reader (`src/ingest/prov_nb_library.py`) keeps
+and running it again.
+
+On 14 December 2026 the Library sent the 89 sitting days the site still
+lacked (95 PDFs in nine emails: 2 November 2016 to 16 March 2018, and eight
+days from 14 December 2018 to 13 June 2019); they sit in the same folder.
+Loading them showed a fault: a one-column record that Word drew in many
+pieces was taken for two columns and its lines cut in half, which had also
+scrambled pages of days already read from February 2015 on. To read days
+again after a reader fix, add `NB_LIBRARY_REREAD="2015-02-13 2016-11-02"`
+(first and last day). The same run reads the list of members at the front of
+a PDF when a division of the 58th Legislature or later has votes with no
+party at the vote (8 and 9 February 2018).
+
+The reader (`src/ingest/prov_nb_library.py`) keeps
 each turn in the language it was spoken: 15,372 of the 71,375 turns are
 French, stored as `fr` and matched against the French layer. On the full
 set 63,562 of the 63,600 member turns (99.9%) resolve to a member.
