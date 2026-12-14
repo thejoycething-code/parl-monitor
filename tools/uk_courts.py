@@ -28,6 +28,8 @@ sys.path.insert(0, ROOT)
 
 from src import db, filter as filt  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
+
+NI_PACE_SECONDS = 6
 from src.ingest import uk_courts as uc  # noqa: E402
 
 FEED = "uk-courts"
@@ -195,6 +197,10 @@ def main(argv=None):
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
+    # 14 December 2026: judiciaryni.uk answered 429 three times in a row on the
+    # second back-fill pass, after 850 decisions at the default pace. One request
+    # every 6 s keeps under it.
+    client.set_host_throttle("www.judiciaryni.uk", NI_PACE_SECONDS)
     deadline = time.time() + args.budget_seconds
     have, gaps = held(conn), []
     for code, name, fn in (("sc", "scotland", pull_scotland), ("ni", "northern-ireland", pull_ni)):
