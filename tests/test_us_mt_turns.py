@@ -78,6 +78,33 @@ class Turns(unittest.TestCase):
         self.assertTrue(said_by["Bruce Gillespie"][0].endswith("bring it here?"), said_by["Bruce Gillespie"])
         self.assertEqual([], said_by["John Fuller"])
 
+    def test_a_committee(self):
+        roster = ["Sue Vinton", "Theresa Manzella", "Daniel Emrich", "Tom France"]
+        w = said("Senator Emmerich. Here. Senator Vinton. Here. Chair Usher. Here. " + TALK + "It wasn't Representative France. "
+                 "It was another. " + TALK + "Questions from the committee? Senator Vinton. Thank you, Mr. Chair. For Ms. Koepke, "
+                 "please. Mr. Chair, Senator Vinton. Thank you, Mr. Chair, Ms. Koepke. How are the offenders treated and prosecuted "
+                 "under this bill if they are minors themselves in our state? Mr. Chair, Senator Vinton, I'm not a youth expert. "
+                 + TALK + "Senator Emmerich. Thank you, Mr. Chair. Question for Mr. Spencer? Mr. Chairman, Senator. I don't have to turn "
+                 "sideways, Senator. Mr. Chair, Mr. Spencer, the bar has changed its position on this. " + TALK + "Seeing none. " + TALK)
+        vinton = [text_of(w, t) for t in mt.turns(w, "Sue Vinton", roster)[0]]
+        self.assertEqual(1, len(vinton))
+        self.assertTrue(vinton[0].endswith("in our state?"), vinton)
+        emrich = [text_of(w, t) for t in mt.turns(w, "Daniel Emrich", roster)[0]]
+        self.assertEqual(1, len(emrich))
+        self.assertIn("changed its position", emrich[0])
+        self.assertNotIn("Seeing", emrich[0])
+        self.assertEqual([], mt.turns(w, "Tom France", roster)[0])
+
+    def test_a_call_answered_yes_is_not_the_roll(self):
+        w = said("Without objection, so ordered. Representative Close. Yes, my apologies, sir, for filling the queue. I hereby move "
+                 "that my vote be changed from yea to nay. Without objection, so ordered.")
+        self.assertEqual(1, len(mt.turns(w, "Brian Close", ["Brian Close"])[0]))
+
+    def test_a_recess_ends_a_turn(self):
+        a = said("Senator Vinton. Thank you, Mr. Chair. " + TALK)
+        b = [(t + a[-1][0] + 30, x) for t, x in said("thirty seconds of nothing then talk. " + TALK)]
+        self.assertLess(mt.turns(a + b, "Sue Vinton", ["Sue Vinton"])[0][0][1], a[-1][0] + 2)
+
     def test_named_in_passing(self):
         w = said("William is sponsored by Representative Gist. " + TALK + "Thank you, Representative Falk. " + TALK
                  + "I think that representative from Billings makes good arguments. " + TALK)

@@ -1132,4 +1132,7 @@ Two keyless APIs, the ones the public pages call, give everything (src/us_floor_
   question is called by nobody, so "Madam Chair, Representative, ..." ends the questioner's turn. Names are matched to
   the session's own roster from the API, since the stored roster is today's; a misheard name ("Teal" for Thiel) and a
   shared surname (three Fitzpatricks in 2025) are both said in the reply.
-- Tested: Morgan Thiel on HB 552, House, 3 March 2025.
+- In committee a senator's turn is their question: the witness's "Mr. Chair, Senator" ends it, but a witness who skips
+  that greeting is clipped with it, so the reply says to check the end. A silence of 20 seconds (a recess) ends any turn.
+- Tested: Morgan Thiel on HB 552, House, 3 March 2025; Jeremy Trebas on SB 94, Senate, 19 February 2025; Cora Neumann on
+  HB 104, Senate Judiciary, 11 February 2025.

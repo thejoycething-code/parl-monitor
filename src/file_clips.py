@@ -2166,6 +2166,9 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     _len, (lo, hi), part, url = max(got, key=lambda g: g[0])
     cfg = (src if src is not None else sources()).get(cc) or {}
     if montana and not given:
+        if committee:
+            note += ". In committee nobody calls a witness who answers, so the end may take in some of an answer: " \
+                    "check it"
         if heard_as.get((part, lo, hi)):
             note += ". The name was heard as \"%s\": check it's the right member" % heard_as[(part, lo, hi)]
         if others:

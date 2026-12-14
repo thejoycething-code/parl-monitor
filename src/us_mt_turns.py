@@ -21,12 +21,16 @@ from src import es_video as ev
 
 TITLES = ("representative", "senator", "rep", "sen")
 NOT_CALLED = {"by", "of", "to", "from", "thank", "thanks", "the", "signed", "good", "and", "with", "my", "as", "for",
-              "that", "chair", "speaker", "president"}     # "sponsored by", "the motion of", "Madam Chair, Representative Sullivan votes no"
+              "that", "chair", "speaker", "president", "was", "wasn't", "wasnt", "is", "isn't", "isnt"}     # "sponsored by", "the motion of", "Madam Chair, Representative Sullivan votes no"
 OPENERS = {"thank", "thanks", "madam", "mr", "mister", "what", "good", "members", "you"}
 NOT_NAMES = {"is", "votes", "vote", "voted", "moves", "has", "was", "will", "would", "can", "could", "are", "if",
              "who", "that", "i", "we", "so", "please", "chair", "just", "does", "do", "did", "and", "from", "for"}
 LETTERS = {"jay": "j", "kay": "k", "dee": "d", "bee": "b", "gee": "g", "em": "m", "el": "l", "ess": "s"}
 ANSWERS_AFTER = 8.0         # seconds: a greeting sooner than this is the called member's own
+PRESENTS_AFTER = 15.0       # "Mr. Chairman, Senator." and a full stop: a witness coming to the microphone to be asked
+SILENCE = 20.0              # seconds without a word: a recess
+ROLL = {"here", "present", "excused", "excuse", "absent", "aye", "nay", "yes", "no"}
+PRESIDING = ("chair", "chairman", "speaker", "president")
 SURE, FAIR, ENOUGH = 0.86, 0.69, 0.65
 
 
@@ -72,19 +76,25 @@ def _named(words, i):
 
 
 def _ends(words, i):
-    """The chair's own words, or another member's greeting to a questioner -> "chair" | "answer" | None."""
+    """The chair's own words, or someone's greeting to a questioner -> "chair" | "answer" | "presents" | None."""
     w = [_w(words, i + k) for k in range(4)]
+    if i and words[i][0] - words[i - 1][0] > SILENCE:
+        return "chair"
+    if w[0] in ("open", "close") and w[1:3] == ["the", "hearing"] or w[:2] in (["seeing", "none"], ["seeing", "no"]) \
+            or w[0] == "questions" and w[1:4] == ["from", "the", "committee"]:
+        return "chair"                  # committees
     if w[0] == "question" and w[1] in ("now", "has") or w[0] == "has" and w[1] == "closed":
         return "chair"
     if w[0] == "there" and "discussion" in w[1:3] and _w(words, i - 1) == "is":
         return "chair"
     if w[0] == "order" and w[1:3] == ["of", "business"] or w[0] == "without" and w[1] == "objection":
         return "chair"
-    if w[0] in TITLES and _raw(words, i)[-1:] == "," and _w(words, i - 1) in ("chair", "chairman", "speaker", "president"):
-        return "answer"
-    if w[0] == "good" and w[1] in TITLES and _raw(words, i + 1)[-1:] == "," and _w(words, i - 1) in (
-            "chair", "chairman", "speaker", "president"):
-        return "answer"                 # "Mr. Chair, good senator, thank you for that question"
+    if _w(words, i - 1) in PRESIDING or _w(words, i - 1) == "and" and _w(words, i - 2) in PRESIDING:
+        at = i + (w[0] == "good")       # "Mr. Chair, good senator, thank you for that question"
+        if _w(words, at) in TITLES:
+            end = _raw(words, at)[-1:]
+            # "Mr. Chair, Senator Vinton, I'm not an expert": an answer if it is Vinton's turn (see turns())
+            return "presents" if end == "." else "answer" if end == "," else "named"
     return None
 
 
@@ -93,6 +103,10 @@ def marks(words):
     out, i = [], 0
     while i < len(words):
         got = call_at(words, i)
+        if got and _w(words, got[0]) in ROLL and (_raw(words, got[0])[-1:] == "." or _w(words, got[0] + 1) in TITLES):
+            out.append((i, got[0], None, "chair"))          # the roll: "Senator Vinton. Here."
+            i = got[0]
+            continue
         if got:
             out.append((i, got[0], got[1], "call"))
             i = got[0]
@@ -106,7 +120,7 @@ def marks(words):
                 continue
         kind = _ends(words, i)
         if kind:
-            out.append((i, i, None, kind))
+            out.append((i, i, [_w(words, i + 1)] if kind == "named" else None, kind))
         i += 1
     return out
 
@@ -172,12 +186,16 @@ def turns(words, name, roster):
         clear = clear or mine >= FAIR
         t0 = words[min(start, len(words) - 1)][0]
         t1 = words[-1][0] + 1.0
-        for j, _s, _h, k in ms[n + 1:]:
+        for j, _s, named, k in ms[n + 1:]:
             at = words[j][0]
-            if k == "answer":           # "Madam Chair, Representative": the answer starts two words before
+            if k == "named" and _near(named, who) < ENOUGH:
+                continue                # "Mr. Chair, Senator Beard outlined the waiver"
+            if k in ("answer", "presents", "named"):        # "Madam Chair, Representative": it starts two words before
                 at = words[max(0, j - 2)][0]
-                if at - t0 < ANSWERS_AFTER:
+                if at - t0 < (PRESENTS_AFTER if k == "presents" else ANSWERS_AFTER):
                     continue
+            if words[j][0] - words[j - 1][0] > SILENCE:
+                at = words[j - 1][0] + 1.0
             t1 = at
             break
         if t1 - t0 > 5:
