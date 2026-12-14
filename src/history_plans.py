@@ -876,7 +876,10 @@ QUESTIONS = [
          periods=tuple(Period("leg-" + leg, s0, e0,
                               ("tools/pt_chamber.py", "--only", "questions", "--term", leg,
                                "--since", s0, "--until", e0, "--budget-seconds", B), 4)
-                       for leg, s0, e0 in (("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
+                       # 14 December 2026: "XVII", the sitting legislature before the weekly's
+                       # window (no question stored from June 2025 to February 2026).
+                       for leg, s0, e0 in (("XVII", "2025-06-03", WEEKLIES_FROM),
+                                 ("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
                                  ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
                                  ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19"))),
          hosts=("www.parlamento.pt", "app.parlamento.pt"), after=answers("pt")),
