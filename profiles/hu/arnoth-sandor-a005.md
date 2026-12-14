@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 16 March 2011
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 4 (term 36, 37, 38, 39)
-- **Years of service:** 9.1 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 9.1 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 16 March 2011 (Országgyűlés; term 39; Fidesz); 2 June 2008 to 29 September 2008 (Országgyűlés; term 38; Fidesz); 18 June 1998 to 15 May 2006 (Országgyűlés; term 36, 37; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,6 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 15 May 2006); Fi
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -26,12 +25,11 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 15 May 2006); Fi
 
 - Recorded at votes in the store: Fidesz (first 2 June 2008, last 16 March 2011).
 
-## Votes on our ground (172)
+## Votes on our ground (127)
 
-Recorded positions (172): “igen” 99, “nem” 70, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1, “tartozkodott” 1.
-By area (every vote): sex-based rights: “igen” 4; parental rights and education: “igen” 33, “nem” 30; free speech and civil liberties: “igen” 39, “nem” 31; marriage and family: “igen” 33, “nem” 13, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 8, “nem” 8; watched only: “igen” 3, “nem” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 169 vote(s): with their party's majority 169, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (127): “igen” 70, “nem” 55, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1.
+By area (every vote): sex-based rights: “igen” 5; parental rights and education: “igen” 20, “nem” 12; free speech and civil liberties: “nem” 40, “igen” 31; marriage and family: “igen” 34, “nem” 15, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 125 vote(s): with their party's majority 125, against it 0.
 
 The latest 20:
 
@@ -58,7 +56,7 @@ The latest 20:
 | 28 Feb 2011 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
 | 28 Feb 2011 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar ál… | marriage and family, tier 2 |
 
-152 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+107 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

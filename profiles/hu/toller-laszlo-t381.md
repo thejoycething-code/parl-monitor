@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 12 February 2009
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 4 (term 35, 36, 37, 38)
-- **Years of service:** 14.6 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 14.6 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 28 June 1994 to 12 February 2009 (Országgyűlés; term 35, 36, 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -24,11 +24,10 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 29 January 2009).
 
-## Votes on our ground (128)
+## Votes on our ground (45)
 
-Recorded positions (128): “nem\_szavazott” 127, “igen” 1.
-By area (every vote): sex-based rights: “nem\_szavazott” 10; parental rights and education: “nem\_szavazott” 15; free speech and civil liberties: “nem\_szavazott” 70; religious freedom: “nem\_szavazott” 1; marriage and family: “nem\_szavazott” 39, “igen” 1; prostitution and trafficking: “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (45): “nem\_szavazott” 45.
+By area (every vote): sex-based rights: “nem\_szavazott” 2; parental rights and education: “nem\_szavazott” 14; free speech and civil liberties: “nem\_szavazott” 6; religious freedom: “nem\_szavazott” 1; marriage and family: “nem\_szavazott” 22; prostitution and trafficking: “nem\_szavazott” 1.
 
 The latest 20:
 
@@ -45,17 +44,17 @@ The latest 20:
 | 26 May 2008 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Az adatvédelmi biztos 2007. évi tevékenységéről szóló beszámoló elfogadásáról | free speech and civil liberties, tier 2 |
 | 13 May 2008 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Bővül-e az adófizetők döntési szabadsága az egyházak és a civil szervezetek finanszír… | free speech and civil liberties, religious freedom, tier 2 |
 | 21 Apr 2008 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A kormány 3011/2008-as, titkos szolgálati titkot képező határozatáról, amely lehetővé… | free speech and civil liberties, tier 2 |
-| 18 Feb 2008 | nem\_szavazott | MSZP (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
 | 17 Dec 2007 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 | 17 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
-| 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
 | 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 | 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 | 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 | 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 | 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
+| 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
+| 3 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Részletes vitára bocsátás; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 
-108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

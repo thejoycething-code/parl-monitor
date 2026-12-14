@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 25 November 2024
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 2.6 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 2.6 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 2 May 2022 to 25 November 2024 (Országgyűlés; term 42; Momentum)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: Momentum (2 May 2022 to 25 November 2024
 
 - Recorded at votes in the store: Momentum (first 2 May 2022, last 25 November 2024).
 
-## Votes on our ground (84)
+## Votes on our ground (102)
 
-Recorded positions (84): “nem” 47, “bejelentett\_hianyzo” 17, “igen” 8, “nem\_szavazott” 7, “tartozkodott” 4, “jelen\_nem\_szavazott” 1.
-By area (every vote): assisted dying: “nem” 1; sex-based rights: “bejelentett\_hianyzo” 1, “nem” 1; parental rights and education: “nem” 12, “bejelentett\_hianyzo” 11, “igen” 4, “nem\_szavazott” 2; free speech and civil liberties: “nem” 9, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; religious freedom: “nem” 6, “nem\_szavazott” 1, “tartozkodott” 1; marriage and family: “nem” 14, “igen” 4, “tartozkodott” 3, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; prostitution and trafficking: “nem” 3, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1; watched only: “bejelentett\_hianyzo” 2, “nem” 2, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
+Recorded positions (102): “nem” 48, “bejelentett\_hianyzo” 19, “igen” 16, “nem\_szavazott” 11, “tartozkodott” 7, “jelen\_nem\_szavazott” 1.
+By area (every vote): assisted dying: “nem” 1; sex-based rights: “bejelentett\_hianyzo” 1, “igen” 1, “nem” 1, “tartozkodott” 1; parental rights and education: “bejelentett\_hianyzo” 11, “igen” 4, “nem” 4, “nem\_szavazott” 2, “tartozkodott” 1; free speech and civil liberties: “nem” 9, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “igen” 1; religious freedom: “nem” 6, “igen” 1, “nem\_szavazott” 1, “tartozkodott” 1; marriage and family: “nem” 17, “igen” 11, “nem\_szavazott” 6, “tartozkodott” 6, “bejelentett\_hianyzo” 3; prostitution and trafficking: “nem” 3, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2; watched only: “nem” 8, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 62 vote(s): with their party's majority 62, against it 0.
 
 The latest 20:
 
@@ -39,12 +39,12 @@ The latest 20:
 | 5 Nov 2024 | nem\_szavazott | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért szavazták le a pedofil bűncselekmények elkövetőinek kémiai kasztrációját beveze… | prostitution and trafficking, tier 2 |
 | 5 Nov 2024 | nem\_szavazott | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A családi pótlék emelése hamis ígéret volt? Mikor emelik végre a családi támogatásoka… | marriage and family, tier 1 |
 | 5 Nov 2024 | nem\_szavazott | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tesz a "családbarát" Kormány a kórházakban hagyott babákért? | marriage and family, tier 2 |
-| 5 Nov 2024 | nem\_szavazott | Momentum (at the vote) | összegző módosító javaslat elfogadva; on: A gyermekek védelme érdekében az internetes pornográf tartalmak elérhetőségének korlátozásáról, v… | parental rights and education, prostitution and trafficking, tier 2 |
+| 5 Nov 2024 | nem\_szavazott | Momentum (at the vote) | összegző módosító javaslat elfogadva; on: A gyermekek védelme érdekében az internetes pornográf tartalmak elérhetőségének korlátozásáról, v… | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
 | 5 Nov 2024 | nem\_szavazott | Momentum (at the vote) | önálló indítvány elfogadva; on: A gyermekek védelme érdekében az internetes pornográf tartalmak elérhetőségének korlátozásáról, valamint eg… | parental rights and education, prostitution and trafficking, tier 2 |
 | 4 Nov 2024 | nem\_szavazott | Momentum (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2023. évi tevékenységéről és működ… | religious freedom, tier 1 |
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hány fideszes pedofil dolgozhat ma gyerekek között? | prostitution and trafficking, tier 2 |
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi az, ami az elmúlt 14 évben nem változott?! Segítek: a családi pótlék, a gyes, a gy… | marriage and family, tier 1 |
-| 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
+| 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, prostitution and trafficking, tier 1 |
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
@@ -53,11 +53,11 @@ The latest 20:
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
-| 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
+| 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 1 |
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenharmadik módosítása · **watched** | watched |
 
-64 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

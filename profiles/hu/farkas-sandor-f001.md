@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 7 (term 36, 37, 38, 39, 40, 41, 42)
-- **Years of service:** 27.9 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 27.9 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 18 June 1998 to 8 May 2026 (Országgyűlés; term 36, 37, 38, 39, 40, 41, 42; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,12 +30,12 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 8 May 2026).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 10 March 2026).
 
-## Votes on our ground (1474)
+## Votes on our ground (1399)
 
-Recorded positions (1474): “igen” 796, “nem” 584, “nem\_szavazott” 51, “jelen\_nem\_szavazott” 24, “bejelentett\_hianyzo” 13, “tartozkodott” 6.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 27, “nem” 9, “bejelentett\_hianyzo” 2; parental rights and education: “nem” 299, “igen” 231, “jelen\_nem\_szavazott” 12, “bejelentett\_hianyzo” 5, “nem\_szavazott” 5; free speech and civil liberties: “igen” 207, “nem” 113, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 2; religious freedom: “igen” 97, “nem” 43, “nem\_szavazott” 6, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 202, “nem” 95, “nem\_szavazott” 17, “jelen\_nem\_szavazott” 6, “bejelentett\_hianyzo” 2, “tartozkodott” 2; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 32, “nem” 15, “bejelentett\_hianyzo” 1; watched only: “igen” 38, “nem” 38, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1380 vote(s): with their party's majority 1380, against it 0.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 33, against us 4 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1399): “igen” 743, “nem” 563, “nem\_szavazott” 54, “jelen\_nem\_szavazott” 19, “bejelentett\_hianyzo” 15, “tartozkodott” 5.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 26, “nem” 10, “bejelentett\_hianyzo” 2; parental rights and education: “nem” 277, “igen” 203, “jelen\_nem\_szavazott” 12, “nem\_szavazott” 10, “bejelentett\_hianyzo” 5; free speech and civil liberties: “igen” 167, “nem” 106, “nem\_szavazott” 19, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 104, “nem” 45, “nem\_szavazott” 6, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 216, “nem” 105, “nem\_szavazott” 26, “jelen\_nem\_szavazott” 5, “bejelentett\_hianyzo” 4, “tartozkodott” 1; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 26, “nem” 8, “bejelentett\_hianyzo” 1; watched only: “igen” 41, “nem” 41.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1306 vote(s): with their party's majority 1306, against it 0.
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 30, against us 4 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,25 +44,25 @@ The latest 20:
 | 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány elfogadva; on: Magyarország Kormánya és a Pakisztáni Iszlám Köztársaság Kormánya között a diplomata-útlevéllel rendelkező… | religious freedom, tier 2 |
 | 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A nemzetiségi utónévjegyzékkel összefüggésben az anyakönyvi eljárásról szó… | marriage and family, tier 2 |
 | 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A nemzetiségi utónévjegyzékkel összefüggésben az anyakönyvi eljárásról s… | marriage and family, tier 2 |
+| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
 | 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi Református… | religious freedom, tier 2 |
 | 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi Reformátu… | religious freedom, tier 2 |
 | 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi R… | religious freedom, tier 2 |
 | 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi… | religious freedom, tier 2 |
+| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő egyes törvén… | marriage and family, tier 1 |
 | 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek véde… | parental rights and education, tier 2 |
 | 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek vé… | parental rights and education, tier 2 |
-| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyer… | parental rights and education, tier 2 |
-| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gy… | parental rights and education, tier 2 |
+| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyer… | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gy… | parental rights and education, marriage and family, tier 1 |
 | 18 Nov 2025 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nem adnak tisztességes béremelést a szociális és gyermekvédelmi dolgozóknak? | parental rights and education, tier 2 |
 | 18 Nov 2025 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
-| 20 Oct 2025 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés időkeretben történő tárgyaláshoz hozzájárult; on: A gyermekvédelmi rendszer súlyos válsága | parental rights and education, tier 2 |
-| 29 Sep 2025 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor vállalnak végre felelősséget a gyermekvédelmi intézményekben történt gyermekbán… | parental rights and education, tier 2 |
-| 29 Sep 2025 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor tesz végre érdemi lépést a kormány a kapcsolati erőszak megelőzése és megfelelő… | sex-based rights, tier 2 |
-| 29 Sep 2025 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: 15 év alatt egyszer sem jutott eszükbe emelni a családi pótlékot és még számos más al… | marriage and family, tier 1 |
-| 29 Sep 2025 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Közel 2000 gyermek "ragadt" a gyermekvédelmi rendszerben, miközben több, mint 2700 cs… | parental rights and education, tier 2 |
-| 17 Jun 2025 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nem szégyellik, hogy történelmi mélypontra süllyedt a magyar termékenységi arányszám? | surrogacy and embryology, tier 2 |
-| 11 Jun 2025 | nem\_szavazott | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ezt nevezik önök gyermekvédelemnek? | parental rights and education, tier 2 |
+| 18 Nov 2025 | bejelentett\_hianyzo | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról | marriage and family, tier 1 |
 
-1454 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1379 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

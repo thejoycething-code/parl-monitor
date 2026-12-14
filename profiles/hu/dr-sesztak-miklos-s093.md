@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 14 May 2010 (Országgyűlés; term 39, 40, 41, 42, 43; KDNP; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 5 (term 39, 40, 41, 42, 43)
-- **Years of service:** 16.6 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 16.6 (the days of every mandate added up, to 14 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: KDNP (14 May 2010 to now).
@@ -31,12 +31,12 @@ Group spells, as the source dates them: KDNP (14 May 2010 to now).
 
 - Recorded at votes in the store: KDNP (first 14 May 2010, last 7 December 2026).
 
-## Votes on our ground (1375)
+## Votes on our ground (1383)
 
-Recorded positions (1375): “igen” 656, “nem” 482, “bejelentett\_hianyzo” 121, “jelen\_nem\_szavazott” 58, “nem\_szavazott” 38, “tartozkodott” 14, “igazoltan\_tavol” 6.
-By area (every vote): abortion: “nem” 2, “igen” 1, “jelen\_nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “igen” 18, “nem” 5, “bejelentett\_hianyzo” 4, “nem\_szavazott” 1; parental rights and education: “nem” 231, “igen” 192, “jelen\_nem\_szavazott” 46, “bejelentett\_hianyzo” 25, “nem\_szavazott” 19, “tartozkodott” 4; free speech and civil liberties: “igen” 165, “nem” 116, “bejelentett\_hianyzo” 32, “nem\_szavazott” 10, “igazoltan\_tavol” 2, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 96, “nem” 40, “tartozkodott” 6, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; marriage and family: “igen” 156, “nem” 68, “bejelentett\_hianyzo” 34, “jelen\_nem\_szavazott” 5, “igazoltan\_tavol” 4, “nem\_szavazott” 3, “tartozkodott” 3; surrogacy and embryology: “igen” 3, “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 25, “nem” 15, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; watched only: “igen” 36, “nem” 32, “bejelentett\_hianyzo” 12, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1138 vote(s): with their party's majority 1134, against it 4.
-With us or against us, on the 40 recorded vote(s) with a verdict: with us 34, against us 6 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1383): “igen” 656, “nem” 472, “bejelentett\_hianyzo” 141, “jelen\_nem\_szavazott” 56, “nem\_szavazott” 39, “tartozkodott” 13, “igazoltan\_tavol” 6.
+By area (every vote): abortion: “nem” 2, “igen” 1, “jelen\_nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “igen” 23, “nem” 7, “bejelentett\_hianyzo” 5, “nem\_szavazott” 1; parental rights and education: “nem” 209, “igen” 171, “jelen\_nem\_szavazott” 46, “bejelentett\_hianyzo” 24, “nem\_szavazott” 19, “tartozkodott” 4; free speech and civil liberties: “igen” 157, “nem” 112, “bejelentett\_hianyzo” 54, “nem\_szavazott” 10, “igazoltan\_tavol” 2, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 103, “nem” 42, “tartozkodott” 6, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; marriage and family: “igen” 190, “nem” 85, “bejelentett\_hianyzo” 34, “jelen\_nem\_szavazott” 5, “igazoltan\_tavol” 4, “nem\_szavazott” 4, “tartozkodott” 2; surrogacy and embryology: “igen” 3, “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 19, “bejelentett\_hianyzo” 8, “nem” 8, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; watched only: “igen” 40, “nem” 35, “bejelentett\_hianyzo” 12, “nem\_szavazott” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1128 vote(s): with their party's majority 1124, against it 4.
+With us or against us, on the 42 recorded vote(s) with a verdict: with us 33, against us 9 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 | 13 Oct 2026 | bejelentett\_hianyzo | KDNP (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) | prostitution and trafficking, tier 1 |
 | 13 Oct 2026 | bejelentett\_hianyzo | KDNP (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
 
-1355 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1363 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

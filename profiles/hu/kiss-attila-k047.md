@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 38, 39)
-- **Years of service:** 12 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 15 May 2002 to 5 May 2014 (Országgyűlés; term 37, 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 5 May 2014).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (916)
+## Votes on our ground (788)
 
-Recorded positions (916): “igen” 426, “nem” 403, “nem\_szavazott” 47, “tartozkodott” 17, “jelen\_nem\_szavazott” 12, “bejelentett\_hianyzo” 11.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 8, “nem\_szavazott” 4, “nem” 3; parental rights and education: “nem” 222, “igen” 146, “tartozkodott” 10, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 115, “nem” 78, “nem\_szavazott” 33, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 48, “nem” 30, “tartozkodott” 4; marriage and family: “igen” 98, “nem” 57, “nem\_szavazott” 10, “jelen\_nem\_szavazott” 7, “bejelentett\_hianyzo” 3, “tartozkodott” 3; prostitution and trafficking: “igen” 13, “nem” 8, “nem\_szavazott” 1; watched only: “igen” 21, “nem” 21, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 829 vote(s): with their party's majority 823, against it 6.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (788): “nem” 375, “igen” 361, “tartozkodott” 16, “nem\_szavazott” 15, “bejelentett\_hianyzo” 11, “jelen\_nem\_szavazott” 10.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 1, “nem\_szavazott” 1; parental rights and education: “nem” 204, “igen” 133, “tartozkodott” 10, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; free speech and civil liberties: “igen” 82, “nem” 79, “nem\_szavazott” 4; religious freedom: “igen” 48, “nem” 30, “tartozkodott” 4; marriage and family: “igen” 88, “nem” 54, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 7, “bejelentett\_hianyzo” 3, “tartozkodott” 2; prostitution and trafficking: “igen” 5, “nem\_szavazott” 1; watched only: “igen” 18, “nem” 18, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 736 vote(s): with their party's majority 730, against it 6.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 9 Dec 2013 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-896 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

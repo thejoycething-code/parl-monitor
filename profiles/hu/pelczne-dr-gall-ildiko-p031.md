@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 2 June 2010
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 2 (term 38, 39)
-- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 16 May 2006 to 2 June 2010 (Országgyűlés; term 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,24 +26,18 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 2 June 2010).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 1 June 2010).
 
-## Votes on our ground (195)
+## Votes on our ground (106)
 
-Recorded positions (195): “igen” 91, “nem” 58, “nem\_szavazott” 24, “bejelentett\_hianyzo” 11, “jelen\_nem\_szavazott” 10, “tartozkodott” 1.
-By area (every vote): assisted dying: “jelen\_nem\_szavazott” 1; sex-based rights: “igen” 4, “nem” 4, “nem\_szavazott” 2; parental rights and education: “igen” 20, “nem” 15, “nem\_szavazott” 12; free speech and civil liberties: “igen” 44, “nem” 12, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 6, “tartozkodott” 1; religious freedom: “nem” 2; marriage and family: “nem” 25, “igen” 24, “bejelentett\_hianyzo” 10, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 3; prostitution and trafficking: “bejelentett\_hianyzo” 1, “igen” 1; watched only: “igen” 3, “nem” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 149 vote(s): with their party's majority 148, against it 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (106): “nem” 40, “igen” 38, “nem\_szavazott” 14, “bejelentett\_hianyzo” 11, “jelen\_nem\_szavazott” 3.
+By area (every vote): assisted dying: “jelen\_nem\_szavazott” 1; sex-based rights: “nem” 2; parental rights and education: “igen” 20, “nem” 14, “nem\_szavazott” 12; free speech and civil liberties: “nem” 4, “igen” 3; religious freedom: “nem” 2; marriage and family: “nem” 19, “igen” 15, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; prostitution and trafficking: “bejelentett\_hianyzo” 1, “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 78 vote(s): with their party's majority 77, against it 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 31 May 2010 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi i… | parental rights and education, marriage and family, tier 2 |
-| 20 May 2010 | igen | Fidesz (at the vote) | [Sürgős kihirdetés kérése; on: Magyarország Alaptörvényének tizenhatodik módosítása](https://www.parlament.hu/irom43/00009/00009.pdf) · **watched** · their vote meant: voting Yes asked for urgent publication of the sixteenth amendment to the Fundamental Law (read by the free session judge) | watched |
-| 20 May 2010 | igen | Fidesz (at the vote) | [önálló indítvány elfogadva; on: Magyarország Alaptörvényének tizenhatodik módosítása](https://www.parlament.hu/irom43/00009/00009.pdf) · **watched** · their vote meant: to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole (by rule, from the vote's wording and the bill) | watched |
-| 20 May 2010 | nem | Fidesz (at the vote) | [Határozathozatal módosítókról; on: Magyarország Alaptörvényének tizenhatodik módosítása](https://www.parlament.hu/irom43/00009/00009.pdf) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | watched |
-| 20 May 2010 | nem | Fidesz (at the vote) | [Határozathozatal módosítókról; on: Magyarország Alaptörvényének tizenhatodik módosítása](https://www.parlament.hu/irom43/00009/00009.pdf) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | watched |
-| 20 May 2010 | nem | Fidesz (at the vote) | [Határozathozatal módosítókról; on: Magyarország Alaptörvényének tizenhatodik módosítása](https://www.parlament.hu/irom43/00009/00009.pdf) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | watched |
-| 17 May 2010 | igen | Fidesz (at the vote) | [Részletes vitára bocsátás; on: Magyarország Alaptörvényének tizenhatodik módosítása](https://www.parlament.hu/irom43/00009/00009.pdf) · **watched** · their vote meant: voting Yes sent the sixteenth amendment to the Fundamental Law forward to detailed debate, the clause-by-clause stage (read by the free session judge) | watched |
 | 14 Dec 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… | prostitution and trafficking, tier 1 |
 | 14 Dec 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
@@ -57,8 +51,14 @@ The latest 20:
 | 14 Dec 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 7 Dec 2009 | nem | Fidesz (at the vote) | Részletes vitára bocsátás; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 7 Dec 2009 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Teljes inkompetencia a kompetencia alapú tankönyvek kiadása terén? | parental rights and education, tier 2 |
+| 30 Nov 2009 | jelen\_nem\_szavazott | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mélyrepülésben a mutyizó szocialista ejtőernyősök, avagy miért lopják meg a haldokló… | assisted dying, tier 2 |
+| 19 Oct 2009 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Újabb támadás a családok ellen? | marriage and family, tier 2 |
+| 28 Sep 2009 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért lehetetleníti el a szocialista kormány az egyházakkal való egyeztetést, s ily m… | religious freedom, tier 2 |
+| 21 Sep 2009 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A válság közepette egyedi kérelem alapján hogy kaphatott egy civil szervezet 500 mill… | free speech and civil liberties, tier 2 |
+| 29 Jun 2009 | nem | Fidesz (at the vote) | önálló indítvány elfogadva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociális t… | parental rights and education, tier 2 |
+| 29 Jun 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 
-175 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+86 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

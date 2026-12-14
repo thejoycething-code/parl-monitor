@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 24 February 2013
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 6 (term 34, 35, 36, 37, 38, 39)
-- **Years of service:** 22.8 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 22.8 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 2 May 1990 to 24 February 2013 (Országgyűlés; term 34, 35, 36, 37, 38, 39; MDF / MDF / független / Fidesz / Fidesz / KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,7 @@ Group spells, as the source dates them: MDF (2 May 1990 to 10 March 1996); függ
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-04-21; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-23; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2009-12-14; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -27,12 +27,12 @@ Group spells, as the source dates them: MDF (2 May 1990 to 10 March 1996); függ
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 18 February 2013).
 
-## Votes on our ground (749)
+## Votes on our ground (621)
 
-Recorded positions (749): “nem” 299, “igen” 294, “jelen\_nem\_szavazott” 81, “bejelentett\_hianyzo” 36, “nem\_szavazott” 33, “tartozkodott” 6.
-By area (every vote): assisted dying: “nem” 1; sex-based rights: “bejelentett\_hianyzo” 6, “igen” 4, “nem” 2, “nem\_szavazott” 2; parental rights and education: “nem” 174, “igen” 92, “jelen\_nem\_szavazott” 50, “nem\_szavazott” 7; free speech and civil liberties: “igen” 87, “nem” 50, “bejelentett\_hianyzo” 27, “nem\_szavazott” 21, “jelen\_nem\_szavazott” 12; religious freedom: “igen” 31, “nem” 23, “jelen\_nem\_szavazott” 4, “tartozkodott” 4; marriage and family: “igen” 70, “nem” 39, “jelen\_nem\_szavazott” 23, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4, “tartozkodott” 2; prostitution and trafficking: “igen” 13, “nem” 8; watched only: “igen” 14, “nem” 12, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 593 vote(s): with their party's majority 585, against it 8.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (621): “nem” 281, “igen” 240, “jelen\_nem\_szavazott” 66, “nem\_szavazott” 27, “tartozkodott” 6, “bejelentett\_hianyzo” 1.
+By area (every vote): assisted dying: “nem” 1; sex-based rights: “igen” 5, “nem” 2; parental rights and education: “nem” 155, “igen” 79, “jelen\_nem\_szavazott” 50, “nem\_szavazott” 7; free speech and civil liberties: “nem” 58, “igen” 57, “nem\_szavazott” 16, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 31, “nem” 23, “jelen\_nem\_szavazott” 4, “tartozkodott” 4; marriage and family: “igen” 68, “nem” 40, “jelen\_nem\_szavazott” 17, “nem\_szavazott” 3, “tartozkodott” 2, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 5; watched only: “igen” 11, “nem” 9, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 521 vote(s): with their party's majority 513, against it 8.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 19 Nov 2012 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes szakosított szociális és gyermekvédelmi szakellátási intézmények állami átvételéről és egyes törvé… | parental rights and education, tier 2 |
 | 19 Nov 2012 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes szakosított szociális és gyermekvédelmi szakellátási intézmények állami átvételéről és egyes törvé… | parental rights and education, tier 2 |
 
-729 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+601 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

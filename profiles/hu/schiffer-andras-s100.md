@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 September 2016
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 2 (term 39, 40)
-- **Years of service:** 6.3 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 6.3 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 5 September 2016 (Országgyűlés; term 39, 40; LMP / független / LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,12 +27,12 @@ Group spells, as the source dates them: LMP (14 May 2010 to 5 May 2014); függet
 
 - Recorded at votes in the store: LMP (first 14 May 2010, last 22 August 2016); független (first 12 February 2013, last 27 August 2013).
 
-## Votes on our ground (866)
+## Votes on our ground (807)
 
-Recorded positions (866): “igen” 373, “nem” 231, “jelen\_nem\_szavazott” 96, “tartozkodott” 76, “bejelentett\_hianyzo” 66, “nem\_szavazott” 24.
-By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “bejelentett\_hianyzo” 5, “igen” 5, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “igen” 181, “nem” 102, “jelen\_nem\_szavazott” 60, “tartozkodott” 51, “nem\_szavazott” 8, “bejelentett\_hianyzo” 4; free speech and civil liberties: “igen” 75, “nem” 63, “bejelentett\_hianyzo” 23, “tartozkodott” 9, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 4; religious freedom: “igen” 35, “nem” 23, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 5, “tartozkodott” 2; marriage and family: “igen” 72, “nem” 28, “jelen\_nem\_szavazott” 15, “tartozkodott” 13, “bejelentett\_hianyzo” 11, “nem\_szavazott” 3; prostitution and trafficking: “igen” 15, “nem” 5, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; watched only: “nem” 22, “igen” 17, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 3, “tartozkodott” 3, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 538 vote(s): with their party's majority 536, against it 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (807): “igen” 324, “nem” 213, “jelen\_nem\_szavazott” 94, “tartozkodott” 69, “bejelentett\_hianyzo” 66, “nem\_szavazott” 41.
+By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 6, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “igen” 150, “nem” 92, “jelen\_nem\_szavazott” 60, “tartozkodott” 50, “nem\_szavazott” 8, “bejelentett\_hianyzo” 4; free speech and civil liberties: “igen” 64, “nem” 59, “bejelentett\_hianyzo” 23, “nem\_szavazott” 21, “tartozkodott” 7, “jelen\_nem\_szavazott” 6; religious freedom: “igen” 35, “nem” 23, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 5, “tartozkodott” 2; marriage and family: “igen” 69, “nem” 30, “jelen\_nem\_szavazott” 15, “tartozkodott” 15, “bejelentett\_hianyzo” 11, “nem\_szavazott” 3; prostitution and trafficking: “igen” 5, “jelen\_nem\_szavazott” 1; watched only: “nem” 20, “igen” 17, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 471 vote(s): with their party's majority 469, against it 2.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
 | 12 Apr 2016 | igen | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes szociális és gyermekvédelmi tárgyú, valamint a megváltozott munkaképességű személyek… | parental rights and education, tier 2 |
 
-846 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+787 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

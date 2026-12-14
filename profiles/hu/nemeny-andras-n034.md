@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,6 @@ Group spells, as the source dates them: MSZP (14 May 2010 to 5 May 2014).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-09; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-04; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -27,12 +26,12 @@ Group spells, as the source dates them: MSZP (14 May 2010 to 5 May 2014).
 
 - Recorded at votes in the store: MSZP (first 14 May 2010, last 13 February 2014).
 
-## Votes on our ground (728)
+## Votes on our ground (683)
 
-Recorded positions (728): “nem” 327, “igen” 197, “nem\_szavazott” 134, “tartozkodott” 43, “jelen\_nem\_szavazott” 27.
-By area (every vote): abortion: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; sex-based rights: “nem” 5; parental rights and education: “nem” 191, “igen” 105, “nem\_szavazott” 21, “tartozkodott” 21, “jelen\_nem\_szavazott” 5; free speech and civil liberties: “nem” 59, “nem\_szavazott” 57, “igen” 27, “tartozkodott” 12, “jelen\_nem\_szavazott” 2; religious freedom: “nem\_szavazott” 38, “nem” 18, “igen” 11, “jelen\_nem\_szavazott” 10, “tartozkodott” 3; marriage and family: “igen” 51, “nem” 46, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 4, “tartozkodott” 4; prostitution and trafficking: “igen” 10, “nem” 8, “tartozkodott” 2; watched only: “nem” 18, “igen” 9, “nem\_szavazott” 9, “jelen\_nem\_szavazott” 5, “tartozkodott” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 524 vote(s): with their party's majority 522, against it 2.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (683): “nem” 296, “igen” 174, “nem\_szavazott” 152, “tartozkodott” 34, “jelen\_nem\_szavazott” 27.
+By area (every vote): abortion: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; sex-based rights: “nem” 5, “nem\_szavazott” 1; parental rights and education: “nem” 173, “igen” 94, “nem\_szavazott” 21, “tartozkodott” 19, “jelen\_nem\_szavazott” 5; free speech and civil liberties: “nem\_szavazott” 74, “nem” 48, “igen” 24, “tartozkodott” 10, “jelen\_nem\_szavazott” 2; religious freedom: “nem\_szavazott” 38, “nem” 18, “igen” 11, “jelen\_nem\_szavazott” 10, “tartozkodott” 3; marriage and family: “igen” 51, “nem” 50, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 4, “tartozkodott” 2; prostitution and trafficking: “igen” 4; watched only: “nem” 18, “nem\_szavazott” 9, “igen” 6, “jelen\_nem\_szavazott” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 470 vote(s): with their party's majority 468, against it 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +58,7 @@ The latest 20:
 | 9 Dec 2013 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-708 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

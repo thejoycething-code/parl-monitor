@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 12 October 2007
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 1.4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 1.4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 16 May 2006 to 12 October 2007 (Országgyűlés; term 38; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,24 +26,18 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 12 October 2007).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 8 October 2007).
 
-## Votes on our ground (99)
+## Votes on our ground (24)
 
-Recorded positions (99): “igen” 57, “nem” 28, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 6.
-By area (every vote): sex-based rights: “igen” 6, “nem” 4; parental rights and education: “igen” 8, “nem” 7; free speech and civil liberties: “igen” 38, “nem” 10, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 5; marriage and family: “igen” 10, “nem” 9, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; prostitution and trafficking: “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 85, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (24): “igen” 12, “nem” 11, “jelen\_nem\_szavazott” 1.
+By area (every vote): sex-based rights: “nem” 2; parental rights and education: “igen” 8, “nem” 6; free speech and civil liberties: “igen” 2, “nem” 1; marriage and family: “nem” 2, “igen” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 23, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Oct 2007 | nem\_szavazott | Fidesz (as listed, not at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
-| 8 Oct 2007 | igen | Fidesz (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
-| 1 Oct 2007 | jelen\_nem\_szavazott | Fidesz (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
-| 24 Sep 2007 | igen | Fidesz (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
-| 17 Sep 2007 | igen | Fidesz (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
 | 17 Sep 2007 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Kövessék meg a civil szervezeteket! | free speech and civil liberties, tier 2 |
-| 10 Sep 2007 | igen | Fidesz (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
 | 25 Jun 2007 | nem | Fidesz (at the vote) | önálló indítvány elfogadva; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
 | 18 Jun 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
 | 18 Jun 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
@@ -56,9 +50,15 @@ The latest 20:
 | 18 Jun 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
 | 18 Jun 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
 | 18 Jun 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 11 Jun 2007 | igen | Fidesz (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
+| 11 Jun 2007 | nem | Fidesz (at the vote) | Részletes vitára bocsátás; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
+| 21 May 2007 | jelen\_nem\_szavazott | Fidesz (at the vote) | Az OGY nem veszi tárgysorozatba; on: Egyes törvényeknek a családi jövedelemadózással összefüggő módosításáról | marriage and family, tier 2 |
+| 21 May 2007 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Kilátástalan helyzetbe sodort családok | marriage and family, tier 2 |
+| 14 May 2007 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az adatvédelmi biztos 2006. évi tevékenységéről szóló jelentés elfogadásáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 7 May 2007 | nem | Fidesz (at the vote) | Sürgősség elfogadva; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
+| 18 Dec 2006 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az adatvédelmi biztos beszámolója 2005 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 27 Nov 2006 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az Egyesült Nemzetek keretében, Palermóban, 2000. december 14-én létrejött, a nemzetközi szervezett bűnözés… · their vote meant: yes voted to pass, as a whole, the law bringing into force the UN protocol against trafficking in persons, especially women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 
-79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

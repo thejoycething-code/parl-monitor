@@ -12,15 +12,15 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 19 October 2026 (Országgyűlés; term 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2026 (the first mandate in the record, from 19 October 2026; term 43)
 - **Terms served:** 1 (term 43)
-- **Years of service:** 0.1 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 0.2 (the days of every mandate added up, to 14 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Fidesz (19 October 2026 to now).
 
 ## 5CA placement
 
-- marriage and family (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; consistent (2 items)).
-- parental rights and education (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- marriage and family (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (3 items)).
+- parental rights and education (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (2 items)).
 - From the sheets (data/5ca/hu-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 30 January 2023
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 0.8 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 0.8 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 2 May 2022 to 30 January 2023 (Országgyűlés; term 42; DK)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -25,11 +25,11 @@ Group spells, as the source dates them: DK (2 May 2022 to 30 January 2023).
 
 - Recorded at votes in the store: DK (first 2 May 2022, last 7 December 2022).
 
-## Votes on our ground (30)
+## Votes on our ground (34)
 
-Recorded positions (30): “nem” 26, “bejelentett\_hianyzo” 2, “igen” 1, “tartozkodott” 1.
-By area (every vote): sex-based rights: “bejelentett\_hianyzo” 1; parental rights and education: “nem” 9, “bejelentett\_hianyzo” 1; free speech and civil liberties: “nem” 5; religious freedom: “nem” 5; marriage and family: “nem” 7, “igen” 1, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 27, against it 0.
+Recorded positions (34): “nem” 19, “bejelentett\_hianyzo” 7, “igen” 6, “tartozkodott” 2.
+By area (every vote): sex-based rights: “bejelentett\_hianyzo” 1; parental rights and education: “nem” 1; free speech and civil liberties: “nem” 5; religious freedom: “nem” 5; marriage and family: “nem” 8, “igen” 6, “tartozkodott” 2; watched only: “bejelentett\_hianyzo” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
 
 The latest 20:
 
@@ -37,6 +37,12 @@ The latest 20:
 |---|---|---|---|---|
 | 7 Dec 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Kivégzik a családok több millió forintos beruházással megvalósított napelemes rendsze… | marriage and family, tier 2 |
 | 7 Dec 2022 | nem | DK (at the vote) | önálló indítvány elfogadva; on: A belső piaci médiaszolgáltatások közös keretének létrehozásáról (az európai tömegtájékoztatás szabadságáró… | free speech and civil liberties, tier 2 |
+| 7 Dec 2022 | nem | DK (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2021. évi központi költségvetéséről szóló 2020. évi XC. törvény végrehajtásáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2022 | tartozkodott | DK (at the vote) | összegző módosító javaslat elfogadva; on: Az egyes törvények bürokráciacsökkentéssel és jogharmonizációval összefüggő módosításáról | marriage and family, tier 1 |
+| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 7 Dec 2022 | nem | DK (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |
 | 7 Dec 2022 | nem | DK (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |
 | 7 Dec 2022 | nem | DK (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |
@@ -48,15 +54,9 @@ The latest 20:
 | 4 Oct 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hajlandó a kormány segíteni a fogyatékkal élőkkel foglalkozó civil szervezeteknek? | free speech and civil liberties, tier 2 |
 | 19 Jul 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez tenni a CSOK büntetőkamatainak csökkentése érdekében a kormány? · their vote meant: a No vote rejected the government's answer on its plans to reduce penalty interest on CSOK family home-subsidy loans (read by the free session judge) | marriage and family, tier 1 |
 | 19 Jul 2022 | bejelentett\_hianyzo | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért tűrik az LMBTQP-propagandafelvonulásokat a tiltás helyett? | sex-based rights, tier 1 |
-| 21 Jun 2022 | tartozkodott | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi lesz a kormány elszabotált demográfiai földprogramjából? | marriage and family, tier 2 |
-| 14 Jun 2022 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hajlandó-e egy évtized után felülvizsgálni a kormány a tankötelezettségi korhatárt? | parental rights and education, tier 2 |
-| 14 Jun 2022 | nem | DK (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Adatvédelmi és Információszabadság Hatóság Beszámolója a 2021. év… | free speech and civil liberties, tier 2 |
-| 14 Jun 2022 | nem | DK (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2021. évi tevékenysé… | free speech and civil liberties, tier 2 |
-| 14 Jun 2022 | nem | DK (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2020. évi tevékenysé… | free speech and civil liberties, tier 2 |
-| 14 Jun 2022 | nem | DK (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: a No vote opposed the simple-majority part of this standalone proposal, which covers passing its text (read by the free session judge) | marriage and family, tier 1 |
-| 14 Jun 2022 | nem | DK (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Célkeresztben a házasság? · their vote meant: a No vote opposed the simple-majority part of the Legislative Committee's consolidated amendment (read by the free session judge) | marriage and family, tier 1 |
+| 19 Jul 2022 | bejelentett\_hianyzo | DK (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenegyedik módosítása · **watched** | watched |
 
-10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

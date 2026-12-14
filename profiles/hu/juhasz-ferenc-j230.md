@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 5 (term 35, 36, 37, 38, 39)
-- **Years of service:** 19.9 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 19.9 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 28 June 1994 to 5 May 2014 (Országgyűlés; term 35, 36, 37, 38, 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,12 +27,12 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 5 May 2014).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (916)
+## Votes on our ground (788)
 
-Recorded positions (916): “nem\_szavazott” 359, “nem” 312, “igen” 202, “jelen\_nem\_szavazott” 23, “tartozkodott” 20.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 10, “igen” 5; parental rights and education: “nem\_szavazott” 192, “nem” 117, “igen” 70, “tartozkodott” 7, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “nem” 100, “nem\_szavazott” 59, “igen” 50, “jelen\_nem\_szavazott” 10, “tartozkodott” 9; religious freedom: “nem\_szavazott” 51, “nem” 19, “igen” 7, “jelen\_nem\_szavazott” 4, “tartozkodott” 1; marriage and family: “igen” 73, “nem” 64, “nem\_szavazott” 35, “jelen\_nem\_szavazott” 3, “tartozkodott” 3; prostitution and trafficking: “nem\_szavazott” 14, “igen” 7, “nem” 1; watched only: “nem\_szavazott” 20, “nem” 16, “igen” 4, “jelen\_nem\_szavazott” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 513 vote(s): with their party's majority 506, against it 7.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (788): “nem\_szavazott” 339, “nem” 241, “igen” 171, “tartozkodott” 19, “jelen\_nem\_szavazott” 18.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 6, “igen” 2; parental rights and education: “nem\_szavazott” 178, “nem” 105, “igen” 64, “tartozkodott” 7, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “nem\_szavazott” 67, “nem” 46, “igen” 38, “tartozkodott” 8, “jelen\_nem\_szavazott” 6; religious freedom: “nem\_szavazott” 51, “nem” 19, “igen” 7, “jelen\_nem\_szavazott” 4, “tartozkodott” 1; marriage and family: “igen” 66, “nem” 65, “nem\_szavazott” 26, “tartozkodott” 3, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 6; watched only: “nem” 15, “nem\_szavazott” 15, “igen” 4, “jelen\_nem\_szavazott” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 412 vote(s): with their party's majority 408, against it 4.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 9 Dec 2013 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | nem\_szavazott | MSZP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-896 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

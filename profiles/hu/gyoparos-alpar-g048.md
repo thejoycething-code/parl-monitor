@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 30 November 2009 (Országgyűlés; term 38, 39, 40, 41, 42, 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2009 (the first mandate in the record, from 30 November 2009; term 38)
 - **Terms served:** 6 (term 38, 39, 40, 41, 42, 43)
-- **Years of service:** 17 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 17 (the days of every mandate added up, to 14 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Fidesz (30 November 2009 to 21 July 2026).
@@ -20,6 +20,7 @@ Group spells, as the source dates them: Fidesz (30 November 2009 to 21 July 2026
 ## 5CA placement
 
 - abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-13; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-24; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
@@ -30,12 +31,12 @@ Group spells, as the source dates them: Fidesz (30 November 2009 to 21 July 2026
 
 - Recorded at votes in the store: Fidesz (first 30 November 2009, last 7 December 2026).
 
-## Votes on our ground (1389)
+## Votes on our ground (1397)
 
-Recorded positions (1389): “igen” 763, “nem” 575, “bejelentett\_hianyzo” 20, “nem\_szavazott” 17, “tartozkodott” 10, “jelen\_nem\_szavazott” 4.
-By area (every vote): abortion: “nem” 3, “igen” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 20, “nem” 6, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 284, “igen” 219, “nem\_szavazott” 7, “bejelentett\_hianyzo” 5, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 189, “nem” 128, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 97, “nem” 42, “bejelentett\_hianyzo” 7, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 197, “nem” 81, “tartozkodott” 3, “bejelentett\_hianyzo” 2, “nem\_szavazott” 1; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 34, “nem” 17, “nem\_szavazott” 1; watched only: “nem” 40, “igen” 39, “nem\_szavazott” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1338 vote(s): with their party's majority 1337, against it 1.
-With us or against us, on the 49 recorded vote(s) with a verdict: with us 38, against us 11 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1397): “igen” 764, “nem” 582, “bejelentett\_hianyzo” 20, “nem\_szavazott” 19, “tartozkodott” 9, “jelen\_nem\_szavazott” 3.
+By area (every vote): abortion: “nem” 3, “igen” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 25, “nem” 9, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 263, “igen” 196, “nem\_szavazott” 7, “bejelentett\_hianyzo” 5, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 186, “nem” 142, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3, “tartozkodott” 1; religious freedom: “igen” 104, “nem” 44, “bejelentett\_hianyzo” 7, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 231, “nem” 97, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2, “tartozkodott” 2; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 28, “nem” 10, “nem\_szavazott” 1; watched only: “nem” 43, “igen” 41, “nem\_szavazott” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1346 vote(s): with their party's majority 1345, against it 1.
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 37, against us 14 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +63,7 @@ The latest 20:
 | 13 Oct 2026 | igen | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) · their vote meant: yes voted to maintain a rejected minority amendment to the bill strengthening children's rights and safety, keeping it for a House vote (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 13 Oct 2026 | igen | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
 
-1369 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1377 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

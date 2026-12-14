@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 2 (term 39, 40)
-- **Years of service:** 8 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 7 May 2018 (Országgyűlés; term 39, 40; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 7 May 2018).
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 21 March 2018).
 
-## Votes on our ground (956)
+## Votes on our ground (897)
 
-Recorded positions (956): “igen” 461, “nem” 235, “tartozkodott” 133, “nem\_szavazott” 69, “bejelentett\_hianyzo” 38, “jelen\_nem\_szavazott” 20.
-By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 8, “nem” 5, “tartozkodott” 3, “nem\_szavazott” 1; parental rights and education: “igen” 214, “nem” 108, “tartozkodott” 75, “nem\_szavazott” 27, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 98, “nem” 58, “tartozkodott” 21, “nem\_szavazott” 20, “bejelentett\_hianyzo” 12, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 29, “nem” 23, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 10, “tartozkodott” 10; marriage and family: “igen” 87, “nem” 37, “tartozkodott” 20, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 1; surrogacy and embryology: “jelen\_nem\_szavazott” 1, “nem” 1; prostitution and trafficking: “igen” 19, “tartozkodott” 3, “nem” 2, “jelen\_nem\_szavazott” 1; watched only: “igen” 40, “nem” 8, “tartozkodott” 6, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 695 vote(s): with their party's majority 689, against it 6.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (897): “igen” 420, “nem” 230, “tartozkodott” 121, “nem\_szavazott” 69, “bejelentett\_hianyzo” 38, “jelen\_nem\_szavazott” 19.
+By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 9, “nem” 5, “tartozkodott” 3, “nem\_szavazott” 1; parental rights and education: “igen” 188, “nem” 105, “tartozkodott” 63, “nem\_szavazott” 27, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 95, “nem” 58, “tartozkodott” 23, “nem\_szavazott” 20, “bejelentett\_hianyzo” 12, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 29, “nem” 23, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 10, “tartozkodott” 10; marriage and family: “igen” 84, “nem” 42, “tartozkodott” 19, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 1; surrogacy and embryology: “jelen\_nem\_szavazott” 1, “nem” 1; prostitution and trafficking: “igen” 6, “jelen\_nem\_szavazott” 1, “nem” 1, “tartozkodott” 1; watched only: “igen” 36, “nem” 7, “tartozkodott” 5, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 649 vote(s): with their party's majority 643, against it 6.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 10, against us 2 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 18 Sep 2017 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-936 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+877 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: Fidesz (6 May 2014 to 7 May 2018).
 
 - Recorded at votes in the store: Fidesz (first 6 May 2014, last 21 March 2018).
 
-## Votes on our ground (228)
+## Votes on our ground (214)
 
-Recorded positions (228): “igen” 125, “nem” 103.
-By area (every vote): sex-based rights: “igen” 6, “nem” 6; parental rights and education: “nem” 46, “igen” 40; free speech and civil liberties: “igen” 29, “nem” 24; religious freedom: “igen” 15, “nem” 9; marriage and family: “igen” 29, “nem” 13; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 5; watched only: “nem” 12, “igen” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 228 vote(s): with their party's majority 228, against it 0.
+Recorded positions (214): “igen” 115, “nem” 99.
+By area (every vote): sex-based rights: “igen” 6, “nem” 6; parental rights and education: “nem” 42, “igen” 33; free speech and civil liberties: “igen” 27, “nem” 24; religious freedom: “igen” 15, “nem” 9; marriage and family: “igen” 28, “nem” 13; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 5; watched only: “nem” 12, “igen” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 214 vote(s): with their party's majority 214, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

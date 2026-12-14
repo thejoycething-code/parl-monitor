@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 8 May 2018 (Országgyűlés; term 41, 42, 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 3 (term 41, 42, 43)
-- **Years of service:** 8.6 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 8.6 (the days of every mandate added up, to 14 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Fidesz (8 May 2018 to now).
@@ -31,12 +31,12 @@ Group spells, as the source dates them: Fidesz (8 May 2018 to now).
 
 - Recorded at votes in the store: Fidesz (first 8 May 2018, last 7 December 2026).
 
-## Votes on our ground (419)
+## Votes on our ground (486)
 
-Recorded positions (419): “igen” 279, “nem” 104, “bejelentett\_hianyzo” 15, “nem\_szavazott” 12, “tartozkodott” 7, “jelen\_nem\_szavazott” 2.
-By area (every vote): abortion: “nem” 2; assisted dying: “igen” 1; sex-based rights: “igen” 10, “nem\_szavazott” 1; parental rights and education: “igen” 60, “nem” 20, “tartozkodott” 4, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 69, “nem” 38, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 41, “nem” 6; marriage and family: “igen” 82, “nem” 29, “nem\_szavazott” 4, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 3; prostitution and trafficking: “igen” 13, “nem” 8, “bejelentett\_hianyzo” 5; watched only: “igen” 13, “nem” 7, “nem\_szavazott” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 383 vote(s): with their party's majority 383, against it 0.
-With us or against us, on the 33 recorded vote(s) with a verdict: with us 25, against us 8 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (486): “igen” 318, “nem” 132, “bejelentett\_hianyzo” 15, “nem\_szavazott” 12, “tartozkodott” 7, “jelen\_nem\_szavazott” 2.
+By area (every vote): abortion: “nem” 2; assisted dying: “igen” 1; sex-based rights: “igen” 14, “nem” 3, “nem\_szavazott” 1; parental rights and education: “igen” 57, “nem” 21, “tartozkodott” 4, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 75, “nem” 43, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 48, “nem” 8; marriage and family: “igen” 116, “nem” 45, “nem\_szavazott” 4, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 3; prostitution and trafficking: “igen” 15, “nem” 9, “bejelentett\_hianyzo” 5; watched only: “igen” 18, “nem” 13, “nem\_szavazott” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 450 vote(s): with their party's majority 450, against it 0.
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 26, against us 11 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 | 13 Oct 2026 | bejelentett\_hianyzo | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) | prostitution and trafficking, tier 1 |
 | 13 Oct 2026 | bejelentett\_hianyzo | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
 
-399 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+466 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

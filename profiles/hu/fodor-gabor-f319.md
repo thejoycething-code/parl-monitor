@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 6 (term 34, 35, 36, 37, 38, 40)
-- **Years of service:** 22.8 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 22.8 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; független); 28 June 1994 to 13 September 2009 (Országgyűlés; term 35, 36, 37, 38; SZDSZ); 2 May 1990 to 1 December 1993 (Országgyűlés; term 34; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,12 +29,12 @@ Group spells, as the source dates them: Fidesz (2 May 1990 to 1 December 1993); 
 
 - Recorded at votes in the store: SZDSZ (first 16 May 2006, last 29 June 2009); független (first 6 May 2014, last 21 March 2018).
 
-## Votes on our ground (399)
+## Votes on our ground (302)
 
-Recorded positions (399): “igen” 158, “nem” 157, “bejelentett\_hianyzo” 31, “tartozkodott” 22, “jelen\_nem\_szavazott” 16, “nem\_szavazott” 15.
-By area (every vote): sex-based rights: “igen” 12, “nem” 9, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 55, “nem” 53, “tartozkodott” 12, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; free speech and civil liberties: “nem” 74, “igen” 31, “nem\_szavazott” 9, “bejelentett\_hianyzo” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 11, “nem” 10, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “igen” 50, “bejelentett\_hianyzo” 16, “nem” 12, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 5, “tartozkodott” 5; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 4, “nem” 1, “tartozkodott” 1; watched only: “nem” 6, “igen” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 131, against it 9.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 5, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (302): “igen” 133, “nem” 103, “bejelentett\_hianyzo” 27, “tartozkodott” 18, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 7.
+By area (every vote): sex-based rights: “igen” 11, “nem” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 50, “nem” 49, “tartozkodott” 9, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; free speech and civil liberties: “igen” 26, “nem” 25, “nem\_szavazott” 3, “tartozkodott” 3; religious freedom: “igen” 11, “nem” 10, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “igen” 35, “bejelentett\_hianyzo” 16, “nem” 11, “jelen\_nem\_szavazott” 6, “tartozkodott” 5, “nem\_szavazott” 3; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 4, “nem” 1, “tartozkodott” 1; watched only: “nem” 6, “igen” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 72 vote(s): with their party's majority 67, against it 5.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 | 18 Sep 2017 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-379 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+282 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

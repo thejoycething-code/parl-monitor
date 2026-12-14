@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,10 +27,10 @@ Group spells, as the source dates them: független (6 May 2014 to 7 May 2018).
 
 - Recorded at votes in the store: független (first 6 May 2014, last 21 March 2018).
 
-## Votes on our ground (228)
+## Votes on our ground (214)
 
-Recorded positions (228): “nem” 95, “igen” 81, “tartozkodott” 32, “bejelentett\_hianyzo” 16, “nem\_szavazott” 4.
-By area (every vote): sex-based rights: “igen” 6, “bejelentett\_hianyzo” 3, “tartozkodott” 3; parental rights and education: “igen” 36, “nem” 28, “tartozkodott” 17, “bejelentett\_hianyzo” 3, “nem\_szavazott” 2; free speech and civil liberties: “nem” 29, “igen” 14, “bejelentett\_hianyzo” 5, “tartozkodott” 5; religious freedom: “nem” 14, “igen” 9, “tartozkodott” 1; marriage and family: “nem” 18, “igen” 13, “tartozkodott” 5, “bejelentett\_hianyzo” 4, “nem\_szavazott” 2; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 3, “nem” 2; watched only: “igen” 7, “tartozkodott” 5, “nem” 3, “bejelentett\_hianyzo” 1.
+Recorded positions (214): “nem” 87, “igen” 79, “tartozkodott” 30, “bejelentett\_hianyzo” 16, “nem\_szavazott” 2.
+By area (every vote): sex-based rights: “igen” 6, “bejelentett\_hianyzo” 3, “tartozkodott” 3; parental rights and education: “igen” 34, “nem” 22, “tartozkodott” 16, “bejelentett\_hianyzo” 3; free speech and civil liberties: “nem” 27, “igen” 14, “bejelentett\_hianyzo” 5, “tartozkodott” 5; religious freedom: “nem” 14, “igen” 9, “tartozkodott” 1; marriage and family: “nem” 18, “igen” 13, “bejelentett\_hianyzo” 4, “tartozkodott” 4, “nem\_szavazott” 2; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 3, “nem” 2; watched only: “igen” 7, “tartozkodott” 5, “nem” 3, “bejelentett\_hianyzo” 1.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 4, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 18 Sep 2017 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

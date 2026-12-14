@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 3 December 2010
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 0.6 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 0.6 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 3 December 2010 (Országgyűlés; term 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -25,12 +25,11 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 3 December 2010).
 
 - Recorded at votes in the store: Fidesz (first 14 May 2010, last 29 November 2010).
 
-## Votes on our ground (103)
+## Votes on our ground (58)
 
-Recorded positions (103): “igen” 49, “nem” 31, “nem\_szavazott” 22, “tartozkodott” 1.
-By area (every vote): sex-based rights: “igen” 4; parental rights and education: “igen” 23, “nem” 23, “nem\_szavazott” 2; free speech and civil liberties: “nem\_szavazott” 15, “igen” 13, “nem” 2; marriage and family: “igen” 9, “nem\_szavazott” 7, “nem” 3, “tartozkodott” 1; prostitution and trafficking: “igen” 8, “nem” 8; watched only: “igen” 3, “nem” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 80, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (58): “igen” 28, “nem” 22, “nem\_szavazott” 8.
+By area (every vote): sex-based rights: “igen” 5; parental rights and education: “igen” 10, “nem” 5, “nem\_szavazott” 2; free speech and civil liberties: “nem” 17, “igen” 11, “nem\_szavazott” 3; marriage and family: “igen” 12, “nem” 5, “nem\_szavazott” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 50, against it 0.
 
 The latest 20:
 
@@ -43,21 +42,21 @@ The latest 20:
 | 2 Nov 2010 | igen | Fidesz (at the vote) | Sürgős kihirdetés kérése; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: voting to ask for urgent promulgation of the press freedom and media content law (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 2 Nov 2010 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: to pass the text on press freedom and basic media content rules as a whole (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 2 Nov 2010 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: to pass the text on press freedom and basic media content rules as a whole (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 18 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért az egykulcsos adó neoliberális modelljét vezeti be a kormány a korábban megígér… | marriage and family, tier 2 |
-| 18 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
-| 18 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | Részletes vitára bocsátás; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól | free speech and civil liberties, tier 1 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: Milyen lakossági energiaárakkal számolhatnak a családok a következő egy évben?](https://www.parlament.hu/irom43/01062/01062.pdf) | marriage and family, tier 2 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: Milyen lakossági energiaárakkal számolhatnak a családok a következő egy évben?](https://www.parlament.hu/irom43/01062/01062.pdf) | marriage and family, tier 2 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
-| 11 Oct 2010 | nem\_szavazott | Fidesz (at the vote) | [Határozathozatal módosítókról; on: A Szuverenitásvédelmi Hivatal megszüntetéséhez kapcsolódó előirányzat-átcsoportosításról](https://www.parlament.hu/irom43/00638/00638.pdf) | free speech and civil liberties, tier 1 |
+| 2 Nov 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 Nov 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 Nov 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 2 Nov 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 25 Oct 2010 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
-83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

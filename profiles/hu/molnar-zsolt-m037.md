@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 5 (term 38, 39, 40, 41, 42)
-- **Years of service:** 20 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 20 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 16 May 2006 to 8 May 2026 (Országgyűlés; term 38, 39, 40, 41, 42; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,12 +30,12 @@ Group spells, as the source dates them: MSZP (16 May 2006 to 8 May 2026).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 10 March 2026).
 
-## Votes on our ground (1474)
+## Votes on our ground (1399)
 
-Recorded positions (1474): “nem\_szavazott” 573, “nem” 418, “igen” 304, “tartozkodott” 75, “jelen\_nem\_szavazott” 69, “bejelentett\_hianyzo” 35.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1, “tartozkodott” 1; sex-based rights: “nem” 15, “igen” 9, “tartozkodott” 6, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “nem\_szavazott” 287, “nem” 110, “igen” 109, “tartozkodott” 21, “jelen\_nem\_szavazott” 15, “bejelentett\_hianyzo” 10; free speech and civil liberties: “nem” 155, “nem\_szavazott” 90, “igen” 57, “tartozkodott” 30, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 8; religious freedom: “nem\_szavazott” 85, “nem” 38, “igen” 10, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 6, “tartozkodott” 5; marriage and family: “igen” 114, “nem” 94, “nem\_szavazott” 84, “tartozkodott” 14, “jelen\_nem\_szavazott” 12, “bejelentett\_hianyzo” 6; surrogacy and embryology: “nem” 2, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; prostitution and trafficking: “nem\_szavazott” 29, “igen” 11, “nem” 4, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; watched only: “nem\_szavazott” 25, “jelen\_nem\_szavazott” 22, “nem” 20, “igen” 10.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 720 vote(s): with their party's majority 713, against it 7.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 18, against us 9 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1399): “nem\_szavazott” 559, “nem” 356, “igen” 293, “tartozkodott” 83, “jelen\_nem\_szavazott” 64, “bejelentett\_hianyzo” 44.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1, “tartozkodott” 1; sex-based rights: “nem” 11, “igen” 9, “nem\_szavazott” 9, “tartozkodott” 6, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “nem\_szavazott” 266, “igen” 103, “nem” 93, “tartozkodott” 18, “bejelentett\_hianyzo” 14, “jelen\_nem\_szavazott” 13; free speech and civil liberties: “nem\_szavazott” 105, “nem” 93, “igen” 48, “tartozkodott” 33, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 8; religious freedom: “nem\_szavazott” 87, “nem” 38, “bejelentett\_hianyzo” 11, “igen” 11, “tartozkodott” 8, “jelen\_nem\_szavazott” 6; marriage and family: “igen” 126, “nem” 108, “nem\_szavazott” 79, “tartozkodott” 19, “bejelentett\_hianyzo” 15, “jelen\_nem\_szavazott” 10; surrogacy and embryology: “nem” 2, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; prostitution and trafficking: “nem\_szavazott” 14, “igen” 11, “nem” 6, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; watched only: “nem” 26, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 22, “igen” 10, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 647 vote(s): with their party's majority 640, against it 7.
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 20, against us 7 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,25 +44,25 @@ The latest 20:
 | 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | önálló indítvány elfogadva; on: Magyarország Kormánya és a Pakisztáni Iszlám Köztársaság Kormánya között a diplomata-útlevéllel rendelkező… | religious freedom, tier 2 |
 | 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A nemzetiségi utónévjegyzékkel összefüggésben az anyakönyvi eljárásról szó… | marriage and family, tier 2 |
 | 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A nemzetiségi utónévjegyzékkel összefüggésben az anyakönyvi eljárásról s… | marriage and family, tier 2 |
+| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
 | 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi Református… | religious freedom, tier 2 |
 | 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi Reformátu… | religious freedom, tier 2 |
 | 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi R… | religious freedom, tier 2 |
 | 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi… | religious freedom, tier 2 |
+| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat elfogadva; on: A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő egyes törvén… | marriage and family, tier 1 |
 | 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek véde… | parental rights and education, tier 2 |
 | 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek vé… | parental rights and education, tier 2 |
-| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyer… | parental rights and education, tier 2 |
-| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gy… | parental rights and education, tier 2 |
+| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyer… | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gy… | parental rights and education, marriage and family, tier 1 |
 | 18 Nov 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nem adnak tisztességes béremelést a szociális és gyermekvédelmi dolgozóknak? | parental rights and education, tier 2 |
 | 18 Nov 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
-| 20 Oct 2025 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés időkeretben történő tárgyaláshoz hozzájárult; on: A gyermekvédelmi rendszer súlyos válsága | parental rights and education, tier 2 |
-| 29 Sep 2025 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor vállalnak végre felelősséget a gyermekvédelmi intézményekben történt gyermekbán… | parental rights and education, tier 2 |
-| 29 Sep 2025 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor tesz végre érdemi lépést a kormány a kapcsolati erőszak megelőzése és megfelelő… | sex-based rights, tier 2 |
-| 29 Sep 2025 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: 15 év alatt egyszer sem jutott eszükbe emelni a családi pótlékot és még számos más al… | marriage and family, tier 1 |
-| 29 Sep 2025 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Közel 2000 gyermek "ragadt" a gyermekvédelmi rendszerben, miközben több, mint 2700 cs… | parental rights and education, tier 2 |
-| 17 Jun 2025 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nem szégyellik, hogy történelmi mélypontra süllyedt a magyar termékenységi arányszám? | surrogacy and embryology, tier 2 |
-| 11 Jun 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ezt nevezik önök gyermekvédelemnek? | parental rights and education, tier 2 |
+| 18 Nov 2025 | nem | MSZP (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-1454 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1379 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,9 +18,9 @@ Group spells, as the source dates them: Jobbik (2 May 2022 to 8 May 2026).
 
 ## 5CA placement
 
-- abortion (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; neutral (spoke, no stance)).
+- abortion (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; neutral (spoke, no stance)).
 - marriage and family (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; consistent (2 items)).
-- parental rights and education (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; neutral (spoke, no stance)).
+- parental rights and education (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/hu-5ca-*.csv): 5 of these 5 rest on speech readings.
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Jobbik (2 May 2022 to 8 May 2026).
 
 - Recorded at votes in the store: Jobbik (first 2 May 2022, last 10 March 2026).
 
-## Votes on our ground (143)
+## Votes on our ground (178)
 
-Recorded positions (143): “nem” 65, “igen” 41, “tartozkodott” 20, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2.
-By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 4, “tartozkodott” 3; parental rights and education: “nem” 20, “igen” 19, “tartozkodott” 3, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “nem” 11, “igen” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 10, “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; marriage and family: “nem” 19, “tartozkodott” 14, “igen” 9, “nem\_szavazott” 8; surrogacy and embryology: “nem” 1; prostitution and trafficking: “nem” 4, “igen” 2, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; watched only: “nem” 4, “igen” 3, “nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 106, against it 0.
+Recorded positions (178): “nem” 68, “igen” 56, “tartozkodott” 34, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 5, “bejelentett\_hianyzo” 3.
+By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 5, “tartozkodott” 4, “nem\_szavazott” 1; parental rights and education: “igen” 21, “nem” 15, “tartozkodott” 4, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “nem” 11, “igen” 6, “jelen\_nem\_szavazott” 2, “tartozkodott” 2, “bejelentett\_hianyzo” 1; religious freedom: “igen” 11, “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; marriage and family: “nem” 26, “tartozkodott” 25, “igen” 23, “nem\_szavazott” 9, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “nem” 1; prostitution and trafficking: “nem” 4, “igen” 3, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; watched only: “nem” 9, “igen” 3, “nem\_szavazott” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 124 vote(s): with their party's majority 124, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -43,25 +43,25 @@ The latest 20:
 | 10 Dec 2025 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Magyarország Kormánya és a Pakisztáni Iszlám Köztársaság Kormánya között a diplomata-útlevéllel rendelkező… | religious freedom, tier 2 |
 | 10 Dec 2025 | igen | Jobbik (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A nemzetiségi utónévjegyzékkel összefüggésben az anyakönyvi eljárásról szó… | marriage and family, tier 2 |
 | 10 Dec 2025 | igen | Jobbik (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A nemzetiségi utónévjegyzékkel összefüggésben az anyakönyvi eljárásról s… | marriage and family, tier 2 |
+| 10 Dec 2025 | nem | Jobbik (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | nem | Jobbik (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | igen | Jobbik (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “Felsőoktatási, kulturális és kapcsolódó törvények módosításáról” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | igen | Jobbik (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “Felsőoktatási, kulturális és kapcsolódó törvények módosításáról” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | igen | Jobbik (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Felsőoktatási, kulturális és kapcsolódó törvények módosításáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “Felsőoktatási, kulturális és kapcsolódó törvények módosításáról” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
 | 10 Dec 2025 | igen | Jobbik (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi Református… | religious freedom, tier 2 |
 | 10 Dec 2025 | igen | Jobbik (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi Reformátu… | religious freedom, tier 2 |
 | 10 Dec 2025 | igen | Jobbik (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi R… | religious freedom, tier 2 |
 | 10 Dec 2025 | igen | Jobbik (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi… | religious freedom, tier 2 |
+| 10 Dec 2025 | jelen\_nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő egyes törvén… | marriage and family, tier 1 |
 | 10 Dec 2025 | igen | Jobbik (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek véde… | parental rights and education, tier 2 |
 | 10 Dec 2025 | igen | Jobbik (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek vé… | parental rights and education, tier 2 |
-| 10 Dec 2025 | igen | Jobbik (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyer… | parental rights and education, tier 2 |
-| 10 Dec 2025 | igen | Jobbik (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gy… | parental rights and education, tier 2 |
+| 10 Dec 2025 | igen | Jobbik (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyer… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek védelméről és a…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 10 Dec 2025 | igen | Jobbik (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gy… · their vote meant: to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to the text “A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek védelméről és a…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
 | 18 Nov 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nem adnak tisztességes béremelést a szociális és gyermekvédelmi dolgozóknak? | parental rights and education, tier 2 |
 | 18 Nov 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
-| 20 Oct 2025 | jelen\_nem\_szavazott | Jobbik (at the vote) | Országgyűlés időkeretben történő tárgyaláshoz hozzájárult; on: A gyermekvédelmi rendszer súlyos válsága | parental rights and education, tier 2 |
-| 29 Sep 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor vállalnak végre felelősséget a gyermekvédelmi intézményekben történt gyermekbán… | parental rights and education, tier 2 |
-| 29 Sep 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor tesz végre érdemi lépést a kormány a kapcsolati erőszak megelőzése és megfelelő… | sex-based rights, tier 2 |
-| 29 Sep 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: 15 év alatt egyszer sem jutott eszükbe emelni a családi pótlékot és még számos más al… · their vote meant: a No vote opposed accepting that reply to the interpellation on family allowances and basic benefit levels (read by the free session judge) | marriage and family, tier 1 |
-| 29 Sep 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Közel 2000 gyermek "ragadt" a gyermekvédelmi rendszerben, miközben több, mint 2700 cs… | parental rights and education, tier 2 |
-| 17 Jun 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nem szégyellik, hogy történelmi mélypontra süllyedt a magyar termékenységi arányszám? | surrogacy and embryology, tier 2 |
-| 11 Jun 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ezt nevezik önök gyermekvédelemnek? | parental rights and education, tier 2 |
+| 18 Nov 2025 | nem | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-123 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+158 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

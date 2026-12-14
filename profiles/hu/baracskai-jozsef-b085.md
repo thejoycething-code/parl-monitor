@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; MSZP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: MSZP (14 May 2010 to 23 October 2011); f
 
 - Recorded at votes in the store: MSZP (first 14 May 2010, last 17 October 2011); független (first 24 October 2011, last 13 February 2014).
 
-## Votes on our ground (728)
+## Votes on our ground (683)
 
-Recorded positions (728): “nem” 226, “nem\_szavazott” 190, “bejelentett\_hianyzo” 142, “igen” 121, “tartozkodott” 25, “jelen\_nem\_szavazott” 24.
-By area (every vote): abortion: “nem\_szavazott” 2; sex-based rights: “nem” 4, “nem\_szavazott” 1; parental rights and education: “bejelentett\_hianyzo” 112, “nem” 97, “nem\_szavazott” 82, “igen” 42, “tartozkodott” 8, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “nem” 70, “igen” 34, “nem\_szavazott” 34, “bejelentett\_hianyzo” 10, “tartozkodott” 5, “jelen\_nem\_szavazott” 4; religious freedom: “nem\_szavazott” 32, “bejelentett\_hianyzo” 20, “nem” 11, “igen” 9, “jelen\_nem\_szavazott” 6, “tartozkodott” 2; marriage and family: “nem” 44, “igen” 41, “nem\_szavazott” 15, “tartozkodott” 7, “jelen\_nem\_szavazott” 6; prostitution and trafficking: “nem” 11, “igen” 7, “tartozkodott” 2; watched only: “nem\_szavazott” 24, “jelen\_nem\_szavazott” 7, “nem” 6, “igen” 4, “tartozkodott” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 170, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (683): “nem\_szavazott” 209, “nem” 197, “bejelentett\_hianyzo” 142, “igen” 95, “jelen\_nem\_szavazott” 24, “tartozkodott” 16.
+By area (every vote): abortion: “nem\_szavazott” 2; sex-based rights: “nem” 5, “nem\_szavazott” 1; parental rights and education: “bejelentett\_hianyzo” 112, “nem\_szavazott” 82, “nem” 79, “igen” 31, “tartozkodott” 6, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “nem” 60, “nem\_szavazott” 53, “igen” 28, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 4, “tartozkodott” 3; religious freedom: “nem\_szavazott” 32, “bejelentett\_hianyzo” 20, “nem” 11, “igen” 9, “jelen\_nem\_szavazott” 6, “tartozkodott” 2; marriage and family: “nem” 48, “igen” 41, “nem\_szavazott” 15, “jelen\_nem\_szavazott” 6, “tartozkodott” 5; prostitution and trafficking: “nem” 3, “igen” 1; watched only: “nem\_szavazott” 24, “jelen\_nem\_szavazott” 7, “nem” 6, “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 115 vote(s): with their party's majority 115, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 9 Dec 2013 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | tartozkodott | független (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-708 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

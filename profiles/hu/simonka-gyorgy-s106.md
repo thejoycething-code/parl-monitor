@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 12 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 1 May 2022 (Országgyűlés; term 39, 40, 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,12 +29,12 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 1 May 2022).
 
 - Recorded at votes in the store: Fidesz (first 14 May 2010, last 10 March 2022).
 
-## Votes on our ground (1143)
+## Votes on our ground (1116)
 
-Recorded positions (1143): “igen” 519, “nem” 346, “nem\_szavazott” 199, “bejelentett\_hianyzo” 42, “jelen\_nem\_szavazott” 34, “tartozkodott” 3.
-By area (every vote): abortion: “igen” 1, “jelen\_nem\_szavazott” 1; sex-based rights: “igen” 11, “nem” 6, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 155, “igen” 153, “nem” 136, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 8; free speech and civil liberties: “igen” 145, “nem” 86, “nem\_szavazott” 22, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 79, “nem” 41, “nem\_szavazott” 8, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “igen” 110, “nem” 53, “bejelentett\_hianyzo” 19, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 11, “tartozkodott” 2; surrogacy and embryology: “igen” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 23, “nem” 10, “nem\_szavazott” 5; watched only: “nem” 35, “igen” 27, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 863 vote(s): with their party's majority 862, against it 1.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 25, against us 4 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1116): “igen” 498, “nem” 337, “nem\_szavazott” 203, “bejelentett\_hianyzo” 43, “jelen\_nem\_szavazott” 33, “tartozkodott” 2.
+By area (every vote): abortion: “igen” 1, “jelen\_nem\_szavazott” 1; sex-based rights: “igen” 14, “nem” 7, “bejelentett\_hianyzo” 3, “nem\_szavazott” 2; parental rights and education: “nem\_szavazott” 155, “igen” 132, “nem” 115, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 8; free speech and civil liberties: “igen” 139, “nem” 95, “nem\_szavazott” 22, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 85, “nem” 42, “nem\_szavazott” 9, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “igen” 115, “nem” 59, “bejelentett\_hianyzo” 20, “nem\_szavazott” 16, “jelen\_nem\_szavazott” 14, “tartozkodott” 1; surrogacy and embryology: “igen” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 17, “nem\_szavazott” 5, “nem” 2; watched only: “nem” 36, “igen” 27, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 833 vote(s): with their party's majority 832, against it 1.
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 23, against us 4 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,20 +48,20 @@ The latest 20:
 | 14 Dec 2021 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjainak megválasztásáról szóló 48/2019. (XII. 11.) OG… | free speech and civil liberties, tier 2 |
 | 14 Dec 2021 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének megválasztásáról (dr. Koltay András) | free speech and civil liberties, tier 2 |
 | 14 Dec 2021 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor fognak törődni azokkal a családokkal, gyerekekkel, nyugdíjasokkal, akiknek a mi… | marriage and family, tier 2 |
+| 14 Dec 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyes képzéseket és a foglalkoztatást érintő törvények módosí… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “Az egyes képzéseket és a foglalkoztatást érintő törvények módosításáról” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 14 Dec 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyes képzéseket és a foglalkoztatást érintő törvények módo… · their vote meant: to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to the text “Az egyes képzéseket és a foglalkoztatást érintő törvények módosításáról” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 14 Dec 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes agrártárgyú törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 30 Nov 2021 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Folyamatosan csökken a magyar népesség, mégis meddőségi központokat szüntetnek meg! M… | surrogacy and embryology, tier 2 |
+| 30 Nov 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú, valamint kapcsolódó törvények… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “Egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú, valamint kapcsolódó…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 9 Nov 2021 | igen | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A Magyar Honvédségnek az Iszlám Állam elnevezésű terrorszervezet elleni… | religious freedom, tier 2 |
 | 19 Oct 2021 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság tisztségviselőinek és ta… | free speech and civil liberties, tier 2 |
 | 18 Oct 2021 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság létrehozásáról | free speech and civil liberties, tier 2 |
 | 20 Sep 2021 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2020. évi tevékenységéről és működ… · their vote meant: voting Yes agreed to take a decision on the Hungary Helps Agency's report on its 2020 activities and operation (read by the free session judge) | religious freedom, tier 1 |
 | 15 Jun 2021 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tehát akkor tényleg úgy fejezik be 2022-ben a kormányzásukat, hogy egyetlen évben sem… · their vote meant: voting Yes accepted the government's reply to an interpellation asking whether family allowance, childcare benefit and maternity support would go unraised until 2022 (read by the free session judge) | marriage and family, tier 1 |
+| 15 Jun 2021 | nem\_szavazott | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem\_szavazott | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | igen | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyerm… · their vote meant: voting Igen approved the parts of the independent proposal on tougher action against paedophile offenders that need only a simple majority (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-1123 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1096 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

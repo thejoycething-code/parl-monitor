@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 2 (term 40, 41)
-- **Years of service:** 8 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 6 May 2014 to 1 May 2022 (Országgyűlés; term 40, 41; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -31,11 +31,11 @@ Group spells, as the source dates them: MSZP (6 May 2014 to 1 May 2022).
 
 - Recorded at votes in the store: MSZP (first 6 May 2014, last 10 March 2022).
 
-## Votes on our ground (415)
+## Votes on our ground (433)
 
-Recorded positions (415): “igen” 143, “nem” 137, “nem\_szavazott” 53, “tartozkodott” 41, “jelen\_nem\_szavazott” 25, “bejelentett\_hianyzo” 16.
-By area (every vote): sex-based rights: “nem” 6, “igen” 5, “tartozkodott” 3, “nem\_szavazott” 2; parental rights and education: “igen” 53, “nem” 36, “tartozkodott” 13, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2; free speech and civil liberties: “nem” 43, “igen” 28, “tartozkodott” 22, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 2; religious freedom: “nem” 25, “nem\_szavazott” 20, “igen” 8, “bejelentett\_hianyzo” 2, “tartozkodott” 1; marriage and family: “igen” 47, “nem” 25, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 7, “bejelentett\_hianyzo” 6, “tartozkodott” 4; surrogacy and embryology: “nem” 4; prostitution and trafficking: “nem\_szavazott” 8, “igen” 7, “nem” 2, “jelen\_nem\_szavazott” 1; watched only: “jelen\_nem\_szavazott” 10, “nem\_szavazott” 5, “bejelentett\_hianyzo” 4, “igen” 4, “nem” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 279 vote(s): with their party's majority 279, against it 0.
+Recorded positions (433): “igen” 148, “nem” 138, “nem\_szavazott” 54, “tartozkodott” 43, “jelen\_nem\_szavazott” 30, “bejelentett\_hianyzo” 20.
+By area (every vote): sex-based rights: “igen” 6, “nem” 6, “nem\_szavazott” 5, “tartozkodott” 3; parental rights and education: “igen” 49, “nem” 32, “nem\_szavazott” 12, “tartozkodott” 10, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2; free speech and civil liberties: “nem” 43, “igen” 30, “tartozkodott” 22, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 2; religious freedom: “nem” 25, “nem\_szavazott” 21, “igen” 8, “bejelentett\_hianyzo” 5, “tartozkodott” 5; marriage and family: “igen” 53, “nem” 28, “nem\_szavazott” 9, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 7, “tartozkodott” 6; surrogacy and embryology: “nem” 4; prostitution and trafficking: “nem\_szavazott” 8, “igen” 7, “nem” 4, “jelen\_nem\_szavazott” 1; watched only: “jelen\_nem\_szavazott” 15, “nem\_szavazott” 5, “bejelentett\_hianyzo” 4, “igen” 4, “nem” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 285 vote(s): with their party's majority 285, against it 0.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 9, against us 4 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,20 +50,20 @@ The latest 20:
 | 14 Dec 2021 | bejelentett\_hianyzo | MSZP (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjainak megválasztásáról szóló 48/2019. (XII. 11.) OG… | free speech and civil liberties, tier 2 |
 | 14 Dec 2021 | bejelentett\_hianyzo | MSZP (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének megválasztásáról (dr. Koltay András) | free speech and civil liberties, tier 2 |
 | 14 Dec 2021 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor fognak törődni azokkal a családokkal, gyerekekkel, nyugdíjasokkal, akiknek a mi… | marriage and family, tier 2 |
+| 14 Dec 2021 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyes képzéseket és a foglalkoztatást érintő törvények módosí… | religious freedom, tier 1 |
+| 14 Dec 2021 | bejelentett\_hianyzo | MSZP (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyes képzéseket és a foglalkoztatást érintő törvények módo… | religious freedom, tier 1 |
+| 14 Dec 2021 | bejelentett\_hianyzo | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes agrártárgyú törvények módosításáról | religious freedom, tier 1 |
 | 30 Nov 2021 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Folyamatosan csökken a magyar népesség, mégis meddőségi központokat szüntetnek meg! M… | surrogacy and embryology, tier 2 |
+| 30 Nov 2021 | tartozkodott | MSZP (at the vote) | összegző módosító javaslat elfogadva; on: Egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú, valamint kapcsolódó törvények… | marriage and family, tier 1 |
 | 9 Nov 2021 | nem | MSZP (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A Magyar Honvédségnek az Iszlám Állam elnevezésű terrorszervezet elleni… | religious freedom, tier 2 |
 | 19 Oct 2021 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság tisztségviselőinek és ta… | free speech and civil liberties, tier 2 |
 | 18 Oct 2021 | jelen\_nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság létrehozásáról | free speech and civil liberties, tier 2 |
 | 20 Sep 2021 | nem | MSZP (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2020. évi tevékenységéről és működ… · their vote meant: voting No refused to take a decision on the Hungary Helps Agency's report on its 2020 activities and operation (read by the free session judge) | religious freedom, tier 1 |
 | 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tehát akkor tényleg úgy fejezik be 2022-ben a kormányzásukat, hogy egyetlen évben sem… | marriage and family, tier 1 |
+| 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyerm… | parental rights and education, prostitution and trafficking, tier 1 |
 
-395 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+413 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

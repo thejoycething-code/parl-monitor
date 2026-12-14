@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 February 2012
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 1.7 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 1.7 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 1 February 2012 (Országgyűlés; term 39; LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,6 @@ Group spells, as the source dates them: LMP (14 May 2010 to 1 February 2012).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -26,12 +25,11 @@ Group spells, as the source dates them: LMP (14 May 2010 to 1 February 2012).
 
 - Recorded at votes in the store: LMP (first 14 May 2010, last 30 December 2011).
 
-## Votes on our ground (388)
+## Votes on our ground (343)
 
-Recorded positions (388): “igen” 162, “bejelentett\_hianyzo” 80, “nem” 78, “tartozkodott” 36, “jelen\_nem\_szavazott” 26, “nem\_szavazott” 6.
-By area (every vote): sex-based rights: “igen” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 102, “nem” 37, “tartozkodott” 29, “jelen\_nem\_szavazott” 16, “bejelentett\_hianyzo” 2; free speech and civil liberties: “igen” 32, “nem” 28, “bejelentett\_hianyzo” 24, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; religious freedom: “bejelentett\_hianyzo” 26, “igen” 8, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 4, “nem” 4; marriage and family: “igen” 28, “bejelentett\_hianyzo” 27, “nem” 14, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 1; prostitution and trafficking: “igen” 10, “nem” 5, “tartozkodott” 1; watched only: “tartozkodott” 3, “nem” 2, “igen” 1, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 240 vote(s): with their party's majority 240, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (343): “igen” 141, “nem” 73, “bejelentett\_hianyzo” 65, “tartozkodott” 33, “jelen\_nem\_szavazott” 25, “nem\_szavazott” 6.
+By area (every vote): sex-based rights: “igen” 3, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 79, “nem” 31, “tartozkodott” 29, “jelen\_nem\_szavazott” 16; free speech and civil liberties: “igen” 40, “nem” 32, “bejelentett\_hianyzo” 13, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; religious freedom: “bejelentett\_hianyzo” 26, “igen” 8, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 4, “nem” 4; marriage and family: “igen” 26, “bejelentett\_hianyzo” 25, “nem” 17, “jelen\_nem\_szavazott” 5, “tartozkodott” 3, “nem\_szavazott” 1; watched only: “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 214 vote(s): with their party's majority 214, against it 0.
 
 The latest 20:
 
@@ -58,7 +56,7 @@ The latest 20:
 | 30 Dec 2011 | bejelentett\_hianyzo | LMP (at the vote) | Határozathozatal módosítókról; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közössége… | religious freedom, tier 1 |
 | 28 Dec 2011 | nem\_szavazott | LMP (at the vote) | Országgyűlés időkeretben történő tárgyaláshoz hozzájárult; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfele… | religious freedom, tier 1 |
 
-368 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+323 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

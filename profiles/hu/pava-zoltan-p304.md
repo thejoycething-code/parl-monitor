@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 4 (term 35, 36, 37, 38)
-- **Years of service:** 15.9 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 15.9 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 28 June 1994 to 13 May 2010 (Országgyűlés; term 35, 36, 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 13 May 2010).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 22 February 2010).
 
-## Votes on our ground (188)
+## Votes on our ground (105)
 
-Recorded positions (188): “nem” 79, “igen” 61, “nem\_szavazott” 26, “jelen\_nem\_szavazott” 22.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 5, “igen” 3, “nem\_szavazott” 2; parental rights and education: “nem” 18, “igen” 16, “jelen\_nem\_szavazott” 12; free speech and civil liberties: “nem” 42, “igen” 13, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 8; religious freedom: “igen” 1, “nem\_szavazott” 1; marriage and family: “igen” 30, “nem” 19, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 1, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 137, against it 3.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (105): “igen” 44, “nem” 37, “jelen\_nem\_szavazott” 15, “nem\_szavazott” 9.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem\_szavazott” 2; parental rights and education: “nem” 18, “igen” 15, “jelen\_nem\_szavazott” 12; free speech and civil liberties: “igen” 5, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; religious freedom: “igen” 1, “nem\_szavazott” 1; marriage and family: “igen” 22, “nem” 19, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 1, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 79, against it 2.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 | 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 
-168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 23 September 2012
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 2.4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 2.4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 23 September 2012 (Országgyűlés; term 39; LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,6 @@ Group spells, as the source dates them: LMP (14 May 2010 to 23 September 2012).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -26,12 +25,11 @@ Group spells, as the source dates them: LMP (14 May 2010 to 23 September 2012).
 
 - Recorded at votes in the store: LMP (first 14 May 2010, last 17 September 2012).
 
-## Votes on our ground (476)
+## Votes on our ground (431)
 
-Recorded positions (476): “igen” 169, “nem\_szavazott” 126, “nem” 91, “bejelentett\_hianyzo” 55, “tartozkodott” 25, “jelen\_nem\_szavazott” 10.
-By area (every vote): sex-based rights: “igen” 3, “bejelentett\_hianyzo” 1; parental rights and education: “nem\_szavazott” 114, “igen” 59, “nem” 28, “tartozkodott” 10, “bejelentett\_hianyzo” 7; free speech and civil liberties: “igen” 62, “nem” 38, “bejelentett\_hianyzo” 14, “tartozkodott” 6, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1; religious freedom: “bejelentett\_hianyzo” 19, “igen” 17, “nem” 9, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 6, “tartozkodott” 1; marriage and family: “igen” 39, “nem” 18, “bejelentett\_hianyzo” 12, “tartozkodott” 5, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; prostitution and trafficking: “igen” 10, “nem” 6, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1, “tartozkodott” 1; watched only: “nem” 5, “tartozkodott” 3, “bejelentett\_hianyzo” 1, “igen” 1, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 259 vote(s): with their party's majority 253, against it 6.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (431): “nem\_szavazott” 143, “igen” 128, “nem” 77, “bejelentett\_hianyzo” 54, “tartozkodott” 19, “jelen\_nem\_szavazott” 10.
+By area (every vote): sex-based rights: “igen” 4, “bejelentett\_hianyzo” 1; parental rights and education: “nem\_szavazott” 114, “igen” 36, “nem” 21, “tartozkodott” 9, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 50, “nem” 35, “nem\_szavazott” 20, “bejelentett\_hianyzo” 14, “tartozkodott” 5, “jelen\_nem\_szavazott” 1; religious freedom: “bejelentett\_hianyzo” 19, “igen” 17, “nem” 9, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 6, “tartozkodott” 1; marriage and family: “igen” 37, “nem” 20, “bejelentett\_hianyzo” 12, “tartozkodott” 6, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 1, “igen” 1, “nem\_szavazott” 1; watched only: “nem” 3, “bejelentett\_hianyzo” 1, “igen” 1, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 204 vote(s): with their party's majority 202, against it 2.
 
 The latest 20:
 
@@ -58,7 +56,7 @@ The latest 20:
 | 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
 
-456 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 31 May 2013
 - **First elected:** 2010 (the first mandate in the record, from 13 September 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 2.7 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 2.7 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 13 September 2010 to 31 May 2013 (Országgyűlés; term 39; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,6 @@ Group spells, as the source dates them: KDNP (13 September 2010 to 31 May 2013).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-23; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-04; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -27,12 +26,12 @@ Group spells, as the source dates them: KDNP (13 September 2010 to 31 May 2013).
 
 - Recorded at votes in the store: KDNP (first 13 September 2010, last 27 May 2013).
 
-## Votes on our ground (551)
+## Votes on our ground (558)
 
-Recorded positions (551): “nem” 294, “igen” 243, “tartozkodott” 7, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 1.
-By area (every vote): abortion: “nem” 1; parental rights and education: “nem” 181, “igen” 71, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 71, “nem” 56, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 37, “nem” 24, “tartozkodott” 6, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; marriage and family: “igen” 53, “nem” 27, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 4; watched only: “igen” 17, “nem” 12, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 537 vote(s): with their party's majority 533, against it 4.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (558): “nem” 304, “igen” 241, “tartozkodott” 7, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 1.
+By area (every vote): abortion: “nem” 1; parental rights and education: “nem” 181, “igen” 71, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 71, “nem” 66; religious freedom: “igen” 37, “nem” 24, “tartozkodott” 6, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; marriage and family: “igen” 51, “nem” 27, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 4; watched only: “igen” 17, “nem” 12, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 545 vote(s): with their party's majority 541, against it 4.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +58,7 @@ The latest 20:
 | 6 May 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosításáv… · their vote meant: a Yes vote allowed the bill amending laws on religious communities' status and operation, linked to the Fourth Amendment to the Fundamental Law, to proceed to detailed debate (read by the free session judge) | religious freedom, tier 1 |
 | 6 May 2013 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Nemzeti Adatvédelmi és Információszabadság Hatóság beszámolója | free speech and civil liberties, tier 2 |
 
-531 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+538 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

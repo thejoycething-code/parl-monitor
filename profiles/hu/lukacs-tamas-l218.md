@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 3 (term 34, 38, 39)
-- **Years of service:** 12.1 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 12.1 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 16 May 2006 to 5 May 2014 (Országgyűlés; term 38, 39; KDNP); 2 May 1990 to 27 June 1994 (Országgyűlés; term 34; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: KDNP (2 May 1990 to 27 June 1994); KDNP 
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (916)
+## Votes on our ground (788)
 
-Recorded positions (916): “igen” 438, “nem” 431, “jelen\_nem\_szavazott” 23, “bejelentett\_hianyzo” 11, “tartozkodott” 7, “nem\_szavazott” 6.
-By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 4; parental rights and education: “nem” 248, “igen” 137, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; free speech and civil liberties: “igen” 139, “nem” 77, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 3, “tartozkodott” 1; religious freedom: “igen” 47, “nem” 29, “tartozkodott” 3, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; marriage and family: “igen” 95, “nem” 60, “bejelentett\_hianyzo” 11, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 14, “nem” 8; watched only: “igen” 21, “nem” 21, “jelen\_nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 869 vote(s): with their party's majority 868, against it 1.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (788): “nem” 397, “igen” 352, “jelen\_nem\_szavazott” 18, “bejelentett\_hianyzo” 11, “nem\_szavazott” 5, “tartozkodott” 5.
+By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 2; parental rights and education: “nem” 229, “igen” 124, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; free speech and civil liberties: “igen” 84, “nem” 75, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 2; religious freedom: “igen” 47, “nem” 29, “tartozkodott” 3, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; marriage and family: “igen” 85, “nem” 55, “bejelentett\_hianyzo” 11, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 18, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 749 vote(s): with their party's majority 748, against it 1.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 9 Dec 2013 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-896 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

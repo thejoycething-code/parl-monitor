@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 38, 39)
-- **Years of service:** 12 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 15 May 2002 to 5 May 2014 (Országgyűlés; term 37, 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,7 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 5 May 2014).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2008-04-21; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-09; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-04; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-30; weak (automatic verdict, not signed off)).
@@ -28,12 +28,12 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 5 May 2014).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (916)
+## Votes on our ground (788)
 
-Recorded positions (916): “igen” 451, “nem” 423, “nem\_szavazott” 16, “bejelentett\_hianyzo” 13, “tartozkodott” 8, “jelen\_nem\_szavazott” 5.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 7, “nem” 5, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 234, “igen” 146, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 3; free speech and civil liberties: “igen” 139, “nem” 79, “nem\_szavazott” 7, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 44, “nem” 26, “bejelentett\_hianyzo” 8, “tartozkodott” 4; marriage and family: “igen” 102, “nem” 67, “nem\_szavazott” 5, “bejelentett\_hianyzo” 2, “tartozkodott” 2; prostitution and trafficking: “igen” 14, “nem” 8; watched only: “igen” 22, “nem” 21, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 874 vote(s): with their party's majority 872, against it 2.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (788): “nem” 392, “igen” 367, “bejelentett\_hianyzo” 13, “nem\_szavazott” 7, “tartozkodott” 5, “jelen\_nem\_szavazott” 4.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 5, “nem” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 216, “igen” 133, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 2; free speech and civil liberties: “igen” 87, “nem” 78; religious freedom: “igen” 44, “nem” 26, “bejelentett\_hianyzo” 8, “tartozkodott” 4; marriage and family: “igen” 92, “nem” 63, “nem\_szavazott” 4, “bejelentett\_hianyzo” 2, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 18, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 759 vote(s): with their party's majority 758, against it 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 9 Dec 2013 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-896 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

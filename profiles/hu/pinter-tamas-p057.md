@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 28 October 2019
 - **First elected:** 2016 (the first mandate in the record, from 12 September 2016; term 40)
 - **Terms served:** 2 (term 40, 41)
-- **Years of service:** 3.1 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 3.1 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 12 September 2016 to 28 October 2019 (Országgyűlés; term 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,11 +27,11 @@ Group spells, as the source dates them: Jobbik (12 September 2016 to 28 October 
 
 - Recorded at votes in the store: Jobbik (first 12 September 2016, last 21 October 2019).
 
-## Votes on our ground (179)
+## Votes on our ground (187)
 
-Recorded positions (179): “igen” 88, “nem” 31, “tartozkodott” 27, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 6, “bejelentett\_hianyzo” 4.
-By area (every vote): sex-based rights: “nem” 2, “bejelentett\_hianyzo” 1, “igen” 1, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “igen” 15, “tartozkodott” 8, “nem” 7, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 42, “nem” 12, “tartozkodott” 8, “nem\_szavazott” 3; religious freedom: “nem\_szavazott” 11, “igen” 10, “tartozkodott” 5, “nem” 1; marriage and family: “igen” 13, “nem” 8, “nem\_szavazott” 6, “tartozkodott” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2; surrogacy and embryology: “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 2, “nem” 1; watched only: “igen” 5, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 119, against it 0.
+Recorded positions (187): “igen” 94, “nem” 33, “tartozkodott” 27, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 6, “bejelentett\_hianyzo” 4.
+By area (every vote): sex-based rights: “nem” 2, “bejelentett\_hianyzo” 1, “igen” 1, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “igen” 15, “tartozkodott” 8, “nem” 7, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 42, “nem” 16, “tartozkodott” 8, “nem\_szavazott” 3; religious freedom: “nem\_szavazott” 11, “igen” 10, “tartozkodott” 5, “nem” 1; marriage and family: “igen” 13, “nem” 6, “nem\_szavazott” 6, “tartozkodott” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2; surrogacy and embryology: “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 2, “nem” 1; watched only: “igen” 11, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 127 vote(s): with their party's majority 127, against it 0.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 24 Jun 2019 | bejelentett\_hianyzo | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A nők elleni erőszakról szóló Isztambuli Egyezmény: eredmények és kihívások | sex-based rights, tier 1 |
 | 17 Jun 2019 | jelen\_nem\_szavazott | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nyaraljunk itthon, kivéve a rászoruló idősek, fogyatékosok és nagycsaládosok!? Avagy… | marriage and family, tier 2 |
 
-159 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+167 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

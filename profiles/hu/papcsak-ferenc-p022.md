@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 August 2015
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 39, 40)
-- **Years of service:** 9.2 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 9.2 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 5 August 2015 (Országgyűlés; term 39, 40; Fidesz); 15 May 2002 to 15 May 2006 (Országgyűlés; term 37; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,6 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 15 May 2006); Fid
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-09; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -27,12 +26,12 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 15 May 2006); Fid
 
 - Recorded at votes in the store: Fidesz (first 14 May 2010, last 6 July 2015).
 
-## Votes on our ground (811)
+## Votes on our ground (752)
 
-Recorded positions (811): “nem” 388, “igen” 382, “nem\_szavazott” 14, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 9, “tartozkodott” 8.
-By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 5, “nem” 4, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 232, “igen” 139, “bejelentett\_hianyzo” 8, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 99, “nem” 71, “nem\_szavazott” 5, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 50, “nem” 25, “tartozkodott” 5, “nem\_szavazott” 3; marriage and family: “igen” 75, “nem” 40, “jelen\_nem\_szavazott” 4, “tartozkodott” 2, “nem\_szavazott” 1; prostitution and trafficking: “igen” 13, “nem” 8; watched only: “nem” 22, “igen” 21, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 770 vote(s): with their party's majority 759, against it 11.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (752): “nem” 368, “igen” 344, “nem\_szavazott” 14, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 9, “tartozkodott” 7.
+By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 6, “nem” 4, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 210, “igen” 119, “bejelentett\_hianyzo” 8, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 90, “nem” 79, “nem\_szavazott” 5, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 50, “nem” 25, “tartozkodott” 5, “nem\_szavazott” 3; marriage and family: “igen” 75, “nem” 42, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 5; watched only: “nem” 19, “igen” 18, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 712 vote(s): with their party's majority 702, against it 10.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +58,7 @@ The latest 20:
 | 8 Jun 2015 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tervezik-e áttekinteni és ésszerűen csökkenteni a túlterjeszkedő Nemzeti alaptanterv,… | parental rights and education, tier 2 |
 | 8 Jun 2015 | bejelentett\_hianyzo | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2014. évi tevékenysé… | free speech and civil liberties, tier 2 |
 
-791 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+732 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

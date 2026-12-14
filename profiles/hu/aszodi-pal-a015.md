@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 27 February 2009
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 2.8 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 2.8 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 16 May 2006 to 27 February 2009 (Országgyűlés; term 38; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 27 February 2009)
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 23 February 2009).
 
-## Votes on our ground (128)
+## Votes on our ground (45)
 
-Recorded positions (128): “igen” 70, “nem” 36, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 10.
-By area (every vote): sex-based rights: “igen” 5, “nem” 4, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 7, “nem” 6, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “igen” 45, “nem” 12, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 5; religious freedom: “nem” 1; marriage and family: “igen” 17, “nem” 16, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 3; prostitution and trafficking: “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 106, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (45): “nem” 19, “igen” 18, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3.
+By area (every vote): sex-based rights: “nem” 2; parental rights and education: “igen” 7, “nem” 5, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “nem” 3, “igen” 2, “nem\_szavazott” 1; religious freedom: “nem” 1; marriage and family: “nem” 9, “igen” 8, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 37, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,17 +48,17 @@ The latest 20:
 | 26 May 2008 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az adatvédelmi biztos 2007. évi tevékenységéről szóló beszámoló elfogadásáról | free speech and civil liberties, tier 2 |
 | 13 May 2008 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Bővül-e az adófizetők döntési szabadsága az egyházak és a civil szervezetek finanszír… | free speech and civil liberties, religious freedom, tier 2 |
 | 21 Apr 2008 | nem | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A kormány 3011/2008-as, titkos szolgálati titkot képező határozatáról, amely lehetővé… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
-| 18 Feb 2008 | igen | Fidesz (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
 | 17 Dec 2007 | nem | Fidesz (at the vote) | önálló indítvány elfogadva; on: A bejegyzett élettársi kapcsolatról · their vote meant: no voted against passing the bill on registered partnerships as a whole (read by the free session judge) | marriage and family, tier 1 |
 | 17 Dec 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 10 Dec 2007 | igen | Fidesz (at the vote) | [ülés napirendjének módosítása/kiegészítése; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. tör…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
 | 10 Dec 2007 | jelen\_nem\_szavazott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 | 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 10 Dec 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 3 Dec 2007 | nem | Fidesz (at the vote) | Részletes vitára bocsátás; on: A bejegyzett élettársi kapcsolatról · their vote meant: voting Nem refused to send the bill on registered cohabitation to detailed debate (read by the free session judge) | marriage and family, tier 1 |
 
-108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

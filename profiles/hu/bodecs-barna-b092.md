@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 4 December 2012
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 2.6 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 2.6 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 4 December 2012 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,6 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 4 December 2012).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-23; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-30; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -27,12 +26,12 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 4 December 2012).
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 3 December 2012).
 
-## Votes on our ground (551)
+## Votes on our ground (506)
 
-Recorded positions (551): “igen” 293, “nem” 179, “tartozkodott” 69, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 1.
-By area (every vote): sex-based rights: “igen” 4; parental rights and education: “igen” 149, “nem” 84, “tartozkodott” 44; free speech and civil liberties: “igen” 67, “nem” 46, “tartozkodott” 13; religious freedom: “nem” 27, “igen” 19, “jelen\_nem\_szavazott” 8, “tartozkodott” 3, “nem\_szavazott” 1; marriage and family: “igen” 53, “nem” 18, “tartozkodott” 8, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 15, “nem” 2, “tartozkodott” 2; watched only: “igen” 12, “nem” 8, “tartozkodott” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 472 vote(s): with their party's majority 469, against it 3.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (506): “igen” 259, “nem” 175, “tartozkodott” 62, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 1.
+By area (every vote): sex-based rights: “igen” 5; parental rights and education: “igen” 128, “nem” 82, “tartozkodott” 36; free speech and civil liberties: “igen” 65, “nem” 46, “tartozkodott” 16; religious freedom: “nem” 27, “igen” 19, “jelen\_nem\_szavazott” 8, “tartozkodott” 3, “nem\_szavazott” 1; marriage and family: “igen” 51, “nem” 23, “tartozkodott” 7, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 2, “tartozkodott” 1; watched only: “igen” 8, “nem” 7, “tartozkodott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 434 vote(s): with their party's majority 431, against it 3.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +58,7 @@ The latest 20:
 | 19 Nov 2012 | igen | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes szakosított szociális és gyermekvédelmi szakellátási intézmények állami átvételéről és egyes törvé… | parental rights and education, tier 2 |
 | 19 Nov 2012 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes szakosított szociális és gyermekvédelmi szakellátási intézmények állami átvételéről és egyes törvé… | parental rights and education, tier 2 |
 
-531 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+486 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

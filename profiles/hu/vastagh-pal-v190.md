@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 October 2006
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 5 (term 34, 35, 36, 37, 38)
-- **Years of service:** 16.4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 16.4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 2 May 1990 to 1 October 2006 (Országgyűlés; term 34, 35, 36, 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,39 +26,17 @@ Group spells, as the source dates them: MSZP (2 May 1990 to 1 October 2006).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 19 September 2006).
 
-## Votes on our ground (40)
+## Votes on our ground (1)
 
-Recorded positions (40): “nem” 22, “igen” 18.
-By area (every vote): sex-based rights: “nem” 5, “igen” 3; parental rights and education: “igen” 1; free speech and civil liberties: “nem” 20, “igen” 8; marriage and family: “igen” 9, “nem” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 39, against it 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
+Recorded positions (1): “igen” 1.
+By area (every vote): marriage and family: “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
-The latest 20:
+Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 24 Jul 2006 | nem | MSZP (at the vote) | [Sürgősség elutasítva; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. törvény és a civil szerve…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
-| 24 Jul 2006 | igen | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 24 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 24 Jul 2006 | igen | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [önálló indítvány elutasítva; on: Az egyes szexuális és nemi irányultságokra, illetve az azokat képviselő politikai mozgalmakra utaló, azok…](https://www.parlament.hu/irom43/00294/00294.pdf) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [önálló indítvány elutasítva; on: Az egyes szexuális és nemi irányultságokra, illetve az azokat képviselő politikai mozgalmakra utaló, azok…](https://www.parlament.hu/irom43/00294/00294.pdf) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: Az egyes szexuális és nemi irányultságokra, illetve az azokat képviselő politikai mozgalmakra utaló, azo…](https://www.parlament.hu/irom43/00294/00294.pdf) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: Az egyes szexuális és nemi irányultságokra, illetve az azokat képviselő politikai mozgalmakra utaló, azo…](https://www.parlament.hu/irom43/00294/00294.pdf) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | igen | MSZP (at the vote) | [Országgyűlés az interpellációs választ elfogadta; on: Meddig kell még a családoknak a megduplázott családi pótlék bevezetésére várni?](https://www.parlament.hu/irom43/00648/00648.pdf) · their vote meant: voting Igen accepted the answer given to an interpellation asking when the doubled family allowance would be introduced (read by the free session judge) | marriage and family, tier 1 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | igen | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
-| 17 Jul 2006 | nem | MSZP (at the vote) | [Határozathozatal módosítókról; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság létrehozásáról](https://www.parlament.hu/irom43/00437/00437.pdf) | free speech and civil liberties, tier 2 |
-
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+| 10 Jul 2006 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ismeri-e Ön a hazai családi vállalkozások helyzetét? | marriage and family, tier 2 |
 
 ## Notes
 

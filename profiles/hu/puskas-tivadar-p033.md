@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 2 (term 38, 39)
-- **Years of service:** 8 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 16 May 2006 to 5 May 2014 (Országgyűlés; term 38, 39; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,12 +29,12 @@ Group spells, as the source dates them: KDNP (16 May 2006 to 5 May 2014).
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (916)
+## Votes on our ground (788)
 
-Recorded positions (916): “igen” 428, “nem” 394, “bejelentett\_hianyzo” 72, “tartozkodott” 10, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 5.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 4; parental rights and education: “nem” 211, “igen” 119, “bejelentett\_hianyzo” 59; free speech and civil liberties: “igen” 146, “nem” 75, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; religious freedom: “igen” 44, “nem” 27, “tartozkodott” 5, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; marriage and family: “igen” 100, “nem” 67, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 14, “nem” 8; watched only: “igen” 20, “nem” 18, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 2, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 822 vote(s): with their party's majority 820, against it 2.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (788): “nem” 362, “igen” 336, “bejelentett\_hianyzo” 72, “tartozkodott” 9, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 4.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 2; parental rights and education: “nem” 192, “igen” 106, “bejelentett\_hianyzo” 59; free speech and civil liberties: “igen” 85, “nem” 75, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 44, “nem” 27, “tartozkodott” 5, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; marriage and family: “igen” 90, “nem” 62, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 18, “nem” 15, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 698 vote(s): with their party's majority 696, against it 2.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 | 9 Dec 2013 | jelen\_nem\_szavazott | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-896 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

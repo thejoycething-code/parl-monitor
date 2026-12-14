@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 17 October 2024
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 7 (term 36, 37, 38, 39, 40, 41, 42)
-- **Years of service:** 26.3 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 26.3 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 18 June 1998 to 17 October 2024 (Országgyűlés; term 36, 37, 38, 39, 40, 41, 42; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,12 +30,12 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 17 October 2024)
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 30 September 2024).
 
-## Votes on our ground (1409)
+## Votes on our ground (1317)
 
-Recorded positions (1409): “igen” 731, “nem” 565, “bejelentett\_hianyzo” 53, “nem\_szavazott” 31, “jelen\_nem\_szavazott” 26, “tartozkodott” 3.
-By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 20, “nem” 10, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; parental rights and education: “nem” 300, “igen” 220, “jelen\_nem\_szavazott” 7, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3; free speech and civil liberties: “igen” 216, “nem” 111, “nem\_szavazott” 12, “bejelentett\_hianyzo” 5, “tartozkodott” 1; religious freedom: “igen” 79, “nem” 37, “bejelentett\_hianyzo” 26, “nem\_szavazott” 3; marriage and family: “igen” 170, “nem” 86, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 12, “nem\_szavazott” 9, “tartozkodott” 2; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 25, “nem” 15, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1; watched only: “igen” 35, “nem” 35, “bejelentett\_hianyzo” 2, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1296 vote(s): with their party's majority 1292, against it 4.
-With us or against us, on the 35 recorded vote(s) with a verdict: with us 30, against us 5 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1317): “igen” 665, “nem” 551, “bejelentett\_hianyzo” 53, “jelen\_nem\_szavazott” 26, “nem\_szavazott” 21, “tartozkodott” 1.
+By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 18, “nem” 11, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; parental rights and education: “nem” 278, “igen” 192, “jelen\_nem\_szavazott” 7, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3; free speech and civil liberties: “igen” 165, “nem” 113, “bejelentett\_hianyzo” 5, “nem\_szavazott” 2; religious freedom: “igen” 86, “nem” 39, “bejelentett\_hianyzo” 26, “nem\_szavazott” 3; marriage and family: “igen” 180, “nem” 94, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 12, “nem\_szavazott” 9, “tartozkodott” 1; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 19, “nem” 8, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1; watched only: “igen” 38, “nem” 38, “bejelentett\_hianyzo” 2, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1216 vote(s): with their party's majority 1212, against it 4.
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 26, against us 5 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +43,7 @@ The latest 20:
 |---|---|---|---|---|
 | 11 Jun 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hány fideszes pedofil dolgozhat ma gyerekek között? | prostitution and trafficking, tier 2 |
 | 11 Jun 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi az, ami az elmúlt 14 évben nem változott?! Segítek: a családi pótlék, a gyes, a gy… · their vote meant: accepting the government's written answer to an interpellation on whether family allowance, childcare and maternity benefit amounts have changed (read by the free session judge) | marriage and family, tier 1 |
-| 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
+| 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, prostitution and trafficking, tier 1 |
 | 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Jun 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
-| 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
+| 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 11 Jun 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelme érdekében egyes törvények módosításáról | parental rights and education, tier 2 |
 | 11 Jun 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenharmadik módosítása · **watched** · their vote meant: to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) (by rule, from the vote's wording and the bill) | watched |
 | 11 Jun 2024 | igen | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenharmadik módosítása · **watched** · their vote meant: to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole (by rule, from the vote's wording and the bill) | watched |
@@ -62,7 +62,7 @@ The latest 20:
 | 30 Apr 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Oktatási, családügyi, kulturális tárgyú és kapcsolódó törvények módosításáról | marriage and family, tier 2 |
 | 30 Apr 2024 | igen | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Oktatási, családügyi, kulturális tárgyú és kapcsolódó törvények módosításá… | marriage and family, tier 2 |
 
-1389 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1297 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

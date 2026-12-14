@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: LMP (6 May 2014 to 7 May 2018).
 
 - Recorded at votes in the store: LMP (first 6 May 2014, last 21 March 2018).
 
-## Votes on our ground (228)
+## Votes on our ground (214)
 
-Recorded positions (228): “igen” 101, “nem” 47, “bejelentett\_hianyzo” 26, “jelen\_nem\_szavazott” 22, “tartozkodott” 21, “nem\_szavazott” 11.
-By area (every vote): sex-based rights: “igen” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2, “tartozkodott” 1; parental rights and education: “igen” 43, “bejelentett\_hianyzo” 13, “tartozkodott” 13, “nem” 12, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1; free speech and civil liberties: “nem” 18, “igen” 17, “bejelentett\_hianyzo” 9, “tartozkodott” 5, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 11, “nem” 10, “tartozkodott” 2, “bejelentett\_hianyzo” 1; marriage and family: “igen” 22, “jelen\_nem\_szavazott” 9, “nem” 4, “nem\_szavazott” 3, “tartozkodott” 3, “bejelentett\_hianyzo” 1; surrogacy and embryology: “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 3, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; watched only: “igen” 6, “jelen\_nem\_szavazott” 4, “nem” 3, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 143, against it 0.
+Recorded positions (214): “igen” 94, “nem” 42, “bejelentett\_hianyzo” 26, “jelen\_nem\_szavazott” 22, “tartozkodott” 19, “nem\_szavazott” 11.
+By area (every vote): sex-based rights: “igen” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2, “tartozkodott” 1; parental rights and education: “igen” 37, “bejelentett\_hianyzo” 13, “tartozkodott” 12, “nem” 8, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1; free speech and civil liberties: “igen” 17, “nem” 17, “bejelentett\_hianyzo” 9, “tartozkodott” 4, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 11, “nem” 10, “tartozkodott” 2, “bejelentett\_hianyzo” 1; marriage and family: “igen” 21, “jelen\_nem\_szavazott” 9, “nem” 4, “nem\_szavazott” 3, “tartozkodott” 3, “bejelentett\_hianyzo” 1; surrogacy and embryology: “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 3, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; watched only: “igen” 6, “jelen\_nem\_szavazott” 4, “nem” 3, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 131 vote(s): with their party's majority 131, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 18 Sep 2017 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

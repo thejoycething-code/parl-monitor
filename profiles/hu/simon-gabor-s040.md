@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 12 February 2014
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 38, 39)
-- **Years of service:** 11.8 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 11.8 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 15 May 2002 to 12 February 2014 (Országgyűlés; term 37, 38, 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -24,12 +24,12 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 6 February 2014).
 
-## Votes on our ground (914)
+## Votes on our ground (786)
 
-Recorded positions (914): “nem” 351, “igen” 237, “nem\_szavazott” 187, “jelen\_nem\_szavazott” 110, “tartozkodott” 29.
-By area (every vote): abortion: “nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “nem” 8, “igen” 5, “nem\_szavazott” 2; parental rights and education: “nem” 162, “igen” 102, “jelen\_nem\_szavazott” 69, “nem\_szavazott” 43, “tartozkodott” 13; free speech and civil liberties: “nem” 97, “nem\_szavazott” 63, “igen” 42, “jelen\_nem\_szavazott” 14, “tartozkodott” 11; religious freedom: “nem\_szavazott” 40, “nem” 15, “igen” 14, “jelen\_nem\_szavazott” 10, “tartozkodott” 3; marriage and family: “igen” 78, “nem” 62, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 13, “tartozkodott” 2; prostitution and trafficking: “nem\_szavazott” 14, “igen” 6, “jelen\_nem\_szavazott” 2; watched only: “nem” 21, “nem\_szavazott” 15, “igen” 5, “jelen\_nem\_szavazott” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 588 vote(s): with their party's majority 586, against it 2.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (786): “nem” 284, “igen” 204, “nem\_szavazott” 165, “jelen\_nem\_szavazott” 104, “tartozkodott” 29.
+By area (every vote): abortion: “nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “nem” 4, “igen” 2, “nem\_szavazott” 2; parental rights and education: “nem” 155, “igen” 96, “jelen\_nem\_szavazott” 69, “nem\_szavazott” 24, “tartozkodott” 13; free speech and civil liberties: “nem\_szavazott” 73, “nem” 40, “igen” 31, “tartozkodott” 11, “jelen\_nem\_szavazott” 9; religious freedom: “nem\_szavazott” 40, “nem” 15, “igen” 14, “jelen\_nem\_szavazott” 10, “tartozkodott” 3; marriage and family: “igen” 68, “nem” 64, “nem\_szavazott” 15, “jelen\_nem\_szavazott” 13, “tartozkodott” 2; prostitution and trafficking: “igen” 4, “jelen\_nem\_szavazott” 2; watched only: “nem” 21, “nem\_szavazott” 10, “igen” 5, “jelen\_nem\_szavazott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 488 vote(s): with their party's majority 488, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 2 Dec 2013 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
 
-894 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+766 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

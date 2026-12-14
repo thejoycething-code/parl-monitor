@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2012 (the first mandate in the record, from 13 February 2012; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 10.2 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 10.2 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 13 February 2012 to 1 May 2022 (Országgyűlés; term 39, 40, 41; LMP / független / LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: LMP (13 February 2012 to 5 May 2014); f�
 
 - Recorded at votes in the store: LMP (first 13 February 2012, last 2 October 2018); független (first 12 February 2013, last 10 March 2022).
 
-## Votes on our ground (755)
+## Votes on our ground (773)
 
-Recorded positions (755): “igen” 269, “nem” 197, “nem\_szavazott” 143, “tartozkodott” 59, “bejelentett\_hianyzo” 56, “jelen\_nem\_szavazott” 31.
-By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 8, “nem” 6, “nem\_szavazott” 2, “tartozkodott” 1; parental rights and education: “igen” 100, “nem” 81, “tartozkodott” 41, “nem\_szavazott” 25, “bejelentett\_hianyzo” 20, “jelen\_nem\_szavazott” 9; free speech and civil liberties: “igen” 72, “nem” 59, “nem\_szavazott” 25, “tartozkodott” 9, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 2; religious freedom: “nem\_szavazott” 28, “igen” 24, “bejelentett\_hianyzo” 13, “nem” 12, “tartozkodott” 7, “jelen\_nem\_szavazott” 5; marriage and family: “nem\_szavazott” 52, “igen” 46, “nem” 13, “bejelentett\_hianyzo” 10, “tartozkodott” 8, “jelen\_nem\_szavazott” 5; surrogacy and embryology: “nem” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 11, “nem\_szavazott” 9, “bejelentett\_hianyzo” 1, “nem” 1; watched only: “nem” 23, “igen” 15, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 8, “bejelentett\_hianyzo” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 369 vote(s): with their party's majority 369, against it 0.
+Recorded positions (773): “igen” 272, “nem” 203, “nem\_szavazott” 149, “tartozkodott” 61, “bejelentett\_hianyzo” 53, “jelen\_nem\_szavazott” 35.
+By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 9, “nem” 6, “nem\_szavazott” 5, “tartozkodott” 1; parental rights and education: “igen” 94, “nem” 77, “tartozkodott” 40, “nem\_szavazott” 25, “bejelentett\_hianyzo” 20, “jelen\_nem\_szavazott” 9; free speech and civil liberties: “igen” 74, “nem” 59, “nem\_szavazott” 25, “tartozkodott” 11, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 2; religious freedom: “nem\_szavazott” 32, “igen” 24, “nem” 16, “bejelentett\_hianyzo” 13, “tartozkodott” 7, “jelen\_nem\_szavazott” 5; marriage and family: “nem\_szavazott” 56, “igen” 51, “nem” 19, “bejelentett\_hianyzo” 9, “tartozkodott” 9, “jelen\_nem\_szavazott” 4; surrogacy and embryology: “nem” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 11, “nem\_szavazott” 9, “nem” 3, “bejelentett\_hianyzo” 1; watched only: “nem” 23, “igen” 16, “jelen\_nem\_szavazott” 15, “nem\_szavazott” 8, “bejelentett\_hianyzo” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 362 vote(s): with their party's majority 362, against it 0.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 10, against us 4 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -47,20 +47,20 @@ The latest 20:
 | 14 Dec 2021 | nem\_szavazott | független (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjainak megválasztásáról szóló 48/2019. (XII. 11.) OG… | free speech and civil liberties, tier 2 |
 | 14 Dec 2021 | nem\_szavazott | független (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének megválasztásáról (dr. Koltay András) | free speech and civil liberties, tier 2 |
 | 14 Dec 2021 | nem\_szavazott | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor fognak törődni azokkal a családokkal, gyerekekkel, nyugdíjasokkal, akiknek a mi… | marriage and family, tier 2 |
+| 14 Dec 2021 | nem\_szavazott | független (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyes képzéseket és a foglalkoztatást érintő törvények módosí… | religious freedom, tier 1 |
+| 14 Dec 2021 | nem\_szavazott | független (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyes képzéseket és a foglalkoztatást érintő törvények módo… | religious freedom, tier 1 |
+| 14 Dec 2021 | nem\_szavazott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes agrártárgyú törvények módosításáról | religious freedom, tier 1 |
 | 30 Nov 2021 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Folyamatosan csökken a magyar népesség, mégis meddőségi központokat szüntetnek meg! M… | surrogacy and embryology, tier 2 |
+| 30 Nov 2021 | tartozkodott | független (at the vote) | összegző módosító javaslat elfogadva; on: Egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú, valamint kapcsolódó törvények… | marriage and family, tier 1 |
 | 9 Nov 2021 | tartozkodott | független (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A Magyar Honvédségnek az Iszlám Állam elnevezésű terrorszervezet elleni… | religious freedom, tier 2 |
 | 19 Oct 2021 | nem\_szavazott | független (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság tisztségviselőinek és ta… | free speech and civil liberties, tier 2 |
 | 18 Oct 2021 | nem\_szavazott | független (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság létrehozásáról | free speech and civil liberties, tier 2 |
 | 20 Sep 2021 | nem\_szavazott | független (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2020. évi tevékenységéről és működ… | religious freedom, tier 1 |
 | 15 Jun 2021 | nem\_szavazott | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tehát akkor tényleg úgy fejezik be 2022-ben a kormányzásukat, hogy egyetlen évben sem… | marriage and family, tier 1 |
+| 15 Jun 2021 | nem\_szavazott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem\_szavazott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
-| 15 Jun 2021 | nem\_szavazott | független (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyerm… | parental rights and education, prostitution and trafficking, tier 1 |
 
-735 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+753 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

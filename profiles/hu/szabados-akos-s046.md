@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 6 April 2009
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 2 (term 37, 38)
-- **Years of service:** 6.9 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 6.9 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 15 May 2002 to 6 April 2009 (Országgyűlés; term 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: MSZP (15 May 2002 to 6 April 2009).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 30 March 2009).
 
-## Votes on our ground (137)
+## Votes on our ground (54)
 
-Recorded positions (137): “nem” 79, “igen” 54, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2.
-By area (every vote): sex-based rights: “igen” 5, “nem” 5; parental rights and education: “nem” 10, “igen” 5; free speech and civil liberties: “nem” 54, “igen” 14, “nem\_szavazott” 2; religious freedom: “igen” 1; marriage and family: “igen” 32, “nem” 15, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 133 vote(s): with their party's majority 133, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (54): “igen” 31, “nem” 21, “jelen\_nem\_szavazott” 2.
+By area (every vote): sex-based rights: “igen” 2; parental rights and education: “nem” 10, “igen” 4; free speech and civil liberties: “igen” 6; religious freedom: “igen” 1; marriage and family: “igen” 18, “nem” 11, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 52, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 13 May 2008 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Bővül-e az adófizetők döntési szabadsága az egyházak és a civil szervezetek finanszír… | free speech and civil liberties, religious freedom, tier 2 |
 | 21 Apr 2008 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A kormány 3011/2008-as, titkos szolgálati titkot képező határozatáról, amely lehetővé… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
-117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

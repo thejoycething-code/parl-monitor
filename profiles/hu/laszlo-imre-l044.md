@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 29 October 2019
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 1.5 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 1.5 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 8 May 2018 to 29 October 2019 (Országgyűlés; term 41; DK)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: DK (8 May 2018 to 29 October 2019).
 
 - Recorded at votes in the store: DK (first 8 May 2018, last 21 October 2019).
 
-## Votes on our ground (89)
+## Votes on our ground (97)
 
-Recorded positions (89): “nem\_szavazott” 31, “nem” 28, “igen” 20, “tartozkodott” 9, “jelen\_nem\_szavazott” 1.
-By area (every vote): sex-based rights: “nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 6, “igen” 3, “nem” 2; free speech and civil liberties: “nem” 12, “igen” 9, “tartozkodott” 8, “nem\_szavazott” 7; religious freedom: “nem\_szavazott” 10, “nem” 6, “tartozkodott” 1; marriage and family: “igen” 8, “nem” 8, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 47, against it 0.
+Recorded positions (97): “nem\_szavazott” 37, “nem” 28, “igen” 22, “tartozkodott” 9, “jelen\_nem\_szavazott” 1.
+By area (every vote): sex-based rights: “nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 6, “igen” 3, “nem” 2; free speech and civil liberties: “nem” 14, “igen” 11, “tartozkodott” 8, “nem\_szavazott” 7; religious freedom: “nem\_szavazott” 10, “nem” 6, “tartozkodott” 1; marriage and family: “igen” 8, “nem\_szavazott” 7, “nem” 6, “jelen\_nem\_szavazott” 1; watched only: “nem\_szavazott” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 24 Jun 2019 | nem\_szavazott | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A nők elleni erőszakról szóló Isztambuli Egyezmény: eredmények és kihívások | sex-based rights, tier 1 |
 | 17 Jun 2019 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nyaraljunk itthon, kivéve a rászoruló idősek, fogyatékosok és nagycsaládosok!? Avagy… | marriage and family, tier 2 |
 
-69 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

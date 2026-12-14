@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 1990 (the first mandate in the record, from 27 August 1990; term 34)
 - **Terms served:** 3 (term 34, 35, 38)
-- **Years of service:** 11.4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 11.4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 24 October 2006 to 13 May 2010 (Országgyűlés; term 38; MSZP); 27 August 1990 to 17 June 1998 (Országgyűlés; term 34, 35; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: MSZP (27 August 1990 to 17 June 1998); M
 
 - Recorded at votes in the store: MSZP (first 24 October 2006, last 22 February 2010).
 
-## Votes on our ground (147)
+## Votes on our ground (104)
 
-Recorded positions (147): “nem” 85, “igen” 60, “jelen\_nem\_szavazott” 2.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 2; parental rights and education: “nem” 28, “igen” 17; free speech and civil liberties: “nem” 33, “igen” 7, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 2; marriage and family: “igen” 30, “nem” 24; prostitution and trafficking: “igen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 145 vote(s): with their party's majority 144, against it 1.
+Recorded positions (104): “igen” 54, “nem” 50.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 2; parental rights and education: “nem” 28, “igen” 17; free speech and civil liberties: “igen” 7; religious freedom: “igen” 2; marriage and family: “igen” 24, “nem” 22; prostitution and trafficking: “igen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 103, against it 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 | 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

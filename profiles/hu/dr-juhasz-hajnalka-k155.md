@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 8 May 2018 (Országgyűlés; term 41, 42, 43; KDNP; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 3 (term 41, 42, 43)
-- **Years of service:** 8.6 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 8.6 (the days of every mandate added up, to 14 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: KDNP (8 May 2018 to now).
@@ -21,7 +21,7 @@ Group spells, as the source dates them: KDNP (8 May 2018 to now).
 
 - abortion (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-13; weak (automatic verdict, not signed off)).
-- gender medicine and children (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; consistent (2 items)).
+- gender medicine and children (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; consistent (2 items)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-24; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; consistent (13 items)).
 - prostitution and trafficking (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; consistent (3 items)).
@@ -34,12 +34,12 @@ Group spells, as the source dates them: KDNP (8 May 2018 to now).
 
 - Recorded at votes in the store: KDNP (first 8 May 2018, last 7 December 2026).
 
-## Votes on our ground (419)
+## Votes on our ground (486)
 
-Recorded positions (419): “igen” 291, “nem” 91, “bejelentett\_hianyzo” 31, “tartozkodott” 4, “jelen\_nem\_szavazott” 2.
-By area (every vote): abortion: “nem” 2; assisted dying: “igen” 1; sex-based rights: “igen” 11; parental rights and education: “igen” 63, “nem” 20, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 73, “nem” 27, “bejelentett\_hianyzo” 16, “tartozkodott” 1; religious freedom: “igen” 41, “nem” 6; marriage and family: “igen” 83, “nem” 25, “bejelentett\_hianyzo” 7, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 3; prostitution and trafficking: “igen” 16, “nem” 9, “jelen\_nem\_szavazott” 1; watched only: “igen” 13, “nem” 7, “bejelentett\_hianyzo” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 381 vote(s): with their party's majority 381, against it 0.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 22, against us 9 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (486): “igen” 330, “nem” 119, “bejelentett\_hianyzo” 31, “tartozkodott” 4, “jelen\_nem\_szavazott” 2.
+By area (every vote): abortion: “nem” 2; assisted dying: “igen” 1; sex-based rights: “igen” 15, “nem” 3; parental rights and education: “igen” 60, “nem” 21, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 79, “nem” 32, “bejelentett\_hianyzo” 16, “tartozkodott” 1; religious freedom: “igen” 48, “nem” 8; marriage and family: “igen” 117, “nem” 41, “bejelentett\_hianyzo” 7, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 3; prostitution and trafficking: “igen” 18, “nem” 10, “jelen\_nem\_szavazott” 1; watched only: “igen” 18, “nem” 13, “bejelentett\_hianyzo” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 448 vote(s): with their party's majority 448, against it 0.
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 23, against us 12 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ The latest 20:
 | 13 Oct 2026 | igen | KDNP (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) · their vote meant: yes voted to maintain a rejected minority amendment to the bill strengthening children's rights and safety, keeping it for a House vote (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 13 Oct 2026 | igen | KDNP (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
 
-399 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+466 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

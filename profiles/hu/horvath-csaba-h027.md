@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 October 2010
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 38, 39)
-- **Years of service:** 8.4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 8.4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 15 May 2002 to 7 October 2010 (Országgyűlés; term 37, 38, 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: MSZP (15 May 2002 to 7 October 2010).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 4 October 2010).
 
-## Votes on our ground (267)
+## Votes on our ground (132)
 
-Recorded positions (267): “nem” 107, “igen” 80, “nem\_szavazott” 66, “jelen\_nem\_szavazott” 11, “tartozkodott” 3.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem\_szavazott” 6, “nem” 5, “igen” 3; parental rights and education: “nem” 46, “igen” 27, “nem\_szavazott” 15, “jelen\_nem\_szavazott” 4; free speech and civil liberties: “nem\_szavazott” 35, “nem” 32, “igen” 10, “jelen\_nem\_szavazott” 3, “tartozkodott” 2; religious freedom: “igen” 2; marriage and family: “igen” 35, “nem” 27, “nem\_szavazott” 15, “jelen\_nem\_szavazott” 3; prostitution and trafficking: “nem\_szavazott” 15, “igen” 2, “nem” 1; watched only: “igen” 2, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 187 vote(s): with their party's majority 182, against it 5.
+Recorded positions (132): “nem” 63, “igen” 60, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 4.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 5, “igen” 2; parental rights and education: “nem” 37, “igen” 21, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 7, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 2; marriage and family: “igen” 32, “nem” 29, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 121, against it 2.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -42,23 +42,23 @@ The latest 20:
 | 4 Oct 2010 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: Az Országgyűlés bizottságainak létrehozásáról, tisztségviselőinek és tagjainak megválasztásáról szóló 23/20… | marriage and family, tier 2 |
 | 13 Sep 2010 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság felállításáról | free speech and civil liberties, tier 2 |
 | 13 Sep 2010 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Az Országgyűlés bizottságainak létrehozásáról, tisztségviselőinek és tagjainak megválasztásáról szóló 23/20… | marriage and family, tier 2 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Sürgős kihirdetés kérése; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntetőjogi…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [önálló indítvány elfogadva; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntetőjo…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: A pedofil bűnelkövetők kémia kasztrációjának külföldi példákra történő bevezetése érdekében egyes büntet…](https://www.parlament.hu/irom43/00573/00573.pdf) · **watched** | parental rights and education, prostitution and trafficking, tier 1 |
-| 22 Jul 2010 | nem\_szavazott | MSZP (at the vote) | [Határozathozatal módosítókról; on: Mikor távolítják el az engedély nélkül kihelyezett gyűlöletkeltő táblát?](https://www.parlament.hu/irom43/00579/00579.pdf) | free speech and civil liberties, tier 1 |
+| 19 Jul 2010 | nem\_szavazott | MSZP (at the vote) | Házszabálytól eltéréshez hozzájárulás; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól | free speech and civil liberties, tier 1 |
+| 12 Jul 2010 | nem | MSZP (at the vote) | Sürgős kihirdetés kérése; on: Az egyenlő bánásmódról és az esélyegyenlőség előmozdításáról szóló 2003. évi CXXV. törvény, valamint egyes ka… | sex-based rights, tier 2 |
+| 12 Jul 2010 | nem | MSZP (at the vote) | önálló indítvány elfogadva; on: Az egyenlő bánásmódról és az esélyegyenlőség előmozdításáról szóló 2003. évi CXXV. törvény, valamint egyes… | sex-based rights, tier 2 |
+| 5 Jul 2010 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: Az egyenlő bánásmódról és az esélyegyenlőség előmozdításáról szóló 2003. évi CXXV. törvény, valamint egy… | sex-based rights, tier 2 |
+| 28 Jun 2010 | nem | MSZP (at the vote) | Részletes vitára bocsátás; on: Az egyenlő bánásmódról és az esélyegyenlőség előmozdításáról szóló 2003. évi CXXV. törvény, valamint egyes k… | sex-based rights, tier 2 |
+| 28 Jun 2010 | nem | MSZP (at the vote) | Sürgős kihirdetés kérése; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi ig… | parental rights and education, marriage and family, tier 2 |
+| 28 Jun 2010 | nem | MSZP (at the vote) | önálló indítvány elfogadva; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi… | parental rights and education, marriage and family, tier 2 |
+| 28 Jun 2010 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
+| 28 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
+| 28 Jun 2010 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
+| 28 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
+| 28 Jun 2010 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
+| 21 Jun 2010 | nem | MSZP (at the vote) | Sürgősség elfogadva; on: Az egyenlő bánásmódról és az esélyegyenlőség előmozdításáról szóló 2003. évi CXXV. törvény, valamint egyes kapcsol… | sex-based rights, tier 2 |
+| 14 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
+| 14 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
 
-247 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 12 May 2011
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 1 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 1 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 12 May 2011 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,6 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 12 May 2011).
 
 ## 5CA placement
 
-- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-10-18; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-07-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
@@ -26,12 +25,11 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 12 May 2011).
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 9 May 2011).
 
-## Votes on our ground (173)
+## Votes on our ground (128)
 
-Recorded positions (173): “igen” 101, “nem” 35, “nem\_szavazott” 19, “tartozkodott” 16, “jelen\_nem\_szavazott” 2.
-By area (every vote): sex-based rights: “igen” 4; parental rights and education: “igen” 39, “tartozkodott” 13, “nem” 9, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “igen” 31, “nem” 21, “nem\_szavazott” 17, “tartozkodott” 1; marriage and family: “igen” 37, “nem” 7, “tartozkodott” 5, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 12, “tartozkodott” 2, “nem” 1, “nem\_szavazott” 1; watched only: “igen” 3, “nem” 1, “nem\_szavazott” 1, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 135, against it 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (128): “igen” 59, “nem” 31, “bejelentett\_hianyzo” 17, “nem\_szavazott” 16, “tartozkodott” 5.
+By area (every vote): sex-based rights: “igen” 5; parental rights and education: “igen” 19, “nem” 9, “tartozkodott” 4; free speech and civil liberties: “nem” 19, “igen” 18, “bejelentett\_hianyzo” 17, “nem\_szavazott” 16, “tartozkodott” 1; marriage and family: “igen” 36, “nem” 12, “tartozkodott” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 89, against it 1.
 
 The latest 20:
 
@@ -58,7 +56,7 @@ The latest 20:
 | 1 Mar 2011 | nem\_szavazott | Jobbik (at the vote) | Részletes vitára bocsátás; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény és a médiaszolgál… | free speech and civil liberties, tier 1 |
 | 28 Feb 2011 | igen | Jobbik (at the vote) | Házszabálytól eltéréshez hozzájárulás; on: A magyar népességfogyás megállításának sürgető szükségessége | marriage and family, tier 2 |
 
-153 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 December 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 4 (term 38, 39, 40, 41)
-- **Years of service:** 12.6 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 12.6 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 16 May 2006 to 7 December 2018 (Országgyűlés; term 38, 39, 40, 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,12 +29,12 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 7 December 2018).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 27 November 2018).
 
-## Votes on our ground (1174)
+## Votes on our ground (1040)
 
-Recorded positions (1174): “igen” 502, “nem” 483, “bejelentett\_hianyzo” 124, “nem\_szavazott” 47, “jelen\_nem\_szavazott” 12, “tartozkodott” 6.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 12, “nem” 9, “bejelentett\_hianyzo” 4, “nem\_szavazott” 2; parental rights and education: “nem” 270, “igen” 156, “bejelentett\_hianyzo” 34, “nem\_szavazott” 15, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “igen” 155, “nem” 86, “bejelentett\_hianyzo” 34, “nem\_szavazott” 19, “jelen\_nem\_szavazott” 6; religious freedom: “igen” 53, “nem” 39, “bejelentett\_hianyzo” 7, “tartozkodott” 4, “nem\_szavazott” 3; marriage and family: “igen” 111, “nem” 66, “bejelentett\_hianyzo” 37, “nem\_szavazott” 9, “jelen\_nem\_szavazott” 3, “tartozkodott” 2; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 17, “nem” 8, “bejelentett\_hianyzo” 2; watched only: “nem” 28, “igen” 26, “bejelentett\_hianyzo” 5, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 985 vote(s): with their party's majority 983, against it 2.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 16, against us 2 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1040): “nem” 456, “igen” 417, “bejelentett\_hianyzo” 124, “nem\_szavazott” 31, “jelen\_nem\_szavazott” 7, “tartozkodott” 5.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 7, “nem” 7, “bejelentett\_hianyzo” 4, “nem\_szavazott” 2; parental rights and education: “nem” 251, “igen” 138, “bejelentett\_hianyzo” 34, “nem\_szavazott” 9, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “igen” 99, “nem” 87, “bejelentett\_hianyzo” 36, “nem\_szavazott” 16, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 53, “nem” 39, “bejelentett\_hianyzo” 7, “tartozkodott” 4, “nem\_szavazott” 3; marriage and family: “igen” 107, “nem” 61, “bejelentett\_hianyzo” 35, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 2, “tartozkodott” 1; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 9, “bejelentett\_hianyzo” 2; watched only: “nem” 29, “igen” 25, “bejelentett\_hianyzo” 5, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 873 vote(s): with their party's majority 871, against it 2.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,16 +52,16 @@ The latest 20:
 | 13 Nov 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A nemzeti köznevelésről szóló 2011. évi. CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 12 Nov 2018 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor indul el végre a szemléletváltás is a családpolitikában? · their vote meant: a Yes vote accepted the reply to an MP's question asking when family policy will finally change its outlook (read by the free session judge) | marriage and family, tier 1 |
 | 15 Oct 2018 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A Családok Évében jár-e egy nagymama mellé egy nagypapa is a családba? | marriage and family, tier 2 |
-| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | [önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének és tagjainak megválasztásáról](https://www.parlament.hu/irom43/00710/00710.pdf) | free speech and civil liberties, tier 2 |
-| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének és tagjainak megválasztásáról](https://www.parlament.hu/irom43/00710/00710.pdf) | free speech and civil liberties, tier 2 |
-| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének és tagjainak megválasztásáról](https://www.parlament.hu/irom43/00710/00710.pdf) | free speech and civil liberties, tier 2 |
-| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének és tagjainak megválasztásáról](https://www.parlament.hu/irom43/00710/00710.pdf) | free speech and civil liberties, tier 2 |
-| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa elnökének és tagjainak megválasztásáról](https://www.parlament.hu/irom43/00710/00710.pdf) | free speech and civil liberties, tier 2 |
-| 17 Jul 2018 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvénynek az Európ… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
-| 17 Jul 2018 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvénynek az Európ… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
-| 17 Jul 2018 | igen | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A Médiatanács elnökét és tagjait jelölő eseti bizottság tisztségviselőinek és tagjainak megválasz…](https://www.parlament.hu/irom43/00623/00623.pdf) | free speech and civil liberties, tier 2 |
+| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: A sportról szóló 2004. évi I. törvény és az egyesülési jogról, a közhasznú jogállásról, valamint a civil sz… | free speech and civil liberties, tier 2 |
+| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A sportról szóló 2004. évi I. törvény és az egyesülési jogról, a közhasznú jogállásról, valamint… | free speech and civil liberties, tier 2 |
+| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyülekezési jogról | free speech and civil liberties, tier 1 |
+| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyülekezési jogról | free speech and civil liberties, tier 1 |
+| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyülekezési jogról | free speech and civil liberties, tier 1 |
+| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyülekezési jogról | free speech and civil liberties, tier 1 |
+| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: A gyülekezési jogról | free speech and civil liberties, tier 1 |
+| 20 Jul 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A gyülekezési jogról | free speech and civil liberties, tier 1 |
 
-1154 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1020 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

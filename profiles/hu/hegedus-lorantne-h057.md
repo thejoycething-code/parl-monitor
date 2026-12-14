@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 21 March 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 8.9 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 8.9 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 14 May 2010 to 21 March 2019 (Országgyűlés; term 39, 40, 41; Jobbik / Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 26 February 2019)
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 18 February 2019); független (first 4 March 2019, last 19 March 2019).
 
-## Votes on our ground (1003)
+## Votes on our ground (952)
 
-Recorded positions (1003): “igen” 471, “nem” 256, “tartozkodott” 132, “bejelentett\_hianyzo” 50, “nem\_szavazott” 49, “jelen\_nem\_szavazott” 45.
-By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 5, “nem” 5, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2, “tartozkodott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 217, “nem” 101, “tartozkodott” 69, “nem\_szavazott” 19, “bejelentett\_hianyzo” 17, “jelen\_nem\_szavazott” 11; free speech and civil liberties: “igen” 102, “nem” 68, “tartozkodott” 22, “bejelentett\_hianyzo” 20, “nem\_szavazott” 10, “jelen\_nem\_szavazott” 7; religious freedom: “igen” 42, “nem” 38, “tartozkodott” 18, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 6, “bejelentett\_hianyzo” 3; marriage and family: “igen” 81, “nem” 38, “tartozkodott” 19, “jelen\_nem\_szavazott” 12, “nem\_szavazott” 10, “bejelentett\_hianyzo” 7; surrogacy and embryology: “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 19, “nem” 2, “tartozkodott” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; watched only: “igen” 36, “nem” 10, “jelen\_nem\_szavazott” 5, “tartozkodott” 5, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 722 vote(s): with their party's majority 717, against it 5.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (952): “igen” 446, “nem” 250, “tartozkodott” 120, “bejelentett\_hianyzo” 54, “jelen\_nem\_szavazott” 45, “nem\_szavazott” 37.
+By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 6, “nem” 5, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2, “tartozkodott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 196, “nem” 99, “tartozkodott” 57, “bejelentett\_hianyzo” 17, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 11; free speech and civil liberties: “igen” 104, “nem” 68, “bejelentett\_hianyzo” 24, “tartozkodott” 24, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 5; religious freedom: “igen” 42, “nem” 38, “tartozkodott” 18, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 6, “bejelentett\_hianyzo” 3; marriage and family: “igen” 78, “nem” 41, “tartozkodott” 18, “jelen\_nem\_szavazott” 12, “nem\_szavazott” 10, “bejelentett\_hianyzo” 7; surrogacy and embryology: “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 7, “jelen\_nem\_szavazott” 1, “nem” 1; watched only: “igen” 38, “nem” 9, “jelen\_nem\_szavazott” 5, “tartozkodott” 4, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 691 vote(s): with their party's majority 687, against it 4.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 27 Nov 2018 | bejelentett\_hianyzo | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
 | 27 Nov 2018 | bejelentett\_hianyzo | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
 
-983 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+932 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

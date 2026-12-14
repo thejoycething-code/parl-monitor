@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 4 (the days of every mandate added up, to 9 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: MSZP (6 May 2014 to 7 May 2018).
 
 - Recorded at votes in the store: MSZP (first 6 May 2014, last 21 March 2018).
 
-## Votes on our ground (228)
+## Votes on our ground (214)
 
-Recorded positions (228): “igen” 87, “nem” 83, “nem\_szavazott” 21, “tartozkodott” 20, “jelen\_nem\_szavazott” 14, “bejelentett\_hianyzo” 3.
-By area (every vote): sex-based rights: “igen” 5, “tartozkodott” 3, “nem” 2, “nem\_szavazott” 2; parental rights and education: “igen” 48, “nem” 24, “tartozkodott” 11, “nem\_szavazott” 3; free speech and civil liberties: “nem” 27, “igen” 15, “nem\_szavazott” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 3; religious freedom: “nem” 15, “igen” 6, “nem\_szavazott” 2, “tartozkodott” 1; marriage and family: “igen” 17, “nem” 13, “nem\_szavazott” 5, “bejelentett\_hianyzo” 3, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 3, “jelen\_nem\_szavazott” 1, “nem” 1; watched only: “jelen\_nem\_szavazott” 9, “nem\_szavazott” 4, “igen” 2, “nem” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 170, against it 0.
+Recorded positions (214): “igen” 82, “nem” 77, “nem\_szavazott” 21, “tartozkodott” 17, “jelen\_nem\_szavazott” 14, “bejelentett\_hianyzo” 3.
+By area (every vote): sex-based rights: “igen” 5, “tartozkodott” 3, “nem” 2, “nem\_szavazott” 2; parental rights and education: “igen” 44, “nem” 20, “tartozkodott” 8, “nem\_szavazott” 3; free speech and civil liberties: “nem” 25, “igen” 15, “nem\_szavazott” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 3; religious freedom: “nem” 15, “igen” 6, “nem\_szavazott” 2, “tartozkodott” 1; marriage and family: “igen” 16, “nem” 13, “nem\_szavazott” 5, “bejelentett\_hianyzo” 3, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 3, “jelen\_nem\_szavazott” 1, “nem” 1; watched only: “jelen\_nem\_szavazott” 9, “nem\_szavazott” 4, “igen” 2, “nem” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 159 vote(s): with their party's majority 159, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 18 Sep 2017 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | jelen\_nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
