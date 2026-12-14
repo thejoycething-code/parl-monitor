@@ -11,6 +11,8 @@
 #
 #     BACK_TO   read down to this date (default 2010-01-01)
 #     MINUTES   clock for the reading (default 150)
+#     RESTART   1: the committees' actas alone, again from the newest (once,
+#               after their counts' reader changed, 14 December 2026)
 #     PAGES     search pages per kind per run (default 150; 20 actas a page)
 #
 # Run it until the log has no "older actas remain" or "clock ran out" line.
@@ -32,7 +34,7 @@ python3 tools/raw_state.py --pull || exit 1
 rc=0
 r=0
 python3 tools/pa_tallies.py --back-to "$BACK_TO" --max-pages "$PAGES" \
-  --budget-seconds $(( MINUTES * 60 )) || r=$?
+  ${RESTART:+--restart} --budget-seconds $(( MINUTES * 60 )) || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] pa-tallies history: actas left to read or pages unreadable; what it read is saved"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
 # The archive before the store; both merge, never clobber.
