@@ -575,12 +575,15 @@ page that holds only the legislature before. Committee sittings printed in parts
 the three Diarios of plenary 36, whose links spell "nº" instead of "no", are read. The lists of Aragón, Castilla y León and
 Extremadura were checked the same evening and do not stop short; Andalucía's did (below).
 
-**Common Crawl (14 December 2026).** The index was read for CC-MAIN-2026-47 (all five parliaments) and, for Valencia,
-also 2026-43, 2026-39 and 2026-34; older crawls were not read, the index being slow. It is refused where we are: every capture of Murcia and Galicia in
-CC-MAIN-2026-47 is a 400 or 403, Madrid's are of its transparency council, and Navarra's and the Balearics' are
-of their e-offices. Valencia let it in (about 3,000 page captures in three crawls), but the pages hold the list of
-leaders' questions to the president, which the Wayback Machine already gives, and no Diario of this legislature is listed. Seven of those lists were opened: 20 questions of
-the XI, none on our ground.
+**Common Crawl (14 December 2026): no plenary debate or bulletin we lack.** Each parliament's document folders
+were looked up in the 2026 crawls that answered (the index gives many 504s, so a "nothing" is not complete):
+Madrid, Navarra and Murcia have no files in any crawl that answered. Galicia has 22 bulletins and Diarios from
+mid-April, all held, most of the bulletins cut at 5 MB. The Balearics have 13 plenary Diarios of the XI (2025 and 2026 crawls) and its
+bulletins to June 2026, all held; the only files not held are 7 Diarios of the standing committee that sits between
+sessions (`diper/DP-11-001` to `007`), which no reader covers. Valencia let the crawler in: its pages are the
+leaders' questions to the president, which the Wayback Machine already gives (seven lists opened, 20 questions of the
+XI, none on our ground), and no plenary Diario of this legislature. Murcia's, Madrid's, Navarra's and Galicia's live sites answer
+the crawler with the same refusals they give us.
 
 **Castilla-La Mancha's weekly questions (14 December 2026).** The question search has no order, so the weekly
 run's two pages could miss a new question. It now reads every page of the current year (89 pages in December
@@ -608,3 +611,7 @@ their numbered addresses; it is not in the weekly run.
 brackets run on to the next line, or whose office is in ordinary case, was not known, so a vice-president in the chair
 or a minister was added to the deputy before. `officer_turns` cuts them apart. On 18 Diarios of La Rioja, 17 of Navarra
 and all 6 of Aragón every turn already known kept its number. All three are read again (`REREAD`).
+
+**Headings still missed (14 December 2026).** A deputy or minister whose office in brackets runs on to the next line
+(`EL SEÑOR DOMÍNGUEZ SIMÓN (consejero de Hacienda, ... y / Portavocía del Gobierno):`) is not a turn of their own in
+La Rioja. One stored speech was affected that evening.
