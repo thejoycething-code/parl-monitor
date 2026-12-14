@@ -24,7 +24,9 @@ from src import es_video as ev                                                  
 OUT = os.path.join(ROOT, "config", "us_places.json")
 CHAMBERS = {"us-mo-house": ("mo", "lower"), "us-wv-sen": ("wv", "upper"),
             "us-wi-sen": ("wi", "upper"), "us-wi-asm": ("wi", "lower"),
-            "us-id-house": ("id", "lower"), "us-id-sen": ("id", "upper")}
+            "us-id-house": ("id", "lower"), "us-id-sen": ("id", "upper"),
+            "us-nc-house": ("nc", "lower")}
+NC_MEMBERS = "https://www.ncleg.gov/Members/MemberTable/H"     # through the GitHub relay (src/us_relay.py)
 MO_MEMBER = "https://house.mo.gov/MemberDetails.aspx?year=%d&code=R&district=%03d"
 WV_ROSTER = "https://www.wvlegislature.gov/Senate1/roster.cfm"
 TITLE = {"Male": "m", "Female": "f"}
@@ -80,13 +82,28 @@ def wv_counties(page):
     return out
 
 
+def nc_counties(page):
+    """{district: [counties]} from the North Carolina House's table of members."""
+    out = {}
+    for row in re.findall(r"(?s)<tr.*?</tr>", page):
+        seat = re.search(r"/DistrictPlanMap/[^/]+/(\d+)\"", row)
+        if seat:
+            out[seat.group(1)] = [html.unescape(c).strip() for c in re.findall(r"/CountyRepresentation/[^>]+>([^<]+)<", row)]
+    return out
+
+
 def main():
     clone = sys.argv[1]
     year = datetime.date.today().year
     since = "%d-12-01" % (year - 2)
     doc = {}
     for cc, (state, chamber) in CHAMBERS.items():
-        rows = seats(clone, state, chamber, since)
+        rows = seats(clone, state, chamber, "2009-01-01" if cc == "us-nc-house" else since)
+        if cc == "us-nc-house":         # its sound goes back to 2009; the counties are of today's districts
+            from src import us_relay
+            home = nc_counties(us_relay.fetch([NC_MEMBERS])[NC_MEMBERS])
+            for r in rows:
+                r["places"] = home.get(r["seat"], []) if not r["until"] or r["until"] >= since else []
         if cc == "us-wv-sen":
             home = wv_counties(get(WV_ROSTER))
             for r in rows:

@@ -8,6 +8,9 @@
 Idaho's Senate is here too, though its chair gives names ("Senator Cook, you have the floor"): the roster settles the
 ones misheard ("Senator Anthony" is Anthon), and a vote being called or explained ends a turn.
 
+North Carolina's House gives both: "For what purpose does the lady from Wake, Representative Crawford, arise?" A name
+misheard ("the gentleman from Chatham, represent the briefs for ice": Reives) is settled by the county.
+
 config/us_places.json (tools/us_places.py) says who answers to each place on a day. A call that fits one member is
 theirs. One that fits several ("lady from Jackson": ten or so) is never guessed at: the times of those turns are
 given instead, for the one wanted to be sent back.
@@ -22,7 +25,8 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLACES = os.path.join(ROOT, "config", "us_places.json")
-HOUSES = {"us-mo-house", "us-wv-sen", "us-id-house", "us-id-sen", "us-wi-sen", "us-wi-asm", "us-wi-house"}
+HOUSES = {"us-mo-house", "us-wv-sen", "us-id-house", "us-id-sen", "us-wi-sen", "us-wi-asm", "us-wi-house",
+          "us-nc-house"}
 ROSTER = {"us-wi-house": "us-wi-asm"}       # the Assembly, asked for as "the House"
 LONGEST, OPEN_END, OPENS = 1800, 600, 14
 
@@ -37,6 +41,10 @@ ENDS_ID_SEN = ENDS + (("call", "the", "roll"), ("votes", "aye"), ("votes", "yes"
                       ("60", "seconds", "60"), ("sixty", "seconds", "sixty"))
 NAMED = {"debate", "recognized", "floor"}   # what Idaho's President says after a senator's name
 ADDRESS = ("mr speaker", "madam speaker", "mr president", "madam president", "thank you speaker")
+
+
+ENDS_NC = ENDS + (("further", "debate"), ("discussion", "or", "debate"), ("question", "before", "the", "house"),
+                  ("all", "in", "favor"))
 
 
 def _t(words, k):
@@ -90,6 +98,11 @@ def calls(words, cc):
                 if NAMED & set(after) or _opens(words, i + 1 + n, 5):
                     out.append((i, i + 1 + n, {"named": "".join(_t(words, j) for j in range(i + 1, i + 1 + n))}))
             continue
+        if cc == "us-nc-house":
+            got = _nc_call(words, i, title)
+            if got:
+                out.append(got)
+            continue
         if _t(words, i + 1) != "from":
             continue
         k = i + 3 if _t(words, i + 2) == "the" else i + 2
@@ -110,6 +123,43 @@ def calls(words, cc):
     return out
 
 
+def _nc_call(words, i, title):
+    """North Carolina's: the place and the name, with "purpose" just before or "recognized" just after."""
+    if not title or _t(words, i + 1) != "from":
+        return None
+    n = next((k for k in range(i + 3, i + 7) if _t(words, k).startswith("represent") or _t(words, k) == "perhaps"), None)
+    asked = {_t(words, j) for j in range(i - 6, i)}
+    if n is None or not ({"purpose", "purposes"} & asked or
+                         any(_t(words, j).startswith("recogni") for j in range(n + 2, n + 7))):
+        return None
+    k = n + 2 if _t(words, n + 1) == "the" else n + 1
+    start = next((j for j in range(k + 1, min(k + 40, len(words))) if _t(words, j) == "thank"
+                  and _t(words, j + 1) == "you"), k + 1)      # past "to debate the motion. The lady is recognized"
+    return i, start, {"title": title, "place": ["".join(_t(words, j) for j in range(i + 2, e)) for e in range(i + 3, n + 1)],
+                      "named": [_t(words, j) for j in range(k, k + 3)]}
+
+
+def _near(a, b):
+    return difflib.SequenceMatcher(None, a, b).ratio()
+
+
+def _who_nc(call, roster):
+    heard = ["".join(call["named"][:n]) for n in (1, 2, 3)]
+    got = {}
+    for r in roster:
+        if call["title"] and r["title"] and r["title"] != call["title"]:
+            continue
+        last = {_surname(r["name"]), _whole_surname(r["name"])} if re.search(r"-| (van|von|de|del|la) ", r["name"], re.I) \
+            else {_surname(r["name"])}
+        name = max(_near(h, s) for h in heard for s in last)
+        place = max([_near(p.replace("county", ""), q.replace(" ", "")) for p in call["place"] for q in _places_of(r)] or [0])
+        if name >= 0.8 or name >= 0.6 and place >= 0.8:
+            first = _t([(0, w) for w in r["name"].split()], 0)
+            got[r["name"]] = name + (0.3 if place >= 0.8 else 0) + (0.2 if first == call["named"][0] else 0)
+    best = max(got.values(), default=0)
+    return [r for r in roster if got.get(r["name"], -1) >= best - 0.08]
+
+
 def _like(a, b):
     return a == b or difflib.SequenceMatcher(None, a, b).ratio() >= 0.85
 
@@ -120,6 +170,8 @@ def _places_of(row):
 
 def who(cc, call, roster):
     """The members a call fits."""
+    if cc == "us-nc-house":
+        return _who_nc(call, roster)
     if cc == "us-id-house" or cc.startswith("us-wi-"):
         got = [r for r in roster if re.sub(r"\D", "", r["seat"]) == call["seat"]]
     elif cc == "us-id-sen":
@@ -168,7 +220,8 @@ def turns(words, cc, member, day, roster=None):
     """(the member's turns, turns that may be theirs or another's)."""
     roster = members(cc, day) if roster is None else roster
     got = calls(words, cc)
-    ends = [k for k in range(len(words)) for e in (ENDS_ID_SEN if cc == "us-id-sen" else ENDS) if all(_t(words, k + j) == w for j, w in enumerate(e))]
+    ends = [k for k in range(len(words)) for e in (
+        ENDS_ID_SEN if cc == "us-id-sen" else ENDS_NC if cc == "us-nc-house" else ENDS) if all(_t(words, k + j) == w for j, w in enumerate(e))]
     sure, perhaps = [], []
     for n, (_i, after, call) in enumerate(got):
         fits = who(cc, call, roster)
