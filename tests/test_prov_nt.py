@@ -85,6 +85,28 @@ class Listing(unittest.TestCase):
         self.assertEqual(days[0], {"date": "2026-11-06", "url": DAY_URL})
 
 
+class EmptyFiles(unittest.TestCase):
+    def test_a_file_served_empty_is_read_from_its_reviewed_copy(self):
+        entry = {"date": "2026-11-06", "listed": DAY_URL, "document": "https://web.archive.org/x.pdf"}
+        for served, date, want in ((b"", "2026-11-06", "copy"), (b"%PDF-site", "2026-11-06", "site"),
+                                   (b"", "2026-11-05", "wrong day"), (None, "2026-11-06", "not fetched")):
+            files = {DAY_URL: served, entry["document"]: b"%PDF-copy"}
+            ctx = mock.Mock(bytes=lambda url, slug, archive=False: files[url])
+            seen = []
+            with mock.patch.object(nt, "load_empty_files", lambda: {date: dict(entry, date=date)}), \
+                    mock.patch.object(nt, "pdf_text", lambda raw: seen.append(raw) or day_text()):
+                day = {"date": date, "url": DAY_URL}
+                if want == "wrong day":
+                    with self.assertRaises(nt.Unreadable):
+                        nt.fetch_day(ctx, day)
+                elif want == "not fetched":
+                    self.assertIsNone(nt.fetch_day(ctx, day))
+                else:
+                    self.assertEqual(nt.fetch_day(ctx, day)[2:], (20, 1))
+                    self.assertEqual(seen, [b"%PDF-" + want.encode()])
+        self.assertIn("2014-10-17", nt.load_empty_files())
+
+
 class Cover(unittest.TestCase):
     def test_members_and_speaker(self):
         text = day_text()
