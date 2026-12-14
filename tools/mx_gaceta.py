@@ -97,6 +97,15 @@ LXVI_FROM = "2024-09-01"
 # often the Iniciativas, so the proposiciones anexo is found by its title
 # (proposiciones_anexo).
 HISTORY_FROM = "2018-09-01"
+# Back to the LXII (14 December 2026, Chris: "closing and merging more gaps";
+# probe run 49388819855): before the LXIV the anexos are numbered by the day's
+# business, so the proposiciones are whichever top-level anexo is titled
+# "Proposiciones ..." (the VI on 2 April 2013, the VII on 6 March 2018), never
+# a III by default (the III is often "Dictámenes", and "Dictámenes a discusión
+# de puntos de acuerdo" is not the proposiciones). The LXI's issues (2009-12)
+# have another layout (a single anexo page, relative links) and are not read.
+OLDER_FROM = "2012-09-01"
+OLDER_TITLE = re.compile(r"^\s*proposici", re.I)
 BACKLOG_BUDGET_S = 900.0
 
 NUMBER_WORDS = {
@@ -316,12 +325,16 @@ def sub_pages(page, code="III"):
             if re.match(r"{0}-\d+$".format(re.escape(code)), c) and h.endswith(".html")]
 
 
-def proposiciones_anexo(page):
+def proposiciones_anexo(page, iso=None):
     """(code, href, title) of the issue's proposiciones anexo, or None. The
     Anexo III, unless the issue titles it otherwise (before 2024 the III is
     often the Iniciativas) and another top-level anexo is titled
-    proposiciones / puntos de acuerdo, which is then taken."""
+    proposiciones / puntos de acuerdo, which is then taken. An issue before
+    HISTORY_FROM: only an anexo titled "Proposiciones ..." (OLDER_TITLE)."""
     top = [(c, h, t) for c, h, t in mxa.anexos(page) if "-" not in c]
+    if iso and iso < HISTORY_FROM:
+        named = [a for a in top if OLDER_TITLE.search(a[2] or "")]
+        return named[0] if named else None
     third = [a for a in top if a[0] == "III"]
     if third and (PROPOSICIONES_TITLE.search(third[0][2] or "") or not INICIATIVAS_TITLE.search(
             third[0][2] or "")):
@@ -335,7 +348,7 @@ def proposiciones_anexo(page):
 def read_proposiciones(run, client, issues, wl=None):
     """Every issue's Anexo III, its group pages, each proposición classified."""
     for iso, (url, page) in sorted(issues.items()):
-        chosen = proposiciones_anexo(page)
+        chosen = proposiciones_anexo(page, iso)
         if not chosen:
             continue
         third = [chosen]
@@ -442,7 +455,7 @@ def done_day(conn, doc_id):
     return status == "read" and not (doc_id in REREAD and version == "Anexo III")
 
 
-def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
+def read_backlog(run, client, budget, floor=OLDER_FROM, shard=None):
     """Proposiciones of the day issues older than the walk, newest first, back
     to floor, until budget runs out. Returns the days asked. shard (k, n):
     only the days whose ordinal is k mod n (the history backfill side by side,
@@ -473,7 +486,7 @@ def read_backlog(run, client, budget, floor=HISTORY_FROM, shard=None):
                 else:
                     run.gap("Gaceta issue of {0} unreadable: {1}".format(iso, str(exc)[:100]))
                 continue
-            if not proposiciones_anexo(page):
+            if not proposiciones_anexo(page, iso):
                 run.read(doc_id, "questions", iso, "no Anexo III", 0, 0, len(page))
                 continue
             read_proposiciones(run, client, {iso: (url, page)})
@@ -657,7 +670,7 @@ def main(argv=None):
                     help="also SITL curricula, when {0} days have passed".format(PROFILE_DAYS))
     ap.add_argument("--profile-budget-seconds", type=float, default=PROFILE_BUDGET_S)
     ap.add_argument("--backlog-seconds", type=float, default=BACKLOG_BUDGET_S,
-                    help="for the older issues' proposiciones, back to {0} (0: none)".format(HISTORY_FROM))
+                    help="for the older issues' proposiciones, back to {0} (0: none)".format(OLDER_FROM))
     ap.add_argument("--dry-run", action="store_true", help="fetch and count; store nothing")
     ap.add_argument("--backlog-only", action="store_true",
                     help="the older issues' proposiciones only (the history backfill): no "
@@ -683,7 +696,7 @@ def main(argv=None):
             conn.commit()
         print("mx-gaceta: backlog only{0}: {1} older day(s) asked back to {2}, {3} proposición(es) "
               "on our ground, {4} gap(s)".format(" (shard {0}/{1})".format(*shard) if shard else "",
-                                                 asked, HISTORY_FROM, run.questions, run.gaps))
+                                                 asked, OLDER_FROM, run.questions, run.gaps))
         conn.close()
         return 3 if run.gaps else 0
     # 1. The agenda (and the walk every other reader uses).
@@ -705,7 +718,7 @@ def main(argv=None):
         before = run.questions
         asked = read_backlog(run, client, drain.Budget(args.backlog_seconds))
         print("mx-gaceta: backlog: {0} older day(s) asked back to {1}, {2} proposición(es) on our "
-              "ground".format(asked, HISTORY_FROM, run.questions - before))
+              "ground".format(asked, OLDER_FROM, run.questions - before))
     # 3. Seat changes.
     members = members_by_name(conn)
     events = []
