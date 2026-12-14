@@ -63,6 +63,7 @@ CHAMBER = "congreso"
 LANG = "spa"
 ROTATIONS = (270, 90)   # a page read as nothing is tried turned, 270 first (the 2022 scans)
 PASSES = ((0, 6), (4900, 6), (3300, 4))   # (min_width, psm) of the readings after the first
+ROW_TIMES = (3, 4)       # and a line by itself, when the crops do not settle it either
 CROP_TIMES = (2, 3)      # the crops read when the page's readings do not add up
 MIN_WIDTH = 3300   # 1653 px scans read best upscaled 2x (sips); 4960 px ones as they are
 BASE = "https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/"
@@ -83,6 +84,9 @@ VIRTUAL_SINCE = "2026-12-13T10:30"
 # The same sessions' files with a vote still untrusted, once more: the sheets of
 # May 2020 (group before number, a wider results' box, a pen across the marks).
 VIRTUAL_READER = "2026-12-14T21:30"
+# And the typewriter forms' files with one, for the lines read alone (read_rows).
+TYPED = ("2011-01-01", "2020-04-01")
+TYPED_READER = "2026-12-14T21:55"
 
 
 def list_files(page):
@@ -121,8 +125,9 @@ def file_done(conn, url, redo_untrusted=False):
     if redo_untrusted:
         if VIRTUAL[0] <= (row[2] or "") < VIRTUAL[1] and row[0] < VIRTUAL_SINCE:
             return False
-        virtual = VIRTUAL[0] <= (row[2] or "") < VIRTUAL[1]
-        if row[0] >= (VIRTUAL_READER if virtual else READER_SINCE):
+        since = next((when for (a, b), when in ((VIRTUAL, VIRTUAL_READER), (TYPED, TYPED_READER))
+                      if a <= (row[2] or "") < b), READER_SINCE)
+        if row[0] >= since:
             return True         # this reader has had its turn
         if not row[1]:
             return False        # no vote read from it at all: the sideways scans (10 December 2026)
@@ -155,7 +160,56 @@ def read_page(data, name):
     for got in [pe_sicr.combine(reads)] + reads:
         if pe_sicr.infer_one(got):
             return got
-    return pe_sicr.settle(reads, *read_crops(data, name, pe_sicr.combine(reads))) or rec
+    whole = pe_sicr.combine(reads)
+    totals, marks = read_crops(data, name, whole)
+    got = pe_sicr.settle(reads, totals, marks)
+    if got is None:
+        full, more = read_rows(data, name, whole, totals)
+        if more:
+            # A line read alone outweighs the same line in the whole page's
+            # passes, so those count once, put together (full); their totals
+            # still count as readings.
+            got = pe_sicr.settle([full], totals + [r["totals"] for r in reads], marks + more)
+    return got or rec
+
+
+FEW = 20                # a category read line by line when it has too many
+ROWS_AT_MOST = 45       # more than a third of a page unread is no page to mend
+
+
+def read_rows(data, name, rec, totals=()):
+    """(the record with the rows it lacked, marks) for pe_sicr.settle: every
+    member's line without a mark, every one in a category that has more members
+    than its printed number (a mark misread: 'sus' for 'aus'), and every line missing between two of a
+    column, cut out and read alone at two sizes (14 December 2026: the rough
+    typewriter scans of late 2011, where a mark goes unread even in its
+    column's crop). A line below a column's last is never looked for: that is
+    where the seal stands."""
+    have = pe_sicr.tally(rec)
+    printed = [rec["totals"]] + list(totals)
+    over = {k for k, n in have.items() if n <= FEW and not any((t.get(k) or 0) >= n for t in printed)}
+    want = [(c["at"][0], c["at"][1], i) for i, c in enumerate(rec["cells"])
+            if c.get("at") and (not c["position"] or not c["name_raw"] or c["position"] in over)]
+    want += [(k, y, None) for k, y in pe_sicr.missing_rows(rec["cells"])]
+    want = [w for w in want if rec["marks_x"][w[0]] is not None]
+    if not want or len(want) > ROWS_AT_MOST:
+        return rec, []
+    # each line whole, for its name and its mark, then its mark alone
+    ways = [(0.275, 0.335, times) for times in ROW_TIMES] + [(0.006, 0.05, times) for times in ROW_TIMES]
+    boxes = [(max(0.0, rec["marks_x"][k] - back), y - 0.006, wide, 0.02, times)
+             for back, wide, times in ways for k, y, _ in want]
+    cells, marks, at = list(rec["cells"]), [{} for _ in ways], {}
+    for n, (box, (image, scale)) in enumerate(zip(boxes, ocr.cropped(data, boxes, name))):
+        way, (k, y, i) = n // len(want), want[n % len(want)]
+        tsv = ocr.image_tsv(image, "row.png", LANG, psm=7) if image else None
+        cell = pe_sicr.row_cell(tsv, scale, box[0], rec["marks_x"][k]) if tsv else None
+        if cell and i is None and way < len(ROW_TIMES) and (k, y) not in at and "," in (cell["name_raw"] or ""):
+            at[(k, y)] = len(cells)
+            cells.append(dict(cell, position=None, at=(k, y)))
+        i = at.get((k, y)) if i is None else i
+        if cell and cell["position"] and i is not None:
+            marks[way][i] = cell["position"]
+    return dict(rec, cells=cells), [m for m in marks if m]
 
 
 def read_crops(data, name, rec):

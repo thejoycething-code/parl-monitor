@@ -237,6 +237,63 @@ class SettleTests(unittest.TestCase):
         self.assertEqual(pe_sicr.crop_marks(tsv, 1000, 0.3, 0.19, 0, cells), {0: "NO", 3: "SI"})
 
 
+class RowTests(unittest.TestCase):
+    """14 December 2026: the rough typewriter scans of late 2011, line by line."""
+    HEAD = "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext"
+
+    def tsv(self, *words):
+        return "\n".join([self.HEAD, "1\t1\t0\t0\t0\t0\t0\t0\t300\t20\t-1\t"] +
+                         ["5\t1\t1\t1\t1\t{0}\t{1}\t5\t20\t9\t50\t{2}".format(i, x, w)
+                          for i, (x, w) in enumerate(words)])
+
+    def test_the_marks_as_the_2011_scans_read(self):
+        for words, want in ((["NQana"], "NO"), (["HQ"], "NO"), (["M0"], "NO"), (["SI0p+"], "SI"),
+                            (["514+w+"], "SI"), (["SNRAS"], "SR"), (["AB5st.,"], "ABST"), (["4E"], "LE"),
+                            (["aus"], "AUS"), (["Sus"], "SUS"), (["GARCÍA"], None), (["de"], None), ([], None)):
+            self.assertEqual(pe_sicr.row_mark(words), want, words)
+
+    def test_a_line_alone_gives_its_name_and_mark(self):
+        got = pe_sicr.row_cell(self.tsv((15, "F"), (55, "ROSAS"), (95, "HUARANGA,"), (150, "JULIO"),
+                                        (190, "PABLO"), (276, "NQana")), 1000, 0.3, 0.575)
+        self.assertEqual(got, {"bancada": "F", "name_raw": "ROSAS HUARANGA, JULIO PABLO", "position": "NO"})
+
+    def test_the_lines_missing_from_a_column(self):
+        def column(k, rows):
+            return [{"at": (k, 0.22 + 0.02 * i)} for i in rows]
+        cells = column(0, range(30)) + column(1, [i for i in range(30) if i not in (7, 8)]) + column(2, range(1, 28))
+        self.assertEqual([(k, round(y, 3)) for k, y in pe_sicr.missing_rows(cells)],
+                         [(1, 0.36), (1, 0.38), (2, 0.22)])       # none below a column's last
+
+    def rows(self, reading):
+        """read_rows on a page with one mark unread and one member too many in SUS."""
+        from unittest import mock
+        cells = [{"bancada": "F", "name_raw": "APELLIDO, N{0}".format(i), "position": "SI",
+                  "at": (0, 0.2 + 0.02 * i)} for i in range(10)]
+        cells[2]["position"], cells[5]["position"], cells[6]["position"] = None, "SUS", "SUS"
+        rec = {"kind": "vote", "cells": cells, "unread": 1, "marks_x": [0.28, None, None],
+               "totals": dict({c: 0 for c in pe_sicr.TOTALS}, SI=7, NO=1, AUS=1, SUS=1), "head": [],
+               "record": None, "date": None, "time": None}
+        asked = []
+
+        def cropped(_data, boxes, _name):
+            asked.extend(boxes)
+            return [(round((b[1] + 0.006 - 0.2) / 0.02), 1000) for b in boxes]
+        with mock.patch.object(tool.ocr, "cropped", side_effect=cropped), \
+                mock.patch.object(tool.ocr, "image_tsv", side_effect=lambda im, *a, **k: im or "x"), \
+                mock.patch.object(tool.pe_sicr, "row_cell", side_effect=lambda i, *a: {
+                    "bancada": None, "name_raw": None, "position": reading.get(i)}):
+            full, marks = tool.read_rows(b"x", "p.jpg", rec, [])
+        return asked, pe_sicr.settle([full], [], marks)
+
+    def test_only_the_doubtful_lines_are_read_and_the_totals_still_decide(self):
+        asked, got = self.rows({2: "NO", 5: "AUS", 6: "SUS"})
+        self.assertEqual(len(asked), 3 * 4)
+        self.assertEqual([got["cells"][i]["position"] for i in (2, 5, 6)], ["NO", "AUS", "SUS"])
+        self.assertTrue(pe_sicr.adds_up(got))
+        self.assertIsNone(self.rows({2: "SI", 5: "AUS", 6: "SUS"})[1])
+        self.assertIsNone(self.rows({})[1])
+
+
 class StoredKeyTests(unittest.TestCase):
     def test_a_better_reading_of_the_number_updates_the_same_vote(self):
         conn = db.init_db(db.connect(":memory:"))
