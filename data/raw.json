@@ -6573,8 +6573,9 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 975733545,
+      "bytes": 993271492,
       "feeds": [
+        "ar-rollcalls",
         "attendance",
         "bills",
         "cl-senate-wayback",
@@ -6629,11 +6630,11 @@
         "undocs",
         "whatson"
       ],
-      "files": 23090,
-      "parts": 9,
+      "files": 24618,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-14T22:38:58Z",
-      "sha256": "9d895156b52509c5b2f60c65baa60333f26c499239901f73ca8c2520404e911b"
+      "published_utc": "2026-12-14T22:41:06Z",
+      "sha256": "5a2e37a486e68b01b66bd81cd11f995bb70b0f361aab30cd4b0542e30f9623ca"
     },
     "captions": {
       "bytes": 2035476,
