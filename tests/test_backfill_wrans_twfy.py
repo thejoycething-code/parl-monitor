@@ -58,9 +58,6 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(w.main(["2014-06-01", "2014-12-31"]), 0)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class LordsPairingTests(unittest.TestCase):
     def test_two_questions_in_one_column_get_their_own_replies(self):
@@ -72,3 +69,32 @@ class LordsPairingTests(unittest.TestCase):
                '<reply id="uk.org.publicwhip/wrans/2012-03-20a.153.5" speakerid="x"><p>Planes answer.</p></reply>')
         qs = w.parse_day(day)
         self.assertEqual([q["answer"] for q in qs], ["Ships answer.", "Planes answer."])
+
+
+class ApiEraTests(unittest.TestCase):
+    """14 December 2026: from 2014 parlparse names the asker by person_id."""
+
+    DAY = ('<minor-heading id="uk.org.publicwhip/wrans/2016-01-04.20795.h" nospeaker="true">'
+           'Eurostar: Internet</minor-heading>'
+           '<ques id="uk.org.publicwhip/wrans/2016-01-04.20795.q0" person_id="uk.org.publicwhip/person/11946" '
+           'speakername="Mark Pritchard" url="http://www.parliament.uk/business/publications/'
+           'written-questions-answers-statements/written-question/Commons/2016-01-04/20795/">'
+           '<p qnum="20795">To ask the Secretary of State for Transport, about wi-fi.</p></ques>'
+           '<reply id="uk.org.publicwhip/wrans/2016-01-04.20795.r0" person_id="uk.org.publicwhip/person/24915">'
+           '<p>No.</p></reply>')
+
+    def test_person_id_is_the_asker(self):
+        q = w.parse_day(self.DAY)[0]
+        self.assertEqual(q["asker"], "uk.org.publicwhip/person/11946")
+        self.assertEqual(q["answer"], "No.")
+
+    def test_question_key_matches_the_ledgers_pq_link(self):
+        q = w.parse_day(self.DAY)[0]
+        self.assertEqual(w.question_key(q), ("2016-01-04", "20795"))
+        lords = {"url": ".../written-question/Lords/2016-01-04/HL4901/"}
+        self.assertEqual(w.question_key(lords), ("2016-01-04", "HL4901"))
+        self.assertIsNone(w.question_key({"url": ""}))
+
+
+if __name__ == "__main__":
+    unittest.main()

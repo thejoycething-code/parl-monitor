@@ -88,7 +88,8 @@ def parse_day(xml_text):
         if tag == "ques":
             q = {"id": a.get("id", "").replace("uk.org.publicwhip/", ""),
                  "heading": ": ".join(x for x in (major.title(), minor) if x),
-                 "asker": a.get("speakerid", ""), "question": text_of(body),
+                 # speakerid to 2014; person_id from the API era on (14 Dec 2026).
+                 "asker": a.get("speakerid") or a.get("person_id", ""), "question": text_of(body),
                  "answer": "", "url": a.get("url", "")}
             out.append(q)
             pending.append(q)
@@ -97,6 +98,21 @@ def parse_day(xml_text):
                 q["answer"] = (q["answer"] + " " + text_of(body)).strip()
             pending = []
     return out
+
+
+_QURL = re.compile(r"/written-question/(?:Commons|Lords)/(\d{4}-\d\d-\d\d)/([A-Za-z]*\d+)/?")
+
+
+def question_key(q):
+    """(tabled, UIN) from the question's parliament.uk address, the key the
+    API-era ledger holds in pq_link; None before the API era."""
+    m = _QURL.search(q.get("url") or "")
+    return (m.group(1), m.group(2).upper()) if m else None
+
+
+def held_questions(conn):
+    """(tabled, UIN) of every API question the ledger holds (pq_link)."""
+    return {(t, (u or "").upper()) for u, t in conn.execute("SELECT uin, tabled FROM pq_link")}
 
 
 def people_map(payload):
@@ -119,9 +135,13 @@ def main(argv=None):
     ap.add_argument("start")
     ap.add_argument("end")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--after-api", action="store_true",
+                    help="also read days the Written Questions API covers (14 December 2026: the "
+                         "API's term search found about a third of the questions on our ground "
+                         "in early 2016); a question the ledger already holds is skipped")
     args = ap.parse_args(argv)
-    end = min(args.end, (datetime.date.fromisoformat(API_START)
-                         - datetime.timedelta(days=1)).isoformat())
+    end = args.end if args.after_api else min(args.end, (datetime.date.fromisoformat(API_START)
+                                                         - datetime.timedelta(days=1)).isoformat())
     if args.start > end:
         print("nothing to read: the Written Questions API covers {0} on.".format(API_START))
         return 0
@@ -136,6 +156,8 @@ def main(argv=None):
         print("  [gap] parlparse people.json: {0}".format(exc.cause))
         return 1
     gaps, days, questions, ours, unmapped = [], 0, 0, 0, set()
+    held = held_questions(conn) if args.after_api else set()
+    dupes = 0
     resolved = {}
     for house, folder, _prefix in HOUSES:
         try:
@@ -166,6 +188,9 @@ def main(argv=None):
                     gaps.append("{0} {1}: asker {2} not mapped".format(
                         house, q["id"], q["asker"] or "(none)"))
                     continue
+                if question_key(q) in held:
+                    dupes += 1
+                    continue
                 ours += 1
                 if args.dry_run:
                     continue
@@ -190,9 +215,9 @@ def main(argv=None):
         print("  [gap] " + g)
     if gaps and not args.dry_run:
         db.record_gaps(conn, "uk-wrans-twfy", gaps)
-    print("done: {0} day(s), {1} question(s) read, {2} on our ground{3}; {4} gap(s)".format(
+    print("done: {0} day(s), {1} question(s) read, {2} on our ground{3}; {4} gap(s){5}".format(
         days, questions, ours, " (dry run, nothing stored)" if args.dry_run else "",
-        len(gaps)))
+        len(gaps), "; {0} already held from the API".format(dupes) if args.after_api else ""))
     conn.close()
     return 0
 

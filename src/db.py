@@ -1098,6 +1098,21 @@ CREATE TABLE IF NOT EXISTS loose_verdicts (
   why TEXT,                       -- the judge's one sentence
   judged_at TEXT NOT NULL
 );
+-- Court rulings in Scotland and Northern Ireland (tools/uk_courts.py,
+-- 14 December 2026): every opinion the Scottish courts and the Judiciary NI
+-- publish, read once; areas '[]' when off our ground, so nothing is fetched
+-- twice. read: 'read' (text matched), 'title' (PDF unreadable, title only).
+CREATE TABLE IF NOT EXISTS uk_court_rulings (
+  key TEXT PRIMARY KEY,           -- 'sc:/media/.../2026csih55-....pdf', 'ni:2026-nica-54'
+  jurisdiction TEXT NOT NULL,     -- scotland | northern-ireland
+  court TEXT, title TEXT, ncn TEXT, judges TEXT,
+  decided TEXT,                   -- ISO date of the opinion
+  url TEXT, pdf_url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, excerpt TEXT,
+  read TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_uk_court_rulings_decided ON uk_court_rulings(jurisdiction, decided);
 
 CREATE TABLE IF NOT EXISTS uksc_cases (
   case_id TEXT PRIMARY KEY,       -- 'UKSC/2025/0194'
@@ -2655,6 +2670,7 @@ TABLES = (
     "la_items",
     "la_divisions",
     "la_votes",
+    "uk_court_rulings",
     "member_aliases",
     "source_runs",
     "sd_divisions",

@@ -225,6 +225,8 @@ def main(argv=None):
     ap.add_argument("--year", type=int, action="append")
     ap.add_argument("--members-only", action="store_true")
     ap.add_argument("--reclassify", action="store_true")
+    ap.add_argument("--gaps-ok", action="store_true",
+                    help="exit 0 with unread documents (recorded as gaps): the Sunday pull's step")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
     now = datetime.datetime.now().isoformat(timespec="seconds")
@@ -252,7 +254,7 @@ def main(argv=None):
               "{6} unread".format(year, s["meetings"], s["votes"], s["named"], s["questions"],
                                   s["ours"], s["unread"]))
     conn.commit()
-    return 3 if unread else 0
+    return 3 if unread and not args.gaps_ok else 0
 
 
 if __name__ == "__main__":
