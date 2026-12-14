@@ -113,8 +113,8 @@ COUNTRIES["do"] = ("speeches",)
 # information request 727-2026 and read from a folder on the Mac Mini
 # (tools/gt_chamber.py --dir; congreso.gob.gt's robots.txt disallows *.pdf).
 COUNTRIES["gt"] = ("speeches",)
-# Peru (10 December 2026): the Diario de los Debates, 1992 to July 2026, a
-# history only (tools/pe_chamber.py; no weekly).
+# Peru (10 December 2026): the Diario de los Debates, 1992 on, a
+# sitting's transcript (tools/pe_chamber.py).
 COUNTRIES["pe"] = ("speeches",)
 # Uruguay (13 December 2026): the Cámara's Diario de Sesiones, 2020 on
 # (tools/uy_chamber.py).

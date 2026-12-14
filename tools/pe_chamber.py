@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
-"""Peru: what was said in the Congress's plenary, 1993 to July 2026.
+"""Peru: what was said in the plenary, 1992 to today: the Congress, then the
+Senate and the Cámara de Diputados that replaced it in July 2026.
 
     python3 tools/pe_chamber.py --only speeches --since 2021-07-26 --until 2026-07-25
     python3 tools/pe_chamber.py --reclassify
 
 Built 10 December 2026 (Chris: keep filling gaps), on the shared chamber layer
-(src/chamber_store.py), as a history reader only: no weekly runs it.
+(src/chamber_store.py). jobs/pe-weekly.sh reads the two chambers' new sittings;
+the years before come by the history backfill (src/history_plans.py).
 
-THE SOURCE: the Diario de los Debates, a Lotus Notes database on
+SINCE JULY 2026 each chamber lists its sittings on its own site, one row a
+day, with the transcript's PDF in the row (PLO-2026-15-SENADO.pdf, up within
+days). A row without one yet is asked again next week.
+
+THE CONGRESS, TO JULY 2026: the Diario de los Debates, a Lotus Notes database on
 www2.congreso.gob.pe. One view lists every sitting of the plenary and the
 Comisión Permanente with its date, 3,268 of them from December 1992 to 14 July
 2026; a sitting's page IS its transcript (HTML, about 450 KB), and where the
@@ -65,6 +71,12 @@ BASE = "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/"
 LIST_URL = BASE + "SesionesPleno?ReadViewEntries&start={0}&count=1000&ExpandView"
 VIEW = BASE + "064c07d196c23bb8052577fa005d6513/"      # the same view, as a page's address names it
 MAX_LIST_PAGES = 25
+CONGRESS_END = "2026-07-25"        # its last day; the new chambers' first sittings were on the 24th
+# chamber: (what the store calls it, its sittings' page, pe_members' period)
+CHAMBERS = {"senado": ("Senado", "https://senado.congreso.gob.pe/sesiones_del_pleno/", "2026-2031"),
+            "diputados": ("Cámara de Diputados", "https://diputados.congreso.gob.pe/sesiones-del-pleno/",
+                          "2026-2031")}
+CHAMBERS_FROM = "2026-07-24"
 READER = "pe-2"           # 2 (14 December 2026): an empty page's PDF; speakers printed with their name
 TIMEOUT = 180
 THROTTLE_S = 2.0
@@ -73,7 +85,8 @@ ROSTERS = (2021, 2020, 2016, 2011, 2006)
 
 def configure(client):
     if hasattr(client, "set_host_throttle"):
-        client.set_host_throttle(HOST, THROTTLE_S)
+        for host in (HOST, "senado.congreso.gob.pe", "diputados.congreso.gob.pe"):
+            client.set_host_throttle(host, THROTTLE_S)
 
 
 def decode(raw):
@@ -122,6 +135,27 @@ def sittings(client, log=print):
     else:
         log("  [diario] the list did not end in {0} pages".format(MAX_LIST_PAGES))
     return sorted(rows.values(), reverse=True)
+
+
+_PDF_LINK = re.compile(r'href="(https?://[^"]+/((?:PLO|SLO|TLO|CLO|JUN|PER|EXT)-?[^"/]*?(?:SENADO|DIPUTADOS))[^"/]*\.pdf)"', re.I)
+
+
+def chamber_sittings(page):
+    """[(date, id, title, pdf url)] of a chamber's sittings page, newest first:
+    the rows that carry a transcript. The id is the file's name without the
+    suffix a second upload gets ('PLO-2026-2-DIPUTADOS-1.pdf')."""
+    out = []
+    for row in re.findall(r"(?is)<tr\b.*?</tr>", page or ""):
+        day = re.search(r">\s*(\d\d)/(\d\d)/(\d{4})\s*<", row)
+        pdf = _PDF_LINK.search(row)
+        if not day or not pdf:
+            continue
+        title = re.search(r"(?s)sesion-texto[^>]*>(.*?)<", row)
+        name = pdf.group(2).upper()
+        out.append(("-".join(reversed(day.groups())), name,
+                    " ".join(html.unescape(title.group(1)).split()) if title
+                    else "Sesión del " + "/".join(day.groups()), html.unescape(pdf.group(1))))
+    return sorted(set(out), reverse=True)
 
 
 # --- the transcript ------------------------------------------------------------------
@@ -212,17 +246,29 @@ def rosters(conn):
     return {p: roster.roster_index(conn, p) for p in ROSTERS}
 
 
+def chamber_roster(conn, chamber):
+    """The same rows for one of the two chambers: (key, surnames, given, bancada)."""
+    out = []
+    for key, name, bancada in conn.execute(
+            "SELECT member_key, name, bancada FROM pe_members WHERE chamber=? AND period=?",
+            (chamber, CHAMBERS[chamber][2])):
+        surnames, _, given = (name or "").partition(",")
+        out.append((key, surnames.strip(), given.strip(), bancada))
+    return out
+
+
 def resolve(label, date, rolls):
-    """(member_key, surnames, given names) of the one member sitting that day
+    """`rolls`: the Congress's rosters by period, or one chamber's own list.
+    (member_key, surnames, given names) of the one member sitting that day
     with those surnames (and the given name, where the record prints one), or
     None."""
-    period = roster.period_of(date, ROSTERS)
+    members = rolls if isinstance(rolls, list) else rolls.get(roster.period_of(date, ROSTERS))
     m = re.match(r"(.+?),\s*([A-ZÁÉÍÓÚÑ][a-zñáéíóúü].*)$", label)
     surnames, given = (m.group(1), m.group(2)) if m else (label, "")
     want = fold(surnames).upper().replace(",", " ").split()
-    if len(want) < 2 or period is None:
+    if len(want) < 2 or not members:
         return None
-    hits = [m for m in rolls.get(period) or []
+    hits = [m for m in members
             if fold("{0}".format(m[1] or "")).upper().split() == want]
     if len(hits) > 1 and given:
         hits = [m for m in hits if set(fold(given).upper().split()) & set(fold(m[2] or "").upper().split())]
@@ -273,6 +319,44 @@ def transcript(client, unid, url, pdf):
 
 def speeches(run):
     pe_store.ensure_schema(run.conn)
+    if not run.until or run.until >= CHAMBERS_FROM:
+        for chamber in CHAMBERS:
+            chamber_speeches(run, chamber)
+    if run.since <= CONGRESS_END:
+        congress_speeches(run)
+
+
+def chamber_speeches(run, chamber):
+    label, url, _ = CHAMBERS[chamber]
+    try:
+        page = decode(run.client.get_bytes(url, FEED, chamber + "-sesiones", timeout=TIMEOUT))
+    except FetchError as exc:
+        run.gap("the {0}'s sittings are unreadable: {1}".format(label, str(exc)[:120]))
+        return
+    listed = chamber_sittings(page)
+    if not listed:
+        run.gap("the {0}'s page lists no transcript".format(label))
+        return
+    members = chamber_roster(run.conn, chamber)
+    done = 0
+    for date, name, title, pdf in listed:
+        doc_id = "{0}/{1}".format(chamber, name)
+        if date < run.since or (run.until and date > run.until) or not due(run.conn, doc_id):
+            continue
+        if run.out_of_time("transcripts", done):
+            return
+        try:
+            said = pdf_turns(pdf_text(run.client.get_bytes(pdf, FEED, "diario-" + name, timeout=TIMEOUT,
+                                                           archive=False)))
+        except (FetchError, subprocess.SubprocessError) as exc:
+            run.gap("the {0}'s sitting of {1} is unreadable: {2}".format(label, date, str(exc)[:100]))
+            continue
+        done += 1
+        process(run, doc_id, date, title, pdf, said, members, label)
+        run.conn.commit()
+
+
+def congress_speeches(run):
     try:
         listed = sittings(run.client, run.log)
     except FetchError as exc:
@@ -304,12 +388,12 @@ def speeches(run):
         run.conn.commit()
 
 
-def process(run, doc_id, date, title, url, said, rolls):
+def process(run, doc_id, date, title, url, said, rolls, chamber=CHAMBER):
     spoken = [t for t in said if t["role"] != "chair" and t["text"]]
     if not said:
         run.gap("the sitting of {0} ({1}): neither its page nor its PDF holds a transcript".format(date, title),
                 permanent=True)
-    debate = "Pleno, {0}, {1}".format(title, date)
+    debate = "Pleno, {0}, {1}".format(title, date) if chamber == CHAMBER else "{0}, {1}".format(chamber, title)
     none = cs.classify_title(run.taxes, "")
     matched, chars = 0, 0
     held = dict(run.conn.execute("SELECT speech_id, text FROM pe_speeches WHERE doc_id=?", (doc_id,)))
@@ -327,7 +411,7 @@ def process(run, doc_id, date, title, url, said, rolls):
             continue
         matched += 1
         hit = resolve(t["label"], date, rolls) if t["role"] == "member" else None
-        run.speech({"speech_id": sid, "doc_id": doc_id, "date": date, "chamber": CHAMBER,
+        run.speech({"speech_id": sid, "doc_id": doc_id, "date": date, "chamber": chamber,
                     "debate_id": cs.short_id(doc_id), "debate": debate,
                     "speaker": person(hit) if hit else t["label"],
                     "party": (t["bracket"] or None) if t["role"] == "member" else None,
@@ -340,4 +424,4 @@ def process(run, doc_id, date, title, url, said, rolls):
 
 
 if __name__ == "__main__":
-    sys.exit(cs.main(CC, {"speeches": speeches}, doc=__doc__, configure=configure))
+    sys.exit(cs.main(CC, {"speeches": speeches}, lookback_days=60, doc=__doc__, configure=configure))

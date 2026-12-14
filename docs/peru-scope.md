@@ -547,7 +547,7 @@ The Diario's view answers at most 1,000 rows, headings counted, and the first re
 - Most sittings of 1992 to 1997 have an empty page and a PDF with a text layer; the PDF is read then (`pdf_turns`: the dash after the name may be missing, and a name can run on to the next line).
 - **Speakers printed with a name** ("La señora MINISTRA DE ECONOMÍA Y FINANZAS, María Antonieta Alva Luperdi.—") were missed by the first reader, which ran their words into the speech before. The 882 sittings it read are read again: a turn it missed takes a number under the one before (`#12.1`), so stored speeches keep their ids, and four of them lose the words that were not theirs.
 - The rosters start in July 2006, so speakers before that stand under the record's own label.
-- After 14 July 2026 the two new chambers publish on senado.congreso.gob.pe and diputados.congreso.gob.pe; neither site carried a transcript on 14 December 2026. That is the gap left.
+- **Since 24 July 2026** the Senate (senado.congreso.gob.pe/sesiones_del_pleno) and the Cámara de Diputados (diputados.congreso.gob.pe/sesiones-del-pleno) each list their sittings with the transcript's PDF in the row, up within days; `chamber_speeches` reads them, joined to each chamber's own roster, and jobs/pe-weekly.sh keeps them current (60 days back each week). No speech gap is known after December 1992.
 - The same transcripts are also PDFs on www3.congreso.gob.pe/diariodebates (March 2020 on, and the bound volumes), a second route if this host goes.
 
 ## Speeches, 2006 to July 2017 (10 December 2026, branch `pe-diario`)

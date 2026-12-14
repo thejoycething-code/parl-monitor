@@ -1169,7 +1169,8 @@ SPEECHES += [
                           "--until", "2024-08-15", "--budget-seconds", B), 600)),
          hosts=("www.diputadosrd.gob.do", "s-sil.camaradediputados.gob.do")),
     Plan("pe", "speeches", "ready", "Diario de los Debates, a sitting's HTML transcript or PDF", "1992",
-         "pe_chamber: 3,268 sittings from December 1992 to July 2026. The rosters "
+         "pe_chamber: 3,268 sittings from December 1992 to July 2026, then the Senate's and the "
+         "Diputados' own (kept current by the Peru weekly). The rosters "
          "(tools/pe_congress_roster.py, 2006 on) name the speakers, so they come first.",
          # -r2 (14 December 2026): the first reader saw only the list's first
          # 1,000 rows (August 2006 to July 2017), opened no PDF
@@ -1177,14 +1178,15 @@ SPEECHES += [
          periods=tuple(Period("congreso-" + a[:4] + "-r2", a, b,
                               ("tools/pe_chamber.py", "--only", "speeches", "--since", a,
                                "--until", b, "--budget-seconds", B), n)
-                       for a, b, n in (("2021-07-26", "2026-07-25", 460),
+                       for a, b, n in (("2026-07-26", "2026-12-14", 34),
+                                       ("2021-07-26", "2026-07-25", 460),
                                        ("2016-07-27", "2021-07-25", 370),
                                        ("2011-07-27", "2016-07-26", 370),
                                        ("2006-07-27", "2011-07-26", 470),
                                        ("2001-07-27", "2006-07-26", 780),
                                        ("1995-07-27", "2001-07-26", 1300),
                                        ("1992-12-01", "1995-07-26", 360))),
-         hosts=("www2.congreso.gob.pe",)),
+         hosts=("www2.congreso.gob.pe", "senado.congreso.gob.pe", "diputados.congreso.gob.pe")),
     Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
          "hu_chamber --term N (W-API token from ~/runner/env, never printed).",
          periods=chamber_terms("hu", [(42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
