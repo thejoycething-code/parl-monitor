@@ -1283,7 +1283,12 @@ SPEECHES.append(
          "says.",
          periods=once("since-2010", "2010-01-01", ["tools/hr_chamber.py", "--only", "speeches",
                                                    "--since", "2010-01-01", "--until", "2024-05-21",
-                                                   "--budget-seconds", B], 15000),
+                                                   "--budget-seconds", B], 15000)
+         # 14 December 2026: the 11th Sabor's own transcripts before the weekly's window
+         # (901 never read for speeches; tools/hr_chamber.py sitting_speeches).
+         + (Period("sabor-11", "2024-05-22", "2026-09-30",
+                   ("tools/hr_chamber.py", "--only", "speeches", "--since", "2024-05-22",
+                    "--until", "2026-09-30", "--budget-seconds", B), 60),),
          hosts=("edoc.sabor.hr",)))
 SPEECHES.append(
     Plan("es", "speeches", "ready",

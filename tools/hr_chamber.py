@@ -275,8 +275,48 @@ def past_speeches(run):
         run.log("  [fonogrami] walked down to id {0}; the rest next run".format(low))
 
 
+# THE SITTING SABOR'S OWN PAST (14 December 2026). The party-history walk stored every
+# 11th-Sabor transcript's metadata (hr_transcripts), so the weekly's candidates skip
+# them as dated before its window, and the backfill walks only below the 11th's first
+# id: 901 transcripts of May 2024 to August 2026 were never read for speeches. A
+# backfill window that starts on or after the 11th's first sitting reads those the
+# store knows and has not read, newest first.
+SITTING_FROM = "2024-05-22"
+
+
+def sitting_speeches(run):
+    run.client.enable_gzip(HOST)
+    members = roster(run.conn)
+    todo = [t for (t,) in run.conn.execute(
+        "SELECT tdrid FROM hr_transcripts WHERE tdrid >= ? AND saziv = ? "
+        "AND last_date >= ? AND last_date <= ? ORDER BY tdrid DESC",
+        (hph.START, hph.SAZIV, run.since, run.until))]
+    todo = [t for t in todo if cs.read_state(run.conn, CC, "tdrid-{0}".format(t))[1] != "read"]
+    run.log("  [fonogrami] {0} transcript(s) of the sitting Sabor never read".format(len(todo)))
+    fetched = 0
+    for tdrid in todo:
+        if run.out_of_time("transcripts", fetched):
+            return
+        try:
+            page = run.client.get_text(hph.VIEW.format(tdrid), FEED, "fonogram-{0}".format(tdrid))
+        except FetchError as exc:
+            if cs.not_found(exc):
+                continue
+            run.gap("transcript {0} unreadable: {1}".format(tdrid, str(exc)[:100]))
+            if getattr(exc, "host_skipped", False):
+                return
+            continue
+        fetched += 1
+        got = turns_of(page)
+        if got is None or not got["turns"]:
+            continue
+        process(run, tdrid, got, members)
+
+
 def speeches(run):
     if getattr(run, "until", None):
+        if run.since >= SITTING_FROM:
+            return sitting_speeches(run)
         return past_speeches(run)
     run.client.enable_gzip(HOST)
     members = roster(run.conn)

@@ -40,6 +40,34 @@ class CroatiaSpeechesTests(unittest.TestCase):
         self.assertEqual(floor, start - 41)
 
 
+    def test_the_sitting_sabors_known_but_unread_transcripts_are_read(self):
+        # 14 December 2026: 901 of the 11th's transcripts were known (party history)
+        # and never read for speeches.
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        start = hr_chamber.hph.START
+        conn.execute("CREATE TABLE IF NOT EXISTS hr_transcripts (tdrid INTEGER PRIMARY KEY, "
+                     "saziv TEXT, session_no TEXT, title TEXT, first_date TEXT, last_date TEXT, "
+                     "speakers INTEGER, read_at TEXT)")
+        for t, last in ((start, "2024-05-22"), (start + 1, "2025-03-01"), (start + 2, "2025-04-01"),
+                        (start + 3, "2026-11-01")):
+            conn.execute("INSERT INTO hr_transcripts (tdrid, saziv, last_date) VALUES (?,?,?)",
+                         (t, "XI", last))
+        cs.mark_read(conn, "hr", "tdrid-{0}".format(start + 2), "speeches", "2026-12-01", None,
+                     1, 0, 0, "2026-12-01")
+        client = mock.Mock()
+        client.get_text.side_effect = lambda url, feed, slug: "page"
+        run = mock.Mock(conn=conn, client=client, since="2024-05-22", until="2026-09-30",
+                        today="2026-12-14", dry_run=False)
+        run.out_of_time.return_value = False
+        processed = []
+        with mock.patch.object(hr_chamber, "turns_of",
+                               side_effect=lambda page: {"turns": [{"date": "2025-01-01"}]}), \
+                mock.patch.object(hr_chamber, "process",
+                                  side_effect=lambda r, t, g, m: processed.append(t)), \
+                mock.patch.object(hr_chamber, "roster", return_value={}):
+            hr_chamber.speeches(run)
+        self.assertEqual(processed, [start + 1, start])  # read one skipped, November's after --until
+
     def test_tenth_sabor_page_as_e_doc_sends_it_parses(self):
         # 8 December 2026: e-Doc sends the page gzipped, unlabelled; once
         # unpacked, the 10th Sabor's layout is the 11th's.
