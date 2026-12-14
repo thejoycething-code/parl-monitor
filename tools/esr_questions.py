@@ -1499,12 +1499,19 @@ def archived_bulletins(ctx, region, prefix, pattern, read, parse):
     GB in all) are not copied into our raw archive: each row names its copy there."""
     q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("filter", "statuscode:200"),
                                 ("fl", "timestamp,original,length")])
-    try:
-        copies = bulletin_copies(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED,
-                                                     region + "-bulletins-wayback-cdx", timeout=180), pattern)
-    except FetchError as e:
-        ctx.gap("{0} bulletins: Wayback index: {1}".format(region, str(e)[:120]))
-        return
+    copies = None
+    for wait in NC_WAITS + (None,):
+        try:
+            # its own name: until 14 December 2026 a refused index was answered from the same day's older one,
+            # which named one copy of each bulletin
+            copies = bulletin_copies(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED,
+                                                         region + "-bulletins-copies-cdx", timeout=180), pattern)
+            break
+        except FetchError as e:
+            if wait is None or ctx.budget.exhausted():
+                ctx.gap("{0} bulletins: Wayback index: {1}".format(region, str(e)[:120]))
+                return
+            ctx.sleep(wait)
     for key in sorted(copies, reverse=True):
         doc = "{0}-q:{1}".format(region, key)
         if already_read(ctx, doc, region):
