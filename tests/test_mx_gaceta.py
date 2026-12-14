@@ -525,6 +525,14 @@ class HistoryAnexo(unittest.TestCase):
         page = self.issue(("III", ""))
         self.assertEqual(g.proposiciones_anexo(page)[0], "III")
 
+    def test_before_the_lxiv_only_an_anexo_titled_proposiciones(self):
+        # 14 December 2026 (probe run 49388819855): the LXII and LXIII number anexos by business.
+        page = self.issue(("III", "Dictámenes a discusión"), ("IV", "Dictámenes a discusión de puntos de acuerdo"),
+                          ("V", "Iniciativas"), ("VI", "Proposiciones de urgente u obvia resolución"))
+        self.assertEqual(g.proposiciones_anexo(page, "2013-04-02")[0], "VI")
+        self.assertIsNone(g.proposiciones_anexo(self.issue(("III", "Dictámenes negativos")), "2013-10-01"))
+        self.assertEqual(g.proposiciones_anexo(page, "2019-10-01")[0], "III")   # the LXIV as before
+
     def test_sub_pages_of_another_code(self):
         page = self.issue(("IV", "Proposiciones"), ("IV-1", "Morena"), ("III-1", "x"))
         self.assertEqual([c for c, _h, _t in g.sub_pages(page, "IV")], ["IV-1"])
