@@ -106,17 +106,42 @@ CA_VERSION = "ca-2026-12-11"      # esr_record_reads.version of a read that used
 # region -> the esr_record_reads.version its reads must carry; an older read is read once more. 11 December
 # 2026: the Catalan list (ct, ib, vc); Cantabria's sidebar PDFs (dated 2013) were read into every Diario;
 # Galicia's "O señor"/"A señora" heads and Galician months were not recognised.
-REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": "ga-2026-12-11b"}
+# 14 December 2026 (Chris: "switch on"): Galicia is also classified with the Galician list, and the Basque
+# Country and Navarre with the Basque list (docs/keyword-taxonomy-gl.md, -eu.md, unmeasured drafts mirroring
+# the Catalan list); every transcript of theirs read before is read once more.
+GALICIAN_REGIONS = ("ga",)
+BASQUE_REGIONS = ("pv", "nc")
+GL_VERSION = "gl-2026-12-14"
+EU_VERSION = "eu-2026-12-14"
+REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
+          "pv": EU_VERSION, "nc": EU_VERSION}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
-_CA = []
+TAXONOMY_GL = os.path.join(ROOT, "config", "taxonomy-gl.yaml")
+TAXONOMY_EU = os.path.join(ROOT, "config", "taxonomy-eu.yaml")
+_LISTS = {}
+
+
+def _extra(path):
+    if path not in _LISTS:
+        _LISTS[path] = filt.load_taxonomy(path, country="es") if os.path.exists(path) else None
+    return _LISTS[path]
+
+
+def regional_list(region):
+    """The regional-language list a region's text is also classified with, or None."""
+    if region in CATALAN_REGIONS:
+        return TAXONOMY_CA
+    if region in GALICIAN_REGIONS:
+        return TAXONOMY_GL
+    if region in BASQUE_REGIONS:
+        return TAXONOMY_EU
+    return None
 
 
 def taxes_for(taxes, region):
-    if region not in CATALAN_REGIONS:
-        return taxes
-    if not _CA:
-        _CA.append(filt.load_taxonomy(TAXONOMY_CA, country="es") if os.path.exists(TAXONOMY_CA) else None)
-    return list(taxes) + ([_CA[0]] if _CA[0] else [])
+    path = regional_list((region or "").split("-")[0])
+    extra = _extra(path) if path else None
+    return list(taxes) + [extra] if extra else taxes
 
 
 class Ctx:
