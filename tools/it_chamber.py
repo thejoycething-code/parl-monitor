@@ -100,6 +100,13 @@ FEED = "it-chamber"
 LEG = 19
 SPARQL = "https://dati.camera.it/sparql"
 STENO = "https://www.camera.it/leg{0}/410?idSeduta={1:04d}&tipo=stenografico"
+# The 16th's pages answer 404 there (14 December 2026); its records are on documenti.camera.it
+# in the same layout (sed0100.stenografico.tit00010.int00010).
+STENO_OLD = {16: "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed{1:04d}/stenografico.htm"}
+
+
+def steno_url(leg, n):
+    return STENO_OLD.get(leg, STENO).format(leg, n)
 ACT = ("https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori"
        "&tipoDoc=sicross&idlegislatura={0}&ramo=camera&stile=6&idDocumento={1}")
 TIMEOUT = 120
@@ -208,6 +215,7 @@ def sitting_number(iri, leg=LEG):
 
 _P = re.compile(r'(?is)<p class="(titolo|sottotitolo|intervento|interventoVirtuale|avviso)"'
                 r'(?: id="([^"]*)")?[^>]*>(.*?)</p>')
+_ID_FIRST = re.compile(r'<p id="([^"]*)" class="([^"]*)"')
 _PARTY = re.compile(r"^\s*\(\s*([^()]{1,60}?)\s*\)\s*\.?\s*")
 _ROLE = re.compile(r"^\s*,\s*(.{1,160}?)\s*\.\s+")
 # Question time and interpellations: each question is its own sub-item
@@ -277,7 +285,9 @@ def turns_of(page):
     joined, the House's bracketed reactions cut; the chair's turns kept
     (is_chair on the label) so the caller can leave them out."""
     turns, title, debate, cur = [], None, None, None
-    for cls, pid, body in _P.findall(page or ""):
+    # The 16th's pages put the id before the class (14 December 2026).
+    page = _ID_FIRST.sub(r'<p class="\2" id="\1"', page or "")
+    for cls, pid, body in _P.findall(page):
         if cls == "titolo":
             title = re.sub(r"\s*\(ore [^)]*\)\s*", " ", plain(body)).strip().rstrip(".").strip() \
                 or title
@@ -323,6 +333,12 @@ def walk_start(run, known, leg=LEG):
     window): the lowest sitting with a vote in the window, else the newest
     already read, else the newest with a vote in the LOOKBACK_DAYS before
     the window; (None, []) when none is known."""
+    if getattr(run, "until", None):
+        # A history period asks the store's Camera votes first (14 December 2026): dati.camera.it
+        # has answered 503 since 6 December and its retries spent a whole run's budget.
+        nums = store_sittings(getattr(run, "conn", None), run.since, leg)
+        if nums:
+            return nums[0], nums
     try:
         rows = _in_window(sparql(run, q_sittings(run.since, leg), "sedute-{0}".format(run.since)),
                           run.since)
@@ -417,7 +433,7 @@ def speeches(run):
             continue
         if run.out_of_time("stenografici", read):
             return
-        url = STENO.format(leg, n)
+        url = steno_url(leg, n)
         try:
             page = run.client.get_text(url, FEED, "stenografico-{0}-{1:04d}".format(leg, n),
                                        timeout=TIMEOUT, headers=ACCEPT)

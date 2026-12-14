@@ -69,6 +69,17 @@ class ItalyTests(unittest.TestCase):
         self.assertEqual(list(it_chamber.known_sittings(conn)), [10])
 
 
+    def test_the_16ths_records_are_read_from_their_own_host_and_layout(self):
+        self.assertTrue(it_chamber.steno_url(16, 100).startswith(
+            "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed0100/"))
+        self.assertIn("www.camera.it/leg17/410?idSeduta=0100", it_chamber.steno_url(17, 100))
+        page = ('<p id="sed0100.stenografico.tit00010" class="titolo"><strong>Missioni.</strong></p>'
+                '<p id="sed0100.stenografico.tit00010.int00010" class="intervento"><a href="x?idPersona=7">'
+                'MATTEO ROSSI</a>. Signor Presidente, la vita.</p>')
+        turns = it_chamber.turns_of(page)
+        self.assertEqual([(t["name"], t["person_id"], t["debate"]) for t in turns],
+                         [("MATTEO ROSSI", "7", "Missioni")])
+
     def test_a_history_period_is_not_capped_at_the_weeklys_sixty_and_a_cap_leaves_it_partial(self):
         # 14 December 2026: each legislature's period read 60 sittings and was marked done.
         def run_walk(until, sittings):
