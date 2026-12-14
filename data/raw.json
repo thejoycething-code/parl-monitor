@@ -6573,15 +6573,16 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 1730345,
+      "bytes": 2626536,
       "feeds": [
+        "mx-senate",
         "pe-congress-roster"
       ],
-      "files": 149,
-      "parts": 2,
+      "files": 253,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-14T00:52:36Z",
-      "sha256": "203b168db4839a47763f67a3db179875c363d0e987e847b83b3d39ec9630d20a"
+      "published_utc": "2026-12-14T01:30:01Z",
+      "sha256": "98373e0bf6868f04c9147d45f179f47b9134e14145e2bcd4faf4871c046d5531"
     },
     "captions": {
       "bytes": 2035476,
