@@ -1213,7 +1213,8 @@ SPEECHES += [
          + tuple(Period("term-{0}-r2".format(t), s0, e0,
                         ("tools/it_chamber.py", "--only", "speeches", "--term", str(t),
                          "--since", s0, "--until", e0, "--budget-seconds", B), 1500)
-                 for t, s0, e0 in ((18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22")))
+                 for t, s0, e0 in ((18, "2018-03-23", "2022-10-12"), (17, "2013-03-15", "2018-03-22"),
+                                   (16, "2008-04-29", "2013-03-14")))
          + (Period("term-19", "2022-10-13", WEEKLIES_FROM,
                    ("tools/it_chamber.py", "--only", "speeches", "--term", "19", "--since",
                     "2022-10-13", "--until", WEEKLIES_FROM, "--budget-seconds", B), 1500),),
