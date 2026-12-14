@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8480673792,
+  "bytes": 8480686080,
   "form": "shards",
   "gz_bytes": 182219970,
-  "gz_total_bytes": 1674248379,
-  "manifest_sha256": "2b6c6d83984fb82b2706a42ac4dc0aa5f689c3db6180571c5bac1ce3bbe7e647",
+  "gz_total_bytes": 1674249340,
+  "manifest_sha256": "37d10a7d9d8e70d13bb8fee6f5e93b7d12fdc43ce293799dd4879ac3b4aae507",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-14T11:31:53Z",
-  "sha256": "6d7d819ac803c2b0e6568814274d11a78a9f345d32ccd738ed4984cc53dcc268",
+  "published_utc": "2026-12-14T12:04:21Z",
+  "sha256": "6bc2ef05b62f61d44f2c3dd8c15352c0ced65bb7cd528d4c050150f178387ce8",
   "shards": {
     "ar": {
       "asset": "store-ar-03783e3fb841decb.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "84cea62f375220b745990cd68b18ff8a10fa5ef139f66fd8b3ab635df464d091"
     },
     "core": {
-      "asset": "store-core-07d6b864e745e26b.db.gz",
-      "bytes": 379854848,
-      "gz_bytes": 66406401,
-      "gz_sha256": "07d6b864e745e26b054ad10ba91940ce9dc3f65712cf0a117f966e4633432d3e",
-      "sha256": "85b142a7817d24af78be83ad802f28ba509e58ccbac9043a196e972e58b33dd4"
+      "asset": "store-core-ee029ce677773133.db.gz",
+      "bytes": 379863040,
+      "gz_bytes": 66406876,
+      "gz_sha256": "ee029ce67777313303c791fc1c336f8d40add953a0a7b86d8a5c8f3d2b5a5514",
+      "sha256": "83460269cf3eeb7b13dc5d4b09e3aa619694b0171713f70773f877ccbcea1d05"
     },
     "de": {
       "asset": "store-de-36b3667878c5a279.db.gz",
@@ -152,11 +152,11 @@
       "sha256": "c32088b5bca1ce90326dd8321a1f07c3b08a10d3572ed43834467872d52aa9c7"
     },
     "esr": {
-      "asset": "store-esr-043eb411339ea2c8.db.gz",
+      "asset": "store-esr-452865c7dd682374.db.gz",
       "bytes": 48865280,
-      "gz_bytes": 15051261,
-      "gz_sha256": "043eb411339ea2c8c1f0fea6a67e48ecac826dc865f0af86343dafb44c0cb801",
-      "sha256": "89e0b2b1802fc07b9d131a49ba7f6c6eaed76a5d9ca12df5e97a94a0890a9abe"
+      "gz_bytes": 15051625,
+      "gz_sha256": "452865c7dd6823741fe8ce75123e20c9ca709e65a3ae6a8eefc8088b46fb5014",
+      "sha256": "6a9004f7138933c13084f4bfc05608fa657546c39e3eb1014b6fa167de54a8d6"
     },
     "eu": {
       "asset": "store-eu-23ed48511680223f.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "44dc3f10a3ce291025c707e6827c62a61b523180ed9335891026b1e9958b340c"
     },
     "runs": {
-      "asset": "store-runs-67ec485a79422e8c.db.gz",
-      "bytes": 163840,
-      "gz_bytes": 51820,
-      "gz_sha256": "67ec485a79422e8c09bdc30e836da3f391ff2d10d3d70c2f458cfa68dba95868",
-      "sha256": "bed71aa4facf7e76dfdea056e03a9926546fcbd3a96ba62407e4bdffcde8dbb4"
+      "asset": "store-runs-7c295404d739dcd5.db.gz",
+      "bytes": 167936,
+      "gz_bytes": 51942,
+      "gz_sha256": "7c295404d739dcd54bc5525f8589b66d727f265881f1943c3668b47f7d294504",
+      "sha256": "adb169df167bce40bdf9f9a5c577b184bfa01753b910eea6ae43658119ea7a6e"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "62d04eea4cbcdd1992bf9458240c5f372c0f4736e22e7ea1bf93067c74943a9f",
+  "store_sha": "be4d6d357e6f44b9acf87459840f1332d8ffb5273fd987e7551390d7a55126d1",
   "tables": {
-    "_delta_applied": 1142,
+    "_delta_applied": 1143,
     "ad_spend": 1360,
     "amendment_text": 123573,
     "amendment_text_tries": 6583,
@@ -648,7 +648,7 @@
     "esr_members": 1395,
     "esr_questions": 5386,
     "esr_reads": 24,
-    "esr_record_reads": 2115,
+    "esr_record_reads": 2120,
     "esr_speeches": 5881,
     "eu_agenda": 411,
     "eu_cmte_agenda": 1248,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 67080,
+    "gaps": 67093,
     "gov_departments": 27,
     "gov_doc_runs": 843,
     "gov_doc_text_reads": 4961,
