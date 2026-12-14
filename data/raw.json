@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 659887806,
+      "bytes": 660135103,
       "feeds": [
         "attendance",
         "bills",
@@ -6615,6 +6615,7 @@
         "pga",
         "pl-chamber",
         "prov-mb",
+        "prov-nt",
         "pt-pq-answers",
         "pt-rollcalls",
         "scotland",
@@ -6625,11 +6626,11 @@
         "undocs",
         "whatson"
       ],
-      "files": 18406,
-      "parts": 2,
+      "files": 18408,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-14T22:10:09Z",
-      "sha256": "4eea37eafd8c51bb9d4706bc7da01d1dfe1f17919cbc10f778f99cff36f2eaa9"
+      "published_utc": "2026-12-14T22:12:53Z",
+      "sha256": "3134b8113ea94fbf872b0db47ff511f4b0c538b3c45e84f9a241b39a3b9394cb"
     },
     "captions": {
       "bytes": 2035476,
