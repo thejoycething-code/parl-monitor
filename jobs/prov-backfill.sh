@@ -192,10 +192,12 @@ elif [ "${ONE_OFF:-}" = "yt-parties" ]; then
   step python3 tools/yt_party_lists.py --dir "$YT_LISTS_DIR"
   set -- yt
 elif [ "${ONE_OFF:-}" = "reviewed-votes" ]; then
-  # Yukon's stored votes, put through the check again with the newly reviewed facts (tools/prov_apply_reviewed.py).
-  echo "one-off reviewed-votes: yt"
-  step python3 tools/prov_apply_reviewed.py --prov yt
-  set -- yt
+  # Yukon's stored votes (or PROVINCES=pe, Prince Edward Island's), put through the check again with the newly
+  # reviewed facts (tools/prov_apply_reviewed.py).
+  reviewed_prov="${PROVINCES:-yt}"
+  echo "one-off reviewed-votes: $reviewed_prov"
+  step python3 tools/prov_apply_reviewed.py --prov "$reviewed_prov"
+  set -- "$reviewed_prov"
 elif [ "${ONE_OFF:-}" = "reattribute" ]; then
   # Who spoke, asked again for the speeches that name nobody (tools/prov_reattribute.py).
   [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=reattribute needs PROVINCES"; exit 2; }
