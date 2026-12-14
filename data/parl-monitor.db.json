@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8481042432,
+  "bytes": 8484810752,
   "form": "shards",
   "gz_bytes": 182219970,
-  "gz_total_bytes": 1674335521,
-  "manifest_sha256": "15ca0be037cc6581ccccd4a47f90f5a7a28f0756a68a5383fb3b7418709a5346",
+  "gz_total_bytes": 1674581952,
+  "manifest_sha256": "1ac1ad0416c1bdcaf25563cbdd144e7001abcb579a0387124ab6fd437c3911a9",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-14T13:12:22Z",
-  "sha256": "78bb5c875b4e09b36409191ab986619c64b2c5ae3e4218f780dad748e736fac3",
+  "published_utc": "2026-12-14T13:18:14Z",
+  "sha256": "3cf44f7b0117983ff6dde9aba2824d3274c645d01d823dc3bb3cdb8fb6f72e01",
   "shards": {
     "ar": {
       "asset": "store-ar-03783e3fb841decb.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "84cea62f375220b745990cd68b18ff8a10fa5ef139f66fd8b3ab635df464d091"
     },
     "core": {
-      "asset": "store-core-cfe9c205972ef8f0.db.gz",
-      "bytes": 379871232,
-      "gz_bytes": 66408460,
-      "gz_sha256": "cfe9c205972ef8f0468188fcc8f9a1675a5d71787a7ce80b81c99fe9bd005ddb",
-      "sha256": "dff46eed52ae6661acbee38a5af67bc3f02366c29f6087da8b838f3e09144a15"
+      "asset": "store-core-f61b568a1f585613.db.gz",
+      "bytes": 379879424,
+      "gz_bytes": 66412870,
+      "gz_sha256": "f61b568a1f585613cdcb0b3c8b8674bf0a442e5b0a106381c4e9a12ff28aacc3",
+      "sha256": "a1303262f763b8485eeec98462700dad661faa160fe707af9abe2cacea67cf0e"
     },
     "de": {
       "asset": "store-de-36b3667878c5a279.db.gz",
@@ -131,11 +131,11 @@
       "sha256": "3234bce49a43143ccbf75b6440e11a353234a98b4af8819473c960bc0f548337"
     },
     "do": {
-      "asset": "store-do-adf6266fe8dfbb44.db.gz",
-      "bytes": 43020288,
-      "gz_bytes": 6127774,
-      "gz_sha256": "adf6266fe8dfbb444e22f715249cc635e5928e99af879bc71ef8ce735d3e028a",
-      "sha256": "d52c00ff8bffcc79aff3d9f25e5a99f13b68f17b5a53ceac7f539b7c659a893e"
+      "asset": "store-do-5d44e5844960776f.db.gz",
+      "bytes": 46501888,
+      "gz_bytes": 6369760,
+      "gz_sha256": "5d44e5844960776f81bae1c18719b910a918f773f2042e20660ffdd2d5f1d6c2",
+      "sha256": "b801149c5d72f39338b71951ad8d1d17aa5cfccc48ff899bd6021f1c344748b9"
     },
     "ec": {
       "asset": "store-ec-3c96737a25f32cb7.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "44dc3f10a3ce291025c707e6827c62a61b523180ed9335891026b1e9958b340c"
     },
     "runs": {
-      "asset": "store-runs-63e7bed9790a03ff.db.gz",
+      "asset": "store-runs-641cc3951196e850.db.gz",
       "bytes": 167936,
-      "gz_bytes": 51995,
-      "gz_sha256": "63e7bed9790a03ffaf541d2d6b15344f92d624ed93e770d4a01a956dd18ad3b6",
-      "sha256": "4e940bec2420cf4d709938c695d62417389e97ddccc3ff8c97016bf3e14071e3"
+      "gz_bytes": 52030,
+      "gz_sha256": "641cc3951196e85046471aedcca381be7c5ded9ed735ba0d4c63c713f6a4c422",
+      "sha256": "3cb9bad6a0cec3ccd8242a56348b337045d0f480fd0f95d5ac83db52f08c9907"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "b5c984433aa2c930c12bb4298b7d423b178596ce0a867e15ba64eb2062828809",
+  "store_sha": "0c167eb2e69cefaea52252a4fdd1715490470919f26d8dae25e91deb6762cfaf",
   "tables": {
-    "_delta_applied": 1145,
+    "_delta_applied": 1146,
     "ad_spend": 1360,
     "amendment_text": 123573,
     "amendment_text_tries": 6583,
@@ -613,7 +613,7 @@
     "do_senate_actas": 360,
     "do_sessions": 600,
     "do_speeches": 230,
-    "do_votes": 104411,
+    "do_votes": 121899,
     "dv_contact": 281,
     "dv_petition_snapshots": 211,
     "dv_petitions": 25,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 67126,
+    "gaps": 67176,
     "gov_departments": 27,
     "gov_doc_runs": 843,
     "gov_doc_text_reads": 4961,

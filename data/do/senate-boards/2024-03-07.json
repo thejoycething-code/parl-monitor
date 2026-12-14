@@ -1,0 +1,1248 @@
+{
+ "source": "https://www.youtube.com/watch?v=O3Qy9TGJWxw",
+ "date": "2024-03-07",
+ "read_on": "2026-12-14",
+ "generated_by": "tools/do_senate_boards.py",
+ "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
+ "boards": {
+  "sen/2024-03-07/211/004": {
+   "video_time": "0:12:48",
+   "board_yes": 20,
+   "board_no": 0,
+   "board_no_vote": 3,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Lenin Valdez López",
+    "Alexis Victoria Yeb"
+   ],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/005": {
+   "video_time": "0:16:57",
+   "board_yes": 17,
+   "board_no": 0,
+   "board_no_vote": 5,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Lenin Valdez López",
+    "Franklin Alberto Rodríguez Garabitos"
+   ],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/007": {
+   "video_time": "1:14:31",
+   "board_yes": 18,
+   "board_no": 5,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/008": {
+   "video_time": "1:17:59",
+   "board_yes": 19,
+   "board_no": 0,
+   "board_no_vote": 4,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Antonio Manuel Taveras Guzmán",
+    "Franklin Alberto Rodríguez Garabitos"
+   ],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/009": {
+   "video_time": "1:18:35",
+   "board_yes": 20,
+   "board_no": 0,
+   "board_no_vote": 3,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Franklin Alberto Rodríguez Garabitos",
+    "David Rafael Sosa Cerda",
+    "Valentín Medrano Pérez"
+   ],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/010": {
+   "video_time": "1:19:09",
+   "board_yes": 18,
+   "board_no": 5,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "NO",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/011": {
+   "video_time": "1:19:51",
+   "board_yes": 23,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/012": {
+   "video_time": "1:20:22",
+   "board_yes": 23,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/013": {
+   "video_time": "1:21:09",
+   "board_yes": 23,
+   "board_no": 0,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/014": {
+   "video_time": "1:21:54",
+   "board_yes": 20,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/015": {
+   "video_time": "1:22:42",
+   "board_yes": 21,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/016": {
+   "video_time": "1:23:32",
+   "board_yes": 22,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/017": {
+   "video_time": "1:24:22",
+   "board_yes": 22,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/019": {
+   "video_time": "1:26:19",
+   "board_yes": 20,
+   "board_no": 0,
+   "board_no_vote": 3,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Cristóbal Venerado Antonio Castillo Liriano",
+    "Lenin Valdez López"
+   ],
+   "unread": [],
+   "unnamed_tiles": 8
+  },
+  "sen/2024-03-07/211/022": {
+   "video_time": "1:27:05",
+   "board_yes": 21,
+   "board_no": 0,
+   "board_no_vote": 2,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milcíades Marino Franjul Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lenin Valdez López",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Virgilio Cedano Cedano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Manuel del Castillo Saviñón",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Valentín Medrano Pérez",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [
+    "Antonio Manuel Taveras Guzmán",
+    "Franklin Alberto Rodríguez Garabitos"
+   ],
+   "unread": [],
+   "unnamed_tiles": 8
+  }
+ }
+}

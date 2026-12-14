@@ -1,0 +1,496 @@
+{
+ "source": "https://www.youtube.com/watch?v=pqBVlHbYbDM",
+ "date": "2024-05-28",
+ "read_on": "2026-12-14",
+ "generated_by": "tools/do_senate_boards.py",
+ "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
+ "boards": {
+  "sen/2024-05-28/218/001": {
+   "video_time": "0:07:17",
+   "board_yes": 17,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aris Yván Lorenzo Suero",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 9
+  },
+  "sen/2024-05-28/218/004": {
+   "video_time": "0:36:16",
+   "board_yes": 19,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 9
+  },
+  "sen/2024-05-28/218/005": {
+   "video_time": "0:37:00",
+   "board_yes": 18,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 10
+  },
+  "sen/2024-05-28/218/006": {
+   "video_time": "0:37:49",
+   "board_yes": 18,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 10
+  },
+  "sen/2024-05-28/218/007": {
+   "video_time": "0:38:42",
+   "board_yes": 18,
+   "board_no": 4,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 10
+  },
+  "sen/2024-05-28/218/008": {
+   "video_time": "0:39:47",
+   "board_yes": 21,
+   "board_no": 1,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 10
+  },
+  "sen/2024-05-28/218/009": {
+   "video_time": "0:40:34",
+   "board_yes": 21,
+   "board_no": 2,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Martín Edilberto Nolasco Vargas",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Antonio Pimentel Gómez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Faride Virginia Raful Soriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Melania Salvador Jiménez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "José Antonio Castillo Casado",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Alberto Rodríguez Garabitos",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Ysaías Peña Villalona",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Dionis Alfonso Sánchez Carrasco",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "David Rafael Sosa Cerda",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ramón Rogelio Genao Durán",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 11
+  }
+ }
+}

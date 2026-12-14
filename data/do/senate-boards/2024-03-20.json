@@ -1,0 +1,8 @@
+{
+ "source": "https://www.youtube.com/watch?v=wPqRqlUkr8g",
+ "date": "2024-03-20",
+ "read_on": "2026-12-14",
+ "generated_by": "tools/do_senate_boards.py",
+ "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); tiles named from data/do/senate-tile-maps.json.",
+ "boards": {}
+}
