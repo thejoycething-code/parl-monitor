@@ -31,8 +31,10 @@ votación...'), never anyone's words.
 
 WHO SPOKE. Surnames only, so a speaker is joined to pe_members (the Congress
 sitting that day, tools/pe_congress_roster.py) when exactly one member bears
-them; otherwise the record's own label is kept and no member is guessed. There is no roster
-before July 2006, so those speakers all stand under the record's label.
+them; otherwise the record's own label is kept and no member is guessed. From 1995 to
+2006 the members are the authors each Congress's bill register lists (surnames
+and given names unmarked, so the record's own label says where to cut); before
+1995 there is no list, and speakers stand under the record's label.
 
 The record heads no debates, so the debate is the sitting, and a speech is
 classified on its own words only. Transcripts are not archived (as the
@@ -242,6 +244,78 @@ def role_of(label):
 
 # --- who spoke -----------------------------------------------------------------------
 
+# The Congresses before the rosters: (label, first day, day after the last, the
+# register's search form, whose authors list has no mark between surnames and
+# given names: 'Acuña Peralta César').
+EARLY = (("2001-2006", "2001-07-27", "2006-07-27", "CLProLey2001.nsf/searchForm?OpenForm"),
+         ("2000-2001", "2000-07-27", "2001-07-27", "CLProLey2000.nsf/searchForm?OpenForm"),
+         ("1995-2000", "1995-07-27", "2000-07-27", "CLProLey1995.nsf/searchForm?OpenForm"))
+
+
+def early_rosters(run):
+    """{label: [names as the register prints them]} of the Congresses the run's
+    window touches."""
+    out = {}
+    for label, start, end, form in EARLY:
+        if run.since >= end or (run.until and run.until < start):
+            continue
+        try:
+            page = roster._decode(run.client.get_bytes(roster.REGISTERS + form, FEED, "register-" + label,
+                                                       timeout=TIMEOUT, archive=False))
+        except FetchError as exc:
+            run.gap("the {0} bill register's authors are unreadable: {1}".format(label, str(exc)[:100]))
+            continue
+        out[label] = roster.form_unsplit(page)
+        if not out[label]:
+            run.gap("the {0} bill register's form lists no author".format(label))
+    return out
+
+
+def resolve_early(label, date, early):
+    """(period label, 'Surnames, Given names') of the one author whose name opens
+    with the record's surnames, or None."""
+    period = next((p for p, start, end, _ in EARLY if start <= date < end), None)
+    want, given = split_label(label)
+    if len(want) < 2 or not early.get(period):
+        return None
+    hits = []
+    for name in early[period]:
+        words = name.split()
+        if len(words) > len(want) and [fold(w).upper() for w in words[:len(want)]] == want:
+            hits.append((" ".join(words[:len(want)]), " ".join(words[len(want):])))
+    if len(hits) > 1 and given:
+        hits = [h for h in hits if given & set(fold(h[1]).upper().split())]
+    return (period, "{0}, {1}".format(*hits[0])) if len(hits) == 1 else None
+
+
+def early_member(run, label, date, early):
+    """resolve()'s answer for those years; the member is kept in pe_members."""
+    hit = resolve_early(label, date, early)
+    if not hit:
+        return None
+    period, name = hit
+    surnames, given = name.split(", ", 1)
+    name = "{0}, {1}".format(proper(surnames), proper(given))
+    key = roster.member_key(period, name)
+    if not run.dry_run:
+        run.conn.execute(
+            "INSERT INTO pe_members (member_key, chamber, name, period, first_seen, last_seen) "
+            "VALUES (?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
+            (key, "congreso", name, period, run.today, run.today))
+    return key, surnames, given
+
+
+def proper(words):
+    return " ".join(w.capitalize() if w.isupper() else w for w in (words or "").split())
+
+
+def split_label(label):
+    """(['CACERES', 'VELASQUEZ'], {'ROGER'}) of 'CÁCERES VELÁSQUEZ, Róger'."""
+    m = re.match(r"(.+?),\s*([A-ZÁÉÍÓÚÑ][a-zñáéíóúü].*)$", label)
+    surnames, given = (m.group(1), m.group(2)) if m else (label, "")
+    return (fold(surnames).upper().replace(",", " ").split(), set(fold(given).upper().split()))
+
+
 def rosters(conn):
     return {p: roster.roster_index(conn, p) for p in ROSTERS}
 
@@ -263,22 +337,18 @@ def resolve(label, date, rolls):
     with those surnames (and the given name, where the record prints one), or
     None."""
     members = rolls if isinstance(rolls, list) else rolls.get(roster.period_of(date, ROSTERS))
-    m = re.match(r"(.+?),\s*([A-ZÁÉÍÓÚÑ][a-zñáéíóúü].*)$", label)
-    surnames, given = (m.group(1), m.group(2)) if m else (label, "")
-    want = fold(surnames).upper().replace(",", " ").split()
+    want, given = split_label(label)
     if len(want) < 2 or not members:
         return None
     hits = [m for m in members
             if fold("{0}".format(m[1] or "")).upper().split() == want]
     if len(hits) > 1 and given:
-        hits = [m for m in hits if set(fold(given).upper().split()) & set(fold(m[2] or "").upper().split())]
+        hits = [m for m in hits if given & set(fold(m[2] or "").upper().split())]
     return hits[0] if len(hits) == 1 else None
 
 
 def person(hit):
-    given = " ".join(w.capitalize() if w.isupper() else w for w in (hit[2] or "").split())
-    sur = " ".join(w.capitalize() if w.isupper() else w for w in (hit[1] or "").split())
-    return "{0} {1}".format(given, sur).strip()
+    return "{0} {1}".format(proper(hit[2]), proper(hit[1])).strip()
 
 
 # --- the run -------------------------------------------------------------------------
@@ -368,6 +438,7 @@ def congress_speeches(run):
     todo = [s for s in listed if s[0] >= run.since and (not run.until or s[0] <= run.until)]
     run.log("  [diario] {0} sitting(s) listed, {1} in the window".format(len(listed), len(todo)))
     rolls = rosters(run.conn)
+    rolls["early"] = early_rosters(run)
     done = 0
     for date, unid, title, url, pdf in todo:
         doc_id = "diario/" + unid
@@ -411,6 +482,8 @@ def process(run, doc_id, date, title, url, said, rolls, chamber=CHAMBER):
             continue
         matched += 1
         hit = resolve(t["label"], date, rolls) if t["role"] == "member" else None
+        if not hit and t["role"] == "member" and isinstance(rolls, dict) and rolls.get("early"):
+            hit = early_member(run, t["label"], date, rolls["early"])
         run.speech({"speech_id": sid, "doc_id": doc_id, "date": date, "chamber": chamber,
                     "debate_id": cs.short_id(doc_id), "debate": debate,
                     "speaker": person(hit) if hit else t["label"],
