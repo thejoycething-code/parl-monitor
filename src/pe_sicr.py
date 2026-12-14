@@ -430,6 +430,63 @@ def crop_marks(tsv, scale, left, top, column, cells):
     return out
 
 
+def missing_rows(cells):
+    """[(column, y)] of the lines between two read lines of a column where the
+    spacing says one, two or three more are printed, and above a column's
+    first when the other columns start higher."""
+    out = []
+    tops = [min([c["at"][1] for c in cells if c.get("at") and c["at"][0] == k], default=None) for k in range(3)]
+    for k in range(3):
+        ys = sorted(c["at"][1] for c in cells if c.get("at") and c["at"][0] == k)
+        if len(ys) < 20:
+            continue
+        gaps = sorted(b - a for a, b in zip(ys, ys[1:]))
+        row = gaps[len(gaps) // 2]
+        top = min(t for t in tops if t is not None)
+        out += [(k, ys[0] - row * i) for i in range(1, min(3, round((ys[0] - top) / row)) + 1)]
+        for a, b in zip(ys, ys[1:]):
+            n = round((b - a) / row)
+            if 2 <= n <= 4:
+                out += [(k, a + (b - a) * i / n) for i in range(1, n)]
+    return out
+
+
+def row_mark(words):
+    """The mark a line's crop holds, its first letters enough: nothing else
+    stands there, and the rough 2011 scans leave the signs after them as any
+    letters ('NQana', 'HQ', 'SI0p+', '514+w+')."""
+    if not words:
+        return None
+    pos = zone_position(" ".join(words)) or zone_position(words[0])
+    if pos:
+        return pos
+    t = re.sub(r"^[^\w$]+", "", fold(words[0])).upper()
+    for rx, code in ((r"[NHMK][O0QG]", "NO"), (r"S[I1]?[NM]R", "SR"), (r"[S5$][I1L4]", "SI"),
+                     (r"A[BI]\W?5?ST", "ABST"), (r"[4LI1]E\b", "LE")):
+        if re.match(rx, t):
+            return code
+    return None
+
+
+def row_cell(tsv, scale, left, mark_x):
+    """The cell in one line's crop: the mark is what stands where the column's
+    marks do, the name what stands before it. left and mark_x are in page
+    widths, scale the crop's pixels to a page width."""
+    words = [dict(w, x=w["x"] / scale + left) for ws in read_tsv(tsv)[1] for w in ws]
+    words.sort(key=lambda w: w["x"])
+    zone = [w["text"] for w in words if w["x"] >= mark_x - 0.012]
+    pos = row_mark(zone)
+    rest = [w for w in words if w["x"] < mark_x - 0.012]
+    bancada = None
+    while rest and re.fullmatch(r"[\W_]{1,3}", rest[0]["text"]):
+        rest = rest[1:]
+    if len(rest) > 1 and CODE.match(rest[0]["text"].strip(".,")) and "," not in rest[0]["text"]:
+        if rest[1]["x"] - rest[0]["x"] >= 0.025:
+            bancada, rest = rest[0]["text"].strip("."), rest[1:]
+    name = re.sub(r"[^\w,. '-]", "", " ".join(w["text"] for w in rest)).strip(" .")
+    return {"bancada": bancada, "name_raw": re.sub(r"\s+", " ", name) or None, "position": pos}
+
+
 VOTES = ("SI", "NO", "ABST")
 
 
