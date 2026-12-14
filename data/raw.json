@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 1861045791,
+      "bytes": 1862823140,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -6591,6 +6591,8 @@
         "ch-agenda",
         "ch-rollcalls",
         "cl-senate-wayback",
+        "co-gaceta",
+        "co-rollcalls",
         "consultation",
         "de-agenda",
         "division",
@@ -6664,11 +6666,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 25858,
-      "parts": 15,
+      "files": 25882,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-12-14T23:07:59Z",
-      "sha256": "b0605dfa50c9f41f37dd1ad1b1bb29613e454acfee75bf28cb8b6725a34c7ef7"
+      "published_utc": "2026-12-14T23:11:24Z",
+      "sha256": "c311ccd1e2d0e482018efad8379a5b39007a937f6787c0449ef278255f64a2f5"
     },
     "captions": {
       "bytes": 2035476,
