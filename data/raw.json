@@ -6573,12 +6573,14 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 293693531,
+      "bytes": 293725920,
       "feeds": [
         "bills",
         "cl-senate-wayback",
+        "consultation",
         "division",
         "fr-chamber",
+        "hansard",
         "hn-chamber",
         "hr-transcripts",
         "igov",
@@ -6591,15 +6593,16 @@
         "pga",
         "pl-chamber",
         "scotland",
+        "si",
         "uncal",
         "undocs",
         "whatson"
       ],
-      "files": 8761,
-      "parts": 2,
+      "files": 8770,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-14T09:29:58Z",
-      "sha256": "cc8a58f49b2e3c56b0dfac40f99f422c01d22c1461975209cd7d8d8dfd5ad27d"
+      "published_utc": "2026-12-14T09:50:32Z",
+      "sha256": "88ccd4540376ed991bd14211304ae7aa9630408c0ed10ff8a4cd0f179dd9a8d6"
     },
     "captions": {
       "bytes": 2035476,
