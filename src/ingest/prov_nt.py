@@ -932,12 +932,27 @@ def house_rose(text):
     return bool(re.search(r"-{2,}\s*ADJOURN(?:MENT|ED)\b", text[-6000:]))
 
 
+def load_empty_files(path=None):
+    """`empty_files:` (nt) -- a Hansard the site lists but serves with nothing
+    in it (0 bytes), with a full copy of the same file kept elsewhere and read
+    to confirm its date. The copy is used only while the site's is empty."""
+    return {str(a["date"]): a for a in pn._reviewed(
+        PROV, "empty_files", ("date", "listed", "document", "verified_against", "why"), path)}
+
+
 def fetch_day(ctx, day):
     """(text, cover, legislature, session) or raises Unreadable; None if not fetched."""
     raw = ctx.bytes(day["url"], "hansard-nt-{0}".format(day["date"]), archive=True)
+    copy = load_empty_files().get(str(day["date"])) if raw == b"" else None
+    if copy and copy["listed"] == day["url"]:
+        ctx.log("  nt {0}: the site serves an empty file; reading the copy at {1} (reviewed, "
+                "config/prov_record.yaml)".format(day["date"], copy["document"]))
+        raw = ctx.bytes(copy["document"], "hansard-nt-{0}-copy".format(day["date"]), archive=True)
     if raw is None:
         return None
     text = pdf_text(raw)
+    if copy and long_date(text) != str(day["date"]):
+        raise Unreadable("the copy {0} is another day's Hansard".format(copy["document"]))
     if not house_rose(text):
         raise Unreadable("the Hansard PDF ends before the House adjourned")
     leg, sess = session_of(text)

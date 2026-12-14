@@ -92,6 +92,19 @@
 # 2010 backfill's tally gaps.
 
 provinces:
+  "nt":
+    empty_files:
+      - date: "2014-10-17"
+        listed: "https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn141017.pdf"
+        document: "https://web.archive.org/web/20141121103101id_/http://www.assembly.gov.nt.ca/sites/default/files/hn141017.pdf"
+        verified_against: >-
+          The file's own cover, read 14 December 2026: 5th Session, Day 38, 17th
+          Assembly, Friday, October 17, 2014, pages 4771 to 4804, ending "The
+          House adjourned at 1:54 p.m."
+        why: >-
+          The Assembly's site serves the file with 0 bytes (last modified 25
+          March 2026), as did every copy the Wayback Machine kept from 2020 on.
+          This one, of the same file name on the Assembly's former site, is whole.
   "ab":
     titles:
       # The title the Assembly's own member page gives each of two members of
