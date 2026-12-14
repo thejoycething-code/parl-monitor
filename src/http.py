@@ -939,6 +939,17 @@ def host_timeout(url, timeout):
         return floor
     return timeout
 
+# Request headers that carry no credential and change no reply's meaning:
+# a get_bytes call sending only these is archived like any other (14 December
+# 2026). Anything else (a key, a token, a cookie, a conditional or a Range
+# header) keeps the unarchived keyed path.
+PLAIN_HEADERS = frozenset(("accept", "accept-language", "accept-encoding", "user-agent", "referer"))
+
+
+def plain_headers(headers):
+    return all(str(k).lower() in PLAIN_HEADERS for k in (headers or {}))
+
+
 class HttpClient:
     """Archiving, throttled, retrying JSON/text fetcher.
 
@@ -1142,13 +1153,21 @@ class HttpClient:
         size (0.3 to 130 MB). A server that ignores Range sends the whole
         file with a 200, which is still a correct answer.
         """
-        if headers:
+        if headers and not plain_headers(headers):
             # A KEYED request (9 October 2026: Congress.gov's X-Api-Key). The
             # key travels as a header, never in the URL, so it cannot reach a
             # FetchError, a gap row or a log; and the reply is not archived,
             # because the archive is published and the URL is the provenance.
+            # Conditional and Range requests stay here too (a 304 or a part
+            # is not a document).
             return self._request_with_retries(
                 url, feed, slug, timeout or self.default_timeout, extra_headers=headers)
+        if headers:
+            # Plain content negotiation (14 December 2026): Belgium's open
+            # data asks with an Accept header only, and none of its pages
+            # reached data/raw, against archive-before-parsing. Archived and
+            # throttled like any other request, as get_text already does.
+            return self._fetch(url, feed, slug, timeout, archive=archive, extra_headers=headers)
         if first_bytes or last_bytes:
             spec = ("bytes=0-{0}".format(int(first_bytes) - 1) if first_bytes
                     else "bytes=-{0}".format(int(last_bytes)))
