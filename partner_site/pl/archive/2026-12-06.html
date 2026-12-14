@@ -5,8 +5,128 @@
 <title>Poland Monitor - 2026-12-06</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/581e0907d26c.css" data-cgo-ext><link rel="stylesheet" href="/assets/ecefe9df0215.css" data-cgo-ext>
-<link rel="stylesheet" href="/assets/6528aa1040f1.css" data-cgo-ext></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+<style>
+/* CitizenGO brand: Roboto; principal palette #4285f4 / #FFFFFF / #EEEEEE / #52575C;
+   secondary palette (#DB544F, #55B159, #FFEBAD) reserved for UX elements (tags). */
+body { font: 16px/1.6 Roboto, -apple-system, "Segoe UI", sans-serif; color: #52575C;
+       background: #FFFFFF; max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 2rem; }
+.masthead { display: flex; align-items: center; gap: .6rem; padding: 1.1rem 0;
+             border-bottom: 4px solid #4285f4; margin-bottom: 1.2rem; }
+.masthead .logo { height: 2.6rem; width: auto; }
+.masthead .product { font-size: 1.05rem; font-weight: 500; color: #52575C; }
+h1 { font-weight: 700; color: #52575C; font-size: 1.55rem; margin: .2rem 0 .4rem; }
+h2 { font-weight: 700; color: #4285f4; margin-top: 2rem; font-size: 1.2rem; }
+h3 { font-weight: 500; color: #52575C; }
+.banner { background: #EEEEEE; border-left: 4px solid #4285f4; padding: .7rem 1rem;
+           border-radius: 0 4px 4px 0; margin: 1rem 0; overflow-wrap: anywhere; }
+.banner p { margin: .35rem 0; }
+.key { font-style: italic; color: #52575C; opacity: .75; font-size: .88em; }
+.tag { display: inline-block; font-size: .72em; font-weight: 700; letter-spacing: .04em;
+        padding: .1em .55em; border-radius: 3px; vertical-align: .08em; }
+.tag.act { background: #DB544F; color: #FFFFFF; }
+.tag.watch { background: #FFEBAD; color: #52575C; }
+.tag.note { background: #EEEEEE; color: #52575C; }
+.kind { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .05em;
+        border-radius: 3px; padding: .14em .5em; white-space: nowrap; }
+.kind.consult { background: #4285f4; color: #FFFFFF; }
+.kind.evidence { background: #FFFFFF; color: #4285f4; border: 1px solid #4285f4; }
+.due { display: inline-block; font-weight: 700; font-size: .85em; padding: .2em .65em;
+       border-radius: 4px; white-space: nowrap; }
+.due.far { background: #EEEEEE; color: #52575C; }
+.due.mid { background: #FFEBAD; color: #52575C; }
+.due.soon { background: #DB544F; color: #FFFFFF; }
+.kindchip { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .04em;
+            border-radius: 999px; padding: .1em .6em; background: #4285f4; color: #FFFFFF;
+            white-space: nowrap; vertical-align: .09em; }
+.proc { display: inline-block; font-size: .78em; font-weight: 700; color: #4285f4;
+        border: 1px solid #4285f4; border-radius: 3px; padding: .08em .45em;
+        white-space: nowrap; cursor: help; border-bottom-style: dotted; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92em; }
+th, td { border: 1px solid #EEEEEE; padding: .5rem .65rem; text-align: left;
+          vertical-align: top; }
+th { background: #4285f4; color: #FFFFFF; font-weight: 500; }
+tr:nth-child(even) { background: #EEEEEE44; }
+a { color: #4285f4; }
+hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
+nav { margin: .8rem 0 1.6rem; font-size: .9em; }
+ul { padding-left: 1.3rem; }
+li { margin: .45rem 0; }
+</style><style>
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+</style>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
   <a class="logo" href="/pl/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
     <summary><span class="flag">🇵🇱</span><span><b>Poland</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
@@ -16,8 +136,146 @@
     <a href="/pl/" class=""><span class="nic">◉</span>Home</a><a href="/pl/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/pl-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/pl/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/pl/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-pl" class=""><span class="nic">◐</span>5CA tracker</a><a href="/pl/5ca-sheets-sejm.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/pl/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/pl/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/pl/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/pl/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/pl/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/pl/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#pl" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/pl/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/pl/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/pl/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/pl/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/pl/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/pl/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <script src="/assets/d2c67206fbbb.js" data-cgo-ext></script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/pl/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><link rel="stylesheet" href="/assets/2c6c99203c81.css" data-cgo-ext><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/pl/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script src="/assets/9e67570da68e.js" data-cgo-ext></script><!--/gbar--><div class="cgo-page">
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/pl/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/pl/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
 <header class="b-head"><div class="b-ey">Edition archive · Poland</div><h1 class="b-h1">Poland Monitor - week to 6 December 2026</h1></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
@@ -28,14 +286,14 @@
 <h2>Further afield · Mon 14 December to 7 February</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>Thu 17 Dec</td><td>SEJM</td><td><a href="https://www.sejm.gov.pl/sejm10.nsf/porzadek.xsp?posiedzenie=72">Sprawozdanie Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii oraz Komisji do Spraw Dzieci i Młodzieży o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w</a>, Plenary, sitting 72 (2 days, to 18 Dec); also on the agenda: Pierwsze czytanie rządowego projektu ustawy o zmianie niektórych ustaw w związku z. <em>Watched: Government bill on protecting minors from online pornography: age verification by digital service providers.</em></td><td>parental rights and education · free speech and civil liberties · marriage and family</td></tr>
+<tr><td>Thu 17 Dec</td><td>SEJM</td><td><a href="https://www.sejm.gov.pl/sejm10.nsf/porzadek.xsp?posiedzenie=72">Sprawozdanie Komisji Cyfryzacji, Innowacyjności i Nowoczesnych Technologii oraz Komisji do Spraw Dzieci i Młodzieży o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w</a>, Plenary, sitting 72 (2 days, to 18 Dec); also on the agenda: Pierwsze czytanie rządowego projektu ustawy o zmianie niektórych ustaw w związku z. <em>Sejm plenary sitting 72 on 17 December takes up the committees' report on a government bill to protect minors from access to pornographic content online, which provides for age verification by digital service providers.</em></td><td>parental rights and education · free speech and civil liberties · marriage and family</td></tr>
 </table></div>
 <h2>Key questions</h2>
 <p class="key">The most important questions on our issues from the last three weeks, several from one member on one day as one row. Titles are the source's own.</p>
 <div class="tablewrap"><table>
 <tr><th>Date</th><th>Where</th><th>Question</th><th>Asked / why it matters</th></tr>
 <tr><td>Mon 23 Nov</td><td>SEJM</td><td><a href="https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&amp;nr=21230">I 10/21230</a>, Dariusz Matecki (PiS): <em>Interpelacja w sprawie podstaw i kontroli przekazywania służbom materiałów o wypowiedziach internetowych przez instytucje zwalczające dezinformację</em></td><td>On Monday 23 November Dariusz Matecki (PiS) submitted an interpellation to the minister of digitisation on the legal basis for, and control of, passing material on online statements to the security services by bodies that counter disinformation. The record shows no answer yet, and the question bears on free speech and civil liberties, as it concerns how material on people's online statements is handled.</td></tr>
-<tr><td>Mon 30 Nov</td><td>SEJM</td><td><a href="https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&amp;nr=21351">I 10/21351</a>, Wioleta Tomczak (Polska2050): <em>Interpelacja w sprawie dostępności świadczeń opieki zdrowotnej dla osób transpłciowych oraz systemowych barier w dostępie do leczenia</em></td><td>to minister zdrowia; no answer yet, due 24 Dec</td></tr>
+<tr><td>Mon 30 Nov</td><td>SEJM</td><td><a href="https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&amp;nr=21351">I 10/21351</a>, Wioleta Tomczak (Polska2050): <em>Interpelacja w sprawie dostępności świadczeń opieki zdrowotnej dla osób transpłciowych oraz systemowych barier w dostępie do leczenia</em></td><td>On 30 November Wioleta Tomczak (Polska2050) asked the health minister, by interpellation, about the availability of health services for transgender people and systemic barriers to treatment; no answer is recorded. The question bears on gender medicine and sex-based rights.</td></tr>
 <tr><td>Mon 23 Nov</td><td>SEJM</td><td><a href="https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&amp;nr=21223">I 10/21223</a>, Dariusz Matecki (PiS): <em>Interpelacja w sprawie uwzględniania świadczenia 800+ w ocenie zdolności kredytowej rodzin oraz stanowiska rządu wobec zapowiedzianych zmian ustawowych</em></td><td>On Monday 23 November Dariusz Matecki (PiS) submitted an interpellation to the minister of finance and economy on taking the 800+ benefit into account in assessing families' creditworthiness, and on the government's position on announced statutory changes. The record shows no answer yet, and the question bears on marriage and family, as it concerns how a child benefit is treated in credit assessments.</td></tr>
 <tr><td>Thu 19 Nov</td><td>SEJM</td><td><a href="https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&amp;nr=21174">I 10/21174</a>, Dorota Olko (Lewica): <em>Interpelacja w sprawie wspólnego rozliczania par jednopłciowych, które zawarły małżeństwo poza UE</em></td><td>Dorota Olko (Lewica) has submitted an interpellation to the Minister of Finance and Economy on joint tax settlement for same-sex couples who married outside the EU, and no answer is recorded yet. It concerns how the tax system treats same-sex marriages concluded outside the EU.</td></tr>
 </table></div>
@@ -53,16 +311,16 @@
 <tr><td>10/611</td><td>-</td><td>none set</td><td>abortion</td><td>Kodeks karny: partial decriminalisation of abortion and of helping a woman to one.</td><td>1 item(s) this edition</td></tr>
 </table></div>
 <p class="key">43 more entries, no change: <a href="https://parliamentary-monitor.vercel.app/pl/bills.html">the full table on the site</a>.</p>
-<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 3 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
+<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 13 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
 <h3>In brief</h3>
-<p><strong>23 item(s) on our ground</strong>: 3 recorded votes, 8 stage moves, 4 questions, 8 debates; 2 watched.</p>
+<p><strong>22 item(s) on our ground</strong>: 3 recorded votes, 8 stage moves, 4 questions, 7 debates; 2 watched.</p>
 <p>Leading:</p>
 <ul>
 <li>Stage move: <em>Poselski projekt ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności prz…</em> (abortion, watched)</li>
 <li>Stage move: <em>Poselski projekt ustawy o zmianie ustawy - Kodeks karny</em> (abortion, watched)</li>
+<li>Stage move: <em>Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego</em> (religious freedom)</li>
 <li>Debate: <em>Oświadczenia</em> (abortion, marriage and family, organ donation)</li>
 <li>Debate: <em>Sprawozdanie Komisji Regulaminowej, Spraw Poselskich i Immunitetowych o przedstawionym przez Prezydium Sejmu projekcie…</em> (free speech and civil liberties)</li>
-<li>Debate: <em>Sprawozdanie Komisji Kultury, Dziedzictwa Narodowego i Środków Przekazu o poselskich projektach uchwał: - w sprawie ust…</em> (abortion, religious freedom)</li>
 </ul>
 <h3>Recorded votes</h3>
 <ul>
@@ -101,24 +359,26 @@
 <p>_Judge 3/3: A bill to decriminalise abortion and assistance with it has passed first reading and is now in committee. This is the moment to lobby Polish MPs._</p>
 <p><a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=611">Source</a></p>
 <ul>
-<li><strong>Stage move</strong> · 10/3267 · 3 Dec · marriage and family · tier 2</li>
-</ul>
-<p class="key">Rządowy projekt ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci</p>
-<p>Legislative process 10/3267, projekt ustawy; passed; latest stage on 3 December 2026. Status: “III czytanie na posiedzeniu Sejmu”.</p>
-<p>_Judge 2/3: A government bill amending the 800+ child benefit law goes to first reading in committee. Any change to family support payments belongs in the Polish edition._</p>
-<p><a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3267">Source</a></p>
-<ul>
 <li><strong>Stage move</strong> · 10/3367 · 1 Dec · religious freedom · tier 1</li>
 </ul>
 <p class="key">Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego</p>
 <p>Legislative process 10/3367, projekt ustawy; latest stage on 1 December 2026. Status: “Skierowano do I czytania na posiedzeniu Sejmu”.</p>
+<p>_Judge 3/3: The bill to abolish the Church Fund, which funds churches and clergy, is now set for first reading. Alert Polish supporters and prepare a response before the sitting._</p>
 <p><a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3367">Source</a></p>
 <ul>
 <li><strong>Stage move</strong> · 10/3034 · 4 Dec · marriage and family · tier 2</li>
 </ul>
 <p class="key">Poselski projekt ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy i niektórych innych ustaw</p>
 <p>Legislative process 10/3034, projekt ustawy; latest stage on 4 December 2026. Status: “I czytanie na posiedzeniu Sejmu”.</p>
+<p>_Judge 2/3: Deputies' bill amending the Family and Guardianship Code now at first reading: changes to family law are core to marriage and family, so obtain the text before committee._</p>
 <p><a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3034">Source</a></p>
+<ul>
+<li><strong>Stage move</strong> · 10/3267 · 3 Dec · marriage and family · tier 2</li>
+</ul>
+<p class="key">Rządowy projekt ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci</p>
+<p>Legislative process 10/3267, projekt ustawy; passed; latest stage on 3 December 2026. Status: “III czytanie na posiedzeniu Sejmu”.</p>
+<p>_Judge 2/3: A government bill amending the 800+ child benefit law goes to first reading in committee. Any change to family support payments belongs in the Polish edition._</p>
+<p><a href="https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=3267">Source</a></p>
 <ul>
 <li><strong>Stage move</strong> · 10/3309 · 4 Dec · parental rights and education · tier 2</li>
 </ul>
@@ -143,6 +403,7 @@
 </ul>
 <p class="key">Interpelacja w sprawie dostępności świadczeń opieki zdrowotnej dla osób transpłciowych oraz systemowych barier w dostępie do leczenia</p>
 <p>Interpellation from Wioleta Tomczak (Polska2050) to minister zdrowia; no answer recorded yet.</p>
+<p>_Judge 2/3: The interpellation asks the health minister to expand access to transgender care and remove barriers. No reply yet; watch for any paediatric commitments in the answer._</p>
 <p>No answer yet (due 24 Dec).</p>
 <p><a href="https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&amp;nr=21351">Source</a></p>
 <ul>
@@ -172,32 +433,51 @@
 </ul>
 <p class="key">Oświadczenia</p>
 <p>3 speeches on our ground on 1 Dec, 3 Dec, each matched in its own words: Włodzimierz Skalik, Maria Kurowska, Barbara Grygorcewicz.</p>
-<p>Włodzimierz Skalik (Konfederacja_KP) (1 Dec): “...Wysoka Izbo! Amerykański minister zdrowia Kennedy ogłosił reformę systemu transplantacyjnego po dochodzeniu federalnej agencji. Stwierdził: Nasze ustalenia pokazują, że szpitale pozwalały rozpoczynać procedurę pobierania narządów, gdy...”</p>
-<p>Maria Kurowska (PiS) (1 Dec): “...Karolowi Nawrockiemu za to, że jest za życiem. Dziękuję, że nie podpisał ustaw aborcyjnych, które spłynęły do niego. Pan prezydent obiecał nam to w kampanii wyborczej, cały czas wyrażał swoją postawę za życiem i pan prezydent słowa dotrzymuje....”</p>
-<p>Barbara Grygorcewicz (KO) (3 Dec): “...nie są dla niego priorytetem. Zawetował obie ustawy dotyczące zmian w prawie aborcyjnym, odbierając kobietom szansę na choćby częściowe przywrócenie należytej im godności i decyzyjności. Szczególnie bulwersujące jest zablokowanie możliwości...”</p>
+<p>_Judge 2/3: Three Sejm statements: Skalik on US organ-procurement failures and brain death, Kurowska and Grygorcewicz on presidential vetoes of abortion bills. Note the procurement concern for our organ-donation work._</p>
+<p>Włodzimierz Skalik (Konfederacja_KP) (1 Dec): The member, citing a US health minister's reform, described findings that organ retrieval began when patients showed signs of life as frightening, and noted Poland has no equivalent (“...Wysoka Izbo! Amerykański minister zdrowia Kennedy ogłosił reformę systemu transplantacyjnego po dochodzeniu federaln…”)</p>
+<p>Maria Kurowska (PiS) (1 Dec): The member thanked the President for not signing abortion bills, argued that Poland is in a demographic catastrophe, and called for policies supporting families expecting a child (“...Karolowi Nawrockiemu za to, że jest za życiem. Dziękuję, że nie podpisał ustaw aborcyjnych, które spłynęły do niego.…”)</p>
+<p>Barbara Grygorcewicz (KO) (3 Dec): Argues that the president's veto of both abortion bills blocks terminations for severe fetal defects or incurable illness, and leaves those helping women without protection (“...nie są dla niego priorytetem. Zawetował obie ustawy dotyczące zmian w prawie aborcyjnym, odbierając kobietom szansę…”)</p>
 <p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-03/transcripts/385">Source</a></p>
 <ul>
 <li><strong>Debate</strong> · debate-463456716332 · 3 Dec · free speech and civil liberties · tier 1</li>
 </ul>
 <p class="key">Sprawozdanie Komisji Regulaminowej, Spraw Poselskich i Immunitetowych o przedstawionym przez Prezydium Sejmu projekcie uchwały w sprawie zmiany Regulaminu Sejmu Rzeczypospolitej Polskiej (druki nr 3356 i 3408)</p>
 <p>5 speeches on our ground, each matched in its own words: Witold Tumanowicz, Jarosław Sachajko, Lidia Czechak, Marcin Józefaciuk.</p>
-<p>Witold Tumanowicz (Konfederacja): “...będzie oczywiście należała do całej Izby, która dokona wyboru bezwzględną większością głosów. Jednocześnie podkreślam, że poparcie tej zmiany regulaminowej nie oznacza akceptacji wszystkich rozwiązań wynikających z unijnego aktu o usługach cyfrowych.”</p>
-<p>Witold Tumanowicz (Konfederacja): “Panie Marszałku! Wysoka Izbo! Mam pytanie: Czy przewiduje się mechanizm okresowego składania Sejmowi przez jego przedstawiciela w Krajowej Radzie do spraw Usług Cyfrowych sprawozdania z podejmowanych działań, szczególnie w zakresie ochrony wolności słowa w...”</p>
-<p>Jarosław Sachajko (Demokracja): “...Przecież wolność wypowiedzi w Internecie, ochrona praw obywateli i funkcjonowanie platform cyfrowych to sprawy wykraczające poza interesy jednej partii czy większości rządzącej. Pytam zatem przedstawiciela wnioskodawców: Dlaczego nie wprowadzono...”</p>
-<p>Lidia Czechak (PiS), member (not delivered: handed in for the record): “Panie Marszałku! Wysoka Izbo! Mam dwa pytania dotyczące tej ustawy, druku sejmowego nr 3356. 1. Wysoka Izbo! Projektowany art. 31f regulaminu Sejmu przewiduje, że kandydata na przedstawiciela Sejmu w Krajowej Radzie do spraw Usług Cyfrowych będzie mógł...”</p>
-<p>Marcin Józefaciuk (niez.), member (not delivered: handed in for the record): “Regulamin rady przewiduje wskazywanie zagadnień wymagających działań edukacyjnych. To konkretna przestrzeń do współpracy ze szkołami, z rodzicami i nauczycielami. Potrzebujemy rekomendacji przydatnych w codziennej pracy i opartych na wiedzy o doświadczeniach.…”</p>
+<p>_Judge 2/3: A Sejm rules change to elect Poland's representative to the Digital Services council, with speakers from several parties questioning free speech safeguards. Track the vote and demand transparency on online speech oversight._</p>
+<p>Witold Tumanowicz (Konfederacja): Supports lowering from 35 to 15 the number of deputies needed to nominate the Sejm's Digital Services Council representative, but not every part of the EU Digital Services Act (“...będzie oczywiście należała do całej Izby, która dokona wyboru bezwzględną większością głosów. Jednocześnie podkreśla…”)</p>
+<p>Witold Tumanowicz (Konfederacja): Asks whether a mechanism will require the Sejm's representative on the Digital Services Council to report periodically to the Sejm, particularly on protecting free speech online (“Panie Marszałku! Wysoka Izbo! Mam pytanie: Czy przewiduje się mechanizm okresowego składania Sejmowi przez jego przedst…”)</p>
+<p>Jarosław Sachajko (Demokracja): Argues that the Digital Services Council representative should be chosen by a three-fifths majority, since nomination by 15 deputies offers no safeguard when the ruling majority decides (“...Przecież wolność wypowiedzi w Internecie, ochrona praw obywateli i funkcjonowanie platform cyfrowych to sprawy wykra…”)</p>
+<p>Lidia Czechak (PiS), member (not delivered: handed in for the record): Asks what mechanisms will ensure the representative serves the whole Sejm rather than the current majority, and why the bill sets no grounds for dismissal (“Panie Marszałku! Wysoka Izbo! Mam dwa pytania dotyczące tej ustawy, druku sejmowego nr 3356. 1. Wysoka Izbo! Projektowa…”)</p>
+<p>Marcin Józefaciuk (niez.), member (not delivered: handed in for the record): Argues for keeping the full procedure, including a public hearing and disclosure of candidates' professional and financial ties to digital platforms, with regular reporting to all deputies (“Regulamin rady przewiduje wskazywanie zagadnień wymagających działań edukacyjnych. To konkretna przestrzeń do współprac…”)</p>
 <p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-03/transcripts/200">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-f61b83ff650c · 2 Dec · marriage and family · tier 1</li>
+</ul>
+<p class="key">Sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Polityki Społecznej i Rodziny o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci (druki nr 3267 i 3378)</p>
+<p>1 speech on our ground, each matched in its own words: Lidia Czechak.</p>
+<p>_Judge 2/3: Government amendment to the 800+ child benefit, with automatic extension and foreigners' eligibility in play; it reshapes family support, so check the final text._</p>
+<p>Lidia Czechak (PiS), member (not delivered: handed in for the record): Handed in for the record, the member asked how ZUS would verify residence and school attendance of foreign children receiving 800+, and why public procurement law was excluded (“...Druk sejmowy nr 3267 - nowelizacja ustawy o pomocy państwa w wychowywaniu dzieci (800+). 1. Wysoka Izbo! Uproszczeni…”)</p>
+<p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-02/transcripts/296">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-f6dd4f1cb926 · 2 Dec · abortion · tier 1</li>
+</ul>
+<p class="key">(agenda point not printed)</p>
+<p>1 speech on our ground, each matched in its own words: Jerzy Meysztowicz.</p>
+<p>_Judge 2/3: A Sejm speech says presidential vetoes strike the abortion law. Track the veto fight and any return of the abortion bill for the Polish edition._</p>
+<p>Jerzy Meysztowicz (KO): The member argued that the president's vetoes harm national interest, household finances, civil liberties and child safety, and asked at what number of vetoes a medical consultation should be convened (“Jednak nie możemy patrzeć spokojnie na to, jak te weta uderzają w polską rację stanu, SAFE, portfele Polaków, CIT, PIT,…”)</p>
+<p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-02/transcripts/6">Source</a></p>
 <ul>
 <li><strong>Debate</strong> · debate-490d035dce24 · 3 Dec · free speech and civil liberties · tier 1</li>
 </ul>
 <p class="key">Sprawozdanie Komisji Kultury, Dziedzictwa Narodowego i Środków Przekazu o poselskim projekcie uchwały w 45. rocznicę wprowadzenia stanu wojennego (druki nr 3353 i 3384)</p>
 <p>7 speeches on our ground, each matched in its own words: Urszula Augustyn, Jacek Świat, Marek Biernacki, Barbara Okuła, Fryderyk Sylwester Kapinos, Małgorzata Golińska, Marcin Józefaciuk.</p>
-<p>Urszula Augustyn (KO): “...ofiary przyniosły tłumienie zamieszek i demonstracje ulicznych. Wprowadzono godzinę milicyjną, cenzurę korespondencji, kontrole rozmów telefonicznych. Polska została obłożona sankcjami, co zdecydowanie pogłębiło cywilizacyjną i gospodarczą zapaść.”</p>
-<p>Jacek Świat (PiS): “Jest w tym może gorzki paradoks, że dziś marszałkiem Sejmu jest polityk, który wówczas stał po stronie ZOMO, a Sejm uchwala ustawy, które zagrażają wolności słowa bardziej niż dekret o stanie wojennym. Wysoki Sejmie! Jutro we Wrocławiu pożegnamy Agnieszkę...”</p>
-<p>Marek Biernacki (PSL-TD): “...Polacy odczuli wprowadzone wtedy represje: godzina milicyjna, wyłączone telefony, cenzura listów i rozmów, zakaz zgromadzeń i strajków, militaryzacja zakładów, zawieszenie działalności związków zawodowych i większości organizacji oraz kontrola...”</p>
-<p>Barbara Okuła (Centrum): “Właśnie w takich gestach wyrażał się najgłębszy sens ludzkiej solidarności. 13 grudnia przypomina nam również, że odwaga i determinacja milionów Polaków, a później także zdolność do dialogu i kompromisu, pozwoliły nam odzyskać wolność i zbudować demokratyczne…”</p>
-<p>Fryderyk Sylwester Kapinos (RozwojPlus): “...młode pokolenie. Uderzyli w każdą grupę społeczną. Internowania, represje, cenzura i brutalne tłumienie protestów, których tragicznym symbolem pozostaje śmierć dziewięciu górników z kopalni Wujek, stanowią jedną z najciemniejszych kart...”</p>
-<p>Małgorzata Golińska (PiS): “...mówiący po polsku, przekonani, że utrzymanie ich władzy jest warte każdej ceny. Cenzura, zastraszanie, szantażowanie, głuche telefony, ludzie wygnani z kraju, czołgi na ulicach, aresztowania, strzały w kopalni Wujek, męczeńska śmierć ks....”</p>
+<p>_Judge 1/3: Commemorative resolution on the 45th anniversary of martial law; speeches recall past censorship, not a current bill. Background only._</p>
+<p>Urszula Augustyn (KO): Argues that the memory of martial law must be passed on to younger generations, who no longer remember it, citing Tadeusz Mazowiecki and Lech Wałęsa on its consequences (“...ofiary przyniosły tłumienie zamieszek i demonstracje ulicznych. Wprowadzono godzinę milicyjną, cenzurę korespondencj…”)</p>
+<p>Jacek Świat (PiS): Argues that martial law, imposed in December 1981, was a war waged on its own people, and that opposition took the form of a long march of independent activity (“Jest w tym może gorzki paradoks, że dziś marszałkiem Sejmu jest polityk, który wówczas stał po stronie ZOMO, a Sejm uch…”)</p>
+<p>Marek Biernacki (PSL-TD): Argues that martial law was prepared from August 1980, and that people were detained on lists drawn up in advance (“...Polacy odczuli wprowadzone wtedy represje: godzina milicyjna, wyłączone telefony, cenzura listów i rozmów, zakaz zgr…”)</p>
+<p>Barbara Okuła (Centrum): Argues that martial law undermined people's security, split families and forced emigration, and that the victims deserve tribute, including those whose names history did not record (“Właśnie w takich gestach wyrażał się najgłębszy sens ludzkiej solidarności. 13 grudnia przypomina nam również, że odwag…”)</p>
+<p>Fryderyk Sylwester Kapinos (RozwojPlus): Argues that the December 1970 events and the martial law of 1981 were crimes of the communist regime against the nation, and that they must now be clearly condemned (“...młode pokolenie. Uderzyli w każdą grupę społeczną. Internowania, represje, cenzura i brutalne tłumienie protestów, k…”)</p>
+<p>Małgorzata Golińska (PiS): Golińska argued that the claim that the communist junta imposed martial law to save Poland is a lie, and that its crimes were never fully prosecuted (“...mówiący po polsku, przekonani, że utrzymanie ich władzy jest warte każdej ceny. Cenzura, zastraszanie, szantażowanie…”)</p>
 <p>And 1 more speech(es) on our ground in this debate, in the store.</p>
 <p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-03/transcripts/241">Source</a></p>
 <ul>
@@ -205,40 +485,21 @@
 </ul>
 <p class="key">Sprawozdanie Komisji Kultury, Dziedzictwa Narodowego i Środków Przekazu o poselskich projektach uchwał: - w sprawie ustanowienia roku 2027 Rokiem Wiktora Degi, - w 130. rocznicę urodzin profesora Wiktora Degi, ojca polskiej medycyny rehabilitacyjnej (druki nr 2516, 2516-A, 3072 i 3331)</p>
 <p>1 speech on our ground, each matched in its own words: Norbert Pietrykowski.</p>
-<p>Norbert Pietrykowski (Centrum): “...w sprawie własnego ciała. 2 dni temu prezydent zawetował obie ustawy dotyczące aborcji. Powiem Wysokiej Izbie szczerze, że jako mężczyzna nie jestem w stanie pojąć, z jakim poczuciem niepewności budzi się kobieta, która otrzymała dramatyczną...”</p>
+<p>_Judge 1/3: Commemorative resolutions naming 2027 the Year of Wiktor Dega; the abortion remark is a passing reference to recent vetoes, not a live bill. Background only._</p>
+<p>Norbert Pietrykowski (Centrum): Argues that, after the president vetoed two abortion laws, the debate should focus on women's mental health, dignity and medical grounds, not religious and worldview arguments (“...w sprawie własnego ciała. 2 dni temu prezydent zawetował obie ustawy dotyczące aborcji. Powiem Wysokiej Izbie szczer…”)</p>
 <p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-03/transcripts/279">Source</a></p>
 <ul>
 <li><strong>Debate</strong> · debate-ec14e2b0183a · 2 Dec · religious freedom, marriage and family, surrogacy and embryology, organ donation · tier 1</li>
 </ul>
 <p class="key">Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy budżetowej na rok 2027 (druki nr 3150 i 3387)</p>
 <p>5 speeches on our ground, each matched in its own words: Jarosław Urbaniak, Jolanta Zięba-Gzik, Tadeusz Tomaszewski, Marcin Józefaciuk, Patryk Jaskulski.</p>
-<p>Jarosław Urbaniak (KO): “...76 mld zł, nauka i szkolnictwo wyższe - 46 mld zł. Ale przy tym wszystkim są środki na 800+, na babciowe, na rentę wdowią, na trzynastą i czternastą emeryturę, no i na in vitro. O tych sprawach szczegółowo będą mówić moje koleżanki i moi koledzy.”</p>
-<p>Jolanta Zięba-Gzik (PSL-TD): “...Onkologicznej, Narodowego Programu Chorób Układu Krążenia oraz Narodowego Programu Transplantacyjnego. Na sam Narodowy Program Chorób Układu Krążenia przewidziano 270 mln zł, a środki te mają służyć m.in. doposażeniu placówek kardiologii dziecięcej,...”</p>
-<p>Tadeusz Tomaszewski (Lewica): “...możliwość łączenia aktywizacji zawodowej, pracy z wychowywaniem dzieci. Program in vitro - 600 mln zł. Dodatek motywacyjny dla pracowników socjalnych - blisko 2 mld zł. To jest bardzo istotna kwestia. Kolejne wydatki, które decydują też o...”</p>
-<p>Marcin Józefaciuk (niez.): “...o swoim życiu. Czy rząd poprze mój wniosek mniejszości w tym zakresie? Na Fundusz Kościelny przewidziano rekordowe 283 560 tys. zł. To 11 mln więcej niż w tegorocznym planie. Zespół miał obradować co najmniej raz w miesiącu. Resort rodziny...”</p>
-<p>Patryk Jaskulski (KO): “...gospodarczego. Wiecie, co wam się jeszcze nie podoba? Wam się nie podoba program in vitro, którego by nie było, gdyby nie rząd Donalda Tuska. Gdyby nie to, nie byłoby tych 600 mln zł na pary, które chcą mieć potomstwo. Nie podoba wam się też...”</p>
+<p>_Judge 1/3: Budget debate names the 800+ benefit and the 600 million zł in vitro programme as routine funding lines; background only unless IVF eligibility or funding rules change._</p>
+<p>Jarosław Urbaniak (KO): The member argued that the president cannot veto the budget, which funds health, defence, family benefits and in vitro treatment, and criticised the president's vetoes (“...76 mld zł, nauka i szkolnictwo wyższe - 46 mld zł. Ale przy tym wszystkim są środki na 800+, na babciowe, na rentę w…”)</p>
+<p>Jolanta Zięba-Gzik (PSL-TD): The member argued that health spending in the 2027 budget rises, citing continued oncology, cardiovascular and transplant programmes and the in vitro programme (“...Onkologicznej, Narodowego Programu Chorób Układu Krążenia oraz Narodowego Programu Transplantacyjnego. Na sam Narodo…”)</p>
+<p>Tadeusz Tomaszewski (Lewica): The member argued that the 2027 budget guarantees social spending above 130 billion zloty, including the 800+ benefit, pensions and the in vitro programme (“...możliwość łączenia aktywizacji zawodowej, pracy z wychowywaniem dzieci. Program in vitro - 600 mln zł. Dodatek motyw…”)</p>
+<p>Marcin Józefaciuk (niez.): The member argued that schools need violence response training and specialist staff, that teacher pay should rise, and that personal assistance must be secured in 2027 (“...o swoim życiu. Czy rząd poprze mój wniosek mniejszości w tym zakresie? Na Fundusz Kościelny przewidziano rekordowe 2…”)</p>
+<p>Patryk Jaskulski (KO): The member argued that the opposition objects to the budget's in vitro, SAFE and gas price freeze measures, while citing lower inflation and higher growth (“...gospodarczego. Wiecie, co wam się jeszcze nie podoba? Wam się nie podoba program in vitro, którego by nie było, gdyb…”)</p>
 <p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-02/transcripts/91">Source</a></p>
-<ul>
-<li><strong>Debate</strong> · debate-f61b83ff650c · 2 Dec · marriage and family · tier 1</li>
-</ul>
-<p class="key">Sprawozdanie Komisji do Spraw Deregulacji oraz Komisji Polityki Społecznej i Rodziny o rządowym projekcie ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci (druki nr 3267 i 3378)</p>
-<p>1 speech on our ground, each matched in its own words: Lidia Czechak.</p>
-<p>Lidia Czechak (PiS), member (not delivered: handed in for the record): “...Druk sejmowy nr 3267 - nowelizacja ustawy o pomocy państwa w wychowywaniu dzieci (800+). 1. Wysoka Izbo! Uproszczenie procedur i ograniczenie biurokracji dla rodzin jest rozwiązaniem pożądanym. Jednak automatyczne przedłużanie prawa do świadczenia...”</p>
-<p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-02/transcripts/296">Source</a></p>
-<ul>
-<li><strong>Debate</strong> · debate-f6dd4f1cb926 · 2 Dec · abortion · tier 1</li>
-</ul>
-<p class="key">(agenda point not printed)</p>
-<p>1 speech on our ground, each matched in its own words: Jerzy Meysztowicz.</p>
-<p>Jerzy Meysztowicz (KO): “Jednak nie możemy patrzeć spokojnie na to, jak te weta uderzają w polską rację stanu, SAFE, portfele Polaków, CIT, PIT, wolności obywatelskie, ustawę dotyczącą aborcji czy bezpieczeństwo najmłodszych - ustawę blokującą szkodliwe treści w Internecie.”</p>
-<p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-02/transcripts/6">Source</a></p>
-<ul>
-<li><strong>Debate</strong> · debate-d37dbbacb266 · 1 Dec · marriage and family · tier 1</li>
-</ul>
-<p class="key">Sprawozdanie Komisji Śledczej do zbadania legalności, prawidłowości oraz celowości czynności operacyjno-rozpoznawczych podejmowanych m.in. z wykorzystaniem oprogramowania Pegasus przez członków Rady Ministrów, służby specjalne, Policję, organy kontroli skarbowej oraz celno-skarbowej, organy powołane do ścigania przestępstw i prokuraturę w okresie od dnia 16 listopada 2015 r. do dnia 20 listopada…</p>
-<p>1 speech on our ground, each matched in its own words: Waldemar Żurek.</p>
-<p>Waldemar Żurek, Minister Sprawiedliwości: “Pytacie państwo o osoby. Padały tu już nazwiska Krzysztofa Brejzy, ale także jego małżonki Doroty Brejzy, premiera Radosława Sikorskiego, wreszcie Małgorzaty Tusk i Katarzyny Tusk-Cudnej. Te osoby, korzystając z kontaktów ze swoim pełnomocnikiem czy...”</p>
-<p><a href="https://api.sejm.gov.pl/sejm/term10/proceedings/70/2026-12-01/transcripts/2">Source</a></p>
 <h3>Regional assemblies</h3>
 <p>Nothing on our ground from the sixteen voivodeship assemblies between 30 November 2026 and 6 December 2026.</p>
 <p>Regional coverage:</p>
@@ -253,8 +514,8 @@
 <ul>
 <li>Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 7 Feb; the collector reads 63 days ahead where the source publishes that far.</li>
 <li>Secondary legislation: Dziennik Ustaw rozporządzenia and the government's draft regulations (mirrored from gov docs): read 2026-12-06, 1 in the window, 1 on our ground.</li>
-<li>Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
-<li>Store last read 6 December 2026.</li>
+<li>Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Store last read 7 December 2026.</li>
 <li>The Senate is not collected (PL2: the gap is accepted).</li>
 <li>The week ahead is the Sejm's agenda for its next sittings: a point is dated to its sitting's first day, and points the Marshal may add are marked.</li>
 <li>The sixteen voivodeship assemblies (sejmiki) have their own section above, with its own coverage lines (docs/poland-regions-scope.md).</li>
@@ -262,7 +523,7 @@
 <li>Questions: 2 batch(es) read in the window, 511 questions in them, 14 on our ground.</li>
 <li>Petitions and consultations: Sejm public consultations on bills: read 6 December 2026, 42 listed, 3 on our ground (from 1432 bills in the term); citizens' bills (Sejm): read 6 December 2026, 2 listed, 0 on our ground (from 1432 bills in the term).</li>
 <li>Week ahead (the Sejm API's proceedings, with planned sittings): read 6 December 2026, 27 point(s), 2 on our ground or watched; the agenda reaches 18 December 2026; next sitting 17 December 2026.</li>
-<li><strong>Left out by the noise filters</strong> (config/edition-noise-pl.yaml, config/edition-mute-pl.yaml; never a watched item): nothing.</li>
+<li><strong>Left out by the noise filters</strong> (config/edition-noise-pl.yaml, config/edition-mute-pl.yaml; never a watched item): 1 item the judge scored 0.</li>
 <li>Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li>
 </ul>
 </div></div></div><script>

@@ -4,23 +4,33 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:pt-row-f77c89959f-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Discussão e votação dos relatórios sobre as seguintes iniciativas legislativas:
-CATEGORIES:Marriage family
-DESCRIPTION:Comissão de assuntos constitucionais\, direitos\, liberdades e garantias reunião n.º 112
+UID:pt-XVII-J-623-20261216@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Comissão de Saúde Reunião n.º 71: Discussão e votação\, na es: Aprova o estatuto do Conselho Nacional de Procriação Medicamente Assistida e procede à nona alteração à Lei n.º 32/2006\, de 26 de julho
+CATEGORIES:Surrogacy embryology
+DESCRIPTION:Baixa comissão especialidade
+URL:https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356786
+END:VEVENT
+BEGIN:VEVENT
+UID:pt-row-92780e7344-20261216@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Date: Discussão e votação na especialidade dos projetos de resolução n.ºs 1317/XVII/2 - Recomenda ao Governo o reforço da reflexão ética e das garantias que assegurem o primado da Pessoa humana na utilização da inteligência
+CATEGORIES:Prostitution\, trafficking and sexual exploitation
+DESCRIPTION:AI ethics and non-consensual deepfake resolutions\; intimate-image protection is background\, with no prostitution or trafficking angle.
 URL:https://agenda.parlamento.pt/
 END:VEVENT
 BEGIN:VEVENT
-UID:pt-row-3e959cd593-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Discussão e votação\, na especialidade\, do Projeto de Resolução 727/XVII/1.ª - «Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS
+UID:pt-row-2f6c712545-20261216@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Date: Discussão e votação\, na especialidade\, das seguintes iniciativas:
 CATEGORIES:Surrogacy embryology
-DESCRIPTION:Comissão de saúde reunião n.º 69
+DESCRIPTION:Health committee holds the detailed discussion and vote on PSD Bill 623/XVII\, which sets the statute of the National Council for Medically Assisted Procreation\, bearing on surrogacy and embryology.
 URL:https://agenda.parlamento.pt/
 END:VEVENT
 END:VCALENDAR

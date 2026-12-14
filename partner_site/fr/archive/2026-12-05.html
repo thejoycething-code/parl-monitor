@@ -5,8 +5,128 @@
 <title>France Monitor - 2026-12-05</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/581e0907d26c.css" data-cgo-ext><link rel="stylesheet" href="/assets/ecefe9df0215.css" data-cgo-ext>
-<link rel="stylesheet" href="/assets/6528aa1040f1.css" data-cgo-ext></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
+<style>
+/* CitizenGO brand: Roboto; principal palette #4285f4 / #FFFFFF / #EEEEEE / #52575C;
+   secondary palette (#DB544F, #55B159, #FFEBAD) reserved for UX elements (tags). */
+body { font: 16px/1.6 Roboto, -apple-system, "Segoe UI", sans-serif; color: #52575C;
+       background: #FFFFFF; max-width: 62rem; margin: 0 auto; padding: 0 1.5rem 2rem; }
+.masthead { display: flex; align-items: center; gap: .6rem; padding: 1.1rem 0;
+             border-bottom: 4px solid #4285f4; margin-bottom: 1.2rem; }
+.masthead .logo { height: 2.6rem; width: auto; }
+.masthead .product { font-size: 1.05rem; font-weight: 500; color: #52575C; }
+h1 { font-weight: 700; color: #52575C; font-size: 1.55rem; margin: .2rem 0 .4rem; }
+h2 { font-weight: 700; color: #4285f4; margin-top: 2rem; font-size: 1.2rem; }
+h3 { font-weight: 500; color: #52575C; }
+.banner { background: #EEEEEE; border-left: 4px solid #4285f4; padding: .7rem 1rem;
+           border-radius: 0 4px 4px 0; margin: 1rem 0; overflow-wrap: anywhere; }
+.banner p { margin: .35rem 0; }
+.key { font-style: italic; color: #52575C; opacity: .75; font-size: .88em; }
+.tag { display: inline-block; font-size: .72em; font-weight: 700; letter-spacing: .04em;
+        padding: .1em .55em; border-radius: 3px; vertical-align: .08em; }
+.tag.act { background: #DB544F; color: #FFFFFF; }
+.tag.watch { background: #FFEBAD; color: #52575C; }
+.tag.note { background: #EEEEEE; color: #52575C; }
+.kind { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .05em;
+        border-radius: 3px; padding: .14em .5em; white-space: nowrap; }
+.kind.consult { background: #4285f4; color: #FFFFFF; }
+.kind.evidence { background: #FFFFFF; color: #4285f4; border: 1px solid #4285f4; }
+.due { display: inline-block; font-weight: 700; font-size: .85em; padding: .2em .65em;
+       border-radius: 4px; white-space: nowrap; }
+.due.far { background: #EEEEEE; color: #52575C; }
+.due.mid { background: #FFEBAD; color: #52575C; }
+.due.soon { background: #DB544F; color: #FFFFFF; }
+.kindchip { display: inline-block; font-size: .68em; font-weight: 700; letter-spacing: .04em;
+            border-radius: 999px; padding: .1em .6em; background: #4285f4; color: #FFFFFF;
+            white-space: nowrap; vertical-align: .09em; }
+.proc { display: inline-block; font-size: .78em; font-weight: 700; color: #4285f4;
+        border: 1px solid #4285f4; border-radius: 3px; padding: .08em .45em;
+        white-space: nowrap; cursor: help; border-bottom-style: dotted; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92em; }
+th, td { border: 1px solid #EEEEEE; padding: .5rem .65rem; text-align: left;
+          vertical-align: top; }
+th { background: #4285f4; color: #FFFFFF; font-weight: 500; }
+tr:nth-child(even) { background: #EEEEEE44; }
+a { color: #4285f4; }
+hr { border: 0; border-top: 1px solid #EEEEEE; margin: 2rem 0; }
+nav { margin: .8rem 0 1.6rem; font-size: .9em; }
+ul { padding-left: 1.3rem; }
+li { margin: .45rem 0; }
+</style><style>
+/* src/brand.py: the shared 5CA page header (20 October 2026); scoped under .b-head so it wins over a page's own h1 rules */
+body.brand { background:#F4F7FC !important; }
+.b-head { margin:0 0 1rem; }
+.b-head .b-ey { font:700 12px/1.4 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#4285f4; }
+.b-head .b-h1 { font:900 34px/1.1 Roboto, -apple-system, "Segoe UI", sans-serif; letter-spacing:-.01em; color:#20242a; margin:.3rem 0 .8rem; border:0; padding:0; }
+@media (max-width: 760px) { .b-head .b-h1 { font-size:26px; } }
+</style>
+<style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
+        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
+/* ---------- sidebar ---------- */
+.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
+.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
+a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
+.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
+.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
+.edition { margin:.2rem .9rem .8rem; position:relative; }
+.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
+.edition summary::-webkit-details-marker { display:none; }
+.edition summary .flag { font-size:1.35rem; line-height:1; }
+.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
+.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
+.edition[open] summary { border-color:var(--blue); }
+.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
+.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
+.menu a:hover { background:#F4F7FC; text-decoration:none; }
+.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
+.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
+.menu a.dim { color:#8A9097; }
+.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
+.nav { padding:.2rem .7rem 1rem; }
+.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
+.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
+.nav a:hover { background:#F4F7FC; text-decoration:none; }
+.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
+.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
+.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
+.nav a.on .n { background:#ffffff33; color:#fff; }
+.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
+.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
+.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
+
+
+.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
+/* A host page's own generic rules must not restyle the sidebar (the MP vote
+   page styles .logo as its old top-bar lockup). */
+.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
+.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
+.side .logo b { text-transform:none; letter-spacing:normal; }
+.side a { text-decoration:none; }
+.cgo-main { min-width:0; }
+.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
+  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
+.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
+.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
+
+@media (max-width: 980px) {
+  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
+  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
+  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
+  .cgo-burger { display:block !important; }
+  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
+     the menu button and the open sidebar on every wrapped page. */
+  .side { z-index:80 !important; }
+  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
+  .side.open ~ .cgo-burger { display:none !important; }
+}
+/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
+   becomes a centred column beside the sidebar. */
+body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
+body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
+.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
+@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
+</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
   <a class="logo" href="/fr/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
   <details class="edition">
     <summary><span class="flag">🇫🇷</span><span><b>France</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
@@ -16,8 +136,186 @@
     <a href="/fr/" class=""><span class="nic">◉</span>Home</a><a href="/fr/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
     <h6>Tools</h6><a href="/fr-votes.html" class=""><span class="nic">✓</span>How did they vote?</a><a href="/fr/politicians.html" class=""><span class="nic">☺</span>Politician Profiles</a><a href="/fr/constituencies.html" class=""><span class="nic">⌂</span>Constituencies</a><a href="/fr/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca-countries.html#cc-fr" class=""><span class="nic">◐</span>5CA tracker</a><a href="/fr/5ca-sheets-an.html" class=""><span class="nic">◐</span>5CA sheets and matrix</a><a href="/fr/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/fr/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/fr/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/fr/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><a href="/fr/edition.html" class="on"><span class="nic">▤</span>This week&#x27;s edition</a><a href="/votes-countries.html" class=""><span class="nic">≣</span>Votes in every country</a><h6>Parliament &amp; Government</h6><a href="/fr/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/bill-timelines.html#fr" class=""><span class="nic">⇢</span>Bill timelines</a><a href="/fr/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/fr/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/fr/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/fr/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
   </div>
-  <script src="/assets/d2c67206fbbb.js" data-cgo-ext></script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/fr/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script src="/assets/66087dbac4c1.js" data-cgo-ext></script>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><link rel="stylesheet" href="/assets/2c6c99203c81.css" data-cgo-ext><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/fr/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script src="/assets/9e67570da68e.js" data-cgo-ext></script><!--/gbar--><div class="cgo-page">
+  <script>
+(function(){
+  if (window.cgoCopy) return;
+  window.cgoCopy = function(text, btn){
+    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
+  };
+  document.addEventListener('DOMContentLoaded', function(){
+    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
+    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
+    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
+    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
+      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
+    h.appendChild(b);
+  });
+})();
+</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/fr/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
+  window.pkToday = function(where, data){
+    function run(d){
+      if (!d) return;
+      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
+          pk = (d.packs || []).filter(function(p){ return p.date === t; });
+      var n = pk.length || ev.length;
+      if (!n) return;
+      var link = document.querySelector('#side a[href="/fr/debate-packs.html"]');
+      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
+      if (!where || document.getElementById('pk-today')) return;
+      var html;
+      if (pk.length) {
+        var p = pk[0];
+        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + (p.speakers ? p.speakers + ' speakers &middot; pack ready' : 'Prep pack ready before the debate') + '</small>' +
+          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
+          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
+          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
+        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/fr/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/fr/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
+      } else {
+        var e = ev[0];
+        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
+          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
+          '<div class="bt">' + (e.url ? '<a class="b1" href="' + esc(e.url) + '" target="_blank" rel="noopener">The agenda</a>' : '') + '<a class="b2" href="/fr/debate-packs.html">Debate packs</a></div>';
+      }
+      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
+      var box = document.createElement('div');
+      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
+      // On This week the cards are pulled up over the blue header (.wrap has a
+      // negative top margin), so the box goes first inside .wrap, not after
+      // the header, or it lands on top of This week (21 October 2026).
+      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
+      else where.parentNode.insertBefore(box, where.nextSibling);
+    }
+    if (data) run(data); else fetch('/fr/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
+  };
+})();
+(function(){ function go(){ pkToday(/^\/fr\/(index\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
+</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
+.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
+  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
+.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
+.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
+  background:#fff; }
+.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
+.gbar .gs input:focus { outline:3px solid #ffffff80; }
+.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
+  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
+.gbar .home:hover { background:#ffffff38; text-decoration:none; }
+.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
+  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
+.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
+.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
+.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
+.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
+.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
+.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
+.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
+.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
+.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
+.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
+@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/fr/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
+  const box = document.getElementById('gq'), res = document.getElementById('gres');
+  if (!box) return;
+  const INDEX = box.dataset.index;
+  let rows = null, sel = -1;
+  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
+  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
+  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
+  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
+  // its MP and seat page from the index, and the Holyrood seat in Scotland.
+  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
+  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
+  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
+  let pcGo = false;
+  function district(q) {
+    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
+      let n = 0;
+      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
+        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
+        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
+      }).join('');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
+  }
+  function postcode(q) {
+    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
+    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
+      const r = j && j.result;
+      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
+      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
+      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
+      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
+      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
+      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
+      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
+      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
+      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
+      res.innerHTML = h; res.hidden = false;
+      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
+      pcGo = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
+  }
+  // C3 (22 November 2026): chips for type, date and country over the grouped
+  // results. Type narrows to one group (and shows up to 30 of it); date reads
+  // a row's "d" (the item's own date, where the index has one); "All
+  // countries" adds every country edition's own index to this one.
+  let fType = '', fDate = '', fAll = false, others = null;
+  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
+  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
+  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
+  function chips(kinds) {
+    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
+    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
+      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
+      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
+  }
+  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
+    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
+    run(); box.focus(); });
+  function run() {
+    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+    if (!ws.length) { res.hidden = true; return; }
+    if (PC.test(q)) { postcode(q); return; }
+    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
+    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
+      const all = own.concat(more);
+      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
+      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
+      const cut = fDate ? since(+fDate) : '';
+      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
+        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
+      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
+      let n = 0; sel = -1;
+      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
+      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
+          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
+        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
+      res.hidden = false;
+    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
+  }
+  box.addEventListener('input', run);
+  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
+  box.addEventListener('keydown', e => {
+    const ls = [...res.querySelectorAll('a[data-n]')];
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
+    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
+    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
+  });
+  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
+  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
+})();</script><!--/gbar--><div class="cgo-page">
 <div class="masthead"><img class="logo" src="/brand/citizengo-logo.png" width="600" height="198" alt="CitizenGO"><span class="product">Parliamentary Monitor</span></div>
 <header class="b-head"><div class="b-ey">Edition archive · France</div><h1 class="b-h1">France Monitor - week to 5 December 2026</h1></header>
 <blockquote class="banner"><p><strong>CitizenGO staff edition</strong>, prepared from Parliament's open data feeds. Priority tags reflect CitizenGO's own campaign assessment. Please do not circulate.</p></blockquote>
@@ -33,19 +331,19 @@
 <h2>Further afield · Mon 14 December to 7 February</h2>
 <div class="tablewrap"><table>
 <tr><th>When</th><th>Where</th><th>What</th><th>Issue</th></tr>
-<tr><td>Wed 16 Dec</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461917">audition de M. Martin Ajdari, président de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), sur le rapport d’activité 2025 de l’Arcom et sur les sujets d’actualité.</a>, Commission des affaires culturelles et de l'éducation</td><td>free speech and civil liberties</td></tr>
-<tr><td>Wed 6 Jan</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31145">Débat sur la liberté d’expression, le pluralisme et la régulation des médias</a>, Séance publique</td><td>free speech and civil liberties</td></tr>
+<tr><td>Wed 16 Dec</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461917">audition de M. Martin Ajdari, président de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), sur le rapport d’activité 2025 de l’Arcom et sur les sujets d’actualité.</a>, Commission des affaires culturelles et de l'éducation. <em>The Culture and Education Committee of the National Assembly hears Martin Ajdari, president of the audiovisual and digital communication regulator Arcom, on its 2025 activity report and current topics, relevant to free speech.</em></td><td>free speech and civil liberties</td></tr>
+<tr><td>Wed 6 Jan</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31145">Débat sur la liberté d’expression, le pluralisme et la régulation des médias</a>, Séance publique. <em>National Assembly public sitting on 6 January 2027 holds a debate on freedom of expression, media pluralism and media regulation, relevant to free speech and civil liberties.</em></td><td>free speech and civil liberties</td></tr>
 </table></div>
 <h2>Key questions</h2>
 <p class="key">The most important questions on our issues from the last three weeks, several from one member on one day as one row. Titles are the source's own.</p>
 <div class="tablewrap"><table>
 <tr><th>Date</th><th>Where</th><th>Question</th><th>Asked / why it matters</th></tr>
-<tr><td>Tue 1 Dec</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://questions.assemblee-nationale.fr/q17/17-20044QE.htm">QE 20044</a>, M. Thibault Bazin (DR): <em>Recommandations de bonne pratique relatives à l'aide à mourir</em></td><td>to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées</td></tr>
-<tr><td>Tue 1 Dec</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://questions.assemblee-nationale.fr/q17/17-20114QE.htm">QE 20114</a>, M. Gabriel Tomatis (RN): <em>Abandon et profanation des cimetières français en Algérie</em></td><td>to Ministère de l’Europe et des affaires étrangères</td></tr>
+<tr><td>Tue 1 Dec</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://questions.assemblee-nationale.fr/q17/17-20044QE.htm">QE 20044</a>, M. Thibault Bazin (DR): <em>Recommandations de bonne pratique relatives à l'aide à mourir</em></td><td>On 1 December Thibault Bazin (DR) asked the Ministry of Health, Families, Autonomy and Persons with Disabilities about recommendations of good practice relating to assisted dying (aide à mourir); no answer is recorded. The question bears on the guidance that governs assisted dying in France.</td></tr>
 <tr><td>Thu 26 Nov</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://www.senat.fr/questions/base/2026/qSEQ26111392S.html">SEQ26111392S</a>, M. Alexis Robin (Les Républicains): <em>Recrudescence des actes antichrétiens et protection des lieux de culte</em></td><td>Alexis Robin (Les Républicains) asked the Interior Ministry about the rise in anti-Christian acts and the protection of places of worship. No answer is recorded yet; the question bears on religious freedom, as it concerns the safety of places of worship.</td></tr>
 <tr><td>Tue 24 Nov</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://questions.assemblee-nationale.fr/q17/17-19856QE.htm">QE 19856</a>, Mme Virginie Duby-Muller (DR): <em>Évolution du régime juridique de l'instruction en famille</em></td><td>Virginie Duby-Muller (DR) asked the Education Ministry about the evolution of the legal framework for home education. No answer is recorded yet; the question bears on parental rights and education, and on religious freedom.</td></tr>
 <tr><td>Tue 24 Nov</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://questions.assemblee-nationale.fr/q17/17-19938QE.htm">QE 19938</a>, M. Jean-Louis Thiériot (DR): <em>Progression des actes antichrétiens en France en 2025</em></td><td>Jean-Louis Thiériot (DR) asked the Interior Ministry about the increase in anti-Christian acts in France in 2025. No answer is recorded yet; the question bears on religious freedom, as it concerns these acts.</td></tr>
-<tr><td>Thu 19 Nov</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://www.senat.fr/questions/base/2026/qSEQ26111058G.html">SEQ26111058G</a>, M. Michel Laugier (UCI): <em>Liberté de la presse</em></td><td>to Culture; answered 19 Nov by Ministère de la culture: “Nous ne l'accepterons jamais, parce que c'est de la liberté de la presse qu'il s'agit et parce que celle-ci est l'une des conditions de notre démocratie.”</td></tr>
+<tr><td>Thu 19 Nov</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://www.senat.fr/questions/base/2026/qSEQ26111058G.html">SEQ26111058G</a>, M. Michel Laugier (UCI): <em>Liberté de la presse</em></td><td>On 19 November Michel Laugier (UCI) put a question to the government, addressed to Culture, on press freedom (Liberté de la presse), which the record shows as answered the same day, without giving the content of the answer. The question bears on free speech and civil liberties.</td></tr>
+<tr><td>Tue 17 Nov</td><td>ASSEMBLÉE NATIONALE</td><td><a href="https://questions.assemblee-nationale.fr/q17/17-19685QE.htm">QE 19685</a>, Mme Gabrielle Cathala (LFI-NFP): <em>Perspectives d'évolution du cadre légal du DPI-A</em></td><td>Gabrielle Cathala (LFI-NFP) asked the Ministry of Health, Families, Autonomy and Persons with Disabilities about prospects for changing the legal framework for preimplantation genetic diagnosis for aneuploidies (DPI-A); no answer is recorded yet. It concerns possible changes to the rules on testing embryos before implantation, which bears on embryology.</td></tr>
 </table></div>
 <h2>Petitions</h2>
 <p class="key">Open petitions, citizens' initiatives and referendum drives on our issues (src/petitions.py).</p>
@@ -80,14 +378,14 @@
 <tr><td>DLR5L17N51670</td><td>GOVT</td><td>Standing note, decrees to watch for in the Journal officiel: The decree in Conseil d'État on the procedure (art. 13, L.1111-12-11): information, the request and its confirmation, checking the conditions, access to the art. 427-1 register.; The Haute Autorité de santé's recommendations on the lethal substances and good practice (L.161-37 23° CSS): not a decree; its working group sat until 8 October 2026.; The decree in Conseil d'État on the commission de contrôle et d'évaluation (art. 15, L.1111-12-13 IV): its membership and independence.; The ministerial arrêtés designating the pharmacies à usage intérieur that prepare and dispense the substance (art. 6, L.1111-12-4 VIII; art. 16, L.5121-1).; The decree in Conseil d'État on the information system recording each step, after the CNIL's opinion (art. 15, L.1111-12-13 II).; The decree in Conseil d'État, after the CNIL's opinion, on the register of conscience-clause declarations (L.1111-12-13 I 3°).; The joint health and social security arrêté on prices and fees (art. 17 II), due by about 18 November 2026.; The decree setting when the art. 427-1 register check starts (art. 5 II), by 31 December 2028 at the latest.; The ordonnance extending the law overseas (art. 19), due within a year of promulgation.</td><td>assisted dying</td><td>Droit a l'aide a mourir (dossier 'Fin de vie').</td><td>no change</td></tr>
 </table></div>
 <p class="key">6 more entries, no change: <a href="https://parliamentary-monitor.vercel.app/fr/bills.html">the full table on the site</a>.</p>
-<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
+<blockquote class="banner"><p><strong>How to read this edition.</strong> Items come from the France store, classified by taxonomy-fr v0.4 (approved without a native read, X4) and config/watchlist-fr.yaml. 29 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own French, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every scrutin public names every deputy's or senator's position with the group at the vote; nothing is derived, and a mise au point is counted, never applied. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-fr.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.</p></blockquote>
 <h3>In brief</h3>
-<p><strong>34 item(s) on our ground</strong>: 14 recorded votes, 1 new item, 7 petitions and consultations, 4 questions, 8 debates; none watched.</p>
+<p><strong>32 item(s) on our ground</strong>: 14 recorded votes, 1 new item, 7 petitions and consultations, 4 questions, 6 debates; none watched.</p>
 <p>Leading:</p>
 <ul>
 <li>Recorded vote: <em>Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une déma…</em> (surrogacy and embryology)</li>
+<li>Debate: <em>Autorisation du diagnostic préimplantatoire des aneuploïdies dans le cadre d’une assistance médicale à la procréation</em> (abortion, assisted dying, religious freedom, marriage and family, surrogacy and embryology)</li>
 <li>Petition or consultation: <em>Pour une République protectrice, une laïcité réaffirmée et une France respectueuse de la dignité humaine</em> (free speech and civil liberties, religious freedom)</li>
-<li>Petition or consultation: <em>Créer une carte d'identité Multi usages Biométrique en France</em> (free speech and civil liberties)</li>
 <li>Petition or consultation: <em>Pour une révision de la loi de 1905 : la laïcité face aux évolutions religieuses et aux exigences de la République</em> (free speech and civil liberties, religious freedom)</li>
 <li>Petition or consultation: <em>Pour une GPA encadrée en France : couples d'hommes, hommes seuls, femmes qui ne peuvent pas porter un enfant</em> (marriage and family, surrogacy and embryology)</li>
 </ul>
@@ -96,6 +394,7 @@
 <li><strong>14 recorded votes on one item</strong> · 2 Dec to 2 Dec · surrogacy and embryology</li>
 </ul>
 <p class="key">Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation</p>
+<p>_Judge 3/3: Recorded vote to delete Article 1 failed 24 to 110, so the bill extending embryo screening to single women and unmarried couples advances. Work the RN split, 17 to 12._</p>
 <ul>
 <li><strong>Decisive vote</strong> (2 Dec): <em>l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).</em></li>
 </ul>
@@ -152,24 +451,17 @@
 </ul>
 <p class="key">Pour une République protectrice, une laïcité réaffirmée et une France respectueuse de la dignité humaine</p>
 <p>Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.</p>
+<p>_Judge 2/3: New French petition on secularism, dignity and speech on hate content has no signatures yet; 100,000 are needed for a debate. Watch for any call to restrict religious expression._</p>
 <p>Signatures: 0; 100,000 needed: online for the Conférence des présidents, which may decide a debate.</p>
 <p>Dates: opened 7 November 2026, closes 19 June 2029.</p>
 <p>In its own words: “L'objectif serait de défendre un principe fondamental : la liberté de chacun s'arrête là où commence”</p>
 <p><a href="https://petitions.assemblee-nationale.fr/initiatives/i-7851">Source</a></p>
 <ul>
-<li><strong>Petition or consultation</strong> · an:i-8228 · 5 Dec · free speech and civil liberties · tier 1</li>
-</ul>
-<p class="key">Créer une carte d'identité Multi usages Biométrique en France</p>
-<p>Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.</p>
-<p>Signatures: 2; 100,000 needed: online for the Conférence des présidents, which may decide a debate.</p>
-<p>Dates: opened 19 November 2026, closes 19 June 2029.</p>
-<p>In its own words: “Cette carte fusionne plusieurs documents administratifs. Elle regroupe, outre l'identité, le numéro”</p>
-<p><a href="https://petitions.assemblee-nationale.fr/initiatives/i-8228">Source</a></p>
-<ul>
 <li><strong>Petition or consultation</strong> · an:i-8249 · 5 Dec · free speech and civil liberties, religious freedom · tier 1</li>
 </ul>
 <p class="key">Pour une révision de la loi de 1905 : la laïcité face aux évolutions religieuses et aux exigences de la République</p>
 <p>Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.</p>
+<p>_Judge 2/3: Petition to revise the 1905 separation law around laïcité and religious change; no signatures yet, but 100,000 would put freedom of conscience before the Conférence des présidents._</p>
 <p>Signatures: 0; 100,000 needed: online for the Conférence des présidents, which may decide a debate.</p>
 <p>Dates: opened 21 November 2026, closes 19 June 2029.</p>
 <p>In its own words: “Liberté de conscience : liberté de TOUTES les consciences ? La loi du 9 décembre 1905 relative à”</p>
@@ -179,6 +471,7 @@
 </ul>
 <p class="key">Pour une GPA encadrée en France : couples d'hommes, hommes seuls, femmes qui ne peuvent pas porter un enfant</p>
 <p>Petition (Commission des affaires sociales): new in this edition. Status: “Enregistrée”.</p>
+<p>_Judge 2/3: Petition for regulated surrogacy covering male couples and single men, with one signature so far; no debate yet, but it signals pressure to legalise surrogacy in France._</p>
 <p>Signatures: 1; 100,000 needed: online for the Conférence des présidents, which may decide a debate.</p>
 <p>Dates: opened 28 November 2026, closes 19 June 2029.</p>
 <p>In its own words: “Depuis le 16 novembre 2026, l'Assurance maladie écrit à tous les Français de 29 ans pour leur parler”</p>
@@ -188,6 +481,7 @@
 </ul>
 <p class="key">Pour la suppression de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom) et le transfert de ses missions techniques.</p>
 <p>Petition (Commission des affaires culturelles et de l'éducation): new in this edition. Status: “Enregistrée”.</p>
+<p>_Judge 2/3: A petition to abolish Arcom, the audiovisual and digital regulator, has zero signatures and needs 100,000 online to force a debate. Watch it against online-safety rules._</p>
 <p>Signatures: 0; 100,000 needed: online for the Conférence des présidents, which may decide a debate.</p>
 <p>Dates: opened 1 December 2026, closes 19 June 2029.</p>
 <p>In its own words: “Mesdames, Messieurs les Députés, ​Créée le 1er janvier 2022 par la fusion du Conseil supérieur de l”</p>
@@ -197,10 +491,21 @@
 </ul>
 <p class="key">PROPOSITION DE REFORME POUR RENFORCER LE FINANCEMENT DES RETRAITES</p>
 <p>Petition (Commission des affaires sociales): new in this edition. Status: “Enregistrée”.</p>
+<p>_Judge 1/3: Pension-funding petition with zero of 100,000 signatures; its divorce asset-sharing text is marginal to marriage policy, so background until it gains traction._</p>
 <p>Signatures: 0; 100,000 needed: online for the Conférence des présidents, which may decide a debate.</p>
 <p>Dates: opened 18 November 2026, closes 19 June 2029.</p>
 <p>In its own words: “Dès lors qu'un divorce a été prononcé, mettant fin à toute communauté de vie et entraînant le partag”</p>
 <p><a href="https://petitions.assemblee-nationale.fr/initiatives/i-8207">Source</a></p>
+<ul>
+<li><strong>Petition or consultation</strong> · an:i-8228 · 5 Dec · free speech and civil liberties · tier 1</li>
+</ul>
+<p class="key">Créer une carte d'identité Multi usages Biométrique en France</p>
+<p>Petition (Commission des lois constitutionnelles, de la législation et de l’administration générale de la République): new in this edition. Status: “Enregistrée”.</p>
+<p>_Judge 1/3: Petition for a merged biometric identity card with two signatures and no debate in sight; background on state data collection, not yet a campaign trigger._</p>
+<p>Signatures: 2; 100,000 needed: online for the Conférence des présidents, which may decide a debate.</p>
+<p>Dates: opened 19 November 2026, closes 19 June 2029.</p>
+<p>In its own words: “Cette carte fusionne plusieurs documents administratifs. Elle regroupe, outre l'identité, le numéro”</p>
+<p><a href="https://petitions.assemblee-nationale.fr/initiatives/i-8228">Source</a></p>
 <ul>
 <li><strong>Petition or consultation</strong> · an:i-8381 · 1 Dec · marriage and family · tier 2</li>
 </ul>
@@ -216,15 +521,9 @@
 </ul>
 <p class="key">Recommandations de bonne pratique relatives à l'aide à mourir</p>
 <p>Written question from M. Thibault Bazin (DR) to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées; no answer recorded yet.</p>
+<p>_Judge 2/3: A written question asks the health ministry about good-practice guidance for assisted dying. No reply yet; any published guidance will shape implementation, so track the answer._</p>
 <p>No answer yet.</p>
 <p><a href="https://questions.assemblee-nationale.fr/q17/17-20044QE.htm">Source</a></p>
-<ul>
-<li><strong>Question</strong> · QE 20114 · 1 Dec · religious freedom · tier 1</li>
-</ul>
-<p class="key">Abandon et profanation des cimetières français en Algérie</p>
-<p>Written question from M. Gabriel Tomatis (RN) to Ministère de l’Europe et des affaires étrangères; no answer recorded yet.</p>
-<p>No answer yet.</p>
-<p><a href="https://questions.assemblee-nationale.fr/q17/17-20114QE.htm">Source</a></p>
 <ul>
 <li><strong>Question</strong> · SEQ261210997 · 3 Dec · sex-based rights · tier 2</li>
 </ul>
@@ -239,75 +538,75 @@
 <p>Written question from M. Thibault Bazin (DR) to Ministère de la santé, des familles, de l’autonomie et des personnes handicapées; no answer recorded yet.</p>
 <p>No answer yet.</p>
 <p><a href="https://questions.assemblee-nationale.fr/q17/17-20043QE.htm">Source</a></p>
+<ul>
+<li><strong>Question</strong> · QE 20114 · 1 Dec · religious freedom · tier 1</li>
+</ul>
+<p class="key">Abandon et profanation des cimetières français en Algérie</p>
+<p>Written question from M. Gabriel Tomatis (RN) to Ministère de l’Europe et des affaires étrangères; no answer recorded yet.</p>
+<p>_Judge 1/3: The question concerns neglected French graves in Algeria, a heritage and diplomacy matter. The religious freedom link is indirect; background only._</p>
+<p>No answer yet.</p>
+<p><a href="https://questions.assemblee-nationale.fr/q17/17-20114QE.htm">Source</a></p>
 <h3>Said in the chamber</h3>
-<ul>
-<li><strong>Debate</strong> · debate-84808d17f2c5 · 3 Dec · abortion, parental rights and education · tier 1</li>
-</ul>
-<p class="key">Reconnaissance de l’origine professionnelle du cancer du sein</p>
-<p>1 speech on our ground, each matched in its own words: Mme Mathilde Panot.</p>
-<p>Mme Mathilde Panot (LFI-NFP): “...années. Elles n’avaient ni le droit d’ouvrir un compte bancaire, ni accès à la contraception, ni autorité parentale conjointe, ni égalité salariale, ni droit à l’avortement, ni souveraineté sur leur corps. Le viol conjugal n’a été reconnu comme...”</p>
-<p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N086.xml">Source</a></p>
-<ul>
-<li><strong>Debate</strong> · debate-b0fe84e27be4 · 3 Dec · gender medicine and children · tier 1</li>
-</ul>
-<p class="key">Faire contribuer davantage les héritiers les plus fortunés</p>
-<p>1 speech on our ground, each matched in its own words: M. Tristan Lahais.</p>
-<p>M. Tristan Lahais (ECOS), rapporteur: “...actions qui nous permettront de relever les grands défis qui nous attendent - la transition écologique, le vieillissement, l’intelligence artificielle. (Applaudissements sur quelques bancs du groupe EcoS.) Sans fiscalité sur l’héritage, c’est une...”</p>
-<p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N087.xml">Source</a></p>
 <ul>
 <li><strong>Debate</strong> · debate-f758b2093105 · 2 Dec · abortion, assisted dying, religious freedom, marriage and family, surrogacy and embryology · tier 1</li>
 </ul>
 <p class="key">Autorisation du diagnostic préimplantatoire des aneuploïdies dans le cadre d’une assistance médicale à la procréation</p>
 <p>99 speeches on our ground, each matched in its own words: Mme Constance de Pélichy, Mme Stéphanie Rist, M. Frédéric Valletoux, Mme Nicole Dubré-Chirat, Mme Sarah Legrain, M. Romain Eskenazi, M. Patrick Hetzel, Mme Léa Balage El Mariky and others.</p>
-<p>Mme Constance de Pélichy (LIOT), rapporteure de la commission des affaires sociales: “...préimplantatoire des aneuploïdies consiste à prélever quelques cellules d’un embryon conçu in vitro pour en analyser les chromosomes et prioriser le transfert des embryons ne présentant pas ces anomalies.Ce diagnostic ne garantit ni une...”</p>
-<p>Mme Stéphanie Rist, ministre de la santé, des familles, de l’autonomie et des personnes handicapées: “...il n’y aurait pas matière à débattre, mais, dans la mesure où il concerne l’embryon, son analyse génétique et les critères susceptibles de déterminer son transfert, il touche au cœur même des enjeux de bioéthique.Le DPI-A soulève d’abord des...”</p>
-<p>M. Frédéric Valletoux (HOR), président de la commission des affaires sociales: “...montré que le recours au DPI-A faisait passer le taux de fausses couches après une fécondation in vitro de 39 % à moins de 3 %.Un autre aspect de l’opposition au DPI-A consiste dans la crainte d’une fuite en avant, d’une tendance vers l’eugénisme....”</p>
-<p>Mme Nicole Dubré-Chirat (EPR): “...éthiques.La proposition de loi s’appuie d’ailleurs sur les états généraux de la bioéthique de 2026, qui indiquent que la technique du DPI-A ne peut être envisagée que dans des situations cliniques précises.Il est de notre responsabilité...”</p>
-<p>Mme Sarah Legrain (LFI-NFP): “...diagnostic.D’autres veulent que nous abordions ce débat dans la prochaine loi de bioéthique. La belle affaire ! Il faudrait donc attendre 2030, et un texte comprenant des dizaines d’articles portant par exemple sur la gestation pour autrui (GPA)....”</p>
-<p>M. Romain Eskenazi (SOC): “...de faire une interruption médicale de grossesse parce qu’on lui a implanté un embryon porteur d’une trisomie 21. Elle a eu le droit, jusqu’à trois mois, de faire des tests pour vérifier si son fœtus, donc son enfant, qui grandit dans son ventre,...”</p>
+<p>_Judge 3/3: Embryo selection for aneuploidy is being debated as a bill extending IVF access. This goes to the core of embryo protection; mobilise supporters before the text moves._</p>
+<p>Mme Constance de Pélichy (LIOT), rapporteure de la commission des affaires sociales: Argues that the bill, which would authorise preimplantation diagnosis for aneuploidies, aims to recognise the suffering of women who have had repeated pregnancy losses (“...préimplantatoire des aneuploïdies consiste à prélever quelques cellules d’un embryon conçu in vitro pour en analyser…”)</p>
+<p>Mme Stéphanie Rist, ministre de la santé, des familles, de l’autonomie et des personnes handicapées: The minister argued that the suffering of couples after repeated failed assisted reproduction treatment must be heard, and that the hope behind the bill is legitimate (“...il n’y aurait pas matière à débattre, mais, dans la mesure où il concerne l’embryon, son analyse génétique et les cr…”)</p>
+<p>M. Frédéric Valletoux (HOR), président de la commission des affaires sociales: The committee chair argued that the bill answers the pain of women facing repeated failures in assisted reproduction, where most embryo transfers do not result in birth (“...montré que le recours au DPI-A faisait passer le taux de fausses couches après une fécondation in vitro de 39 % à mo…”)</p>
+<p>Mme Nicole Dubré-Chirat (EPR): The member argued that the bill meets a legitimate expectation by letting people in assisted reproduction benefit from advances in medicine and genetics where these improve their care (“...éthiques.La proposition de loi s’appuie d’ailleurs sur les états généraux de la bioéthique de 2026, qui indiquent qu…”)</p>
+<p>Mme Sarah Legrain (LFI-NFP): The member argued against waiting for the next bioethics law, noting that half of failures are caused by chromosomal anomalies that France's only authorised assessment cannot detect (“...diagnostic.D’autres veulent que nous abordions ce débat dans la prochaine loi de bioéthique. La belle affaire ! Il f…”)</p>
+<p>M. Romain Eskenazi (SOC): The member argued that the bill would reduce miscarriages, which cause lasting psychological suffering, and described the situation as institutional suffering (“...de faire une interruption médicale de grossesse parce qu’on lui a implanté un embryon porteur d’une trisomie 21. Ell…”)</p>
 <p>And 93 more speech(es) on our ground in this debate, in the store.</p>
 <p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N085.xml">Source</a></p>
-<ul>
-<li><strong>Debate</strong> · debate-68b7e99316d1 · 1 Dec · assisted dying, free speech and civil liberties, religious freedom, surrogacy and embryology · tier 1</li>
-</ul>
-<p class="key">Interdiction de la cession d’animaux de compagnie dans les foires, salons et autres manifestations</p>
-<p>5 speeches on our ground, each matched in its own words: Mme Elsa Faucillon, Mme Gabrielle Cathala, Mme Anne-Laure Blin, M. Ian Boucard, M. Arnaud Saint-Martin.</p>
-<p>Mme Elsa Faucillon (GDR): “...dans son droit dès 1850. À ces chiffres s’ajoute la réalité des fourrières, où l’euthanasie demeure trop souvent le seul horizon de l’animal, faute qu’il ait été réclamé par son propriétaire.Nous saluons donc la visée originelle du texte, ainsi que...”</p>
-<p>Mme Gabrielle Cathala (LFI-NFP): “...Mme Le Pen en présence d’animaux. La seule chose que vous avez à dire concerne l’abattage rituel, sur lequel vous vous arrêtez par islamophobie. Vous ne proposez strictement rien concernant la maltraitance animale ! (Applaudissements sur les bancs...”</p>
-<p>Mme Anne-Laure Blin (DR): “...les humains.En 2021, un texte sur les rapports avec les animaux et un autre sur la bioéthique avaient été examinés la même semaine. De la même manière, nous examinons cette semaine ce grand texte de défense des animaux, sur lequel nous avons passé...”</p>
-<p>M. Ian Boucard (DR), rapporteur: “...pas toujours raison. Ce n’est pas parce que vous êtes opposée au texte sur la bioéthique, que nous examinerons vraisemblablement demain, qu’on ne peut pas défendre les chiens, les chats et les autres animaux de compagnie. Vous avez rappelé à...”</p>
-<p>M. Arnaud Saint-Martin (LFI-NFP): “...ses arrière-pensées racistes, notamment antisémite et islamophobe, s’agissant de l’abattage rituel. (Applaudissements sur les bancs du groupe LFI-NFP. - Exclamations sur les bancs du groupe RN.) La pseudo-défense des animaux par le RN trie entre les...”</p>
-<p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N083.xml">Source</a></p>
-<ul>
-<li><strong>Debate</strong> · debate-b76a3d807a97 · 1 Dec · religious freedom · tier 1</li>
-</ul>
-<p class="key">Questions au gouvernement: Attentats de Trappes et de La Verrière</p>
-<p>1 speech on our ground, each matched in its own words: Mme Laurence Gardet.</p>
-<p>Mme Laurence Gardet (RN): “Vous oubliez les actes antichrétiens !”</p>
-<p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N082.xml">Source</a></p>
 <ul>
 <li><strong>Debate</strong> · debate-ce3971359d4a · 1 Dec · abortion, sex-based rights, parental rights and education · tier 1</li>
 </ul>
 <p class="key">Questions au gouvernement: Journée mondiale de lutte contre le VIH/sida</p>
 <p>2 speeches on our ground, each matched in its own words: M. Andy Kerbrat, Mme Aurore Bergé.</p>
-<p>M. Andy Kerbrat (LFI-NFP): “...reste inégalement accessible, l’injection préventive n’est pas généralisée, la contraception et l’éducation sexuelle sont attaquées, et les associations, héritières de quarante-cinq ans de luttes féministes et LGBTQI, sont asphyxiées par...”</p>
-<p>Mme Aurore Bergé, ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations: “...combattre. Cela passe par l’éducation et l’information, notamment par les cours d’éducation à la vie affective et relationnelle et à la sexualité (Evars). Il faut aussi la combattre en favorisant l’accès aux soins : nous sommes trop souvent alertés...”</p>
+<p>_Judge 2/3: The minister defends sex and relationship education (Evars) as the answer to HIV, while the left attacks contraception and sex education. Parental rights in schools are contested; track the Evars rollout._</p>
+<p>M. Andy Kerbrat (LFI-NFP): Andy Kerbrat argues that HIV prevention is collapsing, with PrEP unevenly available, contraception and sex education under attack and associations choked by austerity (“...reste inégalement accessible, l’injection préventive n’est pas généralisée, la contraception et l’éducation sexuelle…”)</p>
+<p>Mme Aurore Bergé, ministre déléguée chargée de l’égalité entre les femmes et les hommes et de la lutte contre les discriminations: The minister argued that prejudice and discrimination against people living with HIV persist despite medical progress, and that education and access to care must tackle serophobia (“...combattre. Cela passe par l’éducation et l’information, notamment par les cours d’éducation à la vie affective et re…”)</p>
 <p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N082.xml">Source</a></p>
 <ul>
 <li><strong>Debate</strong> · debate-90fc97aeaade · 30 Nov · marriage and family · tier 1</li>
 </ul>
 <p class="key">Assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement</p>
 <p>3 speeches on our ground, each matched in its own words: Mme Caroline Yadan, Mme Colette Capdevielle.</p>
-<p>Mme Caroline Yadan (EPR), rapporteure de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République: “...à la lumière de ces échanges que nous avons élaboré, avec plusieurs praticiens du droit de la famille, un amendement de réécriture globale qui a été adopté à une très large majorité par la commission des lois. Je remercie tout particulièrement les...”</p>
-<p>Mme Colette Capdevielle (SOC): “...des enfants. Nous rappelons tous les jours qu’il faut faire perdurer la coparentalité et que l’intérêt supérieur de l’enfant commande qu’il conserve des liens avec ses deux parents, lesquels doivent aussi, en fonction de leurs possibilités...”</p>
-<p>Mme Caroline Yadan (EPR), rapporteure: “...(Unaf), à l’Association française des familles monoparentales, à l’Institut du droit de la famille et du patrimoine - je remercie ses membres présents dans les tribunes du public -, au Conseil national des barreaux, aux magistrats et aux Avocats...”</p>
+<p>_Judge 2/3: A cross-party rewrite of child maintenance for single parents stresses joint parenting and the child's ties to both parents. Family-law text to track as it moves to the Senate._</p>
+<p>Mme Caroline Yadan (EPR), rapporteure de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République: The member argued that the law penalises unpaid maintenance but not a parent who voluntarily gives up contact, and proposed correcting this by taking contact time into account (“...à la lumière de ces échanges que nous avons élaboré, avec plusieurs praticiens du droit de la famille, un amendement…”)</p>
+<p>Mme Colette Capdevielle (SOC): Colette Capdevielle argues that single mothers face systemic precarity, including unemployment at double the rate of mothers in couples, poverty, housing discrimination and exhaustion (“...des enfants. Nous rappelons tous les jours qu’il faut faire perdurer la coparentalité et que l’intérêt supérieur de…”)</p>
+<p>Mme Caroline Yadan (EPR), rapporteure: Caroline Yadan argues that the bill corrects an injustice by attaching a financial consequence to unexercised visiting rights, without obliging anyone to use them (“...(Unaf), à l’Association française des familles monoparentales, à l’Institut du droit de la famille et du patrimoine…”)</p>
 <p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N080.xml">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-68b7e99316d1 · 1 Dec · assisted dying, free speech and civil liberties, religious freedom, surrogacy and embryology · tier 1</li>
+</ul>
+<p class="key">Interdiction de la cession d’animaux de compagnie dans les foires, salons et autres manifestations</p>
+<p>5 speeches on our ground, each matched in its own words: Mme Elsa Faucillon, Mme Gabrielle Cathala, Mme Anne-Laure Blin, M. Ian Boucard, M. Arnaud Saint-Martin.</p>
+<p>_Judge 1/3: A pet-sales ban debate in which ritual slaughter surfaced as a side argument. Animal welfare is outside our areas; religious slaughter could resurface, so background only._</p>
+<p>Mme Elsa Faucillon (GDR): The member argued that puppy and kitten fairs involve illegal practices and abandonment, and supported the bill's aim, given overcrowded shelters (“...dans son droit dès 1850. À ces chiffres s’ajoute la réalité des fourrières, où l’euthanasie demeure trop souvent le…”)</p>
+<p>Mme Gabrielle Cathala (LFI-NFP): The member argued that the RN's animal welfare booklet is empty, focusing only on ritual slaughter, which the member called islamophobic, and offers nothing on cruelty (“...Mme Le Pen en présence d’animaux. La seule chose que vous avez à dire concerne l’abattage rituel, sur lequel vous vo…”)</p>
+<p>Mme Anne-Laure Blin (DR): The member argued that the title has no normative force, that caring for animals should go with caring deeply for humans, and opposed a bioethics text on embryo selection (“...les humains.En 2021, un texte sur les rapports avec les animaux et un autre sur la bioéthique avaient été examinés l…”)</p>
+<p>M. Ian Boucard (DR), rapporteur: The member argued that all groups had voted the week's agenda, and that opposing a bioethics text does not prevent defending companion animals (“...pas toujours raison. Ce n’est pas parce que vous êtes opposée au texte sur la bioéthique, que nous examinerons vrais…”)</p>
+<p>M. Arnaud Saint-Martin (LFI-NFP): The member argued that banning pet sales at fairs is a modest first step, that more is needed against commodification, and that illegal imports and online sales continue (“...ses arrière-pensées racistes, notamment antisémite et islamophobe, s’agissant de l’abattage rituel. (Applaudissement…”)</p>
+<p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N083.xml">Source</a></p>
+<ul>
+<li><strong>Debate</strong> · debate-b76a3d807a97 · 1 Dec · religious freedom · tier 1</li>
+</ul>
+<p class="key">Questions au gouvernement: Attentats de Trappes et de La Verrière</p>
+<p>1 speech on our ground, each matched in its own words: Mme Laurence Gardet.</p>
+<p>_Judge 1/3: An RN deputy raised anti-Christian acts during questions on the Trappes and La Verrière attacks. A single remark; background only, unless follow-up appears._</p>
+<p>Mme Laurence Gardet (RN): The member told the government it had forgotten anti-Christian acts, during questions on the Trappes and La Verrière attacks (“Vous oubliez les actes antichrétiens !”)</p>
+<p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N082.xml">Source</a></p>
 <ul>
 <li><strong>Debate</strong> · debate-d75fa85b2701 · 30 Nov · religious freedom · tier 1</li>
 </ul>
 <p class="key">Renforcer les interdictions de détenir un animal et garantir leur contrôle</p>
 <p>1 speech on our ground, each matched in its own words: M. Aurélien Taché.</p>
-<p>M. Aurélien Taché (LFI-NFP): “...À qui demanderions-nous d’abandonner ses traditions et ses pratiques ? L’abattage rituel est-il interdit dans ce pays ? Je ne le crois pas.Je laisse donc les écologistes et La France insoumise à leurs obsessions. Monsieur Caron, vous avez...”</p>
+<p>_Judge 1/3: An animal-ownership bill where one speaker raised ritual slaughter and traditions. Animal welfare sits outside our areas; background only unless religious practice enters the text._</p>
+<p>M. Aurélien Taché (LFI-NFP): Aurélien Taché defends bullfighting, protected by article 521-1 of the penal code, as a craft, a livelihood and a regional tradition, and dismisses ecologists and La France insoumise (“...À qui demanderions-nous d’abandonner ses traditions et ses pratiques ? L’abattage rituel est-il interdit dans ce pay…”)</p>
 <p><a href="https://www.assemblee-nationale.fr/dyn/opendata/CRSANR5L17S2027O1N080.xml">Source</a></p>
 <h3>Watchlist</h3>
 <p>None of the 7 watched item(s) moved in this edition's period.</p>
@@ -316,8 +615,8 @@
 <li>Countdown: the tables read the latest agenda run (country_agenda), 5 row(s) on our ground or watched to Sun 7 Feb; the collector reads 63 days ahead where the source publishes that far.</li>
 <li>Secondary legislation: Journal officiel décrets and arrêtés; draft décrets and arrêtés out to the environment ministry's public consultation (mirrored from gov docs): read 2026-12-05, 2 in the window, 2 on our ground.</li>
 <li>Left out of the tables: 2 items the judge scored 0.</li>
-<li>Big dates are rows the free session judge scored 3 (1 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
-<li>Store last read 5 December 2026.</li>
+<li>Big dates are rows the free session judge scored 3 (3 of 5 row(s) read so far); a row it has not read shows on its tier and is never a big date.</li>
+<li>Store last read 6 December 2026.</li>
 <li>Dossiers, scrutins and deputies come from the Assemblée nationale's open data (the weekly zips are archived, FR3).</li>
 <li>The Sénat (FR5) comes from data.senat.fr's Dosleg dump, read at most weekly and only when it changed; it records no outcome word, so Senate votes show their counts and the majority required.</li>
 <li>The store keeps a dossier's latest act only: an act in the week that a later scheduled act has overtaken shows under the week ahead instead.</li>
@@ -326,7 +625,7 @@
 <li>Questions: 8 batch(es) read in the window, 102961 questions in them, 1684 on our ground.</li>
 <li>Petitions and consultations: Assemblée nationale e-petitions: read 5 December 2026, 2684 listed, 139 on our ground (27 listing page(s), open petitions; pages read only when the listed words match); Sénat e-petitions: read 5 December 2026, 124 listed, 2 on our ground (2 listing page(s), open petitions).</li>
 <li>Week ahead (the Assemblée nationale's open data, Agenda.json.zip): read 5 December 2026, 259 point(s), 6 on our ground or watched; the agenda reaches 2 February 2027; next sitting 7 December 2026.</li>
-<li><strong>Left out by the noise filters</strong> (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): nothing.</li>
+<li><strong>Left out by the noise filters</strong> (config/edition-noise-fr.yaml, config/edition-mute-fr.yaml; never a watched item): 2 items the judge scored 0.</li>
 <li>Decisions: <a href="https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md">docs/country-decisions-2026-10-10.md</a>.</li>
 </ul>
 </div></div></div><script>

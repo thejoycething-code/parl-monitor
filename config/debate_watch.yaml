@@ -309,6 +309,12 @@ watches:
   area: 7
   note: 'auto: Legislation; freedom of speech'
   source: auto
+- date: '2026-12-14'
+  house: Joint
+  term: Draft Conversion Practices Bill (Joint Committee)
+  area: 4
+  note: 'auto: Oral evidence; conversion practices; Conversion Practices Bill'
+  source: auto
 - date: '2026-12-15'
   house: Commons
   term: Freedom of religion or belief for children and young people

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
 UID:nl-36390-20270111@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Plenary: Wijziging van Boek 1 en Boek 10 van het Burgerlijk : 36390
@@ -13,77 +13,8 @@ CATEGORIES:Marriage family\,Surrogacy embryology
 DESCRIPTION:Plenary: Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige and
 END:VEVENT
 BEGIN:VEVENT
-UID:nl-36663-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:vaste commissie voor Onderwijs\, Cultuur en Wetenschap: RSJ-a: Wet terugdringen schoolverzuim
-CATEGORIES:Parental rights education
-DESCRIPTION:vaste commissie voor Onderwijs\, Cultuur en Wetenschap: RSJ-advies Strafrechtelij
-END:VEVENT
-BEGIN:VEVENT
-UID:nl-row-8c37db403c-20261207@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Date: Wijziging van de Wet gelijke behandeling van mannen en vrouwen en enige andere wetten in verband met de implementatie van Richtlijn 2023/970 ter versterking van de toepassing van het beginsel van gelijke beloning van
-CATEGORIES:Sex based rights
-DESCRIPTION:The Tweede Kamer holds a plenary debate on 7 December on a bill implementing EU Directive 2023/970\, which sets pay transparency and enforcement rules for equal pay for men and women.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=191480ec-f235-4721-94a2-724374fc5d32
-END:VEVENT
-BEGIN:VEVENT
-UID:nl-row-2924e60be9-20261208@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Date: Reactie op verzoek commissie over de brand brief van Privacy First over verplichtstelling Europese digitale identiteit bij banken
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:A reply on mandatory European digital identity for banking is a civil liberties and privacy matter\, but it sits in an anti-money-laundering debate and is only background for our free speech work.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=c112058f-31cd-4c95-b157-11d87d7625d6
-END:VEVENT
-BEGIN:VEVENT
-UID:nl-row-0fa531f420-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Position papers
-CATEGORIES:Parental rights education
-DESCRIPTION:On Wednesday 9 December the Tweede Kamer's Standing Committee on Digital Affairs holds a roundtable on social media and children's rights\, which bears on parental rights and education.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2db8d358-4a57-42a4-9c32-77a5cca79876
-END:VEVENT
-BEGIN:VEVENT
-UID:nl-row-e60eebfb1c-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Aanpak seksuele deepfakes
-CATEGORIES:Sex based rights\,Free speech\, privacy and civil liberties\,Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:The Tweede Kamer's Justice and Security Committee holds a committee debate on sexual deepfakes and the (in)security of women on Wednesday 9 December.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=fc5a080e-d10b-4e1d-876b-dfc8839315c9
-END:VEVENT
-BEGIN:VEVENT
-UID:nl-row-d9f8c3f053-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie (Kamerstuk 32647-115)
-CATEGORIES:Assisted dying\,Gender medicine children\,Sex based rights\,Organ donation and transplant ethics
-DESCRIPTION:The Tweede Kamer's Health\, Welfare and Sport Committee holds a procedural meeting on Wednesday 9 December\, with cabinet answers on RISE research into the rise in euthanasia on the agenda.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=142ed184-1d31-4622-8cd3-5778e3594559
-END:VEVENT
-BEGIN:VEVENT
-UID:nl-row-b8374c6d2a-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: RSJ-advies Strafrechtelijke aanpak van schoolverzuim
-CATEGORIES:
-DESCRIPTION:An advisory paper on criminal enforcement of truancy is tabled for a December committee debate on inclusive education. Background for now\, but watch for any reach into home education exemptions.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=94dfe3dc-57fd-4800-927b-d87ebcd624a8
-END:VEVENT
-BEGIN:VEVENT
 UID:nl-row-afa1ea2349-20261216@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Date: Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie
@@ -93,7 +24,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-0c0a9de020-20261216@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Date: Uitbreiding mandaat Nationaal Rapporteur Mensenhandel en Seksueel Geweld Tegen Kinderen naar de BES eilanden
@@ -103,7 +34,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-d8b03228fd-20261217@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Date: Plan tegen huwelijkse gevangenschap van Nederlanders in het buitenland
@@ -113,7 +44,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-1a31747482-20261217@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Date: Toestemming voor deelname aan technische briefing over strategie online kinderrechten op 3 december 2026
@@ -123,7 +54,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-948815d3af-20270111@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Big date: Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige andere wetten in verband met de introductie van onder meer een regeling voor draagmoederschap en de versterking van het recht van het kind op
@@ -133,7 +64,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-fb69251512-20270114@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Big date: Voorstel van wet van de leden Flach en Eerdmans tot wijziging van de Wet openbare manifestaties in verband met het beperken van versterkte gebedsoproepen
@@ -143,7 +74,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-565f8af680-20270121@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Date: Verbetering van de voorlichting over het levenseinde en euthanasie
@@ -153,7 +84,7 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-da50059335-20270125@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Big date: Voorstel van de vaste commissie voor Volksgezondheid\, Welzijn en Sport voor het behandelen van het burgerinitiatief “Levenseinderegie"

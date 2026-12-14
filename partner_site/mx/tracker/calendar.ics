@@ -3,44 +3,4 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
-BEGIN:VEVENT
-UID:mx-row-399e368d2d-20261207@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Date: De la Comisión de Igualdad de Género\, a la vigésima quinta reunión ordinaria\, que se efectuará el lunes 7 de diciembre\, a las 10:30 horas
-CATEGORIES:Sex based rights
-DESCRIPTION:Comisión de igualdad de género
-URL:https://gaceta.diputados.gob.mx/Gaceta/66/2026/dic/20261204.html#Convocatoria1
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-row-d9c7d895eb-20261208@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Date: De la Comisión de Derechos Humanos\, a la cuarta reunión de junta directiva\, que tendrá lugar el martes 8 de diciembre\, a las 17:00 horas
-CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:Comisión de derechos humanos\; also on the agenda: de la comisión de derechos humanos\, a la cuarta reunión ordinaria
-URL:https://gaceta.diputados.gob.mx/Gaceta/66/2026/dic/20261204.html#Convocatoria5
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-row-15d55bce6f-20261208@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Date: De la Comisión de Justicia\, a la octava reunión ordinaria\, que se efectuará el martes 8 de diciembre\, a las 17:00 horas
-CATEGORIES:Sex based rights\,Marriage family\,Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:Comisión de justicia
-URL:https://gaceta.diputados.gob.mx/Gaceta/66/2026/dic/20261204.html#Convocatoria6
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-row-4aca068a85-20261208@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Date: INICIATIVA CON PROYECTO DE DECRETO POR LO QUE SE INSTITUYE EL PREMIO ESTATAL AL MÉRITO ARTÍSTICO Y CULTURAL DE LAS DIVERSIDADES SEXUALES Y DE GÉNERO DE BAJA CALIFORNIA SUR
-CATEGORIES:Sex based rights
-DESCRIPTION:Bill stage\, pleno
-URL:https://www.cbcs.gob.mx/index.php/xvii-legislatura/xvii-leg-tercer-ano/xvii-leg-tercer-ano-primer-periodo/orden-del-dia/9527-sesion-publica-ordinaria-del-martes-08-de-diciembre-de-2026
-END:VEVENT
 END:VCALENDAR

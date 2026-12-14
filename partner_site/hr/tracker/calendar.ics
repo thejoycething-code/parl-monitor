@@ -4,13 +4,23 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:hr-row-aafe49a401-20261208@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Date: PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA\, S KONAČNIM PRIJEDLOGOM ZAKONA\, hitni postupak\, prvo i drugo čitanje\, P.Z. br. 375
-CATEGORIES:Marriage family
-DESCRIPTION:On Tuesday 8 December the Sabor's Legislation Committee considers\, under urgent procedure\, a bill amending the Act on maternity and parental benefits\, which bears on family support.
-URL:https://www.sabor.hr/hr/press/82-sjednica-odbora-za-zakonodavstvo-1
+UID:hr-row-cb01919675-20261215@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Date: PRIJEDLOG ODRŽAVANJA TEMATSKE SJEDNICE ODBORA NA TEMU: „FUNKCIONIRANJE ŽUPANIJSKIH POVJERENSTAVA ZA RAVNOPRAVNOST SPOLOVA: IZAZOVI\, INSTITUCIONALNA PODRŠKA I MOGUĆNOSTI UNAPREĐENJA RADA“
+CATEGORIES:Sex based rights
+DESCRIPTION:Routine committee session on county gender-equality commissions\, with no bill or vote attached. Note it for the record\; no campaign action is needed this week.
+URL:https://www.sabor.hr/hr/press/46-sjednica-odbora-za-ravnopravnost-spolova
+END:VEVENT
+BEGIN:VEVENT
+UID:hr-doc-76ea1de125-20270305@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Closes: Prijedlog Plana i programa vježbeničkog staža u području palijativne skrbi
+CATEGORIES:Assisted dying
+DESCRIPTION:Open
+URL:https://esavjetovanja.gov.hr/
 END:VEVENT
 END:VCALENDAR

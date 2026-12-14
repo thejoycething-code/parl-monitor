@@ -5,22 +5,42 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
 UID:pl-10-2697-20261217@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Plenary\, sitting 72 (2 days\, to 18 Dec): Sprawozdanie Komisj: Rządowy projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie
 CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
-DESCRIPTION:I czytanie w komisjach
+DESCRIPTION:Praca w komisjach po I czytaniu
 URL:https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2697
 END:VEVENT
 BEGIN:VEVENT
+UID:pl-row-48af36a533-20261217@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Date: Rozpatrzenie informacji na temat sytuacji dziecka uczestniczącego w postępowaniach sądowych i innych czynnościach procesowych\, ze szczególnym uwzględnieniem zasad przesłuchiwania małoletnich
+CATEGORIES:Parental rights education
+DESCRIPTION:Committee briefing on children in court proceedings concerns child representation and hearings\, not parental rights directly. Watch whether it leads to a bill on parental consent before acting.
+URL:https://www.sejm.gov.pl/Sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=DIM
+END:VEVENT
+BEGIN:VEVENT
 UID:pl-row-554f66cada-20261217@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Date: Sprawozdanie Komisji Cyfryzacji\, Innowacyjności i Nowoczesnych Technologii oraz Komisji do Spraw Dzieci i Młodzieży o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w
 CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties\,Marriage family
-DESCRIPTION:Watched: Government bill on protecting minors from online pornography: age verification by digital service providers.
+DESCRIPTION:Sejm plenary sitting 72 on 17 December takes up the committees' report on a government bill to protect minors from access to pornographic content online\, which provides for age verification by digital service providers.
 URL:https://www.sejm.gov.pl/sejm10.nsf/porzadek.xsp?posiedzenie=72
+END:VEVENT
+BEGIN:VEVENT
+UID:pl-row-9c2ddadfba-20270108@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Closes: Poselski projekt ustawy o pobieraniu\, przechowywaniu\, przetwarzaniu i dystrybucji mleka kobiecego
+CATEGORIES:Surrogacy embryology
+DESCRIPTION:Human milk bank regulation\; the surrogacy match is incidental\, and the SoHO oversight is background only.
+URL:https://api.sejm.gov.pl/sejm/term10/bills/RPW%2F42482%2F2026
 END:VEVENT
 END:VCALENDAR

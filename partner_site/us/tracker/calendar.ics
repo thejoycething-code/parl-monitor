@@ -4,28 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:us-row-04237fc9d7-20261207@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Date: Briefing for the Judicial Department Independent Agencies (Office of State Public Defender/ Office of Alternate Defense Counsel/ Office of The Child's Representative/ Office of The Respondent Parents’ Counsel/ Office of
-CATEGORIES:Parental rights education
-DESCRIPTION:A budget briefing for Colorado's judicial independent agencies\, including child representation offices. It changes no parental rights\, so it is background only.
-URL:https://leg.colorado.gov/agenda/committee/2026111615160812
-END:VEVENT
-BEGIN:VEVENT
-UID:us-row-7c77acb3a2-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Not If\, But When: Frontier AI\, Encryption Risks\, and America’s Readiness for a Major Incident
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:This cybersecurity hearing treats encryption as a risk\, not a lawful-access proposal. Keep it as background unless witnesses push backdoor mandates that threaten private communications.
-URL:https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119613
-END:VEVENT
-BEGIN:VEVENT
 UID:us-row-d3c6e87ede-20270104@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Closes: Removing Gender Ideology From National Standards To Prevent\, Detect\, and Respond to Prison Rape

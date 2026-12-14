@@ -4,23 +4,13 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:es-row-3e0e208bcd-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Preguntas orales en pleno: 11L/PO/P-2889 si se ha recibido este año alguna comunicación del Ministerio de Igualdad\, similar a la remitida en 2025
-CATEGORIES:Sex based rights
-DESCRIPTION:Questions\, pleno
-URL:https://www.parcan.es/reuniones/asuntos.py?ID_SESION=11020300144
-END:VEVENT
-BEGIN:VEVENT
-UID:es-row-81905b91ec-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Proposiciones no de ley en pleno: el Día Internacional de la Eliminación de la Violencia contra la Mujer
-CATEGORIES:Sex based rights
-DESCRIPTION:Bill stage\, pleno
-URL:https://www.parcan.es/reuniones/asuntos.py?ID_SESION=11020300144
+UID:es-row-963d0e4f18-20261215@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Date: ProposiciÃ³ de llei de modificaciÃ³ de la Llei 13/2026\, de 3 d'agost\, de modificaciÃ³ del Codi civil de Catalunya en matÃ¨ria de suports a l'exercici de la capacitat jurÃ­dica de les persones
+CATEGORIES:Assisted dying
+DESCRIPTION:Catalan bill on capacity supports and advance-directive formalities does not legalise assisted dying. Note it for the Spanish edition\; no action is needed this week.
+URL:https://www.parlament.cat/web/actualitat/ordre-dia/index.html?p_od0=0004615064
 END:VEVENT
 END:VCALENDAR

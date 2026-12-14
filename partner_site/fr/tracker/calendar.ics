@@ -4,43 +4,33 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:fr-row-d914ff0087-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique
-CATEGORIES:Surrogacy embryology
-DESCRIPTION:On 10 December a parliamentary hearing of the CCNE\, the national ethics committee\, addresses its opinion ahead of a future bioethics law revision\, a matter bearing on surrogacy and embryology.
-URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461758
-END:VEVENT
-BEGIN:VEVENT
-UID:fr-row-6bd6203c91-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive
+UID:fr-row-170c9e803f-20261214@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Date: Vote sur la motion de censure déposée par M. Vallaud et 60 députés
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Séance publique
-URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31119
+DESCRIPTION:Séance publique\; also on the agenda: vote sur la motion de censure déposée par mme panot\, mme chatelain\, m. peu et 113 députés
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31165
 END:VEVENT
 BEGIN:VEVENT
 UID:fr-row-dde3526c10-20261216@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Date: audition de M. Martin Ajdari\, président de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom)\, sur le rapport d’activité 2025 de l’Arcom et sur les sujets d’actualité.
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Commission des affaires culturelles et de l'éducation
+DESCRIPTION:The Culture and Education Committee of the National Assembly hears Martin Ajdari\, president of the audiovisual and digital communication regulator Arcom\, on its 2025 activity report and current topics\, relevant to free speech.
 URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461917
 END:VEVENT
 BEGIN:VEVENT
 UID:fr-row-b4e7253220-20270106@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Date: Débat sur la liberté d’expression\, le pluralisme et la régulation des médias
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Séance publique
+DESCRIPTION:National Assembly public sitting on 6 January 2027 holds a debate on freedom of expression\, media pluralism and media regulation\, relevant to free speech and civil liberties.
 URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31145
 END:VEVENT
 END:VCALENDAR

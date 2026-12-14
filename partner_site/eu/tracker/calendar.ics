@@ -4,38 +4,48 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:eu-row-750d35e64c-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Closes: Digital Services Act - Advertising Repository Guidelines
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Commission consultation on DSA advertising repository guidelines closes on 2 December. Submit on privacy and free speech limits before then\; the deadline is hard.
-URL:https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19419
-END:VEVENT
-BEGIN:VEVENT
-UID:eu-row-ad934c4b01-20261215@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Date: Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast
+UID:eu-row-0fa21f2ecf-20261214@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Date: Combating the sexual abuse and sexual exploitation of children and child sexual abuse material (recast)
 CATEGORIES:Parental rights education
-DESCRIPTION:Plenary
+DESCRIPTION:Plenary debate on the child abuse material recast could extend detection and age-verification duties\, touching online safety and privacy. Check the text for encryption safeguards before the vote.
 URL:https://www.europarl.europa.eu/plenary/en/agenda.html
 END:VEVENT
 BEGIN:VEVENT
+UID:eu-row-cabe797367-20261216@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Big date: Israeli settler attacks on churches in the West Bank and violations of freedom of religion
+CATEGORIES:Free speech\, privacy and civil liberties\,Freedom of religion\,Marriage family
+DESCRIPTION:A plenary debate on 16 December on attacks on churches and freedom of religion in the West Bank. Brief MEPs before the debate and watch for a resolution.
+URL:https://www.europarl.europa.eu/plenary/en/agenda.html
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-row-c660eb29f9-20270104@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Closes: 2027 EU Justice Scoreboard
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Feedback closes
+URL:https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20057
+END:VEVENT
+BEGIN:VEVENT
 UID:eu-row-ebab797efd-20270122@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Closes: Evaluation of the Digital Services Act
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Feedback closes
+DESCRIPTION:The Commission's consultation on the Digital Services Act evaluation closes 22 January 2027 and covers freedom of expression. Submit feedback on enforcement and over-removal of lawful speech before it closes.
 URL:https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20037
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-row-3d39b7e846-20270125@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Closes: Commission Delegated Regulation supplementing Regulation (EU) 2024/1938 of the European Parliament and of the Council as regards obligations and procedures for establishments importing substances of human origin
@@ -45,7 +55,7 @@ URL:https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-row-c9317a1237-20270125@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Closes: Commission Delegated Regulation supplementing Regulation (EU) 2024/1938 of the European Parliament and of the Council as regards obligations and procedures for establishments importing substances of human origin

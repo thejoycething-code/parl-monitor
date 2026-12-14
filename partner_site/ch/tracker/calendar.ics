@@ -4,48 +4,28 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:ch-row-1a3187d1c9-20261207@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+UID:ch-row-7b93d387ca-20261214@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
 SUMMARY:Date: Lernen aus Femiziden: Standardisierte indikatorengestütztes Monitoring und interdisziplinäre Reviews
 CATEGORIES:Sex based rights
-DESCRIPTION:Chamber business\, kantonsrat
-URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/bfbf324a7dc041c2817a805c1e8214c7-332/1/pdf
+DESCRIPTION:Cantonal femicide monitoring is background only\, with no bill or restriction on sex-based rights attached. Note it for the Zurich record\; no campaign action is needed this week.
+URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/b69fd488db7c4bb1a2cb5774a86d05c9-332/1/pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:ch-row-43768f4c3e-20261207@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Date: Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)
+UID:ch-row-9c39532f49-20261214@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Big date: Standesinitiative: Konversionsmassnahmen wirksam verbieten (Reduzierte Debatte)
 CATEGORIES:Conversion practices
-DESCRIPTION:Debate\, kantonsrat
-URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/bfbf324a7dc041c2817a805c1e8214c7-332/1/pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-e2c681de70-20261208@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Date: Interpellation André Wyss (EVP\, Rohr): Ausstieg aus der Prostitution/Sexarbeit und berufliche Neuorientierung
-CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:On 8 December the Kantonsrat takes up an interpellation by André Wyss (EVP\, Rohr) on leaving prostitution and sex work and on occupational reorientation\, a matter bearing on prostitution and trafficking.
-URL:https://ratsinfo.so.ch/sessionen/1
-END:VEVENT
-BEGIN:VEVENT
-UID:ch-row-22f1fda690-20261208@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Date: Petition «Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit\, Gleichbehandlung und Kostenfreiheit der E-ID»
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:On 8 December the Kantonsrat considers a petition asking that the e-ID be anchored in law as voluntary\, with equal treatment and at no cost\, a matter bearing on civil liberties.
-URL:https://ratsinfo.so.ch/sessionen/1
+DESCRIPTION:Zurich Cantonal Council holds a reduced debate on a cantonal initiative to effectively ban conversion practices\, which bears directly on the conversion practices issue.
+URL:https://parlzhcdws.cmicloud.ch/parlzh3/cdws/Files/b69fd488db7c4bb1a2cb5774a86d05c9-332/1/pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-c01fb7dc85-20261216@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Date: Petition Ursula Marty e.a.: Aufforderung zur gesetzlichen Verankerung der vollständigen Freiwilligkeit\, Gleichbehandlung und Kostenfreiheit der e-ID
@@ -55,42 +35,42 @@ URL:https://www.sz.ch/behoerden/kantonsrat/kantonsratssitzungen/sitzung.html/875
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-3717f2ff3b-20261216@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Date: Verbindlicher Deutscherwerb für Eltern schulpflichtiger Kinder und Einschränkung des Dolmetschereinsatzes an Baselbieter Schulen
 CATEGORIES:Parental rights education
-DESCRIPTION:Chamber business\, landrat
+DESCRIPTION:The Basel-Landschaft cantonal parliament considers making German acquisition binding for parents of school-age children and restricting interpreter use at local schools\, relevant to parental rights and education.
 URL:https://baselland.talus.ch/de/politik/cdws/sitzung.php?gid=fa985d05faab4538aa596087d462d2df
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-34d5150cab-20261216@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Date: Änderung des Einführungsgesetzes zum Bundesgesetz über Familienzulagen
 CATEGORIES:Marriage family
-DESCRIPTION:Bill stage\, landrat
+DESCRIPTION:Amendment to a canton's family allowance implementing law: routine financial administration\, background only unless the change alters who qualifies.
 URL:https://www.gl.ch/parlament/landrat/traktandenliste-landrat-.html/238
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-5cef7c764d-20261217@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Date: Projet de loi du Conseil d'Etat modifiant la loi sur les allocations familiales (LAF) (J 5 10)
 CATEGORIES:Marriage family
-DESCRIPTION:Bill stage\, grand conseil
+DESCRIPTION:Geneva Grand Council takes up on 17 December a Council of State bill amending the Family Allowances Act (LAF)\, bearing on family policy.
 URL:https://ge.ch/grandconseil/sessions/seances-odj-lion/117/?session=152
 END:VEVENT
 BEGIN:VEVENT
 UID:ch-row-9b3699c535-20261217@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Date: Rapport de la commission de la santé chargée d'étudier la proposition de résolution de Céline Bartolomucci\, Sophie Bobillier\, David Martin\, Emilie Fernandez\, Marjorie de Chastonay\, Julien Nicolet-dit-Félix
 CATEGORIES:Surrogacy embryology
-DESCRIPTION:Motion\, grand conseil
+DESCRIPTION:Geneva Grand Council is due to debate on 17 December the health committee's report on a resolution asking the Federal Assembly to allow medically assisted reproduction for single women\, relevant to embryology policy.
 URL:https://ge.ch/grandconseil/sessions/seances-odj-lion/117/?session=152
 END:VEVENT
 END:VCALENDAR

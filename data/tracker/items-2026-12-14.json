@@ -1,0 +1,4097 @@
+{
+"amendment-10036232": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: NC38 (tabled, not yet reached)",
+"type": "amend"
+},
+"amendment-10036233": {
+"next": null,
+"signatures": null,
+"stage": "withdrawn",
+"title": "Health Bill: NC39 (withdrawn)",
+"type": "amend"
+},
+"amendment-10036495": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: NC66 (tabled, not yet reached)",
+"type": "amend"
+},
+"amendment-10036657": {
+"next": null,
+"signatures": null,
+"stage": "agreed",
+"title": "Health Bill: Amendment 83 (agreed)",
+"type": "amend"
+},
+"amendment-10038149": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: NC142 (tabled, not yet reached)",
+"type": "amend"
+},
+"amendment-10038150": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: NC143 (tabled, not yet reached)",
+"type": "amend"
+},
+"amendment-10038728": {
+"next": null,
+"signatures": null,
+"stage": "negatived on division",
+"title": "Immigration and Asylum Bill: NC6 (negatived on division)",
+"type": "amend"
+},
+"amendment-10038807": {
+"next": null,
+"signatures": null,
+"stage": "agreed",
+"title": "Immigration and Asylum Bill: NC5 (agreed)",
+"type": "amend"
+},
+"amendment-10039021": {
+"next": null,
+"signatures": null,
+"stage": "agreed",
+"title": "Immigration and Asylum Bill: Amendment 129 (agreed)",
+"type": "amend"
+},
+"amendment-10039029": {
+"next": null,
+"signatures": null,
+"stage": "agreed",
+"title": "Immigration and Asylum Bill: NC32 (agreed)",
+"type": "amend"
+},
+"amendment-10039383": {
+"next": null,
+"signatures": null,
+"stage": "negatived on division",
+"title": "Immigration and Asylum Bill: NC45 (negatived on division)",
+"type": "amend"
+},
+"amendment-10039387": {
+"next": null,
+"signatures": null,
+"stage": "negatived on division",
+"title": "Immigration and Asylum Bill: NC49 (negatived on division)",
+"type": "amend"
+},
+"amendment-10039419": {
+"next": null,
+"signatures": null,
+"stage": "withdrawn",
+"title": "Health Bill: Amendment 207 (withdrawn)",
+"type": "amend"
+},
+"amendment-10039548": {
+"next": null,
+"signatures": null,
+"stage": "negatived on division",
+"title": "Immigration and Asylum Bill: NC66 (negatived on division)",
+"type": "amend"
+},
+"amendment-10040092": {
+"next": null,
+"signatures": null,
+"stage": "withdrawn",
+"title": "Health Bill: Amendment 260 (withdrawn)",
+"type": "amend"
+},
+"amendment-10040344": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: 279M (tabled, not yet reached)",
+"type": "amend"
+},
+"amendment-10040345": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: 279R (tabled, not yet reached)",
+"type": "amend"
+},
+"amendment-10040346": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: 288A (tabled, not yet reached)",
+"type": "amend"
+},
+"amendment-10040347": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: 290A (tabled, not yet reached)",
+"type": "amend"
+},
+"amendment-10040348": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: 279N (tabled, not yet reached)",
+"type": "amend"
+},
+"amendment-10040469": {
+"next": null,
+"signatures": null,
+"stage": "withdrawn",
+"title": "Health Bill: 133A (withdrawn)",
+"type": "amend"
+},
+"amendment-10040698": {
+"next": null,
+"signatures": null,
+"stage": "agreed",
+"title": "Immigration and Asylum Bill: Amendment 30 (agreed)",
+"type": "amend"
+},
+"amendment-10040782": {
+"next": null,
+"signatures": null,
+"stage": "negatived on division",
+"title": "Immigration and Asylum Bill: NC18 (negatived on division)",
+"type": "amend"
+},
+"amendment-10040883": {
+"next": null,
+"signatures": null,
+"stage": "not called",
+"title": "Immigration and Asylum Bill: NC41 (not called)",
+"type": "amend"
+},
+"amendment-10040888": {
+"next": null,
+"signatures": null,
+"stage": "negatived on division",
+"title": "Immigration and Asylum Bill: NC54 (negatived on division)",
+"type": "amend"
+},
+"amendment-10040889": {
+"next": null,
+"signatures": null,
+"stage": "not called",
+"title": "Immigration and Asylum Bill: NC55 (not called)",
+"type": "amend"
+},
+"amendment-10040903": {
+"next": null,
+"signatures": null,
+"stage": "not called",
+"title": "Immigration and Asylum Bill: Amendment 43 (not called)",
+"type": "amend"
+},
+"amendment-10040932": {
+"next": null,
+"signatures": null,
+"stage": "not called",
+"title": "Immigration and Asylum Bill: Amendment 71 (not called)",
+"type": "amend"
+},
+"amendment-10040935": {
+"next": null,
+"signatures": null,
+"stage": "not called",
+"title": "Immigration and Asylum Bill: Amendment 72 (not called)",
+"type": "amend"
+},
+"amendment-10040941": {
+"next": null,
+"signatures": null,
+"stage": "not called",
+"title": "Immigration and Asylum Bill: NC64 (not called)",
+"type": "amend"
+},
+"amendment-10041712": {
+"next": null,
+"signatures": null,
+"stage": "tabled, not yet reached",
+"title": "Health Bill: 279QY (tabled, not yet reached)",
+"type": "amend"
+},
+"bill-4083": {
+"next": null,
+"signatures": null,
+"stage": "Consideration of Lords amendments",
+"title": "Courts and Tribunals Bill",
+"type": "bill"
+},
+"bill-4124": {
+"next": "2026-12-15",
+"signatures": null,
+"stage": "Committee stage",
+"title": "Health Bill",
+"type": "bill"
+},
+"bill-4144": {
+"next": null,
+"signatures": null,
+"stage": "Committee stage",
+"title": "Complications from Abortions (Annual Report) Bill [HL]",
+"type": "bill"
+},
+"bill-4156": {
+"next": null,
+"signatures": null,
+"stage": "Report stage",
+"title": "Infants, Parents and Carers Bill",
+"type": "bill"
+},
+"bill-4157": {
+"next": null,
+"signatures": null,
+"stage": "Concluded",
+"title": "Terminally Ill Adults (End of Life) Bill",
+"type": "bill"
+},
+"bill-4171": {
+"next": null,
+"signatures": null,
+"stage": "Committee stage",
+"title": "Relationships and Sex Education (Further Education Sector) Bill",
+"type": "bill"
+},
+"bill-4176": {
+"next": "2027-02-05",
+"signatures": null,
+"stage": "Report stage",
+"title": "Child-like Sexual Abuse Dolls (Offences) Bill",
+"type": "bill"
+},
+"bill-4178": {
+"next": "2027-04-23",
+"signatures": null,
+"stage": "2nd reading",
+"title": "Hospice Funding Bill",
+"type": "bill"
+},
+"bill-4254": {
+"next": "2027-01-06",
+"signatures": null,
+"stage": "2nd reading",
+"title": "Immigration and Asylum Bill",
+"type": "bill"
+},
+"bill-4277": {
+"next": null,
+"signatures": null,
+"stage": "1st reading",
+"title": "Registration of Stillbirths (England and Wales) Bill",
+"type": "bill"
+},
+"committee-10049": {
+"next": "2026-11-16",
+"signatures": null,
+"stage": "Evidence closed",
+"title": "Draft Conversion Practices Bill (Joint Committee): Draft Conversion Practices Bill (Inquiry), evidence closes 2026-11-16",
+"type": "evidence"
+},
+"committee-9764": {
+"next": "2026-10-08",
+"signatures": null,
+"stage": "Evidence closed",
+"title": "Public Accounts Committee: Digital ID (Inquiry), evidence closes 2026-10-08",
+"type": "evidence"
+},
+"committee-9927": {
+"next": "2026-09-01",
+"signatures": null,
+"stage": "Evidence closed",
+"title": "Human Rights (Joint Committee): Legislative Scrutiny: Immigration and Asylum Bill (Inquiry), evidence closes 2026-09-01",
+"type": "evidence"
+},
+"committee-9955": {
+"next": "2026-09-21",
+"signatures": null,
+"stage": "Evidence closed",
+"title": "Communications and Digital Committee: The Online Safety Act: implementation and impact (Inquiry), evidence closes 2026-09-21",
+"type": "evidence"
+},
+"consultation-government-consultations-ai-chatbots-closing-gaps-and-updating-the-": {
+"next": "2027-01-26",
+"signatures": null,
+"stage": "Open",
+"title": "AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties",
+"type": "consult"
+},
+"consultation-government-consultations-children-not-in-school-statutory-guidance": {
+"next": "2027-02-03",
+"signatures": null,
+"stage": "Open",
+"title": "Children not in school statutory guidance",
+"type": "consult"
+},
+"consultation-government-consultations-improving-help-and-child-protection-revise": {
+"next": "2026-09-04",
+"signatures": null,
+"stage": "Closed 2026-09-04",
+"title": "Improving help and child protection: revised framework",
+"type": "consult"
+},
+"consultation-government-consultations-send-reform-education-otherwise-than-at-sc": {
+"next": "2026-09-18",
+"signatures": null,
+"stage": "Closed 2026-09-18",
+"title": "SEND reform: education otherwise than at school",
+"type": "consult"
+},
+"consultation-government-consultations-tying-the-knot-reforming-weddings-law-in-e": {
+"next": "2026-09-24",
+"signatures": null,
+"stage": "Closed 2026-09-24",
+"title": "Tying the Knot: Reforming weddings law in England and Wales",
+"type": "consult"
+},
+"consultation-government-consultations-updating-foster-care-standards-and-guidanc": {
+"next": "2026-09-16",
+"signatures": null,
+"stage": "Closed 2026-09-16",
+"title": "Updating foster care standards and guidance",
+"type": "consult"
+},
+"division-2428": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #75 (270-286): Terminally Ill Adults (End of Life) Bill: Second Reading",
+"type": "vote"
+},
+"division-2434": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #76 (189-306): Courts and Tribunals Bill Report Stage: New Clause 25",
+"type": "vote"
+},
+"division-2435": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #77 (196-304): Courts and Tribunals Bill Report Stage: Amendment 1",
+"type": "vote"
+},
+"division-2436": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #78 (89-312): Courts and Tribunals Bill Report Stage: Amendment 18",
+"type": "vote"
+},
+"division-2437": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #79 (301-193): Courts and Tribunals Bill: Third Reading",
+"type": "vote"
+},
+"division-2482": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #123 (60-410): Immigration and Asylum Bill Report Stage: New Clause 18",
+"type": "vote"
+},
+"division-2483": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #124 (102-382): Immigration and Asylum Bill Report Stage: New Clause 50",
+"type": "vote"
+},
+"division-2484": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #125 (99-384): Immigration and Asylum Bill Report Stage: New Clause 54",
+"type": "vote"
+},
+"division-2485": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #126 (44-368): Immigration and Asylum Bill Report Stage: New Clause 62",
+"type": "vote"
+},
+"division-2486": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #127 (290-94): Immigration and Asylum Bill: Third Reading",
+"type": "vote"
+},
+"division-2525": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #163 (96-300): Opposition day: Curriculum review",
+"type": "vote"
+},
+"division-3746": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #1 (None-None): Courts and Tribunals Bill",
+"type": "vote"
+},
+"division-3747": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #2 (None-None): Courts and Tribunals Bill",
+"type": "vote"
+},
+"division-3748": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #3 (None-None): Courts and Tribunals Bill",
+"type": "vote"
+},
+"division-3749": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #4 (None-None): Courts and Tribunals Bill",
+"type": "vote"
+},
+"division-3750": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Division #5 (None-None): Courts and Tribunals Bill",
+"type": "vote"
+},
+"edm-66490": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "EDM 753: Right to peaceful protest against illegal immigration (Rupert Lowe, 5 signatures)",
+"type": "edm"
+},
+"edm-66949": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "EDM 1179: Opposition to lighting Belfast City Hall to promote abortion (Carla Lockhart, 1 signatures)",
+"type": "edm"
+},
+"edm-67024": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "EDM 1261: Islamophobia Awareness Month 2026 (No. 2) (Tom Morrison, 11 signatures)",
+"type": "edm"
+},
+"judgment-2026-EWCACiv1304": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Court of Appeal (Civil): Kofi Osei-Bonsu v Secretary of State for The Home Department [2026] EWCA Civ 1304",
+"type": "judgment"
+},
+"judgment-2026-EWCACiv1500": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Court of Appeal (Civil): Farooq, R (on the application of) v Secretary of State for the Home Department [2026] EWCA Civ 1500",
+"type": "judgment"
+},
+"judgment-2026-EWCACiv1501": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Court of Appeal (Civil): Secretary of State for the Home Department v Mohammed Mubeen Agha Aslam [2026] EWCA Civ 1501",
+"type": "judgment"
+},
+"judgment-2026-EWCACiv1542": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Court of Appeal (Civil): Secretary of State for the Home Department v Mahad Muumin [2026] EWCA Civ 1542",
+"type": "judgment"
+},
+"judgment-2026-EWCACiv1562": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Court of Appeal (Civil): Felix Ngole v Touchstone Leeds [2026] EWCA Civ 1562",
+"type": "judgment"
+},
+"judgment-2026-EWCACrim1240": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Court of Appeal (Criminal): R v Mark Acklom [2026] EWCA Crim 1240",
+"type": "judgment"
+},
+"judgment-2026-EWHC2427-Admin-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Administrative Court): Janet Simon, R (on the application of) v The Commissioner of The Police Metropolis [2026] EWHC 2427 (Admin)",
+"type": "judgment"
+},
+"judgment-2026-EWHC2437-Admin-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Administrative Court): Neil Cox v Director of Public Prosecutions [2026] EWHC 2437 (Admin)",
+"type": "judgment"
+},
+"judgment-2026-EWHC2449-Admin-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Administrative Court): Sex Matters, R (on the application of) v Director of Public Prosecutions [2026] EWHC 2449 (Admin)",
+"type": "judgment"
+},
+"judgment-2026-EWHC2821-KB-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (King's Bench): Victoria Rixon v Emily Barley & Ors [2026] EWHC 2821 (KB)",
+"type": "judgment"
+},
+"judgment-2026-EWHC2907-KB-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (King's Bench): Birmingham City Council v Ryan Bridge & Ors [2026] EWHC 2907 (KB)",
+"type": "judgment"
+},
+"judgment-2026-EWHC2967-Fam-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Family Division): Cheshire East Borough Council v M and Others (Publication of Judgment) [2026] EWHC 2967 (Fam)",
+"type": "judgment"
+},
+"judgment-2026-EWHC2976-Admin-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Administrative Court): Ali, R (on the application of) v General Medical Council [2026] EWHC 2976 (Admin)",
+"type": "judgment"
+},
+"judgment-2026-EWHC3038-Admin-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Administrative Court): Dr Cinderella Nonoo-Cohen v General Medical Council [2026] EWHC 3038 (Admin)",
+"type": "judgment"
+},
+"judgment-2026-EWHC3055-Admin-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Administrative Court): CBK, R (on the application of) v The Secretary of State for the Home Department & Anor [2026] EWHC 3055 (Admin)",
+"type": "judgment"
+},
+"judgment-2026-EWHC3059-Fam-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Family Division): BV (Medical Treatment: Disorder of Sexual Development), Re [2026] EWHC 3059 (Fam)",
+"type": "judgment"
+},
+"judgment-2026-EWHC3208-Admin-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Administrative Court): GB News Limited, R (on the application of) v The Office of Communications [2026] EWHC 3208 (Admin)",
+"type": "judgment"
+},
+"judgment-2026-EWHC3245-KB-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (King's Bench): Harriet Haynes v Paul Thomson & Anor [2026] EWHC 3245 (KB)",
+"type": "judgment"
+},
+"judgment-2026-EWHC3294-Admin-": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "High Court (Administrative Court): Bayswater Support Group & Ors, R (on the application of) v Health Research Authority & Anor [2026] EWHC 3294 (Admin)",
+"type": "judgment"
+},
+"oral-09F388D2-539E-4B0A-ABE2-D3195B14AF0E": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-11-02",
+"title": "Oral statement (Commons): Immigration: Earned Settlement",
+"type": "statement"
+},
+"oral-0C8106CE-E1E6-461A-9B19-1F594837BE54": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-11-11",
+"title": "Oral statement (Lords): Mobile Phones in Schools",
+"type": "statement"
+},
+"oral-30B4AD07-8ACF-462B-A262-B98157506439": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-09-08",
+"title": "Oral statement (Commons):  Online Safety",
+"type": "statement"
+},
+"oral-481B46BC-52A2-4A98-B45D-A1F3C527BBFB": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-11-16",
+"title": "Urgent Question (Commons): MOD Bicester: Asylum Accommodation",
+"type": "statement"
+},
+"oral-5D3D04DB-0971-4B22-B841-6414AAFAA8C9": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-11-02",
+"title": "Oral statement (Lords): Immigration: Earned Settlement",
+"type": "statement"
+},
+"oral-831DB6C1-AA98-45D8-866B-BFD03AC45E28": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-11-09",
+"title": "Private Notice Question (Lords): Rape and Serious Sexual Offences:  Jury Directions",
+"type": "statement"
+},
+"oral-9C92E259-4644-47B8-99A0-8FE5B91A607F": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-12-02",
+"title": "Private Notice Question (Lords): West Bank: Attacks on Churches  and Monasteries",
+"type": "statement"
+},
+"oral-E58E6EB3-F2D4-4E7C-A8C8-029FE03D8F18": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-11-12",
+"title": "Oral statement (Commons): Business of the House",
+"type": "statement"
+},
+"pet-761186": {
+"next": null,
+"signatures": 110767,
+"stage": "110,767 signatures",
+"title": "Add gynaecological conditions e.g. Endometriosis to Equality Act 2010 Guidance",
+"type": "pet"
+},
+"pet-770527": {
+"next": null,
+"signatures": 27968,
+"stage": "27,968 signatures (+23)",
+"title": "Disapprove the draft Equality Act 2010 guidance laid on 21 May 2026",
+"type": "pet"
+},
+"pet-772060": {
+"next": null,
+"signatures": 11830,
+"stage": "11,830 signatures (+901)",
+"title": "Fund routine screening for bacterial vaginosis (BV) during pregnancy.",
+"type": "pet"
+},
+"pet-772101": {
+"next": null,
+"signatures": 12737,
+"stage": "12,737 signatures",
+"title": "Make performing a Nazi salute a criminal offence in the UK",
+"type": "pet"
+},
+"pet-776894": {
+"next": null,
+"signatures": 6739,
+"stage": "6,739 signatures (+470)",
+"title": "Do not require tech manufacturers to detect nudity content on devices",
+"type": "pet"
+},
+"pet-777901": {
+"next": null,
+"signatures": 2483,
+"stage": "2,483 signatures (+5)",
+"title": "Fund free lifelong NHS prescriptions for organ transplant recipients",
+"type": "pet"
+},
+"pet-780527": {
+"next": null,
+"signatures": 11540,
+"stage": "11,540 signatures (+194)",
+"title": "Teach severe autism, non-verbal needs and sensory crises in PSHE⁠",
+"type": "pet"
+},
+"pet-781421": {
+"next": null,
+"signatures": 1955,
+"stage": "1,955 signatures (+16)",
+"title": "Require Children’s Faces to Be Hidden in Monetised and Publicly Shared Content",
+"type": "pet"
+},
+"pet-781598": {
+"next": null,
+"signatures": 46515,
+"stage": "46,515 signatures (+140)",
+"title": "Ban children & their likeness being used to promote pornography or adult-content",
+"type": "pet"
+},
+"pet-782964": {
+"next": null,
+"signatures": 442,
+"stage": "442 signatures (+82)",
+"title": "Require news organisations to give equal coverage for inaccurate reporting",
+"type": "pet"
+},
+"pet-783119": {
+"next": null,
+"signatures": 12684,
+"stage": "12,684 signatures (+753)",
+"title": "Require the NHS to include the womb in the organ donor list",
+"type": "pet"
+},
+"pet-784643": {
+"next": null,
+"signatures": 3776,
+"stage": "3,776 signatures (+1)",
+"title": "Review England’s organ donation opt-out exclusion for under-18s",
+"type": "pet"
+},
+"pet-784856": {
+"next": null,
+"signatures": 53261,
+"stage": "53,261 signatures (+28,124)",
+"title": "Social media ban for under-13s, not under-16s",
+"type": "pet"
+},
+"pet-785251": {
+"next": null,
+"signatures": 10357,
+"stage": "10,357 signatures",
+"title": "Recognise Myalgic Encephalomyelitis (ME/CFS) as an impairment under equality law",
+"type": "pet"
+},
+"pet-785354": {
+"next": null,
+"signatures": 30318,
+"stage": "30,318 signatures (+2,307)",
+"title": "Require all restaurants to provide non-religiously slaughtered meat options",
+"type": "pet"
+},
+"pet-785374": {
+"next": null,
+"signatures": 12109,
+"stage": "12,109 signatures (+1,638)",
+"title": "Ban LGBT+ conversion therapy and make it a criminal offence",
+"type": "pet"
+},
+"pet-785760": {
+"next": null,
+"signatures": 2715,
+"stage": "2,715 signatures (+35)",
+"title": "Repeal and replace the 2026 ban on depictions of suffocation in pornography",
+"type": "pet"
+},
+"pet-787203": {
+"next": null,
+"signatures": 430,
+"stage": "430 signatures (+319)",
+"title": "Ban euthanasia of healthy pets unless for medical or severe safety reasons",
+"type": "pet"
+},
+"pq-1925776": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-08-04",
+"title": "PQ 17083 (Commons): Immigration Controls: EU Countries, answered 2026-08-04",
+"type": "pq"
+},
+"pq-1927240": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-07-28",
+"title": "PQ 18195 (Commons): Anti-muslim Hatred/islamophobia Definition Working Group, answered 2026-07-28",
+"type": "pq"
+},
+"pq-1927319": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-08-13",
+"title": "PQ HL2008 (Lords): Electric Bicycles and Electric Scooters: Safety, answered 2026-08-13",
+"type": "pq"
+},
+"pq-1927324": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-08-13",
+"title": "PQ HL2007 (Lords): Electric Bicycles and Electric Scooters: Safety, answered 2026-08-13",
+"type": "pq"
+},
+"pq-1928400": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-16",
+"title": "PQ 19162 (Commons): Civil Service: Gender Recognition, answered 2026-09-16",
+"type": "pq"
+},
+"pq-1928501": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-07-29",
+"title": "PQ HL2158 (Lords): Anti-Muslim Hostility, answered 2026-07-29",
+"type": "pq"
+},
+"pq-1928502": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-07-29",
+"title": "PQ HL2157 (Lords): Anti-Muslim Hostility, answered 2026-07-29",
+"type": "pq"
+},
+"pq-1928697": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-23",
+"title": "PQ 19502 (Commons): Social Media: Children, answered 2026-09-23",
+"type": "pq"
+},
+"pq-1928782": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-10",
+"title": "PQ 19644 (Commons): Electronic Funds Transfer: Fraud, answered 2026-09-10",
+"type": "pq"
+},
+"pq-1928830": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 19674 (Commons): Conversion Therapy: Victim Support Schemes, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1928832": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 19675 (Commons): Conversion Therapy: Victim Support Schemes, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1928836": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 19676 (Commons): Conversion Therapy: Victim Support Schemes, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1928837": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 19677 (Commons): Conversion Therapy: Victim Support Schemes, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1928847": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 19680 (Commons): Conversion Therapy: Prosecutions, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1928853": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-14",
+"title": "PQ 19682 (Commons): Conversion Therapy: Prosecutions, answered 2026-09-14",
+"type": "pq"
+},
+"pq-1928855": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 19683 (Commons): Conversion Therapy, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1929057": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-07-31",
+"title": "PQ HL2208 (Lords): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-07-31",
+"type": "pq"
+},
+"pq-1929061": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-07-30",
+"title": "PQ HL2182 (Lords): Internet: Age Assurance, answered 2026-07-30",
+"type": "pq"
+},
+"pq-1929415": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-08-03",
+"title": "PQ HL2302 (Lords): Deportation, answered 2026-08-03",
+"type": "pq"
+},
+"pq-1929502": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-08-04",
+"title": "PQ HL2377 (Lords): Independent Inquiry into Grooming Gangs, answered 2026-08-04",
+"type": "pq"
+},
+"pq-1929769": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-08-11",
+"title": "PQ HL2723 (Lords): Social Security Benefits: Foreign Nationals, answered 2026-08-11",
+"type": "pq"
+},
+"pq-1930516": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 20075 (Commons): Government Departments: Public Lavatories, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1930603": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 20162 (Commons): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1930734": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 20250 (Commons): Minister for Equalities, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1930856": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 20372 (Commons): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1930912": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-13",
+"title": "PQ 20542 (Commons): Civil Servants: LGBT+ People, answered 2026-10-13",
+"type": "pq"
+},
+"pq-1931056": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 20485 (Commons): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1931080": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 20596 (Commons): Anti-Muslim Hostility, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1931307": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-23",
+"title": "PQ 20823 (Commons): Civil Servants: Transgender People, answered 2026-09-23",
+"type": "pq"
+},
+"pq-1931429": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 20945 (Commons): Proof of Identity: Digital Technology, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1932377": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-16",
+"title": "PQ 21798 (Commons): ICT: Child Sexual Abuse Material, answered 2026-09-16",
+"type": "pq"
+},
+"pq-1932848": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-14",
+"title": "PQ 22290 (Commons): Intimate Image Abuse: Children, answered 2026-09-14",
+"type": "pq"
+},
+"pq-1933011": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 22508 (Commons): Religion: Education, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1933012": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 22509 (Commons): Religion: Education, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1933015": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 22512 (Commons): Religion: Education, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1933016": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 22513 (Commons): Religion: Education, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1933246": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-10",
+"title": "PQ 22758 (Commons): LGBT+ People: Heywood and Middleton North, answered 2026-09-10",
+"type": "pq"
+},
+"pq-1934115": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 23743 (Commons): Terminally Ill Adults (End of Life) Bill, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1934116": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-25",
+"title": "PQ 23744 (Commons): Terminally Ill Adults (End of Life) Bill, answered 2026-09-25",
+"type": "pq"
+},
+"pq-1934375": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-10",
+"title": "PQ 23899 (Commons): Home Office: Mayor of Greater Manchester, answered 2026-09-10",
+"type": "pq"
+},
+"pq-1935613": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-10",
+"title": "PQ 25013 (Commons): Knives: Sales, answered 2026-09-10",
+"type": "pq"
+},
+"pq-1936173": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-09",
+"title": "PQ 25688 (Commons): Gibraltar: Immigration Controls, answered 2026-09-09",
+"type": "pq"
+},
+"pq-1936175": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-09",
+"title": "PQ 25690 (Commons): Gibraltar: Immigration Controls, answered 2026-09-09",
+"type": "pq"
+},
+"pq-1936296": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 25895 (Commons): Undocumented Migrants: English Channel, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1936300": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 25899 (Commons): Undocumented Migrants: English Channel, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1936312": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 25911 (Commons): Undocumented Migrants: Deportation, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1936357": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 25797 (Commons): Deportation: Albania, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1936527": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-14",
+"title": "PQ HL2863 (Lords): Zimbabwe: Refugees, answered 2026-10-14",
+"type": "pq"
+},
+"pq-1936536": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-14",
+"title": "PQ HL2819 (Lords): Undocumented Migrants: Boats, answered 2026-09-14",
+"type": "pq"
+},
+"pq-1936538": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-14",
+"title": "PQ HL2818 (Lords): Immigration Controls: Boats, answered 2026-09-14",
+"type": "pq"
+},
+"pq-1936539": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-14",
+"title": "PQ HL2817 (Lords): Immigration Controls: Boats, answered 2026-09-14",
+"type": "pq"
+},
+"pq-1936606": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-15",
+"title": "PQ HL2854 (Lords): Immigration, answered 2026-09-15",
+"type": "pq"
+},
+"pq-1936663": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-15",
+"title": "PQ HL2950 (Lords): Immigration and Asylum Bill, answered 2026-09-15",
+"type": "pq"
+},
+"pq-1936709": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-21",
+"title": "PQ 26106 (Commons): Internet: Age Assurance, answered 2026-09-21",
+"type": "pq"
+},
+"pq-1936710": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-21",
+"title": "PQ 26107 (Commons): Internet: Age Assurance, answered 2026-09-21",
+"type": "pq"
+},
+"pq-1936730": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 26030 (Commons): Hospices: Finance, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1936732": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 26032 (Commons): Hospices: Finance, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1936733": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 26033 (Commons): Hospices: Employers' Contributions, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1936761": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-09",
+"title": "PQ 26098 (Commons): Disability: Hate Crime, answered 2026-09-09",
+"type": "pq"
+},
+"pq-1936854": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-09",
+"title": "PQ 26204 (Commons): Asylum: East Midlands, answered 2026-09-09",
+"type": "pq"
+},
+"pq-1936857": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 26205 (Commons): Offenders: Repatriation, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1936933": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-15",
+"title": "PQ HL2919 (Lords): Undocumented Migrants: Boats, answered 2026-09-15",
+"type": "pq"
+},
+"pq-1936958": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 26162 (Commons): Asylum, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1937314": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-07",
+"title": "PQ 26619 (Commons): Internet: Age Assurance, answered 2026-09-07",
+"type": "pq"
+},
+"pq-1937620": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-10",
+"title": "PQ 26783 (Commons): Asylum: Transport, answered 2026-09-10",
+"type": "pq"
+},
+"pq-1937629": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-08",
+"title": "PQ 26682 (Commons): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-09-08",
+"type": "pq"
+},
+"pq-1937673": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-09",
+"title": "PQ 26718 (Commons): Offenders: Deportation, answered 2026-09-09",
+"type": "pq"
+},
+"pq-1937674": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-10",
+"title": "PQ 26719 (Commons): Offenders: Deportation, answered 2026-09-10",
+"type": "pq"
+},
+"pq-1937699": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ HL3016 (Lords): Offenders: Deportation, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1938026": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-10",
+"title": "PQ 27030 (Commons): Asylum: Housing, answered 2026-09-10",
+"type": "pq"
+},
+"pq-1938027": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 27031 (Commons): Asylum: Housing, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1938077": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 27221 (Commons): Pakistan: Deportation, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1938192": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 27103 (Commons): Undocumented Migrants: Boats, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1938278": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 27238 (Commons): Undocumented Migrants: English Channel, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1938356": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-09",
+"title": "PQ 27298 (Commons): Asylum: North West, answered 2026-09-09",
+"type": "pq"
+},
+"pq-1938359": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-09",
+"title": "PQ 27299 (Commons): Asylum: North West, answered 2026-09-09",
+"type": "pq"
+},
+"pq-1938472": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-15",
+"title": "PQ 27452 (Commons): Children: Religious Hatred, answered 2026-09-15",
+"type": "pq"
+},
+"pq-1938676": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 27682 (Commons): Palliative Care: Eligibility, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1938697": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-15",
+"title": "PQ 27673 (Commons): Undocumented Migrants: English Channel, answered 2026-09-15",
+"type": "pq"
+},
+"pq-1938705": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-15",
+"title": "PQ 27584 (Commons): Surrogacy, answered 2026-09-15",
+"type": "pq"
+},
+"pq-1938820": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 27773 (Commons): Education: Religion, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1938821": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-11",
+"title": "PQ 27774 (Commons): Education: Religion and Science, answered 2026-09-11",
+"type": "pq"
+},
+"pq-1938961": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-21",
+"title": "PQ HL3179 (Lords): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-09-21",
+"type": "pq"
+},
+"pq-1938966": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-22",
+"title": "PQ HL3177 (Lords): Anti-Muslim Hostility, answered 2026-09-22",
+"type": "pq"
+},
+"pq-1939210": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 27886 (Commons): Georgia: Surrogacy, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1939248": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-14",
+"title": "PQ 27883 (Commons): Euthanasia, answered 2026-10-14",
+"type": "pq"
+},
+"pq-1939310": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-15",
+"title": "PQ 28067 (Commons): Surrogacy, answered 2026-09-15",
+"type": "pq"
+},
+"pq-1939534": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-16",
+"title": "PQ HL3281 (Lords): Palliative Care: Liverpool, answered 2026-09-16",
+"type": "pq"
+},
+"pq-1939535": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-16",
+"title": "PQ HL3280 (Lords): Palliative Care: Liverpool, answered 2026-09-16",
+"type": "pq"
+},
+"pq-1939536": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-16",
+"title": "PQ HL3279 (Lords): Palliative Care, answered 2026-09-16",
+"type": "pq"
+},
+"pq-1939537": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-16",
+"title": "PQ HL3278 (Lords): Palliative Care, answered 2026-09-16",
+"type": "pq"
+},
+"pq-1939580": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-22",
+"title": "PQ HL3258 (Lords): Anti-muslim Hostility, answered 2026-09-22",
+"type": "pq"
+},
+"pq-1939598": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-16",
+"title": "PQ HL3282 (Lords): Palliative Care: Liverpool, answered 2026-09-16",
+"type": "pq"
+},
+"pq-1939671": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28413 (Commons): Asylum: Housing, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1939674": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28416 (Commons): Asylum: Housing, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1939675": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28417 (Commons): Asylum: Housing, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1939676": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28418 (Commons): Asylum: Housing, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1939706": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28324 (Commons): Hospices: Health Services, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1939739": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-14",
+"title": "PQ 28437 (Commons): Prayer: Public Places, answered 2026-09-14",
+"type": "pq"
+},
+"pq-1939740": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28438 (Commons): Asylum: Housing, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1939742": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-02",
+"title": "PQ 28440 (Commons): Anti-Muslim Hostility, answered 2026-10-02",
+"type": "pq"
+},
+"pq-1939750": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28447 (Commons): Asylum: Housing, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1939795": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-14",
+"title": "PQ 28351 (Commons): Offenders: Foreign Nationals, answered 2026-09-14",
+"type": "pq"
+},
+"pq-1939958": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28521 (Commons): Immigration, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1940044": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-23",
+"title": "PQ HL3306 (Lords): Undocumented Migrants: Republic of Ireland, answered 2026-09-23",
+"type": "pq"
+},
+"pq-1940046": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-23",
+"title": "PQ HL3305 (Lords): Undocumented Migrants: Republic of Ireland, answered 2026-09-23",
+"type": "pq"
+},
+"pq-1940056": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-24",
+"title": "PQ HL3365 (Lords): Religious Broadcasting, answered 2026-09-24",
+"type": "pq"
+},
+"pq-1940069": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ HL3341 (Lords): Gender Dysphoria: Health Services, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1940070": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ HL3340 (Lords): Gender Dysphoria: Health Services, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1940071": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ HL3339 (Lords): Gender Dysphoria: Health Services, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1940072": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ HL3338 (Lords): Gender Dysphoria: Health Services, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1940073": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ HL3337 (Lords): Gender Dysphoria: Health Services, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1940172": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-21",
+"title": "PQ 28860 (Commons): Immigration, answered 2026-09-21",
+"type": "pq"
+},
+"pq-1940174": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-21",
+"title": "PQ 28862 (Commons): Deportation, answered 2026-09-21",
+"type": "pq"
+},
+"pq-1940309": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28868 (Commons): Hospices: Finance, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1940310": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-17",
+"title": "PQ 28869 (Commons): Hospices: Finance, answered 2026-09-17",
+"type": "pq"
+},
+"pq-1940321": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-21",
+"title": "PQ 28676 (Commons): Demonstrations: Anti-Muslim Hostility, answered 2026-09-21",
+"type": "pq"
+},
+"pq-1940328": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-21",
+"title": "PQ 28678 (Commons): Anti-Muslim Hostility, answered 2026-09-21",
+"type": "pq"
+},
+"pq-1940527": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-21",
+"title": "PQ 28964 (Commons): Asylum: Audlem, answered 2026-09-21",
+"type": "pq"
+},
+"pq-1940528": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-21",
+"title": "PQ 28965 (Commons): Asylum: Audlem, answered 2026-09-21",
+"type": "pq"
+},
+"pq-1940529": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-24",
+"title": "PQ 28966 (Commons): Asylum: Audlem, answered 2026-09-24",
+"type": "pq"
+},
+"pq-1940530": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-24",
+"title": "PQ 28967 (Commons): Asylum: Housing, answered 2026-09-24",
+"type": "pq"
+},
+"pq-1941544": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-22",
+"title": "PQ 29116 (Commons): Offences against Children, answered 2026-09-22",
+"type": "pq"
+},
+"pq-1941591": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-04",
+"title": "PQ 29155 (Commons): Women: Public Places, answered 2026-12-04",
+"type": "pq"
+},
+"pq-1941600": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-20",
+"title": "PQ 29158 (Commons): Gender Based Violence: Undocumented Migrants, answered 2026-11-20",
+"type": "pq"
+},
+"pq-1941602": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-24",
+"title": "PQ 29159 (Commons): Gender Based Violence: Undocumented Migrants, answered 2026-09-24",
+"type": "pq"
+},
+"pq-1941604": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-22",
+"title": "PQ 29160 (Commons): Gender Based Violence: Undocumented Migrants, answered 2026-09-22",
+"type": "pq"
+},
+"pq-1941605": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-18",
+"title": "PQ 29161 (Commons): Offences against Children: Asylum, answered 2026-09-18",
+"type": "pq"
+},
+"pq-1941608": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 29162 (Commons): Gender Based Violence: Undocumented Migrants, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1941610": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-22",
+"title": "PQ 29163 (Commons): Victims: Women, answered 2026-09-22",
+"type": "pq"
+},
+"pq-1941612": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-12",
+"title": "PQ 29164 (Commons): Gender Based Violence: Undocumented Migrants, answered 2026-11-12",
+"type": "pq"
+},
+"pq-1941614": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-22",
+"title": "PQ 29165 (Commons): Gender Based Violence: Undocumented Migrants, answered 2026-09-22",
+"type": "pq"
+},
+"pq-1941620": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-12",
+"title": "PQ 29167 (Commons): Gender Based Violence: Undocumented Migrants, answered 2026-11-12",
+"type": "pq"
+},
+"pq-1941627": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-13",
+"title": "PQ 29144 (Commons): Offenders: Deportation, answered 2026-10-13",
+"type": "pq"
+},
+"pq-1941766": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-28",
+"title": "PQ HL3453 (Lords): Gender Dysphoria: Puberty Suppressing Hormones, answered 2026-09-28",
+"type": "pq"
+},
+"pq-1941767": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-28",
+"title": "PQ HL3452 (Lords): Gender Dysphoria: Health Services, answered 2026-09-28",
+"type": "pq"
+},
+"pq-1941768": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-18",
+"title": "PQ HL3451 (Lords): Gender Dysphoria: Health Services, answered 2026-09-18",
+"type": "pq"
+},
+"pq-1941769": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-18",
+"title": "PQ HL3450 (Lords): Gender Dysphoria: Health Services, answered 2026-09-18",
+"type": "pq"
+},
+"pq-1941770": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-18",
+"title": "PQ HL3449 (Lords): Gender Dysphoria: Health Services, answered 2026-09-18",
+"type": "pq"
+},
+"pq-1941771": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-18",
+"title": "PQ HL3448 (Lords): Gender Dysphoria: Health Services, answered 2026-09-18",
+"type": "pq"
+},
+"pq-1942151": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-28",
+"title": "PQ HL3477 (Lords): Visas: Overseas Students, answered 2026-09-28",
+"type": "pq"
+},
+"pq-1942255": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-13",
+"title": "PQ 29396 (Commons): Surrogacy: Reform, answered 2026-10-13",
+"type": "pq"
+},
+"pq-1942256": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-13",
+"title": "PQ 29397 (Commons): Child Rearing: Surrogacy, answered 2026-10-13",
+"type": "pq"
+},
+"pq-1942257": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-13",
+"title": "PQ 29398 (Commons): Surrogacy: Reform, answered 2026-10-13",
+"type": "pq"
+},
+"pq-1942258": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-13",
+"title": "PQ 29399 (Commons): Surrogacy, answered 2026-10-13",
+"type": "pq"
+},
+"pq-1942259": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-13",
+"title": "PQ 29400 (Commons): Surrogacy, answered 2026-10-13",
+"type": "pq"
+},
+"pq-1942261": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-13",
+"title": "PQ 29402 (Commons): Surrogacy, answered 2026-10-13",
+"type": "pq"
+},
+"pq-1942349": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-12",
+"title": "PQ 29439 (Commons): Asylum: Temporary Accommodation, answered 2026-10-12",
+"type": "pq"
+},
+"pq-1942399": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-13",
+"title": "PQ 29638 (Commons): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-10-13",
+"type": "pq"
+},
+"pq-1942413": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-15",
+"title": "PQ 29558 (Commons): Anti-Muslim Hostility, answered 2026-10-15",
+"type": "pq"
+},
+"pq-1942703": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-21",
+"title": "PQ 29853 (Commons): Asylum: Temporary Accommodation, answered 2026-10-21",
+"type": "pq"
+},
+"pq-1943585": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-29",
+"title": "PQ HL3535 (Lords): Undocumented Migrants: English Channel, answered 2026-09-29",
+"type": "pq"
+},
+"pq-1943746": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-28",
+"title": "PQ HL3680 (Lords): Terminally Ill Adults (End of Life) Bill, answered 2026-09-28",
+"type": "pq"
+},
+"pq-1943747": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-09-28",
+"title": "PQ HL3679 (Lords): Terminally Ill Adults (End of Life) Bill, answered 2026-09-28",
+"type": "pq"
+},
+"pq-1943767": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-02",
+"title": "PQ HL3714 (Lords): Gender Dysphoria: Hormone Treatments, answered 2026-10-02",
+"type": "pq"
+},
+"pq-1943768": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-02",
+"title": "PQ HL3713 (Lords): Prescriptions, answered 2026-10-02",
+"type": "pq"
+},
+"pq-1943769": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-02",
+"title": "PQ HL3712 (Lords): Gender Dysphoria: Clinics, answered 2026-10-02",
+"type": "pq"
+},
+"pq-1943770": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-02",
+"title": "PQ HL3711 (Lords): Gender Dysphoria: Hormone Treatments, answered 2026-10-02",
+"type": "pq"
+},
+"pq-1943771": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-02",
+"title": "PQ HL3710 (Lords): Puberty Suppressing Hormones, answered 2026-10-02",
+"type": "pq"
+},
+"pq-1944110": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-19",
+"title": "PQ HL3839 (Lords): Gender Dysphoria: Puberty Suppressing Hormones, answered 2026-10-19",
+"type": "pq"
+},
+"pq-1944143": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-19",
+"title": "PQ HL3787 (Lords): Immigration: France, answered 2026-10-19",
+"type": "pq"
+},
+"pq-1944345": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-23",
+"title": "PQ 30513 (Commons): Anti-Muslim Hostility, answered 2026-10-23",
+"type": "pq"
+},
+"pq-1944398": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-22",
+"title": "PQ 30654 (Commons): Conversion Therapy: Prosecutions, answered 2026-10-22",
+"type": "pq"
+},
+"pq-1944732": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ 30931 (Commons): Anti-Muslim Hostility, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1944877": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-16",
+"title": "PQ 30953 (Commons): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-11-16",
+"type": "pq"
+},
+"pq-1945197": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-22",
+"title": "PQ 31475 (Commons): Conversion Therapy: Prosecutions, answered 2026-10-22",
+"type": "pq"
+},
+"pq-1945684": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-19",
+"title": "PQ 31899 (Commons): People Smuggling: France, answered 2026-10-19",
+"type": "pq"
+},
+"pq-1945790": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-19",
+"title": "PQ 32000 (Commons): Undocumented Migrants: France, answered 2026-10-19",
+"type": "pq"
+},
+"pq-1946143": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-19",
+"title": "PQ 32156 (Commons): Asylum: France, answered 2026-10-19",
+"type": "pq"
+},
+"pq-1946433": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-19",
+"title": "PQ 32653 (Commons): Hate Crime: Prosecutions, answered 2026-10-19",
+"type": "pq"
+},
+"pq-1946639": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ 32830 (Commons): Civil Servants: LGBT+ People, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1947283": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-16",
+"title": "PQ 33378 (Commons): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-11-16",
+"type": "pq"
+},
+"pq-1947724": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-22",
+"title": "PQ 33707 (Commons): Asylum, answered 2026-10-22",
+"type": "pq"
+},
+"pq-1947762": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-15",
+"title": "PQ 33745 (Commons): Asylum: Hotels, answered 2026-10-15",
+"type": "pq"
+},
+"pq-1948716": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-21",
+"title": "PQ 34611 (Commons): Religion: Education, answered 2026-10-21",
+"type": "pq"
+},
+"pq-1949317": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-22",
+"title": "PQ HL4107 (Lords): Gender Dysphoria: Surgery, answered 2026-10-22",
+"type": "pq"
+},
+"pq-1949321": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-22",
+"title": "PQ HL4106 (Lords): Gender Dysphoria: Health Services, answered 2026-10-22",
+"type": "pq"
+},
+"pq-1949324": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-22",
+"title": "PQ HL4105 (Lords): Gender Dysphoria: Health Services, answered 2026-10-22",
+"type": "pq"
+},
+"pq-1949333": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-22",
+"title": "PQ HL4111 (Lords): Gender Dysphoria: Surgery, answered 2026-10-22",
+"type": "pq"
+},
+"pq-1949486": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-23",
+"title": "PQ 35131 (Commons): Offences against Children: Artificial Intelligence, answered 2026-10-23",
+"type": "pq"
+},
+"pq-1949487": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 35132 (Commons): Pornography: Artificial Intelligence, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1949488": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-23",
+"title": "PQ 35133 (Commons): Internet: Safety, answered 2026-10-23",
+"type": "pq"
+},
+"pq-1949564": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-23",
+"title": "PQ 35209 (Commons): Internet: Children, answered 2026-10-23",
+"type": "pq"
+},
+"pq-1950036": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-02",
+"title": "PQ 35625 (Commons): Surrogacy, answered 2026-11-02",
+"type": "pq"
+},
+"pq-1950172": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-23",
+"title": "PQ 35760 (Commons): Knives: Sales, answered 2026-10-23",
+"type": "pq"
+},
+"pq-1950326": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-22",
+"title": "PQ 35797 (Commons): Asylum: MOD Bicester, answered 2026-10-22",
+"type": "pq"
+},
+"pq-1950810": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-10-20",
+"title": "PQ 901602 (Commons): Surrogacy: Domicile, answered 2026-10-20",
+"type": "pq"
+},
+"pq-1950910": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ 36307 (Commons): Police: France, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1951341": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-02",
+"title": "PQ HL4346 (Lords): Children in Care: Education, answered 2026-11-02",
+"type": "pq"
+},
+"pq-1951715": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-19",
+"title": "PQ 36979 (Commons): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-11-19",
+"type": "pq"
+},
+"pq-1951726": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 36990 (Commons): Anti-Muslim hostility, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1951727": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 36991 (Commons): Anti-Muslim Hostility, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1951988": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-04",
+"title": "PQ HL4408 (Lords): Qatar: Baha'i Faith, answered 2026-11-04",
+"type": "pq"
+},
+"pq-1952102": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-04",
+"title": "PQ 37238 (Commons): Puberty Suppressing Hormones: Clinical Trials, answered 2026-11-04",
+"type": "pq"
+},
+"pq-1952137": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 37273 (Commons): Children: Conversion Therapy, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1952138": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 37274 (Commons): Children: Conversion Therapy, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1952139": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 37275 (Commons): Children: Conversion Therapy, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1952409": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-06",
+"title": "PQ HL4418 (Lords): European Convention on Human Rights, answered 2026-11-06",
+"type": "pq"
+},
+"pq-1952426": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-13",
+"title": "PQ HL4430 (Lords): Anti-Muslim Hostility, answered 2026-11-13",
+"type": "pq"
+},
+"pq-1952445": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-03",
+"title": "PQ HL4449 (Lords): Puberty Suppressing Hormones: Clinical Trials, answered 2026-11-03",
+"type": "pq"
+},
+"pq-1952446": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-03",
+"title": "PQ HL4448 (Lords): Puberty Suppressing Hormones: Clinical Trials, answered 2026-11-03",
+"type": "pq"
+},
+"pq-1952447": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-03",
+"title": "PQ HL4447 (Lords): Puberty Suppressing Hormones: Clinical Trials, answered 2026-11-03",
+"type": "pq"
+},
+"pq-1952448": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-03",
+"title": "PQ HL4446 (Lords): Puberty Suppressing Hormones: Clinical Trials, answered 2026-11-03",
+"type": "pq"
+},
+"pq-1952449": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-03",
+"title": "PQ HL4445 (Lords): Puberty Suppressing Hormones: Clinical Trials, answered 2026-11-03",
+"type": "pq"
+},
+"pq-1952891": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ HL4537 (Lords): Anti-Muslim Hatred/Islamophobia Definition Working Group, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1952895": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-09",
+"title": "PQ HL4559 (Lords): Children: Abuse, answered 2026-11-09",
+"type": "pq"
+},
+"pq-1952896": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-09",
+"title": "PQ HL4558 (Lords): Children: Abuse, answered 2026-11-09",
+"type": "pq"
+},
+"pq-1952937": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-03",
+"title": "PQ HL4550 (Lords): Gender Dysphoria: Health Services, answered 2026-11-03",
+"type": "pq"
+},
+"pq-1953066": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-02",
+"title": "PQ 37854 (Commons): Religion: Curriculum, answered 2026-11-02",
+"type": "pq"
+},
+"pq-1953143": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-02",
+"title": "PQ 37931 (Commons): Gender Recognition, answered 2026-11-02",
+"type": "pq"
+},
+"pq-1953255": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ 38043 (Commons): Migrants, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1953256": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ 38044 (Commons): Migrants, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1953257": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ 38045 (Commons): Migrants, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1953258": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ 38046 (Commons): Migrants, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1953709": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-02",
+"title": "PQ 38419 (Commons): Abortion: Protest, answered 2026-11-02",
+"type": "pq"
+},
+"pq-1953954": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-03",
+"title": "PQ 38664 (Commons): Asylum and Migrants: Offenders, answered 2026-11-03",
+"type": "pq"
+},
+"pq-1954063": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-03",
+"title": "PQ HL4607 (Lords): Puberty Suppressing Hormones: Clinical Trials, answered 2026-11-03",
+"type": "pq"
+},
+"pq-1954356": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 38967 (Commons): Conversion Therapy, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1954358": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-10",
+"title": "PQ 38969 (Commons): Conversion Therapy: British Nationals Abroad, answered 2026-11-10",
+"type": "pq"
+},
+"pq-1954359": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ 38970 (Commons): Conversion Therapy, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1954407": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-05",
+"title": "PQ 39018 (Commons): Asylum, answered 2026-11-05",
+"type": "pq"
+},
+"pq-1954409": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-05",
+"title": "PQ 39020 (Commons): Asylum: Housing, answered 2026-11-05",
+"type": "pq"
+},
+"pq-1954458": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-03",
+"title": "PQ 39069 (Commons): Asylum: Housing, answered 2026-11-03",
+"type": "pq"
+},
+"pq-1954519": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-08",
+"title": "PQ 39130 (Commons): Anti-Muslim Hatred/islamophobia Definition Working Group, answered 2026-12-08",
+"type": "pq"
+},
+"pq-1954744": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-04",
+"title": "PQ 39262 (Commons): Asylum: Housing, answered 2026-11-04",
+"type": "pq"
+},
+"pq-1954748": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-06",
+"title": "PQ 39266 (Commons): Asylum: Crowborough Training Camp and MOD Wethersfield, answered 2026-11-06",
+"type": "pq"
+},
+"pq-1955063": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ HL4716 (Lords): Empty Dwelling Management Orders: Asylum, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1955068": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-04",
+"title": "PQ HL4752 (Lords): Age Assurance: Technology, answered 2026-11-04",
+"type": "pq"
+},
+"pq-1955103": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-05",
+"title": "PQ 39555 (Commons): Offenders: Deportation, answered 2026-11-05",
+"type": "pq"
+},
+"pq-1955185": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-04",
+"title": "PQ 39637 (Commons): Refugees: Sponsorship, answered 2026-11-04",
+"type": "pq"
+},
+"pq-1955937": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-10",
+"title": "PQ 40262 (Commons): Migrants: Deportation, answered 2026-11-10",
+"type": "pq"
+},
+"pq-1956387": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ HL4857 (Lords): Asylum: Military Bases, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1956388": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ HL4856 (Lords): Asylum: MOD Wethersfield, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1956391": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ HL4915 (Lords): Petitions: Hospices, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1956547": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ 40660 (Commons): Internet: Age Assurance, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1956569": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ 40682 (Commons): Video Games: Offences against Children, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1956590": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-12",
+"title": "PQ 40703 (Commons): Palliative Care: Greater London, answered 2026-11-12",
+"type": "pq"
+},
+"pq-1956751": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ 40864 (Commons): Liver Diseases: Transplant Surgery, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1956752": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ 40865 (Commons): Liver Diseases: Transplant Surgery, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1956753": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-11",
+"title": "PQ 40866 (Commons): Liver Diseases: Transplant Surgery, answered 2026-11-11",
+"type": "pq"
+},
+"pq-1956781": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-12",
+"title": "PQ 40894 (Commons): Asylum: Crowborough Training Camp, answered 2026-11-12",
+"type": "pq"
+},
+"pq-1956838": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-12",
+"title": "PQ 40951 (Commons): Asylum: France, answered 2026-11-12",
+"type": "pq"
+},
+"pq-1956996": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ HL4952 (Lords): Independent National Maternity and Neonatal Investigation, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1956998": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ HL4951 (Lords): Independent National Maternity and Neonatal Investigation, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1957003": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ HL4950 (Lords): Independent National Maternity and Neonatal Investigation, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1957005": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ HL4949 (Lords): Independent National Maternity and Neonatal Investigation, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1957019": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-20",
+"title": "PQ HL4928 (Lords): Undocumented Migrants: Deportation, answered 2026-11-20",
+"type": "pq"
+},
+"pq-1957021": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ HL4926 (Lords): Undocumented Migrants: English Channel, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1957034": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ HL4956 (Lords): Online Dating: Age Assurance, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1957036": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ HL4954 (Lords): Internet: Age Assurance, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1957042": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ HL4953 (Lords): Online Dating: Age Assurance, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1957606": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-20",
+"title": "PQ 41224 (Commons): Puberty Suppressing Hormones: Clinical Trials, answered 2026-11-20",
+"type": "pq"
+},
+"pq-1957607": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-20",
+"title": "PQ 41225 (Commons): Puberty Suppressing Hormones: Clinical Trials, answered 2026-11-20",
+"type": "pq"
+},
+"pq-1957622": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 41240 (Commons): Toys and Games: Artificial Intelligence, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1957853": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-24",
+"title": "PQ 41471 (Commons): Transplant Surgery: Coronavirus, answered 2026-11-24",
+"type": "pq"
+},
+"pq-1957854": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-24",
+"title": "PQ 41472 (Commons): Heart Diseases and Respiratory Diseases: Transplant Surgery, answered 2026-11-24",
+"type": "pq"
+},
+"pq-1957857": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-24",
+"title": "PQ 41475 (Commons): Heart Diseases and Respiratory Diseases: Transplant Surgery, answered 2026-11-24",
+"type": "pq"
+},
+"pq-1957858": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-24",
+"title": "PQ 41476 (Commons): Heart Diseases and Respiratory Diseases: Transplant Surgery, answered 2026-11-24",
+"type": "pq"
+},
+"pq-1957937": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-07",
+"title": "PQ 41555 (Commons): Anti-Muslim Hostility, answered 2026-12-07",
+"type": "pq"
+},
+"pq-1957938": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-07",
+"title": "PQ 41556 (Commons): Anti-Muslim Hostility, answered 2026-12-07",
+"type": "pq"
+},
+"pq-1957939": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-07",
+"title": "PQ 41557 (Commons): Anti-Muslim Hostility, answered 2026-12-07",
+"type": "pq"
+},
+"pq-1957940": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-07",
+"title": "PQ 41558 (Commons): Anti-Muslim Hostility, answered 2026-12-07",
+"type": "pq"
+},
+"pq-1957982": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-13",
+"title": "PQ 41600 (Commons): Anti-Muslim Hostility: Demonstrations, answered 2026-11-13",
+"type": "pq"
+},
+"pq-1958063": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 41681 (Commons): Deportation, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1958067": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-10",
+"title": "PQ 41685 (Commons): Slavery: Victims, answered 2026-12-10",
+"type": "pq"
+},
+"pq-1958068": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 41686 (Commons): Undocumented Migrants: France, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1958069": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 41687 (Commons): Undocumented Migrants: Deportation, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1958072": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 41690 (Commons): Asylum: Deportation, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1958084": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 41695 (Commons): Asylum: Employment, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1958312": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-19",
+"title": "PQ 41874 (Commons): Asylum: Deportation, answered 2026-11-19",
+"type": "pq"
+},
+"pq-1958339": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-13",
+"title": "PQ 41896 (Commons): Migrant Workers: Nurses, answered 2026-11-13",
+"type": "pq"
+},
+"pq-1958403": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 41931 (Commons): France: Rescue Services, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1958404": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 41932 (Commons): Undocumented Migrants: English Channel, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1958405": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 41933 (Commons): France: Rescue Services, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1958406": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ 41934 (Commons): Social Media: Children, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1958426": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ 41954 (Commons): Social Media: Children, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1958501": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-17",
+"title": "PQ 42029 (Commons): Internet: Safety, answered 2026-11-17",
+"type": "pq"
+},
+"pq-1958758": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-19",
+"title": "PQ 42237 (Commons): Immigration Services Commissioner: Fines, answered 2026-11-19",
+"type": "pq"
+},
+"pq-1958761": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-19",
+"title": "PQ 42240 (Commons): Refugees, answered 2026-11-19",
+"type": "pq"
+},
+"pq-1958794": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-19",
+"title": "PQ 42273 (Commons): Asylum: Housing, answered 2026-11-19",
+"type": "pq"
+},
+"pq-1959185": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ HL5254 (Lords): Online Dating: Age Assurance, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1959221": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-25",
+"title": "PQ HL5263 (Lords): Undocumented Migrants: France, answered 2026-11-25",
+"type": "pq"
+},
+"pq-1959355": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-18",
+"title": "PQ 42675 (Commons): Asylum: MOD Bicester, answered 2026-11-18",
+"type": "pq"
+},
+"pq-1959356": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-19",
+"title": "PQ 42676 (Commons): Asylum: MOD Bicester, answered 2026-11-19",
+"type": "pq"
+},
+"pq-1959596": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-03",
+"title": "PQ 42916 (Commons): Deportation: Eritrea, answered 2026-12-03",
+"type": "pq"
+},
+"pq-1959987": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-19",
+"title": "PQ 43252 (Commons): Asylum: MOD Bicester, answered 2026-11-19",
+"type": "pq"
+},
+"pq-1960165": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-10",
+"title": "PQ 43295 (Commons): Women: Northern Ireland, answered 2026-12-10",
+"type": "pq"
+},
+"pq-1960430": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-19",
+"title": "PQ 43560 (Commons): Prince William of Gloucester Barracks: Asylum, answered 2026-11-19",
+"type": "pq"
+},
+"pq-1960432": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-19",
+"title": "PQ 43562 (Commons): Asylum: Prince William of Gloucester Barracks, answered 2026-11-19",
+"type": "pq"
+},
+"pq-1960802": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 43861 (Commons): Internet: Safety, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1960839": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-25",
+"title": "PQ 43898 (Commons): People Smuggling: France, answered 2026-11-25",
+"type": "pq"
+},
+"pq-1960924": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-26",
+"title": "PQ 43983 (Commons): Empty Dwelling Management Orders: Asylum, answered 2026-11-26",
+"type": "pq"
+},
+"pq-1961007": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 44066 (Commons): Internet: Anti-Muslim Hostility, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1961142": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-25",
+"title": "PQ 44201 (Commons): Asylum: Offenders, answered 2026-11-25",
+"type": "pq"
+},
+"pq-1961143": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-25",
+"title": "PQ 44202 (Commons): Asylum: Offenders, answered 2026-11-25",
+"type": "pq"
+},
+"pq-1961144": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-25",
+"title": "PQ 44203 (Commons): Asylum: Offenders, answered 2026-11-25",
+"type": "pq"
+},
+"pq-1961279": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ HL5468 (Lords): Asylum: Peterborough, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1961600": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 44527 (Commons): Asylum: RAF Linton-on-Ouse, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1961601": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 44528 (Commons): Asylum: RAF Linton-on-Ouse, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1961689": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 44616 (Commons): Offenders: Deportation, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1961694": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 44621 (Commons): Asylum: Hotels, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1961921": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ HL5518 (Lords): Asylum: MOD Wethersfield, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1961946": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ HL5533 (Lords): Deportation: Rwanda, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1962094": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 44887 (Commons): Girls and Women: Northern Ireland, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1962192": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 44985 (Commons): Asylum: Military Bases, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1962198": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-09",
+"title": "PQ 44991 (Commons): Undocumented Migrants: France, answered 2026-12-09",
+"type": "pq"
+},
+"pq-1962201": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 44994 (Commons): Asylum: MOD Bicester, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1962209": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 45002 (Commons): Asylum: MOD Bicester, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1962213": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 45006 (Commons): Undocumented Migrants: English Channel, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1962220": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 45013 (Commons): Asylum: MOD Bicester and RAF Barnham, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1962222": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 45015 (Commons): Undocumented Migrants: Deportation, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1962224": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 45017 (Commons): Undocumented Migrants: Deportation, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1962227": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-09",
+"title": "PQ 45020 (Commons): Undocumented Migrants: France, answered 2026-12-09",
+"type": "pq"
+},
+"pq-1962229": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 45022 (Commons): Asylum: Hotels, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1962313": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-24",
+"title": "PQ 45106 (Commons): Undocumented Migrants: English Channel, answered 2026-11-24",
+"type": "pq"
+},
+"pq-1962314": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-03",
+"title": "PQ 45107 (Commons): Undocumented Migrants: English Channel, answered 2026-12-03",
+"type": "pq"
+},
+"pq-1962315": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-25",
+"title": "PQ 45108 (Commons): Undocumented Migrants: English Channel, answered 2026-11-25",
+"type": "pq"
+},
+"pq-1962337": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-27",
+"title": "PQ 45130 (Commons): Revenue and Customs: Transgender People, answered 2026-11-27",
+"type": "pq"
+},
+"pq-1962511": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 45300 (Commons): Teachers: Gender, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1962512": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 45301 (Commons): Teachers: Gender, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1962513": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 45302 (Commons): Teachers: Gender, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1962514": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 45303 (Commons): Schools: Transgender People, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1962515": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 45304 (Commons): Schools: Transgender People, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1962526": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ 45215 (Commons): Asylum: Crowborough Training Camp, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1962555": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-30",
+"title": "PQ 45244 (Commons): Social Media: Children, answered 2026-11-30",
+"type": "pq"
+},
+"pq-1962558": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 45247 (Commons): Social Media: Children, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1962958": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45630 (Commons): Armed Forces: Transgender People, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1962960": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45632 (Commons): Armed Forces: Transgender People, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1962962": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45634 (Commons): Armed Forces: Transgender People, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1962965": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45637 (Commons): Armed Forces: Transgender People, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1963074": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45546 (Commons): Asylum and Offenders: Deportation, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1963076": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45548 (Commons): Asylum: Housing, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1963078": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45550 (Commons): Asylum: Housing, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1963152": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ 45424 (Commons): Puberty Suppressing Hormones, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1963159": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-11-26",
+"title": "PQ 45431 (Commons): Offenders: Deportation, answered 2026-11-26",
+"type": "pq"
+},
+"pq-1963198": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45370 (Commons): Internet: Safety, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1963364": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ 46295 (Commons): Medical Records, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1963508": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 46239 (Commons): EU Immigration: Finance, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1963509": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 46240 (Commons): EU Immigration: Finance, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1963794": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45941 (Commons): Deportation: Rwanda, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1963796": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-01",
+"title": "PQ 45943 (Commons): Asylum: Housing, answered 2026-12-01",
+"type": "pq"
+},
+"pq-1963819": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-04",
+"title": "PQ 45847 (Commons): Conversion Therapy, answered 2026-12-04",
+"type": "pq"
+},
+"pq-1963821": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-04",
+"title": "PQ 45848 (Commons): Conversion Therapy, answered 2026-12-04",
+"type": "pq"
+},
+"pq-1964105": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ 46779 (Commons): Home Office: LGBT+ People, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1964109": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ 46783 (Commons): Palliative Care, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1964110": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ 46784 (Commons): Palliative Care, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1964316": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-03",
+"title": "PQ 46489 (Commons): Surrogacy: Georgia, answered 2026-12-03",
+"type": "pq"
+},
+"pq-1964319": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-03",
+"title": "PQ 46492 (Commons): Surrogacy, answered 2026-12-03",
+"type": "pq"
+},
+"pq-1964808": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ 46958 (Commons): Medical Records: Disclosure of Information, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1964816": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-04",
+"title": "PQ 46966 (Commons): People Smuggling: France, answered 2026-12-04",
+"type": "pq"
+},
+"pq-1964861": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-04",
+"title": "PQ 46911 (Commons): Deportation: Northern Ireland, answered 2026-12-04",
+"type": "pq"
+},
+"pq-1964863": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-04",
+"title": "PQ 46913 (Commons): Deportation: Republic of Ireland, answered 2026-12-04",
+"type": "pq"
+},
+"pq-1964916": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-02",
+"title": "PQ 46866 (Commons): Visas: Pakistan, answered 2026-12-02",
+"type": "pq"
+},
+"pq-1965343": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-04",
+"title": "PQ 47505 (Commons): Surrogacy, answered 2026-12-04",
+"type": "pq"
+},
+"pq-1965587": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 47248 (Commons): Asylum: Age Assurance, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1965588": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 47249 (Commons): Asylum: Age Assurance, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1965698": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-03",
+"title": "PQ 47645 (Commons): Offenders: Foreign Nationals, answered 2026-12-03",
+"type": "pq"
+},
+"pq-1965700": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-03",
+"title": "PQ 47646 (Commons): Prisoners: Foreign Nationals, answered 2026-12-03",
+"type": "pq"
+},
+"pq-1965702": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-03",
+"title": "PQ 47647 (Commons): Offenders: Foreign Nationals, answered 2026-12-03",
+"type": "pq"
+},
+"pq-1965793": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-08",
+"title": "PQ 47551 (Commons): Internet: Safety, answered 2026-12-08",
+"type": "pq"
+},
+"pq-1965814": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-08",
+"title": "PQ 47572 (Commons): Passports: Children, answered 2026-12-08",
+"type": "pq"
+},
+"pq-1966109": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-08",
+"title": "PQ 47848 (Commons): Wombs: Transplant Surgery, answered 2026-12-08",
+"type": "pq"
+},
+"pq-1966110": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-08",
+"title": "PQ 47849 (Commons): Wombs: Transplant Surgery, answered 2026-12-08",
+"type": "pq"
+},
+"pq-1966111": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-08",
+"title": "PQ 47850 (Commons): Wombs: Transplant Surgery, answered 2026-12-08",
+"type": "pq"
+},
+"pq-1966112": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-08",
+"title": "PQ 47851 (Commons): Wombs: Transplant Surgery, answered 2026-12-08",
+"type": "pq"
+},
+"pq-1966113": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-08",
+"title": "PQ 47852 (Commons): Wombs: Transplant Surgery, answered 2026-12-08",
+"type": "pq"
+},
+"pq-1966222": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-09",
+"title": "PQ 47756 (Commons): Migration: UK Relations with EU, answered 2026-12-09",
+"type": "pq"
+},
+"pq-1966391": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-07",
+"title": "PQ 48676 (Commons): Conversion Therapy, answered 2026-12-07",
+"type": "pq"
+},
+"pq-1966700": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-09",
+"title": "PQ 48385 (Commons): Immigration, answered 2026-12-09",
+"type": "pq"
+},
+"pq-1966835": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-09",
+"title": "PQ 48220 (Commons): Home Office: Equality, answered 2026-12-09",
+"type": "pq"
+},
+"pq-1966846": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-09",
+"title": "PQ 48231 (Commons): Department for Work and Pensions: Equality, answered 2026-12-09",
+"type": "pq"
+},
+"pq-1967441": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-10",
+"title": "PQ 48897 (Commons): Puberty Suppressing Hormones: Clinical Trials, answered 2026-12-10",
+"type": "pq"
+},
+"pq-1967517": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 48774 (Commons): Asylum: Hotels, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1967518": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 48775 (Commons): Asylum: Hotels, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1967519": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 48776 (Commons): Asylum: Hotels, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1967520": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 48777 (Commons): Asylum: Hotels, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1967521": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 48778 (Commons): Asylum: Hotels, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1967633": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-09",
+"title": "PQ HL6119 (Lords): Palliative Care, answered 2026-12-09",
+"type": "pq"
+},
+"pq-1967776": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 49577 (Commons): Manston Asylum Processing Centre, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1968067": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-10",
+"title": "PQ 49367 (Commons): Undocumented Migrants, answered 2026-12-10",
+"type": "pq"
+},
+"pq-1968385": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 49896 (Commons): Offenders: Repatriation, answered 2026-12-11",
+"type": "pq"
+},
+"pq-1968403": {
+"next": null,
+"signatures": null,
+"stage": "Answered 2026-12-11",
+"title": "PQ 49814 (Commons): Asylum: MOD Bicester, answered 2026-12-11",
+"type": "pq"
+},
+"report-54993": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Public Accounts Committee: Treasury minutes: Government response to the Committee of Public Accounts on the First report from Session 2026-27 (Government Response)",
+"type": "report"
+},
+"report-55070": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Home Affairs Committee: 2nd Special Report -  Mandatory to manageable: the government’s plans for digital ID: Government Response (Special Report)",
+"type": "report"
+},
+"report-55703": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Constitution Committee: 5th Report - Courts and Tribunals Bill (Report)",
+"type": "report"
+},
+"report-55737": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Delegated Powers and Regulatory Reform Committee: 16th Report - Courts and Tribunals Bill (Report)",
+"type": "report"
+},
+"report-56028": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Constitution Committee: Letter from Lord Lemos, Parliamentary Under-Secretary of State for Justice, to Lord Strathclyde, Chair of the Constitution Committee, responding to the Committee's report on the Courts and Tribunals Bill (Government Response)",
+"type": "report"
+},
+"report-56054": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Delegated Powers and Regulatory Reform Committee: 18th Report - Northern Ireland Troubles Bill; Representation of the People Bill [Government Amendments]; Health and Disability Benefits Reform Bill [HL]; Complications from Abortions (Annual Report) Bill [HL]; Courts and Tribunals Bill: Government Response (Report)",
+"type": "report"
+},
+"report-56297": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Constitution Committee: 7th Report - Immigration and Asylum Bill (Report)",
+"type": "report"
+},
+"report-56322": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Secondary Legislation Scrutiny Committee: 21st Report - Drawn to the special attention of the House: Draft Amendments (No. 2) to the Illegal Content Codes of Practice for Search Services and four linked instruments; Includes information paragraphs on:\tDraft Equality Act 2010 (Equality Action Plans) Regulations 2027; Water Supply and Sewerage Services (Customer Service Standards) (Amendment) Regulations 2026; Civil and Criminal Legal Aid (Remuneration) and Prohibition of Cross-Examination in Person (Fees of Court-Appointed Qualified Legal Representatives) (Amendment) Regulations 2026 (Report)",
+"type": "report"
+},
+"report-56339": {
+"next": null,
+"signatures": null,
+"stage": "",
+"title": "Delegated Powers and Regulatory Reform Committee: 19th Report - Immigration and Asylum Bill (Report)",
+"type": "report"
+},
+"si-G6pPGK1m": {
+"next": null,
+"signatures": null,
+"stage": "Approved by both Houses; made 2026-07-16",
+"title": "Children's Wellbeing and Schools Act 2026 (Establishment of Schools) (Consequential Amendments) Regulations 2026",
+"type": "si"
+},
+"whatson-2026-10-16-56346": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-16",
+"title": "Data Publication and Quality (Immigration, Nationality and Country of Birth) Bill: Second Reading",
+"type": "event"
+},
+"whatson-2026-10-19-28398": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-19",
+"title": "4.00pm, Joint Private Meeting. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-10-19-56542": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-19",
+"title": "Provision for the teaching of citizenship (dinner break business)",
+"type": "event"
+},
+"whatson-2026-10-20-28231": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-20",
+"title": "9.25am, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-10-20-28232": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-20",
+"title": "2.00pm, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-10-21-28403": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-21",
+"title": "9.25am, Commons Debate. Child-like Sexual Abuse Dolls (Offences) Bill",
+"type": "event"
+},
+"whatson-2026-10-22-28233": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-22",
+"title": "11.30am, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-10-22-28234": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-22",
+"title": "2.00pm, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-10-22-56747": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-22",
+"title": "Age it would be considered appropriate for an individual to be able to consent to the administration of puberty blockers and cross-sex hormones",
+"type": "event"
+},
+"whatson-2026-10-26-28517": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-26",
+"title": "4.00pm, Joint Private Meeting. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-10-27-28457": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-27",
+"title": "9.25am, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-10-27-28458": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-27",
+"title": "2.00pm, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-10-27-56695": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-27",
+"title": "Courts and Tribunals Bill - second reading",
+"type": "event"
+},
+"whatson-2026-10-27-56900": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-27",
+"title": "Statement of Changes in Immigration Rules (HC259) in light of the 10th Report of the Secondary Legislation Scrutiny Committee (HL Paper 42)",
+"type": "event"
+},
+"whatson-2026-10-28-56696": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-28",
+"title": "Health Bill - committee stage (day 1)",
+"type": "event"
+},
+"whatson-2026-10-28-56892": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-28",
+"title": "Border Security, Asylum and Immigration Act 2025 (Specified Purposes Related to Policing) Regulations 2026",
+"type": "event"
+},
+"whatson-2026-10-29-28459": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-29",
+"title": "11.30am, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-10-29-28460": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-29",
+"title": "2.00pm, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-10-29-28523": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-29",
+"title": "12.00pm, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-10-29-56733": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-29",
+"title": "Ofcom's register of categorised services and the Online Safety Act",
+"type": "event"
+},
+"whatson-2026-10-29-56898": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-29",
+"title": "The number of refugees that will be settled annually through community sponsorship",
+"type": "event"
+},
+"whatson-2026-10-29-56944": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-10-29",
+"title": "The role and effectiveness of Ofcom",
+"type": "event"
+},
+"whatson-2026-11-02-28607": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-02",
+"title": "4.00pm, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-11-03-28461": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-03",
+"title": "9.25am, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-11-03-28462": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-03",
+"title": "2.00pm, Commons Debate. Immigration and Asylum Bill",
+"type": "event"
+},
+"whatson-2026-11-03-56798": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-03",
+"title": "Health Bill - committee stage (day 2)",
+"type": "event"
+},
+"whatson-2026-11-09-56808": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-09",
+"title": "Health Bill - committee stage (day 3)",
+"type": "event"
+},
+"whatson-2026-11-10-56913": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-10",
+"title": "Courts and Tribunals Bill – committee stage (day one) - part one",
+"type": "event"
+},
+"whatson-2026-11-10-56915": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-10",
+"title": "Courts and Tribunals Bill – committee stage (day one) - part two",
+"type": "event"
+},
+"whatson-2026-11-11-56809": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-11",
+"title": "Health Bill - committee stage (day 4) - part one",
+"type": "event"
+},
+"whatson-2026-11-11-57179": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-11",
+"title": "Health Bill - committee stage (day 4) - part two",
+"type": "event"
+},
+"whatson-2026-11-12-28720": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-12",
+"title": "11.00am, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-11-16-28738": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-16",
+"title": "4.00pm, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-11-16-56993": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-16",
+"title": "Courts and Tribunals Bill - committee stage (day 2)",
+"type": "event"
+},
+"whatson-2026-11-17-56810": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-17",
+"title": "Health Bill - committee stage (day 5) - part two",
+"type": "event"
+},
+"whatson-2026-11-17-57182": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-17",
+"title": "Health Bill - committee stage (day 5) - part one",
+"type": "event"
+},
+"whatson-2026-11-17-57217": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-17",
+"title": "Immigration and Asylum Bill: Remaining stages",
+"type": "event"
+},
+"whatson-2026-11-18-56911": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-18",
+"title": "The deportation of Shabir Ahmed and the use of visa penalties and withdrawal of foreign aid",
+"type": "event"
+},
+"whatson-2026-11-19-28739": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-19",
+"title": "11.00am, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-11-20-57001": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-20",
+"title": "Complications from Abortions (Annual Report) Bill - second reading",
+"type": "event"
+},
+"whatson-2026-11-23-28815": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-23",
+"title": "4.00pm, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-11-23-56811": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-23",
+"title": "Health Bill - committee stage (day 6) - part one",
+"type": "event"
+},
+"whatson-2026-11-23-57123": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-23",
+"title": "Health Bill - committee stage (day 6) - part two",
+"type": "event"
+},
+"whatson-2026-11-25-56812": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-25",
+"title": "Health Bill - committee stage (day 7) - part two",
+"type": "event"
+},
+"whatson-2026-11-25-57185": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-25",
+"title": "Health Bill - committee stage (day 7) - part one",
+"type": "event"
+},
+"whatson-2026-11-26-28816": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-26",
+"title": "11.00am, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-11-26-57226": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-26",
+"title": "General debate on lifelong sex education",
+"type": "event"
+},
+"whatson-2026-11-26-57244": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-26",
+"title": "Islamophobia Awareness Month",
+"type": "event"
+},
+"whatson-2026-11-27-55903": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-27",
+"title": "Hospice Funding Bill: Second Reading",
+"type": "event"
+},
+"whatson-2026-11-30-28903": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-11-30",
+"title": "4.00pm, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-12-01-57190": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-12-01",
+"title": "Courts and Tribunals Bill – report stage",
+"type": "event"
+},
+"whatson-2026-12-03-28904": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-12-03",
+"title": "11.00am, Joint Private Meeting. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-12-04-55905": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-12-04",
+"title": "Relationships and Sex Education (Further Education Sector) Bill: Second Reading",
+"type": "event"
+},
+"whatson-2026-12-07-28985": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-12-07",
+"title": "4.00pm, Joint Private Meeting. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-12-07-57313": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-12-07",
+"title": "Courts and Tribunals Bill - third reading",
+"type": "event"
+},
+"whatson-2026-12-08-57322": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-12-08",
+"title": "Health Bill - committee day (day 8)",
+"type": "event"
+},
+"whatson-2026-12-11-57328": {
+"next": null,
+"signatures": null,
+"stage": "Held 2026-12-11",
+"title": "Regulated Professions (Freedom of Speech) Bill - second reading",
+"type": "event"
+},
+"whatson-2026-12-14-29048": {
+"next": "2026-12-14",
+"signatures": null,
+"stage": "Scheduled",
+"title": "4.00pm, Joint Oral evidence. Draft Conversion Practices Bill (Joint Committee)",
+"type": "event"
+},
+"whatson-2026-12-15-57003": {
+"next": "2026-12-15",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Health Bill - committee stage (day 9)",
+"type": "event"
+},
+"whatson-2026-12-15-57425": {
+"next": "2026-12-15",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Freedom of religion or belief for children and young people",
+"type": "event"
+},
+"whatson-2026-12-16-57402": {
+"next": "2026-12-16",
+"signatures": null,
+"stage": "Scheduled",
+"title": "National register of asylum accommodation",
+"type": "event"
+},
+"whatson-2027-01-06-57464": {
+"next": "2027-01-06",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Immigration and Asylum Bill - second reading and associated motions",
+"type": "event"
+},
+"whatson-2027-01-07-57522": {
+"next": "2027-01-07",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Ensuring people with a terminal diagnosis are offered high-quality palliative care",
+"type": "event"
+},
+"whatson-2027-01-08-57472": {
+"next": "2027-01-08",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Citizenship Education Bill - second reading",
+"type": "event"
+},
+"whatson-2027-01-11-57406": {
+"next": "2027-01-11",
+"signatures": null,
+"stage": "Scheduled",
+"title": "e-petition 775267 relating to retrospective changes to eligibility for indefinite leave to remain",
+"type": "event"
+},
+"whatson-2027-01-11-57538": {
+"next": "2027-01-11",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Health Bill – report stage (day 1 )",
+"type": "event"
+},
+"whatson-2027-01-13-57547": {
+"next": "2027-01-13",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Health Bill – report stage (day 2)",
+"type": "event"
+},
+"whatson-2027-01-15-56022": {
+"next": "2027-01-15",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Exemption from Value Added Tax (Listed Places of Worship) Bill: Second Reading",
+"type": "event"
+},
+"whatson-2027-01-29-56354": {
+"next": "2027-01-29",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Mental Capacity (Duty to Assess) Bill: Second Reading",
+"type": "event"
+},
+"whatson-2027-01-29-56858": {
+"next": "2027-01-29",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Infants, Parents and Carers bill: Remaining Stages",
+"type": "event"
+},
+"whatson-2027-02-05-56933": {
+"next": "2027-02-05",
+"signatures": null,
+"stage": "Scheduled",
+"title": "Child-like Sexual Abuse Dolls (Offences) Bill: Report Stage",
+"type": "event"
+},
+"wms-1948128": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-10-13",
+"title": "WMS (Lords): Independent Immigration Appeals Authority preparatory spend – Contingencies fund advance",
+"type": "statement"
+},
+"wms-1948149": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-10-13",
+"title": "WMS (Commons): Historical Stillbirth Burials and Cremations",
+"type": "statement"
+},
+"wms-1948840": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-10-14",
+"title": "WMS (Lords): Historical Stillbirth Burials and Cremations",
+"type": "statement"
+},
+"wms-1959228": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-11-12",
+"title": "WMS (Lords): Publication of consultation on draft Children Not in School statutory guidance",
+"type": "statement"
+},
+"wms-1960011": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-11-16",
+"title": "WMS (Lords): Updates to Ofcom’s Online Safety Codes of Practice",
+"type": "statement"
+},
+"wms-1969317": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-12-08",
+"title": "WMS (Lords): AI Chatbots: updating the Online Safety Act framework",
+"type": "statement"
+},
+"wms-1970659": {
+"next": null,
+"signatures": null,
+"stage": "Made 2026-12-10",
+"title": "WMS (Lords): Statement of Changes in Immigration Rules",
+"type": "statement"
+}
+}

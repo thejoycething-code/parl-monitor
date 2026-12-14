@@ -4,158 +4,68 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:de-row-d30a9bb11f-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Digitales\, Staatsmodernisierung: 39. Sitzung - 1. Ergänzungsmitteilung
+UID:de-row-b9da410715-20261215@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Date: Digitale Gewalt ganzheitlich bekämpfen - Anlaufstellen stärken\, Deepfakes regulieren\, Plattformen in die Verantwortung nehmen Antrag der Fraktion der SPD Drucksache 18/19794
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Digitales\, staatsmodernisierung
-URL:https://www.bundestag.de/resource/blob/1243276/TO-39-Sitzung-1-Ergaenzungsmitteilung.pdf
+DESCRIPTION:Motion\, ausschuss für kultur und medien
+URL:https://www.landtag.nrw.de/home/der-landtag/tagesordnungen/WP18/2000/E18-2014.html
 END:VEVENT
 BEGIN:VEVENT
-UID:de-row-c340290c35-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Digitales\, Staatsmodernisierung: Tagesordnung der 39. Sitzung des Ausschusses für Digitales und Staatsmodernisierung am Mittwoch\, dem 9. Dezember 2026\, 15.45 Uhr
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Digitales\, staatsmodernisierung
-URL:https://www.bundestag.de/resource/blob/1239544/TO-39-Sitzung.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-915c761be4-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: 3. Fortschrittsbericht zum Landesaktionsplan Istanbul-Konvention
-CATEGORIES:Sex based rights\,Freedom of religion
-DESCRIPTION:Chamber business\, plenum\; also on the agenda: abschlussbericht zum „bremer landesaktionsplan zur umsetzung der istanbul-konvention\; antisemitismus im land bremen\; zwischenbericht: eckpunkte des zweiten landesaktionsplans zur umsetzung der
-URL:https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXELH7Frsb7daosTfr0uvsI
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-c2ac732a18-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Kirchenasyl darf kein Schutzraum für sicherheitsrelevante Personen sein Bericht der Landesregierung
-CATEGORIES:Freedom of religion
-DESCRIPTION:Committee business\, integrationsausschuss
-URL:https://www.landtag.nrw.de/home/der-landtag/tagesordnungen/WP18/2000/E18-2001.html
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-1235c32746-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Sachstand zum Ratifizierungsverfahren des 9. Medienänderungsstaatsver-trags (Digitaler Medienstaatsvertrag - Teil 1) Bericht der Staatskanzlei
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Committee business\, hauptausschusses
-URL:http://www.landtag.brandenburg.de/sixcms/detail.php?id=brandenburg_01.c.46788.de
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-e77a4a8cfc-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Date: Schutzräume für Frauen erhalten: Das „Selbstbestimmungsgesetz“ (SBGG) muss aufgehoben und Objektivität im Personenstandswesen gewährleistet werden
-CATEGORIES:Sex based rights\,Freedom of religion
-DESCRIPTION:Bill stage\, plenum\; also on the agenda: staatsvertrag mit islamischen religionsgemeinschaften im land bremen - umsetzung
-URL:https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXELH7Frsb7daosTfr0uvsI
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-610e7dd7b4-20261209@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Big date: TOP 3 a: - Zweite und dritte Beratung des von den Abgeordneten Sabine Dittmar\, Gitta Connemann\, Dr. Armin Grau\, Peter Aumer\, Julia-Christina Stange\, Jens Spahn\, Dr. Matthias Miersch\, Ricarda Lang
-CATEGORIES:Organ donation and transplant ethics
-DESCRIPTION:On Wednesday 9 December the Bundestag holds second and third readings of a bill to amend the Transplant Act by introducing an opt-out rule for organ donation\, which changes the default position on consent.
-URL:https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-dd190b8d54-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Antrag auf Feststellung der Verfassungswidrigkeit der § 4 Abs. 2 Satz 1 Nr. 3 und § 23 des Jugendmedienschutz-Staatsvertrags vom 13. September 2002\, zuletzt geändert durch Art. 2 des Vertrags vom 14. …
+UID:de-row-85c6370161-20261216@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Date: Antrag auf Feststellung der Verfassungswidrigkeit der § 4 Abs. 2 Satz 1 Nr. 3 und § 23 des Jugendmedienschutz- Staatsvertrags vom 13. September 2002\, zuletzt geändert durch Art. 2 des Vertrags vom 14. …
 CATEGORIES:Parental rights education
-DESCRIPTION:Bill stage\, ausschuss für verfassung\, recht\, parlamentsfragen und integration\; also on the agenda: schreiben des bayerischen verfassungsgerichtshofs vom 28. september 2023 betreffend
-URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=VF&sitzungsdatum=10.12.2026&sitzungsnr=54&nachtragsnr=0&typ=pdf&wp=19
+DESCRIPTION:Bill stage\, plenum\; also on the agenda: schreiben des bayerischen verfassungsgerichtshofs vom 28. september 2023 betreffend
+URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&sitzungsdatum=15.12.2026&sitzungsnr=95&nachtragsnr=0&typ=pdf&wp=19
 END:VEVENT
 BEGIN:VEVENT
-UID:de-row-bd3f4473c0-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Antrag der Abgeordneten Dr. Simone Strohmayr\, Holger Grießhammer\, Doris Rauscher u.a. SPD Echter Gewaltschutz geht nur mit Betroffenen - Betroffenenbeirat Istanbul-Konvention
-CATEGORIES:Sex based rights
-DESCRIPTION:Motion\, ausschuss für arbeit und soziales\, jugend und familie
-URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=SO&sitzungsdatum=10.12.2026&sitzungsnr=53&nachtragsnr=0&typ=pdf&wp=19
+UID:de-row-49e6acbb1f-20261216@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Date: Antrag der Abgeordneten Katharina Schulze\, Johannes Becher\, Ludwig Hartmann u.a. und Fraktion Bayerischen Sonderweg beim Elterngeld beenden - Anschluss an „ElterngeldDigital“ jetzt umsetzen! Drs. 19/13815
+CATEGORIES:Marriage family
+DESCRIPTION:Motion\, plenum
+URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&sitzungsdatum=15.12.2026&sitzungsnr=95&nachtragsnr=0&typ=pdf&wp=19
 END:VEVENT
 BEGIN:VEVENT
-UID:de-row-43e5abb2f5-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Antrag der Abgeordneten Katharina Schulze\, Johannes Becher\, Julia Post u.a. und Fraktion Schutz vor geschlechtsspezifischer und häuslicher Gewalt von Frauen und Kinder
-CATEGORIES:Sex based rights
-DESCRIPTION:Bill stage\, ausschuss für arbeit und soziales\, jugend und familie
-URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=SO&sitzungsdatum=10.12.2026&sitzungsnr=53&nachtragsnr=0&typ=pdf&wp=19
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-fa25a48b68-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Kinder sind keine Bestellware - Verbot von Leihmutterschaft und deren Vermittlungsverbot konsequent durchsetzen! Antrag der Fraktion der AfD Drucksache 18/19019
-CATEGORIES:Surrogacy embryology
-DESCRIPTION:Motion\, ausschuss für familie\, kinder und jugend
-URL:https://www.landtag.nrw.de/home/der-landtag/tagesordnungen/WP18/2000/E18-2000.html
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-ca650028a8-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Qualitätssicherung und Beratungsressourcen bei schulischen Schutzkonzepten gegen sexualisierte Gewalt Antrag nach § 76 Abs. 2 GOLT Fraktion BÜNDNIS 90/DIE GRÜNEN - Vorlage 19/548 - [Link zum Vorgang]
+UID:de-row-e7c385fa2c-20261217@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Date: Erlass zur aufenthaltsrechtlichen Lage von Opfern vorurteilsmotivierter Gewalt\, von Zwangsprostitution und Menschenhandel
 CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:Motion\, ausschuss für bildung
-URL:https://dokumente.landtag.rlp.de/landtag/ausschuesse/bildungsa-e-5-19.pdf
+DESCRIPTION:Committee business\, staatliche deputation für inneres
+URL:https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXjE3qaFuRoXl-VDqujEHFk
 END:VEVENT
 BEGIN:VEVENT
-UID:de-row-a03e8c57f5-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Speicherung und Schutz früherer Geschlechtseinträge und Vornamen in den Melderegistern in Rheinland-Pfalz Antrag nach § 76 Abs. 2 GOLT Fraktion BÜNDNIS 90/DIE GRÜNEN - Vorlage 19/551 - [Link zum Vorgang]
-CATEGORIES:Sex based rights
-DESCRIPTION:Motion\, ausschuss für inneres und integration
-URL:https://dokumente.landtag.rlp.de/landtag/ausschuesse/innena-e-5-19.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-3f2d013b88-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: TOP 8 a: Beratung des Antrags der Fraktion der AfD Islamistische Netzwerke in Parteien erkennen und Mandatsträger schützen
+UID:de-row-d0524ad4a7-20261217@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Date: Erste Beratung Ablösung der Staatsleistungen an die Kirchen Antrag der Fraktion der AfD - Drs. 19/12278
 CATEGORIES:Freedom of religion
-DESCRIPTION:This AfD motion concerns political extremism and the protection of office holders\, not freedom of religion. Keep it as background\, though the debate may draw attention.
-URL:https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf
+DESCRIPTION:Motion\, plenum
+URL:https://www.landtag-niedersachsen.de/parlamentsdokumente/tagesordnungen_plenum/19_wp/TA-19-39.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:de-row-cc7f6d24a5-20261210@parl-monitor
-DTSTAMP:20261207T060000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Date: Welche Gefahren entstehen durch den Missbrauch von KI durch Kriminelle\, Terrororganisationen und Staaten\, insbesondere bei Cyberangriffen
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Committee business\, ausschuss für wirtschaft\, landesentwicklung\, energie\, medien und digitalisierung
-URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=WI&sitzungsdatum=10.12.2026&sitzungsnr=55&nachtragsnr=0&typ=pdf&wp=19
+UID:de-row-51ef7b37cb-20261218@parl-monitor
+DTSTAMP:20261214T060000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Date: TOP 29: Entwurf eines Gesetzes zur Änderung des Bundeselterngeld- und Elternzeitgesetzes zur Weiterentwicklung und Vereinfachung des Elterngeldes sowie des Mutterschutzgesetzes
+CATEGORIES:Abortion\,Marriage family\,Organ donation and transplant ethics
+DESCRIPTION:Bundesrat\; also on the agenda: top 51: viertes gesetz zur änderung des transplantationsgesetzes\; top 4: gesetz zur änderung des gesetzes zur errichtung einer stiftung "mutter und kind
+URL:https://www.bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html#top-29
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-206d5823f7-20261229@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: Dauerhaft stärker finanzielle Entlastungen für Familien mit Kindern
@@ -165,7 +75,7 @@ URL:https://epetitionen.bundestag.de/petitionen/_2026/_09/_17/Petition_209356.nc
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-8fd5dc4efb-20261229@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: Einführung einer verbindlichen Kinder- und Familienfolgenabschätzung
@@ -175,7 +85,7 @@ URL:https://epetitionen.bundestag.de/petitionen/_2026/_09/_11/Petition_208880.nc
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-06d5008918-20261229@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: Änderung des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit
@@ -185,7 +95,7 @@ URL:https://epetitionen.bundestag.de/petitionen/_2026/_10/_07/Petition_210832.nc
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-de69f2badd-20270112@parl-monitor
-DTSTAMP:20261207T060000Z
+DTSTAMP:20261214T060000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Date: Drs. 23/4645 Bestellung der Beauftragten für jüdisches Leben und die Bekämpfung und Prävention von Antisemitismus (Antisemitismusbeauftragte) (Senatsmitteilung)
