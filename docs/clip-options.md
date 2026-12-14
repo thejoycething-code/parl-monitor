@@ -1051,7 +1051,7 @@ Probed with our user agent from the laptop and the Mini (both reach the internet
   that its media not be used for political purposes: the clip carries the warning.
 - **Blocked by a bot check, WAF, key or login (left alone):** Alaska (Gavel Alaska at KTOO: Cloudflare
   challenge; akleg.gov has no archive video), Texas House (house.texas.gov: Cloudflare block), Indiana
-  (api.iga.in.gov wants a registered key), Montana (Nomad Media API: 401, guest registration), the New York
+  (api.iga.in.gov wants a registered key), the New York
   Assembly (Granicus lists every session with a transcript PDF, but its media answers CloudFront 403).
 - **No archive:** Illinois keeps floor video on DVD with the House Clerk (Capitol Fax, 6 January 2026), the
   American Samoa House has none online (the Fono's channel carries the Senate), and the Tennessee Senate's
@@ -1113,3 +1113,26 @@ from 1:02:10 to 1:05:00"), as in every chamber of src/us_floor_video.py, and are
 
 In Missouri about 45 of 158 members are alone in their county, so most get the list of times. Run
 `tools/us_places.py` (a clone of github.com/openstates/people) when the new legislatures sit, in January 2027.
+
+## Montana: House, Senate and committees by name (14 December 2026)
+
+Chris found that the video plays with no login (we had read the Nomad Media admin API's 401 as a registration wall).
+Two keyless APIs, the ones the public pages call, give everything (src/us_floor_video.py):
+
+- `bearbeta.legmt.gov` (the Media Explorer's): sessions, their committees, each committee's meetings and each
+  meeting's recordings. The floor is a committee too, "Committee of the Whole": CWH (House), CWS (Senate). Searches
+  are POSTs whose `offset` is the page number. The 2025 session has 91 House and 94 Senate floor recordings.
+- `streaming-api.legmt.gov/api/media/item/<id>`: a recording's HLS (720p, with a separate sound rendition, which is
+  what the Mini hears), length and captions. The captions drop about half the words, so they are not used.
+- Committees: "clip <name> in the Montana Senate Judiciary committee on 11 February 2025"; joint and interim ones by
+  their own names ("Montana Economic Affairs Interim Committee").
+- Two of about 60 recordings checked (16 September and 7 December 2026) are served only at short-lived signed
+  addresses; they are refused with a message, not worked around.
+- The member (src/us_mt_turns.py): the chair calls "Representative Byrne." and the member starts. A sponsor who answers a
+  question is called by nobody, so "Madam Chair, Representative, ..." ends the questioner's turn. Names are matched to
+  the session's own roster from the API, since the stored roster is today's; a misheard name ("Teal" for Thiel) and a
+  shared surname (three Fitzpatricks in 2025) are both said in the reply.
+- In committee a senator's turn is their question: the witness's "Mr. Chair, Senator" ends it, but a witness who skips
+  that greeting is clipped with it, so the reply says to check the end. A silence of 20 seconds (a recess) ends any turn.
+- Tested: Morgan Thiel on HB 552, House, 3 March 2025; Jeremy Trebas on SB 94, Senate, 19 February 2025; Cora Neumann on
+  HB 104, Senate Judiciary, 11 February 2025.

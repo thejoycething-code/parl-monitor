@@ -448,5 +448,76 @@ class MassachusettsNebraska(unittest.TestCase):
         self.assertIn("political", fc.terms_warning(fc.sources()["us-ne"]))
 
 
+class Montana(unittest.TestCase):
+    """The Legislature's keyless API as it answered on 14 December 2026, cut to the rows used here."""
+    FLOOR = "2abe7a7a-93e5-4f39-a0c6-343c9fedf993"
+    PM = "0b0f5c1e-93e5-4f39-a0c6-343c9fedf993"
+    JUS = "bd55ad3d-1c7b-40fd-9e5a-affdafaaa2bb"
+    RULES = "fc89e9bb-70d8-42c7-9134-b21ace47b35d"
+
+    def call(self, path, body=None):
+        c = lambda i, ch, code, name: {"id": i, "chamber": ch, "committeeDetails": {"committeeCode": {"code": code, "name": name}}}
+        if path == "/legislators/v1/sessions":
+            return [{"id": 2, "startDate": "2025-01-06T00:00:00", "legislature": {"id": 2, "startDate": "2025-01-06"}},
+                    {"id": 3, "startDate": "2027-01-04T07:00:00", "legislature": {"id": 3, "startDate": "2027-01-04"}}]
+        if "findBySessionId?sessionId=2" in path:
+            return [c(35, "HOUSE", "CWH", "(H) Committee of the Whole"), c(37, "SENATE", "CWS", "(S) Committee of the Whole"),
+                    c(31, "SENATE", "JUS", "(S) Judiciary"), c(11, "HOUSE", "JUH", "(H) Judiciary"),
+                    c(6, "HOUSE", "EDH", "(H) Education"),
+                    c(43, "JOINT", "JEH", "Joint Appropriations Subcommittee on Education (E)")]
+        if "findBySessionId?sessionId=3" in path:
+            return [c(101, "SENATE", "RUS", "(S) Rules"), c(102, "JOINT", "JRS", "Joint Rules Committee")]
+        if "findByLegislatureId?legislatureId=2" in path:
+            return [c(4, None, "EIC", "Education Interim Committee"), c(10, None, "EIB", "Education Interim Budget Committee")]
+        if "CommitteeMeetings/search" in path:
+            rows = {35: [(1531, "2025-03-03T13:00:00"), (1532, "2025-03-03T16:45:00"), (1540, "2025-03-04T13:00:00")],
+                    31: [(507, "2025-02-11T08:00:00")], 101: [(900, "2026-12-07T11:00:00")]}.get(list(body.values())[0][0], [])
+            return {"totalPages": 1, "content": [{"id": i, "meetingTime": t} for i, t in rows]}
+        if "meetingMediaLinks/search" in path:
+            have = {1532: ("2025-03-03T16:45:00", self.PM), 1531: ("2025-03-03T13:00:00", self.FLOOR),
+                    507: ("2025-02-11T08:00:00", self.JUS), 900: ("2026-12-07T11:00:00", self.RULES)}
+            return {"totalPages": 1, "content": [{"id": i, "captureType": "VIDEO", "actualStartDate": have[i][0], "nomadAssetUuid": have[i][1]}
+                                                 for i in sorted(list(body.values())[0], reverse=True)]}
+        uid = path.rsplit("/", 1)[1]
+        self.assertTrue(path.startswith(uv.MT_ITEM))
+        if uid == self.RULES:
+            return {"title": "room317", "video": {"fullHlsUrl": "https://streaming-content.legmt.gov/mc/fc/%s/bitmovin-hls/r.m3u8?Policy=x" % uid}}
+        return {"title": "Session", "duration": 6698,
+                "video": {"fullHlsUrl": "https://streaming-content.legmt.gov/pmc/2a/be/7a/%s/bitmovin-hls/s.m3u8" % uid}}
+
+    def test_the_floor_of_a_day_in_order(self):
+        where, code, parts = uv.mt_sitting("us-mt-house", datetime.date(2025, 3, 3), "clip  in the Montana House", self.call)
+        self.assertEqual(("", ""), (where, code))
+        self.assertEqual([self.FLOOR, self.PM], [u.split("/")[-3] for u, _s, _t in parts])
+        self.assertEqual(6698.0, parts[0][1])
+        self.assertTrue(uv.hear_url(parts[0][0]).endswith("/bitmovin-hls/audio-eng-64kbps.m3u8"))
+        self.assertEqual("https://streaming-video.legmt.gov/browse/item/%s?videoPlayback=true" % self.FLOOR, uv.mt_page(parts[0][0]))
+        self.assertEqual([], uv.mt_sitting("us-mt-house", datetime.date(2025, 3, 5), "", self.call)[2])
+
+    def test_a_committee_by_its_name(self):
+        day = datetime.date(2025, 2, 11)
+        where, code, parts = uv.mt_sitting("us-mt-sen", day, "in the Montana Senate Judiciary committee", self.call)
+        self.assertEqual(("Senate Judiciary committee", "jus", 1), (where, code, len(parts)))
+        rows = uv.mt_committees(day, self.call)
+        for text, want in (("Montana House Education committee", "Education"),
+                           ("Montana Education Interim Committee", "Education Interim Committee"),
+                           ("Montana Education Interim Budget Committee", "Education Interim Budget Committee"),
+                           ("Montana Joint Appropriations Subcommittee on Education",
+                            "Joint Appropriations Subcommittee on Education (E)")):
+            self.assertEqual(want, uv._mt_name(uv.mt_pick("us-mt-house", text, rows)[0][0]), text)
+        with self.assertRaises(uv.Told):
+            uv.mt_pick("us-mt-house", "Montana House committee", rows)
+
+    def test_before_a_session_and_a_recording_not_among_the_open_files(self):
+        with self.assertRaises(uv.Told) as e:
+            uv.mt_sitting("us-mt-sen", datetime.date(2026, 12, 7), "Montana Senate Rules committee", self.call)
+        self.assertIn("open files", str(e.exception))
+
+    def test_named(self):
+        self.assertEqual("us-mt-sen", fc.named_country("clip Barry Usher in the Montana Senate on 11 February 2025"))
+        self.assertEqual("us-mt-house", fc.named_country("clip Jo Smith in Montana's Economic Affairs Interim Committee on 3 May"))
+        self.assertIsNone(fc.us_chamber("Montana on 3 May"))
+
+
 if __name__ == "__main__":
     unittest.main()

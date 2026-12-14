@@ -42,6 +42,12 @@ Measured 7 December 2026 (tests/fixtures/us_floor_video/).
   * Oregon (11 December 2026): the Legislature's own Invintus event list ("House Chamber Convenes ..."), asked with
     the key its player carries (Chris, 11 December 2026: use it for Oregon as for Washington). It and the MP4s
     answer the UK; each session's MP3 is what the Mini hears.
+  * Montana (14 December 2026, found by Chris: the video needs no login): the Legislature's own keyless API
+    (bearbeta.legmt.gov, the one its Media Explorer calls) lists each session's committees, the floor among them
+    (CWH and CWS, "Committee of the Whole"), their meetings by time and each meeting's recordings; the public
+    player's API (streaming-api.legmt.gov/api/media/item/<id>) gives a recording's HLS and length. Standing,
+    joint and interim committees come the same way ("in the Montana Senate Judiciary committee on ..."). The
+    captions it publishes drop too many words to find a speaker by, so the Mini hears the audio rendition.
 """
 
 from __future__ import annotations
@@ -98,7 +104,11 @@ OR_SEARCH = "https://api.v3.invintus.com/v2/Search/general"
 OR_FLOOR = {"us-or-house": "House Chamber", "us-or-sen": "Senate Chamber"}
 THANKED_FLOOR = {"us-co-house", "us-co-sen", "us-nm-sen"}     # "Senator Pope. Thank you, Mr. President"
 NE = "https://video.legislature.ne.gov/api"
-HOUSES = {"us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": "Massachusetts Senate",
+MT = "https://bearbeta.legmt.gov"
+MT_ITEM = "https://streaming-api.legmt.gov/api/media/item/"
+MT_FLOOR = {"us-mt-house": ("HOUSE", "CWH"), "us-mt-sen": ("SENATE", "CWS")}
+HOUSES = {"us-mt-house": "Montana House of Representatives", "us-mt-sen": "Montana Senate",
+          "us-ma-house": "Massachusetts House of Representatives", "us-ma-sen": "Massachusetts Senate",
           "us-or-house": "Oregon House of Representatives", "us-or-sen": "Oregon Senate",
           "us-ne": "Nebraska Legislature", "us-nj-sen": "New Jersey Senate",
           "us-nj-asm": "New Jersey General Assembly", "us-nj-house": "New Jersey General Assembly",
@@ -425,6 +435,8 @@ def hear_url(url):
     m = re.match(r"(https://m-download\.invintus\.com/\d+/\w+)\.mp4$", url)
     if m:                               # Invintus keeps each session's sound too (Oregon, Wisconsin, Arizona)
         return m.group(1) + "_audio.mp3"
+    if url.startswith("https://streaming-content.legmt.gov/") and "/bitmovin-hls/" in url:    # Montana's sound alone
+        return re.sub(r"[^/]+\.m3u8$", "audio-eng-64kbps.m3u8", url)
     if url.startswith(NJ_MEDIA):        # the smallest picture: only the sound is wanted
         return url.replace(".mp4/playlist.m3u8", "_360p.mp4/playlist.m3u8")
     return url
@@ -545,6 +557,156 @@ def id_sitting(cc, day, get):
     return [(u, None, "Session") for u in out]
 
 
+# --- Montana: the Legislature's own API --------------------------------------------------------------------------
+
+class Told(ValueError):
+    """A refusal already worded for the person asking."""
+
+
+def _mt_call(path, body=None):
+    """The API's answer as JSON: a GET, or a search posted as JSON."""
+    import urllib.request
+    from src.es_video import user_agent
+    req = urllib.request.Request(path if path.startswith("https:") else MT + path,
+                                 data=None if body is None else json.dumps(body).encode(),
+                                 headers={"User-Agent": user_agent(), "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read().decode("utf-8", "replace"))
+
+
+def _mt_rows(call, path, body):
+    """Every page of a search. The API's `offset` is the page number, as its own site counts it."""
+    out, page, pages = [], 0, 1
+    while page < pages and page < 40:
+        doc = call("%s?limit=150&offset=%d" % (path, page), body)
+        out += doc.get("content") or []
+        pages, page = doc.get("totalPages") or 1, page + 1
+    return out
+
+
+def _mt_name(committee):
+    name = ((committee.get("committeeDetails") or {}).get("committeeCode") or {}).get("name") or ""
+    return re.sub(r"^\([HS]\)\s*", "", name).strip()
+
+
+def _mt_code(committee):
+    return ((committee.get("committeeDetails") or {}).get("committeeCode") or {}).get("code") or ""
+
+
+def _mt_sessions(day, call):
+    """(sessions begun by `day`, [the session `day` falls in, and one that opens within two months]): a new
+    session's rules and ethics committees meet the month before it (7 December 2026, for January)."""
+    every = sorted((s for s in call("/legislators/v1/sessions") if s.get("startDate")), key=lambda s: s["startDate"])
+    iso = lambda d: d.isoformat()
+    sessions = [s for s in every if s["startDate"][:10] <= iso(day)]
+    soon = [s for s in every if iso(day) < s["startDate"][:10] <= iso(day + datetime.timedelta(days=60))]
+    return sessions, sessions[-1:] + soon
+
+
+def mt_committees(day, call=_mt_call):
+    """[(committee, kind)] of the session and the legislature `day` falls in."""
+    sessions, sitting_ = _mt_sessions(day, call)
+    out = []
+    for s in sitting_:
+        out += [(c, "standing") for c in call("/committees/v1/standingCommittees/findBySessionId?sessionId=%d" % s["id"])]
+    legs = [s["legislature"] for s in sessions if s.get("legislature")]
+    if legs:
+        leg = max(legs, key=lambda x: x.get("startDate") or "")
+        out += [(c, "nonStanding") for c in
+                call("/committees/v1/nonStandingCommittees/findByLegislatureId?legislatureId=%d" % leg["id"])]
+    return out
+
+
+def mt_members(day, call=_mt_call):
+    """[{name, party}] of everyone who sat in the session `day` falls in, or is about to open: both chambers,
+    since the API gives a member's chamber as it is now."""
+    sessions = _mt_sessions(day, call)[1]
+    if not sessions:
+        return []
+    return [{"name": ("%s %s" % (m.get("firstName") or "", m.get("lastName") or "")).strip(),
+             "party": (m.get("politicalParty") or {}).get("code") or ""}
+            for m in _mt_rows(call, "/legislators/v1/legislators/search", {"sessionIds": [s["id"] for s in sessions]})]
+
+
+MT_PLAIN = {"and", "the", "of", "on", "committee", "committees", "interim", "joint", "subcommittee", "montana",
+            "house", "senate", "legislature", "legislative", "in", "at", "for", "a", "s"}
+
+
+def mt_pick(cc, text, rows):
+    """The committee the message names among the chamber's own, the joint and the interim ones -> [(committee,
+    kind)], more than one when two sessions both have it, or ValueError. "Interim" and "joint" in the message choose those kinds; a chamber's own comes first."""
+    said = set(re.findall(r"[a-z]+", text.lower()))
+    chamber = MT_FLOOR[cc][0]
+    best = []
+    for c, kind in rows:
+        if _mt_code(c) in ("CWH", "CWS") or kind == "standing" and c.get("chamber") not in (chamber, "JOINT"):
+            continue
+        name = _mt_name(c)
+        words = set(re.findall(r"[a-z]+", name.lower()))
+        own = kind == "standing" and c.get("chamber") == chamber
+        key_ = words - MT_PLAIN or words - {"committee", "the", "on", "of"}
+        hit = key_ & said
+        if not hit:
+            continue
+        special = {"interim", "joint", "budget", "subcommittee"}
+        best.append((len(hit) - 0.5 * len(key_ - said) - 2 * len((words & special) ^ (said & special)), own, name, c, kind))
+    if not best:
+        raise Told("Which Montana committee? Name it as the Legislature does (\"Senate Judiciary committee\", "
+                   "\"Economic Affairs Interim Committee\").")
+    top = max(b[:2] for b in best)      # the score, then the chamber's own
+    won = [b for b in best if b[:2] == top]
+    if len({b[2] for b in won}) > 1:
+        raise Told("Which committee: %s?" % " or ".join(sorted({b[2] for b in won})[:6]))
+    return [(b[3], b[4]) for b in won]
+
+
+def mt_recordings(committee, kind, day, call=_mt_call):
+    """[(hls, seconds, title)] of the committee's recordings on the day, in order of start."""
+    meetings = [m["id"] for m in _mt_rows(call, "/committees/v1/%sCommitteeMeetings/search" % kind,
+                                          {"%sCommitteeIds" % kind: [committee["id"]]})
+                if (m.get("meetingTime") or "").startswith(day.isoformat())]
+    if not meetings:
+        return []
+    links = _mt_rows(call, "/media/v1/meetingMediaLinks/search", {"%sCommitteeMeetingIds" % kind: meetings})
+    out, seen, signed = [], set(), False
+    for link in sorted(links, key=lambda x: (x.get("actualStartDate") or "", x.get("id") or 0)):
+        uid = link.get("nomadAssetUuid")
+        if not uid or uid in seen or link.get("captureType") != "VIDEO":
+            continue
+        seen.add(uid)
+        item = call(MT_ITEM + uid)
+        url = (item.get("video") or {}).get("fullHlsUrl")
+        if url and "?" in url:      # 2 of some 60 (14 December 2026): its player alone is given short-lived addresses
+            signed = True
+        elif url:
+            out.append((url, float(item.get("duration") or 0) or None, item.get("title") or ""))
+    if signed and not out:
+        raise Told("Montana hasn't put that meeting's recording among its open files, so I can't cut it. It plays at "
+                   "https://streaming-video.legmt.gov; attach the file to clip it.")
+    return out
+
+
+def mt_page(url):
+    """The public page of a recording, from its file's address."""
+    m = re.search(r"//streaming-content\.legmt\.gov/.*?/([0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})/", url or "")
+    return "https://streaming-video.legmt.gov/browse/item/%s?videoPlayback=true" % m.group(1) if m else url
+
+
+def mt_sitting(cc, day, text="", call=_mt_call):
+    """(where, key part, recordings): the floor, or the committee the message names."""
+    rows = mt_committees(day, call)
+    if re.search(r"\b(sub)?committee\b", text or "", re.I) and not re.search(r"committee of the whole", text, re.I):
+        won = mt_pick(cc, text, rows)
+        c = won[0][0]
+        where = _mt_name(c)
+        if won[0][1] == "standing" and c.get("chamber") != "JOINT":
+            where = "%s %s" % (MT_FLOOR[cc][0].title(), where)
+        where += "" if re.search(r"committee|council|commission", where, re.I) else " committee"
+        return where, _mt_code(c).lower() or "c%d" % c["id"], [r for c, k in won for r in mt_recordings(c, k, day, call)]
+    return "", "", [r for c, k in rows if k == "standing" and _mt_code(c) == MT_FLOOR[cc][1]
+                    for r in mt_recordings(c, k, day, call)]
+
+
 def hour_asked(text):
     """Which hour of a sitting to hear, from 1: "hour 2", "the third hour"."""
     m = re.search(r"\bhour (\d{1,2})\b|\b(\d{1,2})(?:st|nd|rd|th) hour\b|\b(first|second|third|fourth|fifth) hour\b",
@@ -582,6 +744,8 @@ def sitting(cc, day, get=_get):
         return nj_sitting(cc, day, get)
     if cc in BY_HOUR:
         return id_sitting(cc, day, get)
+    if cc in MT_FLOOR:
+        return mt_sitting(cc, day)[2]
     raise KeyError(cc)
 
 
