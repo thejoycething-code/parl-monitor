@@ -9,7 +9,7 @@
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish.
 # mini_run: collect-outside-lock
-# mini_run: lane-pool ni-archive
+# mini_run: lane-pool niarchive
 set -o pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat (tools/coverage.py ON_DEMAND).
