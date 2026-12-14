@@ -636,9 +636,12 @@ VOTES = [
          periods=tuple(Period("leg-" + leg, s0, e0,
                               ("tools/sv_rollcalls.py", "--legislature", leg, "--full-list",
                                "--budget-seconds", B), 2000)
-                       for leg, s0, e0 in (("2021-2024", "2021-05-01", "2024-04-30"),
+                       for leg, s0, e0 in (("2024-2027", "2024-05-01", WEEKLIES_FROM),
+                                           ("2021-2024", "2021-05-01", "2024-04-30"),
                                            ("2018-2021", "2018-05-01", "2021-04-30"),
                                            ("2015-2018", "2015-05-01", "2018-04-30"))),
+         # 14 December 2026: the sitting legislature's own past had no period, and the
+         # weekly reads only new pages: the store holds no vote of Feb to Jun 2025.
          hosts=("www.asamblea.gob.sv",)),
     Plan("uy", "votes", "na", "Diario de Sesiones totals", "2014",
          "No nominal roll calls are published; uy_diario.py --all stores totals (latam-courts-"
