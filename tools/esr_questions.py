@@ -106,6 +106,10 @@ CM_LIST = ("https://www.cortesclm.es/kiniciativas/do/search?BBDD_alias=INICIATIV
            "&VLCMP_2=11+.O+XI&OPCMP_2=.Y&NMCMP_3=INICIATIVA&VLCMP_3=pregunta&page={p}")
 CM_ITEM = ("https://www.cortesclm.es/kiniciativas/do/view?doc={doc}&qry=.EN+LEGISLATURA+%2811%29&order="
            "&BBDD_alias=INICIATIVAS&domain=2")
+# 14 December 2026: the search can't be sorted, but it can be narrowed to the files with steps in a year
+# (2026: 89 pages), which is what a weekly run reads
+CM_YEAR = "&OPCMP_3=.Y&NMCMP_4=TRAMITACION&VLCMP_4={0}"
+CM_YEAR_PAGES = 130
 AS_HOST = "https://agoranet.jgpa.es"
 AS_LEG = 12
 AS_SEARCH = (AS_HOST + "/appAst/SConsIniciat?LB_RLEGIS={leg}&EF_TIPEXP=&EF_NUMEXP=&EF_FECCRE=&EF_FECCRE2="
@@ -205,6 +209,10 @@ class Ctx:
         row = self.conn.execute("SELECT asker FROM esr_questions WHERE question_id=?", (qid,)).fetchone()
         return row is not None and bool(row[0])
 
+    def undated(self, qid):
+        return bool(self.conn.execute("SELECT 1 FROM esr_questions WHERE question_id=? AND date IS NULL",
+                                      (qid,)).fetchone())
+
     def may_fetch(self, region):
         n = self._fetched.get(region, 0)
         if n >= self.max_items or self.budget.exhausted():
@@ -213,6 +221,10 @@ class Ctx:
         self._fetched[region] = n + 1
         self.items += 1
         return True
+
+
+# Castilla-La Mancha lists a question before its bulletin prints it: its date comes later, on its own page
+UNDATED = {"cm"}
 
 
 def consider(ctx, rec, detail=None):
@@ -224,7 +236,7 @@ def consider(ctx, rec, detail=None):
     if not match.areas:
         return False
     if detail and not rec.get("asker"):
-        if ctx.have(rec["question_id"]):
+        if ctx.have(rec["question_id"]) and not (region in UNDATED and ctx.undated(rec["question_id"])):
             return True
         if not ctx.may_fetch(region):
             return False
@@ -663,25 +675,33 @@ def parse_cm_item(page):
 
 
 def castilla_la_mancha(ctx):
-    """The whole XI by pages (the search isn't newest first: the backfill reads every page)."""
+    """The search isn't newest first. A backfill reads every page of the XI; any other run reads the pages of
+    this year (and, in January, of the year before), or a new question could sit on a page never asked for."""
     def detail(rec):
         page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-").replace("/", "-"))
         rec["asker"], rec["party"], rec["date"], rec["answered"] = parse_cm_item(page)
-    for p in range(1, ctx.pages + 1):
-        if ctx.budget.exhausted():
-            ctx.left += 1
-            return
-        try:
-            rows = parse_cm_list(ctx.client.get_text(CM_LIST.format(p=p), FEED, "cm-q-{0}".format(p)))
-        except FetchError as e:
-            ctx.gap("cm list page {0}: {1}".format(p, str(e)[:120]))
-            return
-        if not rows:
-            return
-        for r in rows:
-            consider(ctx, r, detail)
-        if p == ctx.pages and len(rows) >= 20:
-            ctx.left += 1
+    if ctx.pages > BACKFILL_PAGES:
+        parts = [("", "cm-q-{0}", ctx.pages)]
+    else:
+        year = int(ctx.today[:4])
+        years = [year] + ([year - 1] if ctx.today[5:7] == "01" else [])
+        parts = [(CM_YEAR.format(y), "cm-q-" + str(y) + "-{0}", CM_YEAR_PAGES) for y in years]
+    for narrow, slug, last in parts:
+        for p in range(1, last + 1):
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                return
+            try:
+                rows = parse_cm_list(ctx.client.get_text(CM_LIST.format(p=p) + narrow, FEED, slug.format(p)))
+            except FetchError as e:
+                ctx.gap("cm list page {0}: {1}".format(p, str(e)[:120]))
+                return
+            if not rows:
+                break
+            for r in rows:
+                consider(ctx, r, detail)
+            if p == last and len(rows) >= 20:
+                ctx.left += 1
 
 
 # --- Asturias ----------------------------------------------------------------------------------------

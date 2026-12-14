@@ -116,6 +116,40 @@ class CastillaLaManchaAsturias(unittest.TestCase):
         self.assertEqual(q.parse_cm_item(text("cm-item.html", where=FIX3)),
                          ("María José Gil Martínez", "Grupo Parlamentario Popular", "2025-01-29", "2025-02-21"))
 
+    def cm_run(self, today, pages):
+        asked, item = [], ["<p class=\"PROPONENTE\">Pérez, Ana (GPP)</p>"]
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(slug)
+                if "/view?" in url:
+                    return item[0]
+                return ('<dl id="n7"><dd>11<br/>Pregunta Escrita<br/>relativa al aborto, expediente 11/PE-00007'
+                        '</dd></dl>') if url.split("&page=")[1].split("&")[0] == "1" else ""
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+
+        def run():
+            del asked[:]
+            q.castilla_la_mancha(q.Ctx(conn, Client(), esr_chamber.taxonomies(), today, drain.Budget(600), pages, 50,
+                                       log=lambda *_: None))
+            return list(asked)
+        return conn, item, run
+
+    def test_castilla_la_mancha_weekly_reads_the_whole_year(self):
+        self.assertEqual(self.cm_run("2026-12-14", 2)[2](), ["cm-q-2026-1", "cm-11-PE-00007", "cm-q-2026-2"])
+        self.assertEqual([s for s in self.cm_run("2027-01-05", 2)[2]() if "cm-q" in s],
+                         ["cm-q-2027-1", "cm-q-2027-2", "cm-q-2026-1", "cm-q-2026-2"])
+        self.assertEqual([s for s in self.cm_run("2026-12-14", 1500)[2]() if "cm-q" in s], ["cm-q-1", "cm-q-2"])
+
+    def test_castilla_la_mancha_date_is_filled_in_when_printed(self):
+        conn, item, run = self.cm_run("2026-12-14", 2)
+        run()
+        self.assertIsNone(conn.execute("SELECT date FROM esr_questions").fetchone()[0])
+        item[0] += '<p class="TRAMITACION"><a>BOCCLM n&ordm; 300 (18/12/2026) p&aacute;g. 1</a></p>'
+        run()
+        self.assertEqual(conn.execute("SELECT date FROM esr_questions").fetchone()[0], "2026-12-18")
+        self.assertNotIn("cm-11-PE-00007", run())
+
     def test_castilla_la_mancha_group_question_and_answer_bulletin(self):
         page = ('<p class="PROPONENTE">Grupo Parlamentario Vox</p><p class="TRAMITACION">Formulaci&oacute;n:</p>'
                 '<p class="TRAMITACION"><a>BOCCLM n&ordm; 60 (01/07/2024) p&aacute;g. 1</a></p>'
