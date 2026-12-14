@@ -5,7 +5,8 @@
     python3 tools/prov_apply_reviewed.py --prov yt --dry-run      # list, store nothing
 
 A reviewed fact about one division (config/prov_record.yaml: `hansard_totals`,
-`added_members`) takes effect when its record is next read. Yukon's site no
+`added_members`,
+`hansard_rolls`) takes effect when its record is next read. Yukon's site no
 longer lets the Mini in (config/ip_allowlists.yaml), so its Journals cannot be
 read again. This rebuilds each such division from the names and totals the
 store kept from the record, and puts it through the reader's own
@@ -49,7 +50,7 @@ def run(conn, prov, dry_run=False, log=print):
         for position, label in conn.execute(
                 "SELECT position, raw_label FROM prov_votes WHERE division_key=? ORDER BY position, ordinal", (key,)):
             labels[position].append(label)
-        if not labels["Yea"] and not labels["Nay"]:
+        if not labels["Yea"] and not labels["Nay"] and "hansard_rolls" not in reviewed.facts(key):
             log("  {0}: no names stored from the record; left as it was".format(key))
             continue
         raw = {"yeas": yeas, "nays": nays, "yea_labels": labels["Yea"], "nay_labels": labels["Nay"], "problem": None}
