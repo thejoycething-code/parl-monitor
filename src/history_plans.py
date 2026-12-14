@@ -1256,15 +1256,20 @@ SPEECHES.append(Plan(
          "fetch) and keeps every MSP's contribution on our ground in sp_events, "
          "passage-matched, with the divisions."))
 SPEECHES.append(
-    Plan("ni", "speeches", "ready", "NI Assembly Official Report open data (hansard.asmx)",
-         "2012-09-10",
+    Plan("ni", "speeches", "ready", "NI Assembly Official Report open data (hansard.asmx), archived reports before it",
+         "2010-01-01",
          "tools/ni_speeches.py: every sitting the report list names (666 from 10 September 2012, "
          "asked 23 October 2026; nothing earlier is in the open data), members' speeches "
          "passage-matched and kept on our ground in ni_speeches; resumes by ni_speech_reads. "
          "Archived sittings are read from data/raw, not fetched again.",
          periods=once("since-2012", "2012-09-10", ["tools/ni_speeches.py", "--since", "2012-09-01",
-                                                   "--budget-seconds", B], 670),
-         hosts=("data.niassembly.gov.uk",)))
+                                                   "--budget-seconds", B], 670)
+         # 14 December 2026 (UK gaps thread): January 2010 to 9 September 2012 from the
+         # Assembly's own archived Official Reports (HTML to 2011, PDFs for 2012).
+         + (Period("archive-2010", "2010-01-01", "2012-09-09",
+                   ("tools/ni_speeches_archive.py", "--since", "2010-01-01", "--budget-seconds", B),
+                   330),),
+         hosts=("data.niassembly.gov.uk", "archive.niassembly.gov.uk", "www.niassembly.gov.uk")))
 SPEECHES.append(
     Plan("fr", "speeches", "ready", "Assemblée comptes rendus (/dyn/opendata/CRSANR5L<leg>...; the 14th's /14/cri/ pages)",
          "2012-06-26",
