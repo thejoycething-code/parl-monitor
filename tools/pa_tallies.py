@@ -88,10 +88,16 @@ BILL = re.compile(r"Proyecto\s+de\s+Ley\s+(?:N\.?\s*[oº°]\.?\s*)?(\d{1,4})", r
 STAGE = re.compile(r"(primer|segundo|tercer)\s+debate", re.I)
 # Committee counts: "Con 7 votos a favor, 0 en contra y 1 abstención", "Son 7
 # votos a favor"; the OCR reads a 0 as O now and then.
-C_NUM = r"(\d{1,2}|[Oo])"
-C_FAVOR = re.compile(r"\b(?:[Cc]on|[Ss]on)\s+(\d{1,2})\s+votos?\s+a\s+favor")
-C_CONTRA = re.compile(r"\b" + C_NUM + r"\s+(?:votos?\s+)?en\s+contra")
-C_ABST = re.compile(r"\b" + C_NUM + r"\s+(?:votos?\s+(?:de\s+)?)?abstenci")
+# Until 14 December 2026 only "Con|Son 7 votos a favor" was read; the actas also
+# print "Tenemos 12 votos a favor, cero en contra" and "Cinco votos a favor, uno
+# en contra".
+WORDS = {w: i for i, w in enumerate("cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece "
+                                    "catorce quince".split())}
+WORDS["un"] = 1
+C_NUM = r"(\d{1,2}|[Oo]|" + "|".join(sorted(WORDS, key=len, reverse=True)) + ")"
+C_FAVOR = re.compile(r"\b" + C_NUM + r"\s+votos?\s+a\s+favor", re.I)
+C_CONTRA = re.compile(r"\b" + C_NUM + r"\s+(?:votos?\s+)?en\s+contra", re.I)
+C_ABST = re.compile(r"\b" + C_NUM + r"\s+(?:votos?\s+(?:de\s+)?)?abstenci", re.I)
 C_BILL = re.compile(r"\b(Anteproyecto|Proyecto)\s+(?:de\s+Ley\s+)?(?:N\.?\s*[oº°]\.?\s*)?(\d{1,4})", re.I)
 QUESTION = re.compile(r"¿([^?¿]{3,600})\?")
 
@@ -118,7 +124,8 @@ def tallies(content):
 
 
 def _c_int(value):
-    return 0 if value in ("O", "o") else int(value)
+    value = value.lower()
+    return 0 if value == "o" else WORDS[value] if value in WORDS else int(value)
 
 
 def motion_of(question):
@@ -141,10 +148,11 @@ def committee_tallies(content):
     out = []
     for m in C_FAVOR.finditer(t):
         before = t[max(0, m.start() - 700):m.start()]
-        qs = QUESTION.findall(before)
-        if not qs:
+        qs = list(QUESTION.finditer(before))
+        # The question is this count's only while no other count stands between.
+        if not qs or C_FAVOR.search(before[qs[-1].end():]):
             continue
-        question = qs[-1]
+        question = qs[-1].group(1)
         motion = motion_of(question)
         if not motion:
             continue
@@ -163,7 +171,7 @@ def committee_tallies(content):
             "Anteproyecto" if kind == "anteproyecto" else "Proyecto", number), t, re.I)
         if tm:
             title = tm.group(1).strip()
-        out.append({"favor": int(m.group(1)),
+        out.append({"favor": _c_int(m.group(1)),
                     "contra": _c_int(con.group(1)) if con else None,
                     "abstencion": _c_int(abst.group(1)) if abst else None,
                     "proyecto": number if kind == "proyecto" else None,
@@ -331,6 +339,8 @@ def main(argv=None):
     ap.add_argument("--days", type=int, default=DAYS, help="first read: actas this many days back")
     ap.add_argument("--back-to", help="history: read the actas down to this date (YYYY-MM-DD), "
                     "resuming under those already stored")
+    ap.add_argument("--restart", action="store_true", help="with --back-to: the committees' actas again "
+                    "from the first page (after a change to how their counts are read)")
     ap.add_argument("--max-pages", type=int, default=MAX_PAGES, help="search pages per kind (default %(default)s)")
     ap.add_argument("--budget-seconds", type=int, default=0, help="stop asking after this long (0: no clock)")
     args = ap.parse_args(argv)
@@ -339,7 +349,11 @@ def main(argv=None):
     pa_store.ensure_schema(conn)
     client = guard(HttpClient(raw_dir=args.raw_dir), FEED)
     deadline = time.time() + args.budget_seconds if args.budget_seconds else None
-    read, stored, gaps = pull(conn, client, today, args.days, back_to=args.back_to,
+    kinds = KINDS
+    if args.restart and args.back_to:
+        kinds = ("COMMISSION",)
+        mark_read(conn, "COMMISSION", 1, None, today)
+    read, stored, gaps = pull(conn, client, today, args.days, back_to=args.back_to, kinds=kinds,
                               max_pages=args.max_pages, deadline=deadline)
     print("pa-tallies: {0} acta(s) read, {1} tally(ies) stored, {2} gap(s).".format(read, stored, gaps))
     conn.close()

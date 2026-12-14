@@ -95,6 +95,25 @@ class CommitteeTests(unittest.TestCase):
                                    "—SECRETARIA Con 6 votos a favor, O en contra y 1 abstención.")
         self.assertEqual((got[0]["contra"], got[0]["abstencion"]), (0, 1))
 
+    def test_the_other_ways_a_count_is_read_aloud(self):
+        ask = "¿Quieren los comisionados que el Anteproyecto de Ley 5 sea prohijado? —SECRETARIO "
+        for said, want in (("Tenemos 12 votos a favor, cero en contra, cero abstenciones.", (12, 0, 0)),
+                           ("Cinco votos a favor, uno en contra.", (5, 1, None)),
+                           ("8 votos a favor, señor Presidente.", (8, None, None))):
+            got, = pt.committee_tallies(ask + said)
+            self.assertEqual((got["favor"], got["contra"], got["abstencion"]), want)
+        # a second count after the same question answers something else
+        self.assertEqual(len(pt.committee_tallies(
+            ask + "Cinco votos a favor. Pasamos al receso. Siete votos a favor.")), 1)
+        self.assertEqual(pt.committee_tallies(ask + "Le doy el voto a favor."), [])
+
+    def test_a_restart_reads_the_committees_from_the_first_page(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pa_store.ensure_schema(conn)
+        pt.mark_read(conn, "COMMISSION", 174, None, "2026-12-14", ended=True)
+        pt.mark_read(conn, "COMMISSION", 1, None, "2026-12-14")
+        self.assertEqual(pt.history_start(conn, "COMMISSION"), 1)
+
     def test_records_name_the_committee(self):
         (rid, title, date, pdf, content, body), = pt.records(COMMITTEE, "COMMISSION")
         self.assertEqual((date, body), ("2026-10-21", "EDUCACION, CULTURA Y DEPORTES"))

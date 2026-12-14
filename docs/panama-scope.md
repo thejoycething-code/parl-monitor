@@ -524,6 +524,13 @@ current bill. On the Mini: `jobs/pa-tallies-backfill.sh` (BACK_TO, MINUTES,
 PAGES). How far back Legispan's actas go was not measured from the cloud (its
 proxy refuses the host): the first run's log says.
 
+**The committees' older counts (14 December 2026).** The whole list was read to
+December 2009 (174 committee pages), yet no committee tally before October 2024
+was stored: the reader knew only "Con 7 votos a favor". The actas also print
+"Tenemos 12 votos a favor, cero en contra" and "Cinco votos a favor, uno en
+contra"; both are read now, the count being the question's only while no other
+count stands between. `RESTART=1` reads the committees' actas again.
+
 ## Speeches from the actas (13 December 2026, branch `pa-speeches`)
 
 `tools/pa_chamber.py` (shared chamber layer, tables `pa_speeches`, `pa_record_reads`) reads what was said in the plenary and in the committees from the same Legispan search `tools/pa_tallies.py` takes the vote counts from: each record carries its acta's whole text. Weekly, the actas up to 45 days under the newest read; the years before by the history-backfill plan `pa speeches`, one period a term, back to July 1999 (older actas are scans with no text).
