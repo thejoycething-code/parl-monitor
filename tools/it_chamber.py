@@ -110,6 +110,11 @@ ACCEPT = {"Accept": "text/html,application/xhtml+xml"}
 REREAD_DAYS = 7           # a sitting this recent is read again (the record is revised)
 EMPTY_STOP = 2            # consecutive empty pages past the newest sitting end the walk
 MAX_WALK = 60             # sittings read in one run, at most (a first run from September)
+# A history period (--until) is bounded by its time budget instead (14 December 2026): with
+# the weekly's 60, each legislature's period read its first 60 sittings (all of 2013, all of
+# 2018), exited 0 and was marked done, leaving 2014-17 and 2019-25 unread. Hitting this cap
+# now leaves the period partial, so the drain comes back for the rest.
+MAX_WALK_HISTORY = 5000
 LOOKBACK_DAYS = 21        # an empty store's walk starts from the newest voted sitting this far back
 QUESTION_WORDS = cs.QUESTION_TEXT_CAP   # the opening of a question kept and classified
 KINDS = {
@@ -395,7 +400,12 @@ def speeches(run):
     # row end the walk.
     top = max(voted + list(known) + [start])
     n, empty, read = start, 0, 0
-    while read < MAX_WALK and not (n > top and empty >= EMPTY_STOP):
+    cap = MAX_WALK_HISTORY if getattr(run, "until", None) else MAX_WALK
+    while not (n > top and empty >= EMPTY_STOP):
+        if read >= cap:
+            run.log("  [stenografici] {0} sitting(s) read this run; the rest next run".format(read))
+            run.stopped = True
+            return
         doc_id = "{0}/{1:04d}".format(leg, n)
         entry = known.get(n)
         if not due(entry, run.today):
