@@ -52,7 +52,10 @@ Against, 11." The Clerk's count is the printed total the tally check needs.
     December of the last. In the year a Member changed party two rows cover
     the day, so that year's votes carry no party (prov_names.party_at:
     unique-or-nothing). Profiles are read once per Member and again only
-    when the Assembly's table shows a different party.
+    when the Assembly's table shows a different party. A Member with more
+    than one party has the change dated to the day from /history, the
+    archived biography ("Independent (June 13, 2014 -- February 17, 2016)"):
+    date_switchers, 14 December 2026.
   * BILLS. /legislative-business/bills-statutes/bills/assembly-<leg>-session-<n>
     lists every bill with its type, its text (the first-reading HTML, linked
     from the number) and its latest status. Each text is read and the bill
@@ -644,6 +647,83 @@ def fetch_profiles(ctx, rows):
         ps.replace_terms(ctx.conn, PROV, r["key"], profile_party_terms(hist), PROFILE_SOURCE)
         ctx.conn.commit()
     return read
+
+
+HISTORY = BASE + "/members/profiles/{0}/history"
+_SPELL = re.compile(r"(?is)<li>\s*<strong>(.*?)</strong>\s*<br\s*/?>\s*\((.*?)\)\s*</li>")
+
+
+def parse_party_history(html):
+    """[(party, start, end or None)] oldest first, from the 'Party History' of
+    a Member's archived biography: "Liberal (February 17, 2016 -- July 17,
+    2021)", dated to the day."""
+    i = (html or "").find("<h2>Party History</h2>")
+    if i < 0:
+        return []
+    out = []
+    for party, spell in _SPELL.findall(html[i:html.find("</ul>", i)]):
+        days = []
+        for text in re.split(r"\s+[\u2014\u2013-]\s+", html_text(spell)):
+            try:
+                days.append(datetime.datetime.strptime(text.strip(), "%B %d, %Y").date().isoformat())
+            except ValueError:
+                days.append(None if text.strip() == "Present" else "")
+        if len(days) != 2 or not days[0] or days[1] == "":
+            return []
+        out.append((canon_party(html_text(party)), days[0], days[1]))
+    return sorted(out, key=lambda r: r[1])
+
+
+def dated_party_terms(have, spells):
+    """The profile's whole-year terms with each CHANGE of party dated to the
+    day, or None when the two pages disagree. `have`: [(party, start, end)].
+    The first start and the last end stay whole years: they date membership,
+    not a change. The old and the new party both hold the day of the change,
+    so a vote that day carries neither (party_at: unique or nothing)."""
+    if not spells or {p for p, _s, _e in have} != {p for p, _s, _e in spells}:
+        return None
+    if min(s for _p, s, _e in have)[:4] != spells[0][1][:4]:
+        return None
+    ends = [e for _p, _s, e in have]
+    last = None if None in ends else max(ends)
+    return [{"legislature": None, "party": p, "riding": None, "party_dated": 1,
+             "start": "{0}-01-01".format(s[:4]) if i == 0 else s, "end": last if i == len(spells) - 1 else e}
+            for i, (p, s, e) in enumerate(spells)]
+
+
+def date_switchers(ctx):
+    """Date to the day the changes of party of every Member whose stored
+    history has them by year only (14 December 2026): the profile says "2014
+    - 2016", and that left every vote of both years without a party. One
+    request per such Member, once. Returns the Members dated."""
+    rows = {}
+    for key, party, start, end in ctx.conn.execute(
+            "SELECT member_key, party, start, end FROM prov_member_terms WHERE prov=? AND source=? "
+            "ORDER BY member_key, start", (PROV, PROFILE_SOURCE)):
+        rows.setdefault(key, []).append((party, start, end))
+    done = 0
+    for key, have in rows.items():
+        first = min(s for _p, s, _e in have)
+        own = {p for p, s, _e in have if s == first}
+        if len({p for p, _s, _e in have}) < 2 or not any(
+                s.endswith("-01-01") and p not in own for p, s, _e in have):
+            continue
+        if ctx.stop():
+            break
+        page = ctx.text(HISTORY.format(key), "history-" + key)
+        if page is None:
+            continue
+        terms = dated_party_terms(have, parse_party_history(page))
+        if terms is None:
+            ctx.log("  ns: the history of {0} does not match the profile; its change years keep no party".format(key))
+            continue
+        ps.replace_terms(ctx.conn, PROV, key, terms, PROFILE_SOURCE)
+        done += 1
+    if done:
+        ps.refresh_party(ctx.conn, PROV, make_resolver(ctx.conn))
+        ctx.conn.commit()
+        ctx.log("  ns: {0} Member(s)' changes of party dated to the day".format(done))
+    return done
 
 
 # -- the Hansard: blocks ------------------------------------------------------------
@@ -1933,6 +2013,8 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
         if page and not dates.get("start"):
             ctx.gap("ns {0}: no dates for the session on {1}".format(session, DATES.format(legislature)))
         stats["members"] = fetch_roster(ctx, legislature, sess, (dates.get("start"), dates.get("end")))
+        if not ctx.dry_run:
+            stats["switchers_dated"] = date_switchers(ctx)
     if ctx.dry_run:
         if bills:
             stats.update(fetch_bills(ctx, legislature, sess, ctx.tax, wl))
