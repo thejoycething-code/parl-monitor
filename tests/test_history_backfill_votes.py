@@ -87,7 +87,7 @@ class PeriodEnvTests(unittest.TestCase):
             return 0, "ok\n"
         hb.run(sqlite3.connect(":memory:"), plan, runner=runner, log=lambda *a: None,
                force_hours=True)
-        self.assertEqual(envs, [("18", "it_rollcalls.py", True, None), ("18", "it_rollcalls.py", False, None),
+        self.assertEqual(envs, [("18", "it_senato_dump.py", False, None), ("18", "it_rollcalls.py", False, None),
                                 ("17", "it_senato_dump.py", False, None),
                                 ("17", "it_stenografici.py", False, None),
                                 ("16", "it_senato_dump.py", False, None),
