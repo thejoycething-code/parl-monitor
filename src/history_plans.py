@@ -719,12 +719,19 @@ QUESTIONS = [
          "The API's history starts in May 2014 (asked live on 23 October 2026: one question "
          "tabled before 2014, 25,195 to the end of 2014); earlier written answers are in "
          "Hansard only, read from mySociety's parlparse scrape (backfill_wrans_twfy.py, "
-         "13 December 2026; periods twfy-2010 to twfy-2014, to 11 May 2014). Stores ledger "
+         "13 December 2026; periods twfy-2010 to twfy-2014, to 11 May 2014; twfy2-2014 on "
+         "read the API era from Hansard too, skipping questions the ledger holds). Stores ledger "
          "rows (mp_events) for questions on our ground; "
          "backfill_pq_text.py then reads their text and answers.",
          periods=years("backfill_mp_ledger.py", lambda y, s, e: [s, e], first=2014, per=1500)
          + years("backfill_wrans_twfy.py", lambda y, s, e: [s, min(e, "2014-05-11")],
-                 first=2010, last=2014, per=1000, prefix="twfy-"),
+                 first=2010, last=2014, per=1000, prefix="twfy-")
+         # The API era from Hansard too (14 December 2026): the ledger's term
+         # search found 104 questions on our ground in January to March 2016,
+         # Hansard 340. A question the ledger holds (pq_link) is skipped.
+         + years("backfill_wrans_twfy.py",
+                 lambda y, s, e: [max(s, "2014-05-12"), e, "--after-api"],
+                 first=2014, per=1000, prefix="twfy2-"),
          hosts=("questions-statements-api.parliament.uk",
                 "oralquestionsandmotions-api.parliament.uk", "www.theyworkforyou.com",
                 "raw.githubusercontent.com"),

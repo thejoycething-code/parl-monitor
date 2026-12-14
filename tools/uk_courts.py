@@ -10,7 +10,8 @@ across UK").
 Every ruling listed is stored once, its PDF read and passage-matched
 (areas '[]' when off our ground), so a re-run fetches only what is new.
 A PDF that cannot be read is matched on its title alone and recorded as a
-gap. Exit 3 when anything was left unread (a gap, not a failure).
+gap. Exit 3 when anything was left unread (a gap, not a failure); --gaps-ok
+exits 0 instead, for the Sunday pull, whose step counts any other exit as failed.
 """
 
 from __future__ import annotations
@@ -185,6 +186,8 @@ def main(argv=None):
     ap.add_argument("--since")
     ap.add_argument("--until", default=datetime.date.today().isoformat())
     ap.add_argument("--budget-seconds", type=int, default=3000)
+    ap.add_argument("--gaps-ok", action="store_true",
+                    help="exit 0 with gaps (recorded in the gaps table): the Sunday pull's step")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
     now = datetime.datetime.now().isoformat(timespec="seconds")
@@ -205,7 +208,7 @@ def main(argv=None):
         db.record_gaps(conn, FEED, gaps)
     conn.commit()
     conn.close()
-    return 3 if gaps else 0
+    return 3 if gaps and not args.gaps_ok else 0
 
 
 if __name__ == "__main__":

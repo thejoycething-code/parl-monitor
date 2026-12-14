@@ -317,7 +317,13 @@ jobs:
         # 13 December 2026). Same failure rule.
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
-        run: python3 tools/la_pull.py
+        run: python3 tools/la_pull.py --gaps-ok
+      - name: Pull Scottish and Northern Irish court rulings
+        # The Scottish courts' judgments search and the Judiciary NI's
+        # decisions (tools/uk_courts.py, 14 December 2026). Same failure rule.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/uk_courts.py --gaps-ok
       - name: Publish the raw archive
         # Before the store: a store that cites payloads the archive lacks
         # is the worse of the two failures. Merges, never clobbers.

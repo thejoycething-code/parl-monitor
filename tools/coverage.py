@@ -1332,6 +1332,8 @@ EXEMPT = {
     "bo_divisions": "rolls called aloud in the Bolivian Diputados, read with the monthly Redactor (tools/bo_chamber.py); "
                     "months pass with none, so an old last_seen is not a fault",
     "la_votes": "members' names on London Assembly votes, written with their la_divisions row",
+    "uk_court_rulings": "Scottish and NI court rulings, one row per opinion, written once when the Sunday pull "
+                        "(tools/uk_courts.py) first lists it; a week without a published opinion adds none",
     "ni_marshalled": "Stormont Marshalled Lists of Amendments, one row per amendment, written once when a list "
                      "is published (ni-weekly); weeks without a Bill's amending stage add none",
     # 11 December 2026 (src/votes_set_aside.py): nothing reads a source into it.
@@ -1830,6 +1832,9 @@ ON_DEMAND = {
                      "12 October 2026): the vote tables rebuilt WITHOUT ROWID "
                      "and the store vacuumed (docs/store-split-plan.md Stage 1); "
                      "no cadence is expected.",
+    "UK courts backfill": "run by hand on the Mac Mini (jobs/uk-courts-backfill.sh, "
+                          "14 December 2026): Scottish and NI court rulings back to 2010; "
+                          "no cadence is expected.",
     "London Assembly backfill": "run by hand on the Mac Mini (jobs/la-backfill.sh, "
                                 "13 December 2026): London Assembly votes, questions and "
                                 "members back to autumn 2010; no cadence is expected.",
