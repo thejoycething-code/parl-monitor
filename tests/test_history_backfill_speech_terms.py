@@ -40,6 +40,22 @@ class AustriaTests(unittest.TestCase):
         self.assertEqual([g[1] for g in got], ["/gegenstand/XXV/NRSITZ/5"])
 
 
+    def test_an_old_protocols_speeches_are_each_their_own_stretch(self):
+        # 14 December 2026: the anchor was cut, and the whole protocol was one speech.
+        html = ('<p>Head</p><p><a name="RU_1"><span></span></a></p><p>14.23<span style="display:none">.40'
+                '</span></p><p><b>Abgeordneter Georg Strasser</b> (&Ouml;VP): Herr Pr&auml;sident! Abtrei&shy; '
+                'bung ist ein Thema.</p><p>14.29</p><p><b>Pr&auml;sident Kopf:</b> N&auml;chster.</p>'
+                '<p><a name="RU_2"></a></p><p><b>Abgeordnete X</b> (S): Zweite Rede.</p>')
+        parts = at_chamber.protocol_parts(html)
+        self.assertEqual(sorted(parts), ["RU_1", "RU_2"])
+        text = at_chamber.speech_text(at_chamber.HIDDEN.sub(" ", parts["RU_1"]))
+        self.assertTrue(text.startswith("Herr Präsident!"), text)
+        self.assertIn("Abtreibung", text)
+        self.assertNotIn("Zweite", text)
+        self.assertEqual(at_chamber._keep_ru("/dokument/XXV/NRSITZ/57/fnameorig_1.html#RU_131132"),
+                         "/dokument/XXV/NRSITZ/57/fnameorig_1.html#RU_131132")
+        self.assertEqual(at_chamber._keep_ru("/x/rede.html#top"), "/x/rede.html")
+
 class ItalyTests(unittest.TestCase):
     def test_sitting_numbers_and_reads_by_legislature(self):
         self.assertEqual(it_chamber.sitting_number("http://dati.camera.it/ocd/seduta.rdf/s17_250",
