@@ -48,7 +48,8 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, filter as filt  # noqa: E402
+from src import db, filter as filt
+from src.devolved import norm  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 
 FEED = "sd-speeches"
@@ -169,9 +170,11 @@ def parse_rop_html(page):
 def name_index(conn):
     """{lowercase name: member id} of every speaker the Senedd tables name."""
     idx = {}
-    for mid, name in conn.execute("SELECT DISTINCT member_id, member_name FROM sd_events "
-                                  "WHERE member_id <> '' AND member_name <> ''"):
-        idx.setdefault(name.lower().strip(), mid)
+    for table in ("sd_votes", "sd_events"):     # both carry the Senedd's own member number
+        for mid, name in conn.execute("SELECT DISTINCT member_id, member_name FROM {0} "
+                                      "WHERE member_id <> '' AND member_name <> ''".format(table)):
+            if str(mid).isdigit():
+                idx.setdefault(" ".join(norm(name).split()), str(mid))
     return idx
 
 
@@ -183,7 +186,7 @@ def resolve_name(name, idx, titles):
         titles[m.group(1).strip().lower()] = m.group(2).strip()
         name = m.group(2).strip()
     name = titles.get(name.lower(), name)
-    low = re.sub(r"^(lord|the rt hon|dr)\s+", "", name.lower()).strip()
+    low = " ".join(norm(re.sub(r"^(lord|the rt hon|dr)\s+", "", name.lower())).split())
     if low in idx:
         return idx[low]
     sur = low.split()[-1] if low.split() else ""
@@ -196,6 +199,115 @@ def resolve_name(name, idx, titles):
         if len(hits) == 1:
             return hits.pop()
     return None
+
+
+_VOTE_LINE = re.compile(r"([^<>]*?):\s*For\s+(\d+),\s*Abstain\s+(\d+),\s*Against\s+(\d+)\.?", re.I)
+_ROLL_NAME = re.compile(r"^[A-Z][\w'’.-]+(?: [\w'’.-]+)?, [A-Z][\w'’. -]{0,30}$")
+_NDM = re.compile(r"\b(NDM\d+|OAQ\d+|LCM\d+)\b")
+
+
+def _side(header):
+    h = _plain(header).lower()
+    if "voted for" in h:
+        return "For"
+    if "voted against" in h:
+        return "Against"
+    if "abstain" in h:
+        return "Abstain"
+    return None
+
+
+def _surname_first(name):
+    """'Davies, Andrew R.T.' -> 'Andrew R.T. Davies'."""
+    if "," in name:
+        sur, first = name.split(",", 1)
+        return "{0} {1}".format(first.strip(), sur.strip()).strip()
+    return name.strip()
+
+
+def parse_rop_votes(page):
+    """[(n, label, motion heading, for, abstain, against, result, [(name, side)])] of the named
+    votes on a Record web page ("Voting Time"). The heading is the debate where the vote's
+    motion number (NDM4897) first appears, for the taxonomy."""
+    first_heading = {}
+    heading = None
+    for tok in re.split(r"(<h2[^>]*>.*?</h2>)", page, flags=re.S | re.I):
+        if tok[:3].lower() == "<h2":
+            heading = _english_of(re.sub(r"^<h2[^>]*>|</h2>$", "", tok, flags=re.I)) or heading
+            continue
+        for ref in _NDM.findall(tok):
+            first_heading.setdefault(ref, heading)
+    out, n = [], 0
+    parts = re.split(r"(<table[^>]*>.*?</table>)", page, flags=re.S | re.I)
+    for i, part in enumerate(parts):
+        if part[:6].lower() != "<table" or "voted for" not in part.lower():
+            continue
+        before = _plain(parts[i - 1][-1500:]) if i else ""
+        lines = _VOTE_LINE.findall(before)
+        if not lines:
+            continue
+        label, f, ab, ag = lines[-1]
+        label = label.strip().split(". ")[-1].strip()
+        votes, result, sides = [], "", []
+        for row in re.findall(r"<tr[^>]*>(.*?)</tr>", part, re.S | re.I):
+            cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)
+            heads = [_side(c) for c in cells]
+            if any(heads):
+                sides = heads
+                continue
+            text = _plain(row)
+            if re.search(r"\bagreed\.", text, re.I) and not re.search(r"<br\s*/?>\s*[A-Z][^<,]*,", row):
+                result = _plain(_english_of(re.sub(r"</?(td|p|q)[^>]*>", "", row, flags=re.I).strip()) or text)
+                continue
+            for side, cell in zip(sides, cells):
+                if not side:
+                    continue
+                for nm in re.split(r"<br\s*/?>", cell, flags=re.I):
+                    nm = _plain(nm).strip()
+                    if _ROLL_NAME.match(nm):
+                        votes.append((_surname_first(nm), side))
+        if not result and i + 1 < len(parts):
+            m = re.search(r"([A-Z][^<>.]*?\b(?:not )?agreed)\.", _plain(parts[i + 1][:1500]))
+            result = m.group(1).strip() + "." if m else ""
+        ref = _NDM.search(label)
+        n += 1
+        out.append((n, label, first_heading.get(ref.group(1)) if ref else None,
+                    int(f), int(ab), int(ag), result, votes))
+    return out
+
+
+def votes_from_page(conn, pid, page, day, idx, tax, wl, now):
+    """Store a Record page's named votes as sd_divisions 'sdw<page>-<n>' / sd_votes:
+    (divisions, on our ground, names with no Senedd number)."""
+    stored, ours, unplaced = 0, 0, 0
+    for n, label, heading, f, ab, ag, result, votes in parse_rop_votes(page):
+        title = "{0}: {1}".format(heading, label) if heading else label
+        res = filt.filter_item(tax, wl, title)
+        areas = res.issue_areas or []
+        key = "sdw{0}-{1}".format(pid, n)
+        conn.execute(
+            "INSERT INTO sd_divisions (key, meeting_id, dated, title, total_for, total_against, total_abstain, "
+            "result, areas, matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?) "
+            "ON CONFLICT(key) DO UPDATE SET title=excluded.title, areas=excluded.areas, "
+            "matched_terms=excluded.matched_terms, tier=excluded.tier, last_seen=excluded.last_seen",
+            (key, None, day, title, f, ag, ab, result, json.dumps(areas), json.dumps(res.matched_terms or []),
+             res.tier, now, now))
+        stored += 1
+        ours += 1 if areas else 0
+        counted = tuple(sum(1 for _, x in votes if x == side) for side in ("For", "Abstain", "Against"))
+        if counted != (f, ab, ag):
+            print("  [gap] sd-votes: Record page {0} vote {1} names {2} != totals {3}".format(
+                pid, n, counted, (f, ab, ag)))
+        for name, side in votes:
+            mid = resolve_name(name, idx, {})
+            if not mid:
+                # the readers join Welsh votes by NAME (src/devolved.py); the Senedd's own number is
+                # only known for members who sat on after 2016, so the rest carry their name as id
+                unplaced += 1
+                mid = "name:" + " ".join(norm(name).split())
+            conn.execute("INSERT OR REPLACE INTO sd_votes (division_key, member_id, member_name, result) "
+                         "VALUES (?,?,?,?)", (key, mid, name, side))
+    return stored, ours, unplaced
 
 
 def held_days(conn):
@@ -285,9 +397,11 @@ def html_pass(conn, client, tax, wl, now, started, budget, gaps):
         gaps.append("html index: {0}".format(str(exc)[:120]))
         return 0, 0, 0
     held = {r[0].split("-")[0][3:] for r in conn.execute("SELECT key FROM sd_events WHERE key LIKE 'sdh%'")}
+    held &= {r[0].split("-")[0][3:] for r in conn.execute("SELECT key FROM sd_divisions WHERE key LIKE 'sdw%'")}
     todo = sorted((p for p in pages if p not in held), key=int, reverse=True)
     print("sd-speeches-wayback: {0} archived Record page(s), {1} to read".format(len(pages), len(todo)))
     idx, read, ours, unplaced = name_index(conn), 0, 0, 0
+    vote_totals = [0, 0, 0]
     err = None
     for pid in todo:
         if time.monotonic() - started > budget:
@@ -308,6 +422,10 @@ def html_pass(conn, client, tax, wl, now, started, budget, gaps):
         read += 1
         if not day or not (FLOOR <= day <= CEILING):
             continue
+        v = votes_from_page(conn, pid, page, day, idx, tax, wl, now)
+        vote_totals[0] += v[0]
+        vote_totals[1] += v[1]
+        vote_totals[2] += v[2]
         titles = {}
         for n, name, heading, body in speeches:
             mid = resolve_name(name, idx, titles)
@@ -330,6 +448,8 @@ def html_pass(conn, client, tax, wl, now, started, budget, gaps):
                 ("sdh{0}-{1}".format(pid, n), mid, shown, day, heading, json.dumps(areas), json.dumps(terms),
                  excerpt, now, now))
         conn.commit()
+    print("sd-speeches-wayback: named votes {0} division(s), {1} on our ground, {2} name(s) with no Senedd number".format(
+        *vote_totals))
     return read, ours, unplaced
 
 
