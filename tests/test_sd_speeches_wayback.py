@@ -67,7 +67,7 @@ class HtmlTests(unittest.TestCase):
         self.assertEqual(got[0][2], "Questions to the First Minister")
 
     def test_resolve_name(self):
-        idx = {"carwyn jones": "102", "julie morgan": "200", "dafydd elis-thomas": "150", "mark drakeford": "300"}
+        idx = {"carwyn jones": "102", "julie morgan": "200", "dafydd elisthomas": "150", "mark drakeford": "300"}
         titles = {}
         self.assertEqual(w.resolve_name("The First Minister (Carwyn Jones)", idx, titles), "102")
         self.assertEqual(w.resolve_name("The First Minister", idx, titles), "102")
@@ -79,3 +79,48 @@ class HtmlTests(unittest.TestCase):
         got = w.parse_html_cdx(HTML_CDX)
         self.assertEqual(list(got), ["229789"])
         self.assertEqual(len(got["229789"]), 2)
+
+
+VOTES = """<h2>9. Dadl y Ceidwadwyr Cymreig<br/>9. Welsh Conservatives Debate: Communities First</h2>
+<p>Cynnig NDM4896 Paul Davies</p>
+<h2>Cyfnod Pleidleisio<br/>Voting Time</h2>
+<p class="full"><p><q>Cynnig NDM4896 fel y diwygiwyd: O blaid 2, Ymatal 1, Yn erbyn 1.<br/>Motion NDM4896 as amended: For 2, Abstain 1, Against 1.<br/></q></p></p>
+<table> <caption>The Record</caption>
+<tr><td><p>Pleidleisiodd yr Aelodau canlynol o blaid:<br/>The following Members voted for:</p></td>
+<td><p>Pleidleisiodd yr Aelodau canlynol yn erbyn:<br/>The following Members voted against:</p></td></tr>
+<tr><td><p>Andrews, Leighton<br/>Davies, Andrew R.T. <br/></p></td><td><p>Jones, Ieuan Wyn <br/></p></td></tr>
+<tr><td><p>Ymataliodd yr Aelodau canlynol:<br/>The following Members abstained:</p></td><td><p></p></td></tr>
+<tr><td><p>Burns, Angela<br/></p></td><td><p></p></td></tr>
+<tr><td><p>Yn galw ar Lywodraeth Cymru, gyda chynnwys y gymuned yn egwyddor</p></td><td><p>Calls on the Welsh Government, to ensure targets.</p></td></tr>
+</table>
+<p><q>Derbyniwyd y cynnig.<br/>Motion NDM4896 as amended agreed.</q></p>"""
+
+
+class VoteTests(unittest.TestCase):
+    def test_parse_rop_votes(self):
+        got = w.parse_rop_votes(VOTES)
+        self.assertEqual(len(got), 1)
+        n, label, heading, f, ab, ag, result, votes = got[0]
+        self.assertEqual(label, "Motion NDM4896 as amended")
+        self.assertEqual(heading, "9. Welsh Conservatives Debate: Communities First")
+        self.assertEqual((f, ab, ag), (2, 1, 1))
+        self.assertEqual(result, "Motion NDM4896 as amended agreed.")
+        self.assertEqual(votes, [("Leighton Andrews", "For"), ("Andrew R.T. Davies", "For"),
+                                 ("Ieuan Wyn Jones", "Against"), ("Angela Burns", "Abstain")])
+
+    def test_votes_from_page_keeps_unnumbered_members_by_name(self):
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.executescript("CREATE TABLE sd_divisions (key TEXT PRIMARY KEY, meeting_id INTEGER, dated TEXT, "
+                           "title TEXT, total_for INTEGER, total_against INTEGER, total_abstain INTEGER, result TEXT, "
+                           "areas TEXT, matched_terms TEXT, tier INTEGER, first_seen TEXT, last_seen TEXT);"
+                           "CREATE TABLE sd_votes (division_key TEXT, member_id TEXT, member_name TEXT, result TEXT, "
+                           "PRIMARY KEY (division_key, member_id));")
+        tax = w.filt.load_taxonomy(os.path.join(w.ROOT, "config", "taxonomy.yaml"))
+        wl = w.filt.load_watchlist(os.path.join(w.ROOT, "config", "watchlist.yaml"))
+        got = w.votes_from_page(conn, "229789", VOTES, "2012-01-24", {"andrew rt davies": "143"}, tax, wl, "now")
+        self.assertEqual(got[0], 1)
+        self.assertEqual(got[2], 3)
+        rows = dict(conn.execute("SELECT member_name, member_id FROM sd_votes").fetchall())
+        self.assertEqual(rows["Andrew R.T. Davies"], "143")
+        self.assertEqual(rows["Ieuan Wyn Jones"], "name:ieuan wyn jones")
