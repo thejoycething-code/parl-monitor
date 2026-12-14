@@ -59,6 +59,13 @@ class ThePage(unittest.TestCase):
         self.assertIn("ANA PÉREZ", got["opening"])
         self.assertEqual("declara INADMISIBLE la demanda.", got["decision"])
 
+    def test_a_judge_in_small_letters_and_no_judge(self):
+        page = ABORTION.replace("LUISA ESTELLA MORALES".encode("cp1252"), b"Arcadio Delgado Rosales")
+        got = ve_tsj.read(page)
+        self.assertEqual("Arcadio Delgado Rosales", got["judge"])
+        self.assertTrue(got["opening"].startswith("El 5 de diciembre de 2017"), got["opening"][:60])
+        self.assertEqual("", ve_tsj.read(page.replace(b"Magistrada Ponente: Arcadio Delgado Rosales", b""))["judge"])
+
     def test_the_archives_own_page_is_no_ruling(self):
         self.assertIsNone(ve_tsj.read(b"<html>The Wayback Machine has not archived that URL.</html>"))
 
@@ -95,6 +102,8 @@ class TheTool(unittest.TestCase):
         said = ("solicitó la revisión de la sentencia del Tribunal Superior de Protección de Niños, Niñas y Adolescentes "
                 "del Estado Aragua, por la violación del derecho a la defensa")
         self.assertEqual([], courts.classify(self.tax, "", courts._masked("ve", said))[0])
+        self.assertEqual([], courts.classify(self.tax, "", courts._masked(
+            "ve", "el ciudadano Domingo Ramírez, de nacionalidad argentina, interpuso amparo"))[0])
         self.assertEqual("delito de violación sexual", courts._masked("ve", "delito de violación sexual"))
         self.assertEqual(said, courts._masked("co", said))
 

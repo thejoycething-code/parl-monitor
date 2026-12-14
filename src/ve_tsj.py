@@ -36,12 +36,15 @@ OPENING_CHARS, DECISION_CHARS = 2200, 600
 
 NAMED = re.compile(r"^(?:\d{5,7}-)?0*(?P<n>\d{1,4})-(?P<d>\d{4,8})-(?P<y>(?:19|20)\d\d)-(?:20(?=\d\d-))?(?P<c>\d\d-\w{1,6})\b")
 OLD = re.compile(r"^0*(?P<n>\d{1,4})-(?P<d>\d{6})-(?P<c>\d\d-\w{1,6})\b")
+# how an opening starts, after the judge's name and the case number
+OPENS = re.compile(r"\b(?:El (?:d[ií]a )?\d|El \w+ \(\d|En fecha|Mediante|Consta|Por (?:escrito|oficio|auto)|Adjunto|Anexo|"
+                   r"Con (?:oficio|fecha)|Se recibi|Fue recibid|Visto|En (?:el|la) )")
 DECISION = re.compile(r"D\s?E\s?C\s?I\s?S\s?I\s?[ÓO]\s?N\b")
 LAW = re.compile(r"autoridad de la ley\W{0,4}", re.I)
 DECLARES = re.compile(r"\b(?:declara|decide|decreta)\b", re.I)
 NUMBERS = re.compile(r"(?:,?\s*(?:venezolan[oa]s?|mayor(?:es)? de edad)\b)?,?\s*(?:y\s+)?(?:titular(?:es)?\s+de\s+)?"
-                     r"(?:con\s+)?(?:la|las)?\s*c[ée]dulas?\s+de\s+identidad\s*(?:personal(?:es)?)?[^A-Za-z]{0,6}"
-                     r"(?:n\s?\.?\s?os?\b\s?\.?\s*:?\s*|n[^\s\d]{0,6}\s*)?(?:[VE]\s?[-.]?\s?)?\d[\d.]*"
+                     r"(?:con\s+)?(?:la|las)?\s*c[ée]dulas?\s+de\s+identidad\s*(?:personal(?:es)?)?[^A-Za-z\d]{0,6}"
+                     r"(?:n\s?\.?\s?os?\b\s?\.?\s*:?\s*|n[^\s\d]{0,8}\s*)?(?:[VE]\s?[-.]{0,3}\s?)?\d[\d.]*"
                      r"(?:(?:\s*,\s*|\s+y\s+)(?:[VE]\s?[-.]?\s?)?\d[\d.]{5,})*(?:,?\s*respectivamente)?", re.I)
 BAR = re.compile(r",?\s*(?:e\s+)?(?:inscrit[oa]s?|con\s+inscripci[oó]n)\s+en\s+el\s+(?:Instituto\s+(?:de\s+)?Previsi[oó]n\s+Social\s+"
                  r"del\s+Abogado|I\.?P\.?S\.?A\.?|INPREABOGADO)[^\d]{0,40}\d[\d.]*(?:(?:\s*,\s*|\s+y\s+)\d[\d.]{2,})*"
@@ -102,12 +105,12 @@ def read(raw):
     start = re.search(r"Ponente\s*:?\s*", text[:1500], re.I)
     if len(text) < 600 or not start and "Sala Constitucional" not in text:
         return None
-    judge = ""
-    body = text[start.end():] if start else text
-    m = re.match(r"((?:[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ.'-]*\s+){2,6})", body)
+    judge, body = "", text[start.end():] if start else text
+    m = OPENS.search(body[:260])
     if m:
-        judge, body = m.group(1).strip(" ."), body[m.end():]
-    body = re.sub(r"^\W*(?:Exp(?:ediente)?\.?\s*(?:N[^\s\d]{0,4})?\s*[\d-]+\w*\.?)\s*", "", body, flags=re.I).lstrip(" .,;:")
+        head, body = body[:m.start()], body[m.start():]
+        head = re.split(r"\bExp(?:ediente)?\b|\bCaracas\b|\d", head)[0].strip(" .,;:-")
+        judge = head if start and 2 <= len(head.split()) <= 7 else ""
     marks = [k.start() for k in DECISION.finditer(text)]
     decision = ""
     if marks:

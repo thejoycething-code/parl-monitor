@@ -180,8 +180,9 @@ def empty_watchlist():
 # Venezuela's Sala Constitucional hears claims that a right was violated, and
 # its courts are named for children: "violación" (meant for rape) and the
 # Tribunal de Protección de Niños, Niñas y Adolescentes say nothing of the
-# case. Hidden from the classifier only; the stored text keeps them.
+# case, nor does a party's own nationality ("de nacionalidad argentina"). Hidden from the classifier only; the stored text keeps them.
 MASKS = {"ve": re.compile(
+    r"(?:de\s+)?nacionalidad\s+(?!venezolana\s+por)\w+[ao]s?\b|"
     r"violaci[oó]n(?!\s+(?:sexual|agravada|a\s+(?:una?\s+)?(?:ni[ñn]|menor|mujer)))|"
     r"(?:(?:Tribunal|Juzgado|Juez|Jueza|Corte|Circuito|Sala|Fiscal[ií]a?|Circunscripci[oó]n|Defensor[ií]?a?)\b[^.;:]{0,90}?)"
     r"Protecci[oó]n (?:de(?:l)?|al?) Ni[ñn]o?s?,? ?(?:Ni[ñn]as)?,? ?(?:y|e)? ?(?:del )?Adolescentes?", re.I)}
