@@ -603,3 +603,8 @@ deputy before. `castilla_leon_turns` cuts them apart. On three Diarios every dep
 reading a transcript again corrects the stored speech in place. A stored speech whose own words are not on our
 ground keeps its row, with the corrected text and no area. `--only cl-11` reads the XI (2022 to 2026), whose PDFs keep
 their numbered addresses; it is not in the weekly run.
+
+**Officers' heads in La Rioja, Navarra and Aragón (14 December 2026).** The same fault, less often: a head whose
+brackets run on to the next line, or whose office is in ordinary case, was not known, so a vice-president in the chair
+or a minister was added to the deputy before. `officer_turns` cuts them apart. On 18 Diarios of La Rioja, 17 of Navarra
+and all 6 of Aragón every turn already known kept its number. All three are read again (`REREAD`).

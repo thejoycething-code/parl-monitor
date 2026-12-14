@@ -120,8 +120,9 @@ GALICIAN_REGIONS = ("ga",)
 BASQUE_REGIONS = ("pv", "nc")
 GL_VERSION = "gl-2026-12-14"
 EU_VERSION = "eu-2026-12-14"
+OFFICERS = "officers-2026-12-14"      # the acting chair's words no longer follow the deputy's
 REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
-          "pv": EU_VERSION, "nc": EU_VERSION, "cl": "cl-2026-12-14"}
+          "pv": EU_VERSION, "nc": OFFICERS, "ri": OFFICERS, "ar": OFFICERS, "cl": "cl-2026-12-14"}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
 TAXONOMY_GL = os.path.join(ROOT, "config", "taxonomy-gl.yaml")
 TAXONOMY_EU = os.path.join(ROOT, "config", "taxonomy-eu.yaml")
@@ -301,7 +302,7 @@ def aragon(ctx):
     except FetchError as e:
         ctx.gap("ar: the Diarios list did not answer ({0})".format(str(e)[:120]))
         return
-    read_pdfs(ctx, "ar", parse_ar_list(page))
+    read_pdfs(ctx, "ar", parse_ar_list(page), cut=esr_diario.officer_turns)
 
 
 def parse_cl_list(page):
@@ -432,7 +433,7 @@ def la_rioja(ctx, leg=RI_LEG, first=1, last=300):
             # past the last Diario Castilla-La Mancha answers 200 with its home page (11 December 2026):
             # a reply that isn't a PDF is a missing number, not a gap
             misses += 1
-            if misses >= misses_end:
+            if misses >= 3:
                 return
             continue
         misses, fetched = 0, fetched + 1
@@ -440,7 +441,8 @@ def la_rioja(ctx, leg=RI_LEG, first=1, last=300):
         if not lines:
             ctx.gap("ri {0}: no text in the PDF".format(doc_id))
             continue
-        store_doc(ctx, "ri", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+        store_doc(ctx, "ri", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
+                  turns=esr_diario.officer_turns(lines))
 
 
 def parse_cb_list(page):
@@ -668,7 +670,7 @@ WAYBACK_ONLY = {
 }
 
 
-WAYBACK_CUT = {"vc": esr_diario.valencian_turns}     # heads in ordinary case, alone on their line
+WAYBACK_CUT = {"nc": esr_diario.officer_turns, "vc": esr_diario.valencian_turns}     # heads in ordinary case, alone on their line
 
 
 def wayback_items(rows, pattern, region):

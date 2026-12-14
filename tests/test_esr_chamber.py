@@ -228,6 +228,24 @@ class Reader(unittest.TestCase):
         # a deputy's number is the one the first reader gave the turn
         self.assertEqual([t["speaker"] for t in d.turns(self.CL)], ["RUBIO MARTÍN", "CEÑA TUTOR"])
 
+    def test_officers_in_the_chair_are_turns_of_their_own(self):
+        lines = ["LA SEÑORA MAISO LÓPEZ: Primero.", "LA SEÑORA VICEPRESIDENTA PRIMERA (D.ª María Teresa Antoñanzas "
+                 "Garro, actuando como", "presidenta): Muchas gracias.", "SRA. CONSEJERA DE DERECHOS SOCIA -",
+                 "LES, ECONOMÍA SOCIAL Y EMPLEO (Sra.", "Maeztu Villafranca): Buenos días.",
+                 "El señor consejero de Bienestar Social (NOLASCO ASENSIO) [desde el escaño]: No sé.",
+                 "EL SEÑOR ALACID MATEO: Segundo."]
+        got = d.officer_turns(lines)
+        self.assertEqual([(t["id"], t["role"], t["speaker"], t["text"]) for t in got],
+                         [("1", "member", "MAISO LÓPEZ", "Primero."),
+                          ("g1", "chair", "María Teresa Antoñanzas Garro", "Muchas gracias."),
+                          ("g2", "government", "Maeztu Villafranca", "Buenos días."),
+                          ("g3", "government", "NOLASCO ASENSIO", "No sé."),
+                          ("2", "member", "ALACID MATEO", "Segundo.")])
+        for name in ("ri-votes.txt", "cb-speeches.txt"):       # where every head is known, nothing changes
+            plain = d.turns(text(name).splitlines())
+            self.assertEqual([(str(n), t["speaker"], t["text"]) for n, t in enumerate(plain, 1)],
+                             [(t["id"], t["speaker"], t["text"]) for t in d.officer_turns(text(name).splitlines())])
+
     def test_castilla_leon_reread_corrects_a_stored_speech_in_place(self):
         lines = [x.replace("¿Qué hará la Junta con el aborto?", "¿Y la carretera?").replace(
             "Cumplir la ley.", "Cumplir la ley del aborto.") for x in self.CL]
