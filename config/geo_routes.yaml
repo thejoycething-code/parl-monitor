@@ -41,5 +41,8 @@ github:
   # the real pages, no challenge, for GitHub's US runners under the project's own User-Agent.
   - {host: www.ncleg.gov, via: github}
   - {host: webservices.ncleg.gov, via: github, media: true}   # the House's sound, an MP3 a sitting since 2009
+  # The Texas House (14 December 2026): as North Carolina, a block page for the UK only. Its list of floor videos;
+  # the recordings themselves (CloudFront) answer the UK.
+  - {host: www.house.texas.gov, via: github}
   - {host: lso.legislature.idaho.gov, via: github}  # Idaho's list of the House's recordings
   - {host: insession.idaho.gov, via: github, media: true}  # and the recordings

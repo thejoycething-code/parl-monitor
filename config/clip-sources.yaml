@@ -4052,7 +4052,14 @@ us-tx-house:
   name: Texas House
   status: manual
   route: attached-file
-  host: house.texas.gov video (Granicus; unverified)
+  fetch: us-floor-video
+  basis: fair-dealing
+  host: house.texas.gov's own list of floor videos since January 2005, read through GitHub's US runners (the site
+    refuses the UK, checked 14 December 2026); each video's HLS on CloudFront answers the UK. Heard on the Mini on
+    request and found by the chair's recognition (src/us_floor_video.py)
+  terms: 'house.texas.gov/help/video-services: the recordings are "subject to a copyright owned by the Texas House of
+    Representatives"; commercial use, or use "not authorized by federal law", needs written permission'
+  warning: the Texas House claims copyright in its recordings and forbids commercial use without its written permission
   credit: 'Source: Texas House'
   post_credit: 'Video: Texas House'
   logo: true

@@ -12,6 +12,7 @@ us	https://video.legislature.ne.gov/	answers GitHub only; clips read it through 
 us	https://olis.oregonlegislature.gov/	clip-options: TCP timeout from UK
 us	https://wapp.capitol.tn.gov/	clip-options: TCP timeout from UK
 us	https://www.capitol.tn.gov/	us-states-scope: no answer from UK
+us	https://www.house.texas.gov/	answers GitHub only; clips read its list through src/us_relay.py (14 Dec 2026)
 us	https://www.ncleg.gov/	us-states-scope: 403 from UK
 us	https://www.legislature.mi.gov/	us-states-scope: answers only GitHub
 us	https://www.flsenate.gov/	us-states-scope: no answer from UK
