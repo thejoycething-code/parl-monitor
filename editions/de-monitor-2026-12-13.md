@@ -3,12 +3,17 @@
 
 > **How to read the areas.** Every area on this page comes from `config/taxonomy-de.yaml` v0.7, drafted by Claude and **signed off by Christopher on 29 September 2026 and read as German by Claude at his instruction on 28 October 2026; the German team may still refine it**. The text is German and untranslated; the judge scoring it was given a German frame but reasons in English; the matcher is the same English-built one Westminster uses. If a German area looks wrong, say so: the correction goes back into the taxonomy.
 
-*Sitting this week:* Bundestag: no plenary on the published agenda this week (committees meeting Wed 16 and Thu 17 Dec) · Bundesrat sitting (plenary Fri 18 Dec) · Landtag Hh: on its agenda Mon 14, Tue 15, Wed 16 and Thu 17 Dec
+*Sitting this week:* Bundestag: no plenary on the published agenda this week (committees meeting Wed 16 and Thu 17 Dec) · Bundesrat sitting (plenary Fri 18 Dec) · Landtag Nw: on its agenda Tue 15, Wed 16 and Thu 17 Dec · Landtag By: on its agenda Tue 15, Wed 16 and Thu 17 Dec · Landtag Hb: on its agenda Tue 15, Wed 16, Thu 17 and Fri 18 Dec · Landtag Ni: on its agenda Mon 14, Tue 15, Wed 16 and Thu 17 Dec · Landtag Hh: on its agenda Mon 14, Tue 15, Wed 16 and Thu 17 Dec
 
 ## This week · Sun 13 to Sun 20 December
 
 | When | Where | What | Issue |
 |---|---|---|---|
+| Tue 15 Dec | LANDTAG NW | [Digitale Gewalt ganzheitlich bekämpfen - Anlaufstellen stärken, Deepfakes regulieren, Plattformen in die Verantwortung nehmen Antrag der Fraktion der SPD Drucksache 18/19794](https://www.landtag.nrw.de/home/der-landtag/tagesordnungen/WP18/2000/E18-2014.html), motion, Ausschuss für Kultur und Medien | free speech and civil liberties |
+| Wed 16 Dec | LANDTAG BY | [Antrag auf Feststellung der Verfassungswidrigkeit der § 4 Abs. 2 Satz 1 Nr. 3 und § 23 des Jugendmedienschutz- Staatsvertrags vom 13. September 2002, zuletzt geändert durch Art. 2 des Vertrags vom 14. …](https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&sitzungsdatum=15.12.2026&sitzungsnr=95&nachtragsnr=0&typ=pdf&wp=19), bill stage, Plenum; also on the agenda: Schreiben des Bayerischen Verfassungsgerichtshofs vom 28. September 2023 betreffend | parental rights and education |
+| Wed 16 Dec | LANDTAG BY | [Antrag der Abgeordneten Katharina Schulze, Johannes Becher, Ludwig Hartmann u.a. und Fraktion Bayerischen Sonderweg beim Elterngeld beenden - Anschluss an „ElterngeldDigital“ jetzt umsetzen! Drs. 19/13815](https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&sitzungsdatum=15.12.2026&sitzungsnr=95&nachtragsnr=0&typ=pdf&wp=19), motion, Plenum | marriage and family |
+| Thu 17 Dec | LANDTAG HB | [Erlass zur aufenthaltsrechtlichen Lage von Opfern vorurteilsmotivierter Gewalt, von Zwangsprostitution und Menschenhandel](https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXjE3qaFuRoXl-VDqujEHFk), committee business, Staatliche Deputation für Inneres | prostitution and trafficking |
+| Thu 17 Dec | LANDTAG NI | [Erste Beratung Ablösung der Staatsleistungen an die Kirchen Antrag der Fraktion der AfD - Drs. 19/12278](https://www.landtag-niedersachsen.de/parlamentsdokumente/tagesordnungen_plenum/19_wp/TA-19-39.pdf), motion, Plenum | religious freedom |
 | Fri 18 Dec | BUNDESRAT | [TOP 29: Entwurf eines Gesetzes zur Änderung des Bundeselterngeld- und Elternzeitgesetzes zur Weiterentwicklung und Vereinfachung des Elterngeldes sowie des Mutterschutzgesetzes](https://www.bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html#top-29), Bundesrat; also on the agenda: TOP 51: Viertes Gesetz zur Änderung des Transplantationsgesetzes; TOP 4: Gesetz zur Änderung des Gesetzes zur Errichtung einer Stiftung "Mutter und Kind | abortion · marriage and family · organ donation |
 
 ## Further afield · Mon 21 December to 14 February
@@ -27,7 +32,7 @@
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
 | Mon 30 Nov | BUNDESTAG | [342218](https://dip.bundestag.de/vorgang/umsetzung-der-verfassungsrechtlichen-schutzpflicht-fuer-das/342218), Fraktion der AfD: *Umsetzung der verfassungsrechtlichen Schutzpflicht für das ungeborene Leben im öffentlichen Bewusstsein durch die Bundesregierung* | On 30 November the AfD parliamentary group asked the federal government how the constitutional duty to protect unborn life is implemented in public awareness; no answer is recorded. The question bears on the legal framework governing abortion. |
-| Mon 7 Dec | BUNDESTAG | [342438](https://dip.bundestag.de/vorgang/erfassung-von-transgeschlechtlichen-personen-in-der-polizeil/342438), Fraktion der AfD: *Erfassung von transgeschlechtlichen Personen in der Polizeilichen Kriminalstatistik* | - |
+| Mon 7 Dec | BUNDESTAG | [342438](https://dip.bundestag.de/vorgang/erfassung-von-transgeschlechtlichen-personen-in-der-polizeil/342438), Fraktion der AfD: *Erfassung von transgeschlechtlichen Personen in der Polizeilichen Kriminalstatistik* | Recording transgender people in police crime statistics raises sex-based data questions. Belongs in the weekly digest; check whether the answer defines sex or gender. |
 
 ## Petitions · open for co-signature (3)
 
@@ -129,7 +134,7 @@ The sixteen Land parliaments publish recorded votes in single digits a year and 
 | **[2]** [Meinungsfreiheit schützen - Transparenz und Verhältnismäßigkeit bei Volksverhetzungsdelikten gewährleisten](https://dip.bundestag.de/vorgang/meinungsfreiheit-schuetzen-transparenz-und-verhaeltnismaessi/337565) | Free speech online safety | Antrag | Noch nicht beraten | Push for proportionality in incitement law enforcement matters directly for free speech protections, especially where such laws risk chilling legitimate religious or political expression. |
 | **[2]** [Für ein zukunftsfähiges Elterngeld - Familien stärken und Gleichstellung fördern](https://dip.bundestag.de/vorgang/fuer-ein-zukunftsfaehiges-elterngeld-familien-staerken-und-g/337314) | Marriage family | Antrag | Noch nicht beraten | Parental allowance reform shapes state support for families raising children. Any shift toward 'equality' framing over family support could sideline traditional family structures. |
 | **[3]** [Umsetzung der verfassungsrechtlichen Schutzpflicht für das ungeborene Leben im öffentlichen Bewusstsein durch die Bundesregierung](https://dip.bundestag.de/vorgang/umsetzung-der-verfassungsrechtlichen-schutzpflicht-fuer-das/342218) | Abortion | Kleine Anfrage | Noch nicht beantwortet | This is a direct abortion issue, asking how the Government implements its constitutional duty to protect unborn life. Press for the answer and check whether it names concrete measures. |
-| **[-]** [Erfassung von transgeschlechtlichen Personen in der Polizeilichen Kriminalstatistik](https://dip.bundestag.de/vorgang/erfassung-von-transgeschlechtlichen-personen-in-der-polizeil/342438) | Sex based rights | Kleine Anfrage | Noch nicht beantwortet | - |
+| **[2]** [Erfassung von transgeschlechtlichen Personen in der Polizeilichen Kriminalstatistik](https://dip.bundestag.de/vorgang/erfassung-von-transgeschlechtlichen-personen-in-der-polizeil/342438) | Sex based rights | Kleine Anfrage | Noch nicht beantwortet | Recording transgender people in police crime statistics raises sex-based data questions. Belongs in the weekly digest; check whether the answer defines sex or gender. |
 | **[3]** [Viertes Gesetz zur Änderung des Transplantationsgesetzes - Einführung einer Widerspruchsregelung](https://dip.bundestag.de/vorgang/viertes-gesetz-zur-aenderung-des-transplantationsgesetzes-ei/338284) | Organ donation | Gesetzgebung | Verabschiedet | Bill would introduce an opt-out (presumed consent) system for organ donation, directly contradicting the freely-given donation principle CitizenGO defends. |
 | **[3]** [Gesetz zur Änderung des Gesetzes zur Errichtung einer Stiftung "Mutter und Kind - Schutz des ungeborenen Lebens" und zur Änderung weiterer Vorschriften](https://dip.bundestag.de/vorgang/gesetz-zur-aenderung-des-gesetzes-zur-errichtung-einer-stift/338365) | Abortion | Gesetzgebung | Verabschiedet | Amends the Mother and Child Foundation protecting unborn life, a key pro-life support mechanism. Any funding or scope changes directly affect crisis pregnancy support. |
 | **[3]** [Mitteilung der Kommission über die Europäische Bürgerinitiative "Verbot von Konversionsmaßnahmen in der Europäischen Union" K(2026)3333 endg.](https://dip.bundestag.de/vorgang/mitteilung-der-kommission-ueber-die-europaeische-buergerinit/337142) | Conversion practices | EU-Vorlage | ? | EU-level move towards banning conversion practices could pressure Germany and other states to restrict therapy, parental and religious freedom on sexuality and gender issues. |
@@ -213,32 +218,32 @@ Outcomes: Beantwortet (22) · Für erledigt erklärt (3).
 | 1 BvL 1/21 | Erster Senat | Surrogacy embryology | ? | Vorlagen des Kammergerichts, des Oberlandesgerichts Celle, der Amtsgerichte Brandenburg an der Havel und München sowie eine Verfassungsbeschwerde zur sogenannten Co-Mutte |
 | 1 BvR 2229/21 | Erster Senat | Parental rights education, Marriage family | ? | Verfassungsbeschwerde, die die Frage betrifft, ob § 1680 Absatz 2 und Absatz 3 des Bürgerlichen Gesetzbuches ( BGB ) in seiner derzeitigen Fassung und in der in der Fachg |
 
-### Parliamentarians on our issues (106)
+### Parliamentarians on our issues (93)
 
 | Date | Member | Fraktion | Areas | What they said |
 |---|---|---|---|---|
-| 2026-12-10 | Mechthild Heil | CDU/CSU | Freedom of religion | Wir sehen auch, wie Frauen und Mädchen in Ländern wie zum Beispiel Afghanistan systematisch aus dem öffentlichen Leben verdrängt und auch in ihrer grundlegenden Freiheit beschnitten werden.  |
 | 2026-12-10 | Dr. Rainer Rothfuß | AfD | Freedom of religion | auf die Widerspruchslösung und auf das Thema Christenverfolgung. |
-| 2026-12-10 | Dr. Rainer Rothfuß | AfD | Freedom of religion | Und dann möchte ich Sie noch daran erinnern, dass das Thema Christenverfolgung leider in der CDU/CSU-Fraktion kaum noch eine Rolle spielt. |
-| 2026-12-10 | Gabriela Heinrich | SPD | Freedom of religion | Sehr geehrte Frau Präsidentin! Liebe Kolleginnen und Kollegen! Serap Güler hat übrigens gesagt: Die Religionsfreiheit gilt für alle Religionen. – Ich fand das eine sehr vernünftige Antwort. |
 | 2026-12-10 | Achim Köhler | AfD | Free speech online safety | Und wie sieht es eigentlich mit der Pressefreiheit aus? Die selbsternannten Verteidiger der Demokratie haben offenbar ein großes Problem mit der Meinungsfreiheit. |
-| 2026-12-10 | Anja Troff-Schaffarzyk | SPD | Freedom of religion | Die Antwort auf das alles muss Solidarität sein. Auch Nichtbetroffene müssen solidarisch sein, wenn die Rechte von trans und queeren Menschen, Kindern, Frauen, Flüchtlingen sowie gesellschaf |
 | 2026-12-10 | Kathrin Gebel | Die Linke | Abortion | Antifeminismus ist aber auch der Kleber, der die Rechten zusammenbringt. Christliche Fundamentalistinnen und Fundamentalisten, Männerrechtler, rechtskonservative, autoritäre und extrem recht |
-| 2026-12-10 | Michael Breilmann | CDU/CSU | Sex based rights | eine wirksame Gesamtstrategie sowie die Einführung einer zentralen Koordinierungsstelle. Wir als Koalition lassen Frauen bei häuslicher und digitaler Gewalt nicht allein. Ihr Schutz hat für  |
-| 2026-12-10 | Kerstin Przygodda | AfD | Sex based rights, Prostitution | (Gökay Akbulut [Die Linke]: 342 Femizide! 342 Femizide!) |
-| 2026-12-10 | Ulle Schauws | BÜNDNIS 90/DIE GRÜNEN | Abortion | Für uns ist klar: Die Rechte und die Würde von Frauen, die Rechte und die Würde aller Menschen bleiben unantastbar. Und darum geht an die AfD und insbesondere die AfD in Sachsen-Anhalt eine  |
-| 2026-12-10 | Ralph Edelhäußer | CDU/CSU | Abortion, Sex based rights | Insofern greift Die Linke mit ihrem Antrag ein Thema auf, mit dem wir uns als Union natürlich auch auseinandersetzen. Wir haben allerdings ein unterschiedliches Verständnis davon, was unter  |
-| 2026-12-10 | Felix Döring | SPD | Sex based rights | Auch ich bekomme als Abgeordneter Hassnachrichten von rechts. Aber das steht in keinem Verhältnis zu dem, was meine weiblichen Kolleginnen ertragen müssen, erst recht, wenn sie eine Migratio |
 | 2026-12-10 | Birgit Bessin | AfD | Parental rights education | Deswegen unser Antrag: Wir fordern Schluss mit Gender- und Diversitätsprogrammen, Vorrang der Elternrechte statt linker Bevormundung, |
 | 2026-12-10 | Felix Döring | SPD | Marriage family | Wenn wir über Familienpolitik reden, dann hat die Union andere Vorstellungen als die SPD, die Grünen setzen andere Schwerpunkte als die Linkspartei. Wir streiten über das Ehegattensplitting, |
-| 2026-12-10 | Dr. Konrad Körner | CDU/CSU | Parental rights education, Marriage family | – Deswegen gibt es zum Beispiel Elterngeld. Wir können darüber diskutieren, wie wir das dann machen. Mal gucken, ob Sie auch das dann eine staatliche Einmischung finden. |
 | 2026-12-10 | Dr. Gottfried Curio | AfD | Prostitution | Notwendig ist also eine Hundertachtziggradwende. Aber warum muss die Regierung die Migrationswende wohl immer wieder so beteuern? Weil sie nicht stattfindet. Die Zahl der Abschiebungen ist s |
 | 2026-12-10 | Schahina Gambir | BÜNDNIS 90/DIE GRÜNEN | Freedom of religion | Stattdessen rollt die Bundesregierung den islamistischen Taliban den roten Teppich aus. Sie verhandelt mit ihnen über Abschiebung. Sie lässt zu, dass Islamisten Konsulate und Botschaften in  |
-| 2026-12-10 | Dr. Jan-Marco Luczak | CDU/CSU | Prostitution | Wir haben uns mit weiteren Phänomenbereichen beschäftigt. Wir sehen in Berlin, aber auch in anderen Städten, zum Beispiel im Ruhrgebiet, lieber Hendrik Bollmann, dass es Stadtteile gibt, die |
 | 2026-12-09 | Martin Sichert | AfD | Free speech online safety | Wir stehen für alle Grundrechte, für Meinungsfreiheit, für Demokratie. Im Gegensatz zu den Linken wollen wir nicht 1 Prozent der Bevölkerung erschießen. Im Gegensatz zu SPD und Grünen wollen |
 | 2026-12-09 | Thomas Silberhorn | CDU/CSU | Free speech online safety | in deren Auftrag er handeln muss. Man kann sich natürlich darüber streiten, welche Äußerungen und Handlungen als extremistisch anzusehen sind. Die Meinungsfreiheit schützt grundsätzlich auch |
+| 2026-12-09 | Sabine Dittmar | SPD | Organ donation | „Unfassbar viele Wartende warten vergebens“, liebe Kolleginnen und Kollegen, dieser Satz von Almas Mutter beschreibt die bittere Realität der Organspende in unserem Land. 14 000 Patientinnen |
+| 2026-12-09 | Martin Sichert | AfD | Organ donation | Ich finde, es ist wichtig, das zu wissen, wenn wir heute über die Widerspruchslösung sprechen. Denn was bedeutet die Widerspruchslösung? Sie bedeutet, dass jeder, der sich in dem komatösen Z |
+| 2026-12-09 | Michael Brand (Fulda) | CDU/CSU | Organ donation | Liebe Kolleginnen und Kollegen, zu Recht haben die beiden christlichen Kirchen, der Zentralrat der Juden sowie der Zentralrat der Muslime davor gewarnt. Die beiden Kirchen haben unserer verb |
+| 2026-12-09 | Karl-Josef Laumann, Minister _(not matched to a member)_ | Nordrhein-Westfalen | Organ donation | Deswegen glaube ich, dass die Widerspruchslösung einfach geboten ist. Und ich bin auch der Meinung, dass jeder Mensch einmal im Leben diese Frage entscheiden kann. Im Übrigen wissen wir sehr |
+| 2026-12-09 | Dr. Armin Grau | BÜNDNIS 90/DIE GRÜNEN | Organ donation | Um zum Ziel zu kommen, müssen wir klären, warum Deutschland so niedrige Spenderaten hat. Ich will Ihnen die Hauptursache, aus meiner Erfahrung als Arzt, darlegen: Als Leiter einer neurologis |
+| 2026-12-09 | Martina Kempf | AfD | Freedom of religion, Organ donation | Nun, bei dem Organspender sind zum Zeitpunkt der Organentnahme 97 Prozent der Körperfunktionen noch aktiv: Er kann verdauen, sein Immunsystem funktioniert, Wunden heilen. Hirntote Frauen hab |
+| 2026-12-09 | Peter Aumer | CDU/CSU | Organ donation | Meine sehr geehrten Damen und Herren, was Selbstbestimmung bedeutet, wurde für mich in der Anhörung sehr deutlich. Aus meinem Wahlkreis war Brigitte Herzog aus Langenerling da. Ihre Tochter  |
+| 2026-12-09 | Julia-Christina Stange | Die Linke | Organ donation | Liebe Kolleginnen und Kollegen, Damen und Herren, ich bin im Austausch mit den Kolleginnen und Kollegen der Charité, die herztransplantierte Menschen auf ihrem Weg der Genesung begleiten. Si |
+| 2026-12-09 | Ricarda Lang | BÜNDNIS 90/DIE GRÜNEN | Organ donation | Sehr geehrte Frau Präsidentin! Liebe Bürgerinnen und Bürger! Liebe Kolleginnen und Kollegen! Zunächst einmal möchte ich mich bei Ihnen und bei euch für diese Debatte bedanken; denn wir sollt |
+| 2026-12-09 | Joachim Bloch | AfD | Organ donation | Medizinische Grundlage für Organentnahme ist das nicht unumstrittene Hirntodkonzept. Dieses als auch der wissenschaftliche Forschungsstand sowie die ethische Debatte hierüber werden bei der  |
+| 2026-12-09 | Dr. Carsten Linnemann | CDU/CSU | Organ donation | Frau Präsidentin! Liebe Kolleginnen und Kollegen! Als wir vor rund sieben Jahren hier in diesem Hohen Hause über die Organspende debattiert und abgestimmt haben, habe ich für die Entscheidun |
 
-_...and 86 more in the window._
+_...and 73 more in the window._
 
 **Where members sit, from their own words** (+2 ally .. -2 opponent), PER AREA:
 
@@ -251,11 +256,11 @@ _...and 86 more in the window._
 | Lisa Paus | - | Gender medicine children | -2.0 | 4 |
 | Norbert Geis | CDU/CSU | Parental rights education | +2.0 | 4 |
 | Johannes Singhammer | CDU/CSU | Freedom of religion | +2.0 | 4 |
+| Birgit Bessin | AfD | Parental rights education | +2.0 | 3 |
 | Felix Döring | SPD | Abortion | -2.0 | 3 |
 | Stefan Seidler | fraktionslos | Abortion | -2.0 | 3 |
 | Dr. Alexander Wolf | AfD | Free speech online safety | +2.0 | 3 |
 | Carmen Wegge | SPD | Gender medicine children | -2.0 | 3 |
-| Denise Loop | BÜNDNIS 90/DIE GRÜNEN | Abortion | -2.0 | 3 |
 
 *Per area, never one number for a member. A member can be with us on free speech and against us on family, and a single average would brief you into the room with the wrong idea of who you are meeting. A placement resting on ONE speech is an anecdote, not a position; the count is there so you can tell.*
 
@@ -265,9 +270,9 @@ Sitting days read: **12** (2026-11-04 to 2026-12-10). A speech is stored only wh
 
 | Source | Collected | On our ground | Judged below the bar | Not yet judged |
 |---|---|---|---|---|
-| Vorgänge (DIP) | 2433 | 2185 | 757 | 2 |
+| Vorgänge (DIP) | 2433 | 2185 | 757 | 0 |
 | Drucksachen (DIP) | 0 | 0 | 0 | 0 |
-| Recorded votes | 1107 | 117 | 33 | 1 |
+| Recorded votes | 1107 | 117 | 33 | 0 |
 
 *Drucksachen* read 0 because the weekly runs `de_documents.py --mode terms`, which drives DIP from the tier-1 German terms and writes Vorgänge only. The body-text layer is `--mode window`, which is not scheduled. That zero is a configuration choice, not a collector that failed.
 
@@ -275,14 +280,12 @@ Sitting days read: **12** (2026-11-04 to 2026-12-10). A speech is stored only wh
 
 **706 item(s) matched on migration alone** and are collated, never campaigned (Christopher's standing instruction), so they are not shown above. They are in the store. An item carrying migration AND another area does appear, under the other area.
 
-**3 matched row(s) await the judge.** Run `python3 tools/de_triage.py`.
-
-Gaps: de-agenda: plenary Tagesordnung: fetch failed after 1 attempt(s) for de-agenda/plenary-kommende-woche: https://www.bundestag.de/resource/blob/473450/Tage; de-pq-answers: DE 290397 (2022-08-05): could not read the answer (question 100 not found in the Drucksache under Beatrix von Storch); de-pq-answers: DE 53509 (2013-05-10): could not read the answer (question 138 not found in the Drucksache under Richard Pitterle); de-pq-answers: DE 66253 (2015-04-22): could not read the answer (question 1 not found in the Drucksache under Hans-Christian Ströbele)
+Gaps: de-agenda: plenary Tagesordnung: fetch failed after 1 attempt(s) for de-agenda/plenary-kommende-woche: https://www.bundestag.de/resource/blob/473450/Tage; de-pq-answers: DE 290397 (2022-08-05): could not read the answer (question 100 not found in the Drucksache under Beatrix von Storch); de-pq-answers: DE 53509 (2013-05-10): could not read the answer (question 138 not found in the Drucksache under Richard Pitterle); de-pq-answers: DE 66253 (2015-04-22): could not read the answer (question 1 not found in the Drucksache under Hans-Christian Ströbele); de-regional-agenda: DE SH: Schleswig-Holstein (gap) not read; stored rows kept: HTTP Error 404: Not Found
 
 ### Coverage notes
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/de.py: the Bundestag's plenary Tagesordnung, dated by its sitting days, and its committees' sittings), 5 row(s) on our ground to Sun 14 Feb; agenda read Sun 13 Dec (agenda run 2026-12-13). The committee feed's publication dates (de_agenda) no longer make the week ahead.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/de.py: the Bundestag's plenary Tagesordnung, dated by its sitting days, and its committees' sittings), 10 row(s) on our ground to Sun 14 Feb; agenda read Sun 13 Dec (agenda run 2026-12-13). The committee feed's publication dates (de_agenda) no longer make the week ahead.
 - The agenda's own state: Bundesrat 2027-01-29: Tagesordnung not yet published.
 - Sitting days: no published calendar read for the Bundesrat (its plenary calendar is not collected), so the line leaves it out.
 - Secondary legislation: Rechtsverordnungen in DIP: Bundesrat and Bundestag procedure, promulgation: read 2026-12-13, 112 in the window, 0 on our ground; The federal ministries' draft and made Verordnungen (mirrored from gov docs): read 2026-12-13, 0 in the window, 0 on our ground (gov docs last read 2026-12-13: bmfsfj 45 listed, 3 on our ground; bmg 20 listed, 0 on our ground; bmj 36 listed, 2 on our ground; breg 40 listed, 2 on our ground).
-- Big dates are rows scored 3 (4 of 5 row(s) carry a score; 0 take it from the Vorgang whose papers they take up, until the free session judge reads the row itself); a row with no score shows on its tier and is never a big date.
+- Big dates are rows scored 3 (4 of 10 row(s) carry a score; 0 take it from the Vorgang whose papers they take up, until the free session judge reads the row itself); a row with no score shows on its tier and is never a big date.
