@@ -54,6 +54,13 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(m["uk.org.publicwhip/member/40069"], 1388)
         self.assertEqual(m["uk.org.publicwhip/person/10857"], 1388)
 
+    def test_people_map_follows_redirects(self):
+        payload = {"persons": [{"id": "uk.org.publicwhip/person/10679", "identifiers": [
+                       {"scheme": "datadotparl_id", "identifier": "655"}]},
+                       {"id": "uk.org.publicwhip/person/25730", "redirect": "uk.org.publicwhip/person/10679"}],
+                   "memberships": []}
+        self.assertEqual(w.people_map(payload)["uk.org.publicwhip/person/25730"], 655)
+
     def test_api_years_are_never_read(self):
         self.assertEqual(w.main(["2014-06-01", "2014-12-31"]), 0)
 

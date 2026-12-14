@@ -122,6 +122,15 @@ def people_map(payload):
         for ident in p.get("identifiers") or []:
             if ident.get("scheme") == "datadotparl_id":
                 person_to_mnis[p["id"]] = int(ident["identifier"])
+    # A merged person stays in people.json as {"id": old, "redirect": new}
+    # (14 December 2026: six 2020 questions were asked under such ids).
+    for p in payload.get("persons") or []:
+        target, seen = p.get("redirect"), set()
+        while target and target not in person_to_mnis and target not in seen:
+            seen.add(target)
+            target = next((q.get("redirect") for q in payload["persons"] if q["id"] == target), None)
+        if target in person_to_mnis:
+            person_to_mnis[p["id"]] = person_to_mnis[target]
     out = dict(person_to_mnis)
     for m in payload.get("memberships") or []:
         mnis = person_to_mnis.get(m.get("person_id"))
