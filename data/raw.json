@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 535885118,
+      "bytes": 583507412,
       "feeds": [
         "bills",
         "cl-senate-wayback",
@@ -6597,6 +6597,7 @@
         "la",
         "member-intel",
         "members",
+        "mx-gaceta",
         "mx-senate",
         "niassembly",
         "pe-congress-roster",
@@ -6611,11 +6612,11 @@
         "undocs",
         "whatson"
       ],
-      "files": 16128,
-      "parts": 27,
+      "files": 17062,
+      "parts": 28,
       "published_by": "local",
-      "published_utc": "2026-12-14T21:10:32Z",
-      "sha256": "8164f590ee06ac537647ec786a887610a4df4a8e8da4ba8d8f58470efd659acc"
+      "published_utc": "2026-12-14T21:19:20Z",
+      "sha256": "98ade1819a4e3b237bf1c9429c6c5bbe5463038da06afe8a4a7ae365f2891698"
     },
     "captions": {
       "bytes": 2035476,
