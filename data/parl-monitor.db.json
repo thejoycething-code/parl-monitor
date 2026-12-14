@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8484810752,
+  "bytes": 8484814848,
   "form": "shards",
   "gz_bytes": 182219970,
-  "gz_total_bytes": 1674581952,
-  "manifest_sha256": "1ac1ad0416c1bdcaf25563cbdd144e7001abcb579a0387124ab6fd437c3911a9",
+  "gz_total_bytes": 1674582125,
+  "manifest_sha256": "5beb86a3cd80fbaf78ac87ad545150811cbab712dd8b05776064a88c0164fd75",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-14T13:18:14Z",
-  "sha256": "3cf44f7b0117983ff6dde9aba2824d3274c645d01d823dc3bb3cdb8fb6f72e01",
+  "published_utc": "2026-12-14T13:30:52Z",
+  "sha256": "8785cff459b9b7f3f4be442dc2f2af6ceffa05c783fa4d7f8895fb398a8e3202",
   "shards": {
     "ar": {
       "asset": "store-ar-03783e3fb841decb.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "44dc3f10a3ce291025c707e6827c62a61b523180ed9335891026b1e9958b340c"
     },
     "runs": {
-      "asset": "store-runs-641cc3951196e850.db.gz",
-      "bytes": 167936,
-      "gz_bytes": 52030,
-      "gz_sha256": "641cc3951196e85046471aedcca381be7c5ded9ed735ba0d4c63c713f6a4c422",
-      "sha256": "3cb9bad6a0cec3ccd8242a56348b337045d0f480fd0f95d5ac83db52f08c9907"
+      "asset": "store-runs-5afac3da3d74ad25.db.gz",
+      "bytes": 172032,
+      "gz_bytes": 52203,
+      "gz_sha256": "5afac3da3d74ad253f0662b81bcd910fdba29fc4e6ed021ea83e2059aa05b387",
+      "sha256": "549db965851558e3f6b25175954a218f303d56c46db6d6feba14ea0004a75c95"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "79ea71d62cb08f3429eb817aa8bf80ead44dd81a1658c0d684fd9b8a04f4598b"
     }
   },
-  "store_sha": "0c167eb2e69cefaea52252a4fdd1715490470919f26d8dae25e91deb6762cfaf",
+  "store_sha": "2ad91f0cefb0922e7512631b7d43219a1ba5916bea693b94f0a0992718627aff",
   "tables": {
-    "_delta_applied": 1146,
+    "_delta_applied": 1147,
     "ad_spend": 1360,
     "amendment_text": 123573,
     "amendment_text_tries": 6583,
