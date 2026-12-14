@@ -648,6 +648,20 @@ class CutCopies(unittest.TestCase):
         return [(int(v.split("2024010100")[1][:4]), s) for v, s in conn.execute(
             "SELECT version, status FROM esr_record_reads")]
 
+    def test_a_refused_index_is_asked_again_then_a_gap(self):
+        asked, said = [], []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(slug)
+                raise q.FetchError(url, feed, slug, 1, "no answer")
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-14", drain.Budget(600), 3, 50, log=said.append)
+        c.sleep = lambda *_: None
+        q.archived_bulletins(c, "ga", "x/B12", r"/B(12\d{4})\.pdf$", self.text_of, None)
+        self.assertEqual(asked, ["ga-bulletins-copies-cdx"] * (len(q.NC_WAITS) + 1))
+        self.assertEqual((c.gaps, len(said)), (1, 1))
+
     def test_a_cut_copy_is_mended_only_when_no_copy_is_whole(self):
         raw = small_pdf(["uno", "dos", "tres"])
         cut = raw[:raw.index(b"(tres)")]
