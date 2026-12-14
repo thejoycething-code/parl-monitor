@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8588640256,
+  "bytes": 8588652544,
   "form": "shards",
   "gz_bytes": 182219970,
-  "gz_total_bytes": 1699129891,
-  "manifest_sha256": "fefb9f6307abcee727fa04cb9f8e5868717e87956f91d7f3eb97cbdb04407338",
+  "gz_total_bytes": 1699133286,
+  "manifest_sha256": "43672b33db14b5a7eae2a05adde15053d184f71df547d0d42112c605e2d5ec58",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-14T22:59:13Z",
-  "sha256": "c63372ef89fa011c1a693e1557cb956c064f5ee22ce954283641730e2fbb6427",
+  "published_utc": "2026-12-14T23:03:44Z",
+  "sha256": "77673a9612b7f93b8eb9f99f41f30c5d87c3eb6cd4975a27aba8260bf28ccb20",
   "shards": {
     "ar": {
       "asset": "store-ar-6ef7b84d4bd72812.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "72f2544c520fb9bfc95a15db74b3a9fa87d060e0be70f12f202da92f02a43169"
     },
     "core": {
-      "asset": "store-core-64299cb7f756242f.db.gz",
-      "bytes": 390144000,
-      "gz_bytes": 68912930,
-      "gz_sha256": "64299cb7f756242f9afa69c792a14a9e3cf18b80713fccb4a24c2c2fc511bcce",
-      "sha256": "ae5c7ff7491aeefb0f71c9c16a0089ca8b7f53b78b053423edb83ab599bdb4a7"
+      "asset": "store-core-7494580104d0ebe2.db.gz",
+      "bytes": 390152192,
+      "gz_bytes": 68916073,
+      "gz_sha256": "7494580104d0ebe2dbc8e74ae8f912833f2efd4504938e4af9c76296ddd0b2aa",
+      "sha256": "3333c618e3eeaf881551c6f58c98c227ff7bf690edac56cd6d502e49411ae0a2"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -271,11 +271,11 @@
       "sha256": "8592dcfc920eeb529b8b4b6a379d6949571df4c43b56ccb52447af568948d941"
     },
     "prov": {
-      "asset": "store-prov-a4a7d1f1c30d38dd.db.gz",
+      "asset": "store-prov-68f18b3cfe659a7a.db.gz",
       "bytes": 193609728,
-      "gz_bytes": 39525064,
-      "gz_sha256": "a4a7d1f1c30d38dd59fa5349e4a9fab93be531676834ccc825b389d99ab17df4",
-      "sha256": "99fa83a0e20795e058d78b13e4a1409282817554f496b31a9a98f80bbbf34177"
+      "gz_bytes": 39525274,
+      "gz_sha256": "68f18b3cfe659a7a9093b9645372d6ba9ee285aad7586fcdeafb982eef464e4c",
+      "sha256": "35414f2c92b6865fff752e8420502f4798e5e3812b495e875e1eee7b4af8b933"
     },
     "pt": {
       "asset": "store-pt-5d37462acef34e5c.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "8da148078882b5bf664d89d23d601007f4d11c73dcce4302f82a273deacb6703"
     },
     "runs": {
-      "asset": "store-runs-e044a898f70717cd.db.gz",
+      "asset": "store-runs-f6699066695c9013.db.gz",
       "bytes": 176128,
-      "gz_bytes": 54599,
-      "gz_sha256": "e044a898f70717cd943581bbbdaaea0294c14f43c4fa93a1cef64096dded69b9",
-      "sha256": "04b3c2c9b952bb9e7724a36015eb2799e5b02947e50369ed1fbb33445f67671a"
+      "gz_bytes": 54641,
+      "gz_sha256": "f6699066695c90137653cc09d8610350bf6911cbfd7a14d2a2cc0f661919eb23",
+      "sha256": "b8ef7286a66c24ebb49e2f05fc83437fdfc783c188208013ee4691961b337281"
     },
     "sk": {
       "asset": "store-sk-80f7b8bd4bc59d87.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "e1e39ae751884f6d4fbbe4b2ec9670954df68af33ed1f3a18388160359706042"
     }
   },
-  "store_sha": "b829aba8495206a65e81d27a5db32bfcaa6f04070e9e97f1baea7b823e784207",
+  "store_sha": "d6b3e2d0c91544e6c505839089fe48bb9d6b9f79a95def3204ea6bebc4bbfb8f",
   "tables": {
-    "_delta_applied": 1208,
+    "_delta_applied": 1209,
     "ad_spend": 1360,
     "amendment_text": 124189,
     "amendment_text_tries": 6583,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 67974,
+    "gaps": 68002,
     "gov_departments": 27,
     "gov_doc_runs": 850,
     "gov_doc_text_reads": 5029,
@@ -925,7 +925,7 @@
     "prov_register_checks": 13,
     "prov_register_votes": 1515,
     "prov_scores": 553,
-    "prov_sittings": 12214,
+    "prov_sittings": 12215,
     "prov_speech_sittings": 13259,
     "prov_speeches": 14777,
     "prov_votes": 663651,
