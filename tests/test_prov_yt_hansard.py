@@ -4,6 +4,7 @@ Mac Mini fetched them on 10 November 2026. The PDF's text is the fixture
 (pypdf's reading, as prov_fetch.pdf_text gives it)."""
 import gzip
 import os
+import sqlite3
 import sys
 import unittest
 from unittest import mock
@@ -182,6 +183,24 @@ class PartyList(unittest.TestCase):
         found, problems = self.read(independent="INDEPENDENT MEMBER\n Don Hutton Mayo-Tatchun\n")
         self.assertNotIn("hutton", found)
         self.assertEqual(problems, ["hutton is listed under two parties"])
+
+    def test_the_days_before_the_list_take_the_reviewed_parties(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        for leg, key, party in ((32, "brad-cathers", "Yukon Party"), (33, "darius-elias", "Yukon Party"),
+                                (33, "sandy-silver", "Liberal Party")):
+            ps.upsert_member(conn, "yt", key, surname=key.split("-")[-1].title())
+            ps.replace_terms(conn, "yt", key, [{"legislature": leg, "party": party, "party_dated": 0}],
+                             "past-members", legislature=leg)
+        h.fill_reviewed_parties(conn)
+        h.fill_reviewed_parties(conn)                                  # again changes nothing
+        r = pn.Resolver.from_conn(conn, "yt")
+        for key, leg, date, party in (
+                ("brad-cathers", 32, "2010-11-02", "Independent"), ("brad-cathers", 32, "2011-06-29", None),
+                ("brad-cathers", 32, "2011-09-01", "Yukon Party"), ("todd-hardy", 32, "2010-05-11", "New Democratic Party"),
+                ("darius-elias", 33, "2012-05-01", "Yukon Liberal Party"), ("darius-elias", 33, "2012-08-17", None),
+                ("darius-elias", 33, "2012-11-01", "Independent"), ("sandy-silver", 33, "2013-05-16", "Yukon Liberal Party"),
+                ("sandy-silver", 33, "2015-05-16", None)):
+            self.assertEqual(r.party_at(key, date, leg), party, (key, date))
 
     def test_a_hansard_without_the_list(self):
         self.assertEqual(h.parse_party_list("Yukon Legislative Assembly\nSpeaker: I will now call the House"), [])

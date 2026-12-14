@@ -20,7 +20,9 @@ stored votes with no party take the one config/prov_pe_rosters.yaml dates to
 the day (prov_pe.fill_listed_parties). --prov qc gives the votes of 2010-2012,
 whose record prints no party, the one each member was elected under and the
 Assembly's dated changes (prov_qc.fill_elected_parties); exit 1 if the members
-do not add up to the composition the Assembly prints.
+do not add up to the composition the Assembly prints. --prov yt also dates the
+parties of 2010-2013, before the Hansard listed the members by caucus
+(prov_yt_hansard.fill_reviewed_parties, config/prov_yt_parties.yaml).
 """
 
 from __future__ import annotations
@@ -58,6 +60,9 @@ def run(conn, prov, dry_run=False, log=print):
         log("qc: {0} vote(s) of 2010-2012 given a party".format(filled))
         conn.rollback() if dry_run else conn.commit()
         return None if problems else filled
+    if prov == "yt":
+        hansard = importlib.import_module("src.ingest.prov_yt_hansard")
+        log("yt: {0} vote(s) of 2010-2013 given a party".format(hansard.fill_reviewed_parties(conn)))
     reviewed = pn.ReviewedDivisions.load(prov)
     base = reader.make_resolver(conn)
     resolver = pn.Aliased(base, pn.load_aliases(prov), base=base)
@@ -97,6 +102,8 @@ def run(conn, prov, dry_run=False, log=print):
                          (prov, url))
     if not dry_run:
         conn.commit()
+    else:
+        conn.rollback()
     log("{0}: {1} division(s) settled".format(prov, settled))
     return settled
 

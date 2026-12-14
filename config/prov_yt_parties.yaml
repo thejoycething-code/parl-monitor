@@ -1,0 +1,34 @@
+# Yukon, 32nd and 33rd Legislatures: the party at the vote for the days whose
+# Hansard prints no list of members by party (1 April 2010 to the autumn of
+# 2013; prov_yt_hansard.fill_reviewed_parties). A member has the party the
+# Assembly's past-members page lists at the dissolution, already in the store
+# (source 'past-members'), except as `spells` says. Read 14 December 2026.
+#
+# `spells` covers every member whose party changed during the Legislature, and
+# the two who died before the dissolution, whom that page does not list. From
+# the "Membership changes" tables of
+#   https://en.wikipedia.org/wiki/32nd_Legislature_of_Yukon
+#   https://en.wikipedia.org/wiki/33rd_Legislature_of_Yukon
+# whose member lists agree with the past-members page on every member it has.
+# `from` and `to` are the days printed there; a vote on the very day of a
+# change is left without a party. John Edzerza joined the Yukon Party on 22
+# October 2009, before `from`, so needs no entry.
+
+legislatures:
+  - legislature: 32
+    from: '2010-04-01'
+    to: '2011-10-10'
+    spells:
+      - {member: brad-cathers, party: Independent, to: '2011-06-29', why: left the Yukon Party caucus on 28 August 2009 and rejoined it on 29 June 2011}
+      - {member: brad-cathers, party: Yukon Party, from: '2011-06-29', why: rejoined the caucus}
+      - {member: todd-hardy, party: New Democratic Party, to: '2010-07-28', why: died in office}
+      - {member: steve-cardiff, party: New Democratic Party, to: '2011-07-06', why: died in office}
+      - {member: liz-hanson, party: New Democratic Party, from: '2010-12-13', why: elected at a by-election}
+  - legislature: 33
+    from: '2011-10-11'
+    to: '2013-11-04'
+    spells:
+      - {member: darius-elias, party: Yukon Liberal Party, to: '2012-08-17', why: left the Liberal caucus on 17 August 2012 to sit as an Independent}
+      - {member: darius-elias, party: Independent, from: '2012-08-17', to: '2013-07-08', why: joined the Yukon Party caucus on 8 July 2013}
+      - {member: darius-elias, party: Yukon Party, from: '2013-07-08', why: joined the caucus}
+      - {member: david-laxton, party: Yukon Party, why: left the caucus on 10 May 2016}
