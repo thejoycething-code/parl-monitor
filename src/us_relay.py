@@ -163,8 +163,9 @@ def sound_picture(url, lo, hi, out_path, ffmpeg="ffmpeg"):
 
 # --- on the Mini ------------------------------------------------------------------------------------------------
 
-def read(folder):
-    """{url: text} of a run's artifact; an OSError when its first page did not answer."""
+def read(folder, optional=()):
+    """{url: text} of a run's artifact; an OSError when a page did not answer. One of the `optional` addresses
+    answering 400 is a page that does not exist (a special session never called), and comes back as ""."""
     with open(os.path.join(folder, "index.json"), encoding="utf-8") as fh:
         index = json.load(fh)
     out = {}
@@ -173,6 +174,9 @@ def read(folder):
             with open(os.path.join(folder, row["file"]), encoding="utf-8") as fh:
                 out[url] = fh.read()
     bad = {u: r["error"] for u, r in index.items() if r.get("error")}
+    for url in [u for u, e in bad.items() if u in optional and "HTTP Error 400" in e]:
+        del bad[url]
+        out[url] = ""
     if bad:          # a missing page could be a missing part of the session: never half an answer
         raise OSError("through GitHub: %s" % "; ".join(sorted(set(bad.values()))))
     return out
@@ -242,7 +246,7 @@ def cut(url, lo, hi, out_path, **kw):
                 MEDIA_WAIT_S, **kw)
 
 
-def fetch(urls, follow="", gh=None, cache=None, sleep=time.sleep, now=time.time):
+def fetch(urls, follow="", gh=None, cache=None, sleep=time.sleep, now=time.time, optional=()):
     """{url: text} of the pages, read by one GitHub run; kept for six hours."""
     for u in urls:
         if not allowed(u):
@@ -252,7 +256,7 @@ def fetch(urls, follow="", gh=None, cache=None, sleep=time.sleep, now=time.time)
     if os.path.exists(kept) and now() - os.path.getmtime(kept) < KEEP_S:
         with open(kept, encoding="utf-8") as fh:
             return json.load(fh)
-    out = _ask({"mode": "pages", "urls": " ".join(urls), "follow": follow}, read, WAIT_S, gh, sleep, now)
+    out = _ask({"mode": "pages", "urls": " ".join(urls), "follow": follow}, lambda d: read(d, optional), WAIT_S, gh, sleep, now)
     os.makedirs(cache, exist_ok=True)
     for name in os.listdir(cache):          # nothing here outlives a week
         p = os.path.join(cache, name)
