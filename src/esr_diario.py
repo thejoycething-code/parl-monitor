@@ -194,46 +194,74 @@ CL_OFFICE = re.compile(r"^\s*(?:EL|LA) (?P<office>(?:VICE)?(?:PRESIDENT|SECRETAR
 CL_OFFICE_START = re.compile(r"^\s*(?:EL|LA) (?:VICE)?(?:PRESIDENT|SECRETARI|CONSEJER|PROCURADOR|LETRAD)[" + _UP + r" ,.(\-_]*")
 
 
+
+
+# La Rioja, Navarra and Aragón (14 December 2026): an officer's head that HEAD does not know, because the
+# brackets run on to the next line or the office is in ordinary case, mostly a vice-president in the chair:
+#     LA SEÑORA VICEPRESIDENTA PRIMERA (D.ª María Teresa Antoñanzas Garro, actuando como / presidenta): ...
+#     SRA. CONSEJERA DE DERECHOS SOCIA - / LES, ECONOMÍA SOCIAL Y EMPLEO (Sra. / Maeztu Villafranca): ...
+#     El señor consejero de Desregulación, Bienestar Social y Familia (NOLASCO ASENSIO) [desde el escaño]: ...
+OFFICER = re.compile(r"^\s*(?:(?i:el|la)\s+)?(?i:señora?|sra?\.?)\s+(?P<office>(?i:vice)?(?i:president|secretari|consejer)"
+                     r"[^():]{0,160}?)\s*\((?P<name>[^)]{4,120})\)\s*(?:\[[^\]]*\])?\s*:\s*(?P<rest>.*)$")
+OFFICER_START = re.compile(r"^\s*(?:(?i:el|la)\s+)?(?i:señora?|sra?\.?)\s+(?i:vice)?(?i:president|secretari|consejer)")
+
+
 def castilla_leon_turns(lines):
-    """Each turn carries an `id`: a deputy's is the number the first reader gave it, so a transcript read
-    again corrects its stored speeches in place; the chair's and the Junta's are new ('g1', 'g2', ...)."""
+    return office_turns(lines, CL_OFFICE, CL_OFFICE_START)
+
+
+def officer_turns(lines):
+    return office_turns(lines, OFFICER, OFFICER_START)
+
+
+def office_turns(lines, pattern, start):
+    """`turns`, and the officers' heads `pattern` knows. Each turn carries an `id`: one `turns` finds keeps the
+    number it gave, so a transcript read again corrects its stored speeches in place; the others are new ('g1',
+    'g2', ...)."""
     lines = [(x or "").rstrip() for x in lines]
     lines = [x for x in lines if x.strip() and not NOISE.match(x)]
     out, cur, debate, k, offices = [], None, None, 0, 0
     while k < len(lines):
         line, k = lines[k], k + 1
-        office = None
-        if CL_OFFICE_START.match(line):
+        m, office = HEAD.match(line), None
+        if m and len(m.group("name").strip()) < 4:
+            m = None
+        if not m and start.match(line):
             for more in range(4):
+                if more and (k + more > len(lines) or HEAD.match(lines[k + more - 1])
+                             or start.match(lines[k + more - 1])):
+                    break                         # prose that names an officer, then another speaker's head
                 joined = re.sub(r"\s+", " ", re.sub(r" ?-\s+", "", " ".join([line] + lines[k:k + more])))
-                office = CL_OFFICE.match(joined)
+                office = pattern.match(joined)
                 if office or ":" in joined:
                     break
             if office:
                 k += more
-        m = None if office else HEAD.match(line)
         if office:
             title = fold(office.group("office"))
             offices += 1
-            cur = {"speaker": " ".join(office.group("name").replace("_", "-").split()),
+            name = re.sub(r"^(?:[Dd]\.\s*ª?|[Dd]oña|[Dd]on|[Ss]ra?\.)\s+", "", office.group("name").strip()).split(",")[0]
+            cur = {"speaker": " ".join(name.replace("_", "-").split()),
                    "role": ("government" if GOVERNMENT.search(title) or "JUNTA" in title else
                             "member" if title.startswith("PROCURADOR") else "chair"),
-                   "debate": debate, "text": [office.group("rest").strip()], "id": "g{0}".format(offices)}
+                   "debate": debate, "text": [], "id": "g{0}".format(offices)}
             out.append(cur)
-        elif m and len(m.group("name").strip()) >= 4:
+            rest = office.group("rest")
+        elif m:
             role, speaker = _role_and_name(m.group("name"), m.group("paren"))
-            cur = {"speaker": speaker, "role": role, "debate": debate, "text": [(m.group("rest") or "").strip()],
-                   "id": None}
+            cur = {"speaker": speaker, "role": role, "debate": debate, "text": [], "id": None}
             out.append(cur)
+            rest = m.group("rest")
         elif AGENDA.match(line):
             debate = " ".join(line.split()).rstrip(".")
-            if cur is not None and cur["role"] != "chair":
-                cur["text"].append(line.strip())
-        elif cur is not None:
-            cur["text"].append(line.strip())
+            rest = line if cur is not None and cur["role"] != "chair" else None
+        else:
+            rest = (line.strip().lstrip("—–-") if cur is not None and not cur["text"] else line)
+        if cur is not None and (rest or "").strip():
+            cur["text"].append(rest.strip())
     n = 0
     for i, t in enumerate(out):
-        if t["id"] is None and (any(t["text"]) or (i + 1 < len(out) and out[i + 1]["id"] is not None)):
-            n += 1                                # the first reader skipped a head with no words at all
+        if t["id"] is None and (t["text"] or (i + 1 < len(out) and out[i + 1]["id"] is not None)):
+            n += 1                                # `turns` skips a head with no words at all
             t["id"] = str(n)
     return _join(out)
