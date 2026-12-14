@@ -611,6 +611,9 @@ def resolve_division(raw, resolver, date, legislature, document=None, reviewed=N
     in `raw` itself, so the division is stored with the corrected total."""
     notes = []
     if reviewed is not None and division_key:
+        why = reviewed.roll(division_key, raw)
+        if why:
+            notes.append(why)
         for position, field in (("Yea", "yeas"), ("Nay", "nays")):
             total, why = reviewed.total(division_key, position, raw.get(field))
             raw[field] = total

@@ -490,6 +490,10 @@ _DIVISION_FACT_FIELDS = {
     # Christopher, 7 October 2026: a member the Clerk's count includes and the
     # printed list omits, where a SECOND official record states the vote.
     "added_members": ("division", "position", "member", "document", "record", "quoted", "why"),
+    # Chris, 14 December 2026: a division whose record gives us NO name and no
+    # total, taken whole from the Hansard poll of the same question. `nay` and
+    # `nays` are left out when the Clerk announces nil nay.
+    "hansard_rolls": ("division", "yea", "yeas", "document", "hansard", "quoted", "why"),
     # Christopher, 7 October 2026: a printed list under the wrong heading,
     # moved to the position the proclaimed result and the Journal show.
     "list_positions": ("division", "printed_position", "position", "count", "document", "hansard",
@@ -552,6 +556,19 @@ class ReviewedDivisions:
             return int(a["total"]), "{0} total {1} from Hansard ({2!r}; {3})".format(
                 position, a["total"], quoted, REVIEWED)
         return printed, None
+
+    def roll(self, division_key, raw):
+        """The note after filling `raw` from a reviewed Hansard roll, or None.
+        Only where the record itself gave no name and no total: a division
+        with anything of its own is never replaced by a roll."""
+        for a in self.facts(division_key).get("hansard_rolls", []):
+            if raw["yea_labels"] or raw["nay_labels"] or raw.get("yeas") is not None or raw.get("nays") is not None:
+                return "reviewed Hansard roll not used: the record gives names or totals of its own"
+            raw.update(yeas=int(a["yeas"]), nays=int(a.get("nays") or 0), yea_labels=[str(x) for x in a["yea"] or []],
+                       nay_labels=[str(x) for x in a.get("nay") or []], problem=None)
+            return "names and totals from the Hansard poll alone, none read from the Journals ({0!r}; {1}; {2})".format(
+                " ".join(str(a["quoted"]).split()), a["hansard"], REVIEWED)
+        return None
 
     def list_position(self, division_key, printed_position, count):
         """(position, note): where a list the record prints under
