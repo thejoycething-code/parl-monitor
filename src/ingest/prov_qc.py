@@ -40,7 +40,9 @@ lawful route to the names.
     the election to the day before the next member's, the remark's date, or
     the next general election. The party on a term is the party at ELECTION
     and is undated (party_dated = 0): a floor-crosser's party at the vote
-    comes from the annex, never from the term.
+    comes from the annex, never from the term. The 2008-2012 annex prints
+    none: those votes take the party elected under and the Assembly's own
+    dated list of changes (fill_elected_parties, 14 December 2026).
   * A GENERAL ELECTION IS DUE ON 5 OCTOBER 2026. The 43rd legislature's last
     term ends at the next general election once election.html lists it; new
     members arrive in depcir with the 2026 rows, and the roster is re-read
@@ -76,8 +78,11 @@ import datetime
 import html as _html
 import io
 import json
+import os
 import re
 from urllib.parse import urljoin
+
+import yaml
 
 from src import prov_classify as pc, prov_names as pn, prov_store as ps
 from src.prov_fetch import Unreadable, html_text, sessions_sorted
@@ -1420,6 +1425,71 @@ def _column(x, edges, tol=8.0):
         if e <= x + tol:
             best = i
     return best
+
+
+# -- the party at the vote before autumn 2012 ---------------------------------
+
+PARTIES_39 = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                          "config", "prov_qc_parties.yaml")
+
+
+def load_party_changes(path=PARTIES_39):
+    with open(path, encoding="utf-8") as fh:
+        return yaml.safe_load(fh)
+
+
+def fill_elected_parties(conn, reviewed=None):
+    """The 2008-2012 annex prints no party. Give each such vote the party its
+    member was elected under (depcir), or the one of the last reviewed change
+    before the day (config/prov_qc_parties.yaml). A party printed by a record
+    is never touched, and a vote on the day of a change is left without one.
+
+    Nothing is written unless the members then add up to every composition
+    the Assembly prints. Returns (votes filled, problems)."""
+    reviewed = reviewed or load_party_changes()
+    leg = int(reviewed["legislature"])
+    changes = {}
+    for c in reviewed["changes"]:
+        changes.setdefault(str(c["member"]), []).append((str(c["date"]), str(c["party"])))
+    terms = conn.execute(
+        "SELECT DISTINCT member_key, party, start, end FROM prov_member_terms WHERE prov=? AND legislature=? "
+        "AND source='depcir' AND party IS NOT NULL", (PROV, leg)).fetchall()
+    if not terms:
+        return 0, []                                # the 39th is not in this store
+    elected = {}
+    for key, party, _start, _end in terms:
+        elected.setdefault(key, set()).add(party)
+    problems = ["{0} holds no seat in the {1}th".format(k, leg) for k in sorted(changes) if k not in elected]
+
+    def party_on(key, date):
+        if len(elected.get(key) or ()) != 1 or date in {d for d, _p in changes.get(key, ())}:
+            return None
+        past = sorted(x for x in changes.get(key, ()) if x[0] < date)
+        return past[-1][1] if past else next(iter(elected[key]))
+
+    for row in reviewed["composition"]:
+        date = str(row["date"])
+        want = {p: n for p, n in row.items() if p != "date"}
+        got = {}
+        for key in {k for k, _p, start, end in terms if (start or "") <= date <= (end or "9")}:
+            got[party_on(key, date)] = got.get(party_on(key, date), 0) + 1
+        if got != want:
+            problems.append("on {0} the members add up to {1}, the Assembly prints {2}".format(
+                date, sorted(got.items(), key=str), sorted(want.items())))
+    if problems:
+        return 0, problems
+    n = 0
+    for key, date in conn.execute(
+            "SELECT DISTINCT v.member_key, d.date FROM prov_votes v JOIN prov_divisions d USING (division_key) "
+            "WHERE d.prov=? AND d.legislature=? AND v.member_key IS NOT NULL AND v.party_at_vote IS NULL",
+            (PROV, leg)).fetchall():
+        party = party_on(key, date)
+        if party:
+            n += conn.execute(
+                "UPDATE prov_votes SET party_at_vote=? WHERE member_key=? AND party_at_vote IS NULL AND division_key "
+                "IN (SELECT division_key FROM prov_divisions WHERE prov=? AND legislature=? AND date=?)",
+                (party, key, PROV, leg, date)).rowcount
+    return n, []
 
 
 # -- the annex before autumn 2012: surnames only -------------------------------

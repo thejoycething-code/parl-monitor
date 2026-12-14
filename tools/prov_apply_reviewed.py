@@ -17,7 +17,10 @@ full; otherwise it stays exactly as it was.
 
 --prov pe is the same idea for Prince Edward Island's listed members: the
 stored votes with no party take the one config/prov_pe_rosters.yaml dates to
-the day (prov_pe.fill_listed_parties).
+the day (prov_pe.fill_listed_parties). --prov qc gives the votes of 2010-2012,
+whose record prints no party, the one each member was elected under and the
+Assembly's dated changes (prov_qc.fill_elected_parties); exit 1 if the members
+do not add up to the composition the Assembly prints.
 """
 
 from __future__ import annotations
@@ -48,6 +51,13 @@ def run(conn, prov, dry_run=False, log=print):
         log("pe: {0} vote(s) given the listed member's party".format(filled))
         conn.rollback() if dry_run else conn.commit()
         return filled
+    if prov == "qc":
+        filled, problems = reader.fill_elected_parties(conn)
+        for problem in problems:
+            log("qc: nothing written: {0}".format(problem))
+        log("qc: {0} vote(s) of 2010-2012 given a party".format(filled))
+        conn.rollback() if dry_run else conn.commit()
+        return None if problems else filled
     reviewed = pn.ReviewedDivisions.load(prov)
     base = reader.make_resolver(conn)
     resolver = pn.Aliased(base, pn.load_aliases(prov), base=base)
@@ -93,14 +103,14 @@ def run(conn, prov, dry_run=False, log=print):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--prov", required=True, choices=("yt", "pe"))
+    ap.add_argument("--prov", required=True, choices=("yt", "pe", "qc"))
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))
-    run(conn, args.prov, dry_run=args.dry_run)
+    done = run(conn, args.prov, dry_run=args.dry_run)
     conn.close()
-    return 0
+    return 1 if done is None else 0
 
 
 if __name__ == "__main__":
