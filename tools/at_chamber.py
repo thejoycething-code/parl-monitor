@@ -98,8 +98,31 @@ def contributions(page):
             what = m.group("what") if m else stage.get("date")
             top = re.match(r"(TOP [\d\-, ]+\d)", what or "")
             out.append((top.group(1) if top else (what or stage.get("date")), what, who, party,
-                        row[1], BASE + (link.get("url") or "").split("#")[0]))
+                        row[1], BASE + _keep_ru((link.get("url") or ""))))
     return out
+
+
+# WHOLE PROTOCOLS (14 December 2026). Before the provisional per-speech pages (about
+# 2019), a sitting's speech list links each speech into ONE protocol file by its anchor
+# ('fnameorig_398620.html#RU_131132'). The anchor was cut, so the first speech of a
+# sitting read the whole protocol as one "speech" and the rest were skipped as read:
+# about 25 rows a year for 2008-2017. Each speech is now its own stretch of the
+# protocol, from its RU_ anchor to the next.
+RU_ANCHOR = re.compile(r'<a\s+name="(RU_\d+)"', re.I)
+HIDDEN = re.compile(r"(?is)<span[^>]*display:\s*none[^>]*>.*?</span>")
+READER = "ru-1"
+
+
+def _keep_ru(url):
+    base, _, frag = url.partition("#")
+    return base + ("#" + frag if frag.startswith("RU_") else "")
+
+
+def protocol_parts(html):
+    """{anchor: the protocol's html from that RU_ anchor to the next}."""
+    marks = [(m.start(), m.group(1)) for m in RU_ANCHOR.finditer(html or "")]
+    return {name: html[pos:(marks[i + 1][0] if i + 1 < len(marks) else len(html))]
+            for i, (pos, name) in enumerate(marks)}
 
 
 # The page opens "Name (Club), 96. Sitzung, XXVIII. GP des NR, 19:13 RN/149
@@ -121,7 +144,8 @@ def speech_text(html):
     """The speech alone, from one speech's page of the provisional protocol."""
     m = MAIN.search(html or "")
     text = cs.html_text(m.group(0) if m else html)
-    one = " ".join(text.split())
+    # The old protocols hyphenate softly ('Abtrei&shy;bung'): joined, so a term is seen.
+    one = " ".join(text.replace("\xad ", "").replace("\xad", "").split())
     lab = LABEL.search(one[:400]) or LABEL_LOOSE.search(one)
     if lab:
         one = one[lab.end():]
@@ -148,7 +172,7 @@ def speeches(run):
     for chamber, path, date, title in listed:
         doc_id = path.strip("/").replace("gegenstand/", "")
         old, status = cs.read_state(run.conn, CC, doc_id)
-        if status == "read":
+        if status == "read" and (old == READER or not getattr(run, "until", None)):
             if not run.dry_run:
                 cs.seen(run.conn, CC, doc_id, run.today)
             continue
@@ -161,6 +185,7 @@ def speeches(run):
             run.gap("sitting {0} unreadable: {1}".format(doc_id, str(exc)[:100]))
             continue
         items = contributions(page)
+        protocols = {}
         titles, matched, done, chars, pending = {}, 0, 0, 0, 0
         for i, (debate_id, debate, who, party, kind, url) in enumerate(items):
             file_id = url[len(BASE):]
@@ -169,8 +194,15 @@ def speeches(run):
                 continue
             if run.out_of_time("speeches", fetched):
                 break
+            whole, _, anchor = url.partition("#")
             try:
-                html = run.client.get_text(url, FEED, "rede-" + os.path.basename(file_id)[:60])
+                if anchor:
+                    if whole not in protocols:
+                        protocols[whole] = protocol_parts(run.client.get_text(
+                            whole, FEED, "protokoll-" + os.path.basename(whole)[:60]))
+                    html = HIDDEN.sub(" ", protocols[whole].get(anchor, ""))
+                else:
+                    html = run.client.get_text(url, FEED, "rede-" + os.path.basename(file_id)[:60])
             except FetchError as exc:
                 if cs.not_found(exc):
                     # Listed before it is published (the newest sitting, measured
@@ -201,7 +233,7 @@ def speeches(run):
         complete = done >= len(items)
         prior = run.conn.execute("SELECT matched FROM at_record_reads WHERE doc_id=?",
                                  (doc_id,)).fetchone()
-        run.read(doc_id, "speeches", date, None, len(items),
+        run.read(doc_id, "speeches", date, READER, len(items),
                  matched + (prior[0] or 0 if prior else 0), chars,
                  "read" if complete else "partial")
         run.log("  [sitzung] {0} {1} ({2}): {3} speech(es) listed, {4} on our ground{5}{6}".format(

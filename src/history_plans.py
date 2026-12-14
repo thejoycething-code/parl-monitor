@@ -1186,7 +1186,15 @@ SPEECHES += [
                                       ("XXVII", "2019-10-23", "2024-10-23"),
                                       ("XXVI", "2017-11-09", "2019-10-22"),
                                       ("XXV", "2013-10-29", "2017-11-08"),
-                                      ("XXIV", "2008-10-28", "2013-10-28")], "www.parlament.gv.at", 3000),
+                                      ("XXIV", "2008-10-28", "2013-10-28")], "www.parlament.gv.at", 3000)
+         # 14 December 2026: before the per-speech pages, the first speech of each sitting
+         # read its whole protocol and the rest were skipped (tools/at_chamber.py
+         # protocol_parts); "-r2" reads each speech from its own stretch of the protocol.
+         + tuple(Period("term-{0}-r2".format(t), s0, e0,
+                        ("tools/at_chamber.py", "--only", "speeches", "--term", t, "--since", s0,
+                         "--until", e0, "--budget-seconds", B), 3000)
+                 for t, s0, e0 in (("XXVII", "2019-10-23", "2024-10-23"), ("XXVI", "2017-11-09", "2019-10-22"),
+                                   ("XXV", "2013-10-29", "2017-11-08"), ("XXIV", "2008-10-28", "2013-10-28"))),
          hosts=("www.parlament.gv.at",)),
     Plan("it", "speeches", "ready", "Camera stenografici, a legislature at a time", "2008",
          "it_chamber --term N walks the legislature's sittings (MAX_WALK a run) from its first "
