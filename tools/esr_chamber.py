@@ -70,6 +70,7 @@ AN_BASE = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlament
 AN_LIST = AN_BASE + ("plenos.do?accion=Ver+Diarios&seleccion=publicadosen&legislatura={0}&desderango=1"
                      "&hastarango=999&terminos=&sinpaginacion=1")
 AN_LEG = 13
+CL_PDF = "https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/{0}L/DSPLN{0}{1:05d}A.pdf"
 # the list's own pdf.do links sit at the portal's root, not under AN_BASE (11 December 2026: AN_BASE gave the
 # site's error page for every Diario)
 AN_PDF = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=diario&id="
@@ -120,7 +121,7 @@ BASQUE_REGIONS = ("pv", "nc")
 GL_VERSION = "gl-2026-12-14"
 EU_VERSION = "eu-2026-12-14"
 REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
-          "pv": EU_VERSION, "nc": EU_VERSION}
+          "pv": EU_VERSION, "nc": EU_VERSION, "cl": "cl-2026-12-14"}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
 TAXONOMY_GL = os.path.join(ROOT, "config", "taxonomy-gl.yaml")
 TAXONOMY_EU = os.path.join(ROOT, "config", "taxonomy-eu.yaml")
@@ -188,13 +189,16 @@ def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
         if debate not in title_cache:
             title_cache[debate] = cs.classify_title(taxes, debate or "")
         match = cs.classify_speech(taxes, t["text"], title_cache[debate])
-        if not match.areas:
-            continue
-        kept += 1
+        speech_id = "{0}#{1}".format(doc_id, t.get("id") or n)
+        if match.areas:
+            kept += 1
+        elif not (t.get("id") and ctx.conn.execute("SELECT 1 FROM esr_speeches WHERE speech_id=?",
+                                                   (speech_id,)).fetchone()):
+            continue                # else: stored before with someone else's words in it; corrected, never deleted
         if ctx.dry_run:
             continue
         cs.store_speech(ctx.conn, CC, {
-            "speech_id": "{0}#{1}".format(doc_id, n), "doc_id": doc_id, "date": date, "chamber": region,
+            "speech_id": speech_id, "doc_id": doc_id, "date": date, "chamber": region,
             "debate_id": cs.short_id(doc_id, debate), "debate": debate, "speaker": t["speaker"], "party": None,
             "role": t["role"], "person_id": None, "text": t["text"], "url": url,
             "title_areas": sorted(title_cache[debate].areas or [])}, match, ctx.today)
@@ -326,10 +330,17 @@ def castilla_leon(ctx):
     except FetchError as e:
         ctx.gap("cl: the Diarios list did not answer ({0})".format(str(e)[:120]))
         return
-    read_pdfs(ctx, "cl", parse_cl_list(page))
+    read_pdfs(ctx, "cl", parse_cl_list(page), cut=esr_diario.castilla_leon_turns)
 
 
-def numbered(ctx, region, doc_id_of, url_of, first=1, last=400, misses_end=3):
+def castilla_leon_past(ctx, leg=11):
+    """A legislature before this one: its list is no longer on the Diario page, but the PDFs keep their
+    numbered addresses."""
+    numbered(ctx, "cl", lambda n: "cl:DSPLN{0}{1:05d}".format(leg, n), lambda n: CL_PDF.format(leg, n),
+             cut=esr_diario.castilla_leon_turns)
+
+
+def numbered(ctx, region, doc_id_of, url_of, first=1, last=400, misses_end=3, cut=None):
     """Diarios numbered from `first`, with no list page: each unread number is asked in turn, and
     `misses_end` missing in a row end the legislature."""
     misses, fetched = 0, 0
@@ -363,7 +374,8 @@ def numbered(ctx, region, doc_id_of, url_of, first=1, last=400, misses_end=3):
         if not lines:
             ctx.gap("{0} {1}: no text in the PDF".format(region, doc_id))
             continue
-        store_doc(ctx, region, doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines)
+        store_doc(ctx, region, doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
+                  turns=cut(lines) if cut else None)
 
 
 def castilla_la_mancha(ctx, leg=CM_LEG, first=1, last=400):
@@ -845,8 +857,8 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
            "vc": lambda ctx: wayback_only(ctx, "vc"),
            "ct": catalonia, "pv": pais_vasco}
 
-# The legislature before this one, for a parliament elected in 2026: read only when asked for by --only
-PAST = {"an-12": lambda ctx: andalucia(ctx, 12)}
+# The legislature before this one, for parliaments elected in 2026: read only when asked for by --only
+PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past}
 
 
 def make_client(raw_dir=None):
