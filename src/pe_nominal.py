@@ -153,18 +153,26 @@ def grid(np, dark):
         pad = int(14 * u)
         strip = widened(np, dark[top:bottom + int(8 * u), xs[k] + pad:xs[k + 1] - pad],
                         max(1, int(2 * u)), 0)
-        marks = [(a + b) // 2 for a, b in groups(np, strip.mean(axis=1) > 0.8, int(14 * u))]
+        marks = groups(np, strip.mean(axis=1) > 0.8, int(14 * u))
         if len(marks) < 20:
             return None
-        gaps = sorted(b - a for a, b in zip(marks, marks[1:]))
+        # A mark thicker than a rule is the head's grey, whose last line is the
+        # first member's top (May 2020).
+        marks = [((a + b) // 2,) * 2 if b - a < 20 * u else (a, b) for a, b in marks]
+        gaps = sorted(b[0] - a[1] for a, b in zip(marks, marks[1:]))
         mid = gaps[len(gaps) // 2]
-        first = max((i + 1 for i, (a, b) in enumerate(zip(marks, marks[1:])) if b - a > 1.5 * mid),
+        first = max((i + 1 for i, (a, b) in enumerate(zip(marks, marks[1:])) if b[0] - a[1] > 1.5 * mid),
                     default=0)
         rows, prev = [], None
-        for y in marks[first:]:
-            if prev is not None and y - prev > 0.6 * mid:
-                rows.append((top + prev, top + y))
-            prev = y
+        for a, b in marks[first:]:
+            if prev is not None and a - prev > 0.6 * mid:
+                rows.append((top + prev, top + a))
+            prev = b
+        shade = [strip[a - top + int(5 * u):b - top - int(5 * u)].mean() for a, b in rows]
+        usual = sorted(shade)[len(shade) // 2] if shade else 0
+        while len(rows) > 20 and (rows[0][1] - rows[0][0] > 1.12 * mid or shade[0] > 2 * usual + 0.05):
+            rows.pop(0)                     # lines read in the head's grey
+            shade.pop(0)
         halves.append(rows)
     return xs, halves[0], halves[1], top
 
@@ -234,6 +242,41 @@ def _column(np, ink, rows, x0, x1):
     return [" ".join(w["text"] for w in sorted(ws, key=lambda w: w["x"])) for ws in out]
 
 
+def results_box(np, dark, ink, foot, right):
+    """The results' table under the sheet, cell by cell, as lines of words
+    ('EN CONTRA', '0'): read whole, Tesseract passes over a digit that stands
+    alone (May 2020)."""
+    u = dark.shape[1] / 2480.0
+    part = dark[foot + int(20 * u):foot + int(700 * u), :right]
+    flat = long_runs(np, widened(np, part, max(1, int(2 * u)), 0), int(300 * u)).any(axis=1)
+    ys = [(a + b) // 2 for a, b in groups(np, flat, int(8 * u))]
+    rows = [(a, b) for a, b in zip(ys, ys[1:]) if 20 * u < b - a < 60 * u]
+    if not 5 <= len(rows) <= 8:
+        return []
+    rows = rows[-5:]
+    body = widened(np, part[rows[0][0]:rows[-1][1]], max(1, int(2 * u)), 1)
+    xs = [(a + b) // 2 for a, b in groups(np, body.mean(axis=0) > 0.8, int(10 * u))]
+    if len(xs) != 3:
+        return []
+    off = foot + int(20 * u)
+    out = []
+    for a, b in rows:
+        line = []
+        for x0, x1 in zip(xs, xs[1:]):
+            c = ink[off + a + int(5 * u):off + b - int(4 * u), x0 + int(6 * u):x1 - int(6 * u)]
+            edge = int(30 * u)                  # room round it: Tesseract wants a margin
+            c = np.pad(c, ((edge, edge), (edge, edge)))
+            words = []
+            for psm in (7, 10):
+                words = words or [w for ws in _words(np, c, psm) for w in ws]
+            if x0 == xs[1]:                     # the number's cell: its letters are digits
+                words = [dict(w, text=w["text"].upper().translate(str.maketrans("AOQIL|", "400111")))
+                         for w in words]
+            line += words
+        out.append(line)
+    return out
+
+
 def leave_of(text):
     t = re.sub(r"[^A-Z0]", "", pe_sicr.fold(text or "").upper()).replace("0", "O")
     if t in ("AUS", "AUSENTE") or re.match(r"^A[UV]S?$|^.US$|^AU.$", t):
@@ -280,9 +323,13 @@ def read_sheet(np, dark):
     u = dark.shape[1] / 2480.0
     ink = erased(np, dark)
     cells, pad = [], int(9 * u)
+    # May 2020: the group stands before the number, and the results' box is
+    # wider than the names' column.
+    group_first = xs[1] - xs[0] > xs[2] - xs[1]
     for rows, k in ((left, 0), (right, 6)):
         names = _column(np, ink, rows, xs[k + 2] + int(3 * u), xs[k + 3] - pad)
-        bloc = _column(np, ink, rows, xs[k + 1] + pad, xs[k + 2] - pad)
+        g = k if group_first else k + 1
+        bloc = _column(np, ink, rows, xs[g] + pad, xs[g + 1] - pad)
         words = None
         for i, (a, b) in enumerate(rows):
             y0, y1 = a + int(7 * u), b - int(5 * u)
@@ -299,9 +346,16 @@ def read_sheet(np, dark):
                 blank = False
             else:
                 got = [int(ink[y0:y1, xs[k + j] + pad:xs[k + j + 1] - pad].sum()) for j in (3, 4, 5)]
+                blank = max(got) < 18 * u * u
+                # A tick stands 16 pixels high inside its cell; a pen's stroke
+                # across the cells is as tall as the row (16 May 2020): with
+                # ink in two columns, the one it runs down says nothing.
+                for j in (0, 1, 2) if sorted(got)[1] >= 18 * u * u else ():
+                    tall = np.nonzero(ink[a:b, xs[k + 3 + j] + pad:xs[k + 4 + j] - pad].any(axis=1))[0]
+                    if len(tall) and tall[-1] - tall[0] > 22 * u:
+                        got[j] = 0
                 best = max(got)
-                blank = best < 18 * u * u
-                if not blank and sorted(got)[1] < 0.5 * best:
+                if best >= 18 * u * u and sorted(got)[1] < 0.5 * best:
                     pos = ("SI", "NO", "ABST")[got.index(best)]
             cells.append({"bancada": clean_name(bloc[i]).replace(" ", "") or None,
                           "name_raw": clean_name(names[i]) or None, "position": pos, "blank": blank})
@@ -309,8 +363,10 @@ def read_sheet(np, dark):
                                                          xs[k + 3] + pad:xs[k + 6] - pad]) for w in ws)
              for rows, k in ((left, 0), (right, 6)) if rows]
     foot = max(left[-1][1], right[-1][1]) if left and right else dark.shape[0] // 2
+    right = xs[4] + pad if group_first else xs[3]
     return record(cells, _words(np, ink[:top + int(0.05 * dark.shape[0])]),
-                  _words(np, ink[foot:, :xs[3]], 4), heads)
+                  _words(np, ink[foot:, :right], 4) +
+                  results_box(np, dark, ink, foot, right + int(60 * u)), heads)
 
 
 def record(cells, head, foot, heads=()):
@@ -364,7 +420,7 @@ def settle(rec):
     chairs, may have none either, and is left out: the sheet says nothing of
     them."""
     cells = rec["cells"]
-    chair = pe_sicr.fold(rec["presiding"] or "").upper().split()
+    chair = re.findall(r"\w+", pe_sicr.fold(rec["presiding"] or "").upper())
     blank = [c for c in cells if c.pop("blank", False)]
     def seated(c):
         words = [w for w in pe_sicr.fold(c["name_raw"] or "").upper().split() if len(w) > 3]
@@ -376,6 +432,18 @@ def settle(rec):
     if len(who) == 1 and len(blank) <= 2:
         who[0]["position"] = "PRES"
         rec["cells"] = cells = [c for c in cells if c is who[0] or not any(c is b for b in blank)]
+    elif 0 < len(blank) <= 3:
+        # Members the sheet gives no mark (8 October 2020: the President, while
+        # a vice-president chaired and voted) are left out only when the marks
+        # there are make every printed number: a mark missed would be one short.
+        marked = [c for c in cells if not any(c is b for b in blank)]
+        n, said = pe_sicr.tally(dict(rec, cells=marked)), rec["totals"]
+        if all(c["position"] and c["position"] != "PRES" for c in marked) \
+                and all(said.get(k) == n.get(k, 0) for k in ("SI", "NO", "ABST", "AUS")) \
+                and said.get("LIC") == sum(n.get(k, 0) for k in LEAVES):
+            if len(who) == 1:
+                who[0]["position"] = "PRES"
+            rec["cells"] = cells = [c for c in cells if c["position"]]
     rec["unread"] = sum(1 for c in cells if not c["position"] or not c["name_raw"])
     t = rec["totals"]
     lic = t.pop("LIC", None)

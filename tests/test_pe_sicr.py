@@ -323,6 +323,12 @@ class RedoTests(unittest.TestCase):
         self.assertEqual([tool.file_done(conn, u, redo_untrusted=True) for u in ("v", "v-again", "later")],
                          [False, True, True])
         self.assertTrue(tool.file_done(conn, "v"))
+        # and those with a vote still untrusted once more, for the May 2020 sheets
+        conn.execute("UPDATE pe_vote_files SET read_at='2026-12-13T20:00'")
+        conn.execute("INSERT INTO pe_divisions (division_key, chamber, source_url, counts_match) "
+                     "VALUES ('v1','congreso','v',0)")
+        self.assertEqual([tool.file_done(conn, u, redo_untrusted=True) for u in ("v", "v-again", "later")],
+                         [False, True, True])
 
     def test_a_sheet_with_no_table_found_is_not_passed_over(self):
         from unittest import mock

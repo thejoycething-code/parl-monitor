@@ -111,6 +111,44 @@ class PixelTests(unittest.TestCase):
         self.assertEqual(got[ROWS], "ABST")
         self.assertEqual(sum(c["blank"] for c in kept), 1)
 
+    def read(self, dark):
+        kept = []
+        with mock.patch.object(pn, "_column", side_effect=lambda _n, _i, rows, *a: ["NOMBRE UNO"] * len(rows)), \
+                mock.patch.object(pn, "_words", return_value=[]), \
+                mock.patch.object(pn, "record", side_effect=lambda c, *a: kept.extend(c) or {"unread": 1, "cells": c}):
+            pn.read_sheet(np, dark)
+        return kept
+
+    @staticmethod
+    def stroke(dark, rows, x):
+        for n, y in enumerate(range(rows[-6][0], rows[-1][1])):
+            dark[y, x + n // 3:x + n // 3 + 7] = True
+
+    def test_a_pens_stroke_is_no_mark(self):
+        # 16 May 2020: a signature down the abstentions of rows 60 to 65.
+        dark = sheet({(0, i): 1 for i in range(ROWS)})
+        _, left, _, _ = pn.grid(np, dark)
+        self.stroke(dark, left, XS[5] + 30)
+        self.assertEqual([c["position"] for c in self.read(dark)[ROWS - 8:ROWS]], ["NO"] * 8)
+
+    def test_a_stroke_over_the_tick_itself_leaves_it_unread(self):
+        dark = sheet({(0, i): 1 for i in range(ROWS)})
+        _, left, _, _ = pn.grid(np, dark)
+        for k in (4, 5):
+            self.stroke(dark, left, XS[k] + 30)
+        self.assertIsNone(self.read(dark)[ROWS - 3]["position"])
+
+    def test_the_heads_grey_is_no_row(self):
+        # 22 May 2020: the shaded head read as a member above the first.
+        dark = sheet({})
+        _, left, _, top = pn.grid(np, dark)
+        y, h = left[0][0], left[0][1] - left[0][0]
+        for k in (0, 6):
+            dark[y - h:y, XS[k]:XS[k + 6]][::2, ::2] = True
+            dark[y - h - 1:y - h + 2, XS[k]:XS[k + 6]] = True
+        _, l2, r2, _ = pn.grid(np, dark)
+        self.assertEqual((len(l2), len(r2)), (ROWS, ROWS))
+
 
 class RecordTests(unittest.TestCase):
     def cells(self, *more):
@@ -128,6 +166,27 @@ class RecordTests(unittest.TestCase):
         # the chair is named by the header; the President, who has no mark either, is left out
         self.assertEqual([c["name_raw"] for c in rec["cells"] if c["position"] == "PRES"], ["ALDEZ FARÍAS"])
         self.assertNotIn("MERINO DE LAMA", [c["name_raw"] for c in rec["cells"]])
+
+    def test_members_with_no_mark_are_left_out_when_every_number_agrees(self):
+        # 8 October 2020: 'Presidente: VALDEZ FARÍAS, LUIS' with a tick of his
+        # own, and the President of the Congress with none.
+        def sheet_of(*more):
+            return [cell("MERINO DE LAMA", blank=True), cell("VALDEZ FARÍAS", "SI"), cell("CABRERA VEGA", "SI"),
+                    cell("AYASTA DE DÍAZ", "NO"), cell("COSTA SANTOLALLA", "ABST"), cell("URRESTI ELERA", "AUS"),
+                    cell("HUAMANI MACHACA", "LO")] + list(more)
+        rec = pn.record(sheet_of(), HEAD, FOOT)
+        self.assertTrue(pe_sicr.adds_up(rec))
+        self.assertNotIn("MERINO DE LAMA", [c["name_raw"] for c in rec["cells"]])
+        # a tick missed leaves a number one short, and nothing is left out
+        short = sheet_of()
+        short[2] = cell("CABRERA VEGA", blank=True)
+        self.assertFalse(pe_sicr.adds_up(pn.record(short, HEAD, FOOT)))
+        self.assertEqual(len(pn.record(short, HEAD, FOOT)["cells"]), 7)
+
+    def test_the_chair_is_known_with_a_comma_after_the_surnames(self):
+        head = [[dict(w, text=w["text"].replace("FARÍAS", "FARÍAS,")) for w in ws] for ws in HEAD]
+        rec = pn.record(self.cells(), head, FOOT)
+        self.assertEqual([c["name_raw"] for c in rec["cells"] if c["position"] == "PRES"], ["ALDEZ FARÍAS"])
 
     def test_one_mark_too_many_does_not(self):
         self.assertFalse(pe_sicr.adds_up(pn.record(self.cells(cell("TITO ORTEGA", "SI"), cell("X Y", "NO")),
