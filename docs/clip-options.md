@@ -916,6 +916,18 @@ Not reachable on 8 December 2026: Idaho's media archive and insession.idaho.gov 
 laptop and the Mini), CT-N's library feed (empty without a browser's referrer, not sent), ncleg.gov's audio and
 video (403; the House's sound since 14 December 2026, below); South Dakota publishes floor audio only, and Alabama live streams only.
 
+## The Texas House from its own archive (14 December 2026)
+
+house.texas.gov was recorded as a Cloudflare block, and Granicus' old copies of its sessions refuse everyone. But the
+block is for the UK only: GitHub's US runners get the real pages under the project's own client. The site's own list
+(`/api/GetVideoEvents/<legislature>/<R, 1, 2 ...>/published/floor`) has every floor video since January 2005 (85 to 135
+a regular session), each an HLS on CloudFront that answers the UK. So the runner reads the list, and the Mini hears and
+cuts the recording itself: "clip Ryan Guillen in the Texas House on 31 May 2025". The chair gives surnames ("The chair
+recognizes Representative Guillen"), and the county as well where two members share one ("Bell of Montgomery"): the bot
+says so when it hears that, and takes "clip Keith Bell of Kaufman in the Texas House on ...". Checked on 11 minutes of
+31 May 2025. The House claims copyright and forbids commercial use without its written permission: the clip carries
+that warning.
+
 ## North Carolina's House from its sound archive (14 December 2026)
 
 The House keeps an MP3 of every sitting since January 2009 (www.ncleg.gov/AudioArchives, a folder a year, the files on
@@ -1061,7 +1073,8 @@ Probed with our user agent from the laptop and the Mini (both reach the internet
   around; docs/geo-routes.md), and the recordings, which answer the UK, are heard and cut on the Mini. Nebraska asks
   that its media not be used for political purposes: the clip carries the warning.
 - **Blocked by a bot check, WAF, key or login (left alone):** Alaska (Gavel Alaska at KTOO: Cloudflare
-  challenge; akleg.gov has no archive video), Texas House (house.texas.gov: Cloudflare block), Indiana
+  challenge; akleg.gov has no archive video), Texas House (house.texas.gov: Cloudflare block; since 14
+  December 2026 read through GitHub, below), Indiana
   (api.iga.in.gov wants a registered key), the New York
   Assembly (Granicus lists every session with a transcript PDF, but its media answers CloudFront 403).
 - **No archive:** Illinois keeps floor video on DVD with the House Clerk (Capitol Fax, 6 January 2026), the

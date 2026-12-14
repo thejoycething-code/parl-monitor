@@ -112,6 +112,8 @@ config/geo_routes.yaml, about half a minute a run, kept six hours). Then:
   the UK, an ordinary browser included, and Tor; a GitHub runner with the project's own User-Agent gets the real pages
   with no challenge, so the rule is the address's country and not a bot check. www.ncleg.gov lists the House's MP3s,
   webservices.ncleg.gov holds them: the list, the sound (90 seconds for a sitting) and the cut are made on the runner.
+- **The Texas House**: wired (14 December 2026). The same block page for the UK, an ordinary browser included, and real
+  pages for a GitHub runner. Only its list of floor videos is read there; the recordings (CloudFront) answer the UK.
 - **Idaho's House**: wired (11 December 2026). lso.legislature.idaho.gov/MediaArchive lists each day's MP4
   (insession.idaho.gov) to GitHub. An hour's sitting takes the runner 13 minutes, so one hour is heard per request:
   the first, or the one asked for ("hour 2"). Keep it to one or two requests a day (60 Actions minutes in all).

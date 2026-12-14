@@ -78,6 +78,70 @@ class Colorado(unittest.TestCase):
         self.assertIn("couldn't hear Ann Brown", str(e.exception))
 
 
+class TexasHouse(unittest.TestCase):
+    """Its list of floor videos as GitHub's US runner read it, 14 December 2026 (tx-house-events.json, cut)."""
+
+    def get(self, url):
+        called = url.split("/")[6]
+        rows = json.loads(read("tx-house-events.json"))
+        self.assertTrue(url.startswith("https://www.house.texas.gov/api/GetVideoEvents/89/"), url)
+        if called not in rows:
+            raise OSError("HTTP Error 400: Bad Request")
+        return json.dumps(rows[called])
+
+    def test_two_sittings_in_a_day_by_the_clock(self):
+        got = uv.sitting("us-tx-house", datetime.date(2025, 5, 30), get=self.get)
+        self.assertEqual(2, len(got))
+        self.assertTrue(all(u.startswith("https://d1dy8tgr1yfs03.cloudfront.net/") and s > 0 for u, s, _t in got))
+
+    def test_a_day_in_two_special_sessions(self):
+        self.assertEqual(2, len(uv.sitting("us-tx-house", datetime.date(2025, 8, 15), get=self.get)))
+
+    def test_no_sitting_and_no_answer(self):
+        self.assertEqual([], uv.sitting("us-tx-house", datetime.date(2025, 8, 2), get=self.get))
+
+        def refused(_url):
+            raise OSError("not read")
+        with self.assertRaises(OSError):
+            uv.sitting("us-tx-house", datetime.date(2025, 8, 15), get=refused)
+
+    def floor(self, name, *calls):
+        """The chair's words of 31 May 2025, as the Mini heard them, round the calls given."""
+        words, t = [], 0.0
+        for said in calls + ("Page one. The chair recognizes Representative Barry.",):
+            for w in said.split() + ["Members,", "I", "move", "adoption."] * 12:
+                words.append((t, w))
+                t += 0.4
+        return fc.us_heard_floor({"text": "clip %s in the Texas House on 31 May 2025" % name}, None, today=TODAY,
+                                 get=self.get, src={}, heard_words=lambda _k: words)
+
+    MONTGOMERY = "The chair recognizes Representative Bell of Montgomery to explain the report."
+    BARRY = "The chair recognizes Representative Barry."
+    KAUFMAN = "The chair recognizes Mr. Bell of Kaufman for a motion."
+
+    def test_by_name(self):
+        req = self.floor("Ryan Guillen", "The chair recognizes Representative Guillen to explain the report.")
+        self.assertIn("Texas House of Representatives, 31 May 2025", req["found"])
+        self.assertTrue(req["source"]["mp4"].endswith("/22353/index.m3u8"))
+        self.assertNotIn("another member", req["found"])
+
+    def test_two_members_of_one_surname(self):
+        self.assertIn('"Bell of Montgomery"', self.floor("Keith Bell", self.MONTGOMERY)["found"])
+        with self.assertRaises(ValueError) as e:
+            self.floor("Keith Bell", self.MONTGOMERY, self.BARRY, self.KAUFMAN)
+        self.assertIn("Bell of Kaufman, Bell of Montgomery", str(e.exception))
+        req = self.floor("Keith Bell of Kaufman", self.MONTGOMERY, self.BARRY, self.KAUFMAN)
+        self.assertGreater(req["from_s"], 20)
+        self.assertEqual("Keith Bell", req["name"])
+        with self.assertRaises(ValueError):
+            self.floor("Keith Bell of Kaufman", self.MONTGOMERY)
+
+    def test_the_relay_may_read_its_list_and_nothing_else_of_it(self):
+        from src import us_relay
+        self.assertTrue(us_relay.allowed(uv.TXH_LIST % (89, "R")))
+        self.assertFalse(us_relay.allowed("https://d1dy8tgr1yfs03.cloudfront.net/22353/index.m3u8"))
+
+
 class TexasSenate(unittest.TestCase):
     def test_legislature(self):
         self.assertEqual(89, uv.tx_legislature(datetime.date(2025, 8, 27)))
@@ -101,7 +165,7 @@ class TexasSenate(unittest.TestCase):
         self.assertIn("no floor session on 2 August", str(e.exception))
 
     def test_other_chambers_left_alone(self):
-        self.assertIsNone(fc.us_heard_floor({"text": "clip Smith in the Texas House on 27 August"}, None))
+        self.assertIsNone(fc.us_heard_floor({"text": "clip Smith in the Indiana House on 27 August"}, None))
         self.assertIsNone(fc.us_heard_floor({"text": "clip Smith in the Louisiana Senate on 28 May"}, None))
 
 

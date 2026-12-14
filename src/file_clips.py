@@ -2160,11 +2160,27 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
             heard_as.update({(n,) + t[:2]: t[2] for t in mine})
             name = who
         party = next((PARTY_US.get(m["party"], m["party"]) for m in roster if m["name"] == name), "")
+    county = ""                             # "Keith Bell of Kaufman": the Texas House's own way to tell two Bells apart
+    if mod is uv and cc == "us-tx-house":
+        m = re.search(re.escape(name) + r" of ([A-Z][\w ]+?) (?:in|from) the\b", text)
+        county = m.group(1) if m else ""
     marker = yt.mark_facolta if mod is av else getattr(mod, "marker", lambda _cc: None)(cc)
     if given:
         turns = [(given[0], parts[given[0]][0], [], given[1:])]
     elif not (mod is uv and cc in up.HOUSES) and not montana:
         turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
+    if mod is uv and cc == "us-tx-house" and not given:
+        places = [uv.txh_place(words, name, t[0]) for _n, _u, words, t in turns]
+        told = sorted({p for p in places if p})
+        if county:
+            turns = [t for t, p in zip(turns, places) if p.lower() == county.lower()]
+        elif len(told) > 1:
+            raise ValueError("The chair called more than one member of that surname in %s: %s. Say which (\"clip %s of "
+                             "%s in the Texas House on ...\")." % (label, ", ".join(
+                                 "%s of %s" % (name.split()[-1], p) for p in told), name, told[0]))
+        elif told:
+            note += ". The chair said \"%s of %s\", as another member has that surname: check it's the right one" % (
+                name.split()[-1], told[0])
     if mod is av and not given:      # ended at the chair's thanks, before the Assessore answers
         turns = [(n, url, words, (lo_, av.thanked(words, name, lo_, hi_))) for n, url, words, (lo_, hi_) in turns]
     got = [(t[1] - t[0], t, n, url) for n, url, _w, t in turns]

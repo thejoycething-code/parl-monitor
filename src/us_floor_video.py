@@ -42,6 +42,10 @@ Measured 7 December 2026 (tests/fixtures/us_floor_video/).
   * Oregon (11 December 2026): the Legislature's own Invintus event list ("House Chamber Convenes ..."), asked with
     the key its player carries (Chris, 11 December 2026: use it for Oregon as for Washington). It and the MP4s
     answer the UK; each session's MP3 is what the Mini hears.
+  * The Texas House (14 December 2026): house.texas.gov meets the UK with Cloudflare's block page, in an ordinary
+    browser too, and answers GitHub's US runners under this project's own client, so the list its archive page
+    reads (/api/GetVideoEvents/<legislature>/<R or the special session>/published/floor, every floor video
+    since January 2005) comes through src/us_relay.py. The recordings (HLS on CloudFront) answer the UK.
   * Montana (14 December 2026, found by Chris: the video needs no login): the Legislature's own keyless API
     (bearbeta.legmt.gov, the one its Media Explorer calls) lists each session's committees, the floor among them
     (CWH and CWS, "Committee of the Whole"), their meetings by time and each meeting's recordings; the public
@@ -116,7 +120,8 @@ HOUSES = {"us-mt-house": "Montana House of Representatives", "us-mt-sen": "Monta
           "us-ar-house": "Arkansas House of Representatives",
           "us-ct-house": "Connecticut House of Representatives", "us-ct-sen": "Connecticut State Senate",
           "us-co-house": "Colorado House of Representatives", "us-co-sen": "Colorado Senate",
-          "us-tx-sen": "Texas Senate", "us-az-house": "Arizona House of Representatives",
+          "us-tx-sen": "Texas Senate", "us-tx-house": "Texas House of Representatives",
+          "us-az-house": "Arizona House of Representatives",
           "us-az-sen": "Arizona Senate", "us-wi-sen": "Wisconsin Senate", "us-wi-asm": "Wisconsin State Assembly",
           "us-wi-house": "Wisconsin State Assembly", "us-mo-house": "Missouri House of Representatives",
           "us-de-house": "Delaware House of Representatives", "us-de-sen": "Delaware Senate",
@@ -220,6 +225,54 @@ def tx_sitting(day, get):
         if url:
             out.append((url, None, prog))
     return out
+
+
+TXH_LIST = "https://www.house.texas.gov/api/GetVideoEvents/%d/%s/published/floor"
+TXH_CALLED = ("R", "1", "2", "3", "4")          # the regular session and the special ones; four at most so far
+
+
+def txh_sitting(day, get):
+    """The Texas House's sessions on `day`, in order. Its site refuses the UK, so its own page's list of a
+    legislature's floor videos is read by a GitHub runner (src/us_relay.py); the recordings answer the UK. A
+    special session that was never called answers 400 and is left out."""
+    urls = [TXH_LIST % (tx_legislature(day), s) for s in TXH_CALLED]
+    read, out = _relayed(urls, "", get), {}
+    for n, url in enumerate(urls):
+        try:
+            rows = json.loads(read(url))
+        except OSError:
+            if n == 0:
+                raise
+            continue
+        for r in rows:
+            m = re.match(r"(\d\d?)/(\d\d)/(\d\d)$", r.get("date") or "")
+            if not m or not r.get("videoUrl"):
+                continue
+            month, d, yy = (int(x) for x in m.groups())
+            if (2000 + yy, month, d) == (day.year, day.month, day.day):
+                at = re.match(r"(\d\d?):(\d\d)\s*([AP])M", r.get("time") or "")
+                mins = (int(at.group(1)) % 12 + (12 if at.group(3) == "P" else 0)) * 60 + int(at.group(2)) if at else 0
+                long = [int(x) for x in re.findall(r"\d+", r.get("duration") or "")]
+                secs = float(long[0] * 3600 + long[1] * 60 + long[2]) if len(long) == 3 else None
+                out[r["videoUrl"]] = (mins, r["id"], (r["videoUrl"], secs or None, (r.get("name") or "").strip()))
+    return [v[2] for v in sorted(out.values(), key=lambda v: v[:2])]
+
+
+def txh_place(words, name, lo):
+    """The county by which the chair told members of one surname apart just before `lo` ("Representative Bell of
+    Montgomery" -> "Montgomery"), or "" when the surname was given alone."""
+    from src import es_video as ev
+    surname = ev.fold(name).replace("-", " ").split()[-1]
+    bare = lambda w: ev.fold(w).strip(".,;:?! ")
+    for k in range(len(words) - 2, -1, -1):
+        if words[k][0] > lo + 3 or words[k][0] < lo - 12 or bare(words[k][1]) != surname:
+            continue
+        if bare(words[k + 1][1]) == "of" and not re.search(r"[.,;:?!]$", words[k][1]):
+            said = [w.strip(".,;:?!") for _t, w in words[k + 2:k + 4]]
+            two = " ".join(said).title()
+            return two if two in ("El Paso", "Fort Bend", "Van Zandt", "San Jacinto", "San Patricio", "Jim Wells",
+                                  "Deaf Smith", "Tom Green", "Palo Pinto", "Val Verde") else said[0].title()
+    return ""
 
 
 # --- Arizona ---------------------------------------------------------------------------------------------------
@@ -757,6 +810,8 @@ def sitting(cc, day, get=_get):
         return sliq_sitting(cc, day, get)
     if cc == "us-tx-sen":
         return tx_sitting(day, get)
+    if cc == "us-tx-house":
+        return txh_sitting(day, get)
     if cc in AZ_FLOOR:
         return az_sitting(cc, day, get)
     if cc in WI_FLOOR:
