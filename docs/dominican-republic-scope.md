@@ -615,6 +615,23 @@ route (thread "Find another route to Dominican Senate votes"):
   picture is the one left over. The names are in senate-portrait-names.json.
   Every live tile then falls on a senator the roll calls list, and the 168
   positions already deduced on those days agree.
+- **Every sitting read, and the rest named** (14 December 2026, evening). All
+  205 sittings with a video are read. The pictures of 2022-24 were drawn at
+  three crops, and two senators had an earlier picture: all are now named, and
+  so are the seven first pictures of August and September 2024. Where a
+  sitting's pictures fell between two crops (25 August to 22 November 2023),
+  the blank seats are filled from the nearest sitting that seats everyone else
+  alike (reseat()). A senator in the room who never pressed shows no bar, so a
+  board may have up to four fewer lit tiles than the acta's present and still
+  be placed by its neighbours (near()); boards caught while the vote was open
+  are set aside (filling()). One press row no longer holds back a day: on 8
+  February 2023 the board of the Penal Code's first reading (156/012) shows
+  the four No as Bournigal, Raful, Lorenzo and Medrano, not Dionis Sánchez as
+  the press had it. Still empty: 23 and 29 April and 6 May 2026, 20 March
+  2024, and the seven sittings of 6 April to 25 May 2022, whose boards the
+  reader does not see. The actas with no final roll call hold nothing more:
+  four sittings without a quorum or a vote, and three installation sittings
+  whose one vote was not unanimous or was not printed.
 - **The 2020-21 actas and the last board gaps** (13 December 2026).
   Parser 4 reads the capital-letter form the Senate used from August 2020
   ("ACTA NO. 026 DEL JUEVES 07 DE ENERO DE 2021, PÁGINA NO. 4 DE 14"), so the
