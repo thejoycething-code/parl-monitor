@@ -1,6 +1,6 @@
 # Parliamentary Monitor: Basque keyword taxonomy
 
-**Version 0.1 | 13 December 2026 | Owner: Christopher | Status: UNMEASURED DRAFT, NOT YET APPROVED BY CHRIS, NOT YET READ BY A NATIVE READER, NOT WIRED INTO ANY READER**
+**Version 0.1 | 13 December 2026 | Owner: Christopher | Status: UNMEASURED DRAFT, SWITCHED ON BY CHRIS 14 DEC 2026, NOT YET READ BY A NATIVE READER**
 
 ## Purpose
 
@@ -10,7 +10,7 @@ A Basque (euskara) list for the Eusko Legebiltzarra (region `pv`) and the Basque
 edit here, then run `python3 tools/generate_taxonomy.py --lang eu`. The suite
 fails if the two drift (`tests/test_taxonomy_sync.py`).
 
-**Not live.** No reader loads `config/taxonomy-eu.yaml` until Chris approves this list (a decision card in the Spain thread, 13 December 2026) and a native reader has checked it. Wiring it in is one line in `tools/esr_chamber.py` (`taxes_for`).
+**Live since 14 December 2026** (Chris: "switch on and keep going"): `tools/esr_chamber.py` `taxes_for` adds this list beside the Spanish one, for speeches and questions; transcripts and bulletins read before that day are read once more (`REREAD`, `esr_questions.LIST_SINCE`). A native reader should still check it.
 
 ## How it was made
 

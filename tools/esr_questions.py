@@ -1100,6 +1100,20 @@ def parse_nc_item(page):
     return title, "; ".join(askers) or None, date.group(1) if date else None
 
 
+# 14 December 2026: Galicia, Navarre and the Basque Country are also classified with their own languages'
+# lists (esr_chamber.regional_list). A document of theirs read before that day is read once more; the
+# Basque Country's open-data files are read whole every run, so need nothing.
+LIST_SINCE = {"ga": "2026-12-14", "nc": "2026-12-14", "nc-b": "2026-12-14"}
+
+
+def already_read(ctx, doc, region):
+    row = ctx.conn.execute("SELECT read_on FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone()
+    if row is None:
+        return False
+    since = LIST_SINCE.get(region)
+    return since is None or (row[0] or "") >= since
+
+
 def navarra(ctx):
     """parlamentodenavarra.es answers us with a browser check, so it is not asked: its pages are read from the
     Wayback Machine's copies (165 questions of the 11th legislature on 13 December 2026, June 2023 to June 2025,
@@ -1115,7 +1129,7 @@ def navarra(ctx):
     for num, url in esr_chamber.wayback_items(rows, NC_PATTERN, "nc"):
         num = num.split(":", 1)[1].upper()
         doc = "nc-q:" + num
-        if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
+        if already_read(ctx, doc, "nc"):
             continue
         if not ctx.may_fetch("nc"):
             return
@@ -1457,7 +1471,7 @@ def archived_bulletins(ctx, region, prefix, pattern, read, parse):
         ctx.gap("{0} bulletins: Wayback index: {1}".format(region, str(e)[:120]))
         return
     for doc, url in esr_chamber.wayback_items(rows, pattern, region + "-q"):
-        if ctx.conn.execute("SELECT 1 FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone():
+        if already_read(ctx, doc, region):
             continue
         if ctx.budget.exhausted():
             ctx.left += 1

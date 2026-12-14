@@ -346,7 +346,7 @@ class Navarra(unittest.TestCase):
                 return cdx if "/cdx/" in url else page
         conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
         for _ in range(2):
-            c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-13", drain.Budget(600), 3, 50,
+            c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-14", drain.Budget(600), 3, 50,
                       log=lambda *_: None)
             q.navarra(c)
             self.assertEqual(c.gaps, 0)
@@ -665,3 +665,38 @@ class ListsThatStoppedEarly(unittest.TestCase):
         c = self.ctx(client, pages=20)
         q.catalonia(c)
         self.assertEqual((c.gaps, c.left), (3 * q.CT_MISSES, 3))
+
+
+class GalicianBasqueLists(unittest.TestCase):
+    """14 December 2026 (Chris: "switch on"): Galicia reads the Galician list, the Basque Country and Navarre
+    the Basque one, beside the Spanish list; documents read before that day are read once more."""
+
+    def test_regional_language_titles_match(self):
+        from src import chamber_store as cs
+        taxes = esr_chamber.taxonomies()
+        gl = "Pregunta sobre a xestación subrogada nos hospitais galegos"
+        eu = "Haurdunaldiaren borondatezko etenari buruzko galdera"
+        self.assertFalse(cs.classify_question(esr_chamber.taxes_for(taxes, "md"), gl, None).areas)
+        self.assertTrue(cs.classify_question(esr_chamber.taxes_for(taxes, "ga"), gl, None).areas)
+        self.assertTrue(cs.classify_question(esr_chamber.taxes_for(taxes, "pv"), eu, None).areas)
+        self.assertTrue(cs.classify_question(esr_chamber.taxes_for(taxes, "nc-b"), eu, None).areas)
+        self.assertFalse(cs.classify_question(esr_chamber.taxes_for(taxes, "ga"), eu, None).areas)
+
+    def test_speeches_are_read_again(self):
+        for region in ("ga", "pv", "nc"):
+            self.assertIn(region, esr_chamber.REREAD)
+
+    def test_older_question_reads_are_read_again(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE esr_record_reads (doc_id TEXT PRIMARY KEY, read_on TEXT)")
+        conn.executemany("INSERT INTO esr_record_reads VALUES (?,?)",
+                         [("ga-q:1", "2026-12-13"), ("ga-q:2", "2026-12-14"), ("cb-q:1", "2026-12-01")])
+
+        class Ctx:
+            pass
+        ctx = Ctx()
+        ctx.conn = conn
+        self.assertFalse(q.already_read(ctx, "ga-q:1", "ga"))
+        self.assertTrue(q.already_read(ctx, "ga-q:2", "ga"))
+        self.assertTrue(q.already_read(ctx, "cb-q:1", "cb"))
+        self.assertFalse(q.already_read(ctx, "ga-q:3", "ga"))
