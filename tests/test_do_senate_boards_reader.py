@@ -390,6 +390,29 @@ class OffTheRollTest(unittest.TestCase):
         self.assertEqual(list(self.broken(None)), ["2026-05-18"])
 
 
+class OtherCropTest(unittest.TestCase):
+    """14 December 2026: 18 July 2025 drew the same pictures a few pixels
+    aside, and the board since 19 August 2026 at another size, so all 32 were
+    taken for new ones. They are named in senate-portrait-names.json."""
+
+    def test_every_tile_of_the_four_sittings_has_its_own_senator(self):
+        maps, reads = B.load_maps(), B.load_reads()
+        B.add_names(maps)
+        tiles = maps["periods"][0]["tiles"]
+        senate = {B._mk(tiles[str(k)]["name"]) for k in range(33)}
+        self.assertEqual(len(senate), 32)
+        for d in ("2025-07-18", "2025-09-02", "2026-08-19", "2026-08-26", "2026-09-02"):
+            names = [B._mk(tiles[str(k)]["name"]) for k in reads[d]["seats"]]
+            self.assertEqual((len(names), set(names)), (32, senate), d)
+
+    def test_18_july_2025_sits_as_the_day_before(self):
+        maps, reads = B.load_maps(), B.load_reads()
+        B.add_names(maps)
+        tiles = maps["periods"][0]["tiles"]
+        seat = lambda d: [tiles[str(k)]["name"] for k in reads[d]["seats"]]
+        self.assertEqual(seat("2025-07-18"), seat("2025-07-17"))
+
+
 class BotCheckTest(StoreBase):
     def test_the_run_stops_at_youtube_s_bot_check(self):
         saved, B.MAPS = B.MAPS, os.path.join(self.tmp, "maps.json")
@@ -471,7 +494,11 @@ class ApplyTest(StoreBase):
         p = maps["periods"][0]
         self.assertEqual(p["tiles"].pop("3")["name"], "Aracelis Villanueva Figueroa")
         p["tiles"].pop("32")                   # her earlier picture
-        st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps, write=False, log=lambda *_: None)
+        saved, B.REFS = B.REFS, os.path.join(self.tmp, "no-names.json")      # no hand-read names here
+        try:
+            st = B.apply(self.conn, self.today, reads=self.reads(), maps=maps, write=False, log=lambda *_: None)
+        finally:
+            B.REFS = saved
         self.assertEqual(st["named"], 1)
         self.assertEqual(p["tiles"]["3"]["name"], "Aracelis Villanueva Figueroa")
         self.assertEqual(p["tiles"]["3"]["confidence"], "medium")
