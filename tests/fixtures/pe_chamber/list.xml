@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viewentries timestamp="20261214T205549,49Z" toplevelentries="6">
+<viewentry position="5.1.1.1" noteid="8000D004" children="42" descendants="42" siblings="2">
+<entrydata columnnumber="3" name="$114" category="true">
+<text>Sesiones del Pleno</text></entrydata>
+</viewentry>
+<viewentry position="5.1.1.1.1" unid="05256D6E0073DFE9052576CE0077E0FD" noteid="12C76" siblings="42">
+<entrydata columnnumber="4" name="$2">
+<numberlist><number>23</number></numberlist></entrydata>
+<entrydata columnnumber="5" name="$110">
+<text>[&lt;A HREF=javascript:ventana(&apos;/sicr/diariodebates/publicad.nsf/SesionesPleno/05256D6E0073DFE9052576CE0077E0FD/$FILE/SLO-1999-3.pdf&apos;)&gt;Sesión Nro 3&lt;/A&gt;]</text></entrydata>
+<entrydata columnnumber="6" name="$79">
+<datetime>20000503</datetime></entrydata>
+</viewentry>
+<viewentry position="5.1.1.2.7" unid="052564B400212FE1052568F90052A770" noteid="CF2E" siblings="10">
+<entrydata columnnumber="4" name="$2">
+<numberlist><number>23</number></numberlist></entrydata>
+<entrydata columnnumber="5" name="$110">
+<text>[&lt;A HREF=javascript:ventana(&apos;www2.congreso.gob.pe/sicr/diariodebates/publicad.nsf/SesionesPleno/052564B400212FE1052568F90052A770&apos;)&gt;Constancia&lt;/A&gt;]</text></entrydata>
+<entrydata columnnumber="6" name="$79">
+<datetime>20000608</datetime></entrydata>
+</viewentry>
+<viewentry position="5.1.1.2.8" unid="05256D6E0073DFE905257FF5005F0B08" noteid="1D9FA" siblings="2" conflict="true">
+<entrydata columnnumber="5" name="$110">
+<text>[Replication or Save Conflict]</text></entrydata>
+</viewentry>
+</viewentries>

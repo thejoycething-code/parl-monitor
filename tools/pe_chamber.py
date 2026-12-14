@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Peru: what was said in the Congress's plenary, 2006 to July 2017.
+"""Peru: what was said in the Congress's plenary, 1993 to July 2026.
 
-    python3 tools/pe_chamber.py --only speeches --since 2011-07-27 --until 2016-07-26
+    python3 tools/pe_chamber.py --only speeches --since 2021-07-26 --until 2026-07-25
     python3 tools/pe_chamber.py --reclassify
 
 Built 10 December 2026 (Chris: keep filling gaps), on the shared chamber layer
@@ -9,10 +9,13 @@ Built 10 December 2026 (Chris: keep filling gaps), on the shared chamber layer
 
 THE SOURCE: the Diario de los Debates, a Lotus Notes database on
 www2.congreso.gob.pe. One view lists every sitting of the plenary and the
-Comisión Permanente from August 2006 to 19 July 2017 (882), with its date; each sitting's
-page IS its transcript (HTML, about 450 KB). Its robots.txt disallows all
-(Chris, 7 December 2026: robots.txt may be ignored). Nothing later
-is in it, and no other transcript was found: from there on stays a gap.
+Comisión Permanente with its date, 3,268 of them from December 1992 to 14 July
+2026; a sitting's page IS its transcript (HTML, about 450 KB), and where the
+page is empty (most of 1992 to 1997) its PDF is read instead. The view answers
+at most 1,000 rows, headings counted, so it is asked again from the last row's
+position until it ends: until 14 December 2026 only the first 1,000 were read,
+which is why the record looked as if it ran from 2006 to July 2017. Its
+robots.txt disallows all (Chris, 7 December 2026: robots.txt may be ignored).
 
 A contribution opens on 'El señor MULDER BEDOYA (GPCP).—', surnames in
 capitals with the group in brackets; a presiding member is 'El señor
@@ -22,7 +25,8 @@ votación...'), never anyone's words.
 
 WHO SPOKE. Surnames only, so a speaker is joined to pe_members (the Congress
 sitting that day, tools/pe_congress_roster.py) when exactly one member bears
-them; otherwise the record's own label is kept and no member is guessed.
+them; otherwise the record's own label is kept and no member is guessed. There is no roster
+before July 2006, so those speakers all stand under the record's label.
 
 The record heads no debates, so the debate is the sitting, and a speech is
 classified on its own words only. Transcripts are not archived (as the
@@ -36,7 +40,11 @@ from __future__ import annotations
 import html
 import os
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -53,9 +61,11 @@ CC = "pe"
 FEED = "pe-chamber"
 CHAMBER = "Congreso de la República"
 HOST = "www2.congreso.gob.pe"
-LIST_URL = ("https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/sesionespleno"
-            "?OpenView&Start=1&Count=1000&ExpandView")
-READER = "pe-1"
+BASE = "https://www2.congreso.gob.pe/Sicr/DiarioDebates/Publicad.nsf/"
+LIST_URL = BASE + "SesionesPleno?ReadViewEntries&start={0}&count=1000&ExpandView"
+VIEW = BASE + "064c07d196c23bb8052577fa005d6513/"      # the same view, as a page's address names it
+MAX_LIST_PAGES = 25
+READER = "pe-2"           # 2 (14 December 2026): an empty page's PDF; speakers printed with their name
 TIMEOUT = 180
 THROTTLE_S = 2.0
 ROSTERS = (2021, 2020, 2016, 2011, 2006)
@@ -75,29 +85,70 @@ def decode(raw):
 
 # --- the list ------------------------------------------------------------------------
 
-_ROW = re.compile(r'href="(/Sicr/DiarioDebates/Publicad\.nsf/[0-9a-f]{32}/([0-9a-f]{32})\?OpenDocument)">'
-                  r"(.{0,400}?)</font>.{0,300}?>(\d\d)/(\d\d)/(\d{4})<", re.S | re.I)
+_ENTRY = re.compile(r"<viewentry\s+position=\"([\d.]+)\"(.*?)</viewentry>", re.S)
 
 
-def sittings(page):
-    """[(date, id, title, url)] from the expanded view, newest first."""
-    out, seen = [], set()
-    for path, unid, label, mm, dd, yy in _ROW.findall(page or ""):
-        if unid.lower() in seen:
+def list_page(xml):
+    """([(date, id, title, url, pdf url or None)], the last row's position, rows
+    in the page) of one answer of the view."""
+    out, last, n = [], None, 0
+    for position, body in _ENTRY.findall(xml or ""):
+        last, n = position, n + 1
+        unid = re.search(r'unid="([0-9A-F]{32})"', body, re.I)
+        day = re.search(r"<datetime>(\d{4})(\d\d)(\d\d)", body)
+        if not unid or not day:                 # a heading, or Notes' 'Replication or Save Conflict'
             continue
-        seen.add(unid.lower())
-        title = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", label)).split())
-        out.append(("{0}-{1}-{2}".format(yy, mm, dd), unid.lower(), title,
-                    "https://" + HOST + path))
-    return sorted(out, reverse=True)
+        link = html.unescape(" ".join(re.findall(r"<text>(.*?)</text>", body, re.S)))
+        title = " ".join(re.sub(r"<[^>]*>", " ", link).strip(" []").split()) or "Sesión"
+        name = re.search(r"/\$FILE/([^'\"<>]+?\.pdf)", link, re.I)
+        u = unid.group(1)
+        out.append(("-".join(day.groups()), u.lower(), title, VIEW + u.lower() + "?OpenDocument",
+                    BASE + "SesionesPleno/{0}/$FILE/{1}".format(u, quote(name.group(1))) if name else None))
+    return out, last, n
+
+
+def sittings(client, log=print):
+    """Every sitting, newest first. The view ends where a page adds no row
+    under the position it was asked from."""
+    rows, at = {}, "1"
+    for _ in range(MAX_LIST_PAGES):
+        got, last, n = list_page(decode(client.get_bytes(LIST_URL.format(at), FEED, "sesionespleno-" + at,
+                                                         timeout=TIMEOUT)))
+        for r in got:
+            rows.setdefault(r[1], r)
+        if not n or last == at:
+            break
+        at = last
+    else:
+        log("  [diario] the list did not end in {0} pages".format(MAX_LIST_PAGES))
+    return sorted(rows.values(), reverse=True)
 
 
 # --- the transcript ------------------------------------------------------------------
 
 # 'El señor LEÓN RIVERA (PP).—', 'La señora TAIT VILLACORTA.—'. The surnames
-# in capitals keep a mid-speech 'El señor Pérez.' out.
-_TURN = re.compile(r"^(?:El|La)\s+(?:señor|señora|señorita)\s+"
-                   r"([A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ,.'’ -]{2,90}?)\s*(?:\(([^)\n]{1,80})\))?\s*[.:]\s*[—–-]+\s*(.*)$", re.S)
+# in capitals keep a mid-speech 'El señor Pérez.' out. A name in small letters
+# may follow ('La señora MINISTRA DE ECONOMÍA Y FINANZAS, María Antonieta Alva
+# Luperdi.—', 'El señor CÁCERES VELÁSQUEZ, Róger (FNTC).—'), and the record
+# sometimes forgets the closing bracket or the full stop.
+_WHO = (r"^(?:El|La)\s+(?:señor|señora|señorita)\s+([A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ,.'’{0} -]{{2,90}}?)"
+        r"(?:,\s*((?:[a-zñ]+\s+){{0,3}}[A-ZÁÉÍÓÚÑ][a-zñáéíóúü][^.()—–:]{{1,70}}?))?"
+        r"\s*(?:\(([^)\n.—–]{{1,80}})\)?)?\s*")
+_TURN = re.compile(_WHO.format("") + r"(?:[.:]\s*[—–-]+|[—–]+)\s*(.*)$", re.S)
+# In the PDFs the dash may be missing too ('El señor ALVA ORLANDINI
+# (CODE-AP).'), and a name can run on to the next line.
+_PDF_TURN = re.compile(_WHO.format(r"\n") + r"(?:[.:]\s*[—–-]+|[—–]+|[.:](?=\s))\s*", re.M)
+# The first reader's turn (pe-1), kept for the ids it gave out: numbered().
+_TURN_1 = re.compile(r"^(?:El|La)\s+(?:señor|señora|señorita)\s+"
+                     r"([A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ,.'’ -]{2,90}?)\s*(?:\(([^)\n]{1,80})\))?\s*[.:]\s*[—–-]+\s*(.*)$", re.S)
+_CP1252 = {0x91: "‘", 0x92: "’", 0x93: "“", 0x94: "”", 0x96: "–", 0x97: "—"}      # some PDFs' raw bytes
+
+
+def turn_of(m):
+    label = " ".join(m.group(1).split()).strip(" ,.")
+    name = " ".join((m.group(2) or "").split())
+    return {"label": "{0}, {1}".format(label, name) if name else label,
+            "bracket": " ".join((m.group(3) or "").split()), "role": role_of(label)}
 
 
 def paragraphs(page):
@@ -114,9 +165,7 @@ def turns(page):
     for p in paragraphs(page):
         m = _TURN.match(p)
         if m:
-            label = " ".join(m.group(1).split()).strip(" ,.")
-            cur = {"label": label, "bracket": (m.group(2) or "").strip(), "role": role_of(label),
-                   "words": [m.group(3).strip()] if m.group(3).strip() else []}
+            cur = dict(turn_of(m), plain=bool(_TURN_1.match(p)), words=[m.group(4).strip()] if m.group(4).strip() else [])
             out.append(cur)
         elif p[:1] in "—–":
             continue                            # the record's note
@@ -125,6 +174,27 @@ def turns(page):
     for t in out:
         t["text"] = "\n".join(t.pop("words")).strip()
     return out
+
+
+def pdf_turns(text):
+    """turns() of a sitting's PDF, from its text in reading order."""
+    text = (text or "").replace("\f", "\n").translate(_CP1252)
+    marks = list(_PDF_TURN.finditer(text))
+    out = []
+    for m, nxt in zip(marks, marks[1:] + [None]):
+        body = text[m.end():nxt.start() if nxt else len(text)]
+        paras = [" ".join(p.split()) for p in re.split(r"\n\s*\n", body)]
+        out.append(dict(turn_of(m), text="\n".join(p for p in paras if p and p[:1] not in "—–")))
+    return out
+
+
+def pdf_text(raw):
+    exe = shutil.which("pdftotext") or "/opt/homebrew/bin/pdftotext"
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as fh:
+        fh.write(raw)
+        fh.flush()
+        return subprocess.run([exe, "-enc", "UTF-8", fh.name, "-"], check=True, capture_output=True,
+                              timeout=300).stdout.decode("utf-8", "replace")
 
 
 def role_of(label):
@@ -144,13 +214,18 @@ def rosters(conn):
 
 def resolve(label, date, rolls):
     """(member_key, surnames, given names) of the one member sitting that day
-    with those surnames, or None."""
+    with those surnames (and the given name, where the record prints one), or
+    None."""
     period = roster.period_of(date, ROSTERS)
-    want = fold(label).upper().replace(",", " ").split()
+    m = re.match(r"(.+?),\s*([A-ZÁÉÍÓÚÑ][a-zñáéíóúü].*)$", label)
+    surnames, given = (m.group(1), m.group(2)) if m else (label, "")
+    want = fold(surnames).upper().replace(",", " ").split()
     if len(want) < 2 or period is None:
         return None
     hits = [m for m in rolls.get(period) or []
             if fold("{0}".format(m[1] or "")).upper().split() == want]
+    if len(hits) > 1 and given:
+        hits = [m for m in hits if set(fold(given).upper().split()) & set(fold(m[2] or "").upper().split())]
     return hits[0] if len(hits) == 1 else None
 
 
@@ -167,14 +242,42 @@ def due(conn, doc_id):
     return status != "read" or version != READER
 
 
+def first_readers(t):
+    """Whether the first reader (pe-1) saw this turn open: a name in small
+    letters, a missing full stop or bracket hid it."""
+    return t.get("plain", True)
+
+
+def numbered(doc_id, said):
+    """[(speech id, turn)]. A turn the first reader missed takes a number under
+    the one before it ('#12.1'), so every speech it stored keeps its id."""
+    n, k, out = 0, 0, []
+    for t in said:
+        if first_readers(t):
+            n, k = n + 1, 0
+            out.append(("{0}#{1}".format(doc_id, n), t))
+        else:
+            k += 1
+            out.append(("{0}#{1}.{2}".format(doc_id, n, k), t))
+    return out
+
+
+def transcript(client, unid, url, pdf):
+    """(turns, the address they were read at): the sitting's page, else its PDF."""
+    said = turns(decode(client.get_bytes(url, FEED, "diario-" + unid, timeout=TIMEOUT, archive=False)))
+    if said or not pdf:
+        return said, url
+    raw = client.get_bytes(pdf, FEED, "diario-pdf-" + unid, timeout=TIMEOUT, archive=False)
+    return pdf_turns(pdf_text(raw)), pdf
+
+
 def speeches(run):
     pe_store.ensure_schema(run.conn)
     try:
-        page = decode(run.client.get_bytes(LIST_URL, FEED, "sesionespleno", timeout=TIMEOUT))
+        listed = sittings(run.client, run.log)
     except FetchError as exc:
         run.gap("the Diario de los Debates' list is unreadable: {0}".format(str(exc)[:120]))
         return
-    listed = sittings(page)
     if not listed:
         run.gap("the Diario de los Debates lists no sitting")
         return
@@ -182,7 +285,7 @@ def speeches(run):
     run.log("  [diario] {0} sitting(s) listed, {1} in the window".format(len(listed), len(todo)))
     rolls = rosters(run.conn)
     done = 0
-    for date, unid, title, url in todo:
+    for date, unid, title, url, pdf in todo:
         doc_id = "diario/" + unid
         if not due(run.conn, doc_id):
             if not run.dry_run:
@@ -192,33 +295,38 @@ def speeches(run):
         if run.out_of_time("transcripts", done):
             return
         try:
-            raw = run.client.get_bytes(url, FEED, "diario-" + unid, timeout=TIMEOUT, archive=False)
-        except FetchError as exc:
+            said, at = transcript(run.client, unid, url, pdf)
+        except (FetchError, subprocess.SubprocessError) as exc:
             run.gap("the sitting of {0} ({1}) is unreadable: {2}".format(date, title, str(exc)[:100]))
             continue
         done += 1
-        process(run, doc_id, date, title, url, turns(decode(raw)), rolls)
+        process(run, doc_id, date, title, at, said, rolls)
         run.conn.commit()
 
 
 def process(run, doc_id, date, title, url, said, rolls):
     spoken = [t for t in said if t["role"] != "chair" and t["text"]]
     if not said:
-        run.gap("the sitting of {0} ({1}): its page holds no transcript".format(date, title),
+        run.gap("the sitting of {0} ({1}): neither its page nor its PDF holds a transcript".format(date, title),
                 permanent=True)
     debate = "Pleno, {0}, {1}".format(title, date)
     none = cs.classify_title(run.taxes, "")
     matched, chars = 0, 0
-    for n, t in enumerate(said, 1):
+    held = dict(run.conn.execute("SELECT speech_id, text FROM pe_speeches WHERE doc_id=?", (doc_id,)))
+    for sid, t in numbered(doc_id, said):
         if t["role"] == "chair" or not t["text"]:
             continue
         chars += len(t["text"])
         m = cs.classify_speech(run.taxes, t["text"], none)
         if not m:
+            if len(t["text"]) < len(held.get(sid) or "") and not run.dry_run:
+                # The first reader ran the next speaker's words into this one,
+                # and what matched was theirs: the row stays, off our ground.
+                run.conn.execute("UPDATE pe_speeches SET text=?, excerpt=?, areas='[]', matched_terms='[]' "
+                                 "WHERE speech_id=?", (t["text"], t["text"][:300], sid))
             continue
         matched += 1
         hit = resolve(t["label"], date, rolls) if t["role"] == "member" else None
-        sid = "{0}#{1}".format(doc_id, n)
         run.speech({"speech_id": sid, "doc_id": doc_id, "date": date, "chamber": CHAMBER,
                     "debate_id": cs.short_id(doc_id), "debate": debate,
                     "speaker": person(hit) if hit else t["label"],

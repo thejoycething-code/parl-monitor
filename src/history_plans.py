@@ -1168,15 +1168,22 @@ SPEECHES += [
                          ("tools/do_chamber.py", "--only", "speeches", "--since", "2020-08-16",
                           "--until", "2024-08-15", "--budget-seconds", B), 600)),
          hosts=("www.diputadosrd.gob.do", "s-sil.camaradediputados.gob.do")),
-    Plan("pe", "speeches", "ready", "Diario de los Debates, a sitting's HTML transcript", "2006",
-         "pe_chamber: 882 sittings from August 2006 to July 2017; nothing later is published "
-         "there. The rosters (tools/pe_congress_roster.py) name the speakers, so they come first.",
-         periods=tuple(Period("congreso-" + a[:4], a, b,
+    Plan("pe", "speeches", "ready", "Diario de los Debates, a sitting's HTML transcript or PDF", "1992",
+         "pe_chamber: 3,268 sittings from December 1992 to July 2026. The rosters "
+         "(tools/pe_congress_roster.py, 2006 on) name the speakers, so they come first.",
+         # -r2 (14 December 2026): the first reader saw only the list's first
+         # 1,000 rows (August 2006 to July 2017), opened no PDF
+         # and missed speakers printed with their name: all are read again.
+         periods=tuple(Period("congreso-" + a[:4] + "-r2", a, b,
                               ("tools/pe_chamber.py", "--only", "speeches", "--since", a,
                                "--until", b, "--budget-seconds", B), n)
-                       for a, b, n in (("2016-07-27", "2017-07-31", 60),
+                       for a, b, n in (("2021-07-26", "2026-07-25", 460),
+                                       ("2016-07-27", "2021-07-25", 370),
                                        ("2011-07-27", "2016-07-26", 370),
-                                       ("2006-07-27", "2011-07-26", 460))),
+                                       ("2006-07-27", "2011-07-26", 470),
+                                       ("2001-07-27", "2006-07-26", 780),
+                                       ("1995-07-27", "2001-07-26", 1300),
+                                       ("1992-12-01", "1995-07-26", 360))),
          hosts=("www2.congreso.gob.pe",)),
     Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
          "hu_chamber --term N (W-API token from ~/runner/env, never printed).",

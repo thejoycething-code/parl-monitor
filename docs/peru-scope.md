@@ -540,9 +540,19 @@ From April 2020 to February 2021 the plenary sat by video and its votes are type
 - One misread total passed whatever the count of cells; it now needs the Congress's full count, or to be one member out. The total is then stored as the cells count it, and impossible ones already stored are mended (`mend_totals`).
 - A re-read of a vote that already added up added a member again when it spelt the name another way: 1,015 votes of 2021-26 hold 3,080 such second rows, never with a different position. It no longer does; the rows stand, since vote records are never deleted without Chris's word.
 
+## Speeches, 1992 to July 2026 (14 December 2026, branch `pe-diario-whole`)
+
+The Diario's view answers at most 1,000 rows, headings counted, and the first reader took that for the whole list: it looked as if the record ran from August 2006 to July 2017. Asked again from the last row's position (`ReadViewEntries&start=2.5.3.1.17`), the same view lists **3,268 sittings from December 1992 to 14 July 2026**, the 2021-2026 and 2016-2021 periods filed under "Periodo Parlamentario 2006 - 2011". `tools/pe_chamber.py` now walks the list to its end.
+
+- Most sittings of 1992 to 1997 have an empty page and a PDF with a text layer; the PDF is read then (`pdf_turns`: the dash after the name may be missing, and a name can run on to the next line).
+- **Speakers printed with a name** ("La señora MINISTRA DE ECONOMÍA Y FINANZAS, María Antonieta Alva Luperdi.—") were missed by the first reader, which ran their words into the speech before. The 882 sittings it read are read again: a turn it missed takes a number under the one before (`#12.1`), so stored speeches keep their ids, and four of them lose the words that were not theirs.
+- The rosters start in July 2006, so speakers before that stand under the record's own label.
+- After 14 July 2026 the two new chambers publish on senado.congreso.gob.pe and diputados.congreso.gob.pe; neither site carried a transcript on 14 December 2026. That is the gap left.
+- The same transcripts are also PDFs on www3.congreso.gob.pe/diariodebates (March 2020 on, and the bound volumes), a second route if this host goes.
+
 ## Speeches, 2006 to July 2017 (10 December 2026, branch `pe-diario`)
 
-`tools/pe_chamber.py` (shared chamber layer, tables `pe_speeches`, `pe_record_reads`) reads the Diario de los Debates on www2.congreso.gob.pe: one list of 882 sittings (plenary and Comisión Permanente), each page its whole transcript in HTML. A contribution opens "El señor MULDER BEDOYA (GPCP).—"; the chair and the relator are never stored, and a paragraph opening on a dash is the record's own note. A speaker is joined to the roster of the Congress sitting that day when one member alone bears those surnames. The Diario heads no debates, so a speech is classified on its own words. Chris ruled on 7 December that robots.txt may be ignored; the host answers plainly, with no bot check. By hand only: `HB_COUNTRY=pe HB_KIND=speeches` with jobs/history-backfill.sh. After July 2017 no transcript is published there: a gap. The section below is how it stood before.
+`tools/pe_chamber.py` (shared chamber layer, tables `pe_speeches`, `pe_record_reads`) reads the Diario de los Debates on www2.congreso.gob.pe: one list of 882 sittings (plenary and Comisión Permanente), each page its whole transcript in HTML. A contribution opens "El señor MULDER BEDOYA (GPCP).—"; the chair and the relator are never stored, and a paragraph opening on a dash is the record's own note. A speaker is joined to the roster of the Congress sitting that day when one member alone bears those surnames. The Diario heads no debates, so a speech is classified on its own words. Chris ruled on 7 December that robots.txt may be ignored; the host answers plainly, with no bot check. By hand only: `HB_COUNTRY=pe HB_KIND=speeches` with jobs/history-backfill.sh. (It was thought that no transcript after July 2017 was published there: see the section above.)
 
 ## Speeches: not built (21 October 2026, parity package 11, branch `speeches-questions`)
 
