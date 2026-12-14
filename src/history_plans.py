@@ -479,8 +479,11 @@ VOTES = [
          "December 2026).",
          periods=years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
                        first=2019, last=2024, per=250, prefix="rcv-")
+         # The sitting year too (14 December 2026): the weekly looks back 60
+         # days only, so with no period for it 2026's January to April were
+         # never read (a dry run found 36 roll calls on our ground there).
          + years("eu_rollcalls.py", lambda y, s0, e0: ["--year", str(y)], first=2019,
-                 last=int(TODAY[:4]) - 1, per=600),
+                 per=600),
          hosts=("data.europarl.europa.eu",)),
     Plan("es", "votes", "ready", "Congreso open data: votaciones day pages and vote files by legislature",
          "2012-01-11",
