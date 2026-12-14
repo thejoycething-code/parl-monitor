@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 1823116466,
+      "bytes": 1833598621,
       "feeds": [
         "ar-rollcalls",
         "attendance",
@@ -6630,11 +6630,11 @@
         "undocs",
         "whatson"
       ],
-      "files": 24903,
-      "parts": 11,
+      "files": 25486,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-14T22:44:13Z",
-      "sha256": "3e6783fa6bea8cd283aee0d3d4b224dcfc119902078da883c795c03911052505"
+      "published_utc": "2026-12-14T22:52:45Z",
+      "sha256": "79e95e6e4021dc51f439853d566e8b500f35047a5c1f58aa0d60e1a1811fdc4c"
     },
     "captions": {
       "bytes": 2035476,
