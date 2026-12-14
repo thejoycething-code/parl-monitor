@@ -70,6 +70,14 @@ class PixelTests(unittest.TestCase):
         self.assertEqual((len(left), len(right)), (ROWS, ROWS))
         self.assertLess(max(abs(a - b) for a, b in zip(xs, XS)), 5)
 
+    def test_a_sheet_of_one_half(self):
+        dark = sheet({})
+        dark[:, XS[6] + 4:] = False
+        xs, left, right, _ = pn.grid(np, dark)
+        self.assertEqual((len(xs), len(left), right), (7, ROWS, []))
+        dark[1500:1800, 20:24] = True       # a seal's signature in the margin
+        self.assertEqual(len(pn.grid(np, dark)[0]), 7)
+
     def test_a_plain_page_has_no_grid(self):
         self.assertIsNone(pn.grid(np, np.zeros((3507, 2480), bool)))
 
@@ -182,6 +190,32 @@ class RecordTests(unittest.TestCase):
         short[2] = cell("CABRERA VEGA", blank=True)
         self.assertFalse(pe_sicr.adds_up(pn.record(short, HEAD, FOOT)))
         self.assertEqual(len(pn.record(short, HEAD, FOOT)["cells"]), 7)
+
+    def test_the_subjects_line_above_its_label_is_kept(self):
+        head = lines("Sesión del Pleno del Congreso de la República 1", "VOTACIÓN NOMINAL",
+                     "Periodo de sesiones 2020-2021 Sesión del jueves 7 de mayo de 2020",
+                     "PROYECTO DE RESOLUCIÓN LEGISLATIVA 4523; QUE APRUEBA EL ACUERDO", "ASUNTO: DE SEDE ENTRE LA REPÚBLICA",
+                     "Y LA OFICINA", "GRUPO CONGRESISTA SI NO ABST.")
+        self.assertEqual(pn.record(self.cells(), head, FOOT)["subject"],
+                         "PROYECTO DE RESOLUCIÓN LEGISLATIVA 4523; QUE APRUEBA EL ACUERDO DE SEDE ENTRE LA REPÚBLICA "
+                         "Y LA OFICINA")
+
+    def test_a_vote_over_two_pages_is_one(self):
+        # 7 May 2020: members 1 to 70, then 71 to 130 over the three votes' results.
+        def half(cells, foot):
+            return {"kind": "half", "cells": cells, "head": HEAD[:2] + HEAD[3:], "foot": foot, "heads": ["126 2 1"]}
+        first = half([cell("MERINO DE LAMA", blank=True)] + [cell("UNO A{0}".format(i), "SI") for i in range(69)],
+                     lines("Congreso de la República"))
+        second = half([cell("DOS B{0}".format(i), "SI") for i in range(57)] + [cell("X Y", "NO"), cell("X Z", "NO"),
+                                                                               cell("W Z", "ABST")],
+                      lines("RESULTADO DE LA VOTACIÓN", "A FAVOR 126", "EN CONTRA 2", "ABSTENCIONES 1"))
+        rec = pn.joined(first, second)
+        self.assertTrue(rec["three"] and pe_sicr.adds_up(rec))
+        self.assertEqual((rec["date"], len(rec["cells"]), rec["totals"]["SI"]), ("2020-10-16", 130, 126))
+        self.assertIsNone(pn.joined(second, first))
+        self.assertIsNone(pn.joined(dict(first, cells=first["cells"][:50]), second))
+        absent = dict(second, cells=second["cells"][:-1] + [cell("W Z", "AUS")])
+        self.assertFalse(pe_sicr.adds_up(pn.joined(first, absent)))
 
     def test_the_chair_is_known_with_a_comma_after_the_surnames(self):
         head = [[dict(w, text=w["text"].replace("FARÍAS", "FARÍAS,")) for w in ws] for ws in HEAD]
