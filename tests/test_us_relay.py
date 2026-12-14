@@ -25,7 +25,7 @@ class OnTheRunner(unittest.TestCase):
                     "https://malegislature.gov@evil.example/", "file:///etc/passwd"):
             self.assertFalse(ur.allowed(url, LISTED), url)
         self.assertLessEqual({"malegislature.gov", "video.legislature.ne.gov"}, ur.hosts())
-        self.assertEqual({"5b73e41adb3b9.streamlock.net", "insession.idaho.gov"}, ur.hosts(media=True))
+        self.assertEqual({"5b73e41adb3b9.streamlock.net", "insession.idaho.gov", "webservices.ncleg.gov"}, ur.hosts(media=True))
 
     def test_follows_listed_links_from_the_seeds_only(self):
         pages = {LIST: '<a href="/D/1">x</a><a href="/D/1">x</a><a href="https://evil.example/D/2">y</a><a href="/z">',
@@ -134,6 +134,19 @@ class Recordings(unittest.TestCase):
         sound.assert_called_once()
         self.assertIn("/t/source.ogg", run.call_args[0][0])
         self.assertNotIn("-user_agent", run.call_args[0][0])
+
+
+class SoundOnly(unittest.TestCase):
+    """North Carolina's House keeps MP3s: the cut is given a picture."""
+
+    def test_a_cut_of_an_mp3_shows_its_waveform(self):
+        ran = []
+        with tempfile.TemporaryDirectory() as tmp:
+            ur.run_media("cut", "https://webservices.ncleg.gov/ViewDocSiteFile/120237", "10", "40", tmp,
+                         sh=lambda cmd, **kw: ran.append(cmd))
+        self.assertIn("showwaves", " ".join(ran[0]))
+        self.assertEqual("30.000", ran[0][ran[0].index("-t") + 1])
+        self.assertFalse(ur.sound_only("https://insession.idaho.gov/x.mp4"))
 
 
 class TheWorkflow(unittest.TestCase):

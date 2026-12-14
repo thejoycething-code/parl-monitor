@@ -135,8 +135,30 @@ def run_media(mode, url, lo, hi, out, listed=None, sh=subprocess.run):
     lo, hi = float(lo), float(hi)
     if not 0 <= lo < hi <= lo + LONGEST_CUT:
         raise ValueError("a cut runs from lo to hi, an hour at most")
+    if sound_only(url):
+        sh(sound_picture(url, lo, hi, os.path.join(out, "cut.mp4")), check=True, stdin=subprocess.DEVNULL)
+        return
     from src import be_video
     be_video.fetch_stretch(url, lo, hi, os.path.join(out, "cut.mp4"), "ffmpeg", relay=False)
+
+
+SOUND_ONLY = {"webservices.ncleg.gov"}      # an archive of MP3s: North Carolina's House
+
+
+def sound_only(url):
+    return (urllib.parse.urlsplit(url).hostname or "").lower() in SOUND_ONLY
+
+
+def sound_picture(url, lo, hi, out_path, ffmpeg="ffmpeg"):
+    """The command that cuts [lo, hi] of a recording with no picture into an MP4: its waveform on a plain ground."""
+    from src.es_video import user_agent
+    return [ffmpeg, "-v", "error", "-y", "-user_agent", user_agent(), "-ss", "%.3f" % lo, "-t", "%.3f" % (hi - lo),
+            "-i", url, "-filter_complex",
+            "color=c=0x14213d:s=1280x720:r=25[bg];[0:a]aformat=channel_layouts=mono,"
+            "showwaves=s=1280x320:mode=cline:rate=25:scale=cbrt:draw=full:colors=white,format=rgba,"
+            "colorkey=black:0.1:0[w];[bg][w]overlay=0:200:shortest=1[v]",
+            "-map", "[v]", "-map", "0:a", "-t", "%.3f" % (hi - lo), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out_path]
 
 
 # --- on the Mini ------------------------------------------------------------------------------------------------

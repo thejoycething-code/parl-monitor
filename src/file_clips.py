@@ -2082,6 +2082,13 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     first, last = cd.when(text, today)
     if first != last:
         raise ValueError("Which day? Give the floor session's date (\"clip %s in the %s on 5 May\")." % (name, house))
+    if cc == "us-nc-house" and get is None and (today - last).days <= 21:     # its YouTube keeps the last few, in picture
+        try:
+            return es_yt_floor(tag, conn, today=today, src=src)
+        except heard.Queued:
+            raise
+        except ValueError:
+            pass
     committee = ""                  # Montana's archive has its committees too, under one API
     try:
         if mod is uv and cc in uv.MT_FLOOR:
@@ -2135,8 +2142,9 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
             perhaps += [(n, t) for t in maybe]
         if not given and not turns and perhaps:
             at = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
-            raise ValueError("The %s's chair calls members by place, and each call that fits %s fits others too. Send "
-                             "the times of the one you want: %s." % (house, name, "; ".join(
+            raise ValueError("The %s's chair %s, and each call that fits %s fits others too. Send "
+                             "the times of the one you want: %s." % (
+                                 house, "gives surnames" if cc == "us-nc-house" else "calls members by place", name, "; ".join(
                                  "%s%s to %s" % ("part %d, " % (n + 1) if len(parts) > 1 else "", at(a), at(b))
                                  for n, (a, b) in perhaps[:12])))
     montana = mod is uv and cc in uv.MT_FLOOR
@@ -2179,6 +2187,8 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
                  else _us_state_party(conn, cc, name) if conn is not None else "")
     except Exception:                                       # noqa: BLE001 - a store without the roster
         party = ""
+    if mod is uv and cc == "us-nc-house":
+        note += ". Sound only: the House keeps no picture of it, so the clip shows the sound's waveform"
     member = {"id": "", "name": name, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
     clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
     req = {"kind": "isilive", "country": cc, "name": name, "member": member,
@@ -2186,6 +2196,8 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
            "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
            "settings": settings(cc, cfg), "date": last.isoformat(),
            "link": uv.mt_page(url) if mod is uv and cc in uv.MT_FLOOR else url}
+    if mod is uv and cc == "us-nc-house":       # the House's own sound, not its YouTube
+        req["settings"]["post_credit"] = "Audio: " + house
     req["found"] = "%s in the %s, %s, %s to %s into the %s%s" % (
         name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
         ("sitting" if mod is av else "session") if len(parts) == 1

@@ -37,5 +37,9 @@ github:
   - {host: video.legislature.ne.gov, via: github}   # Nebraska: the recordings (CloudFront) answer the UK
   - {host: www.njleg.state.nj.us, via: github}      # New Jersey's session lists
   - {host: 5b73e41adb3b9.streamlock.net, via: github, media: true}  # and its recordings: they refuse the UK
+  # North Carolina (14 December 2026): Cloudflare's block page for the UK, in an ordinary browser too, and for Tor;
+  # the real pages, no challenge, for GitHub's US runners under the project's own User-Agent.
+  - {host: www.ncleg.gov, via: github}
+  - {host: webservices.ncleg.gov, via: github, media: true}   # the House's sound, an MP3 a sitting since 2009
   - {host: lso.legislature.idaho.gov, via: github}  # Idaho's list of the House's recordings
   - {host: insession.idaho.gov, via: github, media: true}  # and the recordings

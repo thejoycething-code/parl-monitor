@@ -59,10 +59,10 @@ routes, the real page from a US exit: a country rule, not a challenge),
 gaceta.diputados.gob.mx and sitl.diputados.gob.mx (X9), and on a recheck the same day cronica.diputados.gob.mx (the Crónica, read by tools/mx_chamber.py) and web.diputados.gob.mx (UK and UK exit time out, the Mexican exit gets the page; micrositios.diputados.gob.mx:4001 answers 403 from the UK and times out from Mexico, so it is not routed), the Durango Congress
 (Wordfence geo page), the Puebla state gazette, the Abruzzo regional council.
 
-Left alone (challenge or WAF on every route, including in-country): North
-Carolina (Cloudflare), the Mexican Senate (403 challenge; redirect loop from
+Left alone (challenge or WAF on every route, including in-country): the Mexican Senate (403 challenge; redirect loop from
 Mexico), ACT and NT (Cloudflare), Western Australia (Azure WAF from Australia
-too), aph.gov.au (WAF from the UK; the Australian exit failed on TLS).
+too), aph.gov.au (Azure WAF's block page from the UK and, on 14 December 2026, from Australia over three fresh circuits: not a
+country block). North Carolina was on this list until 14 December 2026: see GitHub, below.
 
 Open from the UK now (old notes out of date): Florida Senate, NY Open
 Legislation (key still needed), bases.cortesaragon.es, alumbria.it (refuses
@@ -93,7 +93,7 @@ wdd.consiglio.vda.it, which answers the UK; the Balearic parliament's agenda com
 and its bills from the monthly bulletin at www.cepc.gob.es (src: tools/es_regions.py, `boparl`), which also covers
 Madrid, Galicia, Navarra, Murcia, Extremadura, Asturias, Aragón, Cataluña and both Castillas a month at a time.
 The Mexican Chamber (gaceta and sitl.diputados.gob.mx) timed out through a working Mexican exit at 09:00 on 11
-December 2026, and again at 07:02 on 13 December; the Mexico weekly asks again by itself.
+December 2026, and again at 07:02 on 13 December and 20:45 on 14 December; the Mexico weekly asks again by itself.
 Sicilia's bill search on dati.ars.sicilia.it is stopped, a fault and not a block; its bills are read since 13 December
 2026 from the page each has in "eDemocracy" on the same host (tools/it_regions.py, `sic`).
 
@@ -107,6 +107,10 @@ config/geo_routes.yaml, about half a minute a run, kept six hours). Then:
 - **Massachusetts, Nebraska**: wired (`src/us_floor_video.py`). Their recordings answer the UK.
 - **New Jersey**: wired. The list and the recordings (5b73e41adb3b9.streamlock.net) both answer GitHub only, so
   the runner also makes the sound the Mini hears (a few minutes) and the cut. It sits about ten days a year.
+- **North Carolina's House**: wired (14 December 2026). Cloudflare's block page ("Sorry, you have been blocked") meets
+  the UK, an ordinary browser included, and Tor; a GitHub runner with the project's own User-Agent gets the real pages
+  with no challenge, so the rule is the address's country and not a bot check. www.ncleg.gov lists the House's MP3s,
+  webservices.ncleg.gov holds them: the list, the sound (90 seconds for a sitting) and the cut are made on the runner.
 - **Idaho's House**: wired (11 December 2026). lso.legislature.idaho.gov/MediaArchive lists each day's MP4
   (insession.idaho.gov) to GitHub. An hour's sitting takes the runner 13 minutes, so one hour is heard per request:
   the first, or the one asked for ("hour 2"). Keep it to one or two requests a day (60 Actions minutes in all).

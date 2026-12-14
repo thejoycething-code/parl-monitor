@@ -121,6 +121,7 @@ HOUSES = {"us-mt-house": "Montana House of Representatives", "us-mt-sen": "Monta
           "us-wi-house": "Wisconsin State Assembly", "us-mo-house": "Missouri House of Representatives",
           "us-de-house": "Delaware House of Representatives", "us-de-sen": "Delaware Senate",
           "us-wv-sen": "West Virginia Senate",
+          "us-nc-house": "North Carolina House of Representatives",
           "us-id-house": "Idaho House of Representatives", "us-id-sen": "Idaho Senate",
           "us-pa-house": "Pennsylvania House of Representatives", "us-pa-sen": "Pennsylvania Senate",
           "us-me-house": "Maine House of Representatives",
@@ -557,6 +558,36 @@ def id_sitting(cc, day, get):
     return [(u, None, "Session") for u in out]
 
 
+# --- North Carolina's House: the sound of every sitting since 2009, through GitHub --------------------------------
+
+NC = "https://www.ncleg.gov"
+NC_FOLDER = NC + "/Documents/9/%d"          # the House's document site; a folder a year
+NC_YEARS = {2009: 1510, 2010: 1511, 2011: 1515, 2012: 1516, 2013: 1520, 2014: 1521, 2015: 1538, 2016: 1539,
+            2017: 1543, 2018: 1544, 2019: 1548, 2020: 1549, 2021: 1553, 2022: 1554, 2023: 17224, 2024: 17225,
+            2025: 17898, 2026: 23165}
+NC_FILE = re.compile(r'href="(https://webservices\.ncleg\.gov/ViewDocSiteFile/\d+)"[^>]*>(?:\s*<i[^>]*></i>)?\s*'
+                     r'(\d\d)-(\d\d)-(\d{4})([^<]*)\.mp3', re.I)
+
+
+def nc_sitting(day, get):
+    """The day's MP3s ("08-05-2026 (Part 2 - Chamber).mp3"), in order. A year not known yet is looked up from the
+    current session's page."""
+    folder = NC_YEARS.get(day.year)
+    if folder is None and day.year > max(NC_YEARS):
+        url = NC + "/AudioArchives"
+        years = {int(y): int(n) for n, y in
+                 re.findall(r"navigateToFolder\(9, (\d+), '(\d{4})'\)", _relayed([url], "", get)(url))}
+        folder = years.get(day.year)
+    if folder is None:
+        return []
+    url = NC_FOLDER % folder
+    out = []
+    for link, month, d, year, rest in NC_FILE.findall(_relayed([url], "", get)(url)):
+        if (int(year), int(month), int(d)) == (day.year, day.month, day.day):
+            out.append((rest.strip().lower(), link))
+    return [(link, None, "Session") for _rest, link in sorted(out)]
+
+
 # --- Montana: the Legislature's own API --------------------------------------------------------------------------
 
 class Told(ValueError):
@@ -746,6 +777,8 @@ def sitting(cc, day, get=_get):
         return id_sitting(cc, day, get)
     if cc in MT_FLOOR:
         return mt_sitting(cc, day)[2]
+    if cc == "us-nc-house":
+        return nc_sitting(day, get)
     raise KeyError(cc)
 
 

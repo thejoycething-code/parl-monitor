@@ -157,5 +157,60 @@ class Idaho(unittest.TestCase):
         self.assertTrue(3600 < req["from_s"] < req["to_s"] < 7200)
 
 
+class NorthCarolina(unittest.TestCase):
+    """Its House's chair, as heard on 2 July 2026, and the archive's folder of that year."""
+
+    DAY = datetime.date(2026, 7, 2)
+    PAGE = ('<a href="https://webservices.ncleg.gov/ViewDocSiteFile/120237" target="_blank" class="x"><i class="fas"></i>'
+            '07-02-2026.mp3</a> <a href="https://webservices.ncleg.gov/ViewDocSiteFile/120338" class="x"><i class="fas">'
+            '</i>08-05-2026 (Part 2 - Chamber).mp3</a> <a href="https://webservices.ncleg.gov/ViewDocSiteFile/120337" '
+            'class="x"><i class="fas"></i>08-05-2026 (Part 1 - Capitol).mp3</a>')
+    SAID = ("For what purpose the lady from way, Representative Crawford, arise. To speak to the bill. Lady's recognized "
+            "to debate the motion. Thank you so much, Mr. Speaker. " + "We need a budget. " * 12 +
+            "I ask if the gentleman from Guilford will yield. " + "It is a question. " * 6 +
+            "Well, I purpose the gentleman from Chatham, represent the briefs for ice. To debate motion. Gentleman's "
+            "recognized to debate the motion. Thank you, Mr. Speaker. " + "I can appreciate the argument. " * 12 +
+            "Further discussion or debate. If not, the question before the house is the motion.")
+
+    def words(self):
+        return [(n * 0.5, w) for n, w in enumerate(self.SAID.split())]
+
+    def test_the_days_files_in_order(self):
+        files = lambda d: [u[-6:] for u, _s, _t in uv.sitting("us-nc-house", d, get=lambda u: self.PAGE)]
+        self.assertEqual(["120237"], files(self.DAY))
+        self.assertEqual(["120337", "120338"], files(datetime.date(2026, 8, 5)))
+        self.assertEqual([], files(datetime.date(2026, 7, 3)))
+
+    def test_a_new_years_folder_is_looked_up(self):
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            return "navigateToFolder(9, 31000, '2027');" if url.endswith("AudioArchives") else self.PAGE
+        uv.sitting("us-nc-house", datetime.date(2027, 1, 13), get=get)
+        self.assertTrue(asked[-1].endswith("/Documents/9/31000"))
+
+    def test_the_chair_names_the_member_and_the_county_settles_a_misheard_name(self):
+        ro = up.members("us-nc-house", self.DAY)
+        calls = up.calls(self.words(), "us-nc-house")
+        self.assertEqual([["Sarah Crawford"], ["Robert Reives"]],
+                         [[r["name"] for r in up.who("us-nc-house", c, ro)] for _i, _a, c in calls])
+        sure, perhaps = up.turns(self.words(), "us-nc-house", up.find(ro, "Robert Reives"), self.DAY)
+        self.assertEqual((1, []), (len(sure), perhaps))
+        lo, hi = sure[0]
+        said = " ".join(w for t, w in self.words() if lo <= t < hi)
+        self.assertTrue(said.startswith("Thank you, Mr. Speaker. I can appreciate"), said[:60])
+        self.assertTrue(said.endswith("the argument."), said[-40:])
+
+    def test_the_clip_says_it_is_sound_only(self):
+        req = fc.us_heard_floor({"text": "clip Sarah Crawford in the North Carolina House on 2 July"}, None,
+                                today=datetime.date(2026, 12, 14), src={}, get=lambda u: self.PAGE,
+                                heard_words=lambda k: self.words())
+        self.assertEqual("us-nc-house", req["country"])
+        self.assertIn("Sound only", req["found"])
+        self.assertEqual("Audio: North Carolina House of Representatives", req["settings"]["post_credit"])
+        self.assertTrue(req["source"]["mp4"].endswith("/120237"))
+
+
 if __name__ == "__main__":
     unittest.main()
