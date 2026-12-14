@@ -6573,14 +6573,15 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 1730338,
+      "bytes": 1730345,
       "feeds": [
         "pe-congress-roster"
       ],
       "files": 149,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-14T00:42:01Z",
-      "sha256": "41b8449b9b86f55feffe92f176b4be9cbad823edc6d5b45e9cd2d281107f4a3b"
+      "published_utc": "2026-12-14T00:52:36Z",
+      "sha256": "203b168db4839a47763f67a3db179875c363d0e987e847b83b3d39ec9630d20a"
     },
     "captions": {
       "bytes": 2035476,
