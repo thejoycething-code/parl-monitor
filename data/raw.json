@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 529079689,
+      "bytes": 529078329,
       "feeds": [
         "bills",
         "cl-senate-wayback",
@@ -6610,10 +6610,10 @@
         "whatson"
       ],
       "files": 16103,
-      "parts": 21,
+      "parts": 22,
       "published_by": "local",
-      "published_utc": "2026-12-14T19:00:17Z",
-      "sha256": "29152fca7944004eb1237514f720dd224cfa91e73ce9023ac74893c1abaf452c"
+      "published_utc": "2026-12-14T19:30:15Z",
+      "sha256": "d24a4a1513edd4ff507956d1736dde5365cb9cdda4546d911e12ba837cdba26c"
     },
     "captions": {
       "bytes": 2035476,
