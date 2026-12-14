@@ -607,6 +607,14 @@ route (thread "Find another route to Dominican Senate votes"):
   writes 702 positions, 450 new and 252 confirming deduced rows, with none
   contradicted (487, 307 and 180 before the last 8 tiles were named). A contradiction, or a name off the day's roll calls, would
   be a gap.
+- **The same pictures at another crop** (14 December 2026). On 18 July 2025
+  (the Penal Code) the board was drawn a few pixels aside, and since 19 August
+  2026 it has a new design and a new seating, so every picture was taken for a
+  new one and 118 votes named nobody. One crop of the known pictures fits all
+  32 tiles at 0.98, each tile a different senator; Aracelis Villanueva's newer
+  picture is the one left over. The names are in senate-portrait-names.json.
+  Every live tile then falls on a senator the roll calls list, and the 168
+  positions already deduced on those days agree.
 - **The 2020-21 actas and the last board gaps** (13 December 2026).
   Parser 4 reads the capital-letter form the Senate used from August 2020
   ("ACTA NO. 026 DEL JUEVES 07 DE ENERO DE 2021, PÁGINA NO. 4 DE 14"), so the
