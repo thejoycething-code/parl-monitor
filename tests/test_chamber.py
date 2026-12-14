@@ -722,6 +722,32 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class PastPeriodExitTests(unittest.TestCase):
+    """14 December 2026: a past year whose last documents are all broken at
+    the source is gaps (3), so the history backfill goes on to older years."""
+
+    def rc(self, fn, *extra):
+        import contextlib
+        import io
+        with tempfile.TemporaryDirectory() as d, contextlib.redirect_stdout(io.StringIO()):
+            return cs.main("hn", {"speeches": fn}, ["--db", os.path.join(d, "s.db"), "--raw-dir", d, *extra])
+
+    def test_exit_codes(self):
+        from src import history_backfill as hb
+
+        def broken_files(run):
+            run.gap("acta E-19-2019: HTTP 404")
+
+        def no_list(run):
+            raise ValueError("the list did not load")
+        past = ("--since", "2017-01-01", "--until", "2021-12-31")
+        self.assertEqual(self.rc(broken_files, *past), 3)
+        self.assertEqual(self.rc(no_list, *past), 1)
+        self.assertEqual(self.rc(broken_files), 1)              # the weekly still says nothing was read
+        self.assertEqual(hb.outcome(3, "1 gap(s)"), ("partial", False))
+        self.assertTrue(hb.outcome(3, "[breaker] x: refused")[1])     # a refusal still stops it
+
+
 class QuestionsBackfillTests(unittest.TestCase):
     """21 October 2026: once per country with an answer reader, the
     questions step reads back to QUESTIONS_FROM, first, and is marked done

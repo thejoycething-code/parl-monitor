@@ -907,6 +907,7 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
     order = list(steps.items())
     if backfill:
         order.sort(key=lambda kv: kv[0] != "questions")
+    broke = False
     for name, fn in order:
         if args.only and name != args.only:
             continue
@@ -925,6 +926,7 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
             # (a list that failed is read again next run, 22 October 2026).
             done = not run.stopped and run.gaps == gaps_before
         except Exception as exc:                    # noqa: BLE001
+            broke = True
             run.gap("{0} failed: {1}: {2}".format(name, type(exc).__name__, str(exc)[:160]))
         if filling:
             run.since = since
@@ -949,5 +951,11 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
         conn.commit()
     conn.close()
     if run.gaps:
-        return 3 if (run.docs or run.speeches or run.questions) else 1
+        # A past period whose list was gone through to its end, every document
+        # left in it broken at the source (Honduras's five 404s, Chile's seven
+        # 500s of 2026), is gaps, not a failure: exit 1 stopped the history
+        # backfill there and no older year was ever tried (14 December 2026).
+        # A host that refuses us still stops it, by the breaker's own line.
+        past = (args.until or args.term) and not broke
+        return 3 if (run.docs or run.speeches or run.questions or past) else 1
     return 0

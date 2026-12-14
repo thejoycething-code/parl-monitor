@@ -342,6 +342,8 @@ class FakeClient:
         if key not in self.files:
             raise FetchError(url, feed, slug, 1, urllib.error.HTTPError(url, 404, "Not Found", {}, None))
         raw = self.files[key]
+        if not raw:
+            raise FetchError(url, feed, slug, 1, urllib.error.HTTPError(url, 416, "Range Not Satisfiable", {}, None))
         return raw[:first_bytes] if first_bytes else raw[-last_bytes:] if last_bytes else raw
 
     def archive(self, raw, feed, slug):
@@ -404,6 +406,16 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(sum(1 for n, p in client.sent if p == "head" and n > 4), g.MISS_RUN)
         # the next run starts after the highest issue that exists
         self.assertEqual(g.next_number(conn, 2026), 5)
+
+    def test_an_empty_file_is_a_hole_and_the_scan_goes_on(self):
+        """Gaceta 84 of 2023 is 0 bytes: every issue after it was never listed."""
+        conn = store()
+        g.START[2026] = 1
+        self.addCleanup(g.START.pop, 2026)
+        g.scan_year(conn, FakeClient({(2026, 1): b"%PDF-other", (2026, 2): b"", (2026, 3): b"%PDF-camara"}),
+                    2026, TODAY, drain.Budget(60), False, log=lambda *_: None)
+        self.assertEqual(dict(conn.execute("SELECT number, kind FROM co_gacetas").fetchall()),
+                         {1: "other", 2: "missing", 3: "camara_acta"})
 
     def test_the_weekly_classifies_only(self):
         client = FakeClient({(2026, 1): b"%PDF-acta"})
