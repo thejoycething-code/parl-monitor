@@ -1554,6 +1554,9 @@ ON_DEMAND = {
     "Colombia rulings backfill": "Mac Mini only, by hand (jobs/co-rulings-backfill.sh, 13 December 2026): "
                                  "the Corte Constitucional's rulings since 2010 by the Court's own "
                                  "subject headings (tools/co_rulings.py)",
+    "Venezuela rulings backfill": "Mac Mini only, by hand (jobs/ve-rulings-backfill.sh, 14 December 2026): "
+                                  "the Sala Constitucional's rulings held by the Wayback Machine "
+                                  "(tools/ve_rulings.py --all)",
     "Uruguay Diarios backfill": "Mac Mini only, by hand (jobs/uy-diario-backfill.sh, 13 December 2026): "
                                 "the Cámara's vote totals of February 2020 to February 2025 from its Diarios "
                                 "(tools/uy_diario.py --since)",
@@ -1903,6 +1906,8 @@ ONCE_EVER = {
     # Nicaragua (10 October 2026): a gazette notice is stored only when the
     # taxonomy matches it, so most months add none; nic_gazette_issues (no
     # sighting column) records every issue read.
+    "ve_rulings": "new captures of the Sala Constitucional by the Wayback Machine (tools/ve_rulings.py, Latam monthly); "
+                  "a ruling is read once, and some months the archive captures none",
     "nic_gazette_items": "written only for La Gaceta notices on our ground; most months add none",
     # Hungary: first loaded by hand from karzat's open data (HU7, 10 October
     # 2026); since 20 October 2026 the W-API (tools/hu_rollcalls.py) re-reads

@@ -3205,6 +3205,7 @@ TABLES = (
     # The Latam monitor's light checks (tools/ve_news.py, tools/nic_gaceta.py),
     # created by src/latam_store.ensure_schema -- declared from day one.
     "ve_news",
+    "ve_rulings",
     "nic_gazette_issues",
     "nic_gazette_items",
     # What was said and asked in the chamber in the new country editions

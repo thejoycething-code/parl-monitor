@@ -42,6 +42,10 @@ fi
 
 python3 tools/ve_news.py | tee "$LOG/ve-news.log" \
   || echo "  [gap] ve-news stopped early; the edition says what it holds"
+# The Sala Constitucional's rulings the Wayback Machine captured lately (14
+# December 2026): the Tribunal's own site answers nobody outside the country.
+python3 tools/ve_rulings.py --budget-seconds 600 | tee "$LOG/ve-rulings.log" \
+  || echo "  [gap] ve-rulings recorded gaps or stopped early; the next run goes on"
 python3 tools/nic_gaceta.py | tee "$LOG/nic-gaceta.log" \
   || echo "  [gap] nic-gaceta stopped early or met an issue without text; the edition says what it holds"
 python3 tools/latam_alerts.py --country ve --country nic --send | tee "$LOG/latam-alerts.log" \

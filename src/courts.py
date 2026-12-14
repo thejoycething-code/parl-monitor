@@ -177,6 +177,20 @@ def empty_watchlist():
 # for every Spanish-language collector, so no court-side mask is needed.
 
 
+# Venezuela's Sala Constitucional hears claims that a right was violated, and
+# its courts are named for children: "violación" (meant for rape) and the
+# Tribunal de Protección de Niños, Niñas y Adolescentes say nothing of the
+# case. Hidden from the classifier only; the stored text keeps them.
+MASKS = {"ve": re.compile(
+    r"violaci[oó]n(?!\s+(?:sexual|agravada|a\s+(?:una?\s+)?(?:ni[ñn]|menor|mujer)))|"
+    r"(?:(?:Tribunal|Juzgado|Juez|Jueza|Corte|Circuito|Sala|Fiscal[ií]a?|Circunscripci[oó]n|Defensor[ií]?a?)\b[^.;:]{0,90}?)"
+    r"Protecci[oó]n (?:de(?:l)?|al?) Ni[ñn]o?s?,? ?(?:Ni[ñn]as)?,? ?(?:y|e)? ?(?:del )?Adolescentes?", re.I)}
+
+
+def _masked(cc, text):
+    return MASKS[cc].sub(" ", text) if text and cc in MASKS else text
+
+
 def classify(tax, title, *texts):
     """(areas, matched_terms, tier) for a ruling: the taxonomy over its title
     and the classified text. Accents fold in src/filter.py (X3)."""
@@ -206,7 +220,8 @@ def upsert(conn, cc, row, tax, today):
     """Insert or refresh one ruling. Returns (new, areas). `row` carries the
     table's columns (ruling_key, court, kind, case_no, date, title, summary,
     decision, formation, url, source); classification happens here."""
-    areas, terms, tier = classify(tax, row.get("title"), row.get("summary"), row.get("decision"))
+    areas, terms, tier = classify(tax, row.get("title"), _masked(cc, row.get("summary")),
+                                  _masked(cc, row.get("decision")))
     t = table(cc)
     before = conn.execute("SELECT 1 FROM {0} WHERE ruling_key=?".format(t),
                           (row["ruling_key"],)).fetchone()
@@ -233,7 +248,7 @@ def reclassify(conn, cc, tax):
     n = 0
     for key, title, summary, decision in conn.execute(
             "SELECT ruling_key, title, summary, decision FROM {0}".format(t)).fetchall():
-        areas, terms, tier = classify(tax, title, summary, decision)
+        areas, terms, tier = classify(tax, title, _masked(cc, summary), _masked(cc, decision))
         conn.execute("UPDATE {0} SET areas=?, matched_terms=?, tier=? WHERE ruling_key=?".format(t),
                      (json.dumps(areas), json.dumps(terms, ensure_ascii=False), tier, key))
         n += 1

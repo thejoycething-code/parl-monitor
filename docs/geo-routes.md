@@ -83,7 +83,8 @@ Puglia (giac.consiglio.puglia.it), Basilicata (atticonsiglio.consiglio.basilicat
 Giulia, Emilia-Romagna (demetra.regione.emilia-romagna.it) and Lombardia's council answer the UK directly and are
 now read: they had been left for robots.txt or their forms, not for a country block.
 
-No Tor exits: Argentina, Venezuela, Nicaragua.
+No Tor exits: Argentina, Venezuela, Nicaragua. Venezuela's Supreme Tribunal is read from the Wayback Machine instead
+since 14 December 2026 (tools/ve_rulings.py; docs/venezuela-scope.md).
 
 Exit countries are Tor's own GeoIP; other lookups sometimes disagree. The
 verdicts above rest on the pages the sites served.
