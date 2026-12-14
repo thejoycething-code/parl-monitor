@@ -572,8 +572,8 @@ The site is slow (up to a minute and a half a page of 50 on 13 December), and ea
 **Cantabria's debates go back to June 2023 (14 December 2026).** The reader took the first 6 pages of the
 Diarios list, which reached only December 2025. The legislature starts on page 22. It now reads until the first
 page that holds only the legislature before. Committee sittings printed in parts (`-b-fasc211`) are left out, and
-the three Diarios of plenary 36, whose links spell "nº" instead of "no", are read. The lists of Andalucía, Aragón, Castilla y León and
-Extremadura were checked the same evening and do not stop short.
+the three Diarios of plenary 36, whose links spell "nº" instead of "no", are read. The lists of Aragón, Castilla y León and
+Extremadura were checked the same evening and do not stop short; Andalucía's did (below).
 
 **Common Crawl (14 December 2026).** The index was read for CC-MAIN-2026-47 (all five parliaments) and, for Valencia,
 also 2026-43, 2026-39 and 2026-34; older crawls were not read, the index being slow. It is refused where we are: every capture of Murcia and Galicia in
@@ -590,3 +590,9 @@ them (19 that evening); they are asked again until they have one.
 
 **Canarias (14 December 2026).** The parliament has published no plenary transcript after number 118 (12 May
 2026): its API, its index page and its home page all stop there.
+
+**Andalucía's debates (14 December 2026).** The Diarios page
+shows only the last four, so 5 of the XIII's 16 had been read. Its search by legislature and number range,
+with `sinpaginacion=1`, lists them all on one page: 16 for the XIII, 153 for the XII (2022 to March 2026).
+`--only an-12` reads the XII. It is not in the weekly run. Aragón's page for earlier legislatures lists no Diarios, and Extremadura's
+XI site answered 404 at the address tried (`/publicacionesxi/`).

@@ -65,7 +65,11 @@ RAW = "https://web.archive.org/web/{ts}id_/{url}"
 CN_API = "https://www.parcan.es/api/pub/{leg}/ds/texto/?format=json"
 CN_LEG = 11
 AN_BASE = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/recursosdeinformacion/diariosdesesiones/"
-AN_LIST = AN_BASE + "plenos.do"
+# The page on its own shows only the last four Diarios (14 December 2026: 5 of 16 had been read); its search
+# by legislature and number range, unpaged, gives them all
+AN_LIST = AN_BASE + ("plenos.do?accion=Ver+Diarios&seleccion=publicadosen&legislatura={0}&desderango=1"
+                     "&hastarango=999&terminos=&sinpaginacion=1")
+AN_LEG = 13
 # the list's own pdf.do links sit at the portal's root, not under AN_BASE (11 December 2026: AN_BASE gave the
 # site's error page for every Diario)
 AN_PDF = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=diario&id="
@@ -263,13 +267,16 @@ def parse_an_list(page):
     return out
 
 
-def andalucia(ctx):
+def andalucia(ctx, leg=AN_LEG):
     try:
-        page = ctx.client.get_text(AN_LIST, FEED, "an-plenos")
+        page = ctx.client.get_text(AN_LIST.format(leg), FEED, "an-plenos-{0}".format(leg), timeout=120)
     except FetchError as e:
         ctx.gap("an: the plenary Diarios list did not answer ({0})".format(str(e)[:120]))
         return
-    read_pdfs(ctx, "an", parse_an_list(page))
+    items = parse_an_list(page)
+    if not items:
+        ctx.gap("an: the list of plenary Diarios of legislature {0} came back empty".format(leg))
+    read_pdfs(ctx, "an", items)
 
 
 def parse_ar_list(page):
@@ -838,6 +845,9 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
            "vc": lambda ctx: wayback_only(ctx, "vc"),
            "ct": catalonia, "pv": pais_vasco}
 
+# The legislature before this one, for a parliament elected in 2026: read only when asked for by --only
+PAST = {"an-12": lambda ctx: andalucia(ctx, 12)}
+
 
 def make_client(raw_dir=None):
     client = HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), throttle=2.0)
@@ -850,7 +860,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir")
-    ap.add_argument("--only", help="comma-separated regions: " + ",".join(READERS))
+    ap.add_argument("--only", help="comma-separated regions: " + ",".join(list(READERS) + list(PAST)))
     ap.add_argument("--max-docs", type=int, default=MAX_DOCS, help="transcripts per region per run")
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
     ap.add_argument("--dry-run", action="store_true")
@@ -858,8 +868,8 @@ def main(argv=None):
     conn = es_regions_store.ensure_schema(db.init_db(db.connect(args.db)))
     ctx = Ctx(conn, make_client(args.raw_dir), taxonomies(), datetime.date.today().isoformat(),
               drain.Budget(args.budget_seconds), args.max_docs, dry_run=args.dry_run)
-    for region, fn in READERS.items():
-        if args.only and region not in args.only.split(","):
+    for region, fn in list(READERS.items()) + list(PAST.items()):
+        if region not in (args.only.split(",") if args.only else READERS):
             continue
         if ctx.budget.exhausted():
             ctx.left += 1
