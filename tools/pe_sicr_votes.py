@@ -230,6 +230,56 @@ def division_key(rec, page):
                                           (rec.get("time") or "0000").replace(":", ""), page)
 
 
+def settle_dates(day, sheets):
+    """The dates of one file's sheets [(date, time)], a misread one put right.
+    A sitting prints its own day, or the next once it runs past midnight; 22
+    sheets to 14 December 2026 had a digit of it misread ('2076-02-17' in the
+    sitting of 17 February 2026, '2011-19-13'). Such a date is off the sitting's
+    by one digit and by more than two days, and the sitting's own day takes its
+    place only when another sheet prints that day, or when the date printed is
+    none at all or of another year. A sheet timed before the day's first one is
+    of the next day, where another sheet prints that."""
+    def parsed(text):
+        try:
+            return datetime.date(*map(int, text.split("-")))
+        except (AttributeError, TypeError, ValueError):
+            return None
+
+    def one_off(a, b):
+        return len(a) == len(b) and sum(x != y for x, y in zip(a, b)) == 1
+    first = parsed(day)
+    if first is None:
+        return [d for d, _ in sheets]
+    after = (first + datetime.timedelta(days=1)).isoformat()
+    printed = {d for d, _ in sheets}
+    starts = [t for d, t in sheets if d == day and t]
+    out = []
+    for d, t in sheets:
+        got = parsed(d)
+        if not d or (got and 0 <= (got - first).days <= 2):
+            out.append(d)
+            continue
+        want = after if after in printed and t and starts and t < min(starts) else day
+        sure = want in printed or got is None or got.year != first.year
+        out.append(want if sure and one_off(d, want) else d)
+    return out
+
+
+def mend_dates(conn):
+    """settle_dates for what was stored before 14 December 2026. The key keeps
+    the date as first read: it is only a name. How many."""
+    mended = 0
+    for url, day in conn.execute("SELECT url, uploaded FROM pe_vote_files WHERE chamber=? AND uploaded "
+                                 "IS NOT NULL", (CHAMBER,)).fetchall():
+        rows = conn.execute("SELECT division_key, date, time FROM pe_divisions WHERE source_url=? "
+                            "AND chamber=? ORDER BY division_key", (url, CHAMBER)).fetchall()
+        for (key, date, _), want in zip(rows, settle_dates(day, [(r[1], r[2]) for r in rows])):
+            if want != date:
+                conn.execute("UPDATE pe_divisions SET date=? WHERE division_key=?", (want, key))
+                mended += 1
+    return mended
+
+
 COLUMN_OF = {"yes": "SI", "no": "NO", "abstain": "ABST", "no_answer": "SR", "absent": "AUS"}
 MOST = 140      # no Congress of 2006-2026 counted more members
 
@@ -258,15 +308,22 @@ def mend_totals(conn):
     return mended
 
 
-def stored_key(conn, rec, key, url, others=()):
+def stored_key(conn, rec, key, url, others=(), page=None):
     """The key this vote is already stored under, or its own. The record number
     is read off the scan, so a better reading may print another ('01114-09760'
     then '07114-09760'): 23 votes of 2017 stood twice after the re-read of 13
     December 2026, the old row with totals only. The same sheet, date and minute
     is the same vote, unless that row belongs to another page of this reading
     (others) or both its YES and its NO are different numbers."""
-    if not (rec.get("date") and rec.get("time")) or \
-            conn.execute("SELECT 1 FROM pe_divisions WHERE division_key=?", (key,)).fetchone():
+    if conn.execute("SELECT 1 FROM pe_divisions WHERE division_key=?", (key,)).fetchone():
+        return key
+    if page:                # a key made of the page says which sheet it was, whatever date or hour it read
+        same = [k for (k,) in conn.execute(
+                    "SELECT division_key FROM pe_divisions WHERE chamber=? AND source_url=? AND division_key "
+                    "LIKE ?", (CHAMBER, url, CHAMBER + "/sicr-%-p{0}".format(page))) if k not in others]
+        if len(same) == 1:
+            return same[0]
+    if not (rec.get("date") and rec.get("time")):
         return key
     t = rec["totals"]
     rows = [k for k, yes, no in conn.execute(
@@ -279,7 +336,7 @@ def stored_key(conn, rec, key, url, others=()):
 
 def store_vote(conn, rec, page, url, period, tax, wl, members, today, unmatched, others=()):
     """Store one vote record; (key, trusted)."""
-    key = stored_key(conn, rec, division_key(rec, page), url, others)
+    key = stored_key(conn, rec, division_key(rec, page), url, others, page)
     t = rec["totals"]
     trusted = pe_sicr.adds_up(rec)
     inferred = None
@@ -357,6 +414,9 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
     mended = mend_totals(conn)
     if mended:
         log("  {0} impossible total(s) set to what the members' positions count".format(mended))
+    mended = mend_dates(conn)
+    if mended:
+        log("  {0} misread date(s) set to the sitting's".format(mended))
     stats = dict(files=0, votes=0, trusted=0, untrusted=0, attendance=0, attendance_ok=0, pages=0)
     gaps, unmatched = 0, {}
     todo = [f for f in files if not file_done(conn, f["url"], redo_untrusted)]
@@ -396,6 +456,9 @@ def run(conn, client, period, today, workers=4, budget_s=None, max_files=None, l
                           today)
         n_div = untrusted = 0
         inferred = []
+        dated = [rec for _, rec in pages if rec]
+        for rec, date in zip(dated, settle_dates(f["date"], [(r.get("date"), r.get("time")) for r in dated])):
+            rec["date"] = date
         keys = {}           # every page's own, before any is stored
         for n, rec in pages:
             if rec and rec["kind"] != "attendance":

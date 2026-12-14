@@ -259,6 +259,45 @@ class StoredKeyTests(unittest.TestCase):
         self.assertEqual(got(None, 102, 0), "congreso/new")
 
 
+class DateTests(unittest.TestCase):
+    """14 December 2026: 22 sheets stored under a date with one digit misread."""
+
+    def test_a_misread_digit_takes_the_sittings_day(self):
+        def got(day, *sheets):
+            return tool.settle_dates(day, [tuple(s.split("T")) if "T" in s else (s, None) for s in sheets])
+        self.assertEqual(got("2026-02-17", "2026-02-17T10:00", "2076-02-17T11:47"), ["2026-02-17"] * 2)
+        self.assertEqual(got("2012-12-06", "2012-12-06T10:00", "2042-12-06T23:34"), ["2012-12-06"] * 2)
+        self.assertEqual(got("2011-10-13", "2011-19-13T18:00"), ["2011-10-13"])       # no such day
+        self.assertEqual(got("2018-11-06", "2013-11-06T18:00"), ["2018-11-06"])       # another Congress
+        # After midnight: the sheet of 01:15 is the next day's.
+        self.assertEqual(got("2022-12-28", "2022-12-28T10:39", "2022-12-29T00:05", "2022-12-23T01:15"),
+                         ["2022-12-28", "2022-12-29", "2022-12-29"])
+
+    def test_what_may_be_so_is_left(self):
+        for day, sheets in (("2012-12-13", [("2012-12-13", "10:00"), ("2012-12-14", "00:10")]),
+                            ("2011-08-25", [("2011-08-23", "10:00")]),      # the sheet is right, the list wrong
+                            ("2018-01-11", [("2018-01-11", "10:00"), ("2018-01-09", "11:00")]),   # two digits off
+                            ("2018-01-11", [("2018-01-11", "10:00"), (None, "11:00")])):
+            self.assertEqual(tool.settle_dates(day, sheets), [d for d, _ in sheets])
+
+    def test_the_stored_are_mended_and_found_again_by_their_page(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        conn.execute("INSERT INTO pe_vote_files (url, chamber, uploaded) VALUES ('u','congreso','2020-06-18')")
+        for key, date in (("congreso/sicr-2020-06-13-0000-p10", "2020-06-13"),
+                          ("congreso/sicr-2020-06-18-0000-p2", "2020-06-18")):
+            conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, source_url, counts_match) "
+                         "VALUES (?,'congreso',?,'u',1)", (key, date))
+        self.assertEqual(tool.mend_dates(conn), 1)
+        self.assertEqual(tool.mend_dates(conn), 0)
+        self.assertEqual(conn.execute("SELECT DISTINCT date FROM pe_divisions").fetchall()[0][0], "2020-06-18")
+        rec = {"date": "2020-06-18", "time": None, "totals": {}}
+        self.assertEqual(tool.stored_key(conn, rec, tool.division_key(rec, 10), "u", page=10),
+                         "congreso/sicr-2020-06-13-0000-p10")
+        self.assertEqual(tool.stored_key(conn, rec, tool.division_key(rec, 11), "u", page=11),
+                         "congreso/sicr-2020-06-18-0000-p11")
+
+
 class RedoTests(unittest.TestCase):
     def test_a_redo_reads_a_file_once_per_reader(self):
         conn = db.init_db(db.connect(":memory:"))
