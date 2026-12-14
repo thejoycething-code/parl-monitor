@@ -16,7 +16,9 @@ paths.
     member_key: '/member/brad-cathers'), the name as printed ('Hon. Brad
     Cathers'), the electoral district and the party. The listing is the
     current Legislature only, so its party is stored UNDATED
-    (party_dated=0) and never written on a vote as a dated fact; the
+    (party_dated=0) and never written on a vote as a dated fact (the
+    party at the vote comes from the day's Hansard, which lists the Members
+    by party: prov_yt_hansard.store_party_list, 14 December 2026); the
     Speaker (Yvonne Clarke) is listed like any Member and does not vote.
   * PAST MEMBERS (10 November 2026). /members/past-members has a tab per
     past Legislature (35th back to the 32nd) listing every caucus AT
