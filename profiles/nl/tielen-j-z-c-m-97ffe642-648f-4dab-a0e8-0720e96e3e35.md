@@ -16,23 +16,25 @@ Group spells, as the source dates them: VVD (31 October 2017 to 18 June 2025).
 ## 5CA placement
 
 - abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-04; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-12; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-26; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-28; weak (automatic verdict, not signed off)).
 - gender medicine and children (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-27; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
-- parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-11-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-03; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-17; weak (automatic verdict, not signed off)).
+- sex-based rights (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-05; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (785)
+## Votes on our ground (810)
 
-Recorded positions (13): “Tegen” 8, “Voor” 5.
-DERIVED positions (772, from the group's vote, X5; not recorded per member): “Voor” 406, “Tegen” 366.
-By area (every vote): abortion: “Tegen” 50, “Voor” 42; assisted dying: “Voor” 23, “Tegen” 15; gender medicine and children: “Voor” 14, “Tegen” 13; conversion practices: “Voor” 3; sex-based rights: “Voor” 49, “Tegen” 36; parental rights and education: “Voor” 56, “Tegen” 45; free speech and civil liberties: “Tegen” 58, “Voor” 44; religious freedom: “Tegen” 52, “Voor” 41; marriage and family: “Voor” 65, “Tegen” 53; surrogacy and embryology: “Tegen” 16, “Voor” 12; prostitution and trafficking: “Voor” 77, “Tegen” 50; organ donation: “Voor” 9, “Tegen” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (14): “Tegen” 9, “Voor” 5.
+DERIVED positions (796, from the group's vote, X5; not recorded per member): “Voor” 422, “Tegen” 374.
+By area (every vote): abortion: “Tegen” 56, “Voor” 43; assisted dying: “Voor” 23, “Tegen” 15; gender medicine and children: “Voor” 15, “Tegen” 13; conversion practices: “Voor” 3; sex-based rights: “Voor” 52, “Tegen” 36; parental rights and education: “Voor” 57, “Tegen” 46; free speech and civil liberties: “Tegen” 61, “Voor” 46; religious freedom: “Tegen” 52, “Voor” 43; marriage and family: “Voor” 65, “Tegen” 53; surrogacy and embryology: “Tegen” 16, “Voor” 12; prostitution and trafficking: “Voor” 85, “Tegen” 50; organ donation: “Voor” 9, “Tegen” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 1, against us 9 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +61,7 @@ The latest 20:
 | 10 Jun 2025 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Boomsma en Van Nispen over één centrale financieringsstructuur voor de opvang van slachtoffers van mensenhandel](https://www.tweedekamer.nl/zoeken?qry=2025Z11507) · their vote meant: voting no opposed the motion asking for one central funding structure for shelter for victims of human trafficking (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 10 Jun 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigd amendement van het lid Wijen-Nass ter vervanging van nr. 17 over een strafverzwaring met een derde voor orgaanverwijdering en sek…](https://www.tweedekamer.nl/zoeken?qry=2025Z11410) · their vote meant: voting yes adopted an amendment raising penalties by a third for organ removal and sexual exploitation in the human trafficking bill (read by the free session judge) | prostitution and trafficking, tier 1 |
 
-765 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (3)
 

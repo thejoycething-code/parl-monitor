@@ -35,13 +35,13 @@ Political Impact: a named deciding body and a key date in the record.
 
 What: Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie. Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-12-16). What's next: on the agenda of the Tweede Kamer on 2026-12-16. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 180 with us, 208 against, 278 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 312 with us, 152 against, 208 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie (2026P15943)
 - Who: [CAMPAIGNER: who brought it]; Tweede Kamer
 - Stage: Gepland (2026-12-16)
 - Next date: 2026-12-16
-- 5CA summary: 180 with us, 208 against, 278 undecided or with no record (Tweede Kamer).
+- 5CA summary: 312 with us, 152 against, 208 undecided or with no record (Tweede Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Tweede Kamer (Kamerleden).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 663; allies (++): 0; firm opponents (--): 3, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 668; allies (++): 0; firm opponents (--): 4, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 663; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 180 with us, 208 against, 278 undecided or with no record (Tweede Kamer).
+1. **Vote arithmetic:** 312 with us, 152 against, 208 undecided or with no record (Tweede Kamer).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -155,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Tweede Kamer): ++ x0  + x180  0 x278  - x205  -- x3. Targets (Y): 663. The sheet is beside this file: nl-fiche-aanbeveling-gemeenschappelijk-kader-leefti-2026p15943-5ca.csv.
+Five Column Analysis (Tweede Kamer): ++ x0  + x312  0 x208  - x148  -- x4. Targets (Y): 668. The sheet is beside this file: nl-fiche-aanbeveling-gemeenschappelijk-kader-leefti-2026p15943-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -171,7 +171,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-12-08, latest 2026-11-30; delivery 2026-12-14. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `2026P15943`. Add a `bill_directions` line (direction with/against, why) to config/nl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc nl --confirm-direction 2026P15943 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: tk parental rights and education, from CONFIRMED readings only. Readings for area 6: 10 signed, 51 unsigned; 23 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: tk parental rights and education, from CONFIRMED readings only. Readings for area 6: 10 signed, 58 unsigned; 27 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Netherlands).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -180,3 +180,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-03 tools/country_briefs.py drafted every cell
+- 2026-12-14 tools/country_briefs.py refreshed by the builder

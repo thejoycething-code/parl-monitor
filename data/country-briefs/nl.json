@@ -46,13 +46,14 @@
  "nl-antwoorden-op-vragen-commissie-over-o-a-kabinets-2026p19645": {
   "changelog": [
    "2026-11-26 tools/country_briefs.py drafted every cell",
-   "2026-12-03 tools/country_briefs.py refreshed by the builder"
+   "2026-12-03 tools/country_briefs.py refreshed by the builder",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "44bb685be829dedd7d0f1e8af7e5a5cb4446ae8d45b76389e81b4a9bfbbc60b6",
+  "content": "c3d92e137292da0c0cc1312a29c186fda4058e42ce3ac6d1f845dce893c80c3b",
   "generated": "2026-11-26",
   "key": "2026P19645",
   "ready": false,
-  "sha": "fe29d04065f199174d7871cc1e9cf7898579c5c44f6fbb96cb56becdc2cbedf5",
+  "sha": "b79c3274c326ec5b96215e6ecfbc15ec6d6712b8987a971f06f928f2580258b9",
   "title": "Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie (Kamerstuk 32647-115)"
  },
  "nl-appreciatie-van-het-amendement-van-de-leden-fabe-2026p16137": {
@@ -102,13 +103,14 @@
  },
  "nl-fiche-aanbeveling-gemeenschappelijk-kader-leefti-2026p15943": {
   "changelog": [
-   "2026-12-03 tools/country_briefs.py drafted every cell"
+   "2026-12-03 tools/country_briefs.py drafted every cell",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a1771b1712f7a467ef765306bef610bb177a8f9fe7a5769fb06aa3d97198ede7",
+  "content": "09c8610d6dca73c18039f2759994b0d636be07fcd34fcb691546f972dc944eae",
   "generated": "2026-12-03",
   "key": "2026P15943",
   "ready": false,
-  "sha": "43a242c8fe74964f55764711d43262b47738e08080a346c43d2ea867114d1775",
+  "sha": "589dabcc10c1e4c92863f3381e209caaf6662e9477d2c2287c7f30fb5ace9ee1",
   "title": "Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie"
  },
  "nl-igj-jaarrapportage-2025-wet-afbreking-zwangersch-2026p16709": {
@@ -322,13 +324,14 @@
  "nl-reactie-op-verzoek-commissie-over-de-brief-van-g-2026p19751": {
   "changelog": [
    "2026-11-26 tools/country_briefs.py drafted every cell",
-   "2026-12-03 tools/country_briefs.py refreshed by the builder"
+   "2026-12-03 tools/country_briefs.py refreshed by the builder",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "8cc2792c3a79a94bace570858d7025fd46a5a09a396c33e990c0e46b92c261fa",
+  "content": "0859295a99bc8c755ec330413db9f426cd961260a70cefc89a46e9404e66f438",
   "generated": "2026-11-26",
   "key": "2026P19751",
   "ready": false,
-  "sha": "0a3921a738b32a6507a99bdd1e981fc9fdceda25e9c91908a6f7c5b7b5e3fad5",
+  "sha": "903fe56b037f28e12295846f4a0a9338a9655256cc4482391d9d3aa17f963142",
   "title": "Reactie op verzoek commissie over de brief van Genspect mede namens ouders Oudergroep Gendervisie en oudergroep Troost met betrekking tot afzegging van rondetafelgesprek Transgenderzorg van 5 november 2026"
  },
  "nl-stand-van-zaken-uitvoering-moties-en-toezegging-2025p19414": {
@@ -355,24 +358,26 @@
  },
  "nl-uitbreiding-mandaat-nationaal-rapporteur-mensenh-2026p19685": {
   "changelog": [
-   "2026-12-03 tools/country_briefs.py drafted every cell"
+   "2026-12-03 tools/country_briefs.py drafted every cell",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "260d37d466a036c5d418ed1202823574746e5127548a17c926bc54b38f1219d9",
+  "content": "31e59cf03ffaf057be7879dd9adbefe3c7f39a42ff5b194e8ba75d8d51f35bd7",
   "generated": "2026-12-03",
   "key": "2026P19685",
   "ready": false,
-  "sha": "7c4cd928330a7a727dbdf8bd99a6baba81d22586927606fd5fef7170ebebc565",
+  "sha": "bf83074c4be5669d2d77f872b103af510a123b52dc9c6a8efe1b26d57784c3e8",
   "title": "Uitbreiding mandaat Nationaal Rapporteur Mensenhandel en Seksueel Geweld Tegen Kinderen naar de BES eilanden"
  },
  "nl-wijziging-van-de-wet-veiligheid-en-kwaliteit-lic-2026p20256": {
   "changelog": [
-   "2026-12-03 tools/country_briefs.py drafted every cell"
+   "2026-12-03 tools/country_briefs.py drafted every cell",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ce9cde0cc25cdd9aafdf935abb0d227d473b2f89bdcb3e162407ee9e6c93b9a8",
+  "content": "cbdbd7737f54d5ca46480e699e551d654b1ad7c5f9e8a3929ad09da1ae9ab95c",
   "generated": "2026-12-03",
   "key": "2026P20256",
   "ready": false,
-  "sha": "13a1ae49a754d3caa3bce662ef7bd3c3b2280dfffa620335881626a66b19c9c4",
+  "sha": "25f776c331889c5da175584c502529e479646fa9f6ee5e56f2b0e6b3522a4c62",
   "title": "Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening)"
  }
 }

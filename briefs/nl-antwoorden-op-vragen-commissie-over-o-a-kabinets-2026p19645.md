@@ -11,10 +11,10 @@
 | Campaign Name | [CAMPAIGNER: campaign name, English, max 60 characters, CitizenGO framing] |
 | Campaigner | cjoyce@citizengo.net |
 | Date of Submission | (set by Zapier when the form is submitted) |
-| Urgency | Urgent |
+| Urgency | Non-Urgent |
 | List | NL BE |
 | Sub-List |  |
-| Notes | Drafted with brief builder, see Builder tab · NOT READY: awaiting sign-off |
+| Notes | Drafted with brief builder, see Builder tab · Launch by 2026-12-01 · NOT READY: awaiting sign-off |
 | Approval Date |  |
 
 ## General information
@@ -33,15 +33,15 @@ Political Impact: a named deciding body and a key date in the record.
 
 ### 🔒 Background / Context
 
-What: Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie (Kamerstuk 32647-115). Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-12-09). What's next: on the agenda of the Tweede Kamer on 2026-12-09. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie (Kamerstuk 32647-115). Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-12-17). What's next: on the agenda of the Tweede Kamer on 2026-12-17. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 310 with us, 95 against, 261 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 392 with us, 174 against, 106 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie (Kamerstuk 32647-115) (2026P19645)
 - Who: [CAMPAIGNER: who brought it]; Tweede Kamer
-- Stage: Gepland (2026-12-09)
-- Next date: 2026-12-09
-- 5CA summary: 310 with us, 95 against, 261 undecided or with no record (Tweede Kamer).
+- Stage: Gepland (2026-12-17)
+- Next date: 2026-12-17
+- 5CA summary: 392 with us, 174 against, 106 undecided or with no record (Tweede Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -50,7 +50,7 @@ Path to victory: 310 with us, 95 against, 261 undecided or with no record (Tweed
 
 ### ✏️ Estimated date for Delivering Signatures
 
-2026-12-07 (two working days before 2026-12-09)
+2026-12-15 (two working days before 2026-12-17)
 Method:
 1. emails to the Kamerleden during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
@@ -58,11 +58,11 @@ Method:
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Tweede Kamer on 2026-12-07. Cost: €. Owner: Media Campaigner.
-2. **Constituency letters.** Supporters write to their own Kamerleden in the week before 2026-12-07. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Tweede Kamer on 2026-12-15. Cost: €. Owner: Media Campaigner.
+2. **Constituency letters.** Supporters write to their own Kamerleden in the week before 2026-12-15. Cost: €. Owner: Media Campaigner.
 3. **Press conference.** With allied experts on the day of the handover, in front of the Tweede Kamer. Cost: €€. Owner: Media Campaigner.
-4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-12-07. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Tweede Kamer on the eve of 2026-12-07, where it fits the list. Cost: €. Owner: Media Campaigner.
+4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-12-15. Cost: €€. Owner: Media Campaigner.
+5. **Vigil.** Near the Tweede Kamer on the eve of 2026-12-15, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Tweede Kamer (Kamerleden).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 665; allies (++): 1; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 671; allies (++): 1; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,13 +91,13 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 665; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 310 with us, 95 against, 261 undecided or with no record (Tweede Kamer).
+1. **Vote arithmetic:** 392 with us, 174 against, 106 undecided or with no record (Tweede Kamer).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-12-09: Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en a..., stage 'Gepland'.
+2026-12-17: Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en a..., stage 'Gepland'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -112,8 +112,8 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 665; al
 
 ### ✏️ Why is it urgent that we take action now?
 
-1. **Launch (Gepland).** The Tweede Kamer takes it up in 8 days.
-2. **Mid-campaign.** 4 days left before the Tweede Kamer decides.
+1. **Launch (Gepland).** The Tweede Kamer takes it up in 2 weeks.
+2. **Mid-campaign.** 8 days left before the Tweede Kamer decides.
 3. **Final week.** One week before the Tweede Kamer decides.
 4. **Final 48 hours.** Two days before the vote.
 
@@ -155,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Tweede Kamer): ++ x1  + x309  0 x261  - x95  -- x0. Targets (Y): 665. The sheet is beside this file: nl-antwoorden-op-vragen-commissie-over-o-a-kabinets-2026p19645-5ca.csv.
+Five Column Analysis (Tweede Kamer): ++ x1  + x391  0 x106  - x174  -- x0. Targets (Y): 671. The sheet is beside this file: nl-antwoorden-op-vragen-commissie-over-o-a-kabinets-2026p19645-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -165,12 +165,12 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the NL store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `2026P19645`, https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=142ed184-1d31-4622-8cd3-5778e3594559, areas 2 (assisted dying).
-- Store takeaway: vaste commissie voor Volksgezondheid, Welzijn en Sport, Wed 9 Dec at 15:30
-- Key dates: introduced 2026-12-09; last recorded event 2026-12-09; next 2026-12-09 (official agenda, 13 days away).
-- Launch window: earliest 2026-12-01, latest 2026-11-23; delivery 2026-12-07. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
+- Store takeaway: vaste commissie voor Volksgezondheid, Welzijn en Sport, Thu 17 Dec at 10:15
+- Key dates: introduced 2026-12-17; last recorded event 2026-12-17; next 2026-12-17 (official agenda, 21 days away).
+- Launch window: earliest 2026-12-01, latest 2026-12-01; delivery 2026-12-15. Working days skip weekends only; the country's public holidays are not checked. Tight window: launch by 2026-12-01.
 - SIGN-OFF: no bill direction on file for `2026P19645`. Add a `bill_directions` line (direction with/against, why) to config/nl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc nl --confirm-direction 2026P19645 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: tk assisted dying, from CONFIRMED readings only. NO SIGNED READINGS for area 2: 49 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 34 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: tk assisted dying, from CONFIRMED readings only. NO SIGNED READINGS for area 2: 74 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 60 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Netherlands).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -179,3 +179,4 @@ Changelog:
 
 - 2026-11-26 tools/country_briefs.py drafted every cell
 - 2026-12-03 tools/country_briefs.py refreshed by the builder
+- 2026-12-14 tools/country_briefs.py refreshed by the builder

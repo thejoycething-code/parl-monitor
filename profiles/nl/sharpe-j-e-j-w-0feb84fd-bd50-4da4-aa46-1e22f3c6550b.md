@@ -15,7 +15,9 @@ Group spells, as the source dates them: PVV (17 June 2010 to 18 November 2010).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
 
 ## Votes on our ground (4)
 

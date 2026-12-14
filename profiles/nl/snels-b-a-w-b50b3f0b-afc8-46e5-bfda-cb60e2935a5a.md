@@ -19,7 +19,6 @@ Group spells, as the source dates them: GL (23 March 2017 to 26 October 2021).
 - assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-26; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-14; weak (automatic verdict, not signed off)).
-- gender medicine and children (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-06; weak (automatic verdict, not signed off)).
 - parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-17; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
@@ -28,12 +27,13 @@ Group spells, as the source dates them: GL (23 March 2017 to 26 October 2021).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (390)
+## Votes on our ground (418)
 
-Recorded positions (2): “Niet deelgenomen” 1, “Tegen” 1.
-DERIVED positions (388, from the group's vote, X5; not recorded per member): “Voor” 311, “Tegen” 77.
-By area (every vote): abortion: “Voor” 45, “Tegen” 5; assisted dying: “Voor” 17, “Tegen” 1; gender medicine and children: “Voor” 13, “Tegen” 3; conversion practices: “Voor” 3; sex-based rights: “Voor” 41, “Tegen” 6; parental rights and education: “Voor” 45, “Tegen” 8; free speech and civil liberties: “Voor” 22, “Tegen” 6; religious freedom: “Voor” 33, “Tegen” 30; marriage and family: “Voor” 63, “Tegen” 17, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 6, “Tegen” 5; prostitution and trafficking: “Voor” 37, “Tegen” 3; organ donation: “Voor” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (3): “Niet deelgenomen” 1, “Tegen” 1, “Voor” 1.
+DERIVED positions (415, from the group's vote, X5; not recorded per member): “Voor” 336, “Tegen” 79.
+By area (every vote): abortion: “Voor” 54, “Tegen” 5; assisted dying: “Voor” 17, “Tegen” 1; gender medicine and children: “Voor” 14, “Tegen” 3; conversion practices: “Voor” 3; sex-based rights: “Voor” 44, “Tegen” 6; parental rights and education: “Voor” 47, “Tegen” 8; free speech and civil liberties: “Voor” 26, “Tegen” 8; religious freedom: “Voor” 35, “Tegen” 30; marriage and family: “Voor” 63, “Tegen” 17, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 6, “Tegen” 5; prostitution and trafficking: “Voor” 45, “Tegen” 3; organ donation: “Voor” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 14 Sep 2021 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Koekkoek c.s. over de structurele problemen met betrekking tot persvrijheid analyseren](https://www.tweedekamer.nl/zoeken?qry=2021Z15267) | free speech and civil liberties, tier 2 |
 | 8 Jul 2021 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Gewijzigde motie van het lid Simons over decentralisatie van de transgenderzorg (t.v.v. 31765-600)](https://www.tweedekamer.nl/zoeken?qry=2021Z13409) · their vote meant: voting Yes supported a motion asking for transgender care to be decentralised (read by the free session judge) | gender medicine and children, sex-based rights, tier 1 |
 
-370 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+398 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

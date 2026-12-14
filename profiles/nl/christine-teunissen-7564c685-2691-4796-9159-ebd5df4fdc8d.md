@@ -23,17 +23,17 @@ Group spells, as the source dates them: PvdD (11 October 2018 to 30 January 2019
 - parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-07; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-13; weak (automatic verdict, not signed off)).
-- sex-based rights (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, signed reading)).
+- sex-based rights (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-27; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (749)
+## Votes on our ground (752)
 
-Recorded positions (26): “Tegen” 15, “Voor” 10, “Niet deelgenomen” 1.
-DERIVED positions (723, from the group's vote, X5; not recorded per member): “Voor” 510, “Tegen” 213.
-By area (every vote): abortion: “Voor” 44, “Tegen” 33; assisted dying: “Voor” 33, “Tegen” 9; gender medicine and children: “Voor” 11, “Tegen” 8; conversion practices: “Voor” 3, “Tegen” 2; sex-based rights: “Voor” 64, “Tegen” 23; parental rights and education: “Voor” 62, “Tegen” 24; free speech and civil liberties: “Voor” 79, “Tegen” 41; religious freedom: “Voor” 61, “Tegen” 27; marriage and family: “Voor” 64, “Tegen” 17; surrogacy and embryology: “Tegen” 26, “Voor” 25, “Niet deelgenomen” 1; prostitution and trafficking: “Voor” 95, “Tegen” 33; organ donation: “Voor” 9, “Tegen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 16, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 3, against us 17 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (27): “Tegen” 15, “Voor” 11, “Niet deelgenomen” 1.
+DERIVED positions (725, from the group's vote, X5; not recorded per member): “Voor” 512, “Tegen” 213.
+By area (every vote): abortion: “Voor” 46, “Tegen” 33; assisted dying: “Voor” 33, “Tegen” 9; gender medicine and children: “Voor” 11, “Tegen” 8; conversion practices: “Voor” 3, “Tegen” 2; sex-based rights: “Voor” 64, “Tegen” 23; parental rights and education: “Voor” 62, “Tegen” 24; free speech and civil liberties: “Voor” 80, “Tegen” 41; religious freedom: “Voor” 61, “Tegen” 27; marriage and family: “Voor” 64, “Tegen” 17; surrogacy and embryology: “Tegen” 26, “Voor” 25, “Niet deelgenomen” 1; prostitution and trafficking: “Voor” 95, “Tegen” 33; organ donation: “Voor” 9, “Tegen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 3, against us 18 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 27 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Poortman c.s. over onderzoek naar een wettelijke grens aan massadonatie door een spermadonor in de privésfeer](https://www.tweedekamer.nl/zoeken?qry=2026Z22209) · their vote meant: yes voted to adopt the motion asking for research into a legal limit on mass donation by a sperm donor in private arrangements, as part of the Embryo Act evaluation (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 14 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Gewijzigde motie van het lid Dassen over bij de Europese Commissie aandringen op stevigere handhaving van de DSA (t.v.v. 21501-20-2434)](https://www.tweedekamer.nl/zoeken?qry=2026Z22281) · their vote meant: yes voted to adopt the amended motion urging the European Commission to enforce the Digital Services Act more strictly (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 13 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Gewijzigde motie van het lid Martens-America over gezichtsbedekkende kleding bij demonstraties vaker niet toestaan (t.v.v. 34324-47)](https://www.tweedekamer.nl/zoeken?qry=2026Z22012) | free speech and civil liberties, religious freedom, tier 2 |
-| 13 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid El Abassi over expliciteren dat overtuigingen niet kwalificeren als gedragingen noch dat daaraan bij de beoordeling…](https://www.tweedekamer.nl/zoeken?qry=2026Z21974) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Amendement: Amendement van het lid El Abassi over expliciteren dat…”) on the text “["Wijziging van de Tijdelijke wet bestuurlijke maatregelen terrorismebestrijding in…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
+| 13 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid El Abassi over expliciteren dat overtuigingen niet kwalificeren als gedragingen noch dat daaraan bij de beoordeling…](https://www.tweedekamer.nl/zoeken?qry=2026Z21974) · bill's areas · their vote meant: a Yes voted to adopt an amendment making clear that beliefs do not count as conduct, in the bill making the temporary anti-terrorism administrative measures act permanent (read by the free session judge) | free speech and civil liberties, religious freedom, tier 1 |
 | 13 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Van Baarle over het verbranden van de koran en andere heilige boeken strafbaar stellen](https://www.tweedekamer.nl/zoeken?qry=2026Z21303) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Van Baarle over pro-Palestinademonstraties niet beknotten](https://www.tweedekamer.nl/zoeken?qry=2026Z21301) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Clemminck over een protocol voor het identificeren van personen die worden verdacht van strafbare feiten en het veiligste…](https://www.tweedekamer.nl/zoeken?qry=2026Z21298) · bill's areas | free speech and civil liberties, tier 2 |
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Clemminck over een uitvoeringsplan voor het ondersteunen van benadeelden bij het verhalen van schade door geweld en verni…](https://www.tweedekamer.nl/zoeken?qry=2026Z21296) · bill's areas | free speech and civil liberties, tier 2 |
 | 13 Oct 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Sneller over zorgen voor een verbeterde incidentregistratie](https://www.tweedekamer.nl/zoeken?qry=2026Z21294) · bill's areas | free speech and civil liberties, tier 2 |
 
-729 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+732 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (4)
 

@@ -14,29 +14,42 @@ Group spells, as the source dates them: PvdD (24 November 2026 to now).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+- free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-26; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-01; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (12)
+## Votes on our ground (37)
 
-DERIVED positions (12, from the group's vote, X5; not recorded per member): “Voor” 8, “Tegen” 4.
-By area (every vote): sex-based rights: “Voor” 3; free speech and civil liberties: “Voor” 5, “Tegen” 3; religious freedom: “Tegen” 1.
+Recorded positions (1): “Tegen” 1.
+DERIVED positions (36, from the group's vote, X5; not recorded per member): “Voor” 19, “Tegen” 17.
+By area (every vote): abortion: “Voor” 1; assisted dying: “Voor” 1; sex-based rights: “Voor” 5, “Tegen” 1; parental rights and education: “Voor” 1; free speech and civil liberties: “Tegen” 13, “Voor” 7; religious freedom: “Tegen” 1; marriage and family: “Voor” 1; surrogacy and embryology: “Tegen” 2; prostitution and trafficking: “Voor” 3, “Tegen” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Gewijzigde motie van het lid Moorman c.s. over bij provincies aandacht vragen voor de ondersteuning van burgerinitiatieven gericht op de ve…](https://www.tweedekamer.nl/zoeken?qry=2026Z26840) | sex-based rights, tier 2 |
-| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid El Abassi over afzien van permanentmaking van de intrekkingsbevoegdheid](https://www.tweedekamer.nl/zoeken?qry=2026Z26486) · bill's areas | free speech and civil liberties, tier 2 |
-| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid El Abassi over inzicht in de beschikbare instrumenten tegen dreigingen buiten de reikwijdte van de intrekkingsbevoegdheid](https://www.tweedekamer.nl/zoeken?qry=2026Z26485) · bill's areas | free speech and civil liberties, tier 2 |
-| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid El Abassi over onafhankelijk onderzoek naar de effectiviteit van de intrekkingsbevoegdheid](https://www.tweedekamer.nl/zoeken?qry=2026Z26484) · bill's areas | free speech and civil liberties, tier 2 |
-| 1 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk c.s. over de lijst van terroristische organisaties periodiek doorlichten en laten aansluiten bij de nat…](https://www.tweedekamer.nl/zoeken?qry=2026Z26482) · bill's areas | free speech and civil liberties, tier 2 |
-| 1 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over de toepassing van de bevoegdheid tot intrekking van het Nederlanderschap bij uitreizigers die zich…](https://www.tweedekamer.nl/zoeken?qry=2026Z26480) · bill's areas | free speech and civil liberties, tier 2 |
-| 1 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Vondeling over het toevoegen van Hamas en Hezbollah aan de lijst met terroristische organisaties op basis waarvan het Ned…](https://www.tweedekamer.nl/zoeken?qry=2026Z26479) · bill's areas | free speech and civil liberties, tier 2 |
-| 1 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Lammers over onderzoeken hoe persoonlijke, religieuze aandenkens uitgezonderd kunnen worden van het verbod op import van…](https://www.tweedekamer.nl/zoeken?qry=2026Z26461) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Podt over het effectiever aanpakken van misleidende websites die lhbti+-jongeren ontmoedigen om professionele hulp te zoe…](https://www.tweedekamer.nl/zoeken?qry=2026Z25958) | sex-based rights, tier 2 |
-| 1 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Moorman over op International Coming Out Day de regenboogvlag hijsen voor het Kamergebouw](https://www.tweedekamer.nl/zoeken?qry=2026Z25955) | sex-based rights, tier 2 |
-| 26 Nov 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Zwinkels over het toezicht op zeer grote onlineplatforms versterken](https://www.tweedekamer.nl/zoeken?qry=2026Z26197) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Zwinkels over het toezicht op zeer grote onlineplatforms…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 24 Nov 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Rajkowski c.s. over mogelijkheden in kaart brengen voor het opzetten van een Dutch response-account om desinformatie en v…](https://www.tweedekamer.nl/zoeken?qry=2026Z25595) | free speech and civil liberties, tier 2 |
+| 10 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Schilder ter vervanging van nr. 110 over middelen voor het opsporen van kinderpornografisch materiaal; on: Vaststell…](https://www.tweedekamer.nl/zoeken?qry=2026Z28070) | prostitution and trafficking, tier 2 |
+| 10 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van de leden Flach en Moorman ter vervanging van nr. 39 over middelen voor de doorontwikkeling en borging van de jaarlijkse Staa…](https://www.tweedekamer.nl/zoeken?qry=2026Z27965) · bill's areas · their vote meant: to adopt amendment 39 to the text “["Vaststelling van de begrotingsstaten van het Ministerie van Sociale Zaken en…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van de leden Diederik van Dijk en Bikker over bevorderen dat DUUP-middelen daadwerkelijk en uitsluitend worden ingezet voor begeleidi…](https://www.tweedekamer.nl/zoeken?qry=2026Z27894) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 10 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Mutluer over een nationaal pact voor het voorkomen en bestrijden van femicide](https://www.tweedekamer.nl/zoeken?qry=2026Z27862) | sex-based rights, tier 2 |
+| 10 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Bikker c.s. ter vervanging van nr. 108 over middelen voor goede zorg en ondersteuning voor onbedoeld zwangere vrouwe…](https://www.tweedekamer.nl/zoeken?qry=2026Z27517) · bill's areas · their vote meant: to adopt amendment 108 to the text “["Vaststelling van de begrotingsstaten van het Ministerie van Volksgezondheid, Welzijn en…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 10 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Bikker c.s. ter vervanging van nr. 79 over middelen voor de uitbreiding van de Nationaal Rapporteur Mensenhandel en…](https://www.tweedekamer.nl/zoeken?qry=2026Z27409) · their vote meant: to adopt amendment 79 to the text “["Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI)…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 10 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Gewijzigd amendement van de leden Bikker en Diederik van Dijk ter vervanging van nr. 61 over structureel € 2 miljoen extra per jaar voor de…](https://www.tweedekamer.nl/zoeken?qry=2026Z27339) · bill's areas · their vote meant: to adopt amendment 61 to the text “["Vaststelling van de begrotingsstaten van het Ministerie van Justitie en Veiligheid (VI)…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 10 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Dobbe over budget voor vrouwenrechten en gendergelijkheid; on: Vaststelling van de begrotingsstaat van Buitenlandse…](https://www.tweedekamer.nl/zoeken?qry=2026Z26082) | sex-based rights, tier 2 |
+| 10 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid El Abassi over middelen ter versterking van de landelijke regie en doorzettingsmacht binnen de jeugdbescherming; on:…](https://www.tweedekamer.nl/zoeken?qry=2026Z23999) | parental rights and education, tier 2 |
+| 10 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid El Abassi over middelen voor een tijdelijke regeling ten behoeve van de registratie van mogelijke stamceldonoren uit…](https://www.tweedekamer.nl/zoeken?qry=2026Z22522) | surrogacy and embryology, tier 2 |
+| 10 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid El Abassi over middelen voor het persoonlijk informeren van jongeren over stamceldonatie; on: Vaststelling van de be…](https://www.tweedekamer.nl/zoeken?qry=2026Z22521) | surrogacy and embryology, tier 2 |
+| 10 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Ceder over middelen voor de aanpak van depressie- en suïcidepreventie onder jongeren; on: Vaststelling van de begrot…](https://www.tweedekamer.nl/zoeken?qry=2026Z21529) | assisted dying, tier 2 |
+| 10 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Lammers over het schrappen van het budget voor vrouwenrechten en gendergelijkheid; on: Vaststelling van de begroting…](https://www.tweedekamer.nl/zoeken?qry=2026Z21414) | sex-based rights, tier 2 |
+| 8 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid El Abassi over het aanwijzen van organisaties via een algemene maatregel van rijksbestuur; on: Intrekking van de Rij…](https://www.tweedekamer.nl/zoeken?qry=2026Z27724) · bill's areas | free speech and civil liberties, tier 2 |
+| 8 Dec 2026 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid El Abassi over het stellen van voorwaarden aan plaatsing op de lijst; on: Intrekking van de Rijkswet van 10 februari…](https://www.tweedekamer.nl/zoeken?qry=2026Z27684) · bill's areas | free speech and civil liberties, tier 2 |
+| 8 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Gewijzigd amendement van het lid Vondeling ter vervanging van nr. 15 over intrekking van het Nederlanderschap ingevolge artikel 14, vierde…](https://www.tweedekamer.nl/zoeken?qry=2026Z26415) · bill's areas | free speech and civil liberties, tier 2 |
+| 8 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van het lid Vondeling over intrekking van het Nederlanderschap op grond van gedragingen die blijk geven van lidmaatschap van een…](https://www.tweedekamer.nl/zoeken?qry=2026Z25726) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 8 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 23 over het mogelijk maken van een naturalisatiestop; on: Intrekking…](https://www.tweedekamer.nl/zoeken?qry=2026Z25479) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 8 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 21 over het schrappen van de derde-generatieregel; on: Intrekking van…](https://www.tweedekamer.nl/zoeken?qry=2026Z25478) · bill's areas | free speech and civil liberties, tier 2 |
+| 8 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 20 over het doen niet vervallen van de bevoegdheid verkrijging of ver…](https://www.tweedekamer.nl/zoeken?qry=2026Z25477) · bill's areas | free speech and civil liberties, tier 2 |
+
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -46,12 +59,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **vaste commissie voor Asiel en Migratie**: took part in 0 of 1 debate(s), 2026-12-02 to 2026-12-02.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 1 debate(s), 2026-11-24 to 2026-11-24.
+- **vaste commissie voor Asiel en Migratie**: took part in 0 of 3 debate(s), 2026-12-02 to 2026-12-14.
+- **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 3 debate(s), 2026-11-25 to 2026-12-08.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 2 debate(s), 2026-11-24 to 2026-12-10.
+- **vaste commissie voor Financiën**: took part in 0 of 2 debate(s), 2026-11-26 to 2026-12-03.
+- **vaste commissie voor Justitie en Veiligheid**: took part in 0 of 2 debate(s), 2026-11-26 to 2026-12-09.
+- **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 1 debate(s), 2026-12-07 to 2026-12-07.
 - **vaste commissie voor Europese Zaken**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
-- **vaste commissie voor Financiën**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
-- **vaste commissie voor Justitie en Veiligheid**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
-- **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 1 debate(s), 2026-11-25 to 2026-11-25.
 - **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

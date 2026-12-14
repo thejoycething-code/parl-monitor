@@ -17,12 +17,13 @@ Group spells, as the source dates them: GL (23 November 2010 to 19 September 201
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (351)
+## Votes on our ground (364)
 
 Recorded positions (8): “Voor” 5, “Tegen” 3.
-DERIVED positions (343, from the group's vote, X5; not recorded per member): “Voor” 252, “Tegen” 91.
-By area (every vote): abortion: “Voor” 13, “Tegen” 6; assisted dying: “Voor” 26, “Tegen” 10; gender medicine and children: “Voor” 1; sex-based rights: “Voor” 14; parental rights and education: “Voor” 23, “Tegen” 10; free speech and civil liberties: “Voor” 51, “Tegen” 8; religious freedom: “Voor” 32, “Tegen” 26; marriage and family: “Voor” 31, “Tegen” 11; surrogacy and embryology: “Tegen” 1; prostitution and trafficking: “Voor” 63, “Tegen” 22; organ donation: “Voor” 8, “Tegen” 2.
+DERIVED positions (356, from the group's vote, X5; not recorded per member): “Voor” 261, “Tegen” 95.
+By area (every vote): abortion: “Voor” 16, “Tegen” 6; assisted dying: “Voor” 26, “Tegen” 11; gender medicine and children: “Voor” 1; sex-based rights: “Voor” 14; parental rights and education: “Voor” 23, “Tegen” 12; free speech and civil liberties: “Voor” 54, “Tegen” 9; religious freedom: “Voor” 33, “Tegen” 26; marriage and family: “Voor” 31, “Tegen” 11; surrogacy and embryology: “Tegen” 1; prostitution and trafficking: “Voor” 66, “Tegen” 22; organ donation: “Voor” 8, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,21 +36,21 @@ The latest 20:
 | 5 Jun 2018 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden De Graaf en Wilders over het sluiten van alle moskeeën](https://www.tweedekamer.nl/zoeken?qry=2018Z10008) | religious freedom, tier 2 |
 | 22 May 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Van Nispen over een onafhankelijk centraal meldpunt](https://www.tweedekamer.nl/zoeken?qry=2018Z08907) · bill's areas | prostitution and trafficking, tier 2 |
 | 22 May 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Diertens c.s. over uitwisselen van kennis en meldingen](https://www.tweedekamer.nl/zoeken?qry=2018Z08906) · bill's areas | prostitution and trafficking, tier 2 |
-| 22 May 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Voordewind c.s. over het bevorderen van godsdienstvrijheid](https://www.tweedekamer.nl/zoeken?qry=2018Z08793) · their vote meant: to adopt the motion “Motie: Motie van het lid Voordewind c.s. over het bevorderen van godsdienstvrijheid” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 22 May 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Voordewind c.s. over het bevorderen van godsdienstvrijheid](https://www.tweedekamer.nl/zoeken?qry=2018Z08793) · their vote meant: a Yes vote backed a motion calling for the promotion of freedom of religion (read by the free session judge) | religious freedom, tier 1 |
 | 16 May 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Gewijzigde motie van het lid Leijten over schendingen van persvrijheid binnen de Europese Unie aan de kaak stellen (t.v.v. 21501-20, nr. 13…](https://www.tweedekamer.nl/zoeken?qry=2018Z08880) | free speech and civil liberties, tier 2 |
 | 26 Apr 2018 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Gewijzigd amendement van de leden Bisschop en Futselaar ter vervanging van nr. 10 over het recht op kinderbijslag ten aanzien van minderjar…](https://www.tweedekamer.nl/zoeken?qry=2018Z07863) | marriage and family, tier 2 |
 | 24 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden Van den Hul en Özütok over stimuleren van ouderschapsverlof bij mannen](https://www.tweedekamer.nl/zoeken?qry=2018Z07511) | marriage and family, tier 2 |
-| 24 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Jasper van Dijk over aandacht op scholen voor kerndoelen seksuele diversiteit](https://www.tweedekamer.nl/zoeken?qry=2018Z07477) · their vote meant: to adopt the motion “Motie: Motie van het lid Jasper van Dijk over aandacht op scholen voor kerndoelen…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 24 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Jasper van Dijk over aandacht op scholen voor kerndoelen seksuele diversiteit](https://www.tweedekamer.nl/zoeken?qry=2018Z07477) · their vote meant: voting yes adopted the motion asking schools to give attention to the core objectives on sexual diversity (read by the free session judge) | parental rights and education, tier 1 |
 | 24 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden Van den Hul en Jasper van Dijk over lhbti-acceptatie op school bevorderen](https://www.tweedekamer.nl/zoeken?qry=2018Z07473) | sex-based rights, tier 2 |
 | 24 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden Van den Hul en Sjoerdsma over een actieplan Aanpak geweld tegen lhbti's](https://www.tweedekamer.nl/zoeken?qry=2018Z07472) | sex-based rights, tier 2 |
-| 24 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Van den Hul over de verankering van vaardigheden rondom seksuele vorming](https://www.tweedekamer.nl/zoeken?qry=2018Z07471) · their vote meant: to adopt the motion “Motie: Motie van het lid Van den Hul over de verankering van vaardigheden rondom seksuele…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 24 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Van den Hul over de verankering van vaardigheden rondom seksuele vorming](https://www.tweedekamer.nl/zoeken?qry=2018Z07471) · their vote meant: a Yes vote backed a motion to embed skills relating to sexual education firmly in teaching (read by the free session judge) | parental rights and education, tier 1 |
 | 17 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Buitenweg over wijzigingen van de beleidsregel over de bewaartermijn](https://www.tweedekamer.nl/zoeken?qry=2018Z06646) · bill's areas | free speech and civil liberties, tier 2 |
 | 17 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Martin Bosma over de Wiv 2017 niet laten ingaan voordat de wijzigingswet is voorgelegd aan de Tweede Kamer](https://www.tweedekamer.nl/zoeken?qry=2018Z06644) | free speech and civil liberties, tier 2 |
 | 17 Apr 2018 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van de leden Van Raak en Arissen over een voorstel waarin de sleepnetfunctie uit de wet wordt gehaald](https://www.tweedekamer.nl/zoeken?qry=2018Z06643) · bill's areas | free speech and civil liberties, tier 2 |
 | 10 Apr 2018 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid De Graaf over sluiting van moskeeën en culturele centra](https://www.tweedekamer.nl/zoeken?qry=2018Z06063) | religious freedom, tier 2 |
 | 10 Apr 2018 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid De Graaf over vervolging van de in België als staatsgevaarlijk aangemerkte imam](https://www.tweedekamer.nl/zoeken?qry=2018Z06062) | religious freedom, tier 2 |
 
-331 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+344 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

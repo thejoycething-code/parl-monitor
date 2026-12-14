@@ -17,13 +17,13 @@ Group spells, as the source dates them: VVD (13 September 2018 to 18 June 2025);
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (761)
+## Votes on our ground (779)
 
-Recorded positions (15): “Tegen” 8, “Voor” 6, “Niet deelgenomen” 1.
-DERIVED positions (746, from the group's vote, X5; not recorded per member): “Voor” 403, “Tegen” 343.
-By area (every vote): abortion: “Tegen” 49, “Voor” 42; assisted dying: “Voor” 22, “Tegen” 15; gender medicine and children: “Tegen” 13, “Voor” 12; conversion practices: “Voor” 3; sex-based rights: “Voor” 49, “Tegen” 35; parental rights and education: “Voor” 58, “Tegen” 42; free speech and civil liberties: “Tegen” 52, “Voor” 42; religious freedom: “Tegen” 46, “Voor” 41; marriage and family: “Voor” 65, “Tegen” 50; surrogacy and embryology: “Tegen” 21, “Voor” 17, “Niet deelgenomen” 1; prostitution and trafficking: “Voor” 71, “Tegen” 43; organ donation: “Voor” 9, “Tegen” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 12, against it 2.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 2, against us 8 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (16): “Tegen” 9, “Voor” 6, “Niet deelgenomen” 1.
+DERIVED positions (763, from the group's vote, X5; not recorded per member): “Voor” 415, “Tegen” 348.
+By area (every vote): abortion: “Tegen” 54, “Voor” 43; assisted dying: “Voor” 22, “Tegen” 15; gender medicine and children: “Tegen” 13, “Voor” 13; conversion practices: “Voor” 3; sex-based rights: “Voor” 52, “Tegen” 35; parental rights and education: “Voor” 59, “Tegen” 43; free speech and civil liberties: “Tegen” 53, “Voor” 44; religious freedom: “Tegen” 46, “Voor” 43; marriage and family: “Voor” 65, “Tegen” 50; surrogacy and embryology: “Tegen” 21, “Voor” 17, “Niet deelgenomen” 1; prostitution and trafficking: “Voor” 75, “Tegen” 43; organ donation: “Voor” 9, “Tegen” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 13, against it 2.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 3, against us 8 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -31,11 +31,11 @@ The latest 20:
 |---|---|---|---|---|
 | 12 Feb 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Nader gewijzigd amendement van het lid Hoogeveen ter vervanging van nr. 32 over een doorschuiffaciliteit bij een overgang krachtens huwelij…](https://www.tweedekamer.nl/zoeken?qry=2026Z03009) | marriage and family, tier 2 |
 | 10 Feb 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Baarle over een landelijk actieplan tegen moslimhaat ontwikkelen](https://www.tweedekamer.nl/zoeken?qry=2026Z02463) | religious freedom, tier 2 |
-| 10 Feb 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Ceulemans en Clemminck over op geen enkele wijze medewerking verlenen aan de totstandkoming van aparte azc's voor lhbti'…](https://www.tweedekamer.nl/zoeken?qry=2026Z02408) · their vote meant: to adopt the motion “Motie: Motie van de leden Ceulemans en Clemminck over op geen enkele wijze medewerking…” (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 10 Feb 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Ceulemans en Clemminck over op geen enkele wijze medewerking verlenen aan de totstandkoming van aparte azc's voor lhbti'…](https://www.tweedekamer.nl/zoeken?qry=2026Z02408) · their vote meant: voting for the motion meant refusing any cooperation in setting up separate reception centres for LGBTI people (read by the free session judge) | sex-based rights, tier 1 |
 | 4 Feb 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk c.s. over de DUUP-middelen exclusief inzetten voor mensen die de prostitutie willen verlaten](https://www.tweedekamer.nl/zoeken?qry=2026Z01848) · their vote meant: rejecting the motion to use the DUUP funds only for people who want to leave prostitution (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 4 Feb 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van der Werf c.s. over de positie van kinderen meenemen in de aanpak van femicide](https://www.tweedekamer.nl/zoeken?qry=2026Z01815) | sex-based rights, tier 2 |
 | 4 Feb 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van het lid Stoffer c.s. over onverminderd prioriteit geven aan godsdienstvrijheid en het tegengaan van geweld tegen chris…](https://www.tweedekamer.nl/zoeken?qry=2026Z01751) · their vote meant: adopting a motion to keep giving full priority to religious freedom and to countering violence against Christians (read by the free session judge) | religious freedom, tier 1 |
-| 4 Feb 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Ceder over uiterlijk per 24 april niet meer spreken van "de kwestie van de Armeense genocide"](https://www.tweedekamer.nl/zoeken?qry=2026Z01724) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Ceder over uiterlijk per 24 april niet meer spreken van "de…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 4 Feb 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Ceder over uiterlijk per 24 april niet meer spreken van "de kwestie van de Armeense genocide"](https://www.tweedekamer.nl/zoeken?qry=2026Z01724) · bill's areas · their vote meant: voting for the motion asked the government to stop using the phrase "the issue of the Armenian genocide" from 24 April onwards (read by the free session judge) | religious freedom, tier 1 |
 | 4 Feb 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Ceder c.s. over voldoende structurele middelen voor de functie van speciaal gezant voor vrijheid van religie en levensove…](https://www.tweedekamer.nl/zoeken?qry=2026Z01723) · their vote meant: adopting a motion for enough permanent funding for the special envoy for freedom of religion and belief (read by the free session judge) | religious freedom, tier 1 |
 | 4 Feb 2026 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van der Werf c.s. over femicide en huiselijk geweld expliciet meenemen in de gesprekken over de veiligheidsagenda](https://www.tweedekamer.nl/zoeken?qry=2026Z01380) | sex-based rights, tier 2 |
 | 3 Feb 2026 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Stoffer over uitspreken dat de behandeling van het wetsvoorstel inzake draagmoederschap pas voortgezet dient te worden na…](https://www.tweedekamer.nl/zoeken?qry=2026Z02265) · their vote meant: rejecting the motion to hold up the surrogacy bill until the national coordinators on violence against women and human trafficking have given their views (read by the free session judge) | surrogacy and embryology, prostitution and trafficking, tier 1 |
@@ -50,7 +50,7 @@ The latest 20:
 | 9 Dec 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Dobbe over ervaringsdeskundigheid vaker inzetten bij maatregelen in de jeugdbescherming](https://www.tweedekamer.nl/zoeken?qry=2025Z21222) | parental rights and education, tier 2 |
 | 9 Dec 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Krul c.s. over onderzoek naar alternatieven van onderzoek met speciaal daarvoor gekweekte embryo's langjarig door laten g…](https://www.tweedekamer.nl/zoeken?qry=2025Z21126) · **watched** · their vote meant: to adopt the motion 36416 (Initiative bill (Paternotte, Bevers) lifting the temporary ban on creating embryos for research) (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 
-741 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+759 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

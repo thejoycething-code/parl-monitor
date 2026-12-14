@@ -15,14 +15,17 @@ Group spells, as the source dates them: D66 (23 March 2017 to 25 October 2017).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-10-03; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-11; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (14)
+## Votes on our ground (17)
 
 Recorded positions (1): “Tegen” 1.
-DERIVED positions (13, from the group's vote, X5; not recorded per member): “Voor” 10, “Tegen” 3.
-By area (every vote): abortion: “Voor” 2, “Tegen” 1; assisted dying: “Voor” 3; sex-based rights: “Voor” 2; parental rights and education: “Voor” 1; religious freedom: “Tegen” 3, “Voor” 1; marriage and family: “Voor” 1.
+DERIVED positions (16, from the group's vote, X5; not recorded per member): “Voor” 12, “Tegen” 4.
+By area (every vote): abortion: “Voor” 3, “Tegen” 2; assisted dying: “Voor” 3; sex-based rights: “Voor” 2; parental rights and education: “Voor” 1; free speech and civil liberties: “Voor” 1; religious freedom: “Tegen” 3, “Voor” 1; marriage and family: “Voor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -34,13 +37,16 @@ Every vote:
 | 3 Oct 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Arno Rutte c.s. over toezicht van de NZa op inkoop en contractering van palliatieve wijkverpleging](https://www.tweedekamer.nl/zoeken?qry=2017Z12788) | assisted dying, tier 2 |
 | 3 Oct 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van der Staaij c.s. over geen budgetplafonds hanteren bij de zorginkoop van palliatieve terminale zorg](https://www.tweedekamer.nl/zoeken?qry=2017Z12787) | assisted dying, tier 2 |
 | 3 Oct 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Dik-Faber c.s. over het inschakelen van het praktijkteam palliatieve zorg](https://www.tweedekamer.nl/zoeken?qry=2017Z12785) | assisted dying, tier 2 |
-| 6 Jul 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Ellemeet over informatievoorziening over de keuzemogelijkheden bij een abortus vergroten](https://www.tweedekamer.nl/zoeken?qry=2017Z10025) · their vote meant: to adopt the motion “Motie: Motie van het lid Ellemeet over informatievoorziening over de keuzemogelijkheden…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 6 Jul 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van het lid Paternotte c.s. over het opnemen van een voorwaardelijkheid in de bedenktijd (t.v.v. 29826-78)](https://www.tweedekamer.nl/zoeken?qry=2017Z09930) · their vote meant: to adopt the motion “Motie: Gewijzigde motie van het lid Paternotte c.s. over het opnemen van een…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 6 Jul 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Ellemeet over informatievoorziening over de keuzemogelijkheden bij een abortus vergroten](https://www.tweedekamer.nl/zoeken?qry=2017Z10025) · their vote meant: voting Yes supported a motion asking for more information on the options available when considering an abortion (read by the free session judge) | abortion, tier 1 |
+| 6 Jul 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van het lid Paternotte c.s. over het opnemen van een voorwaardelijkheid in de bedenktijd (t.v.v. 29826-78)](https://www.tweedekamer.nl/zoeken?qry=2017Z09930) · their vote meant: voting Yes supported a motion asking that a condition be attached to the statutory cooling-off period (read by the free session judge) | abortion, tier 1 |
 | 6 Jul 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Yeşilgöz-Zegerius en Jasper van Dijk over een actieplan lhbti-acceptatie](https://www.tweedekamer.nl/zoeken?qry=2017Z09879) | sex-based rights, tier 2 |
-| 6 Jul 2017 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van het lid Van Rooijen over het uitwerken van de wettelijke bedenktijd (t.v.v. 29826-74)](https://www.tweedekamer.nl/zoeken?qry=2017Z09466) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 4 Jul 2017 | Tegen | D66 (at the vote) | [Motie van het lid Azarkan over gemeenten faciliteren in de beveiliging van moskeeën](https://www.tweedekamer.nl/zoeken?qry=2017Z09154) | religious freedom, tier 2 |
+| 6 Jul 2017 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van het lid Van den Berg c.s. over meer beschermingsinstrumenten tegen ongewenste dan wel vijandige overnames (t.v.v. 2982…](https://www.tweedekamer.nl/zoeken?qry=2017Z09520) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 6 Jul 2017 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van het lid Van Rooijen over het uitwerken van de wettelijke bedenktijd (t.v.v. 29826-74)](https://www.tweedekamer.nl/zoeken?qry=2017Z09466) · their vote meant: voting No opposed a motion asking the government to work out a statutory cooling-off period (read by the free session judge) | abortion, tier 1 |
+| 6 Jul 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van der Lee c.s. over het in de statuten vastleggen van de langetermijndoelen voor maatschappelijk verantwoord en duurzaa…](https://www.tweedekamer.nl/zoeken?qry=2017Z09280) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Van der Lee c.s. over het in de statuten vastleggen van de…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 4 Jul 2017 | Tegen | D66 (at the vote) | [Motie van het lid Azarkan over gemeenten faciliteren in de beveiliging van moskeeën](https://www.tweedekamer.nl/zoeken?qry=2017Z09154) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 27 Jun 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Van Kent en Jasper van Dijk over de stand van zaken van het SER-advies over ouderschapsverlof](https://www.tweedekamer.nl/zoeken?qry=2017Z08760) | marriage and family, tier 2 |
-| 11 Apr 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Jasper van Dijk over een sanctie voor scholen die weigeren aandacht te besteden aan seksuele diversiteit](https://www.tweedekamer.nl/zoeken?qry=2017Z04634) · their vote meant: to adopt the motion “Motie: Motie van het lid Jasper van Dijk over een sanctie voor scholen die weigeren…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 18 May 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Van der Molen en Paternotte over pleiten voor een adequaat takenpakket van ERGA](https://www.tweedekamer.nl/zoeken?qry=2017Z06562) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Van der Molen en Paternotte over pleiten voor een adequaat…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 11 Apr 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Jasper van Dijk over een sanctie voor scholen die weigeren aandacht te besteden aan seksuele diversiteit](https://www.tweedekamer.nl/zoeken?qry=2017Z04634) · their vote meant: yes meant adopting a motion calling for a sanction on schools that refuse to address sexual diversity (read by the free session judge) | parental rights and education, tier 1 |
 | 11 Apr 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Jasper van Dijk over verplichte lessen over lhbti-acceptatie op het mbo](https://www.tweedekamer.nl/zoeken?qry=2017Z04633) | sex-based rights, tier 2 |
 
 ## Notes

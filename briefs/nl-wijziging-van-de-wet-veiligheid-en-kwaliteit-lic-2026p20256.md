@@ -33,15 +33,15 @@ Political Impact: a named deciding body and a key date in the record.
 
 ### 🔒 Background / Context
 
-What: Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening). Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-12-09). What's next: on the agenda of the Tweede Kamer on 2026-12-09. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening). Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-12-17). What's next: on the agenda of the Tweede Kamer on 2026-12-17. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening) (2026P20256)
 - Who: [CAMPAIGNER: who brought it]; Tweede Kamer
-- Stage: Gepland (2026-12-09)
-- Next date: 2026-12-09
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Tweede Kamer: VVD 135, CDA 89, PvdA 78, D66 71, PVV 60, SP 43, NSC 28, GroenLinks 24, PRO 20, ChristenUnie 16, FVD 12, GroenLinks-PvdA 12, JA21 11, PvdD 11, BBB 10, SGP 7, Groep Markuszower 7, 50PLUS 7, DENK 6, Volt 3, Groep Van Haga 3, GrBvK 2, Lid Keijzer 1, Fractie Den Haan 1, BIJ1 1, Gündoğan 1, Van Kooten-Arissen 1, Krol 1, Van Vliet 1, Klein 1, Houwers 1, Brinkman 1, Verdonk 1.
+- Stage: Gepland (2026-12-17)
+- Next date: 2026-12-17
+- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Tweede Kamer: VVD 137, CDA 89, PvdA 78, D66 73, PVV 60, SP 44, NSC 28, GroenLinks 24, PRO 20, ChristenUnie 16, FVD 12, GroenLinks-PvdA 12, JA21 11, PvdD 11, BBB 10, SGP 7, Groep Markuszower 7, 50PLUS 7, DENK 6, Volt 3, Groep Van Haga 3, GrBvK 2, Lid Keijzer 1, Fractie Den Haan 1, BIJ1 1, Gündoğan 1, Van Kooten-Arissen 1, Krol 1, Van Vliet 1, Klein 1, Houwers 1, Brinkman 1, Verdonk 1, Nieuw Sociaal Contract 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -50,7 +50,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 
 ### ✏️ Estimated date for Delivering Signatures
 
-2026-12-07 (two working days before 2026-12-09)
+2026-12-15 (two working days before 2026-12-17)
 Method:
 1. emails to the Kamerleden during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
@@ -58,11 +58,11 @@ Method:
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Tweede Kamer on 2026-12-07. Cost: €. Owner: Media Campaigner.
-2. **Constituency letters.** Supporters write to their own Kamerleden in the week before 2026-12-07. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Tweede Kamer on 2026-12-15. Cost: €. Owner: Media Campaigner.
+2. **Constituency letters.** Supporters write to their own Kamerleden in the week before 2026-12-15. Cost: €. Owner: Media Campaigner.
 3. **Press conference.** With allied experts on the day of the handover, in front of the Tweede Kamer. Cost: €€. Owner: Media Campaigner.
-4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-12-07. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Tweede Kamer on the eve of 2026-12-07, where it fits the list. Cost: €. Owner: Media Campaigner.
+4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-12-15. Cost: €€. Owner: Media Campaigner.
+5. **Vigil.** Near the Tweede Kamer on the eve of 2026-12-15, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -90,13 +90,13 @@ All members of the Tweede Kamer (Kamerleden).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Tweede Kamer: VVD 135, CDA 89, PvdA 78, D66 71, PVV 60, SP 43, NSC 28, GroenLinks 24, PRO 20, ChristenUnie 16, FVD 12, GroenLinks-PvdA 12, JA21 11, PvdD 11, BBB 10, SGP 7, Groep Markuszower 7, 50PLUS 7, DENK 6, Volt 3, Groep Van Haga 3, GrBvK 2, Lid Keijzer 1, Fractie Den Haan 1, BIJ1 1, Gündoğan 1, Van Kooten-Arissen 1, Krol 1, Van Vliet 1, Klein 1, Houwers 1, Brinkman 1, Verdonk 1.
+1. **Vote arithmetic:** seats in the Tweede Kamer: VVD 137, CDA 89, PvdA 78, D66 73, PVV 60, SP 44, NSC 28, GroenLinks 24, PRO 20, ChristenUnie 16, FVD 12, GroenLinks-PvdA 12, JA21 11, PvdD 11, BBB 10, SGP 7, Groep Markuszower 7, 50PLUS 7, DENK 6, Volt 3, Groep Van Haga 3, GrBvK 2, Lid Keijzer 1, Fractie Den Haan 1, BIJ1 1, Gündoğan 1, Van Kooten-Arissen 1, Krol 1, Van Vliet 1, Klein 1, Houwers 1, Brinkman 1, Verdonk 1, Nieuw Sociaal Contract 1.
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
 ### 🔒 What is happening that we are responding to?
 
-2026-12-09: Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in..., stage 'Gepland'.
+2026-12-17: Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in..., stage 'Gepland'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -111,8 +111,8 @@ All members of the Tweede Kamer (Kamerleden).
 
 ### ✏️ Why is it urgent that we take action now?
 
-1. **Launch (Gepland).** The Tweede Kamer takes it up in 1 days.
-2. **Mid-campaign.** 0 days left before the Tweede Kamer decides.
+1. **Launch (Gepland).** The Tweede Kamer takes it up in 9 days.
+2. **Mid-campaign.** 4 days left before the Tweede Kamer decides.
 3. **Final week.** One week before the Tweede Kamer decides.
 4. **Final 48 hours.** Two days before the vote.
 
@@ -164,9 +164,9 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the NL store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `2026P20256`, https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=142ed184-1d31-4622-8cd3-5778e3594559, areas 13 (organ donation).
-- Store takeaway: vaste commissie voor Volksgezondheid, Welzijn en Sport, Wed 9 Dec at 15:30
-- Key dates: introduced 2026-12-09; last recorded event 2026-12-09; next 2026-12-09 (official agenda, 6 days away).
-- Launch window: earliest 2026-12-08, latest 2026-11-23; delivery 2026-12-07. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
+- Store takeaway: vaste commissie voor Volksgezondheid, Welzijn en Sport, Thu 17 Dec at 10:15; 2026Z27077
+- Key dates: introduced 2026-12-17; last recorded event 2026-12-17; next 2026-12-17 (official agenda, 14 days away).
+- Launch window: earliest 2026-12-08, latest 2026-12-01; delivery 2026-12-15. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `2026P20256`. Add a `bill_directions` line (direction with/against, why) to config/nl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc nl --confirm-direction 2026P20256 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Netherlands).
@@ -176,3 +176,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-03 tools/country_briefs.py drafted every cell
+- 2026-12-14 tools/country_briefs.py refreshed by the builder

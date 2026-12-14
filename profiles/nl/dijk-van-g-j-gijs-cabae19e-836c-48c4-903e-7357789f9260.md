@@ -17,12 +17,13 @@ Group spells, as the source dates them: PvdA (23 March 2017 to 14 February 2022)
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (436)
+## Votes on our ground (464)
 
-Recorded positions (5): “Niet deelgenomen” 3, “Tegen” 2.
-DERIVED positions (431, from the group's vote, X5; not recorded per member): “Voor” 338, “Tegen” 93.
-By area (every vote): abortion: “Voor” 48, “Tegen” 13, “Niet deelgenomen” 3; assisted dying: “Voor” 20, “Tegen” 1; gender medicine and children: “Voor” 17, “Tegen” 1; conversion practices: “Voor” 3; sex-based rights: “Voor” 51, “Tegen” 3; parental rights and education: “Voor” 46, “Tegen” 8; free speech and civil liberties: “Voor” 20, “Tegen” 14; religious freedom: “Voor” 37, “Tegen” 34; marriage and family: “Voor” 69, “Tegen” 16; surrogacy and embryology: “Voor” 7, “Tegen” 4; prostitution and trafficking: “Voor” 38, “Tegen” 5; organ donation: “Voor” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (6): “Niet deelgenomen” 3, “Tegen” 2, “Voor” 1.
+DERIVED positions (458, from the group's vote, X5; not recorded per member): “Voor” 363, “Tegen” 95.
+By area (every vote): abortion: “Voor” 57, “Tegen” 13, “Niet deelgenomen” 3; assisted dying: “Voor” 20, “Tegen” 1; gender medicine and children: “Voor” 18, “Tegen” 1; conversion practices: “Voor” 3; sex-based rights: “Voor” 54, “Tegen” 3; parental rights and education: “Voor” 48, “Tegen” 8; free speech and civil liberties: “Voor” 24, “Tegen” 16; religious freedom: “Voor” 39, “Tegen” 34; marriage and family: “Voor” 69, “Tegen” 16; surrogacy and embryology: “Voor” 7, “Tegen” 4; prostitution and trafficking: “Voor” 46, “Tegen” 5; organ donation: “Voor” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +50,7 @@ The latest 20:
 | 7 Dec 2021 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Westerveld en De Hoop over een openlijk statement van lhbti-solidariteit tijdens het WK voetbal in Qatar](https://www.tweedekamer.nl/zoeken?qry=2021Z22703) | sex-based rights, tier 2 |
 | 7 Dec 2021 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Beertema over universiteitsbestuurders verzoeken om de vrijheid van meningsuiting en wetenschapsbeoefening te waarborgen](https://www.tweedekamer.nl/zoeken?qry=2021Z22693) · their vote meant: voting no opposed a motion asking university boards to safeguard freedom of expression and of scientific research (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-416 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+444 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

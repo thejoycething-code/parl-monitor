@@ -6573,8 +6573,9 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 638334231,
+      "bytes": 641249857,
       "feeds": [
+        "attendance",
         "bills",
         "cl-senate-wayback",
         "consultation",
@@ -6596,10 +6597,19 @@
         "it-stenografici",
         "la",
         "member-intel",
+        "member-service",
         "members",
         "mx-gaceta",
         "mx-senate",
         "niassembly",
+        "nl-agenda",
+        "nl-chamber",
+        "nl-courts",
+        "nl-eerstekamer",
+        "nl-govdocs",
+        "nl-ministers",
+        "nl-petitions",
+        "nl-rollcalls",
         "pe-congress-roster",
         "pga",
         "pl-chamber",
@@ -6613,11 +6623,11 @@
         "undocs",
         "whatson"
       ],
-      "files": 18049,
-      "parts": 30,
+      "files": 18099,
+      "parts": 31,
       "published_by": "local",
-      "published_utc": "2026-12-14T21:39:37Z",
-      "sha256": "a84ce841f49705c4f885fb0369ea95ffcfcd409976e547d4f34ef6451bbade07"
+      "published_utc": "2026-12-14T21:43:38Z",
+      "sha256": "d6eb2591ed93305d149d45c0e1e11642454fef302fac4e7cdb2efe61f92d197e"
     },
     "captions": {
       "bytes": 2035476,

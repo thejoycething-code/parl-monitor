@@ -17,13 +17,13 @@ Group spells, as the source dates them: D66 (23 March 2017 to 30 March 2021); D6
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (613)
+## Votes on our ground (641)
 
-Recorded positions (8): “Tegen” 5, “Voor” 3.
-DERIVED positions (605, from the group's vote, X5; not recorded per member): “Voor” 357, “Tegen” 248.
-By area (every vote): abortion: “Voor” 46, “Tegen” 35; assisted dying: “Voor” 19, “Tegen” 7; gender medicine and children: “Voor” 15, “Tegen” 9; conversion practices: “Voor” 3; sex-based rights: “Voor” 50, “Tegen” 18; parental rights and education: “Voor” 57, “Tegen” 26; free speech and civil liberties: “Tegen” 41, “Voor” 29; religious freedom: “Tegen” 41, “Voor” 37; marriage and family: “Voor” 59, “Tegen” 45; surrogacy and embryology: “Voor” 12, “Tegen” 10; prostitution and trafficking: “Voor” 52, “Tegen” 29; organ donation: “Voor” 5, “Tegen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 0, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (9): “Tegen” 6, “Voor” 3.
+DERIVED positions (632, from the group's vote, X5; not recorded per member): “Voor” 377, “Tegen” 255.
+By area (every vote): abortion: “Voor” 49, “Tegen” 41; assisted dying: “Voor” 19, “Tegen” 7; gender medicine and children: “Voor” 16, “Tegen” 9; conversion practices: “Voor” 3; sex-based rights: “Voor” 53, “Tegen” 18; parental rights and education: “Voor” 59, “Tegen” 26; free speech and civil liberties: “Tegen” 44, “Voor” 32; religious freedom: “Tegen” 41, “Voor” 39; marriage and family: “Voor” 59, “Tegen” 45; surrogacy and embryology: “Voor” 12, “Tegen” 10; prostitution and trafficking: “Voor” 60, “Tegen” 29; organ donation: “Voor” 5, “Tegen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,14 +43,14 @@ The latest 20:
 | 27 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Tielen over bredere zorgprotocollen voor transgenderzorg aan jongeren](https://www.tweedekamer.nl/zoeken?qry=2024Z02607) · their vote meant: a Yes vote backed a motion asking for broader care protocols for transgender care given to young people (read by the free session judge) | gender medicine and children, sex-based rights, tier 1 |
 | 15 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van de leden Dobbe en Hirsch ter vervanging van nr. 13 over structureel extra middelen voor vrouwenrechten en gendergelijkheid;…](https://www.tweedekamer.nl/zoeken?qry=2024Z02432) | sex-based rights, tier 2 |
 | 15 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van het lid Bikker over extra middelen voor de aanpak Samen tegen mensenhandel; on: Vaststelling van de begrotingsstaten van het…](https://www.tweedekamer.nl/zoeken?qry=2024Z01887) · their vote meant: a Yes vote backed adding extra funding to the Together against Human Trafficking approach in the 2024 Justice and Security budget (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 13 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Ellian en Wilders over vanaf 2025 het budget van de DJI structureel met 2 miljoen euro verhogen voor de verbouwing van d…](https://www.tweedekamer.nl/zoeken?qry=2024Z02107) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Ellian en Wilders over vanaf 2025 het budget van de DJI…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Ellian en Wilders over vanaf 2025 het budget van de DJI structureel met 2 miljoen euro verhogen voor de verbouwing van d…](https://www.tweedekamer.nl/zoeken?qry=2024Z02107) · bill's areas · their vote meant: adopts a motion asking for a structural two million euro increase to the DJI budget from 2025 to renovate the TEBI (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 13 Feb 2024 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Nordkamp c.s. over een onderzoek naar versterking van de stabiliteit en weerbaarheid van de samenleving en de bestrijding…](https://www.tweedekamer.nl/zoeken?qry=2024Z01965) | free speech and civil liberties, tier 2 |
 | 6 Feb 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Ram over stoppen met het beleid van SDG 5-doel gendergelijkheid in combinatie- en ontwikkelingslanden](https://www.tweedekamer.nl/zoeken?qry=2024Z01534) | sex-based rights, tier 2 |
 | 30 Jan 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Diederik van Dijk en Bikker over redenen voor een abortus of een abortusverzoek registreren en deze informatie jaarlijks…](https://www.tweedekamer.nl/zoeken?qry=2024Z01175) · their vote meant: voting against the motion, so the reasons for abortions would not be recorded and published yearly in anonymised, aggregated form (read by the free session judge) | abortion, tier 1 |
 | 30 Jan 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over een advies van de Gezondheidsraad over in hoeverre de huidige benadering van genderbevestigende be…](https://www.tweedekamer.nl/zoeken?qry=2024Z01174) · their vote meant: voting against the motion, so the government would not be asked to seek Health Council advice on whether that treatment of minors fits the health law framework (read by the free session judge) | gender medicine and children, tier 1 |
 | 30 Jan 2024 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Bikker c.s. over een onafhankelijk onderzoek naar de oorzaken van de absolute en relatieve stijging van het aantal euthan…](https://www.tweedekamer.nl/zoeken?qry=2024Z01156) · their vote meant: voting against the motion, so no independent research into the causes of the rise in euthanasia cases would be requested (read by the free session judge) | assisted dying, tier 1 |
 
-593 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+621 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

@@ -15,7 +15,8 @@ Group spells, as the source dates them: CDA (27 July 2005 to 16 June 2010).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+- marriage and family (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-03-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
 
 ## Votes on our ground (6)
 
@@ -27,10 +28,10 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 13 Apr 2010 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie-Arib c.s. over instellen van een college perinatale zorg](https://www.tweedekamer.nl/zoeken?qry=2010Z06294) · bill's areas | abortion, tier 2 |
-| 9 Mar 2010 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Gewijzigd amendement van de leden Remkes en Van Gent ter vervanging van dat gedrukt onder nr. 22 over het gelijktrekken van de regelgeving…](https://www.tweedekamer.nl/zoeken?qry=2010Z03997) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 9 Mar 2010 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Gewijzigd amendement van de leden Remkes en Van Gent ter vervanging van dat gedrukt onder nr. 22 over het gelijktrekken van de regelgeving…](https://www.tweedekamer.nl/zoeken?qry=2010Z03997) · their vote meant: no meant rejecting that amended version, so the bill's euthanasia and assisted suicide rules stayed as they were (read by the free session judge) | assisted dying, tier 1 |
 | 9 Mar 2010 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Gewijzigd amendement van de leden Van Gent en Remkes ter vervanging van dat gedrukt onder nr. 14 over het gelijktrekken van de regelgeving…](https://www.tweedekamer.nl/zoeken?qry=2010Z03977) | marriage and family, tier 2 |
-| 18 Feb 2010 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie Yücel c.s. over een kabinetsreactie op het onderzoek van de Universiteit van Tilburg binnen vier weken](https://www.tweedekamer.nl/zoeken?qry=2010Z03447) · bill's areas · their vote meant: to adopt the motion “Motie: Motie Yücel c.s. over een kabinetsreactie op het onderzoek van de Universiteit van…” (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
-| 18 Feb 2010 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie Van Gerven c.s. over een spoedige invoering van een systeem van actieve donorregistratie](https://www.tweedekamer.nl/zoeken?qry=2010Z03442) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
+| 18 Feb 2010 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie Yücel c.s. over een kabinetsreactie op het onderzoek van de Universiteit van Tilburg binnen vier weken](https://www.tweedekamer.nl/zoeken?qry=2010Z03447) · bill's areas · their vote meant: voting Yes meant adopting the motion asking the cabinet to respond within four weeks to the Tilburg University study on organ donation evaluation (read by the free session judge) | organ donation, tier 1 |
+| 18 Feb 2010 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie Van Gerven c.s. over een spoedige invoering van een systeem van actieve donorregistratie](https://www.tweedekamer.nl/zoeken?qry=2010Z03442) · their vote meant: voting No meant rejecting that motion urging a swift introduction of active donor registration for organ donation (read by the free session judge) | organ donation, tier 1 |
 | 18 Feb 2010 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie-Smilde/Ortega-Martijn over voor 1 mei 2010 naar de Kamer sturen van het wetsvoorstel inzake meer flexibiliteit bij ouderschapsverlof](https://www.tweedekamer.nl/zoeken?qry=2010Z03303) | marriage and family, tier 2 |
 
 ## Notes

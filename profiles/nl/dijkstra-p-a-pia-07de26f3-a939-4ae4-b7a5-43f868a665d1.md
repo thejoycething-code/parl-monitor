@@ -17,12 +17,13 @@ Group spells, as the source dates them: D66 (17 June 2010 to 30 March 2021).
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (748)
+## Votes on our ground (782)
 
-Recorded positions (9): “Voor” 5, “Tegen” 4.
-DERIVED positions (739, from the group's vote, X5; not recorded per member): “Voor” 459, “Tegen” 280.
-By area (every vote): abortion: “Voor” 44, “Tegen” 24; assisted dying: “Voor” 37, “Tegen” 20; gender medicine and children: “Voor” 14, “Tegen” 3; conversion practices: “Voor” 3; sex-based rights: “Voor” 47, “Tegen” 14; parental rights and education: “Voor” 62, “Tegen” 24; free speech and civil liberties: “Voor” 54, “Tegen” 24; religious freedom: “Tegen” 64, “Voor” 53; marriage and family: “Voor” 83, “Tegen” 68; surrogacy and embryology: “Tegen” 8, “Voor” 4; prostitution and trafficking: “Voor” 74, “Tegen” 40; organ donation: “Voor” 15, “Tegen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+Recorded positions (10): “Tegen” 5, “Voor” 5.
+DERIVED positions (772, from the group's vote, X5; not recorded per member): “Voor” 482, “Tegen” 290.
+By area (every vote): abortion: “Voor” 47, “Tegen” 30; assisted dying: “Voor” 38, “Tegen” 20; gender medicine and children: “Voor” 15, “Tegen” 3; conversion practices: “Voor” 3; sex-based rights: “Voor” 50, “Tegen” 14; parental rights and education: “Voor” 64, “Tegen” 26; free speech and civil liberties: “Voor” 59, “Tegen” 27; religious freedom: “Tegen” 64, “Voor” 56; marriage and family: “Voor” 83, “Tegen” 68; surrogacy and embryology: “Tegen” 8, “Voor” 4; prostitution and trafficking: “Voor” 82, “Tegen” 41; organ donation: “Voor” 15, “Tegen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -30,7 +31,7 @@ The latest 20:
 |---|---|---|---|---|
 | 10 Mar 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Kuzu en Azarkan over Nederlandse moslims gedurende de Ramadan in staat stellen het gebed te verrichten in de moskee als…](https://www.tweedekamer.nl/zoeken?qry=2021Z04435) | religious freedom, tier 2 |
 | 10 Mar 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van het lid Dik-Faber over informeren van wensouders over de consequenties van het gebruik van buitenlandse donoren (t.v.v…](https://www.tweedekamer.nl/zoeken?qry=2021Z04417) · bill's areas | abortion, tier 2 |
-| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Van den Hul en Bergkamp over nader onderzoek naar factoren, risicogroepen, daderkenmerken en verhalen van slachtoffers v…](https://www.tweedekamer.nl/zoeken?qry=2021Z03884) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van de leden Van den Hul en Bergkamp over nader onderzoek naar factoren…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Van den Hul en Bergkamp over nader onderzoek naar factoren, risicogroepen, daderkenmerken en verhalen van slachtoffers v…](https://www.tweedekamer.nl/zoeken?qry=2021Z03884) · bill's areas · their vote meant: voting Yes adopted a motion asking for further research into causes, risk groups, perpetrator traits and victims' accounts of domestic violence (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Laan-Geselschap over ruimte die bestaat voor experimenten met andere vormen van bekostiging onder…](https://www.tweedekamer.nl/zoeken?qry=2021Z03851) · bill's areas | abortion, tier 2 |
 | 25 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Stoffer en Van der Graaf over de lessen uit het onderzoek naar misstanden rond adoptie ook ter harte te nemen bij nieuwe…](https://www.tweedekamer.nl/zoeken?qry=2021Z03822) | abortion, marriage and family, tier 2 |
 | 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Laan-Geselschap en Tellegen over onderzoeken of prenatale screening aangemerkt kan worden als reguliere medische zorg](https://www.tweedekamer.nl/zoeken?qry=2021Z03820) | abortion, tier 2 |
@@ -44,12 +45,12 @@ The latest 20:
 | 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Kuiken over anticonceptie opnemen in het basispakket](https://www.tweedekamer.nl/zoeken?qry=2021Z03810) | abortion, tier 2 |
 | 25 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Gerven over per direct een actieteam inschakelen voor het probleem van de wachttijden in de transgenderzorg](https://www.tweedekamer.nl/zoeken?qry=2021Z03809) · their vote meant: voting no opposed setting up an immediate action team to tackle waiting times in transgender care (read by the free session judge) | gender medicine and children, sex-based rights, tier 1 |
 | 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Gerven over met kinderartsen in gesprek gaan over de wachttijden in de transgenderzorg](https://www.tweedekamer.nl/zoeken?qry=2021Z03808) · their vote meant: voting yes backed a motion asking the government to talk with paediatricians about waiting times in transgender care (read by the free session judge) | gender medicine and children, sex-based rights, tier 1 |
-| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Bergkamp over in gesprek gaan met de VNG over jongeren met genderissues](https://www.tweedekamer.nl/zoeken?qry=2021Z03806) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Bergkamp over in gesprek gaan met de VNG over jongeren met…” (by rule, from the vote's wording and the bill) | gender medicine and children, sex-based rights, tier 1 |
+| 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Bergkamp over in gesprek gaan met de VNG over jongeren met genderissues](https://www.tweedekamer.nl/zoeken?qry=2021Z03806) · bill's areas · their vote meant: voting Yes adopted a motion asking the government to talk with the VNG, the association of Dutch municipalities, about young people with gender issues (read by the free session judge) | gender medicine and children, sex-based rights, tier 1 |
 | 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Bergkamp over evaluatie van de Kwaliteitsstandaard Transgenderzorg Somatisch](https://www.tweedekamer.nl/zoeken?qry=2021Z03804) · their vote meant: voting yes backed a motion asking for an evaluation of the quality standard for somatic transgender care (read by the free session judge) | gender medicine and children, sex-based rights, tier 1 |
 | 25 Feb 2021 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Van den Berge over vervolgonderzoek naar voor- en nadelen van invoering van eenvoudige adoptie (t…](https://www.tweedekamer.nl/zoeken?qry=2021Z03535) | marriage and family, tier 2 |
 | 11 Feb 2021 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Van Toorenburg c.s. over verlagen van de drempel voor grootouders om tot omgang te kunnen verzoeken](https://www.tweedekamer.nl/zoeken?qry=2021Z03019) · bill's areas | marriage and family, tier 2 |
 
-728 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+762 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

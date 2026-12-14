@@ -15,16 +15,23 @@ Group spells, as the source dates them: PvdA (17 May 1994 to 21 February 2007); 
 
 ## 5CA placement
 
+- abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-12-19; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-12-19; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-05-16; weak (automatic verdict, not signed off)).
+- marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-04-24; weak (automatic verdict, not signed off)).
+- parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-04-11; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-07-05; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-05-22; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (166)
+## Votes on our ground (173)
 
 Recorded positions (5): “Voor” 3, “Tegen” 2.
-DERIVED positions (161, from the group's vote, X5; not recorded per member): “Voor” 124, “Tegen” 37.
-By area (every vote): abortion: “Voor” 6, “Tegen” 3; assisted dying: “Voor” 14, “Tegen” 3; sex-based rights: “Voor” 12; parental rights and education: “Voor” 17, “Tegen” 5; free speech and civil liberties: “Tegen” 6, “Voor” 5; religious freedom: “Voor” 16, “Tegen” 9; marriage and family: “Voor” 12, “Tegen” 9; surrogacy and embryology: “Voor” 2; prostitution and trafficking: “Voor” 46, “Tegen” 5.
+DERIVED positions (168, from the group's vote, X5; not recorded per member): “Voor” 130, “Tegen” 38.
+By area (every vote): abortion: “Voor” 9, “Tegen” 3; assisted dying: “Voor” 14, “Tegen” 3; sex-based rights: “Voor” 12; parental rights and education: “Voor” 17, “Tegen” 5; free speech and civil liberties: “Tegen” 7, “Voor” 6; religious freedom: “Voor” 16, “Tegen” 9; marriage and family: “Voor” 12, “Tegen” 9; surrogacy and embryology: “Voor” 2; prostitution and trafficking: “Voor” 48, “Tegen” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -32,14 +39,14 @@ The latest 20:
 |---|---|---|---|---|
 | 22 May 2018 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Van Nispen over een onafhankelijk centraal meldpunt](https://www.tweedekamer.nl/zoeken?qry=2018Z08907) · bill's areas | prostitution and trafficking, tier 2 |
 | 22 May 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Diertens c.s. over uitwisselen van kennis en meldingen](https://www.tweedekamer.nl/zoeken?qry=2018Z08906) · bill's areas | prostitution and trafficking, tier 2 |
-| 22 May 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Voordewind c.s. over het bevorderen van godsdienstvrijheid](https://www.tweedekamer.nl/zoeken?qry=2018Z08793) · their vote meant: to adopt the motion “Motie: Motie van het lid Voordewind c.s. over het bevorderen van godsdienstvrijheid” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 22 May 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Voordewind c.s. over het bevorderen van godsdienstvrijheid](https://www.tweedekamer.nl/zoeken?qry=2018Z08793) · their vote meant: a Yes vote backed a motion calling for the promotion of freedom of religion (read by the free session judge) | religious freedom, tier 1 |
 | 16 May 2018 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Gewijzigde motie van het lid Leijten over schendingen van persvrijheid binnen de Europese Unie aan de kaak stellen (t.v.v. 21501-20, nr. 13…](https://www.tweedekamer.nl/zoeken?qry=2018Z08880) | free speech and civil liberties, tier 2 |
 | 26 Apr 2018 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Gewijzigd amendement van de leden Bisschop en Futselaar ter vervanging van nr. 10 over het recht op kinderbijslag ten aanzien van minderjar…](https://www.tweedekamer.nl/zoeken?qry=2018Z07863) | marriage and family, tier 2 |
 | 24 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Van den Hul en Özütok over stimuleren van ouderschapsverlof bij mannen](https://www.tweedekamer.nl/zoeken?qry=2018Z07511) | marriage and family, tier 2 |
-| 24 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Jasper van Dijk over aandacht op scholen voor kerndoelen seksuele diversiteit](https://www.tweedekamer.nl/zoeken?qry=2018Z07477) · their vote meant: to adopt the motion “Motie: Motie van het lid Jasper van Dijk over aandacht op scholen voor kerndoelen…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 24 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Jasper van Dijk over aandacht op scholen voor kerndoelen seksuele diversiteit](https://www.tweedekamer.nl/zoeken?qry=2018Z07477) · their vote meant: voting yes adopted the motion asking schools to give attention to the core objectives on sexual diversity (read by the free session judge) | parental rights and education, tier 1 |
 | 24 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Van den Hul en Jasper van Dijk over lhbti-acceptatie op school bevorderen](https://www.tweedekamer.nl/zoeken?qry=2018Z07473) | sex-based rights, tier 2 |
 | 24 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Van den Hul en Sjoerdsma over een actieplan Aanpak geweld tegen lhbti's](https://www.tweedekamer.nl/zoeken?qry=2018Z07472) | sex-based rights, tier 2 |
-| 24 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Van den Hul over de verankering van vaardigheden rondom seksuele vorming](https://www.tweedekamer.nl/zoeken?qry=2018Z07471) · their vote meant: to adopt the motion “Motie: Motie van het lid Van den Hul over de verankering van vaardigheden rondom seksuele…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 24 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Van den Hul over de verankering van vaardigheden rondom seksuele vorming](https://www.tweedekamer.nl/zoeken?qry=2018Z07471) · their vote meant: a Yes vote backed a motion to embed skills relating to sexual education firmly in teaching (read by the free session judge) | parental rights and education, tier 1 |
 | 17 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Buitenweg over wijzigingen van de beleidsregel over de bewaartermijn](https://www.tweedekamer.nl/zoeken?qry=2018Z06646) · bill's areas | free speech and civil liberties, tier 2 |
 | 17 Apr 2018 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Martin Bosma over de Wiv 2017 niet laten ingaan voordat de wijzigingswet is voorgelegd aan de Tweede Kamer](https://www.tweedekamer.nl/zoeken?qry=2018Z06644) | free speech and civil liberties, tier 2 |
 | 17 Apr 2018 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Van Raak en Arissen over een voorstel waarin de sleepnetfunctie uit de wet wordt gehaald](https://www.tweedekamer.nl/zoeken?qry=2018Z06643) · bill's areas | free speech and civil liberties, tier 2 |
@@ -47,11 +54,11 @@ The latest 20:
 | 10 Apr 2018 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid De Graaf over vervolging van de in België als staatsgevaarlijk aangemerkte imam](https://www.tweedekamer.nl/zoeken?qry=2018Z06062) | religious freedom, tier 2 |
 | 3 Apr 2018 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Beertema over burgerschapsonderwijs niet langer vrijblijvend laten zijn](https://www.tweedekamer.nl/zoeken?qry=2018Z05855) | parental rights and education, tier 2 |
 | 3 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Kuiken en Van Nispen over onderzoeken of er signalen zijn dat religieuze organisaties bij ernstige strafbare feiten inte…](https://www.tweedekamer.nl/zoeken?qry=2018Z05511) | religious freedom, tier 2 |
+| 3 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Groothuizen c.s. over verruiming van de aangifteplicht](https://www.tweedekamer.nl/zoeken?qry=2018Z05506) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Groothuizen c.s. over verruiming van de aangifteplicht” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 3 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Van Nispen c.s. over het EOKM kinderporno laten opsporen](https://www.tweedekamer.nl/zoeken?qry=2018Z05502) | prostitution and trafficking, tier 2 |
-| 6 Mar 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Jasper van Dijk over uitbreiding van het aantal zedenrechercheurs](https://www.tweedekamer.nl/zoeken?qry=2018Z03325) · bill's areas | prostitution and trafficking, tier 2 |
-| 6 Mar 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Van Toorenburg en Sjoerdsma over een landelijke gedragscode voor bedrijven](https://www.tweedekamer.nl/zoeken?qry=2018Z03324) · bill's areas | prostitution and trafficking, tier 2 |
+| 3 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Kuiken over informatie uit Bibob-onderzoeken](https://www.tweedekamer.nl/zoeken?qry=2018Z05187) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Kuiken over informatie uit Bibob-onderzoeken” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
-146 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+153 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (7)
 

@@ -35,13 +35,13 @@ Political Impact: a named deciding body and a key date in the record.
 
 What: Uitbreiding mandaat Nationaal Rapporteur Mensenhandel en Seksueel Geweld Tegen Kinderen naar de BES eilanden. Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-12-16). What's next: on the agenda of the Tweede Kamer on 2026-12-16. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 381 with us, 26 against, 259 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 513 with us, 56 against, 103 undecided or with no record (Tweede Kamer). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Uitbreiding mandaat Nationaal Rapporteur Mensenhandel en Seksueel Geweld Tegen Kinderen naar de BES eilanden (2026P19685)
 - Who: [CAMPAIGNER: who brought it]; Tweede Kamer
 - Stage: Gepland (2026-12-16)
 - Next date: 2026-12-16
-- 5CA summary: 381 with us, 26 against, 259 undecided or with no record (Tweede Kamer).
+- 5CA summary: 513 with us, 56 against, 103 undecided or with no record (Tweede Kamer).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Tweede Kamer (Kamerleden).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 662; allies (++): 0; firm opponents (--): 4, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 667; allies (++): 0; firm opponents (--): 5, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 662; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 381 with us, 26 against, 259 undecided or with no record (Tweede Kamer).
+1. **Vote arithmetic:** 513 with us, 56 against, 103 undecided or with no record (Tweede Kamer).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -155,7 +155,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Tweede Kamer): ++ x0  + x381  0 x259  - x22  -- x4. Targets (Y): 662. The sheet is beside this file: nl-uitbreiding-mandaat-nationaal-rapporteur-mensenh-2026p19685-5ca.csv.
+Five Column Analysis (Tweede Kamer): ++ x0  + x513  0 x103  - x51  -- x5. Targets (Y): 667. The sheet is beside this file: nl-uitbreiding-mandaat-nationaal-rapporteur-mensenh-2026p19685-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -170,7 +170,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-12-08, latest 2026-11-30; delivery 2026-12-14. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
 - SIGN-OFF: no bill direction on file for `2026P19685`. Add a `bill_directions` line (direction with/against, why) to config/nl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc nl --confirm-direction 2026P19685 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: tk prostitution and trafficking, from CONFIRMED readings only. Readings for area 12: 29 signed, 174 unsigned; 50 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: tk prostitution and trafficking, from CONFIRMED readings only. Readings for area 12: 29 signed, 191 unsigned; 88 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Netherlands).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -178,3 +178,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-03 tools/country_briefs.py drafted every cell
+- 2026-12-14 tools/country_briefs.py refreshed by the builder

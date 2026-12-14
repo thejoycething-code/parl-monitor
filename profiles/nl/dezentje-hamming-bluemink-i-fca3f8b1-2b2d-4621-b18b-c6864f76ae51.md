@@ -15,7 +15,14 @@ Group spells, as the source dates them: VVD (3 June 2003 to 8 November 2011).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
+- abortion (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-23; weak (automatic verdict, not signed off)).
+- assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-28; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-21; weak (automatic verdict, not signed off)).
+- marriage and family (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-09-22; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-05-24; weak (automatic verdict, not signed off)).
+- religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-28; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/nl-5ca-*.csv).
 
 ## Votes on our ground (94)
 
@@ -23,6 +30,7 @@ Recorded positions (4): “Tegen” 2, “Voor” 2.
 DERIVED positions (90, from the group's vote, X5; not recorded per member): “Tegen” 54, “Voor” 36.
 By area (every vote): abortion: “Tegen” 3, “Voor” 1; assisted dying: “Tegen” 10, “Voor” 3; sex-based rights: “Tegen” 6, “Voor” 1; parental rights and education: “Voor” 9, “Tegen” 5; free speech and civil liberties: “Tegen” 3; religious freedom: “Tegen” 6, “Voor” 4; marriage and family: “Tegen” 8, “Voor” 7; surrogacy and embryology: “Tegen” 1; prostitution and trafficking: “Tegen” 14, “Voor” 14; organ donation: “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +51,7 @@ The latest 20:
 | 30 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie-Heijnen/Schouw over een verzoek aan het bestuur van de SGP](https://www.tweedekamer.nl/zoeken?qry=2011Z14579) · bill's areas | sex-based rights, tier 2 |
 | 30 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Heijnen en Schouw over inwinnen van nadere informatie (herdruk)](https://www.tweedekamer.nl/zoeken?qry=2011Z14578) · bill's areas | sex-based rights, tier 2 |
 | 30 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie-Heijnen/Schouw over gestand doen van de uitspraak](https://www.tweedekamer.nl/zoeken?qry=2011Z14577) · bill's areas | sex-based rights, tier 2 |
-| 28 Jun 2011 | Voor | VVD (at the vote) | [Amendement van het lid Van Veldhoven c.s ter vervanging van nr. 18 over het door middel van een door de minister te verlenen ontheffing toe…](https://www.tweedekamer.nl/zoeken?qry=2011Z14216) | religious freedom, tier 2 |
+| 28 Jun 2011 | Voor | VVD (at the vote) | [Amendement van het lid Van Veldhoven c.s ter vervanging van nr. 18 over het door middel van een door de minister te verlenen ontheffing toe…](https://www.tweedekamer.nl/zoeken?qry=2011Z14216) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 28 Jun 2011 | Tegen | VVD (at the vote) | [Gewijzigd amendement van het lid Ormel c.s. ter vervanging van nr. 11 over het invoeren van een vergunningplicht voor het ritueel slachten…](https://www.tweedekamer.nl/zoeken?qry=2011Z14183) | religious freedom, tier 2 |
 | 28 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Gew. motie Wolbert/Dijkstra over hospices en bijna-thuishuizen (t.v.v. 29509-39)](https://www.tweedekamer.nl/zoeken?qry=2011Z14086) | assisted dying, tier 2 |
 | 28 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie-Van Dam c.s. over extra maatregelen voor dierenwelzijn](https://www.tweedekamer.nl/zoeken?qry=2011Z13713) · bill's areas | religious freedom, tier 2 |
