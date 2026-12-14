@@ -6573,20 +6573,32 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 3434926,
+      "bytes": 293296470,
       "feeds": [
         "bills",
+        "cl-senate-wayback",
+        "division",
+        "fr-chamber",
+        "hn-chamber",
+        "hr-transcripts",
+        "igov",
+        "it-senato-dump",
+        "it-stenografici",
+        "la",
         "members",
         "mx-senate",
         "pe-congress-roster",
+        "pga",
+        "pl-chamber",
         "scotland",
+        "uncal",
+        "undocs",
         "whatson"
       ],
-      "files": 455,
-      "parts": 5,
+      "files": 8667,
       "published_by": "local",
-      "published_utc": "2026-12-14T04:14:54Z",
-      "sha256": "21bc9a22bf35a11a2c8cccea4fed9c500800091630857e874db8d17b2a288111"
+      "published_utc": "2026-12-14T08:34:18Z",
+      "sha256": "94d0a7bc341d1a3108e59843c66ed1e457d4a8ca3d29968a65219aa0c0071dc1"
     },
     "captions": {
       "bytes": 2035476,
