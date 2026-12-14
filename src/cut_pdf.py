@@ -66,3 +66,26 @@ def mend(raw):
         out.write(b"%d 1\n%010d 00000 n \n" % (n, at[n]))
     out.write(b"trailer\n<</Size %d/Root %d 0 R>>\nstartxref\n%d\n%%%%EOF\n" % (root + 2, root, xref))
     return out.getvalue(), len(pages)
+
+
+def mend_whole(raw):
+    """The mended PDF, only when the cut lost no page: the file's one page tree lists exactly the pages that arrived,
+    in that order, and everything those pages use (text, fonts) arrived too. None otherwise."""
+    objects = _objects(raw)
+    heads = {n: body.split(b"stream")[0] for n, body in objects.items()}
+    trees = [h for h in heads.values() if re.search(rb"/Type\s*/Pages\b", h)]
+    pages = [n for n, h in heads.items() if _PAGE.search(h)]
+    kids = re.search(rb"/Kids\s*\[([^\]]*)\]", trees[0]) if len(trees) == 1 else None
+    if not pages or not kids or [int(n) for n in re.findall(rb"(\d+) 0 R", kids.group(1))] != pages:
+        return None
+    todo, seen = list(pages), set()
+    while todo:
+        n = todo.pop()
+        if n in seen:
+            continue
+        seen.add(n)
+        if n not in heads:
+            return None
+        if n in pages or not re.search(rb"/Type\s*/(?:Pages|Catalog|StructElem|StructTreeRoot)\b", heads[n]):
+            todo += [int(x) for x in re.findall(rb"(?<!\d)(\d+) 0 R", heads[n])]
+    return mend(raw)[0]
