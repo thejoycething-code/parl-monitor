@@ -60,8 +60,12 @@ class ScopeTests(unittest.TestCase):
         self.assertTrue(rg.scope_refusal("https://nrsr.sk/web/"))
         self.assertTrue(rg.scope_refusal("https://WWW.NRSR.SK/robots.txt"))
 
+    def test_the_video_archive_is_held_to_the_scope_too(self):
+        # 14 December 2026 (KNR-REINF-5875/2026): no automated reading of the
+        # NR SR's web pages, no exceptions; tv.nrsr.sk was never fetched.
+        self.assertTrue(rg.scope_refusal("https://tv.nrsr.sk/archiv/schodza/9/61"))
+
     def test_other_hosts_are_not_governed(self):
-        self.assertIsNone(rg.scope_refusal("https://tv.nrsr.sk/archiv/schodza/9/61"))
         self.assertIsNone(rg.scope_refusal("https://api-gateway.slov-lex.sk/internal/x"))
 
     def test_the_grant_is_recorded(self):

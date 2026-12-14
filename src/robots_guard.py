@@ -424,9 +424,12 @@ OWNER_SCOPES = (
     # BunkerWeb bot check. On 21 October 2026 Radim Fajkus, the Kancelária
     # NR SR's ICT director, wrote that automated access would be permitted to
     # the /opendata/ section only. Any scheme (the site sends some https URLs
-    # to plain http). tv.nrsr.sk is another host and not covered.
+    # to plain http). On 14 December 2026 (KNR-REINF-5875/2026) the Kancelária
+    # refused any automated reading of its web pages, even slow, with no
+    # exceptions, and pointed to the open data: tv.nrsr.sk (its video archive,
+    # never fetched) is held to the same scope so nothing on it is ever asked.
     Scope(
-        ("www.nrsr.sk", "nrsr.sk"),
+        ("www.nrsr.sk", "nrsr.sk", "tv.nrsr.sk"),
         ("/opendata/",),
         "Kancelária Národnej rady SR: Radim Fajkus, ICT director (Radim.Fajkus@nrsr.sk)",
         "2026-10-21",
