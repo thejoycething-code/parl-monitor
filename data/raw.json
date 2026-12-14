@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 861910723,
+      "bytes": 971291409,
       "feeds": [
         "attendance",
         "bills",
@@ -6622,16 +6622,17 @@
         "scotland",
         "sd-speeches",
         "si",
+        "sv-rollcalls",
         "uk-courts",
         "uncal",
         "undocs",
         "whatson"
       ],
-      "files": 19315,
-      "parts": 6,
+      "files": 22999,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-14T22:25:17Z",
-      "sha256": "30d39b96a477e1444abd5aa09509bbb9d9be224c333dd8bd4bd2ee3bf077f1e3"
+      "published_utc": "2026-12-14T22:28:52Z",
+      "sha256": "50d2b33dce13bc940d269f516550c9e2a29dd78a5f4f6d3c3ef554dda23a989d"
     },
     "captions": {
       "bytes": 2035476,
