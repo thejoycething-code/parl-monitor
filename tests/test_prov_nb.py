@@ -534,6 +534,30 @@ class PartyTests(unittest.TestCase):
         self.assertEqual(r.party_at("blaine-higgs", DATE, 60), "Progressive Conservative Party of New Brunswick")
         self.assertIsNone(r.party_at("dominic-cardy", DATE, 60))      # PC the day before, Independent after
 
+    def test_a_list_in_a_file_cut_inside_its_index_is_read(self):
+        """30 October 2026 is served cut inside its closing cross-reference
+        table, every page before it whole."""
+        from tests.test_prov_nb_rebuild import pdf
+        body, whole = pdf("(The House adjourned at 6 p.m.)")
+        url = "https://www.legnb.ca/content/house_business/60/2/hansard/x.pdf"
+        listing = '<ul><a href="{0}">June 15, 2023</a></ul>'.format(url)
+        saved, seen = nb.pdf_text, []
+
+        def fake(raw, pages=None):
+            seen.append(b"%%EOF" in raw[-64:])
+            return saved(raw, pages=pages) + "\n=====PAGE\n" + fx("nb_hansard_members_230615.txt")
+        for raw, want in ((whole[:len(body) + 2000], 1), (body[:len(body) // 2], 0)):
+            conn = conn_602()
+            ctx = Context(conn, _Client({"https://www.legnb.ca/robots.txt": "User-agent: *\nDisallow:\n",
+                                         nb.HANSARD.format(60, 2): listing, url: raw}), "nb", log=lambda *a: None)
+            nb.pdf_text = fake
+            try:
+                n = nb.fetch_party_lists(ctx, 60, 2, pn.Resolver.from_conn(conn, "nb"), {DATE})
+            finally:
+                nb.pdf_text = saved
+            self.assertEqual(n, want)
+        self.assertEqual(seen, [True, False])
+
     def test_a_day_with_no_hansard_listed_is_a_gap_and_no_party(self):
         conn = conn_602()
         other = "https://www.legnb.ca/content/house_business/60/2/hansard/x.pdf"

@@ -1048,7 +1048,10 @@ def fetch_party_lists(ctx, legislature, session, resolver, dates):
         if raw is None:
             return False
         try:
-            parsed = parse_member_list(pdf_text(raw, pages=range(10)))
+            # A file cut inside its closing cross-reference table has every
+            # page whole (30 October 2026): the table is rebuilt, as the
+            # speech reader does. Cut anywhere else, it stays unread.
+            parsed = parse_member_list(pdf_text(rebuild_cut_xref(raw) or raw, pages=range(10)))
         except Unreadable as exc:
             ctx.gap("nb {0}: Hansard {1}: {2}; no member list read".format(date, url, exc))
             return False
