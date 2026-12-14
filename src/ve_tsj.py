@@ -103,7 +103,7 @@ def read(raw):
     """{'opening', 'decision', 'judge'} of a ruling's page, or None when it is no ruling."""
     text = plain(decode(raw))
     start = re.search(r"Ponente\s*:?\s*", text[:1500], re.I)
-    if len(text) < 600 or not start and "Sala Constitucional" not in text:
+    if len(text) < 600 or not start and "sala constitucional" not in text.lower():
         return None
     judge, body = "", text[start.end():] if start else text
     m = OPENS.search(body[:260])

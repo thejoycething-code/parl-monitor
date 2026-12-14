@@ -129,7 +129,7 @@ Sala Constitucional's rulings of 2000 to 2026 (historico.tsj.gob.ve/decisiones/s
 a part, never the whole, so never a count of the Court's output. tools/ve_rulings.py reads them into `ve_rulings`
 (src/ve_tsj.py): the opening and the operative words are classified, never the reasoning, and private people's
 identity numbers are left out. The Latam monthly reads new captures; jobs/ve-rulings-backfill.sh reads the rest.
-Of 84 rulings sampled, about one in six was on our ground, most of them family cases and none yet checked by hand; the
+Of 84 rulings sampled, about one in six was on our ground, most of them by naming the children's act and none yet checked by hand; the
 operative words were found in 80. The Sala Plena's captures
 (24) are not read.
 
