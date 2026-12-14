@@ -148,6 +148,27 @@ class RunTests(unittest.TestCase):
         pc.process(run, "diario/b", "2016-06-14", "13.ª Sesión", "https://x", [], {})
         self.assertTrue(run.only_permanent_gaps())
 
+    def test_a_speaker_before_the_rosters(self):
+        form = ('<select name="word3"><option>ALVA ORLANDINI JAVIER<option>CACERES VELASQUEZ ROGER'
+                '<option>CACERES VELASQUEZ PEDRO</select>')
+        asked = []
+        run = cs.Run("pe", self.conn, SimpleNamespace(get_bytes=lambda u, *a, **k: asked.append(u) or form.encode()),
+                     "2026-12-14", "1995-08-01", None, cs.load_taxonomies("pe"), log=lambda *_: None)
+        run.until = "1996-12-31"
+        early = pc.early_rosters(run)
+        self.assertEqual((list(early), len(asked)), (["1995-2000"], 1))
+        self.assertIsNone(pc.resolve_early("CÁCERES VELÁSQUEZ", "1996-10-03", early))       # two of them
+        self.assertEqual(pc.resolve_early("CÁCERES VELÁSQUEZ, Róger", "1996-10-03", early)[1],
+                         "CACERES VELASQUEZ, ROGER")
+        self.assertIsNone(pc.resolve_early("ALVA ORLANDINI", "1994-10-03", early))
+        rolls = dict(pc.rosters(self.conn), early=early)
+        pc.process(run, "d", "1996-10-03", "11.ª A Sesión", "https://x",
+                   [{"label": "ALVA ORLANDINI", "bracket": "CODE-AP", "role": "member", "text": "El aborto es un crimen."}],
+                   rolls)
+        row = self.conn.execute("SELECT s.speaker, m.name, m.period FROM pe_speeches s JOIN pe_members m "
+                                "ON m.member_key = s.person_id").fetchone()
+        self.assertEqual(tuple(row), ("Javier Alva Orlandini", "Alva Orlandini, Javier", "1995-2000"))
+
     def test_the_two_chambers(self):
         page = ('<tr><td>12/12/2026</td><td><a href="https://s/2026/12/16_ctt_12.dic_.2026Senado.pdf">x</a></td></tr>'
                 '<tr><td data-search="02/12/2026">02/12/2026</td><td><span class="snp26-sesion-texto">Sesión del '
