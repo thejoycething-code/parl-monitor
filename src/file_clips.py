@@ -2196,6 +2196,8 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
            "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
            "settings": settings(cc, cfg), "date": last.isoformat(),
            "link": uv.mt_page(url) if mod is uv and cc in uv.MT_FLOOR else url}
+    if mod is uv and cc == "us-nc-house":       # the House's own sound, not its YouTube
+        req["settings"]["post_credit"] = "Audio: " + house
     req["found"] = "%s in the %s, %s, %s to %s into the %s%s" % (
         name, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
         ("sitting" if mod is av else "session") if len(parts) == 1

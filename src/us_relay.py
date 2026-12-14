@@ -155,7 +155,8 @@ def sound_picture(url, lo, hi, out_path, ffmpeg="ffmpeg"):
     return [ffmpeg, "-v", "error", "-y", "-user_agent", user_agent(), "-ss", "%.3f" % lo, "-t", "%.3f" % (hi - lo),
             "-i", url, "-filter_complex",
             "color=c=0x14213d:s=1280x720:r=25[bg];[0:a]aformat=channel_layouts=mono,"
-            "showwaves=s=1280x240:mode=cline:rate=25:colors=0x8fa3c8[w];[bg][w]overlay=0:240:shortest=1[v]",
+            "showwaves=s=1280x320:mode=cline:rate=25:scale=cbrt:draw=full:colors=white,format=rgba,"
+            "colorkey=black:0.1:0[w];[bg][w]overlay=0:200:shortest=1[v]",
             "-map", "[v]", "-map", "0:a", "-t", "%.3f" % (hi - lo), "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out_path]
 

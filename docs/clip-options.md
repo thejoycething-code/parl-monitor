@@ -914,7 +914,18 @@ Tor exit and the MP4 itself from a US exit, with no challenge (a country rule), 
 cut of the same session was made through it on the Air. Without GEO_PROXY_US the answer is in words, as before.
 Not reachable on 8 December 2026: Idaho's media archive and insession.idaho.gov (time out from the
 laptop and the Mini), CT-N's library feed (empty without a browser's referrer, not sent), ncleg.gov's audio and
-video (403); South Dakota publishes floor audio only, and Alabama live streams only.
+video (403; the House's sound since 14 December 2026, below); South Dakota publishes floor audio only, and Alabama live streams only.
+
+## North Carolina's House from its sound archive (14 December 2026)
+
+The House keeps an MP3 of every sitting since January 2009 (www.ncleg.gov/AudioArchives, a folder a year, the files on
+webservices.ncleg.gov). Its YouTube channel keeps only the last session or two, and nothing of the Senate. The site is
+refused to the UK by place (docs/geo-routes.md), so a GitHub runner reads the list, the sound (a 2 h 29 min sitting in
+90 seconds) and the cut. "clip Sarah Crawford in the North Carolina House on 2 July": within three weeks of the
+sitting YouTube is tried first, for its picture. The clip has no picture of the House: it shows the sound's waveform,
+and the reply says so. The chair names county and member ("the lady from Wake, Representative Crawford"), so the
+member's county settles a misheard name (src/us_places.py): 16 of the 17 calls in an hour of 2 July 2026 went to one
+member. Counties are of today's districts, so before 2025 the name alone decides. The Senate has a live stream only.
 
 ## Baden-Württemberg from the Landtag's Mediathek (8 December 2026)
 
