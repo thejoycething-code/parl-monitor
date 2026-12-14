@@ -1,0 +1,16 @@
+KNR-REINF-5875/2026 (our FOI-F-2026-001), Kancelária NR SR, Ing. Barbora Andiľová.
+Answer emailed 14 December 2026 07:42 UTC to Chris (Gmail message 1a27381187070336,
+label FOI). Seven PDFs, the vote pages "Hlasovanie podľa klubov" saved to PDF on
+9 December 2026. Stored here under the voting_id; the names as attached:
+
+58507.pdf  58507_tlac 1449_10112026.pdf  meeting 61 vote 267, 10 Nov 2026
+58530.pdf  58530_tlac 1439_11112026.pdf  meeting 61 vote 290, 11 Nov 2026
+58544.pdf  58544_tlac 1349_18112026.pdf  meeting 61 vote 304, 18 Nov 2026
+58545.pdf  58545_tlac 1354_18112026.pdf  meeting 61 vote 305, 18 Nov 2026
+58547.pdf  58547_tlac 1357_18112026.pdf  meeting 61 vote 307, 18 Nov 2026
+58550.pdf  58550_tlac 1424_18112026.pdf  meeting 61 vote 310, 18 Nov 2026
+58553.pdf  58553_tlac 1430_18112026.pdf  meeting 61 vote 313, 18 Nov 2026
+
+Same answer, point 2: no automated reading of www.nrsr.sk's web pages, even slow,
+no exceptions; use the open data (data.slovensko.sk, whose distributions are
+www.nrsr.sk/opendata/); expanded open data with individual votes planned Q1 2027.
