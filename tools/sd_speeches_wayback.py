@@ -253,8 +253,7 @@ def parse_rop_votes(page):
             cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)
             heads = [_side(c) for c in cells]
             if any(heads):
-                sides = heads
-                continue
+                sides = heads       # a header cell can carry the first name too ("...abstained:Black, Peter")
             text = _plain(row)
             if re.search(r"\bagreed\.", text, re.I) and not re.search(r"<br\s*/?>\s*[A-Z][^<,]*,", row):
                 result = _plain(_english_of(re.sub(r"</?(td|p|q)[^>]*>", "", row, flags=re.I).strip()) or text)
@@ -263,7 +262,8 @@ def parse_rop_votes(page):
                 if not side:
                     continue
                 for nm in re.split(r"<br\s*/?>", cell, flags=re.I):
-                    nm = _plain(nm).strip()
+                    nm = re.sub(r"^.*?(?:voted for|voted against|abstained):", "", _plain(nm), flags=re.I).strip()
+                    nm = re.sub(r",\s*(?:Yr Arglwydd/)?Lord$", ", Lord", nm)     # "Elis-Thomas, Yr Arglwydd/Lord"
                     if _ROLL_NAME.match(nm):
                         votes.append((_surname_first(nm), side))
         if not result and i + 1 < len(parts):

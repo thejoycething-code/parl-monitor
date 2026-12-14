@@ -84,13 +84,13 @@ class HtmlTests(unittest.TestCase):
 VOTES = """<h2>9. Dadl y Ceidwadwyr Cymreig<br/>9. Welsh Conservatives Debate: Communities First</h2>
 <p>Cynnig NDM4896 Paul Davies</p>
 <h2>Cyfnod Pleidleisio<br/>Voting Time</h2>
-<p class="full"><p><q>Cynnig NDM4896 fel y diwygiwyd: O blaid 2, Ymatal 1, Yn erbyn 1.<br/>Motion NDM4896 as amended: For 2, Abstain 1, Against 1.<br/></q></p></p>
+<p class="full"><p><q>Cynnig NDM4896 fel y diwygiwyd: O blaid 2, Ymatal 1, Yn erbyn 1.<br/>Motion NDM4896 as amended: For 2, Abstain 3, Against 1.<br/></q></p></p>
 <table> <caption>The Record</caption>
 <tr><td><p>Pleidleisiodd yr Aelodau canlynol o blaid:<br/>The following Members voted for:</p></td>
 <td><p>Pleidleisiodd yr Aelodau canlynol yn erbyn:<br/>The following Members voted against:</p></td></tr>
 <tr><td><p>Andrews, Leighton<br/>Davies, Andrew R.T. <br/></p></td><td><p>Jones, Ieuan Wyn <br/></p></td></tr>
-<tr><td><p>Ymataliodd yr Aelodau canlynol:<br/>The following Members abstained:</p></td><td><p></p></td></tr>
-<tr><td><p>Burns, Angela<br/></p></td><td><p></p></td></tr>
+<tr><td><p>Ymataliodd yr Aelodau canlynol:<br/>The following Members abstained:Black, Peter</p></td><td><p></p></td></tr>
+<tr><td><p>Burns, Angela<br/>Elis-Thomas, Yr Arglwydd/Lord<br/></p></td><td><p></p></td></tr>
 <tr><td><p>Yn galw ar Lywodraeth Cymru, gyda chynnwys y gymuned yn egwyddor</p></td><td><p>Calls on the Welsh Government, to ensure targets.</p></td></tr>
 </table>
 <p><q>Derbyniwyd y cynnig.<br/>Motion NDM4896 as amended agreed.</q></p>"""
@@ -103,10 +103,11 @@ class VoteTests(unittest.TestCase):
         n, label, heading, f, ab, ag, result, votes = got[0]
         self.assertEqual(label, "Motion NDM4896 as amended")
         self.assertEqual(heading, "9. Welsh Conservatives Debate: Communities First")
-        self.assertEqual((f, ab, ag), (2, 1, 1))
+        self.assertEqual((f, ab, ag), (2, 3, 1))
         self.assertEqual(result, "Motion NDM4896 as amended agreed.")
         self.assertEqual(votes, [("Leighton Andrews", "For"), ("Andrew R.T. Davies", "For"),
-                                 ("Ieuan Wyn Jones", "Against"), ("Angela Burns", "Abstain")])
+                                 ("Ieuan Wyn Jones", "Against"), ("Peter Black", "Abstain"),
+                                 ("Angela Burns", "Abstain"), ("Lord Elis-Thomas", "Abstain")])
 
     def test_votes_from_page_keeps_unnumbered_members_by_name(self):
         import sqlite3
@@ -120,7 +121,7 @@ class VoteTests(unittest.TestCase):
         wl = w.filt.load_watchlist(os.path.join(w.ROOT, "config", "watchlist.yaml"))
         got = w.votes_from_page(conn, "229789", VOTES, "2012-01-24", {"andrew rt davies": "143"}, tax, wl, "now")
         self.assertEqual(got[0], 1)
-        self.assertEqual(got[2], 3)
+        self.assertEqual(got[2], 5)
         rows = dict(conn.execute("SELECT member_name, member_id FROM sd_votes").fetchall())
         self.assertEqual(rows["Andrew R.T. Davies"], "143")
         self.assertEqual(rows["Ieuan Wyn Jones"], "name:ieuan wyn jones")
