@@ -88,6 +88,13 @@
 #                                ~/runner/ca-yt-hansard-kept). Asks the site for
 #                                nothing. Then Yukon's 5CA sheets.
 #
+#                       yt-parties  Yukon's party at the vote, from the list of
+#                                Members at the front of the Hansards we hold
+#                                (14 December 2026, tools/yt_party_lists.py), in
+#                                YT_LISTS_DIR (default
+#                                ~/runner/ca-yt-hansard-lists). Asks the site for
+#                                nothing. Then Yukon's 5CA sheets.
+#
 #                       reattribute  The stored speeches that name nobody,
 #                                asked again of PROVINCES' own resolvers after a
 #                                reviewed fact is added (13 December 2026,
@@ -114,8 +121,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived|reattribute|reviewed-votes) ;;
-  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register, yt-archived, reattribute or reviewed-votes, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived|yt-parties|reattribute|reviewed-votes) ;;
+  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register, yt-archived, yt-parties, reattribute or reviewed-votes, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -176,6 +183,13 @@ elif [ "${ONE_OFF:-}" = "yt-archived" ]; then
   [ -d "$YT_ARCHIVE_DIR" ] || { echo "no folder of archived Hansards at $YT_ARCHIVE_DIR"; exit 2; }
   echo "one-off yt-archived: Yukon's owed Hansard days from $YT_ARCHIVE_DIR"
   step python3 tools/prov_archived_hansard.py --prov yt --dir "$YT_ARCHIVE_DIR"
+  set -- yt
+elif [ "${ONE_OFF:-}" = "yt-parties" ]; then
+  # Yukon's party at the vote from the Hansards' own lists of Members (tools/yt_party_lists.py).
+  YT_LISTS_DIR="${YT_LISTS_DIR:-$HOME/runner/ca-yt-hansard-lists}"
+  [ -d "$YT_LISTS_DIR" ] || { echo "no folder of archived Hansards at $YT_LISTS_DIR"; exit 2; }
+  echo "one-off yt-parties: Yukon's party at the vote from $YT_LISTS_DIR"
+  step python3 tools/yt_party_lists.py --dir "$YT_LISTS_DIR"
   set -- yt
 elif [ "${ONE_OFF:-}" = "reviewed-votes" ]; then
   # Yukon's stored votes, put through the check again with the newly reviewed facts (tools/prov_apply_reviewed.py).

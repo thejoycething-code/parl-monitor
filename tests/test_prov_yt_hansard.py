@@ -11,7 +11,7 @@ from unittest import mock
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, prov_classify as pc, prov_speeches as sp, prov_store as ps  # noqa: E402
+from src import db, prov_classify as pc, prov_names as pn, prov_speeches as sp, prov_store as ps  # noqa: E402
 from src.ingest import prov_yt as yt, prov_yt_hansard as h  # noqa: E402
 from src.prov_fetch import Context, Unreadable  # noqa: E402
 
@@ -130,6 +130,76 @@ class StoreDay(unittest.TestCase):
         self.assertEqual(t["members"], 319 - 40)
         self.assertEqual(t["resolved"], t["members"])
         self.assertEqual(t["status"], "ok")
+
+
+FRONT = """YUKON LEGISLATIVE ASSEMBLY
+SPEAKER — Hon. Nils Clarke, MLA, Riverdale North
+CABINET MINISTERS
+NAME CONSTITUENCY PORTFOLIO
+Hon. Sandy Silver Klondike Premier
+Hon. Jeanie Dendys Mountainview Minister of Tourism and Culture
+{private}OFFICIAL OPPOSITION
+ Yukon Party
+Stacey Hassard Leader of the Official Opposition
+ Pelly-Nisutlin
+ THIRD PARTY
+ New Democratic Party
+ Liz Hanson Leader of the Third Party
+  Whitehorse Centre
+{independent} LEGISLATIVE STAFF
+ Deputy Clerk Linda Kolody
+Published under the authority of the Speaker of the Yukon Legislative Assembly
+Yukon Party
+"""
+PRIVATE = "GOVERNMENT PRIVATE MEMBERS\n Yukon Liberal Party\n Ted Adel Copperbelt North\n Don Hutton Mayo-Tatchun\n"
+
+
+class PartyList(unittest.TestCase):
+    """The front matter dates each Member's party (14 December 2026)."""
+    MEMBERS = {"silver": ("Sandy", ["Silver"]), "mclean": ("Jeanie", ["McLean", "Dendys"]),
+               "adel": ("Ted", ["Adel"]), "hutton": ("Don", ["Hutton"]), "hassard": ("Stacey", ["Hassard"]),
+               "hanson": ("Elizabeth", ["Hanson"]), "nils": ("Nils", ["Clarke"])}
+
+    def read(self, private=PRIVATE, independent="", rosters=None):
+        blocks = h.parse_party_list(FRONT.format(private=private, independent=independent))
+        return h.resolve_party_list(blocks, self.MEMBERS, rosters or {})
+
+    def test_each_caucus_and_the_cabinet(self):
+        found, problems = self.read()
+        self.assertEqual(problems, [])
+        self.assertEqual(found, {"silver": "Yukon Liberal Party", "mclean": "Yukon Liberal Party",
+                                 "adel": "Yukon Liberal Party", "hutton": "Yukon Liberal Party",
+                                 "hassard": "Yukon Party", "hanson": "New Democratic Party"})
+
+    def test_a_cabinet_with_no_private_members_takes_the_rosters_party_or_none(self):
+        one = {"silver": "Yukon Liberal Party", "mclean": "Yukon Liberal Party"}
+        self.assertEqual(self.read(private="", rosters=one)[0]["silver"], "Yukon Liberal Party")
+        found, problems = self.read(private="", rosters=dict(one, mclean="Yukon Party"))
+        self.assertNotIn("silver", found)
+        self.assertEqual(len(problems), 1)
+
+    def test_a_member_under_two_parties_gets_none(self):
+        found, problems = self.read(independent="INDEPENDENT MEMBER\n Don Hutton Mayo-Tatchun\n")
+        self.assertNotIn("hutton", found)
+        self.assertEqual(problems, ["hutton is listed under two parties"])
+
+    def test_a_hansard_without_the_list(self):
+        self.assertEqual(h.parse_party_list("Yukon Legislative Assembly\nSpeaker: I will now call the House"), [])
+
+    def test_a_change_of_party_is_dated_on_the_votes(self):
+        conn = db.init_db(db.connect(":memory:"))
+        ps.ensure_schema(conn)
+        ps.upsert_member(conn, "yt", "don-hutton", name="Don Hutton", surname="Hutton", given="Don")
+        ps.replace_terms(conn, "yt", "don-hutton", [{"legislature": 34, "party": "Independent", "riding": "Mayo-Tatchun",
+                                                     "start": None, "end": None, "party_dated": 0}], "past-members",
+                         legislature=34)
+        out = PRIVATE.replace(" Don Hutton Mayo-Tatchun\n", "")
+        h.store_party_list(conn, FRONT.format(private=PRIVATE, independent=""), "2020-12-22", 34, 3)
+        h.store_party_list(conn, FRONT.format(private=out, independent="INDEPENDENT\n Don Hutton Mayo-Tatchun\n"),
+                           "2021-03-10", 34, 3)
+        res = pn.Resolver.from_conn(conn, "yt")
+        self.assertEqual([res.party_at("don-hutton", d, 34) for d in ("2020-12-22", "2021-02-01", "2021-03-10")],
+                         ["Yukon Liberal Party", None, "Independent"])
 
 
 if __name__ == "__main__":

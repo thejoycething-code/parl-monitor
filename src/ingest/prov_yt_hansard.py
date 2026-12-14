@@ -39,7 +39,7 @@ from __future__ import annotations
 
 import re
 
-from src import prov_names as pn, prov_speeches as sp
+from src import prov_names as pn, prov_speeches as sp, prov_store as ps
 from src.ingest import prov_yt as base
 from src.prov_fetch import Unreadable, pdf_text
 
@@ -172,6 +172,107 @@ def parse_day(text):
     return turns
 
 
+# -- the party on the day ---------------------------------------------------
+#
+# From autumn 2013 the front matter (page 2) lists every Member by group:
+# the cabinet under CABINET MINISTERS, then each caucus under its party's
+# name. It is printed for the day, so it DATES a party, which the roster and
+# the past-members page (a caucus list at dissolution) do not. Before it the
+# Hansard prints no list, and those votes stay without a party.
+
+PARTY_SOURCE = "party-hansard"
+PARTIES = {"yukon party": "Yukon Party", "liberal party": "Yukon Liberal Party",
+           "yukon liberal party": "Yukon Liberal Party", "new democratic party": "New Democratic Party",
+           "yukon new democratic party": "New Democratic Party", "independent": "Independent"}
+_SECTION = re.compile(r"^(CABINET MINISTERS|GOVERNMENT PRIVATE MEMBERS?|(?:OFFICIAL )?OPPOSITION(?: MEMBERS?)?|"
+                      r"(?:THIRD|FOURTH) PARTY|INDEPENDENT(?: MEMBERS?)?|LEGISLATIVE STAFF)$")
+
+
+def parse_party_list(text):
+    """[(section, party or None, [line])] from the front matter; [] when the
+    Hansard prints no list."""
+    lines = [_clean(l) for l in (text or "").splitlines()]
+    end = next((i for i, l in enumerate(lines) if _FRONT_END.match(l)), None)
+    start = next((i for i, l in enumerate(lines[:end or 0]) if l == "CABINET MINISTERS"), None)
+    if start is None:
+        return []
+    out = []
+    for line in lines[start:end]:
+        m = _SECTION.match(line)
+        if m:
+            if m.group(1) == "LEGISLATIVE STAFF":
+                break
+            out.append((m.group(1), "Independent" if m.group(1).startswith("INDEPENDENT") else None, []))
+        elif line.lower() in PARTIES:
+            out.append((out[-1][0], PARTIES[line.lower()], []))
+        elif line:
+            out[-1][2].append(line)
+    return out
+
+
+def resolve_party_list(blocks, members, at_dissolution):
+    """({member_key: party}, problems). `members`: {key: (given, [surnames])}
+    of the Legislature; `at_dissolution`: {key: party} from the rosters.
+
+    A caucus member has the party printed above the name. The cabinet's is
+    the one over the government's private members; a day with none of those
+    (the 35th's ministers were the whole Liberal caucus but the Speaker)
+    takes the party all the ministers share on the rosters, and none when
+    they differ. A name in two groups, or that fits two Members, is left."""
+    government = {p for s, p, _l in blocks if s.startswith("GOVERNMENT") and p}
+    found, problems = {}, []
+    for section, party, lines in blocks:
+        text, keys = "\n".join(lines), []
+        for key, (given, surnames) in members.items():
+            for sur in surnames:
+                sames = [k for k, (_g, ss) in members.items() if sur in ss]
+                for m in re.finditer(r"(?:^|(?<=\s))([A-Z][A-Za-z'’.\-]+)[ \t]+" + re.escape(sur)
+                                     + r"(?![A-Za-z'’\-])", text, re.M):
+                    if m.group(1) == given or (len(sames) == 1 and m.group(1) != "Hon."):
+                        keys.append(key)
+                        break
+        if section == "CABINET MINISTERS":
+            shared = government or {at_dissolution.get(k) for k in keys}
+            party = shared.copy().pop() if len(shared) == 1 else None
+            if party is None and keys:
+                problems.append("the government's party is not printed and its ministers' rosters differ")
+        if party is None:
+            if keys and section != "CABINET MINISTERS":
+                problems.append("{0}: no party printed over {1}".format(section, ", ".join(sorted(keys))))
+            continue
+        for key in keys:
+            if found.setdefault(key, party) != party:
+                problems.append("{0} is listed under two parties".format(key))
+                found[key] = None
+    return {k: p for k, p in found.items() if p}, problems
+
+
+def store_party_list(conn, text, date, legislature, session, refresh=True):
+    """Store the day's parties as dated terms and write them onto the votes.
+    Returns (members given a party, problems)."""
+    blocks = parse_party_list(text)
+    if not blocks:
+        return 0, []
+    others = {}
+    for a in pn.load_other_surnames(PROV):
+        others.setdefault(str(a["member"]), []).append(a["surname"])
+    members, parties, ridings = {}, {}, {}
+    for key, given, surname, party, riding in conn.execute(
+            "SELECT m.member_key, m.given, m.surname, t.party, t.riding FROM prov_members m "
+            "JOIN prov_member_terms t USING (prov, member_key) WHERE m.prov=? AND t.legislature=? "
+            "AND t.source != ?", (PROV, legislature, PARTY_SOURCE)):
+        members[key] = (given, [surname] + others.get(key, []))
+        ridings[key] = riding
+        if party:
+            parties[key] = PARTIES.get(party.lower(), party)
+    found, problems = resolve_party_list(blocks, members, parties)
+    for key, party in sorted(found.items()):
+        ps.extend_term(conn, PROV, key, legislature, party, ridings[key], date, PARTY_SOURCE, party_dated=True)
+    if found and refresh:
+        ps.refresh_party(conn, PROV, pn.Resolver.from_conn(conn, PROV), legislature, session)
+    return len(found), problems
+
+
 def list_days(ctx, session):
     leg, sess = base.parse_session(session)
     html = ctx.text(LISTING, "hansard-listing")
@@ -203,6 +304,10 @@ def read_day(ctx, day):
     # (32-1-252, 8 November 2010).
     if not re.search(r"(?mi)^\s*The Housed? adjourned (?:at\b|\d)|\bHouse adjourned at\s+\d", text):
         raise Unreadable("the Hansard PDF ends before the House adjourned")
+    if not ctx.dry_run:
+        _n, problems = store_party_list(ctx.conn, text, day["date"], day["legislature"], day["session"])
+        for problem in problems:
+            ctx.log("  yt {0} members' list: {1}".format(day["date"], problem))
     return parse_day(text), []
 
 
