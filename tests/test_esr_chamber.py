@@ -204,9 +204,44 @@ class Reader(unittest.TestCase):
             def get_text(self, url, feed, slug, **kw):
                 asked.append(url)
                 return ""
+
+            def get_bytes(self, url, feed, slug, **kw):
+                asked.append(url)
+                return b"<html>"
         for fn in ch.PAST.values():
             fn(self.ctx(Client()))
         self.assertIn("legislatura=12&", asked[0])
+        self.assertEqual(asked[1], "https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/11L/DSPLN1100001A.pdf")
+
+    CL = ["EL PRESIDENTE (SEÑOR POLLÁN FERNÁNDEZ):", "Se abre la sesión.", "LA SEÑORA RUBIO MARTÍN:",
+          "¿Qué hará la Junta con el aborto?", "EL PRESIDENTE (SEÑOR POLLÁN FERNÁNDEZ):", "Tiene la palabra.",
+          "LA CONSEJERA DE FAMILIA E IGUALDAD DE OPORTU-", "NIDADES (SEÑORA", "BLANCO LLAMAS):", "Cumplir la ley.",
+          "EL SEÑOR CEÑA TUTOR:", "Gracias."]
+
+    def test_castilla_leon_office_heads_are_turns_of_their_own(self):
+        new = d.castilla_leon_turns(self.CL)
+        self.assertEqual([(t["id"], t["role"], t["speaker"]) for t in new],
+                         [("g1", "chair", "POLLÁN FERNÁNDEZ"), ("1", "member", "RUBIO MARTÍN"),
+                          ("g2", "chair", "POLLÁN FERNÁNDEZ"), ("g3", "government", "BLANCO LLAMAS"),
+                          ("2", "member", "CEÑA TUTOR")])
+        self.assertEqual(new[1]["text"], "¿Qué hará la Junta con el aborto?")
+        # a deputy's number is the one the first reader gave the turn
+        self.assertEqual([t["speaker"] for t in d.turns(self.CL)], ["RUBIO MARTÍN", "CEÑA TUTOR"])
+
+    def test_castilla_leon_reread_corrects_a_stored_speech_in_place(self):
+        lines = [x.replace("¿Qué hará la Junta con el aborto?", "¿Y la carretera?").replace(
+            "Cumplir la ley.", "Cumplir la ley del aborto.") for x in self.CL]
+        c = self.ctx(None)
+        ch.store_doc(c, "cl", "cl:X", "2026-11-12", "u", lines, version="old")      # the first reader
+        before = self.conn.execute("SELECT speech_id, text, areas FROM esr_speeches").fetchall()
+        self.assertEqual([r[0] for r in before], ["cl:X#1"])
+        self.assertIn("aborto", before[0][1])
+        self.assertFalse(c.done("cl:X"))
+        ch.store_doc(c, "cl", "cl:X", "2026-11-12", "u", lines, turns=d.castilla_leon_turns(lines))
+        rows = {r[0]: r[1:] for r in self.conn.execute("SELECT speech_id, speaker, text, areas FROM esr_speeches")}
+        self.assertEqual(set(rows), {"cl:X#1", "cl:X#g3"})
+        self.assertEqual(rows["cl:X#1"], ("RUBIO MARTÍN", "¿Y la carretera?", "[]"))
+        self.assertEqual(rows["cl:X#g3"][0], "BLANCO LLAMAS")
 
     def test_cantabria_reading_stops_at_the_legislature_before(self):
         link = '<a href="/publicaciones/diariodesesion/diario-de-sesion-no-{0}">x</a>'

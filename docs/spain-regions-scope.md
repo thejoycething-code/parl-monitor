@@ -596,3 +596,10 @@ shows only the last four, so 5 of the XIII's 16 had been read. Its search by leg
 with `sinpaginacion=1`, lists them all on one page: 16 for the XIII, 153 for the XII (2022 to March 2026).
 `--only an-12` reads the XII. It is not in the weekly run. Aragón's page for earlier legislatures lists no Diarios, and Extremadura's
 XI site answered 404 at the address tried (`/publicacionesxi/`).
+
+**Castilla y León's speakers (14 December 2026).** The chair and the Junta speak under their office
+(`EL PRESIDENTE (SEÑOR POLLÁN FERNÁNDEZ):`), which the common reader did not know, so their words were added to the
+deputy before. `castilla_leon_turns` cuts them apart. On three Diarios every deputy's turn kept its number, so
+reading a transcript again corrects the stored speech in place. A stored speech whose own words are not on our
+ground keeps its row, with the corrected text and no area. `--only cl-11` reads the XI (2022 to 2026), whose PDFs keep
+their numbered addresses; it is not in the weekly run.
