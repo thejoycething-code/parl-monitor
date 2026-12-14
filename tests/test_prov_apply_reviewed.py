@@ -42,6 +42,7 @@ class ApplyReviewed(unittest.TestCase):
         for k, label in enumerate(labels, 1):
             self.conn.execute("INSERT INTO prov_votes (division_key, position, ordinal, raw_label, member_key, how) "
                               "VALUES (?, 'Yea', ?, ?, ?, 'as read')", (key, k, label, label.lower()))
+        self.conn.commit()          # stored votes are committed rows: a dry run rolls back only its own work
 
     def row(self, key):
         return tuple(self.conn.execute("SELECT yeas, positions_ok, tally_note, (SELECT count(*) FROM prov_votes v "
