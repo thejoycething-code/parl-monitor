@@ -159,6 +159,7 @@ def parse_rop_html(page):
             continue
         name, text = min(said, key=lambda st: len(_WELSH.findall(st[1])) / max(1, len(st[1].split())))
         n += 1
+        name = re.sub(r"^\d+\.\s*", "", name)      # "1. Lord Elis-Thomas": the question number
         if not text or _HTML_CHAIR.search(name):
             continue
         out.append((n, name, heading, text))
