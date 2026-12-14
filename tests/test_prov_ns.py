@@ -338,6 +338,35 @@ class RosterTests(unittest.TestCase):
         # party-only terms never make anyone a member
         self.assertIsNone(r.resolve("Ms. Druhan", "2024-04-05")[0])
 
+    HISTORY = ("<h2>Party History</h2><ul class=\"bio_summary\"><li><strong>Liberal</strong><br>(February 17, 2016 &mdash; "
+               "July 17, 2021)</li><li><strong>Independent</strong><br>(June 13, 2014 &mdash; February 17, 2016)</li><li>"
+               "<strong>Progressive Conservative</strong><br>(June 13, 2006 &mdash; June 13, 2014)</li></ul>"
+               "<h2>Position History</h2><ul><li><strong>Minister</strong><br>(June 3, 2019 &mdash; Present)</li></ul>")
+
+    def test_a_change_of_party_is_dated_to_the_day_from_the_history(self):
+        spells = ns.parse_party_history(self.HISTORY)
+        self.assertEqual(spells, [("Progressive Conservative", "2006-06-13", "2014-06-13"),
+                                  ("Independent", "2014-06-13", "2016-02-17"), ("Liberal", "2016-02-17", "2021-07-17")])
+        conn = _conn()
+        ps.upsert_member(conn, "ns", "chuck-porter", surname="Porter")
+        years = [("Liberal", 2016, 2021), ("Independent", 2014, 2016), ("Progressive Conservative", 2006, 2014)]
+        ps.replace_terms(conn, "ns", "chuck-porter", ns.profile_party_terms(years), ns.PROFILE_SOURCE)
+        asked = []
+        ctx = Context(conn, None, "ns", log=lambda *a: None)
+        ctx.text = lambda url, slug: asked.append(url) or self.HISTORY
+        self.assertEqual(ns.date_switchers(ctx), 1)
+        r = pn.Resolver.from_conn(conn, "ns")
+        self.assertEqual([r.party_at("chuck-porter", d) for d in
+                          ("2006-02-01", "2014-05-01", "2014-06-13", "2014-09-29", "2016-04-19", "2021-12-01")],
+                         ["Progressive Conservative", "Progressive Conservative", None, "Independent", "Liberal", "Liberal"])
+        self.assertEqual(ns.date_switchers(ctx), 0)                        # once only
+        self.assertEqual(asked, ["https://nslegislature.ca/members/profiles/chuck-porter/history"])
+
+    def test_a_history_that_disagrees_changes_nothing(self):
+        have = [("Liberal", "2016-01-01", "2021-12-31"), ("NDP", "2014-01-01", "2016-12-31")]
+        self.assertIsNone(ns.dated_party_terms(have, ns.parse_party_history(self.HISTORY)))
+        self.assertIsNone(ns.dated_party_terms(have, []))
+
     def test_a_profile_dates_membership_too(self):
         """'Mr. Wilson' in April 2019 is Gordon Wilson: Dave Wilson's last
         year was 2018 (the 63-2 Journal: he resigned 16 November 2018)."""
