@@ -867,8 +867,8 @@
    ],
    "store": true,
    "checked": {
-    "days": 99,
-    "clean": 98,
+    "days": 100,
+    "clean": 99,
     "broken": 1,
     "verified": true,
     "doubtful_tiles": []
