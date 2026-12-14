@@ -158,6 +158,29 @@ class Proposiciones(unittest.TestCase):
         self.assertEqual(reads, [("prop/2026-10-13", "questions", 1, 1)])
 
 
+class AnexoDates(unittest.TestCase):
+    # 14 December 2026: a proposición takes its anexo's date, not the linking issue's.
+    def test_anexo_date(self):
+        u = "https://gaceta.diputados.gob.mx/Gaceta/62/2014/ene/20140115-III.html#Proposicion3"
+        self.assertEqual(g.anexo_date(u, "2014-01-14"), "2014-01-15")
+        self.assertEqual(g.anexo_date("https://x/Gaceta/66/2026/nov/20261109-III-2.html", "2026-01-06"), "2026-11-09")
+        self.assertEqual(g.anexo_date("https://x/PDF/64/2020/mar/20200331-IV.pdf", "2020-03-31"), "2020-03-31")
+
+    def test_fix_dates(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        conn.execute("INSERT INTO mx_questions (question_id, kind, date, title, url) VALUES "
+                     "('62/prop/20140115-III#1', 'proposicion', '2014-01-14', 't', "
+                     "'https://x/Gaceta/62/2014/ene/20140115-III.html#Proposicion1')")
+        conn.execute("INSERT INTO mx_questions (question_id, kind, date, title, url) VALUES "
+                     "('62/prop/20140116-III#1', 'proposicion', '2014-01-16', 't', "
+                     "'https://x/Gaceta/62/2014/ene/20140116-III.html#Proposicion1')")
+        self.assertEqual(g.fix_dates(conn), 1)
+        self.assertEqual([r[0] for r in conn.execute("SELECT date FROM mx_questions ORDER BY question_id")],
+                         ["2014-01-15", "2014-01-16"])
+        self.assertEqual(g.fix_dates(conn), 0)
+
+
 class PdfAnnex(unittest.TestCase):
     """A PDF Anexo III (25 November 2026, mx-annex-probe): read when it is not
     the proposiciones, a gap when it is."""
