@@ -483,6 +483,27 @@ class PortugalTests(unittest.TestCase):
                         .startswith(pt_chamber.SUMMARY_MARK))
 
 
+    def test_the_sitting_legislatures_summaries_fill_days_the_diario_never_gave(self):
+        import pt_chamber
+        rec = {"Id": "400001", "DataReuniaoPlenaria": "2026-10-15",
+               "Deputados": {"GP": "CH", "idCadastro": "9", "nome": "Rui Exemplo"},
+               "MembrosGoverno": {"nome": None}, "ActividadesRelacionadas": [],
+               "Sumario": "Declaração política", "Resumo":
+               "Refere-se à interrupção voluntária da gravidez e à eutanásia",
+               "Publicacao": [{"URLDiario": "https://debates.parlamento.pt/y"}]}
+        read_day = dict(rec, Id="400002", DataReuniaoPlenaria="2026-10-14")
+        conn = store()
+        conn.execute("INSERT INTO pt_speeches (speech_id, doc_id, date, speaker, text) "
+                     "VALUES ('XVII/2/9#4', 'XVII/2/9', '2026-10-14', 'X', 'y')")
+        run = cs.Run("pt", conn, None, "2026-12-14", "2026-11-23", drain.Budget(600),
+                     cs.load_taxonomies("pt"), log=lambda *_: None)
+        with mock.patch.object(pt_chamber.pt, "fetch_dataset", lambda *a: [rec, read_day]):
+            pt_chamber.interventions(run)
+        got = [r[0] for r in conn.execute(
+            "SELECT speech_id FROM pt_speeches WHERE speech_id LIKE 'int:%'")]
+        self.assertEqual(got, ["int:400001"])
+
+
 class BelgiumTests(unittest.TestCase):
 
     def test_record_speakers_parties_and_items(self):

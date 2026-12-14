@@ -66,7 +66,8 @@ sitting itself ("Reunião plenária de 30 de setembro de 2026"). A speech is
 keyed '<leg>/<session>/<issue>#<n>', its order in the issue; an issue is read
 once (the I Série is published final).
 
-THE ASSEMBLEIA'S SUMMARIES (11 December 2026). The full text has answered a
+THE ASSEMBLEIA'S SUMMARIES (11 December 2026; the sitting legislature's too
+from 14 December, once its file filled). The full text has answered a
 browser check since December, which is never defeated, so no past
 legislature's speeches were stored. The open data's Intervencoes dataset
 (empty for the XVII, full for the XV: 9,725) lists every intervention with
@@ -417,10 +418,12 @@ def intervention(rec, leg):
 
 def interventions(run):
     leg = leg_of(run)
-    if leg == LEG:
-        return                  # the sitting legislature's are in the Diário
     pt.DATASETS.setdefault("interventions", INTERVENTIONS)
     until = getattr(run, "until", None) or "9999"
+    # 14 December 2026: the XVII's file is no longer empty (731 by October 2026), and the
+    # Diário's text has answered a browser check since December, so the weekly takes the
+    # summaries of days the Diário never gave, with the Diário's lookback (both lag weeks).
+    since = dar_since(run, leg, until)
     try:
         recs = pt.fetch_dataset(run.client, "interventions", leg)
     except (FetchError, ValueError) as exc:
@@ -432,7 +435,7 @@ def interventions(run):
     titles = {}
     for rec in recs if isinstance(recs, list) else []:
         row = intervention(rec, leg)
-        if not row or not run.since <= row["date"] <= until or row["date"] in whole:
+        if not row or not since <= row["date"] <= until or row["date"] in whole:
             continue
         listed += 1
         chars += len(row["text"])
