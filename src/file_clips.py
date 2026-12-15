@@ -309,7 +309,7 @@ def us_chamber(text):
         if code == "wa" and re.search(r"washington,? d\.?c|district of columbia", t, re.I):
             continue
         # "the Maine Judiciary committee": a joint committee's state, named just before it
-        if re.search(r"\b(?:%s)\b" % pattern if cue else r"\bthe (?:%s)\b[^.]{0,120}\b(?:sub)?committee\b" % pattern, t, re.I):
+        if re.search(r"\b(?:%s)\b" % pattern if cue else r"\b(?:the|in|at) (?:%s)\b[^.]{0,120}\b(?:sub)?committee\b" % pattern, t, re.I):
             if code in US_ONE_HOUSE:
                 return "us-" + code
             if re.search(r"\bsenad|\bsenate|\bsenator|\bsen\.", t, re.I):
