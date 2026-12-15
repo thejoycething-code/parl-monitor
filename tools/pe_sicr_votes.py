@@ -75,7 +75,8 @@ FILE_TIMEOUT_S = 300
 # last read before it, so it comes to an end: what this reader could not read
 # it will not read the second time. Move it on with every reader fix. (read_at
 # was a bare date to 13 December 2026, which sorts before any time of that day.)
-READER_SINCE = "2026-12-13T08:08"
+# (15 December 2026: once more for the marks told by shape and under the stamp.)
+READER_SINCE = "2026-12-15T20:25"
 # The virtual sessions' files are read again once whatever they hold: until then
 # a sheet scanned crooked was passed over with nothing said (four of the eleven
 # votes of 2 December 2020).
@@ -87,10 +88,10 @@ VIRTUAL_SINCE = "2026-12-13T10:30"
 VIRTUAL_READER = "2026-12-15T20:20"
 # And the typewriter forms' files with one, for the lines read alone (read_rows).
 TYPED = ("2011-01-01", "2020-04-01")
-TYPED_READER = "2026-12-14T21:55"
+TYPED_READER = "2026-12-15T20:25"
 # 2011 from July: marks told by shape (src/pe_shapes.py); 2018 again: 26 September's form prints 'CO' and 'FA' (15 December 2026).
 SHORT = ("2018-01-01", "2019-01-01")
-SHORT_READER = "2026-12-15T05:50"
+SHORT_READER = "2026-12-15T20:25"
 SHAPED = ("2011-08-01", "2012-01-01")
 SHAPED_READER = "2026-12-15T06:30"
 # The ruled sheets' words and totals (src/pe_nominal.py), 17 February 2026 the first.
