@@ -66,6 +66,25 @@ def store():
     return conn
 
 
+class PagedClient(FakeClient):
+    """500 texts on the first page, one on the second, then 204 (no body)."""
+    def __init__(self):
+        super().__init__()
+        self.offsets = []
+
+    def get_json(self, url, feed, slug, archive=True):
+        if "adopted-texts" in url:
+            off = int(url.split("offset=")[1].split("&")[0])
+            self.offsets.append(off)
+            if off == 0:
+                return {"data": [dict(TEXTS["data"][-1], identifier="TA-10-2026-{0:04d}".format(i))
+                                 for i in range(500)]}
+            if off == 500:
+                return {"data": [TEXTS["data"][0]]}
+            raise ValueError("no JSON")
+        return super().get_json(url, feed, slug, archive)
+
+
 class TextsTests(unittest.TestCase):
     def test_window_matching_and_procedure_parsing(self):
         conn = store()
@@ -117,6 +136,13 @@ class TextsTests(unittest.TestCase):
         self.assertNotIn("INSERT INTO items", src)
         self.assertNotIn("INTO mp_events", src)
         self.assertNotIn("eu_watchlist.yaml\", \"w", src.replace("'", '"'))
+
+    def test_a_full_page_asks_for_the_next(self):
+        conn = store()
+        client = PagedClient()
+        total, _ours = eut.pull(conn, client, "2026-09-01", log=lambda *a: None)
+        self.assertEqual(client.offsets, [0, 500])
+        self.assertGreaterEqual(total, 1)
 
 
 if __name__ == "__main__":
