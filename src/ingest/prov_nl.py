@@ -1074,6 +1074,26 @@ def bill_text(ctx, url, slug_):
     return "\n".join(html_text(l) for l in body.split("\n\n") if html_text(l))
 
 
+_BILL_COVER = re.compile(r"Royal\s+Assent(.{0,600}?)\bOrdered\s+to\s+be\s+printed", re.S | re.I)
+_COVER_NAME = re.compile(r"\b(?:HONOURABLE|HON\.|MR\.|MRS\.|MS\.|MISS|DR\.)\s+([A-Z\u00c0-\u00de][^,]*?)\s*"
+                         r"(?=,|\b(?:Minister|Deputy|Premier|Member|Attorney|President|Government|Leader|"
+                         r"Speaker|House|MHA)\b|$)")
+
+
+def cover_sponsor(text):
+    """The member a bill's own cover names, between "Royal Assent" and
+    "Ordered to be printed": "HONOURABLE THOMAS W. MARSHALL, Q.C. Minister of
+    Finance ..." gives "THOMAS W. MARSHALL". None unless one name is printed
+    (15 December 2026; the House's bill list names no sponsor)."""
+    m = _BILL_COVER.search(text or "")
+    if not m:
+        return None
+    names = _COVER_NAME.findall(re.sub(r"\s+", " ", m.group(1)).strip())
+    if len(names) != 1 or not 2 <= len(names[0].split()) <= 5 or names[0] != names[0].upper():
+        return None
+    return names[0]
+
+
 def fetch_bills(ctx, legislature, session, tax, wl):
     url = BILLS.format(legislature, session)
     html = ctx.text(url, "bills-{0}-{1}".format(legislature, session))
@@ -1108,6 +1128,9 @@ def fetch_bills(ctx, legislature, session, tax, wl):
             continue
         body = bill_text(ctx, it["href"], "billtext-{0}-{1}-{2}".format(legislature, session, it["number"]))
         texts += 1 if body else 0
+        sponsor = cover_sponsor(body)
+        if sponsor:
+            record["sponsor"] = sponsor
         res = pc.classify(tax, wl, PROV, title=it["title"], texts=[body] if body else [], bill_key=key)
         ps.store_bill(ctx.conn, dict(record, text_read=1 if body else 0, areas=res.areas,
                                      matched_terms=res.terms, tier=res.tier, excerpt=res.excerpt))

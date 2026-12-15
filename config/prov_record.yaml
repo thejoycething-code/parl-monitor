@@ -25,6 +25,11 @@
 #   titles         (nb, nl; ab, qc for speeches, 13 December 2026) The title a record prints for a member, read
 #                  where it joins the title to the full name; settles an
 #                  AMBIGUOUS label only (prov_nb.CaseExact, prov_nl.Titled).
+#   sponsors       (nb, mb, on, sk; 15 December 2026) A name the bill pages
+#                  print for a member the roster knows by another, or a bare
+#                  surname two members share settled by its title, for the
+#                  legislatures it was read in. Read by prov_names.link_sponsors
+#                  only when the resolver found nobody; never used for a vote.
 #   other_surnames A surname a member ALSO sat under, as the member's own
 #                  official page states it. Read by
 #                  src/prov_names.Resolver.with_record: the label is still
@@ -289,6 +294,22 @@ provinces:
           The 39th Parliament's division lists print the surname he then
           sat under; the roster carries only the later one.
   "mb":
+    sponsors:
+      - printed: "Mrs. Smith"
+        member: "bernadette-smith"
+        legislatures: [41, 42]
+        verified_against: "Hansard's own labels: 'Mrs. Bernadette Smith (Point Douglas)'; the other Smith is Andrew."
+        why: "The bill pages print a title and a surname two members share."
+      - printed: "Hon. Mr. Smith"
+        member: "andrew-smith"
+        legislatures: [42]
+        verified_against: "The 42nd's two Smiths are Andrew and Bernadette; Hansard prints Bernadette as Mrs."
+        why: "The bill pages print a title and a surname two members share."
+      - printed: "Ms. Marcelino"
+        member: "flor-marcelino"
+        legislatures: [41]
+        verified_against: "Hansard's own labels: 'Ms. Flor Marcelino (Logan)' and 'Mr. Ted Marcelino (Tyndall Park)'."
+        why: "The bill page prints a title and a surname two members share."
     label_aliases:
       - printed: "(Borderland)"
         member: "josh-guenter"
@@ -387,6 +408,12 @@ provinces:
           The same member for Interlake; the seat rule's given-name guard
           (one name contained in the other) cannot match Tom and Thomas.
   "on":
+    sponsors:
+      - printed: "Miller, Norman"
+        member: "norm-miller"
+        legislatures: [39, 40, 41]
+        verified_against: "Hansard's covers: Norm Miller, Parry Sound-Muskoka; the other Miller is Paul."
+        why: "The bill pages print his full name."
     hansard_labels:
       - division: on-41-2-2017-09-21-1
         position: Yea
@@ -753,6 +780,27 @@ provinces:
           (6 December 2012) and appears in neither list of this division.
           Read from CI on 7 October 2026 (probe-hosts run 37568416383).
   "nb":
+    sponsors:
+      - printed: "Hon. Rick MILES"
+        member: "richard-miles"
+        legislatures: [56]
+        verified_against: "The 56-4 Journal's members page: the 56th's one Miles is Richard. Read 15 December 2026."
+        why: "The bill page prints his short name."
+      - printed: "Hon. Mike MURPHY, Q.C."
+        member: "michael-murphy"
+        legislatures: [56]
+        verified_against: "The 56-4 Journal's members page: the 56th's one Murphy is Michael, Moncton North."
+        why: "The bill pages print his short name."
+      - printed: "Roland MACINTYRE"
+        member: "roly-macintyre"
+        legislatures: [56]
+        verified_against: "The 56-4 Journal's members page: the 56th's one MacIntyre is Roly."
+        why: "The bill page prints his full name, the Journal his short one."
+      - printed: "Chris COLLINS"
+        member: "chris-collins"
+        legislatures: [57]
+        verified_against: "The 57-2 Journal's members: the 57th's one Collins."
+        why: "The roster names him Christopher."
     # A member of the current legislature who has left (Christopher, 9 Oct 2026). Read by
     # prov_nb.fetch_current until the 61st's compiled Journal lists everyone who sat.
     former_members:
@@ -2161,6 +2209,12 @@ provinces:
           reads both homonyms by riding, Mme Ouellet (Vachon) among those abstaining: the bare
           label is Martine Ouellet.
   "sk":
+    sponsors:
+      - printed: "Cheveldayo"
+        member: "ken-cheveldayoff"
+        legislatures: [27]
+        verified_against: "The 27th's one member whose surname begins so is Ken Cheveldayoff."
+        why: "The chart's PDF text loses the double f."
     label_aliases:
       - printed: "Barrett Kropf"
         member: "barret-kropf"
