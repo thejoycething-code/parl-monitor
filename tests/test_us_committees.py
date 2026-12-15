@@ -92,6 +92,15 @@ class ByName(unittest.TestCase):
         self.assertIn("Colorado Senate Education committee", req["found"])
         self.assertTrue(4 < req["to_s"] - req["from_s"] < 90)
 
+    def test_witnesses_nobody_calls_do_not_lengthen_a_senators_turn(self):
+        call, thanks = " Senator Kipp. ", " Senator Bright. Thank you, Mr. Chair. "
+        ask = "clip Cathy Kipp in the Colorado Senate Education committee on 4 March 2026"
+        req = self.ask("Questions? " + call + self.FILL + thanks + self.FILL + call + self.FILL * 12, text=ask)
+        self.assertLess(req["to_s"], 70)                    # the one the chair ended, not the long one after it
+        req = self.ask("Questions? " + call + self.FILL * 12, text=ask)
+        self.assertEqual(req["to_s"] - req["from_s"], uc.LONGEST)
+        self.assertIn("held to 4 minutes", req["found"])
+
     def test_a_chamber_without_a_committee_list_says_so(self):
         with self.assertRaises(ValueError) as e:
             fc.us_heard_floor({"text": "clip Jane Doe in the Idaho Senate Education committee on 4 March 2026"}, store(),

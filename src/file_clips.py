@@ -2279,7 +2279,12 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     if not got:
         raise ValueError("I couldn't hear %s recognised in %s. Send the times instead (\"from 1:02:10 to "
                          "1:05:00\")." % (name, label))
+    if room and not given:                  # a turn that ran on past the next witnesses yields to one the chair ended
+        got = [g for g in got if g[0] <= uc.LONGEST] or got
     _len, (lo, hi), part, url = max(got, key=lambda g: g[0])
+    if room and not given and hi - lo > uc.LONGEST:
+        hi = lo + uc.LONGEST
+        note += ". I couldn't hear where it ends, so it's held to %d minutes" % (uc.LONGEST // 60)
     cfg = (src if src is not None else sources()).get(cc) or {}
     if montana and not given:
         if committee:

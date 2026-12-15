@@ -27,6 +27,7 @@ PLAIN = {"and", "the", "of", "on", "committee", "committees", "house", "senate",
          "at", "for", "a", "s", "standing", "meeting", "hearing", "public", "session", "subcommittee", "wv"}
 KINDS = {"joint", "subcommittee", "division"}
 ROOM = "ommittee"
+LONGEST = 240                   # a senator's question, not the twenty minutes of witnesses nobody called (Colorado, 2026)
 
 
 def asked(text):
