@@ -1199,6 +1199,11 @@ day: the floor is searched first, then that day's committees.
   than twelve minutes of a meeting is fetched, one request at a time.
 - **Already covered**: Scotland's committees (src/sp_tv.py); Spain's Congreso, whose daily index holds 29,714 committee
   interventions with their own files; the UN Human Rights Council (src/un_webtv.py); Montana's committees.
+- **Saskatchewan** (src/isilive_video.py): its standing committees are on the floor's own archive, titled by code ("IAJ", "ECO",
+  "HUS", "CCA"), heard on the Mini. The chair introduces the members present and then calls "MLA McPhail", which the
+  transcriber can hear as "Emily McVeigh": a call is read against those introduced, and the reply quotes what was heard.
+  Tested: Jordan McPhail, 2 December 2026 (his name is on the screen). **British Columbia**'s archive
+  (videoarchive.leg.bc.ca) timed out from the laptop and the Mini all that evening, so its committees are still to do.
 - **The European Parliament's committees**: the Multimedia Centre's video answers Akamai's 403 (an access check, left
   alone) and EbS carries only the plenary. Those debates the Parliament puts on its own YouTube channel are found by name.
 - **PACE and the OSCE Parliamentary Assembly** (src/assembly_turns.py): their sites answer with a Cloudflare challenge and
@@ -1240,6 +1245,8 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
   a House committee is turned down and not handed the Senate's.
 - **California** (both houses): senate.ca.gov/media-archive and assembly.ca.gov/events/past answer for one day; each hearing's
   page names its MP4 and the captioner's WebVTT, so nothing is transcribed. "Assembly Member Dixon" is the call.
+  The captioner also stops after a name that is only spoken to: the first live try for Steven Choi showed Senator Durazo
+  answering him. Only a turn that opens with the member's own thanks is cut; otherwise the reply lists the times.
 - **Florida** (both houses): The Florida Channel names a page by day and committee and lists none by day, so the committee's
   full name is needed ("the Florida House Health and Human Services committee", "the Florida Senate Committee on Judiciary").
   Its own captions are read. Its terms' warning goes with the clip, as on the floor.

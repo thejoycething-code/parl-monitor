@@ -131,6 +131,45 @@ class Saskatchewan(unittest.TestCase):
         self.assertEqual(["ca-sk-2026-12-02"], asked)
 
 
+
+class SaskatchewanCommittees(unittest.TestCase):
+    """The chair's words as Whisper heard them on 2 December 2026, "MLA" as "Emily" and McPhail as McVeigh."""
+    DAY = datetime.date(2026, 12, 2)
+    ROSTER = [("Jordan McPhail", "Cumberland"), ("Blaine McLeod", "Lumsden-Morse"), ("Jamie Martens", "Martensville-Blairmore"),
+              ("Leroy Laliberte", "Athabasca"), ("Brad Crassweller", "White City-Qu'Appelle")]
+    SAID = ("My name is Blaine McLeod. I'll be the chair. On my right is Emily Jamie Martins, Emily Brad Crasweller and sitting in "
+            "for Leroy Laliberti is Emily Jordan McPhail. " + "we look forward to a good discussion " * 12
+            + "and we'll begin with MLA McVeigh. Thank you. " + "I have a question about the aircraft " * 30
+            + "I recognize MLA Jamie Martins. " + "So moved by me today " * 12)
+
+    def words(self):
+        return [(float(n), w) for n, w in enumerate(self.SAID.split())]
+
+    def get(self, url):
+        if "GetContentEntityByYMD" in url:
+            return json.dumps({"ContentEntityDatas": [
+                {"Id": 1, "Title": "20261202Debates", "Location": "Chamber"},
+                {"Id": 2, "Title": "20261202Debates-IAJ", "Location": "Room8"}]}).encode()
+        return b"{}"
+
+    def test_a_garbled_call_is_read_against_those_present(self):
+        got, there = iv.turns_sk(self.words(), "Jordan McPhail", [n for n, _r in self.ROSTER])
+        self.assertEqual(there, ["Jamie Martens", "Brad Crassweller", "Jordan McPhail"])    # not the chair, nor the member replaced
+        self.assertEqual([h for _a, _b, h in got], ["McVeigh"])
+        self.assertLessEqual(got[0][1] - got[0][0], iv.SK_LONGEST)
+
+    def test_the_committee_is_cut_and_the_floor_is_not_asked(self):
+        from unittest import mock
+        from src import us_floor_video as uv
+        with mock.patch.object(uv, "hls", lambda _d: ("https://x.test/iaj.m3u8", None)):
+            req = fc.isilive_floor({"text": "clip Jordan McPhail in the Saskatchewan Intergovernmental Affairs and Justice committee on "
+                                            "2 December 2026"}, None, today=datetime.date(2026, 12, 15), src={}, get=self.get,
+                                   heard_words=lambda _k: self.words(), ridings=self.ROSTER)
+            self.assertEqual((req["source"]["mp4"], req["member"]["seat"]), ("https://x.test/iaj.m3u8", "Cumberland"))
+            self.assertIn('heard as "McVeigh"', req["found"])
+            with self.assertRaisesRegex(ValueError, "Which committee"):
+                iv.sk_committee(self.DAY, "in the Saskatchewan Health committee", self.get)
+
 if __name__ == "__main__":
     unittest.main()
 

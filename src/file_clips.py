@@ -2047,6 +2047,9 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
         raise ValueError("Which day? Give the sitting's date (\"clip %s on 4 December, %s\")." % (name, house))
     roster = ridings if ridings is not None else _prov_ridings(conn, cc)
     riding = esm_match(roster, name)
+    from src import us_committees as uc
+    if cc == "ca-sk" and uc.asked(text):
+        return _sk_committee(tag, conn, text, last, name, roster, riding, src, get or iv._get, heard_words, ask)
     if not riding:
         raise ValueError("I couldn't find %s among the sitting members of %s, whose Speaker calls them by riding. "
                          "Give their full name as the Assembly lists it." % (name, house))
@@ -2091,6 +2094,42 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
     req["found"] = "%s (the member for %s) in %s, %s, %s to %s into the sitting%s" % (
         name, riding, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
         " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
+def _sk_committee(tag, conn, text, day, name, roster, riding, src, get, heard_words, ask):
+    """A member's turn in one of Saskatchewan's standing committees (src/isilive_video.py: sk_committee, turns_sk)."""
+    from src import clip_describe as cd
+    from src import heard
+    from src import isilive_video as iv
+    if not riding:
+        raise ValueError("I couldn't find %s among the sitting members of Saskatchewan's Assembly. Give their full name." % name)
+    name = next(n for n, r in roster if r == riding)
+    try:
+        where, key, url = iv.sk_committee(day, text.replace(name, " "), get)
+    except OSError as e:
+        raise ValueError("Saskatchewan's archive didn't answer (%s)." % e)
+    label = "Saskatchewan's %s meeting of %s" % (where, day.strftime("%-d %B"))
+    words = (heard_words or heard.words)(key)
+    if words is None:
+        (ask or heard.ask)(key, {"url": url, "lang": "en"}, label, tag=tag, seconds=None)
+        return None
+    got, there = iv.turns_sk(words, name, [n for n, _r in roster])
+    if not got:
+        raise ValueError("I couldn't hear %s called in %s%s. Send the times instead (\"from 1:02:10 to 1:05:00\")." % (
+            name, label, ", whose chair introduced %s" % ", ".join(there) if there else ""))
+    lo, hi, said = max(got, key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get("ca-sk") or {}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "ca-sk", "name": name,
+           "member": {"id": "", "name": name, "party": "", "seat": riding, "house": "the Legislative Assembly of Saskatchewan", "x": ""},
+           "source": {"mp4": url}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("ca-sk", cfg), "link": url, "date": day.isoformat()}
+    req["found"] = ("%s (the member for %s) in Saskatchewan's %s, %s, %s to %s into the meeting%s. The name was heard as \"%s\", and "
+                    "nobody calls the minister who answers: check who is speaking and where it ends" % (
+                        name, riding, where, day.strftime("%-d %B %Y"), clock(lo), clock(hi),
+                        " (%d turns: the longest)" % len(got) if len(got) > 1 else "", said)) + warned(terms_warning(cfg))
     return req
 
 
@@ -2252,6 +2291,13 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
             heard_as.update({(n,) + t[:2]: t[2] for t in mine})
             name = who
         party = next((PARTY_US.get(m["party"], m["party"]) for m in roster if m["name"] == name), "")
+    if room and cc in uc.CA and turns and not given:
+        sure = [t for t in turns if uc.opens(t[2], t[3][0])]
+        if not sure:
+            raise ValueError("%s is named in %s at %s, but I can't tell from its captions that they were given the floor. "
+                             "Send the times of the one you want (\"from 1:02:10 to 1:05:00\")." % (name, label, ", ".join(
+                                 "%d:%02d:%02d" % (int(t[3][0]) // 3600, int(t[3][0]) % 3600 // 60, int(t[3][0]) % 60) for t in turns[:12])))
+        turns = sure
     if room and not turns and cc in up.HOUSES:       # West Virginia's chairs say "the Senator from Greenbrier" in committee too
         montana, note = False, ""
     by_place = mod is uv and cc in up.HOUSES and not montana

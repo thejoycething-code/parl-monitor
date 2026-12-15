@@ -273,6 +273,11 @@ class OtherLanesStates(unittest.TestCase):
                          ("Diane Dixon", "Republican", "https://vod.assembly.ca.gov/videos/2026/20260414_Judiciary.mp4"))
         self.assertAlmostEqual(req["from_s"], 6, delta=8)       # the captioner runs four seconds behind
 
+    def test_a_senator_spoken_to_is_not_given_the_floor(self):
+        own = [(1.0, "THANK"), (1.3, "YOU,"), (1.6, "COMMITTEE"), (2.0, "CHAIR")]
+        spoken_to = [(1.0, "I"), (1.3, "JUST"), (1.6, "UNFORTUNATELY"), (2.0, "FEEL")]
+        self.assertEqual((uc.opens(own, 1.0), uc.opens(spoken_to, 1.0)), (True, False))
+
     def test_louisianas_rows_are_named_and_the_floor_left_out(self):
         row = ('<span id="r_dtlLabel1_0">%s</span><span id="r_dtlLabel_0">%s</span>'
                "<a href='/H_Video/VideoArchivePlayer.aspx?v=house/2026/apr/%s'></a>")

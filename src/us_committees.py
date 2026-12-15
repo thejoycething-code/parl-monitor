@@ -210,6 +210,14 @@ def _clean(words):
     return out
 
 
+def opens(words, at):
+    """Whether the words from `at` open as a member's own turn does ("Thank you, Mr. Chair"). California's captioner puts
+    a full stop after a name spoken to as well: "where you're coming from, Senator Choi. I just unfortunately feel" was
+    Senator Durazo's (14 April 2026)."""
+    said = [re.sub(r"\W", "", w).lower() for t, w in words if at - 0.01 <= t < at + 8][:4]
+    return bool({"thank", "thanks", "chair", "good", "mr", "mister", "madam"} & set(said))
+
+
 def _ca_words(words, lag):
     """The captioner's words on the sound's clock, "Assembly Member Dixon" told as the title the call-reader knows."""
     out = []
