@@ -6684,18 +6684,18 @@
       "sha256": "d4f05feeeb6b9640154f091400265c99904840ff17a2bd31b1ca75d86d8bbd4f"
     },
     "2026-12-15": {
-      "bytes": 68968539,
+      "bytes": 136024491,
       "feeds": [
         "at-chamber",
         "hr-pq-answers",
         "hr-questions",
         "it-chamber"
       ],
-      "files": 1292,
-      "parts": 3,
+      "files": 2025,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-15T00:36:49Z",
-      "sha256": "34ea8d781d9ebdbfa58d8e2e8c29f1d31455923f2a629c2a9254d751436595ca"
+      "published_utc": "2026-12-15T01:11:09Z",
+      "sha256": "0baf9a5d49a59e6b3f9d50e403e9f5bece29b454268fed971b6eec974c9cc397"
     },
     "captions": {
       "bytes": 2035476,
