@@ -136,7 +136,10 @@ SITTING_PATH = re.compile(
     r"^/en/content/sen/chamber/(\d{3,4})/debates/(\d{3})db_(\d{4}-\d{2}-\d{2})-e$", re.I)
 TOKEN = re.compile(r"<(h[1-4]|p)\b[^>]*>(.*?)</\1\s*>", re.S | re.I)
 # Case-blind tags, case-SENSITIVE words: "The Senate" is also an ordinary subject.
-THE_SENATE = re.compile(r"<[hH]2\b[^>]*>(?:\s|<[^>]+>)*THE SENATE(?:\s|<[^>]+>)*</[hH]2\s*>", re.S)
+# Two sittings of 2011-12 print the heading as an <h3>, and three of 2013-16 as a
+# centred "The Senate" (15 December 2026); a subject is never centred.
+THE_SENATE = re.compile(r"<([hH][23])\b[^>]*>(?:\s|<[^>]+>)*THE SENATE(?:\s|<[^>]+>)*</\1\s*>"
+                        r"|<([hH]2)\s+align=\"center\"\s*>(?:\s|</?a\b[^>]*>)*The Senate(?:\s|</a>)*</\2\s*>", re.S)
 CONTENT_END = re.compile(r'id="backtotop"|<footer\b', re.I)
 # The opening bold run of a paragraph, after any wrapper (<span lang="en-ca">).
 LEAD = re.compile(r"^\s*(?:<(?!/?b\b)[^>]*>\s*)*<b\b[^>]*>(.*?)</b\s*>", re.S | re.I)

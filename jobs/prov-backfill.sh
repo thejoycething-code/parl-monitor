@@ -121,8 +121,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived|yt-parties|reattribute|reviewed-votes) ;;
-  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register, yt-archived, yt-parties, reattribute or reviewed-votes, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived|yt-parties|reattribute|reviewed-votes|bill-facts) ;;
+  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register, yt-archived, yt-parties, reattribute, reviewed-votes or bill-facts, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -198,6 +198,14 @@ elif [ "${ONE_OFF:-}" = "reviewed-votes" ]; then
   echo "one-off reviewed-votes: $reviewed_prov"
   step python3 tools/prov_apply_reviewed.py --prov "$reviewed_prov"
   set -- "$reviewed_prov"
+elif [ "${ONE_OFF:-}" = "bill-facts" ]; then
+  # Stages and sponsors for the stored bills that have none (tools/prov_bill_facts.py, 15 December 2026).
+  [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=bill-facts needs PROVINCES (sk, ns)"; exit 2; }
+  echo "one-off bill-facts: ${PROVINCES}, ${MINUTES} minutes of clock"
+  # shellcheck disable=SC2086
+  step python3 tools/prov_bill_facts.py --prov ${PROVINCES} --budget-seconds $(( MINUTES * 60 - 300 ))
+  # shellcheck disable=SC2086
+  set -- ${PROVINCES}
 elif [ "${ONE_OFF:-}" = "reattribute" ]; then
   # Who spoke, asked again for the speeches that name nobody (tools/prov_reattribute.py).
   [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=reattribute needs PROVINCES"; exit 2; }
