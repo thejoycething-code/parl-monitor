@@ -275,7 +275,7 @@ def resolve(surname, given, people, woman=None):
             ok = sur[:len(want)] == want
         else:
             both = len(want) > 1 and want[0] not in ("van", "von")     # 'Pérez Varela': father's and mother's
-            ok = any(sur[i:i + len(want)] == want for i in range(1, len(sur) - len(want) + both))
+            ok = any(sur[i:i + len(want)] == want for i in range(1, len(sur) - len(want) + (both or len(sur) == 2)))     # 'Baldo Prokurica'
             # García-Huidobro is one surname: 'García' is somebody else.
             ok = ok and not re.search(r"\b" + re.escape(want[-1]) + "-", fold(name))
         if ok and want and (not first or first & set(gives)):
