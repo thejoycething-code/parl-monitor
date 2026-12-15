@@ -103,6 +103,25 @@ class RunTests(unittest.TestCase):
         uc.speeches(run)
         return asked, run
 
+    def test_a_deleted_file_is_read_from_the_archive(self):
+        listing = ("20250808211702 http://www.diputados.gub.uy/wp-content/uploads/2019/05/d4220-1.pdf\n"
+                   "20250712010524 http://www.diputados.gub.uy/wp-content/uploads/2019/05/d4220.pdf\n"
+                   "20250712010524 http://www.diputados.gub.uy/wp-content/uploads/2019/05/otro.pdf\n")
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, *a, **k):
+                asked.append(url)
+                if url.startswith("http://x/"):
+                    raise uc.FetchError(url, "uy-chamber", "d", 1, "HTTP Error 404: Not Found")
+                return listing.encode() if "/cdx/" in url else b"%PDF"
+        run = SimpleNamespace(client=Client(), copies=None)
+        copy = uc.COPY.format("20250712010524", "http://www.diputados.gub.uy/wp-content/uploads/2019/05/d4220.pdf")
+        self.assertEqual(uc.fetch(run, 4220, "http://x/d4220.pdf"), (b"%PDF", copy))
+        with self.assertRaises(uc.FetchError):
+            uc.fetch(run, 4221, "http://x/d4221.pdf")                    # the archive has none
+        self.assertEqual(sum("/cdx/" in u for u in asked), 1)            # its list is asked for once
+
     def test_a_run(self):
         old = uc.pdf_texts
         uc.pdf_texts = lambda raw: ("1.- Muerte digna. (Regulación)\nSEÑOR PREVE COCCO (Federico).- La eutanasia es un "

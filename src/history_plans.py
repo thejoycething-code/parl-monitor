@@ -986,16 +986,18 @@ QUESTIONS = [
          "Federal Council's answers for those on our ground (pq_answers_ch).",
          periods=once("answers", "2007-12-03", list(answers("ch")), 2000),
          hosts=("ws.parlament.ch",)),
-    Plan("uy", "speeches", "ready", "Diario de Sesiones PDFs", "2020",
+    Plan("uy", "speeches", "ready", "Diario de Sesiones PDFs", "2015",
          "uy_chamber: the Cámara's transcripts, 95 of the L legislature and 283 of the XLIX when "
-         "listed on 13 December 2026; older files are 404s. tools/uy_rollcalls.py reads the index "
+         "listed on 13 December 2026; older files are 404s, read from the Internet Archive where it "
+         "has them (67 of 2015 to 2019). tools/uy_rollcalls.py reads the index "
          "first.",
          periods=tuple(Period("leg-" + n, a, b,
                               ("tools/uy_chamber.py", "--only", "speeches", "--since", a,
                                "--until", b, "--budget-seconds", B), r)
                        for n, a, b, r in (("L", "2025-02-15", "2026-12-12", 95),
-                                          ("XLIX", "2020-02-15", "2025-02-14", 283))),
-         hosts=("www.diputados.gub.uy",)),
+                                          ("XLIX", "2020-02-15", "2025-02-14", 283),
+                                          ("XLVIII", "2015-02-15", "2020-02-14", 290))),
+         hosts=("www.diputados.gub.uy", "web.archive.org")),
     Plan("co", "speeches", "ready", "Gaceta del Congreso plenary actas", "2024-09",
          "co_chamber: both chambers' actas, about 300 issues in co_gacetas on 13 December 2026; "
          "the Senate's text is read from our own archive where the machine holds it. 2013 to "
