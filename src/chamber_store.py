@@ -938,6 +938,12 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
                         "again".format(cc))
         if not args.dry_run:
             conn.commit()
+    if not args.dry_run:
+        from src import former_members
+        n = former_members.fill(conn, cc)
+        conn.commit()
+        if n:
+            print("  {0}-chamber: {1} stored speech(es) given their speaker's party".format(cc, n))
     print("{0}-chamber: {1} document(s) read since {2}, {3} segment(s) in them; {4} speech(es) "
           "and {5} question(s) on our ground{6}; {7} gap(s){8}.".format(
               cc, run.docs, since, run.segments, run.speeches, run.questions,
