@@ -3190,6 +3190,8 @@ TABLES = (
     "hn_bills",
     "hn_news",
     "hn_gazette",
+    "hn_divisions",                 # the voting board of 2012 and 2013 (tools/hn_votes.py)
+    "hn_votes",
     # Uruguay (tools/uy_rollcalls.py), created by
     # src/uy_store.ensure_schema -- declared from day one.
     "uy_members",
