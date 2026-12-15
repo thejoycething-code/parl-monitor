@@ -1035,8 +1035,11 @@ def manual_votes(conn, client, today, budget, log=print):
     was archived is downloaded again for it, within the budget."""
     from tools import co_manual_votes as man
     raw_dir = getattr(client, "raw_dir", None) or os.path.join(ROOT, "data", "raw")
+    from tools import co_camara_ocr as cam
+    owed = man.owed(conn)
     people, gaps, added = man.members(conn), 0, 0
-    for gkey in man.owed(conn):
+    ros = cam.roster(conn, cam.all_registers(conn)) if owed else None
+    for gkey in owed:
         if budget.exhausted():
             log("co-gaceta: manual votes:" + budget.disclose("issues owed", len(man.owed(conn))))
             break
@@ -1049,7 +1052,7 @@ def manual_votes(conn, client, today, budget, log=print):
                 _gap(conn, today, "gaceta {0}: text for manual votes: {1}".format(gkey, exc)[:300])
                 gaps += 1
                 continue
-        added += man.apply_issue(conn, gkey, text, today, people=people, log=log)[1]
+        added += man.apply_issue(conn, gkey, text, today, people=people, log=log, ros=ros)[1]
         man.close_issue(conn, gkey)
         conn.commit()
     if added:

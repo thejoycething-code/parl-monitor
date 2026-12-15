@@ -154,5 +154,55 @@ class AddTest(unittest.TestCase):
         self.assertEqual(people.find("Olga Lucía Velásquez"), key("VELASQUEZ OLGA LUCIA"))
 
 
+SMALL = """
+Se cierra el registro, el resultado de la votación es el siguiente:
+Por el SÍ: 1 voto manual de la Representante Irma Luz Herrera y 2 votos electrónicos,
+para un total de 3 votos por el SÍ.
+Por el NO: 1 voto manual de la Representante Catherine Juvinao y 1 voto electrónico,
+para un total de 2 votos por el NO.
+Ha sido aprobado.
+"""
+
+
+class UnreadTotalsTest(unittest.TestCase):
+    def store(self, rows, printed=None):
+        conn = store()
+        conn.execute("DELETE FROM co_registers")
+        conn.execute("INSERT INTO co_gacetas (gaceta_key, year, number, kind) VALUES ('2024/1211', 2024, 1211, "
+                     "'camara_acta')")
+        conn.execute("INSERT INTO co_registers (register_key, gaceta_key, ordinal, date, time, question, totals, "
+                     "rows, manual, status, note) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                     ("2024/1211#1", "2024/1211", 1, "2024-08-28", "10:01:02", "PL.233/24 IMPEDIMENTO",
+                      json.dumps(printed or {}), json.dumps(rows), 0, "gap", "totals unreadable: {}"))
+        return conn
+
+    def test_stored_on_the_announced_counts_when_the_rows_tally(self):
+        conn = self.store([["CRUZ CASADO LIBARDO", "SI"], ["VELASQUEZ OLGA LUCIA", "SI"],
+                           ["SANCHEZ PINTO ERIKA TATIANA", "NO"]])
+        self.assertEqual(man.owed(conn), ["2024/1211"])
+        done, added, left = man.apply_issue(conn, "2024/1211", SMALL, "2026-12-15", log=lambda *a: None)
+        self.assertEqual((done, added, left), (1, 2, 0))
+        status, dkey = conn.execute("SELECT status, division_key FROM co_registers").fetchone()
+        self.assertEqual(status, "stored")
+        votes = dict(conn.execute("SELECT member_key, position FROM co_votes WHERE division_key=?", (dkey,)))
+        self.assertEqual(votes[key("JUVINAO CLAVIJO CATHERINE")], "no")
+        self.assertEqual(tuple(conn.execute("SELECT yes, no FROM co_divisions WHERE division_key=?",
+                                            (dkey,)).fetchone()), (3, 2))
+        man.close_issue(conn, "2024/1211")
+        self.assertEqual(man.owed(conn), [])
+
+    def test_left_when_the_rows_do_not_tally(self):
+        conn = self.store([["CRUZ CASADO LIBARDO", "SI"], ["SANCHEZ PINTO ERIKA TATIANA", "NO"]])
+        self.assertEqual(man.apply_issue(conn, "2024/1211", SMALL, "2026-12-15", log=lambda *a: None), (0, 0, 0))
+        self.assertEqual(conn.execute("SELECT status FROM co_registers").fetchone()[0], "gap")
+        man.close_issue(conn, "2024/1211")
+        self.assertEqual(man.owed(conn), [])          # read once, not downloaded again
+
+    def test_left_when_a_count_read_disagrees(self):
+        conn = self.store([["CRUZ CASADO LIBARDO", "SI"], ["VELASQUEZ OLGA LUCIA", "SI"],
+                           ["SANCHEZ PINTO ERIKA TATIANA", "NO"]], printed={"no": [2, 66.67]})
+        self.assertEqual(man.apply_issue(conn, "2024/1211", SMALL, "2026-12-15", log=lambda *a: None), (0, 0, 0))
+
+
 if __name__ == "__main__":
     unittest.main()
