@@ -121,6 +121,9 @@ class RunTests(unittest.TestCase):
         self.assertEqual(pc.former_party("Hernán Delgado", "2010-02-18", former), "Partido Vanguardia Moral de la Patria")
         self.assertEqual(pc.former_party("Gabriel Silva", "2021-02-18", former), "Libre Postulación")
         self.assertIsNone(pc.former_party("Gabriel Silva", "2025-02-18", former))
+        self.assertEqual(pc.former_party("Marylín E. Vallarino B", "2020-10-13", former), "Partido Cambio Democrático")
+        self.assertEqual(pc.former_party("Arquimirio Chocho", "2021-10-13", former), "Partido Revolucionario Democrático")
+        self.assertEqual(pc.former_party("Melchor Herrera", "2021-02-18", former), "Partido Revolucionario Democrático/Molirena")
         self.assertIsNone(pc.former_party("Rodríguez", "2021-02-18", former))
 
     def test_a_past_period_starts_on_its_own_page(self):
