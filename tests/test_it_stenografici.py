@@ -262,6 +262,28 @@ class Walk(unittest.TestCase):
                                  "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed0700/stenografico.pdf"])
         self.assertEqual(parts["url"], asked[-1])
 
+    def test_the_18ths_walk_skips_sittings_another_source_holds(self):
+        # The 18th to May 2021 came from dati.camera.it and Openpolis (15 December 2026).
+        conn = db.init_db(db.connect(":memory:"))
+        conn.executemany("INSERT INTO it_divisions (division_key, chamber, legislature, sitting, number, date, "
+                         "positions_source) VALUES (?,'camera',18,?,1,'2021-05-20',?)",
+                         [("camera-vs18_2_001", 2, None), ("camera-vs18_3_001", 3, "openpolis")])
+        asked = []
+
+        def fetch(_client, leg, n):
+            asked.append(n)
+            return None
+        with mock.patch.object(tool, "fetch", fetch), mock.patch.dict(tool.TOP, {18: 4}):
+            tool.run(conn, None, 18, TAX, WL, "2026-12-15")
+        self.assertEqual(asked, [4, 1])
+
+    def test_the_18ths_address_and_roster(self):
+        self.assertEqual(st.urls(18, 741)[-1],
+                         "https://documenti.camera.it/leg18/resoconti/assemblea/html/sed0741/stenografico.pdf")
+        d = st.Deputies(18)
+        self.assertEqual(d.resolve("QUARTAPELLE PROCOPIO", "2022-05-24"), "306189")
+        self.assertEqual(d.resolve("DI SAN MARTINO LORENZATO", "2022-05-24"), "307159")
+
     def test_numbers_past_the_last_sitting_are_forgotten(self):
         conn = db.init_db(db.connect(":memory:"))
         conn.executemany("INSERT INTO it_steno_sittings (legislature, sitting, votes, status, url, read_at) "
