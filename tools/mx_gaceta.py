@@ -105,6 +105,7 @@ HISTORY_FROM = "2018-09-01"
 # de puntos de acuerdo" is not the proposiciones). The LXI's issues (2009-12)
 # have another layout (a single anexo page, relative links) and are not read.
 OLDER_FROM = "2012-09-01"
+LXII_FROM = "2012-09-01"
 OLDER_TITLE = re.compile(r"^\s*proposici", re.I)
 BACKLOG_BUDGET_S = 900.0
 
@@ -333,7 +334,8 @@ def proposiciones_anexo(page, iso=None):
     HISTORY_FROM: only an anexo titled "Proposiciones ..." (OLDER_TITLE)."""
     top = [(c, h, t) for c, h, t in mxa.anexos(page) if "-" not in c]
     if iso and iso < HISTORY_FROM:
-        named = [a for a in top if OLDER_TITLE.search(a[2] or "")]
+        # The LXI's issues can list the next day's anexos first: the issue's own only.
+        named = [a for a in top if OLDER_TITLE.search(a[2] or "") and own_day(a[1], iso)]
         return named[0] if named else None
     third = [a for a in top if a[0] == "III"]
     if third and (PROPOSICIONES_TITLE.search(third[0][2] or "") or not INICIATIVAS_TITLE.search(
@@ -356,7 +358,7 @@ def read_proposiciones(run, client, issues, wl=None):
         if not run.dry_run and done_day(run.conn, doc_id) and iso < run.today:
             cs.seen(run.conn, CC, doc_id, run.today)
             continue
-        code, href, title = third[0][0], third[0][1], third[0][2] or ""
+        code, href, title = third[0][0], absolute(third[0][1], iso), third[0][2] or ""
         if href.endswith(".html") and INICIATIVAS_TITLE.search(title):
             # Before 2024 (history probe, 5 December 2026) the III is often the
             # Iniciativas, and no anexo of that issue is titled proposiciones:
@@ -411,12 +413,12 @@ def read_proposiciones(run, client, issues, wl=None):
             continue
         pages.append((BASE + href, ipage))
         missed = 0
-        for sub_code, sub, _t in sub_pages(ipage, code):
+        for sub_code, sub, _t in sub_pages(ipage, code) + more_anexos(page, iso, code):
             if run.out_of_time("proposiciones pages", len(pages)):
                 break
             try:
-                pages.append((BASE + sub, mxa.decode(client.get_bytes(
-                    BASE + sub, FEED, "gaceta-{0}-{1}".format(iso, sub_code)))))
+                pages.append((BASE + absolute(sub, iso), mxa.decode(client.get_bytes(
+                    BASE + absolute(sub, iso), FEED, "gaceta-{0}-{1}".format(iso, sub_code)))))
             except FetchError as exc:
                 missed += 1
                 run.gap("proposiciones {0} of {1} unreadable: {2}".format(sub_code, iso, str(exc)[:100]))
@@ -438,6 +440,11 @@ def read_proposiciones(run, client, issues, wl=None):
         # A group page that would not download leaves the day 'partial', still
         # owed (10 December 2026: 2023-09-19 was marked read with III-3 and
         # III-7 missing). A whole read says so in its version.
+        if not n and iso < LXII_FROM:
+            # An LXI anexo page whose layout the reader does not know: owed,
+            # never marked read empty (15 December 2026).
+            run.gap("proposiciones of {0}: {1} read 0 (LXI layout not recognised)".format(iso, href[-30:]))
+            continue
         status = "partial" if run.stopped or missed else "read"
         run.read(doc_id, "questions", iso, "Anexo III, all pages", n, matched, chars, status)
         run.log("  mx-gaceta: proposiciones of {0}: {1} read in {2} page(s), {3} on our ground"
@@ -461,6 +468,28 @@ def anexo_date(url, iso):
         except ValueError:
             pass
     return iso
+
+
+def absolute(href, iso):
+    """An anexo link as a path from BASE: the LXI's issues link their anexos
+    relatively ("20100310-II.html"), resolved against the issue's folder."""
+    if not href or href.startswith("/") or "://" in href:
+        return href
+    return mxa.day_url(iso)[len(BASE):].rsplit("/", 1)[0] + "/" + href
+
+
+def own_day(href, iso):
+    """False for a relative (LXI) anexo link of another day's issue."""
+    return href.startswith("/") or "://" in href or anexo_date("/" + href, iso) == iso
+
+
+def more_anexos(page, iso, code):
+    """Before HISTORY_FROM, the issue's other top-level anexos also titled
+    "Proposiciones ..." (the LXI split them: III to VI on 10 November 2009)."""
+    if not iso or iso >= HISTORY_FROM:
+        return []
+    return [(c, absolute(h, iso), t) for c, h, t in mxa.anexos(page) if "-" not in c and c != code
+            and OLDER_TITLE.search(t or "") and h.endswith(".html") and own_day(h, iso)]
 
 
 def fix_dates(conn):
