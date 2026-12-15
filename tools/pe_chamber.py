@@ -58,6 +58,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
+import yaml  # noqa: E402
+
 from src import chamber_store as cs  # noqa: E402
 from src import pe_store  # noqa: E402
 from src.http import FetchError  # noqa: E402
@@ -249,7 +251,26 @@ def role_of(label):
 # given names: 'Acuña Peralta César').
 EARLY = (("2001-2006", "2001-07-27", "2006-07-27", "CLProLey2001.nsf/searchForm?OpenForm"),
          ("2000-2001", "2000-07-27", "2001-07-27", "CLProLey2000.nsf/searchForm?OpenForm"),
-         ("1995-2000", "1995-07-27", "2000-07-27", "CLProLey1995.nsf/searchForm?OpenForm"))
+         ("1995-2000", "1995-07-27", "2000-07-27", "CLProLey1995.nsf/searchForm?OpenForm"),
+         ("1992-1995", "1992-12-01", "1995-07-27", None))     # no register: config/pe_ccd_members.yaml
+CCD = os.path.join(ROOT, "config", "pe_ccd_members.yaml")
+
+
+def ccd_members():
+    """[(surnames as printed, 'Surnames, Given names', party)] of the Congreso
+    Constituyente Democrático."""
+    with open(CCD, encoding="utf-8") as fh:
+        rows = yaml.safe_load(fh)["members"]
+    return [(fold(s).upper().split(), r["name"], r["party"])
+            for r in rows for s in [r["name"].split(",")[0]] + r.get("also", [])]
+
+
+def resolve_ccd(label, members):
+    want, given = split_label(label)
+    hits = {(name, party) for surnames, name, party in members if surnames == want}
+    if len(hits) > 1:
+        hits = {h for h in hits if given & set(fold(h[0].split(", ")[1]).upper().split())}
+    return hits.pop() if len(want) > 1 and len(hits) == 1 else None
 
 
 def early_rosters(run):
@@ -258,6 +279,9 @@ def early_rosters(run):
     out = {}
     for label, start, end, form in EARLY:
         if run.since >= end or (run.until and run.until < start):
+            continue
+        if not form:
+            out[label] = ccd_members()
             continue
         try:
             page = roster._decode(run.client.get_bytes(roster.REGISTERS + form, FEED, "register-" + label,
@@ -278,6 +302,9 @@ def resolve_early(label, date, early):
     want, given = split_label(label)
     if len(want) < 2 or not early.get(period):
         return None
+    if period == "1992-1995":
+        hit = resolve_ccd(label, early[period])
+        return (period, hit[0]) if hit else None
     hits = []
     for name in early[period]:
         words = name.split()
@@ -297,11 +324,12 @@ def early_member(run, label, date, early):
     surnames, given = name.split(", ", 1)
     name = "{0}, {1}".format(proper(surnames), proper(given))
     key = roster.member_key(period, name)
+    party = (resolve_ccd(label, early[period]) or (None, None))[1] if period == "1992-1995" else None
     if not run.dry_run:
         run.conn.execute(
-            "INSERT INTO pe_members (member_key, chamber, name, period, first_seen, last_seen) "
-            "VALUES (?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
-            (key, "congreso", name, period, run.today, run.today))
+            "INSERT INTO pe_members (member_key, chamber, name, period, party, first_seen, last_seen) "
+            "VALUES (?,?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
+            (key, "congreso", name, period, party, run.today, run.today))
     return key, surnames, given
 
 
