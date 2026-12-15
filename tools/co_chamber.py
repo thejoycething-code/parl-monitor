@@ -55,7 +55,11 @@ import co_gaceta as gaceta  # noqa: E402
 
 CC = "co"
 FEED = "co-chamber"
-READERS = {"senado_acta": "co-2", "camara_acta": "co-1"}
+READERS = {"senado_acta": "co-2", "camara_acta": "co-3"}
+# co-3 (15 December 2026) reads 'Intervención Representante X:', the Cámara's
+# heading of 2020 and 2021, as well as 'Intervención del Representante X:'. An
+# issue co-1 found speakers in stands; one it found none in is read again.
+STANDS = {"camara_acta": "co-1"}
 UNDATED = "/d2"                # marks an issue with no date found; raise it when actas_in learns another form
 THROTTLE_S = 1.0
 MAX_ISSUES = 6             # actas a weekly run reads, at most
@@ -103,7 +107,7 @@ def tidy(text):
 
 _NAME = r"[A-ZÁÉÍÓÚÑÜ][^\d:;.…()\"“”]{4,110}?"
 _CAMARA = re.compile(
-    r"^Intervenci[oó]n\s+(?:del|de\s+la)\s+(?:honorable\s+)?(?:Representante(?:\s+a\s+la\s+C[aá]mara)?|"
+    r"^Intervenci[oó]n\s+(?P<del>(?:del|de\s+la)\s+)?(?:honorable\s+)?(?:Representante(?:\s+a\s+la\s+C[aá]mara)?|"
     r"(?P<office>(?:señora?\s+)?(?:Vicem|M)inistr[oa]\b[^:.\d]{3,110}?))\s*,?\s+(?P<name>" + _NAME + r")\s*(?::[ \n]|\.\n)",
     re.M)
 _VENIA = r"Con\s+la\s+venia\s+(?:de\s+la|e\s+la|del\s+a)\s+[Pp]residencia\b"
@@ -115,7 +119,7 @@ _SENADO = re.compile(
     re.M)
 # Any other voice or any of the acta's own matter: the contribution above ends.
 _CLOSE = re.compile(
-    r"^(?:Intervenci[oó]n\s+(?:del|de\s+la)\b|" + _VENIA + r"|Recobra\s+el\s+uso\s+de\s+la\s+palabra\b|"
+    r"^(?:Intervenci[oó]n\s+(?:del|de\s+la|(?:honorable\s+)?Representante|(?:Vicem|M)inistr[oa])\b|" + _VENIA + r"|Recobra\s+el\s+uso\s+de\s+la\s+palabra\b|"
     r"Direcci[oó]n\s+de\s+(?:la\s+)?Presidencia\b|(?:Sub)?[Ss]ecretari[oa]\s+General\b|"
     r"La\s+Presidencia\s+(?:concede|somete|cierra|abre|pregunta|indica|interrumpe|solicita|ofrece|manifiesta|"
     r"designa|informa|ordena|da|levanta|hace|aplaza|dispone|interviene|reabre|declara|aclara|anuncia|convoca|"
@@ -189,7 +193,7 @@ def contributions(text, kind):
             continue
         stop = _CLOSE.search(text, m.end())
         body = prose(text[m.end():stop.start() if stop else len(text)])
-        out.append({"offset": m.start(), "name": name, "role": "minister" if m.group("office") else "member",
+        out.append({"offset": m.start(), "plain": kind == "camara_acta" and not m.group("del"), "name": name, "role": "minister" if m.group("office") else "member",
                     "office": office, "text": body})
     return out
 
@@ -287,10 +291,13 @@ def due(conn, doc_id, kind):
     """Not read by this reader yet; an issue no date was found in is read again
     once the dates are read better (UNDATED)."""
     version, status = cs.read_state(conn, CC, doc_id)
-    if status != "read" or not (version or "").startswith(READERS[kind]):
+    version, stands = version or "", STANDS.get(kind)
+    if status != "read" or not version.startswith((READERS[kind], stands or READERS[kind])):
         return True
-    dated = conn.execute("SELECT date FROM co_record_reads WHERE doc_id=?", (doc_id,)).fetchone()[0]
-    return not dated and version != READERS[kind] + UNDATED
+    date, segments = conn.execute("SELECT date, segments FROM co_record_reads WHERE doc_id=?", (doc_id,)).fetchone()
+    if stands and version.startswith(stands) and not segments:
+        return True
+    return not date and not version.endswith(UNDATED)
 
 
 def speeches(run):
@@ -338,6 +345,16 @@ def speeches(run):
         run.conn.commit()
 
 
+def numbered(doc_id, said):
+    """[(speech id, contribution)]. One under a heading co-1 did not know takes a
+    number under the one before it ('#12.1'), so a stored speech keeps its id."""
+    n, k, out = 0, 0, []
+    for t in said:
+        n, k = (n, k + 1) if t["plain"] else (n + 1, 0)
+        out.append(("{0}#{1}".format(doc_id, "{0}.{1}".format(n, k) if k else n), t))
+    return out
+
+
 def process(run, doc_id, key, url, kind, text, rolls):
     chamber, chamber_name = KINDS[kind]
     text = tidy(text)
@@ -350,7 +367,7 @@ def process(run, doc_id, key, url, kind, text, rolls):
         run.gap("gaceta {0}: no contribution found".format(key), permanent=True)
     none = cs.classify_title(run.taxes, "")
     matched = chars = named = 0
-    for n, t in enumerate(said if actas else (), 1):
+    for speech_id, t in numbered(doc_id, said if actas else ()):
         if not t["text"]:
             continue
         chars += len(t["text"])
@@ -361,7 +378,7 @@ def process(run, doc_id, key, url, kind, text, rolls):
             continue
         matched += 1
         acta, date = sitting_of(t["offset"], actas)
-        run.speech({"speech_id": "{0}#{1}".format(doc_id, n), "doc_id": doc_id, "date": date,
+        run.speech({"speech_id": speech_id, "doc_id": doc_id, "date": date,
                     "chamber": chamber_name, "debate_id": cs.short_id(doc_id, str(acta)),
                     "debate": "{0}, plenaria{1}".format(chamber_name, ", acta {0}".format(acta) if acta else ""),
                     "speaker": "{0}, {1}".format(t["name"], t["office"]) if t["office"] else t["name"],
