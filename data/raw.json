@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 1119605672,
+      "bytes": 1126051506,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6727,6 +6727,7 @@
         "hr-pq-answers",
         "hr-questions",
         "hr-transcripts",
+        "hu-wapi",
         "it-agenda",
         "it-chamber",
         "it-courts",
@@ -6769,11 +6770,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 22044,
-      "parts": 13,
+      "files": 24979,
+      "parts": 14,
       "published_by": "local",
-      "published_utc": "2026-12-15T07:48:59Z",
-      "sha256": "d7da66aafd579d929f83019632c29f4eb5675efe3b2827ed0f85b079b5497469"
+      "published_utc": "2026-12-15T07:52:47Z",
+      "sha256": "e9bd81d2e1ab9845b0a26c37044cb880c37610332ae918e24e986cce9ec74e28"
     },
     "captions": {
       "bytes": 2035476,
