@@ -148,6 +148,24 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(mr.match(b, divs), "dip-61-1")
         self.assertEqual(mr.parse_acta(page, "2012-02-17"), [])
 
+    def test_old_acta_votes_article_by_article(self):
+        # The LXII actas vote reserved articles one by one, bulleting the
+        # reservas: each vote owns the reservas narrated since the vote before.
+        page = ("Cámara de Diputados del Congreso de la Unión, celebrada el jueves veintidós de noviembre de dos "
+                "mil doce. Se aprobaron en lo general y en lo particular los artículos no reservados por 333 votos "
+                "a favor, 50 en contra. • Lilia Aguilar Gil, del Partido del Trabajo, para presentar propuesta de "
+                "modificación al artículo 32. En votación económica no se admitió a discusión. En votación nominal "
+                "se aprobó en lo particular el artículo 32 en los términos del dictamen por 383 votos a favor y 22 "
+                "en contra. • Rocío Esmeralda Reza Gallegos, del Partido Acción Nacional, para presentar propuesta "
+                "de modificación al artículo 37. En votación económica se aceptó. En votación nominal se aprobó en "
+                "lo particular el artículo 37 por 219 votos a favor, 133 en contra. El siguiente punto del orden "
+                "del día.")
+        blocks = mr.parse_acta(page, "2012-11-22")
+        self.assertEqual([[(v["favor"], v["contra"]) for v in b["votes"]] for b in blocks],
+                         [[(333, 50), (383, 22)], [(333, 50), (219, 133)]])
+        self.assertEqual([[(r["presenter"], r["fate"]) for r in b["reservas"]] for b in blocks],
+                         [[("Lilia Aguilar Gil", "desechada")], [("Rocío Esmeralda Reza Gallegos", "aceptada")]])
+
     def test_is_reserved_in_every_wording(self):
         # 15 December 2026: back to the LXI; mixed case, unaccented, one article.
         yes = ["X (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",

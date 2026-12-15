@@ -318,30 +318,37 @@ def parse_acta(page, date=None):
 
 
 def parse_old(t):
-    """parse_acta for the LXI-LXIII's wording (OLD_VOTE, OLD_RESERVA): a block
-    opens at a vote on the articles "no reservados" / "no impugnados" and
-    closes at the next vote."""
+    """parse_acta for the LXI-LXIII's wording (OLD_VOTE, OLD_RESERVA): a
+    dictamen opens at a vote on the articles "no reservados" / "no impugnados";
+    each later vote up to the next such vote (or the next point of business)
+    is a vote on reserved articles, and owns the reservas narrated since the
+    vote before it (the old actas vote article by article)."""
     votes = list(OLD_VOTE.finditer(t))
     out = []
     for i, m in enumerate(votes):
         if not OLD_OPENS.search(m.group(1)):
             continue
-        nxt = votes[i + 1] if i + 1 < len(votes) else None
-        if nxt is None or OLD_OPENS.search(nxt.group(1)):
-            continue                    # no vote on the reserved articles before the next dictamen
-        blk = t[m.end():nxt.start()]
-        cut = blk.find("El siguiente punto del orden del día")
-        if cut >= 0:
-            continue
         opening = tally_of(m.group(2), "no reservado")
-        closing = tally_of(nxt.group(2), nxt.group(1))
-        reservas = [{"presenter": r.group(1).strip(), "party": r.group(2).strip(),
-                     "fate": fate_of(r.group(3)), "text": r.group(3).strip()[:600]}
-                    for r in OLD_RESERVA.finditer(blk)]
         before = t[max(0, m.start() - 1500):m.start()]
-        block = {"reserved": before, "votes": [v for v in (opening, closing) if v], "reservas": reservas}
-        if block not in out:
-            out.append(block)
+        prev = m.end()
+        for nxt in votes[i + 1:]:
+            if OLD_OPENS.search(nxt.group(1)):
+                break                   # the next dictamen
+            seg = t[prev:nxt.start()]
+            if "El siguiente punto del orden del día" in seg:
+                break
+            closing = tally_of(nxt.group(2), nxt.group(1))
+            reservas = []
+            for rx in ((RESERVA, OLD_RESERVA) if "•" in seg else (OLD_RESERVA,)):   # LXII bullets some
+                reservas = [{"presenter": re.sub(r"^(?:El|La) diputad[oa] ", "", r.group(1).strip()),
+                             "party": r.group(2).strip(), "fate": fate_of(r.group(3)),
+                             "text": r.group(3).strip()[:600]} for r in rx.finditer(seg)]
+                if reservas:
+                    break
+            prev = nxt.end()
+            block = {"reserved": before, "votes": [v for v in (opening, closing) if v], "reservas": reservas}
+            if closing and block not in out:
+                out.append(block)
     return out
 
 
