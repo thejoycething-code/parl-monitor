@@ -513,6 +513,18 @@ class OwnArchives(unittest.TestCase):
         with mock.patch.object(uc, "_watch", lambda cc, v: (v, None)):
             self.assertEqual([f()[0] for _t, f in rows], ["v%010d" % 32, "v%010d" % 31])
 
+    def test_one_surname_heard_as_two_words(self):             # Oklahoma, Common Education, 11 February 2026
+        roster = ["Ellen Pogemiller", "Nicole Miller", "Jane Seekins-Crow", "Steve Fitzpatrick"]
+        for heard in ("Polk -Miller.", "Pope Miller."):
+            w = words("Any further question? Representative %s Thank you. So, students can opt out, " % heard + "but not districts " * 12 +
+                      ". Representative Fitzpatrick. Thank you, Mr. Chair. I move the bill.")
+            self.assertEqual(mt.turns(w, "Nicole Miller", roster)[0], [])
+            self.assertEqual(len(mt.turns(w, "Ellen Pogemiller", roster)[0]), 1)
+        for heard, who in (("Nicole Miller", "Nicole Miller"), ("Miller", "Nicole Miller"), ("Seekins Crow", "Jane Seekins-Crow"),
+                           ("S. Fitzpatrick", "Steve Fitzpatrick")):
+            w = words("Any further question? Representative %s. Thank you, Mr. Chair. " % heard + "It matters to us " * 12)
+            self.assertEqual(len(mt.turns(w, who, roster)[0]), 1, heard)
+
     def test_virginias_chair_says_delegate(self):              # General Laws, 10 February 2026
         w = words("It was reported and referred to appropriations. >> All right, >> Delegate Delaney. >> Uh thank you, Mr. Chair. "
                   "This provides that the director of the department shall report. " + "It matters to every locality here. " * 12 +
