@@ -14,12 +14,36 @@ Nothing is deleted. A vote's changes are made together, and only if the vote is
 still as listed and its members then give the sheet's printed SI, NO,
 abstentions and no-responses exactly. Each change leaves a line in
 pe_votes_corrections with what stood before; `restore` goes back by it.
+
+SHEETS (pe_votes_sheets.tsv) are votes the reader could not make add up, stored
+as totals alone, whose scan a person can read whole: four of October to December
+2011 on subjects the Monitor follows (the femicide law twice, paternity suits,
+the censure of the Minister for Women). Every member was read by eye; the eight
+printed totals and the six parties' subtotals all come out exactly, and on
+three of the four each name was compared with the reader's own reading too. One is stored only while its
+record has no member's vote.
 """
 
 import csv
+import json
 import os
 
 LIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pe_votes_corrections.tsv")
+SHEETS = os.path.join(os.path.dirname(LIST), "pe_votes_sheets.tsv")
+# What each sheet prints: SI, NO, ABST, SR, AUS, LO, LE, SUS; and its time.
+PRINTED = {
+    "congreso/sicr-2011-10-13-1230-p3": ((27, 51, 14, 0, 12, 21, 3, 1), "12:30"),
+    "congreso/sicr-2011-11-30-1920-p8": ((100, 0, 0, 2, 12, 7, 7, 1), "19:20"),
+    "congreso/sicr-2011-12-01-0000-p13": ((81, 4, 7, 12, 13, 7, 5, 0), "16:23"),
+    "congreso/sicr-2011-12-01-1540-p9": ((22, 63, 4, 4, 24, 7, 5, 0), "15:40")}
+CODES = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "SUS")
+HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
+SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
+    division_key TEXT PRIMARY KEY,
+    was          TEXT,               -- JSON: the record's totals, time and counts_match before
+    members      INTEGER,            -- rows added
+    corrected_on TEXT
+) WITHOUT ROWID"""
 SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_corrections (
     division_key TEXT NOT NULL,
     name_raw     TEXT NOT NULL,
@@ -81,6 +105,55 @@ def _one(conn, r, today):
     conn.execute("INSERT OR REPLACE INTO pe_votes_corrections VALUES (?,?,?,?,?,?,?,?,?)",
                  (k, name, r["change"]) + tuple(old) + (r["now"], mk, today))
     return True
+
+
+def sheets():
+    """{division_key: [(name_raw, member_key, bancada, position), ...]}."""
+    with open(SHEETS, encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    return {k: [(r["name_raw"], r["member_key"], r["bancada"], r[k]) for r in rows] for k in PRINTED}
+
+
+def store_sheets(conn, today, dry_run=False):
+    """(votes stored whole, [votes left and why])."""
+    conn.execute(SHEET_SCHEMA)
+    conn.commit()
+    stored, left = 0, []
+    for key, rows in sheets().items():
+        printed, time = PRINTED[key]
+        was = conn.execute("SELECT {0} FROM pe_divisions WHERE division_key=?".format(", ".join(HELD)), (key,)).fetchone()
+        tally = [sum(1 for r in rows if r[3] == c) for c in CODES]
+        if was is None or was[-1] or conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? LIMIT 1", (key,)).fetchone():
+            left.append((key, "not as listed"))
+            continue
+        if tuple(tally) != printed or sum(printed) + 1 != len({r[1] for r in rows}):
+            left.append((key, "would not give the printed totals"))
+            continue
+        stored += 1
+        if dry_run:
+            continue
+        conn.execute("INSERT INTO pe_votes_sheets VALUES (?,?,?,?)",
+                     (key, json.dumps(dict(zip(HELD, tuple(was)))), len(rows), today))
+        conn.executemany("INSERT INTO pe_votes (division_key, name_raw, member_key, bancada, position, inferred) "
+                         "VALUES (?,?,?,?,?,0)", [(key,) + r for r in rows])
+        conn.execute("UPDATE pe_divisions SET {0} WHERE division_key=?".format(", ".join(h + "=?" for h in HELD)),
+                     printed[:5] + (printed[5] + printed[6], time, 1, key))
+    conn.commit()
+    return stored, left
+
+
+def restore_sheets(conn):
+    """The records as they stood, totals alone; returns how many. The members'
+    votes stand whole in the list and can be stored again."""
+    conn.execute(SHEET_SCHEMA)
+    rows = [tuple(r) for r in conn.execute("SELECT division_key, was FROM pe_votes_sheets")]
+    for key, was in rows:
+        conn.execute("DELETE FROM pe_votes WHERE division_key=?", (key,))
+        conn.execute("UPDATE pe_divisions SET {0} WHERE division_key=?".format(", ".join(h + "=?" for h in HELD)),
+                     tuple(json.loads(was)[h] for h in HELD) + (key,))
+    conn.execute("DELETE FROM pe_votes_sheets")
+    conn.commit()
+    return len(rows)
 
 
 def apply(conn, today, dry_run=False):
