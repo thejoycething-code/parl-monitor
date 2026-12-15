@@ -36,6 +36,7 @@ February 2026 (every mark read, the totals box misread). On the last, one member
 has no mark at all and is left out. The fourth, read by eye throughout, is the
 vote of 7 December 2022 that removed President Castillo, on a page scanned
 sideways: eight members without a mark and one row blacked out are left out.
+12 October 2023 and 7 March 2024 lacked one and two marks.
 """
 
 import csv
@@ -77,7 +78,11 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/15465-20174-02134": ({"SI": 62, "NO": 0, "ABST": 0, "SR": 7, "AUS": 48, "LO": 7, "LE": 3, "LP": 0,
                                     "SUS": 3}, "09:36", 130),
     "congreso/sicr-2026-02-17-1355-p9": ({"SI": 34, "NO": 71, "ABST": 1, "AUS": 8}, "13:55", 129),
-    "congreso/sicr-2022-12-07-1316-p2": ({"SI": 102, "NO": 6, "ABST": 10}, "13:16", 121)}
+    "congreso/sicr-2022-12-07-1316-p2": ({"SI": 102, "NO": 6, "ABST": 10}, "13:16", 121),
+    "congreso/26127-38251-06624": ({"SI": 84, "NO": 0, "ABST": 1, "SR": 4, "AUS": 29, "LO": 6, "LE": 4, "LP": 1,
+                                    "SUS": 0}, "15:20", 129),       # one seat was vacant
+    "congreso/27182-40765-07025": ({"SI": 30, "NO": 29, "ABST": 1, "SR": 43, "AUS": 23, "LO": 0, "LE": 2, "LP": 1,
+                                    "SUS": 1}, "21:54", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
