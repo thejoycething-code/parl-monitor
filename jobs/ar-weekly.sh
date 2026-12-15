@@ -96,8 +96,8 @@ if [ "${AR_GITHUB_HALF:-}" = "true" ]; then
     echo "ar-weekly: www.hcdn.gob.ar does not answer the Mini; reading it from GitHub's runner (AR4, 22 November 2026)"
     python3 tools/ar_hcdn_actas.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
       || echo "  [gap] ar-hcdn-actas (GitHub half) recorded gaps or failed"
-    python3 tools/ar_jgm_informes.py --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS")" \
-      || echo "  [gap] ar-jgm-informes (GitHub half) recorded gaps or failed"
+    # ar-jgm-informes: no longer here (15 December 2026): the Mini reads the
+    # Jefatura's own list on argentina.gob.ar, which is not an hcdn host.
   fi
   # The workflow publishes (AR_PUBLISH=false there); gaps are in the store.
   exit 0
@@ -198,12 +198,14 @@ fi
 # back to 2010; questions on our ground go to ar_questions (kind
 # 'jgm-informe') with the answer in pq_answers. robots.txt first, no retry, a
 # 10 s floor; Mac Mini only (AR4). A gap never costs the run.
-if [ "${HCDN_HELD:-}" = "true" ]; then
-  echo "ar-jgm-informes: held (www.hcdn.gob.ar answers with a bot challenge; src/hcdn_hold.py)"
-elif [ "${HCDN_ON_GITHUB:-}" = "true" ]; then
-  echo "ar-jgm-informes: read by GitHub's half this week (www.hcdn.gob.ar does not answer the Mini)"
-elif [ "${GITHUB_ACTIONS:-}" != "true" ]; then
-  python3 tools/ar_jgm_informes.py --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS" 600)" \
+# 15 December 2026: the Jefatura's own list on argentina.gob.ar first (not an
+# hcdn host, so never held); the Chamber's index only when that list fails and
+# www.hcdn.gob.ar is not held (--no-hcdn otherwise).
+if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
+  jgm_args=()
+  if [ "${HCDN_HELD:-}" = "true" ] || [ "${HCDN_ON_GITHUB:-}" = "true" ]; then jgm_args+=(--no-hcdn); fi
+  python3 tools/ar_jgm_informes.py "${jgm_args[@]}" \
+    --budget-seconds "$(bash tools/collector_budget.sh 420 "$SECONDS" 600)" \
     || echo "  [gap] ar-jgm-informes recorded gaps or failed; the next weekly asks once more"
 fi
 # DIPUTADOS ROLL CALLS FROM ARGENTINADATOS (27 November 2026, tools/ar_argdatos.py):

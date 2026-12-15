@@ -67,7 +67,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from src import chamber_store as cs, db, drain, pq_answers  # noqa: E402
+from src import ar_store, chamber_store as cs, db, drain, pq_answers  # noqa: E402
 from src.http import FetchError, HttpClient, RobotsRefused  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -79,6 +79,15 @@ KIND = "jgm-informe"
 READER = "jgm-1"                     # bump when the parser changes: informes are read again
 INDEX = "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html"
 HOSTS = ("www.hcdn.gob.ar", "www2.hcdn.gob.ar", "www3.hcdn.gob.ar", "www4.hcdn.gob.ar")
+# 15 December 2026: the Jefatura's own list. Its page (argentina.gob.ar/jefatura/
+# asuntos-estrategicos/relaciones-parlamentarias-e-institucionales/informes-al-congreso)
+# draws its table from this public sheet: year, chamber, number, note, PDF link on
+# www.argentina.gob.ar, every informe from N° 1 to the newest (146 in 2026). Not an
+# hcdn host, so it answers wherever the Chamber's sites do not; its robots.txt
+# PDF rule is set aside under the project's 7 December 2026 robots decision.
+JEFATURA_LIST = ("https://docs.google.com/spreadsheets/d/1mIdBUktztBamiB12FRcX7LbmubRo0QtYGlLUuc_gaRA"
+                 "/gviz/tq?tqx=out:csv&sheet=Hoja%201")
+JEFATURA_HOSTS = ("www.argentina.gob.ar", "argentina.gob.ar")
 STATE = os.path.join(ROOT, "data", "ar-jgm-informes.json")
 MAX_PER_RUN = 2
 MIN_NUMBER = 77                      # 2010, the history goal
@@ -94,6 +103,10 @@ _PREGUNTA = re.compile(r"(?im)^[ \t]*PREGUNTA[ \t]+(?:N[°º.o]*[ \t]*)?(\d{1,4}
 _RESPUESTA = re.compile(r"(?im)^[ \t]*RESPUESTA\b[ \t.:-]*")
 _BLOQUE = re.compile(r"(?im)^[ \t]*BLOQUE[ \t]+([^\n]{2,120})$")
 _MULTI = re.compile(r"\n{3,}")
+# Informes before about 2016 number the questions plainly ('5. ¿Está en la agenda...')
+# and print 'RESPUESTA: MINISTERIO DE ...' under each.
+_NUMBERED = re.compile(r"(?m)^[ \t]*(\d{1,4})[ \t]*[.)][ \t]+(?=\S)")
+_ANY_DATE = re.compile(r"\b(\d{1,2})\s+de\s+([a-z]+)\s+(?:de|del)\s+(\d{4})\b|\b(\d{1,2})/(\d{1,2})/(\d{4})\b")
 
 
 # --- the index ---------------------------------------------------------------------
@@ -117,6 +130,28 @@ def informe_links(page, base=INDEX):
     return out
 
 
+def jefatura_links(text):
+    """({number: [pdf url, ...]}, {number: year}) from the Jefatura's sheet (CSV).
+    An informe in parts ('Parte n°1', 'Parte n°2') keeps every part, in order."""
+    import csv
+    links, years = {}, {}
+    rows = list(csv.reader(io.StringIO(text or "")))
+    for row in rows[1:]:
+        if len(row) < 5:
+            continue
+        year, num, url = row[0].strip(), row[2].strip(), row[4].strip()
+        if not num.isdigit() or not url.lower().startswith("http"):
+            continue
+        if urllib.parse.urlsplit(url).hostname not in JEFATURA_HOSTS:
+            continue
+        links.setdefault(int(num), [])
+        if url not in links[int(num)]:
+            links[int(num)].append(url)
+        if year.isdigit():
+            years[int(num)] = int(year)
+    return links, years
+
+
 def due(links, done, max_n=MAX_PER_RUN, min_number=MIN_NUMBER):
     """The informe numbers to read this run: not read by this reader, newest first."""
     todo = sorted((n for n in links if n >= min_number and str(n) not in done), reverse=True)
@@ -130,7 +165,13 @@ def pdf_text(data):
     import pypdf
     logging.getLogger("pypdf").setLevel(logging.CRITICAL)
     reader = pypdf.PdfReader(io.BytesIO(data))
-    return "\n".join((p.extract_text() or "") for p in reader.pages)
+    out = []
+    for page in reader.pages:
+        try:
+            out.append(page.extract_text() or "")
+        except Exception:  # noqa: BLE001 - one broken font (no /DescendantFonts) loses a page, not the informe
+            out.append("")
+    return "\n".join(out)
 
 
 def _clean(text):
@@ -163,8 +204,146 @@ def questions_in(text):
     return out
 
 
-def informe_date(text, fallback):
-    return hca.iso_date((text or "")[:4000]) or fallback
+def questions_numbered(text):
+    """questions_in for the older layout: '<n>. question' then 'RESPUESTA:'.
+    A number counts only as the next question (n = last + 1, or a short skip)
+    with a RESPUESTA before the next one, so lists inside answers are not
+    taken for questions."""
+    t = text or ""
+    cands = [m for m in _NUMBERED.finditer(t)]
+    out, last, i = [], 0, 0
+    while i < len(cands):
+        m = cands[i]
+        n = int(m.group(1))
+        if not (last < n <= last + 3):
+            i += 1
+            continue
+        j = i + 1
+        while j < len(cands) and not (n < int(cands[j].group(1)) <= n + 3):
+            j += 1
+        end = cands[j].start() if j < len(cands) else len(t)
+        body = t[m.end():end]
+        r = _RESPUESTA.search(body) or re.search(r"(?m)^[ \t]*RESPUESTA", body)
+        if r is None:
+            i += 1
+            continue
+        q = _clean(body[:r.start()])
+        a = _clean(body[r.end():])
+        if q:
+            out.append({"n": n, "bloc": None, "question": q, "answer": a or None})
+            last = n
+        i = j
+    return out
+
+
+def parse_questions(text):
+    """The informe's questions in whichever layout it uses."""
+    items = questions_in(text)
+    if len(items) >= 20:
+        return items
+    old = questions_numbered(text)
+    if len(old) <= len(items):
+        return items
+    ranges = bloc_ranges(text)
+    for it in old:
+        for a, b, name in ranges:
+            if a <= it["n"] <= b:
+                it["bloc"] = name
+                break
+    return old
+
+
+def latest_date_in_year(text, year):
+    """A stand-in for the informe's date when its cover prints none: the
+    answers are dated up to the report, so the 90th-percentile date of `year`
+    printed in it (a few later deadlines are mentioned too). None when no date
+    of that year is printed."""
+    if not year:
+        return None
+    seen = []
+    for m in _ANY_DATE.finditer(hca._fold(text or "")):
+        try:
+            if m.group(1):
+                mo = hca.MONTHS.get(m.group(2))
+                if not mo:
+                    continue
+                d = datetime.date(int(m.group(3)), mo, int(m.group(1)))
+            else:
+                d = datetime.date(int(m.group(6)), int(m.group(5)), int(m.group(4)))
+        except ValueError:
+            continue
+        if d.year == year:
+            seen.append(d)
+    if not seen:
+        return None
+    seen.sort()
+    return seen[int(0.9 * (len(seen) - 1))].isoformat()
+
+
+_COVER_MONTH = re.compile(r"\b(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|"
+                          r"noviembre|diciembre)\s+(?:de\s+|del\s+)?(\d{4})\b")
+
+
+def cover_month(text):
+    """'SEPTIEMBRE DE 2010' on the cover (first 3000 characters) as 2010-09-01."""
+    m = _COVER_MONTH.search(hca._fold((text or "")[:3000]))
+    if not m:
+        return None
+    mo = hca.MONTHS.get(m.group(1)) or (9 if m.group(1) == "setiembre" else None)
+    return "{0}-{1:02d}-01".format(m.group(2), mo) if mo else None
+
+
+def _day_before_cover(text):
+    """True when a full day date is printed before the cover's month line."""
+    head = hca._fold((text or "")[:3000])
+    c = _COVER_MONTH.search(head)
+    d = re.search(r"\b\d{1,2}\s+de\s+[a-z]+\s+(?:de|del)\s+\d{4}\b|\b\d{1,2}/\d{1,2}/\d{4}\b", head)
+    return bool(c and d and d.start() < c.start())
+
+
+_RANGE = re.compile(r"(?im)^[ \t]*Preguntas?[ \t]+(\d{1,4})(?:[ \t]+a[ \t]+(\d{1,4}))?[ \t]*$")
+
+
+def bloc_ranges(text):
+    """[(first, last, bloc)] from an older informe's index: a bloc name on the
+    line above 'Preguntas 1 a 21' (or 'Pregunta 453')."""
+    head = (text or "")[:12000]
+    lines = head.splitlines()
+    out = []
+    for i, ln in enumerate(lines):
+        m = _RANGE.match(ln)
+        if not m:
+            continue
+        j = i - 1
+        while j >= 0 and not lines[j].strip():
+            j -= 1
+        if j < 0:
+            continue
+        name = " ".join(lines[j].split()).strip(" .:-")
+        name = re.sub(r"(?i)^bloque\s+", "", name)
+        a = int(m.group(1))
+        out.append((a, int(m.group(2) or a), name))
+    return out
+
+
+def informe_date(text, fallback, year=None):
+    """The first date printed on the first pages when it is of the informe's
+    year (or no year is known); else the cover's month ('SEPTIEMBRE DE 2010');
+    else a late date of that year in the text (latest_date_in_year);
+    else 1 January of the year; else `fallback`."""
+    first = hca.iso_date((text or "")[:4000])
+    cover = cover_month(text)
+    if cover and (not year or cover.startswith(str(year))):
+        # the cover's month wins over a day date printed after it (an answer's)
+        if not first or first[:7] != cover[:7] and not _day_before_cover(text):
+            return cover
+    if first and (not year or first.startswith(str(year))):
+        return first
+    if cover and (not year or cover.startswith(str(year))):
+        return cover
+    if year:
+        return latest_date_in_year(text, year) or "{0}-01-01".format(year)
+    return first or fallback
 
 
 class JgmReader(pq_answers.Reader):
@@ -214,8 +393,9 @@ def store(conn, number, url, date, items, taxes, today, log=print):
 
 class Run:
     def __init__(self, conn, client, today, state=None, log=print, budget=None, store_rows=True,
-                 max_per_run=MAX_PER_RUN):
+                 max_per_run=MAX_PER_RUN, no_hcdn=False):
         self.conn, self.client, self.today = conn, client, today
+        self.no_hcdn = no_hcdn
         self.state = state or {}
         self.log, self.budget, self.store_rows = log, budget, store_rows
         self.max_per_run = max_per_run
@@ -255,15 +435,38 @@ class Run:
             return None
         return data
 
+    def jefatura(self):
+        """The Jefatura's own list, or ({}, {}) when it cannot be read."""
+        if self.budget is not None and self.budget.exhausted():
+            return {}, {}
+        self.r["requests"] += 1
+        try:
+            text = self.client.get_text(JEFATURA_LIST, FEED, "jgm-jefatura-list")
+        except FetchError as exc:
+            self.log("  {0}: the Jefatura's list not read ({1}); the Chamber's index instead".format(
+                FEED, hca._why(exc)))
+            return {}, {}
+        links, years = jefatura_links(text)
+        if links:
+            self.r["index_url"] = JEFATURA_LIST
+            self.r["index_status"] = "read"
+        return links, years
+
     def run(self):
         done = dict(self.state.get("read") or {})
         done = {k: v for k, v in done.items() if (v or {}).get("reader") == READER}
-        page = self.fetch(INDEX, "jgm-index", "the informes index")
-        if page is None:
+        done.update(read_marks(self.conn))
+        links, years = self.jefatura()
+        if not links and self.no_hcdn:
+            self.gap("the Jefatura's list gave no informe and www.hcdn.gob.ar is held; nothing read this run")
             return self.r
-        page = page.decode("utf-8", "replace")
-        self.r["index_status"] = "read"
-        links = informe_links(page)
+        if not links:
+            page = self.fetch(INDEX, "jgm-index", "the informes index")
+            if page is None:
+                return self.r
+            page = page.decode("utf-8", "replace")
+            self.r["index_status"] = "read"
+            links = {n: [u] for n, u in informe_links(page).items()}
         self.r["links"] = len(links)
         self.r["newest"] = max(links) if links else None
         self.log("{0}: the index links {1} informe PDF(s), newest N° {2}".format(
@@ -273,22 +476,35 @@ class Run:
                      "archive for the parser to be fitted".format(INDEX))
             return self.r
         taxes = cs.load_taxonomies(CC)
+        stop = False
         for n in due(links, done, self.max_per_run):
-            url = links[n]
-            data = self.fetch(url, "jgm-informe-{0}".format(n), "informe N° {0}".format(n))
-            if data is None:
+            url = links[n][0]
+            texts, size = [], 0
+            for k, part in enumerate(links[n]):
+                slug = "jgm-informe-{0}".format(n) + ("-part{0}".format(k + 1) if k else "")
+                data = self.fetch(part, slug, "informe N° {0}".format(n))
+                if data is None:
+                    stop = True
+                    break
+                if hca.sniff(data) != "pdf":
+                    self.gap("informe N° {0} is not a PDF ({1})".format(n, part))
+                    texts = None
+                    break
+                try:
+                    texts.append(pdf_text(data))
+                except Exception as exc:                # noqa: BLE001 - a bad PDF is a gap
+                    self.gap("informe N° {0}: no text ({1})".format(n, type(exc).__name__))
+                    texts = None
+                    break
+                size += len(data)
+            if stop:
                 break
-            if hca.sniff(data) != "pdf":
-                self.gap("informe N° {0} is not a PDF ({1})".format(n, url))
+            if texts is None:
                 continue
-            try:
-                text = pdf_text(data)
-            except Exception as exc:                    # noqa: BLE001 - a bad PDF is a gap
-                self.gap("informe N° {0}: no text ({1})".format(n, type(exc).__name__))
-                continue
-            items = questions_in(text)
-            date = informe_date(text, self.today)
-            rec = {"reader": READER, "url": url, "date": date, "bytes": len(data),
+            text = "\n".join(texts)
+            items = parse_questions(text)
+            date = informe_date(text, self.today, years.get(n))
+            rec = {"reader": READER, "url": url, "date": date, "bytes": size,
                    "chars": len(text), "questions": len(items),
                    "answered": sum(1 for i in items if i["answer"]),
                    "blocs": sorted({i["bloc"] for i in items if i["bloc"]})[:20],
@@ -302,11 +518,44 @@ class Run:
             rec["on_ground"] = store(self.conn, n, url, date, items, taxes, self.today,
                                      self.log) if self.store_rows else None
             done[str(n)] = rec
+            mark_read(self.conn, n, rec, self.today)
             self.r["read"].append(dict(rec, number=n))
             self.log("{0}: informe N° {1} ({2}): {3} question(s), {4} answered, {5} on our "
                      "ground".format(FEED, n, date, len(items), rec["answered"], rec["on_ground"]))
         self.state["read"] = done
         return self.r
+
+
+def read_marks(conn):
+    """{number: rec} of the informes this reader version has read, from the
+    store (ar_reads 'jgm-informe/<n>'), so a run whose state file is not
+    published (the Mini backfill) is remembered."""
+    out = {}
+    if conn is None:
+        return out
+    try:
+        rows = conn.execute("SELECT read_key, payload FROM ar_reads WHERE read_key LIKE 'jgm-informe/%'").fetchall()
+    except Exception:  # noqa: BLE001 - no ar_reads yet
+        return out
+    for key, payload in rows:
+        try:
+            rec = json.loads(payload or "{}")
+        except ValueError:
+            continue
+        if rec.get("reader") == READER:
+            out[key.rsplit("/", 1)[-1]] = rec
+    return out
+
+
+def mark_read(conn, n, rec, today):
+    if conn is None:
+        return
+    ar_store.ensure_schema(conn)
+    small = {k: rec.get(k) for k in ("reader", "url", "date", "questions", "answered", "on_ground")}
+    conn.execute("INSERT INTO ar_reads (read_key, kind, payload, read_on) VALUES (?,?,?,?) "
+                 "ON CONFLICT(read_key) DO UPDATE SET payload=excluded.payload, read_on=excluded.read_on",
+                 ("jgm-informe/{0}".format(n), KIND, json.dumps(small), today))
+    conn.commit()
 
 
 def save_state(path, state, result):
@@ -327,7 +576,7 @@ def save_state(path, state, result):
 def make_client(raw_dir=None):
     client = guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), max_retries=0,
                               default_timeout=TIMEOUT_S, throttle=THROTTLE_S), FEED)
-    for host in HOSTS:
+    for host in HOSTS + JEFATURA_HOSTS + ("docs.google.com",):
         client.set_host_throttle(host, THROTTLE_S)
     return client
 
@@ -341,6 +590,9 @@ def main(argv=None):
     ap.add_argument("--probe-only", action="store_true", help="read and count, never store")
     ap.add_argument("--max", type=int, default=MAX_PER_RUN)
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
+    ap.add_argument("--no-hcdn", action="store_true", help="never fall back to the Chamber's index")
+    ap.add_argument("--backfill", action="store_true",
+                    help="the Mini backfill (jobs/ar-jgm-backfill.sh): --max is not capped")
     args = ap.parse_args(argv)
     # AR4 as changed by Chris on 22 November 2026 ("Yes, change AR4"): on
     # GitHub only as the weekly's half, when www.hcdn.gob.ar does not
@@ -355,7 +607,7 @@ def main(argv=None):
     state = hca.load_state(args.state)
     run = Run(conn, make_client(args.raw_dir), today, state=state,
               budget=drain.Budget(args.budget_seconds), store_rows=not args.probe_only,
-              max_per_run=min(args.max, MAX_PER_RUN))
+              max_per_run=args.max if args.backfill else min(args.max, MAX_PER_RUN), no_hcdn=args.no_hcdn)
     result = run.run()
     save_state(args.state, state, result)
     conn.close()

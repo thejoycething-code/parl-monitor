@@ -1542,6 +1542,9 @@ ON_DEMAND = {
                          "the Croatian Sabor's new sittings for the clip lane; never publishes the store",
     "Clip requests": "Mac Mini only (jobs/clip-requests.sh, daily 07:30 to 23:30, 29 November 2026): cuts "
                      "the clips staff ask for on the Key debate today page; never publishes the store",
+    "Argentina JGM informes backfill": "Mac Mini only, by hand (jobs/ar-jgm-backfill.sh, "
+                                       "15 December 2026): the Jefe de Gabinete's informes 77 "
+                                       "(2010) on from the Jefatura's own list",
     "Argentina Senate backfill": "Mac Mini only, by hand (jobs/ar-senate-backfill.sh, "
                                  "13 December 2026): the Senate roll calls of 2010 to 2021, "
                                  "the walk the Argentina weekly makes a year at a time",
