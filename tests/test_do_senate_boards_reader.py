@@ -352,6 +352,29 @@ class DriftTest(unittest.TestCase):
         self.assertEqual(B.drift_seating([d["tiles"]], [q for k, q in enumerate(d["portraits"]) if k != 14]), {})
 
 
+class DoubtfulTest(unittest.TestCase):
+    """15 December 2026: a board that could be the next vote's as well."""
+    A, C = "G" * 22 + "R" * 2 + "." * 8, "R" * 2 + "G" * 22 + "." * 8
+
+    def doubt(self, boards, votes, i, j):
+        return B.doubtful_match([(n, b) for n, b in enumerate(boards)], votes, i, j)
+
+    def test_totals_no_neighbour_shares_settle_it(self):
+        votes = [("1", "001", 24, 24), ("1", "002", 22, 24), ("1", "003", 20, 24)]
+        self.assertFalse(self.doubt(["G" * 24 + "." * 8, self.A, "G" * 20 + "R" * 4 + "." * 8], votes, 1, 1))
+
+    def test_shared_totals_and_other_senators_do_not(self):
+        votes = [("1", "001", 22, 24), ("1", "002", 22, 24)]
+        self.assertTrue(self.doubt([self.A, self.C], votes, 0, 0))
+        self.assertTrue(self.doubt([self.A], votes, 0, 0))        # the other board is missing
+        self.assertFalse(self.doubt([self.A, self.A], votes, 0, 0))     # one out is the same names
+
+    def test_a_near_board_that_fits_a_neighbour_is_doubtful(self):
+        short = "G" * 21 + "Y" * 3 + "." * 8
+        self.assertTrue(self.doubt([short, self.A], [("1", "001", 22, 24), ("1", "002", 22, 24)], 0, 0))
+        self.assertFalse(self.doubt([short, self.A], [("1", "001", 22, 24), ("1", "002", 10, 24)], 0, 0))
+
+
 class BesideTest(unittest.TestCase):
     """13 December 2026: a board its neighbours settle."""
 
@@ -599,7 +622,11 @@ class ApplyTest(StoreBase):
         self.assertGreater(n, 3 * 600)
         row = self.conn.execute("SELECT position, label FROM do_votes WHERE division_key='sen/2026-07-29/127/002' "
                                 "AND member_key=?", (tool.senator_key("Omar Leonel Fernández Domínguez"),)).fetchone()
-        self.assertEqual(tuple(row), ("NO", "No (tablero de votación)"))
+        # 127/002 and the vote beside it share their totals: kept, not scored
+        self.assertEqual(tuple(row), ("SIN_CONFIRMAR", "No (tablero de votación, sin confirmar)"))
+        sure = {r[0] for r in self.conn.execute("SELECT DISTINCT position FROM do_votes WHERE label LIKE "
+                                                "'%(tablero de votación)'")}
+        self.assertEqual(sure, {"SI", "NO"})
         self.assertFalse([g for g in self.gaps() if "breaks" in g])
 
     def test_with_storing_off_nothing_reaches_the_store(self):

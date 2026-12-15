@@ -642,6 +642,18 @@ route (thread "Find another route to Dominican Senate votes"):
   vote, or the acta counts it otherwise. The board prints its initiative
   number, which may settle many of them (untested), but only the pictures' colours were kept,
   so reading it means fetching those videos again.
+- **Matches nothing confirms** (15 December 2026). Where one vote's board was
+  never shown and another's was shown twice, the boards between are one vote
+  out. Doing that on purpose to the stored sittings gave the wrong votes to 1%
+  of boards that fit no neighbouring vote, 3% of those their totals single
+  out, 3% where the neighbour's board is the same, 8% where a neighbour shares
+  the totals and its board differs, and 70% of near boards that fit a
+  neighbour too. The last two kinds are stored as SIN_CONFIRMAR, the label
+  keeping what the board showed ("Sí (tablero de votación, sin confirmar)"):
+  no reader counts them, `positions` leaves them out, and what the acta or the
+  press says by itself stands. These rates are for a sitting where it
+  happened; how often it does is not known. A match later confirmed goes back
+  on the next run.
   The actas with no final roll call hold nothing more:
   four sittings without a quorum or a vote, and three installation sittings
   whose one vote was not unanimous or was not printed.
