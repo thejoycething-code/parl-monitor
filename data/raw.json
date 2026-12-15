@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 2627196828,
+      "bytes": 2632149665,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6703,6 +6703,7 @@
         "ar-wayback-votes",
         "at-agenda",
         "at-chamber",
+        "at-courts",
         "at-rollcalls",
         "au-agenda",
         "au-rollcalls",
@@ -6791,6 +6792,7 @@
         "niassembly",
         "nl-agenda",
         "nl-chamber",
+        "nl-courts",
         "nl-rollcalls",
         "nl-sweep",
         "opposition",
@@ -6825,11 +6827,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 53965,
-      "parts": 8,
+      "files": 54107,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-15T23:27:52Z",
-      "sha256": "9629a726650e46cfbb40bdc0c9267b576c4b5122736dd8eb5fc4ef4b092facc0"
+      "published_utc": "2026-12-15T23:30:31Z",
+      "sha256": "e25f350695940d9eddf7dff5cbd2ab91d351500a40d7510c1a581a43594b95ae"
     },
     "captions": {
       "bytes": 2035476,
