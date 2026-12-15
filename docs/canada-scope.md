@@ -680,6 +680,17 @@ with no transcript yet. No gaps; the retag reproduced every row.
   `ca_senators` and stays NULL until they vote.
 - Transcripts before 41-2 are not linked from the Studies table.
 
+### Senate committees and reports before the current Parliament (15 December 2026)
+
+The weekly reads 45-1 only. `jobs/ca-backfill.sh` now has two more parts:
+`CA_FEDERAL_BACKFILL="senate-committees"` (SOCI, LCJC, RIDR, and SECD by title,
+44-1 back to 41-2) and `"reports"` (both chambers, 44-1 back to 40-3), each on
+its own clock (`CA_PART_SECONDS`). Before the 43rd Parliament a transcript opens
+with "Issue 1 - Evidence - November 21, 2013" and not a bold EVIDENCE; both are
+read. Three Senate sittings of 2011-13 (41-1 nos 16, 52, 142) and two of 2016
+(42-1 nos 69, 86) were gaps because their THE SENATE heading is an `<h3>` or a
+centred "The Senate"; `parse_sitting` reads them.
+
 ### Committee reports, House and Senate, built 12 October 2026
 
 `tools/ca_committee_reports.py`, a step of the Canada weekly after the Senate

@@ -1318,3 +1318,11 @@ A Member's profile dates each party by year only, so every vote in a year of cha
 ## Northwest Territories: one name too many (15 December 2026)
 
 Chris, on a decision card (15 December 2026): "Yes, trust them". A recorded vote whose record prints exactly one name more than the Clerk's count on one side is trusted, with the same asterisk as a vote one name short. Every other side must match, every name must resolve, and no member may be printed twice (`prov_store.one_extra`, Northwest Territories only). Which name the Clerk did not count cannot be read, so the vote carries the asterisk. It settles 7 of the territory's 14 untrusted votes. The other 7 print a member twice or are off by more than one name, and stay untrusted.
+
+## Bill dates and sponsors for the bills that had none (15 December 2026)
+
+`tools/prov_bill_facts.py` (`ONE_OFF=bill-facts PROVINCES="sk ns"`) fills empty stages and sponsors, and nothing else.
+
+- **Saskatchewan:** the bills page links a Progress of Bills chart for every session. The charts before 2014 print no session and only a surname, with ISO dates at fixed positions (`prov_sk.parse_old_progress`); one is stored only when its first readings fall on that session's stored sitting days. Their overprinted titles are not read.
+- **Nova Scotia:** each bill's own page, read by the weekly only for bills on our ground. robots.txt asks for 10 seconds between requests, so the 2,064 pages take about six hours; a re-run carries on.
+- **Newfoundland and Labrador:** its bill list names no sponsor, so its 725 bills stay without one.
