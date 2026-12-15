@@ -347,6 +347,39 @@ class LegislatureBefore(unittest.TestCase):
         q.andalucia_months(self.ctx(Client()), first=(2021, 12), last=(2022, 1))
         self.assertEqual(len(asked), 6)
 
+    def test_andalucia_s_long_month_is_read_on_five_at_a_time(self):
+        asked = []
+
+        class Client:
+            stop = 20
+
+            def get_text(self, url, feed, slug, **kw):
+                at = int(url.rsplit("indice=", 1)[1])
+                asked.append(at)
+                if at >= self.stop:
+                    return "Error"
+                return "Resultados de la b&uacute;squeda: 27" + "".join(
+                    '<dl class="row mt-3"><dt>Número expediente:</dt><dd>12-23/PE-{0:06d}</dd><dt>Fecha creación:</dt>'
+                    '<dd>10/12/2023</dd><dt>Extracto:</dt><dd>Pregunta sobre el aborto</dd></dl>'.format(n)
+                    for n in range(at, min(at + 5, 27)))
+        c = self.ctx(Client())
+        q.andalucia_rest(c, (2023, 12, "PE", 12))
+        self.assertEqual((asked, c.gaps, c.left), ([10, 15, 20], 1, 1))
+        Client.stop, asked[:] = 99, []
+        c = self.ctx(Client())
+        q.andalucia_rest(c, (2023, 12, "PE", 12))          # taken up where it stopped, and then finished
+        self.assertEqual((asked, c.gaps, c.left), ([20, 25], 0, 0))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM esr_questions").fetchone()[0], 17)
+
+    def test_aragon_s_past_legislatures(self):
+        row = ('<li ><div class="separalineas"><A HREF="/bases/tramitacion.nsf/(ID)/{0}?OpenDocument" target="_self">{1}</A>'
+               '<div class="infoadicional">Legislatura: {2}. (Normal)</div>')
+        rows, legs = q.parse_ar_all(row.format("A1", "PREGUNTA N.º 12/24 relativa al aborto", "XI")
+                                    + row.format("A2", "INTERPELACIÓN N.º 3/24 relativa al aborto", "XI")
+                                    + row.format("A3", "PREGUNTA N.º 12/26 relativa al aborto", "XII"))
+        self.assertEqual([(r["question_id"], r["title"]) for r in rows], [("ar:11-12/24", "relativa al aborto")])
+        self.assertEqual(legs, {"XI", "XII"})
+
     def test_galicia_s_xi_numbers(self):
         rows = q.parse_ga_bulletin(["Número 600", "23 de novembro de 2023", "ı 62462 (11/POP-009716)", "Grupo Parlamentario Popular",
                                     "Pérez, Ana", "Sobre o aborto nos hospitais 228739", ""])[1]

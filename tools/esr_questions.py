@@ -389,6 +389,50 @@ def andalucia_months(ctx, first=(2022, 1), last=AN_PAST_LAST):
         y, m = (y - 1, 12) if m == 1 else (y, m - 1)
 
 
+AN_BROKEN = (2023, 12, "PE", 1574)      # of 7,296: the server gives up on the one long page part way down it
+AN_STEP = 5
+
+
+def andalucia_rest(ctx, month=AN_BROKEN):
+    """The rest of a month too long for one page, as the site itself pages it: five questions at a time, some
+    1,150 pages. The place reached is kept every 20 pages, so a run that stops is taken up where it left off."""
+    y, m, t, start = month
+    doc = "an-q:{0}-{1:02d}-{2}-rest".format(y, m, t)
+    row = ctx.conn.execute("SELECT segments, matched FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone()
+    at, kept = row if row else (start - start % AN_STEP, 0)
+    total, n = at + 1, 0
+
+    def keep():
+        if not ctx.dry_run:
+            cs.mark_read(ctx.conn, CC, doc, "questions", "{0}-{1:02d}-01".format(y, m), None, at, kept, 0, ctx.today)
+            ctx.conn.commit()
+    while at < total:
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            break
+        try:
+            page = ctx.client.get_text(AN_MONTH.format(t=t, m=m - 1, y=y).replace("&sinpaginacion=1", "&indice={0}".format(at)),
+                                       FEED, "{0}-{1}".format(doc.replace(":", "-"), at), timeout=120, fallback_encoding="latin-1")
+        except FetchError as e:
+            page, why = "", str(e)[:120]
+        else:
+            why = "no questions on the page"
+        rows = parse_an_list(page)
+        found = re.search(r"Resultados de la b(?:&uacute;|\u00fa)squeda: (\d+)", page)
+        if not rows or not found:
+            ctx.gap("an {0} {1}-{2:02d} from {3}: {4}".format(t, y, m, at, why))
+            ctx.left += 1
+            break
+        total = int(found.group(1))
+        for r in rows:
+            r["kind"] = AN_TYPES[t]
+            kept += consider(ctx, r)
+        at, n = at + AN_STEP, n + 1
+        if n % 20 == 0:
+            keep()
+    keep()
+
+
 # --- La Rioja ----------------------------------------------------------------------------------------
 
 def parse_ri_list(page, kind):
@@ -556,7 +600,7 @@ def ar_dates(page):
     return min(dates) if dates else None
 
 
-def aragon(ctx):
+def ar_detail(ctx):
     def detail(rec):
         asker, party, kind, boca = parse_ar_item(ctx.client.get_text(rec["url"], FEED, rec["question_id"]
                                                                      .replace(":", "-").replace("/", "-")))
@@ -570,6 +614,55 @@ def aragon(ctx):
             except FetchError as e:
                 ctx.log("  esr-questions: {0}: its BOCA page did not answer ({1}); no date".format(
                     rec["question_id"], str(e)[:80]))
+    return detail
+
+
+AR_ALL = AR_HOST + "/bases/tramitacion.nsf/LegislaturaW?OpenView&Start={s}&Count={n}"
+AR_ALL_COUNT = 1000
+AR_PAST_LEGS = {"X": 10, "XI": 11}
+
+
+def parse_ar_all(page):
+    """(rows, legislatures seen) of the view of every initiative, newest legislature first. The numbers start again
+    in each legislature, so a past one's questions carry it ('ar:11-120/24')."""
+    out, legs = [], set()
+    for href, title, leg in re.findall(r'(?is)<a href="(/bases/tramitacion\.nsf/\(ID\)/[0-9A-F]+\?OpenDocument)"[^>]*>(.*?)</a>'
+                                       r'\s*<div class="infoadicional">\s*Legislatura: ([IVXL]+)\.', page or ""):
+        legs.add(leg)
+        m = re.match(r"(?i)pregunta n\.?\s*[\u00ba\u00b0o]?\s*(\d+/\d\d)\s+(.+)", _text(title))
+        if m and leg in AR_PAST_LEGS:
+            out.append({"question_id": "ar:{0}-{1}".format(AR_PAST_LEGS[leg], m.group(1)), "kind": "question",
+                        "title": m.group(2), "url": AR_HOST + htmlmod.unescape(href)})
+    return out, legs
+
+
+def aragon_past(ctx):
+    """The X from January 2022 and the XI: one view holds every legislature's initiatives, 1,000 to a page."""
+    detail, start, seen = ar_detail(ctx), 1, 0
+    while True:
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            page = ctx.client.get_text(AR_ALL.format(s=start, n=AR_ALL_COUNT), FEED, "ar-q-all-{0}".format(start), timeout=180)
+        except FetchError as err:
+            ctx.gap("ar all from {0}: {1}".format(start, str(err)[:120]))
+            ctx.left += 1
+            return
+        rows, legs = parse_ar_all(page)
+        seen += len(rows)
+        for r in rows:
+            if int(r["question_id"][-2:]) >= int(SINCE[2:4]):
+                consider(ctx, r, detail)
+        if not legs & (set(AR_PAST_LEGS) | {"XII"}):
+            if not seen:
+                ctx.gap("ar all: no question of the X or XI in the view")
+            return
+        start += AR_ALL_COUNT
+
+
+def aragon(ctx):
+    detail = ar_detail(ctx)
     for e, yy in AR_YEARS:
         for p in range(ctx.pages):
             if ctx.budget.exhausted():
@@ -1839,7 +1932,7 @@ def past(fn, **kw):
     return read
 
 
-PAST = {"an-12": past(andalucia_months), "ri-10": past(la_rioja, leg=10),
+PAST = {"an-12": past(andalucia_months), "an-12-rest": past(andalucia_rest), "ar-11": past(aragon_past), "ri-10": past(la_rioja, leg=10),
         "cn-10": past(canarias, this_year=2023, leg=10, first_year=2022), "cn-10-oral": past(canarias_oral, leg=10),
         "ex-11": past(extremadura, leg=11), "ex-10": past(extremadura, leg=10), "cl-11": past(castilla_leon, leg=11),
         "cm-10": past(castilla_la_mancha, leg="10+.O+X", years=(2023, 2022)), "as-11": past(asturias, leg=11),
