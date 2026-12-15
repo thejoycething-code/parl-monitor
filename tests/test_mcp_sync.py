@@ -413,6 +413,19 @@ class ArrayFormPostgresTests(ArrayFormTests):
             self.assertEqual(pg.execute("SELECT position FROM pm.ch WHERE person_number = 12").fetchall(),
                              [("no",)])
             self.assertEqual(pg.execute("SELECT count(*) FROM pm.it_votes WHERE member_key = 'C:1'").fetchone()[0], 2)
+            # pm.lookup gives what a WHERE on the view gives, from the arrays.
+            mcp_sync.lookup_refresh(pg)
+            for table, col, val in (("it_votes", "member_key", "C:1"), ("ch", "person_number", "12"),
+                                    ("ch", "position", "no"), ("it_votes", "member_key", "absent")):
+                cast = "integer" if col == "person_number" else "text"
+                want = pg.execute("SELECT * FROM pm.{0} WHERE {1} = CAST(%s AS {2})".format(
+                    mcp_sync.q(table), mcp_sync.q(col), cast), (val,)).fetchall()
+                got = pg.execute("SELECT * FROM pm.lookup(null::pm.{0}, %s, %s)".format(
+                    mcp_sync.q(table)), (col, val)).fetchall()
+                self.assertEqual(sorted(got, key=repr), sorted(want, key=repr), (table, col, val))
+            with self.assertRaises(Exception):
+                pg.execute("SELECT * FROM pm.lookup(null::pm.ch, 'nope', '1')")
+            pg.rollback()
             # Copied again (the store changed): swapped in cleanly over the view.
             mcp_sync.copy_array_table(pg, self.store, "ch", mcp_sync.columns(self.store, "ch"))
             pg.commit()
