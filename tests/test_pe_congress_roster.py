@@ -161,6 +161,47 @@ class NearTests(unittest.TestCase):
                                       ).fetchall(), [("congreso/1",)])
 
 
+class LooseTests(unittest.TestCase):
+    """Names only one member can have, as the records of 2010-21 were read (15 December 2026)."""
+    M = [("congreso/2011-2016/omonte-durand-maria-del-carmen", "Omonte Durand", "María del Carmen", None),
+         ("k/canseco", "DIEZ CANSECO CISNEROS", "JAVIER", None),
+         ("k/huamani", "HUAMANÍ MACHACA", "NELLY", None), ("k/champi", "HUAMÁN CHAMPI", "JUAN DE DIOS", None),
+         ("k/arapa", "ARAPA ROQUE", "JESÚS ORLANDO", None), ("k/larico", "LARICO ARIZA", "JOSÉ LUIS", None),
+         ("k/gavidia", "BENAVIDES GAVIDIA", "WALTER", None), ("k/belmont", "Belmont Cassinelli", "Ricardo", None),
+         ("k/r1", "RAMOS ROQUE", "ROSA MARÍA", None), ("k/r2", "ROJAS ROQUE", "ROSA MARÍA", None)]
+
+    def loose(self, name):
+        return roster.resolve_loose(roster.printings(self.M, 2011), name)
+
+    def test_what_can_only_be_one_member(self):
+        for name, key in (("DIEZ CANSECO CISNEROS. JAVIER", "k/canseco"),        # a full stop for the comma
+                          ("AP=FA DIEZ CANSECO CISNEROS. JAVIER", "k/canseco"),  # the group read into it
+                          ("HUAMAN MACHACA", "k/huamani"),                       # surnames alone, a letter off
+                          ("HUAMÁN CHAMP", "k/champi"),
+                          ("ROQUE, JESÚS ORLANDO", "k/arapa"),                   # the front lost
+                          ("LAR IDES GAVIDIA, WALTER", "k/gavidia"),             # or spoilt
+                          ("Belmont Cassine11i, Ricardo", "k/belmont"),          # digits for letters
+                          ("OMONTE DURANO DE DYER, MARÍA", self.M[0][0])):       # PRINTED, misread
+            self.assertEqual(self.loose(name), key, name)
+
+    def test_what_could_be_two_or_none(self):
+        for name in ("ROQUE, ROSA MARÍA", "GAVIDIA", "HUMBERTO", "JOSÉ LUIS", "30 DÍAS DE MULTA EN SUS HABERES",
+                     "NADIE NINGUNO, PEDRO", "", "SS"):
+            self.assertIsNone(self.loose(name), name)
+
+    def test_the_2006_register_cut_by_hand(self):
+        page = '<select name="word3"><option>Mulder Bedoya Claude Maurice\n<option>Nadie Visto Juan\n</select>'
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+
+        class Client:
+            def get_bytes(self, *a, **k):
+                return page.encode("latin-1")
+        roster.pull_register(conn, Client(), 2006, "2026-12-15", log=lambda *a: None)
+        self.assertEqual([r[0] for r in conn.execute("SELECT member_key FROM pe_members")],
+                         ["congreso/2006-2011/mulder-bedoya-claude-maurice"])
+
+
 class Register2016Tests(unittest.TestCase):
     """2016-2021: two Congresses, from the 2016-2021 bill register (10 December 2026)."""
 

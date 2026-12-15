@@ -570,6 +570,8 @@ class OlderFormTests(unittest.TestCase):
 
     def test_representation_is_a_mark(self):
         self.assertEqual(pe_sicr.zone_position("Rep"), "REP")
+        # 26 September 2018 prints 'CO' and 'FA' for its 'Com' and 'F' rows.
+        self.assertEqual([pe_sicr.zone_position(x) for x in ("CO", "FA", "LO", "CE")], ["COM", "F", "LO", "LE"])
 
 
 class FormsOf2011To2017Tests(unittest.TestCase):
