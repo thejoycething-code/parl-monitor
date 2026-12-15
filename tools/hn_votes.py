@@ -49,7 +49,7 @@ CC = "hn"
 FEED = "hn-votes"
 READER = "hnv-1"
 HOST = "web.archive.org"
-COPY = "https://web.archive.org/web/{0}id_/http://congresonacional.hn/wp-content/uploads/{1}"
+COPY = "https://web.archive.org/web/{0}id_/https://congresonacional.hn/wp-content/uploads/{1}"
 FILES = os.path.join(ROOT, "config", "hn_vote_files.txt")
 COLUMNS = (("Sí", 434), ("Abstención", 488), ("No", 540))        # where a 1 stands, in points
 _WORD = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>')
