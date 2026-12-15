@@ -16,15 +16,16 @@ Party spells, as the source dates them: NDP (21 October 2019 to now).
 
 ## 5CA placement
 
-- Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - Gender medicine children (House of Commons): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; thin (only 1 evidence item on record)).
 - Marriage family (House of Commons): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; thin (only 1 evidence item on record)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; consistent (2 items)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 8 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 9 rest on speech readings.
 
 ## Party history
 
@@ -35,13 +36,13 @@ Party spells, as the source dates them: NDP (21 October 2019 to now).
 Recorded positions (54): “Yea” 32, “Nay” 22.
 By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 10, “Nay” 6; conversion practices: “Yea” 2; sex-based rights: “Yea” 4, “Nay” 1; parental rights and education: “Yea” 7, “Nay” 1; free speech and civil liberties: “Nay” 10, “Yea” 9; religious freedom: “Nay” 8, “Yea” 6; prostitution and trafficking: “Nay” 1, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 54 vote(s): with their party's majority 54, against it 0.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 8, against us 9 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 8, against us 10 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | Nay | NDP (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 2 Dec 2026 | Nay | NDP (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 17 Nov 2026 | Yea | NDP (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Nay | NDP (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | NDP (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |

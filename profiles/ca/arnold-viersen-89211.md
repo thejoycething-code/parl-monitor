@@ -16,11 +16,11 @@ Party spells, as the source dates them: Conservative (19 October 2015 to now).
 
 ## 5CA placement
 
-- Abortion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Abortion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Gender medicine children (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; neutral (spoke, no stance)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
@@ -36,13 +36,13 @@ Party spells, as the source dates them: Conservative (19 October 2015 to now).
 Recorded positions (83): “Yea” 45, “Nay” 38.
 By area (every vote): abortion: “Yea” 3; assisted dying: “Nay” 21, “Yea” 16; conversion practices: “Nay” 2; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Yea” 5, “Nay” 4; free speech and civil liberties: “Yea” 12, “Nay” 11; religious freedom: “Yea” 11, “Nay” 6; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 83 vote(s): with their party's majority 82, against it 1.
-With us or against us, on the 30 recorded vote(s) with a verdict: with us 30, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 31, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · their vote meant: to give Bill C-255 (mischief, religious property) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 2 Dec 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to give Bill C-255 (mischief, religious property) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 17 Nov 2026 | Nay | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Nay | Conservative (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -73,12 +73,13 @@ The latest 20:
 |  | [Stopping Internet Sexual Exploitation Act](https://www.parl.ca/legisinfo/en/bill/44-1/c-270) | 44-1/C-270 | sponsor | parental rights and education, free speech and civil liberties, **watched** |
 |  | [An Act to amend the Criminal Code (pornographic material)](https://www.parl.ca/legisinfo/en/bill/43-2/c-302) | 43-2/C-302 | sponsor | parental rights and education, free speech and civil liberties |
 
-## Debates on our ground they spoke in (209)
+## Debates on our ground they spoke in (210)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 24 Nov 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-57/evidence) | Senate committee HUMA | 7 | free speech and civil liberties |
 | 4 Nov 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-162/hansard) | House of Commons | 4 | assisted dying |
 | 6 Oct 2026 | [Petitions - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-146/hansard) | House of Commons | 1 | assisted dying |
 | 5 Oct 2026 | [Petitions - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-145/hansard) | House of Commons | 1 | assisted dying |
@@ -98,9 +99,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 12 Dec 2024 | [Petitions - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-388/hansard) | House of Commons | 1 | assisted dying |
 | 3 Dec 2024 | [Petitions - Human Organ Trafficking](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-381/hansard) | House of Commons | 1 | organ donation |
 | 31 Oct 2024 | [Petitions - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-363/hansard) | House of Commons | 1 | assisted dying |
-| 31 Oct 2024 | [Committees of the House - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-363/hansard) | House of Commons | 1 | assisted dying |
 
-189 earlier debate(s) are in the store.
+190 earlier debate(s) are in the store.
 
 ## Committees and groups (1)
 

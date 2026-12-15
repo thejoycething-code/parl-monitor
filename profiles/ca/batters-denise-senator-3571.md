@@ -13,25 +13,25 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 weeks ago; neutral (spoke, no stance)).
+- Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 weeks ago; neutral (spoke, no stance)).
 - Assisted dying (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; neutral (spoke, no stance)).
 - Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 months ago; neutral (spoke, no stance)).
 - Prostitution, trafficking and sexual exploitation (Senate): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; consistent (6 items)).
-- Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 4 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 18 June 2026).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 18 June 2026).
 
-## Votes on our ground (48)
+## Votes on our ground (51)
 
-Recorded positions (48): “Nay” 24, “Yea” 24.
-By area (every vote): assisted dying: “Yea” 12, “Nay” 11; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 11, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 44 vote(s): with their party's majority 40, against it 4.
+Recorded positions (51): “Nay” 27, “Yea” 24.
+By area (every vote): assisted dying: “Yea” 12, “Nay” 11; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 13, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 51 vote(s): with their party's majority 47, against it 4.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 28, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,14 +59,15 @@ The latest 20:
 | 17 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (62)
+## Debates on our ground they spoke in (90)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Lawful Access Bill, 2026 - Third Reading (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 | 17 Nov 2026 | [Constitution Act, 1982 - Bill to Amend - Second Reading (Bill S-218)](https://sencanada.ca/en/content/sen/chamber/451/debates/102db_2026-11-17-e) | Senate | 1 | assisted dying |
 | 22 Oct 2026 | [Lawful Access Bill, 2026 - Second Reading (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/095db_2026-10-22-e) | Senate | 1 | abortion, assisted dying, free speech and civil liberties |
 | 8 Oct 2026 | [Lawful Access Bill, 2026 - Second Reading - Debate Adjourned (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/092db_2026-10-08-e) | Senate | 1 | assisted dying |
@@ -86,9 +87,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 2 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/05ev-57230-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 1 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/04ev-57219-e) | Senate committee LCJC | 2 | parental rights and education, free speech and civil liberties |
 | 25 Sep 2025 | [Ukrainian Heritage Month Bill - Second Reading (Bill S-210)](https://sencanada.ca/en/content/sen/chamber/451/debates/019db_2025-09-25-e) | Senate | 1 | religious freedom |
-| 25 Sep 2025 | [Bill S-228, An Act to amend the Criminal Code (sterilization procedures)](https://sencanada.ca/en/content/sen/committee/451/lcjc/03ev-57213-e) | Senate committee LCJC | 1 | abortion |
 
-42 earlier debate(s) are in the store.
+70 earlier debate(s) are in the store.
 
 ## Committees and groups (3)
 

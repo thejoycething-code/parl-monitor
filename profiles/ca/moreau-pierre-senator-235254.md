@@ -60,7 +60,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 
 ## Attendance
 
-- **Plenary**: present at 74 of 88 sitting(s) (9 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 84 of 98 sitting(s) (9 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 4 sitting(s) as a member (absences not recorded), 2026-03-25 to 2026-06-17.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 2 sitting(s) as a member (absences not recorded), 2026-02-23 to 2026-06-10.
 

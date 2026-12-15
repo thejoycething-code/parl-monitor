@@ -19,13 +19,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 17 June 2016).
+- Recorded at votes in the store: Senate Liberal Caucus (first 26 June 2013, last 17 June 2016).
 
-## Votes on our ground (15)
+## Votes on our ground (18)
 
-Recorded positions (15): “Nay” 7, “Did not vote” 4, “Abstention” 2, “Yea” 2.
-By area (every vote): assisted dying: “Nay” 6, “Did not vote” 4, “Abstention” 2, “Yea” 2; free speech and civil liberties: “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 8 vote(s): with their party's majority 3, against it 5.
+Recorded positions (18): “Nay” 7, “Yea” 5, “Did not vote” 4, “Abstention” 2.
+By area (every vote): assisted dying: “Nay” 6, “Did not vote” 4, “Abstention” 2, “Yea” 2; free speech and civil liberties: “Yea” 2, “Nay” 1; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 12 vote(s): with their party's majority 7, against it 5.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -46,7 +46,10 @@ Every vote:
 | 9 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 9 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2013 | Nay | Senate Liberal Caucus (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 4 Nov 2014 | Yea | Senate Liberal Caucus (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 26 Jun 2013 | Nay | Senate Liberal Caucus (at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 26 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [ct that that person or those persons are identifiable on the basis of any of the following prohibited grounds of discrimination, namely, ag…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
+| 26 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [o expose a person or persons to hatred or contempt by reason of the fact that that person or those persons are identifiable on the basis of…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
 
 ## Debates on our ground they spoke in (2)
 

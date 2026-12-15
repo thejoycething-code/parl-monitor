@@ -13,18 +13,19 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Prostitution, trafficking and sexual exploitation (Senate): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; consistent (7 items)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Non-affiliated (first 8 June 2016, last 17 June 2016); Conservative Party of Canada (first 8 June 2017, last 27 April 2023).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 27 April 2023); Non-affiliated (first 8 June 2016, last 17 June 2016).
 
-## Votes on our ground (44)
+## Votes on our ground (47)
 
-Recorded positions (44): “Yea” 20, “Did not vote” 13, “Nay” 10, “Abstention” 1.
-By area (every vote): assisted dying: “Yea” 13, “Nay” 6, “Did not vote” 4; sex-based rights: “Yea” 3, “Abstention” 1; free speech and civil liberties: “Did not vote” 9, “Nay” 4, “Yea” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 26 vote(s): with their party's majority 20, against it 6.
+Recorded positions (47): “Yea” 20, “Did not vote” 13, “Nay” 13, “Abstention” 1.
+By area (every vote): assisted dying: “Yea” 13, “Nay” 6, “Did not vote” 4; sex-based rights: “Yea” 3, “Abstention” 1; free speech and civil liberties: “Did not vote” 9, “Nay” 6, “Yea” 4; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 33 vote(s): with their party's majority 27, against it 6.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 9, against us 13 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,36 +53,36 @@ The latest 20:
 | 10 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt Senator Wallin's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (31)
+## Debates on our ground they spoke in (53)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 26 Oct 2023 | [Criminal Code Sex Offender Information Registration Act International Transfer of Offenders Act - Bill to Amend - Message from Commons - Mo…](https://sencanada.ca/en/content/sen/chamber/441/debates/153db_2023-10-26-e) | Senate | 1 | abortion, free speech and civil liberties |
+| 2 Nov 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/28ev-55789-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
 | 23 Jun 2022 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-28)](https://sencanada.ca/en/content/sen/chamber/441/debates/059db_2022-06-23-e) | Senate | 1 | assisted dying |
 | 26 Apr 2022 | [Criminal Code - Bill to Amend - Second Reading (Bill S-213)](https://sencanada.ca/en/content/sen/chamber/441/debates/035db_2022-04-26-e) | Senate | 1 | parental rights and education |
+| 6 Apr 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/09ev-55460-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
+| 30 Mar 2022 | [Motion regarding the taxation of the Canadian Pacific Railway in Saskatchewan; Bill S-210, An Act to restrict young persons' online access…](https://sencanada.ca/en/content/sen/committee/441/lcjc/08ev-55443-e) | Senate committee LCJC | 1 | parental rights and education, free speech and civil liberties |
 | 22 Mar 2022 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill S-224)](https://sencanada.ca/en/content/sen/chamber/441/debates/026db_2022-03-22-e) | Senate | 1 | prostitution and trafficking |
 | 3 Mar 2022 | [Criminal Code Canadian Victims Bill of Rights - Bill to Amend - Second Reading - Debate Adjourned (Bill S-238)](https://sencanada.ca/en/content/sen/chamber/441/debates/024db_2022-03-03-e) | Senate | 1 | free speech and civil liberties |
+| 2 Mar 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/05ev-55401-e) | Senate committee LCJC | 6 | parental rights and education, free speech and civil liberties |
+| 9 Feb 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/04ev-55371-e) | Senate committee LCJC | 6 | parental rights and education, free speech and civil liberties |
 | 8 Dec 2021 | [Sex Trafficking of Youth](https://sencanada.ca/en/content/sen/chamber/441/debates/009db_2021-12-08-e) | Senate | 1 | prostitution and trafficking |
 | 15 Jun 2021 | [Eligibility for Medical Assistance in Dying - Yves Monette](https://sencanada.ca/en/content/sen/chamber/432/debates/049db_2021-06-15-e) | Senate | 1 | assisted dying |
+| 9 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/21ev-55273-e) | Senate committee LCJC | 19 | parental rights and education, free speech and civil liberties |
+| 2 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/20ev-55254-e) | Senate committee LCJC | 4 | parental rights and education, free speech and civil liberties |
+| 26 May 2021 | [The subject matter of those elements contained in Divisions 26, 27 and 37 of Part 4 of Bill C-30, An Act to implement certain provisions of…](https://sencanada.ca/en/content/sen/committee/432/lcjc/19ev-55237-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
+| 21 Apr 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/17ev-55193-e) | Senate committee LCJC | 8 | parental rights and education, free speech and civil liberties |
 | 16 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/031db_2021-03-16-e) | Senate | 1 | assisted dying |
 | 16 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/028db_2021-02-16-e) | Senate | 1 | assisted dying |
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 1 | assisted dying |
 | 9 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/025db_2021-02-09-e) | Senate | 3 | assisted dying |
-| 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 3 | assisted dying |
-| 1 Dec 2020 | [National Missing Persons Strategy](https://sencanada.ca/en/content/sen/chamber/432/debates/014db_2020-12-01-e) | Senate | 1 | prostitution and trafficking, organ donation |
-| 26 Feb 2020 | [Point of Order - Speaker’s Ruling Reserved](https://sencanada.ca/en/content/sen/chamber/431/debates/012db_2020-02-26-e) | Senate | 1 | free speech and civil liberties |
-| 13 Jun 2019 | [Criminal Code Youth Criminal Justice Act - Motion in Amendment Negatived (Bill C-75)](https://sencanada.ca/en/content/sen/chamber/421/debates/302db_2019-06-13-e) | Senate | 1 | prostitution and trafficking |
-| 15 Jun 2017 | [City of Longueuil - Addressing Youth Crime](https://sencanada.ca/en/content/sen/chamber/421/debates/133db_2017-06-15-e) | Senate | 1 | prostitution and trafficking |
-| 4 May 2017 | [Justice - Penalties for Illegal Marijuana Sales](https://sencanada.ca/en/content/sen/chamber/421/debates/116db_2017-05-04-e) | Senate | 1 | prostitution and trafficking |
-| 17 Jun 2016 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and for Non-Insistence Upon Certain Sen…](https://sencanada.ca/en/content/sen/chamber/421/debates/052db_2016-06-17-e) | Senate | 1 | assisted dying |
-| 15 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/050db_2016-06-15-e) | Senate | 1 | assisted dying |
-| 13 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/048db_2016-06-13-e) | Senate | 1 | assisted dying |
 
-11 earlier debate(s) are in the store.
+33 earlier debate(s) are in the store.
 
 ## Notes
 

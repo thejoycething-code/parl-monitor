@@ -8,14 +8,14 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **In our records since:** 18 May 2016 (Senate; DERIVED: the first division or speech the store records for this member, last 12 February 2024. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **In our records since:** 12 May 2016 (Senate; DERIVED: the first division or speech the store records for this member, last 12 February 2024. Not the parliament's record of their service, and not when they were first elected or appointed)
 - **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -56,13 +56,14 @@ The latest 20:
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (24)
+## Debates on our ground they spoke in (27)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 12 Feb 2024 | [The Senate - Motion in Amendment Negatived](https://sencanada.ca/en/content/sen/chamber/441/debates/177db_2024-02-12-e) | Senate | 4 | assisted dying |
+| 8 Dec 2021 | [The subject matter of Bill C-3, An Act to amend the Criminal Code and the Canada Labour Code](https://sencanada.ca/en/content/sen/committee/441/soci/02ev-55330-e) | Senate committee SOCI | 1 | free speech and civil liberties |
 | 16 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/031db_2021-03-16-e) | Senate | 1 | assisted dying |
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 1 | assisted dying |
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 3 | assisted dying |
@@ -81,9 +82,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 1 Nov 2016 | [Indian Act - Bill to Amend - Second Reading - Debate Continued (Bill S-3)](https://sencanada.ca/en/content/sen/chamber/421/debates/068db_2016-11-01-e) | Senate | 1 | assisted dying |
 | 17 Jun 2016 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and for Non-Insistence Upon Certain Sen…](https://sencanada.ca/en/content/sen/chamber/421/debates/052db_2016-06-17-e) | Senate | 1 | assisted dying |
 | 14 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/049db_2016-06-14-e) | Senate | 18 | assisted dying |
-| 13 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/048db_2016-06-13-e) | Senate | 2 | assisted dying |
 
-4 earlier debate(s) are in the store.
+7 earlier debate(s) are in the store.
 
 ## Notes
 

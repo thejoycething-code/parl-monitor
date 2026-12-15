@@ -56,7 +56,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (3)
+## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -65,6 +65,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 21 Mar 2024 | [Ministry of Mental Health and Addictions - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/441/debates/187db_2024-03-21-e) | Senate | 2 | assisted dying |
 | 22 Jun 2023 | [Criminal Code Sex Offender Information Registration Act International Transfer of Offenders Act - Bill to Amend - Third Reading (Bill S-12)](https://sencanada.ca/en/content/sen/chamber/441/debates/138db_2023-06-22-e) | Senate | 1 | abortion |
 | 9 May 2023 | [Criminal Code Sex Offender Information Registration Act International Transfer of Offenders Act - Bill to Amend - Second Reading - Debate A…](https://sencanada.ca/en/content/sen/chamber/441/debates/121db_2023-05-09-e) | Senate | 1 | abortion, free speech and civil liberties |
+| 7 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/15ev-55640-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 7 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/14ev-55639-e) | Senate committee RIDR | 2 | free speech and civil liberties |
 
 ## Attendance
 

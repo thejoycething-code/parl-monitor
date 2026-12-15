@@ -47,7 +47,7 @@ Every vote:
 | 14 Dec 2022 | Did not vote | Non-affiliated (at the vote) | [Online Streaming Act - C-11 - TRCM No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to am…](https://sencanada.ca/en/in-the-chamber/votes/details/597012/44-1) · **watched** | free speech and civil liberties, tier 2 |
 | 25 Oct 2022 | Did not vote | Non-affiliated (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** | free speech and civil liberties, tier 2 |
 
-## Debates on our ground they spoke in (12)
+## Debates on our ground they spoke in (13)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -61,6 +61,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 28 Apr 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-6/evidence) | House of Commons committee AMAD | 1 | assisted dying |
 | 24 Mar 2026 | [The Honourable Judith G. Seidman - Inquiry - Debate Continued](https://sencanada.ca/en/content/sen/chamber/451/debates/059db_2026-03-24-e) | Senate | 1 | assisted dying |
 | 17 Jun 2025 | [Tributes - The Honourable Marie-Françoise Mégie](https://sencanada.ca/en/content/sen/chamber/451/debates/012db_2025-06-17-e) | Senate | 1 | assisted dying |
+| 9 Dec 2024 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/62ev-57127-e) | Senate committee RIDR | 1 | free speech and civil liberties |
 | 26 Feb 2024 | [Criminal Code - Bill to Amend - Second Reading (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/181db_2024-02-26-e) | Senate | 2 | assisted dying |
 | 12 Feb 2024 | [The Senate - Motion in Amendment Negatived](https://sencanada.ca/en/content/sen/chamber/441/debates/177db_2024-02-12-e) | Senate | 1 | assisted dying |
 | 7 Nov 2023 | [Follow-up on Recommendation 13 of the Second Report of AMAD; Committee Business](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-38/evidence) | House of Commons committee AMAD | 2 | assisted dying |
@@ -95,10 +96,10 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 88 sitting(s), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 98 of 98 sitting(s), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 4 of 64 sitting(s), 2025-09-24 to 2026-11-26.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 47 of 51 sitting(s), 2025-10-01 to 2026-11-19.
-- **The Standing Senate Committee on Human Rights**: attended 3 of 26 sitting(s), 2025-10-20 to 2026-11-16.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 51 of 57 sitting(s), 2025-10-01 to 2026-12-10.
+- **The Standing Senate Committee on Human Rights**: attended 3 of 28 sitting(s), 2025-10-20 to 2026-11-30.
 - **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 3 sitting(s) as a member (absences not recorded), 2026-04-27 to 2026-05-05.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 3 sitting(s) as a member (absences not recorded), 2026-02-09 to 2026-04-20.
 

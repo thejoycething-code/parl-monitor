@@ -8,13 +8,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **In our records since:** 2 June 2016 (Senate; DERIVED: the first division or speech the store records for this member, last 20 June 2019. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **In our records since:** 12 May 2016 (Senate; DERIVED: the first division or speech the store records for this member, last 20 June 2019. Not the parliament's record of their service, and not when they were first elected or appointed)
 - **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -51,7 +51,7 @@ Every vote:
 | 9 Jun 2016 | Yea | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt Senator Carignan's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Yea | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against us** (confirmed reading) · their vote meant: to adopt Senator Joyal's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-## Debates on our ground they spoke in (18)
+## Debates on our ground they spoke in (21)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -67,6 +67,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 15 Feb 2018 | [The Senate - Motion to Instruct Senate Administration to Remove the Website of the Honourable Lynn Beyak from Any Senate Server and Cease S…](https://sencanada.ca/en/content/sen/chamber/421/debates/182db_2018-02-15-e) | Senate | 1 | free speech and civil liberties |
 | 13 Feb 2018 | [Canada Business Corporations Act Canada Cooperatives Act Canada Not-for-profit Corporations Act Competition Act - Bill to Amend - Third Rea…](https://sencanada.ca/en/content/sen/chamber/421/debates/180db_2018-02-13-e) | Senate | 1 | assisted dying |
 | 30 Jan 2018 | [Cannabis Bill - Bill to Amend - Second Reading - Debate Continued (Bill C-45)](https://sencanada.ca/en/content/sen/chamber/421/debates/174db_2018-01-30-e) | Senate | 1 | assisted dying |
+| 11 May 2017 | [Bill C-16, An Act to amend the Canadian Human Rights Act and the Criminal Code](https://sencanada.ca/en/content/sen/committee/421/lcjc/28ev-53318-e) | Senate committee LCJC | 4 | sex-based rights |
 | 28 Feb 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/099db_2017-02-28-e) | Senate | 1 | gender medicine and children, sex-based rights, free speech and civil liberties |
 | 17 Jun 2016 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and for Non-Insistence Upon Certain Sen…](https://sencanada.ca/en/content/sen/chamber/421/debates/052db_2016-06-17-e) | Senate | 1 | assisted dying |
 | 15 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/050db_2016-06-15-e) | Senate | 1 | assisted dying |
@@ -74,7 +75,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 10 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/047db_2016-06-10-e) | Senate | 3 | assisted dying |
 | 9 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/046db_2016-06-09-e) | Senate | 4 | assisted dying |
 | 8 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Adjourned (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/045db_2016-06-08-e) | Senate | 2 | assisted dying |
+| 7 Jun 2016 | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying); Bill S-1001, An Ac…](https://sencanada.ca/en/content/sen/committee/421/lcjc/10ev-52669-e) | Senate committee LCJC | 1 | assisted dying |
 | 2 Jun 2016 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/042db_2016-06-02-e) | Senate | 8 | assisted dying |
+
+1 earlier debate(s) are in the store.
 
 ## Notes
 

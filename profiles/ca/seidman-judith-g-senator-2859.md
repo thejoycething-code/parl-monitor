@@ -18,13 +18,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 27 April 2023).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 27 April 2023).
 
-## Votes on our ground (44)
+## Votes on our ground (47)
 
-Recorded positions (44): “Nay” 23, “Yea” 20, “Abstention” 1.
-By area (every vote): assisted dying: “Nay” 14, “Yea” 8, “Abstention” 1; sex-based rights: “Yea” 4; free speech and civil liberties: “Nay” 9, “Yea” 8.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 39 vote(s): with their party's majority 29, against it 10.
+Recorded positions (47): “Nay” 26, “Yea” 20, “Abstention” 1.
+By area (every vote): assisted dying: “Nay” 14, “Yea” 8, “Abstention” 1; sex-based rights: “Yea” 4; free speech and civil liberties: “Nay” 11, “Yea” 8; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 46 vote(s): with their party's majority 36, against it 10.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 14, against us 14 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,9 +52,9 @@ The latest 20:
 | 10 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (15)
+## Debates on our ground they spoke in (17)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -69,10 +69,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 16 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/031db_2021-03-16-e) | Senate | 1 | assisted dying |
 | 16 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/028db_2021-02-16-e) | Senate | 1 | assisted dying |
 | 15 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/021db_2020-12-15-e) | Senate | 1 | assisted dying |
+| 28 May 2018 | [Bill C-45, An Act respecting cannabis and to amend the Controlled Drugs and Substances Act, the Criminal Code and other Acts](https://sencanada.ca/en/content/sen/committee/421/soci/45ev-54100-e) | Senate committee SOCI | 2 | free speech and civil liberties, surrogacy and embryology |
 | 7 Nov 2017 | [Framework on Palliative Care in Canada Bill - Third Reading - Debate Adjourned (Bill C-277)](https://sencanada.ca/en/content/sen/chamber/421/debates/156db_2017-11-07-e) | Senate | 1 | assisted dying |
 | 9 Mar 2017 | [Tobacco Act Non-smokers' Health Act - Bill to Amend - Second Reading (Bill S-5)](https://sencanada.ca/en/content/sen/chamber/421/debates/104db_2017-03-09-e) | Senate | 1 | free speech and civil liberties |
 | 17 Jun 2016 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and for Non-Insistence Upon Certain Sen…](https://sencanada.ca/en/content/sen/chamber/421/debates/052db_2016-06-17-e) | Senate | 1 | assisted dying |
 | 2 Jun 2016 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/042db_2016-06-02-e) | Senate | 1 | assisted dying |
+| 5 May 2016 | [Study on the issue of dementia in our society](https://sencanada.ca/en/content/sen/committee/421/soci/06ev-52553-e) | Senate committee SOCI | 1 | assisted dying |
 | 2 Jun 2015 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-225)](https://sencanada.ca/en/content/sen/chamber/412/debates/146db_2015-06-02-e) | Senate | 1 | assisted dying |
 | 7 Feb 2012 | [Human Rights in Iran - Inquiry - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/411/debates/048db_2012-02-07-e) | Senate | 1 | free speech and civil liberties |
 

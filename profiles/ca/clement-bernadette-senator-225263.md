@@ -50,7 +50,7 @@ Every vote:
 | 25 Oct 2022 | Yea | Independent Senators Group (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** · their vote meant: to give Bill C-11 (Online Streaming Act) a second reading in the Senate: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 31 May 2022 | Yea | Independent Senators Group (at the vote) | [Government Motion no. 42 - Pre-Study of Bill C-11, Online Streaming Act; on: An Act to amend the Broadcasting Act and to make related and c…](https://sencanada.ca/en/in-the-chamber/votes/details/579724/44-1) · **watched** · their vote meant: to have Senate committees study Bill C-11 (Online Streaming Act) before it reaches the Senate (pre-study) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (10)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -60,6 +60,12 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 22 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/08ev-57274-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 8 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/06ev-57246-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 2 Oct 2025 | [Bill S-209, An Act to restrict young persons’ online access to pornographic material](https://sencanada.ca/en/content/sen/committee/451/lcjc/05ev-57230-e) | Senate committee LCJC | 1 | free speech and civil liberties |
+| 2 Nov 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/28ev-55789-e) | Senate committee LCJC | 9 | parental rights and education, free speech and civil liberties |
+| 18 May 2022 | [The subject matter of those elements contained in Divisions 1, 21 and 22 of Part 5 of Bill C-19, An Act to implement certain provisions of…](https://sencanada.ca/en/content/sen/committee/441/lcjc/13ev-55538-e) | Senate committee LCJC | 1 | free speech and civil liberties |
+| 6 Apr 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/09ev-55460-e) | Senate committee LCJC | 7 | parental rights and education, free speech and civil liberties |
+| 30 Mar 2022 | [Motion regarding the taxation of the Canadian Pacific Railway in Saskatchewan; Bill S-210, An Act to restrict young persons' online access…](https://sencanada.ca/en/content/sen/committee/441/lcjc/08ev-55443-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
+| 2 Mar 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/05ev-55401-e) | Senate committee LCJC | 7 | parental rights and education, free speech and civil liberties |
+| 9 Feb 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/04ev-55371-e) | Senate committee LCJC | 6 | parental rights and education, free speech and civil liberties |
 
 ## Committees and groups (6)
 
@@ -91,6 +97,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 - **Plenary**: present at 96 of 98 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 63 of 64 sitting(s), 2025-09-24 to 2026-11-26.
+- **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) (not a member), 2026-11-30 to 2026-11-30.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-23 to 2026-02-23.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

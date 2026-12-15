@@ -16,11 +16,11 @@ Party spells, as the source dates them: Liberal (3 April 2017 to now).
 
 ## 5CA placement
 
-- Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; neutral (spoke, no stance)).
@@ -35,13 +35,13 @@ Party spells, as the source dates them: Liberal (3 April 2017 to now).
 Recorded positions (58): “Yea” 39, “Nay” 19.
 By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 12, “Nay” 5; conversion practices: “Yea” 2; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Yea” 7, “Nay” 2; free speech and civil liberties: “Yea” 14, “Nay” 7; religious freedom: “Yea” 9, “Nay” 5; prostitution and trafficking: “Nay” 1, “Yea” 1; organ donation: “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 58 vote(s): with their party's majority 56, against it 2.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 3, against us 16 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 3, against us 17 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | Nay | Liberal (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 2 Dec 2026 | Nay | Liberal (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 17 Nov 2026 | Yea | Liberal (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Yea | Liberal (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: to limit, by time allocation, the time left for debate on Bill C-41 (Medical Assistance in Dying Safeguards Act) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Jun 2026 | Yea | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/168) · **watched** · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-9 (hate propaganda, hate crime and access to religious or cultural places): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
@@ -107,7 +107,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Standing Committee on the Status of Women (FEWO)**: attended 1 sitting(s) as a member (absences not recorded), 2026-11-04 to 2026-11-04.
+- **Standing Committee on the Status of Women (FEWO)**: attended 2 sitting(s) as a member (absences not recorded), 2026-11-04 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

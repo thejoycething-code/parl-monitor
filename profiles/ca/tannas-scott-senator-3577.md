@@ -20,13 +20,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 18 June 2026).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 18 June 2026).
 
-## Votes on our ground (47)
+## Votes on our ground (48)
 
-Recorded positions (47): “Yea” 18, “Nay” 17, “Did not vote” 10, “Abstention” 2.
-By area (every vote): assisted dying: “Yea” 11, “Nay” 9, “Did not vote” 2, “Abstention” 1; sex-based rights: “Yea” 4, “Did not vote” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Nay” 8, “Did not vote” 7, “Yea” 3, “Abstention” 1; religious freedom: “Did not vote” 2, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 29 vote(s): with their party's majority 26, against it 3.
+Recorded positions (48): “Nay” 18, “Yea” 18, “Did not vote” 10, “Abstention” 2.
+By area (every vote): assisted dying: “Yea” 11, “Nay” 9, “Did not vote” 2, “Abstention” 1; sex-based rights: “Yea” 4, “Did not vote” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Nay” 8, “Did not vote” 7, “Yea” 3, “Abstention” 1; religious freedom: “Did not vote” 2, “Nay” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 33 vote(s): with their party's majority 30, against it 3.
 With us or against us, on the 23 recorded vote(s) with a verdict: with us 9, against us 14 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,9 +54,9 @@ The latest 20:
 | 17 Feb 2021 | Yea | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-7 (medical assistance in dying) at third reading in the Senate, as amended (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Did not vote | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** | assisted dying, tier 1 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (11)
+## Debates on our ground they spoke in (12)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -72,6 +72,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Jun 2021 | [London, Ontario - Victims of Tragedy - Tributes](https://sencanada.ca/en/content/sen/chamber/432/debates/046db_2021-06-08-e) | Senate | 1 | free speech and civil liberties |
 | 15 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/030db_2021-03-15-e) | Senate | 1 | assisted dying |
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 8 | assisted dying |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 5 | assisted dying |
 | 13 Jun 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Third Reading - Motion in Amendment Negatived - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/131db_2017-06-13-e) | Senate | 1 | sex-based rights |
 
 ## Committees and groups (6)
@@ -112,7 +113,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 79 of 88 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 88 of 98 sitting(s) (6 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 54 sitting(s) as a member (absences not recorded), 2025-09-24 to 2026-11-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

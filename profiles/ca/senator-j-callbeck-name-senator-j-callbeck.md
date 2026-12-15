@@ -7,23 +7,26 @@ Canada. From the parliamentary monitor's store; positions are as the record give
 
 ## Length of service
 
-- Not in the service source read (ca-commons-roles, 1 December 2026: every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; ca-senate-list, 1 December 2026: the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; ca-store-records, 8 December 2026: DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us): nothing is said about this member's service.
+- Not in the service source read (ca-commons-roles, 1 December 2026: every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; ca-senate-list, 15 December 2026: the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; ca-store-records, 15 December 2026: DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us): nothing is said about this member's service.
 
 ## 5CA placement
 
 Not placed on any 5CA sheet (data/5ca/ca-5ca-*.csv).
 
-## Votes on our ground (1)
+## Votes on our ground (3)
 
-Recorded positions (1): “Nay” 1.
-By area (every vote): free speech and civil liberties: “Nay” 1.
+Recorded positions (3): “Yea” 2, “Nay” 1.
+By area (every vote): free speech and civil liberties: “Yea” 2, “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 3 vote(s): with their party's majority 3, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 26 Jun 2013 | Nay | not known (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 26 Jun 2013 | Nay | Senate Liberal Caucus (at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 26 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [ct that that person or those persons are identifiable on the basis of any of the following prohibited grounds of discrimination, namely, ag…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
+| 26 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [o expose a person or persons to hatred or contempt by reason of the fact that that person or those persons are identifiable on the basis of…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
 
 ## Notes
 

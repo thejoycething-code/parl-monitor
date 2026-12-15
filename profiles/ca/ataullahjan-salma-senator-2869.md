@@ -14,22 +14,22 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; consistent (26 items)).
-- Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; neutral (spoke, no stance)).
+- Freedom of religion (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; consistent (26 items)).
+- Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; neutral (spoke, no stance)).
 - Parental rights education (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
-- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; consistent (3 items)).
-- Surrogacy embryology (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; neutral (spoke, no stance)).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; consistent (3 items)).
+- Surrogacy embryology (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 5 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 18 June 2026).
+- Recorded at votes in the store: Conservative Party of Canada (first 26 June 2013, last 18 June 2026).
 
-## Votes on our ground (45)
+## Votes on our ground (48)
 
-Recorded positions (45): “Yea” 21, “Nay” 13, “Did not vote” 10, “Abstention” 1.
-By area (every vote): assisted dying: “Yea” 14, “Nay” 8, “Abstention” 1; sex-based rights: “Yea” 4, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Did not vote” 10, “Nay” 4, “Yea” 3; religious freedom: “Did not vote” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 33 vote(s): with their party's majority 33, against it 0.
+Recorded positions (48): “Yea” 21, “Nay” 16, “Did not vote” 10, “Abstention” 1.
+By area (every vote): assisted dying: “Yea” 14, “Nay” 8, “Abstention” 1; sex-based rights: “Yea” 4, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Did not vote” 10, “Nay” 6, “Yea” 3; religious freedom: “Did not vote” 3; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 37 vote(s): with their party's majority 37, against it 0.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 20, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,14 +57,16 @@ The latest 20:
 | 17 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (55)
+## Debates on our ground they spoke in (64)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 1 Dec 2026 | [Quebec’s Bill 21](https://sencanada.ca/en/content/sen/chamber/451/debates/108db_2026-12-01-e) | Senate | 1 | free speech and civil liberties |
+| 23 Nov 2026 | [Examine and report on Canada’s Black Justice Strategy; Bill S-235, An Act respecting the National Strategy to Combat Human Trafficking](https://sencanada.ca/en/content/sen/committee/451/ridr/31ev-57985-e) | Senate committee RIDR | 1 | free speech and civil liberties |
 | 26 Oct 2026 | [Bill S-235, An Act respecting the National Strategy to Combat Human Trafficking; Examine and report on the impact of artificial intelligenc…](https://sencanada.ca/en/content/sen/committee/451/ridr/28ev-57903-e) | Senate committee RIDR | 1 | organ donation |
 | 28 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/21ev-57736-e) | Senate committee RIDR | 9 | free speech and civil liberties, religious freedom |
 | 26 May 2026 | [National Strategy to Combat Human Trafficking Bill - Second Reading (Bill S-235)](https://sencanada.ca/en/content/sen/chamber/451/debates/074db_2026-05-26-e) | Senate | 1 | marriage and family, surrogacy and embryology, prostitution and trafficking |
@@ -75,6 +77,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 21 Apr 2026 | [Ministry of Public Safety - Combatting Islamophobia](https://sencanada.ca/en/content/sen/chamber/451/debates/065db_2026-04-21-e) | Senate | 1 | free speech and civil liberties |
 | 4 Jun 2025 | [Combatting Islamophobia](https://sencanada.ca/en/content/sen/chamber/451/debates/006db_2025-06-04-e) | Senate | 1 | free speech and civil liberties |
 | 12 Dec 2024 | [The Late Omar Zia](https://sencanada.ca/en/content/sen/chamber/441/debates/249db_2024-12-12-e) | Senate | 1 | free speech and civil liberties |
+| 9 Dec 2024 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/62ev-57127-e) | Senate committee RIDR | 1 | free speech and civil liberties |
 | 31 Oct 2024 | [The Senate - Motion to Urge Government to Direct the Special Envoy on Preserving Holocaust Remembrance and Combatting Antisemitism to Conve…](https://sencanada.ca/en/content/sen/chamber/441/debates/234db_2024-10-31-e) | Senate | 1 | free speech and civil liberties |
 | 6 Jun 2024 | [Tributes - The Honourable Victor Oh](https://sencanada.ca/en/content/sen/chamber/441/debates/209db_2024-06-06-e) | Senate | 1 | free speech and civil liberties |
 | 6 Dec 2023 | [Ministry of Canadian Heritage - Combatting Islamophobia](https://sencanada.ca/en/content/sen/chamber/441/debates/167db_2023-12-06-e) | Senate | 2 | free speech and civil liberties |
@@ -82,11 +85,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 7 Nov 2023 | [Study on Issues Relating to Human Rights Generally - Human Rights Committee Authorized to Replace Sixth Report on Study with Revised Version](https://sencanada.ca/en/content/sen/chamber/441/debates/157db_2023-11-07-e) | Senate | 1 | free speech and civil liberties |
 | 2 Nov 2023 | [Study on Issues Relating to Human Rights Generally - Sixth Report of Human Rights Committee Deposited with Clerk During Adjournment of the…](https://sencanada.ca/en/content/sen/chamber/441/debates/156db_2023-11-02-e) | Senate | 1 | free speech and civil liberties |
 | 17 Oct 2023 | [Combatting Hate](https://sencanada.ca/en/content/sen/chamber/441/debates/148db_2023-10-17-e) | Senate | 1 | free speech and civil liberties |
-| 22 Mar 2023 | [National Framework for Fetal Alcohol Spectrum Disorder Bill - Second Reading - Debate Continued (Bill S-253)](https://sencanada.ca/en/content/sen/chamber/441/debates/107db_2023-03-22-e) | Senate | 1 | free speech and civil liberties |
-| 8 Dec 2022 | [National Revenue - Review of Systemic Bias](https://sencanada.ca/en/content/sen/chamber/441/debates/090db_2022-12-08-e) | Senate | 2 | free speech and civil liberties |
-| 6 Oct 2022 | [Criminal Code - Bill to Amend - Third Reading (Bill S-224)](https://sencanada.ca/en/content/sen/chamber/441/debates/068db_2022-10-06-e) | Senate | 1 | prostitution and trafficking |
 
-35 earlier debate(s) are in the store.
+44 earlier debate(s) are in the store.
 
 ## Committees and groups (15)
 
@@ -115,7 +115,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 86 of 98 sitting(s) (12 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on Human Rights**: attended 4 sitting(s) as a member (absences not recorded), 2026-05-21 to 2026-10-26.
+- **The Standing Senate Committee on Human Rights**: attended 5 sitting(s) as a member (absences not recorded), 2026-05-21 to 2026-11-23.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) (not a member), 2026-05-28 to 2026-05-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

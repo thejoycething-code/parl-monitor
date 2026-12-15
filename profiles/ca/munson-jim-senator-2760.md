@@ -20,13 +20,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017); Progressive Senate Group (first 9 February 2021, last 17 March 2021).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 15 June 2017); Progressive Senate Group (first 9 February 2021, last 17 March 2021).
 
-## Votes on our ground (31)
+## Votes on our ground (34)
 
-Recorded positions (31): “Yea” 15, “Nay” 11, “Did not vote” 3, “Abstention” 2.
-By area (every vote): assisted dying: “Yea” 11, “Nay” 10, “Abstention” 2; sex-based rights: “Did not vote” 3, “Yea” 1; free speech and civil liberties: “Yea” 3, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 22 vote(s): with their party's majority 20, against it 2.
+Recorded positions (34): “Yea” 18, “Nay” 11, “Did not vote” 3, “Abstention” 2.
+By area (every vote): assisted dying: “Yea” 11, “Nay” 10, “Abstention” 2; sex-based rights: “Did not vote” 3, “Yea” 1; free speech and civil liberties: “Yea” 5, “Nay” 1; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 29 vote(s): with their party's majority 27, against it 2.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 4, against us 18 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,15 +54,16 @@ The latest 20:
 | 13 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432095/42-1) · their vote meant: to adopt Senator Jaffer's subamendment to Senator Cowan's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 13 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432056/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (53)
+## Debates on our ground they spoke in (56)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 9 Jun 2021 | [Tributes - Expression of Thanks](https://sencanada.ca/en/content/sen/chamber/432/debates/047db_2021-06-09-e) | Senate | 1 | abortion |
+| 2 Jun 2021 | [Bill C-210, An Act to amend the Canada Revenue Agency Act (organ and tissue donors); The subject matter of those elements contained in Divi…](https://sencanada.ca/en/content/sen/committee/432/soci/09ev-55255-e) | Senate committee SOCI | 1 | organ donation |
 | 15 Mar 2021 | [Foreign Affairs - Canada-China Relations](https://sencanada.ca/en/content/sen/chamber/432/debates/030db_2021-03-15-e) | Senate | 1 | free speech and civil liberties |
 | 16 Feb 2021 | [Health - COVID-19 Vaccine Rollout](https://sencanada.ca/en/content/sen/chamber/432/debates/028db_2021-02-16-e) | Senate | 1 | abortion |
 | 16 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/028db_2021-02-16-e) | Senate | 1 | assisted dying |
@@ -72,18 +73,17 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Feb 2021 | [Health - COVID-19 Vaccine Rollout](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | abortion |
 | 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 3 | assisted dying |
 | 3 Dec 2020 | [International Day of Persons with Disabilities](https://sencanada.ca/en/content/sen/chamber/432/debates/016db_2020-12-03-e) | Senate | 1 | abortion |
+| 23 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/02ev-55071-e) | Senate committee LCJC | 3 | assisted dying |
 | 11 Mar 2020 | [Abuse of Human Rights and Democratic Freedoms in Hong Kong - Inquiry - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/431/debates/015db_2020-03-11-e) | Senate | 1 | free speech and civil liberties |
 | 29 May 2019 | [Special Olympics Rhythmic Gymnastics](https://sencanada.ca/en/content/sen/chamber/421/debates/293db_2019-05-29-e) | Senate | 1 | abortion |
 | 13 May 2019 | [Accessible Canada Bill - Third Reading (Bill C-81)](https://sencanada.ca/en/content/sen/chamber/421/debates/287db_2019-05-13-e) | Senate | 1 | abortion |
 | 19 Feb 2019 | [Accessible Canada Bill - Second Reading - Debate Adjourned (Bill C-81)](https://sencanada.ca/en/content/sen/chamber/421/debates/264db_2019-02-19-e) | Senate | 2 | abortion |
+| 18 Oct 2018 | [Examine and report on issues relating to social affairs, science and technology generally](https://sencanada.ca/en/content/sen/committee/421/soci/47ev-54299-e) | Senate committee SOCI | 1 | conversion practices |
 | 5 Jun 2018 | [Tiananmen Square Massacre - Twenty-ninth Anniversary](https://sencanada.ca/en/content/sen/chamber/421/debates/215db_2018-06-05-e) | Senate | 1 | free speech and civil liberties |
 | 29 Nov 2017 | [Tributes - The Late Honourable Tobias C. Enverga, Jr.](https://sencanada.ca/en/content/sen/chamber/421/debates/163db_2017-11-29-e) | Senate | 1 | abortion |
 | 23 Nov 2017 | [Immigration, Refugees and Citizenship - Immigration Admissibility - People with Disabilities](https://sencanada.ca/en/content/sen/chamber/421/debates/161db_2017-11-23-e) | Senate | 1 | abortion |
-| 7 Jun 2017 | [Tiananmen Square Massacre - Twenty-eighth Anniversary](https://sencanada.ca/en/content/sen/chamber/421/debates/129db_2017-06-07-e) | Senate | 1 | free speech and civil liberties |
-| 7 Jun 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/129db_2017-06-07-e) | Senate | 3 | sex-based rights |
-| 11 May 2017 | [All-Party Press Freedom and Media Caucus](https://sencanada.ca/en/content/sen/chamber/421/debates/120db_2017-05-11-e) | Senate | 1 | free speech and civil liberties |
 
-33 earlier debate(s) are in the store.
+36 earlier debate(s) are in the store.
 
 ## Notes
 

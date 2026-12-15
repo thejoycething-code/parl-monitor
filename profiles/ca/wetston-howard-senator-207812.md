@@ -14,7 +14,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -47,12 +47,15 @@ Every vote:
 | 13 Jun 2017 | Nay | Independent Senators Group (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Amendment (Sen. Plett) - Adjournment of Debate…](https://sencanada.ca/en/in-the-chamber/votes/details/457865/42-1) · **watched** · **against us** (confirmed reading) · their vote meant: against adjourning; the debate goes on (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 8 Jun 2017 | Yea | Independent Senators Group (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Amendment (Sen. Plett) - Adjournment of Debate…](https://sencanada.ca/en/in-the-chamber/votes/details/457511/42-1) · **watched** · their vote meant: to adjourn the debate on Senator Plett's amendment to Bill C-16 (An Act to amend the Canadian Human Rights Act and the Criminal Code) at third reading (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 
-## Debates on our ground they spoke in (3)
+## Debates on our ground they spoke in (6)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 6 Apr 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/09ev-55460-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
+| 2 Mar 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/05ev-55401-e) | Senate committee LCJC | 9 | parental rights and education, free speech and civil liberties |
+| 9 Feb 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/04ev-55371-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
 | 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 2 | assisted dying |
 | 15 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/021db_2020-12-15-e) | Senate | 2 | assisted dying |
 | 26 Nov 2018 | [Postal Services Resumption and Continuation Bill - Third Reading - Debate (Bill C-89)](https://sencanada.ca/en/content/sen/chamber/421/debates/251db_2018-11-26-e) | Senate | 1 | free speech and civil liberties |

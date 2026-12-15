@@ -55,7 +55,7 @@ The latest 20:
 
 2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -64,6 +64,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 31 Jan 2023 | [Online Streaming Bill - Bill to Amend - Third Reading - Debate (Bill C-11)](https://sencanada.ca/en/content/sen/chamber/441/debates/094db_2023-01-31-e) | Senate | 1 | free speech and civil liberties |
 | 7 Dec 2021 | [Criminal Code Immigration and Refugee Protection Act - Bill to Amend - Second Reading - Debate Adjourned (Bill S-223)](https://sencanada.ca/en/content/sen/chamber/441/debates/008db_2021-12-07-e) | Senate | 1 | organ donation |
 | 29 Jun 2021 | [Broadcasting Act - Bill to Amend - Second Reading (Bill C-10)](https://sencanada.ca/en/content/sen/chamber/432/debates/056db_2021-06-29-e) | Senate | 1 | free speech and civil liberties |
+| 2 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/11ev-55129-e) | Senate committee LCJC | 2 | assisted dying |
 | 17 Apr 2018 | [Criminal Code Immigration and Refugee Protection Act - Bill to Amend - Second Reading - Debate (Bill S-240)](https://sencanada.ca/en/content/sen/chamber/421/debates/193db_2018-04-17-e) | Senate | 2 | prostitution and trafficking, organ donation |
 
 ## Attendance

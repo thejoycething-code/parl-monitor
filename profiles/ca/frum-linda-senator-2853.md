@@ -14,17 +14,18 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; conflicting (5 items point the other way)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 1 rest on speech readings.
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 17 March 2021).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 17 March 2021).
 
-## Votes on our ground (31)
+## Votes on our ground (34)
 
-Recorded positions (31): “Yea” 16, “Nay” 14, “Did not vote” 1.
-By area (every vote): assisted dying: “Nay” 11, “Yea” 11, “Did not vote” 1; sex-based rights: “Yea” 4; free speech and civil liberties: “Nay” 3, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 26 vote(s): with their party's majority 19, against it 7.
+Recorded positions (34): “Nay” 17, “Yea” 16, “Did not vote” 1.
+By area (every vote): assisted dying: “Nay” 11, “Yea” 11, “Did not vote” 1; sex-based rights: “Yea” 4; free speech and civil liberties: “Nay” 5, “Yea” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 33 vote(s): with their party's majority 26, against it 7.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 13, against us 11 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,14 +53,15 @@ The latest 20:
 | 13 Jun 2016 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432095/42-1) · their vote meant: against the subamendment (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 13 Jun 2016 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432056/42-1) · **with us** (confirmed reading) · their vote meant: to adopt Senator Unger's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (19)
+## Debates on our ground they spoke in (24)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 27 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/06ev-55076-e) | Senate committee LCJC | 2 | assisted dying |
 | 17 Nov 2020 | [Protecting Young Persons from Exposure to Pornography Bill - Second Reading - Debate Continued (Bill S-203)](https://sencanada.ca/en/content/sen/chamber/432/debates/011db_2020-11-17-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 | 17 Nov 2020 | [Elections Canada - Canadian Muslim Voting Guide](https://sencanada.ca/en/content/sen/chamber/432/debates/011db_2020-11-17-e) | Senate | 1 | free speech and civil liberties |
 | 4 Nov 2020 | [Foreign Affairs - Canada-France Relations](https://sencanada.ca/en/content/sen/chamber/432/debates/009db_2020-11-04-e) | Senate | 2 | free speech and civil liberties |
@@ -71,14 +73,16 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 26 Oct 2017 | [Non-Nuclear Sanctions Against Iran Bill - Third Reading - Debate Continued (Bill S-219)](https://sencanada.ca/en/content/sen/chamber/421/debates/152db_2017-10-26-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 | 14 Jun 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/132db_2017-06-14-e) | Senate | 1 | sex-based rights |
 | 8 Jun 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/130db_2017-06-08-e) | Senate | 5 | sex-based rights, free speech and civil liberties |
+| 11 May 2017 | [Bill C-16, An Act to amend the Canadian Human Rights Act and the Criminal Code](https://sencanada.ca/en/content/sen/committee/421/lcjc/28ev-53318-e) | Senate committee LCJC | 1 | sex-based rights |
 | 27 Sep 2016 | [Foreign Affairs - China - Protocol During Visit of Chinese Delegation - Right to Protest](https://sencanada.ca/en/content/sen/chamber/421/debates/056db_2016-09-27-e) | Senate | 1 | free speech and civil liberties |
 | 14 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/049db_2016-06-14-e) | Senate | 2 | assisted dying |
 | 8 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Adjourned (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/045db_2016-06-08-e) | Senate | 2 | assisted dying |
 | 21 Oct 2014 | [Criminal Code - Bill to Amend - Second Reading (Bill C-36)](https://sencanada.ca/en/content/sen/chamber/412/debates/087db_2014-10-21-e) | Senate | 1 | prostitution and trafficking |
-| 4 Jun 2014 | [Ottawa - Exhibit at City Hall](https://sencanada.ca/en/content/sen/chamber/412/debates/066db_2014-06-04-e) | Senate | 1 | free speech and civil liberties |
-| 7 Nov 2013 | [Statutory Instruments Act Statutory Instruments Regulations - Bill to Amend - Second Reading - Debate Adjourned (Bill S-2)](https://sencanada.ca/en/content/sen/chamber/412/debates/014db_2013-11-07-e) | Senate | 1 | organ donation |
-| 8 Mar 2011 | [The Senate - Motion to Recognize the One-Hundredth Anniversary of International Women's Day Adopted](https://sencanada.ca/en/content/sen/chamber/403/debates/092db_2011-03-08-e) | Senate | 1 | free speech and civil liberties |
-| 22 Apr 2010 | [Erosion of Freedom of Speech - Inquiry - Debate Continued](https://sencanada.ca/en/content/sen/chamber/403/debates/020db_2010-04-22-e) | Senate | 1 | free speech and civil liberties |
+| 9 Oct 2014 | [Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity); Document entitled Proposals to correct c…](https://sencanada.ca/en/content/sen/committee/412/lcjc/18ev-51642-e) | Senate committee LCJC | 3 | sex-based rights |
+| 17 Sep 2014 | [The subject-matter of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General…](https://sencanada.ca/en/content/sen/committee/412/lcjc/16ev-51569-e) | Senate committee LCJC | 7 | prostitution and trafficking |
+| 11 Sep 2014 | [The subject-matter of Bill C-36, An Act to amend the Criminal Code in response to the Supreme Court of Canada decision in Attorney General…](https://sencanada.ca/en/content/sen/committee/412/lcjc/15ev-51559-e) | Senate committee LCJC | 14 | prostitution and trafficking |
+
+4 earlier debate(s) are in the store.
 
 ## Notes
 

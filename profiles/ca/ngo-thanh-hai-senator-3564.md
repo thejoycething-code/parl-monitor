@@ -15,18 +15,18 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 years ago; conflicting (3 items point the other way)).
-- Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 17 March 2021).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 17 March 2021).
 
-## Votes on our ground (31)
+## Votes on our ground (34)
 
-Recorded positions (31): “Yea” 16, “Nay” 11, “Did not vote” 4.
-By area (every vote): assisted dying: “Yea” 13, “Nay” 7, “Did not vote” 3; sex-based rights: “Yea” 2, “Did not vote” 1, “Nay” 1; free speech and civil liberties: “Nay” 3, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 23 vote(s): with their party's majority 19, against it 4.
+Recorded positions (34): “Yea” 16, “Nay” 14, “Did not vote” 4.
+By area (every vote): assisted dying: “Yea” 13, “Nay” 7, “Did not vote” 3; sex-based rights: “Yea” 2, “Did not vote” 1, “Nay” 1; free speech and civil liberties: “Nay” 5, “Yea” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 30 vote(s): with their party's majority 26, against it 4.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 17, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,9 +54,9 @@ The latest 20:
 | 13 Jun 2016 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432095/42-1) · their vote meant: against the subamendment (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 13 Jun 2016 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432056/42-1) · **with us** (confirmed reading) · their vote meant: to adopt Senator Unger's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (24)
+## Debates on our ground they spoke in (29)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -66,6 +66,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 24 Nov 2021 | [The Senate - Notice of Motion to Urge Government to Call Upon Current Parties to the Act of the International Conference on Viet-Nam to Agr…](https://sencanada.ca/en/content/sen/chamber/441/debates/003db_2021-11-24-e) | Senate | 1 | free speech and civil liberties |
 | 29 Jun 2021 | [The Senate - Motion to Urge Government to Call Upon Current Parties to the Act of the International Conference on Viet-Nam to Agree to the…](https://sencanada.ca/en/content/sen/chamber/432/debates/056db_2021-06-29-e) | Senate | 1 | free speech and civil liberties |
 | 28 Jun 2021 | [The Senate - Motion to Urge Government to Call Upon Current Parties to the Act of the International Conference on Viet-Nam to Agree to the…](https://sencanada.ca/en/content/sen/chamber/432/debates/055db_2021-06-28-e) | Senate | 1 | free speech and civil liberties |
+| 19 Apr 2021 | [Study matters relating to human rights generally, as stated in rule 12-7(14); Bill S-204, An Act to amend the Criminal Code and the Immigra…](https://sencanada.ca/en/content/sen/committee/432/ridr/03ev-55189-e) | Senate committee RIDR | 3 | organ donation |
 | 17 Feb 2021 | [The Senate - Notice of Motion to Urge Government to Call Upon Current Parties to the Act of the International Conference on Viet-Nam to Agr…](https://sencanada.ca/en/content/sen/chamber/432/debates/029db_2021-02-17-e) | Senate | 1 | free speech and civil liberties |
 | 27 Feb 2020 | [The Senate - Motion to Urge the Government to Support the Genuine Autonomy of Tibet - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/431/debates/013db_2020-02-27-e) | Senate | 1 | religious freedom |
 | 6 Feb 2020 | [Foreign Affairs and International Trade - International Civil Aviation Organization Conference - Taiwan](https://sencanada.ca/en/content/sen/chamber/431/debates/007db_2020-02-06-e) | Senate | 1 | free speech and civil liberties |
@@ -78,12 +79,11 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 6 Jun 2018 | [Foreign Affairs and International Trade - Participation of Socialist Republic of Vietnam at G7 Meetings](https://sencanada.ca/en/content/sen/chamber/421/debates/216db_2018-06-06-e) | Senate | 1 | free speech and civil liberties |
 | 23 Nov 2017 | [State of Political Prisoners in Tibet - Inquiry - Debate Concluded](https://sencanada.ca/en/content/sen/chamber/421/debates/161db_2017-11-23-e) | Senate | 1 | religious freedom |
 | 8 Dec 2016 | [International Human Rights Day](https://sencanada.ca/en/content/sen/chamber/421/debates/085db_2016-12-08-e) | Senate | 1 | free speech and civil liberties |
+| 7 Dec 2016 | [Issues relating to human rights and, inter alia, to review the machinery of government dealing with Canada’s international and national hum…](https://sencanada.ca/en/content/sen/committee/421/ridr/12ev-52980-e) | Senate committee RIDR | 1 | religious freedom |
 | 16 Nov 2016 | [Foreign Affairs - Export Permits](https://sencanada.ca/en/content/sen/chamber/421/debates/072db_2016-11-16-e) | Senate | 1 | free speech and civil liberties |
 | 20 Oct 2016 | [Foreign Affairs - Human Rights in China](https://sencanada.ca/en/content/sen/chamber/421/debates/064db_2016-10-20-e) | Senate | 1 | free speech and civil liberties |
-| 19 Oct 2016 | [International Cooperation - International Civil Aviation Organization - Taiwan](https://sencanada.ca/en/content/sen/chamber/421/debates/063db_2016-10-19-e) | Senate | 1 | free speech and civil liberties |
-| 15 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/050db_2016-06-15-e) | Senate | 1 | abortion, assisted dying |
 
-4 earlier debate(s) are in the store.
+9 earlier debate(s) are in the store.
 
 ## Notes
 

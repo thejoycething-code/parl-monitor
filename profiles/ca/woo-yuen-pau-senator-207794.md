@@ -16,7 +16,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 years ago; neutral (spoke, no stance)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
@@ -57,7 +57,7 @@ The latest 20:
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (19)
+## Debates on our ground they spoke in (20)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -77,6 +77,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Jun 2021 | [London, Ontario - Victims of Tragedy - Tributes](https://sencanada.ca/en/content/sen/chamber/432/debates/046db_2021-06-08-e) | Senate | 1 | free speech and civil liberties |
 | 9 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/025db_2021-02-09-e) | Senate | 1 | assisted dying |
 | 8 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | assisted dying |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 2 | assisted dying |
 | 8 Dec 2017 | [Canada Elections Act - Bill to Amend - Second Reading - Debate Continued (Bill S-239)](https://sencanada.ca/en/content/sen/chamber/421/debates/169db_2017-12-08-e) | Senate | 1 | free speech and civil liberties |
 | 29 Nov 2017 | [Tributes - The Late Honourable Tobias C. Enverga, Jr.](https://sencanada.ca/en/content/sen/chamber/421/debates/163db_2017-11-29-e) | Senate | 1 | parental rights and education |
 | 24 Oct 2017 | [Question of Privilege - Speaker’s Ruling Reserved](https://sencanada.ca/en/content/sen/chamber/421/debates/150db_2017-10-24-e) | Senate | 1 | free speech and civil liberties |

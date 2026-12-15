@@ -15,18 +15,18 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 27 April 2023).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 27 April 2023).
 
-## Votes on our ground (44)
+## Votes on our ground (47)
 
-Recorded positions (44): “Yea” 20, “Nay” 18, “Abstention” 3, “Did not vote” 3.
-By area (every vote): assisted dying: “Yea” 11, “Nay” 8, “Did not vote” 3, “Abstention” 1; sex-based rights: “Yea” 3, “Abstention” 1; free speech and civil liberties: “Nay” 10, “Yea” 6, “Abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 31 vote(s): with their party's majority 22, against it 9.
+Recorded positions (47): “Nay” 21, “Yea” 20, “Abstention” 3, “Did not vote” 3.
+By area (every vote): assisted dying: “Yea” 11, “Nay” 8, “Did not vote” 3, “Abstention” 1; sex-based rights: “Yea” 3, “Abstention” 1; free speech and civil liberties: “Nay” 12, “Yea” 6, “Abstention” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 38 vote(s): with their party's majority 29, against it 9.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 9, against us 15 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,9 +54,9 @@ The latest 20:
 | 10 Feb 2021 | Yea | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt Senator Wallin's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Feb 2021 | Nay | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (15)
+## Debates on our ground they spoke in (23)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -73,10 +73,17 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 30 May 2019 | [Finance - State of the Economy](https://sencanada.ca/en/content/sen/chamber/421/debates/294db_2019-05-30-e) | Senate | 1 | abortion |
 | 18 Apr 2018 | [The Senate - Rights and Responsibilities of Senators](https://sencanada.ca/en/content/sen/chamber/421/debates/194db_2018-04-18-e) | Senate | 1 | free speech and civil liberties |
 | 24 Oct 2017 | [Organ Donation](https://sencanada.ca/en/content/sen/chamber/421/debates/150db_2017-10-24-e) | Senate | 1 | organ donation |
+| 11 May 2017 | [Bill C-16, An Act to amend the Canadian Human Rights Act and the Criminal Code](https://sencanada.ca/en/content/sen/committee/421/lcjc/28ev-53318-e) | Senate committee LCJC | 4 | sex-based rights |
 | 9 Mar 2017 | [Health - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/421/debates/104db_2017-03-09-e) | Senate | 1 | assisted dying |
 | 1 Dec 2016 | [Canada Labour Code - Bill to Amend - Second Reading - Debate Continued (Bill C-4)](https://sencanada.ca/en/content/sen/chamber/421/debates/080db_2016-12-01-e) | Senate | 1 | free speech and civil liberties |
 | 3 Jun 2016 | [Criminal Code - Bill to Amend - Second Reading (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/043db_2016-06-03-e) | Senate | 1 | assisted dying |
-| 27 Nov 2013 | [Canadian Organ Donors Association](https://sencanada.ca/en/content/sen/chamber/412/debates/019db_2013-11-27-e) | Senate | 1 | organ donation |
+| 12 May 2016 | [Subject matter of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/421/lcjc/09ev-52593-e) | Senate committee LCJC | 2 | assisted dying |
+| 5 May 2016 | [Subject matter of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying);…](https://sencanada.ca/en/content/sen/committee/421/lcjc/08ev-52552-e) | Senate committee LCJC | 6 | assisted dying |
+| 23 Apr 2015 | [Bill C-377, An Act to amend the Income Tax Act (requirements for labour organizations)](https://sencanada.ca/en/content/sen/committee/412/lcjc/29ev-52065-e) | Senate committee LCJC | 1 | free speech and civil liberties |
+| 26 Feb 2015 | [Bill C-452, An Act to amend the Criminal Code (exploitation and trafficking in persons); Bill C-279, An Act to amend the Canadian Human Rig…](https://sencanada.ca/en/content/sen/committee/412/lcjc/27ev-51949-e) | Senate committee LCJC | 3 | sex-based rights, prostitution and trafficking |
+| 9 Oct 2014 | [Bill C-279, An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity); Document entitled Proposals to correct c…](https://sencanada.ca/en/content/sen/committee/412/lcjc/18ev-51642-e) | Senate committee LCJC | 1 | sex-based rights |
+
+3 earlier debate(s) are in the store.
 
 ## Notes
 

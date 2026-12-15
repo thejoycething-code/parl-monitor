@@ -14,16 +14,18 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Free speech, privacy and civil liberties (Senate): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-06-17; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Non-affiliated (first 8 June 2016, last 17 June 2016); Independent Senators Group (first 8 June 2017, last 15 June 2017).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 4 November 2014); Non-affiliated (first 8 June 2016, last 17 June 2016); Independent Senators Group (first 8 June 2017, last 15 June 2017).
 
-## Votes on our ground (22)
+## Votes on our ground (25)
 
-Recorded positions (22): “Did not vote” 18, “Nay” 3, “Yea” 1.
-By area (every vote): assisted dying: “Did not vote” 14; sex-based rights: “Did not vote” 4; free speech and civil liberties: “Nay” 3, “Yea” 1.
+Recorded positions (25): “Did not vote” 18, “Nay” 6, “Yea” 1.
+By area (every vote): assisted dying: “Did not vote” 14; sex-based rights: “Did not vote” 4; free speech and civil liberties: “Nay” 5, “Yea” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 7 vote(s): with their party's majority 7, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -48,10 +50,10 @@ The latest 20:
 | 9 Jun 2016 | Did not vote | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) | assisted dying, tier 1 |
 | 9 Jun 2016 | Did not vote | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) | assisted dying, tier 1 |
 | 8 Jun 2016 | Did not vote | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) | assisted dying, tier 1 |
-| 26 Jun 2013 | Yea | Independent Senators Group (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote supported third reading of Bill C-304, which amends the Canadian Human Rights Act (protecting freedom), at the final Senate stage (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Nay | Independent Senators Group (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed adjourning debate on the second reading of Bill C-304, so the debate would continue (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 4 Nov 2014 | Nay | Conservative Party of Canada (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 26 Jun 2013 | Yea | Conservative Party of Canada (at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote supported third reading of Bill C-304, which amends the Canadian Human Rights Act (protecting freedom), at the final Senate stage (read by the free session judge) | free speech and civil liberties, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (1)
 

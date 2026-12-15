@@ -18,13 +18,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 17 March 2021); Canadian Senators Group (first 31 May 2022, last 27 April 2023).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 17 March 2021); Canadian Senators Group (first 31 May 2022, last 27 April 2023).
 
-## Votes on our ground (44)
+## Votes on our ground (47)
 
-Recorded positions (44): “Yea” 19, “Nay” 18, “Did not vote” 7.
-By area (every vote): assisted dying: “Nay” 12, “Yea” 10, “Did not vote” 1; sex-based rights: “Yea” 3, “Did not vote” 1; free speech and civil liberties: “Nay” 6, “Yea” 6, “Did not vote” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 30 vote(s): with their party's majority 24, against it 6.
+Recorded positions (47): “Nay” 21, “Yea” 19, “Did not vote” 7.
+By area (every vote): assisted dying: “Nay” 12, “Yea” 10, “Did not vote” 1; sex-based rights: “Yea” 3, “Did not vote” 1; free speech and civil liberties: “Nay” 8, “Yea” 6, “Did not vote” 5; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 37 vote(s): with their party's majority 31, against it 6.
 With us or against us, on the 27 recorded vote(s) with a verdict: with us 15, against us 12 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 10 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt Senator Wallin's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (18)
 

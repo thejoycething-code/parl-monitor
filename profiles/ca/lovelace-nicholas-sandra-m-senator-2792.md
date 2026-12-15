@@ -19,13 +19,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017); Progressive Senate Group (first 9 February 2021, last 14 December 2022).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 15 June 2017); Progressive Senate Group (first 9 February 2021, last 14 December 2022).
 
-## Votes on our ground (34)
+## Votes on our ground (37)
 
-Recorded positions (34): “Yea” 13, “Nay” 11, “Did not vote” 10.
-By area (every vote): assisted dying: “Nay” 10, “Yea” 8, “Did not vote” 5; sex-based rights: “Did not vote” 3, “Yea” 1; free speech and civil liberties: “Yea” 4, “Did not vote” 2, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 20 vote(s): with their party's majority 19, against it 1.
+Recorded positions (37): “Yea” 16, “Nay” 11, “Did not vote” 10.
+By area (every vote): assisted dying: “Nay” 10, “Yea” 8, “Did not vote” 5; sex-based rights: “Did not vote” 3, “Yea” 1; free speech and civil liberties: “Yea” 6, “Did not vote” 2, “Nay” 1; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 27 vote(s): with their party's majority 26, against it 1.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 6, against us 13 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 15 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432564/42-1) · **against us** (confirmed reading) · their vote meant: to pass Bill C-14 (medical assistance in dying) at third reading in the Senate, as amended (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 14 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/432315/42-1) · **against us** (confirmed reading) · their vote meant: to adopt Senator Lankin's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+17 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (2)
 

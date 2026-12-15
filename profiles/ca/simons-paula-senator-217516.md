@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Abortion (Senate): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 years ago; consistent (2 items)).
+- Abortion (Senate): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; consistent (2 items)).
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (Senate): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; thin (only 1 evidence item on record)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
@@ -62,7 +62,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (51)
+## Debates on our ground they spoke in (61)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -86,10 +86,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 16 Jun 2025 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill S-231)](https://sencanada.ca/en/content/sen/chamber/451/debates/011db_2025-06-16-e) | Senate | 2 | assisted dying |
 | 19 Nov 2024 | [Health of Animals Act - Bill to Amend - Fourteenth Report of Agriculture and Forestry Committee - Debate Continued (Bill C-275)](https://sencanada.ca/en/content/sen/chamber/441/debates/238db_2024-11-19-e) | Senate | 1 | free speech and civil liberties |
 | 7 Nov 2024 | [The Senate - Motion Concerning Bills with a “Notwithstanding Clause” - Debate Continued](https://sencanada.ca/en/content/sen/chamber/441/debates/237db_2024-11-07-e) | Senate | 1 | abortion, religious freedom |
+| 10 Oct 2024 | [Bill C-321, An Act to amend the Criminal Code (assaults against persons who provide health services and first responders)](https://sencanada.ca/en/content/sen/committee/441/lcjc/118ev-56966-e) | Senate committee LCJC | 1 | abortion |
 | 12 Jun 2024 | [Pharmacare Bill - Second Reading - Debate Continued (Bill C-64)](https://sencanada.ca/en/content/sen/chamber/441/debates/211db_2024-06-12-e) | Senate | 1 | abortion, parental rights and education |
-| 27 Feb 2024 | [Criminal Code - Bill to Amend - Third Reading - Debate Adjourned (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/182db_2024-02-27-e) | Senate | 3 | assisted dying |
 
-31 earlier debate(s) are in the store.
+41 earlier debate(s) are in the store.
 
 ## Committees and groups (5)
 
@@ -112,10 +112,10 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 88 sitting(s) (1 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 97 of 98 sitting(s) (1 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 64 of 64 sitting(s), 2025-09-24 to 2026-11-26.
 - **The Standing Senate Committee on Human Rights**: attended 3 sitting(s) (not a member), 2026-05-25 to 2026-06-01.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 2 sitting(s) (not a member), 2026-02-23 to 2026-11-16.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 3 sitting(s) (not a member), 2026-02-23 to 2026-11-23.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

@@ -15,7 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -56,7 +56,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (5)
+## Debates on our ground they spoke in (12)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -64,8 +64,15 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 10 Apr 2024 | [The Late Honourable Roland Roy McMurtry, O.C., O.Ont](https://sencanada.ca/en/content/sen/chamber/441/debates/190db_2024-04-10-e) | Senate | 1 | marriage and family |
 | 7 Feb 2023 | [The Late Honourable Joan Bissett Neiman, K.C.](https://sencanada.ca/en/content/sen/chamber/441/debates/097db_2023-02-07-e) | Senate | 1 | assisted dying, organ donation |
+| 9 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/21ev-55273-e) | Senate committee LCJC | 27 | parental rights and education, free speech and civil liberties |
+| 2 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/20ev-55254-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
 | 16 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/031db_2021-03-16-e) | Senate | 1 | assisted dying |
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 1 | assisted dying, free speech and civil liberties |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 4 | assisted dying |
+| 2 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/11ev-55129-e) | Senate committee LCJC | 5 | assisted dying |
+| 1 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/10ev-55128-e) | Senate committee LCJC | 4 | assisted dying |
+| 26 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/05ev-55075-e) | Senate committee LCJC | 3 | assisted dying |
+| 23 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/02ev-55071-e) | Senate committee LCJC | 7 | assisted dying |
 | 4 Nov 2020 | [The Late Patricia Gail Leeson](https://sencanada.ca/en/content/sen/chamber/432/debates/009db_2020-11-04-e) | Senate | 1 | abortion |
 
 ## Attendance

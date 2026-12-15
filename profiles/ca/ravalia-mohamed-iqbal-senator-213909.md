@@ -57,7 +57,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (13)
+## Debates on our ground they spoke in (15)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -72,7 +72,9 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 21 Nov 2023 | [Follow-up on Recommendation 13 of the Second Report of AMAD](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-39/evidence) | House of Commons committee AMAD | 3 | assisted dying |
 | 22 Mar 2023 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-248)](https://sencanada.ca/en/content/sen/chamber/441/debates/107db_2023-03-22-e) | Senate | 1 | assisted dying |
 | 1 Nov 2022 | [National Framework for Fetal Alcohol Spectrum Disorder Bill - Second Reading - Debate Adjourned (Bill S-253)](https://sencanada.ca/en/content/sen/chamber/441/debates/076db_2022-11-01-e) | Senate | 1 | abortion |
+| 24 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/23ev-55748-e) | Senate committee RIDR | 2 | free speech and civil liberties |
 | 19 Oct 2022 | [Fetal Alcohol Spectrum Disorder](https://sencanada.ca/en/content/sen/chamber/441/debates/071db_2022-10-19-e) | Senate | 1 | abortion |
+| 3 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/22ev-55697-e) | Senate committee RIDR | 2 | free speech and civil liberties |
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 1 | assisted dying |
 | 8 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | assisted dying |
 | 28 May 2019 | [Maternal, Newborn and Child Health Week](https://sencanada.ca/en/content/sen/chamber/421/debates/292db_2019-05-28-e) | Senate | 1 | abortion |
@@ -101,7 +103,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 82 of 88 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 92 of 98 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 3 sitting(s) as a member (absences not recorded), 2026-06-09 to 2026-10-26.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) (not a member), 2026-10-21 to 2026-10-21.
 

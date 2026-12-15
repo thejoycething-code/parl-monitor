@@ -19,7 +19,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; thin (only 1 evidence item on record)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 7 rest on speech readings.
 
 ## Party history
@@ -60,34 +60,34 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (49)
+## Debates on our ground they spoke in (55)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 10 Dec 2026 | [Rules, Procedures and the Rights of Parliament - Fourth Report of Committee Presented](https://sencanada.ca/en/content/sen/chamber/451/debates/113db_2026-12-10-e) | Senate | 1 | assisted dying |
 | 10 Jun 2025 | [Tributes - The Honourable Marc Gold, P.C.](https://sencanada.ca/en/content/sen/chamber/451/debates/008db_2025-06-10-e) | Senate | 1 | free speech and civil liberties |
 | 24 Sep 2024 | [The Senate - Motion Concerning Bills with a “Notwithstanding Clause” - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/441/debates/220db_2024-09-24-e) | Senate | 1 | religious freedom |
 | 28 Feb 2024 | [Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/183db_2024-02-28-e) | Senate | 1 | assisted dying |
 | 23 Nov 2023 | [The Late Honourable Ian Shugart, P.C. - Inquiry - Debate](https://sencanada.ca/en/content/sen/chamber/441/debates/162db_2023-11-23-e) | Senate | 1 | abortion |
 | 7 Feb 2023 | [Online News Bill - Second Reading - Debate Adjourned (Bill C-18)](https://sencanada.ca/en/content/sen/chamber/441/debates/097db_2023-02-07-e) | Senate | 1 | free speech and civil liberties |
+| 30 Mar 2022 | [Motion regarding the taxation of the Canadian Pacific Railway in Saskatchewan; Bill S-210, An Act to restrict young persons' online access…](https://sencanada.ca/en/content/sen/committee/441/lcjc/08ev-55443-e) | Senate committee LCJC | 2 | parental rights and education, free speech and civil liberties |
+| 2 Mar 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/05ev-55401-e) | Senate committee LCJC | 6 | parental rights and education, free speech and civil liberties |
 | 7 Dec 2021 | [Criminal Code - Bill to Amend - Second Reading (Bill C-4)](https://sencanada.ca/en/content/sen/chamber/441/debates/008db_2021-12-07-e) | Senate | 1 | conversion practices |
 | 28 Jun 2021 | [Protecting Young Persons from Exposure to Pornography Bill - Third Reading (Bill S-203)](https://sencanada.ca/en/content/sen/chamber/432/debates/055db_2021-06-28-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 | 15 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/030db_2021-03-15-e) | Senate | 1 | assisted dying |
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 1 | assisted dying |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 3 | assisted dying |
+| 2 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/11ev-55129-e) | Senate committee LCJC | 11 | assisted dying |
+| 1 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/10ev-55128-e) | Senate committee LCJC | 11 | assisted dying |
 | 14 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/020db_2020-12-14-e) | Senate | 7 | assisted dying |
 | 5 Feb 2020 | [Tributes - The Honourable David Tkachuk](https://sencanada.ca/en/content/sen/chamber/431/debates/006db_2020-02-05-e) | Senate | 1 | assisted dying |
 | 11 Dec 2019 | [Tributes - The Honourable Serge Joyal, P.C., O.C., O.Q.](https://sencanada.ca/en/content/sen/chamber/431/debates/003db_2019-12-11-e) | Senate | 1 | free speech and civil liberties |
 | 21 Jun 2019 | [Forty-second Parliament - Acknowledgements](https://sencanada.ca/en/content/sen/chamber/421/debates/308db_2019-06-21-e) | Senate | 1 | assisted dying |
 | 10 Jun 2019 | [Public Safety and Emergency Preparedness - Social Media](https://sencanada.ca/en/content/sen/chamber/421/debates/299db_2019-06-10-e) | Senate | 1 | free speech and civil liberties |
-| 5 Jun 2019 | [Indigenous and Northern Affairs - Funding for Sexual and Reproductive Health and Rights](https://sencanada.ca/en/content/sen/chamber/421/debates/297db_2019-06-05-e) | Senate | 1 | abortion |
-| 11 Apr 2019 | [Health - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/421/debates/280db_2019-04-11-e) | Senate | 1 | assisted dying |
-| 18 Mar 2019 | [Ethiopian Airlines Flight 302 and Christchurch Tragedies](https://sencanada.ca/en/content/sen/chamber/421/debates/270db_2019-03-18-e) | Senate | 1 | free speech and civil liberties |
-| 13 Dec 2018 | [Justice - Council of Canadian Academies - The State of Knowledge on Medical Assistance in Dying for Mature Minors: The Expert Panel Working…](https://sencanada.ca/en/content/sen/chamber/421/debates/263db_2018-12-13-e) | Senate | 3 | assisted dying |
-| 13 Dec 2018 | [Justice - Council of Canadian Academies - The State of Knowledge on Advance Requests for Medical Assistance in Dying: The Expert Panel Work…](https://sencanada.ca/en/content/sen/chamber/421/debates/263db_2018-12-13-e) | Senate | 1 | assisted dying |
-| 13 Dec 2018 | [Health - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/421/debates/263db_2018-12-13-e) | Senate | 2 | assisted dying |
 
-29 earlier debate(s) are in the store.
+35 earlier debate(s) are in the store.
 
 ## Committees and groups (4)
 

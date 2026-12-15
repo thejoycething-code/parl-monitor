@@ -50,7 +50,7 @@ Every vote:
 | 31 Jan 2023 | Nay | Non-affiliated (at the vote) | [An Act to amend the Broadcasting Act and to make related and consequential amendments to other Acts - C-11 - Third Reading - Amendment (Sen…](https://sencanada.ca/en/in-the-chamber/votes/details/598337/44-1) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 14 Dec 2022 | Yea | Non-affiliated (at the vote) | [Online Streaming Act - C-11 - TRCM No. 3 - Report on bill with amendments and observations - Adoption of Committee Report; on: An Act to am…](https://sencanada.ca/en/in-the-chamber/votes/details/597012/44-1) · **watched** · their vote meant: to adopt the Senate committee's report on Bill C-11 (Online Streaming Act), with its amendments (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 
-## Debates on our ground they spoke in (14)
+## Debates on our ground they spoke in (16)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -66,8 +66,10 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 14 Feb 2024 | [Criminal Code - Consideration of Subject Matter in Committee of the Whole (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/179db_2024-02-14-e) | Senate | 3 | assisted dying |
 | 15 Dec 2023 | [The Senate - Point of Order Withdrawn](https://sencanada.ca/en/content/sen/chamber/441/debates/173db_2023-12-15-e) | Senate | 1 | sex-based rights |
 | 30 Nov 2023 | [Social Media](https://sencanada.ca/en/content/sen/chamber/441/debates/165db_2023-11-30-e) | Senate | 1 | free speech and civil liberties |
+| 25 Oct 2023 | [Bill S-13, An Act to amend the Interpretation Act and to make related amendments to other Acts](https://sencanada.ca/en/content/sen/committee/441/lcjc/75ev-56408-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 6 Jun 2023 | [Canadian Multiculturalism Act - Thirty-fifth Anniversary](https://sencanada.ca/en/content/sen/chamber/441/debates/130db_2023-06-06-e) | Senate | 1 | religious freedom |
 | 20 Apr 2023 | [Online Streaming Bill - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and Non-Insistence Upon Senate…](https://sencanada.ca/en/content/sen/chamber/441/debates/114db_2023-04-20-e) | Senate | 1 | free speech and civil liberties, religious freedom |
+| 6 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/32ev-56033-e) | Senate committee RIDR | 3 | free speech and civil liberties |
 | 16 Feb 2023 | [Online News Bill - Second Reading - Debate Continued (Bill C-18)](https://sencanada.ca/en/content/sen/chamber/441/debates/102db_2023-02-16-e) | Senate | 1 | free speech and civil liberties |
 | 1 Feb 2023 | [Online Streaming Bill - Bill to Amend - Third Reading - Debate Continued (Bill C-11)](https://sencanada.ca/en/content/sen/chamber/441/debates/095db_2023-02-01-e) | Senate | 1 | free speech and civil liberties |
 
@@ -81,7 +83,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 94 of 98 sitting(s) (3 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 26 of 28 sitting(s), 2025-10-20 to 2026-11-18.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 27 of 29 sitting(s), 2025-10-20 to 2026-11-23.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) as a member (absences not recorded), 2025-11-17 to 2026-04-30.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) (not a member), 2025-10-20 to 2025-10-20.
 

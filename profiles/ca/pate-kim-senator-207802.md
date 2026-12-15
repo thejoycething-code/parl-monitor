@@ -19,7 +19,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 years ago; thin (only 1 evidence item on record)).
 - Prostitution, trafficking and sexual exploitation (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; neutral (spoke, no stance)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 7 rest on speech readings.
 
 ## Party history
@@ -60,7 +60,7 @@ The latest 20:
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (34)
+## Debates on our ground they spoke in (57)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -77,17 +77,17 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 18 Jun 2024 | [Pride Month](https://sencanada.ca/en/content/sen/chamber/441/debates/214db_2024-06-18-e) | Senate | 1 | marriage and family |
 | 30 May 2024 | [Corrections and Conditional Release Act - Bill to Amend - Second Reading (Bill C-320)](https://sencanada.ca/en/content/sen/chamber/441/debates/206db_2024-05-30-e) | Senate | 1 | assisted dying |
 | 20 Jun 2023 | [Canada Disability Benefit Bill - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendment and Non-Insistence Upon…](https://sencanada.ca/en/content/sen/chamber/441/debates/136db_2023-06-20-e) | Senate | 1 | assisted dying |
+| 19 Jun 2023 | [Bill S-12, An Act to amend the Criminal Code, the Sex Offender Information Registration Act and the International Transfer of Offenders Act](https://sencanada.ca/en/content/sen/committee/441/lcjc/66ev-56308-e) | Senate committee LCJC | 2 | abortion |
 | 1 Jun 2023 | [National Strategy for the Prevention of Intimate Partner Violence Bill - Second Reading (Bill S-249)](https://sencanada.ca/en/content/sen/chamber/441/debates/129db_2023-06-01-e) | Senate | 1 | abortion |
+| 31 May 2023 | [The subject matter of those elements contained in Divisions 30, 31, 34 and 39 of Part 4, and in Subdivision B of Division 3 of Part 4 of Bi…](https://sencanada.ca/en/content/sen/committee/441/lcjc/60ev-56253-e) | Senate committee LCJC | 1 | marriage and family |
+| 15 May 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/38ev-56215-e) | Senate committee RIDR | 1 | free speech and civil liberties |
 | 16 Feb 2023 | [Canada Disability Benefit Bill - Bill to Amend - Second Reading - Debate Continued (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/441/debates/102db_2023-02-16-e) | Senate | 1 | assisted dying |
 | 3 Nov 2022 | [Criminal Code Canadian Victims Bill of Rights - Bill to Amend - Second Reading (Bill S-238)](https://sencanada.ca/en/content/sen/chamber/441/debates/078db_2022-11-03-e) | Senate | 1 | free speech and civil liberties |
+| 2 Nov 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/28ev-55789-e) | Senate committee LCJC | 1 | parental rights and education, free speech and civil liberties |
+| 6 Oct 2022 | [Bill C-5, An Act to amend the Criminal Code and the Controlled Drugs and Substances Act](https://sencanada.ca/en/content/sen/committee/441/lcjc/24ev-55716-e) | Senate committee LCJC | 1 | assisted dying |
 | 20 Jun 2022 | [Criminal Code Controlled Drugs and Substances Act - Bill to Amend - Second Reading - Debate Adjourned (Bill C-5)](https://sencanada.ca/en/content/sen/chamber/441/debates/056db_2022-06-20-e) | Senate | 1 | assisted dying |
-| 22 Mar 2022 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill S-224)](https://sencanada.ca/en/content/sen/chamber/441/debates/026db_2022-03-22-e) | Senate | 3 | prostitution and trafficking |
-| 7 Dec 2021 | [The Late Cherry Kingsley](https://sencanada.ca/en/content/sen/chamber/441/debates/008db_2021-12-07-e) | Senate | 1 | prostitution and trafficking |
-| 7 Dec 2021 | [Corrections and Conditional Release Act - Bill to Amend - Second Reading - Debate Adjourned (Bill S-230)](https://sencanada.ca/en/content/sen/chamber/441/debates/008db_2021-12-07-e) | Senate | 1 | assisted dying |
-| 17 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/032db_2021-03-17-e) | Senate | 1 | assisted dying |
-| 17 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/029db_2021-02-17-e) | Senate | 1 | assisted dying |
 
-14 earlier debate(s) are in the store.
+37 earlier debate(s) are in the store.
 
 ## Committees and groups (3)
 
@@ -116,10 +116,10 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 83 of 88 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 93 of 98 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 49 sitting(s) as a member (absences not recorded), 2025-09-24 to 2026-10-08.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 4 of 28 sitting(s), 2025-10-20 to 2026-11-18.
-- **The Standing Senate Committee on Human Rights**: attended 4 sitting(s) as a member (absences not recorded), 2026-04-20 to 2026-06-01.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 5 of 29 sitting(s), 2025-10-20 to 2026-11-23.
+- **The Standing Senate Committee on Human Rights**: attended 5 sitting(s) as a member (absences not recorded), 2026-04-20 to 2026-11-30.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) as a member (absences not recorded), 2026-06-15 to 2026-10-22.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

@@ -19,13 +19,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 18 June 2026).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 18 June 2026).
 
-## Votes on our ground (48)
+## Votes on our ground (51)
 
-Recorded positions (48): “Nay” 15, “Yea” 15, “Did not vote” 12, “Abstention” 6.
-By area (every vote): assisted dying: “Nay” 9, “Abstention” 6, “Yea” 6, “Did not vote” 2; sex-based rights: “Yea” 4, “Did not vote” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Did not vote” 9, “Nay” 6, “Yea” 5; religious freedom: “Did not vote” 1, “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 26 vote(s): with their party's majority 23, against it 3.
+Recorded positions (51): “Nay” 18, “Yea” 15, “Did not vote” 12, “Abstention” 6.
+By area (every vote): assisted dying: “Nay” 9, “Abstention” 6, “Yea” 6, “Did not vote” 2; sex-based rights: “Yea” 4, “Did not vote” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Did not vote” 9, “Nay” 8, “Yea” 5; religious freedom: “Did not vote” 1, “Nay” 1, “Yea” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 33 vote(s): with their party's majority 30, against it 3.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 17, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,16 +53,20 @@ The latest 20:
 | 17 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Abstention | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** | assisted dying, tier 1 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (5)
+## Debates on our ground they spoke in (9)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 11 Dec 2025 | [Georgina’s Law - Second Reading (Bill S-242)](https://sencanada.ca/en/content/sen/chamber/451/debates/045db_2025-12-11-e) | Senate | 1 | assisted dying |
+| 27 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/34ev-56086-e) | Senate committee RIDR | 3 | free speech and civil liberties |
+| 20 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/33ev-56059-e) | Senate committee RIDR | 1 | free speech and civil liberties |
 | 9 Mar 2023 | [Criminal Code - Bill to Amend - Third Reading (Bill C-39)](https://sencanada.ca/en/content/sen/chamber/441/debates/105db_2023-03-09-e) | Senate | 1 | assisted dying |
+| 28 Nov 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/27ev-55857-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 2 Jun 2021 | [Bill C-210, An Act to amend the Canada Revenue Agency Act (organ and tissue donors); The subject matter of those elements contained in Divi…](https://sencanada.ca/en/content/sen/committee/432/soci/09ev-55255-e) | Senate committee SOCI | 2 | organ donation |
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 3 | assisted dying |
 | 15 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/050db_2016-06-15-e) | Senate | 3 | assisted dying |
 | 14 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/049db_2016-06-14-e) | Senate | 3 | assisted dying |

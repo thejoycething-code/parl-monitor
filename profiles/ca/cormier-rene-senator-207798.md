@@ -20,7 +20,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Gender medicine children (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; neutral (spoke, no stance)).
 - Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; neutral (spoke, no stance)).
 - Parental rights education (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; consistent (2 items)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 4 of these 8 rest on speech readings.
 
 ## Party history
@@ -61,7 +61,7 @@ The latest 20:
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (20)
+## Debates on our ground they spoke in (21)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -70,6 +70,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 4 Jun 2026 | [Canadian Heritage - Canadian Content](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 1 | free speech and civil liberties |
 | 17 Jun 2024 | [Pride Month](https://sencanada.ca/en/content/sen/chamber/441/debates/213db_2024-06-17-e) | Senate | 1 | sex-based rights |
 | 26 Feb 2024 | [Criminal Code - Bill to Amend - Second Reading (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/181db_2024-02-26-e) | Senate | 1 | assisted dying |
+| 14 Dec 2023 | [Examine and report on such issues as may arise from time to time relating to social affairs, science and technology generally](https://sencanada.ca/en/content/sen/committee/441/soci/83ev-56558-e) | Senate committee SOCI | 1 | sex-based rights |
 | 17 Oct 2023 | [Budget 2023 - Inquiry - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/441/debates/148db_2023-10-17-e) | Senate | 1 | sex-based rights, parental rights and education, free speech and civil liberties |
 | 20 Sep 2023 | [Canadian Heritage - Support for 2SLGBTQI+ Children](https://sencanada.ca/en/content/sen/chamber/441/debates/140db_2023-09-20-e) | Senate | 1 | gender medicine and children, parental rights and education |
 | 27 Apr 2023 | [Women and Gender Equality - Federal 2SLGBTQI+ Action Plan](https://sencanada.ca/en/content/sen/chamber/441/debates/117db_2023-04-27-e) | Senate | 1 | organ donation |
@@ -86,7 +87,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 12 Dec 2019 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill S-202)](https://sencanada.ca/en/content/sen/chamber/431/debates/004db_2019-12-12-e) | Senate | 2 | conversion practices |
 | 14 May 2019 | [Decriminalization of Homosexuality - Fiftieth Anniversary](https://sencanada.ca/en/content/sen/chamber/421/debates/288db_2019-05-14-e) | Senate | 1 | conversion practices, sex-based rights |
 | 7 May 2019 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill S-260)](https://sencanada.ca/en/content/sen/chamber/421/debates/284db_2019-05-07-e) | Senate | 3 | conversion practices, sex-based rights |
-| 21 Mar 2019 | [Accessible Canada Bill - Second Reading (Bill C-81)](https://sencanada.ca/en/content/sen/chamber/421/debates/273db_2019-03-21-e) | Senate | 1 | free speech and civil liberties |
+
+1 earlier debate(s) are in the store.
 
 ## Committees and groups (8)
 

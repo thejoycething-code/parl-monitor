@@ -7,25 +7,27 @@ Canada. From the parliamentary monitor's store; positions are as the record give
 
 ## Length of service
 
-- Not in the service source read (ca-commons-roles, 1 December 2026: every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; ca-senate-list, 1 December 2026: the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; ca-store-records, 8 December 2026: DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us): nothing is said about this member's service.
+- Not in the service source read (ca-commons-roles, 1 December 2026: every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; ca-senate-list, 15 December 2026: the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; ca-store-records, 15 December 2026: DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us): nothing is said about this member's service.
 
 ## 5CA placement
 
 Not placed on any 5CA sheet (data/5ca/ca-5ca-*.csv).
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “Yea” 3.
-By area (every vote): free speech and civil liberties: “Yea” 3.
+Recorded positions (4): “Yea” 4.
+By area (every vote): free speech and civil liberties: “Yea” 3; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Jun 2013 | Yea | not known (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote backed adjourning further debate on the second reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Yea | not known (as listed, not at the vote) | [rd, Runciman, Segal, Seidman, Seth, Smith (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 52 ABSTENTIONS The Honour…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Yea | not known (as listed, not at the vote) | [postponed until the next sitting. Commons Public Bills - Second Reading Orders No. 1 and 2 were called and postponed until the next sitting…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote backed adjourning further debate on the second reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 4 Nov 2014 | Yea | Senate Liberal Caucus (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 17 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote backed adjourning further debate on the second reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [rd, Runciman, Segal, Seidman, Seth, Smith (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 52 ABSTENTIONS The Honour…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [postponed until the next sitting. Commons Public Bills - Second Reading Orders No. 1 and 2 were called and postponed until the next sitting…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote backed adjourning further debate on the second reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

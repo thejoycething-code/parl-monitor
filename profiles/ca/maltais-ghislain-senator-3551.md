@@ -13,20 +13,21 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 11 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 years ago; conflicting (3 items point the other way)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
+- Prostitution, trafficking and sexual exploitation (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; neutral (spoke, no stance)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 15 June 2017).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 15 June 2017).
 
-## Votes on our ground (22)
+## Votes on our ground (25)
 
-Recorded positions (22): “Yea” 12, “Nay” 7, “Abstention” 3.
-By area (every vote): assisted dying: “Yea” 8, “Nay” 4, “Abstention” 2; sex-based rights: “Yea” 3, “Abstention” 1; free speech and civil liberties: “Nay” 3, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 15 vote(s): with their party's majority 12, against it 3.
+Recorded positions (25): “Yea” 12, “Nay” 10, “Abstention” 3.
+By area (every vote): assisted dying: “Yea” 8, “Nay” 4, “Abstention” 2; sex-based rights: “Yea” 3, “Abstention” 1; free speech and civil liberties: “Nay” 5, “Yea” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 22 vote(s): with their party's majority 19, against it 3.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 8, against us 6 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,10 +52,10 @@ The latest 20:
 | 9 Jun 2016 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **with us** (confirmed reading) · their vote meant: to adopt Senator Eaton's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 9 Jun 2016 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **with us** (confirmed reading) · their vote meant: to adopt Senator Carignan's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to adopt Senator Joyal's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2013 | Yea | Conservative Party of Canada (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote supported third reading of Bill C-304, which amends the Canadian Human Rights Act (protecting freedom), at the final Senate stage (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Nay | Conservative Party of Canada (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed adjourning debate on the second reading of Bill C-304, so the debate would continue (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 4 Nov 2014 | Nay | Conservative Party of Canada (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 26 Jun 2013 | Yea | Conservative Party of Canada (at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote supported third reading of Bill C-304, which amends the Canadian Human Rights Act (protecting freedom), at the final Senate stage (read by the free session judge) | free speech and civil liberties, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (7)
 

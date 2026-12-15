@@ -15,18 +15,18 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-06-17; weak (automatic verdict, not signed off)).
-- Sex based rights (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 15 June 2017).
 
-## Votes on our ground (22)
+## Votes on our ground (25)
 
-Recorded positions (22): “Nay” 10, “Yea” 7, “Did not vote” 5.
-By area (every vote): assisted dying: “Nay” 8, “Did not vote” 4, “Yea” 2; sex-based rights: “Yea” 2, “Did not vote” 1, “Nay” 1; free speech and civil liberties: “Yea” 3, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 13 vote(s): with their party's majority 9, against it 4.
+Recorded positions (25): “Nay” 10, “Yea” 10, “Did not vote” 5.
+By area (every vote): assisted dying: “Nay” 8, “Did not vote” 4, “Yea” 2; sex-based rights: “Yea” 2, “Did not vote” 1, “Nay” 1; free speech and civil liberties: “Yea” 5, “Nay” 1; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 20 vote(s): with their party's majority 16, against it 4.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 4, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,10 +51,10 @@ The latest 20:
 | 9 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 9 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2013 | Nay | Senate Liberal Caucus (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Yea | Senate Liberal Caucus (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote backed adjourning further debate on the second reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 4 Nov 2014 | Yea | Senate Liberal Caucus (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 26 Jun 2013 | Nay | Senate Liberal Caucus (at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

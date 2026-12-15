@@ -19,16 +19,16 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Non-affiliated (first 8 June 2016, last 17 June 2016).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 4 November 2014); Non-affiliated (first 8 June 2016, last 17 June 2016).
 
-## Votes on our ground (18)
+## Votes on our ground (21)
 
-Recorded positions (18): “Nay” 12, “Yea” 4, “Did not vote” 2.
-By area (every vote): assisted dying: “Nay” 9, “Yea” 3, “Did not vote” 2; free speech and civil liberties: “Nay” 3, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 12 vote(s): with their party's majority 9, against it 3.
+Recorded positions (21): “Nay” 15, “Yea” 4, “Did not vote” 2.
+By area (every vote): assisted dying: “Nay” 9, “Yea” 3, “Did not vote” 2; free speech and civil liberties: “Nay” 5, “Yea” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 19 vote(s): with their party's majority 16, against it 3.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 5, against us 8 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -46,10 +46,14 @@ Every vote:
 | 9 Jun 2016 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 9 Jun 2016 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2013 | Yea | Non-affiliated (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote supported third reading of Bill C-304, which amends the Canadian Human Rights Act (protecting freedom), at the final Senate stage (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Nay | Non-affiliated (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed adjourning debate on the second reading of Bill C-304, so the debate would continue (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Nay | Non-affiliated (as listed, not at the vote) | [rd, Runciman, Segal, Seidman, Seth, Smith (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 52 ABSTENTIONS The Honour…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Nay | Non-affiliated (as listed, not at the vote) | [postponed until the next sitting. Commons Public Bills - Second Reading Orders No. 1 and 2 were called and postponed until the next sitting…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed adjourning debate on the second reading of Bill C-304, so the debate would continue (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 4 Nov 2014 | Nay | Conservative Party of Canada (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 26 Jun 2013 | Yea | Conservative Party of Canada (at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote supported third reading of Bill C-304, which amends the Canadian Human Rights Act (protecting freedom), at the final Senate stage (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 26 Jun 2013 | Nay | Conservative Party of Canada (at the vote) | [ct that that person or those persons are identifiable on the basis of any of the following prohibited grounds of discrimination, namely, ag…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
+| 26 Jun 2013 | Nay | Conservative Party of Canada (at the vote) | [o expose a person or persons to hatred or contempt by reason of the fact that that person or those persons are identifiable on the basis of…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Nay | Conservative Party of Canada (at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed adjourning debate on the second reading of Bill C-304, so the debate would continue (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Nay | Conservative Party of Canada (at the vote) | [rd, Runciman, Segal, Seidman, Seth, Smith (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 52 ABSTENTIONS The Honour…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (13)
 

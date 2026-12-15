@@ -15,18 +15,18 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-06-17; weak (automatic verdict, not signed off)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017); Progressive Senate Group (first 9 February 2021, last 27 April 2023).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 15 June 2017); Progressive Senate Group (first 9 February 2021, last 27 April 2023).
 
-## Votes on our ground (44)
+## Votes on our ground (46)
 
-Recorded positions (44): “Nay” 20, “Yea” 17, “Did not vote” 6, “Abstention” 1.
-By area (every vote): assisted dying: “Nay” 15, “Yea” 8; sex-based rights: “Yea” 2, “Abstention” 1, “Nay” 1; free speech and civil liberties: “Yea” 7, “Did not vote” 6, “Nay” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 33 vote(s): with their party's majority 29, against it 4.
+Recorded positions (46): “Nay” 20, “Yea” 19, “Did not vote” 6, “Abstention” 1.
+By area (every vote): assisted dying: “Nay” 15, “Yea” 8; sex-based rights: “Yea” 2, “Abstention” 1, “Nay” 1; free speech and civil liberties: “Yea” 9, “Did not vote” 6, “Nay” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 39 vote(s): with their party's majority 35, against it 4.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 7, against us 19 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,9 +54,9 @@ The latest 20:
 | 10 Feb 2021 | Nay | Progressive Senate Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Feb 2021 | Nay | Progressive Senate Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (30)
+## Debates on our ground they spoke in (32)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -73,17 +73,17 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 4 | assisted dying |
 | 14 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/020db_2020-12-14-e) | Senate | 1 | assisted dying |
 | 16 May 2019 | [The Senate - Motion to Urge the Government to Invoke the Genocide Convention to Hold Myanmar to its Obligations and to Seek Provisional Mea…](https://sencanada.ca/en/content/sen/chamber/421/debates/290db_2019-05-16-e) | Senate | 1 | free speech and civil liberties |
+| 11 Aug 2018 | [Study on the issues relating to the human rights of prisoners in the correctional system](https://sencanada.ca/en/content/sen/committee/421/ridr/32ev-54206-e) | Senate committee RIDR | 1 | free speech and civil liberties |
 | 14 Jun 2018 | [Criminal Code Immigration and Refugee Protection Act - Bill to Amend - Twelfth Report of Human Rights Committee Adopted (Bill S-240)](https://sencanada.ca/en/content/sen/chamber/421/debates/221db_2018-06-14-e) | Senate | 1 | organ donation |
+| 23 May 2018 | [Bill S-240, An Act to amend the Criminal Code and the Immigration and Refugee Protection Act (trafficking in human organs)](https://sencanada.ca/en/content/sen/committee/421/ridr/29ev-54078-e) | Senate committee RIDR | 1 | organ donation |
 | 28 Nov 2017 | [Framework on Palliative Care in Canada Bill - Third Reading - Debate (Bill C-277)](https://sencanada.ca/en/content/sen/chamber/421/debates/162db_2017-11-28-e) | Senate | 1 | assisted dying |
 | 21 Sep 2017 | [The Honourable Sharon Carstairs, P.C., C.M. - Congratulations on Investiture into the Order of Canada](https://sencanada.ca/en/content/sen/chamber/421/debates/140db_2017-09-21-e) | Senate | 1 | assisted dying |
 | 20 Sep 2017 | [Framework on Palliative Care in Canada Bill - Second Reading - Debate Continued (Bill C-277)](https://sencanada.ca/en/content/sen/chamber/421/debates/139db_2017-09-20-e) | Senate | 1 | assisted dying |
 | 13 Jun 2017 | [Palliative Care - Inquiry - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/421/debates/131db_2017-06-13-e) | Senate | 1 | assisted dying |
 | 6 Jun 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/128db_2017-06-06-e) | Senate | 2 | sex-based rights |
 | 28 Nov 2016 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/077db_2016-11-28-e) | Senate | 1 | sex-based rights |
-| 15 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/050db_2016-06-15-e) | Senate | 1 | abortion, assisted dying |
-| 14 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/049db_2016-06-14-e) | Senate | 2 | assisted dying |
 
-10 earlier debate(s) are in the store.
+12 earlier debate(s) are in the store.
 
 ## Notes
 

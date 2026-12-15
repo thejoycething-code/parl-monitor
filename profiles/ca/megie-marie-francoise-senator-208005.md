@@ -15,7 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -56,7 +56,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (36)
+## Debates on our ground they spoke in (39)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -83,7 +83,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 16 Jun 2022 | [Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-13/evidence) | House of Commons committee AMAD | 3 | assisted dying |
 | 6 Jun 2022 | [Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-11/evidence) | House of Commons committee AMAD | 10 | assisted dying |
 
-16 earlier debate(s) are in the store.
+19 earlier debate(s) are in the store.
 
 ## Attendance
 

@@ -13,21 +13,21 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Abortion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 months ago; consistent (2 items)).
+- Abortion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 months ago; consistent (2 items)).
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 18 June 2026).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 18 June 2026).
 
-## Votes on our ground (48)
+## Votes on our ground (51)
 
-Recorded positions (48): “Yea” 22, “Nay” 20, “Did not vote” 6.
-By area (every vote): assisted dying: “Nay” 12, “Yea” 11; sex-based rights: “Yea” 3, “Did not vote” 1, “Nay” 1; parental rights and education: “Did not vote” 1; free speech and civil liberties: “Yea” 8, “Nay” 7, “Did not vote” 5; religious freedom: “Yea” 2, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 35 vote(s): with their party's majority 29, against it 6.
+Recorded positions (51): “Yea” 25, “Nay” 20, “Did not vote” 6.
+By area (every vote): assisted dying: “Nay” 12, “Yea” 11; sex-based rights: “Yea” 3, “Did not vote” 1, “Nay” 1; parental rights and education: “Did not vote” 1; free speech and civil liberties: “Yea” 10, “Nay” 7, “Did not vote” 5; religious freedom: “Yea” 2, “Nay” 1; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 42 vote(s): with their party's majority 36, against it 6.
 With us or against us, on the 30 recorded vote(s) with a verdict: with us 5, against us 25 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 17 Feb 2021 | Yea | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to pass Bill C-7 (medical assistance in dying) at third reading in the Senate, as amended (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Nay | Canadian Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (5)
 

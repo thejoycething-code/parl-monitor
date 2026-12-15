@@ -8,7 +8,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **In our records since:** 15 December 2020 (Senate; DERIVED: the first division or speech the store records for this member, last 29 February 2024. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **In our records since:** 24 November 2020 (Senate; DERIVED: the first division or speech the store records for this member, last 29 February 2024. Not the parliament's record of their service, and not when they were first elected or appointed)
 - **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -55,7 +55,7 @@ The latest 20:
 
 2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (43)
+## Debates on our ground they spoke in (50)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -82,7 +82,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 18 Oct 2022 | [Election of Vice-Chairs; Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-20/evidence) | House of Commons committee AMAD | 3 | assisted dying |
 | 7 Oct 2022 | [Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-19/evidence) | House of Commons committee AMAD | 10 | assisted dying |
 
-23 earlier debate(s) are in the store.
+30 earlier debate(s) are in the store.
 
 ## Attendance
 

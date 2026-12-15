@@ -15,18 +15,19 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-06-17; weak (automatic verdict, not signed off)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv).
+- Prostitution, trafficking and sexual exploitation (Senate): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; conflicting (7 items point the other way)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017); Independent Senators Group (first 9 February 2021, last 27 April 2023).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 15 June 2017); Independent Senators Group (first 9 February 2021, last 27 April 2023).
 
-## Votes on our ground (44)
+## Votes on our ground (47)
 
-Recorded positions (44): “Yea” 19, “Nay” 15, “Did not vote” 9, “Abstention” 1.
-By area (every vote): assisted dying: “Yea” 12, “Nay” 11; sex-based rights: “Yea” 2, “Abstention” 1, “Nay” 1; free speech and civil liberties: “Did not vote” 9, “Yea” 5, “Nay” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 30 vote(s): with their party's majority 29, against it 1.
+Recorded positions (47): “Yea” 22, “Nay” 15, “Did not vote” 9, “Abstention” 1.
+By area (every vote): assisted dying: “Yea” 12, “Nay” 11; sex-based rights: “Yea” 2, “Abstention” 1, “Nay” 1; free speech and civil liberties: “Did not vote” 9, “Yea” 7, “Nay” 3; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 37 vote(s): with their party's majority 36, against it 1.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 5, against us 21 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,9 +55,9 @@ The latest 20:
 | 10 Feb 2021 | Yea | Independent Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt Senator Wallin's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 10 Feb 2021 | Yea | Independent Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (75)
+## Debates on our ground they spoke in (95)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -64,26 +65,26 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 5 Oct 2023 | [The Late Honourable Patricia Carney, C.M.](https://sencanada.ca/en/content/sen/chamber/441/debates/147db_2023-10-05-e) | Senate | 1 | abortion |
 | 21 Jun 2023 | [Bill to Amend Certain Acts and to Make Certain Consequential Amendments (Firearms) - Second Reading (Bill C-21)](https://sencanada.ca/en/content/sen/chamber/441/debates/137db_2023-06-21-e) | Senate | 1 | free speech and civil liberties |
+| 27 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/34ev-56086-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 13 Feb 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/31ev-56006-e) | Senate committee RIDR | 1 | free speech and civil liberties |
 | 29 Nov 2022 | [Protecting Young Persons from Exposure to Pornography Bill - Eighth Report of Legal and Constitutional Affairs Committee - Debate Adjourned…](https://sencanada.ca/en/content/sen/chamber/441/debates/085db_2022-11-29-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 | 15 Nov 2022 | [Protecting Young Persons from Exposure to Pornography Bill - Eighth Report of Legal and Constitutional Affairs Committee Presented](https://sencanada.ca/en/content/sen/chamber/441/debates/079db_2022-11-15-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
+| 31 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/24ev-55776-e) | Senate committee RIDR | 1 | sex-based rights, free speech and civil liberties |
+| 24 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/23ev-55748-e) | Senate committee RIDR | 2 | free speech and civil liberties, marriage and family |
+| 3 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/22ev-55697-e) | Senate committee RIDR | 2 | free speech and civil liberties, religious freedom |
+| 20 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/18ev-55650-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 8 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/17ev-55642-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 7 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/15ev-55640-e) | Senate committee RIDR | 5 | free speech and civil liberties |
+| 7 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/14ev-55639-e) | Senate committee RIDR | 4 | free speech and civil liberties |
+| 20 Jun 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/13ev-55627-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 13 Jun 2022 | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons); Examine such issues as may arise from time to time relating to huma…](https://sencanada.ca/en/content/sen/committee/441/ridr/12ev-55604-e) | Senate committee RIDR | 11 | free speech and civil liberties, prostitution and trafficking |
 | 2 Jun 2022 | [Citizenship Act Immigration and Refugee Protection Act - Bill to Amend - Second Reading - Debate Adjourned (Bill S-235)](https://sencanada.ca/en/content/sen/chamber/441/debates/049db_2022-06-02-e) | Senate | 1 | parental rights and education |
 | 22 Mar 2022 | [Legal and Constitutional Affairs - Committee Authorized to Meet In Camera for the Purpose of its Study of Bill S-210](https://sencanada.ca/en/content/sen/chamber/441/debates/026db_2022-03-22-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 | 2 Mar 2022 | [Legal and Constitutional Affairs - Notice of Motion to Authorize Committee to Meet In Camera for the Purpose of its Study of Bill S-210](https://sencanada.ca/en/content/sen/chamber/441/debates/023db_2022-03-02-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 | 16 Dec 2021 | [Justice - Charter of Rights and Freedoms](https://sencanada.ca/en/content/sen/chamber/441/debates/013db_2021-12-16-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 | 7 Dec 2021 | [Criminal Code - Bill to Amend - Second Reading (Bill C-4)](https://sencanada.ca/en/content/sen/chamber/441/debates/008db_2021-12-07-e) | Senate | 1 | assisted dying, gender medicine and children, conversion practices |
-| 15 Jun 2021 | [Protecting Young Persons from Exposure to Pornography Bill - Seventh Report of Legal and Constitutional Affairs Committee Presented](https://sencanada.ca/en/content/sen/chamber/432/debates/049db_2021-06-15-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
-| 10 Jun 2021 | [Anti-Muslim Extremism](https://sencanada.ca/en/content/sen/chamber/432/debates/048db_2021-06-10-e) | Senate | 1 | free speech and civil liberties |
-| 4 May 2021 | [Judges Act Criminal Code - Bill to Amend - Third Reading - Debate Adjourned (Bill C-3)](https://sencanada.ca/en/content/sen/chamber/432/debates/037db_2021-05-04-e) | Senate | 1 | free speech and civil liberties |
-| 16 Mar 2021 | [Speech from the Throne - Motion for Address in Reply - Debate](https://sencanada.ca/en/content/sen/chamber/432/debates/031db_2021-03-16-e) | Senate | 1 | free speech and civil liberties |
-| 15 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/030db_2021-03-15-e) | Senate | 1 | assisted dying |
-| 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 2 | assisted dying |
-| 8 Feb 2021 | [Criminal Code - Bill to Amend - Third Report of Legal and Constitutional Affairs Committee on Subject Matter Tabled](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | assisted dying |
-| 8 Feb 2021 | [Criminal Code - Bill to Amend - Fourth Report of Legal and Constitutional Affairs Committee Presented](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | assisted dying |
-| 8 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | assisted dying |
-| 17 Dec 2020 | [Legal and Constitutional Affairs - Committee Authorized to Meet during Adjournment of the Senate and Hold Hybrid or Entirely Virtual Meetin…](https://sencanada.ca/en/content/sen/chamber/432/debates/023db_2020-12-17-e) | Senate | 1 | assisted dying |
-| 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 15 | assisted dying |
 
-55 earlier debate(s) are in the store.
+75 earlier debate(s) are in the store.
 
 ## Notes
 

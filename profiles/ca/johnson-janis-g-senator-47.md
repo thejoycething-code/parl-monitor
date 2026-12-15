@@ -19,13 +19,13 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 17 June 2016).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 17 June 2016).
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “Nay” 8, “Did not vote” 3, “Yea” 3, “Abstention” 1.
-By area (every vote): assisted dying: “Nay” 7, “Did not vote” 3, “Yea” 3, “Abstention” 1; free speech and civil liberties: “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 10 vote(s): with their party's majority 4, against it 6.
+Recorded positions (16): “Nay” 9, “Did not vote” 3, “Yea” 3, “Abstention” 1.
+By area (every vote): assisted dying: “Nay” 7, “Did not vote” 3, “Yea” 3, “Abstention” 1; free speech and civil liberties: “Nay” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 12 vote(s): with their party's majority 6, against it 6.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 1, against us 8 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -46,7 +46,8 @@ Every vote:
 | 9 Jun 2016 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 9 Jun 2016 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to adopt Senator Joyal's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 17 Jun 2013 | Nay | Conservative Party of Canada (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed adjourning debate on the second reading of Bill C-304, so the debate would continue (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 4 Nov 2014 | Nay | Conservative Party of Canada (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 17 Jun 2013 | Nay | Conservative Party of Canada (at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed adjourning debate on the second reading of Bill C-304, so the debate would continue (read by the free session judge) | free speech and civil liberties, tier 2 |
 
 ## Debates on our ground they spoke in (3)
 

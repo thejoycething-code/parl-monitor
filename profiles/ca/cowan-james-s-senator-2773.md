@@ -19,16 +19,16 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 17 June 2016).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 17 June 2016).
 
-## Votes on our ground (18)
+## Votes on our ground (21)
 
-Recorded positions (18): “Yea” 11, “Nay” 6, “Did not vote” 1.
-By area (every vote): assisted dying: “Yea” 8, “Nay” 5, “Did not vote” 1; free speech and civil liberties: “Yea” 3, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 13 vote(s): with their party's majority 12, against it 1.
+Recorded positions (21): “Yea” 14, “Nay” 6, “Did not vote” 1.
+By area (every vote): assisted dying: “Yea” 8, “Nay” 5, “Did not vote” 1; free speech and civil liberties: “Yea” 5, “Nay” 1; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 20 vote(s): with their party's majority 19, against it 1.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 5, against us 9 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -46,12 +46,16 @@ Every vote:
 | 9 Jun 2016 | Did not vote | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) | assisted dying, tier 1 |
 | 9 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt Senator Carignan's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against us** (confirmed reading) · their vote meant: to adopt Senator Joyal's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2013 | Nay | Senate Liberal Caucus (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Yea | Senate Liberal Caucus (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote backed adjourning further debate on the second reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Yea | Senate Liberal Caucus (as listed, not at the vote) | [rd, Runciman, Segal, Seidman, Seth, Smith (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 52 ABSTENTIONS The Honour…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Yea | Senate Liberal Caucus (as listed, not at the vote) | [postponed until the next sitting. Commons Public Bills - Second Reading Orders No. 1 and 2 were called and postponed until the next sitting…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote backed adjourning further debate on the second reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 4 Nov 2014 | Yea | Senate Liberal Caucus (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 26 Jun 2013 | Nay | Senate Liberal Caucus (at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 26 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [ct that that person or those persons are identifiable on the basis of any of the following prohibited grounds of discrimination, namely, ag…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
+| 26 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [o expose a person or persons to hatred or contempt by reason of the fact that that person or those persons are identifiable on the basis of…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote backed adjourning further debate on the second reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 17 Jun 2013 | Yea | Senate Liberal Caucus (at the vote) | [rd, Runciman, Segal, Seidman, Seth, Smith (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 52 ABSTENTIONS The Honour…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) | free speech and civil liberties, tier 2 |
 
-## Debates on our ground they spoke in (30)
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Debates on our ground they spoke in (32)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -67,18 +71,18 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 10 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/047db_2016-06-10-e) | Senate | 3 | assisted dying |
 | 9 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/046db_2016-06-09-e) | Senate | 5 | assisted dying |
 | 8 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Adjourned (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/045db_2016-06-08-e) | Senate | 12 | assisted dying |
+| 7 Jun 2016 | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying); Bill S-1001, An Ac…](https://sencanada.ca/en/content/sen/committee/421/lcjc/10ev-52669-e) | Senate committee LCJC | 4 | assisted dying |
 | 3 Jun 2016 | [Criminal Code - Bill to Amend - Second Reading (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/043db_2016-06-03-e) | Senate | 7 | assisted dying |
 | 2 Jun 2016 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/042db_2016-06-02-e) | Senate | 8 | assisted dying |
 | 18 May 2016 | [Justice - Medical Assistance in Dying Bill - Alberta Court of Appeal Judgment](https://sencanada.ca/en/content/sen/chamber/421/debates/038db_2016-05-18-e) | Senate | 2 | assisted dying |
+| 5 May 2016 | [Subject matter of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying);…](https://sencanada.ca/en/content/sen/committee/421/lcjc/08ev-52552-e) | Senate committee LCJC | 8 | assisted dying |
 | 20 Apr 2016 | [Speech from the Throne - Motion for Address in Reply - Debate Continued](https://sencanada.ca/en/content/sen/chamber/421/debates/029db_2016-04-20-e) | Senate | 1 | abortion |
 | 10 Mar 2016 | [Physician-Assisted Dying - First Report of Special Joint Committee - Debate Continued](https://sencanada.ca/en/content/sen/chamber/421/debates/021db_2016-03-10-e) | Senate | 3 | assisted dying |
 | 9 Mar 2016 | [Physician-Assisted Dying - First Report of Special Joint Committee - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/421/debates/020db_2016-03-09-e) | Senate | 2 | assisted dying |
 | 29 Jun 2015 | [Income Tax Act - Bill to Amend - Disposition of Bill - Allotment of Time - Motion Adopted](https://sencanada.ca/en/content/sen/chamber/412/debates/161db_2015-06-29-e) | Senate | 1 | free speech and civil liberties |
 | 16 Jun 2015 | [Income Tax Act - Bill to Amend - Third Reading - Motion in Amendment - Debate Continued (Bill C-377)](https://sencanada.ca/en/content/sen/chamber/412/debates/153db_2015-06-16-e) | Senate | 1 | free speech and civil liberties |
-| 4 Jun 2015 | [Anti-terrorism Bill, 2015 - Bill to Amend - Third Reading - Motions in Amendment Negatived - Vote Deferred (Bill C-51)](https://sencanada.ca/en/content/sen/chamber/412/debates/148db_2015-06-04-e) | Senate | 1 | free speech and civil liberties |
-| 21 Oct 2014 | [Justice - Assisted Dying](https://sencanada.ca/en/content/sen/chamber/412/debates/087db_2014-10-21-e) | Senate | 2 | assisted dying |
 
-10 earlier debate(s) are in the store.
+12 earlier debate(s) are in the store.
 
 ## Notes
 

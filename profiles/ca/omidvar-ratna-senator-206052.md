@@ -15,7 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -56,7 +56,7 @@ The latest 20:
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (31)
+## Debates on our ground they spoke in (48)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -70,20 +70,20 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 26 Feb 2024 | [Criminal Code - Bill to Amend - Second Reading (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/181db_2024-02-26-e) | Senate | 1 | assisted dying |
 | 14 Feb 2024 | [Criminal Code - Consideration of Subject Matter in Committee of the Whole (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/179db_2024-02-14-e) | Senate | 1 | assisted dying |
 | 16 May 2023 | [Canada Disability Benefit Bill - Bill to Amend - Twelfth Report of Social Affairs, Science and Technology Committee Adopted (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/441/debates/124db_2023-05-16-e) | Senate | 1 | abortion |
+| 27 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/34ev-56086-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 20 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/33ev-56059-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 13 Feb 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/31ev-56006-e) | Senate committee RIDR | 3 | free speech and civil liberties |
+| 6 Feb 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/30ev-55979-e) | Senate committee RIDR | 5 | free speech and civil liberties |
+| 28 Nov 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/27ev-55857-e) | Senate committee RIDR | 7 | free speech and civil liberties |
+| 21 Nov 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/26ev-55830-e) | Senate committee RIDR | 7 | free speech and civil liberties |
+| 14 Nov 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/25ev-55807-e) | Senate committee RIDR | 4 | free speech and civil liberties |
+| 31 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/24ev-55776-e) | Senate committee RIDR | 4 | free speech and civil liberties |
+| 24 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/23ev-55748-e) | Senate committee RIDR | 3 | free speech and civil liberties |
 | 17 Oct 2022 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-248)](https://sencanada.ca/en/content/sen/chamber/441/debates/069db_2022-10-17-e) | Senate | 2 | assisted dying |
-| 10 Feb 2022 | [Bill to Amend the Canada Elections Act and the Regulation Adapting the Canada Elections Act for the Purposes of a Referendum (voting age) -…](https://sencanada.ca/en/content/sen/chamber/441/debates/017db_2022-02-10-e) | Senate | 1 | assisted dying |
-| 1 Dec 2021 | [Income Tax Act - Bill to Amend - Second Reading - Debate (Bill S-216)](https://sencanada.ca/en/content/sen/chamber/441/debates/006db_2021-12-01-e) | Senate | 1 | religious freedom |
-| 30 Nov 2021 | [Protecting Young Persons from Exposure to Pornography Bill - Second Reading - Debate Adjourned (Bill S-210)](https://sencanada.ca/en/content/sen/chamber/441/debates/005db_2021-11-30-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
-| 28 Jun 2021 | [Air India Flight 182](https://sencanada.ca/en/content/sen/chamber/432/debates/055db_2021-06-28-e) | Senate | 1 | abortion, free speech and civil liberties |
-| 16 Mar 2021 | [Income Tax Act - Bill to Amend - Second Reading - Debate Adjourned (Bill S-222)](https://sencanada.ca/en/content/sen/chamber/432/debates/031db_2021-03-16-e) | Senate | 1 | religious freedom |
-| 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 3 | assisted dying |
-| 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 6 | assisted dying |
-| 3 Dec 2020 | [Bill to Amend the Canada Elections Act and the Regulation Adapting the Canada Elections Act for the Purposes of a Referendum (voting age) -…](https://sencanada.ca/en/content/sen/chamber/432/debates/016db_2020-12-03-e) | Senate | 1 | assisted dying |
-| 3 Nov 2020 | [Protecting Young Persons from Exposure to Pornography Bill - Second Reading - Debate Adjourned (Bill S-203)](https://sencanada.ca/en/content/sen/chamber/432/debates/008db_2020-11-03-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
-| 2 May 2019 | [Canada Revenue Agency Act - Bill to Amend - Second Reading - Debate Continued (Bill C-316)](https://sencanada.ca/en/content/sen/chamber/421/debates/283db_2019-05-02-e) | Senate | 1 | organ donation |
-| 30 Apr 2019 | [Canada Revenue Agency Act - Bill to Amend - Second Reading - Debate Adjourned (Bill C-316)](https://sencanada.ca/en/content/sen/chamber/421/debates/281db_2019-04-30-e) | Senate | 2 | organ donation |
+| 20 Jun 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/13ev-55627-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 13 Jun 2022 | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons); Examine such issues as may arise from time to time relating to huma…](https://sencanada.ca/en/content/sen/committee/441/ridr/12ev-55604-e) | Senate committee RIDR | 12 | free speech and civil liberties, prostitution and trafficking |
 
-11 earlier debate(s) are in the store.
+28 earlier debate(s) are in the store.
 
 ## Notes
 

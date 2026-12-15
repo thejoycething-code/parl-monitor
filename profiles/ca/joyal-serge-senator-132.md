@@ -8,25 +8,26 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **In our records since:** 15 April 2010 (Senate; DERIVED: the first division or speech the store records for this member, last 12 December 2019. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **In our records since:** 15 April 2010 (Senate; DERIVED: the first division or speech the store records for this member, last 1 February 2021. Not the parliament's record of their service, and not when they were first elected or appointed)
 - **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 years ago; conflicting (6 items point the other way)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
+- Prostitution, trafficking and sexual exploitation (Senate): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 15 June 2017).
 
-## Votes on our ground (22)
+## Votes on our ground (25)
 
-Recorded positions (22): “Yea” 14, “Nay” 8.
-By area (every vote): assisted dying: “Yea” 8, “Nay” 6; sex-based rights: “Yea” 3, “Nay” 1; free speech and civil liberties: “Yea” 3, “Nay” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 18 vote(s): with their party's majority 17, against it 1.
+Recorded positions (25): “Yea” 17, “Nay” 8.
+By area (every vote): assisted dying: “Yea” 8, “Nay” 6; sex-based rights: “Yea” 3, “Nay” 1; free speech and civil liberties: “Yea” 5, “Nay” 1; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 25 vote(s): with their party's majority 24, against it 1.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 5, against us 12 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,17 +52,18 @@ The latest 20:
 | 9 Jun 2016 | Nay | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 9 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt Senator Carignan's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 8 Jun 2016 | Yea | Senate Liberal Caucus (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against us** (confirmed reading) · their vote meant: to adopt Senator Joyal's amendment to Bill C-14 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 26 Jun 2013 | Nay | Senate Liberal Caucus (as listed, not at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
-| 17 Jun 2013 | Yea | Senate Liberal Caucus (as listed, not at the vote) | [h (Saurel), Stewart Olsen, Tannas, Unger, Verner, Wallace, Wells, White - 50 ABSTENTIONS The Honourable Senators Nil The Senate resumed deb…](https://sencanada.ca/en/content/sen/chamber/411/journals/175jr_2013-06-17-e) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a Yes vote backed adjourning further debate on the second reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
+| 4 Nov 2014 | Yea | Senate Liberal Caucus (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 26 Jun 2013 | Nay | Senate Liberal Caucus (at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (37)
+## Debates on our ground they spoke in (46)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 1 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/10ev-55128-e) | Senate committee LCJC | 1 | assisted dying |
 | 12 Dec 2019 | [Speech of the Honourable Senator Joyal, given on May 7, 2019 (Bill S-260)](https://sencanada.ca/en/content/sen/chamber/431/debates/004db_2019-12-12-e) | Senate | 2 | conversion practices, free speech and civil liberties, prostitution and trafficking |
 | 12 Dec 2019 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill S-202)](https://sencanada.ca/en/content/sen/chamber/431/debates/004db_2019-12-12-e) | Senate | 5 | conversion practices, sex-based rights |
 | 11 Dec 2019 | [Tributes - Expression of Thanks](https://sencanada.ca/en/content/sen/chamber/431/debates/003db_2019-12-11-e) | Senate | 1 | assisted dying, conversion practices |
@@ -72,18 +74,17 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 24 Nov 2018 | [Postal Services Resumption and Continuation Bill - Committee of the Whole (Bill C-89)](https://sencanada.ca/en/content/sen/chamber/421/debates/250db_2018-11-24-e) | Senate | 1 | free speech and civil liberties |
 | 23 Nov 2017 | [Canada Business Corporations Act Canada Cooperatives Act Canada Not-for-profit Corporations Act Competition Act - Bill to Amend - Second Re…](https://sencanada.ca/en/content/sen/chamber/421/debates/161db_2017-11-23-e) | Senate | 1 | abortion |
 | 15 Jun 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Third Reading - Debate Suspended (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/133db_2017-06-15-e) | Senate | 4 | assisted dying, sex-based rights, free speech and civil liberties, religious freedom |
+| 11 May 2017 | [Bill C-16, An Act to amend the Canadian Human Rights Act and the Criminal Code](https://sencanada.ca/en/content/sen/committee/421/lcjc/28ev-53318-e) | Senate committee LCJC | 7 | sex-based rights |
 | 6 Apr 2017 | [Battle of Vimy Ridge - One Hundredth Anniversary](https://sencanada.ca/en/content/sen/chamber/421/debates/110db_2017-04-06-e) | Senate | 1 | free speech and civil liberties |
 | 30 Mar 2017 | [Citizenship Act - Bill to Amend - Third Reading - Motion in Amendment - Debate (Bill C-6)](https://sencanada.ca/en/content/sen/chamber/421/debates/107db_2017-03-30-e) | Senate | 1 | free speech and civil liberties |
+| 30 Mar 2017 | [Bill C-37, An Act to amend the Controlled Drugs and Substances Act and to make related amendments to other Acts](https://sencanada.ca/en/content/sen/committee/421/lcjc/25ev-53200-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 28 Mar 2017 | [Senate Modernization - Tenth Report of Special Committee - Debate Continued](https://sencanada.ca/en/content/sen/chamber/421/debates/105db_2017-03-28-e) | Senate | 1 | assisted dying |
 | 20 Jun 2016 | [Commemoration of the Battle of the Somme](https://sencanada.ca/en/content/sen/chamber/421/debates/053db_2016-06-20-e) | Senate | 1 | free speech and civil liberties |
 | 17 Jun 2016 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and for Non-Insistence Upon Certain Sen…](https://sencanada.ca/en/content/sen/chamber/421/debates/052db_2016-06-17-e) | Senate | 6 | assisted dying, free speech and civil liberties |
 | 15 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/050db_2016-06-15-e) | Senate | 5 | assisted dying |
 | 14 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/049db_2016-06-14-e) | Senate | 4 | assisted dying |
-| 10 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/047db_2016-06-10-e) | Senate | 1 | assisted dying |
-| 9 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/046db_2016-06-09-e) | Senate | 10 | assisted dying |
-| 8 Jun 2016 | [Criminal Code - Bill to Amend - Third Reading - Debate Adjourned (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/045db_2016-06-08-e) | Senate | 15 | abortion, assisted dying |
 
-17 earlier debate(s) are in the store.
+26 earlier debate(s) are in the store.
 
 ## Notes
 

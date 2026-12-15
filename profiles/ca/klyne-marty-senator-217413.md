@@ -59,7 +59,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (8)
+## Debates on our ground they spoke in (10)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -73,6 +73,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 3 Oct 2024 | [Bill to Amend the Criminal Code and the Wild Animal and Plant Protection and Regulation of International and Interprovincial Trade Act - Po…](https://sencanada.ca/en/content/sen/chamber/441/debates/225db_2024-10-03-e) | Senate | 1 | assisted dying |
 | 26 Sep 2024 | [Bill to Amend the Criminal Code and the Wild Animal and Plant Protection and Regulation of International and Interprovincial Trade Act - Po…](https://sencanada.ca/en/content/sen/chamber/441/debates/222db_2024-09-26-e) | Senate | 1 | assisted dying, free speech and civil liberties, prostitution and trafficking |
 | 28 Mar 2023 | [Online News Bill - Second Reading - Debate Continued (Bill C-18)](https://sencanada.ca/en/content/sen/chamber/441/debates/109db_2023-03-28-e) | Senate | 1 | free speech and civil liberties |
+| 2 Nov 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/28ev-55789-e) | Senate committee LCJC | 1 | parental rights and education, free speech and civil liberties |
+| 18 May 2022 | [The subject matter of those elements contained in Divisions 1, 21 and 22 of Part 5 of Bill C-19, An Act to implement certain provisions of…](https://sencanada.ca/en/content/sen/committee/441/lcjc/13ev-55538-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 
 ## Committees and groups (1)
 
@@ -97,7 +99,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 79 of 88 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 89 of 98 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-04 to 2026-02-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

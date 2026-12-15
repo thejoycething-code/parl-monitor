@@ -50,13 +50,30 @@ Every vote:
 | 25 Oct 2022 | Yea | Progressive Senate Group (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** · their vote meant: to give Bill C-11 (Online Streaming Act) a second reading in the Senate: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 31 May 2022 | Yea | Progressive Senate Group (at the vote) | [Government Motion no. 42 - Pre-Study of Bill C-11, Online Streaming Act; on: An Act to amend the Broadcasting Act and to make related and c…](https://sencanada.ca/en/in-the-chamber/votes/details/579724/44-1) · **watched** · their vote meant: to have Senate committees study Bill C-11 (Online Streaming Act) before it reaches the Senate (pre-study) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (18)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 22 Apr 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/066db_2026-04-22-e) | Senate | 1 | free speech and civil liberties, religious freedom |
+| 1 May 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/36ev-56161-e) | Senate committee RIDR | 1 | sex-based rights |
+| 20 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/33ev-56059-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 13 Feb 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/31ev-56006-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 6 Feb 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/30ev-55979-e) | Senate committee RIDR | 4 | free speech and civil liberties |
+| 28 Nov 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/27ev-55857-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 21 Nov 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/26ev-55830-e) | Senate committee RIDR | 8 | free speech and civil liberties |
+| 14 Nov 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/25ev-55807-e) | Senate committee RIDR | 4 | free speech and civil liberties |
+| 31 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/24ev-55776-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 24 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/23ev-55748-e) | Senate committee RIDR | 3 | free speech and civil liberties, religious freedom |
+| 3 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/22ev-55697-e) | Senate committee RIDR | 4 | free speech and civil liberties |
+| 22 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/21ev-55663-e) | Senate committee RIDR | 4 | free speech and civil liberties |
+| 22 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/20ev-55659-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 21 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/19ev-55653-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 20 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/18ev-55650-e) | Senate committee RIDR | 5 | free speech and civil liberties |
+| 20 Jun 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/13ev-55627-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 13 Jun 2022 | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons); Examine such issues as may arise from time to time relating to huma…](https://sencanada.ca/en/content/sen/committee/441/ridr/12ev-55604-e) | Senate committee RIDR | 5 | free speech and civil liberties, prostitution and trafficking |
+| 6 Jun 2022 | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons)](https://sencanada.ca/en/content/sen/committee/441/ridr/11ev-55579-e) | Senate committee RIDR | 9 | prostitution and trafficking |
 
 ## Committees and groups (16)
 

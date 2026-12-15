@@ -61,12 +61,14 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (61)
+## Debates on our ground they spoke in (75)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Criminal Code - Bill to Amend - Second Reading (Bill S-252)](https://sencanada.ca/en/content/sen/chamber/451/debates/110db_2026-12-03-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
+| 24 Nov 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-57/evidence) | Senate committee HUMA | 7 | free speech and civil liberties |
 | 22 Oct 2026 | [Canadian Heritage - Protection of Minors in Pornographic Industry](https://sencanada.ca/en/content/sen/chamber/451/debates/095db_2026-10-22-e) | Senate | 2 | free speech and civil liberties |
 | 11 Jun 2026 | [Canadian Heritage - Protecting Youth from Exposure to Online Pornography](https://sencanada.ca/en/content/sen/chamber/451/debates/082db_2026-06-11-e) | Senate | 1 | free speech and civil liberties |
 | 14 Apr 2026 | [Protecting Young Persons from Exposure to Pornography Bill - Bill to Amend - Third Reading - Debate Adjourned (Bill S-209)](https://sencanada.ca/en/content/sen/chamber/451/debates/062db_2026-04-14-e) | Senate | 1 | free speech and civil liberties |
@@ -85,10 +87,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 29 Oct 2024 | [Health - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/441/debates/232db_2024-10-29-e) | Senate | 2 | assisted dying |
 | 17 Sep 2024 | [Employment and Social Development - Hiring of University Faculty](https://sencanada.ca/en/content/sen/chamber/441/debates/217db_2024-09-17-e) | Senate | 1 | free speech and civil liberties |
 | 27 May 2024 | [Committee Business; Bill S-210](https://www.ourcommons.ca/DocumentViewer/en/44-1/SECU/meeting-108/evidence) | Senate committee SECU | 20 | free speech and civil liberties |
-| 1 May 2024 | [Rules, Procedures and the Rights of Parliament - Motion to Amend the Rules of the Senate - Debate](https://sencanada.ca/en/content/sen/chamber/441/debates/196db_2024-05-01-e) | Senate | 1 | assisted dying |
-| 29 Feb 2024 | [Justice - Online Harms Bill](https://sencanada.ca/en/content/sen/chamber/441/debates/184db_2024-02-29-e) | Senate | 2 | free speech and civil liberties |
 
-41 earlier debate(s) are in the store.
+55 earlier debate(s) are in the store.
 
 ## Committees and groups (10)
 
@@ -117,7 +117,7 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 88 sitting(s), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 98 of 98 sitting(s), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 62 of 64 sitting(s), 2025-09-24 to 2026-11-26.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) (not a member), 2025-11-17 to 2026-02-10.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) (not a member), 2026-11-02 to 2026-11-02.

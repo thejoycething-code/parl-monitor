@@ -14,12 +14,12 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Conversion practices (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 weeks ago; neutral (spoke, no stance)).
+- Conversion practices (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 weeks ago; neutral (spoke, no stance)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 weeks ago; neutral (spoke, no stance)).
+- Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 weeks ago; neutral (spoke, no stance)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 years ago; neutral (spoke, no stance)).
-- Prostitution, trafficking and sexual exploitation (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 weeks ago; neutral (spoke, no stance)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 weeks ago; neutral (spoke, no stance)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 4 of these 7 rest on speech readings.
 
 ## Party history
@@ -60,7 +60,7 @@ The latest 20:
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (15)
+## Debates on our ground they spoke in (17)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -76,6 +76,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 21 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/19ev-57706-e) | Senate committee RIDR | 14 | free speech and civil liberties, religious freedom |
 | 20 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/18ev-57705-e) | Senate committee RIDR | 22 | free speech and civil liberties, religious freedom |
 | 23 Oct 2024 | [Privy Council Office - Senate Appointments](https://sencanada.ca/en/content/sen/chamber/441/debates/230db_2024-10-23-e) | Senate | 1 | parental rights and education |
+| 27 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/34ev-56086-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 6 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/32ev-56033-e) | Senate committee RIDR | 3 | free speech and civil liberties |
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 1 | assisted dying |
 | 27 Nov 2018 | [16 Days of Activism against Gender-Based Violence](https://sencanada.ca/en/content/sen/chamber/421/debates/252db_2018-11-27-e) | Senate | 1 | sex-based rights |
 | 7 Jun 2018 | [Criminal Code Immigration and Refugee Protection Act - Bill to Amend - Twelfth Report of Human Rights Committee Presented](https://sencanada.ca/en/content/sen/chamber/421/debates/217db_2018-06-07-e) | Senate | 1 | organ donation |
@@ -91,7 +93,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 41 of 98 sitting(s) (57 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on Human Rights**: attended 15 of 26 sitting(s), 2025-10-20 to 2026-11-16.
+- **The Standing Senate Committee on Human Rights**: attended 17 of 28 sitting(s), 2025-10-20 to 2026-11-30.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 7 sitting(s) as a member (absences not recorded), 2025-10-01 to 2025-10-29.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

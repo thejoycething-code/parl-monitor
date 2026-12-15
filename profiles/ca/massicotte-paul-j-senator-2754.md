@@ -8,25 +8,25 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **In our records since:** 8 June 2016 (Senate; DERIVED: the first division or speech the store records for this member, last 27 April 2023. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **In our records since:** 4 November 2014 (Senate; DERIVED: the first division or speech the store records for this member, last 27 April 2023. Not the parliament's record of their service, and not when they were first elected or appointed)
 - **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Senate Liberal Caucus (first 8 June 2016, last 15 June 2017); Independent Senators Group (first 9 February 2021, last 27 April 2023).
+- Recorded at votes in the store: Senate Liberal Caucus (first 4 November 2014, last 15 June 2017); Independent Senators Group (first 9 February 2021, last 27 April 2023).
 
-## Votes on our ground (40)
+## Votes on our ground (41)
 
-Recorded positions (40): “Yea” 15, “Did not vote” 13, “Nay” 12.
-By area (every vote): assisted dying: “Yea” 9, “Did not vote” 7, “Nay” 7; sex-based rights: “Yea” 3, “Nay” 1; free speech and civil liberties: “Did not vote” 6, “Nay” 4, “Yea” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 27 vote(s): with their party's majority 24, against it 3.
+Recorded positions (41): “Yea” 16, “Did not vote” 13, “Nay” 12.
+By area (every vote): assisted dying: “Yea” 9, “Did not vote” 7, “Nay” 7; sex-based rights: “Yea” 3, “Nay” 1; free speech and civil liberties: “Did not vote” 6, “Nay” 4, “Yea” 3; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 28 vote(s): with their party's majority 25, against it 3.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 1, against us 17.
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 10 Feb 2021 | Did not vote | Independent Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Wallin); on: An Act to…](https://sencanada.ca/en/in-the-chamber/votes/details/554432/43-2) · **watched** | assisted dying, tier 1 |
 | 10 Feb 2021 | Did not vote | Independent Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554408/43-2) · **watched** | assisted dying, tier 1 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

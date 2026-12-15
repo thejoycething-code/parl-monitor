@@ -60,7 +60,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (21)
+## Debates on our ground they spoke in (22)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -87,7 +87,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 16 Dec 2020 | [The Borland Family](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 1 | surrogacy and embryology |
 | 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 3 | assisted dying |
 
-1 earlier debate(s) are in the store.
+2 earlier debate(s) are in the store.
 
 ## Committees and groups (3)
 
@@ -110,8 +110,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 70 of 88 sitting(s) (8 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Human Rights**: attended 11 of 26 sitting(s), 2025-10-20 to 2026-11-16.
+- **Plenary**: present at 77 of 98 sitting(s) (11 excused or with a reason given), 2025-05-26 to 2026-10-29.
+- **The Standing Senate Committee on Human Rights**: attended 13 of 28 sitting(s), 2025-10-20 to 2026-11-30.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 4 sitting(s) (not a member), 2025-12-11 to 2026-11-25.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) as a member (absences not recorded), 2026-04-16 to 2026-10-22.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 2 sitting(s) (not a member), 2026-10-05 to 2026-11-02.

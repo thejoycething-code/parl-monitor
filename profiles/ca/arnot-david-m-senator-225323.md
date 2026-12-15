@@ -50,7 +50,7 @@ Every vote:
 | 25 Oct 2022 | Yea | Independent Senators Group (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** · their vote meant: to give Bill C-11 (Online Streaming Act) a second reading in the Senate: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 31 May 2022 | Yea | Independent Senators Group (at the vote) | [Government Motion no. 42 - Pre-Study of Bill C-11, Online Streaming Act; on: An Act to amend the Broadcasting Act and to make related and c…](https://sencanada.ca/en/in-the-chamber/votes/details/579724/44-1) · **watched** · their vote meant: to have Senate committees study Bill C-11 (Online Streaming Act) before it reaches the Senate (pre-study) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 
-## Debates on our ground they spoke in (8)
+## Debates on our ground they spoke in (20)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -63,7 +63,19 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 20 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/18ev-57705-e) | Senate committee RIDR | 9 | free speech and civil liberties, religious freedom |
 | 26 Mar 2026 | [Protecting Young Persons from Exposure to Pornography Bill - Fifth Report of Legal and Constitutional Affairs Committee Adopted (Bill S-209)](https://sencanada.ca/en/content/sen/chamber/451/debates/061db_2026-03-26-e) | Senate | 1 | free speech and civil liberties |
 | 25 Mar 2026 | [Ministry of Health - Mental Health](https://sencanada.ca/en/content/sen/chamber/451/debates/060db_2026-03-25-e) | Senate | 1 | free speech and civil liberties |
+| 5 Dec 2024 | [The subject matter of Bill C-71, An Act to amend the Citizenship Act (2024)](https://sencanada.ca/en/content/sen/committee/441/soci/130ev-57122-e) | Senate committee SOCI | 1 | parental rights and education |
 | 31 Oct 2024 | [The Senate - Motion to Urge Government to Direct the Special Envoy on Preserving Holocaust Remembrance and Combatting Antisemitism to Conve…](https://sencanada.ca/en/content/sen/chamber/441/debates/234db_2024-10-31-e) | Senate | 1 | free speech and civil liberties |
+| 27 Nov 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/46ev-56498-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 27 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/34ev-56086-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 13 Feb 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/31ev-56006-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 6 Feb 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/30ev-55979-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 3 Oct 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/22ev-55697-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 22 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/20ev-55659-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 21 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/19ev-55653-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 8 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/16ev-55641-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 7 Sep 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/14ev-55639-e) | Senate committee RIDR | 2 | free speech and civil liberties |
+| 13 Jun 2022 | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons); Examine such issues as may arise from time to time relating to huma…](https://sencanada.ca/en/content/sen/committee/441/ridr/12ev-55604-e) | Senate committee RIDR | 4 | prostitution and trafficking |
+| 30 Mar 2022 | [Motion regarding the taxation of the Canadian Pacific Railway in Saskatchewan; Bill S-210, An Act to restrict young persons' online access…](https://sencanada.ca/en/content/sen/committee/441/lcjc/08ev-55443-e) | Senate committee LCJC | 1 | parental rights and education, free speech and civil liberties |
 
 ## Committees and groups (2)
 
@@ -75,7 +87,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 - **Plenary**: present at 88 of 98 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 53 of 64 sitting(s), 2025-09-24 to 2026-11-26.
-- **The Standing Senate Committee on Human Rights**: attended 16 of 26 sitting(s), 2025-10-20 to 2026-11-16.
+- **The Standing Senate Committee on Human Rights**: attended 17 of 28 sitting(s), 2025-10-20 to 2026-11-30.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) as a member (absences not recorded), 2025-11-17 to 2025-11-18.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

@@ -60,12 +60,13 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (66)
+## Debates on our ground they spoke in (85)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | [Lawful Access Bill, 2026 - Third Reading - Debate (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 | 5 May 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-7/evidence) | House of Commons committee AMAD | 3 | assisted dying |
 | 28 Apr 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-6/evidence) | House of Commons committee AMAD | 1 | assisted dying |
@@ -82,12 +83,11 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 21 Nov 2023 | [Follow-up on Recommendation 13 of the Second Report of AMAD](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-39/evidence) | House of Commons committee AMAD | 1 | assisted dying |
 | 7 Nov 2023 | [Follow-up on Recommendation 13 of the Second Report of AMAD; Committee Business](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-38/evidence) | House of Commons committee AMAD | 1 | assisted dying |
 | 24 Oct 2023 | [Medical Assistance in Dying - Reappointment of Special Joint Committee - Message from Commons - Motion Adopted](https://sencanada.ca/en/content/sen/chamber/441/debates/151db_2023-10-24-e) | Senate | 1 | assisted dying |
+| 14 Jun 2023 | [Bill S-12, An Act to amend the Criminal Code, the Sex Offender Information Registration Act and the International Transfer of Offenders Act](https://sencanada.ca/en/content/sen/committee/441/lcjc/64ev-56298-e) | Senate committee LCJC | 1 | abortion |
+| 7 Jun 2023 | [Bill S-12, An Act to amend the Criminal Code, the Sex Offender Information Registration Act and the International Transfer of Offenders Act](https://sencanada.ca/en/content/sen/committee/441/lcjc/62ev-56278-e) | Senate committee LCJC | 1 | abortion |
 | 20 Apr 2023 | [Online Streaming Bill - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and Non-Insistence Upon Senate…](https://sencanada.ca/en/content/sen/chamber/441/debates/114db_2023-04-20-e) | Senate | 1 | free speech and civil liberties |
-| 7 Mar 2023 | [Criminal Code - Bill to Amend - Second Reading (Bill C-39)](https://sencanada.ca/en/content/sen/chamber/441/debates/103db_2023-03-07-e) | Senate | 1 | assisted dying |
-| 25 Nov 2022 | [Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-29/evidence) | House of Commons committee AMAD | 9 | abortion, assisted dying |
-| 22 Nov 2022 | [Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-28/evidence) | House of Commons committee AMAD | 9 | assisted dying |
 
-46 earlier debate(s) are in the store.
+65 earlier debate(s) are in the store.
 
 ## Committees and groups (12)
 
@@ -125,7 +125,7 @@ The register's own words; nothing here is a judgment of the interest.
 - **Plenary**: present at 93 of 98 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 32 of 64 sitting(s), 2025-09-24 to 2026-11-26.
 - **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 8 sitting(s) as a member (absences not recorded), 2026-03-10 to 2026-06-09.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 4 sitting(s) as a member (absences not recorded), 2026-02-23 to 2026-11-18.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 5 sitting(s) as a member (absences not recorded), 2026-02-23 to 2026-11-23.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

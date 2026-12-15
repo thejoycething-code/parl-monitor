@@ -59,12 +59,13 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (15)
+## Debates on our ground they spoke in (18)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | [Lawful Access Bill, 2026 - Third Reading - Debate (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 | 20 May 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/18ev-57705-e) | Senate committee RIDR | 4 | free speech and civil liberties, religious freedom |
 | 5 May 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-7/evidence) | House of Commons committee AMAD | 5 | assisted dying |
 | 30 Apr 2026 | [Gen(Z)AI](https://sencanada.ca/en/content/sen/chamber/451/debates/070db_2026-04-30-e) | Senate | 1 | free speech and civil liberties |
@@ -80,6 +81,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 16 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/028db_2021-02-16-e) | Senate | 1 | assisted dying, free speech and civil liberties |
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 2 | assisted dying |
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 1 | assisted dying, organ donation |
+| 2 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/11ev-55129-e) | Senate committee LCJC | 3 | assisted dying |
+| 25 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/04ev-55074-e) | Senate committee LCJC | 2 | assisted dying |
 
 ## Committees and groups (8)
 
@@ -107,8 +110,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 88 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 45 of 51 sitting(s), 2025-10-01 to 2026-11-19.
+- **Plenary**: present at 92 of 98 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-10-29.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 51 of 57 sitting(s), 2025-10-01 to 2026-12-10.
 - **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 7 sitting(s) as a member (absences not recorded), 2026-03-10 to 2026-06-09.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 2 sitting(s) (not a member), 2026-02-09 to 2026-02-23.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.

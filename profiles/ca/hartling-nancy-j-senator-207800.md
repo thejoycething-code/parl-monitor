@@ -15,7 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -56,13 +56,16 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (7)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 10 Dec 2024 | [The Honourable Nancy J. Hartling, O.N.B. - Expression of Thanks](https://sencanada.ca/en/content/sen/chamber/441/debates/247db_2024-12-10-e) | Senate | 1 | assisted dying |
+| 27 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/34ev-56086-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 6 Feb 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/30ev-55979-e) | Senate committee RIDR | 1 | free speech and civil liberties |
+| 13 Jun 2022 | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons); Examine such issues as may arise from time to time relating to huma…](https://sencanada.ca/en/content/sen/committee/441/ridr/12ev-55604-e) | Senate committee RIDR | 1 | prostitution and trafficking |
 | 30 Nov 2017 | [Gender Equality Week Bill - Second Reading - Debate Continued (Bill C-309)](https://sencanada.ca/en/content/sen/chamber/421/debates/164db_2017-11-30-e) | Senate | 1 | sex-based rights |
 | 5 Oct 2017 | [The Late Reverend Eldon Hay, C.M.](https://sencanada.ca/en/content/sen/chamber/421/debates/146db_2017-10-05-e) | Senate | 1 | sex-based rights |
 | 13 Jun 2017 | [The Late Wendy Robbins](https://sencanada.ca/en/content/sen/chamber/421/debates/131db_2017-06-13-e) | Senate | 1 | assisted dying |

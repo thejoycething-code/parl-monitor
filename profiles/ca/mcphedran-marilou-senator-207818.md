@@ -18,7 +18,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Conversion practices (Senate): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 months ago; consistent (3 items)).
 - Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; neutral (spoke, no stance)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 months ago; neutral (spoke, no stance)).
-- Sex based rights (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 4 of these 6 rest on speech readings.
 
 ## Party history
@@ -59,7 +59,7 @@ The latest 20:
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (37)
+## Debates on our ground they spoke in (38)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -82,11 +82,11 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 27 Feb 2024 | [Criminal Code - Bill to Amend - Third Reading - Debate Adjourned (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/182db_2024-02-27-e) | Senate | 1 | abortion, assisted dying, religious freedom |
 | 15 Feb 2024 | [Human Rights](https://sencanada.ca/en/content/sen/chamber/441/debates/180db_2024-02-15-e) | Senate | 1 | religious freedom |
 | 9 Mar 2023 | [Canada Disability Benefit Bill - Bill to Amend - Second Reading (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/441/debates/105db_2023-03-09-e) | Senate | 1 | assisted dying |
+| 5 Oct 2022 | [Study on the Federal Framework for Suicide Prevention](https://sencanada.ca/en/content/sen/committee/441/soci/22ev-55708-e) | Senate committee SOCI | 1 | assisted dying |
 | 22 Feb 2022 | [Emergencies Act - Motion to Confirm the Declaration of a Public Order Emergency - Debate](https://sencanada.ca/en/content/sen/chamber/441/debates/019db_2022-02-22-e) | Senate | 1 | free speech and civil liberties |
 | 29 Jun 2021 | [Budget Implementation Bill, 2021, No. 1 - Third Reading - Debate (Bill C-30)](https://sencanada.ca/en/content/sen/chamber/432/debates/056db_2021-06-29-e) | Senate | 1 | sex-based rights |
-| 23 Jun 2021 | [Protecting Young Persons from Exposure to Pornography Bill - Third Reading - Debate Continued (Bill S-203)](https://sencanada.ca/en/content/sen/chamber/432/debates/054db_2021-06-23-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 
-17 earlier debate(s) are in the store.
+18 earlier debate(s) are in the store.
 
 ## Committees and groups (1)
 

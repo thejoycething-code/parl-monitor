@@ -57,16 +57,28 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (5)
+## Debates on our ground they spoke in (17)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 29 Feb 2024 | [Bill S-250, An Act to amend the Criminal Code (sterilization procedures)](https://sencanada.ca/en/content/sen/committee/441/lcjc/91ev-56632-e) | Senate committee LCJC | 1 | surrogacy and embryology |
+| 6 Jun 2022 | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons)](https://sencanada.ca/en/content/sen/committee/441/ridr/11ev-55579-e) | Senate committee RIDR | 7 | prostitution and trafficking |
+| 9 May 2022 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/09ev-55510-e) | Senate committee RIDR | 1 | surrogacy and embryology |
 | 22 Feb 2022 | [Emergencies Act - Motion to Confirm the Declaration of a Public Order Emergency - Debate](https://sencanada.ca/en/content/sen/chamber/441/debates/019db_2022-02-22-e) | Senate | 1 | free speech and civil liberties |
+| 9 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/21ev-55273-e) | Senate committee LCJC | 20 | parental rights and education, free speech and civil liberties |
+| 2 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/20ev-55254-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
+| 21 Apr 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/17ev-55193-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 1 | assisted dying |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 8 | assisted dying |
+| 1 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/10ev-55128-e) | Senate committee LCJC | 6 | assisted dying |
+| 27 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/06ev-55076-e) | Senate committee LCJC | 9 | assisted dying |
+| 24 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/03ev-55073-e) | Senate committee LCJC | 11 | assisted dying |
+| 23 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/02ev-55071-e) | Senate committee LCJC | 10 | assisted dying |
 | 5 Jun 2019 | [Indigenous and Northern Affairs - Funding for Sexual and Reproductive Health and Rights](https://sencanada.ca/en/content/sen/chamber/421/debates/297db_2019-06-05-e) | Senate | 2 | abortion |
 | 2 Apr 2019 | [Divorce Act Family Orders and Agreements Enforcement Assistance Act Garnishment, Attachment and Pension Diversion Act - Bill to Amend - Sec…](https://sencanada.ca/en/content/sen/chamber/421/debates/275db_2019-04-02-e) | Senate | 1 | sex-based rights |
+| 30 Jan 2019 | [Examine and monitor issues relating to human rights and, inter alia, to review the machinery of government dealing with Canada’s internatio…](https://sencanada.ca/en/content/sen/committee/421/ridr/38ev-54518-e) | Senate committee RIDR | 1 | gender medicine and children |
 | 27 Sep 2018 | [Speech from the Throne - Motion for Address in Reply - Debate Continued](https://sencanada.ca/en/content/sen/chamber/421/debates/231db_2018-09-27-e) | Senate | 1 | abortion |
 
 ## Committees and groups (2)

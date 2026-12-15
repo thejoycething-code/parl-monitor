@@ -1,7 +1,7 @@
 {
  "https://N": {
   "first": "2026-11-17",
-  "last": "2026-12-08",
+  "last": "2026-12-15",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://alerjln1.alerj.rj.gov.br": {
@@ -98,11 +98,6 @@
   "first": "2026-11-21",
   "last": "2026-12-12",
   "reason": "<urlopen error timed out>"
- },
- "https://www.electionsnwt.ca": {
-  "first": "2026-12-08",
-  "last": "2026-12-08",
-  "reason": "<urlopen error [Errno 54] Connection reset by peer>"
  },
  "https://www.ianlavery.co.uk": {
   "first": "2026-11-22",

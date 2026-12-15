@@ -18,7 +18,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; neutral (spoke, no stance)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
@@ -59,7 +59,7 @@ The latest 20:
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (22)
+## Debates on our ground they spoke in (31)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -78,15 +78,15 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 3 | assisted dying |
 | 9 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/025db_2021-02-09-e) | Senate | 3 | assisted dying |
 | 8 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | assisted dying |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 4 | assisted dying |
+| 2 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/11ev-55129-e) | Senate committee LCJC | 8 | assisted dying |
+| 1 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/10ev-55128-e) | Senate committee LCJC | 9 | assisted dying |
 | 14 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/020db_2020-12-14-e) | Senate | 13 | assisted dying |
-| 3 Nov 2020 | [Medical Assistance in Dying - Inquiry - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/432/debates/008db_2020-11-03-e) | Senate | 1 | assisted dying |
-| 11 Dec 2019 | [The Honourable Serge Joyal, P.C., O.C., O.Q. - Inquiry - Debate Concluded](https://sencanada.ca/en/content/sen/chamber/431/debates/003db_2019-12-11-e) | Senate | 1 | assisted dying |
-| 20 Feb 2019 | [Food and Drugs Act - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments - Debate Continued (Bill S-228)](https://sencanada.ca/en/content/sen/chamber/421/debates/265db_2019-02-20-e) | Senate | 1 | free speech and civil liberties |
-| 28 Nov 2017 | [Framework on Palliative Care in Canada Bill - Third Reading - Debate (Bill C-277)](https://sencanada.ca/en/content/sen/chamber/421/debates/162db_2017-11-28-e) | Senate | 1 | assisted dying |
-| 26 Sep 2017 | [Framework on Palliative Care in Canada Bill - Second Reading (Bill C-277)](https://sencanada.ca/en/content/sen/chamber/421/debates/141db_2017-09-26-e) | Senate | 1 | assisted dying |
-| 8 Jun 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Third Reading - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/130db_2017-06-08-e) | Senate | 2 | sex-based rights |
+| 27 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/06ev-55076-e) | Senate committee LCJC | 7 | assisted dying |
+| 26 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/05ev-55075-e) | Senate committee LCJC | 2 | assisted dying |
+| 25 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/04ev-55074-e) | Senate committee LCJC | 9 | assisted dying |
 
-2 earlier debate(s) are in the store.
+11 earlier debate(s) are in the store.
 
 ## Committees and groups (3)
 
@@ -114,8 +114,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 75 of 88 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-09-29.
-- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 40 of 51 sitting(s), 2025-10-01 to 2026-11-19.
+- **Plenary**: present at 83 of 98 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-10-29.
+- **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 44 of 57 sitting(s), 2025-10-01 to 2026-12-10.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

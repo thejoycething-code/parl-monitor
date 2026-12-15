@@ -17,18 +17,18 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 years ago; neutral (spoke, no stance)).
-- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 18 June 2026).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 18 June 2026).
 
-## Votes on our ground (48)
+## Votes on our ground (51)
 
-Recorded positions (48): “Nay” 23, “Yea” 23, “Abstention” 1, “Did not vote” 1.
-By area (every vote): assisted dying: “Nay” 11, “Yea” 11, “Did not vote” 1; sex-based rights: “Yea” 3, “Abstention” 1, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 11, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 42 vote(s): with their party's majority 33, against it 9.
+Recorded positions (51): “Nay” 26, “Yea” 23, “Abstention” 1, “Did not vote” 1.
+By area (every vote): assisted dying: “Nay” 11, “Yea” 11, “Did not vote” 1; sex-based rights: “Yea” 3, “Abstention” 1, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 13, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 49 vote(s): with their party's majority 40, against it 9.
 With us or against us, on the 30 recorded vote(s) with a verdict: with us 19, against us 11 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,9 +56,9 @@ The latest 20:
 | 17 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Did not vote | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** | assisted dying, tier 1 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (55)
+## Debates on our ground they spoke in (68)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -71,21 +71,21 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 26 Apr 2023 | [Online Streaming Bill - Bill to Amend - Message from Commons - Motion for Concurrence in Commons Amendments and Non-Insistence Upon Senate…](https://sencanada.ca/en/content/sen/chamber/441/debates/116db_2023-04-26-e) | Senate | 1 | free speech and civil liberties |
 | 25 Apr 2023 | [Online Streaming Bill - Time Allocation - Motion Adopted (Bill C-11)](https://sencanada.ca/en/content/sen/chamber/441/debates/115db_2023-04-25-e) | Senate | 1 | free speech and civil liberties |
 | 19 Apr 2023 | [Point of Order - Debate - Speaker’s Ruling Reserved](https://sencanada.ca/en/content/sen/chamber/441/debates/113db_2023-04-19-e) | Senate | 1 | free speech and civil liberties |
+| 6 Apr 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/09ev-55460-e) | Senate committee LCJC | 2 | parental rights and education, free speech and civil liberties |
 | 29 Mar 2022 | [Increasing the Identification of Criminals Through the Use of DNA Bill - Bill to Amend - Second Reading - Debate Adjourned (Bill S-231)](https://sencanada.ca/en/content/sen/chamber/441/debates/029db_2022-03-29-e) | Senate | 1 | sex-based rights |
+| 9 Feb 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/04ev-55371-e) | Senate committee LCJC | 6 | parental rights and education, free speech and civil liberties |
+| 9 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/21ev-55273-e) | Senate committee LCJC | 13 | parental rights and education, free speech and civil liberties |
 | 6 May 2021 | [Copyright Act - Bill to Amend - Second Reading - Debate (Bill S-225)](https://sencanada.ca/en/content/sen/chamber/432/debates/039db_2021-05-06-e) | Senate | 1 | free speech and civil liberties |
+| 21 Apr 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/17ev-55193-e) | Senate committee LCJC | 2 | parental rights and education, free speech and civil liberties |
 | 15 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/030db_2021-03-15-e) | Senate | 3 | assisted dying |
 | 16 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/028db_2021-02-16-e) | Senate | 1 | assisted dying |
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 1 | assisted dying |
 | 9 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/025db_2021-02-09-e) | Senate | 4 | assisted dying |
 | 8 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | abortion, assisted dying |
-| 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 2 | assisted dying |
-| 15 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/021db_2020-12-15-e) | Senate | 6 | assisted dying |
-| 14 Dec 2020 | [The Late Honourable Claude Castonguay, C.C., G.O.Q.](https://sencanada.ca/en/content/sen/chamber/432/debates/020db_2020-12-14-e) | Senate | 1 | assisted dying |
-| 14 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/020db_2020-12-14-e) | Senate | 1 | assisted dying |
-| 15 May 2020 | [Justice - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/431/debates/021db_2020-05-15-e) | Senate | 2 | assisted dying |
-| 10 Dec 2018 | [Elections Modernization Bill - Bill to Amend - Third Reading - Debate (Bill C-76)](https://sencanada.ca/en/content/sen/chamber/421/debates/260db_2018-12-10-e) | Senate | 1 | free speech and civil liberties |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 7 | assisted dying |
+| 2 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/11ev-55129-e) | Senate committee LCJC | 4 | assisted dying |
 
-35 earlier debate(s) are in the store.
+48 earlier debate(s) are in the store.
 
 ## Committees and groups (9)
 
@@ -120,7 +120,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 79 of 88 sitting(s) (6 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 28 sitting(s), 2025-10-20 to 2026-11-18.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 29 sitting(s), 2025-10-20 to 2026-11-23.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

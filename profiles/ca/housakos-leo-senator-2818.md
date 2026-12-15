@@ -18,18 +18,18 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 months ago; neutral (spoke, no stance)).
-- Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Conservative Party of Canada (first 8 June 2016, last 18 June 2026).
+- Recorded at votes in the store: Conservative Party of Canada (first 17 June 2013, last 18 June 2026).
 
-## Votes on our ground (48)
+## Votes on our ground (51)
 
-Recorded positions (48): “Yea” 24, “Nay” 21, “Did not vote” 3.
-By area (every vote): assisted dying: “Yea” 12, “Nay” 8, “Did not vote” 3; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 11, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 41 vote(s): with their party's majority 40, against it 1.
+Recorded positions (51): “Nay” 24, “Yea” 24, “Did not vote” 3.
+By area (every vote): assisted dying: “Yea” 12, “Nay” 8, “Did not vote” 3; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 13, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Nay” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 48 vote(s): with their party's majority 47, against it 1.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 24, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,9 +57,9 @@ The latest 20:
 | 17 Feb 2021 | Nay | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 Feb 2021 | Yea | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt Senator Plett's amendment to Bill C-7 (medical assistance in dying) at third reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (48)
+## Debates on our ground they spoke in (49)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -86,7 +86,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 25 Apr 2023 | [Online Streaming Bill - Time Allocation - Motion Adopted (Bill C-11)](https://sencanada.ca/en/content/sen/chamber/441/debates/115db_2023-04-25-e) | Senate | 1 | free speech and civil liberties |
 | 8 Feb 2023 | [Canadian Heritage - Legislation on Online Streaming Services](https://sencanada.ca/en/content/sen/chamber/441/debates/098db_2023-02-08-e) | Senate | 1 | free speech and civil liberties |
 
-28 earlier debate(s) are in the store.
+29 earlier debate(s) are in the store.
 
 ## Committees and groups (13)
 
@@ -113,7 +113,7 @@ The register's own words; nothing here is a judgment of the interest.
 - **Plenary**: present at 98 of 98 sitting(s), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 5 sitting(s) as a member (absences not recorded), 2025-09-24 to 2026-06-17.
 - **The Standing Senate Committee on Human Rights**: attended 4 sitting(s) as a member (absences not recorded), 2025-10-27 to 2025-12-08.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 2 sitting(s) as a member (absences not recorded), 2026-06-01 to 2026-06-10.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 3 sitting(s) as a member (absences not recorded), 2026-06-01 to 2026-11-23.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

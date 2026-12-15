@@ -16,16 +16,16 @@ Party spells, as the source dates them: Bloc Québécois (21 October 2019 to now
 
 ## 5CA placement
 
-- Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - Gender medicine children (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 years ago; neutral (spoke, no stance)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; neutral (spoke, no stance)).
-- Surrogacy embryology (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; neutral (spoke, no stance)).
+- Surrogacy embryology (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 10 rest on speech readings.
 
 ## Party history
@@ -37,13 +37,13 @@ Party spells, as the source dates them: Bloc Québécois (21 October 2019 to now
 Recorded positions (59): “Yea” 33, “Nay” 26.
 By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 10, “Yea” 10; conversion practices: “Yea” 2; sex-based rights: “Nay” 3, “Yea” 2; parental rights and education: “Yea” 6, “Nay” 3; free speech and civil liberties: “Yea” 11, “Nay” 9; religious freedom: “Yea” 9, “Nay” 5; prostitution and trafficking: “Nay” 1, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 59 vote(s): with their party's majority 59, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 2, against us 18 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 2, against us 19 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 2 Dec 2026 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 17 Nov 2026 | Yea | Bloc Québécois (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Nay | Bloc Québécois (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -66,12 +66,15 @@ The latest 20:
 
 39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (58)
+## Debates on our ground they spoke in (61)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 26 Nov 2026 | [Bill S-209; Committee Business; Homelessness in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-58/evidence) | House of Commons committee HUMA | 2 | free speech and civil liberties |
+| 25 Nov 2026 | [State of Fertility in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-58/evidence) | House of Commons committee FEWO | 1 | surrogacy and embryology |
+| 24 Nov 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-57/evidence) | Senate committee HUMA | 1 | free speech and civil liberties |
 | 23 Nov 2026 | [Impact of Artificial Intelligence on Women, Girls and 2SLGBTQIA+ Individuals; State of Fertility in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-57/evidence) | House of Commons committee FEWO | 1 | surrogacy and embryology |
 | 19 Nov 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-56/evidence) | House of Commons committee HUMA | 2 | free speech and civil liberties |
 | 4 Nov 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-162/hansard) | House of Commons | 3 | assisted dying |
@@ -89,11 +92,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 11 Dec 2024 | [Hate Motivated Violence Targeting the 2SLGBTQI+ Community](https://www.ourcommons.ca/DocumentViewer/en/44-1/FEWO/meeting-138/evidence) | House of Commons committee FEWO | 1 | free speech and civil liberties |
 | 9 Dec 2024 | [Hate Motivated Violence Targeting the 2SLGBTQI+ Community](https://www.ourcommons.ca/DocumentViewer/en/44-1/FEWO/meeting-137/evidence) | House of Commons committee FEWO | 2 | conversion practices, free speech and civil liberties |
 | 5 Dec 2024 | [Committees of the House - Resumption of Debate on the Motion for Concurrence](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-383/hansard) | House of Commons | 2 | abortion, conversion practices, parental rights and education, free speech and civil liberties |
-| 20 Nov 2024 | [Gender-based Violence and Femicides](https://www.ourcommons.ca/DocumentViewer/en/44-1/FEWO/meeting-132/evidence) | House of Commons committee FEWO | 1 | free speech and civil liberties |
-| 31 Oct 2024 | [Committees of the House - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-363/hansard) | House of Commons | 1 | assisted dying |
-| 1 Oct 2024 | [Business of Supply - Opposition Motion - Request for a Royal Recommendation for Bill C‑319](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-346/hansard) | House of Commons | 1 | assisted dying |
 
-38 earlier debate(s) are in the store.
+41 earlier debate(s) are in the store.
 
 ## Committees and groups (16)
 
@@ -115,8 +115,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
+- **Standing Committee on the Status of Women (FEWO)**: attended 2 sitting(s) as a member (absences not recorded), 2026-11-04 to 2026-12-09.
 - **Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (HUMA)**: attended 1 sitting(s) as a member (absences not recorded), 2026-11-05 to 2026-11-05.
-- **Standing Committee on the Status of Women (FEWO)**: attended 1 sitting(s) as a member (absences not recorded), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

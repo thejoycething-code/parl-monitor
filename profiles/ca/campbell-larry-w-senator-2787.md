@@ -15,18 +15,18 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Non-affiliated (first 8 June 2016, last 2 February 2023); Independent Senators Group (first 8 June 2017, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 31 May 2022).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 4 November 2014); Non-affiliated (first 8 June 2016, last 2 February 2023); Independent Senators Group (first 8 June 2017, last 15 June 2017); Canadian Senators Group (first 9 February 2021, last 31 May 2022).
 
-## Votes on our ground (38)
+## Votes on our ground (41)
 
-Recorded positions (38): “Nay” 16, “Yea” 12, “Did not vote” 10.
-By area (every vote): assisted dying: “Nay” 9, “Did not vote” 8, “Yea” 6; sex-based rights: “Nay” 2, “Yea” 2; free speech and civil liberties: “Nay” 5, “Yea” 4, “Did not vote” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 25 vote(s): with their party's majority 23, against it 2.
+Recorded positions (41): “Nay” 16, “Yea” 15, “Did not vote” 10.
+By area (every vote): assisted dying: “Nay” 9, “Did not vote” 8, “Yea” 6; sex-based rights: “Nay” 2, “Yea” 2; free speech and civil liberties: “Yea” 6, “Nay” 5, “Did not vote” 2; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 31 vote(s): with their party's majority 29, against it 2.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 3, against us 16 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,15 +54,23 @@ The latest 20:
 | 13 Jun 2017 | Nay | Independent Senators Group (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Adjournment of Debate; on: An Act to amend the…](https://sencanada.ca/en/in-the-chamber/votes/details/457917/42-1) · **watched** · **against their party's majority** (derived from the roll call) · their vote meant: against adjourning; the debate goes on (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 | 13 Jun 2017 | Nay | Independent Senators Group (at the vote) | [An Act to amend the Canadian Human Rights Act and the Criminal Code - C-16 - Third Reading - Amendment (Sen. Plett) - Adjournment of Debate…](https://sencanada.ca/en/in-the-chamber/votes/details/457865/42-1) · **watched** · **against us** (confirmed reading) · their vote meant: against adjourning; the debate goes on (by rule, from the vote's wording and the bill) | sex-based rights, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (12)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Mar 2022 | [Motion regarding the taxation of the Canadian Pacific Railway in Saskatchewan; Bill S-210, An Act to restrict young persons' online access…](https://sencanada.ca/en/content/sen/committee/441/lcjc/08ev-55443-e) | Senate committee LCJC | 2 | parental rights and education, free speech and civil liberties |
+| 9 Feb 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/04ev-55371-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
 | 21 Jun 2021 | [Protecting Young Persons from Exposure to Pornography Bill - Seventh Report of Legal and Constitutional Affairs Committee Adopted (Bill S-2…](https://sencanada.ca/en/content/sen/chamber/432/debates/052db_2021-06-21-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
+| 9 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/21ev-55273-e) | Senate committee LCJC | 17 | parental rights and education, free speech and civil liberties |
+| 26 May 2021 | [The subject matter of those elements contained in Divisions 26, 27 and 37 of Part 4 of Bill C-30, An Act to implement certain provisions of…](https://sencanada.ca/en/content/sen/committee/432/lcjc/19ev-55237-e) | Senate committee LCJC | 1 | parental rights and education, free speech and civil liberties |
+| 21 Apr 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/17ev-55193-e) | Senate committee LCJC | 1 | parental rights and education, free speech and civil liberties |
+| 27 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/06ev-55076-e) | Senate committee LCJC | 1 | assisted dying |
+| 26 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/05ev-55075-e) | Senate committee LCJC | 1 | assisted dying |
+| 23 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/02ev-55071-e) | Senate committee LCJC | 10 | assisted dying |
 | 24 Mar 2015 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-225)](https://sencanada.ca/en/content/sen/chamber/412/debates/126db_2015-03-24-e) | Senate | 2 | assisted dying |
 | 10 Dec 2014 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-225)](https://sencanada.ca/en/content/sen/chamber/412/debates/106db_2014-12-10-e) | Senate | 1 | abortion, assisted dying |
 | 18 Apr 2013 | [Immigration and Refugee Protection Act - Bill to Amend - Second Reading - Debate Continued (Bill C-43)](https://sencanada.ca/en/content/sen/chamber/411/debates/153db_2013-04-18-e) | Senate | 1 | free speech and civil liberties |

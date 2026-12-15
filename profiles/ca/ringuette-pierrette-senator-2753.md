@@ -13,23 +13,23 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Marriage family (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 years ago; thin (only 1 evidence item on record)).
+- Marriage family (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 11 years ago; thin (only 1 evidence item on record)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; neutral (spoke, no stance)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: Non-affiliated (first 8 June 2016, last 17 June 2016); Independent Senators Group (first 8 June 2017, last 18 June 2026).
+- Recorded at votes in the store: Senate Liberal Caucus (first 17 June 2013, last 4 November 2014); Non-affiliated (first 8 June 2016, last 17 June 2016); Independent Senators Group (first 8 June 2017, last 18 June 2026).
 
-## Votes on our ground (47)
+## Votes on our ground (48)
 
-Recorded positions (47): “Yea” 19, “Nay” 16, “Did not vote” 11, “Abstention” 1.
-By area (every vote): assisted dying: “Did not vote” 8, “Nay” 8, “Yea” 6, “Abstention” 1; sex-based rights: “Yea” 4, “Nay” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 9, “Nay” 7, “Did not vote” 3; religious freedom: “Nay” 2, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 32 vote(s): with their party's majority 30, against it 2.
+Recorded positions (48): “Yea” 20, “Nay” 16, “Did not vote” 11, “Abstention” 1.
+By area (every vote): assisted dying: “Did not vote” 8, “Nay” 8, “Yea” 6, “Abstention” 1; sex-based rights: “Yea” 4, “Nay” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 9, “Nay” 7, “Did not vote” 3; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 36 vote(s): with their party's majority 34, against it 2.
 With us or against us, on the 20 recorded vote(s) with a verdict: with us 3, against us 17 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 17 Feb 2021 | Did not vote | Independent Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended; on: An Act to amend the Criminal Code (m…](https://sencanada.ca/en/in-the-chamber/votes/details/554941/43-2) · **watched** | assisted dying, tier 1 |
 | 11 Feb 2021 | Did not vote | Independent Senators Group (at the vote) | [An Act to amend the Criminal Code (medical assistance in dying) - C-7 - Third Reading, as amended - Amendment (Sen. Plett); on: An Act to a…](https://sencanada.ca/en/in-the-chamber/votes/details/554678/43-2) · **watched** | assisted dying, tier 1 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Debates on our ground they spoke in (15)
 
@@ -90,7 +90,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 81 of 88 sitting(s) (4 excused or with a reason given), 2025-05-26 to 2026-09-29.
+- **Plenary**: present at 90 of 98 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-10-29.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

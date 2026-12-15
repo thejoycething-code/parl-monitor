@@ -8,7 +8,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **In our records since:** 16 December 2020 (Senate; DERIVED: the first division or speech the store records for this member, last 29 February 2024. Not the parliament's record of their service, and not when they were first elected or appointed)
+- **In our records since:** 23 November 2020 (Senate; DERIVED: the first division or speech the store records for this member, last 29 February 2024. Not the parliament's record of their service, and not when they were first elected or appointed)
 - **What the source covers:** DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -55,7 +55,7 @@ The latest 20:
 
 2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (7)
+## Debates on our ground they spoke in (24)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -63,11 +63,26 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 29 Feb 2024 | [Criminal Code - Bill to Amend - Third Reading (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/184db_2024-02-29-e) | Senate | 1 | assisted dying |
 | 17 Oct 2023 | [Budget 2023 - Inquiry - Debate Adjourned](https://sencanada.ca/en/content/sen/chamber/441/debates/148db_2023-10-17-e) | Senate | 1 | parental rights and education |
+| 2 Nov 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/28ev-55789-e) | Senate committee LCJC | 2 | parental rights and education, free speech and civil liberties |
 | 4 Oct 2022 | [Question of Privilege - Speaker’s Ruling Reserved](https://sencanada.ca/en/content/sen/chamber/441/debates/066db_2022-10-04-e) | Senate | 1 | assisted dying |
+| 18 May 2022 | [The subject matter of those elements contained in Divisions 1, 21 and 22 of Part 5 of Bill C-19, An Act to implement certain provisions of…](https://sencanada.ca/en/content/sen/committee/441/lcjc/13ev-55538-e) | Senate committee LCJC | 1 | free speech and civil liberties |
+| 30 Mar 2022 | [Motion regarding the taxation of the Canadian Pacific Railway in Saskatchewan; Bill S-210, An Act to restrict young persons' online access…](https://sencanada.ca/en/content/sen/committee/441/lcjc/08ev-55443-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
+| 2 Mar 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/05ev-55401-e) | Senate committee LCJC | 8 | parental rights and education, free speech and civil liberties |
+| 9 Feb 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/04ev-55371-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
+| 9 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/21ev-55273-e) | Senate committee LCJC | 51 | parental rights and education, free speech and civil liberties |
+| 2 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/20ev-55254-e) | Senate committee LCJC | 4 | parental rights and education, free speech and civil liberties |
+| 26 May 2021 | [The subject matter of those elements contained in Divisions 26, 27 and 37 of Part 4 of Bill C-30, An Act to implement certain provisions of…](https://sencanada.ca/en/content/sen/committee/432/lcjc/19ev-55237-e) | Senate committee LCJC | 3 | parental rights and education, free speech and civil liberties |
+| 21 Apr 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/17ev-55193-e) | Senate committee LCJC | 2 | parental rights and education, free speech and civil liberties |
 | 17 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/029db_2021-02-17-e) | Senate | 3 | assisted dying |
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 1 | assisted dying |
 | 9 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/025db_2021-02-09-e) | Senate | 1 | assisted dying |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 4 | assisted dying |
+| 2 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/11ev-55129-e) | Senate committee LCJC | 4 | assisted dying |
+| 1 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/10ev-55128-e) | Senate committee LCJC | 3 | assisted dying |
 | 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 10 | assisted dying |
+| 27 Nov 2020 | [Examine the subject matter of Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/06ev-55076-e) | Senate committee LCJC | 5 | assisted dying, marriage and family |
+
+4 earlier debate(s) are in the store.
 
 ## Notes
 

@@ -49,7 +49,7 @@ Every vote:
 | 25 Oct 2022 | Yea | Progressive Senate Group (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** · their vote meant: to give Bill C-11 (Online Streaming Act) a second reading in the Senate: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 31 May 2022 | Did not vote | Independent Senators Group (at the vote) | [Government Motion no. 42 - Pre-Study of Bill C-11, Online Streaming Act; on: An Act to amend the Broadcasting Act and to make related and c…](https://sencanada.ca/en/in-the-chamber/votes/details/579724/44-1) · **watched** | free speech and civil liberties, tier 2 |
 
-## Debates on our ground they spoke in (3)
+## Debates on our ground they spoke in (4)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -58,6 +58,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 3 | free speech and civil liberties, religious freedom |
 | 3 Jun 2026 | [Criminal Code - Bill to Amend - Third Report of Human Rights Committee - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/078db_2026-06-03-e) | Senate | 3 | free speech and civil liberties, religious freedom |
 | 14 Apr 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/062db_2026-04-14-e) | Senate | 1 | free speech and civil liberties, religious freedom |
+| 6 Jun 2022 | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons)](https://sencanada.ca/en/content/sen/committee/441/ridr/11ev-55579-e) | Senate committee RIDR | 3 | prostitution and trafficking |
 
 ## Committees and groups (3)
 

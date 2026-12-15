@@ -16,11 +16,11 @@ Party spells, as the source dates them: Conservative (19 October 2015 to 8 April
 
 ## 5CA placement
 
-- Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
+- Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 years ago; neutral (spoke, no stance)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
@@ -36,13 +36,13 @@ Party spells, as the source dates them: Conservative (19 October 2015 to 8 April
 Recorded positions (83): “Yea” 51, “Nay” 32.
 By area (every vote): abortion: “Yea” 3; assisted dying: “Yea” 19, “Nay” 18; conversion practices: “Nay” 1; sex-based rights: “Yea” 4, “Nay” 2; parental rights and education: “Yea” 7, “Nay” 2; free speech and civil liberties: “Yea” 13, “Nay” 10; religious freedom: “Yea” 12, “Nay” 6; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 83 vote(s): with their party's majority 79, against it 4.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 29, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 29, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 Dec 2026 | Nay | Liberal (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
+| 2 Dec 2026 | Nay | Liberal (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 17 Nov 2026 | Yea | Liberal (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Yea | Liberal (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: to limit, by time allocation, the time left for debate on Bill C-41 (Medical Assistance in Dying Safeguards Act) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | Liberal (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -71,12 +71,13 @@ The latest 20:
 |---|---|---|---|---|
 |  | [Framework on Palliative Care in Canada Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-277) | 42-1/C-277 | sponsor | assisted dying |
 
-## Debates on our ground they spoke in (64)
+## Debates on our ground they spoke in (65)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 25 Nov 2026 | [State of Fertility in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-58/evidence) | House of Commons committee FEWO | 2 | surrogacy and embryology |
 | 19 Nov 2026 | [Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-46/evidence) | House of Commons committee JUST | 2 | assisted dying |
 | 18 Nov 2026 | [Impact of Artificial Intelligence on Women, Girls and 2SLGBTQIA+ Individuals](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-56/evidence) | House of Commons committee FEWO | 1 | free speech and civil liberties |
 | 2 Nov 2026 | [Impact of Artificial Intelligence on Women, Girls and 2SLGBTQIA+ Individuals](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-53/evidence) | House of Commons committee FEWO | 1 | free speech and civil liberties |
@@ -96,9 +97,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 13 Feb 2024 | [Government Business No. 34 - Proceedings on Bill C-62 - Motion That Debate Be Not Further Adjourned (Bill C-62)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-281/hansard) | House of Commons | 1 | assisted dying |
 | 6 Dec 2023 | [Petitions - Pornography](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-263/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 28 Apr 2023 | [Freedoms in Canada](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-187/hansard) | House of Commons | 1 | free speech and civil liberties |
-| 27 Mar 2023 | [Online Streaming Act (Bill C-11)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-173/hansard) | House of Commons | 2 | free speech and civil liberties, religious freedom |
 
-44 earlier debate(s) are in the store.
+45 earlier debate(s) are in the store.
 
 ## Committees and groups (5)
 
@@ -120,9 +120,9 @@ The register's own words; nothing here is a judgment of the interest.
 
 ## Attendance
 
+- **Standing Committee on the Status of Women (FEWO)**: attended 2 sitting(s) as a member (absences not recorded), 2026-11-04 to 2026-12-09.
 - **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 - **Standing Committee on Justice and Human Rights (JUST)**: attended 1 sitting(s) as a member (absences not recorded), 2026-11-05 to 2026-11-05.
-- **Standing Committee on the Status of Women (FEWO)**: attended 1 sitting(s) as a member (absences not recorded), 2026-11-04 to 2026-11-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

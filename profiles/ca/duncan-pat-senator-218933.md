@@ -57,7 +57,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (5)
+## Debates on our ground they spoke in (6)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -65,6 +65,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 |---|---|---|---|---|
 | 18 Jun 2026 | [Strong and Free Elections Act - Bill to Amend - Third Reading (Bill C-25)](https://sencanada.ca/en/content/sen/chamber/451/debates/086db_2026-06-18-e) | Senate | 1 | free speech and civil liberties |
 | 12 Feb 2024 | [The Senate - Motion in Amendment Negatived](https://sencanada.ca/en/content/sen/chamber/441/debates/177db_2024-02-12-e) | Senate | 1 | assisted dying |
+| 6 Mar 2023 | [Examine such issues as may arise from time to time relating to human rights generally](https://sencanada.ca/en/content/sen/committee/441/ridr/32ev-56033-e) | Senate committee RIDR | 4 | free speech and civil liberties |
 | 29 Sep 2022 | [Fetal Alcohol Spectrum Disorders Awareness Month](https://sencanada.ca/en/content/sen/chamber/441/debates/065db_2022-09-29-e) | Senate | 1 | abortion |
 | 1 Jun 2021 | [Bill to Amend the Canada Elections Act and the Regulation Adapting the Canada Elections Act for the Purposes of a Referendum (voting age) -…](https://sencanada.ca/en/content/sen/chamber/432/debates/043db_2021-06-01-e) | Senate | 1 | conversion practices |
 | 8 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/024db_2021-02-08-e) | Senate | 1 | assisted dying |

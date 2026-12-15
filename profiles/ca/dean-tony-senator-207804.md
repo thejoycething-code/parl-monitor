@@ -17,7 +17,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
@@ -58,12 +58,13 @@ The latest 20:
 
 10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (15)
+## Debates on our ground they spoke in (17)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | [Lawful Access Bill, 2026 - Third Reading - Debate (Bill C-22)](https://sencanada.ca/en/content/sen/chamber/451/debates/109db_2026-12-02-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 | 19 Jun 2024 | [Countering Foreign Interference Bill - Third Reading - Debate (Bill C-70)](https://sencanada.ca/en/content/sen/chamber/441/debates/215db_2024-06-19-e) | Senate | 1 | free speech and civil liberties |
 | 17 Jun 2024 | [Countering Foreign Interference Bill - Second Reading (Bill C-70)](https://sencanada.ca/en/content/sen/chamber/441/debates/213db_2024-06-17-e) | Senate | 1 | free speech and civil liberties |
 | 12 Feb 2024 | [The Senate - Motion in Amendment Negatived](https://sencanada.ca/en/content/sen/chamber/441/debates/177db_2024-02-12-e) | Senate | 2 | assisted dying |
@@ -78,6 +79,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 9 May 2019 | [Legal and Constitutional Affairs - Motion to Authorize Committee to Study Certain Matters Relating to the Former Minister of Justice and At…](https://sencanada.ca/en/content/sen/chamber/421/debates/286db_2019-05-09-e) | Senate | 1 | assisted dying |
 | 7 Jun 2018 | [Cannabis Bill - Motion in Amendment Adopted (Bill C-45)](https://sencanada.ca/en/content/sen/chamber/421/debates/217db_2018-06-07-e) | Senate | 1 | assisted dying |
 | 14 Dec 2017 | [The Senate - Motion to Resolve into Committee of the Whole to Consider Subject Matter of Bill C-45 - Debate Continued (Bill C-45)](https://sencanada.ca/en/content/sen/chamber/421/debates/173db_2017-12-14-e) | Senate | 1 | assisted dying |
+| 19 Oct 2017 | [Bill C-277, An Act providing for the development of a framework on palliative care in Canada](https://sencanada.ca/en/content/sen/committee/421/soci/30ev-53559-e) | Senate committee SOCI | 1 | assisted dying |
 | 3 Oct 2017 | [“Sober Second Thinking” Proposal - Inquiry - Debate Continued](https://sencanada.ca/en/content/sen/chamber/421/debates/144db_2017-10-03-e) | Senate | 1 | assisted dying |
 
 ## Committees and groups (2)
@@ -90,7 +92,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 85 of 98 sitting(s) (7 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 7 sitting(s) as a member (absences not recorded), 2026-02-09 to 2026-11-18.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 8 sitting(s) as a member (absences not recorded), 2026-02-09 to 2026-11-23.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) (not a member), 2026-02-09 to 2026-02-12.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-12 to 2026-02-12.
 

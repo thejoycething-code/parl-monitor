@@ -49,13 +49,14 @@ Every vote:
 | 25 Oct 2022 | Yea | Progressive Senate Group (at the vote) | [Online Streaming Act - C-11 - Second Reading; on: An Act to amend the Broadcasting Act and to make related and consequential amendments to…](https://sencanada.ca/en/in-the-chamber/votes/details/590158/44-1) · **watched** · their vote meant: to give Bill C-11 (Online Streaming Act) a second reading in the Senate: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 31 May 2022 | Yea | Progressive Senate Group (at the vote) | [Government Motion no. 42 - Pre-Study of Bill C-11, Online Streaming Act; on: An Act to amend the Broadcasting Act and to make related and c…](https://sencanada.ca/en/in-the-chamber/votes/details/579724/44-1) · **watched** · their vote meant: to have Senate committees study Bill C-11 (Online Streaming Act) before it reaches the Senate (pre-study) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (2)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 20 Jun 2023 | [Budget Implementation Bill, 2023, No. 1 - Third Reading - Debate (Bill C-47)](https://sencanada.ca/en/content/sen/chamber/441/debates/136db_2023-06-20-e) | Senate | 1 | free speech and civil liberties |
+| 6 Jun 2022 | [Bill S-224, An Act to amend the Criminal Code (trafficking in persons)](https://sencanada.ca/en/content/sen/committee/441/ridr/11ev-55579-e) | Senate committee RIDR | 2 | prostitution and trafficking |
 
 ## Committees and groups (19)
 

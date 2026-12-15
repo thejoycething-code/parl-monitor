@@ -15,7 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 years ago; strong (recorded vote, human-confirmed reading)).
+- Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -56,7 +56,7 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (19)
+## Debates on our ground they spoke in (40)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -65,22 +65,25 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 5 Dec 2023 | [Ethics and Conflict of Interest for Senators - Motion to Authorize Committee to Study Case of Privilege Relating to the Intimidation of Sen…](https://sencanada.ca/en/content/sen/chamber/441/debates/166db_2023-12-05-e) | Senate | 1 | free speech and civil liberties |
 | 21 Nov 2023 | [Question of Privilege - Debate](https://sencanada.ca/en/content/sen/chamber/441/debates/160db_2023-11-21-e) | Senate | 1 | free speech and civil liberties |
 | 7 Mar 2023 | [Criminal Code - Bill to Amend - Second Reading (Bill C-39)](https://sencanada.ca/en/content/sen/chamber/441/debates/103db_2023-03-07-e) | Senate | 2 | assisted dying |
+| 2 Nov 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/28ev-55789-e) | Senate committee LCJC | 16 | parental rights and education, free speech and civil liberties |
+| 13 Jun 2022 | [Bill S-4, An Act to amend the Criminal Code and the Identification of Criminals Act and to make related amendments to other Acts (COVID-19…](https://sencanada.ca/en/content/sen/committee/441/lcjc/18ev-55600-e) | Senate committee LCJC | 1 | assisted dying |
 | 31 May 2022 | [Online Streaming Bill - Bill to Amend - Transport and Communications Committee Authorized to Study Subject Matter (Bill C-11)](https://sencanada.ca/en/content/sen/chamber/441/debates/047db_2022-05-31-e) | Senate | 1 | assisted dying |
+| 6 Apr 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/09ev-55460-e) | Senate committee LCJC | 9 | parental rights and education, free speech and civil liberties |
+| 30 Mar 2022 | [Motion regarding the taxation of the Canadian Pacific Railway in Saskatchewan; Bill S-210, An Act to restrict young persons' online access…](https://sencanada.ca/en/content/sen/committee/441/lcjc/08ev-55443-e) | Senate committee LCJC | 5 | parental rights and education, free speech and civil liberties |
+| 2 Mar 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/05ev-55401-e) | Senate committee LCJC | 6 | parental rights and education, free speech and civil liberties |
+| 9 Feb 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/04ev-55371-e) | Senate committee LCJC | 7 | parental rights and education, free speech and civil liberties |
+| 9 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/21ev-55273-e) | Senate committee LCJC | 23 | parental rights and education, free speech and civil liberties |
+| 2 Jun 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/20ev-55254-e) | Senate committee LCJC | 9 | parental rights and education, free speech and civil liberties |
+| 26 May 2021 | [The subject matter of those elements contained in Divisions 26, 27 and 37 of Part 4 of Bill C-30, An Act to implement certain provisions of…](https://sencanada.ca/en/content/sen/committee/432/lcjc/19ev-55237-e) | Senate committee LCJC | 5 | parental rights and education, free speech and civil liberties, prostitution and trafficking |
+| 21 Apr 2021 | [Bill S-203, An Act to restrict young persons’ online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/432/lcjc/17ev-55193-e) | Senate committee LCJC | 4 | parental rights and education, free speech and civil liberties |
 | 17 Mar 2021 | [Criminal Code - Bill to Amend - Message from Commons - Motion for Non-Insistence Upon Senate Amendments and Concurrence in Commons Amendmen…](https://sencanada.ca/en/content/sen/chamber/432/debates/032db_2021-03-17-e) | Senate | 1 | assisted dying |
 | 16 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/028db_2021-02-16-e) | Senate | 1 | assisted dying |
 | 11 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/027db_2021-02-11-e) | Senate | 3 | abortion, assisted dying |
 | 10 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/026db_2021-02-10-e) | Senate | 3 | assisted dying |
 | 9 Feb 2021 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/025db_2021-02-09-e) | Senate | 3 | assisted dying |
-| 16 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/022db_2020-12-16-e) | Senate | 6 | abortion, assisted dying |
-| 15 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/021db_2020-12-15-e) | Senate | 3 | assisted dying |
-| 14 Dec 2020 | [Criminal Code - Bill to Amend - Second Reading - Debate Adjourned (Bill C-7)](https://sencanada.ca/en/content/sen/chamber/432/debates/020db_2020-12-14-e) | Senate | 2 | assisted dying |
-| 11 Apr 2019 | [Health - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/421/debates/280db_2019-04-11-e) | Senate | 1 | assisted dying |
-| 13 Dec 2018 | [Health - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/421/debates/263db_2018-12-13-e) | Senate | 2 | assisted dying |
-| 5 Jun 2018 | [Canada Elections Act - Bill to Amend - Second Reading (Bill S-239)](https://sencanada.ca/en/content/sen/chamber/421/debates/215db_2018-06-05-e) | Senate | 1 | free speech and civil liberties |
-| 26 Feb 2018 | [Question of Privilege - Speaker’s Ruling Reserved](https://sencanada.ca/en/content/sen/chamber/421/debates/183db_2018-02-26-e) | Senate | 1 | free speech and civil liberties |
-| 28 Nov 2017 | [Framework on Palliative Care in Canada Bill - Third Reading - Debate (Bill C-277)](https://sencanada.ca/en/content/sen/chamber/421/debates/162db_2017-11-28-e) | Senate | 1 | assisted dying |
-| 8 Feb 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/094db_2017-02-08-e) | Senate | 1 | sex-based rights |
-| 2 Feb 2017 | [Canadian Human Rights Act Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill C-16)](https://sencanada.ca/en/content/sen/chamber/421/debates/092db_2017-02-02-e) | Senate | 1 | sex-based rights |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 7 | assisted dying |
+
+20 earlier debate(s) are in the store.
 
 ## Notes
 
