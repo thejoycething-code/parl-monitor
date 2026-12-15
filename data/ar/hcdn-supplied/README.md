@@ -15,3 +15,4 @@ we never ask any hcdn.gob.ar host).
 | Year | Received | Files | New votes committed |
 |------|----------|-------|---------------------|
 | 2019 | 9 Dec 2026, Dra. Sandra Pastran | 96 (137OE08_12 sent 10 Dec 2026) | 15: 20 Nov 2019 (6) and 20 Dec 2019 (9, Ley de Solidaridad Social); 137OE08_12 read on the next run |
+| 2020 | 15 Dec 2026, Dra. Sandra Pastran | 265 (88 votes as PDF + CSV + XLSX, plus a year list) | 2 of the 7 the store lacked: 31 Jul 2020 actas 1 and 4 (`acta_online_3996`, `3999`). Still to come: actas 4012, 4035, 4055, 4057, 4066 (25 Sep a1, 11 Nov a5, 30 Nov a2/a4/a13), past the Gmail reader's 200-attachment limit; asked to resend |

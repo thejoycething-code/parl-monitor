@@ -61,6 +61,13 @@ MATCHER = 2   # 2 (10 Dec 2026): loose_match for compound surnames and extra giv
 _STEM = re.compile(r"^(\d+)([OE])([ET])(\d+)_(\d+)_R(\d+)$")
 
 
+def acta_url(name):
+    """The Chamber's public address for an acta file: 'acta_online_<id>.pdf'
+    is vote <id> on votaciones.hcdn.gob.ar (2020 batch)."""
+    m = re.match(r"^acta_online_(\d+)\.pdf$", name)
+    return "https://votaciones.hcdn.gob.ar/votacion/{0}".format(m.group(1)) if m else ACTA_URL.format(name)
+
+
 def _wv():
     import ar_wayback_votes
     return ar_wayback_votes
@@ -138,6 +145,9 @@ def parse_acta(lines, stem=""):
                      "tipoVoto": vote})
     if president and president not in seen and not any(r["tipoVoto"] == "PRESIDENTE" for r in rows):
         rows.append({"diputado": president, "bloque": None, "distrito": None, "tipoVoto": "PRESIDENTE"})
+    if not rows:
+        _online_layout(lines, header, rows, seen)
+        president = None
     s = _STEM.match(stem)
     if s and not header["meeting"]:
         header["meeting"] = "acta/{0}".format(int(s.group(5)))
@@ -268,6 +278,54 @@ def note(conn, name, today, payload):
                  ("hcdn-supplied/{0}".format(name), "hcdn-supplied", json.dumps(payload), today))
 
 
+def _province(text):
+    flat = _plain(text)
+    for prov in PROVINCES:
+        if flat == _plain(prov):
+            return prov
+    return None
+
+
+def _online_layout(lines, header, rows, seen):
+    """The 'acta_online_<id>.pdf' layout of the 2020 batch (15 December
+    2026): 'Fecha: 31/07/2020', 'Hora: 17:46', 'Resultado de Votación:' and
+    'Presidente:' with their values on the next line, the title on the line
+    after '... Reunión', and each deputy on four lines: 'SURNAME, Given',
+    bloc, province, vote."""
+    for i, ln in enumerate(lines):
+        if "auditoría de modificaciones" in ln.lower() or "auditoria de modificaciones" in ln.lower():
+            break
+        nxt = lines[i + 1] if i + 1 < len(lines) else ""
+        m = re.match(r"^Fecha:\s*(\d{2})/(\d{2})/(\d{4})$", ln)
+        if m and not header["date"]:
+            header["date"] = "{2}-{1}-{0}".format(*m.groups())
+            continue
+        if re.search(r"Reuni[oó]n$", ln) and not header["title"] and nxt and not nxt.startswith("Acta"):
+            header["title"] = nxt[:400]
+            continue
+        if re.match(r"^Resultado de (la )?Votaci[oó]n:?$", ln) and not header["result"]:
+            header["result"] = nxt.split()[0].upper() if nxt else None
+            continue
+        if ln == "Presidente:" and "," in nxt and nxt not in seen:
+            president = nxt
+            if not any(r["tipoVoto"] == "PRESIDENTE" for r in rows):
+                header.setdefault("_president", president)
+            continue
+        vote = ln.upper().replace("Ó", "O")
+        if vote not in VOTES or vote == "PRESENTE NO IDENTIFICADO" or i < 3:
+            continue
+        prov = _province(lines[i - 1])
+        name = lines[i - 3]
+        if not prov or "," not in name or name in seen:
+            continue
+        seen.add(name)
+        rows.append({"diputado": name, "bloque": lines[i - 2].strip() or None, "distrito": prov,
+                     "tipoVoto": vote})
+    president = header.pop("_president", None)
+    if president and president not in seen and rows:
+        rows.append({"diputado": president, "bloque": None, "distrito": None, "tipoVoto": "PRESIDENTE"})
+
+
 def files_in(folder):
     out = []
     for base, _dirs, names in os.walk(folder):
@@ -316,7 +374,7 @@ def run(conn, folder, today, log=print, deputies=None):
             # Checked above by acta number; store_rows' own time-only check is too coarse here.
             status, votes, dropped = W.store_rows(conn, "dip-acta-{0}".format(stem), header, rows, roster,
                                                   terms, held, today, tax, wl, deputies, again=True,
-                                                  url=ACTA_URL.format(name))
+                                                  url=acta_url(name))
             t = W._ds()._minutes(header["date"], header["time"])
             if status == "ok" and t:
                 index.setdefault(header["date"], []).append((t, number))

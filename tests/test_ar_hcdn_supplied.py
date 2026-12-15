@@ -129,3 +129,25 @@ class WeeklyStep(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+@unittest.skipUnless(HAVE_PYPDF, "pypdf")
+class OnlineLayoutTest(unittest.TestCase):
+    """The 'acta_online_<id>.pdf' layout of the 2020 batch (15 Dec 2026)."""
+
+    def test_header_and_rows(self):
+        header, rows = acta("acta_online_3999")
+        self.assertEqual(header["date"], "2020-07-31")
+        self.assertEqual(header["time"], "23:43")
+        self.assertEqual(header["meeting"], "acta/4")
+        self.assertEqual(header["result"], "AFIRMATIVO")
+        self.assertTrue(header["title"].startswith("Modificación sobre la ampliación de la moratoria"))
+        votes = [r["tipoVoto"] for r in rows]
+        self.assertEqual(votes.count("AFIRMATIVO"), 130)
+        self.assertEqual(votes.count("NEGATIVO"), 121)
+        self.assertEqual(votes.count("PRESIDENTE"), 1)
+        self.assertEqual(rows[0]["distrito"], "Santiago del Estero")
+
+    def test_url(self):
+        self.assertEqual(S.acta_url("acta_online_3999.pdf"), "https://votaciones.hcdn.gob.ar/votacion/3999")
+        self.assertEqual(S.acta_url("137OE08_12_R08.pdf"), S.ACTA_URL.format("137OE08_12_R08.pdf"))
