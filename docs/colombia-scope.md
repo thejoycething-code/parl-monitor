@@ -875,3 +875,5 @@ Looked at for the rest, without a result: the senators' own words in the same ac
 **Read again.** A vote read a second time could store a senator under another spelling's key beside the first (69 votes). It now keeps the first reading's keys. The 122 extra rows already stored (71 votes) move to `co_votes_set_aside`, kept and restorable, as Chris approved the same day (`CC=co`, `jobs/votes-set-aside.sh`; the list is `src/co_votes_set_aside.tsv`).
 
 **One question, two ballots** (branch `co-twice`). A question tied or challenged is put again in the same sitting (19 June 2024: 29-29, then 38-21). Both had one key, so the second ballot's totals stood over a mixture of the two lists. The last ballot keeps the key; an earlier one is its own vote, its question ending "(votación repetida después)". Three so far.
+
+**The rest of 2022 (15 December 2026).** The copy of the Gaceta at redjurista.com lacks numbers 639 to 664 of 2022, and 25 misses in a row were taken for the end of the year: some thousand issues were never listed. `scan_year` now asks further on (`LOOK_AHEAD`) before it ends a year. 2023 to 2026 do end where we stopped.

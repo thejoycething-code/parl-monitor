@@ -548,3 +548,5 @@ Phase list: **done**. A same-day alert for new items on our ground, a step of th
 - **Two layouts.** Two columns in March 2021, one by November 2022. pypdf's plain text puts stray spaces inside words, so pieces are joined only where its layout text of the same Diario shows the whole word.
 - **Who spoke.** Joined to the current roll from 15 February 2025 only. Before that the Diario's own name is kept, with no party.
 - **The Senate** is not read (403).
+
+**Parties of the substitutes (15 December 2026).** Speakers of 2015 to 2025 get their party from `config/former_members.yaml`. The substitutes are on no list, but the Diario prints whom each stands in for ("Del señor representante Marne Osorio Lima, ... convocándose al suplente siguiente, señor Raúl Sander Machado"), and both were elected on one list. The notice is often in an earlier Diario than the speech, so they have to be gathered over the whole term, not read within one issue.
