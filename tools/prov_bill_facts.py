@@ -411,6 +411,8 @@ def main(argv=None):
             continue
         n = {"sk": run_sk, "ns": run_ns, "nl": run_nl, "mb": run_mb, "bc": run_bc, "qc": run_qc, "nt": run_ter, "nu": run_ter, "pe": run_pe}.get(prov, lambda _ctx: 0)(ctx)
         if not args.dry_run:
+            if pn.load_same_person(prov):
+                ps.merge_reviewed(conn, prov)
             pn.link_sponsors(conn, prov)
             prov_named_bill.relink(conn, prov)
             if prov == "on":

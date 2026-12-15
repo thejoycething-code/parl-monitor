@@ -260,7 +260,8 @@ _CARD = re.compile(
 
 def clean_given(given):
     """'Jean-Claude (JC)' -> 'Jean-Claude'; 'William (Bill)' -> 'William'."""
-    return re.sub(r"\s+", " ", re.sub(r"\([^()]*\)", " ", given or "")).strip()
+    given = re.sub(r"^\s*[KQ]\.\s?C\.\s*,", " ", given or "")     # "McKee, K.C., Robert": King's Counsel
+    return re.sub(r"\s+", " ", re.sub(r"\([^()]*\)", " ", given)).strip()
 
 
 def member_key(given, surname):
@@ -2249,6 +2250,7 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True, party=True):
         stats["owed_stale"] = owe_stale(ctx, legislature, sess, records)
     if bills and not ctx.refresh:
         stats["owed_listed"] = owe_listed(ctx, legislature, sess, records)
+    ps.merge_reviewed(ctx.conn, PROV, log=ctx.log)
     resolver = make_resolver(ctx.conn)
     read = divs = gaps = 0
     read_dates = set()
