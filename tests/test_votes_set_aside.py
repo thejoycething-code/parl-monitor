@@ -12,8 +12,8 @@ from src import ch_store, cl_store, co_store, db, pe_store, votes_set_aside as v
 TODAY = "2026-12-11"
 
 
-def rows(conn, sql):
-    return [tuple(r) for r in conn.execute(sql)]
+def rows(conn, sql, args=()):
+    return [tuple(r) for r in conn.execute(sql, args)]
 
 
 class Base(unittest.TestCase):
@@ -187,6 +187,34 @@ class PeruRecordTests(Base):
         self.assertEqual(vsa.restore(self.conn, "pediv"), (1, 0))
         self.assertEqual(rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1"), before)
         self.assertEqual(vsa.APPROVED["pediv"], 28)
+
+    def test_a_whole_copy_moves_with_its_votes_and_both_come_back(self):
+        (key, kept, _), = vsa.WHOLE_COPIES
+        self.record(key, "15:17", 1, 3, date="2011-11-03", seen="2026-12-15")
+        self.record(kept, "15:17", 1, 3, date="2011-11-03", seen="2026-12-13")
+        self.record("other", "15:20", 1, 3, date="2011-11-03", seen="2026-12-13")
+        self.conn.execute("INSERT INTO pe_votes_set_aside (division_key, name_raw, position, reason, set_aside_on) "
+                          "VALUES ('dup', 'X', 'SI', 'a duplicate row', '2026-12-11')")
+        before = rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1")
+        votes = rows(self.conn, "SELECT * FROM pe_votes ORDER BY 1, 2")
+        st = vsa.move(self.conn, "pediv", TODAY)
+        self.assertEqual(st["moved"], 1)
+        self.assertEqual(rows(self.conn, "SELECT division_key FROM pe_divisions_set_aside"), [(key,)])
+        self.assertEqual(rows(self.conn, "SELECT COUNT(*) FROM pe_votes WHERE division_key=?", (key,)), [(0,)])
+        self.assertEqual(rows(self.conn, "SELECT COUNT(*) FROM pe_votes_set_aside WHERE reason=?", (vsa.WHOLE,)), [(3,)])
+        self.assertEqual(vsa.move(self.conn, "pe", TODAY, dry_run=True)["aside"], 1)   # not against Peru's rows
+        self.assertEqual(vsa.restore(self.conn, "pe"), (1, 0))         # the duplicate row only
+        self.conn.execute("DELETE FROM pe_votes WHERE division_key='dup'")
+        self.assertEqual(vsa.restore(self.conn, "pediv"), (1, 0))
+        self.assertEqual(rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1"), before)
+        self.assertEqual(rows(self.conn, "SELECT * FROM pe_votes ORDER BY 1, 2"), votes)
+
+    def test_a_copy_whose_votes_differ_stays(self):
+        (key, kept, _), = vsa.WHOLE_COPIES
+        self.record(key, "15:17", 1, 3, date="2011-11-03")
+        self.record(kept, "15:17", 1, 3, date="2011-11-03")
+        self.conn.execute("UPDATE pe_votes SET position='NO' WHERE division_key=? AND name_raw='M1'", (key,))
+        self.assertEqual(vsa.move(self.conn, "pediv", TODAY)["found"], 0)
 
     def test_the_five_named_move_only_while_they_hold_no_vote(self):
         now = "2026-12-15"
