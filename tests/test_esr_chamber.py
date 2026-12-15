@@ -99,6 +99,28 @@ class Reader(unittest.TestCase):
                                ("government", "Antonio Gómez Caamaño")])
         self.assertEqual(esr_diario.first_date("9 de setembro de 2026"), "2026-09-09")
 
+    def test_canarias_pdf_reads_as_its_api_does(self):
+        lines = ["· 11L/PNLP-0396 Proposición no de ley, del Grupo Parlamentario VOX, sobre los", "menús halal en los comedores escolares",
+                 "La señora presidenta: Señora Díaz.", "La señora Díaz y Díaz (desde su escaño): Gracias.", "13 de mayo de 2026",
+                 "Núm. 119 / 17", "El señor Campos dijo ayer una cosa: que no.",
+                 "El señor consejero de Obras Públicas, Vivienda y Movilidad. (Rodríguez Valido) (desde su", "escaño): Buenos días."]
+        turns = d.turns(ch.cn_lines(lines))
+        self.assertEqual([(t["role"], t["speaker"].upper()) for t in turns],
+                         [("chair", "PRESIDENTA"), ("member", "DÍAZ Y DÍAZ"), ("government", "RODRÍGUEZ VALIDO")])
+        self.assertTrue(turns[1]["debate"].endswith("comedores escolares"))
+        self.assertIn("que no", turns[1]["text"])
+
+    def test_canarias_unlisted_diarios_end_at_the_first_missing(self):
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, feed, slug, **kw):
+                asked.append(url)
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
+        c = ch.Ctx(self.conn, Client(), [], "2026-12-15", drain.Budget(60), 5, log=lambda *_: None)
+        ch.canarias_unlisted(c, 11, 120)
+        self.assertEqual((asked, c.gaps), (["https://www.parcan.es/files/pub/diarios/11l/120/ds120.pdf"], 0))
+
     def test_the_cover_dates_the_sitting(self):
         for text, day in (("Sesión plenaria\n5 de outubro de 2022\nLei do 30 de marzo de 2001", "2022-10-05"),
                           ("segona reunió, dimecres 2 juliol de 2025", "2025-07-02"),
@@ -148,6 +170,9 @@ class Reader(unittest.TestCase):
             def get_json(self, url, feed, slug, timeout=None):
                 Client.asked += 1
                 return [doc]
+
+            def get_bytes(self, url, feed, slug, **kw):
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404: Not Found")
         c = self.ctx(Client())
         ch.canarias(c)
         self.assertEqual(c.docs, 1)
