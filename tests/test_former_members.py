@@ -28,6 +28,15 @@ class FormerMembersTests(unittest.TestCase):
         self.assertIsNone(fm.party_of("Ana Ruiz", "2021-01-01", two))
         self.assertEqual(fm.party_of("Ana Ruíz Gil", "2021-01-01", two), "B")
 
+    def test_a_scans_slip(self):
+        ec = fm.load("ec")
+        for name, date, party in (("Maita Zapata Áivcni", "2022-06-01", "Pachakutik"), ("Gudiño Mena Zobe,ida", "2014-05-06", "Alianza PAIS"),
+                                  ("Samaniego Maigua Fré^nklin", "2018-05-31", "Revolución Ciudadana"),
+                                  ("Cárdenas Espinoza Juan Carlos", "2017-06-08", None),      # not Jorge Juan Cárdenas Espinosa
+                                  ("Carrión", "2017-09-07", None), ("Lopez Ruiz Betty Olilia", "2025-01-07", None)):
+            self.assertEqual(fm.misread(name, date, ec), party, name)
+        self.assertEqual(fm.party_of("Moncayo Paco Rosendo", "2010-09-09", ec), "Movimiento Municipalista")
+
     def test_fill_leaves_a_printed_party_alone(self):
         conn = db.init_db(db.connect(":memory:"))
         for sid, speaker, party, role in (("1", "José Celín Discua Elvir", None, "member"), ("2", "José Celín Discua Elvir", "X", "member"),

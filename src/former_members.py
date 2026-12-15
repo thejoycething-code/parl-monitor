@@ -12,6 +12,7 @@ read again is stored with the collector's own party, so it is filled afresh.
 Nobody is added to a roster here, and a party the source printed is never
 changed.
 """
+import difflib
 import functools
 import os
 import re
@@ -54,6 +55,42 @@ def party_of(name, date, members):
     return parties.pop() if len(parties) == 1 else None
 
 
+SCANNED = {"ec"}                # whose record is a scan, names and all
+
+
+@functools.lru_cache(maxsize=None)
+def _like(a, b):
+    return 1.0 if a == b else difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
+
+
+def misread(name, date, members):
+    """The party of the one member a scan's slip can be ('Maita Zapata Áivcni',
+    'Gudiño Mena Zobe,ida'). Two words of the name fit the member's, one at least
+    letter for letter; what is left over is no other member's name, which tells
+    'Cárdenas Espinoza Juan Carlos' from Jorge Juan Cárdenas Espinosa; and nobody
+    else of that day fits."""
+    said = [w for part in (name or "").split() for w in key(re.sub(r"[^\w]", "", part))]
+    now = [(known, party) for start, end, known, party in members if start <= (date or "") <= end]
+    real = {w for known, _party in now for w in known}
+    fits = set()
+    for known, party in now:
+        left, good, exact = set(known), 0, 0
+        rest = []
+        for w in said:
+            best = max(left, key=lambda k: (_like(w, k), k), default=None)
+            score = _like(w, best) if best else 0
+            if min(len(w), len(best or "")) >= 4 and score >= 0.8:
+                left.discard(best)
+                good, exact = good + 1, exact + (score == 1)
+            else:
+                rest.append(w)
+        # What is left must be wreckage: no name of anybody's, nor one whole word too many.
+        if good >= 2 and exact >= 1 and len(rest) <= 1 and not any(w in real for w in rest) and (
+                not rest or left and max(_like(rest[0], k) for k in left) >= 0.3):
+            fits.add((known, party))
+    return fits.pop()[1] if len(fits) == 1 else None
+
+
 def fill(conn, cc, path=PATH):
     """How many stored member speeches gained their speaker's party."""
     members, n = load(cc, path), 0
@@ -63,7 +100,7 @@ def fill(conn, cc, path=PATH):
             "SELECT speech_id, speaker, date, person_id FROM {0}_speeches WHERE party IS NULL AND role='member'".format(cc)).fetchall():
         if cc == "cl" and "?" in (person or ""):       # joined to a vote's 'Harboe B., Felipe'; the diary prints 'Harboe'
             speaker = re.sub(r"\b\w\.", " ", person.split("?", 1)[1])
-        party = party_of(speaker, date, members)
+        party = party_of(speaker, date, members) or (misread(speaker, date, members) if cc in SCANNED else None)
         if party:
             n += conn.execute("UPDATE {0}_speeches SET party=? WHERE speech_id=?".format(cc), (party, speech_id)).rowcount
     return n
