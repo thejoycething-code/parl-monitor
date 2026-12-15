@@ -577,6 +577,9 @@ def parse_ar_view(page):
     return out
 
 
+AR_OLD_ASKER = r"(?:Sr|Sra)\. ([^,]+), Diputad[oa] del (?:G\. ?P\. ?)+(.+?)\.?$"
+
+
 def parse_ar_item(page):
     m = re.search(r"Formulada por:\s*([^<\n]+)", page or "")
     who = _text(m.group(1)) if m else ""
@@ -584,6 +587,8 @@ def parse_ar_item(page):
     n = re.match(r"(?:Sr\.|Sra\.)?\s*([^,]+),\s*([^,]+),\s*Diputad[oa] del G\.\s*P\.\s*(.+?)\.?$", who)
     if n:
         asker, party = "{0} {1}".format(n.group(2).strip(), n.group(1).strip()), n.group(3).strip()
+    elif re.match(AR_OLD_ASKER, who):       # the X's items give the surnames alone
+        asker, party = re.match(AR_OLD_ASKER, who).groups()
     elif who:
         asker = who
     kind = re.search(r"Respuesta solicitada:\s*(\w+)", page or "")
@@ -650,6 +655,10 @@ def aragon_past(ctx):
             ctx.left += 1
             return
         rows, legs = parse_ar_all(page)
+        if not legs:
+            ctx.gap("ar all from {0}: no initiative on the page".format(start))
+            ctx.left += 1
+            return
         seen += len(rows)
         for r in rows:
             if int(r["question_id"][-2:]) >= int(SINCE[2:4]):

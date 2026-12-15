@@ -650,3 +650,7 @@ one month at a time, January 2022 to June 2026.
 Extremadura's firewall put a browser check in place of page 71 of its XI's written questions (15 December 2026), after some 70
 list pages and their items. It is not answered: `ex:11-PREE` 1 to about 2,100 (July 2023 to February 2025) are unread, and a
 check is now a gap that ends the region's run, not the end of a list.
+Aragon answers again (15 December 2026, later): FNMT publishes a copy of its new root signed by the AC RAIZ FNMT-RCM already
+trusted, now in `config/tls`. Verification stays on. `--only ar-11` reads the X from January 2022 and the XI, from the view
+`LegislaturaW`, which lists every legislature's initiatives. `--only an-12-rest` reads the rest of Andalusia's written
+questions of December 2023 (the one long page breaks off at 1,574 of 7,296), five at a time.
