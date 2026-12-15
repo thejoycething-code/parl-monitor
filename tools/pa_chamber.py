@@ -288,14 +288,28 @@ def misread(name, date):
     return parties.pop() if len(parties) == 1 and len(near) == 1 else None
 
 
+def substitutes(conn):
+    """[(first day, last day, words, party)] of this term's substitutes, each
+    under the party of the deputy they were elected with (pa_members.substitutes)."""
+    try:
+        rows = conn.execute("SELECT substitutes, party FROM pa_members WHERE substitutes IS NOT NULL AND party IS NOT NULL")
+    except Exception:                                   # noqa: BLE001 - no roster yet
+        return []
+    return [(TERM_FROM, "9999", words(name), party) for name, party in rows.fetchall()]
+
+
 def fill_parties(conn, former):
     """The party on stored speeches that have none: of 2009 to 2024 from the
     proclaimed lists, since then from the roster, with the deputy."""
-    n, members = 0, roll(conn)
+    n, members, subs = 0, roll(conn), substitutes(conn)
     for speech_id, speaker, date in conn.execute(
             "SELECT speech_id, speaker, date FROM pa_speeches WHERE party IS NULL AND role='member' AND date >= ?",
             (TERM_FROM,)).fetchall():
         hit = resolve(speaker, date, members)
+        if not hit:
+            party = former_party(speaker, date, subs)
+            if party:
+                n += conn.execute("UPDATE pa_speeches SET party=? WHERE speech_id=?", (party, speech_id)).rowcount
         if hit:
             n += conn.execute("UPDATE pa_speeches SET person_id=?, party=? WHERE speech_id=?",
                               (str(hit[0]), hit[1], speech_id)).rowcount
@@ -338,7 +352,7 @@ def speeches(run):
     if not run.dry_run:
         run.log("  [legispan] {0} stored speech(es) given their deputy's party".format(fill_parties(run.conn, former)))
         run.conn.commit()
-    run.former = former
+    run.former = former + substitutes(run.conn)
     for kind in legispan.KINDS:
         read_kind(run, kind, members)
 

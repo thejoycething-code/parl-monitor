@@ -131,6 +131,13 @@ class RunTests(unittest.TestCase):
         self.assertEqual(pc.former_party("Melchor Herrera", "2021-02-18", former), "Partido Revolucionario Democrático/Molirena")
         self.assertIsNone(pc.former_party("Rodríguez", "2021-02-18", former))
 
+    def test_a_substitute_of_this_term_has_their_deputys_party(self):
+        self.conn.execute("UPDATE pa_members SET substitutes='Ortega De León, Ariel Augusto' WHERE member_id=1")
+        subs = pc.substitutes(self.conn)
+        self.assertEqual(pc.former_party("Ariel Ortega de León", "2025-09-17", subs), "MOLIRENA")
+        self.assertIsNone(pc.former_party("Ariel Ortega de León", "2021-09-17", subs))
+        self.assertIsNone(pc.former_party("Luis Ortega", "2025-09-17", subs))
+
     def test_a_past_period_starts_on_its_own_page(self):
         pages, run = self.run_window("2022-06-01", "2024-06-30")
         self.assertEqual([p for k, p in pages if k == "PLENARY"], [2, 3])
