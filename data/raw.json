@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 2202860809,
+      "bytes": 2211608939,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -6608,6 +6608,7 @@
         "hansard",
         "hn-chamber",
         "hn-rollcalls",
+        "hr-questions",
         "hr-rollcalls",
         "hr-transcripts",
         "hu-felicitas",
@@ -6675,21 +6676,24 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 29476,
-      "parts": 22,
+      "files": 31862,
+      "parts": 23,
       "published_by": "local",
-      "published_utc": "2026-12-15T00:12:50Z",
-      "sha256": "c98b2c2102f605890f937c4c8945e04b4be2c574a43ed92458c19ce0a874d3ee"
+      "published_utc": "2026-12-15T00:29:40Z",
+      "sha256": "24409d06b762ec496a95db3bf0048daad651123f841f8778359dba6a0c00d16d"
     },
     "2026-12-15": {
-      "bytes": 23403334,
+      "bytes": 33917864,
       "feeds": [
-        "at-chamber"
+        "at-chamber",
+        "hr-pq-answers",
+        "hr-questions"
       ],
-      "files": 208,
+      "files": 928,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-15T00:12:50Z",
-      "sha256": "0298cb6dfa8da53b93ccc995d11ecc31c1ecebc52eb1f8223b9c7c200dc6c724"
+      "published_utc": "2026-12-15T00:29:40Z",
+      "sha256": "77b2bc1064d60c2843413087b90162e9e395509d9103ad3de99cc501cafe87eb"
     },
     "captions": {
       "bytes": 2035476,
