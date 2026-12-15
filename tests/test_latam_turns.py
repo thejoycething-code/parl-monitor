@@ -153,6 +153,22 @@ class Finding(unittest.TestCase):
         self.assertTrue(re.search(yt.SITTING["br"], "Plenário aprova acordos internacionais - 14/12/2026", re.I))
 
 
+class Departments(unittest.TestCase):
+    """Honduras, 14 October 2026: the chair says the deputy's department, then the name."""
+
+    def heard(self, text):
+        said = [(i * 0.5, w) for i, w in enumerate(("Muchas gracias. " + text).split())]
+        return [" ".join(n) for _b, _s, n, _t in lt.handovers(said)]
+
+    def test_the_department_is_not_the_name(self):
+        for text, name in (
+                ("Tiene la palabra el compañero diputado por el Paraíso Walter Chávez. Muchas gracias.", "walter chavez"),
+                ("Tiene la palabra el diputado por el departamento del Paraíso, Jorge Morazán. Gracias.", "jorge morazan"),
+                ("Tiene la palabra la diputada por Islas de la Bahía Ana Cruz. Gracias.", "ana cruz"),
+                ("El diputado por El Paraíso Gustavo González tiene la palabra. Muy buenos días.", "gustavo gonzalez")):
+            self.assertIn(name, self.heard(text), text)
+
+
 class Chambers(unittest.TestCase):
     def test_a_congreso_nacional_is_the_country_named_not_argentina(self):
         from src import file_clips as fc

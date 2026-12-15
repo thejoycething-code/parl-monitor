@@ -151,12 +151,37 @@ def called(words, roster=()):
     return out
 
 
+# Honduras's chair gives the department before the name: "el diputado por el departamento del Paraíso Walter Chávez"
+DEPARTMENTS = {tuple(d.split()) for d in (
+    "atlantida", "choluteca", "colon", "comayagua", "copan", "cortes", "paraiso", "francisco morazan", "gracias a dios",
+    "intibuca", "islas de la bahia", "la paz", "lempira", "ocotepeque", "olancho", "santa barbara", "valle", "yoro")}
+
+
+def _past_department(words, k):
+    """The index after "por (el departamento de) <department>", or k when it isn't that."""
+    if _f(words, k) != "por":
+        return k
+    n = k + 1
+    while _f(words, n) in ("el", "departamento", "de", "del"):
+        n += 1
+    for size in (4, 3, 2, 1):
+        if tuple(_f(words, j) for j in range(n, n + size)) in DEPARTMENTS:
+            return n + size
+    return k
+
+
 def _after(words, i):
     """The name that follows "la palabra", through its titles -> (words, index after it, title heard?)."""
     k, title, led = i + 1, False, False
     if _ends(words, i):                          # "tiene la palabra. Gracias, presidente": named before
         return [], k, False
-    while k < len(words) and k < i + 9 and (_f(words, k) in TITLES or _f(words, k) in FILLERS):
+    while k < len(words) and k < i + 9 and (_f(words, k) in TITLES or _f(words, k) in FILLERS or _f(words, k) == "por"):
+        past = _past_department(words, k)
+        if past > k:
+            k, led = past, True
+            break
+        if _f(words, k) == "por" and _f(words, k) not in FILLERS:
+            break
         title = title or _f(words, k) in MEMBER
         led = True
         if _ends(words, k):
@@ -206,6 +231,8 @@ def _before(words, begin):
         elif w not in SMALL:
             name.insert(0, w)
         k -= 1
+    if len(name) > 2 and "paraiso" in name[:2]:              # "diputado por El Paraíso Gustavo González"
+        name = name[name.index("paraiso") + 1:]
     return name[:5], title
 
 
