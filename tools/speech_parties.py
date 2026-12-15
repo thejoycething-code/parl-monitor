@@ -25,6 +25,7 @@ def run(conn):
     out["co"] = co_chamber.fill_parties(conn, co_chamber.former_members())
     out["pa"] = pa_chamber.fill_parties(conn, pa_chamber.former_deputies())
     out["pe"] = pe_chamber.link_stored(conn, pe_chamber.rosters(conn))
+    out["pe groups"] = pe_chamber.fill_groups(conn)
     conn.commit()
     return out
 

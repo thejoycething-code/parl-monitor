@@ -45,6 +45,7 @@ Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
 
 from __future__ import annotations
 
+import datetime
 import html
 import os
 import re
@@ -406,6 +407,75 @@ def link_stored(conn, rolls):
         if len(keys) == 1:
             n += conn.execute("UPDATE pe_speeches SET person_id=? WHERE speech_id=?",
                               (next(iter(keys)), speech_id)).rowcount
+    return n
+
+
+GROUP_DAYS = 31
+UNGROUPED = {"NA", "NOAG"}
+
+
+def _printed_groups(conn, keys):
+    """{member: [(date, group)]} as the named votes and the member's own other
+    speeches print it. The two abbreviate apart ('GPFP' on a vote sheet, 'FP' in
+    the Diario), so a vote's is put as that Congress's speeches mostly had it on
+    the days a member has both. 'NA' and 'NOAG' (no agrupado) are a state, not a
+    spelling: never translated. A group counts only if the member's own speeches
+    print it in that Congress: the sheets are scans, and Yeni Vilcatoma's 'NA' of
+    2016 reads 'FA'. Any other is kept as None, evidence of nothing."""
+    said, voted = {}, {}
+    for key, date, group in conn.execute("SELECT person_id, substr(date,1,10), party FROM pe_speeches "
+                                         "WHERE person_id IS NOT NULL AND role='member' AND party<>''"):
+        said.setdefault(key, set()).add((date, group))
+    for key in set(said) | set(keys):
+        voted[key] = set(conn.execute("SELECT DISTINCT substr(d.date,1,10), v.bancada FROM pe_votes v JOIN pe_divisions d "
+                                      "ON d.division_key=v.division_key WHERE v.member_key=? AND v.bancada<>'' "
+                                      "AND d.date<>''", (key,)).fetchall())
+    pairs = {}
+    for key, rows in said.items():
+        there = {}
+        for date, group in voted[key]:
+            there.setdefault(date, set()).add(group)
+        for date, group in rows:
+            if len(there.get(date, ())) == 1:
+                c = pairs.setdefault((key.rpartition("/")[0], min(there[date])), {})
+                c[group] = c.get(group, 0) + 1
+    def put(key, group):
+        if group in UNGROUPED:
+            return "NA"
+        c = pairs.get((key.rpartition("/")[0], group))
+        best = max(sorted(c), key=c.get) if c else group
+        return best if best in {g for _date, g in said.get(key, ())} - UNGROUPED else None
+
+    return {key: sorted({(d, put(key, g)) for d, g in voted[key]} | said.get(key, set()), key=lambda x: (x[0], x[1] or ""))
+            for key in keys}
+
+
+def group_on(date, printed, days=GROUP_DAYS):
+    """The group a member sat in that day: the nearest one printed before and the
+    nearest after, the day itself counting as both, when they are the same and
+    each within a month. Nothing where the member changed group in between."""
+    day = datetime.date.fromisoformat(date[:10])
+    before = [x for x in printed if x[0] <= date[:10]]
+    after = [x for x in printed if x[0] >= date[:10]]
+    if not before or not after:
+        return None
+    if max((day - datetime.date.fromisoformat(before[-1][0])).days,
+           (datetime.date.fromisoformat(after[0][0]) - day).days) > days:
+        return None
+    groups = {g for d, g in before if d == before[-1][0]} | {g for d, g in after if d == after[0][0]}
+    return groups.pop() if len(groups) == 1 else None
+
+
+def fill_groups(conn):
+    """The group on stored speeches whose bracket the Diario left out."""
+    blank = conn.execute("SELECT speech_id, person_id, date FROM pe_speeches WHERE role='member' "
+                         "AND COALESCE(party,'')='' AND person_id IS NOT NULL AND date<>''").fetchall()
+    printed = _printed_groups(conn, {b[1] for b in blank}) if blank else {}
+    n = 0
+    for speech_id, key, date in blank:
+        group = group_on(date, printed[key])
+        if group:
+            n += conn.execute("UPDATE pe_speeches SET party=? WHERE speech_id=?", (group, speech_id)).rowcount
     return n
 
 

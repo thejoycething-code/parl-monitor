@@ -226,6 +226,21 @@ class RunTests(unittest.TestCase):
         self.assertEqual(got, ["2011-2016/chavez-cossi", "2011-2016/mulder-bedoy", "2016-2019/heresi-chico",
                                "2006-2011/valle-riestr", None])
 
+    def test_a_group_left_out_is_the_one_printed_either_side(self):
+        m, other = "congreso/2011-2016/a", "congreso/2011-2016/b"
+        for n, (key, date, group) in enumerate((
+                (other, "2014-03-06", "FP"), (m, "2014-03-13", None), (m, "2014-05-08", None), (m, "2015-03-05", None), ("congreso/2011-2016/c", "2014-03-06", "FP"), (other, "2014-05-15", "FP"),
+                (m, "2014-01-10", "FP"), (m, "2013-06-06", None))):
+            self.conn.execute("INSERT INTO pe_speeches (speech_id, date, speaker, role, person_id, party) "
+                              "VALUES (?,?,'X','member',?,?)", (str(n), date, key, group))
+        for date, key, group in (("2014-03-06", other, "GPFP"), ("2014-03-06", m, "GPFP"), ("2014-03-20", m, "GPFP"),
+                                 ("2014-05-01", m, "GPFP"), ("2014-05-15", m, "NA"), ("2014-12-04", m, "NA"), ("2013-06-06", m, "FA")):
+            self.conn.execute("INSERT OR IGNORE INTO pe_divisions (division_key, chamber, date) VALUES (?,'congreso',?)", (date, date))
+            self.conn.execute("INSERT INTO pe_votes (division_key, name_raw, member_key, bancada) VALUES (?,?,?,?)", (date, key, key, group))
+        self.assertEqual(pc.fill_groups(self.conn), 1)
+        # as the speeches abbreviate it; not where the member moved, nor with nothing printed near
+        self.assertEqual([r[0] for r in self.conn.execute("SELECT party FROM pe_speeches ORDER BY speech_id")], ["FP", "FP", None, None, "FP", "FP", "FP", None])
+
     def test_a_speech_read_again_gains_its_member_and_never_loses_it(self):
         match = cs.Match([1], ["aborto"], 1, "aborto")
         for person_id in (None, "m1", None):
