@@ -71,6 +71,45 @@ class NiSpeechesTests(unittest.TestCase):
         ns.main(["--since", "2012-09-01", "--db", dbp, "--raw-dir", tmp])
         self.assertEqual(len(client.urls), n + 1)        # the list only: the day is read
 
+    def test_the_old_plain_speaker_format_and_ministers(self):
+        """15 December 2026: September 2012 to July 2014 type every speaker
+        plain "Speaker", the chair included; ministers were left out."""
+        from src.ingest import ni_hansard
+        old = {"AllHansardComponentsList": {"HansardComponent": [
+            comp("1", "Header", "0", "Abortion Services"),
+            comp("2", "Speaker", "2", "Mr Speaker:", "", "45"),
+            comp("3", "Spoken Text", "-1", "I call the Minister.", "2"),
+            comp("4", "Speaker", "2", "Mr Kennedy (The Minister for Regional Development):", "", "55"),
+            comp("5", "Spoken Text", "-1", "Abortion is not a matter for my Department.", "4"),
+            comp("6", "Speaker", "2", "Mr Deputy Speaker:", "", "46"),
+            comp("7", "Spoken Text", "-1", "Order.", "6"),
+            comp("8", "Speaker (MinisterAndName)", "2", "Mrs Foster (The Minister of Finance):", "", "60"),
+            comp("9", "Spoken Text", "-1", "Abortion again.", "8"),
+            comp("10", "Speaker (Special)", "2", "Some Members:", ""),
+            comp("11", "Spoken Text", "-1", "Hear, hear.", "10"),
+        ]}}
+        got = ns.speeches_of(ni_hansard.parse_sitting(old, None))
+        self.assertEqual([(k, p) for k, p, *_ in got], [("nis4", "55"), ("nis8", "60")])
+
+    def test_empty_old_reads_and_redo_before_are_read_again(self):
+        tmp = tempfile.mkdtemp()
+        dbp = os.path.join(tmp, "s.db")
+        conn = db.init_db(db.connect(dbp))
+        conn.execute("INSERT INTO ni_speech_reads (dated, speeches, ours, read_on) "
+                     "VALUES ('2013-01-14', 0, 0, '2026-11-27')")
+        conn.commit()
+        conn.close()
+        client = Client()
+        patch = mock.patch.object(ns, "HttpClient", lambda raw_dir: client)
+        patch.start()
+        self.addCleanup(patch.stop)
+        ns.main(["--since", "2012-09-01", "--db", dbp, "--raw-dir", tmp])
+        self.assertEqual(len(client.urls), 2)             # the list, then the empty day again
+        ns.main(["--since", "2012-09-01", "--db", dbp, "--raw-dir", tmp])
+        self.assertEqual(len(client.urls), 3)             # read now: the list only
+        ns.main(["--since", "2012-09-01", "--db", dbp, "--raw-dir", tmp, "--redo-before", "9999-01-01"])
+        self.assertEqual(len(client.urls), 5)
+
 
 if __name__ == "__main__":
     unittest.main()

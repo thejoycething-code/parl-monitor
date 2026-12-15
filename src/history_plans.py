@@ -1302,6 +1302,11 @@ SPEECHES.append(
                                                    "--budget-seconds", B], 670)
          # 14 December 2026 (UK gaps thread): January 2010 to 9 September 2012 from the
          # Assembly's own archived Official Reports (HTML to 2011, PDFs for 2012).
+         # 15 December 2026: the old plain "Speaker" format (141 sittings of Sep 2012 to
+         # Jul 2014 read as empty) and ministers' answers, read again from the raw archive.
+         + (Period("since-2012-r2", "2012-09-10", "2026-12-15",
+                   ("tools/ni_speeches.py", "--since", "2012-09-01", "--until", "2026-12-15",
+                    "--redo-before", "2026-12-15", "--budget-seconds", B), 670),)
          + (Period("archive-2010", "2010-01-01", "2012-09-09",
                    ("tools/ni_speeches_archive.py", "--since", "2010-01-01", "--budget-seconds", B),
                    330),),
