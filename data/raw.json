@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 563004001,
+      "bytes": 563138062,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6736,6 +6736,7 @@
         "member-intel",
         "member-service",
         "mx-senate",
+        "ni-speeches",
         "pa-rollcalls",
         "pe-chamber",
         "prov-nt",
@@ -6755,11 +6756,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 15458,
-      "parts": 4,
+      "files": 15461,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-15T06:38:14Z",
-      "sha256": "366aad13ebd282f37186f07dc0816c99efb1353134e16fa0c203b48ada698b17"
+      "published_utc": "2026-12-15T06:41:38Z",
+      "sha256": "028dd86db968a0bb76e2e8b448514ace85bfad200b5c16f4ccfb26675e7e1e7a"
     },
     "captions": {
       "bytes": 2035476,
