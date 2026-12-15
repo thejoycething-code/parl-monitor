@@ -20,6 +20,9 @@
 #                      (669 in Jan-Mar 2012, 13 on our ground)
 #     COURTS_HR_YEARS  Croatia's years, a year a read with no issue cap (default
 #                      2010-2025; empty to skip): Narodne novine, 81 decisions in 2015
+#     COURTS_IT      1 to read Italy's Corte costituzionale from its open data
+#                    (tools/it_court_od.py: 4,723 pronunce since 2010, 186 on our
+#                    ground in a dry run; default 1, empty to skip)
 #     COURTS_AT_YEARS  Austria's years, a half-year a read (default 2010-2026;
 #                      empty to skip)
 #
@@ -53,6 +56,14 @@ for y in ${COURTS_AT_YEARS-$(seq 2010 2026)}; do
     esac
   done
 done
+if [ -n "${COURTS_IT-1}" ]; then
+  python3 tools/it_court_od.py --since "${COURTS_SINCE:-2010-01-01}"
+  case $? in
+    0) ;;
+    3) echo "  [gap] it-courts open data: gaps recorded; publishing what it stored." ;;
+    *) echo "  [gap] it-courts open data failed"; rc=1 ;;
+  esac
+fi
 for y in ${COURTS_NL_YEARS-$(seq 2010 2026)}; do
   for q in "01-01 03-31" "04-01 06-30" "07-01 09-30" "10-01 12-31"; do
     set -- $q
