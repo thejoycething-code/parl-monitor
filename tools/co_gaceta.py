@@ -89,6 +89,11 @@ MAX_PDF = 220 * 1024 * 1024      # the largest seen was 130 MB (Gaceta 815 of 20
 # from about September on (2024 ran to 2,269) and every later year in full.
 START = {2024: 1500}
 FIRST_YEAR = 2024
+# The Cámara's votes are in no open data at all, so its actas are read from
+# whatever year the speeches walk (tools/co_chamber.py --term) has classified,
+# back to 2018 (15 December 2026: 90 Cámara actas of 2022-23 sat classified
+# and never read). The Senate's stay from FIRST_YEAR: ucmr-52df holds them.
+CAMARA_FIRST_YEAR = 2018
 COVERED_UNTIL = "2024-09-25"     # ucmr-52df's last sitting: up to here it may hold a vote already
 MISS_RUN = 25                    # consecutive 404s that mean "the year ends here (for now)"
 BUDGET_S = 600
@@ -942,12 +947,19 @@ def reread_archived(conn, client, today, budget, log=print):
 def owed(conn, camara=False):
     """(year, number, kind) of the issues still to read: Senate actas, and
     Cámara actas when Tesseract is here to read their registers. Issues before
-    FIRST_YEAR are in the ledger for their speeches only (tools/co_chamber.py
-    --term): their votes are not read."""
-    kinds = "('senado_acta', 'camara_acta')" if camara else "('senado_acta')"
-    return [tuple(r) for r in conn.execute(
-        "SELECT year, number, kind FROM co_gacetas WHERE kind IN {0} AND read_at IS NULL "
-        "AND year >= ? ORDER BY year, number".format(kinds), (FIRST_YEAR,))]
+    FIRST_YEAR are in the ledger for their speeches (tools/co_chamber.py
+    --term): their Senate votes are not read (the open data has them), their
+    Cámara votes are, back to CAMARA_FIRST_YEAR."""
+    if camara:
+        rows = conn.execute(
+            "SELECT year, number, kind FROM co_gacetas WHERE read_at IS NULL AND "
+            "((kind='senado_acta' AND year >= ?) OR (kind='camara_acta' AND year >= ?)) "
+            "ORDER BY year, number", (FIRST_YEAR, CAMARA_FIRST_YEAR))
+    else:
+        rows = conn.execute(
+            "SELECT year, number, kind FROM co_gacetas WHERE kind='senado_acta' AND read_at IS NULL "
+            "AND year >= ? ORDER BY year, number", (FIRST_YEAR,))
+    return [tuple(r) for r in rows]
 
 
 def ocr_ready():
