@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8963883008,
+  "bytes": 8964067328,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1800910425,
-  "manifest_sha256": "8e3a2dd9ac70be501edc079b7e099feea4ae2e84181e03dbbac99a52faaa44d6",
+  "gz_total_bytes": 1800943271,
+  "manifest_sha256": "3b1030ea93c30984360841e94989cbc7038a1053bbf70536ae824d034bb18980",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-15T20:21:15Z",
-  "sha256": "bb0b0ec23c7c6d0f1f22659e9e16bd49eb39f1273655d7f6ac9944a18ce234e2",
+  "published_utc": "2026-12-15T20:29:11Z",
+  "sha256": "d74ce9b55fa5bd6e2189372a183a1da434d9863f57ad5e890c1202e7cf132848",
   "shards": {
     "ar": {
       "asset": "store-ar-8d29ae80634fe2e9.db.gz",
@@ -152,11 +152,11 @@
       "sha256": "60bbff81a7031f80e63b4547b029806993eac83fdf69366cb5043d7c92a0fa57"
     },
     "esr": {
-      "asset": "store-esr-3309507b066d58a6.db.gz",
-      "bytes": 105943040,
-      "gz_bytes": 33403026,
-      "gz_sha256": "3309507b066d58a6cb866f81a2b795c8e7255d9b9643f0e0640851cb50f1b9da",
-      "sha256": "932eb2b77be01870a2a5d4ed7898ae9e782bcbdfc5a1354a52dc4ba06772b566"
+      "asset": "store-esr-fc991da043f7e4c9.db.gz",
+      "bytes": 106094592,
+      "gz_bytes": 33433969,
+      "gz_sha256": "fc991da043f7e4c979b5479608f0217dcb7412ed21f5854b6b01ccc5f9877336",
+      "sha256": "004ad4941d22848b96f95918e6afcba68142dc02d504c8776fbc2a023b3485cc"
     },
     "eu": {
       "asset": "store-eu-a37b468982b875a8.db.gz",
@@ -194,11 +194,11 @@
       "sha256": "0583f648371e926213a4bfe5d25c710477baea6e28370f5f75c6bbce46674d66"
     },
     "hu": {
-      "asset": "store-hu-e4da64a68937410d.db.gz",
-      "bytes": 1106038784,
-      "gz_bytes": 171948440,
-      "gz_sha256": "e4da64a68937410d8cfb0f59111291c832a81573d8c49063be79b97f20f8a3d6",
-      "sha256": "4c8622e82182c1fa12fca329fce6f5c127c12ecc24a58fa59cb00c4b4adf8b0f"
+      "asset": "store-hu-1f702191a9d7b676.db.gz",
+      "bytes": 1106063360,
+      "gz_bytes": 171950032,
+      "gz_sha256": "1f702191a9d7b676d2f33fabde88a2540d4ebe2ba66d5444cbbefb91c5eeec1b",
+      "sha256": "23cfca0370c096e1daf1a9be07ee269f6d849db0dafcfe9184224ce73cbeefe9"
     },
     "ie": {
       "asset": "store-ie-843423d78e3a2070.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "f3197226979379584085bf0b9b3ae17341488bca23a1578b797047f54ca5cf22"
     },
     "runs": {
-      "asset": "store-runs-e0893617d7a32e0e.db.gz",
-      "bytes": 188416,
-      "gz_bytes": 59873,
-      "gz_sha256": "e0893617d7a32e0e992aad8d1c36d96dc2a962b64995aeacb73490196d854dd3",
-      "sha256": "87069d3b447933ae1ce63e06f3ce9f8c032dd48afd6dcae9642d8051839f0a49"
+      "asset": "store-runs-dd58f628dd4a7868.db.gz",
+      "bytes": 196608,
+      "gz_bytes": 60184,
+      "gz_sha256": "dd58f628dd4a786819d96f2f225c3e12471a526d76f0fde44290708bb528baef",
+      "sha256": "30010292715b32577444d79338d14db3dc9570fbf975aaf9eb914fb8d4d50da9"
     },
     "sk": {
       "asset": "store-sk-c6b9f167b90d2a5e.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "fe9524521ad422d9f71770e4af57687332a92c2c95ecd05c190d40ff3485d0e2",
+  "store_sha": "f7868882a255b9f6f348ffe8960e581c4686e63a39c37f0b99be481bd2469c54",
   "tables": {
-    "_delta_applied": 1346,
+    "_delta_applied": 1350,
     "ad_spend": 1569,
     "amendment_text": 124286,
     "amendment_text_tries": 10001,
@@ -646,7 +646,7 @@
     "esr_bills": 4240,
     "esr_laws": 33,
     "esr_members": 1395,
-    "esr_questions": 5645,
+    "esr_questions": 5925,
     "esr_reads": 24,
     "esr_record_reads": 3341,
     "esr_speeches": 13905,
@@ -741,6 +741,8 @@
     "hu_members": 912,
     "hu_paper_events": 12735,
     "hu_papers": 1336,
+    "hu_past_paper_months": 0,
+    "hu_past_papers": 0,
     "hu_record_reads": 81739,
     "hu_rulings": 195,
     "hu_sittings": 246,
