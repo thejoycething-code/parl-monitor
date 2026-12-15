@@ -2303,8 +2303,9 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
             heard_as.update({(n,) + t[:2]: t[2] for t in mine})
             name = who
         party = next((PARTY_US.get(m["party"], m["party"]) for m in roster if m["name"] == name), "")
-    if room and (cc in uc.CA or cc in uc.TUBE) and turns and not given:
-        sure = [t for t in turns if uc.opens(t[2], t[3][0])]
+    if room and turns and not given:
+        strict = cc in uc.CA or cc in uc.TUBE
+        sure = [t for t in turns if not uc.in_roll(t[2], t[3][0]) and (not strict or uc.opens(t[2], t[3][0]))]
         if not sure:
             raise ValueError("%s is named in %s at %s, but I can't tell from the words that they were given the floor. "
                              "Send the times of the one you want (\"from 1:02:10 to 1:05:00\")." % (name, label, ", ".join(

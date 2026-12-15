@@ -385,6 +385,7 @@ class OnYouTube(unittest.TestCase):
                 ("us-ks-house", "House Committee on K-12 Education Budget 03/17/2026", "House Committee on K-12 Education Budget"),
                 ("us-ky-house", "2026 RS House Impeachment Committee (2-26-26) - Part 2", "House Impeachment Committee"),
                 ("us-nv-sen", "5/22/2025 - Senate Committee on Commerce and Labor", "Senate Committee on Commerce and Labor"),
+                ("us-nv-asm", "5/23/2025 - Assembly Committee on Ways and Means, Pt. 2", "Assembly Committee on Ways and Means"),
                 ("us-hi-house", "JHA Public Hearing - Tue Mar 3, 2026 @ 2:00 PM HST", "Judiciary and Hawaiian Affairs"),
                 ("us-ms-house", "Judiciary, Division A - Room 409, 3 February, 2026; 2:00 P.M.", "Judiciary, Division A"),
                 ("us-ga-house", "Judiciary Non-Civil 3.5.26 (Part 2)", "Judiciary Non-Civil"),
@@ -397,13 +398,15 @@ class OnYouTube(unittest.TestCase):
         from unittest import mock
         from src import es_youtube as yt
         shown = [("a" * 11, "House Chamber Proceedings 03/17/2026"), ("b" * 11, "House Committee on Judiciary 03/17/2026"),
-                 ("c" * 11, "Senate Committee on Judiciary 03/17/2026"), ("d" * 11, "House Committee on Judiciary 03/16/2026")]
+                 ("c" * 11, "Senate Committee on Judiciary 03/17/2026"),
+                 ("h" * 11, "House Chamber - Tue Mar 17, 2026 - Day 14"), ("d" * 11, "House Committee on Judiciary 03/16/2026")]
         with mock.patch.object(yt, "listing", lambda *_a: shown), \
                 mock.patch.object(yt, "captions", lambda *_a: [(1.0, "Representative"), (2.0, "Osman.")]):
             where, _k, parts = uc.sitting("us-ks-house", self.DAY, "in the Kansas House Judiciary committee")
             url = "https://www.youtube.com/watch?v=" + "b" * 11
             self.assertEqual((where, [p[0] for p in parts]), ("Kansas House Committee on Judiciary", [url]))
             self.assertEqual(uc.CAPTIONED.pop(url)[0][1], "Representative")
+            self.assertEqual(len(uc.listing("us-ks-house", self.DAY, None)), 2)
         with mock.patch.object(yt, "listing", lambda *_a: shown), mock.patch.object(yt, "captions", mock.Mock(side_effect=OSError)):
             uc.sitting("us-ks-house", self.DAY, "in the Kansas House Judiciary committee")
             self.assertNotIn(url, uc.CAPTIONED)                 # refused: the Mini hears it
@@ -415,7 +418,7 @@ class OnYouTube(unittest.TestCase):
         shown = [("e" * 11, "SD House of Representatives | 2026-03-03"), ("f" * 11, "Senate Judiciary | 2026-03-03"),
                  ("g" * 11, "Judiciary, Division A - Room 409, 3 March, 2026; 2:00 P.M.")]
         with mock.patch.object(yt, "listing", lambda *_a: shown):
-            self.assertEqual([t for t, _f in uc.listing("us-sd-sen", datetime.date(2026, 3, 3), None)][1:],
+            self.assertEqual([t for t, _f in uc.listing("us-sd-sen", datetime.date(2026, 3, 3), None)],
                              ["Senate Judiciary", "Judiciary, Division A"])
 
     def test_a_surname_in_both_chambers_is_read_in_the_committees_own(self):
@@ -424,6 +427,18 @@ class OnYouTube(unittest.TestCase):
         self.assertEqual(read("us-ga-sen", "Georgia Senate Committee on Rules", "Jaha Howard"), ["Jaha Howard"])
         self.assertEqual(len(read("us-ga-sen", "Georgia Senate Committee on Rules", "Karlton Howard")), 2)
         self.assertEqual(len(read("us-ky-sen", "Kentucky Interim Joint Committee on Education", "Jaha Howard")), 2)
+
+    def test_the_end_of_a_roll_is_not_a_turn(self):
+        roll = words("Representative Garrett. Aye. Representative Kila. Aye. Representative Olds. Aye. Representative Souza. Aye. "
+                     "Thank you, chair. Recommendation's adopted. " + "Next bill is House Bill 1778 today " * 8)
+        at = next(t for t, w in roll if w == "Thank")
+        self.assertTrue(uc.in_roll(roll, at))
+        slow = [(t * 5, w) for t, w in roll]
+        self.assertTrue(uc.in_roll(slow, at * 5))
+        explained = words("Senator Gallin? Aye. Senator Hathaway? Aye. Senator Schiff? Aye. Senator Sundareshan? Mr. Chair, explain.")
+        self.assertFalse(uc.in_roll(explained, next(t for t, w in explained if w == "Mr.")))
+        asked = words("That is how it works. Representative Souza. Thank you, chair. My question is about the fiscal note. " * 2)
+        self.assertFalse(uc.in_roll(asked, next(t for t, w in asked if w == "Thank")))
 
     def test_mississippis_chamber_is_told_by_its_titles(self):
         self.assertEqual(uc.sat_as(words("Senator Barrett. Senator Hopson. Thank you, Senator. The Representative is here.")), "senate")

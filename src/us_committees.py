@@ -65,7 +65,7 @@ TUBE = {"us-mi-house": "Michigan House", "us-ks-house": "Kansas House", "us-ks-s
         "us-wy-house": "Wyoming House", "us-wy-sen": "Wyoming Senate"}
 ELSEWHERE.update(TUBE)
 TUBE_DEPTH = (600, 2000)        # the newest videos first, then further back
-TUBE_FLOOR = re.compile(r"\b(?:house|senate|assembly|legislative|floor|joint) session\b|\bchamber proceedings\b|\bfloor\b|live ?stream", re.I)
+TUBE_FLOOR = re.compile(r"\b(?:house|senate|assembly|legislative|floor|joint) session\b|\b(?:house|senate|assembly) chamber\b|^SD (?:Senate|House of Representatives)\b|\bfloor\b|live ?stream", re.I)
 HI_CODES = {"AGR": "Agriculture and Food Systems", "CPC": "Consumer Protection and Commerce", "EDN": "Education",
             "ECD": "Economic Development and Technology", "EEP": "Energy and Environmental Protection", "FIN": "Finance",
             "HED": "Higher Education", "HLT": "Health", "HSG": "Housing", "HSH": "Human Services and Homelessness",
@@ -232,6 +232,15 @@ def _clean(words):
     return out
 
 
+def in_roll(words, at):
+    """Whether the call before a turn is the last of a roll: "Representative Olds. Aye. Representative Souza. Aye. Thank
+    you, chair. Recommendation's adopted" was cut as Souza's speech (Hawaii, 12 February 2026; Connecticut the same).
+    The member's answer comes just before it: "Senator Sundareshan? Mr. Chair, explain" (Arizona) is a turn."""
+    from src import us_mt_turns as mt
+    before = [re.sub(r"\W", "", w).lower() for t, w in words if at - 40 <= t < at - 0.001]
+    return bool(before) and before[-1] in mt.ROLL | {"i", "hi", "ay", "yeah"} and sum(w in mt.TITLES for w in before) >= 3
+
+
 def sat_as(words):
     """"senate" | "house" | "" by how the members are addressed: Mississippi's titles don't say whose committee it was,
     and its Senate's "Senator Barrett" was nearly cut as the House's Shane Barnett (3 February 2026)."""
@@ -370,7 +379,7 @@ def tube_title(cc, title):
     t = re.sub(r"\b\d{4}-\d\d-\d\d\b|\(?\b\d{1,2}([./-])\d{1,2}\1\d{2,4}\b\)?", " ", title)
     t = re.sub(r"\b(?:(?:mon|tue|wed|thu|fri|sat|sun)\w*,? )?(?:%s)\w*\.? \d{1,2},? \d{4}|\b\d{1,2} (?:%s)\w*,? \d{4}"
                % (("jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec",) * 2), " ", t, flags=re.I)
-    t = re.sub(r"@?\s*\b\d{1,2}:\d\d\s*(?:[ap]\.?m\b\.?)?(?:\s*HST|/?[CM]T)?|-?\s*\broom \w+\b|\(?\bpart \d+\)?|\b\d{4} RS\b"
+    t = re.sub(r"@?\s*\b\d{1,2}:\d\d\s*(?:[ap]\.?m\b\.?)?(?:\s*HST|/?[CM]T)?|-?\s*\broom \w+\b|\(?\bp(?:art|t\.?) \d+\)?|\b\d{4} RS\b"
                r"|\bpublic hearing\b|\bupon adjournment.*$", " ", t, flags=re.I)
     t = re.sub(r"\(\s*\)?|[|;@]|\[\w+\]|^\s*Senate of Virginia:|\bon\s+(?=\[|$)", " ", t)
     if cc.startswith("us-hi-"):
@@ -405,7 +414,7 @@ def _tube(cc, day):
         if words:
             CAPTIONED[url] = _ca_words(words, 0.0) if cc.startswith("us-nv-") else words    # "Assemblywoman Cohen"
         return url, None
-    part = lambda t: int((re.search(r"\bpart (\d+)", t, re.I) or [0, 1])[1])
+    part = lambda t: int((re.search(r"\bp(?:art|t\.?) (\d+)", t, re.I) or [0, 1])[1])
     return [(tube_title(cc, t), lambda v=v: find(v)) for v, t in sorted(got, key=lambda g: part(g[1])) if not TUBE_FLOOR.search(t)]
 
 
@@ -517,6 +526,7 @@ def plain(title):
     """The committee's name without the archive's additions: "WV Senate Judiciary Committee in Session",
     "House Judiciary [Mar 04, 2026 - Upon Adjournment]", "... (Part II)", "... 03/04/2025 3:00 PM"."""
     t = re.sub(r"\[[^\]]*\]|\((?:Part|Day)[^)]*\)|\s-\s*Room \w+\s*$|:?\s*\d{1,2}[/-]\d{1,2}[/-]\d{4}.*$", " ", title)
+    t = re.sub(r"\s+-\s*\d\w\w meeting\s*$", "", t, flags=re.I)
     t = re.sub(r"^\s*WV\s+|\s+in session\s*$|\s+meeting\s*$|(?:\s+public)?\s+hearing\s*$", " ", t, flags=re.I)
     t = re.sub(r"\bcommittee on\b", "Committee on", t, flags=re.I)
     return re.sub(r"\s+", " ", t).strip(" -:,")
