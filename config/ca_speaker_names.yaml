@@ -1,0 +1,106 @@
+# Federal speakers whose printed name the rosters do not resolve: a member the
+# record prints another way, and the ministers who answered in the Senate, where
+# only the opening line gives the full name. Each is one person, read from the
+# record named. Used by src/ca_speaker_names.py, and only on speeches that have
+# no member: nothing already attributed is touched. 15 December 2026.
+#
+#   label       regular expression on the printed speaker
+#   person_id   the member's id in ca_members or ca_senators
+#   chamber     senate, or left out for the House and its committees
+#   from, to    the days it holds for; left out when the name is the person's own
+#   why         what was read
+speakers:
+  - label: '^(Mr\. )?Rhéal Fortin\b'
+    person_id: "88605"
+    why: >-
+      The Commons roster prints Rhéal Éloi Fortin (Rivière-du-Nord, Bloc Québécois);
+      committee evidence prints "Mr. Rhéal Fortin (Rivière-du-Nord, BQ)".
+  - label: '^(Ms\. |Mrs\. )?Rachael Harder\b'
+    person_id: "89200"
+    why: >-
+      Committee evidence prints "Ms. Rachael Harder (Lethbridge, CPC)"; the roster's
+      member for Lethbridge is Rachael Thomas, the name she has sat under since
+      2021. House Hansard already files her under this id.
+  - label: '^(Ms\. )?Pam Goldsmith-Jones\b'
+    person_id: "89370"
+    why: >-
+      Hansard prints Pam and Pamela Goldsmith-Jones for one seat, West Vancouver -
+      Sunshine Coast - Sea to Sky Country; the roster has Pamela.
+  - label: '^Hon\. Judy Sgro\b'
+    person_id: "1787"
+    why: >-
+      The roster prints Judy A. Sgro, the only Sgro; the evidence prints "Hon. Judy
+      Sgro (York West, Lib.)", her seat before Humber River - Black Creek.
+  - label: '^Senator D\. M\. Wells$'
+    person_id: "senator-3568"
+    chamber: senate
+    why: >-
+      Two senators Wells have sat together since 2024, David M. and Kristopher; the
+      evidence prints "Senator K. Wells" for the other.
+  - label: '^Senator White$'
+    person_id: "senator-3561"
+    chamber: senate
+    from: 2012-01-01
+    to: 2022-10-02
+    why: >-
+      Vernon White, who sat on Legal and Constitutional Affairs. The other senator
+      White, Judy A., was appointed in July 2023, after every speech here.
+  - label: '^Dr\. Philpott$'
+    person_id: "88835"
+    chamber: senate
+    from: 2016-06-01
+    to: 2016-06-01
+    why: >-
+      The Senate's Debates of the day: "Honourable Jane Philpott, P.C., M.P.,
+      Minister of Health".
+      https://sencanada.ca/en/content/sen/chamber/421/debates/041db_2016-06-01-e
+  - label: '^Dr\. Philpott$'
+    person_id: "88835"
+    chamber: senate
+    from: 2016-11-23
+    to: 2016-11-23
+    why: >-
+      The Senate's Debates of the day: "Honourable Jane Philpott, the Minister of
+      Health appeared before honourable senators during Question Period".
+      https://sencanada.ca/en/content/sen/chamber/421/debates/075db_2016-11-23-e
+  - label: '^Ms\. Wilson-Raybould$'
+    person_id: "89494"
+    chamber: senate
+    from: 2016-06-01
+    to: 2016-06-01
+    why: >-
+      The Senate's Debates of the day: "Honourable Jody Wilson-Raybould, P.C.,
+      M.P.".
+      https://sencanada.ca/en/content/sen/chamber/421/debates/041db_2016-06-01-e
+  - label: '^Mr\. Lametti$'
+    person_id: "88501"
+    chamber: senate
+    from: 2023-03-08
+    to: 2023-03-08
+    why: >-
+      The Senate's Debates of the day: "Honourable David Lametti, P.C., M.P.".
+      https://sencanada.ca/en/content/sen/chamber/441/debates/104db_2023-03-08-e
+  - label: '^Mr\. Duclos$'
+    person_id: "89408"
+    chamber: senate
+    from: 2023-03-08
+    to: 2023-03-08
+    why: >-
+      The Senate's Debates of the day: "Honourable Jean-Yves Duclos, P.C., M.P.".
+      https://sencanada.ca/en/content/sen/chamber/441/debates/104db_2023-03-08-e
+  - label: '^Mr\. Holland$'
+    person_id: "25508"
+    chamber: senate
+    from: 2024-02-14
+    to: 2024-02-14
+    why: >-
+      The Senate's Debates of the day: "Honourable Mark Holland, P.C., M.P.".
+      https://sencanada.ca/en/content/sen/chamber/441/debates/179db_2024-02-14-e
+  - label: '^Mr\. Virani$'
+    person_id: "88910"
+    chamber: senate
+    from: 2024-02-14
+    to: 2024-02-14
+    why: >-
+      The Senate's Debates of the day: "Honourable Arif Virani, P.C., M.P.".
+      https://sencanada.ca/en/content/sen/chamber/441/debates/179db_2024-02-14-e
