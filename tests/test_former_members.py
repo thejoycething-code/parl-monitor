@@ -5,7 +5,7 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from src import chamber_store as cs, db, former_members as fm  # noqa: E402
+from src import db, former_members as fm  # noqa: E402
 
 
 class FormerMembersTests(unittest.TestCase):
@@ -30,7 +30,6 @@ class FormerMembersTests(unittest.TestCase):
 
     def test_fill_leaves_a_printed_party_alone(self):
         conn = db.init_db(db.connect(":memory:"))
-        cs.ensure_schema(conn, "hn") if hasattr(cs, "ensure_schema") else None
         for sid, speaker, party, role in (("1", "José Celín Discua Elvir", None, "member"), ("2", "José Celín Discua Elvir", "X", "member"),
                                           ("3", "José Celín Discua Elvir", None, "guest"), ("4", "Nadie Conocido", None, "member")):
             conn.execute("INSERT INTO hn_speeches (speech_id, speaker, party, role, date) VALUES (?,?,?,?,'2012-07-20')",
@@ -38,6 +37,16 @@ class FormerMembersTests(unittest.TestCase):
         self.assertEqual(fm.fill(conn, "hn"), 1)
         self.assertEqual([r[0] for r in conn.execute("SELECT party FROM hn_speeches ORDER BY speech_id")],
                          ["PARTIDO NACIONAL DE HONDURAS", "X", None, None])
+
+    def test_the_tool_fills_every_country(self):
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+        import speech_parties
+        conn = db.init_db(db.connect(":memory:"))
+        for cc, speaker, date in (("hn", "José Celín Discua Elvir", "2012-07-20"), ("pa", "Zulay Rodríguez Lu", "2021-02-18")):
+            conn.execute("INSERT INTO {0}_speeches (speech_id, speaker, role, date) VALUES ('1',?,'member',?)".format(cc), (speaker, date))
+        got = speech_parties.run(conn)
+        self.assertEqual({cc for cc, n in got.items() if n}, {"hn", "pa"})
+        self.assertEqual(sum(speech_parties.run(conn).values()), 0)                      # nothing left the second time
 
 
 if __name__ == "__main__":

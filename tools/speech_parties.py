@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Who spoke, on speeches already stored: the party (Bolivia, Colombia, the
+Dominican Republic, Ecuador, Guatemala, Honduras, Panama, Uruguay) and Peru's
+member, from the lists in config/ and the store's own rosters. Offline, no
+request; each collector does the same for its own country when it runs, and a
+finished backfill runs none, so jobs/history-backfill.sh calls this before it
+saves. Only blanks are filled (15 December 2026)."""
+import argparse
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import db, former_members  # noqa: E402
+
+
+def run(conn):
+    """{country: speeches filled}"""
+    import co_chamber
+    import pa_chamber
+    import pe_chamber
+    out = {cc: former_members.fill(conn, cc) for cc in former_members.countries()}
+    out["co"] = co_chamber.fill_parties(conn, co_chamber.former_members())
+    out["pa"] = pa_chamber.fill_parties(conn, pa_chamber.former_deputies())
+    out["pe"] = pe_chamber.link_stored(conn, pe_chamber.rosters(conn))
+    conn.commit()
+    return out
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    args = ap.parse_args(argv)
+    conn = db.init_db(db.connect(args.db))
+    print("speech parties: " + (", ".join("{0} {1}".format(cc, n) for cc, n in sorted(run(conn).items()) if n)
+                                or "nothing to fill"))
+    conn.close()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -36,6 +36,10 @@ def _file(path):
         return yaml.safe_load(fh) or {}
 
 
+def countries(path=PATH):
+    return sorted(_file(path))
+
+
 def load(cc, path=PATH):
     """[(first day, last day, words, party)]"""
     return [tuple(term.split("/")) + (key(name), party) for term, parties in (_file(path).get(cc) or {}).items()

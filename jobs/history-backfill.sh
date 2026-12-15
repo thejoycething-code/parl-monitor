@@ -112,6 +112,8 @@ if [ "$rc" = "3" ]; then
 fi
 # The archive before the store; both merge, never clobber. A failed publish
 # is a failure whatever the backfill said.
+# Who spoke, on speeches already stored; offline, a second or two.
+python3 tools/speech_parties.py || echo "speech parties: failed; the collection is saved all the same"
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc
