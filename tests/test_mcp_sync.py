@@ -236,6 +236,9 @@ class _Cur:
     def execute(self, sql, *a):
         self.pg.sql.append(sql)
 
+    def fetchone(self):
+        return None
+
 
 class _Pg:
     def __init__(self):
@@ -345,6 +348,79 @@ class BigTableTests(unittest.TestCase):
         pg = _Pg()
         mcp_sync.finish_table(pg, "it_votes", cols, idx, "2611220600")
         self.assertIn("ADD PRIMARY KEY", "\n".join(pg.sql))
+
+
+class ArrayFormTests(unittest.TestCase):
+    """15 December 2026: big vote tables as one row of arrays per division,
+    read back through a view with the old columns, order and types."""
+
+    def setUp(self):
+        from src import vote_intern
+        self.path = os.path.join(tempfile.mkdtemp(), "s.db")
+        c = sqlite3.connect(self.path)
+        vote_intern.ensure(c, vote_intern.IT_VOTES)
+        c.executemany("INSERT INTO it_votes VALUES (?, ?, ?, ?)", [
+            ("camera-2", "C:9", "no", "PD"), ("camera-1", "C:1", "aye", None),
+            ("camera-2", "C:1", "aye", "M5S"), ("camera-1", "C:9", "no", "PD")])
+        c.executescript("""
+            CREATE TABLE ch (division_key TEXT, person_number INTEGER, share REAL, position TEXT,
+                             PRIMARY KEY (division_key, person_number));
+            INSERT INTO ch VALUES ('d1', 7, 0.5, 'yes'), ('d1', 12, NULL, 'no'), ('d2', 7, 1.25, 'yes');
+            CREATE TABLE one (id INTEGER PRIMARY KEY, s TEXT);
+        """)
+        c.commit()
+        c.close()
+        self.store = mcp_sync.open_store(self.path)
+
+    def test_eligible_only_when_big_with_a_compound_key(self):
+        cols = mcp_sync.columns(self.store, "it_votes")
+        self.assertTrue(mcp_sync.array_eligible("it_votes", cols, mcp_sync.BIG_ROWS))
+        self.assertFalse(mcp_sync.array_eligible("it_votes", cols, mcp_sync.BIG_ROWS - 1))
+        self.assertFalse(mcp_sync.array_eligible("one", mcp_sync.columns(self.store, "one"),
+                                                 mcp_sync.BIG_ROWS))
+
+    def test_one_row_per_division_and_a_view_in_the_old_shape(self):
+        cols = mcp_sync.columns(self.store, "ch")
+        pg = _Pg()
+        self.assertEqual(mcp_sync.copy_array_table(pg, self.store, "ch", cols), 3)
+        # Two divisions: two array rows; then the dictionary.
+        self.assertEqual(pg.rows[:2], [["d1", [1, 4], [2, None], [3, 5]], ["d2", [1], [6], [3]]])
+        self.assertIn([1, "7"], pg.rows)
+        sql = "\n".join(pg.sql)
+        self.assertIn('CREATE VIEW pm."ch" AS SELECT d."division_key" AS "division_key", '
+                      'k1.k::bigint AS "person_number", k2.k::double precision AS "share", '
+                      'k3.k AS "position"', sql)
+        self.assertIn('JOIN pm."ch__keys" k1', sql)
+        self.assertIn('LEFT JOIN pm."ch__keys" k2', sql)
+
+
+@unittest.skipUnless(os.environ.get("PM_SYNC_TEST_DSN"), "PM_SYNC_TEST_DSN not set")
+class ArrayFormPostgresTests(ArrayFormTests):
+    def test_the_view_reads_exactly_the_store(self):
+        import psycopg
+        with psycopg.connect(os.environ["PM_SYNC_TEST_DSN"]) as pg:
+            for table in ("it_votes", "ch"):
+                cols = mcp_sync.columns(self.store, table)
+                mcp_sync.copy_array_table(pg, self.store, table, cols)
+                pg.commit()
+                got = pg.execute("SELECT * FROM pm.{0}".format(mcp_sync.q(table))).fetchall()
+                want = list(self.store.execute("SELECT * FROM {0}".format(mcp_sync.q(table))))
+                self.assertEqual(sorted(got, key=repr), sorted(want, key=repr))
+                self.assertIn(table, mcp_sync.array_tables(pg))
+            # Copied again (the store changed): swapped in cleanly over the view.
+            mcp_sync.copy_array_table(pg, self.store, "ch", mcp_sync.columns(self.store, "ch"))
+            pg.commit()
+            # Back to a plain table: the view and its arrays go.
+            cols = mcp_sync.columns(self.store, "ch")
+            mcp_sync.copy_table(pg, self.store, "ch", cols)
+            mcp_sync.finish_table(pg, "ch", cols, [], "t")
+            pg.commit()
+            self.assertNotIn("ch", mcp_sync.array_tables(pg))
+            self.assertIsNone(pg.execute("SELECT to_regclass('pm.ch__arr')").fetchone()[0])
+            self.assertEqual(pg.execute("SELECT count(*) FROM pm.ch").fetchone()[0], 3)
+            with pg.cursor() as cur:
+                mcp_sync.drop_rel(cur, "ch")
+                mcp_sync.drop_rel(cur, "it_votes")
 
 
 @unittest.skipUnless(os.environ.get("PM_SYNC_TEST_DSN"), "PM_SYNC_TEST_DSN not set")

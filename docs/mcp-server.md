@@ -169,6 +169,15 @@ a scratch database with `setup.sql` applied, never at the live project.
   (MIGRATE_PER_RUN), so the rewrite never floods the write-ahead log. The disk
   never shrinks by itself: Supabase right-sizes it (1.2x the database) only at
   a project upgrade.
+- Vote arrays (15 December 2026): the copy had grown to 12 GB, 7.1 GB of it
+  vote rows, where Postgres's per-row overhead dominates however the columns
+  are typed. A big table with a compound key is now stored as one row per
+  division in `pm.<table>__arr` (integer arrays into `pm.<table>__keys`), and
+  `pm.<table>` is a view that unnests it in the old columns, order and types.
+  Chile's votes went from 191 MB to 37 MB; one division reads in 4 ms, one
+  member's every vote in about 1 s. Old copies move three a night. ARRAY_SKIP
+  in tools/mcp_sync.py keeps a table in the row form if a lookup gets too slow.
+  `pm._ally_fiveca` is a view over `_fiveca` instead of a 326 MB copy.
 - `pm_auth_failures` keeps 30 days; the sync prunes it.
 - Every tool answer is framed as quoted data: a notice, then the text between
   `<<monitor-data TAG>>` markers with a random tag per answer, so quoted text
