@@ -1,11 +1,12 @@
 # Mexico: member profiles
 
-Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
+Store read 15 December 2026. 4536 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
 | (Por definir - PRI) |  | Cámara de Diputados |  |  |  |  |  |  |
 | [∗∗∗Vieyra Alamilla Marcela](vieyra-alamilla-marcela-61-n-vieyra-alamilla-marcela.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 1 area(s) (1 auto) |
+| Aarón Irízar López | PRI | Senado |  |  |  |  |  |  |
 | [Abasolo Sánchez Pedro Daniel](abasolo-sanchez-pedro-daniel-64-484.md) | PT | Cámara de Diputados | México, Circ. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Abdala Carmona Yahleel](abdala-carmona-yahleel-63-n-abdala-carmona-yahleel.md) | PRI | Cámara de Diputados |  |  | 27 |  |  | 6 area(s) (6 auto) |
 | [Abdala Dartigues Rodrigo](abdala-dartigues-rodrigo-63-n-abdala-dartigues-rodrigo.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
@@ -15,7 +16,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Abramo Masso Yerico](abramo-masso-yerico-66-64.md) | PRI | Cámara de Diputados | Coahuila, Dtto. 4 | in the source: legislature 63, 65, 66 | 16 |  |  |  |
 | [Abreu Artiñano Rocío Adriana](abreu-artinano-rocio-adriana-62-n-abreu-artinano-rocio-adriana.md) | PRI | Cámara de Diputados |  |  | 16 |  |  |  |
 | [Abreu Artiñano Rocío Adriana](abreu-artinano-rocio-adriana-66-391.md) | MORENA | Cámara de Diputados | Campeche, Circ. 3 | in the source: legislature 62, 66 | 16 |  |  |  |
-| [Aceves García Norma Angélica](aceves-garcia-norma-angelica-65-473.md) | PRI | Cámara de Diputados | Hidalgo, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Aceves García Norma Angélica](aceves-garcia-norma-angelica-65-473.md) | PRI | Cámara de Diputados | Hidalgo, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Aceves Pastrana Patricia Elena](aceves-pastrana-patricia-elena-63-n-aceves-pastrana-patricia-elena.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Aceves Sánchez Erandi Alejandro](aceves-sanchez-erandi-alejandro-65-577.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 3 |  | 1 |  |  |  |
 | [Aceves y del Olmo Carlos Humberto](aceves-y-del-olmo-carlos-humberto-62-n-aceves-y-del-olmo-carlos-humberto.md) | PRI | Cámara de Diputados |  |  | 17 |  |  |  |
@@ -34,13 +35,16 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Adabache Reyes Ma. Guadalupe](adabache-reyes-ma-guadalupe-64-857.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
 | [Adame Alemán Juan Pablo](adame-aleman-juan-pablo-62-n-adame-aleman-juan-pablo.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Adame Castillo Marco Antonio](adame-castillo-marco-antonio-64-423.md) | PAN | Cámara de Diputados | Morelos, Circ. 4 |  | 39 |  |  | 2 area(s) (2 auto) |
-| [Adams Pereyra Olga Zulema](adams-pereyra-olga-zulema-65-329.md) | MC | Cámara de Diputados | Baja California, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Adams Pereyra Olga Zulema](adams-pereyra-olga-zulema-65-329.md) | MC | Cámara de Diputados | Baja California, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Adán Abellaneda José](adan-abellaneda-jose-62-n-adan-abellaneda-jose.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
 | Adán Augusto López Hernández | Morena | Senado |  |  |  |  |  |  |
-| Adolfo Gómez Hernández | Morena | Senado |  |  |  |  |  |  |
-| Adriana Guadalupe Jurado Valadez | PAN | Senado |  |  |  |  |  |  |
+| Adolfo Gómez Hernández | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
+| Adolfo Romero Lainas | PRD | Senado |  |  |  |  |  |  |
+| Adriana Dávila Fernández | PAN | Senado |  |  |  |  |  |  |
+| Adriana Guadalupe Jurado Valadez | PAN | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
+| Adriana Loaiza Garzón | PAN | Senado |  |  |  |  |  |  |
 | Adriana Manzanilla Fojaco | Morena | Senado |  |  |  |  |  |  |
-| [Aguado Romero Paulina](aguado-romero-paulina-65-347.md) | MC | Cámara de Diputados | Querétaro, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Aguado Romero Paulina](aguado-romero-paulina-65-347.md) | MC | Cámara de Diputados | Querétaro, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Aguas Atlahua Benito](aguas-atlahua-benito-66-289.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 1 |  |  |  |
 | [Aguayo López Miguel Ángel](aguayo-lopez-miguel-angel-62-n-aguayo-lopez-miguel-angel.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Agüero Tovar José Manuel](aguero-tovar-jose-manuel-61-n-aguero-tovar-jose-manuel.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
@@ -51,7 +55,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Aguilar Castillo Heriberto Marcelo](aguilar-castillo-heriberto-marcelo-65-250.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
 | [Aguilar Castillo Ricardo](aguilar-castillo-ricardo-64-126.md) | PRI | Cámara de Diputados | México, Dtto. 1 |  | 39 |  |  |  |
 | [Aguilar Castillo Ricardo](aguilar-castillo-ricardo-65-468.md) | PRI | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  |  |
-| [Aguilar Cifuentes Yeimi Yazmín](aguilar-cifuentes-yeimi-yazmin-65-20.md) | PRI | Cámara de Diputados | Chiapas, Dtto. 5 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Aguilar Cifuentes Yeimi Yazmín](aguilar-cifuentes-yeimi-yazmin-65-20.md) | PRI | Cámara de Diputados | Chiapas, Dtto. 5 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Aguilar Coronado Marco Humberto](aguilar-coronado-marco-humberto-65-218.md) | PAN | Cámara de Diputados | Puebla, Dtto. 10 |  | 67 |  |  | 1 area(s) (1 auto) |
 | [Aguilar Espinosa Victor Gilberto](aguilar-espinosa-victor-gilberto-64-732.md) |  | Cámara de Diputados |  |  | 11 |  |  |  |
 | [Aguilar Gil Lilia](aguilar-gil-lilia-62-n-aguilar-gil-lilia.md) | PT | Cámara de Diputados |  |  | 17 |  |  |  |
@@ -64,7 +68,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Aguilar López José Alejandro](aguilar-lopez-jose-alejandro-66-269.md) | PT | Cámara de Diputados | Tlaxcala, Dtto. 1 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Aguilar López María Mercedes](aguilar-lopez-maria-mercedes-63-n-aguilar-lopez-maria-mercedes.md) | PAN | Cámara de Diputados |  |  | 22 |  |  | 2 area(s) (2 auto) |
 | [Aguilar Molina Leticia Arlett](aguilar-molina-leticia-arlett-64-57.md) | ENCUENTRO | Cámara de Diputados | Chiapas, Dtto. 9 |  | 39 |  |  | 2 area(s) (2 auto) |
-| [Aguilar Piña Kevin Angelo](aguilar-pina-kevin-angelo-65-235.md) | PVEM | Cámara de Diputados | San Luis Potosí, Dtto. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Aguilar Piña Kevin Angelo](aguilar-pina-kevin-angelo-65-235.md) | PVEM | Cámara de Diputados | San Luis Potosí, Dtto. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Aguilar Robles David](aguilar-robles-david-63-n-aguilar-robles-david.md) | PRI | Cámara de Diputados |  |  | 31 |  |  | 5 area(s) (5 auto) |
 | [Aguilar Rodríguez Aurora de la Luz](aguilar-rodriguez-aurora-de-la-luz-62-n-aguilar-rodriguez-aurora-de-la-luz.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Aguilar Vázquez Adriana](aguilar-vazquez-adriana-64-370.md) |  | Cámara de Diputados |  |  | 15 |  |  | 3 area(s) (3 auto) |
@@ -81,7 +85,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Aguirre Gallardo José Javier](aguirre-gallardo-jose-javier-64-871.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Aguirre Gallardo José Javier](aguirre-gallardo-jose-javier-66-89.md) | MORENA | Cámara de Diputados | Guanajuato, Dtto. 15 | in the source: legislature 64, 66 | 16 |  |  |  |
 | [Aguirre Herrera Ángel](aguirre-herrera-angel-61-n-aguirre-herrera-angel.md) | PRI | Cámara de Diputados |  |  | 13 |  |  |  |
-| [Aguirre Maldonado Ma. De Jesús](aguirre-maldonado-ma-de-jesus-65-194.md) | PRI | Cámara de Diputados | Nuevo León, Dtto. 8 |  | 63 |  |  | 1 area(s) (1 auto) |
+| [Aguirre Maldonado Ma. De Jesús](aguirre-maldonado-ma-de-jesus-65-194.md) | PRI | Cámara de Diputados | Nuevo León, Dtto. 8 |  | 63 |  |  | 3 area(s) (3 auto) |
 | [Aguirre Maldonado María de Jesús](aguirre-maldonado-maria-de-jesus-61-n-aguirre-maldonado-maria-de-jesus.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Aguirre Romero Andrés](aguirre-romero-andres-61-n-aguirre-romero-andres.md) | PRI | Cámara de Diputados |  |  | 17 |  |  |  |
 | [Aguirre Romero Andrés](aguirre-romero-andres-63-n-aguirre-romero-andres.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
@@ -89,8 +93,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Agundis Estrada María Verónica](agundis-estrada-maria-veronica-63-n-agundis-estrada-maria-veronica.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Agúndiz Pérez Laura Viviana](agundiz-perez-laura-viviana-61-n-agundiz-perez-laura-viviana.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
 | Agustín Dorantes Lámbarri | PAN | Senado |  |  |  |  |  |  |
-| [Ahedo Bárcenas Laura Patricia](ahedo-barcenas-laura-patricia-65-502.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
+| [Ahedo Bárcenas Laura Patricia](ahedo-barcenas-laura-patricia-65-502.md) |  | Cámara de Diputados |  |  | 9 |  |  | 2 area(s) (2 auto) |
 | [Ahued Bardahuil Ricardo](ahued-bardahuil-ricardo-61-n-ahued-bardahuil-ricardo.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
+| Ainara Rementería Coello | PRI | Senado |  |  |  |  |  |  |
 | [Alanís Pedraza Ángel II](alanis-pedraza-angel-ii-63-n-alanis-pedraza-angel-ii.md) | PRD | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Alatriste Cantú Adolfo](alatriste-cantu-adolfo-66-223.md) | PVEM | Cámara de Diputados | Puebla, Dtto. 16 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Alavez Ruiz Aleida](alavez-ruiz-aleida-62-n-alavez-ruiz-aleida.md) | PRD | Cámara de Diputados |  |  | 17 |  |  |  |
@@ -101,13 +106,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Alberto Anaya Gutiérrez | PT | Senado |  |  |  |  |  |  |
 | [Albores Gleason Roberto Armando](albores-gleason-roberto-armando-61-n-albores-gleason-roberto-armando.md) | PRI | Cámara de Diputados |  |  | 12 |  |  |  |
 | [Albores Gleason Roberto Armando](albores-gleason-roberto-armando-66-24.md) | PT | Cámara de Diputados | Chiapas, Dtto. 8 | in the source: legislature 61, 66 | 16 |  |  |  |
-| [Alcalá Izguerra María José](alcala-izguerra-maria-jose-65-367.md) | PVEM | Cámara de Diputados | Querétaro, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Alcalá Izguerra María José](alcala-izguerra-maria-jose-65-367.md) | PVEM | Cámara de Diputados | Querétaro, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Alcalá Padilla Abril](alcala-padilla-abril-64-113.md) | PRD01 | Cámara de Diputados | Jalisco, Dtto. 8 |  | 29 |  |  | 1 area(s) (1 auto) |
 | [Alcalá Padilla Leobardo](alcala-padilla-leobardo-62-n-alcala-padilla-leobardo.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
-| [Alcalá Ruiz Blanca Maria del Socorro](alcala-ruiz-blanca-maria-del-socorro-65-435.md) | PRI | Cámara de Diputados | Puebla, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Alcalá Ruiz Blanca Maria del Socorro](alcala-ruiz-blanca-maria-del-socorro-65-435.md) | PRI | Cámara de Diputados | Puebla, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Alcalde Luján Luisa María](alcalde-lujan-luisa-maria-62-n-alcalde-lujan-luisa-maria.md) | MC | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Alcántar Ortega Salvador](alcantar-ortega-salvador-65-533.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 5 |  | 45 |  |  | 2 area(s) (2 auto) |
-| [Alcántara Martínez Leobardo](alcantara-martinez-leobardo-65-240.md) | PT | Cámara de Diputados | Sinaloa, Dtto. 1 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Alcántar Ortega Salvador](alcantar-ortega-salvador-65-533.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 5 |  | 45 |  |  | 3 area(s) (3 auto) |
+| [Alcántara Martínez Leobardo](alcantara-martinez-leobardo-65-240.md) | PT | Cámara de Diputados | Sinaloa, Dtto. 1 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Alcántara Núñez Jesús Sergio](alcantara-nunez-jesus-sergio-64-482.md) | PRI | Cámara de Diputados | México, Circ. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Alcántara Rojas María Guadalupe](alcantara-rojas-maria-guadalupe-63-n-alcantara-rojas-maria-guadalupe.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Alcantara Rojas Maria Guadalupe](alcantara-rojas-maria-guadalupe-65-431.md) | PRI | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  |  |
@@ -124,9 +129,11 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Alejandra Lagunes Soto Ruíz | PVEM | Senado |  |  |  |  |  |  |
 | Alejandra Noemí Reynoso Sánchez | PAN | Senado |  |  |  |  |  |  |
 | Alejandra Noemí Reynoso Sánchez | PAN | Senado |  |  |  |  |  |  |
+| Alejandra Roldán Benítez | PT | Senado |  |  |  |  |  |  |
 | Alejandro Armenta Mier | Morena | Senado |  |  |  |  |  |  |
 | Alejandro Armenta Mier | Morena | Senado |  |  |  |  |  |  |
 | [Alejandro Candelaria Maximino](alejandro-candelaria-maximino-64-457.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
+| Alejandro de Jesús Encinas Rodríguez | Sin Partido | Senado |  |  |  |  |  |  |
 | Alejandro García Monroy | Morena | Senado |  |  |  |  |  |  |
 | Alejandro González Yáñez | PT | Senado |  |  |  |  |  |  |
 | Alejandro González Yáñez | PT | Senado |  |  |  |  |  |  |
@@ -149,7 +156,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Almaguer Pardo Ma. Guadalupe](almaguer-pardo-ma-guadalupe-64-238.md) | PRD01 | Cámara de Diputados | San Luis Potosí, Dtto. 6 |  | 28 |  |  | 2 area(s) (2 auto) |
 | [Almaguer Torres Felipe de Jesús](almaguer-torres-felipe-de-jesus-62-n-almaguer-torres-felipe-de-jesus.md) | PAN | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
 | [Almanza Monroy Fidel](almanza-monroy-fidel-63-n-almanza-monroy-fidel.md) | PRI | Cámara de Diputados |  |  | 31 |  |  | 5 area(s) (5 auto) |
-| [Almaraz Smer Oscar de Jesús](almaraz-smer-oscar-de-jesus-65-264.md) | PAN | Cámara de Diputados | Tamaulipas, Dtto. 5 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Almaraz Smer Oscar de Jesús](almaraz-smer-oscar-de-jesus-65-264.md) | PAN | Cámara de Diputados | Tamaulipas, Dtto. 5 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Almazán Burgos Karla Yuritzi](almazan-burgos-karla-yuritzi-64-163.md) | MORENA | Cámara de Diputados | México, Dtto. 38 |  | 39 |  |  |  |
 | [Almazán Burgos Karla Yuritzi](almazan-burgos-karla-yuritzi-65-163.md) | MORENA | Cámara de Diputados | México, Dtto. 38 |  | 67 |  |  |  |
 | [Almazán Muñoz Odette Nayeri](almazan-munoz-odette-nayeri-65-216.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 8 |  | 67 |  |  | 2 area(s) (2 auto) |
@@ -171,7 +178,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Alva y Alva Miguel](alva-y-alva-miguel-63-n-alva-y-alva-miguel.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Alvarado Arroyo Fermín Gerardo](alvarado-arroyo-fermin-gerardo-61-n-alvarado-arroyo-fermin-gerardo.md) | PRI | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
 | [Alvarado Moreno María Guillermina](alvarado-moreno-maria-guillermina-64-188.md) | MORENA | Cámara de Diputados | Nuevo León, Dtto. 2 |  | 39 |  |  | 2 area(s) (2 auto) |
-| [Alvarado Murguía Rosa Maria](alvarado-murguia-rosa-maria-65-404.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Alvarado Murguía Rosa Maria](alvarado-murguia-rosa-maria-65-404.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Alvarado Romo María del Refugio](alvarado-romo-maria-del-refugio-64-625.md) |  | Cámara de Diputados |  |  | 11 |  |  |  |
 | [Alvarado Sánchez Brenda María Izontli](alvarado-sanchez-brenda-maria-izontli-62-n-alvarado-sanchez-brenda-maria-izont.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Alvarado Varela Edith Anabel](alvarado-varela-edith-anabel-63-n-alvarado-varela-edith-anabel.md) | PRI | Cámara de Diputados |  |  | 10 |  |  | 4 area(s) (4 auto) |
@@ -179,7 +186,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Álvarez Castro Natalia Carolina](alvarez-castro-natalia-carolina-65-685.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
 | [Álvarez Cisneros Jaime](alvarez-cisneros-jaime-61-n-alvarez-cisneros-jaime.md) | CONV | Cámara de Diputados |  |  | 18 |  |  | 1 area(s) (1 auto) |
 | [Álvarez García Ivonne Liliana](alvarez-garcia-ivonne-liliana-64-359.md) | PRI | Cámara de Diputados | Nuevo León, Circ. 2 |  | 28 |  |  | 3 area(s) (3 auto) |
-| [Álvarez Hernández Daniela Soraya](alvarez-hernandez-daniela-soraya-65-32.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 4 |  | 67 |  |  | 2 area(s) (2 auto) |
+| [Álvarez Hernández Daniela Soraya](alvarez-hernandez-daniela-soraya-65-32.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Álvarez Hernández Susana Priscila](alvarez-hernandez-susana-priscila-64-613.md) |  | Cámara de Diputados |  |  | 10 |  |  |  |
 | [Álvarez López Jesús Emiliano](alvarez-lopez-jesus-emiliano-63-n-alvarez-lopez-jesus-emiliano.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Álvarez López Jesús Emiliano](alvarez-lopez-jesus-emiliano-66-539.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 1 | in the source: legislature 63, 66 | 16 |  |  |  |
@@ -203,17 +210,22 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Ambrocio Cipriano Heriberto](ambrocio-cipriano-heriberto-61-n-ambrocio-cipriano-heriberto.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Ambrocio Gachuz José Guadalupe](ambrocio-gachuz-jose-guadalupe-64-183.md) | MORENA | Cámara de Diputados | Morelos, Dtto. 5 |  | 39 |  |  |  |
 | [Ambrocio Gachuz José Guadalupe](ambrocio-gachuz-jose-guadalupe-65-183.md) | MORENA | Cámara de Diputados | Morelos, Dtto. 5 |  | 67 |  |  |  |
+| Amelia Torres López | PAN | Senado |  |  |  |  |  |  |
 | Américo Villarreal Anaya | Morena | Senado |  |  |  |  |  |  |
 | Américo Villarreal Anaya | Morena | Senado |  |  |  |  |  |  |
 | [Amezcua González Cristina](amezcua-gonzalez-cristina-65-64.md) |  | Cámara de Diputados |  |  | 52 |  |  | 2 area(s) (2 auto) |
 | [Amparano Gámez Leticia](amparano-gamez-leticia-63-n-amparano-gamez-leticia.md) | PAN | Cámara de Diputados |  |  | 31 |  |  | 6 area(s) (6 auto) |
 | Ana Francis Chiquete Elizalde | Morena | Senado |  |  |  |  |  |  |
+| Ana Gabriela Guevara Espinoza | PT | Senado |  |  |  |  |  |  |
 | Ana Karen Hernández Aceves | PT | Senado |  |  |  |  |  |  |
+| Ana Lilia Herrera Anzaldo | PRI | Senado |  |  |  |  |  |  |
 | Ana Lilia Rivera Rivera | Morena | Senado |  |  |  |  |  |  |
 | Ana Lilia Rivera Rivera | Morena | Senado |  |  |  |  |  |  |
 | Ana Lilia Rivera Rivera | Morena | Senado |  |  |  |  |  |  |
 | Ana Yusara Ramírez Salazar | PAN | Senado |  |  |  |  |  |  |
+| Anabel Acosta Islas | PRI | Senado |  |  |  |  |  |  |
 | Anabell Ávalos Zempoalteca | PRI | Senado |  |  |  |  |  |  |
+| Anastacia Guadalupe Flores Valdez | PRI | Senado |  |  |  |  |  |  |
 | [Anaya Cortés Ricardo](anaya-cortes-ricardo-62-n-anaya-cortes-ricardo.md) | PAN | Cámara de Diputados |  |  | 7 |  |  |  |
 | [Anaya Gudiño Alfredo](anaya-gudino-alfredo-62-n-anaya-gudino-alfredo.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
 | [Anaya Gutiérrez Alberto](anaya-gutierrez-alberto-62-n-anaya-gutierrez-alberto.md) | PT | Cámara de Diputados |  |  | 17 |  |  |  |
@@ -226,16 +238,21 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Anaya Orozco Alfredo](anaya-orozco-alfredo-63-n-anaya-orozco-alfredo.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Anaya Villegas Sandra](anaya-villegas-sandra-66-176.md) | MORENA | Cámara de Diputados | Morelos, Dtto. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Anda González Edith Carolina](anda-gonzalez-edith-carolina-66-804.md) | MORENA | Cámara de Diputados | Baja California, Circ. 1 | in the source: legislature 66 | 1 |  |  |  |
-| [Andazola Gómez Socorro Irma](andazola-gomez-socorro-irma-64-7.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 4 |  | 39 |  |  | 4 area(s) (4 auto) |
+| [Andazola Gómez Socorro Irma](andazola-gomez-socorro-irma-64-7.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 4 |  | 39 |  |  | 6 area(s) (6 auto) |
 | [Andazola Gómez Socorro Irma (DECESO)](andazola-gomez-socorro-irma-deceso-65-7.md) |  | Cámara de Diputados |  |  | 67 |  |  |  |
 | [Andrade Zavala Marco Antonio](andrade-zavala-marco-antonio-64-413.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Andrade Zurutuza Daniel](andrade-zurutuza-daniel-66-98.md) | MORENA | Cámara de Diputados | Hidalgo, Dtto. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | Andrea Chávez Treviño | Morena | Senado |  |  |  |  |  |  |
+| Andrea García García | PAN | Senado |  |  |  |  |  |  |
+| Ángel Benjamín Robles Montoya | PT | Senado |  |  |  |  |  |  |
 | Ángel García Yáñez | PRI | Senado |  |  |  |  |  |  |
 | Ángel García Yáñez | PRI | Senado |  |  |  |  |  |  |
 | Ángel García Yáñez | PRI | Senado |  |  |  |  |  |  |
 | [Angel Olvera José Hugo](angel-olvera-jose-hugo-63-n-angel-olvera-jose-hugo.md) | PRD | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
 | [Angeles Mendoza Julio César](angeles-mendoza-julio-cesar-64-103.md) | MORENA | Cámara de Diputados | Hidalgo, Dtto. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
+| Angélica De la Peña Gómez | PRD | Senado |  |  |  |  |  |  |
+| Angélica del Rosario Araujo Lara | PRI | Senado |  |  |  |  |  |  |
+| Angélica García Arrieta | Morena | Senado |  |  |  |  |  |  |
 | Angélica Montes Rentería | PVEM | Senado |  |  |  |  |  |  |
 | [Angulo Briceño Pablo Guillermo](angulo-briceno-pablo-guillermo-64-395.md) | PRI | Cámara de Diputados | Campeche, Circ. 3 |  | 39 |  |  |  |
 | [Angulo Briceño Pablo Guillermo](angulo-briceno-pablo-guillermo-65-387.md) | PRI | Cámara de Diputados | Campeche, Circ. 3 |  | 67 |  |  |  |
@@ -265,7 +282,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Arámbula Meléndez Mariana](arambula-melendez-mariana-63-n-arambula-melendez-mariana.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Arana Arana Jorge](arana-arana-jorge-61-n-arana-arana-jorge.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Arana Lugo Francisca Rosario](arana-lugo-francisca-rosario-62-n-arana-lugo-francisca-rosario.md) | PAN | Cámara de Diputados |  |  | 2 |  |  |  |
-| [Aranda Orozco Ana Teresa](aranda-orozco-ana-teresa-65-217.md) | PAN | Cámara de Diputados | Puebla, Dtto. 9 |  | 58 |  |  |  |
+| [Aranda Orozco Ana Teresa](aranda-orozco-ana-teresa-65-217.md) | PAN | Cámara de Diputados | Puebla, Dtto. 9 |  | 58 |  |  | 2 area(s) (2 auto) |
 | [Araujo de la Torre Elsa Patricia](araujo-de-la-torre-elsa-patricia-62-n-araujo-de-la-torre-elsa-patricia.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | Araujo Lara Angélica del Rosario | PRI | Cámara de Diputados |  |  |  |  |  |  |
 | [Arce Paniagua Óscar Martín](arce-paniagua-oscar-martin-61-n-arce-paniagua-oscar-martin.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
@@ -278,7 +295,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Arellano Guzmán Salvador](arellano-guzman-salvador-62-n-arellano-guzman-salvador.md) | PRI | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
 | [Arellano Núñez Efraín](arellano-nunez-efrain-63-n-arellano-nunez-efrain.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Arellano Orozco Octavio](arellano-orozco-octavio-65-640.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
-| [Arellano Reyes Martha Nabetse](arellano-reyes-martha-nabetse-65-339.md) | MORENA | Cámara de Diputados | Sinaloa, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Arellano Reyes Martha Nabetse](arellano-reyes-martha-nabetse-65-339.md) | MORENA | Cámara de Diputados | Sinaloa, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Arellano Rodríguez Rubén](arellano-rodriguez-ruben-61-n-arellano-rodriguez-ruben.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Arenas Madrigal Edgar Eduardo](arenas-madrigal-edgar-eduardo-64-662.md) | MORENA | Cámara de Diputados | México, Dtto. 37 |  | 38 |  |  | 3 area(s) (3 auto) |
 | [Arévalo González José Antonio](arevalo-gonzalez-jose-antonio-63-n-arevalo-gonzalez-jose-antonio.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
@@ -291,14 +308,16 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Arista Bonilla Hermilo](arista-bonilla-hermilo-64-791.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Arizmendi Campos Laura](arizmendi-campos-laura-61-n-arizmendi-campos-laura.md) | CONV | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | Armando Ayala Robles | Morena | Senado |  |  |  |  |  |  |
+| Armando Neyra Chávez | PRI | Senado |  |  |  |  |  |  |
+| Armando Ríos Piter | Sin Partido | Senado |  |  |  |  |  |  |
 | [Armendáriz Guerra Carmen Patricia](armendariz-guerra-carmen-patricia-65-406.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 67 |  |  |  |
 | [Armendáriz Guerra Carmen Patricia](armendariz-guerra-carmen-patricia-66-383.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Armenta Mier Alejandro](armenta-mier-alejandro-63-n-armenta-mier-alejandro.md) | MORENA | Cámara de Diputados |  |  | 31 |  |  | 2 area(s) (2 auto) |
 | [Armenta Oliveros Magaly](armenta-oliveros-magaly-66-274.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Armentía López Pedro](armentia-lopez-pedro-65-393.md) | MC | Cámara de Diputados | Campeche, Circ. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Armentía López Pedro](armentia-lopez-pedro-65-393.md) | MC | Cámara de Diputados | Campeche, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Arredondo Ramos Abigail](arredondo-ramos-abigail-66-488.md) | PRI | Cámara de Diputados | Querétaro, Circ. 5 | in the source: legislature 66 | 16 |  |  | 1 area(s) (1 auto) |
 | [Arreola Lopez Haidyd](arreola-lopez-haidyd-66-122.md) | MORENA | Cámara de Diputados | Jalisco, Dtto. 18 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Arreola Martinez Martha Alicia](arreola-martinez-martha-alicia-65-573.md) | MORENA | Cámara de Diputados | Durango, Dtto. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Arreola Martinez Martha Alicia](arreola-martinez-martha-alicia-65-573.md) | MORENA | Cámara de Diputados | Durango, Dtto. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Arreola Trinidad Azucena](arreola-trinidad-azucena-66-23.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 7 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Arriaga Rojas Justino Eugenio](arriaga-rojas-justino-eugenio-61-n-arriaga-rojas-justino-eugenio.md) | PAN | Cámara de Diputados |  |  | 16 |  |  |  |
 | [Arriaga Rojas Justino Eugenio](arriaga-rojas-justino-eugenio-64-82.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 8 |  | 36 |  |  |  |
@@ -313,6 +332,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Arturo Bours Griffith | Morena | Senado |  |  |  |  |  |  |
 | Arturo del Carmen Moo Cahuich | Morena | Senado |  |  |  |  |  |  |
 | Arturo del Carmen Moo Cahuich | Morena | Senado |  |  |  |  |  |  |
+| Arturo Zamora Jiménez | PRI | Senado |  |  |  |  |  |  |
 | [Arvizu De la Luz Felipe Rafael](arvizu-de-la-luz-felipe-rafael-64-137.md) | MORENA | Cámara de Diputados | México, Dtto. 12 |  | 37 |  |  | 3 area(s) (3 auto) |
 | [Arzaluz Alonso Alma Lucía](arzaluz-alonso-alma-lucia-63-n-arzaluz-alonso-alma-lucia.md) | PVEM | Cámara de Diputados |  |  | 40 |  |  | 6 area(s) (6 auto) |
 | [Arzola Godinez María Lucrecia](arzola-godinez-maria-lucrecia-62-n-arzola-godinez-maria-lucrecia.md) | PAN | Cámara de Diputados |  |  | 2 |  |  |  |
@@ -324,7 +344,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Astiazarán Gutiérrez Antonio Francisco](astiazaran-gutierrez-antonio-francisco-62-n-astiazaran-gutierrez-antonio-franci.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Astudillo Suárez Ricardo](astudillo-suarez-ricardo-62-n-astudillo-suarez-ricardo.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  |  |
 | [Astudillo Suárez Ricardo](astudillo-suarez-ricardo-66-225.md) | PVEM | Cámara de Diputados | Querétaro, Dtto. 2 | in the source: legislature 62, 66 | 16 |  |  |  |
-| [Atanacio Luna Raymundo](atanacio-luna-raymundo-65-215.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 7 |  | 67 |  |  |  |
+| [Atanacio Luna Raymundo](atanacio-luna-raymundo-65-215.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 7 |  | 67 |  |  | 2 area(s) (2 auto) |
 | [Athie Flores Kamel](athie-flores-kamel-62-n-athie-flores-kamel.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Aubry de Castro Palomino Enrique](aubry-de-castro-palomino-enrique-62-n-aubry-de-castro-palomino-enrique.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
 | Audelia Esthela Villarreal Zavala | PAN | Senado |  |  |  |  |  |  |
@@ -371,7 +391,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Badillo Moreno Cuauhtli Fernando](badillo-moreno-cuauhtli-fernando-64-379.md) | MORENA | Cámara de Diputados | San Luis Potosí, Circ. 2 |  | 28 |  |  | 2 area(s) (2 auto) |
 | [Badillo Ramírez Darío](badillo-ramirez-dario-62-n-badillo-ramirez-dario.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
 | [Báez Ceja Víctor Manuel](baez-ceja-victor-manuel-61-n-baez-ceja-victor-manuel.md) | PRD | Cámara de Diputados |  |  | 1 |  |  | 1 area(s) (1 auto) |
-| [Báez Guerrero José Luis](baez-guerrero-jose-luis-65-342.md) | PAN | Cámara de Diputados | Querétaro, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Báez Guerrero José Luis](baez-guerrero-jose-luis-65-342.md) | PAN | Cámara de Diputados | Querétaro, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Báez Padilla María del Pilar](baez-padilla-maria-del-pilar-61-n-baez-padilla-maria-del-pilar.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Báez Pinal Armando Jesús](baez-pinal-armando-jesus-61-n-baez-pinal-armando-jesus.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Báez Ruiz Claudia](baez-ruiz-claudia-64-211.md) | ENCUENTRO | Cámara de Diputados | Puebla, Dtto. 3 |  | 39 |  |  | 3 area(s) (3 auto) |
@@ -391,16 +411,16 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Balderas Vaquera Víctor Alejandro](balderas-vaquera-victor-alejandro-61-n-balderas-vaquera-victor-alejandro.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Ballesteros García María de los Ángeles](ballesteros-garcia-maria-de-los-angeles-66-210.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 15 |  |  | 5 area(s) (5 auto) |
 | [Ballesteros Mancilla Laura Irais](ballesteros-mancilla-laura-irais-66-497.md) | MC | Cámara de Diputados | Querétaro, Circ. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Baltierra García Jaime](baltierra-garcia-jaime-65-713.md) | PT | Cámara de Diputados | Puebla, Dtto. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Baltierra García Jaime](baltierra-garcia-jaime-65-713.md) | PT | Cámara de Diputados | Puebla, Dtto. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Bañales Arámbula Ramón](banales-arambula-ramon-63-n-banales-arambula-ramon.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Banda López María Gabriela](banda-lopez-maria-gabriela-61-n-banda-lopez-maria-gabriela.md) | PAN | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
-| [Banquells Núñez María Del Rocío](banquells-nunez-maria-del-rocio-65-51.md) | MC | Cámara de Diputados | Ciudad de México, Dtto. 14 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Banquells Núñez María Del Rocío](banquells-nunez-maria-del-rocio-65-51.md) | MC | Cámara de Diputados | Ciudad de México, Dtto. 14 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Bañuelos de la Torre Soralla](banuelos-de-la-torre-soralla-63-n-banuelos-de-la-torre-soralla.md) | PNA | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Barajas Barajas Esteban](barajas-barajas-esteban-64-168.md) | MORENA | Cámara de Diputados | Michoacán, Dtto. 2 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Barajas del Toro Salvador](barajas-del-toro-salvador-62-n-barajas-del-toro-salvador.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
-| [Barajas García Martha](barajas-garcia-martha-65-373.md) | MORENA | Cámara de Diputados | San Luis Potosí, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Barajas García Martha](barajas-garcia-martha-65-373.md) | MORENA | Cámara de Diputados | San Luis Potosí, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Barba Mariscal Marco Antonio](barba-mariscal-marco-antonio-62-n-barba-mariscal-marco-antonio.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Barboza Llamas Maximiano](barboza-llamas-maximiano-65-332.md) | MORENA | Cámara de Diputados | Jalisco, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Barboza Llamas Maximiano](barboza-llamas-maximiano-65-332.md) | MORENA | Cámara de Diputados | Jalisco, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Barcenas Nieves Delvim Fabiola](barcenas-nieves-delvim-fabiola-62-n-barcenas-nieves-delvim-fabiola.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | Bárcenas Resendiz Isidro Amarildo |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |  |
 | [Bardales Hernández María Gabriela](bardales-hernandez-maria-gabriela-62-n-bardales-hernandez-maria-gabriela.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -421,8 +441,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Barrera Marmolejo Héctor](barrera-marmolejo-hector-63-n-barrera-marmolejo-hector.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Barrera Puc Rocío Natalí](barrera-puc-rocio-natali-65-414.md) | MORENA | Cámara de Diputados | Yucatán, Circ. 3 |  | 67 |  |  |  |
 | [Barrera Puc Rocío Natalí](barrera-puc-rocio-natali-66-291.md) | MORENA | Cámara de Diputados | Yucatán, Dtto. 1 | in the source: legislature 65, 66 | 16 |  |  |  |
-| [Barrera Sepúlveda Sergio](barrera-sepulveda-sergio-65-118.md) | MC | Cámara de Diputados | Jalisco, Dtto. 13 |  | 62 |  |  | 1 area(s) (1 auto) |
-| [Barrera Toledo Jorge Alberto](barrera-toledo-jorge-alberto-65-179.md) | MORENA | Cámara de Diputados | Morelos, Dtto. 1 |  | 67 |  |  | 2 area(s) (2 auto) |
+| [Barrera Sepúlveda Sergio](barrera-sepulveda-sergio-65-118.md) | MC | Cámara de Diputados | Jalisco, Dtto. 13 |  | 62 |  |  | 3 area(s) (3 auto) |
+| [Barrera Toledo Jorge Alberto](barrera-toledo-jorge-alberto-65-179.md) | MORENA | Cámara de Diputados | Morelos, Dtto. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Barrera Vázquez Ariadna](barrera-vazquez-ariadna-66-177.md) | MORENA | Cámara de Diputados | Morelos, Dtto. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Barreras Samaniego Diana Karina](barreras-samaniego-diana-karina-66-250.md) | PT | Cámara de Diputados | Sonora, Dtto. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Barrientos Cano Laura Mitzi](barrientos-cano-laura-mitzi-63-n-barrientos-cano-laura-mitzi.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
@@ -430,7 +450,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Barrientos Pantoja Alicia](barrientos-pantoja-alicia-63-n-barrientos-pantoja-alicia.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Barrientos Ríos Ricardo Ángel](barrientos-rios-ricardo-angel-63-n-barrientos-rios-ricardo-angel.md) | PRD | Cámara de Diputados |  |  | 41 |  |  | 2 area(s) (2 auto) |
 | [Barrios Gómez Segués Agustín](barrios-gomez-segues-agustin-62-n-barrios-gomez-segues-agustin.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
-| [Barrón Perales Karina Marlen](barron-perales-karina-marlen-65-196.md) | PRI | Cámara de Diputados | Nuevo León, Dtto. 10 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Barrón Perales Karina Marlen](barron-perales-karina-marlen-65-196.md) | PRI | Cámara de Diputados | Nuevo León, Dtto. 10 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Barroso Chávez Alejandro](barroso-chavez-alejandro-64-223.md) | PT | Cámara de Diputados | Puebla, Dtto. 15 |  | 34 |  |  | 2 area(s) (2 auto) |
 | [Barrueta Barón Noé](barrueta-baron-noe-62-n-barrueta-baron-noe.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Basáñez García Pablo](basanez-garcia-pablo-63-n-basanez-garcia-pablo.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
@@ -439,14 +459,14 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Basto González Gabriela del Carmen](basto-gonzalez-gabriela-del-carmen-66-16.md) | MORENA | Cámara de Diputados | Campeche, Dtto. 2 | in the source: legislature 66 | 16 |  |  |  |
 | [Basurto Román Alfredo](basurto-roman-alfredo-63-n-basurto-roman-alfredo.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | Batres Guadarrama Martí | PRD | Cámara de Diputados |  |  |  |  |  |  |
-| [Batun Chulim Wilbert Alberto](batun-chulim-wilbert-alberto-65-231.md) | MORENA | Cámara de Diputados | Quintana Roo, Dtto. 3 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Batun Chulim Wilbert Alberto](batun-chulim-wilbert-alberto-65-231.md) | MORENA | Cámara de Diputados | Quintana Roo, Dtto. 3 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Bautista Bravo Alliet Mariana](bautista-bravo-alliet-mariana-62-n-bautista-bravo-alliet-mariana.md) | PRD | Cámara de Diputados |  |  | 16 |  |  | 2 area(s) (2 auto) |
 | [Bautista Bravo Juan Angel](bautista-bravo-juan-angel-64-156.md) | MORENA | Cámara de Diputados | México, Dtto. 31 |  | 39 |  |  |  |
 | [Bautista Bravo Juan Angel](bautista-bravo-juan-angel-65-156.md) | MORENA | Cámara de Diputados | México, Dtto. 31 |  | 67 |  |  |  |
 | [Bautista Bravo Juan Angel](bautista-bravo-juan-angel-66-155.md) | MORENA | Cámara de Diputados | México, Dtto. 31 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
 | [Bautista Concepción Sabino](bautista-concepcion-sabino-61-n-bautista-concepcion-sabino.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Bautista Cuevas Gloria](bautista-cuevas-gloria-62-n-bautista-cuevas-gloria.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Bautista Hernández Esteban](bautista-hernandez-esteban-65-291.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 20 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Bautista Hernández Esteban](bautista-hernandez-esteban-65-291.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 20 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Bautista López Víctor Manuel](bautista-lopez-victor-manuel-62-n-bautista-lopez-victor-manuel.md) | PRD | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Bautista Peláez Maria del Carmen](bautista-pelaez-maria-del-carmen-64-207.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 9 |  | 39 |  |  |  |
 | [Bautista Pelaéz Maria del Carmen](bautista-pelaez-maria-del-carmen-65-207.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 9 |  | 67 |  |  |  |
@@ -511,13 +531,14 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Bertha Estela Arriaga Márquez | PAN | Senado |  |  |  |  |  |  |
 | Bertha Xóchitl Gálvez Ruiz | PAN | Senado |  |  |  |  |  |  |
 | Bertha Xóchitl Gálvez Ruiz | PAN | Senado |  |  |  |  |  |  |
-| [Bertín Sandoval Juan Isaías](bertin-sandoval-juan-isaias-65-10.md) | LOGO\_SP | Cámara de Diputados | Baja California, Dtto. 7 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Bertín Sandoval Juan Isaías](bertin-sandoval-juan-isaias-65-10.md) | LOGO\_SP | Cámara de Diputados | Baja California, Dtto. 7 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Berzunza Novelo Landy Margarita](berzunza-novelo-landy-margarita-62-n-berzunza-novelo-landy-margarita.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Betanzos Cortes Israel](betanzos-cortes-israel-66-447.md) | PRI | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | Blanca Elizabeth Fiesco Díaz | Morena | Senado |  |  |  |  |  |  |
 | Blanca Estela Piña Gudiño | Morena | Senado |  |  |  |  |  |  |
 | Blanca Estela Piña Gudiño | Morena | Senado |  |  |  |  |  |  |
 | Blanca Judith Díaz Delgado | Morena | Senado |  |  |  |  |  |  |
+| Blanca María del Socorro Alcalá Ruiz | PRI | Senado |  |  |  |  |  |  |
 | [Blancas Mercado Bruno](blancas-mercado-bruno-65-110.md) | MORENA | Cámara de Diputados | Jalisco, Dtto. 5 |  | 66 |  |  |  |
 | [Blancas Mercado Bruno](blancas-mercado-bruno-66-109.md) | MORENA | Cámara de Diputados | Jalisco, Dtto. 5 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Blanco Bravo Cuauhtémoc](blanco-bravo-cuauhtemoc-66-422.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -556,7 +577,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Braña Mojica José](brana-mojica-jose-66-265.md) | PVEM | Cámara de Diputados | Tamaulipas, Dtto. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Bravo Guadarrama Arturo](bravo-guadarrama-arturo-63-n-bravo-guadarrama-arturo.md) | PRD | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Bravo Padilla Itzcóatl Tonatiuh](bravo-padilla-itzcoatl-tonatiuh-64-311.md) | LOGO\_SP | Cámara de Diputados | Jalisco, Circ. 1 |  | 29 |  |  | 3 area(s) (3 auto) |
-| [Briano Borunda Jesús Roberto](briano-borunda-jesus-roberto-65-338.md) | MORENA | Cámara de Diputados | Chihuahua, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Briano Borunda Jesús Roberto](briano-borunda-jesus-roberto-65-338.md) | MORENA | Cámara de Diputados | Chihuahua, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Bribiesca Sahagún Fernando](bribiesca-sahagun-fernando-62-n-bribiesca-sahagun-fernando.md) | PNA | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Briceño Zuloaga María Wendy](briceno-zuloaga-maria-wendy-64-251.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 5 |  | 37 |  |  |  |
 | Briceño Zuloaga María Wendy |  | Cámara de Diputados |  |  |  |  |  |  |
@@ -571,9 +592,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Buenfil Díaz Irasema del Carmen](buenfil-diaz-irasema-del-carmen-64-15.md) | ENCUENTRO | Cámara de Diputados | Campeche, Dtto. 2 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Bueno Lozano Eugenio](bueno-lozano-eugenio-64-847.md) | PAN | Cámara de Diputados | Nuevo León, Circ. 2 |  | 11 |  |  |  |
 | [Bueno Torio Juan](bueno-torio-juan-62-n-bueno-torio-juan.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
-| [Bueno Zertuche Jaime](bueno-zertuche-jaime-65-68.md) | PRI | Cámara de Diputados | Coahuila, Dtto. 7 |  | 63 |  |  | 1 area(s) (1 auto) |
+| [Bueno Zertuche Jaime](bueno-zertuche-jaime-65-68.md) | PRI | Cámara de Diputados | Coahuila, Dtto. 7 |  | 63 |  |  | 3 area(s) (3 auto) |
 | [Buenrostro Martín Luis Miguel](buenrostro-martin-luis-miguel-65-510.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
-| [Buenrostro Martínez José Guadalupe](buenrostro-martinez-jose-guadalupe-65-622.md) | PVEM | Cámara de Diputados | Jalisco, Dtto. 17 |  | 28 |  |  | 1 area(s) (1 auto) |
+| [Buenrostro Martínez José Guadalupe](buenrostro-martinez-jose-guadalupe-65-622.md) | PVEM | Cámara de Diputados | Jalisco, Dtto. 17 |  | 28 |  |  | 2 area(s) (2 auto) |
 | [Bugarín Cortés Lyndiana Elizabeth](bugarin-cortes-lyndiana-elizabeth-64-298.md) | PVEM | Cámara de Diputados | Zacatecas, Dtto. 2 |  | 36 |  |  | 3 area(s) (3 auto) |
 | [Bugarin Jasmine María](bugarin-jasmine-maria-65-185.md) | PVEM | Cámara de Diputados | Nayarit, Dtto. 2 |  | 58 |  |  | 2 area(s) (2 auto) |
 | [Bugarín Rodríguez Jasmine María](bugarin-rodriguez-jasmine-maria-63-n-bugarin-rodriguez-jasmine-maria.md) | PRI | Cámara de Diputados |  |  | 27 |  |  | 5 area(s) (5 auto) |
@@ -615,7 +636,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Camacho Díaz José Carlos](camacho-diaz-jose-carlos-63-n-camacho-diaz-jose-carlos.md) | PRD | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
 | [Camacho Pedrero Mirna Lucrecia](camacho-pedrero-mirna-lucrecia-61-n-camacho-pedrero-mirna-lucrecia.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Camacho Quiroz César Octavio](camacho-quiroz-cesar-octavio-63-n-camacho-quiroz-cesar-octavio.md) | PRI | Cámara de Diputados |  |  | 9 |  |  | 3 area(s) (3 auto) |
-| [Camacho Reynoso Martha Azucena](camacho-reynoso-martha-azucena-65-148.md) | MORENA | Cámara de Diputados | México, Dtto. 23 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Camacho Reynoso Martha Azucena](camacho-reynoso-martha-azucena-65-148.md) | MORENA | Cámara de Diputados | México, Dtto. 23 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Camarena García Felipe Arturo](camarena-garcia-felipe-arturo-62-n-camarena-garcia-felipe-arturo.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Camarena Jáuregui María del Refugio](camarena-jauregui-maria-del-refugio-65-125.md) | PRI | Cámara de Diputados | Jalisco, Dtto. 20 |  | 67 |  |  | 2 area(s) (2 auto) |
 | [Camargo Félix María Esther Guadalupe](camargo-felix-maria-esther-guadalupe-63-n-camargo-felix-maria-esther-guadalup.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
@@ -627,16 +648,16 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Campos Córdova Lenin Nelson](campos-cordova-lenin-nelson-64-365.md) | PRI | Cámara de Diputados | San Luis Potosí, Circ. 2 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Campos Córdova Lisandro Arístides](campos-cordova-lisandro-aristides-62-n-campos-cordova-lisandro-aristides.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
 | [Campos Equihua Ignacio Benjamín](campos-equihua-ignacio-benjamin-64-175.md) | MORENA | Cámara de Diputados | Michoacán, Dtto. 9 |  | 29 |  |  | 3 area(s) (3 auto) |
-| [Campos Huirache Adriana](campos-huirache-adriana-65-173.md) | PRI | Cámara de Diputados | Michoacán, Dtto. 7 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Campos Huirache Adriana](campos-huirache-adriana-65-173.md) | PRI | Cámara de Diputados | Michoacán, Dtto. 7 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Campos Plancarte Daniel](campos-plancarte-daniel-66-44.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 15 |  |  | 5 area(s) (5 auto) |
 | [Campos Villegas Luis Carlos](campos-villegas-luis-carlos-61-n-campos-villegas-luis-carlos.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Campuzano González Gina Gerardina](campuzano-gonzalez-gina-gerardina-65-74.md) |  | Cámara de Diputados |  |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Campuzano González Gina Gerardina](campuzano-gonzalez-gina-gerardina-65-74.md) |  | Cámara de Diputados |  |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Canales Najjar Tristán Manuel](canales-najjar-tristan-manuel-63-n-canales-najjar-tristan-manuel.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Canales Suárez Paloma](canales-suarez-paloma-63-n-canales-suarez-paloma.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Canavati Tafich Jesús Ricardo](canavati-tafich-jesus-ricardo-63-n-canavati-tafich-jesus-ricardo.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Cancino Barffuson Sergio René](cancino-barffuson-sergio-rene-63-n-cancino-barffuson-sergio-rene.md) | MORENA | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | Candelaria López Carlos Alfonso | MORENA | Cámara de Diputados | Jalisco, Circ. 1 | in the source: legislature 66 |  |  |  |  |
-| [Candelario Figueroa Luz Adriana](candelario-figueroa-luz-adriana-65-124.md) | MORENA | Cámara de Diputados | Jalisco, Dtto. 19 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Candelario Figueroa Luz Adriana](candelario-figueroa-luz-adriana-65-124.md) | MORENA | Cámara de Diputados | Jalisco, Dtto. 19 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Cañedo Jiménez Roberto Alejandro](canedo-jimenez-roberto-alejandro-63-n-canedo-jimenez-roberto-alejandro.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Cano Ayala Ma. Elena](cano-ayala-ma-elena-62-n-cano-ayala-ma-elena.md) | PRI | Cámara de Diputados |  |  | 15 |  |  | 2 area(s) (2 auto) |
 | [Cano González Susana](cano-gonzalez-susana-64-487.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 39 |  |  |  |
@@ -645,7 +666,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Cano Vélez Jesús Alberto](cano-velez-jesus-alberto-61-n-cano-velez-jesus-alberto.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Cano Villegas Carmen Margarita](cano-villegas-carmen-margarita-61-n-cano-villegas-carmen-margarita.md) | PAN | Cámara de Diputados |  |  | 3 |  |  | 1 area(s) (1 auto) |
 | [Canseco Gómez Morelos Jaime Carlos](canseco-gomez-morelos-jaime-carlos-61-n-canseco-gomez-morelos-jaime-carlos.md) | PRI | Cámara de Diputados |  |  | 1 |  |  | 2 area(s) (2 auto) |
-| [Cantón Zetina Óscar](canton-zetina-oscar-65-405.md) | MORENA | Cámara de Diputados | Tabasco, Circ. 3 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Cantón Zetina Óscar](canton-zetina-oscar-65-405.md) | MORENA | Cámara de Diputados | Tabasco, Circ. 3 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Cantú Garza Ricardo](cantu-garza-ricardo-62-n-cantu-garza-ricardo.md) | PT | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Cantú González Mauricio](cantu-gonzalez-mauricio-65-1001.md) |  | Cámara de Diputados |  |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Cantú González Rosalinda](cantu-gonzalez-rosalinda-65-761.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -670,20 +691,24 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Cárdenas Guízar Gabriel de Jesús](cardenas-guizar-gabriel-de-jesus-62-n-cardenas-guizar-gabriel-de-jesus.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Cárdenas Gutiérrez Gustavo Adolfo](cardenas-gutierrez-gustavo-adolfo-63-n-cardenas-gutierrez-gustavo-adolfo.md) | MC | Cámara de Diputados |  |  | 37 |  |  | 3 area(s) (3 auto) |
 | [Cárdenas Mariscal María Antonia](cardenas-mariscal-maria-antonia-63-n-cardenas-mariscal-maria-antonia.md) | MORENA | Cámara de Diputados |  |  | 31 |  |  | 1 area(s) (1 auto) |
-| [Cárdenas Monroy Oscar Gustavo](cardenas-monroy-oscar-gustavo-65-128.md) | PRI | Cámara de Diputados | México, Dtto. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
-| [Cardona Ortiz Alma Patricia](cardona-ortiz-alma-patricia-65-564.md) | PRI | Cámara de Diputados | Coahuila, Dtto. 3 |  | 15 |  |  | 1 area(s) (1 auto) |
+| [Cárdenas Monroy Oscar Gustavo](cardenas-monroy-oscar-gustavo-65-128.md) | PRI | Cámara de Diputados | México, Dtto. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
+| [Cardona Ortiz Alma Patricia](cardona-ortiz-alma-patricia-65-564.md) | PRI | Cámara de Diputados | Coahuila, Dtto. 3 |  | 15 |  |  | 2 area(s) (2 auto) |
 | [Cardona Pérez Rodolfo](cardona-perez-rodolfo-65-740.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
 | [Cardoso Estévez José Luis](cardoso-estevez-jose-luis-63-n-cardoso-estevez-jose-luis.md) | PRI | Cámara de Diputados |  |  | 23 |  |  | 3 area(s) (3 auto) |
 | [Cardoso Guzmán Rubí Alejandra](cardoso-guzman-rubi-alejandra-63-n-cardoso-guzman-rubi-alejandra.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | Carlo de Fernex Labardini | Morena | Senado |  |  |  |  |  |  |
 | Carlos Alberto Evangelista Aniceto | Morena | Senado |  |  |  |  |  |  |
+| Carlos Alberto Puente Salas | PVEM | Senado |  |  |  |  |  |  |
 | Carlos Alfredo Olson San Vicente | PAN | Senado |  |  |  |  |  |  |
+| Carlos Antonio Romero Deschamps | PRI | Senado |  |  |  |  |  |  |
 | Carlos Enrique Martínez Aké | Morena | Senado |  |  |  |  |  |  |
 | Carlos Hernando Sobrino Argaez | PRI | Senado |  |  |  |  |  |  |
 | Carlos Humberto Aceves del Olmo | PRI | Senado |  |  |  |  |  |  |
 | Carlos Humberto Aceves del Olmo | PRI | Senado |  |  |  |  |  |  |
 | Carlos Humberto Suárez Flores | PVEM | Senado |  |  |  |  |  |  |
 | Carlos Lomelí Bolaños | Morena | Senado |  |  |  |  |  |  |
+| Carlos Manuel Merino Campos | PT | Senado |  |  |  |  |  |  |
+| Carmen Dorantes Martínez | PRI | Senado |  |  |  |  |  |  |
 | Carmen Julieta Macías Rábago | MC | Senado |  |  |  |  |  |  |
 | [Carmona Cabrera Bélgica Nabil](carmona-cabrera-belgica-nabil-61-n-carmona-cabrera-belgica-nabil.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Caro Cabrera Salvador](caro-cabrera-salvador-61-n-caro-cabrera-salvador.md) | PRI | Cámara de Diputados |  |  | 14 |  |  |  |
@@ -715,7 +740,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Carvajal Hidalgo Alejandro](carvajal-hidalgo-alejandro-64-214.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 6 |  | 39 |  |  |  |
 | [Carvajal Hidalgo Alejandro](carvajal-hidalgo-alejandro-65-214.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 6 |  | 63 |  |  |  |
 | [Carvajal Hidalgo Alejandro](carvajal-hidalgo-alejandro-66-213.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 6 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
-| [Carvajal Isunza Sofia](carvajal-isunza-sofia-65-361.md) | PRI | Cámara de Diputados | Guanajuato, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Carvajal Isunza Sofia](carvajal-isunza-sofia-65-361.md) | PRI | Cámara de Diputados | Guanajuato, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Carvallo Delfín Jorge Alejandro](carvallo-delfin-jorge-alejandro-63-n-carvallo-delfin-jorge-alejandro.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Casarrubias Vázquez Jorge](casarrubias-vazquez-jorge-64-595.md) |  | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Casillas Gutiérrez J. Apolinar](casillas-gutierrez-j-apolinar-63-n-casillas-gutierrez-j-apolinar.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
@@ -723,11 +748,11 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Casimiro Méndez Ortiz | Morena | Senado |  |  |  |  |  |  |
 | Casimiro Méndez Ortiz | Morena | Senado |  |  |  |  |  |  |
 | [Casique Vences Guillermina](casique-vences-guillermina-61-n-casique-vences-guillermina.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [Casique Zárate Javier](casique-zarate-javier-65-474.md) | PRI | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Casique Zárate Javier](casique-zarate-javier-65-474.md) | PRI | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | Castañeda Córdova Hernando |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |  |
 | [Castañeda González Omar Enrique](castaneda-gonzalez-omar-enrique-65-72.md) | MC | Cámara de Diputados | Durango, Dtto. 2 |  | 45 |  |  | 1 area(s) (1 auto) |
 | [Castañeda Hoeflich José Clemente](castaneda-hoeflich-jose-clemente-63-n-castaneda-hoeflich-jose-clemente.md) | MC | Cámara de Diputados |  |  | 27 |  |  | 5 area(s) (5 auto) |
-| [Castañeda Navarrete Marcelino](castaneda-navarrete-marcelino-65-55.md) | PRI | Cámara de Diputados | Ciudad de México, Dtto. 18 |  | 62 |  |  | 1 area(s) (1 auto) |
+| [Castañeda Navarrete Marcelino](castaneda-navarrete-marcelino-65-55.md) | PRI | Cámara de Diputados | Ciudad de México, Dtto. 18 |  | 62 |  |  | 3 area(s) (3 auto) |
 | [Castañeda Ortiz María Guadalupe Edith](castaneda-ortiz-maria-guadalupe-edith-64-495.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Castañeda Pomposo Javier Julián](castaneda-pomposo-javier-julian-64-9.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 6 |  | 8 |  |  | 1 area(s) (1 auto) |
 | [Castañón Herrera Eukid](castanon-herrera-eukid-63-n-castanon-herrera-eukid.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
@@ -735,7 +760,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Castaños Valenzuela Carlos Humberto](castanos-valenzuela-carlos-humberto-64-308.md) | PAN | Cámara de Diputados | Sinaloa, Circ. 1 |  | 39 |  |  |  |
 | [Castelán Macías Adriana Refugio](castelan-macias-adriana-refugio-61-n-castelan-macias-adriana-refugio.md) | PRI | Cámara de Diputados |  |  | 1 |  |  | 1 area(s) (1 auto) |
 | [Castelán Mondragón María Elida](castelan-mondragon-maria-elida-63-n-castelan-mondragon-maria-elida.md) | PRD | Cámara de Diputados |  |  | 31 |  |  | 4 area(s) (4 auto) |
-| [Castell de Oro Palacios María Teresa](castell-de-oro-palacios-maria-teresa-65-159.md) | PAN | Cámara de Diputados | México, Dtto. 34 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Castell de Oro Palacios María Teresa](castell-de-oro-palacios-maria-teresa-65-159.md) | PAN | Cámara de Diputados | México, Dtto. 34 |  | 67 |  |  | 3 area(s) (3 auto) |
 | Castell Ibáñez Amalia |  | Cámara de Diputados |  |  |  |  |  |  |
 | [Castellanos Flores Gumercindo](castellanos-flores-gumercindo-61-n-castellanos-flores-gumercindo.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Castellanos Mijares Carlos Octavio](castellanos-mijares-carlos-octavio-62-n-castellanos-mijares-carlos-octavio.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
@@ -757,16 +782,16 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Castillo Martínez Luz Maria](castillo-martinez-luz-maria-65-962.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Castillo Medina Nubia Iris](castillo-medina-nubia-iris-66-361.md) | PAN | Cámara de Diputados | San Luis Potosí, Circ. 2 | in the source: legislature 66 | 16 |  |  | 4 area(s) (4 auto) |
 | [Castillo Morales Francisco Adrián](castillo-morales-francisco-adrian-66-237.md) | MORENA | Cámara de Diputados | San Luis Potosí, Dtto. 4 | in the source: legislature 66 | 15 |  |  | 5 area(s) (5 auto) |
-| [Castillo Olivares Héctor Israel](castillo-olivares-hector-israel-65-187.md) |  | Cámara de Diputados |  |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Castillo Olivares Héctor Israel](castillo-olivares-hector-israel-65-187.md) |  | Cámara de Diputados |  |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Castillo Pérez Carlos Alonso](castillo-perez-carlos-alonso-66-434.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Castillo Quintana Elda Esther del Carmen](castillo-quintana-elda-esther-del-carmen-66-15.md) | MORENA | Cámara de Diputados | Campeche, Dtto. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Castillo Rodríguez Minerva](castillo-rodriguez-minerva-62-n-castillo-rodriguez-minerva.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Castillo Ruz Martín Enrique](castillo-ruz-martin-enrique-61-n-castillo-ruz-martin-enrique.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [Castillo Secundino Celestina](castillo-secundino-celestina-65-495.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Castillo Secundino Celestina](castillo-secundino-celestina-65-495.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Castillo Terreros Liliana](castillo-terreros-liliana-62-n-castillo-terreros-liliana.md) | PAN | Cámara de Diputados |  |  | 1 |  |  | 1 area(s) (1 auto) |
 | [Castillo Valdez Benjamin](castillo-valdez-benjamin-62-n-castillo-valdez-benjamin.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
-| [Castrejón Trujillo Karen](castrejon-trujillo-karen-65-482.md) | PVEM | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
-| [Castrellón Garza Francisco Javier](castrellon-garza-francisco-javier-65-71.md) | PAN | Cámara de Diputados | Durango, Dtto. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Castrejón Trujillo Karen](castrejon-trujillo-karen-65-482.md) | PVEM | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
+| [Castrellón Garza Francisco Javier](castrellon-garza-francisco-javier-65-71.md) | PAN | Cámara de Diputados | Durango, Dtto. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Castro Bello Christian Mishel](castro-bello-christian-mishel-66-406.md) | PRI | Cámara de Diputados | Campeche, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Castro Cosío Víctor Manuel](castro-cosio-victor-manuel-61-n-castro-cosio-victor-manuel.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Castro Narváez Marco Antonio](castro-narvaez-marco-antonio-65-765.md) | PAN | Cámara de Diputados | Tamaulipas, Dtto. 6 |  | 9 |  |  |  |
@@ -795,7 +820,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Cedillo Hernández Angel](cedillo-hernandez-angel-62-n-cedillo-hernandez-angel.md) | PRD | Cámara de Diputados |  |  | 16 |  |  | 1 area(s) (1 auto) |
 | [Ceja García Xitlalic](ceja-garcia-xitlalic-63-n-ceja-garcia-xitlalic.md) | PRI | Cámara de Diputados |  |  | 27 |  |  |  |
 | [Ceja García Xitlalic](ceja-garcia-xitlalic-66-446.md) | PRI | Cámara de Diputados | Puebla, Circ. 4 | in the source: legislature 63, 66 | 16 |  |  |  |
-| [Celestino Rosas Araceli](celestino-rosas-araceli-65-223.md) |  | Cámara de Diputados |  |  | 58 |  |  | 1 area(s) (1 auto) |
+| Celestino Cesareo Guzmán | PRD | Senado |  |  |  |  |  |  |
+| [Celestino Rosas Araceli](celestino-rosas-araceli-65-223.md) |  | Cámara de Diputados |  |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Celis Aguirre Juan Manuel](celis-aguirre-juan-manuel-63-n-celis-aguirre-juan-manuel.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Cerda Franco María Sanjuana](cerda-franco-maria-sanjuana-62-n-cerda-franco-maria-sanjuana.md) | PNA | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
 | [Cerda Pérez Rogelio](cerda-perez-rogelio-61-n-cerda-perez-rogelio.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
@@ -806,15 +832,16 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Cervera Hernández Felipe](cervera-hernandez-felipe-63-n-cervera-hernandez-felipe.md) | PRI | Cámara de Diputados |  |  | 27 |  |  |  |
 | César Arnulfo Cravioto Romero | Morena | Senado |  |  |  |  |  |  |
 | César Arnulfo Cravioto Romero | Morena | Senado |  |  |  |  |  |  |
+| César Octavio Pedroza Gaitán | PAN | Senado |  |  |  |  |  |  |
 | [Ceseñas Chapa María del Socorro](cesenas-chapa-maria-del-socorro-62-n-cesenas-chapa-maria-del-socorro.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Céspedes Ramos Brisa Esmeralda](cespedes-ramos-brisa-esmeralda-62-n-cespedes-ramos-brisa-esmeralda.md) | PAN | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Chacón Morales Samuel Alexis](chacon-morales-samuel-alexis-63-n-chacon-morales-samuel-alexis.md) | PRI | Cámara de Diputados |  |  | 31 |  |  | 4 area(s) (4 auto) |
 | [CHAIRE CHAVERO EDGARDO](chaire-chavero-edgardo-61-n-chaire-chavero-edgardo.md) | PAN | Cámara de Diputados |  |  | 11 |  |  |  |
 | [Chaire Chavero Edgardo](chaire-chavero-edgardo-64-851.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
-| [Chalé Cauich Sergio Enrrique](chale-cauich-sergio-enrrique-65-292.md) | PAN | Cámara de Diputados | Yucatán, Dtto. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Chalé Cauich Sergio Enrrique](chale-cauich-sergio-enrrique-65-292.md) | PAN | Cámara de Diputados | Yucatán, Dtto. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Chan Lugo Sergio Augusto](chan-lugo-sergio-augusto-62-n-chan-lugo-sergio-augusto.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
 | [Chan Magaña Rafael](chan-magana-rafael-63-n-chan-magana-rafael.md) | PRI | Cámara de Diputados |  |  | 14 |  |  |  |
-| [Chapman Moreno Manuel Guillermo](chapman-moreno-manuel-guillermo-65-334.md) | MORENA | Cámara de Diputados | Sinaloa, Circ. 1 |  | 67 |  |  | 2 area(s) (2 auto) |
+| [Chapman Moreno Manuel Guillermo](chapman-moreno-manuel-guillermo-65-334.md) | MORENA | Cámara de Diputados | Sinaloa, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Charleston Hernández Fernando](charleston-hernandez-fernando-62-n-charleston-hernandez-fernando.md) | PRI | Cámara de Diputados |  |  | 12 |  |  | 3 area(s) (3 auto) |
 | [Charrez Pedraza Cipriano](charrez-pedraza-cipriano-64-100.md) |  | Cámara de Diputados |  |  | 1 |  |  | 1 area(s) (1 auto) |
 | [Chavarrías Barajas Eloisa](chavarrias-barajas-eloisa-63-n-chavarrias-barajas-eloisa.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
@@ -826,14 +853,14 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Chávez García María](chavez-garcia-maria-63-n-chavez-garcia-maria.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Chávez Ocegueda Juan](chavez-ocegueda-juan-63-n-chavez-ocegueda-juan.md) | MC | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Chávez Pérez María](chavez-perez-maria-64-497.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
-| [Chávez Pérez María Leticia](chavez-perez-maria-leticia-65-119.md) | MC | Cámara de Diputados | Jalisco, Dtto. 14 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Chávez Pérez María Leticia](chavez-perez-maria-leticia-65-119.md) | MC | Cámara de Diputados | Jalisco, Dtto. 14 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Chavez Rojas Olga Leticia](chavez-rojas-olga-leticia-65-375.md) | MORENA | Cámara de Diputados | Nuevo León, Circ. 2 |  | 67 |  |  |  |
 | [Chávez Rojas Olga Leticia](chavez-rojas-olga-leticia-66-348.md) | MORENA | Cámara de Diputados | Nuevo León, Circ. 2 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Chávez Ruiz Héctor](chavez-ruiz-hector-65-479.md) | PRD01 | Cámara de Diputados | Hidalgo, Circ. 5 |  | 58 |  |  | 2 area(s) (2 auto) |
 | Chávez Solís Ángel Ignacio |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |  |
-| [Chávez Treviño Andrea](chavez-trevino-andrea-65-337.md) |  | Cámara de Diputados |  |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Chávez Treviño Andrea](chavez-trevino-andrea-65-337.md) |  | Cámara de Diputados |  |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Chávez Velázquez Noel](chavez-velazquez-noel-66-38.md) | PRI | Cámara de Diputados | Chihuahua, Dtto. 9 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Chavira De La Rosa María Guadalupe](chavira-de-la-rosa-maria-guadalupe-65-46.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 9 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Chavira De La Rosa María Guadalupe](chavira-de-la-rosa-maria-guadalupe-65-46.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 9 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Cházaro Montalvo Oswaldo Guillermo](chazaro-montalvo-oswaldo-guillermo-63-n-chazaro-montalvo-oswaldo-guillermo.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Chedraui Peralta Alejandra](chedraui-peralta-alejandra-66-330.md) | PVEM | Cámara de Diputados | Baja California, Circ. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Cheja Alfaro Jacobo David](cheja-alfaro-jacobo-david-64-470.md) | MC | Cámara de Diputados | México, Circ. 5 |  | 37 |  |  | 3 area(s) (3 auto) |
@@ -844,11 +871,11 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Chollet Morán Maribel | PRI | Cámara de Diputados |  |  |  |  |  |  |
 | Christian Gregorio Díaz Carrasco | PRD | Senado |  |  |  |  |  |  |
 | [Chuayffet Chemor Emilio](chuayffet-chemor-emilio-61-n-chuayffet-chemor-emilio.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Cifuentes Negrete Román](cifuentes-negrete-roman-65-344.md) | PAN | Cámara de Diputados | Guanajuato, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Cifuentes Negrete Román](cifuentes-negrete-roman-65-344.md) | PAN | Cámara de Diputados | Guanajuato, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Cinta Martínez Alberto Emiliano](cinta-martinez-alberto-emiliano-61-n-cinta-martinez-alberto-emiliano.md) | PVEM | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Cinta Rodríguez Carlos Elhier](cinta-rodriguez-carlos-elhier-64-853.md) | PAN | Cámara de Diputados | Guanajuato, Circ. 2 |  | 34 |  |  | 3 area(s) (3 auto) |
 | [Círigo Vasquez Víctor Hugo](cirigo-vasquez-victor-hugo-61-n-cirigo-vasquez-victor-hugo.md) | CONV | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
-| [Cisneros Luján Angélica Ivonne](cisneros-lujan-angelica-ivonne-65-418.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Cisneros Luján Angélica Ivonne](cisneros-lujan-angelica-ivonne-65-418.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Clara Molina Mónica](clara-molina-monica-62-n-clara-molina-monica.md) | PRI | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Clariond Reyes Retana Benjamín](clariond-reyes-retana-benjamin-61-n-clariond-reyes-retana-benjamin.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | Claudia Edith Anaya Mota | PRI | Senado |  |  |  |  |  |  |
@@ -866,7 +893,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Clouthier Carrillo Tatiana](clouthier-carrillo-tatiana-64-328.md) |  | Cámara de Diputados |  |  | 27 |  |  | 4 area(s) (4 auto) |
 | [Coheto Martínez Vitalico Cándido](coheto-martinez-vitalico-candido-63-n-coheto-martinez-vitalico-candido.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Colín García Juan Manuel](colin-garcia-juan-manuel-65-720.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
-| [Collado Crisolia Veronica](collado-crisolia-veronica-65-497.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Collado Crisolia Veronica](collado-crisolia-veronica-65-497.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Compeán Fernández Eliseo](compean-fernandez-eliseo-65-304.md) | PAN | Cámara de Diputados | Chihuahua, Circ. 1 |  | 64 |  |  | 2 area(s) (2 auto) |
 | Concepción Rueda Gómez | Morena | Senado |  |  |  |  |  |  |
 | [Concha Arellano Elpidio Desiderio](concha-arellano-elpidio-desiderio-61-n-concha-arellano-elpidio-desiderio.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
@@ -874,9 +901,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Contreras Castillo Armando](contreras-castillo-armando-64-415.md) | MORENA | Cámara de Diputados | Oaxaca, Circ. 3 |  | 39 |  |  |  |
 | [Contreras Castillo Armando](contreras-castillo-armando-65-415.md) | MORENA | Cámara de Diputados | Oaxaca, Circ. 3 |  | 67 |  |  |  |
 | [Contreras Ceballos Armando](contreras-ceballos-armando-62-n-contreras-ceballos-armando.md) | PRD | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
-| [Contreras Duarte Laura Patricia](contreras-duarte-laura-patricia-65-34.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 6 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Contreras Duarte Laura Patricia](contreras-duarte-laura-patricia-65-34.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 6 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Contreras García Germán](contreras-garcia-german-61-n-contreras-garcia-german.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [Contreras García Janicie](contreras-garcia-janicie-65-258.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Contreras García Janicie](contreras-garcia-janicie-65-258.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Contreras González Lourdes Celenia](contreras-gonzalez-lourdes-celenia-64-118.md) | MC | Cámara de Diputados | Jalisco, Dtto. 13 |  | 28 |  |  | 2 area(s) (2 auto) |
 | [Contreras Julián Maricela](contreras-julian-maricela-63-n-contreras-julian-maricela.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Contreras Montes Gustavo](contreras-montes-gustavo-64-133.md) | MORENA | Cámara de Diputados | México, Dtto. 8 |  | 39 |  |  |  |
@@ -885,7 +912,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Copete Zapot Yazmin de los Ángeles](copete-zapot-yazmin-de-los-angeles-62-n-copete-zapot-yazmin-de-los-angeles.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | Cora Cecilia Pinedo Alonso | PT | Senado |  |  |  |  |  |  |
 | Cora Cecilia Pinedo Alonso | PT | Senado |  |  |  |  |  |  |
-| [Cordero González Wendy Maricela](cordero-gonzalez-wendy-maricela-65-189.md) | PAN | Cámara de Diputados | Nuevo León, Dtto. 3 |  | 63 |  |  |  |
+| [Cordero González Wendy Maricela](cordero-gonzalez-wendy-maricela-65-189.md) | PAN | Cámara de Diputados | Nuevo León, Dtto. 3 |  | 63 |  |  | 2 area(s) (2 auto) |
 | [Cordero Lerma Leonel Gerardo](cordero-lerma-leonel-gerardo-63-n-cordero-lerma-leonel-gerardo.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Córdoba Navarrete Alma Monserrat](cordoba-navarrete-alma-monserrat-66-137.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 4 |  |  |  |
 | [Córdova Bernal Martha Beatriz](cordova-bernal-martha-beatriz-62-n-cordova-bernal-martha-beatriz.md) | MC | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -934,7 +961,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Coss y León Zúñiga Humberto](coss-y-leon-zuniga-humberto-66-386.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Cota Cárdenas Manuel Alejandro](cota-cardenas-manuel-alejandro-66-13.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 12 |  |  | 2 area(s) (2 auto) |
 | [Cota Jiménez Manuel Humberto](cota-jimenez-manuel-humberto-61-n-cota-jimenez-manuel-humberto.md) | PRI | Cámara de Diputados |  |  | 12 |  |  | 3 area(s) (3 auto) |
-| [Coutiño Gutiérrez Leonor](coutino-gutierrez-leonor-65-420.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Coutiño Gutiérrez Leonor](coutino-gutierrez-leonor-65-420.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Couttolenc Buentello José Alberto](couttolenc-buentello-jose-alberto-63-n-couttolenc-buentello-jose-alberto.md) | PVEM | Cámara de Diputados |  |  | 27 |  |  | 5 area(s) (5 auto) |
 | [Covarrubias Anaya Martha Lorena](covarrubias-anaya-martha-lorena-63-n-covarrubias-anaya-martha-lorena.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Covarrubias Villaseñor Marcos Alberto](covarrubias-villasenor-marcos-alberto-61-n-covarrubias-villasenor-marcos-alber.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -997,18 +1024,21 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Damián Retes César Israel](damian-retes-cesar-israel-66-317.md) | PAN | Cámara de Diputados | Baja California, Circ. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | Damián Zepeda Vidales | PAN | Senado |  |  |  |  |  |  |
 | Damián Zepeda Vidales | PAN | Senado |  |  |  |  |  |  |
+| Daniel Amador Gaxiola | PRI | Senado |  |  |  |  |  |  |
+| Daniel Gabriel Ávila Ruiz | PAN | Senado |  |  |  |  |  |  |
 | Daniel Gutiérrez Castorena | Morena | Senado |  |  |  |  |  |  |
 | Daniel Gutiérrez Castorena | Morena | Senado |  |  |  |  |  |  |
 | Dante Alfonso Delgado Rannauro | MC | Senado |  |  |  |  |  |  |
 | Dante Alfonso Delgado Rannauro | MC | Senado |  |  |  |  |  |  |
 | [Dávalos Elizondo Edna Ileana](davalos-elizondo-edna-ileana-63-n-davalos-elizondo-edna-ileana.md) | PRI | Cámara de Diputados |  |  | 9 |  |  | 1 area(s) (1 auto) |
 | [David David Sami Gabriel](david-david-sami-gabriel-61-n-david-david-sami-gabriel.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
+| David Monreal Ávila | PT | Senado |  |  |  |  |  |  |
 | David Novoa Toscano | PAN | Senado |  |  |  |  |  |  |
 | [Dávila Beaz Griselda](davila-beaz-griselda-63-n-davila-beaz-griselda.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Dávila Delgado Mario Alberto](davila-delgado-mario-alberto-62-n-davila-delgado-mario-alberto.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
 | [Dávila Fernández Adriana](davila-fernandez-adriana-64-422.md) | PAN | Cámara de Diputados | Tlaxcala, Circ. 4 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Dávila Flores Jorge Enrique](davila-flores-jorge-enrique-63-n-davila-flores-jorge-enrique.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
-| [Dávila Ramírez Carolina](davila-ramirez-carolina-65-300.md) | PRI | Cámara de Diputados | Zacatecas, Dtto. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Dávila Ramírez Carolina](davila-ramirez-carolina-65-300.md) | PRI | Cámara de Diputados | Zacatecas, Dtto. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Dávila Sánchez Salvador](davila-sanchez-salvador-65-565.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
 | [De Anda Mata Juan Luis](de-anda-mata-juan-luis-63-n-de-anda-mata-juan-luis.md) | PAN | Cámara de Diputados |  |  | 13 |  |  | 1 area(s) (1 auto) |
 | [De Esesarte Pesqueira Manuel Esteban](de-esesarte-pesqueira-manuel-esteban-61-n-de-esesarte-pesqueira-manuel-esteba.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
@@ -1017,13 +1047,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [De Jesús Jiménez Lucio](de-jesus-jimenez-lucio-64-451.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [De Jesús Sánchez Alín Nayely](de-jesus-sanchez-alin-nayely-61-n-de-jesus-sanchez-alin-nayely.md) | PAN | Cámara de Diputados |  |  | 3 |  |  | 1 area(s) (1 auto) |
 | [De La Cruz Delucio Patricia Del Carmen](de-la-cruz-delucio-patricia-del-carmen-64-402.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 39 |  |  | 2 area(s) (2 auto) |
-| [De la Cruz Lima José Miguel](de-la-cruz-lima-jose-miguel-65-486.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [De la Cruz Lima José Miguel](de-la-cruz-lima-jose-miguel-65-486.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [de la Cruz Requena Rosalba](de-la-cruz-requena-rosalba-62-n-de-la-cruz-requena-rosalba.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
 | [De la Fuente Dagdug María Estela](de-la-fuente-dagdug-maria-estela-61-n-de-la-fuente-dagdug-maria-estela.md) | PRI | Cámara de Diputados |  |  | 15 |  |  |  |
 | [De la Fuente Flores Carlos Alberto](de-la-fuente-flores-carlos-alberto-63-n-de-la-fuente-flores-carlos-alberto.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [De la Fuente Godínez Alejandro](de-la-fuente-godinez-alejandro-61-n-de-la-fuente-godinez-alejandro.md) | PRD | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
 | [De la Garza Díaz del Guante Jesús Juan](de-la-garza-diaz-del-guante-jesus-juan-63-n-de-la-garza-diaz-del-guante-jesus-j.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
-| [De la Garza Garza Arturo Bonifacio](de-la-garza-garza-arturo-bonifacio-65-370.md) | MC | Cámara de Diputados | Nuevo León, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [De la Garza Garza Arturo Bonifacio](de-la-garza-garza-arturo-bonifacio-65-370.md) | MC | Cámara de Diputados | Nuevo León, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [De la Garza Malacara Adolfo](de-la-garza-malacara-adolfo-61-n-de-la-garza-malacara-adolfo.md) | PRI | Cámara de Diputados |  |  | 5 |  |  | 1 area(s) (1 auto) |
 | [de la Garza Villarreal Héctor Alfonso](de-la-garza-villarreal-hector-alfonso-66-195.md) | PVEM | Cámara de Diputados | Nuevo León, Dtto. 12 | in the source: legislature 66 | 11 |  |  | 5 area(s) (5 auto) |
 | [De la Luz Rivas María Isidra](de-la-luz-rivas-maria-isidra-66-494.md) | PT | Cámara de Diputados | Ciudad de México, Circ. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -1064,7 +1094,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Del Mazo Morales Gerardo](del-mazo-morales-gerardo-61-n-del-mazo-morales-gerardo.md) | PNA | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Del Moral Vela Paulina Alejandra](del-moral-vela-paulina-alejandra-62-n-del-moral-vela-paulina-alejandra.md) | PRI | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
 | [del Muro García Ana Luisa](del-muro-garcia-ana-luisa-66-300.md) | PT | Cámara de Diputados | Zacatecas, Dtto. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Del Razo Montiel Steve Esteban](del-razo-montiel-steve-esteban-65-771.md) |  | Cámara de Diputados |  |  | 45 |  |  | 2 area(s) (2 auto) |
+| [Del Razo Montiel Steve Esteban](del-razo-montiel-steve-esteban-65-771.md) |  | Cámara de Diputados |  |  | 45 |  |  | 3 area(s) (3 auto) |
 | Del Río López Jaqueline |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |  |
 | [Del Río Sánchez María Dolores](del-rio-sanchez-maria-dolores-61-n-del-rio-sanchez-maria-dolores.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [del Río Zenteno Karina Margarita](del-rio-zenteno-karina-margarita-66-18.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -1072,16 +1102,17 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Del Toro Pérez Higinio](del-toro-perez-higinio-64-624.md) | MC | Cámara de Diputados | Jalisco, Dtto. 19 |  | 28 |  |  | 2 area(s) (2 auto) |
 | [Del Valle Ramírez Alejandra](del-valle-ramirez-alejandra-66-572.md) | MORENA | Cámara de Diputados | Durango, Dtto. 2 | in the source: legislature 66 | 12 |  |  | 5 area(s) (5 auto) |
 | Delfina Gómez Álvarez | Morena | Senado |  |  |  |  |  |  |
+| Delfina Gómez Álvarez | Morena | Senado |  |  |  |  |  |  |
 | [Delgadillo García Verónica](delgadillo-garcia-veronica-63-n-delgadillo-garcia-veronica.md) | MC | Cámara de Diputados |  |  | 28 |  |  | 5 area(s) (5 auto) |
 | [Delgadillo González Claudia](delgadillo-gonzalez-claudia-62-n-delgadillo-gonzalez-claudia.md) | PRI | Cámara de Diputados |  |  | 16 |  |  |  |
 | [Delgadillo González Claudia](delgadillo-gonzalez-claudia-65-116.md) | PVEM | Cámara de Diputados | Jalisco, Dtto. 11 |  | 58 |  |  |  |
 | [Delgado Carrillo Felipe Miguel](delgado-carrillo-felipe-miguel-66-450.md) | PVEM | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Delgado Carrillo Mario](delgado-carrillo-mario-64-28.md) |  | Cámara de Diputados |  |  | 22 |  |  | 3 area(s) (3 auto) |
-| [Delgado Ventura Pablo Gil](delgado-ventura-pablo-gil-65-868.md) |  | Cámara de Diputados |  |  | 26 |  |  |  |
+| [Delgado Ventura Pablo Gil](delgado-ventura-pablo-gil-65-868.md) |  | Cámara de Diputados |  |  | 26 |  |  | 2 area(s) (2 auto) |
 | [Delsol Estrada José Ricardo](delsol-estrada-jose-ricardo-64-236.md) | MORENA | Cámara de Diputados | San Luis Potosí, Dtto. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
 | Denisse Ortiz Pérez | PT | Senado |  |  |  |  |  |  |
 | [Di Costanzo Armenta Mario Alberto](di-costanzo-armenta-mario-alberto-61-n-di-costanzo-armenta-mario-alberto.md) | PT | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [Diaz Acevedo Edna Gisel](diaz-acevedo-edna-gisel-65-478.md) | PRD01 | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 2 area(s) (2 auto) |
+| [Diaz Acevedo Edna Gisel](diaz-acevedo-edna-gisel-65-478.md) | PRD01 | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Díaz Aguilar Leticia](diaz-aguilar-leticia-64-448.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Díaz Athié Antonio de Jesús](diaz-athie-antonio-de-jesus-62-n-diaz-athie-antonio-de-jesus.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Díaz Avilez María Guadalupe](diaz-avilez-maria-guadalupe-64-659.md) | MORENA | Cámara de Diputados | México, Dtto. 34 |  | 23 |  |  | 1 area(s) (1 auto) |
@@ -1092,7 +1123,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Díaz de Rivera Hernández Augusta Valentina](diaz-de-rivera-hernandez-augusta-valentina-61-n-diaz-de-rivera-hernandez-augusta-va.md) | PAN | Cámara de Diputados |  |  | 1 |  |  | 2 area(s) (2 auto) |
 | [Díaz Escárraga Heliodoro Carlos](diaz-escarraga-heliodoro-carlos-61-n-diaz-escarraga-heliodoro-carlos.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Díaz García Eva Reyna Esmeralda](diaz-garcia-eva-reyna-esmeralda-65-881.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
-| [Díaz García Karla Estrella](diaz-garcia-karla-estrella-65-381.md) | MORENA | Cámara de Diputados | Nuevo León, Circ. 2 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Díaz García Karla Estrella](diaz-garcia-karla-estrella-65-381.md) | MORENA | Cámara de Diputados | Nuevo León, Circ. 2 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Diaz García María Elizabeth](diaz-garcia-maria-elizabeth-64-138.md) | MORENA | Cámara de Diputados | México, Dtto. 13 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Díaz Jiménez Antonia Natividad](diaz-jimenez-antonia-natividad-64-383.md) | PAN | Cámara de Diputados | Oaxaca, Circ. 3 |  | 38 |  |  | 4 area(s) (4 auto) |
 | [Díaz Juárez Pável](diaz-juarez-pavel-61-n-diaz-juarez-pavel.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
@@ -1105,19 +1136,20 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Díaz Montoya Rocío](diaz-montoya-rocio-63-n-diaz-montoya-rocio.md) | PRI | Cámara de Diputados |  |  | 28 |  |  | 5 area(s) (5 auto) |
 | [Díaz Palacios Víctor Emanuel](diaz-palacios-victor-emanuel-62-n-diaz-palacios-victor-emanuel.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Díaz Salazar María Cristina](diaz-salazar-maria-cristina-61-n-diaz-salazar-maria-cristina.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
-| [Díaz Tejeda Nelida Ivonne Sabrina](diaz-tejeda-nelida-ivonne-sabrina-65-313.md) | PRI | Cámara de Diputados | Nayarit, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Díaz Tejeda Nelida Ivonne Sabrina](diaz-tejeda-nelida-ivonne-sabrina-65-313.md) | PRI | Cámara de Diputados | Nayarit, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Díaz Trujillo Alberto](diaz-trujillo-alberto-62-n-diaz-trujillo-alberto.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Diaz Vilchis Catalina](diaz-vilchis-catalina-65-485.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  |  |
 | [Díaz Vilchis Catalina](diaz-vilchis-catalina-66-461.md) | MORENA | Cámara de Diputados | México, Circ. 5 | in the source: legislature 65, 66 | 16 |  |  |  |
-| [Díaz Villalón Erika de los Ángeles](diaz-villalon-erika-de-los-angeles-65-228.md) | PAN | Cámara de Diputados | Querétaro, Dtto. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Díaz Villalón Erika de los Ángeles](diaz-villalon-erika-de-los-angeles-65-228.md) | PAN | Cámara de Diputados | Querétaro, Dtto. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Diego Cruz Eva](diego-cruz-eva-62-n-diego-cruz-eva.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | Diego Sandoval Ventura | Morena | Senado |  |  |  |  |  |  |
 | [Diez Francos Juan Manuel](diez-francos-juan-manuel-62-n-diez-francos-juan-manuel.md) | PRI | Cámara de Diputados |  |  | 3 |  |  |  |
+| Diva Hadamira Gastélum Bajo | PRI | Senado |  |  |  |  |  |  |
 | [Doger Guerrero José Enrique](doger-guerrero-jose-enrique-62-n-doger-guerrero-jose-enrique.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
 | [Domínguez Arvizu María Hilaria](dominguez-arvizu-maria-hilaria-61-n-dominguez-arvizu-maria-hilaria.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Domínguez Domínguez César Alejandro](dominguez-dominguez-cesar-alejandro-63-n-dominguez-dominguez-cesar-alejandro.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Domínguez Domínguez César Alejandro](dominguez-dominguez-cesar-alejandro-66-37.md) | PRI | Cámara de Diputados | Chihuahua, Dtto. 8 | in the source: legislature 63, 66 | 16 |  |  |  |
-| [Domínguez Escobar Ángel](dominguez-escobar-angel-65-199.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 1 |  | 67 |  |  |  |
+| [Domínguez Escobar Ángel](dominguez-escobar-angel-65-199.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 1 |  | 67 |  |  | 2 area(s) (2 auto) |
 | [Domínguez Flores Rosalinda](dominguez-flores-rosalinda-64-205.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 7 |  | 39 |  |  |  |
 | [Domínguez Flores Rosalinda](dominguez-flores-rosalinda-65-410.md) | MORENA | Cámara de Diputados | Oaxaca, Circ. 3 |  | 66 |  |  |  |
 | [Domínguez Maganda Eduardo Enrique](dominguez-maganda-eduardo-enrique-62-n-dominguez-maganda-eduardo-enrique.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -1132,7 +1164,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Domínguez Ugarte Paloma](dominguez-ugarte-paloma-66-827.md) | PRI | Cámara de Diputados | Chihuahua, Circ. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Domínguez Vázquez Claudia Angélica](dominguez-vazquez-claudia-angelica-64-139.md) | PT | Cámara de Diputados | México, Dtto. 14 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Domínguez Zepeda Pedro Ignacio](dominguez-zepeda-pedro-ignacio-62-n-dominguez-zepeda-pedro-ignacio.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Domínguez Zopiyactle Itzel Aleli](dominguez-zopiyactle-itzel-aleli-65-289.md) | PVEM | Cámara de Diputados | Veracruz, Dtto. 18 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Domínguez Zopiyactle Itzel Aleli](dominguez-zopiyactle-itzel-aleli-65-289.md) | PVEM | Cámara de Diputados | Veracruz, Dtto. 18 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Dorador Pérez Gavilán Rodolfo](dorador-perez-gavilan-rodolfo-62-n-dorador-perez-gavilan-rodolfo.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Döring Casar Federico](doring-casar-federico-63-n-doring-casar-federico.md) | PAN | Cámara de Diputados |  |  | 32 |  |  |  |
 | [Döring Casar Federico](doring-casar-federico-66-53.md) | PAN | Cámara de Diputados | Ciudad de México, Dtto. 15 | in the source: legislature 63, 66 | 16 |  |  |  |
@@ -1151,6 +1183,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Edgar Noé Larios Carrasco | PVEM | Senado |  |  |  |  |  |  |
 | Edith López Hernández | Morena | Senado |  |  |  |  |  |  |
 | Edna Geraldina García Gordillo | PRI | Senado |  |  |  |  |  |  |
+| Eduardo Enrique Murat Hinojosa | PVEM | Senado |  |  |  |  |  |  |
+| Eduardo Ernesto Carrasco Zanini Castillo | PT | Senado |  |  |  |  |  |  |
 | [Eguía Pérez Luis Felipe](eguia-perez-luis-felipe-61-n-eguia-perez-luis-felipe.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | Eli César Eduardo Cervantes Rojas | Morena | Senado |  |  |  |  |  |  |
 | Eli César Eduardo Cervantes Rojas | Morena | Senado |  |  |  |  |  |  |
@@ -1164,12 +1198,15 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Elizondo Ramírez Irma](elizondo-ramirez-irma-62-n-elizondo-ramirez-irma.md) | PRI | Cámara de Diputados |  |  | 8 |  |  | 2 area(s) (2 auto) |
 | [Elorza Flores José Luis](elorza-flores-jose-luis-64-60.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 12 |  | 39 |  |  |  |
 | [Elorza Flores José Luis](elorza-flores-jose-luis-65-27.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 12 |  | 60 |  |  |  |
+| Elva Martha González Pérez | PAN | Senado |  |  |  |  |  |  |
 | Elvia Marcela Mora Arellano | PES | Senado |  |  |  |  |  |  |
 | Elvia Marcela Mora Arellano | PES | Senado |  |  |  |  |  |  |
 | Emilio Álvarez Icaza Longoria | Sin Partido | Senado |  |  |  |  |  |  |
 | Emilio Álvarez Icaza Longoria | PRD | Senado |  |  |  |  |  |  |
+| Emilio Antonio Gamboa Patrón | PRI | Senado |  |  |  |  |  |  |
 | Emmanuel Reyes Carmona | Morena | Senado |  |  |  |  |  |  |
 | [Encinas Rodríguez Alejandro de Jesús](encinas-rodriguez-alejandro-de-jesus-61-n-encinas-rodriguez-alejandro-de-jesu.md) | PRD | Cámara de Diputados |  |  | 13 |  |  | 2 area(s) (2 auto) |
+| Enrique Burgos García | PRI | Senado |  |  |  |  |  |  |
 | Enrique Inzunza Cázarez | Sin Partido | Senado |  |  |  |  |  |  |
 | Enrique Vargas del Villar | PAN | Senado |  |  |  |  |  |  |
 | [Enríquez Fuentes Jesús Ricardo](enriquez-fuentes-jesus-ricardo-61-n-enriquez-fuentes-jesus-ricardo.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -1180,9 +1217,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Erasmo Catarino González Delgado | PVEM | Senado |  |  |  |  |  |  |
 | Eréndira Olimpia Cova Brindis | Morena | Senado |  |  |  |  |  |  |
 | Erik Iván Jaimes Archundia | Sin Partido | Senado |  |  |  |  |  |  |
+| Erika Ayala Ríos | PRI | Senado |  |  |  |  |  |  |
 | Ernestina Godoy Ramos | Morena | Senado |  |  |  |  |  |  |
+| Ernesto Gándara Camou | PRI | Senado |  |  |  |  |  |  |
+| Ernesto Javier Cordero Arroyo | PAN | Senado |  |  |  |  |  |  |
 | Ernesto Pérez Astorga | Morena | Senado |  |  |  |  |  |  |
 | Ernesto Pérez Astorga | Morena | Senado |  |  |  |  |  |  |
+| Ernesto Ruffo Appel | PAN | Senado |  |  |  |  |  |  |
 | Eruviel Ávila Villegas | PRI | Senado |  |  |  |  |  |  |
 | Eruviel Ávila Villegas | PVEM | Senado |  |  |  |  |  |  |
 | [Escajeda Jiménez José Rubén](escajeda-jimenez-jose-ruben-62-n-escajeda-jimenez-jose-ruben.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
@@ -1196,7 +1237,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Escobedo Miramontes Justo Federico](escobedo-miramontes-justo-federico-63-n-escobedo-miramontes-justo-federico.md) | PES | Cámara de Diputados |  |  | 32 |  |  | 3 area(s) (3 auto) |
 | [Escobedo Muñoz Gabriel](escobedo-munoz-gabriel-65-942.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
 | [Escobedo Villegas Francisco](escobedo-villegas-francisco-63-n-escobedo-villegas-francisco.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
-| [Escudero Fabre María del Carmen](escudero-fabre-maria-del-carmen-65-382.md) | PAN | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Escudero Fabre María del Carmen](escudero-fabre-maria-del-carmen-65-382.md) | PAN | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Escudero Morales Pablo](escudero-morales-pablo-61-n-escudero-morales-pablo.md) | PVEM | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Espadas Galván Jorge Arturo](espadas-galvan-jorge-arturo-64-85.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 11 |  | 34 |  |  |  |
 | [Espadas Galván Jorge Arturo](espadas-galvan-jorge-arturo-65-85.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 11 |  | 66 |  |  |  |
@@ -1236,9 +1277,10 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Esquitin Alonso José Francisco](esquitin-alonso-jose-francisco-64-709.md) | ENCUENTRO | Cámara de Diputados | Puebla, Dtto. 1 |  | 18 |  |  | 1 area(s) (1 auto) |
 | [Esquivel Arrona Ana Maria](esquivel-arrona-ana-maria-65-80.md) |  | Cámara de Diputados |  |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Esquivel Hernández Olga María](esquivel-hernandez-olga-maria-63-n-esquivel-hernandez-olga-maria.md) | PRI | Cámara de Diputados |  |  | 28 |  |  | 4 area(s) (4 auto) |
-| [Esquivel Nava María Magdalena Olivia](esquivel-nava-maria-magdalena-olivia-65-460.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Esquivel Nava María Magdalena Olivia](esquivel-nava-maria-magdalena-olivia-65-460.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Esquivel Valdés Laura Beatriz](esquivel-valdes-laura-beatriz-63-n-esquivel-valdes-laura-beatriz.md) | MORENA | Cámara de Diputados |  |  | 40 |  |  | 4 area(s) (4 auto) |
 | [Esquivel Zalpa José Luis](esquivel-zalpa-jose-luis-62-n-esquivel-zalpa-jose-luis.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
+| Esteban Albarrán Mendoza | PRI | Senado |  |  |  |  |  |  |
 | [Estefan Chidiac Charbel Jorge](estefan-chidiac-charbel-jorge-63-n-estefan-chidiac-charbel-jorge.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Estefan Garfias José Antonio](estefan-garfias-jose-antonio-63-n-estefan-garfias-jose-antonio.md) | PRD | Cámara de Diputados |  |  | 36 |  |  | 3 area(s) (3 auto) |
 | [Estefan Gillessen José Antonio](estefan-gillessen-jose-antonio-65-205.md) | PVEM | Cámara de Diputados | Oaxaca, Dtto. 7 |  | 67 |  |  | 1 area(s) (1 auto) |
@@ -1250,7 +1292,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Estrada Rodríguez Jorge Luis](estrada-rodriguez-jorge-luis-64-699.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Estrada Rodríguez Laura Elena](estrada-rodriguez-laura-elena-61-n-estrada-rodriguez-laura-elena.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Estrada Torres Elisa](estrada-torres-elisa-63-n-estrada-torres-elisa.md) | PAN | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
-| Estrella Rojas Loreto | PAN | Senado |  |  |  |  |  |  |
+| Estrella Rojas Loreto | PAN | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | [Etcheverry Aranda Azul](etcheverry-aranda-azul-63-n-etcheverry-aranda-azul.md) | PRI | Cámara de Diputados |  |  | 22 |  |  | 3 area(s) (3 auto) |
 | [Etcheverry Aranda Maricela Emilse](etcheverry-aranda-maricela-emilse-63-n-etcheverry-aranda-maricela-emilse.md) | PRI | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Etienne Rivera Antolín](etienne-rivera-antolin-62-n-etienne-rivera-antolin.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -1273,7 +1315,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Favela Peñuñuri Francisco](favela-penunuri-francisco-64-130.md) | PT | Cámara de Diputados | México, Dtto. 5 |  | 39 |  |  |  |
 | [Favela Peñuñuri Francisco](favela-penunuri-francisco-65-130.md) | PT | Cámara de Diputados | México, Dtto. 5 |  | 67 |  |  |  |
 | [Fayad Meneses Omar](fayad-meneses-omar-61-n-fayad-meneses-omar.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
-| [Felipe Torres Joanna Alejandra](felipe-torres-joanna-alejandra-65-132.md) | PAN | Cámara de Diputados | México, Dtto. 7 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Felipe Torres Joanna Alejandra](felipe-torres-joanna-alejandra-65-132.md) | PAN | Cámara de Diputados | México, Dtto. 7 |  | 66 |  |  | 3 area(s) (3 auto) |
+| Félix Arturo González Canto | PRI | Senado |  |  |  |  |  |  |
+| Félix Benjamín Hernández Ruiz | PT | Senado |  |  |  |  |  |  |
 | [Félix Chávez Faustino](felix-chavez-faustino-62-n-felix-chavez-faustino.md) | PRI | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
 | [Félix Fregoso Maria Fernanda](felix-fregoso-maria-fernanda-65-823.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
 | [Félix Hays Rubén Benjamín](felix-hays-ruben-benjamin-62-n-felix-hays-ruben-benjamin.md) | PNA | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
@@ -1300,16 +1344,21 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Fernández Noroña Gerardo](fernandez-norona-gerardo-64-19.md) | PT | Cámara de Diputados | Ciudad de México, Dtto. 4 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Fernández Noroña José Gerardo](fernandez-norona-jose-gerardo-65-41.md) | PT | Cámara de Diputados | Ciudad de México, Dtto. 4 |  | 62 |  |  | 2 area(s) (2 auto) |
 | [Fernández Noroña José Gerardo Rodolfo](fernandez-norona-jose-gerardo-rodolfo-61-n-fernandez-norona-jose-gerardo-rodol.md) | PT | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [Fernández Piña Laura Lynn](fernandez-pina-laura-lynn-65-232.md) | LOGO\_SP | Cámara de Diputados | Quintana Roo, Dtto. 4 |  | 50 |  |  | 2 area(s) (2 auto) |
+| [Fernández Piña Laura Lynn](fernandez-pina-laura-lynn-65-232.md) | LOGO\_SP | Cámara de Diputados | Quintana Roo, Dtto. 4 |  | 50 |  |  | 3 area(s) (3 auto) |
 | [Fernández Samaniego José Armando](fernandez-samaniego-jose-armando-66-10.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 7 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Fernández Sarabia Zayra Linette](fernandez-sarabia-zayra-linette-66-385.md) | MORENA | Cámara de Diputados | Yucatán, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Fernández Sigala Eduardo](fernandez-sigala-eduardo-65-804.md) |  | Cámara de Diputados |  |  | 3 |  |  |  |
 | [Fernández Zempoalteca Anel](fernandez-zempoalteca-anel-63-n-fernandez-zempoalteca-anel.md) | PRI | Cámara de Diputados |  |  | 12 |  |  | 1 area(s) (1 auto) |
+| Fernando Enrique Mayans Canabal | Sin Partido | Senado |  |  |  |  |  |  |
+| Fernando Herrera Ávila | PAN | Senado |  |  |  |  |  |  |
+| Fernando Torres Graciano | PAN | Senado |  |  |  |  |  |  |
+| Fernando Yunes Márquez | PAN | Senado |  |  |  |  |  |  |
 | [Ferráez Centeno Ana Miriam](ferraez-centeno-ana-miriam-66-281.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 10 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Ferreiro Velazco José Alfredo](ferreiro-velazco-jose-alfredo-63-n-ferreiro-velazco-jose-alfredo.md) | PES | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | [Ferrer Abalos Óscar](ferrer-abalos-oscar-63-n-ferrer-abalos-oscar.md) | PRD | Cámara de Diputados |  |  | 41 |  |  | 2 area(s) (2 auto) |
 | [Ferreyra Olivares Fernando](ferreyra-olivares-fernando-61-n-ferreyra-olivares-fernando.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Ferreyro Rosado Abril](ferreyro-rosado-abril-66-403.md) | PAN | Cámara de Diputados | Yucatán, Circ. 3 | in the source: legislature 66 | 16 |  |  | 1 area(s) (1 auto) |
+| Fidel Demédicis Hidalgo | PT | Senado |  |  |  |  |  |  |
 | [Figueroa Ovando Erick Arturo](figueroa-ovando-erick-arturo-63-n-figueroa-ovando-erick-arturo.md) | PRD | Cámara de Diputados |  |  | 13 |  |  |  |
 | [Figueroa Reyes René](figueroa-reyes-rene-65-965.md) | PAN | Cámara de Diputados | México, Circ. 5 |  | 9 |  |  |  |
 | [Flemate Ramírez Julio César](flemate-ramirez-julio-cesar-62-n-flemate-ramirez-julio-cesar.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -1336,7 +1385,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Flores Ojeda Danisa Magdalena](flores-ojeda-danisa-magdalena-66-747.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 4 |  |  | 1 area(s) (1 auto) |
 | [Flores Olivo Lucía](flores-olivo-lucia-64-458.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Flores Ortega Rodríguez Liliam Mara](flores-ortega-rodriguez-liliam-mara-62-n-flores-ortega-rodriguez-liliam-mara.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
-| [Flores Pacheco José Luis](flores-pacheco-jose-luis-65-14.md) | MORENA | Cámara de Diputados | Campeche, Dtto. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Flores Pacheco José Luis](flores-pacheco-jose-luis-65-14.md) | MORENA | Cámara de Diputados | Campeche, Dtto. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Flores Ramírez Juan Gerardo](flores-ramirez-juan-gerardo-61-n-flores-ramirez-juan-gerardo.md) | PVEM | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Flores Rico Carlos](flores-rico-carlos-61-n-flores-rico-carlos.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Flores Robles Ramón Angel](flores-robles-ramon-angel-66-251.md) | PT | Cámara de Diputados | Sonora, Dtto. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -1357,13 +1406,16 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Fragoso Torres Juan Fernando](fragoso-torres-juan-fernando-65-1000.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | Fraisel Guadalupe Capetillo López | PVEM | Senado |  |  |  |  |  |  |
 | Francisco Alejandro Carrillo Flores | Morena | Senado |  |  |  |  |  |  |
+| Francisco Alfonso Durazo Montaño | Morena | Senado |  |  |  |  |  |  |
 | Francisco Arturo Pérez Pérez | Morena | Senado |  |  |  |  |  |  |
 | Francisco Chíguil Figueroa | Morena | Senado |  |  |  |  |  |  |
 | Francisco Daniel Barreda Pavón | MC | Senado |  |  |  |  |  |  |
+| Francisco de Paula Búrquez Valenzuela | PAN | Senado |  |  |  |  |  |  |
 | Francisco Javier Ramírez Acuña | PAN | Senado |  |  |  |  |  |  |
 | Francisco Javier Salazar Sáenz | PAN | Senado |  |  |  |  |  |  |
 | Francisco Javier Salazar Sáenz | PAN | Senado |  |  |  |  |  |  |
 | Francisco Ricardo Sheffield Padilla | Morena | Senado |  |  |  |  |  |  |
+| Francisco Salvador López Brito | PAN | Senado |  |  |  |  |  |  |
 | [Franco Cruz María de la Cruz Patricia](franco-cruz-maria-de-la-cruz-patricia-61-n-franco-cruz-maria-de-la-cruz-patric.md) | PRI | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
 | [Franco de la Torre Brenda Alvany](franco-de-la-torre-brenda-alvany-62-n-franco-de-la-torre-brenda-alvany.md) | PAN | Cámara de Diputados |  |  | 1 |  |  |  |
 | Franco González Eduardo |  | Cámara de Diputados |  |  |  |  |  |  |
@@ -1373,8 +1425,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Franco Vargas Jorge Fernando](franco-vargas-jorge-fernando-61-n-franco-vargas-jorge-fernando.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | Freyda Marybel Villegas Canché | Morena | Senado |  |  |  |  |  |  |
 | Freyda Marybel Villegas Canché | Morena | Senado |  |  |  |  |  |  |
+| Froilán Esquinca Cano | PT | Senado |  |  |  |  |  |  |
 | [Fuentes Alonso Modesta](fuentes-alonso-modesta-63-n-fuentes-alonso-modesta.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
-| [Fuentes Ávila Rodrigo](fuentes-avila-rodrigo-65-358.md) | PRI | Cámara de Diputados | Coahuila, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Fuentes Ávila Rodrigo](fuentes-avila-rodrigo-65-358.md) | PRI | Cámara de Diputados | Coahuila, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Fuentes Cortés Adriana](fuentes-cortes-adriana-61-n-fuentes-cortes-adriana.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Fuentes Solís Víctor Oswaldo](fuentes-solis-victor-oswaldo-62-n-fuentes-solis-victor-oswaldo.md) | PAN | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
 | [Fuentes Téllez Adriana](fuentes-tellez-adriana-62-n-fuentes-tellez-adriana.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
@@ -1385,11 +1438,12 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Gabriel García Hernández | Morena | Senado |  |  |  |  |  |  |
 | Gabriela Benavides Cobos | PVEM | Senado |  |  |  |  |  |  |
 | Gabriela Benavides Cobos | PVEM | Senado |  |  |  |  |  |  |
+| Gabriela Cuevas Barrón | PT | Senado |  |  |  |  |  |  |
 | Gabriela Evangelina Pinedo Morales | Morena | Senado |  |  |  |  |  |  |
 | Gabriela López Gómez | Morena | Senado |  |  |  |  |  |  |
 | [Gaeta Esparza Hugo Daniel](gaeta-esparza-hugo-daniel-63-n-gaeta-esparza-hugo-daniel.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Gaitán Díaz María Graciela](gaitan-diaz-maria-graciela-66-373.md) | PVEM | Cámara de Diputados | San Luis Potosí, Circ. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Galarza Castro Yesenia](galarza-castro-yesenia-65-429.md) | PAN | Cámara de Diputados | Guerrero, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Galarza Castro Yesenia](galarza-castro-yesenia-65-429.md) | PAN | Cámara de Diputados | Guerrero, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Gali López José Antonio](gali-lopez-jose-antonio-66-216.md) | PVEM | Cámara de Diputados | Puebla, Dtto. 9 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Galicia Avila Víctor Manuel Anastasio](galicia-avila-victor-manuel-anastasio-61-n-galicia-avila-victor-manuel-anastas.md) | PRI | Cámara de Diputados |  |  | 17 |  |  |  |
 | [Galicia Ávila Victor Manuel Anastasio](galicia-avila-victor-manuel-anastasio-65-810.md) |  | Cámara de Diputados |  |  | 6 |  |  |  |
@@ -1462,7 +1516,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [García Fernández María de las Nieves](garcia-fernandez-maria-de-las-nieves-62-n-garcia-fernandez-maria-de-las-nieve.md) | PRI | Cámara de Diputados |  |  | 12 |  |  | 4 area(s) (4 auto) |
 | [García Flores María Martha](garcia-flores-maria-martha-64-526.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 11 |  | 5 |  |  |  |
 | [García García Héctor](garcia-garcia-hector-62-n-garcia-garcia-hector.md) | PRI | Cámara de Diputados |  |  | 15 |  |  | 3 area(s) (3 auto) |
-| [García García José Antonio](garcia-garcia-jose-antonio-65-143.md) | MORENA | Cámara de Diputados | México, Dtto. 18 |  | 67 |  |  |  |
+| [García García José Antonio](garcia-garcia-jose-antonio-65-143.md) | MORENA | Cámara de Diputados | México, Dtto. 18 |  | 67 |  |  | 2 area(s) (2 auto) |
 | [García García Margarita](garcia-garcia-margarita-64-201.md) | PT | Cámara de Diputados | Oaxaca, Dtto. 3 |  | 39 |  |  |  |
 | [García García Margarita](garcia-garcia-margarita-65-201.md) | PT | Cámara de Diputados | Oaxaca, Dtto. 3 |  | 67 |  |  |  |
 | [García García Margarita](garcia-garcia-margarita-66-200.md) | PT | Cámara de Diputados | Oaxaca, Dtto. 3 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
@@ -1495,8 +1549,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [García Medina Amalia Dolores](garcia-medina-amalia-dolores-62-n-garcia-medina-amalia-dolores.md) | PRD | Cámara de Diputados |  |  | 17 |  |  |  |
 | [García Medina Amalia Dolores](garcia-medina-amalia-dolores-65-369.md) | MC | Cámara de Diputados | Zacatecas, Circ. 2 |  | 67 |  |  |  |
 | [García Molina Natalia](garcia-molina-natalia-65-779.md) |  | Cámara de Diputados |  |  | 11 |  |  |  |
-| [García Montiel Otoniel](garcia-montiel-otoniel-65-498.md) | MORENA | Cámara de Diputados | Hidalgo, Circ. 5 |  | 67 |  |  | 2 area(s) (2 auto) |
-| [García Moreno Maria Clemente](garcia-moreno-maria-clemente-65-456.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [García Montiel Otoniel](garcia-montiel-otoniel-65-498.md) | MORENA | Cámara de Diputados | Hidalgo, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
+| [García Moreno Maria Clemente](garcia-moreno-maria-clemente-65-456.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [García Morlan Dulce Alejandra](garcia-morlan-dulce-alejandra-64-387.md) | PAN | Cámara de Diputados | Oaxaca, Circ. 3 |  | 34 |  |  | 3 area(s) (3 auto) |
 | [García Navarro Otniel](garcia-navarro-otniel-63-n-garcia-navarro-otniel.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [García Ochoa Absalón](garcia-ochoa-absalon-64-120.md) | PAN | Cámara de Diputados | Jalisco, Dtto. 15 |  | 39 |  |  | 3 area(s) (3 auto) |
@@ -1516,21 +1570,21 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [García Rubio Agustín](garcia-rubio-agustin-64-498.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [García Salgado Idania Itzel](garcia-salgado-idania-itzel-63-n-garcia-salgado-idania-itzel.md) | PRI | Cámara de Diputados |  |  | 13 |  |  | 1 area(s) (1 auto) |
 | [García Sandoval Zeus](garcia-sandoval-zeus-65-419.md) | MORENA | Cámara de Diputados | Oaxaca, Circ. 3 |  | 66 |  |  | 1 area(s) (1 auto) |
-| [García Segura Marisol](garcia-segura-marisol-65-446.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [García Segura Marisol](garcia-segura-marisol-65-446.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Garcia Silva Luis](garcia-silva-luis-61-n-garcia-silva-luis.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 2 area(s) (2 auto) |
 | [García Soberanes Cynthia Gissel](garcia-soberanes-cynthia-gissel-63-n-garcia-soberanes-cynthia-gissel.md) | PES | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | [García Soto Ulises](garcia-soto-ulises-64-65.md) | MORENA | Cámara de Diputados | Chihuahua, Dtto. 4 |  | 39 |  |  | 4 area(s) (4 auto) |
 | [García Treviño Daniela](garcia-trevino-daniela-63-n-garcia-trevino-daniela.md) | PVEM | Cámara de Diputados |  |  | 23 |  |  | 3 area(s) (3 auto) |
-| [García Velasco Anabey](garcia-velasco-anabey-65-466.md) | PAN | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [García Velasco Anabey](garcia-velasco-anabey-65-466.md) | PAN | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [García Vidaña Martha Olivia](garcia-vidana-martha-olivia-64-71.md) | MORENA | Cámara de Diputados | Durango, Dtto. 1 |  | 39 |  |  |  |
 | [García Vidaña Martha Olivia](garcia-vidana-martha-olivia-66-71.md) | MORENA | Cámara de Diputados | Durango, Dtto. 1 | in the source: legislature 64, 66 | 16 |  |  |  |
 | [García Yáñez Ángel](garcia-yanez-angel-63-n-garcia-yanez-angel.md) | PNA | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | [García Zepeda Julieta](garcia-zepeda-julieta-64-493.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 |  | 29 |  |  | 3 area(s) (3 auto) |
-| [Garduño Garduño Marisela](garduno-garduno-marisela-65-141.md) | PT | Cámara de Diputados | México, Dtto. 16 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Garduño Garduño Marisela](garduno-garduno-marisela-65-141.md) | PT | Cámara de Diputados | México, Dtto. 16 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Garfias Alcantara Claudia Leticia](garfias-alcantara-claudia-leticia-66-138.md) | MORENA | Cámara de Diputados | México, Dtto. 14 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Garfias Cedillo Sylvia Violeta](garfias-cedillo-sylvia-violeta-64-346.md) | PAN | Cámara de Diputados | Aguascalientes, Circ. 2 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Garfias Gutiérrez Lucila](garfias-gutierrez-lucila-62-n-garfias-gutierrez-lucila.md) | PNA | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
-| [Garivo Sánchez Karina Isabel](garivo-sanchez-karina-isabel-65-894.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
+| [Garivo Sánchez Karina Isabel](garivo-sanchez-karina-isabel-65-894.md) |  | Cámara de Diputados |  |  | 9 |  |  | 2 area(s) (2 auto) |
 | [Garrido Muñoz Rubén Alejandro](garrido-munoz-ruben-alejandro-63-n-garrido-munoz-ruben-alejandro.md) | PAN | Cámara de Diputados |  |  | 31 |  |  | 5 area(s) (5 auto) |
 | [Garza Cadena Ana Lilia](garza-cadena-ana-lilia-62-n-garza-cadena-ana-lilia.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Garza de la Garza Samantha Margarita](garza-de-la-garza-samantha-margarita-66-694.md) | PAN | Cámara de Diputados | Nuevo León, Dtto. 11 | in the source: legislature 66 | 12 |  |  | 5 area(s) (5 auto) |
@@ -1538,9 +1592,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Garza Galván Silvia Guadalupe](garza-galvan-silvia-guadalupe-64-350.md) | PAN | Cámara de Diputados | Coahuila, Circ. 2 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Garza Gutiérrez Laura Erika de Jesús](garza-gutierrez-laura-erika-de-jesus-64-193.md) | ENCUENTRO | Cámara de Diputados | Nuevo León, Dtto. 7 |  | 28 |  |  | 1 area(s) (1 auto) |
 | [Garza Herrera Santos](garza-herrera-santos-63-n-garza-herrera-santos.md) | PRI | Cámara de Diputados |  |  | 9 |  |  | 2 area(s) (2 auto) |
-| [Garza Marín José Mauro](garza-marin-jose-mauro-65-113.md) | MC | Cámara de Diputados | Jalisco, Dtto. 8 |  | 67 |  |  | 2 area(s) (2 auto) |
+| [Garza Marín José Mauro](garza-marin-jose-mauro-65-113.md) | MC | Cámara de Diputados | Jalisco, Dtto. 8 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Garza Moreno María Esther](garza-moreno-maria-esther-62-n-garza-moreno-maria-esther.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
-| [Garza Ochoa José Luis](garza-ochoa-jose-luis-65-198.md) | PRI | Cámara de Diputados | Nuevo León, Dtto. 12 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Garza Ochoa José Luis](garza-ochoa-jose-luis-65-198.md) | PRI | Cámara de Diputados | Nuevo León, Dtto. 12 |  | 58 |  |  | 3 area(s) (3 auto) |
 | Garza Romo Kattia | PVEM | Cámara de Diputados |  |  |  |  |  |  |
 | [Garza Ruvalcaba Marcelo](garza-ruvalcaba-marcelo-62-n-garza-ruvalcaba-marcelo.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Garza Treviño Pedro](garza-trevino-pedro-63-n-garza-trevino-pedro.md) | PAN | Cámara de Diputados |  |  | 27 |  |  |  |
@@ -1560,6 +1614,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Geovanna del Carmen Bañuelos de la Torre | PT | Senado |  |  |  |  |  |  |
 | Gerardo Novelo Osuna | Morena | Senado |  |  |  |  |  |  |
 | Gerardo Novelo Osuna | Morena | Senado |  |  |  |  |  |  |
+| Gerardo Sánchez García | PRI | Senado |  |  |  |  |  |  |
 | Germán Martínez Cázares | Morena | Senado |  |  |  |  |  |  |
 | Germán Martínez Cázares | Sin Partido | Senado |  |  |  |  |  |  |
 | [Germán Olivares Sergio Octavio](german-olivares-sergio-octavio-61-n-german-olivares-sergio-octavio.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 1 area(s) (1 auto) |
@@ -1576,14 +1631,14 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Gina Gerardina Campuzano González | PAN | Senado |  |  |  |  |  |  |
 | [Ginez Serrano Teresa](ginez-serrano-teresa-66-480.md) | PAN | Cámara de Diputados | México, Circ. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Giorgana Jiménez Víctor Manuel](giorgana-jimenez-victor-manuel-63-n-giorgana-jimenez-victor-manuel.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
-| [Girón Hernández Olimpia Tamara](giron-hernandez-olimpia-tamara-65-138.md) | MORENA | Cámara de Diputados | México, Dtto. 13 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Girón Hernández Olimpia Tamara](giron-hernandez-olimpia-tamara-65-138.md) | MORENA | Cámara de Diputados | México, Dtto. 13 |  | 67 |  |  | 3 area(s) (3 auto) |
 | Gloria Elizabeth Núñez Sánchez | PAN | Senado |  |  |  |  |  |  |
 | Gloria Elizabeth Núñez Sánchez | MC | Senado |  |  |  |  |  |  |
 | [Gloria López José](gloria-lopez-jose-66-197.md) | PT | Cámara de Diputados | Nuevo León, Dtto. 14 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Gloria Requena Tomas](gloria-requena-tomas-65-262.md) |  | Cámara de Diputados |  |  | 25 |  |  | 1 area(s) (1 auto) |
 | Gloria Sánchez Hernández | Morena | Senado |  |  |  |  |  |  |
 | Gloria Sánchez Hernández | Morena | Senado |  |  |  |  |  |  |
-| [Godínez del Rio Enrique](godinez-del-rio-enrique-65-171.md) | PAN | Cámara de Diputados | Michoacán, Dtto. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Godínez del Rio Enrique](godinez-del-rio-enrique-65-171.md) | PAN | Cámara de Diputados | Michoacán, Dtto. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Godínez Mendiola Alfonso](godinez-mendiola-alfonso-62-n-godinez-mendiola-alfonso.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Godoy Ramos Ernestina](godoy-ramos-ernestina-63-n-godoy-ramos-ernestina.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Godoy Rangel Leonel](godoy-rangel-leonel-65-167.md) | MORENA | Cámara de Diputados | Michoacán, Dtto. 1 |  | 67 |  |  |  |
@@ -1593,7 +1648,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Gómez Alcantar Marco Antonio](gomez-alcantar-marco-antonio-64-325.md) | PVEM | Cámara de Diputados | Sinaloa, Circ. 1 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Gómez Álvarez Delfina](gomez-alvarez-delfina-63-n-gomez-alvarez-delfina.md) | MORENA | Cámara de Diputados |  |  | 22 |  |  | 3 area(s) (3 auto) |
 | [Gómez Álvarez Pablo](gomez-alvarez-pablo-64-38.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 23 |  | 39 |  |  | 3 area(s) (3 auto) |
-| [Gómez Betancourt Armando Antonio](gomez-betancourt-armando-antonio-65-272.md) | PVEM | Cámara de Diputados | Veracruz, Dtto. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Gómez Betancourt Armando Antonio](gomez-betancourt-armando-antonio-65-272.md) | PVEM | Cámara de Diputados | Veracruz, Dtto. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Gómez Cambrón Sofía](gomez-cambron-sofia-65-651.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Gómez Cárdenas Annia Sarahí](gomez-cardenas-annia-sarahi-64-192.md) | PAN | Cámara de Diputados | Nuevo León, Dtto. 6 |  | 34 |  |  |  |
 | [Gómez Cárdenas Annia Sarahí](gomez-cardenas-annia-sarahi-65-192.md) | PAN | Cámara de Diputados | Nuevo León, Dtto. 6 |  | 67 |  |  |  |
@@ -1625,12 +1680,12 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Gómez Villalovos María de la Luz](gomez-villalovos-maria-de-la-luz-61-n-gomez-villalovos-maria-de-la-luz.md) | PRI | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
 | [Gómez Villanueva Augusto](gomez-villanueva-augusto-65-436.md) | PRI | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 2 area(s) (2 auto) |
 | [González Aguilar Lazara Nelly](gonzalez-aguilar-lazara-nelly-62-n-gonzalez-aguilar-lazara-nelly.md) | PAN | Cámara de Diputados |  |  | 3 |  |  |  |
-| [González Aguirre Mariano](gonzalez-aguirre-mariano-65-314.md) | LOGO\_SP | Cámara de Diputados | Durango, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [González Aguirre Mariano](gonzalez-aguirre-mariano-65-314.md) | LOGO\_SP | Cámara de Diputados | Durango, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [González Alonso Carmen Rocío](gonzalez-alonso-carmen-rocio-65-36.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 8 |  | 67 |  |  |  |
 | [González Alonso Carmen Rocío](gonzalez-alonso-carmen-rocio-66-320.md) | PAN | Cámara de Diputados | Chihuahua, Circ. 1 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [González Alvarado María Genoveva A.](gonzalez-alvarado-maria-genoveva-a-61-n-gonzalez-alvarado-maria-genoveva-a.md) | PRI | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
 | [González Anaya María Libier](gonzalez-anaya-maria-libier-64-314.md) | MC | Cámara de Diputados | Jalisco, Circ. 1 |  | 39 |  |  | 3 area(s) (3 auto) |
-| [González Azcárraga Rosa María](gonzalez-azcarraga-rosa-maria-65-267.md) | PAN | Cámara de Diputados | Tamaulipas, Dtto. 8 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [González Azcárraga Rosa María](gonzalez-azcarraga-rosa-maria-65-267.md) | PAN | Cámara de Diputados | Tamaulipas, Dtto. 8 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [González Bareño Juan Carlos](gonzalez-bareno-juan-carlos-66-513.md) | PVEM | Cámara de Diputados | Baja California Sur, Dtto. 1 | in the source: legislature 66 | 4 |  |  | 5 area(s) (5 auto) |
 | [González Barrios Rodrigo](gonzalez-barrios-rodrigo-62-n-gonzalez-barrios-rodrigo.md) | PRD | Cámara de Diputados |  |  | 8 |  |  | 2 area(s) (2 auto) |
 | [González Bautista Valentín](gonzalez-bautista-valentin-62-n-gonzalez-bautista-valentin.md) | PRD | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
@@ -1661,14 +1716,14 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [González Gómez Cecilia](gonzalez-gomez-cecilia-62-n-gonzalez-gomez-cecilia.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [González González Ana Isabel](gonzalez-gonzalez-ana-isabel-66-193.md) | PRI | Cámara de Diputados | Nuevo León, Dtto. 10 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | González Granados Arnulfo |  | Cámara de Diputados |  |  |  |  |  |  |
-| [González Hernández Alma Anahí](gonzalez-hernandez-alma-anahi-65-230.md) | MORENA | Cámara de Diputados | Quintana Roo, Dtto. 2 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [González Hernández Alma Anahí](gonzalez-hernandez-alma-anahi-65-230.md) | MORENA | Cámara de Diputados | Quintana Roo, Dtto. 2 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [González Hernández Gustavo](gonzalez-hernandez-gustavo-61-n-gonzalez-hernandez-gustavo.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [González Hernández Juan Antonio](gonzalez-hernandez-juan-antonio-66-211.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [González Hernández Sergio](gonzalez-hernandez-sergio-61-n-gonzalez-hernandez-sergio.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [González Hernández Yolanda Eugenia](gonzalez-hernandez-yolanda-eugenia-61-n-gonzalez-hernandez-yolanda-eugenia.md) | PRI | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
 | [González Hinojosa Pedro](gonzalez-hinojosa-pedro-62-n-gonzalez-hinojosa-pedro.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
 | [González Ilescas Jorge Venustiano](gonzalez-ilescas-jorge-venustiano-61-n-gonzalez-ilescas-jorge-venustiano.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [González Lima Juan](gonzalez-lima-juan-65-762.md) | PVEM | Cámara de Diputados | Tamaulipas, Dtto. 3 |  | 42 |  |  | 2 area(s) (2 auto) |
+| [González Lima Juan](gonzalez-lima-juan-65-762.md) | PVEM | Cámara de Diputados | Tamaulipas, Dtto. 3 |  | 42 |  |  | 3 area(s) (3 auto) |
 | [González Luna Bueno Federico José](gonzalez-luna-bueno-federico-jose-62-n-gonzalez-luna-bueno-federico-jose.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [González Luna Josefina](gonzalez-luna-josefina-63-n-gonzalez-luna-josefina.md) | PNA | Cámara de Diputados |  |  | 7 |  |  | 1 area(s) (1 auto) |
 | [González Madruga César Daniel](gonzalez-madruga-cesar-daniel-61-n-gonzalez-madruga-cesar-daniel.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
@@ -1710,19 +1765,20 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [González Torres Sofía](gonzalez-torres-sofia-63-n-gonzalez-torres-sofia.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [González Tostado Janet Graciela](gonzalez-tostado-janet-graciela-61-n-gonzalez-tostado-janet-graciela.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [González Ulloa Nancy](gonzalez-ulloa-nancy-61-n-gonzalez-ulloa-nancy.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [González Urrutia Wendy](gonzalez-urrutia-wendy-65-40.md) | PAN | Cámara de Diputados | Ciudad de México, Dtto. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [González Urrutia Wendy](gonzalez-urrutia-wendy-65-40.md) | PAN | Cámara de Diputados | Ciudad de México, Dtto. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [González Valdez Marco Antonio](gonzalez-valdez-marco-antonio-62-n-gonzalez-valdez-marco-antonio.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [González Vargas Francisco](gonzalez-vargas-francisco-62-n-gonzalez-vargas-francisco.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [González Vera Norma](gonzalez-vera-norma-62-n-gonzalez-vera-norma.md) | PRI | Cámara de Diputados |  |  | 5 |  |  |  |
 | [González Yáñez Óscar](gonzalez-yanez-oscar-61-n-gonzalez-yanez-oscar.md) | PT | Cámara de Diputados |  |  | 15 |  |  |  |
 | [González Yáñez Óscar](gonzalez-yanez-oscar-64-152.md) | PT | Cámara de Diputados | México, Dtto. 27 |  | 39 |  |  |  |
-| [González Zepeda Javier](gonzalez-zepeda-javier-65-165.md) | PAN | Cámara de Diputados | México, Dtto. 40 |  | 66 |  |  | 1 area(s) (1 auto) |
-| [González Zirión Xavier](gonzalez-zirion-xavier-65-53.md) | PRI | Cámara de Diputados | Ciudad de México, Dtto. 16 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [González Zepeda Javier](gonzalez-zepeda-javier-65-165.md) | PAN | Cámara de Diputados | México, Dtto. 40 |  | 66 |  |  | 3 area(s) (3 auto) |
+| [González Zirión Xavier](gonzalez-zirion-xavier-65-53.md) | PRI | Cámara de Diputados | Ciudad de México, Dtto. 16 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Gordillo Castillo Néstor Octavio](gordillo-castillo-nestor-octavio-62-n-gordillo-castillo-nestor-octavio.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
 | [Gordillo Moreno Alfredo Antonio](gordillo-moreno-alfredo-antonio-64-550.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 2 |  | 33 |  |  | 1 area(s) (1 auto) |
 | [Gordillo Sánchez Jorge de Jesús](gordillo-sanchez-jorge-de-jesus-63-n-gordillo-sanchez-jorge-de-jesus.md) | PVEM | Cámara de Diputados |  |  | 13 |  |  | 1 area(s) (1 auto) |
 | [Gracia Guzmán Raúl](gracia-guzman-raul-64-341.md) | PAN | Cámara de Diputados | Nuevo León, Circ. 2 |  | 39 |  |  | 2 area(s) (2 auto) |
-| Grajales Gutiérrez Luvithelman del Rosario |  | Cámara de Diputados |  |  |  |  |  |  |
+| Graciela Ortiz González | PRI | Senado |  |  |  |  |  |  |
+| Grajales Gutiérrez Luvithelman del Rosario |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |  |
 | [Grajales Palacios Francisco](grajales-palacios-francisco-62-n-grajales-palacios-francisco.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Granados Trespalacios María Angélica](granados-trespalacios-maria-angelica-66-35.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 6 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Graniel Zenteno Rosa Margarita](graniel-zenteno-rosa-margarita-66-257.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -1759,7 +1815,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Guerrero Esquivel Fuensanta Guadalupe](guerrero-esquivel-fuensanta-guadalupe-66-369.md) | PRI | Cámara de Diputados | Zacatecas, Circ. 2 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Guerrero García Javier](guerrero-garcia-javier-63-n-guerrero-garcia-javier.md) | SP | Cámara de Diputados |  |  | 31 |  |  | 3 area(s) (3 auto) |
 | [Guerrero López Judit Magdalena](guerrero-lopez-judit-magdalena-62-n-guerrero-lopez-judit-magdalena.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
-| [Guerrero Márquez Antolín](guerrero-marquez-antolin-65-236.md) | MORENA | Cámara de Diputados | San Luis Potosí, Dtto. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Guerrero Márquez Antolín](guerrero-marquez-antolin-65-236.md) | MORENA | Cámara de Diputados | San Luis Potosí, Dtto. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Guerrero Pérez Eleazar](guerrero-perez-eleazar-66-396.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Guerrero Rubio Diego](guerrero-rubio-diego-61-n-guerrero-rubio-diego.md) | PVEM | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
 | [Guerrero Varela Francisco Javier](guerrero-varela-francisco-javier-65-541.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
@@ -1774,7 +1830,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Guevara Rodríguez Miguel Ángel](guevara-rodriguez-miguel-angel-66-942.md) | PAN | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Guillén Guillén Mario Francisco](guillen-guillen-mario-francisco-62-n-guillen-guillen-mario-francisco.md) | PVEM | Cámara de Diputados |  |  | 13 |  |  | 3 area(s) (3 auto) |
 | [Guillén Medina Leonardo Arturo](guillen-medina-leonardo-arturo-61-n-guillen-medina-leonardo-arturo.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
-| [Guillén Montoya Limbergh Ulises](guillen-montoya-limbergh-ulises-65-527.md) |  | Cámara de Diputados |  |  | 7 |  |  |  |
+| [Guillén Montoya Limbergh Ulises](guillen-montoya-limbergh-ulises-65-527.md) |  | Cámara de Diputados |  |  | 7 |  |  | 2 area(s) (2 auto) |
 | [Guillén Padilla Olivia](guillen-padilla-olivia-61-n-guillen-padilla-olivia.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Guillén Quiroz Ana Lilia](guillen-quiroz-ana-lilia-64-174.md) | MORENA | Cámara de Diputados | Michoacán, Dtto. 8 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Guillén Rivera Ricardo](guillen-rivera-ricardo-63-n-guillen-rivera-ricardo.md) | PVEM | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
@@ -1807,7 +1863,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Gutiérrez Gutiérrez Daniel](gutierrez-gutierrez-daniel-64-208.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 10 |  | 39 |  |  |  |
 | [Gutiérrez Gutiérrez Daniel](gutierrez-gutierrez-daniel-65-208.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 10 |  | 67 |  |  |  |
 | [Gutiérrez Huerta Nayeli](gutierrez-huerta-nayeli-65-786.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
-| [Gutiérrez Jardón José Antonio](gutierrez-jardon-jose-antonio-65-66.md) | PRI | Cámara de Diputados | Coahuila, Dtto. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Gutiérrez Jardón José Antonio](gutierrez-jardon-jose-antonio-65-66.md) | PRI | Cámara de Diputados | Coahuila, Dtto. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Gutiérrez Landavazo Lorena](gutierrez-landavazo-lorena-62-n-gutierrez-landavazo-lorena.md) | PAN | Cámara de Diputados |  |  | 2 |  |  |  |
 | [Gutiérrez Leano Kathya Andrea](gutierrez-leano-kathya-andrea-65-1003.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
 | [Gutiérrez Luna Sergio Carlos](gutierrez-luna-sergio-carlos-64-988.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 38 |  |  |  |
@@ -1845,8 +1901,12 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Hadad Castillo María](hadad-castillo-maria-63-n-hadad-castillo-maria.md) | PRI | Cámara de Diputados |  |  | 2 |  |  |  |
 | [Haro Ramírez Laura Lorena](haro-ramirez-laura-lorena-65-309.md) | PRI | Cámara de Diputados | Jalisco, Circ. 1 |  | 50 |  |  | 2 area(s) (2 auto) |
 | [Hauffen Torres Angie Dennisse](hauffen-torres-angie-dennisse-63-n-hauffen-torres-angie-dennisse.md) | MC | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
+| Héctor Adrián Menchaca Medrano | PT | Senado |  |  |  |  |  |  |
+| Héctor David Flores Ávalos | PAN | Senado |  |  |  |  |  |  |
 | Héctor Enrique Vasconcelos y Cruz | Morena | Senado |  |  |  |  |  |  |
 | Héctor Enrique Vasconcelos y Cruz | Morena | Senado |  |  |  |  |  |  |
+| Héctor Larios Córdova | PAN | Senado |  |  |  |  |  |  |
+| Héctor Yunes Landa | PRI | Senado |  |  |  |  |  |  |
 | Heli Teohua Carrillo Tostado | Morena | Senado |  |  |  |  |  |  |
 | [Heredia Lizárraga Martín Alonso](heredia-lizarraga-martin-alonso-62-n-heredia-lizarraga-martin-alonso.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | Heriberto Manuel Galindo Quiñones | PRI | Senado |  |  |  |  |  |  |
@@ -1876,7 +1936,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Hernández González Noé](hernandez-gonzalez-noe-62-n-hernandez-gonzalez-noe.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Hernández Guerrero Kenia del Refugio](hernandez-guerrero-kenia-del-refugio-65-614.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
 | [Hernández Hernández Jorge](hernandez-hernandez-jorge-61-n-hernandez-hernandez-jorge.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Hernández Hernández Saúl](hernandez-hernandez-saul-65-374.md) | MORENA | Cámara de Diputados | San Luis Potosí, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Hernández Hernández Saúl](hernandez-hernandez-saul-65-374.md) | MORENA | Cámara de Diputados | San Luis Potosí, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Hernández Iñiguez Adriana](hernandez-iniguez-adriana-62-n-hernandez-iniguez-adriana.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Hernández Juárez Francisco](hernandez-juarez-francisco-61-n-hernandez-juarez-francisco.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 1 area(s) (1 auto) |
 | [Hernández León Luis Manuel](hernandez-leon-luis-manuel-63-n-hernandez-leon-luis-manuel.md) | PNA | Cámara de Diputados |  |  | 36 |  |  | 5 area(s) (5 auto) |
@@ -1893,7 +1953,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Hernández Pérez César Agustín](hernandez-perez-cesar-agustin-65-155.md) | MORENA | Cámara de Diputados | México, Dtto. 30 |  | 66 |  |  |  |
 | [Hernández Pérez César Agustín](hernandez-perez-cesar-agustin-66-154.md) | MORENA | Cámara de Diputados | México, Dtto. 30 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
 | [Hernández Pérez David](hernandez-perez-david-61-n-hernandez-perez-david.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Hernández Pérez Johana Montcerrat](hernandez-perez-johana-montcerrat-65-477.md) | PRI | Cámara de Diputados | Hidalgo, Circ. 5 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Hernández Pérez Johana Montcerrat](hernandez-perez-johana-montcerrat-65-477.md) | PRI | Cámara de Diputados | Hidalgo, Circ. 5 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Hernández Pérez José Luis](hernandez-perez-jose-luis-66-647.md) | PVEM | Cámara de Diputados | México, Dtto. 23 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Hernández Pérez María Eugenia](hernandez-perez-maria-eugenia-64-136.md) | MORENA | Cámara de Diputados | México, Dtto. 11 |  | 39 |  |  |  |
 | [Hernández Pérez María Eugenia](hernandez-perez-maria-eugenia-65-136.md) | MORENA | Cámara de Diputados | México, Dtto. 11 |  | 67 |  |  |  |
@@ -1902,7 +1962,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Hernández Ríos Severiano Roberto |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |  |
 | [Hernández Rodríguez Blanca Estela](hernandez-rodriguez-blanca-estela-66-284.md) | PVEM | Cámara de Diputados | Veracruz, Dtto. 13 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Hernández Rodríguez Héctor Hugo](hernandez-rodriguez-hector-hugo-61-n-hernandez-rodriguez-hector-hugo.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Hernández Ruedas Bennelly Jocabeth](hernandez-ruedas-bennelly-jocabeth-65-297.md) | MORENA | Cámara de Diputados | Zacatecas, Dtto. 1 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Hernández Ruedas Bennelly Jocabeth](hernandez-ruedas-bennelly-jocabeth-65-297.md) | MORENA | Cámara de Diputados | Zacatecas, Dtto. 1 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Hernández Sáenz Claudia Alejandra](hernandez-saenz-claudia-alejandra-65-268.md) | MORENA | Cámara de Diputados | Tamaulipas, Dtto. 9 |  | 66 |  |  |  |
 | [Hernández Sáenz Claudia Alejandra](hernandez-saenz-claudia-alejandra-66-262.md) | MORENA | Cámara de Diputados | Tamaulipas, Dtto. 2 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Hernández Silva Héctor](hernandez-silva-hector-61-n-hernandez-silva-hector.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -1916,8 +1976,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Hernández Villafuerte Gilberto](hernandez-villafuerte-gilberto-65-238.md) | PVEM | Cámara de Diputados | San Luis Potosí, Dtto. 6 |  | 58 |  |  | 2 area(s) (2 auto) |
 | [Hernández Villalpando Rafael](hernandez-villalpando-rafael-64-281.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 10 |  | 39 |  |  |  |
 | [Hernández Villalpando Rafael](hernandez-villalpando-rafael-65-281.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 10 |  | 67 |  |  |  |
-| [Hernández Villanueva Rocío](hernandez-villanueva-rocio-65-774.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 3 |  | 42 |  |  | 2 area(s) (2 auto) |
-| [Hernández Zetina Hiram](hernandez-zetina-hiram-65-312.md) | PRI | Cámara de Diputados | Chihuahua, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Hernández Villanueva Rocío](hernandez-villanueva-rocio-65-774.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 3 |  | 42 |  |  | 3 area(s) (3 auto) |
+| [Hernández Zetina Hiram](hernandez-zetina-hiram-65-312.md) | PRI | Cámara de Diputados | Chihuahua, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Herrera Anzaldo Ana Lilia](herrera-anzaldo-ana-lilia-64-473.md) |  | Cámara de Diputados |  |  | 34 |  |  |  |
 | [Herrera Anzaldo Ana Lilia](herrera-anzaldo-ana-lilia-65-152.md) | PRI | Cámara de Diputados | México, Dtto. 27 |  | 67 |  |  |  |
 | [Herrera Borunda Javier Octavio](herrera-borunda-javier-octavio-63-n-herrera-borunda-javier-octavio.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  |  |
@@ -1940,7 +2000,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Herrera Solórzano Gilberto](herrera-solorzano-gilberto-66-9.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 6 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Herrera Soto Ma. Dina](herrera-soto-ma-dina-61-n-herrera-soto-ma-dina.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Herrera Vega Geraldina Isabel](herrera-vega-geraldina-isabel-64-115.md) | MC | Cámara de Diputados | Jalisco, Dtto. 10 |  | 39 |  |  | 2 area(s) (2 auto) |
-| [Herrera Vega Manuel Jesús](herrera-vega-manuel-jesus-65-111.md) | MC | Cámara de Diputados | Jalisco, Dtto. 6 |  | 62 |  |  | 1 area(s) (1 auto) |
+| [Herrera Vega Manuel Jesús](herrera-vega-manuel-jesus-65-111.md) | MC | Cámara de Diputados | Jalisco, Dtto. 6 |  | 62 |  |  | 3 area(s) (3 auto) |
 | [Herrera Villavicencio Mónica](herrera-villavicencio-monica-65-278.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 7 |  | 66 |  |  |  |
 | [Herrera Villavicencio Mónica](herrera-villavicencio-monica-66-278.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 7 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Hidalgo Durán Vicente](hidalgo-duran-vicente-62-n-hidalgo-duran-vicente.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -1951,6 +2011,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Higinio Martínez Miranda | Morena | Senado |  |  |  |  |  |  |
 | [Higuera Esquer Alma Manuela](higuera-esquer-alma-manuela-66-254.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 7 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Higuera Fuentes José](higuera-fuentes-jose-62-n-higuera-fuentes-jose.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
+| Hilda Ceballos Llerenas | PRI | Senado |  |  |  |  |  |  |
+| Hilda Esthela Flores Escalera | PRI | Senado |  |  |  |  |  |  |
 | Hime del Carmen Redin Morales | PT | Senado |  |  |  |  |  |  |
 | [Hinojosa Céspedes Adriana de Lourdes](hinojosa-cespedes-adriana-de-lourdes-61-n-hinojosa-cespedes-adriana-de-lourde.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Hinojosa Madrigal Jaqueline](hinojosa-madrigal-jaqueline-65-892.md) |  | Cámara de Diputados |  |  | 29 |  |  | 2 area(s) (2 auto) |
@@ -1968,20 +2030,21 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Huerta García Margarita](huerta-garcia-margarita-63-n-huerta-garcia-margarita.md) | PRI | Cámara de Diputados |  |  | 10 |  |  |  |
 | [Huerta González Agustín Reynaldo](huerta-gonzalez-agustin-reynaldo-64-459.md) | MORENA | Cámara de Diputados | Puebla, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Huerta Hernández Martha](huerta-hernandez-martha-64-713.md) | PT | Cámara de Diputados | Puebla, Dtto. 5 |  | 33 |  |  | 3 area(s) (3 auto) |
-| [Huerta Jurado Javier](huerta-jurado-javier-65-162.md) | MORENA | Cámara de Diputados | México, Dtto. 37 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Huerta Jurado Javier](huerta-jurado-javier-65-162.md) | MORENA | Cámara de Diputados | México, Dtto. 37 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Huerta Ladrón de Guevara Manuel R.](huerta-ladron-de-guevara-manuel-r-62-n-huerta-ladron-de-guevara-manuel-r.md) | PT | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
-| [Huerta Ling Guillermo Octavio](huerta-ling-guillermo-octavio-65-354.md) | PAN | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 2 area(s) (2 auto) |
+| [Huerta Ling Guillermo Octavio](huerta-ling-guillermo-octavio-65-354.md) | PAN | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Huerta Martínez Manuel](huerta-martinez-manuel-64-455.md) | PT | Cámara de Diputados | Guerrero, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Huerta Montero Juan](huerta-montero-juan-61-n-huerta-montero-juan.md) | PAN | Cámara de Diputados |  |  | 1 |  |  | 1 area(s) (1 auto) |
 | [Huerta Rea María de Jesús](huerta-rea-maria-de-jesus-62-n-huerta-rea-maria-de-jesus.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Huerta Romero Azucena](huerta-romero-azucena-66-164.md) | PVEM | Cámara de Diputados | México, Dtto. 40 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Huerta Ruiz Edna Laura](huerta-ruiz-edna-laura-64-878.md) |  | Cámara de Diputados |  |  | 7 |  |  | 1 area(s) (1 auto) |
-| [Huerta Valdovinos Ana Laura](huerta-valdovinos-ana-laura-65-260.md) | PVEM | Cámara de Diputados | Tamaulipas, Dtto. 1 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Huerta Valdovinos Ana Laura](huerta-valdovinos-ana-laura-65-260.md) | PVEM | Cámara de Diputados | Tamaulipas, Dtto. 1 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Huerta Villegas Genoveva](huerta-villegas-genoveva-63-n-huerta-villegas-genoveva.md) | PAN | Cámara de Diputados |  |  | 31 |  |  |  |
 | [Huerta Villegas Genoveva](huerta-villegas-genoveva-65-425.md) | PAN | Cámara de Diputados | Puebla, Circ. 4 |  | 67 |  |  |  |
 | [Huerta Villegas Genoveva](huerta-villegas-genoveva-66-443.md) | PAN | Cámara de Diputados | Puebla, Circ. 4 | in the source: legislature 63, 65, 66 | 16 |  |  |  |
 | [Huicochea Alanís Arturo](huicochea-alanis-arturo-63-n-huicochea-alanis-arturo.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Huidobro González Zuleyma](huidobro-gonzalez-zuleyma-62-n-huidobro-gonzalez-zuleyma.md) | MC | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
+| Humberto Domingo Mayans Canabal | PRI | Senado |  |  |  |  |  |  |
 | [Hurtado Arana Karen](hurtado-arana-karen-63-n-hurtado-arana-karen.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Hurtado Gallegos José Antonio](hurtado-gallegos-jose-antonio-62-n-hurtado-gallegos-jose-antonio.md) | MC | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Hurtado Leija Gregorio](hurtado-leija-gregorio-61-n-hurtado-leija-gregorio.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
@@ -2004,31 +2067,39 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Indira de Jesús Rosales San Román | PAN | Senado |  |  |  |  |  |  |
 | Indira Kempis Martínez | MC | Senado |  |  |  |  |  |  |
 | Indira Kempis Martínez | PRI | Senado |  |  |  |  |  |  |
-| Indira Paola López Carreto | Morena | Senado |  |  |  |  |  |  |
+| Indira Paola López Carreto | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | [Ingram Vallines Anilú](ingram-vallines-anilu-64-396.md) | PRI | Cámara de Diputados | Veracruz, Circ. 3 |  | 29 |  |  | 3 area(s) (3 auto) |
 | [Iñiguez Franco José Mario](iniguez-franco-jose-mario-66-107.md) | PAN | Cámara de Diputados | Jalisco, Dtto. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Íñiguez Gámez José Luis](iniguez-gamez-jose-luis-61-n-iniguez-gamez-jose-luis.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Iñiguez Mejía Elías Octavio](iniguez-mejia-elias-octavio-63-n-iniguez-mejia-elias-octavio.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Interian Gallegos Limbert Iván de Jesús](interian-gallegos-limbert-ivan-de-jesus-64-794.md) | MORENA | Cámara de Diputados | Yucatán, Dtto. 3 |  | 39 |  |  | 2 area(s) (2 auto) |
-| [Inzunza Armas Jorge Ernesto](inzunza-armas-jorge-ernesto-65-463.md) | PAN | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Inzunza Armas Jorge Ernesto](inzunza-armas-jorge-ernesto-65-463.md) | PAN | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Inzunza Montoya Alfonso](inzunza-montoya-alfonso-62-n-inzunza-montoya-alfonso.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Iriarte Mercado Carlos](iriarte-mercado-carlos-63-n-iriarte-mercado-carlos.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Iriarte Mercado Carlos](iriarte-mercado-carlos-65-470.md) | PRI | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  |  |
+| Iris Vianey Mendoza Mendoza | PRD | Senado |  |  |  |  |  |  |
 | [Irízar López Aarón](irizar-lopez-aaron-61-n-irizar-lopez-aaron.md) | PRI | Cámara de Diputados |  |  | 12 |  |  | 4 area(s) (4 auto) |
+| Irma Patricia Leal Islas | PAN | Senado |  |  |  |  |  |  |
+| Isaías González Cuevas | PRI | Senado |  |  |  |  |  |  |
+| Isidro Pedraza Chávez | PRD | Senado |  |  |  |  |  |  |
+| Ismael Alfredo Hernández Deras | PRI | Senado |  |  |  |  |  |  |
 | Ismael García Cabeza de Vaca | PAN | Senado |  |  |  |  |  |  |
 | Ismael García Cabeza de Vaca | PAN | Senado |  |  |  |  |  |  |
 | [ITURBE ROSAS ALEJANDRA](iturbe-rosas-alejandra-63-n-iturbe-rosas-alejandra.md) | PAN | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
+| Itzel Sarahí Ríos de la Mora | PRI | Senado |  |  |  |  |  |  |
 | Itzel Yunuen Iturbe Hernández | Morena | Senado |  |  |  |  |  |  |
 | Ivideliza Reyes Hernández | PAN | Senado |  |  |  |  |  |  |
+| Ivonne Liliana Álvarez García | PRI | Senado |  |  |  |  |  |  |
 | Ixchel Victoria Pat Caamal | Morena | Senado |  |  |  |  |  |  |
 | [Ixtlahuac Orihuela Juan Antonio](ixtlahuac-orihuela-juan-antonio-63-n-ixtlahuac-orihuela-juan-antonio.md) | PRI | Cámara de Diputados |  |  | 31 |  |  | 5 area(s) (5 auto) |
 | [Izaguirre Francos María del Carmen](izaguirre-francos-maria-del-carmen-61-n-izaguirre-francos-maria-del-carmen.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Izquierdo Rojas Jesús Gerardo](izquierdo-rojas-jesus-gerardo-63-n-izquierdo-rojas-jesus-gerardo.md) | PVEM | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Jackson Ramírez Jesús Enrique](jackson-ramirez-jesus-enrique-63-n-jackson-ramirez-jesus-enrique.md) | PRI | Cámara de Diputados |  |  | 37 |  |  | 6 area(s) (6 auto) |
+| Jaime Bonilla Valdez | Morena | Senado |  |  |  |  |  |  |
 | Jaime Bonilla Valdez | PT | Senado |  |  |  |  |  |  |
 | [Jaime Correa José Luis](jaime-correa-jose-luis-61-n-jaime-correa-jose-luis.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Jaime Ontiveros Sara](jaime-ontiveros-sara-66-741.md) | MORENA | Cámara de Diputados | Sinaloa, Dtto. 1 | in the source: legislature 66 | 1 |  |  |  |
-| [Jaimes Albarrán Jazmín](jaimes-albarran-jazmin-65-161.md) | PRI | Cámara de Diputados | México, Dtto. 36 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Jaimes Albarrán Jazmín](jaimes-albarran-jazmin-65-161.md) | PRI | Cámara de Diputados | México, Dtto. 36 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Jara Rodríguez Claudia Guadalupe](jara-rodriguez-claudia-guadalupe-65-879.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Jaramillo Villa María Guadalupe](jaramillo-villa-maria-guadalupe-62-n-jaramillo-villa-maria-guadalupe.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Jardines Fraire Jhonatan](jardines-fraire-jhonatan-62-n-jardines-fraire-jhonatan.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -2041,17 +2112,22 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Jasso Silva José Armando](jasso-silva-jose-armando-63-n-jasso-silva-jose-armando.md) | PAN | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Jáuregui Montes de Oca Miguel Ángel](jauregui-montes-de-oca-miguel-angel-64-18.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 3 |  | 39 |  |  | 3 area(s) (3 auto) |
 | Javier Corral Jurado | Morena | Senado |  |  |  |  |  |  |
+| Javier Lozano Alarcón | Sin Partido | Senado |  |  |  |  |  |  |
+| Javier May Rodríguez | Morena | Senado |  |  |  |  |  |  |
 | Jennifer Kristel Parra Salas | Morena | Senado |  |  |  |  |  |  |
+| Jesús Casillas Romero | PRI | Senado |  |  |  |  |  |  |
+| Jesús Encinas Meneses | Morena | Senado |  |  |  |  |  |  |
 | Jesús Encinas Meneses | Sin Partido | Senado |  |  |  |  |  |  |
 | Jesús Horacio González Delgadillo | PAN | Senado |  |  |  |  |  |  |
 | Jesús Lucía Trasviña Waldenrath | Morena | Senado |  |  |  |  |  |  |
 | Jesús Lucía Trasviña Waldenrath | Morena | Senado |  |  |  |  |  |  |
 | Jesús Lucía Trasviña Waldenrath | Morena | Senado |  |  |  |  |  |  |
+| Jesús Priego Calva | PRI | Senado |  |  |  |  |  |  |
 | [Jiménez Andrade Lorena del Socorro](jimenez-andrade-lorena-del-socorro-64-110.md) | MORENA | Cámara de Diputados | Jalisco, Dtto. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Jiménez Angulo Julia Licet](jimenez-angulo-julia-licet-65-464.md) | PAN | Cámara de Diputados | Colima, Circ. 5 |  | 67 |  |  |  |
 | [Jiménez Angulo Julia Licet](jimenez-angulo-julia-licet-66-484.md) | PAN | Cámara de Diputados | Colima, Circ. 5 | in the source: legislature 65, 66 | 16 |  |  |  |
-| [Jiménez Aquino Lázaro Cuauhtémoc](jimenez-aquino-lazaro-cuauhtemoc-65-434.md) | PRI | Cámara de Diputados | Puebla, Circ. 4 |  | 58 |  |  | 1 area(s) (1 auto) |
-| [Jiménez Canale Álvaro](jimenez-canale-alvaro-65-615.md) |  | Cámara de Diputados |  |  | 8 |  |  |  |
+| [Jiménez Aquino Lázaro Cuauhtémoc](jimenez-aquino-lazaro-cuauhtemoc-65-434.md) | PRI | Cámara de Diputados | Puebla, Circ. 4 |  | 58 |  |  | 3 area(s) (3 auto) |
+| [Jiménez Canale Álvaro](jimenez-canale-alvaro-65-615.md) |  | Cámara de Diputados |  |  | 8 |  |  | 2 area(s) (2 auto) |
 | Jiménez Case Fuensanta Patricia | PRI | Cámara de Diputados |  |  |  |  |  |  |
 | [Jímenez Castañeda Ángel Etiem](jimenez-castaneda-angel-etiem-66-787.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 16 | in the source: legislature 66 | 1 |  |  |  |
 | [Jiménez Castillo Blanca](jimenez-castillo-blanca-62-n-jimenez-castillo-blanca.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
@@ -2073,7 +2149,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Jiménez Márquez Martha Cristina](jimenez-marquez-martha-cristina-63-n-jimenez-marquez-martha-cristina.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Jiménez Merino Francisco Alberto](jimenez-merino-francisco-alberto-61-n-jimenez-merino-francisco-alberto.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Jiménez Pérez María Roselia](jimenez-perez-maria-roselia-64-56.md) | PT | Cámara de Diputados | Chiapas, Dtto. 8 |  | 39 |  |  | 3 area(s) (3 auto) |
-| [Jiménez Ramírez Yolis](jimenez-ramirez-yolis-65-601.md) |  | Cámara de Diputados |  |  | 45 |  |  | 2 area(s) (2 auto) |
+| [Jiménez Ramírez Yolis](jimenez-ramirez-yolis-65-601.md) |  | Cámara de Diputados |  |  | 45 |  |  | 3 area(s) (3 auto) |
 | [Jiménez Rayón Oscar](jimenez-rayon-oscar-64-978.md) | PRI | Cámara de Diputados | México, Circ. 5 |  | 18 |  |  | 1 area(s) (1 auto) |
 | [Jiménez Rodríguez Raúl](jimenez-rodriguez-raul-65-555.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Jiménez Rumbo David](jimenez-rumbo-david-63-n-jimenez-rumbo-david.md) | PRD | Cámara de Diputados |  |  | 37 |  |  | 1 area(s) (1 auto) |
@@ -2081,13 +2157,18 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Jiménez y Meneses Héctor Guillermo de Jesús](jimenez-y-meneses-hector-guillermo-de-jesus-64-221.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 13 |  | 34 |  |  | 3 area(s) (3 auto) |
 | [Jiménez Zamora Mariana Guadalupe](jimenez-zamora-mariana-guadalupe-66-445.md) | MC | Cámara de Diputados | Tlaxcala, Circ. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Joaquín González Carlos Manuel](joaquin-gonzalez-carlos-manuel-61-n-joaquin-gonzalez-carlos-manuel.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
+| Joel Ayala Almeida | PRI | Senado |  |  |  |  |  |  |
 | Joel Molina Ramírez | Morena | Senado |  |  |  |  |  |  |
 | Joel Padilla Peña | PT | Senado |  |  |  |  |  |  |
 | Joel Padilla Peña | PT | Senado |  |  |  |  |  |  |
 | Jorge Alberto Habib Abimerhi | PRI | Senado |  |  |  |  |  |  |
+| Jorge Aréchiga Ávila | PVEM | Senado |  |  |  |  |  |  |
 | Jorge Carlos Ramírez Marín | PRI | Senado |  |  |  |  |  |  |
 | Jorge Carlos Ramírez Marín | PVEM | Senado |  |  |  |  |  |  |
 | Jorge Carlos Ramírez Marín | PVEM | Senado |  |  |  |  |  |  |
+| Jorge Luis Lavalle Maury | PAN | Senado |  |  |  |  |  |  |
+| Jorge Luis Preciado Rodríguez | PAN | Senado |  |  |  |  |  |  |
+| Jorge Toledo Luis | PRI | Senado |  |  |  |  |  |  |
 | [Jorrín Lozano Víctor Manuel](jorrin-lozano-victor-manuel-62-n-jorrin-lozano-victor-manuel.md) | MC | Cámara de Diputados |  |  | 16 |  |  | 1 area(s) (1 auto) |
 | José Alberto Galarza Villaseñor | MC | Senado |  |  |  |  |  |  |
 | José Alejandro Peña Villa | Morena | Senado |  |  |  |  |  |  |
@@ -2095,23 +2176,29 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | José Alfonso Pascual Solórzano Fraga | Morena | Senado |  |  |  |  |  |  |
 | José Alfredo Botello Montes | PAN | Senado |  |  |  |  |  |  |
 | José Alfredo Botello Montes | PAN | Senado |  |  |  |  |  |  |
-| José Antonio Aguilar Castillejos | Morena | Senado |  |  |  |  |  |  |
+| José Antonio Aguilar Castillejos | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | José Antonio Cruz Álvarez Lima | Morena | Senado |  |  |  |  |  |  |
 | José Antonio Cruz Álvarez Lima | Morena | Senado |  |  |  |  |  |  |
 | José Antonio Cruz Álvarez Lima | Morena | Senado |  |  |  |  |  |  |
+| José Ascención Orihuela Bárcenas | PRI | Senado |  |  |  |  |  |  |
 | José Clemente Castañeda Hoeflich | MC | Senado |  |  |  |  |  |  |
 | José Clemente Castañeda Hoeflich | MC | Senado |  |  |  |  |  |  |
 | José Clemente Castañeda Hoeflich | MC | Senado |  |  |  |  |  |  |
+| José de Jesús Santana García | PAN | Senado |  |  |  |  |  |  |
 | José Erandi Bermúdez Méndez | PAN | Senado |  |  |  |  |  |  |
 | José Erandi Bermúdez Méndez | PAN | Senado |  |  |  |  |  |  |
 | José Félix Salgado Macedonio | Morena | Senado |  |  |  |  |  |  |
 | José Félix Salgado Macedonio | Morena | Senado |  |  |  |  |  |  |
 | José Félix Salgado Macedonio | Morena | Senado |  |  |  |  |  |  |
+| José Francisco Yunes Zorrilla | PRI | Senado |  |  |  |  |  |  |
 | José Gerardo Rodolfo Fernández Noroña | Morena | Senado |  |  |  |  |  |  |
 | José Hirám Torres Salcedo | Morena | Senado |  |  |  |  |  |  |
 | José Luis Pech Várguez | Morena | Senado |  |  |  |  |  |  |
 | José Luis Pech Várguez | MC | Senado |  |  |  |  |  |  |
 | José Manuel Cruz Castellanos | Morena | Senado |  |  |  |  |  |  |
+| José Marco Antonio Olvera Acevedo | PRI | Senado |  |  |  |  |  |  |
+| José María Martínez Martínez | Sin Partido | Senado |  |  |  |  |  |  |
+| José María Tapia Franco | PRI | Senado |  |  |  |  |  |  |
 | José Máximo García López | PAN | Senado |  |  |  |  |  |  |
 | José Narro Céspedes | Morena | Senado |  |  |  |  |  |  |
 | José Narro Céspedes | Morena | Senado |  |  |  |  |  |  |
@@ -2122,6 +2209,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | José Sabino Herrera Dagdug | Morena | Senado |  |  |  |  |  |  |
 | Josefina Eugenia Vázquez Mota | PAN | Senado |  |  |  |  |  |  |
 | Josefina Eugenia Vázquez Mota | PAN | Senado |  |  |  |  |  |  |
+| Juan Alejandro Fernández Sánchez Navarro | PAN | Senado |  |  |  |  |  |  |
 | Juan Antonio Martín del Campo Martín del Campo | PAN | Senado |  |  |  |  |  |  |
 | Juan Antonio Martín del Campo Martín del Campo | PAN | Senado |  |  |  |  |  |  |
 | Juan Antonio Martín del Campo Martín del Campo | PAN | Senado |  |  |  |  |  |  |
@@ -2129,7 +2217,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Juan Carlos Irma](juan-carlos-irma-65-200.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 2 |  | 67 |  |  |  |
 | [Juan Carlos Irma](juan-carlos-irma-66-199.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 2 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
 | Juan Carlos Loera De La Rosa | Morena | Senado |  |  |  |  |  |  |
+| Juan Carlos Romero Hicks | PAN | Senado |  |  |  |  |  |  |
 | Juan Francisco Larios Esparza | PAN | Senado |  |  |  |  |  |  |
+| Juan Gerardo Flores Ramírez | PVEM | Senado |  |  |  |  |  |  |
 | Juan José Jiménez Yáñez | Morena | Senado |  |  |  |  |  |  |
 | Juan Manuel Fócil Pérez | PRD | Senado |  |  |  |  |  |  |
 | Juan Manuel Fócil Pérez | PRD | Senado |  |  |  |  |  |  |
@@ -2146,11 +2236,11 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Juárez Cisneros Rene](juarez-cisneros-rene-64-437.md) | PRI | Cámara de Diputados | Guerrero, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Juárez Colorado Leopoldo](juarez-colorado-leopoldo-63-n-juarez-colorado-leopoldo.md) | PRI | Cámara de Diputados |  |  | 13 |  |  | 1 area(s) (1 auto) |
 | [Juárez García Yessica](juarez-garcia-yessica-66-632.md) | MORENA | Cámara de Diputados | México, Dtto. 8 | in the source: legislature 66 | 1 |  |  |  |
-| [Juárez Navarrete Berenice](juarez-navarrete-berenice-65-172.md) | PAN | Cámara de Diputados | Michoacán, Dtto. 6 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Juárez Navarrete Berenice](juarez-navarrete-berenice-65-172.md) | PAN | Cámara de Diputados | Michoacán, Dtto. 6 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Juárez Piña Verónica Beatriz](juarez-pina-veronica-beatriz-62-n-juarez-pina-veronica-beatriz.md) | PRD | Cámara de Diputados |  |  | 17 |  |  |  |
 | [Juárez Piña Verónica Beatriz](juarez-pina-veronica-beatriz-64-310.md) | PRD01 | Cámara de Diputados | Jalisco, Circ. 1 |  | 39 |  |  |  |
 | [Juárez Rodríguez Mario Ariel](juarez-rodriguez-mario-ariel-63-n-juarez-rodriguez-mario-ariel.md) | MORENA | Cámara de Diputados |  |  | 31 |  |  | 4 area(s) (4 auto) |
-| Judith Fabiola Vázquez Saut | Morena | Senado |  |  |  |  |  |  |
+| Judith Fabiola Vázquez Saut | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | Julen Rementería Del Puerto | PAN | Senado |  |  |  |  |  |  |
 | Julen Rementería Del Puerto | PAN | Senado |  |  |  |  |  |  |
 | Julieta Andrea Ramírez Padilla | Morena | Senado |  |  |  |  |  |  |
@@ -2181,13 +2271,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Lagos Hernández Erick Alejandro](lagos-hernandez-erick-alejandro-63-n-lagos-hernandez-erick-alejandro.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Lagunas Cuellar Priscilla Haydee](lagunas-cuellar-priscilla-haydee-64-848.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Lamarque Cano Carlos Javier](lamarque-cano-carlos-javier-64-252.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 6 |  | 29 |  |  | 2 area(s) (2 auto) |
-| [Lameiro Meza Felipe Ignacio](lameiro-meza-felipe-ignacio-65-509.md) |  | Cámara de Diputados |  |  | 7 |  |  |  |
+| [Lameiro Meza Felipe Ignacio](lameiro-meza-felipe-ignacio-65-509.md) |  | Cámara de Diputados |  |  | 7 |  |  | 2 area(s) (2 auto) |
 | [Landero Gutiérrez José Francisco Javier](landero-gutierrez-jose-francisco-javier-61-n-landero-gutierrez-jose-francisco-ja.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Landeros García Velia Laura](landeros-garcia-velia-laura-64-904.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Lara Aguilar Jorge Luis](lara-aguilar-jorge-luis-61-n-lara-aguilar-jorge-luis.md) | PRD | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
 | [Lara Aréchiga Óscar Javier](lara-arechiga-oscar-javier-61-n-lara-arechiga-oscar-javier.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 1 area(s) (1 auto) |
 | [Lara Calderón Emilio](lara-calderon-emilio-66-408.md) | PRI | Cámara de Diputados | Campeche, Circ. 3 | in the source: legislature 66 | 16 |  |  | 1 area(s) (1 auto) |
-| [Lara Carreón Diana María Teresa](lara-carreon-diana-maria-teresa-65-43.md) | PAN | Cámara de Diputados | Ciudad de México, Dtto. 6 |  | 67 |  |  |  |
+| [Lara Carreón Diana María Teresa](lara-carreon-diana-maria-teresa-65-43.md) | PAN | Cámara de Diputados | Ciudad de México, Dtto. 6 |  | 67 |  |  | 2 area(s) (2 auto) |
 | [Lara Cruz Zoraida](lara-cruz-zoraida-64-761.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Lara Lagunas Rodolfo](lara-lagunas-rodolfo-61-n-lara-lagunas-rodolfo.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Lara Salazar Mariano](lara-salazar-mariano-63-n-lara-salazar-mariano.md) | PNA | Cámara de Diputados |  |  | 7 |  |  | 2 area(s) (2 auto) |
@@ -2196,12 +2286,15 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Lastiri Quirós Juan Carlos](lastiri-quiros-juan-carlos-61-n-lastiri-quiros-juan-carlos.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Lastra Bastar Jaime Humberto](lastra-bastar-jaime-humberto-66-258.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Lastra Muñoz Claudia Elena](lastra-munoz-claudia-elena-64-64.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 3 |  | 39 |  |  | 2 area(s) (2 auto) |
+| Laura Angélica Rojas Hernández | PAN | Senado |  |  |  |  |  |  |
 | Laura Esquivel Torres | PAN | Senado |  |  |  |  |  |  |
 | Laura Estrada Mauro | Morena | Senado |  |  |  |  |  |  |
-| Laura Irais Ballesteros Mancilla | MC | Senado |  |  |  |  |  |  |
+| Laura Guadalupe Herrera Guajardo | PAN | Senado |  |  |  |  |  |  |
+| Laura Irais Ballesteros Mancilla | MC | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | Laura Itzel Castillo Juárez | Morena | Senado |  |  |  |  |  |  |
 | Laura María de Jesús Rodríguez Ramírez | Morena | Senado |  |  |  |  |  |  |
 | Laura Susana Martínez Cárdenas | PAN | Senado |  |  |  |  |  |  |
+| Layda Elena Sansores San Román | PT | Senado |  |  |  |  |  |  |
 | [Le Baron González Alex](le-baron-gonzalez-alex-63-n-le-baron-gonzalez-alex.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Leal Montoy Luz Giovanna](leal-montoy-luz-giovanna-65-689.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
 | [Ledesma Magaña Israel Reyes](ledesma-magana-israel-reyes-61-n-ledesma-magana-israel-reyes.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -2217,7 +2310,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [León Rosas Rosalia](leon-rosas-rosalia-66-353.md) | PT | Cámara de Diputados | Aguascalientes, Circ. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Lepe Lepe Humberto](lepe-lepe-humberto-61-n-lepe-lepe-humberto.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Lerdo de Tejada Covarrubias Sebastián](lerdo-de-tejada-covarrubias-sebastian-61-n-lerdo-de-tejada-covarrubias-sebasti.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| Leticia Peña Ocampo | Morena | Senado |  |  |  |  |  |  |
+| Leticia Peña Ocampo | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | [Levin Coppel Óscar Guillermo](levin-coppel-oscar-guillermo-61-n-levin-coppel-oscar-guillermo.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Leyva García Leydi Fabiola](leyva-garcia-leydi-fabiola-63-n-leyva-garcia-leydi-fabiola.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Leyva Hernández Gerardo](leyva-hernandez-gerardo-61-n-leyva-hernandez-gerardo.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
@@ -2225,14 +2318,16 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Licea González Margarita](licea-gonzalez-margarita-62-n-licea-gonzalez-margarita.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Liceaga Arteaga Gerardo Francisco](liceaga-arteaga-gerardo-francisco-62-n-liceaga-arteaga-gerardo-francisco.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Licerio Valdes Hilda Magdalena](licerio-valdes-hilda-magdalena-66-68.md) | MORENA | Cámara de Diputados | Coahuila, Dtto. 8 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
+| Lilia Guadalupe Merodio Reza | PRI | Senado |  |  |  |  |  |  |
 | Lilia Margarita Valdez Martínez | Morena | Senado |  |  |  |  |  |  |
 | Lilia Margarita Valdez Martínez | Morena | Senado |  |  |  |  |  |  |
 | Lilia Margarita Valdez Martínez | Morena | Senado |  |  |  |  |  |  |
 | [Lima Buenrostro María Fernanda](lima-buenrostro-maria-fernanda-65-778.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Limón García Lia](limon-garcia-lia-63-n-limon-garcia-lia.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
-| [Limón García María Elena](limon-garcia-maria-elena-65-321.md) | MC | Cámara de Diputados | Jalisco, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Limón García María Elena](limon-garcia-maria-elena-65-321.md) | MC | Cámara de Diputados | Jalisco, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Limón Hernández Manuel](limon-hernandez-manuel-64-397.md) | PRI | Cámara de Diputados | Veracruz, Circ. 3 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Limón Robles Ofelia](limon-robles-ofelia-62-n-limon-robles-ofelia.md) | PAN | Cámara de Diputados |  |  | 2 |  |  |  |
+| Lisbeth Hernández Lecona | PRI | Senado |  |  |  |  |  |  |
 | [Lixa Abimerhi José Elías](lixa-abimerhi-jose-elias-64-295.md) | PAN | Cámara de Diputados | Yucatán, Dtto. 4 |  | 39 |  |  |  |
 | [Lixa Abimerhi José Elías](lixa-abimerhi-jose-elias-65-385.md) | PAN | Cámara de Diputados | Yucatán, Circ. 3 |  | 67 |  |  |  |
 | [Lixa Abimerhi José Elías](lixa-abimerhi-jose-elias-66-402.md) | PAN | Cámara de Diputados | Yucatán, Circ. 3 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
@@ -2244,7 +2339,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Llerenas Morales Vidal](llerenas-morales-vidal-61-n-llerenas-morales-vidal.md) | PRD | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Llerenas Morales Vidal](llerenas-morales-vidal-63-n-llerenas-morales-vidal.md) | MORENA | Cámara de Diputados |  |  | 31 |  |  |  |
 | Llerenas Morales Vidal |  | Cámara de Diputados |  | in the source: legislature 61, 63, 66 |  |  |  |  |
-| [Llergo Latournerie Mario Rafael](llergo-latournerie-mario-rafael-65-259.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 6 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Llergo Latournerie Mario Rafael](llergo-latournerie-mario-rafael-65-259.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 6 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Lobato García Sergio](lobato-garcia-sergio-61-n-lobato-garcia-sergio.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Lobato Ramírez Ana Luz](lobato-ramirez-ana-luz-61-n-lobato-ramirez-ana-luz.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | Lobatón Corona Oscar | MORENA | Cámara de Diputados | Tlaxcala, Dtto. 2 | in the source: legislature 66 |  |  |  |  |
@@ -2276,7 +2371,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [López Fernández Cecilio](lopez-fernandez-cecilio-65-610.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | [López Fernández Juan Carlos](lopez-fernandez-juan-carlos-61-n-lopez-fernandez-juan-carlos.md) | PRD | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [López Galicia Olivia](lopez-galicia-olivia-63-n-lopez-galicia-olivia.md) | PRI | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
-| [López García Roberto Carlos](lopez-garcia-roberto-carlos-65-174.md) | PRI | Cámara de Diputados | Michoacán, Dtto. 8 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [López García Roberto Carlos](lopez-garcia-roberto-carlos-65-174.md) | PRI | Cámara de Diputados | Michoacán, Dtto. 8 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [López González Roberto](lopez-gonzalez-roberto-62-n-lopez-gonzalez-roberto.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [López Gorosave Rocío](lopez-gorosave-rocio-66-7.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [López Guadarrama Carlos](lopez-guadarrama-carlos-65-150.md) | MORENA | Cámara de Diputados | México, Dtto. 25 |  | 67 |  |  | 2 area(s) (2 auto) |
@@ -2295,7 +2390,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [López Montejo Ricardo](lopez-montejo-ricardo-63-n-lopez-montejo-ricardo.md) | PVEM | Cámara de Diputados |  |  | 9 |  |  | 1 area(s) (1 auto) |
 | [López Moreno Lourdes Adriana](lopez-moreno-lourdes-adriana-62-n-lopez-moreno-lourdes-adriana.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [López Noriega Alejandra](lopez-noriega-alejandra-62-n-lopez-noriega-alejandra.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
-| [López Ochoa Mijares Braulio](lopez-ochoa-mijares-braulio-65-903.md) | MC | Cámara de Diputados | Veracruz, Circ. 3 |  | 34 |  |  | 1 area(s) (1 auto) |
+| [López Ochoa Mijares Braulio](lopez-ochoa-mijares-braulio-65-903.md) | MC | Cámara de Diputados | Veracruz, Circ. 3 |  | 34 |  |  | 2 area(s) (2 auto) |
 | [López Orozco Diana Isela](lopez-orozco-diana-isela-66-465.md) | MORENA | Cámara de Diputados | México, Circ. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [López Paredes Uriel](lopez-paredes-uriel-61-n-lopez-paredes-uriel.md) | PRD | Cámara de Diputados |  |  | 12 |  |  | 4 area(s) (4 auto) |
 | [López Pérez María Teresa](lopez-perez-maria-teresa-64-332.md) | MORENA | Cámara de Diputados | Jalisco, Circ. 1 |  | 39 |  |  | 4 area(s) (4 auto) |
@@ -2315,11 +2410,12 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [López Sánchez Sergio](lopez-sanchez-sergio-63-n-lopez-sanchez-sergio.md) | PRD | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [López Santiago Herminia](lopez-santiago-herminia-66-387.md) | MORENA | Cámara de Diputados | Oaxaca, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [López Segura María del Carmen](lopez-segura-maria-del-carmen-62-n-lopez-segura-maria-del-carmen.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [López Sosa Mariela](lopez-sosa-mariela-65-345.md) | PAN | Cámara de Diputados | Tamaulipas, Circ. 2 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [López Sosa Mariela](lopez-sosa-mariela-65-345.md) | PAN | Cámara de Diputados | Tamaulipas, Circ. 2 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [López Suárez Roberto](lopez-suarez-roberto-62-n-lopez-suarez-roberto.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [López Vela Jaime Genaro](lopez-vela-jaime-genaro-66-426.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [López Velasco Edith Yolanda](lopez-velasco-edith-yolanda-63-n-lopez-velasco-edith-yolanda.md) | PRI | Cámara de Diputados |  |  | 31 |  |  | 5 area(s) (5 auto) |
 | [López Zavala Javier](lopez-zavala-javier-62-n-lopez-zavala-javier.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
+| Lorena Cuéllar Cisneros | PT | Senado |  |  |  |  |  |  |
 | Lorenia Iveth Valles Sampedro | Morena | Senado |  |  |  |  |  |  |
 | [Lorenzini Rangel Julio César](lorenzini-rangel-julio-cesar-62-n-lorenzini-rangel-julio-cesar.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 3 area(s) (3 auto) |
 | [Lorenzo Cabrera Francisco Javier](lorenzo-cabrera-francisco-javier-64-775.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
@@ -2335,20 +2431,25 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Lucía Virginia Meza Guzmán | Morena | Senado |  |  |  |  |  |  |
 | Lucía Virginia Meza Guzmán | PRI | Senado |  |  |  |  |  |  |
 | [Luévano Cantú María Soledad](luevano-cantu-maria-soledad-66-297.md) | MORENA | Cámara de Diputados | Zacatecas, Dtto. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Luévano Luna Salma](luevano-luna-salma-65-377.md) | MORENA | Cámara de Diputados | Aguascalientes, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Luévano Luna Salma](luevano-luna-salma-65-377.md) | MORENA | Cámara de Diputados | Aguascalientes, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Luévano Núñez Francisco Javier](luevano-nunez-francisco-javier-64-1.md) | PAN | Cámara de Diputados | Aguascalientes, Dtto. 1 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Lugo Barriga Patricia](lugo-barriga-patricia-62-n-lugo-barriga-patricia.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Lugo Martínez Ruth Esperanza](lugo-martinez-ruth-esperanza-61-n-lugo-martinez-ruth-esperanza.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Lugo Oñate Alfredo Francisco](lugo-onate-alfredo-francisco-61-n-lugo-onate-alfredo-francisco.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | Luis Alfonso Silva Romo | PVEM | Senado |  |  |  |  |  |  |
+| Luis Armando Melgar Bravo | Sin Partido | Senado |  |  |  |  |  |  |
 | Luis Armando Melgar Bravo | PVEM | Senado |  |  |  |  |  |  |
 | Luis David Ortíz Salinas | MC | Senado |  |  |  |  |  |  |
 | Luis David Ortíz Salinas | MC | Senado |  |  |  |  |  |  |
 | Luis Donaldo Colosio Riojas | MC | Senado |  |  |  |  |  |  |
+| Luis Fernando Salazar Fernández | PAN | Senado |  |  |  |  |  |  |
 | Luis Fernando Salazar Fernández | Morena | Senado |  |  |  |  |  |  |
+| Luis Humberto Fernández Fuentes | PT | Senado |  |  |  |  |  |  |
 | Luis Mario Baeza Cano | Morena | Senado |  |  |  |  |  |  |
+| Luis Miguel Gerónimo Barbosa Huerta | PT | Senado |  |  |  |  |  |  |
 | Luis Reyes Zavala | Morena | Senado |  |  |  |  |  |  |
 | Luisa Cortés García | Morena | Senado |  |  |  |  |  |  |
+| Luisa María de Guadalupe Calderón Hinojosa | Sin Partido | Senado |  |  |  |  |  |  |
 | [Luken Garza Gastón](luken-garza-gaston-61-n-luken-garza-gaston.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Luna Ayala Noemi Berenice](luna-ayala-noemi-berenice-65-351.md) | PAN | Cámara de Diputados | Zacatecas, Circ. 2 |  | 67 |  |  |  |
 | [Luna Ayala Noemí Berenice](luna-ayala-noemi-berenice-66-363.md) | PAN | Cámara de Diputados | Zacatecas, Circ. 2 | in the source: legislature 65, 66 | 16 |  |  |  |
@@ -2359,11 +2460,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Luna Porquillo Roxana](luna-porquillo-roxana-62-n-luna-porquillo-roxana.md) | PRD | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
 | [Luna Ruiz Gloria Trinidad](luna-ruiz-gloria-trinidad-61-n-luna-ruiz-gloria-trinidad.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 3 area(s) (3 auto) |
 | [Luna Vázquez Hugo Manuel](luna-vazquez-hugo-manuel-66-335.md) | MC | Cámara de Diputados | Jalisco, Circ. 1 | in the source: legislature 66 | 15 |  |  | 5 area(s) (5 auto) |
+| Luz María Beristain Navarrete | PT | Senado |  |  |  |  |  |  |
+| Ma. del Pilar Ortega Martínez | PAN | Senado |  |  |  |  |  |  |
 | Ma. Leonor Noyola Cervantes | PVEM | Senado |  |  |  |  |  |  |
 | [Maceda Carrera Nelly](maceda-carrera-nelly-64-222.md) | PT | Cámara de Diputados | Puebla, Dtto. 14 |  | 39 |  |  |  |
 | [Maceda Carrera Nelly](maceda-carrera-nelly-65-222.md) | PT | Cámara de Diputados | Puebla, Dtto. 14 |  | 64 |  |  |  |
 | [Machuca Sánchez Mario](machuca-sanchez-mario-63-n-machuca-sanchez-mario.md) | PVEM | Cámara de Diputados |  |  | 30 |  |  | 6 area(s) (6 auto) |
-| [Macías Martínez María De Lourdes](macias-martinez-maria-de-lourdes-65-616.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
+| [Macías Martínez María De Lourdes](macias-martinez-maria-de-lourdes-65-616.md) |  | Cámara de Diputados |  |  | 9 |  |  | 2 area(s) (2 auto) |
 | [Macías Olvera Felipe Fernando](macias-olvera-felipe-fernando-64-227.md) | PAN | Cámara de Diputados | Querétaro, Dtto. 4 |  | 39 |  |  |  |
 | [Macías Olvera Felipe Fernando](macias-olvera-felipe-fernando-65-227.md) |  | Cámara de Diputados |  |  | 58 |  |  |  |
 | [Macías Rábago Julieta](macias-rabago-julieta-64-429.md) | MC | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
@@ -2394,8 +2497,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Maldonado Venegas Luis](maldonado-venegas-luis-63-n-maldonado-venegas-luis.md) | PRD | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | [Mancilla Zayas Sergio](mancilla-zayas-sergio-61-n-mancilla-zayas-sergio.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Mancillas Amador César](mancillas-amador-cesar-61-n-mancillas-amador-cesar.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
-| [Mancillas Cabrera Mariana](mancillas-cabrera-mariana-65-343.md) | PAN | Cámara de Diputados | Nuevo León, Circ. 2 |  | 60 |  |  | 1 area(s) (1 auto) |
-| [Mandujano Tinajero Esther](mandujano-tinajero-esther-65-88.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 14 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Mancillas Cabrera Mariana](mancillas-cabrera-mariana-65-343.md) | PAN | Cámara de Diputados | Nuevo León, Circ. 2 |  | 60 |  |  | 3 area(s) (3 auto) |
+| [Mandujano Tinajero Esther](mandujano-tinajero-esther-65-88.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 14 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Mandujano Tinajero René](mandujano-tinajero-rene-63-n-mandujano-tinajero-rene.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | Manlio Fabio Beltrones Rivera | Sin Partido | Senado |  |  |  |  |  |  |
 | [Manrique Guevara Beatriz](manrique-guevara-beatriz-64-368.md) |  | Cámara de Diputados |  |  | 6 |  |  | 1 area(s) (1 auto) |
@@ -2404,6 +2507,10 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Manuel Añorve Baños | PRI | Senado |  |  |  |  |  |  |
 | Manuel Añorve Baños | PRI | Senado |  |  |  |  |  |  |
 | Manuel Añorve Baños | PRI | Senado |  |  |  |  |  |  |
+| Manuel Bartlett Díaz | PT | Senado |  |  |  |  |  |  |
+| Manuel Cárdenas Fonseca | Sin Partido | Senado |  |  |  |  |  |  |
+| Manuel Cavazos Lerma | PRI | Senado |  |  |  |  |  |  |
+| Manuel Humberto Cota Jiménez | PRI | Senado |  |  |  |  |  |  |
 | Manuel Rafael Huerta Ladrón de Guevara | Morena | Senado |  |  |  |  |  |  |
 | Manuel Velasco Coello | PVEM | Senado |  |  |  |  |  |  |
 | Manuel Velasco Coello | PVEM | Senado |  |  |  |  |  |  |
@@ -2416,21 +2523,34 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Manzur Díaz Salvador | PRI | Cámara de Diputados |  |  |  |  |  |  |
 | [Manzur Quiroga José Sergio](manzur-quiroga-jose-sergio-62-n-manzur-quiroga-jose-sergio.md) | PRI | Cámara de Diputados |  |  | 8 |  |  | 1 area(s) (1 auto) |
 | [Mar Vargas Honoria](mar-vargas-honoria-65-767.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
+| Marcela Guerra Castillo | PRI | Senado |  |  |  |  |  |  |
+| Marco Antonio Blásquez Salinas | PT | Senado |  |  |  |  |  |  |
 | Marco Antonio Gama Basarte | PAN | Senado |  |  |  |  |  |  |
 | Marco Antonio Gama Basarte | MC | Senado |  |  |  |  |  |  |
 | Marco Trejo Pureco | PRD | Senado |  |  |  |  |  |  |
 | [Mares Aguilar José Rigoberto](mares-aguilar-jose-rigoberto-64-304.md) | PAN | Cámara de Diputados | Baja California Sur, Circ. 1 |  | 34 |  |  | 2 area(s) (2 auto) |
 | [Mares Cossío Héctor Ireneo](mares-cossio-hector-ireneo-62-n-mares-cossio-hector-ireneo.md) | MORENA | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Mares Cossío Héctor Ireneo](mares-cossio-hector-ireneo-65-9.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 6 |  | 60 |  |  |  |
+| Margarita Flores Sánchez | PRI | Senado |  |  |  |  |  |  |
+| María Alejandra Barrales Magdaleno | PRD | Senado |  |  |  |  |  |  |
 | María Alejandra Barrales Magdaleno | MC | Senado |  |  |  |  |  |  |
 | María Alejandra Sandoval Camacho | PRI | Senado |  |  |  |  |  |  |
 | María Antonia Cárdenas Mariscal | Morena | Senado |  |  |  |  |  |  |
 | María Antonia Cárdenas Mariscal | MC | Senado |  |  |  |  |  |  |
 | María Celeste Sánchez Sugía | Morena | Senado |  |  |  |  |  |  |
 | María Celeste Sánchez Sugía | Morena | Senado |  |  |  |  |  |  |
+| María Cristina Díaz Salazar | PRI | Senado |  |  |  |  |  |  |
 | María de Jesús Díaz Marmolejo | PAN | Senado |  |  |  |  |  |  |
+| María de los Ángeles Verónica González Rodríguez | PRD | Senado |  |  |  |  |  |  |
+| María de los Dolores Padierna Luna | PT | Senado |  |  |  |  |  |  |
+| María del Carmen Izaguirre Francos | PRI | Senado |  |  |  |  |  |  |
+| María del Carmen Ojesto Martínez Porcayo | PT | Senado |  |  |  |  |  |  |
 | María del Refugio Higuera Cázarez | PRI | Senado |  |  |  |  |  |  |
 | María del Rocío Corona Nakamura | PVEM | Senado |  |  |  |  |  |  |
+| María del Rocío Pineda Gochi | PRI | Senado |  |  |  |  |  |  |
+| María Del Rosario Guzmán Avilés | PAN | Senado |  |  |  |  |  |  |
+| María Elena Barrera Tapia | PVEM | Senado |  |  |  |  |  |  |
+| María Esther Terán Velázquez | PRI | Senado |  |  |  |  |  |  |
 | María Graciela Gaitán Díaz | PVEM | Senado |  |  |  |  |  |  |
 | María Graciela Gaitán Díaz | PVEM | Senado |  |  |  |  |  |  |
 | María Guadalupe Chavira De La Rosa | Morena | Senado |  |  |  |  |  |  |
@@ -2441,10 +2561,14 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | María Guadalupe Murguía Gutiérrez | PAN | Senado |  |  |  |  |  |  |
 | María Guadalupe Saldaña Cisneros | PAN | Senado |  |  |  |  |  |  |
 | María Guadalupe Saldaña Cisneros | PAN | Senado |  |  |  |  |  |  |
+| María Hilaria Domínguez Arvizu | PRI | Senado |  |  |  |  |  |  |
 | María Lilly del Carmen Téllez García | PAN | Senado |  |  |  |  |  |  |
 | María Lilly del Carmen Téllez García | PAN | Senado |  |  |  |  |  |  |
 | María Lilly del Carmen Téllez García | PAN | Senado |  |  |  |  |  |  |
+| María Lorena Marín Moreno | PRI | Senado |  |  |  |  |  |  |
+| María Lucero Saldaña Pérez | PRI | Senado |  |  |  |  |  |  |
 | María Luisa Gutiérrez Santoyo | Morena | Senado |  |  |  |  |  |  |
+| María Marcela Torres Peimbert | PAN | Senado |  |  |  |  |  |  |
 | María Marena López García | Morena | Senado |  |  |  |  |  |  |
 | María Martina Kantún Can | Morena | Senado |  |  |  |  |  |  |
 | María Merced González González | Morena | Senado |  |  |  |  |  |  |
@@ -2452,20 +2576,25 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | María Salomé Elyd Sáenz | PAN | Senado |  |  |  |  |  |  |
 | María Soledad Luévano Cantú | Morena | Senado |  |  |  |  |  |  |
 | María Soledad Luévano Cantú | Morena | Senado |  |  |  |  |  |  |
+| María Verónica Martínez Espinoza | PRI | Senado |  |  |  |  |  |  |
+| Mariana Gómez del Campo Gurza | PAN | Senado |  |  |  |  |  |  |
 | Maribel Cruz Rodríguez | Morena | Senado |  |  |  |  |  |  |
 | Mariela Gutiérrez Escalante | Morena | Senado |  |  |  |  |  |  |
 | [Marín Díaz Feliciano Rosendo](marin-diaz-feliciano-rosendo-61-n-marin-diaz-feliciano-rosendo.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
-| [Marín Díaz Fernando](marin-diaz-fernando-65-455.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Marín Díaz Fernando](marin-diaz-fernando-65-455.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Marin Rangel Ivan](marin-rangel-ivan-66-133.md) | MORENA | Cámara de Diputados | México, Dtto. 9 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Marín Rodríguez Héctor Jesús](marin-rodriguez-hector-jesus-65-766.md) | MORENA | Cámara de Diputados | Tamaulipas, Dtto. 7 |  | 9 |  |  |  |
 | [Marín Torres Julieta Octavia](marin-torres-julieta-octavia-61-n-marin-torres-julieta-octavia.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
+| Mario Enrique Morales Romero | PRD | Senado |  |  |  |  |  |  |
 | Mario Humberto Vázquez Robles | PAN | Senado |  |  |  |  |  |  |
+| Mario Martín Delgado Carrillo | PT | Senado |  |  |  |  |  |  |
 | Mario Zamora Gastélum | PRI | Senado |  |  |  |  |  |  |
 | Mario Zamora Gastélum | PRI | Senado |  |  |  |  |  |  |
 | [Mariscales Delgadillo Onésimo](mariscales-delgadillo-onesimo-61-n-mariscales-delgadillo-onesimo.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | Marko Antonio Cortés Mendoza | PAN | Senado |  |  |  |  |  |  |
+| Marlon Berlanga Sánchez | PT | Senado |  |  |  |  |  |  |
 | [Márquez Alcalá Laura Cristina](marquez-alcala-laura-cristina-66-80.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 6 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Márquez Alkadef Cortes Cecilia](marquez-alkadef-cortes-cecilia-65-333.md) | MORENA | Cámara de Diputados | Jalisco, Circ. 1 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Márquez Alkadef Cortes Cecilia](marquez-alkadef-cortes-cecilia-65-333.md) | MORENA | Cámara de Diputados | Jalisco, Circ. 1 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Márquez Alvarado Cesáreo Jorge](marquez-alvarado-cesareo-jorge-63-n-marquez-alvarado-cesareo-jorge.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Márquez Becerra Alan Sahir](marquez-becerra-alan-sahir-66-358.md) | PAN | Cámara de Diputados | Guanajuato, Circ. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Márquez Canales Diana Marcela](marquez-canales-diana-marcela-63-n-marquez-canales-diana-marcela.md) | MORENA | Cámara de Diputados |  |  | 1 |  |  | 1 area(s) (1 auto) |
@@ -2482,14 +2611,18 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Marroquín Toledo José Manuel](marroquin-toledo-jose-manuel-61-n-marroquin-toledo-jose-manuel.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Martel Cantú Laura Ximena](martel-cantu-laura-ximena-62-n-martel-cantu-laura-ximena.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Martel López José Ramón](martel-lopez-jose-ramon-61-n-martel-lopez-jose-ramon.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
+| Martha Angélica Tagle Martínez | Sin Partido | Senado |  |  |  |  |  |  |
 | Martha Cecilia Márquez Alvarado | PAN | Senado |  |  |  |  |  |  |
 | Martha Cecilia Márquez Alvarado | PT | Senado |  |  |  |  |  |  |
+| Martha Elena García Gómez | PAN | Senado |  |  |  |  |  |  |
 | Martha Guerrero Sánchez | Morena | Senado |  |  |  |  |  |  |
 | Martha Guerrero Sánchez | Morena | Senado |  |  |  |  |  |  |
 | Martha Lucía Micher Camarena | Morena | Senado |  |  |  |  |  |  |
 | Martha Lucía Micher Camarena | Morena | Senado |  |  |  |  |  |  |
 | Martha Lucía Micher Camarena | Morena | Senado |  |  |  |  |  |  |
 | Martha María Rodríguez Domínguez | PAN | Senado |  |  |  |  |  |  |
+| Martha Palafox Gutiérrez | PRD | Senado |  |  |  |  |  |  |
+| Martha Vianey Luque Inzunza | PVEM | Senado |  |  |  |  |  |  |
 | Martí Batres Guadarrama | Morena | Senado |  |  |  |  |  |  |
 | [Martín López Miguel](martin-lopez-miguel-61-n-martin-lopez-miguel.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 3 area(s) (3 auto) |
 | [Martínez Aguilar Emeteria Claudia](martinez-aguilar-emeteria-claudia-64-408.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 39 |  |  | 1 area(s) (1 auto) |
@@ -2498,13 +2631,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Martínez Álvarez Elizabeth](martinez-alvarez-elizabeth-66-357.md) | PAN | Cámara de Diputados | Aguascalientes, Circ. 2 | in the source: legislature 66 | 16 |  |  | 4 area(s) (4 auto) |
 | [Martínez Arango Betzabé](martinez-arango-betzabe-66-72.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 4 |  |  |  |
 | [Martínez Armengol Luis Antonio](martinez-armengol-luis-antonio-61-n-martinez-armengol-luis-antonio.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Martínez Bravo Luis Alberto](martinez-bravo-luis-alberto-65-481.md) | PVEM | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Martínez Bravo Luis Alberto](martinez-bravo-luis-alberto-65-481.md) | PVEM | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Martínez Cárdenas Esther Angélica](martinez-cardenas-esther-angelica-62-n-martinez-cardenas-esther-angelica.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Martínez Carrizales Eloy](martinez-carrizales-eloy-64-765.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Martínez Cázares Germán](martinez-cazares-german-66-481.md) | PAN | Cámara de Diputados | Michoacán, Circ. 5 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
-| [Martínez Cosío Elvia Yolanda](martinez-cosio-elvia-yolanda-65-325.md) | MC | Cámara de Diputados | Jalisco, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
-| [Martínez Díaz Esther Berenice](martinez-diaz-esther-berenice-65-379.md) | MORENA | Cámara de Diputados | Nuevo León, Circ. 2 |  | 62 |  |  | 1 area(s) (1 auto) |
-| [Martínez Espinoza Gabriela](martinez-espinoza-gabriela-65-252.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 6 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Martínez Cosío Elvia Yolanda](martinez-cosio-elvia-yolanda-65-325.md) | MC | Cámara de Diputados | Jalisco, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
+| [Martínez Díaz Esther Berenice](martinez-diaz-esther-berenice-65-379.md) | MORENA | Cámara de Diputados | Nuevo León, Circ. 2 |  | 62 |  |  | 3 area(s) (3 auto) |
+| [Martínez Espinoza Gabriela](martinez-espinoza-gabriela-65-252.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 6 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Martínez Flores Juan](martinez-flores-juan-64-287.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 16 |  | 34 |  |  | 2 area(s) (2 auto) |
 | [Martínez García Alvaro](martinez-garcia-alvaro-62-n-martinez-garcia-alvaro.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Martínez García Jonadab](martinez-garcia-jonadab-63-n-martinez-garcia-jonadab.md) | MC | Cámara de Diputados |  |  | 31 |  |  | 4 area(s) (4 auto) |
@@ -2517,7 +2650,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Martínez Guzmán Norma Edith](martinez-guzman-norma-edith-63-n-martinez-guzman-norma-edith.md) | PES | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Martínez Hernández Ifigenia Martha](martinez-hernandez-ifigenia-martha-61-n-martinez-hernandez-ifigenia-martha.md) | PT | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Martínez Juárez Jacquelina](martinez-juarez-jacquelina-64-344.md) | PAN | Cámara de Diputados | Zacatecas, Circ. 2 |  | 39 |  |  | 2 area(s) (2 auto) |
-| [Martínez López Jaime](martinez-lopez-jaime-65-492.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Martínez López Jaime](martinez-lopez-jaime-65-492.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Martínez López Paulo Gonzalo](martinez-lopez-paulo-gonzalo-65-3.md) | PAN | Cámara de Diputados | Aguascalientes, Dtto. 3 |  | 58 |  |  |  |
 | [Martínez López Paulo Gonzalo](martinez-lopez-paulo-gonzalo-66-3.md) | PAN | Cámara de Diputados | Aguascalientes, Dtto. 3 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Martínez Martínez Carlos](martinez-martinez-carlos-61-n-martinez-martinez-carlos.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
@@ -2535,7 +2668,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Martínez Peña Elsa María](martinez-pena-elsa-maria-61-n-martinez-pena-elsa-maria.md) | PNA | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Martínez Peñaloza Miguel](martinez-penaloza-miguel-61-n-martinez-penaloza-miguel.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Martínez Rojas Andrés Eloy](martinez-rojas-andres-eloy-62-n-martinez-rojas-andres-eloy.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
-| [Martínez Romano Esther](martinez-romano-esther-65-211.md) | PT | Cámara de Diputados | Puebla, Dtto. 3 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Martínez Romano Esther](martinez-romano-esther-65-211.md) | PT | Cámara de Diputados | Puebla, Dtto. 3 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Martínez Ruiz Maribel](martinez-ruiz-maribel-64-420.md) | PT | Cámara de Diputados | Oaxaca, Circ. 3 |  | 39 |  |  |  |
 | [Martínez Ruiz Maribel](martinez-ruiz-maribel-65-396.md) | PT | Cámara de Diputados | Oaxaca, Circ. 3 |  | 67 |  |  |  |
 | [Martínez Ruiz Maribel](martinez-ruiz-maribel-66-415.md) | PT | Cámara de Diputados | Oaxaca, Circ. 3 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
@@ -2554,7 +2687,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Marú Mejía María Teresa](maru-mejia-maria-teresa-64-128.md) | PT | Cámara de Diputados | México, Dtto. 3 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Massieu Fernández Andrés](massieu-fernandez-andres-61-n-massieu-fernandez-andres.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Mastache Mondragón Aarón](mastache-mondragon-aaron-61-n-mastache-mondragon-aaron.md) | PRD | Cámara de Diputados |  |  | 5 |  |  | 1 area(s) (1 auto) |
-| [Mata Atilano Noel](mata-atilano-noel-65-1.md) | PAN | Cámara de Diputados | Aguascalientes, Dtto. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Mata Atilano Noel](mata-atilano-noel-65-1.md) | PAN | Cámara de Diputados | Aguascalientes, Dtto. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Mata Carrasco Mario](mata-carrasco-mario-64-66.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 5 |  | 39 |  |  |  |
 | [Mata Carrasco Mario](mata-carrasco-mario-65-33.md) |  | Cámara de Diputados |  |  | 22 |  |  |  |
 | [Mata Lozano Lizbeth](mata-lozano-lizbeth-64-307.md) |  | Cámara de Diputados |  |  | 39 |  |  |  |
@@ -2562,8 +2695,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Mata Quintero Mario Alberto](mata-quintero-mario-alberto-63-n-mata-quintero-mario-alberto.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Mata Valenzuela Maria del Carmen](mata-valenzuela-maria-del-carmen-64-733.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Matesanz Santamaría Rocío](matesanz-santamaria-rocio-63-n-matesanz-santamaria-rocio.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
-| [Maturino Manzanera Juan Carlos](maturino-manzanera-juan-carlos-65-306.md) | PAN | Cámara de Diputados | Durango, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
-| Maura Hernández Fernández | Morena | Senado |  |  |  |  |  |  |
+| [Maturino Manzanera Juan Carlos](maturino-manzanera-juan-carlos-65-306.md) | PAN | Cámara de Diputados | Durango, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
+| Maura Hernández Fernández | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | Mauricio Kuri González | PAN | Senado |  |  |  |  |  |  |
 | Mauricio Vila Dosal | PAN | Senado |  |  |  |  |  |  |
 | [Mávil Soto Angel Abel](mavil-soto-angel-abel-62-n-mavil-soto-angel-abel.md) | PRI | Cámara de Diputados |  |  | 5 |  |  | 1 area(s) (1 auto) |
@@ -2601,13 +2734,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Mejía Guardado Julisa](mejia-guardado-julisa-62-n-mejia-guardado-julisa.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Mejía Haro Antonio](mejia-haro-antonio-66-799.md) | MORENA | Cámara de Diputados | Zacatecas, Dtto. 3 | in the source: legislature 66 | 1 |  |  |  |
 | [Mejía Haro Ulises](mejia-haro-ulises-66-299.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 15 |  |  | 5 area(s) (5 auto) |
-| [Mejía Ibáñez Julieta](mejia-ibanez-julieta-65-323.md) | MC | Cámara de Diputados | Nayarit, Circ. 1 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Mejía Ibáñez Julieta](mejia-ibanez-julieta-65-323.md) | MC | Cámara de Diputados | Nayarit, Circ. 1 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Mejía Méndez Roberto](mejia-mendez-roberto-66-547.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 9 | in the source: legislature 66 | 12 |  |  | 5 area(s) (5 auto) |
 | [Mejía Soto Jim](mejia-soto-jim-65-996.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Melchor Vásquez Angelica Rocio](melchor-vasquez-angelica-rocio-62-n-melchor-vasquez-angelica-rocio.md) | PRD | Cámara de Diputados |  |  | 7 |  |  | 1 area(s) (1 auto) |
 | [Meléndez Ortega Juan Antonio](melendez-ortega-juan-antonio-63-n-melendez-ortega-juan-antonio.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Meléndez Ortega Juan Antonio](melendez-ortega-juan-antonio-66-34.md) | PRI | Cámara de Diputados | Chihuahua, Dtto. 5 | in the source: legislature 63, 66 | 16 |  |  |  |
-| [Melgar Bravo Luis Armando](melgar-bravo-luis-armando-65-28.md) | PVEM | Cámara de Diputados | Chiapas, Dtto. 13 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Melgar Bravo Luis Armando](melgar-bravo-luis-armando-65-28.md) | PVEM | Cámara de Diputados | Chiapas, Dtto. 13 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Melhem Salinas Edgardo](melhem-salinas-edgardo-61-n-melhem-salinas-edgardo.md) | PRI | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Melhem Salinas Edgardo](melhem-salinas-edgardo-63-n-melhem-salinas-edgardo.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
 | Mely Romero Celis | PRI | Senado |  |  |  |  |  |  |
@@ -2653,6 +2786,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Mercado Sánchez Luis Enrique](mercado-sanchez-luis-enrique-61-n-mercado-sanchez-luis-enrique.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Mercado Sánchez Ma. Victoria](mercado-sanchez-ma-victoria-63-n-mercado-sanchez-ma-victoria.md) | MC | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Mercado Torres Edith Marisol](mercado-torres-edith-marisol-64-499.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 37 |  |  | 3 area(s) (3 auto) |
+| Mercedes del Carmen Guillen Vicente | PRI | Senado |  |  |  |  |  |  |
 | [Merino Cuevas Miriam Del Sol](merino-cuevas-miriam-del-sol-64-823.md) |  | Cámara de Diputados |  |  | 10 |  |  |  |
 | [Merino Escamilla Nora Yessica](merino-escamilla-nora-yessica-66-219.md) | PT | Cámara de Diputados | Puebla, Dtto. 12 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Merino García Virginia](merino-garcia-virginia-64-406.md) | MORENA | Cámara de Diputados | Oaxaca, Circ. 3 |  | 39 |  |  | 3 area(s) (3 auto) |
@@ -2671,11 +2805,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Meza Virrueta Miroslava](meza-virrueta-miroslava-62-n-meza-virrueta-miroslava.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Micalco Méndez Rafael Alejandro](micalco-mendez-rafael-alejandro-62-n-micalco-mendez-rafael-alejandro.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Michel López Marcela](michel-lopez-marcela-66-118.md) | MORENA | Cámara de Diputados | Jalisco, Dtto. 14 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
+| Michelle Arandine Barrón Vivanco | PRI | Senado |  |  |  |  |  |  |
 | [Mícher Camarena Martha Lucía](micher-camarena-martha-lucia-62-n-micher-camarena-martha-lucia.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Mier Acolt Jorge Alberto](mier-acolt-jorge-alberto-66-279.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 8 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Mier Bañuelos Carlos Ignacio](mier-banuelos-carlos-ignacio-66-215.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 8 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Mier Velazco Moisés Ignacio](mier-velazco-moises-ignacio-64-447.md) | MORENA | Cámara de Diputados | Puebla, Circ. 4 |  | 39 |  |  |  |
 | [Mier Velazco Moisés Ignacio](mier-velazco-moises-ignacio-65-447.md) | MORENA | Cámara de Diputados | Puebla, Circ. 4 |  | 67 |  |  |  |
+| Miguel Ángel Chico Herrera | PT | Senado |  |  |  |  |  |  |
 | Miguel Ángel Lucero Olivas | PT | Senado |  |  |  |  |  |  |
 | Miguel Ángel Lucero Olivas | PT | Senado |  |  |  |  |  |  |
 | Miguel Ángel Mancera Espinosa | PRD | Senado |  |  |  |  |  |  |
@@ -2687,8 +2823,10 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Miguel Ángel Yunes Linares | Morena | Senado |  |  |  |  |  |  |
 | Miguel Ángel Yunes Márquez | Morena | Senado |  |  |  |  |  |  |
 | Miguel Antonio Fuentes Gutiérrez | Morena | Senado |  |  |  |  |  |  |
+| Miguel Enrique Lucía Espejo | PT | Senado |  |  |  |  |  |  |
 | Miguel Márquez Márquez | PAN | Senado |  |  |  |  |  |  |
 | Miguel Pavel Jarero Velázquez | Morena | Senado |  |  |  |  |  |  |
+| Miguel Romo Medina | PRI | Senado |  |  |  |  |  |  |
 | [Milán Lara Alba María](milan-lara-alba-maria-63-n-milan-lara-alba-maria.md) | PAN | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Millán Bueno Rosa Elena](millan-bueno-rosa-elena-63-n-millan-bueno-rosa-elena.md) | PRI | Cámara de Diputados |  |  | 9 |  |  | 3 area(s) (3 auto) |
 | [Millán Contreras Iván](millan-contreras-ivan-66-145.md) | MORENA | Cámara de Diputados | México, Dtto. 21 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -2747,7 +2885,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Montes Cavazos Fermín](montes-cavazos-fermin-61-n-montes-cavazos-fermin.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Montes de Oca Avendaño Juan Pablo](montes-de-oca-avendano-juan-pablo-65-25.md) |  | Cámara de Diputados |  |  | 59 |  |  | 2 area(s) (2 auto) |
 | [Montes de Oca Rodríguez Xóchitl](montes-de-oca-rodriguez-xochitl-61-n-montes-de-oca-rodriguez-xochitl.md) | PAN | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
-| [Montes Estrada Berenice](montes-estrada-berenice-65-75.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 1 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Montes Estrada Berenice](montes-estrada-berenice-65-75.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 1 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Montes Hernández María de Lourdes](montes-hernandez-maria-de-lourdes-64-572.md) | MORENA | Cámara de Diputados | Durango, Dtto. 2 |  | 38 |  |  | 3 area(s) (3 auto) |
 | [Montes Nieves Jorge Luis](montes-nieves-jorge-luis-64-225.md) | MORENA | Cámara de Diputados | Querétaro, Dtto. 2 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Montes Salas Dulce María](montes-salas-dulce-maria-63-n-montes-salas-dulce-maria.md) | PRI | Cámara de Diputados |  |  | 23 |  |  | 3 area(s) (3 auto) |
@@ -2755,7 +2893,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Montiel Reyes Ariadna](montiel-reyes-ariadna-63-n-montiel-reyes-ariadna.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | Montiel Solís Sara Gabriela | PRI | Cámara de Diputados |  |  |  |  |  |  |
 | [Montoya Díaz Tomás Roberto](montoya-diaz-tomas-roberto-63-n-montoya-diaz-tomas-roberto.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
-| [Monzón García Eunice](monzon-garcia-eunice-65-97.md) | PVEM | Cámara de Diputados | Guerrero, Dtto. 8 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Monzón García Eunice](monzon-garcia-eunice-65-97.md) | PVEM | Cámara de Diputados | Guerrero, Dtto. 8 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Mora Eguiluz Celeste](mora-eguiluz-celeste-66-90.md) | MORENA | Cámara de Diputados | Guerrero, Dtto. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Mora García Carmen](mora-garcia-carmen-64-280.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 9 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Mora González Jesús Antonio](mora-gonzalez-jesus-antonio-62-n-mora-gonzalez-jesus-antonio.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -2773,7 +2911,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Morales Mendoza Gabino](morales-mendoza-gabino-66-349.md) | MORENA | Cámara de Diputados | San Luis Potosí, Circ. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Morales Miranda Flor Ivone](morales-miranda-flor-ivone-64-36.md) |  | Cámara de Diputados |  |  | 6 |  |  |  |
 | [Morales Miranda Flor Ivone](morales-miranda-flor-ivone-65-58.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 21 |  | 67 |  |  |  |
-| [Morales Romero Martha Rosa](morales-romero-martha-rosa-65-287.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 16 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Morales Romero Martha Rosa](morales-romero-martha-rosa-65-287.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 16 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Morales Rubio María Guadalupe](morales-rubio-maria-guadalupe-66-921.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Morales Tijerina Rosa Elia](morales-tijerina-rosa-elia-64-859.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [MORALES TOLEDO ANTONINO](morales-toledo-antonino-63-n-morales-toledo-antonino.md) | PRD | Cámara de Diputados |  |  | 5 |  |  | 1 area(s) (1 auto) |
@@ -2822,7 +2960,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Munive Temoltzin Linda Marina Dolores](munive-temoltzin-linda-marina-dolores-62-n-munive-temoltzin-linda-marina-dolor.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Muñiz Cabrera Kenia Gisell](muniz-cabrera-kenia-gisell-66-382.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Muñiz Martínez Dulce María](muniz-martinez-dulce-maria-62-n-muniz-martinez-dulce-maria.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Muñoz Álvarez Rubén Gregorio](munoz-alvarez-ruben-gregorio-65-326.md) | MORENA | Cámara de Diputados | Baja California Sur, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Muñoz Álvarez Rubén Gregorio](munoz-alvarez-ruben-gregorio-65-326.md) | MORENA | Cámara de Diputados | Baja California Sur, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Muñoz Cervantes Arlette Ivette](munoz-cervantes-arlette-ivette-63-n-munoz-cervantes-arlette-ivette.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Muñoz Guevara Josué](munoz-guevara-josue-63-n-munoz-guevara-josue.md) | PRI | Cámara de Diputados |  |  | 14 |  |  |  |
 | [Muñoz Kapamas Felipe de Jesús](munoz-kapamas-felipe-de-jesus-62-n-munoz-kapamas-felipe-de-jesus.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
@@ -2869,8 +3007,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Narro Panameño Blanca Araceli](narro-panameno-blanca-araceli-66-266.md) | MORENA | Cámara de Diputados | Tamaulipas, Dtto. 6 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Narváez Ochoa Moisés](narvaez-ochoa-moises-61-n-narvaez-ochoa-moises.md) | PRI | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
 | [Narváez Romero Christian Manuel](narvaez-romero-christian-manuel-62-n-narvaez-romero-christian-manuel.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
-| [Nassar Piñeyro Mariana Erandi](nassar-pineyro-mariana-erandi-65-392.md) | PRI | Cámara de Diputados | Oaxaca, Circ. 3 |  | 38 |  |  | 1 area(s) (1 auto) |
-| [Natale Gutiérrez Marco Antonio](natale-gutierrez-marco-antonio-65-209.md) | PVEM | Cámara de Diputados | Puebla, Dtto. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Nassar Piñeyro Mariana Erandi](nassar-pineyro-mariana-erandi-65-392.md) | PRI | Cámara de Diputados | Oaxaca, Circ. 3 |  | 38 |  |  | 2 area(s) (2 auto) |
+| [Natale Gutiérrez Marco Antonio](natale-gutierrez-marco-antonio-65-209.md) | PVEM | Cámara de Diputados | Puebla, Dtto. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Natale López Juan Carlos](natale-lopez-juan-carlos-61-n-natale-lopez-juan-carlos.md) | PVEM | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Natale López Juan Carlos](natale-lopez-juan-carlos-65-399.md) | PVEM | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  |  |
 | [Natale López Juan Carlos](natale-lopez-juan-carlos-66-394.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 | in the source: legislature 61, 65, 66 | 1 |  |  |  |
@@ -2891,13 +3029,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Navarrete Vital Ma. Concepción](navarrete-vital-ma-concepcion-62-n-navarrete-vital-ma-concepcion.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Navarro Acevedo Nadia](navarro-acevedo-nadia-66-448.md) | PRI | Cámara de Diputados | Puebla, Circ. 4 | in the source: legislature 66 | 16 |  |  | 1 area(s) (1 auto) |
 | [Navarro Aguilar Filemón](navarro-aguilar-filemon-61-n-navarro-aguilar-filemon.md) | PRD | Cámara de Diputados |  |  | 16 |  |  | 3 area(s) (3 auto) |
-| [Navarro Conkle Sandra Luz](navarro-conkle-sandra-luz-65-327.md) | MORENA | Cámara de Diputados | Sonora, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Navarro Conkle Sandra Luz](navarro-conkle-sandra-luz-65-327.md) | MORENA | Cámara de Diputados | Sonora, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Navarro de Alva César Reynaldo](navarro-de-alva-cesar-reynaldo-62-n-navarro-de-alva-cesar-reynaldo.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Navarro Lucero Lilian Margarita](navarro-lucero-lilian-margarita-64-751.md) |  | Cámara de Diputados |  |  | 2 |  |  |  |
 | [Navarro Muñiz Juan Manuel](navarro-muniz-juan-manuel-65-234.md) | PVEM | Cámara de Diputados | San Luis Potosí, Dtto. 2 |  | 58 |  |  | 2 area(s) (2 auto) |
 | [Navarro Pérez Beatriz Andrea](navarro-perez-beatriz-andrea-66-182.md) | MORENA | Cámara de Diputados | Nayarit, Dtto. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Navarro Pérez Montserrat](navarro-perez-montserrat-64-527.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 12 |  | 5 |  |  |  |
-| Navor Alberto Rojas Mancera | Morena | Senado |  |  |  |  |  |  |
+| Navor Alberto Rojas Mancera | Morena | Senado |  |  |  |  |  | 4 area(s) (4 auto) |
 | [Nazar Morales Julián](nazar-morales-julian-61-n-nazar-morales-julian.md) | PRI | Cámara de Diputados |  |  | 15 |  |  |  |
 | [Nazar Morales Julián](nazar-morales-julian-63-n-nazar-morales-julian.md) | PRI | Cámara de Diputados |  |  | 31 |  |  |  |
 | [Nazares Jerónimo Dolores de los Ángeles](nazares-jeronimo-dolores-de-los-angeles-61-n-nazares-jeronimo-dolores-de-los-ang.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
@@ -2910,6 +3048,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Nestora Salgado García | Morena | Senado |  |  |  |  |  |  |
 | [Neyra Chávez Armando](neyra-chavez-armando-61-n-neyra-chavez-armando.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Niaves López Ossiel Omar](niaves-lopez-ossiel-omar-62-n-niaves-lopez-ossiel-omar.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
+| Ninfa Clara Salinas Sada | PVEM | Senado |  |  |  |  |  |  |
 | [Niño de Rivera Vela Homero Ricardo](nino-de-rivera-vela-homero-ricardo-62-n-nino-de-rivera-vela-homero-ricardo.md) | PAN | Cámara de Diputados |  |  | 17 |  |  |  |
 | [Niño de Rivera Vela Homero Ricardo](nino-de-rivera-vela-homero-ricardo-66-184.md) | PAN | Cámara de Diputados | Nuevo León, Dtto. 1 | in the source: legislature 62, 66 | 16 |  |  |  |
 | [Noble Monterrubio Pedro Luis](noble-monterrubio-pedro-luis-63-n-noble-monterrubio-pedro-luis.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
@@ -2921,7 +3060,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Nora Ruvalcaba Gámez | Morena | Senado |  |  |  |  |  |  |
 | [Norberto Sánchez Nazario](norberto-sanchez-nazario-61-n-norberto-sanchez-nazario.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Noriega Galaz Martha Lizeth](noriega-galaz-martha-lizeth-64-505.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 2 |  | 38 |  |  | 3 area(s) (3 auto) |
-| [Noriega Romero Carlos](noriega-romero-carlos-65-372.md) | MORENA | Cámara de Diputados | Coahuila, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Noriega Romero Carlos](noriega-romero-carlos-65-372.md) | MORENA | Cámara de Diputados | Coahuila, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
+| Norma Rocío Nahle García | Morena | Senado |  |  |  |  |  |  |
 | [Noroña Quezada Hortensia María Luisa](norona-quezada-hortensia-maria-luisa-64-321.md) | PRI | Cámara de Diputados | Jalisco, Circ. 1 |  | 29 |  |  | 3 area(s) (3 auto) |
 | [Novella Macías Oscar Rafael](novella-macias-oscar-rafael-64-369.md) | MORENA | Cámara de Diputados | Zacatecas, Circ. 2 |  | 28 |  |  | 3 area(s) (3 auto) |
 | [Novoa Mossberger María Joann](novoa-mossberger-maria-joann-61-n-novoa-mossberger-maria-joann.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
@@ -2931,7 +3071,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Núñez Alvarez Estela](nunez-alvarez-estela-64-254.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 1 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Núñez Cerón Sarai](nunez-ceron-sarai-64-86.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 12 |  | 34 |  |  |  |
 | [Núñez Cerón Sarai](nunez-ceron-sarai-65-86.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 12 |  | 66 |  |  |  |
-| [Núñez Meneses Ali Sayuri](nunez-meneses-ali-sayuri-65-131.md) | PAN | Cámara de Diputados | México, Dtto. 6 |  | 45 |  |  | 2 area(s) (2 auto) |
+| [Núñez Meneses Ali Sayuri](nunez-meneses-ali-sayuri-65-131.md) | PAN | Cámara de Diputados | México, Dtto. 6 |  | 45 |  |  | 3 area(s) (3 auto) |
 | [Núñez Monreal Magdalena del Socorro](nunez-monreal-magdalena-del-socorro-62-n-nunez-monreal-magdalena-del-socorro.md) | PT | Cámara de Diputados |  |  | 17 |  |  |  |
 | [Núñez Monreal Magdalena del Socorro](nunez-monreal-magdalena-del-socorro-65-439.md) | PT | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  |  |
 | [Núñez Monreal Magdalena del Socorro](nunez-monreal-magdalena-del-socorro-66-455.md) | PT | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 62, 65, 66 | 16 |  |  |  |
@@ -2953,7 +3093,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Ochoa González Arnoldo](ochoa-gonzalez-arnoldo-62-n-ochoa-gonzalez-arnoldo.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Ochoa Iñiguez Claudia Janeth](ochoa-iniguez-claudia-janeth-63-n-ochoa-iniguez-claudia-janeth.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Ochoa López Nabor](ochoa-lopez-nabor-62-n-ochoa-lopez-nabor.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
-| [Ochoa Mejía Ma Teresa Rosaura](ochoa-mejia-ma-teresa-rosaura-65-483.md) | MC | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Ochoa Mejía Ma Teresa Rosaura](ochoa-mejia-ma-teresa-rosaura-65-483.md) | MC | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Ochoa Mejía Ma. Teresa Rosaura](ochoa-mejia-ma-teresa-rosaura-61-n-ochoa-mejia-ma-teresa-rosaura.md) | CONV | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Ochoa Millán Maurilio](ochoa-millan-maurilio-61-n-ochoa-millan-maurilio.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Ochoa Reza Enrique (LICENCIA)](ochoa-reza-enrique-licencia-64-472.md) | PRI | Cámara de Diputados | Michoacán, Circ. 5 |  | 39 |  |  |  |
@@ -2965,6 +3105,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Ojeda Aquino Elías](ojeda-aquino-elias-63-n-ojeda-aquino-elias.md) | MORENA | Cámara de Diputados |  |  | 9 |  |  | 1 area(s) (1 auto) |
 | [Ojeda Guerrero José Eduardo](ojeda-guerrero-jose-eduardo-63-n-ojeda-guerrero-jose-eduardo.md) | PAN | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
 | [Ojeda Ojeda Alberto](ojeda-ojeda-alberto-63-n-ojeda-ojeda-alberto.md) | PRD | Cámara de Diputados |  |  | 10 |  |  |  |
+| Olga María del Carmen Sánchez Cordero Dávila | Morena | Senado |  |  |  |  |  |  |
 | Olga María del Carmen Sánchez Cordero Dávila | Morena | Senado |  |  |  |  |  |  |
 | Olga Patricia Sosa Ruíz | Morena | Senado |  |  |  |  |  |  |
 | [Olguín Díaz Nancy Aracely](olguin-diaz-nancy-aracely-66-355.md) | PAN | Cámara de Diputados | Nuevo León, Circ. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -2984,18 +3125,18 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Olvera Bautista Simey](olvera-bautista-simey-64-101.md) | MORENA | Cámara de Diputados | Hidalgo, Dtto. 3 |  | 39 |  |  |  |
 | [Olvera Bautista Simey](olvera-bautista-simey-65-101.md) | MORENA | Cámara de Diputados | Hidalgo, Dtto. 3 |  | 22 |  |  |  |
 | [Olvera Caballero José Ignacio](olvera-caballero-jose-ignacio-62-n-olvera-caballero-jose-ignacio.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
-| [Olvera Coronel Lilia Caritina](olvera-coronel-lilia-caritina-65-427.md) | PAN | Cámara de Diputados | Tlaxcala, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Olvera Coronel Lilia Caritina](olvera-coronel-lilia-caritina-65-427.md) | PAN | Cámara de Diputados | Tlaxcala, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Olvera Correa Luis](olvera-correa-luis-62-n-olvera-correa-luis.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Olvera Higuera Claudia Gabriela](olvera-higuera-claudia-gabriela-65-149.md) | PAN | Cámara de Diputados | México, Dtto. 24 |  | 67 |  |  | 1 area(s) (1 auto) |
 | Omar Alejandro López Campos | Morena | Senado |  |  |  |  |  |  |
 | Omar Francisco Gudiño Magaña | PAN | Senado |  |  |  |  |  |  |
 | Omar Hamid García Harfuch | Morena | Senado |  |  |  |  |  |  |
-| Omar Holguín Franco | Morena | Senado |  |  |  |  |  |  |
+| Omar Holguín Franco | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | Omar Obed Maceda Luna | PRD | Senado |  |  |  |  |  |  |
 | Omar Obed Maceda Luna | PRD | Senado |  |  |  |  |  |  |
 | [Onofre Vázquez Vicente Alberto](onofre-vazquez-vicente-alberto-64-158.md) | MORENA | Cámara de Diputados | México, Dtto. 33 |  | 39 |  |  |  |
 | [Onofre Vázquez Vicente Alberto](onofre-vazquez-vicente-alberto-65-158.md) | PRI | Cámara de Diputados | México, Dtto. 33 |  | 67 |  |  |  |
-| [Oranday Aguirre Nora Elva](oranday-aguirre-nora-elva-65-349.md) | PAN | Cámara de Diputados | Coahuila, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Oranday Aguirre Nora Elva](oranday-aguirre-nora-elva-65-349.md) | PAN | Cámara de Diputados | Coahuila, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Orantes López Hernán de Jesús](orantes-lopez-hernan-de-jesus-61-n-orantes-lopez-hernan-de-jesus.md) | PRI | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Orantes López Hernán de Jesús](orantes-lopez-hernan-de-jesus-63-n-orantes-lopez-hernan-de-jesus.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Orantes López María Elena](orantes-lopez-maria-elena-63-n-orantes-lopez-maria-elena.md) | MC | Cámara de Diputados |  |  | 27 |  |  | 2 area(s) (2 auto) |
@@ -3014,7 +3155,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Orozco Torres Norma Leticia](orozco-torres-norma-leticia-61-n-orozco-torres-norma-leticia.md) | PVEM | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Orta Coronado Marcelina](orta-coronado-marcelina-62-n-orta-coronado-marcelina.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Ortega Álvarez Omar](ortega-alvarez-omar-63-n-ortega-alvarez-omar.md) | PRD | Cámara de Diputados |  |  | 31 |  |  | 4 area(s) (4 auto) |
-| [Ortega De la Cruz Jessica](ortega-de-la-cruz-jessica-65-444.md) |  | Cámara de Diputados |  |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Ortega De la Cruz Jessica](ortega-de-la-cruz-jessica-65-444.md) |  | Cámara de Diputados |  |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Ortega Fonseca Pedro David](ortega-fonseca-pedro-david-65-84.md) | MORENA | Cámara de Diputados | Guanajuato, Dtto. 10 |  | 67 |  |  | 2 area(s) (2 auto) |
 | [Ortega Joaquín Gustavo Antonio Miguel](ortega-joaquin-gustavo-antonio-miguel-61-n-ortega-joaquin-gustavo-antonio-migu.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Ortega Martínez Antonio](ortega-martinez-antonio-64-355.md) | PRD01 | Cámara de Diputados | Aguascalientes, Circ. 2 |  | 39 |  |  | 3 area(s) (3 auto) |
@@ -3043,6 +3184,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Óscar Cantón Zetina | Morena | Senado |  |  |  |  |  |  |
 | Oscar Eduardo Ramírez Aguilar | Morena | Senado |  |  |  |  |  |  |
 | Oscar Eduardo Ramírez Aguilar | Morena | Senado |  |  |  |  |  |  |
+| Óscar Román Rosas González | PRI | Senado |  |  |  |  |  |  |
 | [Oseguera Kernion Adrián](oseguera-kernion-adrian-66-351.md) | MORENA | Cámara de Diputados | Tamaulipas, Circ. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Osorio Ferral Bertha](osorio-ferral-bertha-66-397.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Osorno Belmont Susana](osorno-belmont-susana-63-n-osorno-belmont-susana.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
@@ -3059,11 +3201,12 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Oviedo Herrera J. Jesús](oviedo-herrera-j-jesus-62-n-oviedo-herrera-j-jesus.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Oyervides Valdez María Guadalupe](oyervides-valdez-maria-guadalupe-63-n-oyervides-valdez-maria-guadalupe.md) | PRI | Cámara de Diputados |  |  | 32 |  |  | 1 area(s) (1 auto) |
 | [P. Ángeles Moreno Tatiana Tonantzin](p-angeles-moreno-tatiana-tonantzin-66-100.md) | MORENA | Cámara de Diputados | Hidalgo, Dtto. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
+| Pablo Escudero Morales | PVEM | Senado |  |  |  |  |  |  |
 | Pablo Guillermo Angulo Briceño | PRI | Senado |  |  |  |  |  |  |
 | [Pacchiano Alaman Rafael](pacchiano-alaman-rafael-61-n-pacchiano-alaman-rafael.md) | PVEM | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Pacheco Castro Carlos Oznerol](pacheco-castro-carlos-oznerol-61-n-pacheco-castro-carlos-oznerol.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Pacheco Díaz Germán](pacheco-diaz-german-62-n-pacheco-diaz-german.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Pacheco Marrufo Rommel Aghmed](pacheco-marrufo-rommel-aghmed-65-294.md) | MORENA | Cámara de Diputados | Yucatán, Dtto. 3 |  | 63 |  |  | 1 area(s) (1 auto) |
+| [Pacheco Marrufo Rommel Aghmed](pacheco-marrufo-rommel-aghmed-65-294.md) | MORENA | Cámara de Diputados | Yucatán, Dtto. 3 |  | 63 |  |  | 3 area(s) (3 auto) |
 | [Pacheco Olivares Modesta Yolanda](pacheco-olivares-modesta-yolanda-63-n-pacheco-olivares-modesta-yolanda.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Pacheco Rodríguez Ricardo Fidel](pacheco-rodriguez-ricardo-fidel-62-n-pacheco-rodriguez-ricardo-fidel.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Pacheco Ruiz José de Jesús](pacheco-ruiz-jose-de-jesus-64-743.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -3075,10 +3218,10 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Padilla Navarro Cesario](padilla-navarro-cesario-62-n-padilla-navarro-cesario.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
 | [Padilla Ramos Carla Alicia](padilla-ramos-carla-alicia-62-n-padilla-ramos-carla-alicia.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Paes Martínez Jisela](paes-martinez-jisela-63-n-paes-martinez-jisela.md) | PAN | Cámara de Diputados |  |  | 27 |  |  | 4 area(s) (4 auto) |
-| [Páez Güereca María De Jesús](paez-guereca-maria-de-jesus-65-817.md) | PT | Cámara de Diputados | Durango, Circ. 1 |  | 51 |  |  | 1 area(s) (1 auto) |
+| [Páez Güereca María De Jesús](paez-guereca-maria-de-jesus-65-817.md) | PT | Cámara de Diputados | Durango, Circ. 1 |  | 51 |  |  | 3 area(s) (3 auto) |
 | [Palacios Calderón Martín](palacios-calderon-martin-61-n-palacios-calderon-martin.md) | PT | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Palacios Cordero Lucio Ernesto](palacios-cordero-lucio-ernesto-64-449.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
-| [Palacios Diaz Luis Edgardo](palacios-diaz-luis-edgardo-65-92.md) | PVEM | Cámara de Diputados | Guerrero, Dtto. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Palacios Diaz Luis Edgardo](palacios-diaz-luis-edgardo-65-92.md) | PVEM | Cámara de Diputados | Guerrero, Dtto. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Palacios Kuri Tania](palacios-kuri-tania-66-478.md) | PAN | Cámara de Diputados | Querétaro, Circ. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Palacios Medina Sandra Patricia](palacios-medina-sandra-patricia-66-686.md) | MORENA | Cámara de Diputados | Nuevo León, Dtto. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Palacios Rodríguez Carlos Ventura](palacios-rodriguez-carlos-ventura-66-312.md) | MORENA | Cámara de Diputados | Jalisco, Circ. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -3109,6 +3252,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Patricia Guadalupe Ramírez Bazán | Morena | Senado |  |  |  |  |  |  |
 | Patricia Mercado Castro | MC | Senado |  |  |  |  |  |  |
 | Patricia Mercado Castro | MC | Senado |  |  |  |  |  |  |
+| Patricio Martínez García | PRI | Senado |  |  |  |  |  |  |
 | [Patrón Laviada Cecilia Anunciación](patron-laviada-cecilia-anunciacion-64-381.md) | PAN | Cámara de Diputados | Yucatán, Circ. 3 |  | 34 |  |  |  |
 | [Patrón Laviada Cecilia Anunciación](patron-laviada-cecilia-anunciacion-65-295.md) |  | Cámara de Diputados |  |  | 55 |  |  |  |
 | [Pavón Campos Carlos](pavon-campos-carlos-64-363.md) | PRI | Cámara de Diputados | Zacatecas, Circ. 2 |  | 39 |  |  | 2 area(s) (2 auto) |
@@ -3117,34 +3261,35 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Pedraza Aguilera Flor de María](pedraza-aguilera-flor-de-maria-62-n-pedraza-aguilera-flor-de-maria.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Pedraza Olguín Héctor](pedraza-olguin-hector-61-n-pedraza-olguin-hector.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Pedrero Moreno Humberto](pedrero-moreno-humberto-64-50.md) |  | Cámara de Diputados |  |  | 6 |  |  | 1 area(s) (1 auto) |
+| Pedro Miguel Haces Barba | Morena | Senado |  |  |  |  |  |  |
 | [Pedroza Gaitán César Octavio](pedroza-gaitan-cesar-octavio-61-n-pedroza-gaitan-cesar-octavio.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Pedroza Jiménez Héctor](pedroza-jimenez-hector-61-n-pedroza-jimenez-hector.md) | PRI | Cámara de Diputados |  |  | 16 |  |  |  |
 | [Pedroza Jiménez Héctor](pedroza-jimenez-hector-66-477.md) | PVEM | Cámara de Diputados | México, Circ. 5 | in the source: legislature 61, 66 | 16 |  |  |  |
 | [Pelayo Covarrubias Francisco](pelayo-covarrubias-francisco-62-n-pelayo-covarrubias-francisco.md) | PAN | Cámara de Diputados |  |  | 15 |  |  |  |
 | [Pelayo Covarrubias Francisco](pelayo-covarrubias-francisco-66-321.md) | PAN | Cámara de Diputados | Baja California Sur, Circ. 1 | in the source: legislature 62, 66 | 16 |  |  |  |
 | [Peña Avilés Gerardo](pena-aviles-gerardo-62-n-pena-aviles-gerardo.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Peña Escalante Rosangela Amairany](pena-escalante-rosangela-amairany-65-749.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
-| [Peña Flores Gerardo](pena-flores-gerardo-65-352.md) |  | Cámara de Diputados |  |  | 33 |  |  | 2 area(s) (2 auto) |
+| [Peña Escalante Rosangela Amairany](pena-escalante-rosangela-amairany-65-749.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
+| [Peña Flores Gerardo](pena-flores-gerardo-65-352.md) |  | Cámara de Diputados |  |  | 33 |  |  | 3 area(s) (3 auto) |
 | [Peña Hidalgo Julian](pena-hidalgo-julian-64-721.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
-| [Peña Martínez Angélica](pena-martinez-angelica-65-284.md) | PVEM | Cámara de Diputados | Veracruz, Dtto. 13 |  | 63 |  |  | 1 area(s) (1 auto) |
+| [Peña Martínez Angélica](pena-martinez-angelica-65-284.md) | PVEM | Cámara de Diputados | Veracruz, Dtto. 13 |  | 63 |  |  | 3 area(s) (3 auto) |
 | [Peña Recio Patricia Guadalupe](pena-recio-patricia-guadalupe-62-n-pena-recio-patricia-guadalupe.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 3 area(s) (3 auto) |
 | [Peña Salinas Rogelio](pena-salinas-rogelio-65-688.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
 | [Peña Vidal Iván](pena-vidal-ivan-66-256.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Peña Villa José Alejandro](pena-villa-jose-alejandro-66-970.md) | MORENA | Cámara de Diputados | México, Circ. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Peñaloza Pérez Pedro Sergio](penaloza-perez-pedro-sergio-65-451.md) | MORENA | Cámara de Diputados | Guerrero, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Peñaloza Pérez Pedro Sergio](penaloza-perez-pedro-sergio-65-451.md) | MORENA | Cámara de Diputados | Guerrero, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Penchyna Grub David](penchyna-grub-david-61-n-penchyna-grub-david.md) | PRI | Cámara de Diputados |  |  | 12 |  |  | 3 area(s) (3 auto) |
 | [Peralta De La Peña Ana Patricia](peralta-de-la-pena-ana-patricia-64-399.md) | MORENA | Cámara de Diputados | Quintana Roo, Circ. 3 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Peralta Galicia Aníbal](peralta-galicia-anibal-61-n-peralta-galicia-anibal.md) | PRI | Cámara de Diputados |  |  | 6 |  |  | 1 area(s) (1 auto) |
 | [Peralta Grappin Héctor](peralta-grappin-hector-63-n-peralta-grappin-hector.md) | PRD | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Peralta Rivas Pedro](peralta-rivas-pedro-61-n-peralta-rivas-pedro.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [Peraza Ramírez Mario Xavier](peraza-ramirez-mario-xavier-65-293.md) | PRI | Cámara de Diputados | Yucatán, Dtto. 2 |  | 63 |  |  | 1 area(s) (1 auto) |
+| [Peraza Ramírez Mario Xavier](peraza-ramirez-mario-xavier-65-293.md) | PRI | Cámara de Diputados | Yucatán, Dtto. 2 |  | 63 |  |  | 3 area(s) (3 auto) |
 | [Perea Cruz Jesús Irugami](perea-cruz-jesus-irugami-66-543.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 5 | in the source: legislature 66 | 12 |  |  | 5 area(s) (5 auto) |
 | [Perea Santos Ana Guadalupe](perea-santos-ana-guadalupe-63-n-perea-santos-ana-guadalupe.md) | PES | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Pereyra Ramírez Edgar Emilio](pereyra-ramirez-edgar-emilio-62-n-pereyra-ramirez-edgar-emilio.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Pérez Alvarado Candelario](perez-alvarado-candelario-63-n-perez-alvarado-candelario.md) | PRD | Cámara de Diputados |  |  | 41 |  |  | 2 area(s) (2 auto) |
 | [Pérez Anzueto Hugo Mauricio](perez-anzueto-hugo-mauricio-62-n-perez-anzueto-hugo-mauricio.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Pérez Arroyo Alfonso](perez-arroyo-alfonso-64-717.md) |  | Cámara de Diputados |  |  | 27 |  |  | 3 area(s) (3 auto) |
-| [Pérez Barcenas Lidia](perez-barcenas-lidia-65-48.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 11 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Pérez Barcenas Lidia](perez-barcenas-lidia-65-48.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 11 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Pérez Bernabe Jaime Humberto](perez-bernabe-jaime-humberto-64-277.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 6 |  | 39 |  |  |  |
 | [Pérez Bernabe Jaime Humberto](perez-bernabe-jaime-humberto-65-277.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 6 |  | 63 |  |  |  |
 | [Pérez Bernabe Jaime Humberto](perez-bernabe-jaime-humberto-66-277.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 6 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
@@ -3163,9 +3308,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Pérez Escalante Elvia María](perez-escalante-elvia-maria-62-n-perez-escalante-elvia-maria.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Pérez Esquer Marcos](perez-esquer-marcos-61-n-perez-esquer-marcos.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Pérez Gabino Gildardo](perez-gabino-gildardo-66-496.md) | MC | Cámara de Diputados | México, Circ. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Pérez Garibay Marco Antonio](perez-garibay-marco-antonio-65-330.md) | MORENA | Cámara de Diputados | Jalisco, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Pérez Garibay Marco Antonio](perez-garibay-marco-antonio-65-330.md) | MORENA | Cámara de Diputados | Jalisco, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Pérez González Horalia Noemí](perez-gonzalez-horalia-noemi-63-n-perez-gonzalez-horalia-noemi.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
-| [Pérez Gutiérrez Blanca Carolina](perez-gutierrez-blanca-carolina-65-408.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Pérez Gutiérrez Blanca Carolina](perez-gutierrez-blanca-carolina-65-408.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | Pérez Gutiérrez Fany | PAN | Cámara de Diputados |  |  |  |  |  |  |
 | [Pérez Hernández Carlos Augusto](perez-hernandez-carlos-augusto-65-271.md) | MORENA | Cámara de Diputados | Tlaxcala, Dtto. 3 |  | 22 |  |  | 1 area(s) (1 auto) |
 | [Pérez Hernández José Ángel](perez-hernandez-jose-angel-64-45.md) | PT | Cámara de Diputados | Coahuila, Dtto. 6 |  | 32 |  |  | 4 area(s) (4 auto) |
@@ -3177,7 +3322,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Pérez Mackintosh Miriam Citlally](perez-mackintosh-miriam-citlally-64-334.md) | MORENA | Cámara de Diputados | Nayarit, Circ. 1 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Pérez Magaña Eviel](perez-magana-eviel-61-n-perez-magana-eviel.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 2 area(s) (2 auto) |
 | [Pérez Munguía Soraya](perez-munguia-soraya-64-394.md) | PRI | Cámara de Diputados | Tabasco, Circ. 3 |  | 39 |  |  | 3 area(s) (3 auto) |
-| [Pérez Navarrete Miguel Ángel](perez-navarrete-miguel-angel-65-605.md) | MORENA | Cámara de Diputados | Hidalgo, Dtto. 7 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Pérez Navarrete Miguel Ángel](perez-navarrete-miguel-angel-65-605.md) | MORENA | Cámara de Diputados | Hidalgo, Dtto. 7 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Pérez Negrón Ruiz Iván Arturo](perez-negron-ruiz-ivan-arturo-64-176.md) | MORENA | Cámara de Diputados | Michoacán, Dtto. 10 |  | 29 |  |  | 3 area(s) (3 auto) |
 | [Pérez Popoca María Fabiola Karina](perez-popoca-maria-fabiola-karina-66-217.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 10 | in the source: legislature 66 | 16 |  |  | 2 area(s) (2 auto) |
 | [Pérez Ramos Elena](perez-ramos-elena-65-520.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
@@ -3191,7 +3336,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Pérez Segura Laura Imelda](perez-segura-laura-imelda-65-121.md) | MORENA | Cámara de Diputados | Jalisco, Dtto. 16 |  | 63 |  |  |  |
 | [Pérez Tejada Padilla David](perez-tejada-padilla-david-62-n-perez-tejada-padilla-david.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Pérez Utrera Adán](perez-utrera-adan-63-n-perez-utrera-adan.md) | MC | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
-| [Pérez Valdez Elizabeth](perez-valdez-elizabeth-65-438.md) | PRD01 | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Pérez Valdez Elizabeth](perez-valdez-elizabeth-65-438.md) | PRD01 | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Pérez-Jaén Zermeño María Elena](perez-jaen-zermeno-maria-elena-65-841.md) | PAN | Cámara de Diputados | Aguascalientes, Circ. 2 |  | 67 |  |  |  |
 | Pérez-Jaén Zermeño María Elena |  | Cámara de Diputados |  | in the source: legislature 65, 66 |  |  |  |  |
 | [Pérezalonso González Rodrigo](perezalonso-gonzalez-rodrigo-61-n-perezalonso-gonzalez-rodrigo.md) | PVEM | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
@@ -3213,7 +3358,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Piñón Rivera Lorena](pinon-rivera-lorena-65-390.md) | PRI | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  |  |
 | [Piñón Rivera Lorena](pinon-rivera-lorena-66-405.md) | PRI | Cámara de Diputados | Veracruz, Circ. 3 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Pinto Torres Francisco Javier](pinto-torres-francisco-javier-63-n-pinto-torres-francisco-javier.md) | PNA | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
-| [Pintos Caballero Andrés](pintos-caballero-andres-65-193.md) | MC | Cámara de Diputados | Nuevo León, Dtto. 7 |  | 63 |  |  | 1 area(s) (1 auto) |
+| [Pintos Caballero Andrés](pintos-caballero-andres-65-193.md) | MC | Cámara de Diputados | Nuevo León, Dtto. 7 |  | 63 |  |  | 3 area(s) (3 auto) |
 | [Plankarte Rivera Ismael Saúl](plankarte-rivera-ismael-saul-65-754.md) |  | Cámara de Diputados |  |  | 7 |  |  |  |
 | [Plascencia Pacheco Laura Nereida](plascencia-pacheco-laura-nereida-63-n-plascencia-pacheco-laura-nereida.md) | MC | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | [Plata Inzunza Evelio](plata-inzunza-evelio-63-n-plata-inzunza-evelio.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
@@ -3243,9 +3388,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Prado de los Santos Miguel](prado-de-los-santos-miguel-65-494.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  |  |
 | [Preciado Rodríguez Jorge Luis](preciado-rodriguez-jorge-luis-64-463.md) | PAN | Cámara de Diputados | Colima, Circ. 5 |  | 34 |  |  | 2 area(s) (2 auto) |
 | [Prieto Gallardo Ernesto Alejandro](prieto-gallardo-ernesto-alejandro-66-82.md) | MORENA | Cámara de Diputados | Guanajuato, Dtto. 8 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Prieto Gómez Mauricio](prieto-gomez-mauricio-65-168.md) | PRD01 | Cámara de Diputados | Michoacán, Dtto. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Prieto Gómez Mauricio](prieto-gomez-mauricio-65-168.md) | PRD01 | Cámara de Diputados | Michoacán, Dtto. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Prieto Herrera Humberto Armando](prieto-herrera-humberto-armando-62-n-prieto-herrera-humberto-armando.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Prieto Terrazas Susana](prieto-terrazas-susana-65-331.md) | LOGO\_SP | Cámara de Diputados | Chihuahua, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Prieto Terrazas Susana](prieto-terrazas-susana-65-331.md) | LOGO\_SP | Cámara de Diputados | Chihuahua, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | Primo Dothé Mata | Morena | Senado |  |  |  |  |  |  |
 | Primo Dothé Mata | Morena | Senado |  |  |  |  |  |  |
 | [Prudencio González Carmen Julia](prudencio-gonzalez-carmen-julia-64-114.md) | MC | Cámara de Diputados | Jalisco, Dtto. 9 |  | 34 |  |  | 3 area(s) (3 auto) |
@@ -3259,20 +3404,20 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Pujol Irastorza Jesús Antonio](pujol-irastorza-jesus-antonio-66-249.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Pulido García Georgina Adriana](pulido-garcia-georgina-adriana-63-n-pulido-garcia-georgina-adriana.md) | PRI | Cámara de Diputados |  |  | 13 |  |  | 1 area(s) (1 auto) |
 | [Puppo Gastélum Silvia](puppo-gastelum-silvia-61-n-puppo-gastelum-silvia.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
-| [Quadri de La Torre Gabriel Ricardo](quadri-de-la-torre-gabriel-ricardo-65-60.md) | PAN | Cámara de Diputados | Ciudad de México, Dtto. 23 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Quadri de La Torre Gabriel Ricardo](quadri-de-la-torre-gabriel-ricardo-65-60.md) | PAN | Cámara de Diputados | Ciudad de México, Dtto. 23 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Quezada Contreras Leticia](quezada-contreras-leticia-61-n-quezada-contreras-leticia.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Quezada Naranjo Benigno](quezada-naranjo-benigno-61-n-quezada-naranjo-benigno.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Quezada Salas José Bernardo](quezada-salas-jose-bernardo-63-n-quezada-salas-jose-bernardo.md) | PNA | Cámara de Diputados |  |  | 5 |  |  | 1 area(s) (1 auto) |
 | [Quian Alcocer Eduardo Román](quian-alcocer-eduardo-roman-62-n-quian-alcocer-eduardo-roman.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Quihuis Fragoso Mariano](quihuis-fragoso-mariano-61-n-quihuis-fragoso-mariano.md) | PVEM | Cámara de Diputados |  |  | 3 |  |  | 1 area(s) (1 auto) |
-| [Quijano Tapia Janine Patricia](quijano-tapia-janine-patricia-65-400.md) | PVEM | Cámara de Diputados | Yucatán, Circ. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Quijano Tapia Janine Patricia](quijano-tapia-janine-patricia-65-400.md) | PVEM | Cámara de Diputados | Yucatán, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Quiñones Canales Lourdes Eulalia](quinones-canales-lourdes-eulalia-62-n-quinones-canales-lourdes-eulalia.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
 | QUIÑONES CORNEJO MARIA | PRI | Cámara de Diputados |  |  |  |  |  |  |
 | [Quiñones Cornejo María de la Paz](quinones-cornejo-maria-de-la-paz-61-n-quinones-cornejo-maria-de-la-paz.md) | PRI | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Quiñones Cornejo María de la Paz](quinones-cornejo-maria-de-la-paz-63-n-quinones-cornejo-maria-de-la-paz.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Quiñones Garrido Claudia](quinones-garrido-claudia-66-401.md) | PAN | Cámara de Diputados | Veracruz, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Quintana León Socorro de la Luz](quintana-leon-socorro-de-la-luz-62-n-quintana-leon-socorro-de-la-luz.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
-| [Quintana Martínez Carlos Humberto](quintana-martinez-carlos-humberto-65-176.md) |  | Cámara de Diputados |  |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Quintana Martínez Carlos Humberto](quintana-martinez-carlos-humberto-65-176.md) |  | Cámara de Diputados |  |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Quintana Padilla Aranzazú](quintana-padilla-aranzazu-61-n-quintana-padilla-aranzazu.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Quintana Salinas Esther](quintana-salinas-esther-62-n-quintana-salinas-esther.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Quintanilla Leal Ricardo](quintanilla-leal-ricardo-63-n-quintanilla-leal-ricardo.md) | PES | Cámara de Diputados |  |  | 4 |  |  |  |
@@ -3284,12 +3429,14 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Quiroz Gallegos Adriana Belinda](quiroz-gallegos-adriana-belinda-66-191.md) | MORENA | Cámara de Diputados | Nuevo León, Dtto. 8 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Quiroz Rodríguez María Del Carmen](quiroz-rodriguez-maria-del-carmen-64-870.md) | MORENA | Cámara de Diputados | San Luis Potosí, Circ. 2 |  | 24 |  |  |  |
 | [Rábago Castillo José Francisco](rabago-castillo-jose-francisco-61-n-rabago-castillo-jose-francisco.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [Rabelo Estrada Karla María](rabelo-estrada-karla-maria-65-255.md) | MC | Cámara de Diputados | Tabasco, Dtto. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Rabelo Estrada Karla María](rabelo-estrada-karla-maria-65-255.md) | MC | Cámara de Diputados | Tabasco, Dtto. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Rabelo Velasco Roque Luis](rabelo-velasco-roque-luis-64-52.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
+| Rabindranath Salazar Solorio | PT | Senado |  |  |  |  |  |  |
 | Radamés Salazar Solorio | Morena | Senado |  |  |  |  |  |  |
 | Rafael Alejandro Moreno Cárdenas | PRI | Senado |  |  |  |  |  |  |
-| [Rafael Dircio Fabiola](rafael-dircio-fabiola-65-95.md) | PRD01 | Cámara de Diputados | Guerrero, Dtto. 6 |  | 67 |  |  | 1 area(s) (1 auto) |
-| Rafael Espino De la Peña | Morena | Senado |  |  |  |  |  |  |
+| [Rafael Dircio Fabiola](rafael-dircio-fabiola-65-95.md) | PRD01 | Cámara de Diputados | Guerrero, Dtto. 6 |  | 67 |  |  | 3 area(s) (3 auto) |
+| Rafael Espino De la Peña | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
+| Rafael Moreno Valle Rosas | PAN | Senado |  |  |  |  |  |  |
 | [Rafael Rubio Álvaro](rafael-rubio-alvaro-63-n-rafael-rubio-alvaro.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Ralis Cumplido Germán Ernesto](ralis-cumplido-german-ernesto-63-n-ralis-cumplido-german-ernesto.md) | MC | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Ramagnoli Sosa Erika del Carmen](ramagnoli-sosa-erika-del-carmen-62-n-ramagnoli-sosa-erika-del-carmen.md) | PVEM | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -3320,7 +3467,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Ramírez Núñez Ulises](ramirez-nunez-ulises-63-n-ramirez-nunez-ulises.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | [Ramírez Ocampo Gianni Raúl](ramirez-ocampo-gianni-raul-63-n-ramirez-ocampo-gianni-raul.md) | PRI | Cámara de Diputados |  |  | 30 |  |  | 5 area(s) (5 auto) |
 | [Ramírez Ortiz Abel](ramirez-ortiz-abel-65-788.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 17 |  | 4 |  |  |  |
-| [Ramírez Padilla Julieta Andrea](ramirez-padilla-julieta-andrea-65-5.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 2 |  | 58 |  |  | 2 area(s) (2 auto) |
+| [Ramírez Padilla Julieta Andrea](ramirez-padilla-julieta-andrea-65-5.md) | MORENA | Cámara de Diputados | Baja California, Dtto. 2 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Ramírez Peralta Karen Orney](ramirez-peralta-karen-orney-63-n-ramirez-peralta-karen-orney.md) | PRD | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | [Ramírez Pineda Narcedalia](ramirez-pineda-narcedalia-61-n-ramirez-pineda-narcedalia.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Ramírez Ponce Miguel Angel](ramirez-ponce-miguel-angel-63-n-ramirez-ponce-miguel-angel.md) | PRI | Cámara de Diputados |  |  | 32 |  |  | 4 area(s) (4 auto) |
@@ -3346,7 +3493,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Ramos Cruz Verónica](ramos-cruz-veronica-64-326.md) | MORENA | Cámara de Diputados | Jalisco, Circ. 1 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Ramos Enríquez Rodrigo](ramos-enriquez-rodrigo-66-835.md) |  | Cámara de Diputados |  | in the source: legislature 66 | 1 |  |  |  |
 | [Ramos Hernández Jorge](ramos-hernandez-jorge-63-n-ramos-hernandez-jorge.md) | PAN | Cámara de Diputados |  |  | 27 |  |  | 4 area(s) (4 auto) |
-| [Ramos Juárez Adela](ramos-juarez-adela-65-17.md) | PAN | Cámara de Diputados | Chiapas, Dtto. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Ramos Juárez Adela](ramos-juarez-adela-65-17.md) | PAN | Cámara de Diputados | Chiapas, Dtto. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Ramos Montaño Francisco](ramos-montano-francisco-61-n-ramos-montano-francisco.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Ramos Ramírez Blandina](ramos-ramirez-blandina-63-n-ramos-ramirez-blandina.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Ramos Ruiz Juan Israel](ramos-ruiz-juan-israel-64-373.md) | MORENA | Cámara de Diputados | Guanajuato, Circ. 2 |  | 39 |  |  | 3 area(s) (3 auto) |
@@ -3359,14 +3506,19 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Rangel Segovia Alejandro](rangel-segovia-alejandro-62-n-rangel-segovia-alejandro.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Rangel Vargas Felipe de Jesús](rangel-vargas-felipe-de-jesus-61-n-rangel-vargas-felipe-de-jesus.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | Raquel Bonilla Herrera | Morena | Senado |  |  |  |  |  |  |
+| Raúl Aarón Pozos Lanz | PRI | Senado |  |  |  |  |  |  |
 | Raúl Bolaños Cacho Cué | PVEM | Senado |  |  |  |  |  |  |
 | Raúl Bolaños Cacho Cué | PVEM | Senado |  |  |  |  |  |  |
+| Raúl Cervantes Andrade | PRI | Senado |  |  |  |  |  |  |
 | Raúl de Jesús Elenes Angulo | Morena | Senado |  |  |  |  |  |  |
 | Raúl de Jesús Elenes Angulo | Morena | Senado |  |  |  |  |  |  |
+| Raúl Gracia Guzmán | PAN | Senado |  |  |  |  |  |  |
+| Raúl Morón Orozco | PT | Senado |  |  |  |  |  |  |
 | Raúl Morón Orozco | Morena | Senado |  |  |  |  |  |  |
 | Raúl Paz Alonzo | PAN | Senado |  |  |  |  |  |  |
 | Raúl Paz Alonzo | Morena | Senado |  |  |  |  |  |  |
 | Raymundo Bolaños Azocar | PAN | Senado |  |  |  |  |  |  |
+| Raymundo García Chávez | PRI | Senado |  |  |  |  |  |  |
 | [Rayo Martínez Rogelio](rayo-martinez-rogelio-64-559.md) |  | Cámara de Diputados |  |  | 1 |  |  | 1 area(s) (1 auto) |
 | [Real Salinas Dora Elena](real-salinas-dora-elena-63-n-real-salinas-dora-elena.md) | PRI | Cámara de Diputados |  |  | 28 |  |  | 5 area(s) (5 auto) |
 | [Rebollo Mendoza María del Rocío](rebollo-mendoza-maria-del-rocio-63-n-rebollo-mendoza-maria-del-rocio.md) | PRI | Cámara de Diputados |  |  | 27 |  |  | 5 area(s) (5 auto) |
@@ -3385,6 +3537,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Rendón García César Augusto](rendon-garcia-cesar-augusto-66-352.md) | PAN | Cámara de Diputados | Tamaulipas, Circ. 2 | in the source: legislature 63, 65, 66 | 16 |  |  |  |
 | [Rendón Gómez Juan Guillermo](rendon-gomez-juan-guillermo-66-45.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 7 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Rendón Ramírez Marisol](rendon-ramirez-marisol-65-591.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
+| René Juárez Cisneros | PRI | Senado |  |  |  |  |  |  |
 | [Rentería Infante Isaina Sarahi](renteria-infante-isaina-sarahi-64-993.md) |  | Cámara de Diputados |  |  | 10 |  |  |  |
 | [Rentería Medina Flor Estela](renteria-medina-flor-estela-63-n-renteria-medina-flor-estela.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Resendez Muñoz Silvestre](resendez-munoz-silvestre-64-762.md) |  | Cámara de Diputados |  |  | 6 |  |  |  |
@@ -3398,7 +3551,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Reyes Carmona Emmanuel](reyes-carmona-emmanuel-65-87.md) | MORENA | Cámara de Diputados | Guanajuato, Dtto. 13 |  | 67 |  |  |  |
 | [Reyes Colín Marco Antonio](reyes-colin-marco-antonio-64-165.md) | MORENA | Cámara de Diputados | México, Dtto. 40 |  | 37 |  |  | 4 area(s) (4 auto) |
 | [Reyes De la Torre Irais Virginia](reyes-de-la-torre-irais-virginia-66-376.md) | MC | Cámara de Diputados | Nuevo León, Circ. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| Reyes Flores Hurtado | Morena | Senado |  |  |  |  |  |  |
+| Reyes Flores Hurtado | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | [Reyes Galicia Maricruz](reyes-galicia-maricruz-62-n-reyes-galicia-maricruz.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Reyes Gámiz Roberto Carlos](reyes-gamiz-roberto-carlos-62-n-reyes-gamiz-roberto-carlos.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
 | [Reyes Guerrero Norma Cecilia](reyes-guerrero-norma-cecilia-63-n-reyes-guerrero-norma-cecilia.md) | PRI | Cámara de Diputados |  |  | 13 |  |  | 1 area(s) (1 auto) |
@@ -3414,7 +3567,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Reyes Romero Laura Catalina](reyes-romero-laura-catalina-65-784.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
 | [Reyes Sahagun Teresa Guadalupe](reyes-sahagun-teresa-guadalupe-61-n-reyes-sahagun-teresa-guadalupe.md) | PT | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Reyes Santiago Ascensión](reyes-santiago-ascension-63-n-reyes-santiago-ascension.md) | PRI | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
-| [Reyes Silva María del Rosario](reyes-silva-maria-del-rosario-65-454.md) | MORENA | Cámara de Diputados | Guerrero, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Reyes Silva María del Rosario](reyes-silva-maria-del-rosario-65-454.md) | MORENA | Cámara de Diputados | Guerrero, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Reyes Téllez Silvino](reyes-tellez-silvino-63-n-reyes-tellez-silvino.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | Reyna Celeste Ascencio Ortega | Morena | Senado |  |  |  |  |  |  |
 | [Reynoso Castellanos Lucía](reynoso-castellanos-lucia-62-n-reynoso-castellanos-lucia.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -3426,11 +3579,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Ricalde Magaña Alicia Concepción](ricalde-magana-alicia-concepcion-62-n-ricalde-magana-alicia-concepcion.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | Ricardo Ahued Bardahuil | Morena | Senado |  |  |  |  |  |  |
 | Ricardo Anaya Cortés | PAN | Senado |  |  |  |  |  |  |
+| Ricardo Barroso Agramont | PRI | Senado |  |  |  |  |  |  |
 | Ricardo Lugo Moreno | Morena | Senado |  |  |  |  |  |  |
 | Ricardo Monreal Ávila | Morena | Senado |  |  |  |  |  |  |
 | Ricardo Monreal Ávila | Morena | Senado |  |  |  |  |  |  |
 | Ricardo Moreno Bastida | Morena | Senado |  |  |  |  |  |  |
 | Ricardo Moreno Bastida | Morena | Senado |  |  |  |  |  |  |
+| Ricardo Urzúa Rivera | PRI | Senado |  |  |  |  |  |  |
 | Ricardo Velázquez Meza | Morena | Senado |  |  |  |  |  |  |
 | Ricardo Velázquez Meza | Morena | Senado |  |  |  |  |  |  |
 | [Rico Jiménez Martín](rico-jimenez-martin-61-n-rico-jimenez-martin.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
@@ -3440,12 +3595,12 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Rincon Chanona Sonia](rincon-chanona-sonia-65-412.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 67 |  |  |  |
 | [Rincón Chanona Sonia](rincon-chanona-sonia-66-389.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 | in the source: legislature 62, 65, 66 | 16 |  |  |  |
 | [Riojas Martínez Ana Lucia](riojas-martinez-ana-lucia-64-426.md) | LOGO\_SP | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 39 |  |  | 2 area(s) (2 auto) |
-| [Ríos Cheno Bernardo](rios-cheno-bernardo-65-750.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 4 |  | 58 |  |  |  |
+| [Ríos Cheno Bernardo](rios-cheno-bernardo-65-750.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 4 |  | 58 |  |  | 2 area(s) (2 auto) |
 | [Ríos Fararoni Eulalio Juan](rios-fararoni-eulalio-juan-64-291.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 20 |  | 30 |  |  | 3 area(s) (3 auto) |
 | [Ríos Piter Armando](rios-piter-armando-61-n-rios-piter-armando.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Ríos Vázquez Alfonso Primitivo](rios-vazquez-alfonso-primitivo-61-n-rios-vazquez-alfonso-primitivo.md) | PT | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Riquelme Solís Miguel Ángel](riquelme-solis-miguel-angel-61-n-riquelme-solis-miguel-angel.md) | PRI | Cámara de Diputados |  |  | 1 |  |  | 2 area(s) (2 auto) |
-| [Ritter Ocampo Klaus Uwe](ritter-ocampo-klaus-uwe-65-457.md) | MORENA | Cámara de Diputados | Morelos, Circ. 4 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Ritter Ocampo Klaus Uwe](ritter-ocampo-klaus-uwe-65-457.md) | MORENA | Cámara de Diputados | Morelos, Circ. 4 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Rivadeneyra Hernández Alfredo](rivadeneyra-hernandez-alfredo-62-n-rivadeneyra-hernandez-alfredo.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Rivas Aispuro Alfredo](rivas-aispuro-alfredo-64-511.md) |  | Cámara de Diputados |  |  | 10 |  |  |  |
 | [Rivera Carbajal Silvia](rivera-carbajal-silvia-63-n-rivera-carbajal-silvia.md) | PRI | Cámara de Diputados |  |  | 31 |  |  | 6 area(s) (6 auto) |
@@ -3460,6 +3615,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Rivera Vivanco Claudia](rivera-vivanco-claudia-66-214.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 7 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Rizzo García Sara](rizzo-garcia-sara-64-547.md) |  | Cámara de Diputados |  |  | 11 |  |  |  |
 | [Roa Sánchez Cruz Juvenal](roa-sanchez-cruz-juvenal-64-161.md) | PRI | Cámara de Diputados | México, Dtto. 36 |  | 39 |  |  | 3 area(s) (3 auto) |
+| Roberto Armando Albores Gleason | PRI | Senado |  |  |  |  |  |  |
+| Roberto Gil Zuarth | PAN | Senado |  |  |  |  |  |  |
 | Roberto Juan Moya Clemente | PAN | Senado |  |  |  |  |  |  |
 | Roberto Juan Moya Clemente | PAN | Senado |  |  |  |  |  |  |
 | Robledo Aburto Zoé Alejandro |  | Cámara de Diputados |  |  |  |  |  |  |
@@ -3472,11 +3629,11 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Robles Aguirre Mayra Karina](robles-aguirre-mayra-karina-62-n-robles-aguirre-mayra-karina.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Robles Colín Leticia](robles-colin-leticia-61-n-robles-colin-leticia.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Robles Frutos María Guadalupe](robles-frutos-maria-guadalupe-65-681.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
-| [Robles Gómez Manuel Alejandro](robles-gomez-manuel-alejandro-65-449.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 53 |  |  | 2 area(s) (2 auto) |
+| [Robles Gómez Manuel Alejandro](robles-gomez-manuel-alejandro-65-449.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 53 |  |  | 3 area(s) (3 auto) |
 | [Robles Gutiérrez Beatriz Silvia](robles-gutierrez-beatriz-silvia-64-226.md) | MORENA | Cámara de Diputados | Querétaro, Dtto. 3 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Robles Medina Guadalupe Eduardo](robles-medina-guadalupe-eduardo-61-n-robles-medina-guadalupe-eduardo.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | Robles Montenegro Agustin |  | Cámara de Diputados |  |  |  |  |  |  |
-| [Robles Montoya Ángel Benjamín](robles-montoya-angel-benjamin-65-206.md) | PT | Cámara de Diputados | Oaxaca, Dtto. 8 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Robles Montoya Ángel Benjamín](robles-montoya-angel-benjamin-65-206.md) | PT | Cámara de Diputados | Oaxaca, Dtto. 8 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Robles Montoya Benjamín](robles-montoya-benjamin-64-206.md) | PT | Cámara de Diputados | Oaxaca, Dtto. 8 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Robles Morales Adela](robles-morales-adela-61-n-robles-morales-adela.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Robles Ortiz Martha](robles-ortiz-martha-64-154.md) | MORENA | Cámara de Diputados | México, Dtto. 29 |  | 39 |  |  |  |
@@ -3495,7 +3652,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Rocío Adriana Abreu Artiñano | Morena | Senado |  |  |  |  |  |  |
 | Rocío Guadalupe De Aguinaga Peraza | Morena | Senado |  |  |  |  |  |  |
 | [RODARTE AYALA JOSEFINA](rodarte-ayala-josefina-61-n-rodarte-ayala-josefina.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
-| [Rodarte De Lara Miguel Humberto](rodarte-de-lara-miguel-humberto-65-924.md) | PAN | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 28 |  |  | 1 area(s) (1 auto) |
+| [Rodarte De Lara Miguel Humberto](rodarte-de-lara-miguel-humberto-65-924.md) | PAN | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 28 |  |  | 2 area(s) (2 auto) |
 | [Rodela Soto Ana Laura](rodela-soto-ana-laura-63-n-rodela-soto-ana-laura.md) | PRI | Cámara de Diputados |  |  | 2 |  |  |  |
 | [Rodríguez Aguirre María de los Ángeles](rodriguez-aguirre-maria-de-los-angeles-63-n-rodriguez-aguirre-maria-de-los-ange.md) | PAN | Cámara de Diputados |  |  | 31 |  |  | 5 area(s) (5 auto) |
 | [Rodríguez Arellano Ediltrudis](rodriguez-arellano-ediltrudis-64-416.md) | MORENA | Cámara de Diputados | Tabasco, Circ. 3 |  | 39 |  |  | 2 area(s) (2 auto) |
@@ -3518,7 +3675,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Rodríguez González Manuel](rodriguez-gonzalez-manuel-64-257.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 4 |  | 39 |  |  |  |
 | [Rodríguez González Manuel](rodriguez-gonzalez-manuel-65-257.md) | MORENA | Cámara de Diputados | Tabasco, Dtto. 4 |  | 67 |  |  |  |
 | [Rodríguez González Rafael](rodriguez-gonzalez-rafael-61-n-rodriguez-gonzalez-rafael.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [Rodríguez González Taygete Irisay](rodriguez-gonzalez-taygete-irisay-65-109.md) | MC | Cámara de Diputados | Jalisco, Dtto. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Rodríguez González Taygete Irisay](rodriguez-gonzalez-taygete-irisay-65-109.md) | MC | Cámara de Diputados | Jalisco, Dtto. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Rodríguez Guzmán José Fredy](rodriguez-guzman-jose-fredy-65-714.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
 | [Rodríguez Heredia María Isabel](rodriguez-heredia-maria-isabel-66-294.md) | PAN | Cámara de Diputados | Yucatán, Dtto. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Rodríguez Hernández Erika Araceli](rodriguez-hernandez-erika-araceli-63-n-rodriguez-hernandez-erika-araceli.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
@@ -3540,11 +3697,11 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Rodríguez Sarabia Leslie Estefania](rodriguez-sarabia-leslie-estefania-65-316.md) | PRD01 | Cámara de Diputados | Baja California, Circ. 1 |  | 58 |  |  | 2 area(s) (2 auto) |
 | [Rodríguez Sosa Luis Félix](rodriguez-sosa-luis-felix-61-n-rodriguez-sosa-luis-felix.md) | PRI | Cámara de Diputados |  |  | 13 |  |  | 3 area(s) (3 auto) |
 | [Rodríguez Tobías Moisés](rodriguez-tobias-moises-65-737.md) |  | Cámara de Diputados |  |  | 3 |  |  |  |
-| [Rodríguez Torres Ángel Miguel](rodriguez-torres-angel-miguel-65-500.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Rodríguez Torres Ángel Miguel](rodriguez-torres-angel-miguel-65-500.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Rodríguez Torres Luis Agustín](rodriguez-torres-luis-agustin-63-n-rodriguez-torres-luis-agustin.md) | PAN | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Rodríguez Torres Luis Agustín](rodriguez-torres-luis-agustin-66-319.md) | PAN | Cámara de Diputados | Sonora, Circ. 1 | in the source: legislature 63, 66 | 16 |  |  |  |
 | [Rodríguez Torres Samuel](rodriguez-torres-samuel-63-n-rodriguez-torres-samuel.md) | PVEM | Cámara de Diputados |  |  | 23 |  |  | 2 area(s) (2 auto) |
-| [Rodríguez Vallejo Alma Cristina](rodriguez-vallejo-alma-cristina-65-580.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 6 |  | 28 |  |  |  |
+| [Rodríguez Vallejo Alma Cristina](rodriguez-vallejo-alma-cristina-65-580.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 6 |  | 28 |  |  | 2 area(s) (2 auto) |
 | [Rodríguez Vallejo Diego Sinhue](rodriguez-vallejo-diego-sinhue-62-n-rodriguez-vallejo-diego-sinhue.md) | PAN | Cámara de Diputados |  |  | 15 |  |  | 3 area(s) (3 auto) |
 | [Rodríguez Varillas Luis Alberto](rodriguez-varillas-luis-alberto-65-808.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
 | [Rodríguez Vázquez Ariel](rodriguez-vazquez-ariel-64-75.md) | MC | Cámara de Diputados | Guanajuato, Dtto. 1 |  | 39 |  |  | 3 area(s) (3 auto) |
@@ -3600,7 +3757,8 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Romo García Edgar](romo-garcia-edgar-63-n-romo-garcia-edgar.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Romo Romo Guadalupe](romo-romo-guadalupe-64-108.md) | PAN | Cámara de Diputados | Jalisco, Dtto. 3 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Ron Ramos Eduardo](ron-ramos-eduardo-64-106.md) |  | Cámara de Diputados |  |  | 29 |  |  | 2 area(s) (2 auto) |
-| Rosa Elena Jiménez Arteaga | Morena | Senado |  |  |  |  |  |  |
+| Rosa Adriana Díaz Lizama | PAN | Senado |  |  |  |  |  |  |
+| Rosa Elena Jiménez Arteaga | Morena | Senado |  |  |  |  |  | 4 area(s) (4 auto) |
 | Rosa Fierro Campos | Morena | Senado |  |  |  |  |  |  |
 | [Rosales Cruz María Magdalena](rosales-cruz-maria-magdalena-66-86.md) | MORENA | Cámara de Diputados | Guanajuato, Dtto. 12 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Rosales Franco Rodrigo Trinidad](rosales-franco-rodrigo-trinidad-61-n-rosales-franco-rodrigo-trinidad.md) | PAN | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
@@ -3620,14 +3778,15 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Rosas Uribe Erika Mariana](rosas-uribe-erika-mariana-64-324.md) | MORENA | Cámara de Diputados | Sinaloa, Circ. 1 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Rosete María](rosete-maria-64-23.md) | PT | Cámara de Diputados | Ciudad de México, Dtto. 8 |  | 39 |  |  |  |
 | [Rosete María](rosete-maria-66-437.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 64, 66 | 16 |  |  |  |
-| [Rosete Sánchez María De Jesús](rosete-sanchez-maria-de-jesus-65-45.md) | PT | Cámara de Diputados | Ciudad de México, Dtto. 8 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Rosete Sánchez María De Jesús](rosete-sanchez-maria-de-jesus-65-45.md) | PT | Cámara de Diputados | Ciudad de México, Dtto. 8 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Rosiñol Abreu Jorge](rosinol-abreu-jorge-62-n-rosinol-abreu-jorge.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 4 area(s) (4 auto) |
 | [Rubalcava Jiménez José Alfonso](rubalcava-jimenez-jose-alfonso-66-856.md) | PAN | Cámara de Diputados | Aguascalientes, Circ. 2 | in the source: legislature 66 | 12 |  |  | 5 area(s) (5 auto) |
+| Rubén Antonio Zuarth Esquinca | PRI | Senado |  |  |  |  |  |  |
 | Rubén Rocha Moya | Morena | Senado |  |  |  |  |  |  |
 | [Rubí Huicochea Fidel Christian](rubi-huicochea-fidel-christian-61-n-rubi-huicochea-fidel-christian.md) | PAN | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
 | [Rubí Salazar José Adán Ignacio](rubi-salazar-jose-adan-ignacio-61-n-rubi-salazar-jose-adan-ignacio.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Rubio Barthell Eric Luis](rubio-barthell-eric-luis-61-n-rubio-barthell-eric-luis.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
-| Rubio Beltrán Alejandro |  | Cámara de Diputados |  |  |  |  |  |  |
+| Rubio Beltrán Alejandro |  | Cámara de Diputados |  |  |  |  |  | 2 area(s) (2 auto) |
 | [Rubio Fernández Paulina](rubio-fernandez-paulina-65-303.md) | PAN | Cámara de Diputados | Jalisco, Circ. 1 |  | 67 |  |  |  |
 | [Rubio Fernández Paulina](rubio-fernandez-paulina-66-318.md) | PAN | Cámara de Diputados | Jalisco, Circ. 1 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Rubio Lara Blas Ramón](rubio-lara-blas-ramon-62-n-rubio-lara-blas-ramon.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -3675,7 +3834,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Salazar Espinosa Heidi](salazar-espinosa-heidi-63-n-salazar-espinosa-heidi.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Salazar Farías Emilio Enrique](salazar-farias-emilio-enrique-63-n-salazar-farias-emilio-enrique.md) | PVEM | Cámara de Diputados |  |  | 31 |  |  | 6 area(s) (6 auto) |
 | [Salazar Fernández Luis Fernando](salazar-fernandez-luis-fernando-64-44.md) | MORENA | Cámara de Diputados | Coahuila, Dtto. 5 |  | 27 |  |  | 2 area(s) (2 auto) |
-| [Salazar López Noemi](salazar-lopez-noemi-65-487.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Salazar López Noemi](salazar-lopez-noemi-65-487.md) | MORENA | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Salazar Lucas Oscar Ernesto](salazar-lucas-oscar-ernesto-65-664.md) |  | Cámara de Diputados |  |  | 3 |  |  |  |
 | [Salazar Muciño Pedro Alberto](salazar-mucino-pedro-alberto-63-n-salazar-mucino-pedro-alberto.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Salazar Sáenz Francisco Javier](salazar-saenz-francisco-javier-61-n-salazar-saenz-francisco-javier.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
@@ -3690,7 +3849,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Saldivar Camacho Francisco Javier](saldivar-camacho-francisco-javier-64-32.md) | ENCUENTRO | Cámara de Diputados | Ciudad de México, Dtto. 17 |  | 34 |  |  | 2 area(s) (2 auto) |
 | [Saldívar Paz Mirna Isabel](saldivar-paz-mirna-isabel-63-n-saldivar-paz-mirna-isabel.md) | PNA | Cámara de Diputados |  |  | 36 |  |  | 4 area(s) (4 auto) |
 | Sales Ruiz Ciro |  | Cámara de Diputados |  |  |  |  |  |  |
-| [Salgado Almaguer Pedro](salgado-almaguer-pedro-65-190.md) | PAN | Cámara de Diputados | Nuevo León, Dtto. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Salgado Almaguer Pedro](salgado-almaguer-pedro-65-190.md) | PAN | Cámara de Diputados | Nuevo León, Dtto. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Salgado Delgado Fernando](salgado-delgado-fernando-62-n-salgado-delgado-fernando.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 1 area(s) (1 auto) |
 | [Salgado Parra Jorge](salgado-parra-jorge-62-n-salgado-parra-jorge.md) | PRD | Cámara de Diputados |  |  | 16 |  |  | 3 area(s) (3 auto) |
 | [Salgado Peña Abel Octavio](salgado-pena-abel-octavio-62-n-salgado-pena-abel-octavio.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -3713,11 +3872,12 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Salomón Durán Ciria Yamile](salomon-duran-ciria-yamile-66-99.md) | PVEM | Cámara de Diputados | Hidalgo, Dtto. 2 | in the source: legislature 65, 66 | 16 |  |  |  |
 | Salomón Jara Cruz | Morena | Senado |  |  |  |  |  |  |
 | Salomón Jara Cruz | Morena | Senado |  |  |  |  |  |  |
+| Salvador Vega Casillas | PAN | Senado |  |  |  |  |  |  |
 | [Salvatori Bojalil Nayeli](salvatori-bojalil-nayeli-64-218.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 10 |  | 34 |  |  | 2 area(s) (2 auto) |
 | [Sámano Peralta Miguel](samano-peralta-miguel-62-n-samano-peralta-miguel.md) | PRI | Cámara de Diputados |  |  | 16 |  |  |  |
 | [Sámano Peralta Miguel](samano-peralta-miguel-65-126.md) | PRI | Cámara de Diputados | México, Dtto. 1 |  | 67 |  |  |  |
 | [Sampayo Ortiz Ramón Antonio](sampayo-ortiz-ramon-antonio-62-n-sampayo-ortiz-ramon-antonio.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Samperio Chaparro Rodrigo Herminio](samperio-chaparro-rodrigo-herminio-65-484.md) | MC | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Samperio Chaparro Rodrigo Herminio](samperio-chaparro-rodrigo-herminio-65-484.md) | MC | Cámara de Diputados | México, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Samperio Montaño Juan Ignacio](samperio-montano-juan-ignacio-62-n-samperio-montano-juan-ignacio.md) | MC | Cámara de Diputados |  |  | 17 |  |  |  |
 | [Samperio Montaño Juan Ignacio](samperio-montano-juan-ignacio-66-498.md) |  | Cámara de Diputados |  | in the source: legislature 62, 66 | 11 |  |  |  |
 | Samuel Alejandro García Sepúlveda | MC | Senado |  |  |  |  |  |  |
@@ -3738,7 +3898,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Sánchez Cruz Janeth Yareli](sanchez-cruz-janeth-yareli-65-837.md) | MORENA | Cámara de Diputados | Chihuahua, Circ. 1 |  | 9 |  |  |  |
 | [Sánchez Cruz Leopoldo](sanchez-cruz-leopoldo-62-n-sanchez-cruz-leopoldo.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Sánchez de la Fuente Melchor](sanchez-de-la-fuente-melchor-61-n-sanchez-de-la-fuente-melchor.md) | PRI | Cámara de Diputados |  |  | 12 |  |  | 3 area(s) (3 auto) |
-| [Sánchez Escobedo Maria José](sanchez-escobedo-maria-jose-65-815.md) |  | Cámara de Diputados |  |  | 33 |  |  | 2 area(s) (2 auto) |
+| [Sánchez Escobedo Maria José](sanchez-escobedo-maria-jose-65-815.md) |  | Cámara de Diputados |  |  | 33 |  |  | 3 area(s) (3 auto) |
 | [Sánchez Galván Miroslava](sanchez-galvan-miroslava-64-378.md) | MORENA | Cámara de Diputados | Coahuila, Circ. 2 |  | 32 |  |  | 4 area(s) (4 auto) |
 | [Sánchez Gálvez Ricardo](sanchez-galvez-ricardo-61-n-sanchez-galvez-ricardo.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Sánchez García Gerardo](sanchez-garcia-gerardo-61-n-sanchez-garcia-gerardo.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
@@ -3783,12 +3943,12 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Sánchez Sánchez Luis Gerardo](sanchez-sanchez-luis-gerardo-66-75.md) | PRI | Cámara de Diputados | Guanajuato, Dtto. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Sánchez Santiago María Guadalupe](sanchez-santiago-maria-guadalupe-62-n-sanchez-santiago-maria-guadalupe.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 2 area(s) (2 auto) |
 | [Sánchez Torres Guillermo](sanchez-torres-guillermo-62-n-sanchez-torres-guillermo.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Sánchez Velázquez Ana Laura](sanchez-velazquez-ana-laura-65-120.md) | PAN | Cámara de Diputados | Jalisco, Dtto. 15 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Sánchez Velázquez Ana Laura](sanchez-velazquez-ana-laura-65-120.md) | PAN | Cámara de Diputados | Jalisco, Dtto. 15 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Sánchez Vélez Jaime](sanchez-velez-jaime-61-n-sanchez-velez-jaime.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Sánchez Villafuerte Mario Manuel](sanchez-villafuerte-mario-manuel-64-961.md) | PAN | Cámara de Diputados | México, Circ. 5 |  | 11 |  |  |  |
 | [Sánchez Yarce María Eugenia](sanchez-yarce-maria-eugenia-65-611.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
-| [Sánchez Zepeda Rodrigo](sanchez-zepeda-rodrigo-65-170.md) | PAN | Cámara de Diputados | Michoacán, Dtto. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
-| [Sandoval Ballesteros Pablo Amílcar](sandoval-ballesteros-pablo-amilcar-65-93.md) | MORENA | Cámara de Diputados | Guerrero, Dtto. 4 |  | 58 |  |  | 1 area(s) (1 auto) |
+| [Sánchez Zepeda Rodrigo](sanchez-zepeda-rodrigo-65-170.md) | PAN | Cámara de Diputados | Michoacán, Dtto. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
+| [Sandoval Ballesteros Pablo Amílcar](sandoval-ballesteros-pablo-amilcar-65-93.md) | MORENA | Cámara de Diputados | Guerrero, Dtto. 4 |  | 58 |  |  | 3 area(s) (3 auto) |
 | [Sandoval Flores Reginaldo](sandoval-flores-reginaldo-64-500.md) | PT | Cámara de Diputados | Michoacán, Circ. 5 |  | 39 |  |  |  |
 | [Sandoval Flores Reginaldo](sandoval-flores-reginaldo-65-480.md) | PT | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  |  |
 | [Sandoval Flores Reginaldo](sandoval-flores-reginaldo-66-454.md) | PT | Cámara de Diputados | Michoacán, Circ. 4 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
@@ -3798,8 +3958,9 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Sandoval Mendoza María Liduvina](sandoval-mendoza-maria-liduvina-64-464.md) | PAN | Cámara de Diputados | Colima, Circ. 5 |  | 39 |  |  | 2 area(s) (2 auto) |
 | [Sandoval Rodríguez José Refugio](sandoval-rodriguez-jose-refugio-63-n-sandoval-rodriguez-jose-refugio.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Sandoval Soberanes Lucinda](sandoval-soberanes-lucinda-64-336.md) | MORENA | Cámara de Diputados | Sinaloa, Circ. 1 |  | 39 |  |  | 3 area(s) (3 auto) |
-| [Sandoval Soto Martin](sandoval-soto-martin-65-496.md) | MORENA | Cámara de Diputados | Hidalgo, Circ. 5 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Sandoval Soto Martin](sandoval-soto-martin-65-496.md) | MORENA | Cámara de Diputados | Hidalgo, Circ. 5 |  | 66 |  |  | 3 area(s) (3 auto) |
 | Sandra Luz Falcón Venegas | Morena | Senado |  |  |  |  |  |  |
+| Sandra Luz García Guajardo | PAN | Senado |  |  |  |  |  |  |
 | Sandra Simey Olvera Bautista | Morena | Senado |  |  |  |  |  |  |
 | [Sansores Sastré Antonio](sansores-sastre-antonio-62-n-sansores-sastre-antonio.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Santamaría Prieto Fernando](santamaria-prieto-fernando-61-n-santamaria-prieto-fernando.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
@@ -3864,35 +4025,39 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Serrano Hernández Maricela](serrano-hernandez-maricela-63-n-serrano-hernandez-maricela.md) | PRI | Cámara de Diputados |  |  | 27 |  |  |  |
 | [Serrano Jiménez Emilio](serrano-jimenez-emilio-61-n-serrano-jimenez-emilio.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Serrano Lora Jesús](serrano-lora-jesus-63-n-serrano-lora-jesus.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
-| [Serrano Maldonado Ma Elena](serrano-maldonado-ma-elena-65-475.md) | PRI | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Serrano Maldonado Ma Elena](serrano-maldonado-ma-elena-65-475.md) | PRI | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Serrano Romero Fabiola](serrano-romero-fabiola-65-723.md) | PT | Cámara de Diputados | Puebla, Dtto. 15 |  | 9 |  |  |  |
 | [Serrano Toledo Rosendo](serrano-toledo-rosendo-62-n-serrano-toledo-rosendo.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Serrato Castell Luis Gerardo](serrato-castell-luis-gerardo-65-302.md) | PAN | Cámara de Diputados | Sonora, Circ. 1 |  | 28 |  |  | 1 area(s) (1 auto) |
+| [Serrato Castell Luis Gerardo](serrato-castell-luis-gerardo-65-302.md) | PAN | Cámara de Diputados | Sonora, Circ. 1 |  | 28 |  |  | 2 area(s) (2 auto) |
 | [Sesma Suárez Jesús](sesma-suarez-jesus-63-n-sesma-suarez-jesus.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Sheffield Padilla Francisco Ricardo](sheffield-padilla-francisco-ricardo-63-n-sheffield-padilla-francisco-ricardo.md) | PAN | Cámara de Diputados |  |  | 31 |  |  | 3 area(s) (3 auto) |
 | [Shember Domínguez Delhi Miroslava](shember-dominguez-delhi-miroslava-66-169.md) | MORENA | Cámara de Diputados | Michoacán, Dtto. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Sibaja Mendoza Aciel](sibaja-mendoza-aciel-66-390.md) | MORENA | Cámara de Diputados | Oaxaca, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Sibaja Mendoza Jorge Ángel](sibaja-mendoza-jorge-angel-64-911.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 39 |  |  |  |
 | [Sibaja Mendoza Jorge Ángel](sibaja-mendoza-jorge-angel-65-421.md) | MORENA | Cámara de Diputados | Chiapas, Circ. 3 |  | 67 |  |  |  |
-| [Sierra Damián María](sierra-damian-maria-65-15.md) | MORENA | Cámara de Diputados | Campeche, Dtto. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Sierra Damián María](sierra-damian-maria-65-15.md) | MORENA | Cámara de Diputados | Campeche, Dtto. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Sierra Jiménez Luis Alberto Salvador](sierra-jimenez-luis-alberto-salvador-65-596.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | Silerio Núñez María Guadalupe | PRD | Cámara de Diputados |  |  |  |  |  |  |
 | [Silva Andraca Ruth Maricela](silva-andraca-ruth-maricela-66-546.md) | PVEM | Cámara de Diputados | Ciudad de México, Dtto. 8 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [SILVA CHACON VICTOR ROBERTO](silva-chacon-victor-roberto-61-n-silva-chacon-victor-roberto.md) | PRI | Cámara de Diputados |  |  | 11 |  |  | 2 area(s) (2 auto) |
-| [Silva Hernández Dulce Maria](silva-hernandez-dulce-maria-65-448.md) | MORENA | Cámara de Diputados | Tlaxcala, Circ. 4 |  | 67 |  |  |  |
+| [Silva Hernández Dulce Maria](silva-hernandez-dulce-maria-65-448.md) | MORENA | Cámara de Diputados | Tlaxcala, Circ. 4 |  | 67 |  |  | 2 area(s) (2 auto) |
 | [Silva Ramos Alberto](silva-ramos-alberto-63-n-silva-ramos-alberto.md) | PRI | Cámara de Diputados |  |  | 38 |  |  | 2 area(s) (2 auto) |
 | [Silva Santiago María Damaris](silva-santiago-maria-damaris-66-463.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Silva Tejeda Víctor Manuel](silva-tejeda-victor-manuel-63-n-silva-tejeda-victor-manuel.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
+| Silvia Guadalupe Garza Galván | PAN | Senado |  |  |  |  |  |  |
 | [Sisbeles Alvarado Sergio Armando](sisbeles-alvarado-sergio-armando-64-546.md) | PRI | Cámara de Diputados | Coahuila, Dtto. 7 |  | 12 |  |  | 1 area(s) (1 auto) |
 | Sixto Duarte Álvarez | PRI | Senado |  |  |  |  |  |  |
 | [Sobrado Rodríguez Verónica María](sobrado-rodriguez-veronica-maria-64-424.md) | PAN | Cámara de Diputados | Puebla, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Sobreyra Santos María Monserrath](sobreyra-santos-maria-monserrath-63-n-sobreyra-santos-maria-monserrath.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
-| [Sodi Gabriela](sodi-gabriela-65-49.md) | PRD01 | Cámara de Diputados | Ciudad de México, Dtto. 12 |  | 67 |  |  | 1 area(s) (1 auto) |
+| Socorro Sofío Ramírez Hernández | PRI | Senado |  |  |  |  |  |  |
+| [Sodi Gabriela](sodi-gabriela-65-49.md) | PRD01 | Cámara de Diputados | Ciudad de México, Dtto. 12 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Solache González Maribel](solache-gonzalez-maribel-66-427.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Solís Acero Felipe](solis-acero-felipe-61-n-solis-acero-felipe.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Solís Barrera María Marivel](solis-barrera-maria-marivel-64-491.md) | MORENA | Cámara de Diputados | Hidalgo, Circ. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Solís Nogueira Eduardo](solis-nogueira-eduardo-62-n-solis-nogueira-eduardo.md) | PRI | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Solórzano Gallego Marcia](solorzano-gallego-marcia-65-225.md) | PAN | Cámara de Diputados | Querétaro, Dtto. 2 |  | 67 |  |  | 2 area(s) (2 auto) |
+| Sonia Mendoza Díaz | PAN | Senado |  |  |  |  |  |  |
+| Sonia Rocha Acosta | PAN | Senado |  |  |  |  |  |  |
 | [Soria Gutiérrez Alejandra](soria-gutierrez-alejandra-64-692.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Soria Morales Blanca Juana](soria-morales-blanca-juana-61-n-soria-morales-blanca-juana.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Soria Morales Coyolxauhqui](soria-morales-coyolxauhqui-64-592.md) |  | Cámara de Diputados |  |  | 6 |  |  |  |
@@ -3926,6 +4091,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | Susana Harp Iturribarría | Morena | Senado |  |  |  |  |  |  |
 | Sylvana Beltrones Sánchez | PRI | Senado |  |  |  |  |  |  |
 | Sylvana Beltrones Sánchez | PRI | Senado |  |  |  |  |  |  |
+| Sylvia Leticia Martínez Elizondo | PAN | Senado |  |  |  |  |  |  |
 | Tabita Ortiz Hernández | MC | Senado |  |  |  |  |  |  |
 | [Taboada Cortina Santiago](taboada-cortina-santiago-63-n-taboada-cortina-santiago.md) | PAN | Cámara de Diputados |  |  | 32 |  |  | 5 area(s) (5 auto) |
 | [Tagle Martínez Martha](tagle-martinez-martha-64-432.md) | MC | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 39 |  |  | 3 area(s) (3 auto) |
@@ -3938,7 +4104,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Tamez Guajardo Macedonio Salomón](tamez-guajardo-macedonio-salomon-63-n-tamez-guajardo-macedonio-salomon.md) | MC | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Taméz Guerra Reyes S.](tamez-guerra-reyes-s-61-n-tamez-guerra-reyes-s.md) | PNA | Cámara de Diputados |  |  | 5 |  |  | 2 area(s) (2 auto) |
 | [Tannos Cruz Yarith](tannos-cruz-yarith-63-n-tannos-cruz-yarith.md) | PRI | Cámara de Diputados |  |  | 27 |  |  | 4 area(s) (4 auto) |
-| [Tánori Córdova Judith Celina](tanori-cordova-judith-celina-65-751.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Tánori Córdova Judith Celina](tanori-cordova-judith-celina-65-751.md) | MORENA | Cámara de Diputados | Sonora, Dtto. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | Tanya Carola Viveros Chazaro | Morena | Senado |  |  |  |  |  |  |
 | [Tapia Bustos Manuel Francisco](tapia-bustos-manuel-francisco-62-n-tapia-bustos-manuel-francisco.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Tapia Fonllem Margarita Elena](tapia-fonllem-margarita-elena-62-n-tapia-fonllem-margarita-elena.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
@@ -3959,17 +4125,19 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Tenorio Adame Paola](tenorio-adame-paola-64-290.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 19 |  | 39 |  |  |  |
 | [Tenorio Adame Paola](tenorio-adame-paola-65-290.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 19 |  | 66 |  |  |  |
 | [Tenorio Adame Paola](tenorio-adame-paola-66-290.md) | MORENA | Cámara de Diputados | Veracruz, Dtto. 19 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
+| Teófilo Torres Corzo | PRI | Senado |  |  |  |  |  |  |
 | [Terán Águila Rubén (LICENCIA)](teran-aguila-ruben-licencia-64-270.md) | MORENA | Cámara de Diputados | Tlaxcala, Dtto. 2 |  | 39 |  |  |  |
 | [Terán Guevara María Rebeca](teran-guevara-maria-rebeca-62-n-teran-guevara-maria-rebeca.md) | PRI | Cámara de Diputados |  |  | 16 |  |  | 2 area(s) (2 auto) |
 | [Terán Juárez Jorge](teran-juarez-jorge-62-n-teran-juarez-jorge.md) | PRI | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
 | [Terán Velázquez María Esther](teran-velazquez-maria-esther-61-n-teran-velazquez-maria-esther.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Terán Villalobos Irma María](teran-villalobos-irma-maria-64-319.md) | ENCUENTRO | Cámara de Diputados | Sonora, Circ. 1 |  | 39 |  |  | 4 area(s) (4 auto) |
+| Tereso Medina Ramírez | PRI | Senado |  |  |  |  |  |  |
 | [Terrazas Baca Patricia](terrazas-baca-patricia-64-301.md) | PAN | Cámara de Diputados | Chihuahua, Circ. 1 |  | 39 |  |  |  |
 | [Terrazas Baca Patricia](terrazas-baca-patricia-65-35.md) | PAN | Cámara de Diputados | Chihuahua, Dtto. 7 |  | 67 |  |  |  |
 | [Terrazas Porras Adriana](terrazas-porras-adriana-61-n-terrazas-porras-adriana.md) | PRI | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Terrazas Porras Adriana](terrazas-porras-adriana-63-n-terrazas-porras-adriana.md) | PRI | Cámara de Diputados |  |  | 39 |  |  |  |
 | [Terrón Mendoza Miguel Ángel](terron-mendoza-miguel-angel-61-n-terron-mendoza-miguel-angel.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Tinajero Robles Desiderio](tinajero-robles-desiderio-65-108.md) | PAN | Cámara de Diputados | Jalisco, Dtto. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Tinajero Robles Desiderio](tinajero-robles-desiderio-65-108.md) | PAN | Cámara de Diputados | Jalisco, Dtto. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Tinoco Oros Julio César](tinoco-oros-julio-cesar-63-n-tinoco-oros-julio-cesar.md) | PRD | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
 | [Tirado Gálvez Reyna Araceli](tirado-galvez-reyna-araceli-61-n-tirado-galvez-reyna-araceli.md) | PRI | Cámara de Diputados |  |  | 6 |  |  | 1 area(s) (1 auto) |
 | [Tiscareño Agoitia Ruth Noemí](tiscareno-agoitia-ruth-noemi-63-n-tiscareno-agoitia-ruth-noemi.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
@@ -3992,13 +4160,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Torres Cofiño Marcelo de Jesús](torres-cofino-marcelo-de-jesus-66-362.md) | PAN | Cámara de Diputados | Coahuila, Circ. 2 | in the source: legislature 62, 66 | 16 |  |  |  |
 | [Torres Delgado Enrique](torres-delgado-enrique-61-n-torres-delgado-enrique.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Torres Díaz Elba Lorena](torres-diaz-elba-lorena-64-2.md) | PT | Cámara de Diputados | Aguascalientes, Dtto. 2 |  | 39 |  |  | 2 area(s) (2 auto) |
-| [Torres Escudero Mario Alberto](torres-escudero-mario-alberto-65-413.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Torres Escudero Mario Alberto](torres-escudero-mario-alberto-65-413.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Torres Félix Sergio](torres-felix-sergio-62-n-torres-felix-sergio.md) | PRI | Cámara de Diputados |  |  | 3 |  |  |  |
 | [Torres Flores Araceli](torres-flores-araceli-62-n-torres-flores-araceli.md) | PT | Cámara de Diputados |  |  | 16 |  |  | 2 area(s) (2 auto) |
 | [Torres Graciano Fernando](torres-graciano-fernando-64-351.md) | PAN | Cámara de Diputados | Guanajuato, Circ. 2 |  | 34 |  |  |  |
 | [Torres Graciano Fernando](torres-graciano-fernando-65-77.md) |  | Cámara de Diputados |  |  | 66 |  |  |  |
 | [Torres Graciano Fernando](torres-graciano-fernando-66-77.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 3 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
-| [Torres Hernández Alfredo](torres-hernandez-alfredo-65-518.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 3 |  | 11 |  |  |  |
+| [Torres Hernández Alfredo](torres-hernandez-alfredo-65-518.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 3 |  | 11 |  |  | 2 area(s) (2 auto) |
 | [Torres Hernández Manuel](torres-hernandez-manuel-64-551.md) |  | Cámara de Diputados |  |  | 6 |  |  |  |
 | [Torres Huitrón José Alfredo](torres-huitron-jose-alfredo-61-n-torres-huitron-jose-alfredo.md) | PRI | Cámara de Diputados |  |  | 17 |  |  |  |
 | [Torres Huitrón José Alfredo](torres-huitron-jose-alfredo-63-n-torres-huitron-jose-alfredo.md) | PRI | Cámara de Diputados |  |  | 28 |  |  |  |
@@ -4007,7 +4175,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Torres Lizárraga Carmen Julieta](torres-lizarraga-carmen-julieta-62-n-torres-lizarraga-carmen-julieta.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Torres López Claudia Patricia](torres-lopez-claudia-patricia-64-503.md) |  | Cámara de Diputados |  |  | 11 |  |  |  |
 | [Torres Mercado Tomás](torres-mercado-tomas-62-n-torres-mercado-tomas.md) | PVEM | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Torres Navarro Juan Guadalupe](torres-navarro-juan-guadalupe-65-336.md) | MORENA | Cámara de Diputados | Sinaloa, Circ. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Torres Navarro Juan Guadalupe](torres-navarro-juan-guadalupe-65-336.md) | MORENA | Cámara de Diputados | Sinaloa, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Torres Peimbert María Marcela](torres-peimbert-maria-marcela-61-n-torres-peimbert-maria-marcela.md) | PAN | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Torres Peimbert María Marcela](torres-peimbert-maria-marcela-64-342.md) | PAN | Cámara de Diputados | Querétaro, Circ. 2 |  | 39 |  |  |  |
 | [Torres Piña Carlos](torres-pina-carlos-61-n-torres-pina-carlos.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
@@ -4015,21 +4183,21 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Torres Ramírez Adolfo](torres-ramirez-adolfo-64-465.md) | PAN | Cámara de Diputados | Michoacán, Circ. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Torres Rivas Francisco Alberto](torres-rivas-francisco-alberto-63-n-torres-rivas-francisco-alberto.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | [Torres Robledo José M.](torres-robledo-jose-m-61-n-torres-robledo-jose-m.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Torres Rosales Miguel Ángel](torres-rosales-miguel-angel-65-363.md) | PRD01 | Cámara de Diputados | Zacatecas, Circ. 2 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Torres Rosales Miguel Ángel](torres-rosales-miguel-angel-65-363.md) | PRD01 | Cámara de Diputados | Zacatecas, Circ. 2 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Torres Sandoval Melissa](torres-sandoval-melissa-63-n-torres-sandoval-melissa.md) | PNA | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Torres Santos Sergio Arturo](torres-santos-sergio-arturo-61-n-torres-santos-sergio-arturo.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Torres Siles Nivardo](torres-siles-nivardo-64-648.md) |  | Cámara de Diputados |  |  | 2 |  |  |  |
 | [Torres Torres Ricardo](torres-torres-ricardo-65-633.md) | MORENA | Cámara de Diputados | México, Dtto. 8 |  | 1 |  |  |  |
 | [Torruco Garza Miguel](torruco-garza-miguel-65-445.md) | MORENA | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 63 |  |  | 2 area(s) (2 auto) |
 | [Tovar Aragón Crystal](tovar-aragon-crystal-62-n-tovar-aragon-crystal.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
-| [Tovar Vargas José Salvador](tovar-vargas-jose-salvador-65-583.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 9 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Tovar Vargas José Salvador](tovar-vargas-jose-salvador-65-583.md) | PAN | Cámara de Diputados | Guanajuato, Dtto. 9 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Trejo Azuara Enrique Octavio](trejo-azuara-enrique-octavio-61-n-trejo-azuara-enrique-octavio.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Trejo Flores Mariana](trejo-flores-mariana-63-n-trejo-flores-mariana.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Trejo Reyes José Isabel](trejo-reyes-jose-isabel-62-n-trejo-reyes-jose-isabel.md) | PAN | Cámara de Diputados |  |  | 17 |  |  |  |
 | [Trejo Reyes José Isabel](trejo-reyes-jose-isabel-64-343.md) | PAN | Cámara de Diputados | Zacatecas, Circ. 2 |  | 39 |  |  |  |
 | [Trenti Lara Corina](trenti-lara-corina-63-n-trenti-lara-corina.md) | PAN | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
 | Tress Villafuerte María Irene Rufina | PAN | Cámara de Diputados |  |  |  |  |  |  |
-| [Treviño Badillo Norma Graciela](trevino-badillo-norma-graciela-65-780.md) | PRI | Cámara de Diputados | Veracruz, Dtto. 9 |  | 12 |  |  | 1 area(s) (1 auto) |
+| [Treviño Badillo Norma Graciela](trevino-badillo-norma-graciela-65-780.md) | PRI | Cámara de Diputados | Veracruz, Dtto. 9 |  | 12 |  |  | 2 area(s) (2 auto) |
 | [Treviño Cantú Javier](trevino-cantu-javier-62-n-trevino-cantu-javier.md) | PRI | Cámara de Diputados |  |  | 12 |  |  | 4 area(s) (4 auto) |
 | Treviño Martínez Guillermo |  | Cámara de Diputados |  | in the source: legislature 66 |  |  |  |  |
 | [Treviño Villarreal Pedro Pablo](trevino-villarreal-pedro-pablo-62-n-trevino-villarreal-pedro-pablo.md) | PRI | Cámara de Diputados |  |  | 17 |  |  |  |
@@ -4037,7 +4205,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Triana Tena Jorge](triana-tena-jorge-63-n-triana-tena-jorge.md) | PAN | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Triana Tena Jorge](triana-tena-jorge-65-54.md) | PAN | Cámara de Diputados | Ciudad de México, Dtto. 17 |  | 67 |  |  |  |
 | [Trigueras Durón Dora Evelyn](trigueras-duron-dora-evelyn-61-n-trigueras-duron-dora-evelyn.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
-| [Trinidad Balboa José Juan](trinidad-balboa-jose-juan-65-522.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 7 |  | 11 |  |  |  |
+| [Trinidad Balboa José Juan](trinidad-balboa-jose-juan-65-522.md) | MORENA | Cámara de Diputados | Chiapas, Dtto. 7 |  | 11 |  |  | 2 area(s) (2 auto) |
 | [Trujillo Trujillo Karina Alejandra](trujillo-trujillo-karina-alejandra-66-410.md) | PVEM | Cámara de Diputados | Chiapas, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Trujillo Zentella Georgina](trujillo-zentella-georgina-61-n-trujillo-zentella-georgina.md) | PRI | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Trujillo Zentella Georgina](trujillo-zentella-georgina-63-n-trujillo-zentella-georgina.md) | PRI | Cámara de Diputados |  |  | 27 |  |  |  |
@@ -4069,16 +4237,16 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Valencia García Oscar](valencia-garcia-oscar-63-n-valencia-garcia-oscar.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Valencia González Gloria M. del Carmen](valencia-gonzalez-gloria-m-del-carmen-62-n-valencia-gonzalez-gloria-m-del-carm.md) | PRI | Cámara de Diputados |  |  | 2 |  |  |  |
 | [Valencia Guzmán Jesús Salvador](valencia-guzman-jesus-salvador-63-n-valencia-guzman-jesus-salvador.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 2 area(s) (2 auto) |
-| [Valencia Medina Alma Griselda](valencia-medina-alma-griselda-65-493.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Valencia Medina Alma Griselda](valencia-medina-alma-griselda-65-493.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Valencia Pérez Ulises Iván](valencia-perez-ulises-ivan-62-n-valencia-perez-ulises-ivan.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Valencia Ramírez Aída Fabiola](valencia-ramirez-aida-fabiola-62-n-valencia-ramirez-aida-fabiola.md) | MC | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Valencia Vales María Yolanda](valencia-vales-maria-yolanda-61-n-valencia-vales-maria-yolanda.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | [Valenzuela Armas Rafael](valenzuela-armas-rafael-63-n-valenzuela-armas-rafael.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Valenzuela Cabrales Guadalupe](valenzuela-cabrales-guadalupe-61-n-valenzuela-cabrales-guadalupe.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Valenzuela Corral Roberto](valenzuela-corral-roberto-65-346.md) | PAN | Cámara de Diputados | Aguascalientes, Circ. 2 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Valenzuela Corral Roberto](valenzuela-corral-roberto-65-346.md) | PAN | Cámara de Diputados | Aguascalientes, Circ. 2 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Valenzuela González Carlos Alberto](valenzuela-gonzalez-carlos-alberto-64-382.md) | PAN | Cámara de Diputados | Veracruz, Circ. 3 |  | 39 |  |  |  |
 | [Valenzuela González Carlos Alberto](valenzuela-gonzalez-carlos-alberto-65-383.md) | PAN | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  |  |
-| [Valenzuela Sánchez Ana Laura](valenzuela-sanchez-ana-laura-65-428.md) | PAN | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Valenzuela Sánchez Ana Laura](valenzuela-sanchez-ana-laura-65-428.md) | PAN | Cámara de Diputados | Ciudad de México, Circ. 4 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Valera Fuentes Diego Valente](valera-fuentes-diego-valente-63-n-valera-fuentes-diego-valente.md) | PRD | Cámara de Diputados |  |  | 28 |  |  | 4 area(s) (4 auto) |
 | [Valladares Couoh Cinthya Noemí](valladares-couoh-cinthya-noemi-62-n-valladares-couoh-cinthya-noemi.md) | PAN | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Valladares Eichelmann Juan Carlos](valladares-eichelmann-juan-carlos-66-239.md) | PVEM | Cámara de Diputados | San Luis Potosí, Dtto. 6 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -4110,11 +4278,11 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Vargas Meraz Teresita de Jesús](vargas-meraz-teresita-de-jesus-64-63.md) | MORENA | Cámara de Diputados | Chihuahua, Dtto. 2 |  | 39 |  |  |  |
 | [Vargas Meraz Teresita de Jesús](vargas-meraz-teresita-de-jesus-65-30.md) | MORENA | Cámara de Diputados | Chihuahua, Dtto. 2 |  | 67 |  |  |  |
 | [Vargas Meraz Teresita de Jesús](vargas-meraz-teresita-de-jesus-66-31.md) | MORENA | Cámara de Diputados | Chihuahua, Dtto. 2 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
-| [Vargas Osnaya Ma. Cristina](vargas-osnaya-ma-cristina-65-629.md) | MORENA | Cámara de Diputados | México, Dtto. 4 |  | 26 |  |  | 1 area(s) (1 auto) |
+| [Vargas Osnaya Ma. Cristina](vargas-osnaya-ma-cristina-65-629.md) | MORENA | Cámara de Diputados | México, Dtto. 4 |  | 26 |  |  | 2 area(s) (2 auto) |
 | [Vargas Pelayo Karem Zobeida](vargas-pelayo-karem-zobeida-64-623.md) |  | Cámara de Diputados |  |  | 6 |  |  |  |
 | [Vargas Pérez Nelly del Carmen](vargas-perez-nelly-del-carmen-62-n-vargas-perez-nelly-del-carmen.md) | MC | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Vargas Rodríguez Federico Eugenio](vargas-rodriguez-federico-eugenio-63-n-vargas-rodriguez-federico-eugenio.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
-| [Vargas Rodríguez Sayonara](vargas-rodriguez-sayonara-65-99.md) | PRI | Cámara de Diputados | Hidalgo, Dtto. 1 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Vargas Rodríguez Sayonara](vargas-rodriguez-sayonara-65-99.md) | PRI | Cámara de Diputados | Hidalgo, Dtto. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | Vargas Sáenz Álvaro Raymundo | PVEM | Cámara de Diputados |  |  |  |  |  |  |
 | [Vargas Vargas Laura Guadalupe](vargas-vargas-laura-guadalupe-62-n-vargas-vargas-laura-guadalupe.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Vásquez Hernández Eva María](vasquez-hernandez-eva-maria-66-315.md) | PAN | Cámara de Diputados | Baja California, Circ. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -4123,7 +4291,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Vázquez Aguilar Jaime Arturo](vazquez-aguilar-jaime-arturo-61-n-vazquez-aguilar-jaime-arturo.md) | SP | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Vázquez Ahued Pablo](vazquez-ahued-pablo-66-316.md) | MC | Cámara de Diputados | Jalisco, Circ. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Vázquez Alatorre Antares Guadalupe](vazquez-alatorre-antares-guadalupe-66-342.md) | MORENA | Cámara de Diputados | Guanajuato, Circ. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Vázquez Álvarez Brianda Aurora](vazquez-alvarez-brianda-aurora-65-335.md) | MORENA | Cámara de Diputados | Sonora, Circ. 1 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Vázquez Álvarez Brianda Aurora](vazquez-alvarez-brianda-aurora-65-335.md) | MORENA | Cámara de Diputados | Sonora, Circ. 1 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Vázquez Arellano Manuel](vazquez-arellano-manuel-65-407.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  |  |
 | [Vazquez Arellano Manuel](vazquez-arellano-manuel-66-438.md) | MORENA | Cámara de Diputados | Guerrero, Circ. 4 | in the source: legislature 65, 66 | 16 |  |  |  |
 | [Vázquez Calixto Javier](vazquez-calixto-javier-66-495.md) | PT | Cámara de Diputados | Hidalgo, Circ. 5 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
@@ -4144,7 +4312,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Vázquez Parissi Cirilo](vazquez-parissi-cirilo-63-n-vazquez-parissi-cirilo.md) | PRI | Cámara de Diputados |  |  | 9 |  |  | 2 area(s) (2 auto) |
 | [Vázquez Parissi Ponciano](vazquez-parissi-ponciano-62-n-vazquez-parissi-ponciano.md) | PRI | Cámara de Diputados |  |  | 3 |  |  |  |
 | [Vázquez Pérez Noé Martín](vazquez-perez-noe-martin-61-n-vazquez-perez-noe-martin.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
-| [Vázquez Romero Shirley Guadalupe](vazquez-romero-shirley-guadalupe-65-253.md) | PT | Cámara de Diputados | Sonora, Dtto. 7 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Vázquez Romero Shirley Guadalupe](vazquez-romero-shirley-guadalupe-65-253.md) | PT | Cámara de Diputados | Sonora, Dtto. 7 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Vázquez Ruíz Miriam de los Angeles](vazquez-ruiz-miriam-de-los-angeles-66-198.md) | MORENA | Cámara de Diputados | Oaxaca, Dtto. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Vázquez Sánchez José Ignacio](vazquez-sanchez-jose-ignacio-64-787.md) |  | Cámara de Diputados |  |  | 5 |  |  |  |
 | Vázquez Saut Judith Fabiola | PRI | Cámara de Diputados |  |  |  |  |  |  |
@@ -4167,7 +4335,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Velazco Bautista Aremy](velazco-bautista-aremy-66-234.md) | MORENA | Cámara de Diputados | San Luis Potosí, Dtto. 1 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Velázquez Díaz María Guadalupe](velazquez-diaz-maria-guadalupe-62-n-velazquez-diaz-maria-guadalupe.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 2 area(s) (2 auto) |
 | [Velázquez Esquivel Emiliano](velazquez-esquivel-emiliano-61-n-velazquez-esquivel-emiliano.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
-| [Velazquez Flores Jesús Alberto](velazquez-flores-jesus-alberto-65-895.md) | PRD01 | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 2 area(s) (2 auto) |
+| [Velazquez Flores Jesús Alberto](velazquez-flores-jesus-alberto-65-895.md) | PRD01 | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Velázquez González José Luis](velazquez-gonzalez-jose-luis-63-n-velazquez-gonzalez-jose-luis.md) | PRI | Cámara de Diputados |  |  | 10 |  |  | 1 area(s) (1 auto) |
 | [Velázquez López Mirna](velazquez-lopez-mirna-62-n-velazquez-lopez-mirna.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 3 area(s) (3 auto) |
 | [Velázquez Ramírez Diana Karina](velazquez-ramirez-diana-karina-62-n-velazquez-ramirez-diana-karina.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -4179,6 +4347,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Velázquez y Llorente Julián Francisco](velazquez-y-llorente-julian-francisco-61-n-velazquez-y-llorente-julian-francis.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Vélez Núñez Beatriz](velez-nunez-beatriz-63-n-velez-nunez-beatriz.md) | PRI | Cámara de Diputados |  |  | 31 |  |  | 6 area(s) (6 auto) |
 | [Veloz Silva María Luisa](veloz-silva-maria-luisa-64-376.md) | MORENA | Cámara de Diputados | San Luis Potosí, Circ. 2 |  | 39 |  |  | 3 area(s) (3 auto) |
+| Venancio Luis Sánchez Jiménez | PRD | Senado |  |  |  |  |  |  |
 | [Vences Valencia Julieta Kristal](vences-valencia-julieta-kristal-64-216.md) | MORENA | Cámara de Diputados | Puebla, Dtto. 8 |  | 39 |  |  |  |
 | [Vences Valencia Julieta Kristal](vences-valencia-julieta-kristal-65-452.md) | MORENA | Cámara de Diputados | Puebla, Circ. 4 |  | 67 |  |  |  |
 | [Vences Valencia Julieta Kristal](vences-valencia-julieta-kristal-66-425.md) | MORENA | Cámara de Diputados | Puebla, Circ. 4 | in the source: legislature 64, 65, 66 | 16 |  |  |  |
@@ -4203,11 +4372,15 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Verver y Vargas Ramírez H. Gerardo](verver-y-vargas-ramirez-h-gerardo-61-n-verver-y-vargas-ramirez-h-gerardo.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Verver y Vargas Ramírez Heladio Gerardo](verver-y-vargas-ramirez-heladio-gerardo-61-n-verver-y-vargas-ramirez-heladio-ger.md) | PRD | Cámara de Diputados |  |  | 1 |  |  | 1 area(s) (1 auto) |
 | Víctor Aureliano Mercado Salgado | Morena | Senado |  |  |  |  |  |  |
+| Víctor Hermosillo y Celada | PAN | Senado |  |  |  |  |  |  |
+| Víctor Manuel Anastasio Galicia Ávila | PRI | Senado |  |  |  |  |  |  |
+| Víctor Manuel Castro Cosío | Morena | Senado |  |  |  |  |  |  |
 | Víctor Oswaldo Fuentes Solís | PAN | Senado |  |  |  |  |  |  |
 | Víctor Oswaldo Fuentes Solís | PAN | Senado |  |  |  |  |  |  |
+| Víctor Salinas Balam | PRI | Senado |  |  |  |  |  |  |
 | [Vidal Aguilar Liborio](vidal-aguilar-liborio-61-n-vidal-aguilar-liborio.md) | PVEM | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Vidal Aguilar Liborio](vidal-aguilar-liborio-63-n-vidal-aguilar-liborio.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
-| [Vidal Benavides Faustino](vidal-benavides-faustino-65-417.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 1 area(s) (1 auto) |
+| [Vidal Benavides Faustino](vidal-benavides-faustino-65-417.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Vidal Peniche Jesús Carlos](vidal-peniche-jesus-carlos-64-292.md) | PVEM | Cámara de Diputados | Yucatán, Dtto. 1 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Vidales Vargas Ochoa Alfonso Armando](vidales-vargas-ochoa-alfonso-armando-66-998.md) | MC | Cámara de Diputados | México, Circ. 5 | in the source: legislature 66 | 5 |  |  | 5 area(s) (5 auto) |
 | [Videgaray Caso Luis](videgaray-caso-luis-61-n-videgaray-caso-luis.md) | PRI | Cámara de Diputados |  |  | 2 |  |  | 2 area(s) (2 auto) |
@@ -4216,7 +4389,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Viggiano Austria Alma Carolina](viggiano-austria-alma-carolina-61-n-viggiano-austria-alma-carolina.md) | PRI | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Viggiano Austria Alma Carolina](viggiano-austria-alma-carolina-63-n-viggiano-austria-alma-carolina.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
 | [Viggiano Austria Alma Carolina](viggiano-austria-alma-carolina-65-467.md) | PRI | Cámara de Diputados | Hidalgo, Circ. 5 |  | 41 |  |  |  |
-| [Vigil Hernández Elva Agustina](vigil-hernandez-elva-agustina-65-763.md) | MORENA | Cámara de Diputados | Tamaulipas, Dtto. 4 |  | 42 |  |  | 2 area(s) (2 auto) |
+| [Vigil Hernández Elva Agustina](vigil-hernandez-elva-agustina-65-763.md) | MORENA | Cámara de Diputados | Tamaulipas, Dtto. 4 |  | 42 |  |  | 3 area(s) (3 auto) |
 | [Vilchis Contreras Luis Fernando](vilchis-contreras-luis-fernando-66-134.md) | PT | Cámara de Diputados | México, Dtto. 10 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Vildosola Lacarra Miguel Alfonso](vildosola-lacarra-miguel-alfonso-62-n-vildosola-lacarra-miguel-alfonso.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Villa González Concepción](villa-gonzalez-concepcion-63-n-villa-gonzalez-concepcion.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
@@ -4254,7 +4427,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Villarreal Salazar Juan Carlos](villarreal-salazar-juan-carlos-64-112.md) | LOGO\_SP | Cámara de Diputados | Jalisco, Dtto. 7 |  | 29 |  |  | 3 area(s) (3 auto) |
 | Villarreal Salinas Jesús Everardo | PRI | Cámara de Diputados |  |  |  |  |  |  |
 | [Villarreal Solis Gerardo](villarreal-solis-gerardo-66-73.md) | PVEM | Cámara de Diputados | Durango, Dtto. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
-| [Villaseñor Cicero Eduardo Israel](villasenor-cicero-eduardo-israel-65-647.md) |  | Cámara de Diputados |  |  | 3 |  |  |  |
+| [Villaseñor Cicero Eduardo Israel](villasenor-cicero-eduardo-israel-65-647.md) |  | Cámara de Diputados |  |  | 3 |  |  | 2 area(s) (2 auto) |
 | [Villaseñor Dávila Maribel Guadalupe](villasenor-davila-maribel-guadalupe-65-39.md) | PRI | Cámara de Diputados | Ciudad de México, Dtto. 2 |  | 67 |  |  | 2 area(s) (2 auto) |
 | [Villaseñor Fernández Arturo](villasenor-fernandez-arturo-61-n-villasenor-fernandez-arturo.md) | PAN | Cámara de Diputados |  |  | 2 |  |  | 1 area(s) (1 auto) |
 | [Villaseñor Gudiño Blanca Ma.](villasenor-gudino-blanca-ma-62-n-villasenor-gudino-blanca-ma.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
@@ -4303,6 +4476,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Yerena Zambrano Rafael](yerena-zambrano-rafael-63-n-yerena-zambrano-rafael.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
 | Yesenia Ramírez Saldaña | PAN | Senado |  |  |  |  |  |  |
 | [Yglesias Arreola José Antonio](yglesias-arreola-jose-antonio-61-n-yglesias-arreola-jose-antonio.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
+| Yolanda De la Torre Valdez | PRI | Senado |  |  |  |  |  |  |
 | [Yunes Landa Héctor](yunes-landa-hector-64-393.md) | PRI | Cámara de Diputados | Veracruz, Circ. 3 |  | 29 |  |  | 2 area(s) (2 auto) |
 | [Yunes Linares Miguel Ángel](yunes-linares-miguel-angel-63-n-yunes-linares-miguel-angel.md) | PAN | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Yúnes Zorrilla José Francisco](yunes-zorrilla-jose-francisco-61-n-yunes-zorrilla-jose-francisco.md) | PRI | Cámara de Diputados |  |  | 12 |  |  |  |
@@ -4330,7 +4504,7 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Zapata González Guadalupe Elizabeth](zapata-gonzalez-guadalupe-elizabeth-64-793.md) |  | Cámara de Diputados |  |  | 2 |  |  |  |
 | [Zapata Lucero Ana Georgina](zapata-lucero-ana-georgina-61-n-zapata-lucero-ana-georgina.md) | PRI | Cámara de Diputados |  |  | 18 |  |  |  |
 | [Zapata Lucero Ana Georgina](zapata-lucero-ana-georgina-63-n-zapata-lucero-ana-georgina.md) | PRI | Cámara de Diputados |  |  | 41 |  |  |  |
-| [Zapata Meraz José Antonio](zapata-meraz-jose-antonio-65-237.md) | PAN | Cámara de Diputados | San Luis Potosí, Dtto. 5 |  | 64 |  |  | 1 area(s) (1 auto) |
+| [Zapata Meraz José Antonio](zapata-meraz-jose-antonio-65-237.md) | PAN | Cámara de Diputados | San Luis Potosí, Dtto. 5 |  | 64 |  |  | 3 area(s) (3 auto) |
 | [Zapata Padilla María Olimpia](zapata-padilla-maria-olimpia-63-n-zapata-padilla-maria-olimpia.md) | PAN | Cámara de Diputados |  |  | 23 |  |  | 3 area(s) (3 auto) |
 | [Zárate Salgado Fernando](zarate-salgado-fernando-62-n-zarate-salgado-fernando.md) | PRD | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Zarzosa Sánchez Eduardo](zarzosa-sanchez-eduardo-61-n-zarzosa-sanchez-eduardo.md) | PRI | Cámara de Diputados |  |  | 18 |  |  |  |
@@ -4354,12 +4528,13 @@ Store read 11 December 2026. 4361 member(s) listed (sitting, or with a record), 
 | [Zepahua García Lillian](zepahua-garcia-lillian-63-n-zepahua-garcia-lillian.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Zepeda Escobar Shantall](zepeda-escobar-shantall-62-n-zepeda-escobar-shantall.md) | PRI | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Zepeda González Francisco Alberto](zepeda-gonzalez-francisco-alberto-62-n-zepeda-gonzalez-francisco-alberto.md) | PRI | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
-| [Zepeda Martínez Leticia](zepeda-martinez-leticia-65-462.md) | PAN | Cámara de Diputados | México, Circ. 5 |  | 66 |  |  | 1 area(s) (1 auto) |
+| [Zepeda Martínez Leticia](zepeda-martinez-leticia-65-462.md) | PAN | Cámara de Diputados | México, Circ. 5 |  | 66 |  |  | 3 area(s) (3 auto) |
 | [Zepeda Vidales Damián](zepeda-vidales-damian-62-n-zepeda-vidales-damian.md) | PAN | Cámara de Diputados |  |  | 15 |  |  | 4 area(s) (4 auto) |
 | [Zertuche Zuani Armando Javier](zertuche-zuani-armando-javier-64-268.md) | PT | Cámara de Diputados | Tamaulipas, Dtto. 9 |  | 29 |  |  | 3 area(s) (3 auto) |
 | [Zetina Aguiluz Manuel Alexander](zetina-aguiluz-manuel-alexander-63-n-zetina-aguiluz-manuel-alexander.md) | PNA | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Zetina Soto Sixto Alfonso](zetina-soto-sixto-alfonso-61-n-zetina-soto-sixto-alfonso.md) | PAN | Cámara de Diputados |  |  | 16 |  |  | 2 area(s) (2 auto) |
 | [Zetter González Alfredo](zetter-gonzalez-alfredo-65-585.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
+| Zoé Alejandro Robledo Aburto | PT | Senado |  |  |  |  |  |  |
 | [Zubia Rivera Rolando](zubia-rivera-rolando-61-n-zubia-rivera-rolando.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
 | [Zúñiga Cerón Marisela](zuniga-ceron-marisela-66-60.md) | MORENA | Cámara de Diputados | Ciudad de México, Dtto. 22 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Zúñiga Cuevas María del Carmen](zuniga-cuevas-maria-del-carmen-65-570.md) | MORENA | Cámara de Diputados | Colima, Dtto. 2 |  | 67 |  |  | 2 area(s) (2 auto) |
@@ -4548,5 +4723,5 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-mx.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/mx-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; mx-sitl read 5 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; mx-sitl read 15 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.
