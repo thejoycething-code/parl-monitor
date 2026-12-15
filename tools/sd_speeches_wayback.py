@@ -203,6 +203,25 @@ def resolve_name(name, idx, titles):
 
 _VOTE_LINE = re.compile(r"([^<>]*?):\s*For\s+(\d+),\s*Abstain\s+(\d+),\s*Against\s+(\d+)\.?", re.I)
 _ROLL_NAME = re.compile(r"^[A-Z][\w'’.-]+(?: [\w'’.-]+)?, [A-Z][\w'’. -]{0,30}$")
+_GLUED = re.compile(r"^(.+?, [^,]*?[a-z.])\s?([A-Z][\w'’.-]+(?: [\w'’.-]+)?, .+)$")
+
+
+def _split_glued(lines):
+    """Two roll-call names the Record printed with no break between them:
+    'Jones, ElinJones, Ieuan Wyn' -> 'Jones, Elin', 'Jones, Ieuan Wyn'."""
+    out = []
+    for line in lines:
+        text = _plain(line)
+        while True:
+            m = _GLUED.match(text)
+            if not m:
+                break
+            out.append(m.group(1))
+            text = m.group(2)
+        out.append(text)
+    return out
+
+
 _NDM = re.compile(r"\b(NDM\d+|OAQ\d+|LCM\d+)\b")
 
 
@@ -261,7 +280,7 @@ def parse_rop_votes(page):
             for side, cell in zip(sides, cells):
                 if not side:
                     continue
-                for nm in re.split(r"<br\s*/?>", cell, flags=re.I):
+                for nm in _split_glued(re.split(r"<br\s*/?>", cell, flags=re.I)):
                     nm = re.sub(r"^.*?(?:voted for|voted against|abstained):", "", _plain(nm), flags=re.I).strip()
                     nm = re.sub(r",\s*(?:Yr Arglwydd/)?Lord$", ", Lord", nm)     # "Elis-Thomas, Yr Arglwydd/Lord"
                     if _ROLL_NAME.match(nm):
