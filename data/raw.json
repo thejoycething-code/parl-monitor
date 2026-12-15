@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 1732860998,
+      "bytes": 1733578099,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6730,6 +6730,8 @@
         "ca-senate-journals",
         "ch-agenda",
         "ch-rollcalls",
+        "co-gaceta",
+        "co-rollcalls",
         "de-agenda",
         "do-rollcalls",
         "ec-rollcalls",
@@ -6801,11 +6803,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 38214,
-      "parts": 25,
+      "files": 38267,
+      "parts": 26,
       "published_by": "local",
-      "published_utc": "2026-12-15T09:20:04Z",
-      "sha256": "829a2d86203bac756211d4ae740c4a4e5ffd43de261d0e19cbd8d2fcd59b1e73"
+      "published_utc": "2026-12-15T09:25:21Z",
+      "sha256": "0f06ed975910f8fefec97a9229fcf3be0a5df2797b52f954c87807414bdc7818"
     },
     "captions": {
       "bytes": 2035476,
