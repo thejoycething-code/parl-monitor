@@ -276,6 +276,7 @@ class Reader(unittest.TestCase):
         self.assertEqual(asked[0], "ct-14-DSPC-P-150")
 
     def test_numbers_of_the_legislature_before(self):
+        self.assertEqual(ch.past_number("nc:PLEN10122"), 122)
         self.assertEqual([ch.past_number(x) for x in ("md:XII-DS-142", "nc:Plen10111")], [142, 111])
 
     def test_a_head_broken_over_lines_is_put_back(self):
