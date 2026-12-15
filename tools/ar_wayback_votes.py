@@ -170,11 +170,43 @@ def held_times(conn):
     return out
 
 
+SUPPLIED = os.path.join(ROOT, "data", "ar", "hcdn-supplied")
+_ONLINE = re.compile(r"^acta_online_(\d+)\.pdf$")
+
+
+def chamber_list(folder=SUPPLIED):
+    """{vote id} of every 'acta_online_<id>.pdf' the Chamber emailed us
+    (<year>/received.txt): its own list of the roll calls of those years."""
+    out = set()
+    if not os.path.isdir(folder):
+        return out
+    for year in os.listdir(folder):
+        path = os.path.join(folder, year, "received.txt")
+        if os.path.isfile(path):
+            for ln in open(path, encoding="utf-8"):
+                m = _ONLINE.match(ln.strip())
+                if m:
+                    out.add(m.group(1))
+    return out
+
+
+def not_in_chamber_list(vid, listed):
+    """True for an id inside the span the Chamber's own list covers that the
+    list leaves out (15 December 2026: 2020's list skips 4042, 4049-4053 and
+    4071-4076, the ids whose archived pages hold no vote table). No roll call
+    is missing there, so it is noted, not logged as a gap."""
+    if not listed or not str(vid).isdigit():
+        return False
+    ids = sorted(int(v) for v in listed)
+    return ids[0] < int(vid) < ids[-1] and str(vid) not in listed
+
+
 def held_ids(conn):
     out = set()
     for (key,) in conn.execute("SELECT division_key FROM ar_divisions WHERE chamber='diputados' "
                                "AND (division_key LIKE 'dip-vot-%' OR division_key LIKE 'dip-acta-%')"):
-        out.add(key.rsplit("-", 1)[-1])
+        tail = key.rsplit("-", 1)[-1]
+        out.add(tail[len("acta_online_"):] if tail.startswith("acta_online_") else tail)
     for key, payload in conn.execute("SELECT read_key, payload FROM ar_reads WHERE read_key LIKE 'wayback-votacion/%'"):
         out.add(key.rsplit("/", 1)[-1])
     return out - reread_ids(conn)
@@ -340,13 +372,22 @@ def run(conn, client, today, budget, max_pages, log=print):
     roster, terms, held = A.roster_index(conn), _ad().terms_index(conn), held_times(conn)
     stats = {"listed": len(listing), "todo": len(left), "again": len(again & set(left)), "read": 0,
              "stored": 0, "held": 0, "votes": 0,
-             "dropped": 0, "gaps": 0}
+             "dropped": 0, "gaps": 0, "skipped": 0}
+    listed = chamber_list()
     for vid in left[:max_pages]:
         if budget.exhausted():
             break
         try:
             ts, page = fetch(client, vid, listing[vid])
-        except (FetchError, ValueError) as e:
+        except ValueError as e:
+            if not_in_chamber_list(vid, listed):
+                note(conn, vid, today, {"source": SOURCE, "status": "not-in-chamber-list", "votes": 0})
+                stats["skipped"] += 1
+                continue
+            arr._gap(conn, today, "Wayback HCDN vote {0}: {1}".format(vid, str(e)[:120]))  # noqa: SLF001
+            stats["gaps"] += 1
+            continue
+        except FetchError as e:
             arr._gap(conn, today, "Wayback HCDN vote {0}: {1}".format(vid, str(e)[:120]))  # noqa: SLF001
             stats["gaps"] += 1
             continue
@@ -360,7 +401,7 @@ def run(conn, client, today, budget, max_pages, log=print):
         stats["gaps"] += status == "unreadable"
         stats["votes"] += votes
         stats["dropped"] += dropped
-    stats["left"] = stats["todo"] - stats["read"] - stats["gaps"]
+    stats["left"] = stats["todo"] - stats["read"] - stats["gaps"] - stats["skipped"]
     if stats["stored"]:
         arr.reclassify(conn, tax)
     return stats

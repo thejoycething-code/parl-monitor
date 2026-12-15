@@ -136,5 +136,24 @@ class StoreTests(unittest.TestCase):
         self.assertTrue(all(re.match(r"^https://web\.archive\.org/", u) for u in Client.asked))
 
 
+class ChamberListTests(unittest.TestCase):
+    """15 Dec 2026: ids the Chamber's own 2020 list skips are not gaps."""
+
+    def test_the_2020_list_is_read_from_received_txt(self):
+        listed = W.chamber_list()
+        self.assertIn("3996", listed)
+        self.assertIn("4083", listed)
+        self.assertNotIn("4042", listed)
+
+    def test_a_skipped_id_inside_the_list_is_not_a_gap(self):
+        listed = {"4041", "4043", "4070", "4077"}
+        self.assertTrue(W.not_in_chamber_list("4042", listed))
+        self.assertTrue(W.not_in_chamber_list("4071", listed))
+        self.assertFalse(W.not_in_chamber_list("4043", listed))
+        self.assertFalse(W.not_in_chamber_list("3221", listed))
+        self.assertFalse(W.not_in_chamber_list("4090", listed))
+        self.assertFalse(W.not_in_chamber_list("4042", set()))
+
+
 if __name__ == "__main__":
     unittest.main()
