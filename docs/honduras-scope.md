@@ -520,3 +520,12 @@ This corrects "no actas are published" above. The Congreso's own site has none a
 - An acta covers several days; each contribution carries the day the sitting was resumed on.
 - The roster holds today's members only. One who sat then and sits now is joined by name (three names at least); no party is given, because the party of the day is not known.
 - The chair and the secretaries are not stored. The minutes print no member's vote.
+
+## Votes by name, June 2012 to January 2014 (15 December 2026)
+
+This corrects "there are no recorded votes" above for one Congreso. In 2012 to 2014 the Congreso put each report of its electronic voting board on its former site, and the Internet Archive kept 1,221 of those PDFs (`config/hn_vote_files.txt`). `tools/hn_votes.py` reads them into `hn_divisions` and `hn_votes` (history plan `hn votes`): every deputy present, the party, and Sí, No or Abstención. A vote is stored only when the names in each column equal the board's printed totals.
+
+- About 100 files of early 2012 (the education law, the human trafficking law, the prison law) are pictures: the position is read from the colour of each cell, the name by OCR.
+- "No votó" is a total without names.
+- The board's reports also name 107 deputies and substitutes whom the published lists of that Congreso lack; their parties are in `config/former_members.yaml`.
+- Five actas (G-21, G-29, G-52 and G-53 of 2014, G-13 of 2015) are 404s at C-Libre under every spelling tried, and the archive has no copy.
