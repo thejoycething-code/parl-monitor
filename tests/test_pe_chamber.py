@@ -212,6 +212,27 @@ class RunTests(unittest.TestCase):
         self.assertEqual(tuple(row), ("Senado", "Senado, Sesión del miércoles", "Pablo Alfonso López Chau Nava", "AN",
                                "senado/lopez", "2026-12-02"))
 
+    def test_stored_speeches_are_linked_to_their_member(self):
+        roster.store_roster(self.conn, 2016, ["Heresi Chicoma, Saleh Carlos Salvador"], "2026-12-15")
+        roster.store_roster(self.conn, 2011, ["CHÁVEZ COSSÍO, MARTHA GLADYS", "MULDER BEDOYA, CLAUDE MAURICE"], "2026-12-15")
+        for n, speaker, date in ((1, "CHÁVEZ COSSÍO DE OCAMPO", "2013-09-01"), (2, "Claude Maurice Mulder Bedoya", "2015-12-09"),
+                                 (3, "HERESI CHICOMA", "2020-01-15"), (4, "VALLE RIESTRA GONZÁLEZ OLAECHEA", "2008-05-05"),
+                                 (5, "HERESI CHICOMA", "2013-01-15")):
+            self.conn.execute("INSERT INTO pe_speeches (speech_id, date, chamber, speaker, role) VALUES (?,?,?,?,'member')",
+                              (str(n), date, pc.CHAMBER, speaker))
+        roster.store_roster(self.conn, 2006, roster.CUTS[2006], "2026-12-15")
+        self.assertEqual(pc.link_stored(self.conn, pc.rosters(self.conn)), 4)
+        got = [r[0] and r[0].split("/", 1)[1][:22] for r in self.conn.execute("SELECT person_id FROM pe_speeches ORDER BY speech_id")]
+        self.assertEqual(got, ["2011-2016/chavez-cossi", "2011-2016/mulder-bedoy", "2016-2019/heresi-chico",
+                               "2006-2011/valle-riestr", None])
+
+    def test_a_speech_read_again_gains_its_member_and_never_loses_it(self):
+        match = cs.Match([1], ["aborto"], 1, "aborto")
+        for person_id in (None, "m1", None):
+            cs.store_speech(self.conn, "pe", {"speech_id": "s", "speaker": "X", "text": "aborto", "person_id": person_id},
+                            match, "2026-12-15")
+        self.assertEqual(self.conn.execute("SELECT person_id FROM pe_speeches WHERE speech_id='s'").fetchone()[0], "m1")
+
     def test_the_run_keeps_to_its_window(self):
         asked = []
 

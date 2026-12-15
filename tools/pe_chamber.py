@@ -359,17 +359,28 @@ def chamber_roster(conn, chamber):
     return out
 
 
+def period_of(date):
+    """The roster of that day. Between the dissolution of 30 September 2019 and
+    the next Congress the Permanent Commission of the old one went on sitting."""
+    return roster.period_of(date, ROSTERS) or (2016 if "2019-10-01" <= (date or "") < "2020-03-16" else None)
+
+
 def resolve(label, date, rolls):
     """`rolls`: the Congress's rosters by period, or one chamber's own list.
     (member_key, surnames, given names) of the one member sitting that day
     with those surnames (and the given name, where the record prints one), or
     None."""
-    members = rolls if isinstance(rolls, list) else rolls.get(roster.period_of(date, ROSTERS))
+    members = rolls if isinstance(rolls, list) else rolls.get(period_of(date))
     want, given = split_label(label)
     if len(want) < 2 or not members:
         return None
-    hits = [m for m in members
-            if fold("{0}".format(m[1] or "")).upper().split() == want]
+    named = lambda words: [m for m in members if fold("{0}".format(m[1] or "")).upper().split() == words]
+    hits = named(want)
+    if not hits and "DE" in want[2:]:           # 'CHÁVEZ COSSÍO DE OCAMPO': the list leaves the husband's name out
+        hits = named(want[:want.index("DE", 2)])
+    if not hits:                                # 'VALLE RIESTRA GONZÁLEZ' / 'Gonzales'
+        soft = [w.replace("Z", "S") for w in want]
+        hits = [m for m in members if fold("{0}".format(m[1] or "")).upper().replace("Z", "S").split() == soft]
     if len(hits) > 1 and given:
         hits = [m for m in hits if given & set(fold(m[2] or "").upper().split())]
     return hits[0] if len(hits) == 1 else None
@@ -377,6 +388,25 @@ def resolve(label, date, rolls):
 
 def person(hit):
     return "{0} {1}".format(proper(hit[2]), proper(hit[1])).strip()
+
+
+def link_stored(conn, rolls):
+    """The member on stored speeches that have none: their surnames as the
+    record prints them, or the name a later reading gave them (until 15 December
+    2026 a re-read kept the name and dropped the link)."""
+    names, n = {}, 0
+    for period in ROSTERS:
+        for m in rolls.get(period) or ():
+            names.setdefault((period, fold(person(m)).upper()), set()).add(m[0])
+    for speech_id, speaker, date in conn.execute(
+            "SELECT speech_id, speaker, date FROM pe_speeches WHERE person_id IS NULL AND role='member' "
+            "AND chamber=?", (CHAMBER,)).fetchall():
+        hit = resolve(speaker or "", date, rolls)
+        keys = {hit[0]} if hit else names.get((period_of(date), fold(speaker or "").upper()), ())
+        if len(keys) == 1:
+            n += conn.execute("UPDATE pe_speeches SET person_id=? WHERE speech_id=?",
+                              (next(iter(keys)), speech_id)).rowcount
+    return n
 
 
 # --- the run -------------------------------------------------------------------------
@@ -417,6 +447,12 @@ def transcript(client, unid, url, pdf):
 
 def speeches(run):
     pe_store.ensure_schema(run.conn)
+    if not run.dry_run:
+        for period in (2006, 2011):             # names the register's own list prints badly or leaves out
+            roster.store_roster(run.conn, period, roster.CUTS.get(period, ()) + roster.EXTRA.get(period, ()), run.today)
+        run.log("  [diario] {0} stored speech(es) linked to their member".format(
+            link_stored(run.conn, rosters(run.conn))))
+        run.conn.commit()
     if not run.until or run.until >= CHAMBERS_FROM:
         for chamber in CHAMBERS:
             chamber_speeches(run, chamber)
