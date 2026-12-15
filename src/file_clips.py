@@ -254,7 +254,7 @@ AR_PROVINCES = (("c", r"ciudad (?:aut[oó]noma )?de buenos aires|\bcaba\b|legisl
                 ("j", r"san juan", False), ("d", r"san luis", True), ("z", r"santa cruz", False),
                 ("s", r"santa fe", True), ("g", r"santiago del estero", False), ("v", r"tierra del fuego", False),
                 ("t", r"tucum[aá]n", False))
-AR_CUE = r"argentin|legislatura|provincia|legislador|bonaerense|porte[nñ]|\bpba\b|\bcaba\b|naci[oó]n"
+AR_CUE = r"argentin|legislatura|provincia|legislador|bonaerense|porte[nñ]|\bpba\b|\bcaba\b|naci[oó]n\b"
 
 
 def ar_chamber(text):
@@ -324,7 +324,9 @@ def named_country(text):
     ar = ar_chamber(t)
     # an Argentine province's name alone ("Córdoba", "La Rioja") yields to another parliament's name, unless
     # the message says it is Argentine ("Legislatura", "provincia", "Argentina")
-    if ar and (other in (None, "ar") or re.search(AR_CUE, t, re.I)):
+    # "Congreso Nacional" is Honduras's, Chile's and Paraguay's too: with no word of Argentina it yields to theirs
+    if ar and (other in (None, "ar") or re.search(AR_CUE, t, re.I)
+               or other == "es" and re.search(r"congreso nacional", t, re.I)):
         return ar
     return other
 
@@ -1007,6 +1009,9 @@ def _yt_party(conn, cc, name):
             return None
     if cc == "gb-nir":
         return _ni_party(conn, name)
+    if cc in ("br", "br-senado"):
+        from src import latam_turns as lt
+        return lt.party_of(lt.roster(conn, cc, None), name)
     if cc == "de":
         return _de_party(conn, name)
     if str(cc).startswith("us-"):
@@ -1216,6 +1221,12 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                 raise ValueError("I couldn't find %s among the sitting members of the %s, whose Speaker calls them "
                                  "by riding. Give their full name as the Assembly lists it." % (name, house))
             extra = {"riding": riding, "ridings": [r for _n, r in ridings]}
+        latam = []
+        if cc in yt.LATAM_CHANNELS or str(cc)[:2] in ("ar", "br", "mx"):
+            from src import latam_turns as lt
+            latam = lt.roster(conn, cc, last)
+            extra["roster"] = [n for n, _p in latam]
+            au_party = lt.party_of(latam, name)
         if speeches is None:      # no captions (HEAR_ON_REQUEST), or YouTube refusing them: heard on the Mini
             from src import heard as hd
             extra["hear"] = lambda video, title, seconds=None: hd.words("yt-" + video) or hd.ask(
@@ -1235,8 +1246,17 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         found = "%s in the %s, %s (%s), %d:%02d to %d:%02d into the video%s" % (
             name, house, last.strftime("%-d %B %Y"), title, turn["at"] // 60, turn["at"] % 60,
             turn["end"] // 60, turn["end"] % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
+        if turn.get("heard") and lt.misheard(turn["heard"], name, extra["roster"]):
+            found += ". The name was heard as \"%s\": check it's the right member" % turn["heard"]
+        if turn.get("heard") and turn["end"] - turn["at"] >= lt.OPEN_END and turn["end"] - turn["at"] in (
+                lt.OPEN_END, lt.LONGEST):
+            found += ". I couldn't hear where it ends, so it's held to %d minutes: check the end" % (
+                (turn["end"] - turn["at"]) // 60)
+        if turn.get("alike"):
+            found += ". %s sits there too, and the chair gave a name they share: check it's the right one" % (
+                " and ".join(turn["alike"][:3]))
     house = yt.CHANNELS[cc][1]
-    party = au_party if cc in yt.RIDING_CHANNELS and str(cc).startswith("au-") else _yt_party(conn, cc, name)
+    party = au_party if cc in yt.LATAM_CHANNELS or cc in ("br", "br-senado") or cc in yt.RIDING_CHANNELS and str(cc).startswith("au-") else _yt_party(conn, cc, name)
     member = {"id": "", "name": name, "party": party, "seat": "", "house": house, "x": ""}
     req = {"kind": "es-youtube", "country": cc, "name": name, "member": member, "video": video,
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
