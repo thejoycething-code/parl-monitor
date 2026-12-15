@@ -668,6 +668,16 @@ def panel_filter(key, anchor=0.5):
 IE_GRAPHICS = ((90, 56, 204, 204),           # their logo bug and date
                (174, 758, 1572, 252),        # member strap + business strap, x 116-1164, y 505-673 of 720
                (996, 658, 750, 110))         # the office-holder strap's taller block
+# a committee's straps sit lower and wider (measured on Foreign Affairs and Trade of 24 November 2026, 15 December
+# 2026): "24 November 26 / Committee Room 2" under the bug; the member's strap over the business and the
+# committee's name. A witness's taller block is left: it would blur a member's hands in every other shot.
+IE_COMMITTEE_GRAPHICS = ((76, 56, 236, 204), (180, 764, 1566, 274))
+
+
+def ie_graphics(house_name):
+    return IE_COMMITTEE_GRAPHICS if "committee" in (house_name or "").lower() else IE_GRAPHICS
+
+
 # down to a 48th and back up, then smoothed: their lettering is 40 to 90 px tall at 1080p, and a
 # plain box blur left "DÁIL ÉIREANN" readable
 GRAPHICS_BLUR = "scale=40:24:flags=area,scale=1920:1080:flags=bicubic,gblur=sigma=12"

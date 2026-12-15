@@ -372,7 +372,8 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     narrow = [k for k in keys if k not in ("raw", "landscape")] if mark else []
     if blurred and house_style:
         # Ireland: their burned-in graphics blurred in every social shape; raw stays as broadcast
-        regions = [tuple(int(v) for v in r) for r in cfg["blur"]] if cfg.get("blur") else lw.IE_GRAPHICS
+        regions = [tuple(int(v) for v in r) for r in cfg["blur"]] if cfg.get("blur") else (
+            lw.ie_graphics(clip.get("house_name")))
         graph = [base + ",split=2[sraw][pre]",
                  "[pre]%s,split=%d%s" % (lw.graphics_blur(regions), len(social), "".join("[s%s]" % k for k in social))]
     else:
