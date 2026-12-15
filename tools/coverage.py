@@ -1331,6 +1331,8 @@ EXEMPT = {
                     "without a plenary add none (la_members is the heartbeat)",
     "bo_divisions": "rolls called aloud in the Bolivian Diputados, read with the monthly Redactor (tools/bo_chamber.py); "
                     "months pass with none, so an old last_seen is not a fault",
+    "hn_divisions": "the Honduran Congreso's voting board of 2012 and 2013, read once from archived copies "
+                    "(tools/hn_votes.py); nothing later was ever published",
     "la_votes": "members' names on London Assembly votes, written with their la_divisions row",
     "uk_court_rulings": "Scottish and NI court rulings, one row per opinion, written once when the Sunday pull "
                         "(tools/uk_courts.py) first lists it; a week without a published opinion adds none",
