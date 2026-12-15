@@ -76,7 +76,7 @@ import re
 from collections import Counter
 from urllib.parse import urljoin
 
-from src import prov_classify as pc, prov_named_bill, prov_names as pn, prov_store as ps
+from src import prov_bill_dates, prov_classify as pc, prov_named_bill, prov_names as pn, prov_store as ps
 from src.prov_fetch import Unreadable, html_text, pdf_fragments, sessions_sorted, slug
 
 PROV = "on"
@@ -952,5 +952,6 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
     if bills:
         listed, pages = fetch_bills(ctx, legislature, sess, wl, named)
         stats.update({"bills_listed": listed, "bill_pages": pages})
+        stats["bills_dated"] = prov_bill_dates.from_decisions(ctx.conn, PROV, ctx.log)
     ctx.conn.commit()
     return stats
