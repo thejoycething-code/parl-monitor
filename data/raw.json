@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 2409529012,
+      "bytes": 2429656374,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -6678,15 +6678,16 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 34348,
-      "parts": 25,
+      "files": 36064,
+      "parts": 26,
       "published_by": "local",
-      "published_utc": "2026-12-15T01:28:46Z",
-      "sha256": "3f514ffa004341396fb84de83eabdddb50e516208cc539e0fcec05925dff4ce4"
+      "published_utc": "2026-12-15T01:42:58Z",
+      "sha256": "c214a1d290d2398419a460c699f937caaaee5603b7073a212607b684dd1f3763"
     },
     "2026-12-15": {
-      "bytes": 163001792,
+      "bytes": 197369126,
       "feeds": [
+        "ar-rollcalls",
         "at-chamber",
         "au-rollcalls",
         "hr-pq-answers",
@@ -6707,11 +6708,11 @@
         "us-senate-record",
         "ve-rulings"
       ],
-      "files": 3619,
-      "parts": 8,
+      "files": 6502,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-15T01:39:12Z",
-      "sha256": "843252914159f4164c587eba7243f412024cac7077c10fb851c9ebeecfeaa43c"
+      "published_utc": "2026-12-15T01:42:58Z",
+      "sha256": "c130e819bb7738385013d806d5cbc6dcf7120197e67c0caafbbc96c957fd0d15"
     },
     "captions": {
       "bytes": 2035476,
