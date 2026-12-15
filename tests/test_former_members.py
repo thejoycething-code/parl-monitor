@@ -22,7 +22,7 @@ class FormerMembersTests(unittest.TestCase):
     def test_who_fits(self):
         hn = fm.load("hn")
         self.assertEqual(fm.party_of("José Celín Discua Elvir", "2012-07-20", hn), "PARTIDO NACIONAL DE HONDURAS")
-        self.assertIsNone(fm.party_of("José Celín Discua Elvir", "2020-07-20", hn))      # no list of that term
+        self.assertIsNone(fm.party_of("José Celín Discua Elvir", "2023-07-20", hn))      # no list of that term
         self.assertIsNone(fm.party_of("Discua", "2012-07-20", hn))                       # one word names nobody
         two = [("2020-01-01", "2024-01-01", fm.key("Ana Ruiz Pérez"), "A"), ("2020-01-01", "2024-01-01", fm.key("Ana Ruiz Gil"), "B")]
         self.assertIsNone(fm.party_of("Ana Ruiz", "2021-01-01", two))
