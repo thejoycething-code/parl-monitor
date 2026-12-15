@@ -77,7 +77,7 @@ class ParseTests(unittest.TestCase):
         for line, label, bracket, role in (
                 ("El señor CÁCERES VELÁSQUEZ, Róger (FNTC).— Sí.", "CÁCERES VELÁSQUEZ, Róger", "FNTC", "member"),
                 ("El señor ABOGADO DEFENSOR, doctor Luis Corvetto Cabrera.— Sí.",
-                 "ABOGADO DEFENSOR, doctor Luis Corvetto Cabrera", "", "member"),
+                 "ABOGADO DEFENSOR, doctor Luis Corvetto Cabrera", "", "guest"),
                 ("La señora PABLO MEDINA (ID) — Sí.", "PABLO MEDINA", "ID", "member"),
                 ("La señora PRESIDENTA (Lady Camones Soriano.— Sí.", "PRESIDENTA", "Lady Camones Soriano", "chair")):
             t, = pc.turns("<p>" + line)
@@ -225,6 +225,21 @@ class RunTests(unittest.TestCase):
         got = [r[0] and r[0].split("/", 1)[1][:22] for r in self.conn.execute("SELECT person_id FROM pe_speeches ORDER BY speech_id")]
         self.assertEqual(got, ["2011-2016/chavez-cossi", "2011-2016/mulder-bedoy", "2016-2019/heresi-chico",
                                "2006-2011/valle-riestr", None])
+
+    def test_a_member_printed_with_a_husbands_surname_and_a_guest(self):
+        self.assertEqual([pc.role_of(x) for x in ("ABOGADO DEFENSOR, doctor Humberto Abanto", "FISCAL DE LA NACIÓN, Pablo Sánchez Velarde",
+                                                  "EX MINISTRO DE DEFENSA, César Saucedo", "MINISTRO DE DEFENSA, X", "DE LA MATA DE PUENTE",
+                                                  "PRESIDENTA, señora X")], ["guest", "guest", "guest", "minister", "member", "chair"])
+        for n, (speaker, date) in enumerate((("DE LA MATA DE PUENTE", "2003-05-08"), ("HILDEBRANDT PÉREZ TREVIÑO", "2010-06-23"),
+                                             ("ABOGADO DEFENSOR, Humberto Abanto", "2018-09-27"), ("DE LA MATA DE PUENTE", "2008-05-08"))):
+            self.conn.execute("INSERT INTO pe_speeches (speech_id, date, chamber, speaker, role) VALUES (?,?,?,?,'member')",
+                              (str(n), date, pc.CHAMBER, speaker))
+        rolls = {2006: [("congreso/2006-2011/h", "Hildebrandt Pérez-Treviño", "Martha", None)]}
+        self.assertEqual(pc.link_stored(self.conn, rolls), 2)
+        self.assertEqual([tuple(x) for x in self.conn.execute("SELECT person_id, role FROM pe_speeches ORDER BY speech_id")],
+                         [("congreso/2001-2006/de-la-mata-fernandez-judith", "member"), ("congreso/2006-2011/h", "member"),
+                          (None, "guest"), (None, "member")])
+        self.assertEqual(self.conn.execute("SELECT name FROM pe_members WHERE period='2001-2006'").fetchone()[0], "De La Mata Fernández, Judith")
 
     def test_a_group_left_out_is_the_one_printed_either_side(self):
         m, other = "congreso/2011-2016/a", "congreso/2011-2016/b"

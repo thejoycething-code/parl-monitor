@@ -236,8 +236,16 @@ def pdf_text(raw):
                               timeout=300).stdout.decode("utf-8", "replace")
 
 
+# Who is heard without a seat: the accused's lawyer, the Fiscal de la Nación, the
+# Defensor del Pueblo, a former minister. Until 15 December 2026 they stood as members.
+GUEST = re.compile(r"(ABOGAD[OA] DEFENSOR|EX ?(MINISTR|PRESIDENT|VOCAL|JUEZ)|FISCAL (DE|SUPREM)|DEFENSORA? DEL PUEBLO|CONTRALORA? |"
+                   r"REPRESENTANTE DE|MIEMBRO (TITULAR )?DE|COPRESIDENT|ENCARGAD[OA] DE|(PRIMER|SEGUND)[AO]? VICEPRESIDENT)")
+
+
 def role_of(label):
     l = fold(label).upper()
+    if GUEST.match(l):
+        return "guest"
     if "CONSEJO DE MINISTROS" in l or l.startswith(("MINISTR", "VICEMINISTR", "PREMIER")):
         return "minister"
     if re.match(r"(VICE)?PRESIDENT[EA]\b|RELATOR|SECRETARI|OFICIAL MAYOR", l):
@@ -296,9 +304,32 @@ def early_rosters(run):
     return out
 
 
+# Members of 2001 to 2006 the Diario prints otherwise than the register does: with
+# a husband's surname, without a hyphen, 'Gonzales' for 'González'.
+PRINTED = {"2001-2006": {
+    "DE LA MATA DE PUENTE": "De La Mata Fernández, Judith",
+    "DE LA PUENTE HAYA DE BESACCIA": "De La Puente Haya, Elvira",
+    "SANCHEZ PINEDO DE ROMERO": "Sánchez Pinedo, Luz Doris",
+    "TOWNSEND DIEZ CANSECO": "Townsend Diez-Canseco, Ana Elena",
+    "MARTINEZ GONZALES": "Martínez González, Michel",
+    "VARGAS GALVEZ DE BENAVIDES": "Vargas de Benavides, Emma",
+    "HILDEBRANDT PEREZ TREVINO": "Hildebrandt Pérez-Treviño, Martha",
+    "CHAVEZ COSSIO DE OCAMPO": "Chávez Cossío, Martha",
+    "CABANILLAS BUSTAMANTE DE LLANOS": "Cabanillas Bustamante, Mercedes"}}
+
+
+def printed_early(label, date):
+    """(period, 'Surnames, Given names') of one of those, or None."""
+    period = next((p for p, start, end, _ in EARLY if start <= (date or "") < end), None)
+    name = PRINTED.get(period, {}).get(" ".join(split_label(label)[0]).replace("-", " "))
+    return (period, name) if name else None
+
+
 def resolve_early(label, date, early):
     """(period label, 'Surnames, Given names') of the one author whose name opens
     with the record's surnames, or None."""
+    if printed_early(label, date):
+        return printed_early(label, date)
     period = next((p for p, start, end, _ in EARLY if start <= date < end), None)
     want, given = split_label(label)
     if len(want) < 2 or not early.get(period):
@@ -323,15 +354,22 @@ def early_member(run, label, date, early):
         return None
     period, name = hit
     surnames, given = name.split(", ", 1)
-    name = "{0}, {1}".format(proper(surnames), proper(given))
-    key = roster.member_key(period, name)
+    if not printed_early(label, date):
+        name = "{0}, {1}".format(proper(surnames), proper(given))
     party = (resolve_ccd(label, early[period]) or (None, None))[1] if period == "1992-1995" else None
-    if not run.dry_run:
-        run.conn.execute(
-            "INSERT INTO pe_members (member_key, chamber, name, period, party, first_seen, last_seen) "
-            "VALUES (?,?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
-            (key, "congreso", name, period, party, run.today, run.today))
-    return key, surnames, given
+    if run.dry_run:
+        return roster.member_key(period, name), surnames, given
+    return keep_early(run.conn, period, name, party, run.today), surnames, given
+
+
+def keep_early(conn, period, name, party, today):
+    """The member's row in pe_members, and its key."""
+    key = roster.member_key(period, name)
+    conn.execute(
+        "INSERT INTO pe_members (member_key, chamber, name, period, party, first_seen, last_seen) "
+        "VALUES (?,?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
+        (key, "congreso", name, period, party, today, today))
+    return key
 
 
 def proper(words):
@@ -373,15 +411,16 @@ def resolve(label, date, rolls):
     None."""
     members = rolls if isinstance(rolls, list) else rolls.get(period_of(date))
     want, given = split_label(label)
+    want = " ".join(want).replace("-", " ").split()
     if len(want) < 2 or not members:
         return None
-    named = lambda words: [m for m in members if fold("{0}".format(m[1] or "")).upper().split() == words]
+    named = lambda words: [m for m in members if fold("{0}".format(m[1] or "")).upper().replace("-", " ").split() == words]
     hits = named(want)
     if not hits and "DE" in want[2:]:           # 'CHÁVEZ COSSÍO DE OCAMPO': the list leaves the husband's name out
         hits = named(want[:want.index("DE", 2)])
     if not hits:                                # 'VALLE RIESTRA GONZÁLEZ' / 'Gonzales'
         soft = [w.replace("Z", "S") for w in want]
-        hits = [m for m in members if fold("{0}".format(m[1] or "")).upper().replace("Z", "S").split() == soft]
+        hits = [m for m in members if fold("{0}".format(m[1] or "")).upper().replace("Z", "S").replace("-", " ").split() == soft]
     if len(hits) > 1 and given:
         hits = [m for m in hits if given & set(fold(m[2] or "").upper().split())]
     return hits[0] if len(hits) == 1 else None
@@ -395,14 +434,18 @@ def link_stored(conn, rolls):
     """The member on stored speeches that have none: their surnames as the
     record prints them, or the name a later reading gave them (until 15 December
     2026 a re-read kept the name and dropped the link)."""
-    names, n = {}, 0
+    names, n, today = {}, 0, datetime.date.today().isoformat()
     for period in ROSTERS:
         for m in rolls.get(period) or ():
             names.setdefault((period, fold(person(m)).upper()), set()).add(m[0])
     for speech_id, speaker, date in conn.execute(
             "SELECT speech_id, speaker, date FROM pe_speeches WHERE person_id IS NULL AND role='member' "
             "AND chamber=?", (CHAMBER,)).fetchall():
-        hit = resolve(speaker or "", date, rolls)
+        if role_of(speaker or "") == "guest":
+            conn.execute("UPDATE pe_speeches SET role='guest', party=NULL WHERE speech_id=?", (speech_id,))
+            continue
+        early = printed_early(speaker or "", date)
+        hit = (keep_early(conn, early[0], early[1], None, today),) if early else resolve(speaker or "", date, rolls)
         keys = {hit[0]} if hit else names.get((period_of(date), fold(speaker or "").upper()), ())
         if len(keys) == 1:
             n += conn.execute("UPDATE pe_speeches SET person_id=? WHERE speech_id=?",
