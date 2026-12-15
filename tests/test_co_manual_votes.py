@@ -204,5 +204,30 @@ class UnreadTotalsTest(unittest.TestCase):
         self.assertEqual(man.apply_issue(conn, "2024/1211", SMALL, "2026-12-15", log=lambda *a: None), (0, 0, 0))
 
 
+class GacetaHookTest(unittest.TestCase):
+    def test_an_archived_text_is_used_when_the_clock_has_run_out_and_nothing_is_downloaded(self):
+        from unittest import mock
+        from tools import co_gaceta as g
+
+        class Spent:
+            seconds = 0
+
+            def exhausted(self):
+                return True
+
+            def disclose(self, what, done):
+                return " clock out, {0} {1}".format(done, what)
+        conn = store()
+        with mock.patch.object(g, "archived_text", return_value=IMPEDIMENTOS + PONENCIA), \
+                mock.patch.object(g, "read_issue", side_effect=AssertionError("no download")):
+            g.manual_votes(conn, object(), "2026-12-15", Spent(), log=lambda *a: None)
+        self.assertEqual(man.owed(conn), [])
+        with mock.patch.object(g, "archived_text", return_value=None), \
+                mock.patch.object(g, "read_issue", side_effect=AssertionError("no download")):
+            conn2 = store()
+            g.manual_votes(conn2, object(), "2026-12-15", Spent(), log=lambda *a: None)
+            self.assertEqual(man.owed(conn2), ["2024/1211"])
+
+
 if __name__ == "__main__":
     unittest.main()
