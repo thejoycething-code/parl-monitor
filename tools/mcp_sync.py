@@ -132,7 +132,10 @@ MIGRATE_PER_RUN = int(os.environ.get("MCP_MIGRATE_PER_RUN") or 3)
 # Big tables copied as per-division arrays behind a view (module notes).
 ARRAY_SUFFIX = "__arr"
 KEYS_SUFFIX = "__keys"
-ARRAY_SKIP = ()
+# Poland's 17.4 million votes: a member's every vote would scan them all,
+# about 0.5 s a million (br_votes 1.9M in 1.0 s, 15 December 2026), too near
+# query_sql's 10 s. It keeps the row form and its member index.
+ARRAY_SKIP = ("pl_votes",)
 PLACEMENTS = ("++", "+", "0", "-", "--")
 CSV_FIELD_LIMIT = 50 * 1024 * 1024
 
