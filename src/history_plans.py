@@ -1120,7 +1120,14 @@ SPEECHES = [
          "eu_speeches --days covering back to the 9th term's first sitting (2 July 2019).",
          periods=once("since-2019", "2019-07-02", [
              "tools/eu_speeches.py", "--days",
-             str((datetime.date.today() - datetime.date(2019, 7, 2)).days)], 3000),
+             str((datetime.date.today() - datetime.date(2019, 7, 2)).days)], 3000)
+         # 15 December 2026: each search kept only its newest 50 (no paging),
+         # so 2021-23 held 20-90 a year; a trial of the paged search found
+         # 1,857 speeches not yet read. The API holds none before July 2021.
+         + (Period("since-2021-r2", "2021-07-01", "",
+                   ("tools/eu_speeches.py", "--days",
+                    str((datetime.date.today() - datetime.date(2021, 7, 1)).days),
+                    "--budget-seconds", B), 4000),),
          hosts=("data.europarl.europa.eu",)),
     Plan("nl", "speeches", "ready", "Tweede Kamer OData Verslagen (VLOS), plenary", "2013",
          "One window from 2010 that resumes by the reports read; VLOS reports begin around "
