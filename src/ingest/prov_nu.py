@@ -425,4 +425,7 @@ def collect(ctx, session=None, roster=True, bills=True):
     # second keys for one seat, from covers read before keys were settled
     # by seat (Janet Brewster, 22 November 2026)
     stats["merged_keys"] = len(ps.merge_split_members(ctx.conn, PROV, log=ctx.log))
+    if bills:
+        from src.ingest import prov_ter_bills
+        stats.update(prov_ter_bills.fetch_nu(ctx, wl))
     return stats

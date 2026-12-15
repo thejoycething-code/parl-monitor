@@ -2,7 +2,7 @@
 """Honduras: how each deputy voted in 2012 and 2013, from the Congreso's own
 voting-board reports.
 
-    python3 tools/hn_votes.py --only votes --since 2012-01-01 --until 2013-12-31
+    python3 tools/hn_votes.py --only votes --since 2012-01-01 --until 2014-01-24
 
 Built 15 December 2026. The Congreso publishes no vote by name today. The one
 of 2010 to 2014 did: its former site held a PDF for every vote taken on the
@@ -18,8 +18,12 @@ every file, so a 1 is read by where it stands (pdftotext -bbox). A vote is
 stored only when the names counted in each column equal the board's total;
 otherwise the file is a gap.
 
-Some 100 files of early 2012 ('Subject Vote Report') are drawn, not written:
-they have no text and are left for an OCR reader, as 'partial'.
+THE DRAWN FILES. Some 100 files of early 2012 ('Subject Vote Report') have no
+text: the pages are pictures of the same table, with every deputy in it and
+their vote a coloured cell (green SI, yellow Abstención, the fourth column grey
+for no vote). The colour is read from the page itself and only the words by OCR
+(tesseract, hnv-2); the same check holds them. A name OCR reads within a letter or two of one the written files
+print takes that spelling.
 
 The party is the heading's. A deputy has no key of the Congreso's, and
 hn_members is the chamber of today, so the key is the name's words.
@@ -29,6 +33,8 @@ Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
 
 from __future__ import annotations
 
+import difflib
+import glob
 import html
 import json
 import os
@@ -47,7 +53,7 @@ from src.http import FetchError  # noqa: E402
 
 CC = "hn"
 FEED = "hn-votes"
-READER = "hnv-1"
+READER = "hnv-2"                # hnv-1 left the drawn files
 HOST = "web.archive.org"
 COPY = "https://web.archive.org/web/{0}id_/https://congresonacional.hn/wp-content/uploads/{1}"
 FILES = os.path.join(ROOT, "config", "hn_vote_files.txt")
@@ -58,7 +64,7 @@ _WHEN = re.compile(r"(\d{2})/(\d{2})/(\d{4}) (\d{2}):(\d{2}) ([ap])\.m\.")
 
 def configure(client):
     if hasattr(client, "set_host_throttle"):
-        client.set_host_throttle(HOST, 2.0)
+        client.set_host_throttle(HOST, 8.0)         # other readers of ours ask the archive too
 
 
 def files(path=FILES):
@@ -137,6 +143,135 @@ def report(boxes):
     return out
 
 
+# The drawn table at 300 points an inch: a place inside each column, clear of its X,
+# and the names between their column's rules.
+CELLS = (("Sí", 950), ("Abstención", 1240), ("No", 1536), (None, 1830))
+NAMES = (336, 904)
+GAP = 40                       # white between two names cut out for OCR
+PARTIES = {"PN": "Partido Nacional", "PL": "Partido Liberal", "DC": "Democracia Cristiana DC",
+           "PIN": "Partido Innovación y Unidad PINU", "UD": "Partido Unificación Democrática UD"}
+
+
+def ocr(picture):
+    """[(x, middle y, word)] of a PPM picture."""
+    exe = shutil.which("tesseract") or "/opt/homebrew/bin/tesseract"
+    tsv = subprocess.run([exe, "-", "-", "-l", "spa", "--psm", "6", "tsv"], check=True, input=picture, capture_output=True,
+                         timeout=600, env=dict(os.environ, OMP_THREAD_LIMIT="1")).stdout.decode("utf-8", "replace")
+    words = []
+    for line in tsv.splitlines()[1:]:
+        f = line.split("\t")
+        if len(f) == 12 and f[11].strip():
+            words.append((int(f[6]), int(f[7]) + int(f[9]) // 2, f[11].strip()))
+    return words
+
+
+def ppm(width, pixels):
+    return b"P6\n%d %d\n255\n" % (width, len(pixels) // 3 // width) + pixels
+
+
+def pages(raw):
+    """[(width, pixels)] of each page."""
+    exe, out = shutil.which("pdftoppm") or "/opt/homebrew/bin/pdftoppm", []
+    with tempfile.TemporaryDirectory() as tmp:
+        with open(os.path.join(tmp, "in.pdf"), "wb") as fh:
+            fh.write(raw)
+        subprocess.run([exe, "-r", "300", os.path.join(tmp, "in.pdf"), os.path.join(tmp, "p")], check=True,
+                       capture_output=True, timeout=300)
+        for path in sorted(glob.glob(os.path.join(tmp, "p-*.ppm"))):
+            with open(path, "rb") as fh:
+                _magic, size, _depth, pixels = fh.read().split(b"\n", 3)
+            out.append((int(size.split()[0]), pixels))
+    return out
+
+
+def cells(width, pixels):
+    """[(top, bottom, position)] of a page's coloured cells, top to bottom."""
+    out, height = [], len(pixels) // 3 // width
+    for position, x in CELLS:
+        top = None
+        for y in range(height + 1):
+            at = (y * width + x) * 3
+            c = pixels[at:at + 3] if y < height else b""
+            filled = len(c) == 3 and (max(c) - min(c) > 100 or (position is None and abs(c[0] - 128) < 6 and max(c) == min(c)))
+            if filled and top is None:
+                top = y
+            elif not filled and top is not None:
+                if y - top >= 40:
+                    out.append((top, y, position))
+                top = None
+    return sorted(out)
+
+
+def printed(rows):
+    """The text of each name cell [(width, pixels, top, bottom)]: cut out, set one
+    under another on white, and read in one go."""
+    if not rows:
+        return []
+    left, right = NAMES
+    blank, sheet, spans, y = b"\xff" * ((right - left) * 3), [], [], 0
+    for width, pixels, top, bottom in rows:
+        strip = [pixels[(r * width + left) * 3:(r * width + right) * 3] for r in range(top, bottom)]
+        sheet += [blank] * GAP + strip
+        spans.append((y + GAP, y + GAP + len(strip)))
+        y += GAP + len(strip)
+    words = ocr(ppm(right - left, b"".join(sheet + [blank] * GAP)))
+    out = []
+    for top, bottom in spans:
+        lines = []
+        for x, at, word in sorted((w for w in words if top - GAP // 2 <= w[1] <= bottom + GAP // 2), key=lambda w: w[1]):
+            if not lines or at - lines[-1][0] > 18:
+                lines.append((at, []))
+            lines[-1][1].append((x, word))
+        out.append(" ".join(w for _y, ws in lines for _x, w in sorted(ws)).strip(" |"))
+    return out
+
+
+def spelled(name, known):
+    """The written files' spelling of a name OCR read, or the name as read."""
+    near = difflib.get_close_matches(fold(name), known, n=2, cutoff=0.9)
+    return known[near[0]] if near and (len(near) == 1 or fold(name) == near[0]
+                                       or difflib.SequenceMatcher(None, *near).ratio() < 0.9) else name
+
+
+def drawn(scans, known=None):
+    """The vote of a drawn report, in report()'s form, or None."""
+    if not scans:
+        return None
+    lines = []
+    for x, y, word in sorted(ocr(ppm(*scans[0])), key=lambda w: w[1]):
+        if not lines or y - lines[-1][0] > 24:
+            lines.append((y, []))
+        lines[-1][1].append((x, word))
+    head = [(y, sorted(ws)) for y, ws in lines]
+    texts = [" ".join(w for _x, w in ws) for _y, ws in head]
+    when = next((m for m in (re.search(r"(\d{2})/(\d{2})/(\d{4}) (\d{2}):(\d{2}):\d{2} ([ap])", t) for t in texts) if m), None)
+    # The table of totals is ruled and OCR loses it; the sentences under it say the same:
+    # '63 votaron por la moción (PN, PL)', '1 votaron absteniéndose (...)', '0 votaron contra la moción'.
+    totals = {}
+    for said in texts:
+        m = re.match(r"^\W*(\d+|[Oo]) votaron (por la|abst|contra)", said)
+        if m:
+            totals.setdefault({"por la": "SI", "abst": "ABSTENCION", "contra": "NO"}[m.group(2)],
+                              0 if m.group(1) in "Oo" else int(m.group(1)))
+    if not when or len(totals) != 3:
+        return None
+    d, mo, y, hh, mi, half = when.groups()
+    votes, voters = [], []
+    for width, pixels in scans[1:]:
+        for top, bottom, position in cells(width, pixels):
+            if position is not None:
+                voters.append((width, pixels, top, bottom, position))
+    for text, voter in zip(printed([v[:4] for v in voters]), voters):
+        m = re.match(r"^(.+?)\s*[(\[{]?(PN|PL|DC|PIN|UD)\W*$", text)
+        votes.append((spelled(m.group(1), known or {}), PARTIES[m.group(2)], voter[4]) if m else (text, None, voter[4]))
+    return {"sitting": " ".join(w for y0, ws in head for x, w in ws if 1000 < x < 1880 and 240 < y0 < 400 and w != "—"),
+            "date": "{0}-{1}-{2}".format(y, mo, d),
+            "time": "{0:02d}:{1}".format(int(hh) % 12 + (12 if half == "p" else 0), mi),
+            "title": " ".join(w for y0, ws in head for _x, w in ws if 580 < y0 < 1120),
+            "result": next((t for t in texts if t.startswith("Moción")), None),
+            "totals": totals, "votes": votes}        # its grey cells count the alternates too: no total of absentees
+
+
 def lacks(vote):
     """None, or how the names and the board's totals disagree."""
     said = {"Sí": vote["totals"]["SI"], "Abstención": vote["totals"]["ABSTENCION"], "No": vote["totals"]["NO"]}
@@ -145,6 +280,8 @@ def lacks(vote):
         return "the board gives {0}, the names {1}".format(list(said.values()), list(read.values()))
     if len({member_key(v[0]) for v in vote["votes"]}) != len(vote["votes"]):
         return "a name is printed twice"
+    if any(v[1] is None for v in vote["votes"]):
+        return "a name could not be read: " + next(v[0] for v in vote["votes"] if v[1] is None)[:60]
     return None
 
 
@@ -159,7 +296,10 @@ def member_key(name):
 
 def votes(run):
     until = run.until or run.today
-    todo = [f for f in files() if cs.read_state(run.conn, CC, "board/" + f[1])[1] not in ("read", "partial")]
+    state = {f: cs.read_state(run.conn, CC, "board/" + f[1]) for f in files()}
+    # The written files first: the drawn ones take their spelling of the names.
+    todo = sorted((f for f, (version, status) in state.items() if status != "read" and version != READER),
+                  key=lambda f: state[f][1] == "partial")
     run.log("  [board] {0} report(s) to read".format(len(todo)))
     for i, (capture, path) in enumerate(todo):
         if run.out_of_time("voting-board reports", len(todo) - i):
@@ -171,9 +311,15 @@ def votes(run):
         except (FetchError, subprocess.CalledProcessError) as exc:
             run.gap("{0}: {1}".format(path, str(exc)[:100]))
             continue
-        vote = report(boxes)
+        vote, written = report(boxes), bool(_WORD.search(boxes))
+        if vote is None and not written:
+            known = {fold(n): n for (n,) in run.conn.execute("SELECT DISTINCT name FROM hn_votes")}
+            try:
+                vote = drawn(pages(raw), known)
+            except (OSError, subprocess.SubprocessError) as exc:
+                run.gap("{0}: not read by OCR: {1}".format(path, str(exc)[:80]))
+                continue
         if vote is None:
-            written = bool(_WORD.search(boxes))
             run.read(doc, "votes", run.today, READER, 0, 0, 0, "read" if written else "partial")
             continue
         wrong = lacks(vote)

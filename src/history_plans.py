@@ -661,11 +661,11 @@ VOTES = [
     Plan("bo", "votes", "na", "", note="Only the rolls called aloud are published, in El Redactor: read with "
          "the speeches (tools/bo_chamber.py)."),
     Plan("hn", "votes", "ready", "The voting board's reports, as the Internet Archive kept them", "2012",
-         "hn_votes: the 1,221 PDFs of config/hn_vote_files.txt, 2012 and 2013, about four seconds each. "
+         "hn_votes: the 1,221 PDFs of config/hn_vote_files.txt, 2012 to January 2014, about four seconds each. "
          "Nothing later was published.",
-         periods=(Period("board-2012-2013", "2012-01-01", "2013-12-31",
+         periods=(Period("board-2012-2014", "2012-01-01", "2014-01-24",
                          ("tools/hn_votes.py", "--only", "votes", "--since", "2012-01-01",
-                          "--until", "2013-12-31", "--budget-seconds", B), 1221),),
+                          "--until", "2014-01-24", "--budget-seconds", B), 1221),),
          hosts=("web.archive.org",)),
     Plan("pa", "votes", "na", "", note="Panama publishes no per-member votes."),
     Plan("ar", "votes", "excluded", "senado.gob.ar actas by year", "2004",

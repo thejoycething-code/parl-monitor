@@ -14,7 +14,10 @@
 #
 #     COURTS_CC      the countries (default "be sk")
 #     COURTS_SINCE   first date (default 2010-01-01)
-#     COURTS_AT_YEARS  Austria's years, a half-year a read (default 2010-2025;
+#     COURTS_NL_YEARS  the Netherlands' years, a quarter a read (default 2010-2026;
+#                      empty to skip): Rechtspraak answers at most 1,000 a request
+#                      (669 in Jan-Mar 2012, 13 on our ground)
+#     COURTS_AT_YEARS  Austria's years, a half-year a read (default 2010-2026;
 #                      empty to skip)
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
@@ -36,7 +39,7 @@ for cc in ${COURTS_CC:-be sk}; do
     *) echo "  [gap] $cc-courts failed"; rc=1 ;;
   esac
 done
-for y in ${COURTS_AT_YEARS-$(seq 2010 2025)}; do
+for y in ${COURTS_AT_YEARS-$(seq 2010 2026)}; do
   for half in "01-01 06-30" "07-01 12-31"; do
     set -- $half
     python3 tools/country_courts.py at --since "$y-$1" --until "$y-$2"
@@ -44,6 +47,17 @@ for y in ${COURTS_AT_YEARS-$(seq 2010 2025)}; do
       0) ;;
       3) echo "  [gap] at-courts $y-$1: gaps recorded; publishing what it stored." ;;
       *) echo "  [gap] at-courts $y-$1 failed"; rc=1 ;;
+    esac
+  done
+done
+for y in ${COURTS_NL_YEARS-$(seq 2010 2026)}; do
+  for q in "01-01 03-31" "04-01 06-30" "07-01 09-30" "10-01 12-31"; do
+    set -- $q
+    python3 tools/country_courts.py nl --since "$y-$1" --until "$y-$2"
+    case $? in
+      0) ;;
+      3) echo "  [gap] nl-courts $y-$1: gaps recorded; publishing what it stored." ;;
+      *) echo "  [gap] nl-courts $y-$1 failed"; rc=1 ;;
     esac
   done
 done
