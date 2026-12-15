@@ -726,6 +726,40 @@ un:
   language: [en, fr, es, ru, zh, ar]
   captions: en
 
+pace:
+  name: "Parliamentary Assembly of the Council of Europe"
+  # 15 December 2026: the assemblies of national parliamentarians. pace.coe.int and www.coe.int answer with a
+  # Cloudflare challenge, so nothing is fetched from them; PACE TV, the Assembly's own channel, carries every sitting.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  fetch: youtube
+  channel: UCwDH2OWHMWX1ARsxg-YTGgg
+  source: "PACE TV (the Assembly's own YouTube channel)"
+  terms: "Not read: the Council of Europe's site answers with a bot check. Short clips for political reporting and criticism, credited."
+  credit: "Video: Parliamentary Assembly of the Council of Europe"
+  post_credit: "Video: Parliamentary Assembly of the Council of Europe (PACE TV, YouTube)"
+  logo: true
+  retention_days: 30
+  language: [en, fr, de, it, es, tr, uk, pl]
+
+oscepa:
+  name: "OSCE Parliamentary Assembly"
+  # 15 December 2026: www.oscepa.org answers with a Cloudflare challenge and isn't fetched; the Assembly's own channel
+  # carries its sessions, general committees and standing committee.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  fetch: youtube
+  channel: UCThKCTu7zkfJn0KgaYufK9g
+  source: "OSCE Parliamentary Assembly (its own YouTube channel)"
+  terms: "Not read: the Assembly's site answers with a bot check. Short clips for political reporting and criticism, credited."
+  credit: "Video: OSCE Parliamentary Assembly"
+  post_credit: "Video: OSCE Parliamentary Assembly (YouTube)"
+  logo: true
+  retention_days: 30
+  language: [en, fr, de, it, es, ru]
+
 eu-ebs:
   name: the EU's chambers on EbS
   # Chris, 5 December 2026: "Also the UN and EU's various debates and chambers". src/ebs.py.

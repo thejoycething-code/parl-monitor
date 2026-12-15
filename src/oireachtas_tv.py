@@ -120,7 +120,7 @@ def vod_day_url(house, date):
 
 
 _LINK = re.compile(r"^https://(?:www\.)?oireachtas\.ie/(?:en|ga)/oireachtas-tv/video-on-demand/"
-                   r"(dail|seanad)/(\d{4}-\d{2}-\d{2})/?(?:[?#].*)?$")
+                   r"(dail|seanad|[a-z-]*committee[a-z-]*)/(\d{4}-\d{2}-\d{2})/?(?:[?#].*)?$")
 
 
 def parse_link(link):
@@ -131,6 +131,16 @@ def parse_link(link):
     as the page lists each item's start ("12:02 Leaders' Questions")."""
     m = _LINK.match((link or "").strip())
     return (m.group(1), m.group(2)) if m else (None, None)
+
+
+def is_committee(house):
+    """Is this the name of a committee's video page ("joint-committee-on-health") rather than a House's?"""
+    return "committee" in (house or "")
+
+
+def committee_name(slug):
+    """'joint-committee-on-foreign-affairs-and-trade' -> 'Joint Committee on Foreign Affairs and Trade'."""
+    return " ".join(w if w in ("on", "of", "and", "the") else w.capitalize() for w in (slug or "").split("-"))
 
 
 def is_link(link):
@@ -216,6 +226,15 @@ def clock_segments(playlist_text):
             out.append((at, dur if dur is not None else SEGMENT_S, line))
             at = at + (dur or SEGMENT_S) if at is not None else None
             dur = None
+    return out
+
+
+def stamped(segments, at):
+    """Segments without a clock, timed one after another from `at`."""
+    out = []
+    for _none, dur, uri in segments:
+        out.append((at, dur, uri))
+        at += dur
     return out
 
 
@@ -315,6 +334,11 @@ class Day:
             url = join(item["hls"], uri)
             item["_playlist"] = url
             item["_segments"] = clock_segments(self.fetch(url))
+            at = clock(self.date, item.get("time"))
+            if is_committee(self.house) and at is not None and not span_of(item["_segments"]):
+                # a committee's recording carries no clock of its own (15 December 2026): it begins at the time
+                # the page lists, to the minute, which the caller's alignment by words absorbs
+                item["_segments"] = stamped(item["_segments"], at)
             item["_span"] = span_of(item["_segments"])
         return item["_playlist"], item["_segments"]
 
@@ -360,7 +384,7 @@ def source_for(house, date, start, end, day=None, fetch=get_text, now=None):
     if it:
         return {"kind": "vod", "playlist": it["_playlist"], "segments": it["_segments"], "item": it}
     now = now if now is not None else datetime.datetime.now(datetime.timezone.utc).timestamp()
-    if now - start > LIVE_WINDOW_DAYS * 86400:
+    if is_committee(house) or now - start > LIVE_WINDOW_DAYS * 86400:    # the live window is the two Houses' only
         return None
     master = fetch(window_url(live_manifest(house), _utc(start), _utc(end)))
     if not window_honoured(master):

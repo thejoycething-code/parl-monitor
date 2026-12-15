@@ -289,7 +289,8 @@ def post_text(member, house, debate, passage, link, limit=230, side="open", cred
     need the footage parliament tv disclaimer"); the Oireachtas licence asks
     for one, so Irish posts pass `credit` and it ends the post."""
     who = who_of(member) or "A member"
-    where = HOUSE_NAMES.get(house, "the House of Commons")
+    from src import oireachtas_tv as otv
+    where = "the " + otv.committee_name(house) if otv.is_committee(house) else HOUSE_NAMES.get(house, "the House of Commons")
     quote = " ".join((passage or "").split())
     if len(quote) > limit:
         cut = quote[:limit].rsplit(" ", 1)[0].rstrip(",;:")
