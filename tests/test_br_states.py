@@ -394,6 +394,29 @@ class Collect(unittest.TestCase):
         self.assertNotIn("45.190.142.123", json.dumps([dict(r) for r in conn.execute(
             "SELECT * FROM brs_bills")]))
 
+    def test_sapl_votes_read_past_the_first_page(self):
+        # One page only kept the first 100 (Piauí, 15 Dec 2026): follow next_page.
+        first = json.loads(fixture("sapl_votos.json"))
+        second = json.loads(fixture("sapl_votos.json"))
+        r2 = dict(second["results"][0], id=99999)
+        second["results"] = [r2]
+        first["pagination"] = dict(first.get("pagination") or {}, next_page=2)
+        second["pagination"] = dict(second.get("pagination") or {}, next_page=None)
+
+        class Paged(FakeClient):
+            def get_bytes(self, url, feed, slug, **kw):
+                if "sessao/registrovotacao" in url:
+                    self.urls.append(url)
+                    return json.dumps(second if "page=2" in url else first).encode()
+                return super().get_bytes(url, feed, slug, **kw)
+
+        conn = store()
+        (_res, gaps), client = self.run_sources(conn, ["sapl:ro"], client=Paged())
+        self.assertEqual(gaps, 0)
+        self.assertEqual(sum("registrovotacao" in u for u in client.urls), 2)
+        keys = sorted(r[0] for r in conn.execute("SELECT vote_key FROM brs_votes"))
+        self.assertEqual(keys, ["ro/v16770", "ro/v99999"])
+
     def test_sapl_types_cached(self):
         conn = store()
         self.run_sources(conn, ["sapl:ro"])
