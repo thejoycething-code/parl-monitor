@@ -627,9 +627,12 @@ route (thread "Find another route to Dominican Senate votes"):
   are set aside (filling()). One press row no longer holds back a day: on 8
   February 2023 the board of the Penal Code's first reading (156/012) shows
   the four No as Bournigal, Raful, Lorenzo and Medrano, not Dionis Sánchez as
-  the press had it. Still empty: 23 and 29 April and 6 May 2026, 20 March
-  2024, and the seven sittings of 6 April to 25 May 2022, whose boards the
-  reader does not see. The actas with no final roll call hold nothing more:
+  the press had it. On 23 and 29 April and 6 May 2026 the board was drawn
+  some 20 pixels higher; the reader knows that design since 15 December 2026.
+  Three sittings never show the board (NO_BOARD): 6 April and 17 May 2022
+  (the camera stays on the hall) and 20 March 2024 (held away from the
+  chamber, by a show of hands). Nothing is read from the other five sittings
+  of 20 April to 25 May 2022 either. The actas with no final roll call hold nothing more:
   four sittings without a quorum or a vote, and three installation sittings
   whose one vote was not unanimous or was not printed.
 - **The 2020-21 actas and the last board gaps** (13 December 2026).
