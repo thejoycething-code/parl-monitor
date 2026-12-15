@@ -44,8 +44,8 @@ sys.path.insert(0, ROOT)
 
 from src import db, drain, prov_classify as pc, prov_names as pn, prov_store as ps  # noqa: E402
 from src.http import HttpClient  # noqa: E402
-from src.ingest import prov_bc, prov_mb, prov_nl, prov_ns, prov_sk  # noqa: E402
-from src.prov_fetch import Context, Unreadable, pdf_rows  # noqa: E402
+from src.ingest import prov_bc, prov_mb, prov_nl, prov_ns, prov_qc, prov_sk  # noqa: E402
+from src.prov_fetch import Context, Unreadable, pdf_rows, pdf_text  # noqa: E402
 
 SINCE = (26, 3)                 # Saskatchewan's first session in the store (2009-2010)
 AGREE, MIN_CHECKED = 0.9, 10
@@ -268,6 +268,51 @@ def run_bc(ctx):
     return filled
 
 
+def run_qc(ctx):
+    """Quebec's private bills with no sponsor: the bill itself in place of the
+    legislation director's letter read as its text, re-tagged on that text,
+    and the sponsor its cover names (prov_qc.cover_sponsor)."""
+    rows = ctx.conn.execute(
+        "SELECT bill_key, page_url, title_en, title_fr FROM prov_bills WHERE prov='qc' AND COALESCE(sponsor, '')='' "
+        "AND page_url IS NOT NULL ORDER BY legislature DESC, session DESC, CAST(number AS INTEGER)").fetchall()
+    tax, fr_tax, wl = pc.load_taxonomy(), pc.load_french_taxonomy("qc"), pc.load_watchlist("qc")
+    filled = read = ours = 0
+    for key, page_url, title_en, title_fr in rows:
+        if ctx.stop():
+            break
+        slug = key.replace("/", "-")
+        page = ctx.text(page_url, "bill-" + slug)
+        url = prov_qc.parse_bill_page(page)["text_url"] if page else None
+        if not url:
+            if page:
+                ctx.gap("{0}: no bill text linked from {1}".format(key, page_url))
+            continue
+        raw = ctx.bytes(url, "billtext-" + slug)
+        try:
+            body = pdf_text(raw) if raw else None
+        except Unreadable as exc:
+            ctx.gap("{0}: bill text {1}: {2}".format(key, url, exc))
+            continue
+        if not body:
+            continue
+        read += 1
+        sponsor = prov_qc.cover_sponsor(body)
+        if not sponsor:
+            ctx.gap("{0}: no one sponsor on the cover of {1}".format(key, url))
+        res = pc.classify(tax, wl, "qc", title=title_en, bill_key=key, fr_tax=fr_tax, fr_title=title_fr, fr_texts=[body])
+        ours += res.on_our_ground()
+        if ctx.dry_run:
+            continue
+        ctx.conn.execute("UPDATE prov_bills SET text_read=1, text_url=?, areas=?, matched_terms=?, tier=?, excerpt=? "
+                         "WHERE bill_key=?", (url, json.dumps(res.areas or []), json.dumps(res.terms or []), res.tier,
+                                              res.excerpt, key))
+        filled += fill(ctx.conn, key, {"sponsor": sponsor})
+        ctx.conn.commit()
+    ctx.log("  qc: {0} bill(s) lacked a sponsor, {1} text(s) read, {2} filled, {3} on our ground".format(
+        len(rows), read, filled, ours))
+    return filled
+
+
 def run_mb(ctx):
     """The dates of every Manitoba bill, from each session's Status of Bills."""
     listing = ctx.text(prov_mb.BILL_SESSIONS, "bill-sessions")
@@ -328,7 +373,7 @@ def run_texts(ctx, prov):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--prov", nargs="+", choices=("sk", "ns", "nl", "mb", "bc") + LINK_ONLY, required=True)
+    ap.add_argument("--prov", nargs="+", choices=("sk", "ns", "nl", "mb", "bc", "qc") + LINK_ONLY, required=True)
     ap.add_argument("--texts", action="store_true", help="read the texts never read (sk, nl)")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
@@ -345,7 +390,7 @@ def main(argv=None):
         if args.texts:
             print("{0}: {1} bill text(s) read".format(prov, run_texts(ctx, prov)))
             continue
-        n = {"sk": run_sk, "ns": run_ns, "nl": run_nl, "mb": run_mb, "bc": run_bc}.get(prov, lambda _ctx: 0)(ctx)
+        n = {"sk": run_sk, "ns": run_ns, "nl": run_nl, "mb": run_mb, "bc": run_bc, "qc": run_qc}.get(prov, lambda _ctx: 0)(ctx)
         if not args.dry_run:
             pn.link_sponsors(conn, prov)
             conn.commit()
