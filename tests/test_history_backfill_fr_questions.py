@@ -49,6 +49,15 @@ class FranceQuestionsTests(unittest.TestCase):
         self.assertIn("/q14/14-7QE.htm", got["url"])
         self.assertEqual(fc.parse_question(q(7), "written")["question_id"], "QE 7")
 
+    def test_the_15th_legislatures_analyse_ana_subject_is_read(self):
+        # The XV dump spells the subject {"ANALYSE": {"ANA": ...}} (15 December 2026):
+        # without it 45,000 questions were classified on the one-word rubrique.
+        item = q(9, date="14/01/2019", answered="02/03/2019")
+        item["indexationAN"] = {"rubrique": "famille", "teteAnalyse": None,
+                                "ANALYSE": {"ANA": "Situation des centres d'IVG"}}
+        got = fc.parse_question(item, "written", 15)
+        self.assertIn("Situation des centres d'IVG", got["title"])
+
     def test_single_file_export_and_reader(self):
         export = zip_of({"Questions_ecrites_XIV.json": {"export": {"questionsEcrites": {
             "question": [q(7), q(8)]}}}})
