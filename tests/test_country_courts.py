@@ -155,6 +155,17 @@ class ToolTests(unittest.TestCase):
         with mock.patch.dict(os.environ, {"HR_COURTS_MAX_ISSUES": ""}):
             self.assertEqual(importlib.reload(hr).MAX_ISSUES, 45)
 
+    def test_a_backfill_lifts_a_readers_page_cap(self):
+        import types
+        from unittest import mock
+        cc_tool = tool()
+        mod = types.SimpleNamespace(COURT="X", SOURCE="s", MAX_PAGES=6,
+                                    read=lambda client, since, today, **k: ([], []))
+        with mock.patch.object(cc_tool.court_sources, "module", return_value=mod), \
+                mock.patch.dict(os.environ, {"COURTS_PAGE_CAP": "2000"}):
+            cc_tool.collect(store(), "nl", FakeClient([]), TODAY, since="2010-01-01", log=lambda *a: None)
+        self.assertEqual(mod.MAX_PAGES, 2000)
+
     def test_deadline(self):
         clock = iter([0, 5, 11]).__next__
         d = tool().Deadline(10, clock=clock)
