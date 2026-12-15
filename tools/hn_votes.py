@@ -64,7 +64,7 @@ _WHEN = re.compile(r"(\d{2})/(\d{2})/(\d{4}) (\d{2}):(\d{2}) ([ap])\.m\.")
 
 def configure(client):
     if hasattr(client, "set_host_throttle"):
-        client.set_host_throttle(HOST, 2.0)
+        client.set_host_throttle(HOST, 8.0)         # other readers of ours ask the archive too
 
 
 def files(path=FILES):
