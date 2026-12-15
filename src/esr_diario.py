@@ -61,6 +61,24 @@ def first_date(text):
     return "{0}-{1:02d}-{2:02d}".format(int(m.group(3)), MONTHS[m.group(2).lower()], int(m.group(1)))
 
 
+COVER = re.compile(r"\b(\d{1,2}) (?:de |d['’])?(" + "|".join(MONTHS) + r"|otubre) (?:de|do|del) (\d{4})\b", re.I)
+SIGNED = re.compile(r"\bData: (\d\d)/(\d\d)/(\d{4})")
+
+
+def cover_date(text):
+    """The sitting's date as a Galician or Catalan cover prints it: the first date there is, in the page's own order.
+    Slips of the cover are allowed for ('2 juliol de 2025', 'd’otubre'), and a day after the transcript was signed
+    cannot be the sitting's (Galicia's number 35 says 2025 for 2024)."""
+    text = " ".join((text or "").split())[:4000]
+    signed = SIGNED.search(text)
+    signed = "-".join(reversed(signed.groups())) if signed else None
+    for m in COVER.finditer(text):
+        day = "{0}-{1:02d}-{2:02d}".format(int(m.group(3)), MONTHS.get(m.group(2).lower(), 10), int(m.group(1)))
+        if not signed or day <= signed:
+            return day
+    return None
+
+
 def _role_and_name(name, paren):
     core, _, tail = name.partition(",")
     core, tail = core.strip(" ."), tail.strip()

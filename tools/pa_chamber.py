@@ -44,6 +44,7 @@ from __future__ import annotations
 import datetime
 import difflib
 import functools
+import itertools
 import os
 import re
 import sys
@@ -239,17 +240,76 @@ def former_party(name, date, former):
     said = words(name)
     fits = {(known, party) for start, end, known, party in former
             if start <= (date or "") <= end and min(len(said), len(known)) >= 2 and (said <= known or known <= said)}
-    return fits.pop()[1] if len(fits) == 1 else None
+    if fits:
+        return fits.pop()[1] if len(fits) == 1 else None
+    return misread(name, date)
+
+
+def _run(name):
+    return re.sub(r"[^a-z]", "", fold(name))
+
+
+@functools.lru_cache(maxsize=1)
+def _printed():
+    """[(first day, last day, the letters of a name run together, whose, party)]:
+    every two words or more of each deputy's name, in their order."""
+    with open(FORMER, encoding="utf-8") as fh:
+        terms = yaml.safe_load(fh)
+    out = []
+    for term, parties in terms.items():
+        for party, names in parties.items():
+            for name in names:
+                sur, comma, given = name.partition(",")
+                w = [x for x in re.findall(r"[a-z]+", fold(given + " " + sur if comma else name)) if len(x) > 1]
+                for n in range(2, len(w) + 1):
+                    for some in itertools.combinations(w, n):
+                        if sum(x not in _PARTICLES for x in some) > 1:
+                            out.append((term + "-07-01", "{0}-06-30".format(int(term) + 5), "".join(some), name, party))
+    return out
+
+
+@functools.lru_cache(maxsize=None)
+def misread(name, date):
+    """The party of the one deputy a scan's slip can be ('Rogello Paredes',
+    'Leandroávila'): two letters out at most in a name of twelve or more, one in
+    a shorter one, and nobody else of that term as near."""
+    said = _run(name)
+    if len(said) < 9:
+        return None
+    near = {}
+    for start, end, known, whose, party in _printed():
+        if start <= (date or "") <= end and abs(len(known) - len(said)) <= 2:
+            same = sum(b.size for b in difflib.SequenceMatcher(None, said, known, autojunk=False).get_matching_blocks())
+            out = max(len(said), len(known)) - same
+            if out <= (2 if len(said) >= 12 else 1):
+                near[whose] = (min(out, near.get(whose, (9,))[0]), party)
+    best = min((v[0] for v in near.values()), default=None)
+    parties = {v[1] for v in near.values() if v[0] == best}
+    return parties.pop() if len(parties) == 1 and len(near) == 1 else None
+
+
+def substitutes(conn):
+    """[(first day, last day, words, party)] of this term's substitutes, each
+    under the party of the deputy they were elected with (pa_members.substitutes)."""
+    try:
+        rows = conn.execute("SELECT substitutes, party FROM pa_members WHERE substitutes IS NOT NULL AND party IS NOT NULL")
+    except Exception:                                   # noqa: BLE001 - no roster yet
+        return []
+    return [(TERM_FROM, "9999", words(name), party) for name, party in rows.fetchall()]
 
 
 def fill_parties(conn, former):
     """The party on stored speeches that have none: of 2009 to 2024 from the
     proclaimed lists, since then from the roster, with the deputy."""
-    n, members = 0, roll(conn)
+    n, members, subs = 0, roll(conn), substitutes(conn)
     for speech_id, speaker, date in conn.execute(
             "SELECT speech_id, speaker, date FROM pa_speeches WHERE party IS NULL AND role='member' AND date >= ?",
             (TERM_FROM,)).fetchall():
         hit = resolve(speaker, date, members)
+        if not hit:
+            party = former_party(speaker, date, subs)
+            if party:
+                n += conn.execute("UPDATE pa_speeches SET party=? WHERE speech_id=?", (party, speech_id)).rowcount
         if hit:
             n += conn.execute("UPDATE pa_speeches SET person_id=?, party=? WHERE speech_id=?",
                               (str(hit[0]), hit[1], speech_id)).rowcount
@@ -292,7 +352,7 @@ def speeches(run):
     if not run.dry_run:
         run.log("  [legispan] {0} stored speech(es) given their deputy's party".format(fill_parties(run.conn, former)))
         run.conn.commit()
-    run.former = former
+    run.former = former + substitutes(run.conn)
     for kind in legispan.KINDS:
         read_kind(run, kind, members)
 

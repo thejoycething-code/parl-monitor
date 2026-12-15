@@ -925,8 +925,7 @@ def merge_members(conn, log=print):
     re-keyed in place, nothing fetched), keeping each entry's `keep:` key.
     Nothing else is merged: NL has no Hansard-cover seat terms, so only the
     reviewed sets apply. Christopher, 7 October 2026: "Merge them"."""
-    return ps.merge_split_members(conn, PROV, same_person=pn.load_same_person(PROV), log=log,
-                                  keep=pn.load_same_person_keep(PROV))
+    return ps.merge_reviewed(conn, PROV, log=log)
 
 
 def make_resolver(conn):

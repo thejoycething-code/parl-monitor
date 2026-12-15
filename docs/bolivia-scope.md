@@ -462,3 +462,5 @@ This corrects the two notes above that the chambers publish no record and no nam
 - Speakers are joined to the roster, which holds the members elected in 2025; those of the assembly before are stored under the name printed, without a party.
 - The chair and the secretaries are not stored. The debate is the bill the chair last named alone by its number.
 - The Senado still publishes neither.
+
+**Nothing older is kept (15 December 2026).** The Internet Archive's copies of diputados.gob.bo hold the same volumes of El Redactor as the site, from November 2023, and the same hole from January to August 2025. An older record would have to come from the Cámara itself.

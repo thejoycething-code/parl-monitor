@@ -79,7 +79,7 @@
 #                  division lists INSTEAD, that day only, and only while the
 #                  listed record still fails. The Clerk's counts are the
 #                  totals the tally check holds the names to.
-#   same_person    (mb) Member keys that are ONE person where the seat rule
+#   same_person    (mb, nb, nl, nt) Member keys that are ONE person where the seat rule
 #                  (same surname, same riding, same legislature, given names
 #                  one inside the other) cannot join them: across
 #                  legislatures, or "Tom" and "Thomas". Merged in place by
@@ -98,9 +98,33 @@
 
 provinces:
   "nt":
+    same_person:
+      # One member, two keys (15 December 2026): the covers of two Assemblies
+      # print two forms of the given name.
+      - keys: [daniel-mcneely, danny-mcneely]
+        keep: danny-mcneely
+        document: https://www.ntlegislativeassembly.ca/fr/meet-members/mla/daniel-mcneely
+        verified_against: >-
+          The covers of the 18th Assembly print Daniel McNeely, Sahtu, and those of
+          the 20th Danny McNeely, Sahtu. McNeely told Cabin Radio in 2023 that he "ended up
+          becoming the Sahtu MLA during the 18th Assembly" (cabinradio.ca/159696). The
+          Assembly's own page for the sitting member is headed Daniel McNeely.
+        why: >-
+          One sitting member; the spelling of the covers of the Assembly that sits is
+          kept.
+      - keys: [dave-ramsay, david-ramsay]
+        keep: david-ramsay
+        document: https://www.ntlegislativeassembly.ca/former-members/david-ramsay
+        verified_against: >-
+          The covers of the 16th Assembly print Dave Ramsay, Kam Lake, and those of
+          the 17th David Ramsay. The Assembly's former-members page has one entry,
+          David Ramsay: Kam Lake, elected 24 November 2003, re-elected 1 October 2007
+          and 3 October 2011.
+        why: >-
+          One member; the former-members page's spelling is kept.
     label_aliases:
       - printed: "MR. M CNEELY"
-        member: "daniel-mcneely"
+        member: "danny-mcneely"
         date: 2016-06-14
         document: https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn160614.pdf
         verified_against: "The 18th Assembly's one McNeely is Daniel, Sahtu; the question is about Sahtu graduates."
@@ -780,6 +804,30 @@ provinces:
           (6 December 2012) and appears in neither list of this division.
           Read from CI on 7 October 2026 (probe-hosts run 37568416383).
   "nb":
+    same_person:
+      # One member, two keys (15 December 2026): the compiled Journals' members
+      # pages give one name, the current members page another. Merged by
+      # prov_store.merge_reviewed.
+      - keys: [bill-oliver, william-oliver]
+        keep: bill-oliver
+        document: https://www.legnb.ca/en/members/current/24/oliver-bill
+        verified_against: >-
+          The Journals of the 58th to 60th Legislatures list William (Bill) Oliver for
+          Kings Centre; the current members page lists Bill Oliver for the same seat,
+          and the Speakers page has Bill Oliver, elected Speaker 7 October 2020, in a third
+          term for Kings Centre.
+        why: >-
+          One sitting member; the current page's key is kept.
+      - keys: [k-c-mckee, robert-mckee]
+        keep: robert-mckee
+        document: https://www.legnb.ca/en/members/current/30/mckee-robert
+        verified_against: >-
+          The members page lists "McKee, K.C., Robert", Moncton Centre, and McKee's own
+          page reads "Hon. Robert McKee, K.C. ... elected MLA for Moncton Centre in
+          2018 and re-elected in 2020 and 2024". The Journals of the 59th and 60th
+          list Robert McKee for the seat.
+        why: >-
+          One sitting member; "k-c" was the title King's Counsel read as a given name.
     sponsors:
       - printed: "Hon. Rick MILES"
         member: "richard-miles"
@@ -1184,6 +1232,51 @@ provinces:
           The 57-1 listing links no compiled Journal and the site lists only
           current members, so without it all 57-1 divisions are gaps.
   "nl":
+    sponsors:
+      # The name a bill page prints (capitals, middle initials, a short form) and
+      # the member the attendance summaries list. Read 15 December 2026.
+      - printed: "TOM OSBORNE"
+        member: thomas-osborne
+        legislatures: [48, 49, 50]
+        verified_against: >-
+          The summaries list Osborne for Waterford Valley, the reviewed same_person of
+          tom-osborne and thomas-osborne.
+        why: The bill page gives a middle initial or another form of the given name.
+      - printed: "THOMAS W. MARSHALL"
+        member: thomas-marshall
+        legislatures: [46, 47]
+        verified_against: >-
+          The summaries list Thomas (2010, 2011, 2014) and Tom (2012, 2013) Marshall
+          for Humber East, the only Marshall of either Assembly with that given name.
+        why: The bill page gives a middle initial or another form of the given name.
+      - printed: "JEROME P. KENNEDY"
+        member: jerome-kennedy
+        legislatures: [46, 47]
+        verified_against: >-
+          The summaries list Jerome Kennedy for Carbonear - Harbour Grace in
+          2010-2013, the only Kennedy.
+        why: The bill page gives a middle initial or another form of the given name.
+      - printed: "DARIN T. KING"
+        member: darin-king
+        legislatures: [47]
+        verified_against: >-
+          The summaries list Darin King for Grand Bank in 2011-2015; the other Kings
+          sat later (Neil from 2015, Michael from 2025).
+        why: The bill page gives a middle initial or another form of the given name.
+      - printed: "AL HAWKINS"
+        member: allan-hawkins
+        legislatures: [48]
+        verified_against: >-
+          The summaries list Allan Hawkins for Grand Falls - Windsor - Buchans in
+          2015-2019, the only Hawkins.
+        why: The bill page gives a middle initial or another form of the given name.
+      - printed: "THOMAS J. HEDDERSON"
+        member: tom-hedderson
+        legislatures: [47]
+        verified_against: >-
+          The summaries list Tom Hedderson for Harbour Main in 2011-2015, the only
+          Hedderson.
+        why: The bill page gives a middle initial or another form of the given name.
     # A record our completeness check calls truncated that the House of
     # Assembly has confirmed complete (13 October 2026). Read by
     # src/ingest/prov_nl.read_sitting and prov_nl_hansard.read_day, only
@@ -1483,6 +1576,68 @@ provinces:
           "Dinn, Jim", St. John's Centre, in 2025. The other Dinns sat for
           Kilbride (John, 2010-2015) and Topsail - Paradise (Paul, 2019 on).
         why: One sitting member; the members page's spelling is kept.
+      # Seven more, found 15 December 2026 by listing every seat and surname held
+      # under two keys. No pair ever votes in the same division.
+      - keys: [jeff-dwyer, jeffrey-dwyer]
+        keep: jeff-dwyer
+        document: https://www.assembly.nl.ca/Members/members.aspx
+        verified_against: >-
+          The summaries list "Jeffrey" Dwyer for Placentia West - Bellevue every year
+          2019-2024 and "Jeff" in 2025; the current members page lists Jeff Dwyer for
+          the same seat.
+        why: >-
+          One sitting member; the members page's spelling is kept.
+      - keys: [pam-parsons, pamela-parsons]
+        keep: pam-parsons
+        document: https://www.assembly.nl.ca/Members/members.aspx
+        verified_against: >-
+          The summaries list "Pam" Parsons for Harbour Grace - Port de Grave in
+          2015-2018 and 2025 and "Pamela" for the same seat in 2019-2024; the current
+          members page lists Pam Parsons.
+        why: >-
+          One sitting member; the members page's spelling is kept.
+      - keys: [chris-tibbs, christopher-tibbs]
+        keep: chris-tibbs
+        document: https://www.assembly.nl.ca/Members/members.aspx
+        verified_against: >-
+          The summaries list "Christopher" Tibbs for Grand Falls - Windsor - Buchans
+          every year 2019-2024 and "Chris" in 2025; the current members page lists
+          Chris Tibbs for the same seat.
+        why: >-
+          One sitting member; the members page's spelling is kept.
+      - keys: [joesph-power, joseph-power]
+        keep: joseph-power
+        document: https://www.assembly.nl.ca/Members/members.aspx
+        verified_against: >-
+          The 2025 summary prints "Joesph" Power for Labrador West; the current
+          members page lists Joseph Power, elected for that seat in October 2025.
+        why: >-
+          One sitting member; "Joesph" is the 2025 summary's misprint.
+      - keys: [thomas-marshall, tom-marshall]
+        keep: thomas-marshall
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/
+        verified_against: >-
+          The summaries list "Thomas" Marshall for Humber East in 2010, 2011 and 2014
+          and "Tom" in 2012 and 2013, one member for the seat each year.
+        why: >-
+          One member; Thomas is the spelling of the last summary, and of the bills printed under that
+          name ("THOMAS W. MARSHALL").
+      - keys: [vaughan-granter, vaughn-granter]
+        keep: vaughn-granter
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/
+        verified_against: >-
+          The summaries list "Vaughn" Granter for Humber West in 2011, 2014 and 2015
+          and "Vaughan" in 2012 and 2013, one member for the seat each year.
+        why: >-
+          One member; Vaughn is the spelling of the first and the last summaries.
+      - keys: [chris-mitchelmore, christopher-mitchelmore]
+        keep: christopher-mitchelmore
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/
+        verified_against: >-
+          The summaries list "Christopher" Mitchelmore for The Straits - White Bay
+          North in 2011, 2013 and 2014 and "Chris" in 2012 only.
+        why: >-
+          One member; every other summary spells Christopher.
     titles:
       # The title Hansard prints for a member, read where it joins the title
       # to the full name. Used by src/ingest/prov_nl.Titled only for a label

@@ -893,6 +893,8 @@ def board_file(read, tilemap, drop=()):
         if b["fit"] == NEAR:
             boards[division_key(read["date"], b["acta"], b["vote"])].update(
                 {"near": True, "acta_yes": b["acta_yes"], "undecided": undecided})
+        if b.get("unconfirmed"):
+            boards[division_key(read["date"], b["acta"], b["vote"])]["unconfirmed"] = True
     return {"source": "https://www.youtube.com/watch?v=" + ",".join(read["videos"]), "date": read["date"],
             "read_on": read["read_on"], "generated_by": "tools/do_senate_boards.py",
             "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); "
@@ -902,6 +904,22 @@ def board_file(read, tilemap, drop=()):
 
 def gap(conn, today, detail):
     conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)", (today, FEED, detail))
+
+
+def doubtful_match(boards, votes, i, j):
+    """True when board `i`, matched to vote `j`, could as well be the vote
+    before or after it and nothing on the page says otherwise: a near board
+    that fits a neighbour too, or an exact one whose totals a neighbour
+    shares while the board on that side shows other senators. If one vote's
+    board was never shown and another's was shown twice, every board between
+    is one vote out. With that done on purpose to the stored sittings (15
+    December 2026), the near ones held the wrong votes 70% of the time and
+    these exact ones 8%, against 1 to 3% for the rest."""
+    b, near_by = boards[i][1], [k for k in (j - 1, j + 1) if 0 <= k < len(votes)]
+    exact = [k for k in near_by if fits(b, votes[k]) == 2]
+    if fits(b, votes[j]) != 2:
+        return bool(exact) or any(near(b, votes[k]) for k in near_by)
+    return any(not 0 <= i + k - j < len(boards) or boards[i + k - j][1] != b for k in exact)
 
 
 def rematch(conn, reads):
@@ -914,13 +932,15 @@ def rematch(conn, reads):
         boards = [(b["t"], b.get("board") or b["tiles"]) for b in r["boards"]]
         pairs = pair(boards, votes)
         for i, b in enumerate(r["boards"]):
-            for k in ("acta", "vote", "fit", "acta_yes"):
+            for k in ("acta", "vote", "fit", "acta_yes", "unconfirmed"):
                 b.pop(k, None)
             if i in pairs:
                 j, f = pairs[i]
                 b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})
                 if f == NEAR:
                     b["acta_yes"] = votes[j][2]
+                if f in (2, NEAR) and doubtful_match(boards, votes, i, j):
+                    b["unconfirmed"] = True
 
 
 def reseat(reads, period):

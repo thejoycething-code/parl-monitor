@@ -5,7 +5,7 @@
 #
 # From Wikipedia's lists of members (CC BY-SA), read 15 December 2026:
 #   bo  III and IV Asamblea Legislativa Plurinacional
-#   cl  the articles on seven senators the Senate's own votes name without a party; the
+#   cl  the articles on nine senators the Senate's own votes name without a party; the
 #       month a senator changed party, where the day is not given, is left out
 #   do  Cámara de Diputados de la República Dominicana (2020-2024)
 #   ec  Anexo:Asambleístas del primer, segundo, Tercer, cuarto, cuarto renovado and
@@ -366,6 +366,12 @@ bo:
     "Consejo Indígena Yuquí Bia Recuate":
       - "Eliseo Antezana"
 cl:
+  "2002-03-11/2026-03-10":
+    "Partido Renovación Nacional":
+      - "José García Ruminot"
+  "2018-03-11/2023-04-18":
+    "Partido Socialista de Chile":
+      - "Álvaro Elizalde Soto"
   "2010-03-11/2016-10-31":
     "Partido Socialista de Chile":
       - "Fulvio Rossi Ciocca"

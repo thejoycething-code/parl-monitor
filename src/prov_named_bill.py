@@ -28,6 +28,10 @@ _ON_READING = re.compile(r"\b(Second|Third) Reading of " + _BILL, re.I)
 _ON_FIRST = re.compile(r"\b" + _BILL + r",(?:(?!\bBill\s+(?:Pr)?\d).)*?\bwas introduced and read the first time"
                        r"(?:\.\s*(?:Carried|Lost))?\s+on the following division", re.I | re.S)
 _ON_END = re.compile(r"\b(?:carried|lost|negatived|defeated) o[nf] the following division\W*$", re.I)
+# A committee's report of ONE bill, put to a vote at once (four in 2010 and 2011).
+_ON_REPORT = re.compile(r"begs to report the following Bill(?: as amended| without amendment)?\s*:\W*" + _BILL +
+                        r"(?:(?!\bBill\s+(?:Pr)?\d).)*\. The motion having been put, (?:was|it was) "
+                        r"(?:carried|lost) o[nf] the following division\W*$", re.I | re.S)
 # After the reading is named, any of these puts another question to the House.
 _OTHER_QUESTION = re.compile(
     r"\bmoved\b|\badjourn|\bResolution Number|\bNotice of Motion|\bGovernment Order\b|\ballocation\b|\bclosure\b|"
@@ -36,16 +40,24 @@ _OTHER_QUESTION = re.compile(
 _MB_BILL = re.compile(r"\bBill\s*\(\s*No\.\s*(\d(?:\s?\d){0,2})\s*\)", re.I)
 
 
+# An amendment at report stage names its bill with no "No.": "Mr. SWAN then
+# moved: THAT Bill 16 be amended in Clause 18 by ...".
+_MB_AMENDMENT = re.compile(r"\bmoved:\s*THAT Bill (\d{1,3}) be amended\b")
+
+
 def ontario(question):
     """(bill number, stage) the question puts, or None."""
     q = " ".join((question or "").split())
-    if not _ON_END.search(q):
-        return None
     first = None
     for first in _ON_FIRST.finditer(q):
         pass
     if first and not q[first.end():].strip(" :-.–—"):
         return first.group(1).replace(" ", ""), "First Reading"
+    if not _ON_END.search(q):
+        return None
+    report = _ON_REPORT.search(q)
+    if report:
+        return report.group(1).replace(" ", ""), "Report Stage"
     last = None
     for last in _ON_READING.finditer(q):
         pass
@@ -64,7 +76,11 @@ def manitoba_numbers(text):
 
 
 def manitoba(question, stage):
-    """(bill number, stage) of a reading whose question names one bill, or None."""
+    """(bill number, stage) of a reading whose question names one bill, or of
+    an amendment moved to one, or None."""
+    amended = set(_MB_AMENDMENT.findall(question or ""))
+    if stage == "Motion" and len(amended) == 1:
+        return amended.pop(), "Report Stage"
     numbers = set(manitoba_numbers(question))
     if stage not in ("Second Reading", "Third Reading") or len(numbers) != 1:
         return None

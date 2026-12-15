@@ -161,6 +161,36 @@ class StoreTest(unittest.TestCase):
         self.assertTrue(any("had not voted" in g for g in self.gaps()))
         self.assertEqual(self.row(key, FP[0])[0], "SI")       # left for a person; never deleted
 
+    def test_an_unconfirmed_board_is_kept_and_scored_by_nobody(self):
+        from src import latam, party_line
+        key, who = "sen/2026-07-22/127/001", [{"name": FP[0], "position": "NO", "confidence": "high"}]
+        a = acta("2026-07-22-0127")
+        put = lambda **kw: tool.store_board(self.conn, a, key, "2026-07-22", dict({"positions": who}, **kw), self.today)
+        self.store(stems=("2026-07-22-0127",), boards={})
+        self.conn.execute("DELETE FROM do_votes WHERE division_key=?", (key,))
+        put()
+        self.assertEqual(self.row(key, FP[0])[0], "NO")
+        put(unconfirmed=True)
+        got = self.row(key, FP[0])
+        self.assertEqual(got, ("SIN_CONFIRMAR", "No (tablero de votación, sin confirmar)"))
+        for word in got:
+            self.assertIsNone(latam.bucket(word))
+            self.assertNotIn(party_line.side_for("do")(word), ("yea", "nay"))
+        count = "SELECT positions FROM do_divisions WHERE division_key=?"
+        self.assertEqual(self.conn.execute(count, (key,)).fetchone()[0], 0)
+        put()                                               # confirmed after all: back, and no gap
+        self.assertEqual(self.row(key, FP[0]), ("NO", "No (tablero de votación)"))
+        self.assertFalse(any("overwriting" in g for g in self.gaps()))
+
+    def test_an_unconfirmed_board_leaves_what_the_press_says(self):
+        key = "sen/2026-07-22/127/001"
+        self.store(stems=("2026-07-22-0127",), boards={})
+        self.conn.execute("INSERT OR REPLACE INTO do_votes VALUES (?,?,?,?,?,?)",
+                          (key, tool.senator_key(FP[0]), FP[0], None, "SI", "Sí (según la prensa)"))
+        tool.store_board(self.conn, acta("2026-07-22-0127"), key, "2026-07-22", {
+            "positions": [{"name": FP[0], "position": "NO"}], "unconfirmed": True}, self.today)
+        self.assertEqual(self.row(key, FP[0]), ("SI", "Sí (según la prensa)"))
+
     def test_a_board_added_later_reaches_an_acta_read_before(self):
         self.store(boards={})              # read before the board existed
         self.assertNotEqual(self.row("sen/2026-07-22/126/012", FP[2]), ("NO", "No (tablero de votación)"))

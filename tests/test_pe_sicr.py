@@ -37,6 +37,14 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(cells["SALAVERRY VILLA, DANIEL"]["position"], "PRES")   # presiding: '***'
         self.assertEqual(cells["AGUILAR MONTENEGRO, WILMER"]["bancada"], "GPFP")
 
+    def test_the_seals_ink_is_no_member_beside_a_whole_congress(self):
+        row = lambda n: {"name_raw": n, "position": "LE", "bancada": None}
+        whole = [row("APELLIDO, NOMBRE {0}".format(i)) for i in range(130)]
+        for ink in ("ES", "¿3%", "ás DE", None):
+            self.assertEqual(pe_sicr._less_the_seal(whole + [row(ink)]), whole)
+        self.assertEqual(len(pe_sicr._less_the_seal(whole[1:] + [row(",")])), 130)     # a name lost
+        self.assertEqual(len(pe_sicr._less_the_seal(whole + [row("QUISPE MAMANI")])), 131)
+
     def test_a_vote_with_cells_not_read_is_never_trusted(self):
         r = page("vote-2023-10-19-p3")
         self.assertEqual(r["totals"]["SI"], 74)

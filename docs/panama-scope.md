@@ -540,3 +540,5 @@ count stands between. `RESTART=1` reads the committees' actas again.
 - **Not stored:** the chair, the secretaries and the relator. Ministers and the guests committees hear are, with their office.
 - **The text of 2009 to 2011 is poor OCR** in places: names run together ("Yanibelábrego") and are kept as read.
 - **The lag is Legispan's**, about seven weeks after the sitting.
+
+**Parties (15 December 2026).** Deputies of 2009 to 2024 get their party from `config/pa_former_deputies.yaml`: the Tribunal Electoral's lists, and for the substitutes of 2019 to 2024 the Asamblea's own attendance report of January 2024. The substitutes of 2014 to 2019 come from TVN's list of those sworn in on 1 July 2014; those of the seats contested that July are the gap left.

@@ -937,6 +937,28 @@ def canonical_key(conn, prov, member, seats, legislature, same_person=()):
     return member["key"]
 
 
+def merge_reviewed(conn, prov, log=print):
+    """merge_split_members with the province's reviewed `same_person` entries
+    (config/prov_record.yaml) and the key each says to keep. Then any row
+    still naming a key merged before (saved by a job that was running at the
+    time) follows its member."""
+    from src import prov_names as pn
+    sets, keep = pn.load_same_person(prov), pn.load_same_person_keep(prov)
+    done = merge_split_members(conn, prov, same_person=sets, log=log, keep=keep)
+    known = {r[0] for r in conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (prov,))}
+    for keys in sets:
+        left = [k for k in keys if k in known]
+        if len(left) != 1:
+            continue
+        for k in set(keys) - set(left):
+            conn.execute("UPDATE prov_votes SET member_key=? WHERE member_key=? AND division_key LIKE ?",
+                         (left[0], k, prov + "-%"))
+            conn.execute("UPDATE prov_bills SET sponsor_key=? WHERE prov=? AND sponsor_key=?", (left[0], prov, k))
+            conn.execute("UPDATE prov_speeches SET member_key=? WHERE prov=? AND member_key=?", (left[0], prov, k))
+    conn.commit()
+    return done
+
+
 def merge_split_members(conn, prov, same_person=(), log=print, keep=()):
     """Fold the second keys the store already holds into one per seat.
     Within one legislature, keys sharing a riding and a surname are one
@@ -1001,6 +1023,12 @@ def merge_split_members(conn, prov, same_person=(), log=print, keep=()):
             # speeches too (7 October 2026): before, a merged key's speeches
             # kept naming a member row that no longer existed
             conn.execute("UPDATE prov_speeches SET member_key=? WHERE prov=? AND member_key=?", (kept, prov, k))
+            # who sits, and the seat and party shown, may be on the row that goes
+            now = conn.execute("SELECT riding, party FROM prov_members WHERE prov=? AND member_key=? AND sitting=1",
+                               (prov, k)).fetchone()
+            if now:
+                conn.execute("UPDATE prov_members SET sitting=1, riding=?, party=? WHERE prov=? AND member_key=? "
+                             "AND COALESCE(sitting, 0)=0", (now[0], now[1], prov, kept))
             conn.execute("DELETE FROM prov_members WHERE prov=? AND member_key=?", (prov, k))
         # the moved terms: one row per (legislature, party, riding, source)
         rows = conn.execute("SELECT rowid, legislature, party, riding, source, start, end FROM prov_member_terms "

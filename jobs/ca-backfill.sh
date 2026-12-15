@@ -13,7 +13,7 @@
 #                               and petitions below the highest held, the Gazette)
 #     CA_ROLLCALL_SESSIONS="…"  re-tag and fetch roll-calls (no Hansard)
 #     CA_OLDER_SESSIONS="…"     earlier sessions: divisions, bills, Senate, Hansard
-#     CA_BILL_SESSIONS="…"      bills only: types, dates, stages, sponsors on our ground
+#     CA_BILL_SESSIONS="…"      bills only: types, dates, stages, every sponsor
 #     CA_OLDER_PETITIONS=true   ...and their presented petitions (~105 min for three)
 #     CA_GAZETTE_SINCE=YYYY-MM-DD   Gazette back to this date
 #     CA_GAZETTE_FORGET="p1-2011-*" Gazette issues to drop and re-read (globs)

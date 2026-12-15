@@ -501,3 +501,5 @@ atención integral del cáncer y la Ley de trasplante de órganos") is blanked
 before classifying, so a speech that only lists our law is not on our ground
 (22 October 2024, the Junta Directiva election). A speech that falls off our
 ground on a re-read is kept with empty areas, never deleted.
+
+**Before 2024 (15 December 2026).** The Internet Archive holds 345 of the Congreso's minutes of 2016 to 2020. They give the motions and the totals, not what was said, and the votes by name since 2011 are already held: nothing to read there.

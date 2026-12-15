@@ -244,10 +244,29 @@ class Roll:
         return self.cache[(chamber, month)]
 
 
+def one_person(hits):
+    """The hits without a shortened name whose full one is there too: the Senate's
+    votes have both 'García R., José' and 'José García Ruminot' (15 December 2026)."""
+    out = dict(hits)
+    for key, (person, _sex) in hits.items():
+        gives, sur = name_parts(person[1])
+        if "," not in person[1] or len(sur) < 2 or len(sur[-1]) > 1:
+            continue
+        for other, (full, _s) in hits.items():
+            w = _w(full[1])
+            if "," not in full[1] and set(gives) <= set(w) and any(
+                    w[i:i + len(sur) - 1] == sur[:-1] and w[i + len(sur) - 1].startswith(sur[-1])
+                    for i in range(1, len(w) - len(sur) + 1)):
+                out.pop(key, None)
+    return out
+
+
 def resolve(surname, given, people, woman=None):
     """The one member of `people` the label names, else None. The surname is
     the father's, so the mother's surname alone is no match."""
     want, first = _w(surname), set(_w(given))
+    if not want:
+        return None
     hits = {}
     for person in people:
         name, sex = person[1], (person[2] or "")[:1].upper()
@@ -255,9 +274,16 @@ def resolve(surname, given, people, woman=None):
         if "," in (name or ""):
             ok = sur[:len(want)] == want
         else:
-            ok = any(sur[i:i + len(want)] == want for i in range(1, len(sur) - len(want)))
+            both = len(want) > 1 and want[0] not in ("van", "von")     # 'Pérez Varela': father's and mother's
+            ok = any(sur[i:i + len(want)] == want for i in range(1, len(sur) - len(want) + both))
+            # García-Huidobro is one surname: 'García' is somebody else.
+            ok = ok and not re.search(r"\b" + re.escape(want[-1]) + "-", fold(name))
         if ok and want and (not first or first & set(gives)):
             hits[" ".join(_w(name))] = (person, sex)
+    if len(hits) > 1 and len(first) > 1:               # 'Juan Luis Castro' is not Juan Enrique
+        hits = {k: v for k, v in hits.items() if first <= set(name_parts(v[0][1])[0])} or hits
+    if len(hits) > 1:
+        hits = one_person(hits)
     if len(hits) > 1 and woman is not None and all(sex for _p, sex in hits.values()):
         # 'Femenino', 'Mujer' / 'Masculino', 'Hombre': only where every namesake's is on file.
         hits = {k: v for k, v in hits.items() if (v[0][2].upper() in ("FEMENINO", "MUJER")) == woman}
@@ -353,8 +379,26 @@ def fill_parties(conn):
         "WHERE party IS NULL AND person_id IN (SELECT member_key FROM cl_party_spells)").rowcount
 
 
+def join_stored(conn, roll):
+    """Stored speeches whose speaker was left without a member, asked again of
+    the roll: the label's words, the given names first where it has them."""
+    n = 0
+    houses = {label: key for key, label in CHAMBERS.values()}
+    for speech_id, speaker, chamber, date in conn.execute(
+            "SELECT speech_id, speaker, chamber, date FROM cl_speeches WHERE role='member' AND person_id IS NULL").fetchall():
+        said, people = (speaker or "").split(), roll.near(houses.get(chamber), date)
+        for i in range(len(said)):
+            hit = resolve(" ".join(said[i:]), " ".join(said[:i]), people)
+            if hit:
+                n += conn.execute("UPDATE cl_speeches SET person_id=?, party=?, speaker=? WHERE speech_id=?", (
+                    hit[0], roll.party(hit[0], date, hit[3]), speaker if "," in hit[1] else proper(hit[1]), speech_id)).rowcount
+                break
+    return n
+
+
 def speeches(run):
     if not run.dry_run:
+        run.log("  [bcn] {0} stored speech(es) joined to their member".format(join_stored(run.conn, Roll(run.conn))))
         fill_parties(run.conn)
     until = run.until or run.today
     since = run.since if run.until else min(run.since, (datetime.date.fromisoformat(run.today)

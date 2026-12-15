@@ -72,6 +72,11 @@ LABEL_PRESS_YES = "Sí (según la prensa)"
 LABEL_SHEET = {"SI": "Sí (hoja de votación)", "NO": "No (hoja de votación)",
                "ABST": "Abstención (hoja de votación)", "NO_VOTO": "No votó (hoja de votación)"}
 LABEL_BOARD = {"SI": "Sí (tablero de votación)", "NO": "No (tablero de votación)"}
+# A board that could be the next vote's as well (do_senate_boards.doubtful_match,
+# 15 December 2026): what it showed is kept in the label, and the position is one
+# no reader counts as a yes or a no.
+UNCONFIRMED = "SIN_CONFIRMAR"
+LABEL_UNCONFIRMED = {"SI": "Sí (tablero de votación, sin confirmar)", "NO": "No (tablero de votación, sin confirmar)"}
 
 
 def make_client():
@@ -349,6 +354,8 @@ def store_board(conn, acta, key, date, board, today):
     written."""
     rolled = {sa.member_key(n): n for n in acta["opening"] + acta["late"] + acta["final"]}
     sheet_labels = set(LABEL_SHEET.values())
+    from_board = set(LABEL_BOARD.values()) | set(LABEL_UNCONFIRMED.values())
+    unsure = bool(board.get("unconfirmed"))
     n = 0
     for p in board.get("positions") or []:
         mk = sa.member_key(p["name"])
@@ -360,13 +367,21 @@ def store_board(conn, acta, key, date, board, today):
                            (key, senator_key(name))).fetchone()
         if old and old[1] in sheet_labels:
             continue
-        if old and (old[0] == "SI") != (pos == "SI"):
+        if unsure:              # what the acta or the press says by itself stands
+            if not old or old[1] in from_board:
+                conn.execute("INSERT OR REPLACE INTO do_votes (division_key, member_key, name, party, position, "
+                             "label) VALUES (?,?,?,?,?,?)",
+                             (key, senator_key(name), name, None, UNCONFIRMED, LABEL_UNCONFIRMED[pos]))
+                _member(conn, name, date, today)
+                n += 1
+            continue
+        if old and old[0] != UNCONFIRMED and (old[0] == "SI") != (pos == "SI"):
             _gap(conn, today, "vote board {0}: {1} shows {2}, overwriting {3}".format(key, name, pos, old[1]))
         conn.execute("INSERT OR REPLACE INTO do_votes (division_key, member_key, name, party, position, label) "
                      "VALUES (?,?,?,?,?,?)", (key, senator_key(name), name, None, pos, LABEL_BOARD[pos]))
         _member(conn, name, date, today)
         n += 1
-    for name in board.get("no_vote") or []:
+    for name in [] if unsure else board.get("no_vote") or []:
         mk = sa.member_key(name)
         old = conn.execute("SELECT position, label FROM do_votes WHERE division_key=? AND member_key=?",
                            (key, senator_key(rolled.get(mk, name)))).fetchone()
@@ -379,11 +394,12 @@ def store_board(conn, acta, key, date, board, today):
              if k in rolled}
     stray = [m for m, lab in conn.execute("SELECT name, label FROM do_votes WHERE division_key=? "
                                           "AND member_key NOT IN (%s)" % ",".join("?" * len(shown)),
-                                          [key] + sorted(shown)) if lab in LABEL_BOARD.values()]
+                                          [key] + sorted(shown)) if lab in from_board]
     if stray:
         _gap(conn, today, "vote board {0}: {1} row(s) from an earlier reading are not on this vote's board: {2}".format(
             key, len(stray), ", ".join(sorted(stray))))
-    count = conn.execute("SELECT COUNT(*) FROM do_votes WHERE division_key=?", (key,)).fetchone()[0]
+    count = conn.execute("SELECT COUNT(*) FROM do_votes WHERE division_key=? AND position<>?",
+                         (key, UNCONFIRMED)).fetchone()[0]
     conn.execute("UPDATE do_divisions SET positions=? WHERE division_key=?", (count, key))
     return n
 

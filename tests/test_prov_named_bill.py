@@ -42,6 +42,22 @@ class NamedBill(unittest.TestCase):
         for question, want in ON:
             self.assertEqual(nb.ontario(question), want, question[:80])
 
+    def test_a_first_reading_and_a_committee_report_put_to_a_vote(self):
+        """8 August 2018's shape; and the Finance committee's report of 6 May 2010."""
+        self.assertEqual(nb.ontario("On motion by Mme Gélinas, Bill 44, An Act to do one thing. Hon. Mr. Duncan. On motion by "
+                                    "Mr. Caplan, Bill 77, An Act to amend the Public Hospitals Act was introduced and read the "
+                                    "first time on the following division:-"), ("77", "First Reading"))
+        report = ("Your Committee begs to report the following Bill as amended:- Bill 16, An Act to implement 2010 Budget "
+                  "measures. The motion having been put, was carried on the following division:-")
+        self.assertEqual(nb.ontario(report), ("16", "Report Stage"))
+        self.assertIsNone(nb.ontario(report.replace("The motion having", "Mr. X moved the adjournment. The motion having")
+                                     .replace("measures.", "measures. Bill 17, An Act.")))
+
+    def test_a_manitoba_amendment_names_its_bill(self):
+        q = "Mr. SWAN then moved: THAT Bill 16 be amended in Clause 18. And the Question being put on the amendment."
+        self.assertEqual(nb.manitoba(q, "Motion"), ("16", "Report Stage"))
+        self.assertIsNone(nb.manitoba("supporting constitutional challenges to Bill 21 be amended", "Motion"))
+
     def test_manitoba_closes_up_the_printed_spaces_and_needs_one_bill(self):
         self.assertEqual(nb.manitoba_numbers("THAT Bill (No. 1 1) and BILL (No. 62)"), ["11", "62"])
         self.assertEqual(nb.manitoba(MB, "Second Reading"), ("27", "Second Reading"))
