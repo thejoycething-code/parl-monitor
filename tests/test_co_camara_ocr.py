@@ -427,6 +427,31 @@ class DeductionTests(unittest.TestCase):
         self.assertIsNone(cam.settle(reg, self.roster())[0])
 
 
+class SamePeopleTests(unittest.TestCase):
+    def test_one_person_spelled_two_ways_is_merged_without_losing_a_vote(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for name in ("ALJURE MARTINEZ WILLIAM FERNEY", "AUURE MARTINEZ WILLIAM FERNEY",
+                     "GOMEZ LOPEZ GERMAN JOSE", "GOMEZ LOPES GERMAN JOSE"):
+            conn.execute("INSERT INTO co_members (member_key, chamber, name, source) VALUES (?,?,?,?)",
+                         (name_key("camara", name), "camara", name, "gaceta-ocr"))
+        aljure, auure, gomez, gomes = (name_key("camara", n) for n in (
+            "ALJURE MARTINEZ WILLIAM FERNEY", "AUURE MARTINEZ WILLIAM FERNEY",
+            "GOMEZ LOPEZ GERMAN JOSE", "GOMEZ LOPES GERMAN JOSE"))
+        rows = [("d1", aljure, "yes"), ("d2", aljure, "no"), ("d3", auure, "yes"),
+                # two members with near names who vote together are two people
+                ("d1", gomez, "yes"), ("d1", gomes, "no"), ("d2", gomes, "no")]
+        conn.executemany("INSERT INTO co_votes (division_key, member_key, position) VALUES (?,?,?)", rows)
+        same = cam.same_people(conn)
+        self.assertEqual(same, {auure: aljure})
+        self.assertEqual(cam.merge_same_people(conn, same, log=lambda *a: None), 1)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_votes").fetchone()[0], 6)
+        self.assertEqual(conn.execute("SELECT member_key FROM co_votes WHERE division_key='d3'").fetchone()[0],
+                         aljure)
+        ros = cam.Roster([(aljure, "ALJURE MARTINEZ WILLIAM FERNEY"), (auure, "AUURE MARTINEZ WILLIAM FERNEY")],
+                         {}, same=same)
+        self.assertEqual(ros.resolve("AUJURE MARTINEZ WILLIAM FERNEY"), aljure)
+
+
 class GacetaHookTests(unittest.TestCase):
     """tools/co_gaceta.py reads a Cámara acta through this module."""
 
