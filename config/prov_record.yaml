@@ -240,6 +240,19 @@ provinces:
           fourteen, with Wilson (Jeff Wilson, Calgary-Shaw), and the same
           totals (read 10 November 2026).
   "bc":
+    label_aliases:
+      - printed: "S. Hamilton"
+        member: "128"
+        date: 2017-02-16
+        document: https://lims.leg.bc.ca/hdms/file/Debates/40th6th/20170216pm-Hansard-v41n8.htm
+        verified_against: >-
+          The members API holds one Hamilton in the 40th Parliament: id 128,
+          "Wm. Scott Hamilton", Delta North, 2013 to 2017. Read 15 December
+          2026.
+        why: >-
+          Hansard prints him by his second given name, so the initial does not
+          match "Wm. Scott". In this speech he stands "on behalf of the Muslim
+          community in Delta North and my community as a whole".
     other_surnames:
       - member: "13"
         surname: "Herbert"
