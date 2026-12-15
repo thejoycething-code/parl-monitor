@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8940453888,
+  "bytes": 8941223936,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1794995552,
-  "manifest_sha256": "a31c88c02cb4de22111ab4b809037aa64a3ae979d6543e9c7f7e47adbf8d7ded",
+  "gz_total_bytes": 1795145281,
+  "manifest_sha256": "8f984db05427661c4cb8178e2eae527d9912040a96ab7d96bf6407040a84f3cb",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-15T09:56:33Z",
-  "sha256": "ff2aad5d2af00d5919939514049a43d5b4d9192ae63d5c3c134af636b64f4584",
+  "published_utc": "2026-12-15T10:35:25Z",
+  "sha256": "24c38e402490310303deb086bcd2e2c4d634b4bfc3284cc6da30ddc0aeef074b",
   "shards": {
     "ar": {
       "asset": "store-ar-239063b5fd5fd1c4.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "fe2bee192914c658df4469e20bcf8d0f66387d9a86daa12ebae539bea9a5d9ac"
     },
     "core": {
-      "asset": "store-core-ac9d912622bbefdd.db.gz",
+      "asset": "store-core-216aa9fe2c0e44f0.db.gz",
       "bytes": 390696960,
-      "gz_bytes": 68999294,
-      "gz_sha256": "ac9d912622bbefdd765ee2c005572fb1237f24c3520b06ff116a67deaf804e6a",
-      "sha256": "33810a02f18d2f63f3c7593264760e18ff01bba8c393834b4b31e031d5018b86"
+      "gz_bytes": 68999411,
+      "gz_sha256": "216aa9fe2c0e44f0e2f4ac7417d9fc2ae89c0479fba406b9ad0a18b4a082b03a",
+      "sha256": "605ab08f65cf99a6412a5ec81a819d72d747ce7fec081c5682e7bbf2a81a9a6a"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "1df6c979ef61abc741943a2112da4e4f8d1ce787f0f30c0d36914e4da0764b80"
     },
     "runs": {
-      "asset": "store-runs-953322fe97f9d602.db.gz",
+      "asset": "store-runs-0eed044d8d1c5a41.db.gz",
       "bytes": 188416,
-      "gz_bytes": 59066,
-      "gz_sha256": "953322fe97f9d602e906d069adb29101c0f52b40794a2bd8b508d8a759841942",
-      "sha256": "e194a0577f199f579e831c6461a62fe797e29d6579fa75306547524bb4080a52"
+      "gz_bytes": 59105,
+      "gz_sha256": "0eed044d8d1c5a419873f840b60911b04c24151e83daf2880bbd8caefd9a4839",
+      "sha256": "af3a53c842b0aaf96a74765d6d8aad83a54063c43d1e2b2a6c525cd39c629dc9"
     },
     "sk": {
       "asset": "store-sk-c6b9f167b90d2a5e.db.gz",
@@ -306,11 +306,11 @@
       "sha256": "cad8dea0014ae4163da23720a430a47ead6ffa6fdc0f6a9d0fb812840ab06a80"
     },
     "uk": {
-      "asset": "store-uk-dd7f9072246d3335.db.gz",
-      "bytes": 240873472,
-      "gz_bytes": 57046763,
-      "gz_sha256": "dd7f9072246d333595c56022f8c75bd3cbd4380948250ffde304ab3a8eee6e17",
-      "sha256": "c175426c7da8e6bff9a7360caa5cbfe04fcfd28089a3c899d0cbcefc04c0e152"
+      "asset": "store-uk-5d8e717623604b31.db.gz",
+      "bytes": 241590272,
+      "gz_bytes": 57196336,
+      "gz_sha256": "5d8e717623604b31f3555f002bd850fac6216f4ec6535aec43fec52977b4679f",
+      "sha256": "da54eb17f8592ad6e2bce8a5c3d2eb7657bd56bdffb179eaa71b4d9cf8c1590a"
     },
     "un": {
       "asset": "store-un-2abbda702e391eab.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "7c28cd40b3a2d7ca6746603a95ce10fab69a3b39a8c99476daf6a8264a567c85",
+  "store_sha": "9cc3328b5b83a1789f09c3742af63547d99ee1fe9dcf19a42d49fe1edf8d3875",
   "tables": {
-    "_delta_applied": 1322,
+    "_delta_applied": 1323,
     "ad_spend": 1569,
     "amendment_text": 124281,
     "amendment_text_tries": 9908,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 69113,
+    "gaps": 69115,
     "gov_departments": 27,
     "gov_doc_runs": 862,
     "gov_doc_text_reads": 5084,
@@ -1007,7 +1007,7 @@
     "uk_bills_history": 76,
     "uk_civic_runs": 29,
     "uk_committee_pubs_history": 142,
-    "uk_court_rulings": 10376,
+    "uk_court_rulings": 11755,
     "uk_petition_counts": 2634,
     "uk_petitions": 1193,
     "uk_sis": 80,
