@@ -69,6 +69,23 @@ class ArchivedHansard(unittest.TestCase):
                                            "date='2020-03-17'").fetchone()[:], ("ok", day["url"]))
 
 
+class WebArchiveEdition(unittest.TestCase):
+    MHT = (b'MIME-Version: 1.0\r\nContent-Type: multipart/related; boundary="B"\r\n\r\n--B\r\n'
+           b'Content-Transfer-Encoding: quoted-printable\r\nContent-Type: text/html; charset="us-ascii"\r\n\r\n'
+           b'<html><head><p>not this</p></head><body lang=3DEN-CA><p class=3DMsoNormal><b>Speaker:</b> Order.</p>\r\n'
+           b'<p class=3DMsoNormal><b>Hon. Mr.=\r\n Nixon:&#8195;</b> I rise to pay\r\ntribute.</p>'
+           b'<p class=3DMsoNormal><i>The House adjourned at </i><i>5:27 p.m.</i></p></body></html>\r\n--B--\r\n')
+
+    def test_a_paragraph_is_a_line_and_the_day_is_read_from_it(self):
+        self.assertEqual(yh.mht_text(self.MHT).splitlines(),
+                         ["Speaker: Order.", "Hon. Mr. Nixon: I rise to pay tribute.", "The House adjourned at 5:27 p.m."])
+        ctx = mock.Mock(dry_run=True)
+        ctx.bytes.return_value = self.MHT
+        turns, problems = yh.read_day(ctx, {"url": "u", "key": "k", "date": "2013-04-18"})
+        self.assertEqual((turns[-1]["label"], turns[-1]["paras"], problems),
+                         ("Hon. Mr. Nixon", ["I rise to pay tribute."], []))
+
+
 class MisnamedFiles(unittest.TestCase):
     def row(self, date, name):
         return ('<time datetime="%sT12:00:00Z">x</time> </td> <td>Hansard - <a href="/h/hansard/%s.mht">MHT</a> | '
