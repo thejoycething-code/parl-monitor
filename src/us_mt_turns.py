@@ -51,6 +51,8 @@ def call_at(words, i):
     prev, raw = _w(words, i - 1), _raw(words, i - 1)[-1:]
     doubtful = raw == "," and prev != "pleasure" or raw not in tuple(".?!,") and prev in NOT_CALLED
     got = None if doubtful and prev in NEVER_CALLED else _named(words, i)
+    if got and doubtful and prev in PRESIDING and _raw(words, got[0] - 1)[-1:] == ",":
+        return None                     # "Madam Chair, Representative Ortiz, thank you for your changes": spoken to
     return got if got and (not doubtful or _w(words, got[0]) in ("thank", "thanks")) else None
 
 
@@ -174,7 +176,7 @@ def turns(words, name, roster):
     rivals = [r for r in roster if surname(r) != sur]
     found, clear, ms = [], False, marks(words)
     for n, (i, start, heard, kind) in enumerate(ms):
-        if kind != "call":
+        if kind != "call" or "from" in heard:       # "the senator from Brooke" is a county, not Senator Brooks
             continue
         mine = _near(heard, who)
         best = max([_near(heard, r) for r in rivals] or [0])

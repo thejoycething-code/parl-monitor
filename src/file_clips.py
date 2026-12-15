@@ -300,14 +300,16 @@ def us_chamber(text):
     """The US state or territorial chamber a message names with a legislative word ("Michigan House", "Georgia
     State Senate", "Guam Legislature") -> 'us-mi-house', 'us-ga-sen', 'us-gu', or None."""
     t = text or ""
-    if not re.search(US_CUE, t, re.I) and not re.search(r"\bmontana\b.*\b(?:sub)?committee\b", t, re.I | re.S):
+    cue = re.search(US_CUE, t, re.I)
+    if not cue and not re.search(r"\b(?:sub)?committee\b", t, re.I):
         return None
     for code, pattern in US_STATES:
         if code == "va" and re.search(r"west virginia", t, re.I):
             continue
         if code == "wa" and re.search(r"washington,? d\.?c|district of columbia", t, re.I):
             continue
-        if re.search(r"\b(?:%s)\b" % pattern, t, re.I):
+        # "the Maine Judiciary committee": a joint committee's state, named just before it
+        if re.search(r"\b(?:%s)\b" % pattern if cue else r"\bthe (?:%s)\b[^.]{0,120}\b(?:sub)?committee\b" % pattern, t, re.I):
             if code in US_ONE_HOUSE:
                 return "us-" + code
             if re.search(r"\bsenad|\bsenate|\bsenator|\bsen\.", t, re.I):
@@ -2144,6 +2146,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     from src import clip_describe as cd
     from src import es_youtube as yt
     from src import heard
+    from src import us_committees as uc
     from src import us_floor_video as uv
     from src import us_places as up
     text = tag.get("text") or ""
@@ -2160,17 +2163,23 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     first, last = cd.when(text, today)
     if first != last:
         raise ValueError("Which day? Give the floor session's date (\"clip %s in the %s on 5 May\")." % (name, house))
-    if cc == "us-nc-house" and get is None and (today - last).days <= 21:     # its YouTube keeps the last few, in picture
+    if cc == "us-nc-house" and get is None and not uc.asked(text) and (today - last).days <= 21:     # its YouTube keeps the last few, in picture
         try:
             return es_yt_floor(tag, conn, today=today, src=src)
         except heard.Queued:
             raise
         except ValueError:
             pass
-    committee = ""                  # Montana's archive has its committees too, under one API
+    committee = ""                  # most of these archives have the committees too
+    room = mod is uv and cc not in uv.MT_FLOOR and uc.asked(text)
+    if room and not uc.covers(cc):
+        raise ValueError("I can only clip the floor of the %s by name, not its committees. Send the video's link and the "
+                         "times, or attach the file." % house)
     try:
         if mod is uv and cc in uv.MT_FLOOR:
             committee, code, parts = uv.mt_sitting(cc, last, text.replace(name, " "), **({"call": get} if get else {}))
+        elif room:
+            committee, code, parts = uc.sitting(cc, last, text.replace(name, " "), get or uv._get)
         else:
             parts = mod.sitting(cc, last, get=get or mod._get)
     except OSError as e:
@@ -2183,7 +2192,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         if not parts:
             raise ValueError("Montana's video archive has no recording of the %s on %s." % (
                 committee, last.strftime("%-d %B")))
-        house = "Montana " + committee
+        house = committee if room else "Montana " + committee
     if not parts:
         raise ValueError("The %s has no floor session on %s in its video archive." % (house, last.strftime("%-d %B")))
     label = "the %s's %s of %s" % (house, "sitting" if mod is av else "meeting" if committee else "floor session",
@@ -2208,7 +2217,23 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         heard_all.append((n, url, [(t + (hour - 1) * 3600, w) for t, w in words] if hour else words))
     if queued:
         raise queued
-    if mod is uv and cc in up.HOUSES:       # the chair calls members by place ("Lady from Jackson")
+    montana = mod is uv and (cc in uv.MT_FLOOR or room)      # read against a roster, as Montana's are
+    party, note = "", ""
+    if montana:                             # called by name; a sponsor's answer is called by nobody
+        from src import us_mt_turns as mt
+        call = get or uv._mt_call
+        roster = uc.members(conn, cc) if room else uv.mt_members(last, call)
+        turns, others, heard_as = [], [], {}
+        for n, url, words in heard_all:
+            mine, who, others = mt.turns(words, name, [m["name"] for m in roster])
+            turns += [(n, url, words, t[:2]) for t in mine]
+            heard_as.update({(n,) + t[:2]: t[2] for t in mine})
+            name = who
+        party = next((PARTY_US.get(m["party"], m["party"]) for m in roster if m["name"] == name), "")
+    if room and not turns and cc in up.HOUSES:       # West Virginia's chairs say "the Senator from Greenbrier" in committee too
+        montana, note = False, ""
+    by_place = mod is uv and cc in up.HOUSES and not montana
+    if by_place:                            # the chair calls members by place ("Lady from Jackson")
         member = up.find(up.members(cc, last), name)
         if not member:
             raise ValueError("I couldn't find %s among the members of the %s on %s. Give their full name." % (
@@ -2225,19 +2250,6 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
                                  house, "gives surnames" if cc == "us-nc-house" else "calls members by place", name, "; ".join(
                                  "%s%s to %s" % ("part %d, " % (n + 1) if len(parts) > 1 else "", at(a), at(b))
                                  for n, (a, b) in perhaps[:12])))
-    montana = mod is uv and cc in uv.MT_FLOOR
-    party, note = "", ""
-    if montana:                             # called by name; a sponsor's answer is called by nobody
-        from src import us_mt_turns as mt
-        call = get or uv._mt_call
-        roster = uv.mt_members(last, call)
-        turns, others, heard_as = [], [], {}
-        for n, url, words in heard_all:
-            mine, who, others = mt.turns(words, name, [m["name"] for m in roster])
-            turns += [(n, url, words, t[:2]) for t in mine]
-            heard_as.update({(n,) + t[:2]: t[2] for t in mine})
-            name = who
-        party = next((PARTY_US.get(m["party"], m["party"]) for m in roster if m["name"] == name), "")
     county = ""                             # "Keith Bell of Kaufman": the Texas House's own way to tell two Bells apart
     if mod is uv and cc == "us-tx-house":
         m = re.search(re.escape(name) + r" of ([A-Z][\w ]+?) (?:in|from) the\b", text)
@@ -2245,7 +2257,9 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     marker = yt.mark_facolta if mod is av else getattr(mod, "marker", lambda _cc: None)(cc)
     if given:
         turns = [(given[0], parts[given[0]][0], [], given[1:])]
-    elif not (mod is uv and cc in up.HOUSES) and not montana:
+    elif montana or by_place:
+        pass
+    else:
         turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
     if mod is uv and cc == "us-tx-house" and not given:
         places = [uv.txh_place(words, name, t[0]) for _n, _u, words, t in turns]

@@ -412,11 +412,12 @@ def ct_sitting(cc, day, get, hops=8, around=14):
 def ri_shows(page, cc, day):
     """[(show id, title)] of the chamber's floor sessions on the day in the show list Capitol TV's home page
     carries ({"showId": "12318", "title": "Rhode Island Senate: 6-9-2026", ...}; its tiles show only some)."""
-    want = "%s: %d-%d-%d" % (RI_FLOOR[cc], day.month, day.day, day.year)
+    # typed by hand: "House of Representative: 5-12-2026", "House Of Representatives:" (seen 15 December 2026)
+    want = r"%ss?:\s*%d-%d-%d" % (re.escape(RI_FLOOR[cc].rstrip("s")), day.month, day.day, day.year)
     out = []
     for sid, title in re.findall(r'"showId":"(\d+)","title":"((?:[^"\\]|\\.)*)"', page):
         title = html.unescape(title).strip()
-        if re.match(re.escape(want) + r"(?:\b|$)", title) and (sid, title) not in out:
+        if re.match(want + r"(?:\b|$)", title, re.I) and (sid, title) not in out:
             out.append((sid, title))
     return sorted(out, key=lambda r: int(r[0]))
 
