@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 1098090309,
+      "bytes": 1126051506,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6718,6 +6718,7 @@
         "bo-questions",
         "bo-rollcalls",
         "ca-committee-reports",
+        "ca-senate-committees",
         "ca-senate-journals",
         "esr-chamber",
         "esr-questions",
@@ -6726,6 +6727,7 @@
         "hr-pq-answers",
         "hr-questions",
         "hr-transcripts",
+        "hu-wapi",
         "it-agenda",
         "it-chamber",
         "it-courts",
@@ -6768,11 +6770,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 21464,
-      "parts": 12,
+      "files": 24979,
+      "parts": 14,
       "published_by": "local",
-      "published_utc": "2026-12-15T07:37:59Z",
-      "sha256": "de88b33d5bade95fdb6d2a5b40bc9ffea75c9d2b9d82dd2fdd7d03fbf3900367"
+      "published_utc": "2026-12-15T07:52:47Z",
+      "sha256": "e9bd81d2e1ab9845b0a26c37044cb880c37610332ae918e24e986cce9ec74e28"
     },
     "captions": {
       "bytes": 2035476,
