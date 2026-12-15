@@ -14,7 +14,8 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- prostitution and trafficking (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-13; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
@@ -25,6 +26,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 Recorded positions (16): “AUSENTE” 6, “AFIRMATIVO” 5, “NEGATIVO” 5.
 By area (every vote): sex-based rights: “AFIRMATIVO” 3, “AUSENTE” 1; parental rights and education: “AUSENTE” 1; free speech and civil liberties: “AUSENTE” 1; surrogacy and embryology: “NEGATIVO” 4; prostitution and trafficking: “AUSENTE” 3, “AFIRMATIVO” 2, “NEGATIVO” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -39,8 +41,8 @@ Every vote:
 | 23 Nov 2016 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Expediente 5789-D-2016 Orden del Día 887 - Votación en General y Particular. Código Penal. Modificación sobre Abuso Sexual.](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_10_R21.pdf) | prostitution and trafficking, tier 2 |
 | 8 Oct 2015 | AUSENTE | Ucr (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |
 | 26 Aug 2015 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Día nacional de la lucha contra la violencia de género en los medios de comunicación, el 11 de Marzo de cada año. Institución.](https://votaciones.hcdn.gob.ar/pdf/acta/22) | sex-based rights, tier 2 |
-| 19 Nov 2014 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) | sex-based rights, tier 1 |
-| 13 Nov 2014 | NEGATIVO | Ucr (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) | prostitution and trafficking, tier 1 |
+| 19 Nov 2014 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) · their vote meant: a Yes vote approved amending the Employment Contract Act so that it uses non-sexist language (read by the free session judge) | sex-based rights, tier 1 |
+| 13 Nov 2014 | NEGATIVO | Ucr (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote opposed banning advertising and messages in any media that promote sexual services or trafficking for sexual exploitation (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 12 Nov 2014 | NEGATIVO | Ucr (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/70) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | NEGATIVO | Ucr (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/69) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | NEGATIVO | Ucr (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/68) | surrogacy and embryology, tier 1 |

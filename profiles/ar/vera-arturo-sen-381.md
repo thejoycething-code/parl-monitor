@@ -1,0 +1,58 @@
+# VERA, ARTURO
+
+Argentina, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
+
+- **Party:** UCR - UNIÓN CÍVICA RADICAL; latest seen in the member list
+- **Constituency or region:** ENTRE RÍOS
+- **Status:** not on the source's current list
+- **Source id:** `sen/381`
+
+## Length of service
+
+- Not in the service source read (ar-roster, 12 December 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UCR - UNIÓN CÍVICA RADICAL (first 14 April 2010, last 4 December 2013).
+
+## Votes on our ground (26)
+
+Recorded positions (26): “AUSENTE” 17, “AFIRMATIVO” 8, “NEGATIVO” 1.
+By area (every vote): assisted dying: “AUSENTE” 2; sex-based rights: “AUSENTE” 3; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 2, “AUSENTE” 1; marriage and family: “AFIRMATIVO” 2, “NEGATIVO” 1; surrogacy and embryology: “AUSENTE” 7; prostitution and trafficking: “AFIRMATIVO” 6, “AUSENTE” 4; organ donation: “AUSENTE” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 13 Nov 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION MODIFICANDO EL ART. 73 DE LA LEY 20.744 -CONTRATO DE TRABAJO- SOBRE LA LIBERTAD DE EXPRESION DEL TRABAJADOR EN…](https://www.senado.gob.ar/votaciones/detalleActa/722) | free speech and civil liberties, tier 1 |
+| 13 Nov 2013 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [HIGONET Y VERNA: PROYECTO DE LEY INCORPORANDO AL CODIGO PENAL EL DELITO DE LA PRACTICA DEL GROOMING, REFERENTE A LA UTILIZACION DE MEDIOS E…](https://www.senado.gob.ar/votaciones/detalleActa/711) · their vote meant: to approve the text “HIGONET Y VERNA: PROYECTO DE LEY INCORPORANDO AL CODIGO PENAL EL DELITO DE LA PRACTICA…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
+| 12 Sep 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA LAS PERSONAS QUE UTILICEN LOS SERVI…](https://www.senado.gob.ar/votaciones/detalleActa/728) | prostitution and trafficking, tier 1 |
+| 12 Sep 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA LAS PERSONAS QUE UTILICEN LOS SERVI…](https://www.senado.gob.ar/votaciones/detalleActa/727) | prostitution and trafficking, tier 1 |
+| 12 Sep 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [MORANDINI: PROYECTO DE LEY ESTABLECIENDO LA DIFUSION Y PUBLICIDAD DE LA LINEA TELEFONICA GRATUITA CON ALCANCE NACIONAL "144", PARA LA ATENC…](https://www.senado.gob.ar/votaciones/detalleActa/705) | sex-based rights, tier 2 |
+| 3 Jul 2013 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION DE PROMOCION Y CONCIENTIZACION PUBLICA DE LA LACTANCIA MATERNA.](https://www.senado.gob.ar/votaciones/detalleActa/646) | marriage and family, tier 2 |
+| 24 Apr 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/634) | surrogacy and embryology, tier 1 |
+| 24 Apr 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/633) | surrogacy and embryology, tier 1 |
+| 24 Apr 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/632) | surrogacy and embryology, tier 1 |
+| 24 Apr 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/631) | surrogacy and embryology, tier 1 |
+| 24 Apr 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/630) | surrogacy and embryology, tier 1 |
+| 24 Apr 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/629) | surrogacy and embryology, tier 1 |
+| 24 Apr 2013 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/628) | surrogacy and embryology, tier 1 |
+| 28 Nov 2012 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Temas Varios Expedientes (; on: PROYECTO DE LEY EN REVISION OTORGANDO AUTORIZACION A LA SRA. PRESIDENTA DE LA NACION PARA AUSENTARSE DEL PA…](https://www.senado.gob.ar/votaciones/detalleActa/890) · bill's areas | organ donation |
+| 14 Nov 2012 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [PROYECTO DE LEY EN REVISION MODIFICANDO LA LEY 24.660 ( DE EJECUCION DE LA PENA PRIVATIVA DE LA LIBERTAD), ESTABLECIENDO UN REGIMEN COMPLEM…](https://www.senado.gob.ar/votaciones/detalleActa/829) | prostitution and trafficking, tier 2 |
+| 3 Oct 2012 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Temas Varios O.D. (; on: PROYECTO DE LEY EN REVISION: MODIFICANDO EL ART. 80 DE CODIGO PENAL RESPECTO DEL HOMICIDIO AGRAVADO.](https://www.senado.gob.ar/votaciones/detalleActa/854) · bill's areas | sex-based rights, prostitution and trafficking |
+| 4 Jul 2012 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Temas Varios Expedientes (; on: FELLNER: PROYECTO DE LEY ESTABLECIENDO LA IMPLEMENTACION DE SERVICIOS DE CUIDADOS PALIATIVOS PARA LA ATENCI…](https://www.senado.gob.ar/votaciones/detalleActa/787) · bill's areas | assisted dying |
+| 4 Jul 2012 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Temas Varios Expedientes (; on: FELLNER: PROYECTO DE LEY ESTABLECIENDO LA IMPLEMENTACION DE SERVICIOS DE CUIDADOS PALIATIVOS PARA LA ATENCI…](https://www.senado.gob.ar/votaciones/detalleActa/786) · bill's areas | assisted dying |
+| 9 May 2012 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Temas Varios O.D.; on: PROYECTO DE LEY EN REVISION DE DERECHO A LA IDENTIDAD DE GENERO.](https://www.senado.gob.ar/votaciones/detalleActa/779) · bill's areas | sex-based rights |
+| 14 Mar 2012 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Temas Varios Expedientes (; on: ESCUDERO: PROYECTO DE LEY MODIFICANDO EL ARTICULO 132 DEL CODIGO PENAL, EXCLUYENDO LA FIGURA DEL AVENIMIENTO](https://www.senado.gob.ar/votaciones/detalleActa/757) · bill's areas | prostitution and trafficking |
+
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

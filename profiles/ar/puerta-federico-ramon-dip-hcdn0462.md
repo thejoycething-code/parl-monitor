@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Peronismo Federal (first 18 March 2010, last 1 December 2011); Frente Peronista (first 14 December 2011, last 28 November 2013).
+- Recorded at votes in the store: Justicialista (first 24 February 2000, last 28 November 2001); Peronismo Federal (first 18 March 2010, last 1 December 2011); Frente Peronista (first 14 December 2011, last 28 November 2013).
 
 ## Votes on our ground (16)
 

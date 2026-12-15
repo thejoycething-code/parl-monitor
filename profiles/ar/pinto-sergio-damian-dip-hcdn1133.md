@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Unión Cívica Radical (first 18 March 2010, last 1 December 2011).
+- Recorded at votes in the store: Consenso Federal (first 25 November 2009, last 25 November 2009); Unión Cívica Radical (first 25 November 2009, last 1 December 2011).
 
 ## Votes on our ground (7)
 

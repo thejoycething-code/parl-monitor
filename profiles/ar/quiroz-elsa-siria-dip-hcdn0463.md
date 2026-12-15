@@ -18,13 +18,13 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Coalición Cívica (first 18 March 2010, last 1 December 2011).
+- Recorded at votes in the store: FREPASO (first 24 February 2000, last 12 December 2000); A.R.I (first 3 May 2001, last 4 December 2007); Coalición Cívica - ARI - GEN - UPT (first 26 December 2007, last 25 November 2009); Coalición Cívica (first 18 March 2010, last 1 December 2011).
 
-## Votes on our ground (7)
+## Votes on our ground (18)
 
-Recorded positions (7): “AFIRMATIVO” 5, “ABSTENCION” 2.
-By area (every vote): assisted dying: “ABSTENCION” 1; sex-based rights: “AFIRMATIVO” 4; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “ABSTENCION” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+Recorded positions (18): “AFIRMATIVO” 9, “AUSENTE” 6, “ABSTENCION” 2, “NEGATIVO” 1.
+By area (every vote): abortion: “AFIRMATIVO” 1, “AUSENTE” 1; assisted dying: “ABSTENCION” 1; sex-based rights: “AFIRMATIVO” 4, “AUSENTE” 1; parental rights and education: “AUSENTE” 2, “AFIRMATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 2; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “ABSTENCION” 1; prostitution and trafficking: “AUSENTE” 2, “NEGATIVO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 
 Every vote:
 
@@ -37,6 +37,17 @@ Every vote:
 | 30 Nov 2011 | AFIRMATIVO | Coalición Cívica (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_04_R10.pdf) | sex-based rights, tier 1 |
 | 7 Sep 2011 | AFIRMATIVO | Coalición Cívica (at the vote) | [Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer, aprobada por la Asamblea General de la Organiz…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE06_02_R08.pdf) | sex-based rights, tier 2 |
 | 5 May 2010 | AFIRMATIVO | Coalición Cívica (at the vote) | [Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio.](https://votaciones.hcdn.gob.ar/proxy/pdf/2010/128OE04_01_R07.pdf) | marriage and family, tier 2 |
+| 11 Mar 2009 | AUSENTE | Coalición Cívica - ARI - GEN - UPT (at the vote) | [Registro Nacional de condenados por delitos contra la integridad sexual.](https://votaciones.hcdn.gob.ar/votacion/2030) | prostitution and trafficking, tier 2 |
+| 11 Mar 2009 | AUSENTE | Coalición Cívica - ARI - GEN - UPT (at the vote) | [Proyecto de Ley por el cual se crea un régimen de protección integral para prevenir, sancionar y erradicar la violencia contra las mujeres…](https://votaciones.hcdn.gob.ar/votacion/2022) | sex-based rights, tier 2 |
+| 17 Dec 2008 | AUSENTE | Coalición Cívica - ARI - GEN - UPT (at the vote) | [Exp. 146-S-07 - Orden del Día 1529 - Derechos del Paciente, historia clínica y consentimiento informado. Implementación. Votación en Genera…](https://votaciones.hcdn.gob.ar/votacion/2132) | parental rights and education, tier 2 |
+| 20 Aug 2008 | AUSENTE | Coalición Cívica - ARI - GEN - UPT (at the vote) | [Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41 ter, sobre el delito de trata de personas.Votació…](https://votaciones.hcdn.gob.ar/votacion/2094) | prostitution and trafficking, tier 1 |
+| 9 Apr 2008 | NEGATIVO | Coalición Cívica - ARI - GEN - UPT (at the vote) | [Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y sanción de la trata de personas y asistencia a sus vícti…](https://votaciones.hcdn.gob.ar/votacion/2139) · their vote meant: against that change to the order of business (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 28 Mar 2007 | AFIRMATIVO | A.R.I (at the vote) | [Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del artículo 264 bis sobre Patria Potestad.](https://votaciones.hcdn.gob.ar/votacion/2362) · their vote meant: to change the order of business to take the text “Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 6 Dec 2006 | AFIRMATIVO | A.R.I (at the vote) | [Exp. 5130-D-05 y otros. - O. D. 1811 - Votación en General.Orden del Día 1811. De Ley. Ley Nacional 25.326 de protección de datos personale…](https://votaciones.hcdn.gob.ar/votacion/2733) | free speech and civil liberties, tier 2 |
+| 6 Dec 2006 | AUSENTE | A.R.I (at the vote) | [Exp. 418-D-06 y otro - Sol. Inclusión Trat. sobre Tablas .Orden del Día 1601. De Ley. Servicios de salud sexual y reproductiva y anti conce…](https://votaciones.hcdn.gob.ar/proxy/pdf/2006/124PT01_01_R49.pdf) | abortion, tier 2 |
+| 11 Oct 2006 | AFIRMATIVO | A.R.I (at the vote) | [Exp. 5864-D-06 - Orden del Día 1227 - Votación en General.De Ley. Código Penal. Modificación, sobre delitos informáticos.](https://votaciones.hcdn.gob.ar/votacion/2534) | free speech and civil liberties, tier 2 |
+| 16 Aug 2006 | AUSENTE | A.R.I (at the vote) | [Exp. 2210-D-05 y otros - Ord. del Día 713 - Vot. en General.Programa Nacional de Educación Sexual Integral. Creación](https://votaciones.hcdn.gob.ar/votacion/2587) | parental rights and education, tier 1 |
+| 28 Jun 2006 | AFIRMATIVO | A.R.I (at the vote) | [abortiva.](https://votaciones.hcdn.gob.ar/votacion/2636) | abortion, tier 1 |
 
 ## Notes
 

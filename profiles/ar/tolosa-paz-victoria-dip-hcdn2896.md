@@ -14,7 +14,12 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- assisted dying (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Frente De Todos (first 16 December 2021, last 16 September 2022).
 
 ## Votes on our ground (10)
 

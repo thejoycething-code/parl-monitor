@@ -3,6 +3,18 @@
  "history": [
   {
    "actas_listed": 0,
+   "date": "2026-12-15",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "on votaciones (not asked)",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 3,
+   "run_at": "2026-12-15T02:26Z",
+   "verdict": "actas-on-votaciones"
+  },
+  {
+   "actas_listed": 0,
    "date": "2026-12-12",
    "divisions_stored": 0,
    "formats": {},
@@ -138,14 +150,14 @@
   "actas_listed": 0,
   "agenda": {
    "ahead": 4,
-   "details_read": 4,
+   "details_read": 0,
    "meetings": 4,
    "status": "ok",
    "url": "https://www.hcdn.gob.ar/comisiones/agenda/",
    "with_subject": 4
   },
   "candidates": [],
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "divisions_stored": 0,
   "doc_hosts": {},
   "documents": [],
@@ -160,29 +172,13 @@
   "newest_date": null,
   "positions_stored": 0,
   "reader": "built blind on 21 October 2026 from hand-written fixtures; unmeasured until a run stores an acta",
-  "requests": 7,
+  "requests": 3,
   "robots": {
    "www.hcdn.gob.ar": {
     "asked": [
      {
       "allowed": true,
       "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
-     },
-     {
-      "allowed": true,
-      "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1427&prosecretaria=comisiones"
-     },
-     {
-      "allowed": true,
-      "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1425&prosecretaria=comisiones"
-     },
-     {
-      "allowed": true,
-      "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1424&prosecretaria=comisiones"
-     },
-     {
-      "allowed": true,
-      "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1426&prosecretaria=comisiones"
      },
      {
       "allowed": true,
@@ -197,7 +193,7 @@
     "disallows_for_us": []
    }
   },
-  "run_at": "2026-12-12T19:00Z",
+  "run_at": "2026-12-15T02:26Z",
   "sesiones_links": [
    {
     "label": "Diario de Sesiones (Versiones Taquigráficas)",

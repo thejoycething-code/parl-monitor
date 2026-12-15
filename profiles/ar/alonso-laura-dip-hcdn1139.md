@@ -14,7 +14,8 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-27; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
@@ -25,6 +26,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 Recorded positions (29): “AFIRMATIVO” 17, “AUSENTE” 12.
 By area (every vote): abortion: “AFIRMATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 6, “AUSENTE” 3; free speech and civil liberties: “AUSENTE” 1; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 4, “AUSENTE” 4; prostitution and trafficking: “AFIRMATIVO” 4, “AUSENTE” 3; organ donation: “AFIRMATIVO” 1, “AUSENTE” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 7, against it 3.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -32,7 +34,7 @@ The latest 20:
 |---|---|---|---|---|
 | 24 Apr 2019 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |
-| 4 Jul 2018 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -…](https://votaciones.hcdn.gob.ar/136OE08_12_R10.pdf) · their vote meant: to approve the text “Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193…” in general (its broad terms, before the articles) (by rule, from the vote's wording and the bill) | surrogacy and embryology, organ donation, tier 1 |
+| 4 Jul 2018 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -…](https://votaciones.hcdn.gob.ar/136OE08_12_R10.pdf) · their vote meant: a Yes vote approved, in general, the bill amending the organ transplant law on stem cell collection and storage and the functions of INCUCAI (read by the free session judge) | surrogacy and embryology, organ donation, tier 1 |
 | 14 Jun 2018 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente 230-D-2018 y otros. Orden del Día 155.](https://votaciones.hcdn.gob.ar/3805.pdf) · their vote meant: to change the order of business to take the text “Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente 230-D-2018…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 8 Oct 2015 | AUSENTE | Union Pro (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |
 | 26 Aug 2015 | AUSENTE | Union Pro (as listed, not at the vote) | [Día nacional de la lucha contra la violencia de género en los medios de comunicación, el 11 de Marzo de cada año. Institución.](https://votaciones.hcdn.gob.ar/pdf/acta/22) | sex-based rights, tier 2 |
@@ -48,7 +50,7 @@ The latest 20:
 | 5 Jun 2013 | AFIRMATIVO | Union Pro (as listed, not at the vote) | [Técnicas de reproducción humana asistida. Aceptación de las modificaciones introducidas por el Honorable Senado.](https://votaciones.hcdn.gob.ar/pdf/acta/231) | surrogacy and embryology, tier 2 |
 | 13 Mar 2013 | AUSENTE | Union Pro (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) | organ donation, tier 1 |
 | 28 Nov 2012 | AFIRMATIVO | Union Pro (as listed, not at the vote) | [Ley 24.660, sobre reincidencia y re inserción al medio social de condenados por delitos contra la integridad sexual. aceptación de las modi…](https://votaciones.hcdn.gob.ar/pdf/acta/290) | prostitution and trafficking, tier 2 |
-| 14 Nov 2012 | AFIRMATIVO | Union Pro (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) | prostitution and trafficking, tier 1 |
+| 14 Nov 2012 | AFIRMATIVO | Union Pro (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) · their vote meant: a Yes vote approved informational and preventive measures on the prohibition and consequences of child and adolescent sexual exploitation and human trafficking in Argentina (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 27 Jun 2012 | AUSENTE | Union Pro (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) | free speech and civil liberties, tier 1 |
 
 9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

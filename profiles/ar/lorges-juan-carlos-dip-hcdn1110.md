@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente para la Victoria - PJ (first 18 March 2010, last 1 December 2011).
+- Recorded at votes in the store: Frente para la Victoria - PJ (first 20 May 2009, last 1 December 2011).
 
 ## Votes on our ground (7)
 

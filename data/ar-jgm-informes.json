@@ -2,6 +2,13 @@
  "about": "The Jefe de Gabinete's Informes read from the Camara de Diputados' copies by the scheduled Argentina weekly on the Mac Mini (tools/ar_jgm_informes.py; AR4). Built blind on 13 November 2026.",
  "history": [
   {
+   "date": "2026-12-15",
+   "index_status": "read",
+   "links": 145,
+   "newest": 145,
+   "requests": 3
+  },
+  {
    "date": "2026-12-12",
    "index_status": "read",
    "links": 145,
@@ -45,7 +52,7 @@
   }
  ],
  "latest": {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "gaps": [],
   "index_status": "read",
   "index_url": "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html",
@@ -53,38 +60,64 @@
   "newest": 145,
   "read": [
    {
-    "answered": 2148,
+    "answered": 926,
     "blocs": [],
-    "bytes": 27303593,
-    "chars": 4824273,
-    "date": "2025-03-07",
-    "number": 145,
-    "on_ground": 152,
-    "questions": 2297,
+    "bytes": 17360597,
+    "chars": 2457966,
+    "date": "2023-11-27",
+    "number": 143,
+    "on_ground": 59,
+    "questions": 956,
     "reader": "jgm-1",
-    "sample": "República Argentina - Poder Ejecutivo Nacional Año de la Grandeza Argentina Nota Número: Referencia: Informe N° 145 - HCDN Art. 101 de la Constitución Nacional A: AL SEÑOR PRESIDENTE DE LA HCDN (Dr. Martín MENEM), Con Copia A: De mi mayor consideración: SEÑOR PRESIDENTE En cumplimiento del artículo 101 de la Constitución Nacional, elevo a la HONORABLE CÁMARA DE DIPUTADOS DE LA NACIÓN el INFORME N° 145 del JEFE DE GABINETE DE MINISTROS DE LA NACIÓN. Sin otro particular saluda atte. Digitally signed by GESTION DOCUMENTAL EL",
-    "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/INFORME145JGM.pdf"
+    "sample": "INDICE ABAD, MAXIMI L IANO ALVAREZ RIVE R O, CÁRMEN ANDRADA , GUILLERMO EDUARDO BENSUSÁN, DANIEL PABLO BLANCO, PABLO DANIEL CORA, STEFANÍA CREXELL, CARMEN LUCILA DE ANGELI, ALFREDO LUIS DE PEDRO, EDUARDO ENRIQUE DI TULLIO, JULIANA DURÉ, MARÍA EUGENIA FAMA, FLAVIO SERGIO FERNÁNDEZ SAGASTI, ANABEL GADANO, NATALIA ELENA GALARETTO, EDUARDO HORACIO GARCÍA LARRABURU, SILVINA MARCELA GIMÉNEZ, NORA DEL VALLE GIMÉNEZ NAVARRO, MARÍA CELESTE GONZÁLEZ, MARÍA TERESA MARGARITA HUALA, M A RÍA VICTORIA JUEZ, LUIS ALFREDO JURI, MARIANA KIRCHNER, ALICIA MAR G ARITA ANTONIA LEAVY, SERGIO NAPOLEÓN LEDESMA ABDAL",
+    "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/informe_143.pdf"
    },
    {
-    "answered": 1336,
+    "answered": 2150,
     "blocs": [
-     "debe provenir de áreas no deforestadas con posterioridad al"
+     "exportador con cerca de US$ 9.000 millones en el 2 024, luego del complejo"
     ],
-    "bytes": 19756584,
-    "chars": 3003672,
-    "date": "2025-07-31",
-    "number": 144,
-    "on_ground": 102,
-    "questions": 1395,
+    "bytes": 16762438,
+    "chars": 3883768,
+    "date": "2024-09-15",
+    "number": 142,
+    "on_ground": 118,
+    "questions": 2356,
     "reader": "jgm-1",
-    "sample": "INDICE COALICIÓN CÍVICA DEFENDAMOS SANTA FE DEMOCRACIA PAR A SIEMPRE ENCUENTRO F EDERAL IZQUIERDA SOCIA L ISTA FIT-UNIDAD LIGA DEL INTERIO R ELI MID - MOVIMIENTO DE INTEGRACIÓN Y DESARROLLO MOVIMIENTO POPULA R NEUQUINO PRO PTS - F RENTE DE IZQ Y DE LOS TRABAJADORES UNIDAD REPUBLI C ANOS UNIDOS UNIÓN CÍVICA RADICAL UNIÓN POR LA PAT R IA COALICIÓN CÍVICA PREGUNTA N° 1 Fondo Nacional de Tecnología – INTA Indique el destino específico del acumulado del Fondo Nacional de Tecnología, conforme lo establecido por ley, y detalle su ejecución en el presente ejercicio, con especial referencia a las",
-    "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/informe_144.pdf"
+    "sample": "INDICE Coalición Cívica Creo Defendamos Santa Fe Democracia Para Siempre Encuentro Federal Izquierda Socialista Fit-unidad Movimiento Popular Neuquino Partido Obrero - Fte De Izq Y De Trabajadores - Unidad Pro Pts - Fte De Izq. Y De Los Trabajadores Unidad Republicanos Unidos Transformación Unión Cívica Radical Unión Por La Patria Las preguntas que se encuentran sin respuestas al momento del envío del presente informe serán cargadas en el transcurso del día. Disponibles en: https://www.argentina.gob.ar/jefatura/relaciones-parlamentarias-y-con-la-sociedad-",
+    "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/informe_142.pdf"
    }
   ],
   "reader": "jgm-1",
   "requests": 3
  },
  "read": {
+  "142": {
+   "answered": 2150,
+   "blocs": [
+    "exportador con cerca de US$ 9.000 millones en el 2 024, luego del complejo"
+   ],
+   "bytes": 16762438,
+   "chars": 3883768,
+   "date": "2024-09-15",
+   "on_ground": 118,
+   "questions": 2356,
+   "reader": "jgm-1",
+   "sample": "INDICE Coalición Cívica Creo Defendamos Santa Fe Democracia Para Siempre Encuentro Federal Izquierda Socialista Fit-unidad Movimiento Popular Neuquino Partido Obrero - Fte De Izq Y De Trabajadores - Unidad Pro Pts - Fte De Izq. Y De Los Trabajadores Unidad Republicanos Unidos Transformación Unión Cívica Radical Unión Por La Patria Las preguntas que se encuentran sin respuestas al momento del envío del presente informe serán cargadas en el transcurso del día. Disponibles en: https://www.argentina.gob.ar/jefatura/relaciones-parlamentarias-y-con-la-sociedad-",
+   "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/informe_142.pdf"
+  },
+  "143": {
+   "answered": 926,
+   "blocs": [],
+   "bytes": 17360597,
+   "chars": 2457966,
+   "date": "2023-11-27",
+   "on_ground": 59,
+   "questions": 956,
+   "reader": "jgm-1",
+   "sample": "INDICE ABAD, MAXIMI L IANO ALVAREZ RIVE R O, CÁRMEN ANDRADA , GUILLERMO EDUARDO BENSUSÁN, DANIEL PABLO BLANCO, PABLO DANIEL CORA, STEFANÍA CREXELL, CARMEN LUCILA DE ANGELI, ALFREDO LUIS DE PEDRO, EDUARDO ENRIQUE DI TULLIO, JULIANA DURÉ, MARÍA EUGENIA FAMA, FLAVIO SERGIO FERNÁNDEZ SAGASTI, ANABEL GADANO, NATALIA ELENA GALARETTO, EDUARDO HORACIO GARCÍA LARRABURU, SILVINA MARCELA GIMÉNEZ, NORA DEL VALLE GIMÉNEZ NAVARRO, MARÍA CELESTE GONZÁLEZ, MARÍA TERESA MARGARITA HUALA, M A RÍA VICTORIA JUEZ, LUIS ALFREDO JURI, MARIANA KIRCHNER, ALICIA MAR G ARITA ANTONIA LEAVY, SERGIO NAPOLEÓN LEDESMA ABDAL",
+   "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/secparl/dgral_info_parlamentaria/dip/informes/informe_143.pdf"
+  },
   "144": {
    "answered": 1336,
    "blocs": [

@@ -14,12 +14,17 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- assisted dying (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
-## Votes on our ground (11)
+## Party history
 
-Recorded positions (11): “AFIRMATIVO” 10, “AUSENTE” 1.
-By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 9.
+- Recorded at votes in the store: Creo (first 16 December 2021, last 11 October 2023); CREO (first 26 October 2022, last 26 October 2022).
+
+## Votes on our ground (14)
+
+Recorded positions (14): “AFIRMATIVO” 12, “AUSENTE” 2.
+By area (every vote): abortion: “AFIRMATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AUSENTE” 2; prostitution and trafficking: “AFIRMATIVO” 10.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -35,6 +40,9 @@ Every vote:
 | 14 Aug 2024 | AFIRMATIVO | Creo (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 3.](https://votaciones.hcdn.gob.ar/pdf/acta/5288) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | AFIRMATIVO | Creo (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | AFIRMATIVO | Creo (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
+| 11 Oct 2023 | AFIRMATIVO | Creo (at the vote) | [O.D. 852 - PROTOCOLO DE PROTECCION Y DETECCION DE ABUSO SEXUAL CONTRA NIÑAS, NIÑOS Y ADOLESCENTES. CREACION. VOT. EN GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4871) | prostitution and trafficking, tier 2 |
+| 24 Nov 2022 | AFIRMATIVO | Creo (at the vote) | [O.D. 530 - Ley de Procedimientos Médico-Asistenciales Atención de Mujeres y Personas Gestantes ante la Muerte Perinatal VOT GRAL Y PART](https://votaciones.hcdn.gob.ar/votacion/4695) | abortion, tier 2 |
+| 10 Nov 2022 | AUSENTE | Creo (at the vote) | [O.D. 412 - Sistema Integral de Igualdad y Paridad de Género en el Deporte - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4657) | sex-based rights, tier 2 |
 | 10 Nov 2022 | AUSENTE | Creo (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
 | 6 Jul 2022 | AFIRMATIVO | Creo (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 

@@ -18,19 +18,24 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Justicialista (first 18 December 2017, last 15 May 2019).
+- Recorded at votes in the store: Justicialista (first 18 December 2017, last 20 November 2019); Frente de Todos (first 19 December 2019, last 13 May 2020); Frente De Todos (first 20 December 2019, last 27 October 2021).
 
-## Votes on our ground (5)
+## Votes on our ground (10)
 
-Recorded positions (5): “AUSENTE” 4, “NEGATIVO” 1.
-By area (every vote): abortion: “NEGATIVO” 1; sex-based rights: “AUSENTE” 2; parental rights and education: “AUSENTE” 1; free speech and civil liberties: “AUSENTE” 1; surrogacy and embryology: “AUSENTE” 1; prostitution and trafficking: “AUSENTE” 1; organ donation: “AUSENTE” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (10): “AUSENTE” 8, “AFIRMATIVO” 1, “NEGATIVO” 1.
+By area (every vote): abortion: “NEGATIVO” 1; sex-based rights: “AUSENTE” 3, “AFIRMATIVO” 1; parental rights and education: “AUSENTE” 1; free speech and civil liberties: “AUSENTE” 1; religious freedom: “AUSENTE” 1; surrogacy and embryology: “AUSENTE” 1; prostitution and trafficking: “AUSENTE” 3; organ donation: “AUSENTE” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 11 Jun 2021 | AFIRMATIVO | Frente De Todos (at the vote) | [OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO](https://votaciones.hcdn.gob.ar/votacion/4113) | sex-based rights, tier 1 |
+| 12 Nov 2020 | AUSENTE | Frente De Todos (at the vote) | [Exp. 2518-D-20. Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Medico Obligatorio (PMO)](https://votaciones.hcdn.gob.ar/votacion/4041) | sex-based rights, tier 2 |
 | 12 Nov 2020 | AUSENTE | Frente de Todos (as listed, not at the vote) | [Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.](https://votaciones.hcdn.gob.ar/pdf/acta/4040) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
+| 20 Nov 2019 | AUSENTE | Justicialista (at the vote) | [Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a celebrarse el 25 de Noviembre de cada año. Votación en Gen…](https://votaciones.hcdn.gob.ar/137OE08_26_R08.pdf) | religious freedom, tier 1 |
+| 20 Nov 2019 | AUSENTE | Justicialista (at the vote) | [Exp. 963-D-2019 y 1294-D-2019 - OD. 1017. De Ley. Código Penal de la Nación. Modificación sobre la prevención y sanción del acoso sexual en…](https://votaciones.hcdn.gob.ar/votacion/3921) | prostitution and trafficking, tier 2 |
+| 26 Jun 2019 | AUSENTE | Justicialista (at the vote) | [Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado "Fondo de asistencia…](https://votaciones.hcdn.gob.ar/votacion/3901) | prostitution and trafficking, tier 1 |
 | 24 Apr 2019 | AUSENTE | Justicialista (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Justicialista (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Justicialista (at the vote) | [Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -…](https://votaciones.hcdn.gob.ar/136OE08_12_R10.pdf) | surrogacy and embryology, organ donation, tier 1 |

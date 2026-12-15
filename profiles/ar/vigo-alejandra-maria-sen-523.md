@@ -18,12 +18,12 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PROVINCIAS UNIDAS (first 13 April 2023, last 26 November 2026).
+- Recorded at votes in the store: PROVINCIAS UNIDAS (first 29 December 2021, last 26 November 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (10)
 
-Recorded positions (8): “AUSENTE” 4, “AFIRMATIVO” 2, “NEGATIVO” 2.
-By area (every vote): abortion: “AUSENTE” 1; sex-based rights: “AUSENTE” 1; free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 2, “AUSENTE” 1, “NEGATIVO” 1.
+Recorded positions (10): “AUSENTE” 5, “AFIRMATIVO” 3, “NEGATIVO” 2.
+By area (every vote): abortion: “AUSENTE” 1; sex-based rights: “AUSENTE” 2, “AFIRMATIVO” 1; free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 2, “AUSENTE” 1, “NEGATIVO” 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 Every vote:
@@ -38,6 +38,8 @@ Every vote:
 | 18 Apr 2024 | AUSENTE | PROVINCIAS UNIDAS (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AUSENTE | PROVINCIAS UNIDAS (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AUSENTE | PROVINCIAS UNIDAS (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
+| 27 Oct 2022 | AFIRMATIVO | PROVINCIAS UNIDAS (at the vote) | [Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Médico Obligatorio (PMO).; on: PROYECTO DE…](https://www.senado.gob.ar/votaciones/detalleActa/2398) | sex-based rights, tier 2 |
+| 22 Sep 2022 | AUSENTE | PROVINCIAS UNIDAS (at the vote) | [Ampliación de la Corte Suprema de Justicia de la Nación. (; on: MAYANS Y FERNANDEZ SAGASTI: PROYECTO DE LEY QUE MODIFICA EL ART. 21 DEL DEC…](https://www.senado.gob.ar/votaciones/detalleActa/2382) · bill's areas | sex-based rights |
 
 ## Committees and groups (10)
 

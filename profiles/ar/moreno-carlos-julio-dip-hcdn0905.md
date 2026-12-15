@@ -14,17 +14,20 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- prostitution and trafficking (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-13; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-01; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente para la Victoria - PJ (first 18 March 2010, last 23 November 2017).
+- Recorded at votes in the store: Justicialista (first 6 December 2005, last 6 December 2005); Frente para la Victoria - PJ (first 14 December 2005, last 23 November 2017).
 
-## Votes on our ground (32)
+## Votes on our ground (43)
 
-Recorded positions (32): “AFIRMATIVO” 23, “AUSENTE” 7, “ABSTENCION” 1, “NEGATIVO” 1.
-By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 6, “AUSENTE” 2; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “ABSTENCION” 1, “AUSENTE” 1; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 6, “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 8, “AUSENTE” 2, “NEGATIVO” 1; organ donation: “AUSENTE” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+Recorded positions (43): “AFIRMATIVO” 31, “AUSENTE” 9, “NEGATIVO” 2, “ABSTENCION” 1.
+By area (every vote): abortion: “AFIRMATIVO” 1, “NEGATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 7, “AUSENTE” 2; parental rights and education: “AFIRMATIVO” 2, “AUSENTE” 2; free speech and civil liberties: “AFIRMATIVO” 2, “ABSTENCION” 1, “AUSENTE” 1; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 6, “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 11, “AUSENTE” 2, “NEGATIVO” 1; organ donation: “AUSENTE” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 19, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,13 +37,13 @@ The latest 20:
 | 23 Nov 2017 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Establecimiento de paridad de género en ámbitos de representación política. Dictamen de Mayoría. Expediente 90-S-2016 - Orden del Día 1621.…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_34_R20.pdf) | sex-based rights, tier 2 |
 | 23 Nov 2017 | ABSTENCION | Frente para la Victoria - PJ (at the vote) | [Convenio sobre ciberdelito del Consejo de Europa, adoptado en la ciudad de Budapest, Hungría el 23 de Noviembre de 2001. Aprobación. Expedi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_12_R20.pdf) | free speech and civil liberties, tier 2 |
 | 8 Nov 2017 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata de personas y la asi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE13_05_R19.pdf) | prostitution and trafficking, tier 1 |
-| 26 Apr 2017 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: to change the order of business to take the text “Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 26 Apr 2017 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: yes meant approving in general the majority committee report's change to the Civil and Commercial Code on removing parental responsibility (read by the free session judge) | parental rights and education, tier 1 |
 | 24 Nov 2016 | NEGATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 3805-D-2016 y otro Orden del Día 924 - Votación en General. Ley 24.660 de Pena Privativa de la Libertad. Modificación sobre rein…](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_11_R21.pdf) | prostitution and trafficking, tier 2 |
 | 23 Nov 2016 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 5789-D-2016 Orden del Día 887 - Votación en General y Particular. Código Penal. Modificación sobre Abuso Sexual.](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_10_R21.pdf) | prostitution and trafficking, tier 2 |
 | 8 Oct 2015 | AFIRMATIVO | Frente para la Victoria - Pj (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |
 | 26 Aug 2015 | AUSENTE | Frente para la Victoria - Pj (as listed, not at the vote) | [Día nacional de la lucha contra la violencia de género en los medios de comunicación, el 11 de Marzo de cada año. Institución.](https://votaciones.hcdn.gob.ar/pdf/acta/22) | sex-based rights, tier 2 |
-| 19 Nov 2014 | AFIRMATIVO | Frente para la Victoria - Pj (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) | sex-based rights, tier 1 |
-| 13 Nov 2014 | AFIRMATIVO | Frente para la Victoria - Pj (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) | prostitution and trafficking, tier 1 |
+| 19 Nov 2014 | AFIRMATIVO | Frente para la Victoria - Pj (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) · their vote meant: a Yes vote approved amending the Employment Contract Act so that it uses non-sexist language (read by the free session judge) | sex-based rights, tier 1 |
+| 13 Nov 2014 | AFIRMATIVO | Frente para la Victoria - Pj (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote approved banning advertising and messages in any media that promote sexual services or trafficking for sexual exploitation (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 12 Nov 2014 | AFIRMATIVO | Frente para la Victoria - Pj (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/70) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | AFIRMATIVO | Frente para la Victoria - Pj (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/69) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | AFIRMATIVO | Frente para la Victoria - Pj (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/68) | surrogacy and embryology, tier 1 |
@@ -51,7 +54,7 @@ The latest 20:
 | 5 Jun 2013 | AFIRMATIVO | Frente para la Victoria - Pj (as listed, not at the vote) | [Técnicas de reproducción humana asistida. Aceptación de las modificaciones introducidas por el Honorable Senado.](https://votaciones.hcdn.gob.ar/pdf/acta/231) | surrogacy and embryology, tier 2 |
 | 13 Mar 2013 | AUSENTE | Frente para la Victoria - Pj (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) | organ donation, tier 1 |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

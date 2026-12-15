@@ -35,12 +35,6 @@ Every vote:
 | 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | AUSENTE | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
 
-## Committees and groups (1)
-
-- **Committees:** Bicameral Permanente de Trámite Legislativo (Ley 26.122) (Vocal).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
 ## Attendance
 
 - **Plenary votes** (derived): cast a vote in 156 of 175 recorded vote(s) (19 absent), 2025-12-17 to 2026-11-27.

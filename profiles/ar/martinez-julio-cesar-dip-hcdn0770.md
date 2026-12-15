@@ -18,13 +18,13 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Unión Cívica Radical (first 18 March 2010, last 26 November 2015).
+- Recorded at votes in the store: Unión Cívica Radical (first 17 December 2003, last 26 November 2015).
 
-## Votes on our ground (25)
+## Votes on our ground (32)
 
-Recorded positions (25): “AFIRMATIVO” 12, “AUSENTE” 10, “ABSTENCION” 2, “NEGATIVO” 1.
-By area (every vote): assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 4, “AFIRMATIVO” 3; free speech and civil liberties: “ABSTENCION” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 4, “AUSENTE” 2, “ABSTENCION” 1; prostitution and trafficking: “AFIRMATIVO” 4, “AUSENTE” 3; organ donation: “AFIRMATIVO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (32): “AFIRMATIVO” 17, “AUSENTE” 12, “ABSTENCION” 2, “NEGATIVO” 1.
+By area (every vote): abortion: “AFIRMATIVO” 1, “AUSENTE” 1; assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 4, “AFIRMATIVO” 3; parental rights and education: “AFIRMATIVO” 2; free speech and civil liberties: “ABSTENCION” 1, “AFIRMATIVO” 1, “AUSENTE” 1; marriage and family: “AFIRMATIVO” 1, “NEGATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 4, “AUSENTE” 2, “ABSTENCION” 1; prostitution and trafficking: “AFIRMATIVO” 4, “AUSENTE” 3; organ donation: “AFIRMATIVO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 
 The latest 20:
 
@@ -42,16 +42,16 @@ The latest 20:
 | 11 Sep 2013 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Código Penal. Modificación en materia de delitos contra la integridad sexual de un menor utilizando medios de comunicación electrónica.](https://votaciones.hcdn.gob.ar/pdf/acta/216) | prostitution and trafficking, tier 2 |
 | 3 Jul 2013 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Creación del registro nacional de datos genéticos vinculados a delitos contra la integridad sexual, en el ámbito del Ministerio de Justicia…](https://votaciones.hcdn.gob.ar/pdf/acta/224) | prostitution and trafficking, tier 2 |
 | 5 Jun 2013 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Técnicas de reproducción humana asistida. Aceptación de las modificaciones introducidas por el Honorable Senado.](https://votaciones.hcdn.gob.ar/pdf/acta/231) | surrogacy and embryology, tier 2 |
-| 13 Mar 2013 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) | organ donation, tier 1 |
+| 13 Mar 2013 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) · their vote meant: a Yes vote approved education to promote the donation of organs and anatomical material for transplant (read by the free session judge) | organ donation, tier 1 |
 | 28 Nov 2012 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Ley 24.660, sobre reincidencia y re inserción al medio social de condenados por delitos contra la integridad sexual. aceptación de las modi…](https://votaciones.hcdn.gob.ar/pdf/acta/290) | prostitution and trafficking, tier 2 |
-| 14 Nov 2012 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) | prostitution and trafficking, tier 1 |
+| 14 Nov 2012 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) · their vote meant: a Yes vote approved informational and preventive measures on the prohibition and consequences of child and adolescent sexual exploitation and human trafficking in Argentina (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 27 Jun 2012 | ABSTENCION | Ucr (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) | free speech and civil liberties, tier 1 |
 | 27 Jun 2012 | AUSENTE | Ucr (as listed, not at the vote) | [Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputada…](https://votaciones.hcdn.gob.ar/pdf/acta/353) | surrogacy and embryology, tier 1 |
 | 21 Mar 2012 | AUSENTE | Ucr (as listed, not at the vote) | [Proyecto de Ley en Revisión por el que se sustituye el Artículo 132 del Código Penal sobre ejercicio de la acción penal pública en los deli…](https://votaciones.hcdn.gob.ar/pdf/acta/385) | prostitution and trafficking, tier 2 |
 | 1 Dec 2011 | AUSENTE | Unión Cívica Radical (at the vote) | [Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_09_R10.pdf) | surrogacy and embryology, tier 1 |
 | 1 Dec 2011 | AUSENTE | Unión Cívica Radical (at the vote) | [Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de la muerte digna. Dic…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_08_R10.pdf) | assisted dying, tier 1 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

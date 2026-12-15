@@ -19,13 +19,13 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Party history
 
-- Recorded at votes in the store: UCR - UNIÓN CÍVICA RADICAL (first 13 April 2023, last 26 November 2026).
+- Recorded at votes in the store: UCR - UNIÓN CÍVICA RADICAL (first 29 December 2021, last 26 November 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (10)
 
-Recorded positions (8): “AFIRMATIVO” 5, “NEGATIVO” 2, “AUSENTE” 1.
-By area (every vote): abortion: “AFIRMATIVO” 1; sex-based rights: “AUSENTE” 1; free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “NEGATIVO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Recorded positions (10): “AFIRMATIVO” 5, “NEGATIVO” 3, “AUSENTE” 2.
+By area (every vote): abortion: “AFIRMATIVO” 1; sex-based rights: “AUSENTE” 2, “NEGATIVO” 1; free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “NEGATIVO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
 Every vote:
@@ -40,6 +40,8 @@ Every vote:
 | 18 Apr 2024 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AFIRMATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
+| 27 Oct 2022 | AUSENTE | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Médico Obligatorio (PMO).; on: PROYECTO DE…](https://www.senado.gob.ar/votaciones/detalleActa/2398) | sex-based rights, tier 2 |
+| 22 Sep 2022 | NEGATIVO | UCR - UNIÓN CÍVICA RADICAL (at the vote) | [Ampliación de la Corte Suprema de Justicia de la Nación. (; on: MAYANS Y FERNANDEZ SAGASTI: PROYECTO DE LEY QUE MODIFICA EL ART. 21 DEL DEC…](https://www.senado.gob.ar/votaciones/detalleActa/2382) · bill's areas | sex-based rights |
 
 ## Committees and groups (16)
 

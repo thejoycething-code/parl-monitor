@@ -18,13 +18,13 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Peronismo Federal (first 18 March 2010, last 1 December 2011).
+- Recorded at votes in the store: Frente para la Victoria - PJ (first 26 December 2007, last 20 May 2009); Peronismo Federal (first 5 August 2009, last 1 December 2011).
 
-## Votes on our ground (7)
+## Votes on our ground (12)
 
-Recorded positions (7): “AUSENTE” 5, “AFIRMATIVO” 1, “NEGATIVO” 1.
-By area (every vote): assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 3, “AFIRMATIVO” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “AUSENTE” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (12): “AUSENTE” 6, “AFIRMATIVO” 4, “ABSTENCION” 1, “NEGATIVO” 1.
+By area (every vote): assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 3, “AFIRMATIVO” 2; parental rights and education: “AUSENTE” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 2, “ABSTENCION” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 
@@ -37,6 +37,11 @@ Every vote:
 | 30 Nov 2011 | AUSENTE | Peronismo Federal (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_04_R10.pdf) | sex-based rights, tier 1 |
 | 7 Sep 2011 | AFIRMATIVO | Peronismo Federal (at the vote) | [Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer, aprobada por la Asamblea General de la Organiz…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE06_02_R08.pdf) | sex-based rights, tier 2 |
 | 5 May 2010 | NEGATIVO | Peronismo Federal (at the vote) | [Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio.](https://votaciones.hcdn.gob.ar/proxy/pdf/2010/128OE04_01_R07.pdf) | marriage and family, tier 2 |
+| 11 Mar 2009 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Registro Nacional de condenados por delitos contra la integridad sexual.](https://votaciones.hcdn.gob.ar/votacion/2030) | prostitution and trafficking, tier 2 |
+| 11 Mar 2009 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Proyecto de Ley por el cual se crea un régimen de protección integral para prevenir, sancionar y erradicar la violencia contra las mujeres…](https://votaciones.hcdn.gob.ar/votacion/2022) | sex-based rights, tier 2 |
+| 17 Dec 2008 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Exp. 146-S-07 - Orden del Día 1529 - Derechos del Paciente, historia clínica y consentimiento informado. Implementación. Votación en Genera…](https://votaciones.hcdn.gob.ar/votacion/2132) | parental rights and education, tier 2 |
+| 20 Aug 2008 | ABSTENCION | Frente para la Victoria - PJ (at the vote) | [Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41 ter, sobre el delito de trata de personas.Votació…](https://votaciones.hcdn.gob.ar/votacion/2094) | prostitution and trafficking, tier 1 |
+| 9 Apr 2008 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y sanción de la trata de personas y asistencia a sus vícti…](https://votaciones.hcdn.gob.ar/votacion/2139) · their vote meant: to change the order of business to take the text “Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

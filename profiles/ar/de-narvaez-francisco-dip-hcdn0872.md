@@ -14,17 +14,19 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-27; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Peronismo Federal (first 18 March 2010, last 1 December 2011); Frente Peronista (first 14 December 2011, last 28 November 2013); Unión Celeste y Blanco (first 14 May 2014, last 26 November 2015).
+- Recorded at votes in the store: Peronista Federal (first 6 December 2005, last 29 March 2006); Justicialista Nacional (first 19 April 2006, last 4 December 2007); Unión Celeste y Blanca (first 26 December 2007, last 7 May 2008); Unión Celeste y Blanco (first 21 May 2008, last 26 November 2015); Peronismo Federal (first 18 March 2010, last 1 December 2011); Frente Peronista (first 14 December 2011, last 28 November 2013).
 
-## Votes on our ground (25)
+## Votes on our ground (36)
 
-Recorded positions (25): “AUSENTE” 15, “AFIRMATIVO” 5, “NEGATIVO” 5.
-By area (every vote): assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 5, “AFIRMATIVO” 1, “NEGATIVO” 1; free speech and civil liberties: “AUSENTE” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “NEGATIVO” 3, “AFIRMATIVO” 2, “AUSENTE” 2; prostitution and trafficking: “AUSENTE” 5, “AFIRMATIVO” 2; organ donation: “AUSENTE” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (36): “AUSENTE” 24, “AFIRMATIVO” 6, “NEGATIVO” 6.
+By area (every vote): abortion: “AUSENTE” 1, “NEGATIVO” 1; assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 6, “AFIRMATIVO” 1, “NEGATIVO” 1; parental rights and education: “AUSENTE” 2, “AFIRMATIVO” 1; free speech and civil liberties: “AUSENTE” 3; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “NEGATIVO” 3, “AFIRMATIVO” 2, “AUSENTE” 2; prostitution and trafficking: “AUSENTE” 8, “AFIRMATIVO” 2; organ donation: “AUSENTE” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,14 +46,14 @@ The latest 20:
 | 5 Jun 2013 | AUSENTE | Union Celeste y Blanco (as listed, not at the vote) | [Técnicas de reproducción humana asistida. Aceptación de las modificaciones introducidas por el Honorable Senado.](https://votaciones.hcdn.gob.ar/pdf/acta/231) | surrogacy and embryology, tier 2 |
 | 13 Mar 2013 | AUSENTE | Union Celeste y Blanco (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) | organ donation, tier 1 |
 | 28 Nov 2012 | AUSENTE | Union Celeste y Blanco (as listed, not at the vote) | [Ley 24.660, sobre reincidencia y re inserción al medio social de condenados por delitos contra la integridad sexual. aceptación de las modi…](https://votaciones.hcdn.gob.ar/pdf/acta/290) | prostitution and trafficking, tier 2 |
-| 14 Nov 2012 | AFIRMATIVO | Union Celeste y Blanco (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) | prostitution and trafficking, tier 1 |
+| 14 Nov 2012 | AFIRMATIVO | Union Celeste y Blanco (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) · their vote meant: a Yes vote approved informational and preventive measures on the prohibition and consequences of child and adolescent sexual exploitation and human trafficking in Argentina (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 27 Jun 2012 | AUSENTE | Union Celeste y Blanco (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) | free speech and civil liberties, tier 1 |
-| 27 Jun 2012 | AFIRMATIVO | Union Celeste y Blanco (as listed, not at the vote) | [Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputada…](https://votaciones.hcdn.gob.ar/pdf/acta/353) | surrogacy and embryology, tier 1 |
+| 27 Jun 2012 | AFIRMATIVO | Union Celeste y Blanco (as listed, not at the vote) | [Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputada…](https://votaciones.hcdn.gob.ar/pdf/acta/353) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote approved the majority committee report guaranteeing comprehensive access to medical treatments for assisted reproduction (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 21 Mar 2012 | AUSENTE | Union Celeste y Blanco (as listed, not at the vote) | [Proyecto de Ley en Revisión por el que se sustituye el Artículo 132 del Código Penal sobre ejercicio de la acción penal pública en los deli…](https://votaciones.hcdn.gob.ar/pdf/acta/385) | prostitution and trafficking, tier 2 |
 | 1 Dec 2011 | AUSENTE | Peronismo Federal (at the vote) | [Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_09_R10.pdf) | surrogacy and embryology, tier 1 |
 | 1 Dec 2011 | AUSENTE | Peronismo Federal (at the vote) | [Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de la muerte digna. Dic…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_08_R10.pdf) | assisted dying, tier 1 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

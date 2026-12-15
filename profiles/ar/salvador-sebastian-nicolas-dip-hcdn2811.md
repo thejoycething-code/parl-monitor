@@ -14,21 +14,32 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- assisted dying (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
-## Votes on our ground (3)
+## Party history
 
-Recorded positions (3): “AFIRMATIVO” 3.
-By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 1; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 1.
+- Recorded at votes in the store: Unión Cívica Radical (first 19 December 2019, last 6 July 2022); Ucr (first 15 September 2022, last 11 October 2023).
+
+## Votes on our ground (8)
+
+Recorded positions (8): “AFIRMATIVO” 8.
+By area (every vote): abortion: “AFIRMATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 4; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 11 Oct 2023 | AFIRMATIVO | Ucr (at the vote) | [O.D. 852 - PROTOCOLO DE PROTECCION Y DETECCION DE ABUSO SEXUAL CONTRA NIÑAS, NIÑOS Y ADOLESCENTES. CREACION. VOT. EN GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4871) | prostitution and trafficking, tier 2 |
+| 24 Nov 2022 | AFIRMATIVO | Ucr (at the vote) | [O.D. 530 - Ley de Procedimientos Médico-Asistenciales Atención de Mujeres y Personas Gestantes ante la Muerte Perinatal VOT GRAL Y PART](https://votaciones.hcdn.gob.ar/votacion/4695) | abortion, tier 2 |
+| 10 Nov 2022 | AFIRMATIVO | Ucr (at the vote) | [O.D. 412 - Sistema Integral de Igualdad y Paridad de Género en el Deporte - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4657) | sex-based rights, tier 2 |
 | 10 Nov 2022 | AFIRMATIVO | Ucr (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
 | 6 Jul 2022 | AFIRMATIVO | Ucr (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
-| 12 Nov 2020 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.](https://votaciones.hcdn.gob.ar/pdf/acta/4040) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
+| 11 Jun 2021 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO](https://votaciones.hcdn.gob.ar/votacion/4113) | sex-based rights, tier 1 |
+| 12 Nov 2020 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Exp. 2518-D-20. Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Medico Obligatorio (PMO)](https://votaciones.hcdn.gob.ar/votacion/4041) | sex-based rights, tier 2 |
+| 12 Nov 2020 | AFIRMATIVO | Ucr (as listed, not at the vote) | [Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.](https://votaciones.hcdn.gob.ar/pdf/acta/4040) · their vote meant: a Yes vote approved the bill creating a national programme to raise awareness of grooming and online harassment of children and adolescents (read by the free session judge) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
 
 ## Notes
 

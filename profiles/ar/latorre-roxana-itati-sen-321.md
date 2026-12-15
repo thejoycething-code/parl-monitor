@@ -1,0 +1,57 @@
+# LATORRE, ROXANA ITATÍ
+
+Argentina, Senado. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
+
+- **Party:** FEDERALISMO SANTAFESINO; latest seen in the member list
+- **Constituency or region:** SANTA FE
+- **Status:** not on the source's current list
+- **Source id:** `sen/321`
+
+## Length of service
+
+- Not in the service source read (ar-roster, 12 December 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: FEDERALISMO SANTAFESINO (first 14 April 2010, last 25 November 2015).
+
+## Votes on our ground (36)
+
+Recorded positions (36): “AFIRMATIVO” 21, “AUSENTE” 11, “NEGATIVO” 4.
+By area (every vote): assisted dying: “AUSENTE” 3, “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 4, “AUSENTE” 2; parental rights and education: “AFIRMATIVO” 2; free speech and civil liberties: “AFIRMATIVO” 3; religious freedom: “AFIRMATIVO” 1; marriage and family: “AFIRMATIVO” 2, “AUSENTE” 1, “NEGATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 4, “NEGATIVO” 3; prostitution and trafficking: “AFIRMATIVO” 10, “AUSENTE” 5; organ donation: “AFIRMATIVO” 1, “AUSENTE” 1.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 25 Nov 2015 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios Expedientes (; on: BARRIONUEVO: PROYECTO DE LEY MODIFICANDO EL ART. 5º DE LA LEY 23.867 - CREACION DE LA CAMARA FEDERAL DE APE…](https://www.senado.gob.ar/votaciones/detalleActa/491) · bill's areas | sex-based rights, parental rights and education |
+| 25 Nov 2015 | AUSENTE | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios O.D. (; on: PROYECTO DE LEY EN REVISION CREANDO LA UNIVERSIDAD NACIONAL RAUL SCALABRINI ORTIZ, CON SEDE CENTRAL EN LA CIUDAD D…](https://www.senado.gob.ar/votaciones/detalleActa/488) · bill's areas | prostitution and trafficking |
+| 28 Oct 2015 | AUSENTE | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios Expedientes (; on: MORANDINI: PROYECTO DE LEY DE PRESUPUESTOS MINIMOS DE PROTECCION AMBIENTAL DE LA CALIDAD ACUSTICA.](https://www.senado.gob.ar/votaciones/detalleActa/482) · bill's areas | prostitution and trafficking |
+| 7 Oct 2015 | AUSENTE | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios O.D. (; on: ARTAZA: PROYECTO DE LEY INSTITUYENDO Y REGULANDO EL DERECHO DE FORMACION DEPORTIVA.](https://www.senado.gob.ar/votaciones/detalleActa/502) · bill's areas | sex-based rights, organ donation |
+| 27 May 2015 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios O.D. (; on: MONLLAU: PROYECTO DE LEY DECLARANDO A LA RODOCROSITA (MNCO3) COMO PIEDRA NACIONAL ARGENTINA.](https://www.senado.gob.ar/votaciones/detalleActa/430) · bill's areas | prostitution and trafficking |
+| 11 Mar 2015 | AUSENTE | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios Expedientes (; on: PROYECTO DE LEY EN REVISION DECLARANDO MONUMENTO HISTORICO NACIONAL, EN LOS TERMINOS DE LA LEY 12.665, A LA…](https://www.senado.gob.ar/votaciones/detalleActa/425) · bill's areas | assisted dying |
+| 17 Dec 2014 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios Expedientes (; on: FELLNER : PROYECTO DE LEY CREANDO LA COMISION NACIONAL DE MONUMENTOS, DE LUGARES Y DE BIENES HISTORICOS DEP…](https://www.senado.gob.ar/votaciones/detalleActa/605) · bill's areas | religious freedom |
+| 3 Dec 2014 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios O.D. (; on: PROYECTO DE LEY EN REVISION ESTABLECIENDO LA OBLIGATORIEDAD DE LA EDUCACION INICIAL PARA NIÑOS DE CUATRO AÑOS EN E…](https://www.senado.gob.ar/votaciones/detalleActa/598) · bill's areas | assisted dying, marriage and family, prostitution and trafficking |
+| 17 Sep 2014 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios Expedientes (; on: GIUSTINIANI Y OTROS: PROYECTO DE LEY SOBRE EXTINCION DE DOMINIO SOBRE LOS BIENES PROVENIENTES DEL NARCOTRAF…](https://www.senado.gob.ar/votaciones/detalleActa/560) · bill's areas | prostitution and trafficking |
+| 28 May 2014 | AUSENTE | FEDERALISMO SANTAFESINO (at the vote) | [Temas Varios O.D. (; on: AGUILAR Y PILATTI VERGARA: PROYECTO DE LEY ACEPTANDO LA CESION DE JURISDICCION EFECTUADA POR LA PCIA. DEL CHACO AL…](https://www.senado.gob.ar/votaciones/detalleActa/537) · bill's areas | sex-based rights |
+| 13 Nov 2013 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [PROYECTO DE LEY EN REVISION MODIFICANDO EL ART. 73 DE LA LEY 20.744 -CONTRATO DE TRABAJO- SOBRE LA LIBERTAD DE EXPRESION DEL TRABAJADOR EN…](https://www.senado.gob.ar/votaciones/detalleActa/722) · their vote meant: to approve the text “PROYECTO DE LEY EN REVISION MODIFICANDO EL ART. 73 DE LA LEY 20.744 -CONTRATO DE TRABAJO-…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 13 Nov 2013 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [HIGONET Y VERNA: PROYECTO DE LEY INCORPORANDO AL CODIGO PENAL EL DELITO DE LA PRACTICA DEL GROOMING, REFERENTE A LA UTILIZACION DE MEDIOS E…](https://www.senado.gob.ar/votaciones/detalleActa/711) · their vote meant: to approve the text “HIGONET Y VERNA: PROYECTO DE LEY INCORPORANDO AL CODIGO PENAL EL DELITO DE LA PRACTICA…” in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
+| 12 Sep 2013 | AUSENTE | FEDERALISMO SANTAFESINO (at the vote) | [DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA LAS PERSONAS QUE UTILICEN LOS SERVI…](https://www.senado.gob.ar/votaciones/detalleActa/728) | prostitution and trafficking, tier 1 |
+| 12 Sep 2013 | AUSENTE | FEDERALISMO SANTAFESINO (at the vote) | [DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA LAS PERSONAS QUE UTILICEN LOS SERVI…](https://www.senado.gob.ar/votaciones/detalleActa/727) | prostitution and trafficking, tier 1 |
+| 12 Sep 2013 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [MORANDINI: PROYECTO DE LEY ESTABLECIENDO LA DIFUSION Y PUBLICIDAD DE LA LINEA TELEFONICA GRATUITA CON ALCANCE NACIONAL "144", PARA LA ATENC…](https://www.senado.gob.ar/votaciones/detalleActa/705) | sex-based rights, tier 2 |
+| 3 Jul 2013 | AUSENTE | FEDERALISMO SANTAFESINO (at the vote) | [PROYECTO DE LEY EN REVISION DE PROMOCION Y CONCIENTIZACION PUBLICA DE LA LACTANCIA MATERNA.](https://www.senado.gob.ar/votaciones/detalleActa/646) | marriage and family, tier 2 |
+| 24 Apr 2013 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/634) · their vote meant: to approve the text “PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y…” in its articles (after its approval in general) (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 24 Apr 2013 | NEGATIVO | FEDERALISMO SANTAFESINO (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/633) · their vote meant: against approving those articles (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 24 Apr 2013 | NEGATIVO | FEDERALISMO SANTAFESINO (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/632) · their vote meant: against approving those articles (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 24 Apr 2013 | AFIRMATIVO | FEDERALISMO SANTAFESINO (at the vote) | [PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENT…](https://www.senado.gob.ar/votaciones/detalleActa/631) · their vote meant: to approve the text “PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y…” in its articles (after its approval in general) (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Notes
+
+- Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

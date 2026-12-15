@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Trabajo y Dignidad (first 14 May 2014, last 26 November 2015).
+- Recorded at votes in the store: Justicialista (first 27 December 1995, last 1 March 2002); Trabajo y Dignidad (first 14 May 2014, last 26 November 2015).
 
 ## Votes on our ground (9)
 

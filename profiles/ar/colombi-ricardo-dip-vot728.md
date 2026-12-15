@@ -1,0 +1,39 @@
+# COLOMBI, RICARDO
+
+Argentina, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `dip/VOT728`
+
+## Length of service
+
+- Not in the service source read (ar-roster, 12 December 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Unión Cívica Radical (first 24 February 2000, last 23 February 2006); Frente De Todos (first 15 March 2006, last 28 November 2007); Frente de Todos (first 6 December 2006, last 20 December 2006).
+
+## Votes on our ground (6)
+
+Recorded positions (6): “AFIRMATIVO” 3, “AUSENTE” 3.
+By area (every vote): abortion: “AFIRMATIVO” 1, “AUSENTE” 1; parental rights and education: “AFIRMATIVO” 1, “AUSENTE” 1; free speech and civil liberties: “AFIRMATIVO” 1, “AUSENTE” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Mar 2007 | AFIRMATIVO | Frente De Todos (at the vote) | [Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del artículo 264 bis sobre Patria Potestad.](https://votaciones.hcdn.gob.ar/votacion/2362) · their vote meant: to change the order of business to take the text “Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 6 Dec 2006 | AFIRMATIVO | Frente De Todos (at the vote) | [Exp. 5130-D-05 y otros. - O. D. 1811 - Votación en General.Orden del Día 1811. De Ley. Ley Nacional 25.326 de protección de datos personale…](https://votaciones.hcdn.gob.ar/votacion/2733) | free speech and civil liberties, tier 2 |
+| 6 Dec 2006 | AFIRMATIVO | Frente de Todos (at the vote) | [Exp. 418-D-06 y otro - Sol. Inclusión Trat. sobre Tablas .Orden del Día 1601. De Ley. Servicios de salud sexual y reproductiva y anti conce…](https://votaciones.hcdn.gob.ar/proxy/pdf/2006/124PT01_01_R49.pdf) | abortion, tier 2 |
+| 11 Oct 2006 | AUSENTE | Frente De Todos (at the vote) | [Exp. 5864-D-06 - Orden del Día 1227 - Votación en General.De Ley. Código Penal. Modificación, sobre delitos informáticos.](https://votaciones.hcdn.gob.ar/votacion/2534) | free speech and civil liberties, tier 2 |
+| 16 Aug 2006 | AUSENTE | Frente De Todos (at the vote) | [Exp. 2210-D-05 y otros - Ord. del Día 713 - Vot. en General.Programa Nacional de Educación Sexual Integral. Creación](https://votaciones.hcdn.gob.ar/votacion/2587) | parental rights and education, tier 1 |
+| 28 Jun 2006 | AUSENTE | Frente De Todos (at the vote) | [abortiva.](https://votaciones.hcdn.gob.ar/votacion/2636) | abortion, tier 1 |
+
+## Notes
+
+- Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -16,6 +16,10 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
+## Party history
+
+- Recorded at votes in the store: Justicialista (first 27 December 1995, last 28 May 2003).
+
 ## Votes on our ground (9)
 
 Recorded positions (9): “AFIRMATIVO” 8, “NEGATIVO” 1.

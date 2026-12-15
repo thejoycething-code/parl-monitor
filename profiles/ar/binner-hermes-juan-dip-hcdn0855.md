@@ -18,15 +18,15 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Partido Socialista (first 14 May 2014, last 23 November 2017).
+- Recorded at votes in the store: Partido Socialista (first 6 December 2005, last 23 November 2017).
 
-## Votes on our ground (16)
+## Votes on our ground (22)
 
-Recorded positions (16): “AUSENTE” 9, “AFIRMATIVO” 7.
-By area (every vote): sex-based rights: “AFIRMATIVO” 2, “AUSENTE” 2; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AUSENTE” 1; surrogacy and embryology: “AFIRMATIVO” 4; prostitution and trafficking: “AUSENTE” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (22): “AFIRMATIVO” 11, “AUSENTE” 11.
+By area (every vote): abortion: “AFIRMATIVO” 2; sex-based rights: “AFIRMATIVO” 2, “AUSENTE” 2; parental rights and education: “AFIRMATIVO” 2, “AUSENTE” 1; free speech and civil liberties: “AUSENTE” 2, “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 4; prostitution and trafficking: “AUSENTE” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -34,7 +34,7 @@ Every vote:
 | 23 Nov 2017 | AUSENTE | Partido Socialista (at the vote) | [Establecimiento de paridad de género en ámbitos de representación política. Dictamen de Mayoría. Expediente 90-S-2016 - Orden del Día 1621.…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_34_R20.pdf) | sex-based rights, tier 2 |
 | 23 Nov 2017 | AUSENTE | Partido Socialista (at the vote) | [Convenio sobre ciberdelito del Consejo de Europa, adoptado en la ciudad de Budapest, Hungría el 23 de Noviembre de 2001. Aprobación. Expedi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_12_R20.pdf) | free speech and civil liberties, tier 2 |
 | 8 Nov 2017 | AUSENTE | Partido Socialista (at the vote) | [Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata de personas y la asi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE13_05_R19.pdf) | prostitution and trafficking, tier 1 |
-| 26 Apr 2017 | AFIRMATIVO | Partido Socialista (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: to change the order of business to take the text “Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 26 Apr 2017 | AFIRMATIVO | Partido Socialista (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: yes meant approving in general the majority committee report's change to the Civil and Commercial Code on removing parental responsibility (read by the free session judge) | parental rights and education, tier 1 |
 | 24 Nov 2016 | AUSENTE | Partido Socialista (at the vote) | [Expediente 3805-D-2016 y otro Orden del Día 924 - Votación en General. Ley 24.660 de Pena Privativa de la Libertad. Modificación sobre rein…](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_11_R21.pdf) | prostitution and trafficking, tier 2 |
 | 23 Nov 2016 | AUSENTE | Partido Socialista (at the vote) | [Expediente 5789-D-2016 Orden del Día 887 - Votación en General y Particular. Código Penal. Modificación sobre Abuso Sexual.](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_10_R21.pdf) | prostitution and trafficking, tier 2 |
 | 8 Oct 2015 | AUSENTE | Partido Socialista (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |
@@ -46,6 +46,12 @@ Every vote:
 | 12 Nov 2014 | AFIRMATIVO | Partido Socialista (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/68) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | AFIRMATIVO | Partido Socialista (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/67) | surrogacy and embryology, tier 1 |
 | 23 Oct 2014 | AFIRMATIVO | Partido Socialista (as listed, not at the vote) | [Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer.](https://votaciones.hcdn.gob.ar/pdf/acta/99) | sex-based rights, tier 2 |
+| 28 Mar 2007 | AFIRMATIVO | Partido Socialista (at the vote) | [Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del artículo 264 bis sobre Patria Potestad.](https://votaciones.hcdn.gob.ar/votacion/2362) · their vote meant: to change the order of business to take the text “Exp. 5145-D-06 - Orden del Día 1920 - Votación en General. Código Civil. Modificación del…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 6 Dec 2006 | AFIRMATIVO | Partido Socialista (at the vote) | [Exp. 5130-D-05 y otros. - O. D. 1811 - Votación en General.Orden del Día 1811. De Ley. Ley Nacional 25.326 de protección de datos personale…](https://votaciones.hcdn.gob.ar/votacion/2733) | free speech and civil liberties, tier 2 |
+| 6 Dec 2006 | AFIRMATIVO | Partido Socialista (at the vote) | [Exp. 418-D-06 y otro - Sol. Inclusión Trat. sobre Tablas .Orden del Día 1601. De Ley. Servicios de salud sexual y reproductiva y anti conce…](https://votaciones.hcdn.gob.ar/proxy/pdf/2006/124PT01_01_R49.pdf) | abortion, tier 2 |
+| 11 Oct 2006 | AUSENTE | Partido Socialista (at the vote) | [Exp. 5864-D-06 - Orden del Día 1227 - Votación en General.De Ley. Código Penal. Modificación, sobre delitos informáticos.](https://votaciones.hcdn.gob.ar/votacion/2534) | free speech and civil liberties, tier 2 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

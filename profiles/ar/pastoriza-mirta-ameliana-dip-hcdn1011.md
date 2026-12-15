@@ -14,22 +14,29 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- prostitution and trafficking (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-13; weak (automatic verdict, not signed off)).
+- religious freedom (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-11-20; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-27; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente Cívico por Santiago (first 18 March 2010, last 15 May 2019).
+- Recorded at votes in the store: Frente Cívico por Santiago (first 26 December 2007, last 20 November 2019).
 
-## Votes on our ground (36)
+## Votes on our ground (44)
 
-Recorded positions (36): “AFIRMATIVO” 31, “AUSENTE” 5.
-By area (every vote): abortion: “AFIRMATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 7, “AUSENTE” 3; parental rights and education: “AUSENTE” 1; free speech and civil liberties: “AFIRMATIVO” 2; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 7, “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 11; organ donation: “AFIRMATIVO” 1, “AUSENTE” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 8, against it 2.
+Recorded positions (44): “AFIRMATIVO” 38, “AUSENTE” 6.
+By area (every vote): abortion: “AFIRMATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 8, “AUSENTE” 3; parental rights and education: “AFIRMATIVO” 1, “AUSENTE” 1; free speech and civil liberties: “AFIRMATIVO” 2; religious freedom: “AFIRMATIVO” 1; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 7, “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 15, “AUSENTE” 1; organ donation: “AFIRMATIVO” 1, “AUSENTE” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 14, against it 2.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Nov 2019 | AFIRMATIVO | Frente Cívico por Santiago (at the vote) | [Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a celebrarse el 25 de Noviembre de cada año. Votación en Gen…](https://votaciones.hcdn.gob.ar/137OE08_26_R08.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve the text “Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a…” in general (its broad terms, before the articles) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 20 Nov 2019 | AFIRMATIVO | Frente Cívico por Santiago (at the vote) | [Exp. 963-D-2019 y 1294-D-2019 - OD. 1017. De Ley. Código Penal de la Nación. Modificación sobre la prevención y sanción del acoso sexual en…](https://votaciones.hcdn.gob.ar/votacion/3921) | prostitution and trafficking, tier 2 |
+| 26 Jun 2019 | AFIRMATIVO | Frente Cívico por Santiago (at the vote) | [Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado "Fondo de asistencia…](https://votaciones.hcdn.gob.ar/votacion/3901) | prostitution and trafficking, tier 1 |
 | 24 Apr 2019 | AFIRMATIVO | Frente Cívico por Santiago (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Frente Cívico por Santiago (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Frente Cívico por Santiago (at the vote) | [Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -…](https://votaciones.hcdn.gob.ar/136OE08_12_R10.pdf) | surrogacy and embryology, organ donation, tier 1 |
@@ -44,14 +51,11 @@ The latest 20:
 | 8 Oct 2015 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |
 | 26 Aug 2015 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Día nacional de la lucha contra la violencia de género en los medios de comunicación, el 11 de Marzo de cada año. Institución.](https://votaciones.hcdn.gob.ar/pdf/acta/22) | sex-based rights, tier 2 |
 | 19 Nov 2014 | AUSENTE | Frente Civico por Santiago (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) | sex-based rights, tier 1 |
-| 13 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) | prostitution and trafficking, tier 1 |
+| 13 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote approved banning advertising and messages in any media that promote sexual services or trafficking for sexual exploitation (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 12 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/70) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/69) | surrogacy and embryology, tier 1 |
-| 12 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/68) | surrogacy and embryology, tier 1 |
-| 12 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/67) | surrogacy and embryology, tier 1 |
-| 23 Oct 2014 | AUSENTE | Frente Civico por Santiago (as listed, not at the vote) | [Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer.](https://votaciones.hcdn.gob.ar/pdf/acta/99) | sex-based rights, tier 2 |
 
-16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

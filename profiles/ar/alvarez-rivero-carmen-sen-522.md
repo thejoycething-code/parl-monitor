@@ -15,20 +15,20 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 ## 5CA placement
 
 - abortion (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; consistent (4 items)).
-- assisted dying (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; consistent (2 items)).
-- parental rights and education (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; thin (only 1 evidence item on record)).
+- assisted dying (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; consistent (2 items)).
+- parental rights and education (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; thin (only 1 evidence item on record)).
+- religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ar-5ca-*.csv): 4 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LA LIBERTAD AVANZA (first 13 April 2023, last 26 November 2026).
+- Recorded at votes in the store: LA LIBERTAD AVANZA (first 29 December 2021, last 26 November 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (10)
 
-Recorded positions (8): “AFIRMATIVO” 5, “NEGATIVO” 2, “AUSENTE” 1.
-By area (every vote): abortion: “NEGATIVO” 1; sex-based rights: “AUSENTE” 1; free speech and civil liberties: “AFIRMATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “NEGATIVO” 1.
+Recorded positions (10): “AFIRMATIVO” 6, “NEGATIVO” 3, “AUSENTE” 1.
+By area (every vote): abortion: “NEGATIVO” 1; sex-based rights: “AFIRMATIVO” 1, “AUSENTE” 1, “NEGATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “NEGATIVO” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
@@ -44,6 +44,8 @@ Every vote:
 | 18 Apr 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AUSENTE | LA LIBERTAD AVANZA (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | NEGATIVO | LA LIBERTAD AVANZA (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
+| 27 Oct 2022 | AFIRMATIVO | LA LIBERTAD AVANZA (at the vote) | [Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Médico Obligatorio (PMO).; on: PROYECTO DE…](https://www.senado.gob.ar/votaciones/detalleActa/2398) | sex-based rights, tier 2 |
+| 22 Sep 2022 | NEGATIVO | LA LIBERTAD AVANZA (at the vote) | [Ampliación de la Corte Suprema de Justicia de la Nación. (; on: MAYANS Y FERNANDEZ SAGASTI: PROYECTO DE LEY QUE MODIFICA EL ART. 21 DEL DEC…](https://www.senado.gob.ar/votaciones/detalleActa/2382) · bill's areas | sex-based rights |
 
 ## Committees and groups (17)
 

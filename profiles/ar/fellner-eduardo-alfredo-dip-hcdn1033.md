@@ -14,22 +14,16 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-- abortion (Diputados): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; thin (only 1 evidence item on record)).
-- assisted dying (Diputados): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; thin (only 1 evidence item on record)).
-- free speech and civil liberties (Diputados): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; conflicting (1 item point the other way)).
-- marriage and family (Diputados): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; conflicting (1 item point the other way)).
-- prostitution and trafficking (Diputados): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; neutral (spoke, no stance)).
-- surrogacy and embryology (Diputados): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; conflicting (1 item point the other way)).
-- From the sheets (data/5ca/ar-5ca-*.csv): 6 of these 6 rest on speech readings.
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente para la Victoria - PJ (first 18 March 2010, last 1 December 2011).
+- Recorded at votes in the store: Justicialista (first 30 June 1993, last 10 November 1993); Frente para la Victoria - PJ (first 26 December 2007, last 1 December 2011).
 
-## Votes on our ground (7)
+## Votes on our ground (13)
 
-Recorded positions (7): “PRESIDENTE” 6, “AUSENTE” 1.
-By area (every vote): assisted dying: “PRESIDENTE” 1; sex-based rights: “PRESIDENTE” 3, “AUSENTE” 1; marriage and family: “PRESIDENTE” 1; surrogacy and embryology: “PRESIDENTE” 1.
+Recorded positions (13): “PRESIDENTE” 11, “AUSENTE” 2.
+By area (every vote): assisted dying: “PRESIDENTE” 1; sex-based rights: “PRESIDENTE” 4, “AUSENTE” 1; parental rights and education: “PRESIDENTE” 1; marriage and family: “AUSENTE” 1, “PRESIDENTE” 1; surrogacy and embryology: “PRESIDENTE” 1; prostitution and trafficking: “PRESIDENTE” 3.
 
 Every vote:
 
@@ -42,6 +36,12 @@ Every vote:
 | 30 Nov 2011 | PRESIDENTE | Frente para la Victoria - PJ (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_04_R10.pdf) | sex-based rights, tier 1 |
 | 7 Sep 2011 | PRESIDENTE | Frente para la Victoria - PJ (at the vote) | [Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer, aprobada por la Asamblea General de la Organiz…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE06_02_R08.pdf) | sex-based rights, tier 2 |
 | 5 May 2010 | PRESIDENTE | Frente para la Victoria - PJ (at the vote) | [Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio.](https://votaciones.hcdn.gob.ar/proxy/pdf/2010/128OE04_01_R07.pdf) | marriage and family, tier 2 |
+| 11 Mar 2009 | PRESIDENTE | Frente para la Victoria - PJ (at the vote) | [Registro Nacional de condenados por delitos contra la integridad sexual.](https://votaciones.hcdn.gob.ar/votacion/2030) | prostitution and trafficking, tier 2 |
+| 11 Mar 2009 | PRESIDENTE | Frente para la Victoria - PJ (at the vote) | [Proyecto de Ley por el cual se crea un régimen de protección integral para prevenir, sancionar y erradicar la violencia contra las mujeres…](https://votaciones.hcdn.gob.ar/votacion/2022) | sex-based rights, tier 2 |
+| 17 Dec 2008 | PRESIDENTE | Frente para la Victoria - PJ (at the vote) | [Exp. 146-S-07 - Orden del Día 1529 - Derechos del Paciente, historia clínica y consentimiento informado. Implementación. Votación en Genera…](https://votaciones.hcdn.gob.ar/votacion/2132) | parental rights and education, tier 2 |
+| 20 Aug 2008 | PRESIDENTE | Frente para la Victoria - PJ (at the vote) | [Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41 ter, sobre el delito de trata de personas.Votació…](https://votaciones.hcdn.gob.ar/votacion/2094) | prostitution and trafficking, tier 1 |
+| 9 Apr 2008 | PRESIDENTE | Frente para la Victoria - PJ (at the vote) | [Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y sanción de la trata de personas y asistencia a sus vícti…](https://votaciones.hcdn.gob.ar/votacion/2139) | prostitution and trafficking, tier 1 |
+| 30 Jun 1993 | AUSENTE | Justicialista (at the vote) | [Moción de Orden del Diputado Spinosa solicitando el tratamiento sobre Tabla del Exp. 1550-D-93, que solicita Informe Verbales al Señor Mini…](https://votaciones.hcdn.gob.ar/proxy/pdf/1993/111OT01_02_R10.pdf) | marriage and family, tier 2 |
 
 ## Notes
 

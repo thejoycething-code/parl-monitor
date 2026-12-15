@@ -14,29 +14,32 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-01; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Unión Cívica Radical (first 18 March 2010, last 1 December 2011).
+- Recorded at votes in the store: Encuentro (first 31 March 2004, last 7 September 2005); Unión Cívica Radical (first 21 December 2005, last 1 December 2011).
 
-## Votes on our ground (7)
+## Votes on our ground (8)
 
-Recorded positions (7): “AFIRMATIVO” 7.
-By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 4; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 1.
+Recorded positions (8): “AFIRMATIVO” 7, “AUSENTE” 1.
+By area (every vote): abortion: “AUSENTE” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 4; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 6, against it 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Dec 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_09_R10.pdf) | surrogacy and embryology, tier 1 |
-| 1 Dec 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de la muerte digna. Dic…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_08_R10.pdf) | assisted dying, tier 1 |
+| 1 Dec 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_09_R10.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote approved adding infertility and its treatment to the compulsory medical programme as a recognised disease (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 1 Dec 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de la muerte digna. Dic…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_08_R10.pdf) · their vote meant: a Yes vote approved adding provisions on dignified death to Patient Rights Act 26.529, as set out in the majority committee report (read by the free session judge) | assisted dying, tier 1 |
 | 30 Nov 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_06_R10.pdf) | sex-based rights, tier 1 |
 | 30 Nov 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_05_R10.pdf) | sex-based rights, tier 1 |
 | 30 Nov 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_04_R10.pdf) | sex-based rights, tier 1 |
 | 7 Sep 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer, aprobada por la Asamblea General de la Organiz…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE06_02_R08.pdf) | sex-based rights, tier 2 |
 | 5 May 2010 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Proyecto de Ley sobre modificaciones al Código Civil, sobre matrimonio.](https://votaciones.hcdn.gob.ar/proxy/pdf/2010/128OE04_01_R07.pdf) · **against their party's majority** (derived from the roll call) | marriage and family, tier 2 |
+| 6 Dec 2006 | AUSENTE | Unión Cívica Radical (at the vote) | [Exp. 418-D-06 y otro - Sol. Inclusión Trat. sobre Tablas .Orden del Día 1601. De Ley. Servicios de salud sexual y reproductiva y anti conce…](https://votaciones.hcdn.gob.ar/proxy/pdf/2006/124PT01_01_R49.pdf) | abortion, tier 2 |
 
 ## Committees and groups (1)
 

@@ -18,13 +18,13 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UNIDAD CIUDADANA (first 13 April 2023, last 28 September 2023); JUSTICIALISTA (first 23 February 2024, last 26 November 2026).
+- Recorded at votes in the store: UNIDAD CIUDADANA (first 19 August 2021, last 28 September 2023); JUSTICIALISTA (first 23 February 2024, last 26 November 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (11)
 
-Recorded positions (8): “AFIRMATIVO” 6, “ABSTENCIÓN” 1, “NEGATIVO” 1.
-By area (every vote): abortion: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 1; free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “ABSTENCIÓN” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Recorded positions (11): “AFIRMATIVO” 9, “ABSTENCIÓN” 1, “NEGATIVO” 1.
+By area (every vote): abortion: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 3; free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 4, “ABSTENCIÓN” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
 Every vote:
@@ -39,6 +39,9 @@ Every vote:
 | 18 Apr 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AFIRMATIVO | UNIDAD CIUDADANA (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AFIRMATIVO | UNIDAD CIUDADANA (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
+| 27 Oct 2022 | AFIRMATIVO | UNIDAD CIUDADANA (at the vote) | [Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Médico Obligatorio (PMO).; on: PROYECTO DE…](https://www.senado.gob.ar/votaciones/detalleActa/2398) | sex-based rights, tier 2 |
+| 22 Sep 2022 | AFIRMATIVO | UNIDAD CIUDADANA (at the vote) | [Ampliación de la Corte Suprema de Justicia de la Nación. (; on: MAYANS Y FERNANDEZ SAGASTI: PROYECTO DE LEY QUE MODIFICA EL ART. 21 DEL DEC…](https://www.senado.gob.ar/votaciones/detalleActa/2382) · bill's areas | sex-based rights |
+| 9 Dec 2021 | AFIRMATIVO | UNIDAD CIUDADANA (at the vote) | [(; on: RODRÍGUEZ: PROYECTO DE LEY QUE DECLARA DE INTERÉS LA "RUTA DE LA CENTOLLA" COMPRENDIDA ENTRE PUERTO ALMANZA Y PUNTA PARANÁ, QUE ABAR…](https://www.senado.gob.ar/votaciones/detalleActa/1348) · bill's areas | prostitution and trafficking |
 
 ## Committees and groups (7)
 
