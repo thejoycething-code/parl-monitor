@@ -127,6 +127,25 @@ class ToolTests(unittest.TestCase):
         self.assertEqual(got[3], 1)
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM gaps WHERE feed='nl-courts'").fetchone()[0], 1)
 
+    def test_until_ends_the_readers_window_but_rows_are_seen_today(self):
+        # 15 December 2026: Austria's reader stops at ten pages a window, so the
+        # backfill walks it a half-year at a time.
+        from unittest import mock
+        cc_tool = tool()
+        conn = store()
+        seen = {}
+        import types
+
+        def read(client, since, today, log=print, out_of_time=None):
+            seen["window"] = (since, today)
+            return [{"ruling_key": "nl:1", "date": "2015-03-01", "title": "t"}], []
+        mod = types.SimpleNamespace(COURT="X", SOURCE="s", read=read)
+        with mock.patch.object(cc_tool.court_sources, "module", return_value=mod):
+            cc_tool.collect(conn, "nl", FakeClient([]), TODAY, since="2015-01-01",
+                            until="2015-06-30", log=lambda *a: None)
+        self.assertEqual(seen["window"], ("2015-01-01", "2015-06-30"))
+        self.assertEqual(conn.execute("SELECT first_seen FROM nl_rulings").fetchone()[0], TODAY)
+
     def test_deadline(self):
         clock = iter([0, 5, 11]).__next__
         d = tool().Deadline(10, clock=clock)
