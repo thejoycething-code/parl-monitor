@@ -1259,7 +1259,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
     if link is None and cc not in yt.CHANNELS:
         return None
     from src import us_committees as uc
-    if link is None and cc in uc.TUBE and uc.asked(text):       # us_heard_floor's
+    if link is None and cc in uc.ELSEWHERE and uc.asked(text):       # us_heard_floor's
         return None
     today = today or datetime.date.today()
     au_party = None
@@ -2304,7 +2304,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
             name = who
         party = next((PARTY_US.get(m["party"], m["party"]) for m in roster if m["name"] == name), "")
     if room and turns and not given:
-        strict = cc in uc.CA or cc in uc.TUBE
+        strict = cc in uc.CA or cc in uc.TUBE or cc == "us-va-house"
         sure = [t for t in turns if not uc.in_roll(t[2], t[3][0]) and (not strict or uc.opens(t[2], t[3][0]))]
         if not sure:
             raise ValueError("%s is named in %s at %s, but I can't tell from the words that they were given the floor. "
