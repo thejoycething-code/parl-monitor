@@ -514,8 +514,8 @@ class OwnArchives(unittest.TestCase):
             self.assertEqual([f()[0] for _t, f in rows], ["v%010d" % 32, "v%010d" % 31])
 
     def test_virginias_chair_says_delegate(self):              # General Laws, 10 February 2026
-        w = words("It was reported and referred to appropriations. All right, Delegate Delaney. Uh thank you, Mr. Chair. "
-                  "This provides that the director of the department shall report. " * 1 + "It matters to every locality here. " * 12 +
+        w = words("It was reported and referred to appropriations. >> All right, >> Delegate Delaney. >> Uh thank you, Mr. Chair. "
+                  "This provides that the director of the department shall report. " + "It matters to every locality here. " * 12 +
                   "Delegate Simon. Thank you, Mr. Chair. I move the bill.")
         got = mt.turns(w, "Karrie Delaney", ["Karrie Delaney", "Marcus Simon"])[0]
         self.assertEqual(len(got), 1)
