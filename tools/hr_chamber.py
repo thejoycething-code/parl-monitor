@@ -233,13 +233,31 @@ TD_OLD_STREAK = 40
 # parsed nothing and stored nothing; src/http.py now unpacks such replies,
 # and the new name starts the walk again from the 11th Sabor's first id.
 TD_FLOOR_DOC = "fonogrami-floor-v2"
+# THE 5TH TO 7TH SABOR (15 December 2026). Their transcripts are not below the
+# high ids at all: e-Doc numbers them from about 3,000 (V, 2006) to 15,660 (VII,
+# September 2015), and nothing answers from there to the VIII's 2,012,500. The
+# walk above would reach the III-IV block (2,000,000 to 2,006,300, 1996-2003),
+# stop on its streak of old transcripts and never come down to them. A window
+# that names a top of its own (HR_TD_TOP) walks from there with a floor of its
+# own, so 2010 to 2015 is read from the low block.
+TD_TOP_ENV = "HR_TD_TOP"
+
+
+def td_walk():
+    """(top id, floor doc) of this run's walk: the high block's, or the one
+    HR_TD_TOP names."""
+    named = (os.environ.get(TD_TOP_ENV) or "").strip()
+    if named:
+        return int(named), "{0}-from-{1}".format(TD_FLOOR_DOC, int(named))
+    return hph.START - 1, TD_FLOOR_DOC
 
 
 def past_speeches(run):
     members = roster(run.conn)
+    start, floor_doc = td_walk()
     row = run.conn.execute("SELECT segments FROM hr_record_reads WHERE doc_id=?",
-                           (TD_FLOOR_DOC,)).fetchone()
-    top = int(row[0]) - 1 if row and row[0] else hph.START - 1
+                           (floor_doc,)).fetchone()
+    top = int(row[0]) - 1 if row and row[0] else start
     low, old, walked = top + 1, 0, 0
     for tdrid in range(top, max(0, top - TD_MAX_BACKFILL), -1):
         if run.out_of_time("transcripts", walked):
@@ -269,7 +287,7 @@ def past_speeches(run):
             continue
         process(run, tdrid, got, members)
     if not run.dry_run:
-        cs.mark_read(run.conn, CC, TD_FLOOR_DOC, "speeches", run.today, None, low, 0, 0,
+        cs.mark_read(run.conn, CC, floor_doc, "speeches", run.today, None, low, 0, 0,
                      run.today)
     if old < TD_OLD_STREAK and low > 1:
         run.log("  [fonogrami] walked down to id {0}; the rest next run".format(low))
