@@ -1333,3 +1333,5 @@ Chris, on a decision card (15 December 2026): "Yes, trust them". A recorded vote
 yukonassembly.ca answers the Mini 403, and the Votes and Proceedings had been read only to 10 November 2026. `tools/yt_hansard_votes.py` (`ONE_OFF=yt-hansard-votes`) reads the polls in the Hansards already in our raw archive: seven sitting days, 16 to 25 November, four recorded votes. It writes only days with no stored sitting, under the keys the Votes and Proceedings would give, so that record replaces these when it can be read.
 
 A label with a hyphenated first name ("Debra-Leigh Reti") did not resolve in any province (`prov_names.Resolver.resolve` cut the stored name at the hyphen and not the label). Fixed the same day; no stored vote or speech had been lost to it.
+
+British Columbia the same day: three speeches named nobody and now do. "Á’a:líya Warbus" had been cut at the colon inside the name (two speeches), and "S. Hamilton" is Wm. Scott Hamilton (a reviewed alias). `tools/prov_reattribute.py` repairs a cut name in place. The days were not read again: a re-read stores by today's taxonomy, and on 12 March 2026 it would have dropped a speech stored under October's.

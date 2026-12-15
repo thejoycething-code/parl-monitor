@@ -43,6 +43,24 @@ class Reattribute(unittest.TestCase):
         self.assertEqual(self.conn.execute("SELECT resolved, unresolved FROM prov_speech_sittings").fetchone()[:],
                          (7, 1))
 
+    def test_a_name_cut_at_its_own_colon_is_made_whole_in_place(self):
+        c = self.conn
+        c.execute("INSERT INTO prov_members (prov, member_key, name, surname, given) "
+                  "VALUES ('bc','363','\u00c1''a:l\u00edya Warbus','Warbus','\u00c1''a:l\u00edya')")
+        c.execute("INSERT INTO prov_member_terms (prov, member_key, legislature, start, source) "
+                  "VALUES ('bc','363',43,'2024-10-19','api')")
+        c.execute("INSERT INTO prov_speech_sittings (sitting_key, prov, legislature, date, members, resolved, stored, "
+                  "unresolved, status, read_at) VALUES ('b','bc',43,'2025-04-30',3,1,2,2,'ok','x')")
+        for n, label, text in (("b1", "\u00c1\u2019a", "l\u00edya Warbus: April is Awareness Month."),
+                               ("b2", "Nobody", "I say this: April is a month.")):
+            c.execute("INSERT INTO prov_speeches (speech_id, prov, sitting_key, date, legislature, speaker_label, text, "
+                      "excerpt) VALUES (?,'bc','b','2025-04-30',43,?,?,?)", (n, label, text, text[:20]))
+        self.assertEqual(tool.run(c, "bc", log=lambda *_: None), (1, 2))
+        self.assertEqual([tuple(r) for r in c.execute("SELECT speaker_label, member_key, text, excerpt FROM prov_speeches "
+                                                      "WHERE prov='bc' ORDER BY speech_id")],
+                         [("\u00c1\u2019a:l\u00edya Warbus", "363", "April is Awareness Month.", "April i"),
+                          ("Nobody", None, "I say this: April is a month.", "I say this: April is")])
+
     def test_a_dry_run_stores_nothing(self):
         tool.run(self.conn, "ab", dry_run=True, log=lambda *_: None)
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM prov_speeches WHERE member_key IS NULL").fetchone()[0], 4)

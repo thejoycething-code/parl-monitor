@@ -123,5 +123,6 @@ def read_day(ctx, day):
 
 def resolver(ctx):
     # BC's dated terms, 'hansard-list' members included, and the reviewed
-    # other surnames ('Herbert', 2009)
-    return pn.Resolver.from_conn(ctx.conn, PROV).with_record(PROV)
+    # other surnames ('Herbert', 2009) and label aliases ('S. Hamilton', 2017)
+    res = pn.Resolver.from_conn(ctx.conn, PROV).with_record(PROV)
+    return pn.Aliased(res, pn.load_aliases(PROV), base=res)
