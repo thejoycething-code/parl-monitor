@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8920236032,
+  "bytes": 8920666112,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1790473020,
-  "manifest_sha256": "ca888b8723376760a52684e4bb3f45a94c874d298cb1be44abab2d1d588006c9",
+  "gz_total_bytes": 1790493544,
+  "manifest_sha256": "aea44156a800ea7a3ac7aafeca6bd193ea51f077cb770c4d4239295f6b8aad71",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-15T08:54:56Z",
-  "sha256": "52d41d7233461c7806f33179272937ab243e9a631206f64c0eb0aeb305006e92",
+  "published_utc": "2026-12-15T08:57:31Z",
+  "sha256": "9cb10444d0ea719fccafd1a92b5ea9000cd48f6ca04ae340d237856be718dc95",
   "shards": {
     "ar": {
       "asset": "store-ar-239063b5fd5fd1c4.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "5ad3b6696d3036a5b93d939154ef5e82334a7c4d57537b94f75d22716faa477a"
     },
     "core": {
-      "asset": "store-core-0def53cc26e4ef62.db.gz",
-      "bytes": 390520832,
-      "gz_bytes": 68986351,
-      "gz_sha256": "0def53cc26e4ef624c4780bbaaf0e97646a4f252e2b9d4630351703743cf8933",
-      "sha256": "7630c002addc574c8072de4530b48b56fab1658e568c9faa2b44466ae4683a8b"
+      "asset": "store-core-c3c1ccbbebb15e21.db.gz",
+      "bytes": 390524928,
+      "gz_bytes": 68986834,
+      "gz_sha256": "c3c1ccbbebb15e216f47919b7cadbcec58266b2ce6a3fe983246ac516625f7d0",
+      "sha256": "10d1632538fe1816056d2a8cf8443c3762b8728b58e4ca07c66311a496145cdd"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -131,11 +131,11 @@
       "sha256": "1a24a94c697df0d621ccd30df55c586ee98350680f9256481d049643c3d3c8c0"
     },
     "do": {
-      "asset": "store-do-e78f198d7a3e3672.db.gz",
-      "bytes": 53702656,
-      "gz_bytes": 6863772,
-      "gz_sha256": "e78f198d7a3e367207c36b3dd3bb7a96052ccb9870d06b121d9664764affb03e",
-      "sha256": "cef203052f639704215502e5988b03784a56cc0daaec893aa8209d4bd6d45269"
+      "asset": "store-do-88c32ad0825cca3b.db.gz",
+      "bytes": 54018048,
+      "gz_bytes": 6883771,
+      "gz_sha256": "88c32ad0825cca3b9099d4bd70f973dce384b55c941817a9f6daf74f608d833a",
+      "sha256": "5e572eaba9c33dcdce11221669179d9209444e0aa3bb8d19fe20968463edf936"
     },
     "ec": {
       "asset": "store-ec-5c1f4335cb0e9fd1.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "1df6c979ef61abc741943a2112da4e4f8d1ce787f0f30c0d36914e4da0764b80"
     },
     "runs": {
-      "asset": "store-runs-1cb1febc53324d64.db.gz",
+      "asset": "store-runs-e9fe09a27503f407.db.gz",
       "bytes": 188416,
-      "gz_bytes": 58548,
-      "gz_sha256": "1cb1febc53324d64eebed2e3f14a79e8a03f8d9719fa2326176b3615754c0ec5",
-      "sha256": "29cb3535d0cef53513c414025bcb4c03395a5d1783573cc2620c7af8580d910b"
+      "gz_bytes": 58590,
+      "gz_sha256": "e9fe09a27503f40763a6588f7a6b688798b4b4fc2b9b58f5fe85733e474e057c",
+      "sha256": "1a8a839ed4e285da373d85bb9b209e354e9ee1ae24f549ce39315fb558d31077"
     },
     "sk": {
       "asset": "store-sk-c6b9f167b90d2a5e.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "8aaa7929f148fda79833d79bbb642499b95c63ab424840fe107d32cac7eaaea5",
+  "store_sha": "6cb00172236669c69ef94e73509da6dabf7f538b706deac07697c6f4cf06cb5d",
   "tables": {
-    "_delta_applied": 1308,
+    "_delta_applied": 1309,
     "ad_spend": 1569,
     "amendment_text": 124281,
     "amendment_text_tries": 9908,
@@ -613,7 +613,7 @@
     "do_senate_actas": 360,
     "do_sessions": 600,
     "do_speeches": 230,
-    "do_votes": 157979,
+    "do_votes": 159551,
     "dv_contact": 281,
     "dv_petition_snapshots": 227,
     "dv_petitions": 25,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 68694,
+    "gaps": 68707,
     "gov_departments": 27,
     "gov_doc_runs": 862,
     "gov_doc_text_reads": 5084,
