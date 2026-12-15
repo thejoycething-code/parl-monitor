@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """The Camera dei Deputati's roll calls of 2008 to 2018, from its printed
-sitting records (11 December 2026; parsing in src/it_stenografici.py).
+sitting records (11 December 2026; parsing in src/it_stenografici.py), and
+the 18th's from June 2021 to September 2022, which no other source holds
+(15 December 2026).
 
     python3 tools/it_stenografici.py --legislature 17 --budget-seconds 7200
     python3 tools/it_stenografici.py --legislature 16 --sittings 300,450
 
-Walks the sittings of legislature 16 or 17 newest first on documenti.camera.it
+Walks the sittings of legislature 16, 17 or 18 newest first on documenti.camera.it
 (open, no key; robots.txt allows the records), one request every
 INTERVAL seconds, and stores each electronic vote in it_divisions under the
 key every other source uses ('camera-vs17_750_001'), so nothing is re-keyed
@@ -317,6 +319,13 @@ def run(conn, client, leg, tax, wl, today, budget=None, sittings=None, positions
     held = {s for (s, status, url) in conn.execute(
         "SELECT sitting, status, url FROM it_steno_sittings WHERE legislature=?", (leg,))
         if status != "missing" or (url or "").startswith(last)}
+    # A sitting whose votes another source already holds is not walked (the
+    # 18th to May 2021 came from dati.camera.it and Openpolis; 15 December
+    # 2026): its record would only repeat them. The owed round still reads
+    # one again for a vote on our ground with no positions.
+    held |= {s for (s,) in conn.execute(
+        "SELECT DISTINCT sitting FROM it_divisions WHERE chamber='camera' AND legislature=? "
+        "AND sitting IS NOT NULL AND COALESCE(positions_source,'') NOT LIKE 'stenografico%'", (leg,))}
     if sittings:
         rounds = [list(sittings)]
     else:
@@ -380,7 +389,7 @@ def missing_inside(conn, leg):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--legislature", type=int, choices=(16, 17), required=True)
+    ap.add_argument("--legislature", type=int, choices=(16, 17, 18), required=True)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--sittings", help="only these, comma-separated (read again if held)")
     ap.add_argument("--positions", choices=("ground", "all"), default="ground")
