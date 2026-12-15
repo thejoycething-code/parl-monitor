@@ -59,8 +59,10 @@ def fill(conn, cc, path=PATH):
     members, n = load(cc, path), 0
     if not members:
         return 0
-    for speech_id, speaker, date in conn.execute(
-            "SELECT speech_id, speaker, date FROM {0}_speeches WHERE party IS NULL AND role='member'".format(cc)).fetchall():
+    for speech_id, speaker, date, person in conn.execute(
+            "SELECT speech_id, speaker, date, person_id FROM {0}_speeches WHERE party IS NULL AND role='member'".format(cc)).fetchall():
+        if cc == "cl" and "?" in (person or ""):       # joined to a vote's 'Harboe B., Felipe'; the diary prints 'Harboe'
+            speaker = re.sub(r"\b\w\.", " ", person.split("?", 1)[1])
         party = party_of(speaker, date, members)
         if party:
             n += conn.execute("UPDATE {0}_speeches SET party=? WHERE speech_id=?".format(cc), (party, speech_id)).rowcount

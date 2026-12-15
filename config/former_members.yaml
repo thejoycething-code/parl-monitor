@@ -5,6 +5,8 @@
 #
 # From Wikipedia's lists of members (CC BY-SA), read 15 December 2026:
 #   bo  III and IV Asamblea Legislativa Plurinacional
+#   cl  the articles on seven senators the Senate's own votes name without a party; the
+#       month a senator changed party, where the day is not given, is left out
 #   do  Cámara de Diputados de la República Dominicana (2020-2024)
 #   ec  Anexo:Asambleístas del primer, segundo, Tercer, cuarto, cuarto renovado and
 #       quinto período legislativo. Those elected for Alianza PAIS in 2017 who left
@@ -362,6 +364,49 @@ bo:
       - "Adelia Cruz"
     "Consejo Indígena Yuquí Bia Recuate":
       - "Eliseo Antezana"
+cl:
+  "2010-03-11/2016-10-31":
+    "Partido Socialista de Chile":
+      - "Fulvio Rossi Ciocca"
+  "2016-12-01/2018-03-10":
+    "Independiente":
+      - "Fulvio Rossi Ciocca"
+  "2014-03-11/2021-01-31":
+    "Partido Por la Democracia":
+      - "Felipe Harboe Bascuñán"
+  "2018-03-11/2034-03-10":
+    "Partido Renovación Nacional":
+      - "Rodrigo Galilea Vial"
+  "2020-08-05/2022-03-10":
+    "Partido Renovación Nacional":
+      - "Marcela Sabat Fernández"
+  "2020-08-04/2022-03-10":
+    "Partido Unión Demócrata Independiente":
+      - "Claudio Alvarado Andrade"
+  "2018-03-11/2019-03-31":
+    "Partido Evolución Política":
+      - "Carmen Gloria Aravena Acuña"
+  "2019-05-01/2022-12-31":
+    "Independiente":
+      - "Carmen Gloria Aravena Acuña"
+  "2023-02-01/2025-03-31":
+    "Partido republicano de chile":
+      - "Carmen Gloria Aravena Acuña"
+  "2025-05-01/2026-03-10":
+    "Independiente":
+      - "Carmen Gloria Aravena Acuña"
+  "2022-03-11/2023-11-30":
+    "Partido republicano de chile":
+      - "Rojo Edwards Silva"
+  "2024-01-01/2024-05-31":
+    "Independiente":
+      - "Rojo Edwards Silva"
+  "2024-07-01/2025-04-27":
+    "Partido social cristiano":
+      - "Rojo Edwards Silva"
+  "2025-04-28/2030-03-10":
+    "Independiente":
+      - "Rojo Edwards Silva"
 do:
   "2020-08-16/2024-08-15":
     "OD":
