@@ -1530,7 +1530,8 @@
     "María Mercedes Ortiz Diloné"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-04-29/109/012": {
    "video_time": "2:35:51",
@@ -1663,7 +1664,8 @@
     "Antonio Manuel Taveras Guzmán"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-04-29/109/013": {
    "video_time": "2:36:40",
@@ -1799,7 +1801,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-04-29/109/014": {
    "video_time": "2:37:36",
@@ -2703,7 +2706,8 @@
     "Omar Leonel Fernández Domínguez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-04-29/109/021": {
    "video_time": "3:42:11",
@@ -2815,7 +2819,8 @@
     "Omar Leonel Fernández Domínguez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-04-29/109/022": {
    "video_time": "3:44:53",
@@ -3193,7 +3198,8 @@
    "undecided": [
     "Moisés Ayala Pérez",
     "Gustavo Lara Salazar"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2026-04-29/109/025": {
    "video_time": "3:46:47",

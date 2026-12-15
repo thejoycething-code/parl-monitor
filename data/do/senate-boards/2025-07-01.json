@@ -1094,7 +1094,8 @@
    "acta_yes": 24,
    "undecided": [
     "Lía Ynocencia Díaz Santana de Díaz"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-07-01/57/010": {
    "video_time": "1:11:53",
@@ -1225,7 +1226,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-01/57/011": {
    "video_time": "1:12:39",
@@ -1353,7 +1355,8 @@
     "Secundino Velázquez Pimentel"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-01/57/012": {
    "video_time": "1:13:28",
@@ -1484,7 +1487,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-01/57/013": {
    "video_time": "1:14:48",
@@ -1612,7 +1616,8 @@
     "María Mercedes Ortiz Diloné"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-01/57/014": {
    "video_time": "1:15:39",
@@ -1736,7 +1741,8 @@
     "Eduard Alexis Espiritusanto Castillo"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-01/57/015": {
    "video_time": "1:16:31",
@@ -1867,7 +1873,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   }
  }
 }

@@ -554,7 +554,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/005": {
    "video_time": "0:23:53",
@@ -684,7 +685,8 @@
     "María Mercedes Ortiz Diloné"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/006": {
    "video_time": "0:27:53",
@@ -1814,7 +1816,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/014": {
    "video_time": "0:46:14",
@@ -1955,7 +1958,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/015": {
    "video_time": "0:47:33",
@@ -2096,7 +2100,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/016": {
    "video_time": "0:48:44",
@@ -4292,7 +4297,8 @@
    "undecided": [
     "Gustavo Lara Salazar",
     "Casimiro Antonio Marte Familia"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/033": {
    "video_time": "1:13:35",
@@ -4584,7 +4590,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/035": {
    "video_time": "1:19:00",
@@ -4730,7 +4737,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/036": {
    "video_time": "1:20:12",
@@ -6517,7 +6525,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/050": {
    "video_time": "1:45:48",
@@ -6673,7 +6682,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/051": {
    "video_time": "1:46:45",
@@ -6985,7 +6995,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/053": {
    "video_time": "1:48:32",
@@ -7141,7 +7152,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/054": {
    "video_time": "1:49:31",
@@ -8389,7 +8401,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/062": {
    "video_time": "2:01:12",
@@ -8545,7 +8558,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/063": {
    "video_time": "2:03:09",
@@ -9779,7 +9793,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/072": {
    "video_time": "2:51:19",
@@ -9930,7 +9945,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/074": {
    "video_time": "3:10:11",
@@ -10215,7 +10231,8 @@
    "undecided": [
     "Eduard Alexis Espiritusanto Castillo",
     "Antonio Manuel Taveras Guzmán"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/076": {
    "video_time": "3:13:32",
@@ -12088,7 +12105,8 @@
     "Gustavo Lara Salazar"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/091": {
    "video_time": "3:36:36",
@@ -12227,7 +12245,8 @@
     "Eduard Alexis Espiritusanto Castillo"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/092": {
    "video_time": "3:37:31",
@@ -13105,7 +13124,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/099": {
    "video_time": "3:45:36",
@@ -13256,7 +13276,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/100": {
    "video_time": "3:46:12",
@@ -13407,7 +13428,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 26,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/101": {
    "video_time": "3:53:04",
@@ -13870,7 +13892,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 23,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/105": {
    "video_time": "4:31:46",
@@ -16652,7 +16675,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 25,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2025-07-21/63/129": {
    "video_time": "6:04:36",

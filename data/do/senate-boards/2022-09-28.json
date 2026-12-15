@@ -142,7 +142,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 26,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-09-28/133/002": {
    "video_time": "0:19:13",
@@ -283,7 +284,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-09-28/133/003": {
    "video_time": "0:35:40",
@@ -417,7 +419,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 24,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-09-28/133/004": {
    "video_time": "1:07:03",
@@ -843,7 +846,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-09-28/133/007": {
    "video_time": "2:58:20",
@@ -984,7 +988,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-09-28/133/008": {
    "video_time": "3:06:16",
@@ -1269,7 +1274,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 25,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-09-28/133/010": {
    "video_time": "3:08:40",
@@ -4771,7 +4777,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 26,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-09-28/133/036": {
    "video_time": "3:44:32",

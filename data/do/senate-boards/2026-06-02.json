@@ -2744,7 +2744,8 @@
    "acta_yes": 28,
    "undecided": [
     "Ginnette Altagracia Bournigal Socías de Jiménez"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2026-06-02/114/021": {
    "video_time": "2:00:40",
@@ -2895,7 +2896,8 @@
    "acta_yes": 28,
    "undecided": [
     "Bernardo Alemán Rodríguez"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2026-06-02/114/022": {
    "video_time": "2:01:19",
@@ -3046,7 +3048,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-02/114/023": {
    "video_time": "2:01:53",

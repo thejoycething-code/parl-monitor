@@ -334,7 +334,8 @@
    "acta_yes": 23,
    "undecided": [
     "Franklin Martín Romero Morillo"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-11-27/90/004": {
    "video_time": "0:59:57",
@@ -465,7 +466,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-11-27/90/005": {
    "video_time": "1:00:57",
@@ -1223,7 +1225,8 @@
     "Gustavo Lara Salazar"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-11-27/90/012": {
    "video_time": "1:10:00",
@@ -1346,7 +1349,8 @@
     "Julito Fulcar Encarnación"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-11-27/90/013": {
    "video_time": "1:10:58",

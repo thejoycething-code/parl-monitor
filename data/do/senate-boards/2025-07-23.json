@@ -393,7 +393,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-23/65/004": {
    "video_time": "0:39:49",
@@ -529,7 +530,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-23/65/005": {
    "video_time": "0:54:00",
@@ -2457,7 +2459,8 @@
     "Omar Leonel Fernández Domínguez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-23/65/019": {
    "video_time": "1:50:59",
@@ -2598,7 +2601,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-23/65/020": {
    "video_time": "1:52:01",

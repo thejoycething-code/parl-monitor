@@ -515,7 +515,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 4,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2024-06-25/221/005": {
    "video_time": "1:19:27",

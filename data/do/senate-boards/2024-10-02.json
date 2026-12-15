@@ -1165,7 +1165,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2024-10-02/11/009": {
    "video_time": "2:53:44",
@@ -1316,7 +1317,8 @@
    "acta_yes": 28,
    "undecided": [
     "Pedro Antonio Tineo Núñez"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2024-10-02/11/010": {
    "video_time": "2:54:21",
@@ -1467,7 +1469,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2024-10-02/11/011": {
    "video_time": "2:55:21",
@@ -1615,7 +1618,8 @@
     "Omar Leonel Fernández Domínguez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2024-10-02/11/012": {
    "video_time": "2:56:04",
@@ -1766,7 +1770,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2024-10-02/11/014": {
    "video_time": "2:58:06",

@@ -644,7 +644,8 @@
     "Omar Leonel Fernández Domínguez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-17/117/006": {
    "video_time": "2:52:50",
@@ -795,7 +796,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-17/117/007": {
    "video_time": "2:53:33",
@@ -1392,7 +1394,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 28,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2026-06-17/117/011": {
    "video_time": "2:56:31",
@@ -1543,7 +1546,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-17/118/001": {
    "video_time": "2:58:55",

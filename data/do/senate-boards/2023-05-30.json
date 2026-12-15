@@ -231,7 +231,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 20,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-05-30/170/003": {
    "video_time": "0:18:48",
@@ -355,7 +356,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 23,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-05-30/170/004": {
    "video_time": "0:29:50",
@@ -889,7 +891,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-05-30/170/008": {
    "video_time": "1:46:05",
@@ -1025,7 +1028,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-05-30/170/009": {
    "video_time": "1:47:07",
@@ -2536,7 +2540,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-05-30/170/020": {
    "video_time": "2:20:06",
@@ -2677,7 +2682,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-05-30/170/021": {
    "video_time": "2:25:19",

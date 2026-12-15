@@ -1821,7 +1821,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 23,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2026-07-10/124/015": {
    "video_time": "3:27:26",
@@ -2103,7 +2104,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 24,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2026-07-10/124/017": {
    "video_time": "3:29:53",
@@ -2518,7 +2520,8 @@
    "acta_yes": 25,
    "undecided": [
     "Dagoberto Rodríguez Adames"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2026-07-10/124/020": {
    "video_time": "3:32:35",

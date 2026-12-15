@@ -237,7 +237,8 @@
     "Félix Ramón Bautista Rosario"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2024-11-19/20/003": {
    "video_time": "0:40:18",
@@ -358,7 +359,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2024-11-19/20/004": {
    "video_time": "1:36:51",
@@ -1793,7 +1795,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2024-11-19/20/015": {
    "video_time": "3:12:20",
@@ -1934,7 +1937,8 @@
    "acta_yes": 26,
    "undecided": [
     "Antonio Manuel Taveras Guzmán"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2024-11-19/20/016": {
    "video_time": "3:13:14",

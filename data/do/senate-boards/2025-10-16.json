@@ -525,7 +525,8 @@
     "María Mercedes Ortiz Diloné",
     "Daniel Enrique de Jesús Rivera Reyes",
     "Santiago José Zorrilla"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-10-16/82/006": {
    "video_time": "0:40:12",
@@ -1062,7 +1063,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-10-16/82/011": {
    "video_time": "1:12:17",
@@ -1178,7 +1180,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-10-16/82/012": {
    "video_time": "1:13:55",
@@ -1667,7 +1670,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-10-16/82/016": {
    "video_time": "1:18:29",
@@ -1793,7 +1797,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-10-16/82/017": {
    "video_time": "1:28:35",

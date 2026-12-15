@@ -106,7 +106,8 @@
     "Franklin Martín Romero Morillo"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/002": {
    "video_time": "0:19:53",
@@ -209,7 +210,8 @@
     "Pedro Antonio Tineo Núñez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/003": {
    "video_time": "0:21:32",
@@ -773,7 +775,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/007": {
    "video_time": "1:48:33",
@@ -917,7 +920,8 @@
     "Dagoberto Rodríguez Adames"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/008": {
    "video_time": "1:49:27",
@@ -1226,7 +1230,8 @@
     "Ginnette Altagracia Bournigal Socías de Jiménez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/010": {
    "video_time": "1:50:41",
@@ -1379,7 +1384,8 @@
     "Alexis Victoria Yeb"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/011": {
    "video_time": "1:51:33",
@@ -1838,7 +1844,8 @@
     "Andrés Guillermo Lama Pérez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/016": {
    "video_time": "1:56:48",
@@ -1992,7 +1999,8 @@
     "Omar Leonel Fernández Domínguez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/017": {
    "video_time": "1:57:26",
@@ -2883,7 +2891,8 @@
     "Pedro Manuel Catrain Bonilla",
     "Moisés Ayala Pérez",
     "Andrés Guillermo Lama Pérez"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/023": {
    "video_time": "2:02:26",
@@ -4071,7 +4080,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/034": {
    "video_time": "2:11:07",
@@ -4220,7 +4230,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 28,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2026-03-24/105/035": {
    "video_time": "2:11:54",

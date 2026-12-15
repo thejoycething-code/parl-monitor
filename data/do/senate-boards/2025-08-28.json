@@ -642,7 +642,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-08-28/72/007": {
    "video_time": "0:37:43",
@@ -753,7 +754,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-08-28/72/008": {
    "video_time": "0:38:27",
@@ -864,7 +866,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-08-28/72/009": {
    "video_time": "0:39:06",
@@ -971,7 +974,8 @@
    "undecided": [
     "Ginnette Altagracia Bournigal Socías de Jiménez",
     "Manuel María Rodríguez Ortega"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-08-28/72/010": {
    "video_time": "0:48:15",

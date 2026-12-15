@@ -930,7 +930,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-05-27/113/008": {
    "video_time": "3:04:28",
@@ -1041,7 +1042,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-05-27/113/010": {
    "video_time": "3:05:51",
@@ -1488,7 +1490,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 20,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   }
  }
 }

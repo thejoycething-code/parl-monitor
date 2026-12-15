@@ -1104,7 +1104,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 25,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-14/115/024": {
    "video_time": "5:43:50",
@@ -1238,7 +1239,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 24,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-14/115/025": {
    "video_time": "5:45:23",
@@ -1372,7 +1374,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 23,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-14/116/001": {
    "video_time": "5:52:29",

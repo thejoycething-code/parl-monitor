@@ -110,7 +110,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 18,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2025-08-19/71/003": {
    "video_time": "0:08:03",

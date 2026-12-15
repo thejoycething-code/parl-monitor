@@ -375,7 +375,8 @@
     "Gustavo Lara Salazar"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-06-03/51/004": {
    "video_time": "1:42:59",
@@ -506,7 +507,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-06-03/51/005": {
    "video_time": "1:43:49",
@@ -637,7 +639,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-06-03/51/006": {
    "video_time": "1:44:37",
@@ -764,7 +767,8 @@
    "undecided": [
     "Julito Fulcar Encarnación",
     "Manuel María Rodríguez Ortega"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-06-03/51/007": {
    "video_time": "1:45:41",

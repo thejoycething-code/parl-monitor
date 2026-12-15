@@ -270,7 +270,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 25,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-04-25/165/003": {
    "video_time": "0:56:37",
@@ -411,7 +412,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-04-25/165/004": {
    "video_time": "1:12:26",

@@ -761,7 +761,8 @@
     "Ramón Rogelio Genao Durán"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-12-09/92/007": {
    "video_time": "1:39:28",
@@ -905,7 +906,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 26,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2025-12-09/92/008": {
    "video_time": "1:40:03",
@@ -1599,7 +1601,8 @@
     "Franklin Martín Romero Morillo"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-12-09/92/013": {
    "video_time": "1:59:14",
@@ -1732,7 +1735,8 @@
     "Manuel María Rodríguez Ortega"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-12-09/92/014": {
    "video_time": "2:00:12",
@@ -1870,7 +1874,8 @@
     "Antonio Manuel Taveras Guzmán"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-12-09/92/015": {
    "video_time": "2:01:11",
@@ -2008,7 +2013,8 @@
     "Moisés Ayala Pérez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-12-09/92/016": {
    "video_time": "2:01:59",

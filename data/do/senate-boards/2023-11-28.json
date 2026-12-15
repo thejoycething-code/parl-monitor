@@ -1238,7 +1238,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 19,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-11-28/201/013": {
    "video_time": "1:49:46",
@@ -1359,7 +1360,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-11-28/201/014": {
    "video_time": "1:50:43",
@@ -1480,7 +1482,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   }
  }
 }

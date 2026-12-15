@@ -216,7 +216,8 @@
     "Carlos Manuel Gómez Ureña",
     "Eduard Alexis Espiritusanto Castillo",
     "Antonio Manuel Taveras Guzmán"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-09-23/78/003": {
    "video_time": "0:33:51",
@@ -349,7 +350,8 @@
    "unread": [
     "Omar Leonel Fernández Domínguez"
    ],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-09-23/78/004": {
    "video_time": "1:10:54",
@@ -1561,7 +1563,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-09-23/78/014": {
    "video_time": "3:05:47",
@@ -1682,7 +1685,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-09-23/78/015": {
    "video_time": "3:06:31",

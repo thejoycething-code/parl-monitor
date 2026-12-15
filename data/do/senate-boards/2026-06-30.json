@@ -348,7 +348,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-30/121/004": {
    "video_time": "0:14:48",
@@ -484,7 +485,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-30/121/006": {
    "video_time": "1:02:01",
@@ -625,7 +627,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-30/121/007": {
    "video_time": "1:12:41",
@@ -766,7 +769,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-30/121/008": {
    "video_time": "2:22:41",
@@ -1574,7 +1578,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-30/121/014": {
    "video_time": "2:36:36",
@@ -1702,7 +1707,8 @@
     "Félix Ramón Bautista Rosario"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2026-06-30/121/015": {
    "video_time": "2:39:16",
@@ -2357,7 +2363,8 @@
    "acta_yes": 24,
    "undecided": [
     "Rafael Barón Duluc Rijo"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2026-06-30/121/020": {
    "video_time": "2:43:22",

@@ -1074,7 +1074,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 24,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-10-19/137/009": {
    "video_time": "3:28:19",

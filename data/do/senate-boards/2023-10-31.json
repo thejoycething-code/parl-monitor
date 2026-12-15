@@ -246,7 +246,8 @@
     "Martín Edilberto Nolasco Vargas"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-31/197/003": {
    "video_time": "0:53:18",
@@ -384,7 +385,8 @@
     "Alexis Victoria Yeb"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-31/197/004": {
    "video_time": "1:05:43",
@@ -1260,7 +1262,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 22,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-10-31/197/011": {
    "video_time": "2:16:55",
@@ -1391,7 +1394,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-31/197/012": {
    "video_time": "2:17:46",
@@ -3219,7 +3223,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-31/197/027": {
    "video_time": "2:31:22",
@@ -3335,7 +3340,8 @@
     "Antonio Manuel Taveras Guzmán"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-31/197/028": {
    "video_time": "2:32:01",

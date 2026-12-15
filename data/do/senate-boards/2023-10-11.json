@@ -762,7 +762,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/009": {
    "video_time": "2:20:22",
@@ -868,7 +869,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/010": {
    "video_time": "2:21:09",
@@ -1289,7 +1291,8 @@
     "Santiago José Zorrilla"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/015": {
    "video_time": "2:24:40",
@@ -1392,7 +1395,8 @@
     "Antonio Manuel Taveras Guzmán"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/016": {
    "video_time": "2:25:23",
@@ -1498,7 +1502,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/017": {
    "video_time": "2:26:07",
@@ -1703,7 +1708,8 @@
     "David Rafael Sosa Cerda"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/019": {
    "video_time": "2:27:48",
@@ -1809,7 +1815,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/020": {
    "video_time": "2:28:49",
@@ -2425,7 +2432,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/026": {
    "video_time": "2:34:56",
@@ -2526,7 +2534,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/027": {
    "video_time": "2:35:45",
@@ -2627,7 +2636,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/028": {
    "video_time": "2:36:31",
@@ -2725,7 +2735,8 @@
     "Santiago José Zorrilla"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/030": {
    "video_time": "2:38:07",
@@ -2927,7 +2938,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/032": {
    "video_time": "2:39:56",
@@ -3028,7 +3040,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/033": {
    "video_time": "2:40:48",
@@ -3134,7 +3147,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/034": {
    "video_time": "2:41:41",
@@ -3240,7 +3254,8 @@
    "acta_yes": 19,
    "undecided": [
     "Franklin Martín Romero Morillo"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/035": {
    "video_time": "2:42:33",
@@ -3346,7 +3361,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-10-11/192/036": {
    "video_time": "2:43:23",

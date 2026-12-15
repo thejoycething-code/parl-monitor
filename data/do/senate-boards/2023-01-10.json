@@ -104,7 +104,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 18,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-01-10/151/002": {
    "video_time": "0:17:22",

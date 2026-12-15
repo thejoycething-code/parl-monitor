@@ -406,7 +406,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/006": {
    "video_time": "3:24:56",
@@ -547,7 +548,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/007": {
    "video_time": "3:25:32",
@@ -688,7 +690,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/008": {
    "video_time": "3:26:35",
@@ -827,7 +830,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 25,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/009": {
    "video_time": "3:27:18",
@@ -1107,7 +1111,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 24,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/011": {
    "video_time": "3:28:58",
@@ -1792,7 +1797,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 24,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/017": {
    "video_time": "3:33:28",
@@ -2072,7 +2078,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 25,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/019": {
    "video_time": "3:35:00",
@@ -2210,7 +2217,8 @@
     "Valentín Medrano Pérez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/020": {
    "video_time": "3:36:28",
@@ -2786,7 +2794,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/026": {
    "video_time": "3:46:46",
@@ -3196,7 +3205,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 25,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/029": {
    "video_time": "3:48:54",
@@ -3602,7 +3612,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 22,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/032": {
    "video_time": "3:51:04",
@@ -3736,7 +3747,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 24,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/033": {
    "video_time": "3:52:06",
@@ -4018,7 +4030,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2023-09-13/187/035": {
    "video_time": "3:56:19",
@@ -4159,7 +4172,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   }
  }
 }

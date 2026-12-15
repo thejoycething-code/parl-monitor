@@ -739,7 +739,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-11-01/139/007": {
    "video_time": "2:43:51",
@@ -853,7 +854,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 20,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   }
  }
 }

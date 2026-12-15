@@ -953,7 +953,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 23,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-10-05/135/008": {
    "video_time": "3:00:27",
@@ -1908,7 +1909,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 26,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-10-05/135/015": {
    "video_time": "3:06:44",
@@ -2049,7 +2051,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-10-05/135/016": {
    "video_time": "3:07:28",

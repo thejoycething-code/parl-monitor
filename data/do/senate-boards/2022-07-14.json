@@ -639,7 +639,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 23,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-07-14/121/006": {
    "video_time": "1:33:03",
@@ -775,7 +776,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-07-14/121/007": {
    "video_time": "1:34:09",
@@ -1800,7 +1802,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 27,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-07-14/121/015": {
    "video_time": "4:42:56",

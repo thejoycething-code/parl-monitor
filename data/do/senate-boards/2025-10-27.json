@@ -231,7 +231,8 @@
     "Félix Ramón Bautista Rosario"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-10-27/84/003": {
    "video_time": "0:19:00",
@@ -349,7 +350,8 @@
     "Pedro Antonio Tineo Núñez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-10-27/84/004": {
    "video_time": "0:28:55",
@@ -467,7 +469,8 @@
     "Félix Ramón Bautista Rosario"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-10-27/84/005": {
    "video_time": "0:57:48",
@@ -1431,7 +1434,8 @@
     "Andrés Guillermo Lama Pérez",
     "Milciades Aneudy Ortiz Sajiun",
     "Franklin Martín Romero Morillo"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-10-27/84/013": {
    "video_time": "1:05:14",

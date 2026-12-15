@@ -139,7 +139,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/016": {
    "video_time": "3:26:43",
@@ -280,7 +281,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/017": {
    "video_time": "3:38:33",
@@ -419,7 +421,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 26,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/018": {
    "video_time": "3:50:06",
@@ -936,7 +939,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 22,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/022": {
    "video_time": "4:07:28",
@@ -1181,7 +1185,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 21,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/024": {
    "video_time": "4:09:44",
@@ -1290,7 +1295,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 21,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/025": {
    "video_time": "4:11:10",
@@ -1658,7 +1664,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/028": {
    "video_time": "4:16:22",
@@ -1779,7 +1786,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/030": {
    "video_time": "4:17:12",
@@ -2382,7 +2390,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 22,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/035": {
    "video_time": "4:23:00",
@@ -3008,7 +3017,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 22,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/040": {
    "video_time": "4:30:37",
@@ -3488,7 +3498,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 22,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/044": {
    "video_time": "4:35:24",
@@ -3614,7 +3625,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/045": {
    "video_time": "4:36:13",
@@ -4728,7 +4740,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2022-06-22/117/056": {
    "video_time": "4:59:09",
@@ -5437,7 +5450,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 20,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   }
  }
 }

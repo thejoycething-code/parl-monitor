@@ -129,7 +129,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 20,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2026-01-10/99/002": {
    "video_time": "0:22:48",

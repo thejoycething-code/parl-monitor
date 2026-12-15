@@ -675,7 +675,8 @@
     "Antonio Manuel Taveras Guzmán"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-06-12/54/006": {
    "video_time": "2:47:16",
@@ -798,7 +799,8 @@
     "Franklin Martín Romero Morillo"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-06-12/54/007": {
    "video_time": "2:48:18",
@@ -1173,7 +1175,8 @@
    "acta_yes": 23,
    "undecided": [
     "Ginnette Altagracia Bournigal Socías de Jiménez"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-06-12/54/010": {
    "video_time": "2:50:33",
@@ -1299,7 +1302,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   }
  }
 }

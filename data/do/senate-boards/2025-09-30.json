@@ -950,7 +950,8 @@
     "Ginnette Altagracia Bournigal Socías de Jiménez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-09-30/79/008": {
    "video_time": "1:12:47",
@@ -1092,7 +1093,8 @@
    "undecided": [
     "Daniel Enrique de Jesús Rivera Reyes",
     "Antonio Manuel Taveras Guzmán"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-09-30/79/009": {
    "video_time": "1:13:49",
@@ -2467,7 +2469,8 @@
     "Secundino Velázquez Pimentel"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-09-30/79/018": {
    "video_time": "3:27:22",
@@ -2620,7 +2623,8 @@
     "Jonhson Encarnación Díaz"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-09-30/79/019": {
    "video_time": "3:28:23",
@@ -2773,7 +2777,8 @@
     "Ramón Rogelio Genao Durán"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-09-30/79/020": {
    "video_time": "3:29:13",
@@ -3542,7 +3547,8 @@
    "undecided": [
     "Moisés Ayala Pérez",
     "Franklin Martín Romero Morillo"
-   ]
+   ],
+   "unconfirmed": true
   }
  }
 }

@@ -139,7 +139,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/002": {
    "video_time": "0:10:12",
@@ -275,7 +276,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/003": {
    "video_time": "1:52:06",
@@ -859,7 +861,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/007": {
    "video_time": "1:59:14",
@@ -1005,7 +1008,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/008": {
    "video_time": "2:00:14",
@@ -1456,7 +1460,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/011": {
    "video_time": "2:09:18",
@@ -1607,7 +1612,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/012": {
    "video_time": "2:12:31",
@@ -2060,7 +2066,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/016": {
    "video_time": "2:29:21",
@@ -2211,7 +2218,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/017": {
    "video_time": "2:30:50",
@@ -2362,7 +2370,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/018": {
    "video_time": "2:32:22",
@@ -3987,7 +3996,8 @@
     "Gustavo Lara Salazar",
     "Antonio Manuel Taveras Guzmán",
     "Félix Ramón Bautista Rosario"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/034": {
    "video_time": "3:24:33",
@@ -4396,7 +4406,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/037": {
    "video_time": "3:29:12",
@@ -4532,7 +4543,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/038": {
    "video_time": "3:29:38",
@@ -5580,7 +5592,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/046": {
    "video_time": "3:46:16",
@@ -5711,7 +5724,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/047": {
    "video_time": "3:47:15",
@@ -5842,7 +5856,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/048": {
    "video_time": "3:48:20",
@@ -5973,7 +5988,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/049": {
    "video_time": "3:49:51",
@@ -7186,7 +7202,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/061": {
    "video_time": "4:16:20",
@@ -8507,7 +8524,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 22,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/071": {
    "video_time": "4:40:51",
@@ -8922,7 +8940,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 24,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2025-07-18/62/074": {
    "video_time": "4:56:09",

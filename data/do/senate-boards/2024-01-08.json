@@ -857,7 +857,8 @@
    "acta_yes": 22,
    "undecided": [
     "Carlos Manuel Gómez Ureña"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2024-01-08/206/008": {
    "video_time": "2:03:02",
@@ -2167,7 +2168,8 @@
    "unnamed_tiles": 0,
    "near": true,
    "acta_yes": 21,
-   "undecided": []
+   "undecided": [],
+   "unconfirmed": true
   },
   "sen/2024-01-08/206/019": {
    "video_time": "2:50:02",

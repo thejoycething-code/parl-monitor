@@ -2743,7 +2743,8 @@
     "Moisés Ayala Pérez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-15/60/020": {
    "video_time": "5:16:50",
@@ -2886,7 +2887,8 @@
     "Omar Leonel Fernández Domínguez"
    ],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-15/60/021": {
    "video_time": "5:17:32",
@@ -3027,7 +3029,8 @@
    "acta_yes": 26,
    "undecided": [
     "Ginnette Altagracia Bournigal Socías de Jiménez"
-   ]
+   ],
+   "unconfirmed": true
   },
   "sen/2025-07-15/60/022": {
    "video_time": "5:18:11",
@@ -3173,7 +3176,8 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   },
   "sen/2025-07-15/60/023": {
    "video_time": "5:18:54",
@@ -3319,7 +3323,8 @@
    "acta_yes": 27,
    "undecided": [
     "Pedro Antonio Tineo Núñez"
-   ]
+   ],
+   "unconfirmed": true
   }
  }
 }
