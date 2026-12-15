@@ -178,6 +178,7 @@ a scratch database with `setup.sql` applied, never at the live project.
   member's every vote in about 1 s. Old copies move three a night. ARRAY_SKIP
   in tools/mcp_sync.py keeps a table in the row form if a lookup gets too slow.
   `pm._ally_fiveca` is a view over `_fiveca` instead of a 326 MB copy.
+- **Lookup (15 December 2026).** `select * from lookup(null::hu_votes, 'member_id', '<id>')` returns the rows a `WHERE member_id = ...` would, straight from the arrays (Hungary: 0.2 s against 6 s through the view). Any pm table, any column; the caller's own rights; the sync remakes it each run (tools/mcp_sync.py, LOOKUP_SQL).
 - `pm_auth_failures` keeps 30 days; the sync prunes it.
 - Every tool answer is framed as quoted data: a notice, then the text between
   `<<monitor-data TAG>>` markers with a random tag per answer, so quoted text

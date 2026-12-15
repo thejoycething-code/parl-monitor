@@ -664,7 +664,7 @@ const TOOLS = [
   },
   {
     name: 'query_sql',
-    description: 'Run one read-only SELECT (PostgreSQL) over the store copy, for anything the other tools do not answer. Tables are named as in describe_tables; ten-second limit; returns JSON rows. Stance is +2 (with us) to -2 (against us); areas are JSON lists of issue numbers.',
+    description: 'Run one read-only SELECT (PostgreSQL) over the store copy, for anything the other tools do not answer. Tables are named as in describe_tables; ten-second limit; returns JSON rows. To pick one member (or any one value) out of a big vote table, use `select * from lookup(null::hu_votes, \'member_id\', \'<id>\')` rather than WHERE: same rows, far faster. Stance is +2 (with us) to -2 (against us); areas are JSON lists of issue numbers.',
     inputSchema: S({
       sql: { type: 'string', description: 'A single SELECT or WITH query.' },
       max_rows: { type: 'number', description: 'Default 200, max 2000.' },

@@ -61,6 +61,16 @@ smaller than the row form it replaces. Old row-form copies move over
 MIGRATE_PER_RUN a night, like the BRIN move. ARRAY_SKIP keeps a table in the
 row form.
 
+LOOKUP (15 December 2026, Chris: "Yes build the lookup helper"). A filter on a
+member through the view unnests every division first: 6 s for one Hungarian
+member's 11,790 votes out of 10.3 million, near the MCP's 10 s limit.
+pm.lookup(null::<table>, '<column>', '<value>') returns the same rows from the
+arrays themselves (array_positions on the divisions holding the value):
+0.2 s. It works on any pm table (a plain WHERE on row-form ones), runs with
+the caller's own rights, and falls back to the view where the caller may read
+only the view (the allies' tables with hidden columns). The sync remakes it
+every run (LOOKUP_SQL) and grants it to both readers.
+
 Tables the store no longer has are dropped from pm. pm._tables records what
 each copy held; pm._sync_runs one row per run, for the MCP's freshness line.
 """
@@ -769,6 +779,69 @@ ALLY_SQL = (
 )
 
 
+LOOKUP_SQL = r"""
+CREATE OR REPLACE FUNCTION pm.lookup(tbl anyelement, col text, val text)
+RETURNS SETOF anyelement LANGUAGE plpgsql STABLE SECURITY INVOKER
+SET search_path = pm, pg_catalog AS $fn$
+DECLARE
+  rel oid; nm text; arr regclass; g text; ctype text; etype text;
+  lit text; sel text := ''; a record;
+BEGIN
+  SELECT c.oid, c.relname INTO rel, nm FROM pg_type t JOIN pg_class c ON c.oid = t.typrelid
+    JOIN pg_namespace n ON n.oid = c.relnamespace
+   WHERE t.oid = pg_typeof(tbl) AND n.nspname = 'pm';
+  IF rel IS NULL THEN
+    RAISE EXCEPTION 'lookup: pass a pm table as null::<table>, e.g. lookup(null::hu_votes, ''member_id'', ''...'')';
+  END IF;
+  SELECT format_type(atttypid, atttypmod) INTO ctype FROM pg_attribute
+   WHERE attrelid = rel AND attname = col AND attnum > 0 AND NOT attisdropped;
+  IF ctype IS NULL THEN
+    RAISE EXCEPTION 'lookup: % has no column %', nm, col;
+  END IF;
+  arr := to_regclass(format('pm.%I', nm || '__arr'));
+  IF arr IS NOT NULL THEN
+    SELECT attname INTO g FROM pg_attribute WHERE attrelid = arr AND attnum = 1;
+  END IF;
+  IF arr IS NULL OR col = g
+     OR NOT has_table_privilege(arr, 'SELECT')
+     OR NOT has_table_privilege(format('pm.%I', nm || '__keys'), 'SELECT') THEN
+    RETURN QUERY EXECUTE format('SELECT * FROM pm.%I WHERE %I = CAST($1 AS %s)', nm, col, ctype) USING val;
+    RETURN;
+  END IF;
+  IF ctype = 'text' THEN
+    EXECUTE format('SELECT id::text FROM pm.%I WHERE k = $1', nm || '__keys') INTO lit USING val;
+    IF lit IS NULL THEN RETURN; END IF;
+    lit := lit || '::integer';
+  ELSE
+    lit := format('CAST(%L AS %s)', val, ctype);
+  END IF;
+  FOR a IN SELECT attname, format_type(atttypid, atttypmod) AS typ FROM pg_attribute
+            WHERE attrelid = rel AND attnum > 0 AND NOT attisdropped ORDER BY attnum LOOP
+    sel := sel || CASE WHEN sel = '' THEN '' ELSE ', ' END || CASE
+      WHEN a.attname = g THEN format('d.%I', a.attname)
+      WHEN a.typ = 'text' THEN format('(SELECT k.k FROM pm.%I k WHERE k.id = d.%I[i])', nm || '__keys', a.attname)
+      ELSE format('d.%I[i]', a.attname) END;
+  END LOOP;
+  RETURN QUERY EXECUTE format(
+    'SELECT %s FROM %s d CROSS JOIN LATERAL unnest(array_positions(d.%I, %s)) i WHERE d.%I @> ARRAY[%s]',
+    sel, arr, col, lit, col, lit);
+END
+$fn$
+"""
+
+
+def lookup_refresh(pg):
+    """(Re)make pm.lookup (module notes, LOOKUP) and let both readers call it."""
+    with pg.cursor() as cur:
+        cur.execute(LOOKUP_SQL)
+        cur.execute("REVOKE ALL ON FUNCTION pm.lookup(anyelement, text, text) FROM PUBLIC")
+        for role in ("pm_reader", ALLY_ROLE):
+            cur.execute("SELECT 1 FROM pg_roles WHERE rolname = %s", (role,))
+            if cur.fetchone():
+                cur.execute("GRANT EXECUTE ON FUNCTION pm.lookup(anyelement, text, text) TO " + role)
+    pg.commit()
+
+
 def ally_profile_rows():
     from src import ally_policy
     for cc, file, name, body in profile_rows():
@@ -845,7 +918,17 @@ def ally_refresh(pg, reloaded=()):
                     "SELECT viewname FROM pg_views WHERE schemaname = 'pm') r", (ALLY_ROLE,))
         granted = revoked = 0
         for name, has in cur.fetchall():
-            if name.endswith((LOAD_SUFFIX, ARRAY_SUFFIX, KEYS_SUFFIX)):
+            if name.endswith(LOAD_SUFFIX):
+                continue
+            if name.endswith((ARRAY_SUFFIX, KEYS_SUFFIX)):
+                # pm.lookup reads an array table's own arrays: allowed with its
+                # view, unless the view hides columns (lookup then uses the view).
+                base = name[:-len(ARRAY_SUFFIX if name.endswith(ARRAY_SUFFIX) else KEYS_SUFFIX)]
+                ok = base in want and base not in partial
+                if ok and not has:
+                    cur.execute("GRANT SELECT ON pm.{0} TO {1}".format(q(name), ALLY_ROLE))
+                elif has and not ok:
+                    cur.execute("REVOKE ALL ON pm.{0} FROM {1}".format(q(name), ALLY_ROLE))
                 continue
             if name in partial:
                 # Column by column, every run: a swapped-in copy starts with no
@@ -879,6 +962,7 @@ def sync(dsn, store_path=STORE, only=None):
         in_new_form = brin_tables(pg)
         in_arrays = array_tables(pg)
         pg.commit()
+        lookup_refresh(pg)
         migrations = 0
         tables = store_tables(store)
         for table in tables:
