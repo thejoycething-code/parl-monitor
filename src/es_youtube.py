@@ -278,6 +278,15 @@ EU_CHANNELS = {
     "eu": ("UCvU4p_w08osQsrNi_I4ZtDA", "European Parliament", "en"),
 }
 CHANNELS.update(EU_CHANNELS)
+# The Council of Europe's and the OSCE's assemblies of national parliamentarians (15 December 2026): their own sites
+# answer with a Cloudflare challenge and aren't fetched; both put every sitting on their own YouTube channel, with
+# English captions ("PACE autumn 2026 – 36th sitting – 2 October"; "33rd Annual Session, The Hague, Plenary Session,
+# 09:00 – 12:00, 8 July 2026", and its general committees). Their chairs are read by src/assembly_turns.py.
+ASSEMBLY_CHANNELS = {
+    "pace": ("UCwDH2OWHMWX1ARsxg-YTGgg", "Parliamentary Assembly of the Council of Europe", "en"),
+    "oscepa": ("UCThKCTu7zkfJn0KgaYufK9g", "OSCE Parliamentary Assembly", "en"),
+}
+CHANNELS.update(ASSEMBLY_CHANNELS)
 # Slovakia's National Council (5 December 2026; Chris, 17:36: "Try and solve ways around Slovakia (its
 # robots.txt names Claude directly)"). nrsr.sk is never fetched, and STVR's NR SR live channel reads its stream
 # from /json/, which stvr.sk's robots.txt disallows. "Skrátená politika" streams every sitting day whole from
@@ -383,6 +392,8 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "au-nt": r"^question time \d{1,2}/\d{1,2}/\d{4} - nt legislative assembly$", "au-vic": r"^question time: legislative assembly - ", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
+    "pace": r"\bsitting\b|standing committee meeting(?!.*original)",
+    "oscepa": r"session|committee|forum|conference",
     "be-fwb": r"s[ée]ance pl[ée]ni[èe]re",
     "it-tc": r"seduta del consiglio regionale della toscana n",
     "br-to": r"sess[aã]o ordin",
@@ -465,7 +476,7 @@ MONTHS = ("January", "February", "March", "April", "May", "June", "July", "Augus
           "November", "December")
 RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
-UNDATED = {"ca-nt", "us-nc-house", "us-nc-sen", "us-al-sen", "us-al-house", "ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
+UNDATED = {"pace", "oscepa", "ca-nt", "us-nc-house", "us-nc-sen", "us-al-sen", "us-al-house", "ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
            "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip",
             "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br", "es-ga"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
@@ -617,8 +628,20 @@ def date_forms(day, cc=""):
             "%d/%02d/%d" % (day.day, day.month, day.year), day.strftime("%d/%m/%y"), day.strftime("%d-%m-%Y")}
 
 
+def _english_day(title, day):
+    """Does "PACE autumn 2026 – 36th sitting – 2 October" or "Standing Committee Meeting, Andorra, 7 Oct. 2026" carry
+    this day? The year may stand anywhere in the title."""
+    month = day.strftime("%B")
+    if not re.search(r"(?<!\d)0?%d\s+%s(?:%s)?\b" % (day.day, month[:3], month[3:] or "x"), title, re.I):
+        return False
+    years = re.findall(r"\b(20\d\d)\b", title)
+    return not years or str(day.year) in years
+
+
 def on_day(listing, day, cc=""):
     """[(id, title)] -> those whose title carries the day, sittings (pleno, ple, plenaria) first."""
+    if cc in ASSEMBLY_CHANNELS:
+        return [(i, t) for i, t in listing if _english_day(t, day)]
     forms = date_forms(day, cc)
     if cc in SHARED:
         listing = [(i, t) for i, t in listing if re.search(SHARED[cc], t, re.I)]
@@ -1366,6 +1389,11 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                         heard = hear(video, title)   # the words heard on the Mini, or raises heard.Queued
             if latam:
                 out += latam_found(video, title, heard, name, roster)
+                continue
+            if cc in ASSEMBLY_CHANNELS:
+                from src import assembly_turns
+                out += [{"video": video, "title": title, "at": a, "end": b, "heard": said}
+                        for a, b, said in assembly_turns.turns(heard or [], name)]
                 continue
             got = (turns_qc(heard, riding, ridings) if cc == "ca-qc"
                    else turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY, asked_only=cc in ASKED_ONLY,

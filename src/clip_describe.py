@@ -176,7 +176,7 @@ def _name_forms(member):
     last = fold(member.get("last_name") or "")
     if last:
         forms.add(last)
-    return forms
+    return {f.replace("-", " ") for f in forms}              # the message's hyphens are read as spaces too
 
 
 def find_member(text, people):
@@ -219,7 +219,7 @@ def topic_words(text, member=None):
         w = w.strip("'-")
         if w.endswith("'s"):
             w = w[:-2]
-        if len(w) >= 4 and w not in drop and w not in out:
+        if len(w) >= 4 and w not in drop and not set(w.split("-")) <= drop and w not in out:
             out.append(w)
     return out
 

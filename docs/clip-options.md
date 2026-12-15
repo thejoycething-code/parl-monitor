@@ -330,8 +330,8 @@ Not built, with why:
 
 - Council of the EU (video.consilium.europa.eu): robots allow; a script-driven player with no captions or speaker
   index found, so nothing to find a minister by name. File route only.
-- The Commission's EbS (audiovisual.ec.europa.eu): robots allow; not yet looked at.
-- PACE: no robots file answered; not yet looked at.
+- The Commission's EbS (audiovisual.ec.europa.eu): robots allow; built the same day (src/ebs.py).
+- PACE: built 15 December 2026, from PACE TV's own YouTube channel (the section on committees and assemblies below).
 - The UN: built the same day, on Chris's decision below.
 
 ## The United Nations under fair dealing (5 December 2026)
@@ -1179,3 +1179,33 @@ Yamashiro), and ends a turn at the next handover or the chair's thanks.
 - Paraguay's Diputados stream on TV Camara's channel (UCRVeQhiqhUAxRRUod7F-K3A), not the channel used before.
 - "Congreso Nacional" with Honduras, Chile or Paraguay beside it is theirs, not Argentina's.
 - YouTube's refusals ("confirm you're not a bot", 429) are reported as refusals, never as "no sitting that day".
+
+## Committees and the assemblies, by name (15 December 2026)
+
+Say the committee ("clip Afzal Khan at the Joint Committee on Human Rights on 2 December"), or only the member and the
+day: the floor is searched first, then that day's committees.
+
+- **UK** (src/committee_clips.py): the committees API lists a session's oral evidence by the day it was PUBLISHED, so the
+  search looks 21 days past the sitting; a session whose transcript isn't out yet can't be searched by name. The member's
+  longest exchange (their questions and the answers) is placed on Parliament TV by the recording's own log and the words
+  spoken before it, then cut by its words. Bill and delegated legislation committees come from Hansard; their recordings
+  are labelled with the bill's name alone.
+- Some older Parliament TV recordings were put up again as "vod-idx-2-..."; src/hlsfetch.py now takes the picture's name
+  from the master playlist, so they no longer fail with a 404.
+- **Ireland**: the API lists the day's committee meetings, and the committee's own video page has the recording. It
+  carries no clock, so it is taken to begin at the minute the page lists. Committees have no live window.
+- **Canada** (src/ca_committee_clips.py): every Commons and Senate committee on ParlVU and SenVU. The Commons evidence is
+  timed to five minutes or so; the Senate's isn't timed at all, so a speech is placed by the words before it. Never more
+  than twelve minutes of a meeting is fetched, one request at a time.
+- **Already covered**: Scotland's committees (src/sp_tv.py); Spain's Congreso, whose daily index holds 29,714 committee
+  interventions with their own files; the UN Human Rights Council (src/un_webtv.py); Montana's committees.
+- **The European Parliament's committees**: the Multimedia Centre's video answers Akamai's 403 (an access check, left
+  alone) and EbS carries only the plenary. Those debates the Parliament puts on its own YouTube channel are found by name.
+- **PACE and the OSCE Parliamentary Assembly** (src/assembly_turns.py): their sites answer with a Cloudflare challenge and
+  aren't fetched. Both put their sittings on their own YouTube channels with English captions (the interpreters' voices
+  for speeches in other languages). The chair's "I call now Mr X" or "the floor goes to Ms Y from Z" starts a turn. The
+  store has no roster of either, so a name heard differently is quoted in the reply, and no party is shown.
+- Tested: Baroness Chakrabarti and Afzal Khan (Human Rights, 2 December 2026); Danny Kruger (Terminally Ill Adults Bill
+  Committee, 11 March 2025); Alice-Mary Higgins (Foreign Affairs and Trade, 24 November 2026); Sean Fraser (Justice,
+  19 November 2026); Andréanne Larouche (Status of Women, 23 November 2026); Paula Simons (Senate Legal, 16 June 2026);
+  Adam Bodnar and Albana Vokshi (PACE, 2 October 2026); Farah Karimi (OSCE PA, 8 July 2026).

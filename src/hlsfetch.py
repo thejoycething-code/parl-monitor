@@ -60,11 +60,14 @@ def base_of(manifest_url):
     return manifest_url.rsplit("/", 1)[0]
 
 
-def video_playlist(height=1080):
+def video_playlist(height=1080, manifest_text=None):
+    """The video rendition of a height, by its name in the master when given: a recording put up again is
+    "vod-idx-2-video=..." (the Terminally Ill Adults Bill Committee of 11 March 2025, found 15 December 2026)."""
     rate = HEIGHT_TO_VIDEO.get(int(height))
     if rate is None:
         raise ValueError("no rendition for height %s; have %s" % (height, sorted(HEIGHT_TO_VIDEO)))
-    return "vod-idx-video=%d.m3u8" % rate
+    m = re.search(r"^(?!#)(\S*video=%d\.m3u8)\s*$" % rate, manifest_text or "", re.M)
+    return m.group(1) if m else "vod-idx-video=%d.m3u8" % rate
 
 
 def audio_playlist(manifest_text=None):
@@ -117,7 +120,7 @@ def fetch_window(manifest_url, start_s, end_s, out_path, ffmpeg, height=1080,
     base = base_of(manifest_url)
     master = _get(manifest_url).decode("utf-8", "replace")
     lo, hi = max(0.0, start_s - margin), end_s + margin
-    v_txt = _get(base + "/" + video_playlist(height)).decode("utf-8", "replace")
+    v_txt = _get(base + "/" + video_playlist(height, master)).decode("utf-8", "replace")
     a_txt = _get(base + "/" + audio_playlist(master)).decode("utf-8", "replace")
     v_segs, v_first = segments_for(v_txt, lo, hi)
     a_segs, _a_first = segments_for(a_txt, lo, hi)

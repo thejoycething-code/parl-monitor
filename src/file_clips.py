@@ -132,6 +132,9 @@ NAMED = [
     ("au", r"\b(australia|australian|canberra|parlview|house of representatives|senate estimates)\b"),
     ("un", r"\b(united nations|un web ?tv|webtv\.un\.org|security council|unga|human rights council)\b|"
            r"\b(un|u\.n\.)\b.{0,30}\bgeneral assembly\b"),
+    # the assemblies of national parliamentarians (15 December 2026), ahead of "Strasbourg" meaning the EP
+    ("pace", r"(?-i:\bPACE\b)|\bcouncil of europe\b|\bassembl[ée]e parlementaire du conseil de l'europe\b|\bpace\.coe\.int\b"),
+    ("oscepa", r"\bosce\b|\boscepa\b"),
     ("eu", r"\b(european parliament|europarl|parlement europ[ée]en|parlamento europeo|europ[äa]isches parlament|"
            r"strasbourg|ep plenary|meps?)\b|multimedia\.europarl\.europa\.eu"),
     ("ca-on", r"\b(ontario|queen's park|legislative assembly of ontario)\b"),
@@ -206,6 +209,7 @@ NAMED = [
 NAMES = {"be-bru": "the Parlement bruxellois", "de-hh": "the Hamburgische Bürgerschaft", "pt-ma": "the Assembleia Legislativa da Madeira", "pt-az": "the Assembleia Legislativa dos Açores", "br-ba": "the Assembleia Legislativa da Bahia", "br-rs": "the Assembleia Legislativa do Rio Grande do Sul", "br-df": "the Câmara Legislativa do Distrito Federal", "br-pr": "the Assembleia Legislativa do Paraná", "br-mg": "the Assembleia Legislativa de Minas Gerais", "br-am": "the Assembleia Legislativa do Amazonas", "br-sp": "the Assembleia Legislativa do Estado de São Paulo", "br-pi": "the Assembleia Legislativa do Piauí", "de-ni": "the Niedersächsischer Landtag", "ch-zh": "the Kantonsrat Zürich", "ch-be": "the Grosser Rat of the canton of Bern", "ch-bs": "the Grosser Rat Basel-Stadt", "be-fwb": "the Parlement de la Fédération Wallonie-Bruxelles", "it-tc": "the Consiglio regionale della Toscana", "br-to": "the Assembleia Legislativa do Tocantins", "mx-nle": "the Congreso del Estado de Nuevo León", "au-hor": "the House of Representatives", "au-sen": "the Australian Senate", "es-ga": "the Parlamento de Galicia", "es-senado": "the Senado", "fr-senat": "the Sénat", "de-he": "the Hessischer Landtag", "mx-sin": "the Congreso del Estado de Sinaloa", "mx-tam": "the Congreso del Estado de Tamaulipas", "br-pa": "the Assembleia Legislativa do Pará", "it-ab": "the Consiglio regionale dell'Abruzzo", "it-mh": "the Consiglio regionale delle Marche", "br-ce": "the Assembleia Legislativa do Ceará", "de-by": "the Bayerischer Landtag", "de-be": "the Abgeordnetenhaus von Berlin", "de-bb": "the Landtag Brandenburg", "de-mv": "the Landtag Mecklenburg-Vorpommern", "de-rp": "the Landtag Rheinland-Pfalz", "de-bw": "the Landtag von Baden-Württemberg", "de-st": "the Landtag von Sachsen-Anhalt", "de-sl": "the Landtag des Saarlandes", "de-th": "the Thüringer Landtag", "de-nw": "the Landtag Nordrhein-Westfalen", "de-sn": "the Sächsischer Landtag", "be-dg": "the Parlament der Deutschsprachigen Gemeinschaft", "be-vl": "the Vlaams Parlement", "be-wal": "the Parlement de Wallonie", "it-cm": "the Consiglio regionale della Campania", "it-cl": "the Consiglio regionale della Calabria", "it-ve": "the Consiglio regionale del Veneto", "it-lz": "the Consiglio regionale del Lazio", "it-ml": "the Consiglio regionale del Molise", "it-er": "the Assemblea legislativa dell'Emilia-Romagna", "it-sic": "the Assemblea Regionale Siciliana", "it-um": "the Assemblea legislativa dell'Umbria", "it-bs": "the Consiglio regionale della Basilicata", "br-ms": "the Assembleia Legislativa de Mato Grosso do Sul", "br-es": "the Assembleia Legislativa do Espírito Santo", "br-mt": "the Assembleia Legislativa de Mato Grosso", "mx-hid": "the Congreso del Estado de Hidalgo", "mx-cmx": "the Congreso de la Ciudad de México", "mx-jal": "the Congreso del Estado de Jalisco", "mx-que": "the Legislatura del Estado de Querétaro", "mx-oax": "the Congreso del Estado de Oaxaca", "mx-gua": "the Congreso del Estado de Guanajuato", "mx-mic": "the Congreso del Estado de Michoacán", "mx-ver": "the Congreso del Estado de Veracruz", "mx-chh": "the Congreso del Estado de Chihuahua", "un": "the United Nations", "au-qld": "Queensland", "au-nsw": "the Parliament of New South Wales", "au-wa": "the Parliament of Western Australia", "au-sa": "the Parliament of South Australia", "au-nt": "the Legislative Assembly of the Northern Territory", "au-vic": "the Legislative Assembly of Victoria", "au-states": "Australia's state and territory parliaments", "ca-on": "Ontario", "ca-qc": "Quebec", "ca-ab": "Alberta", "ca-nl": "Newfoundland and Labrador", "ca-yt": "Yukon", "ca-nt": "the Northwest Territories", "ca-nu": "Nunavut",
          "ca-nb": "New Brunswick", "ca-mb": "Manitoba", "ca-bc": "British Columbia", "ca-ns": "Nova Scotia",
          "ca-pe": "Prince Edward Island", "ca-sk": "Saskatchewan", "ca-terr": "the territories",
+         "pace": "the Parliamentary Assembly of the Council of Europe", "oscepa": "the OSCE Parliamentary Assembly",
          "eu": "the European Parliament", "eu-ebs": "the EU's chambers (EbS)", "eu-council": "the Council of the EU", "it-sen": "the Italian Senate", "nl-ek": "the Eerste Kamer", "gb-sct": "the Scottish Parliament",
          "gb-wls": "the Senedd", "gb-nir": "the Northern Ireland Assembly", "gb-lon": "the London Assembly", "de": "the Bundestag", "de-br": "the Bundesrat", "pl-senat": "the Senat RP", "br-senado": "the Senado Federal", "au": "Australia", "ca": "Canada", "nl": "the Netherlands", "be": "Belgium", "it": "Italy",
          "es": "Spain", "es-cb": "the Parlamento de Cantabria", "es-cl": "the Cortes de Castilla y León",
@@ -342,7 +346,9 @@ def people(conn, cc):
                 "SELECT person_id, name, party, constituency FROM ca_members WHERE last_seen >= ?",
                 (latest,)).fetchall()]
             latest = conn.execute("SELECT max(last_seen) FROM ca_senators").fetchone()[0]
-            rows += [(r[0], r[1], r[2] or "", r[3] or "", "Senate") for r in conn.execute(
+            # "Housakos, Leo" in the store
+            rows += [(r[0], " ".join(reversed([x.strip() for x in r[1].split(",", 1)])), r[2] or "", r[3] or "", "Senate")
+                     for r in conn.execute(
                 "SELECT person_id, name, affiliation, province FROM ca_senators WHERE last_seen >= ?",
                 (latest,)).fetchall()]
         elif cc == "au":
@@ -589,12 +595,18 @@ def ca_floor(tag, conn, today=None, find_member=None, src=None, get=None, window
         raise ValueError("Whose speech? Name the MP or senator (\"clip Leslyn Lewis on 30 November, Canada\").")
     house = member.get("house") or "Commons"
     first, last = cd.when(text, today)
+    from src import ca_committee_clips as cc
+    asked, acronyms = cc.wanted(text)
+    if asked:
+        return _ca_committee(text, conn, member, first, last, acronyms, src, get or pv.GET)
     where = ("AND (chamber IS NULL OR chamber = '' OR (chamber = 'commons' AND forum = 'floor'))" if house == "Commons"
              else "AND chamber = 'senate' AND forum = 'floor'")
     rows = conn.execute("SELECT speech_id, sitting_key, date, time, text FROM ca_speeches WHERE person_id = ? "
                         "AND date BETWEEN ? AND ? AND time IS NOT NULL AND time != '' %s "
                         "ORDER BY length(text) DESC" % where,
                         (str(member["id"]), first.isoformat(), last.isoformat())).fetchall()
+    if not rows and cc.speeches(conn, member, first, last):     # not on the floor that day: in a committee
+        return _ca_committee(text, conn, member, first, last, set(), src, get or pv.GET)
     if not rows:
         raise ValueError("I couldn't find %s speaking in the %s %s in Hansard yet. Give the day (\"on 30 November\"), "
                          "or attach the video." % (member["name"], "House" if house == "Commons" else "Senate",
@@ -621,6 +633,51 @@ def ca_floor(tag, conn, today=None, find_member=None, src=None, get=None, window
            "link": link or got["page"], "date": date}
     req["found"] = "%s in the %s, %s (%s)" % (member["name"], "House of Commons" if house == "Commons" else "Senate",
                                              day.strftime("%-d %B %Y"), "ParlVU" if house == "Commons" else "SenVU")
+    return req
+
+
+def _ca_committee(text, conn, member, first, last, acronyms, src, get, page=None):
+    """A Canadian MP's or senator's committee speech (src/ca_committee_clips.py) -> the request."""
+    from src import ca_committee_clips as cc
+    from src import ca_parlvu as pv
+    from src import clip_describe as cd
+    rows = cc.speeches(conn, member, first, last, acronyms)
+    if not rows:
+        raise ValueError("I couldn't find %s speaking in %s %s. The evidence takes a week or two to appear: give the day "
+                         "(\"on 19 November\"), or attach the video." % (
+                             member["name"], "that committee" if acronyms else "a committee",
+                             "on %s" % first.strftime("%-d %B") if first == last else "lately"))
+    topics = [t for t in cd.topic_words(text, member) if t not in cc.IGNORED and not any(
+        t in cc.NAMES[a].split() or t == a.lower() for a in acronyms)]
+    row = cc.pick(rows, topics)
+    day = datetime.date.fromisoformat(row["date"])
+    link, before = cc.evidence(conn, row["key"]), None
+    if row["house"] == "Senate":
+        if page is None:
+            from src import http
+            page = lambda u: http.HttpClient(raw_dir=os.path.join(ROOT, "data", "raw")).get_text(
+                u, "clips", "ca-senate-" + row["key"], archive=False)
+        before = cc.spoken_before(row, page(link)) if link else None
+        if before is None:
+            raise ValueError("The Senate's transcript of that meeting didn't say where %s speaks. Attach the video instead."
+                             % member["name"])
+    try:
+        got = pv.committee_window(day, row["acronym"], row["number"], row["time"], len(row["text"].split()), get,
+                                  row["house"], spoken_before=before)
+    except pv.Refused as exc:
+        raise ValueError("%s, so I've stopped: attach the video instead." % exc)
+    where = cc.title(row["acronym"], row["house"])
+    if not got:
+        raise ValueError("%s has no video of the %s meeting of %s: it may have been heard in public without cameras. "
+                         "Attach the video instead." % ("SenVU" if row["house"] == "Senate" else "ParlVU", where,
+                                                        day.strftime("%-d %B")))
+    req = {"kind": "ca-parlvu", "country": "ca", "house": row["house"], "name": member["name"], "member": member,
+           "hls": got["hls"], "start_s": got["start_s"], "end_s": got["end_s"], "speech_text": row["text"],
+           "topics": topics, "whole": cd.whole(text), "shapes": cd.shapes(text), "clean": cd.clean(text),
+           "settings": settings("ca", (src if src is not None else sources()).get("ca") or {}),
+           "link": link or got["page"], "date": row["date"]}
+    req["found"] = "%s at the %s, %s (%s)" % (member["name"], where, day.strftime("%-d %B %Y"),
+                                             "ParlVU" if row["house"] == "Commons" else "SenVU")
     return req
 
 
@@ -1221,9 +1278,9 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                 raise ValueError("I couldn't find %s among the sitting members of the %s, whose Speaker calls them "
                                  "by riding. Give their full name as the Assembly lists it." % (name, house))
             extra = {"riding": riding, "ridings": [r for _n, r in ridings]}
+        from src import latam_turns as lt
         latam = []
         if cc in yt.LATAM_CHANNELS or str(cc)[:2] in ("ar", "br", "mx"):
-            from src import latam_turns as lt
             latam = lt.roster(conn, cc, last)
             extra["roster"] = [n for n, _p in latam]
             au_party = lt.party_of(latam, name)
@@ -1246,12 +1303,13 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         found = "%s in the %s, %s (%s), %d:%02d to %d:%02d into the video%s" % (
             name, house, last.strftime("%-d %B %Y"), title, turn["at"] // 60, turn["at"] % 60,
             turn["end"] // 60, turn["end"] % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
-        if turn.get("heard") and lt.misheard(turn["heard"], name, extra["roster"]):
+        if cc in yt.ASSEMBLY_CHANNELS and lt.misheard(turn["heard"], name, ()):
             found += ". The name was heard as \"%s\": check it's the right member" % turn["heard"]
-        if turn.get("heard") and turn["end"] - turn["at"] >= lt.OPEN_END and turn["end"] - turn["at"] in (
-                lt.OPEN_END, lt.LONGEST):
+        elif turn.get("heard") and extra.get("roster") is not None and lt.misheard(turn["heard"], name, extra["roster"]):
+            found += ". The name was heard as \"%s\": check it's the right member" % turn["heard"]
+        if turn.get("heard") and round(turn["end"] - turn["at"]) in (lt.OPEN_END, lt.LONGEST):
             found += ". I couldn't hear where it ends, so it's held to %d minutes: check the end" % (
-                (turn["end"] - turn["at"]) // 60)
+                round(turn["end"] - turn["at"]) // 60)
         if turn.get("alike"):
             found += ". %s sits there too, and the chair gave a name they share: check it's the right one" % (
                 " and ".join(turn["alike"][:3]))

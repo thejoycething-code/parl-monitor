@@ -46,6 +46,7 @@ TITLES = {"Commons": re.compile(r"^HoC Sitting No\.", re.I), "Senate": re.compil
 GAP = 5.0                       # seconds between requests (Chris's rule: at most one every 5 s)
 BEFORE = 45.0                   # fetched before the Hansard time
 HANSARD_STEP = 300.0            # Hansard's timestamps are five minutes apart
+PACE = 2.4                      # words a second across a committee meeting, pauses and questions included
 CAP = 12 * 60.0                 # never more than twelve minutes of a sitting
 
 
@@ -93,6 +94,16 @@ def sitting(day, get, house="Commons"):
     got = json.loads(get(url).decode("utf-8"))
     for e in got.get("ContentEntityDatas") or []:
         if TITLES[house].search(e.get("Title") or "") and e.get("ActualStart"):
+            return {"id": e["Id"], "title": e["Title"], "start": e["ActualStart"]}
+    return None
+
+
+def meeting(day, acronym, number, get, house="Commons"):
+    """A committee meeting ("JUST Meeting No. 46", SenVU's "LCJC meeting no. 58") -> {"id", "title", "start"} or None."""
+    url = "%s/Harmony/en/api/Data/GetContentEntityByYMD/%s/-1" % (SITES[house], day.strftime("%Y%m%d"))
+    want = re.compile(r"^%s meeting no\. 0*%d\b" % (re.escape(acronym), int(number)), re.I)
+    for e in json.loads(get(url).decode("utf-8")).get("ContentEntityDatas") or []:
+        if want.search(e.get("Title") or "") and e.get("ActualStart"):
             return {"id": e["Id"], "title": e["Title"], "start": e["ActualStart"]}
     return None
 
@@ -179,6 +190,29 @@ def speech_window(day, hhmm, words, get, house="Commons"):
     return {"hls": url, "start_s": max(0.0, at - BEFORE), "end_s": at + HANSARD_STEP + est, "event": sit["id"],
             "page": "%s/Harmony/en/PowerBrowser/PowerBrowserV2/%s/-1/%s" % (SITES[house], day.strftime("%Y%m%d"),
                                                                            sit["id"])}
+
+
+def committee_window(day, acronym, number, hhmm, words, get, house="Commons", spoken_before=None):
+    """Where a committee speech is -> {"hls", "start_s", "end_s", "page", "event"} or None.
+
+    The Commons' evidence prints a clock time every five minutes, like Hansard. The Senate's prints only the
+    meeting's opening, so a speech there is placed by the words spoken before it (`spoken_before`) at a spoken
+    pace, with room on both sides that grows the further in it is."""
+    event = meeting(day, acronym, number, get, house)
+    if not event:
+        return None
+    url, rec_start = floor_stream(event["id"], get, house)
+    if not url or not rec_start:
+        return None
+    at, length = clock_offset(day, hhmm, rec_start), min(max(words / 2.5, 60.0), CAP - HANSARD_STEP)
+    lo, hi = at - BEFORE, at + HANSARD_STEP + length
+    if spoken_before is not None:
+        into = spoken_before / PACE
+        room = min(60.0 + 0.1 * into, (CAP - length) / 2)         # still within Chris's twelve minutes
+        lo, hi = at + into - room, at + into + length + room
+    return {"hls": url, "start_s": max(0.0, lo), "end_s": hi, "event": event["id"],
+            "page": "%s/Harmony/en/PowerBrowser/PowerBrowserV2/%s/-1/%s" % (SITES[house], day.strftime("%Y%m%d"),
+                                                                           event["id"])}
 
 
 GET = Polite()                  # one for the clip lane, so lookups and segments share the 5 s gap

@@ -118,6 +118,9 @@ def ie_members(conn, house):
 
 
 def people_for(conn, house):
+    from src import oireachtas_tv as otv
+    if otv.is_committee(house):                              # TDs and Senators both sit on a joint committee
+        return ie_members(conn, "dail") + ie_members(conn, "seanad")
     return ie_members(conn, house) if house in ("dail", "seanad") else members(conn, house)
 
 
@@ -982,7 +985,8 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     clip = {"id": cid, "kind": "custom", "start": start, "end": end, "member": member,
             "passage": lw.text_of(said, 0, len(said)) or "", "clean": bool(req.get("clean")),
             "post_credit": cfg.get("post_credit") or "",
-            "house_name": {"dail": "Dáil Éireann", "seanad": "Seanad Éireann"}.get(ie_house or "", "")}
+            "house_name": {"dail": "Dáil Éireann", "seanad": "Seanad Éireann"}.get(
+                ie_house or "", otv.committee_name(ie_house) if otv.is_committee(ie_house) else "")}
     files = render(out_folder, clip, member, cfg, ff, words, chunks)
     if not files:
         raise ValueError("The cut failed.")
@@ -1752,13 +1756,15 @@ def describe(text, conn, client=None, today=None, events=None, manifest=None, lo
         first = last = datetime.date.fromisoformat(otv.parse_link(link)[1])
     pools = []
     if not uk_link:
-        pools += [("ie", h, ie_members(conn, h)) for h in ((ie_link,) if ie_link else ("dail", "seanad"))]
+        pools += [("ie", h, ie_members(conn, h)) for h in ((ie_link,) if ie_link in ("dail", "seanad") else ("dail", "seanad"))]
     if not ie_link:
         pools += [("uk", h, members(conn, h)) for h in ("Commons", "Lords")]
-    for parl, house, people in pools:
-        member = cd.find_member(text, people)
-        if member:
-            break
+    named = [(parl, house, m) for parl, house, people in pools for m in [cd.find_member(text, people)] if m]
+    plain = lambda x: " %s " % " ".join(re.sub(r"[^a-z0-9']+", " ", cd.fold(x)).split())
+    # a whole name in any House comes before a surname in the first ("Alice-Mary Higgins" isn't Emer Higgins)
+    named.sort(key=lambda n: plain(n[2]["name"]) not in plain(text))
+    if named:
+        parl, house, member = named[0]
     else:
         raise ValueError("I couldn't tell whose speech you mean: give their name as it is in Parliament or "
                          "the Oireachtas (\"Danny Kruger\", \"Mary Lou McDonald\").")
@@ -1766,13 +1772,49 @@ def describe(text, conn, client=None, today=None, events=None, manifest=None, lo
     client = client or _client()
     base = {"kind": "archive", "name": member["name"], "topics": topics, "whole": cd.whole(text),
             "shapes": cd.shapes(text), "clean": cd.clean(text)}
+    # "at the Health committee": the committees (src/committee_clips.py), and where a member who didn't speak on the
+    # floor that day is looked for. The Lords' Grand Committee is a floor of its own, in Hansard.
+    from src import committee_clips as comm
+    words = None if uk_link or re.search(r"\bgrand committee\b", text or "", re.I) else comm.asked(text)
+    in_committee = words is not None or otv.is_committee(ie_link)
+    topics = base["topics"] = [t for t in topics if not in_committee or cd.fold(t) not in (words or set()) | comm.PLAIN]
     if parl == "uk":
-        found = _describe_uk(member, house, first, last, topics, uk_link, client, events=events,
-                             manifest=manifest, log=log)
+        bill = re.search(r"\b(bill|legislation) committee\b", text or "", re.I)
+        try:
+            found = (_describe_uk_committee(member, words, first, last, topics, client, manifest=manifest)
+                     if in_committee and not bill else None)
+            if found is None:
+                found = _describe_uk(member, house, first, last, topics, uk_link, client, events=events,
+                                     manifest=manifest, log=log, committee=bool(in_committee))
+        except NotFound:
+            if in_committee or uk_link or first != last:
+                raise
+            found = _describe_uk_committee(member, set(), first, last, topics, client, manifest=manifest)
+            if found is None:
+                raise
     else:
-        found = _describe_ie(member, house, first, last, topics, client, log=log)
+        found = None
+        if not in_committee:
+            try:
+                found = _describe_ie(member, house, first, last, topics, client, log=log)
+            except NotFound:
+                if first == last and not ie_link:
+                    found = _describe_ie_committee(member, set(), first, last, topics, client, log=log)
+                if found is None:
+                    raise
+        else:
+            found = _describe_ie_committee(member, words or set(), first, last, topics, client, log=log,
+                                           only=ie_link if otv.is_committee(ie_link) else None)
+        if found is None:
+            raise NotFound("I couldn't find %s speaking in %s %s. The committees' record takes a few days to appear: send "
+                           "the Oireachtas TV link with the times." % (
+                               member["name"], "that committee" if words else "an Oireachtas committee", _days(first, last)))
     base.update(found)
     return base
+
+
+class NotFound(ValueError):
+    """The record doesn't show them speaking there."""
 
 
 def _pick(turns, topics):
@@ -1788,7 +1830,8 @@ def _pick(turns, topics):
     return best[3]
 
 
-def _describe_uk(member, house, first, last, topics, guid, client, events=None, manifest=None, log=print):
+def _describe_uk(member, house, first, last, topics, guid, client, events=None, manifest=None, log=print,
+                 committee=False):
     from src import debatepack as dp
     from src import clip_describe as cd
     url = ("{0}/search/contributions/Spoken.json?queryParameters.memberId={1}&queryParameters.startDate={2}"
@@ -1805,8 +1848,11 @@ def _describe_uk(member, house, first, last, topics, guid, client, events=None, 
                                      "venue": (r.get("Section") or "").strip(),
                                      "day": (r.get("SittingDate") or "")[:10], "text": ""})
         d["text"] += " " + (r.get("ContributionText") or "")
+    if committee:                                           # a bill or delegated legislation committee only
+        debates = {k: d for k, d in debates.items()
+                   if d["venue"].lower() not in UK_VENUES and "committee" in d["venue"].lower()}
     if not debates:
-        raise ValueError("I couldn't find %s speaking in Hansard %s. Hansard can take a few hours after a "
+        raise NotFound("I couldn't find %s speaking in Hansard %s. Hansard can take a few hours after a "
                          "sitting: try again later, or send the Parliament TV link with the times."
                          % (member["name"], _days(first, last)))
     chosen = _pick(list(debates.values()), topics)
@@ -1820,10 +1866,19 @@ def _describe_uk(member, house, first, last, topics, guid, client, events=None, 
     speech_start, speech_end = row["start"], row["end"] or row["start"] + datetime.timedelta(seconds=row["est_seconds"])
     venue = UK_VENUES.get(chosen["venue"].lower())
     if not guid:
-        if not venue:
+        if not venue and "committee" in chosen["venue"].lower():
+            from src import committee_clips as comm
+            at = speech_start.astimezone(london())
+            guid, _log = comm.find_recording(re.sub(r"\([^)]*sitting\)", "", chosen["title"]), chosen["day"],
+                                             at.hour * 60 + at.minute, _page(client), dp.search_events_html,
+                                             subject=chosen["title"])
+            venue = chosen["venue"]
+            listed = [(guid, venue)] if guid else []
+        elif not venue:
             raise ValueError("%s spoke in %s, which isn't on Parliament TV's main feeds: send its Parliament TV "
                              "link with the times." % (member["name"], chosen["venue"] or "a committee"))
-        listed = events(chosen["day"], house) if events else dp.search_events(chosen["day"], house)
+        else:
+            listed = events(chosen["day"], house) if events else dp.search_events(chosen["day"], house)
         guid = dp.pick_event(listed, venue)
         if not guid:
             raise ValueError("I found the speech (“%s”, %s) but not its Parliament TV recording: send "
@@ -1842,6 +1897,55 @@ def _describe_uk(member, house, first, last, topics, guid, client, events=None, 
             "note": chosen.get("note") or ""}
 
 
+def _page(client):
+    """url -> the page's text, for src/committee_clips.py."""
+    return lambda u: client.get_text(u, "clips", "committee", archive=False)
+
+
+def _describe_uk_committee(member, words, first, last, topics, client, manifest=None):
+    """A question or an answer in a select or Lords committee's evidence session (src/committee_clips.py), or None
+    when the message names no committee and no transcript of those days has them."""
+    from src import committee_clips as comm
+    from src import debatepack as dp
+    from src import clip_describe as cd
+    get_json = lambda u: client.get_json(u, "clips", "committee", archive=False)
+    sessions = [x for x in comm.uk_sessions(first, last, get_json)
+                if not words or max([comm.same(words, n) for n in x["committees"]] or [0]) >= 0.6]
+    turns = []
+    for x in sorted(sessions, key=lambda x: x["start"], reverse=True)[:UK_SESSIONS_READ]:
+        got = comm.transcript(comm.document(get_json("%s/%s/Document/Html" % (comm.UK_API, x["id"]))))
+        for t in comm.exchanges(got, member):
+            turns.append(dict(t, day=x["day"], title=" and ".join(x["committees"]), session=x))
+    if not turns:
+        if words and not sessions:
+            raise NotFound("I couldn't find a transcript of that committee %s. A committee's transcript takes a few days: "
+                           "try later, or send the Parliament TV link with the times." % _days(first, last))
+        if words:
+            raise NotFound("I read that committee's transcript %s and couldn't find %s speaking in it. Send the Parliament "
+                           "TV link with the times." % (_days(first, last), member["name"]))
+        return None
+    chosen = _pick(turns, topics)
+    at = datetime.datetime.fromisoformat(chosen["session"]["start"])
+    name = chosen["session"]["committees"][0]
+    guid, marks = comm.find_recording(name, chosen["day"], at.hour * 60 + at.minute, _page(client), dp.search_events_html)
+    if not guid:
+        raise ValueError("I found it in the %s's transcript (%s) but not its Parliament TV recording: send the link with "
+                         "the times." % (name, chosen["day"]))
+    yt, _ff = tools()
+    _m, event_start = (manifest or dp.manifest_for)(guid, yt)
+    if not event_start:
+        raise ValueError("Parliament TV gave no start time for that recording.")
+    a, b = comm.place(chosen, marks, event_start.timestamp())
+    day = datetime.date.fromisoformat(chosen["day"])
+    return {"link": "https://parliamentlive.tv/Event/Index/%s" % guid,
+            "start_in": cd.clock(max(0, a - event_start.timestamp())), "end_in": cd.clock(b - event_start.timestamp()),
+            "speech_text": chosen["text"],
+            "found": "%s%s, %s (%s)" % (member["name"], "'s question and the answers" if chosen["asks"] else "'s answer",
+                                        name, day.strftime("%A %-d %B")),
+            "note": chosen.get("note") or ""}
+
+
+UK_SESSIONS_READ = 25         # evidence sessions read when the message doesn't name the committee
 INTERVENTION_WORDS = 120      # another member's turn this short, between two of theirs, is an intervention
 
 
@@ -1911,6 +2015,38 @@ def _ie_turns(xml_text, member_code, section=None):
     return out
 
 
+IE_COMMITTEES_READ = 40
+
+
+def _describe_ie_committee(member, words, first, last, topics, client, log=print, only=None):
+    """One member's speech in an Oireachtas committee, or None when the record of those days doesn't have one."""
+    from src import committee_clips as comm
+    from src import oireachtas_tv as otv
+    from src import ie_live
+    turns, read = [], 0
+    get_json = lambda u: client.get_json(u, "clips", "ie-committees", archive=False)
+    for day, slug, name in comm.ie_meetings(first, last, get_json):
+        page = slug.replace("_", "-")
+        if only and page != only or comm.same(words, name) < 0.6 or read >= IE_COMMITTEES_READ:
+            continue
+        read += 1
+        try:
+            raw = client.get_text(ie_live.RECORD.format(slug, day), otv.FEED, "clip-%s-%s" % (slug, day))
+            turns += [dict(t, day=day, page=page, committee=name) for t in _ie_turns(raw, member["id"])]
+        except Exception as exc:                            # noqa: BLE001 - a meeting whose record isn't out
+            log("  clip describe: %s record %s: %s" % (slug, day, exc))
+    if not turns:
+        return None
+    t = _pick(turns, topics)
+    a, b = _ie_window(t, [])                                # the record's own ten-minute marks
+    hms = lambda e: datetime.datetime.fromtimestamp(e, tz=otv.dublin()).strftime("%H:%M:%S")
+    d = datetime.date.fromisoformat(t["day"])
+    return {"link": otv.vod_day_url(t["page"], t["day"]), "start_in": hms(a), "end_in": hms(b), "speech_text": t["text"],
+            "found": "%s, %s (%s, %s)" % (member["name"], (t["title"] or "the meeting").split(" - ")[-1], t["committee"],
+                                          d.strftime("%A %-d %B")),
+            "note": t.get("note") or ""}
+
+
 def _describe_ie(member, house, first, last, topics, client, log=print):
     from src import oireachtas_tv as otv
     from src import ie_live
@@ -1932,7 +2068,7 @@ def _describe_ie(member, house, first, last, topics, client, log=print):
                     log("  clip describe: %s record %s: %s" % (house, day, exc))
         day -= datetime.timedelta(days=1)
     if not turns:
-        raise ValueError("I couldn't find %s speaking in the %s record %s. The record can take a day to appear: "
+        raise NotFound("I couldn't find %s speaking in the %s record %s. The record can take a day to appear: "
                          "send the Oireachtas TV link with the times." % (member["name"],
                                                                          lw.HOUSE_NAMES.get(house, house),
                                                                          _days(first, last)))
