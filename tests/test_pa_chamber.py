@@ -106,6 +106,14 @@ class RunTests(unittest.TestCase):
         pc.speeches(run)
         return pages, run
 
+    def test_the_party_of_a_deputy_of_2009_to_2024(self):
+        former = pc.former_deputies()
+        self.assertEqual(pc.former_party("Zulay Rodríguez Lu", "2021-02-18", former), "Partido Revolucionario Democrático")
+        self.assertEqual(pc.former_party("Hernán Delgado", "2010-02-18", former), "Partido Vanguardia Moral de la Patria")
+        self.assertEqual(pc.former_party("Gabriel Silva", "2021-02-18", former), "Libre Postulación")
+        self.assertIsNone(pc.former_party("Gabriel Silva", "2025-02-18", former))
+        self.assertIsNone(pc.former_party("Rodríguez", "2021-02-18", former))
+
     def test_a_past_period_starts_on_its_own_page(self):
         pages, run = self.run_window("2022-06-01", "2024-06-30")
         self.assertEqual([p for k, p in pages if k == "PLENARY"], [2, 3])

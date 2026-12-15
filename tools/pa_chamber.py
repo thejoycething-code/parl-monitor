@@ -32,7 +32,9 @@ on its own words only.
 
 WHO SPOKE. Deputies are joined to the roster (pa_members, the 2024-2029
 Asamblea) from 1 July 2024 on, when one member alone bears every word of the
-printed name. Before that the acta's name stands, with no party.
+printed name. Before that the acta's name stands; the party is the one the
+Tribunal Electoral proclaimed that deputy for (config/pa_former_deputies.yaml,
+2009 on), when one deputy alone fits.
 
 Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
 """
@@ -49,6 +51,8 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import yaml  # noqa: E402
 
 from src import chamber_store as cs  # noqa: E402
 from src.http import FetchError  # noqa: E402
@@ -205,6 +209,38 @@ def resolve(name, date, members):
     return hits[0] if len(hits) == 1 else None
 
 
+FORMER = os.path.join(ROOT, "config", "pa_former_deputies.yaml")
+
+
+def former_deputies():
+    """[(first day, last day, words, party)] of 2009 to 2024."""
+    with open(FORMER, encoding="utf-8") as fh:
+        terms = yaml.safe_load(fh)
+    return [(term + "-07-01", "{0}-06-30".format(int(term) + 5), words(name), party)
+            for term, parties in terms.items() for party, names in parties.items() for name in names]
+
+
+def former_party(name, date, former):
+    """The party of the one deputy of that term whose name fits: one of the two
+    has every word of the other, two at least."""
+    said = words(name)
+    fits = {(known, party) for start, end, known, party in former
+            if start <= (date or "") <= end and min(len(said), len(known)) >= 2 and (said <= known or known <= said)}
+    return fits.pop()[1] if len(fits) == 1 else None
+
+
+def fill_parties(conn, former):
+    """The party on stored speeches from before the roster that have none."""
+    n = 0
+    for speech_id, speaker, date in conn.execute(
+            "SELECT speech_id, speaker, date FROM pa_speeches WHERE party IS NULL AND role='member' AND date < ?",
+            (TERM_FROM,)).fetchall():
+        party = former_party(speaker, date, former)
+        if party:
+            n += conn.execute("UPDATE pa_speeches SET party=? WHERE speech_id=?", (party, speech_id)).rowcount
+    return n
+
+
 # --- the run -----------------------------------------------------------------------------
 
 def page_of(run, kind, page, limit=LIMIT):
@@ -231,7 +267,11 @@ def first_page(run, kind, until):
 
 
 def speeches(run):
-    members = roll(run.conn)
+    members, former = roll(run.conn), former_deputies()
+    if not run.dry_run:
+        run.log("  [legispan] {0} stored speech(es) given their deputy's party".format(fill_parties(run.conn, former)))
+        run.conn.commit()
+    run.former = former
     for kind in legispan.KINDS:
         read_kind(run, kind, members)
 
@@ -288,6 +328,9 @@ def process(run, rec, label, members):
             continue
         chars += len(t["text"])
         hit = resolve(t["name"], date, members) if t["role"] == "member" else None
+        if not hit and t["role"] == "member":
+            party = former_party(t["name"], date, getattr(run, "former", ()))
+            hit = (None, party) if party else None
         named += hit is not None
         m = cs.classify_speech(run.taxes, t["text"], none)
         if not m:
@@ -297,7 +340,7 @@ def process(run, rec, label, members):
                     "chamber": "Asamblea Nacional", "debate_id": cs.short_id(doc_id, place),
                     "debate": place, "speaker": "{0}, {1}".format(t["name"], t["office"]) if t["office"] else t["name"],
                     "party": hit[1] if hit else None, "role": t["role"],
-                    "person_id": str(hit[0]) if hit else None, "text": t["text"], "url": pdf,
+                    "person_id": str(hit[0]) if hit and hit[0] is not None else None, "text": t["text"], "url": pdf,
                     "title_areas": none.areas}, m)
     run.read(doc_id, label, date, READER, len(said), matched, chars, "read")
     run.log("  [legispan] {0} {1}: {2} contribution(s), {3} by a deputy on the roster, {4} on our ground".format(
