@@ -477,7 +477,13 @@ VOTES = [
          "carry no tallies or positions before 2024 (8 December 2026): the rcv- periods read "
          "the 9th term's roll calls from the minutes' RCV annex XML (tools/eu_rcv.py, 10 "
          "December 2026).",
-         periods=years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
+         # 15 December 2026: the adopted texts FIRST. eu_texts read only the sitting
+         # year, so no roll call of 2019-25 could take its text's areas (a vote
+         # titled "Gender Equality Strategy 2025" names nothing; its text names
+         # SRHR and the global gag rule). Re-run the vote years after these.
+         periods=years("eu_texts.py", lambda y, s0, e0: ["--year", str(y), "--bodies", "900"],
+                       first=2019, last=2025, per=300, prefix="texts-")
+         + years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
                        first=2019, last=2024, per=250, prefix="rcv-")
          # The sitting year too (14 December 2026): the weekly looks back 60
          # days only, so with no period for it 2026's January to April were
@@ -1279,7 +1285,11 @@ SPEECHES.append(
                               ("tools/pt_chamber.py", "--only", "interventions", "--term", leg,
                                "--since", s0, "--until", e0, "--budget-seconds", B), 3,
                               hosts=("www.parlamento.pt",))
-                       for leg, s0, e0 in (("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
+                       # 15 December 2026: the sitting XVII's past (Jun 2025 to Sep 2026) had no
+                       # period: the weekly reads its summaries only with the Diário's lookback,
+                       # so the store held no Portuguese speech from May 2025 to June 2026.
+                       for leg, s0, e0 in (("XVII", "2025-06-03", "2026-11-30"),
+                                     ("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
                                      ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
                                      ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19")))
          + tuple(Period("leg-" + leg, s0, e0,
