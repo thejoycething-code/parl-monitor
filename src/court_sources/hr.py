@@ -34,6 +34,7 @@ part (the act it annuls) or not at all.
 
 from __future__ import annotations
 
+import os
 import re
 
 from src import courts
@@ -47,6 +48,9 @@ BASE = "https://narodne-novine.nn.hr"
 ISSUE = BASE + "/search.aspx?sortiraj=4&kategorija=1&godina={0}&broj={1}&rpp=200&qtype=1&pretraga=da"
 LATEST = BASE + "/search.aspx?sortiraj=4&kategorija=1&godina={0}&rpp=20&qtype=1&pretraga=da"
 MAX_ISSUES = 45
+# A past year's whole run of issues (15 December 2026: the backfill walks a year
+# at a time with --until; Narodne novine prints about 130-150 issues a year).
+MAX_ISSUES = int(os.environ.get("HR_COURTS_MAX_ISSUES") or MAX_ISSUES)
 MAX_DETAIL = 20
 BLOCK = re.compile(r'<div class="searchListItem">')
 LINK = re.compile(r'class="resultTitle">.*?<a href="(/clanci/sluzbeni/[^"]+)"[^>]*>\s*(.*?)<span', re.S)

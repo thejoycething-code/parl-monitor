@@ -17,6 +17,8 @@
 #     COURTS_NL_YEARS  the Netherlands' years, a quarter a read (default 2010-2026;
 #                      empty to skip): Rechtspraak answers at most 1,000 a request
 #                      (669 in Jan-Mar 2012, 13 on our ground)
+#     COURTS_HR_YEARS  Croatia's years, a year a read with no issue cap (default
+#                      2010-2025; empty to skip): Narodne novine, 81 decisions in 2015
 #     COURTS_AT_YEARS  Austria's years, a half-year a read (default 2010-2026;
 #                      empty to skip)
 #
@@ -60,6 +62,14 @@ for y in ${COURTS_NL_YEARS-$(seq 2010 2026)}; do
       *) echo "  [gap] nl-courts $y-$1 failed"; rc=1 ;;
     esac
   done
+done
+for y in ${COURTS_HR_YEARS-$(seq 2010 2025)}; do
+  HR_COURTS_MAX_ISSUES=400 python3 tools/country_courts.py hr --since "$y-01-01" --until "$y-12-31"
+  case $? in
+    0) ;;
+    3) echo "  [gap] hr-courts $y: gaps recorded; publishing what it stored." ;;
+    *) echo "  [gap] hr-courts $y failed"; rc=1 ;;
+  esac
 done
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1

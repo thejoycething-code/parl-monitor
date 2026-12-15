@@ -146,6 +146,15 @@ class ToolTests(unittest.TestCase):
         self.assertEqual(seen["window"], ("2015-01-01", "2015-06-30"))
         self.assertEqual(conn.execute("SELECT first_seen FROM nl_rulings").fetchone()[0], TODAY)
 
+    def test_croatias_issue_cap_can_be_lifted_for_a_past_year(self):
+        import importlib
+        from unittest import mock
+        from src.court_sources import hr
+        with mock.patch.dict(os.environ, {"HR_COURTS_MAX_ISSUES": "400"}):
+            self.assertEqual(importlib.reload(hr).MAX_ISSUES, 400)
+        with mock.patch.dict(os.environ, {"HR_COURTS_MAX_ISSUES": ""}):
+            self.assertEqual(importlib.reload(hr).MAX_ISSUES, 45)
+
     def test_deadline(self):
         clock = iter([0, 5, 11]).__next__
         d = tool().Deadline(10, clock=clock)
