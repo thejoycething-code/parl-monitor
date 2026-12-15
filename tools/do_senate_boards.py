@@ -99,8 +99,15 @@ YS = [337, 547, 757, 967]
 # and the bars' heights, on a 1920 x 1080 frame. The second replaced the first
 # on 19 August 2026 (a "senadores presentes" counter, smaller tiles).
 LAYOUTS = [{"x0": 38, "pitch": 229.6, "bar": 95, "ys": YS},
-           {"x0": 31.5, "pitch": 238.4, "bar": 94, "ys": [376, 585, 794, 1003]}]
-READER = 2                                    # 2 (11 December 2026): the second design
+           {"x0": 31.5, "pitch": 238.4, "bar": 94, "ys": [376, 585, 794, 1003]},
+           # the first design pushed 21 pixels up the frame: 23 and 29 April and 6 May 2026
+           {"x0": 38, "pitch": 229.6, "bar": 95, "ys": [316, 525, 734, 945]}]
+READER = 3                                    # 2 (11 December 2026): the second design; 3 (15 December): the third
+# Sittings whose broadcast never cuts to the board (a frame every 15 seconds
+# looked at, 15 December 2026): never downloaded again for a newer reader.
+NO_BOARD = {"2022-04-06": "the hall is shown while they vote",
+            "2022-05-17": "the hall is shown while they vote",
+            "2024-03-20": "held away from the chamber, by a show of hands"}
 LIVE = "GRY"
 SEATED = 24                                   # tiles that must agree before another sitting's seating fills the rest
 QUIET = 4                                      # senators in the room who never pressed: no bar on the board
@@ -1012,8 +1019,10 @@ def run(conn, today, budget, max_days, lister=None, log=print, **kw):
     have = load_reads()
     maps = load_maps()
     add_names(maps)
-    # a sitting read by an older reader that saw no board at all is read again
-    again = {d for d, r in have.items() if not r["boards"] and r.get("reader", 1) < READER}
+    # a sitting in which an older reader saw no board, or none it could tell
+    # the pictures of, is read again
+    again = {d for d, r in have.items() if (not r["boards"] or not r.get("seats")) and r.get("reader", 1) < READER
+             and d not in NO_BOARD and day_votes(conn, d)[0]}
     dates = [d for (d,) in conn.execute(
         "SELECT DISTINCT date FROM do_senate_actas WHERE date>=? AND parsed IS NOT NULL", (FIRST_DATE,))]
     todo = sorted((d for d in dates if d in vids and (d not in have or d in again)), reverse=True)
