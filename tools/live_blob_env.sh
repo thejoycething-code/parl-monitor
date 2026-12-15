@@ -9,11 +9,8 @@ export VERCEL_ORG_ID="${VERCEL_ORG_ID:-team_rpnwoDBcJ5Wz1K5P8UCTGY2k}"
 export VERCEL_PROJECT_ID="${VERCEL_PROJECT_ID:-prj_Cv2N8QJyqEKqdtphNT5X79sIVYsq}"
 WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT
-if [ -n "${VERCEL_TOKEN:-}" ] && command -v npx >/dev/null 2>&1; then
-  npx --yes "$VERCEL_CLI" env pull "$WORK/site.env" --environment=production --yes \
-    --token "$VERCEL_TOKEN" >/dev/null 2>&1
-  BLOB_READ_WRITE_TOKEN=$(grep '^BLOB_READ_WRITE_TOKEN=' "$WORK/site.env" 2>/dev/null | cut -d= -f2- | tr -d '"')
-  rm -f "$WORK/site.env"
+. tools/blob_key.sh
+if blob_key "$WORK"; then
   if [ -n "$BLOB_READ_WRITE_TOKEN" ]; then
     export BLOB_READ_WRITE_TOKEN
     mkdir -p "$WORK/blobjs" && npm i --prefix "$WORK/blobjs" --no-save --silent @vercel/blob@2.8.0 >/dev/null 2>&1 \

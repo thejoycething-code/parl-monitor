@@ -425,11 +425,8 @@ fi
 # never stops a deploy.
 (
   set +e
-  npx --yes "$VERCEL_CLI" env pull "$WORK/site.env" --environment=production --yes \
-    --token "$VERCEL_TOKEN" >/dev/null 2>&1
-  BLOB_READ_WRITE_TOKEN=$(grep '^BLOB_READ_WRITE_TOKEN=' "$WORK/site.env" 2>/dev/null | cut -d= -f2- | tr -d '"')
-  rm -f "$WORK/site.env"
-  if [ -z "$BLOB_READ_WRITE_TOKEN" ]; then echo "no Blob key in the site's settings: skipped"; exit 0; fi
+  . tools/blob_key.sh   # Pass first, then the projects' settings (15 Dec 2026)
+  blob_key "$WORK" || { echo "no Blob key (Pass or the site's settings): skipped"; exit 0; }
   [ -n "${GITHUB_ACTIONS:-}" ] && echo "::add-mask::$BLOB_READ_WRITE_TOKEN"
   export BLOB_READ_WRITE_TOKEN
   mkdir -p "$WORK/blobjs" && npm i --prefix "$WORK/blobjs" --no-save --silent @vercel/blob@2.8.0 >/dev/null 2>&1
