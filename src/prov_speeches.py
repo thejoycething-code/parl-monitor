@@ -217,6 +217,25 @@ def _resolve(resolver, label, date, legislature, document):
         return resolver.resolve(label, date, legislature)
 
 
+def reviewed_label(conn, prov, label, date, legislature, document):
+    """(member_key, how) from the province's reviewed `label_aliases`
+    (config/prov_record.yaml) for a speech label nothing else resolves, or
+    (None, None). For speeches in every province, 15 December 2026: a label
+    the Hansard misprints or its PDF breaks ("MR. M CNEELY", "Mr. D"). The
+    label, the day and the document must all be the entry's own, and its
+    member must hold a term of that legislature."""
+    hits = {str(a["member"]) for a in pn.load_aliases(prov)
+            if document and a["date"] == date and a["document"] == document
+            and " ".join(a["printed"].split()) == " ".join((label or "").split())}
+    if len(hits) != 1:
+        return None, None
+    key = hits.pop()
+    if not conn.execute("SELECT 1 FROM prov_member_terms WHERE prov=? AND member_key=? AND legislature=? LIMIT 1",
+                        (prov, key, legislature)).fetchone():
+        return None, None
+    return key, "alias (reviewed, config/prov_record.yaml)"
+
+
 def resolve_turns(conn, prov, resolver, turns, date, legislature, document=None):
     """[(key, how)] per turn (chair turns get (None, 'chair')).
 
@@ -348,6 +367,11 @@ def store_day(ctx, day, turns, resolver, tax, wl, language="en", problems=(), wh
     conn, prov = ctx.conn, ctx.prov
     keys = resolve_turns(conn, prov, resolver, turns, day["date"], day.get("legislature"),
                          document=day.get("document"))
+    for n, (t, (key, how)) in enumerate(zip(turns, keys)):
+        if key is None and how != "chair":
+            found, why = reviewed_label(conn, prov, t["label"], day["date"], day.get("legislature"), day.get("url"))
+            if found:
+                keys[n] = (found, why)
     conn.execute("DELETE FROM prov_speeches WHERE sitting_key=?", (day["key"],))
     totals = {"turns": len(turns), "chair": 0, "members": 0, "resolved": 0,
               "stored": 0, "unresolved": 0, "chars": 0}
