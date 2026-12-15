@@ -225,3 +225,13 @@ class FailureTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class YucUrlTests(unittest.TestCase):
+    def test_accented_and_spaced_links_are_escaped(self):
+        # 15 December 2026: an "É" in a link failed the whole Yucatán read.
+        from src.regional_agendas import mx as rmx
+        self.assertEqual(rmx._yuc_url("/storage/ORDEN DEL DÍA SESIÓN.pdf"),
+                         "https://congresoyucatan.gob.mx/storage/ORDEN%20DEL%20D%C3%8DA%20SESI%C3%93N.pdf")
+        self.assertEqual(rmx._yuc_url("https://congresoyucatan.gob.mx/a%20b.pdf"),
+                         "https://congresoyucatan.gob.mx/a%20b.pdf")

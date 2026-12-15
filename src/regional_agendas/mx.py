@@ -202,13 +202,19 @@ def yuc_body(row):
     return d if d.lower().startswith("comisi") else "Comisión de " + d
 
 
+def _yuc_url(href):
+    """A Yucatán link as a request URL: spaces and accented letters escaped
+    (15 December 2026: an "É" in a PDF name failed the whole read)."""
+    return urllib.parse.urljoin(YUC + "/", urllib.parse.quote(_html.unescape(href), safe=":/?#[]@!$&'()*+,;=%~"))
+
+
 def parse_yuc_session(page):
     """A gaceta/sesiones-pleno page -> the 'Orden del Día' PDF URL, if any."""
     for href, label in re.findall(r'<a[^>]+href="([^"]+\.pdf)"[^>]*>(.*?)</a>', page or "", re.S):
         if "orden" in (href + ra.clean(label)).lower():
-            return urllib.parse.urljoin(YUC + "/", href.replace(" ", "%20"))
+            return _yuc_url(href)
     m = re.search(r'href="(/storage/[^"]*ORDEN[^"]*\.pdf)"', page or "", re.I)
-    return urllib.parse.urljoin(YUC + "/", m.group(1).replace(" ", "%20")) if m else None
+    return _yuc_url(m.group(1)) if m else None
 
 
 _YUC_HEADER = {"GOBIERNO DEL ESTADO DE YUCATAN", "GOBIERNO DEL ESTADO DE  YUCATAN", "PODER LEGISLATIVO",
@@ -243,7 +249,7 @@ def read_yuc(client, ctx):
         got = None
         if row["url"] and pdfs < YUC_PDF_CAP and not ctx.out_of_time():
             try:
-                pdf = parse_yuc_session(client.get_text(row["url"], FEED, mid))
+                pdf = parse_yuc_session(client.get_text(_yuc_url(row["url"]), FEED, mid))
                 if pdf:
                     pdfs += 1
                     got = point_items(parse_yuc_orden(pdf_text(client.get_bytes(pdf, FEED, mid + "-od"))),
