@@ -88,6 +88,26 @@ class SpeechTests(unittest.TestCase):
         self.assertEqual(row["person_id"], "9")
         self.assertTrue(json.loads(row["areas"]))
 
+    def test_searches_page_past_the_first_fifty(self):
+        # 15 December 2026: the search answers 50 a call; a full page means more.
+        conn = store()
+        offsets = []
+
+        class C:
+            def get_json(self, url, feed, slug, archive=True):
+                if "/speeches/" in url:
+                    return {"data": [{}]}
+                off = int(url.split("offset=")[1].split("&")[0])
+                if "text=abortion&" in url:
+                    offsets.append(off)
+                n = 50 if off < 100 else 7
+                return {"data": [{"activity_id": "SP-{0}".format(off + i),
+                                  "activity_date": "2022-01-19",
+                                  "activity_label": {"en": "x"}} for i in range(n)]}
+        cands, stored, gaps = speeches.pull(conn, C(), "2026-09-01", log=lambda *a: None)
+        self.assertEqual(offsets, [0, 50, 100])
+        self.assertEqual(cands, 107)
+
     def test_an_offside_speech_is_never_stored(self):
         conn = store()
 
