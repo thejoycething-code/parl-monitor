@@ -1,0 +1,41 @@
+{
+ "cc": "mx",
+ "date": "2026-12-15",
+ "built": "2026-12-15",
+ "sample": false,
+ "subject": "agenda:od-faa499f5b85a91",
+ "title": "Que reforma el artículo 85 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, a cargo de la Dip. María del Carmen Nava García, del Grupo Parlamentario del Partido Verde Ecologista de México",
+ "ids": [
+  "agenda:od-faa499f5b85a91"
+ ],
+ "areas": [
+  12
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "dip-66-316",
+  "dip-66-283",
+  "dip-66-234",
+  "dip-65-538",
+  "dip-65-518",
+  "dip-65-176"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "od-faa499f5b85a91"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 0,
+ "members": 1055,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "DIPUTADOS",
+  "matched_by": "agenda:od-faa499f5b85a91"
+ }
+}
