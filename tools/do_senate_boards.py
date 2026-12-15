@@ -105,13 +105,14 @@ LAYOUTS = [{"x0": 38, "pitch": 229.6, "bar": 95, "ys": YS},
 READER = 3                                    # 2 (11 December 2026): the second design; 3 (15 December): the third
 # Sittings whose broadcast never cuts to the board (a frame every 15 seconds
 # looked at, 15 December 2026): never downloaded again for a newer reader.
-NO_BOARD = {"2022-04-06": "the hall is shown while they vote",
-            "2022-05-17": "the hall is shown while they vote",
-            "2024-03-20": "held away from the chamber, by a show of hands"}
+NO_BOARD = {d: "the hall is shown while they vote" for d in (
+    "2022-04-06", "2022-04-20", "2022-04-26", "2022-05-04", "2022-05-10", "2022-05-17", "2022-05-25")}
+NO_BOARD["2024-03-20"] = "held away from the chamber, by a show of hands"
 LIVE = "GRY"
 SEATED = 24                                   # tiles that must agree before another sitting's seating fills the rest
 QUIET = 4                                      # senators in the room who never pressed: no bar on the board
 FILLING_S = 30                                # a board this soon before a fuller one was still filling
+PRESS_S = 10                                    # no vote is called and closed in less
 PRESS = " (press)"                            # a conflict with a row that rests on the press alone
 RUN_GAP_S = 60                                # grid frames further apart start a new board
 MIN_CLEAN_DAYS = 3
@@ -563,7 +564,9 @@ def filling(boards):
     for i, (a, b) in enumerate(zip(boards, boards[1:])):
         ca, cb = counts(a[1]), counts(b[1])
         if (b[0] - a[0] <= FILLING_S
-                and ca["no_vote"] + ca["unread"] > cb["no_vote"] + cb["unread"]
+                and (ca["no_vote"] + ca["unread"] > cb["no_vote"] + cb["unread"]
+                     # in 2022 a senator still to press shows no bar at all
+                     or (b[0] - a[0] <= PRESS_S and ca["yes"] + ca["no"] < cb["yes"] + cb["no"]))
                 and ca["yes"] + ca["no"] <= cb["yes"] + cb["no"]
                 and all(x not in "GR" or y in (x, "?") for x, y in zip(a[1], b[1]))):
             out.add(i)
@@ -580,28 +583,73 @@ def pair(boards, votes):
     return {keep[i]: v for i, v in beside(kept, votes, match(kept, votes) if skip else first).items()}
 
 
+def numbered(votes):
+    """[index into `votes`, or None] for a stretch of votes in order, with a
+    None for each number the acta skips or the parser lost (118/010 of 2022:
+    its board was shown, so it must be counted). None when the numbers don't
+    run on."""
+    out = []
+    for k, v in enumerate(votes):
+        if not v[1].isdigit():
+            return None
+        if k:
+            a = votes[k - 1]
+            lost = int(v[1]) - (int(a[1]) if a[0] == v[0] else 0) - 1
+            if lost < 0 or lost > 3:
+                return None
+            out += [None] * lost
+        out.append(k)
+    return out
+
+
 def beside(boards, votes, pairs):
     """`pairs` with the boards their neighbours settle. Between two sure pairs
-    (or the day's start or end), as many boards as votes, no vote number
-    missing and every pair in order an exact or a near() one: each board is
-    that vote's. An exact one gets a fit of 2, a near one NEAR."""
-    def follows(a, b):
-        if not (a[1].isdigit() and b[1].isdigit()):
-            return False
-        return int(b[1]) == (int(a[1]) + 1 if a[0] == b[0] else 1)
+    (or the day's start or end) every vote number is accounted for. Every vote
+    must take a board in order, an exact or a near() one, and there must be
+    only one way to do it: with as many boards as votes there is, and with a
+    board too many (a vote taken twice) there sometimes is, but then only an
+    exact board is stored: of two boards for 89/006 (22 of 23) the near one
+    had 21 Sí and the last one 23. An exact one gets a fit of 2, a near one
+    NEAR."""
     out = dict(pairs)
     sure = [(-1, -1)] + sorted((i, j) for i, (j, f) in pairs.items() if f == 2) + [(len(boards), len(votes))]
     for (i0, j0), (i1, j1) in zip(sure, sure[1:]):
-        n = j1 - j0 - 1
-        if not n or i1 - i0 - 1 != n:
+        m = i1 - i0 - 1
+        if j1 - j0 < 2 or not m or (j0 < 0 and votes[0][1] != "001"):
             continue
-        chain = votes[max(j0, 0):j1 + 1]
-        if not all(follows(a, b) for a, b in zip(chain, chain[1:])) or (j0 < 0 and votes[0][1] != "001"):
+        first = max(j0, 0)
+        chain = numbered(votes[first:j1 + 1])
+        if chain is None:
             continue
-        fit = [fits(boards[i0 + k][1], votes[j0 + k]) for k in range(1, n + 1)]
-        if all(f == 2 or near(boards[i0 + k][1], votes[j0 + k]) for k, f in enumerate(fit, 1)):
-            for k, f in enumerate(fit, 1):
-                out[i0 + k] = (j0 + k, 2 if f == 2 else NEAR)
+        chain = [None if k is None else first + k for k in chain]
+        chain = chain[1 if j0 >= 0 else 0:len(chain) - (1 if j1 < len(votes) else 0)]
+        n = len(chain)
+        if m < n:
+            continue
+        ok = [[v is None or fits(boards[i0 + 1 + i][1], votes[v]) == 2 or near(boards[i0 + 1 + i][1], votes[v])
+               for v in chain] for i in range(m)]
+        # the earliest and the latest board each vote can take: where the two
+        # agree there is no other way
+        early, i = [], 0
+        for k in range(n):
+            while i < m and not ok[i][k]:
+                i += 1
+            early.append(i)
+            i += 1
+        if early[-1] >= m:
+            continue
+        late, i = [0] * n, m - 1
+        for k in range(n - 1, -1, -1):
+            while not ok[i][k]:
+                i -= 1
+            late[k] = i
+            i -= 1
+        for k, v in enumerate(chain):
+            if v is not None and early[k] == late[k]:
+                b = i0 + 1 + early[k]
+                exact = fits(boards[b][1], votes[v]) == 2
+                if exact or m == n:
+                    out[b] = (v, 2 if exact else NEAR)
     return out
 
 

@@ -377,6 +377,19 @@ class BesideTest(unittest.TestCase):
         boards = [self.board(23, 1), self.board(20, 0, 2), self.board(19, 2, 1)]
         self.assertNotIn(1, self.place(boards, votes))
 
+    def test_a_lost_vote_number_takes_its_own_board(self):
+        """29 June 2022: 118/010 is not in the acta, but its board was shown."""
+        votes = [("118", "009", 22, 22), ("118", "011", 20, 22), ("118", "012", 22, 22), ("118", "013", 24, 24)]
+        boards = [self.board(22), self.board(20), self.board(19), self.board(21), self.board(24)]
+        got = {i: v for i, v in self.place(boards, votes).items() if v[1] != 1}
+        self.assertEqual(got, {0: (0, 2), 2: (1, B.NEAR), 3: (2, B.NEAR), 4: (3, 2)})
+
+    def test_with_a_spare_board_only_an_exact_one_is_placed(self):
+        votes = [("1", "001", 20, 20), ("1", "002", 18, 23), ("1", "003", 25, 25), ("1", "004", 22, 22)]
+        boards = [self.board(20), self.board(12, 11), self.board(18, 5), self.board(24), self.board(22)]
+        got = B.beside(boards, votes, {0: (0, 2), 4: (3, 2)})
+        self.assertEqual(got, {0: (0, 2), 2: (1, 2), 4: (3, 2)})
+
     def test_a_board_with_more_yes_or_more_no_than_the_acta_is_not_near(self):
         self.assertFalse(B.near(self.board(26, 0, 1)[1], ("88", "015", 25, 27)))
         self.assertFalse(B.near(self.board(22, 4)[1], ("93", "030", 22, 24)))
@@ -409,6 +422,13 @@ class BesideTest(unittest.TestCase):
     def test_two_votes_in_quick_succession_are_both_kept(self):
         self.assertEqual(B.filling([(100, self.board(26)[1]), (120, self.board(26)[1])]), set())
         self.assertEqual(B.filling([(100, self.board(2, 20, 4)[1]), (120, self.board(26)[1])]), set())
+
+    def test_one_more_vote_seconds_later_is_the_same_board(self):
+        """22 June 2022, 117/044, six seconds apart; 5 October 2022, two votes
+        seventeen seconds apart."""
+        at = lambda t, g, r=0: (t, self.board(g, r)[1])
+        self.assertEqual(B.filling([at(100, 21), at(106, 22)]), {0})
+        self.assertEqual(B.filling([at(100, 25), at(117, 26)]), set())
 
 
 class ReseatTest(unittest.TestCase):
