@@ -2114,7 +2114,7 @@ VOTE_RECORDS = {
     "do": ("SELECT COALESCE(v.member_key, v.name), COALESCE(m.name, v.name), v.position, d.date "
            "FROM do_votes v JOIN do_divisions d USING (division_key) LEFT JOIN do_members m "
            "USING (member_key)",
-           {"au": ABSENT, "sv": PRESENT},
+           {"au": ABSENT, "sv": PRESENT, "sin_confirmar": OTHER},
            "the Chamber's records list AU (absent for this vote) and SV (present, no vote)"),
     "hu": ("SELECT v.member_id, v.name, v.position, d.date FROM hu_votes v JOIN hu_divisions d "
            "USING (vote_ts)",
