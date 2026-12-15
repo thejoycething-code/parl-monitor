@@ -1848,6 +1848,9 @@ ON_DEMAND = {
                                 "Westminster speeches from the full Hansard scrape; 15 Dec 2026)",
     "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
                                  "the Court's case pages 2009 on; 15 Dec 2026)",
+    "Country courts backfill": "run by hand on the Mac Mini (jobs/country-courts-backfill.sh, "
+                               "15 December 2026): constitutional court rulings back to 2010 "
+                               "(Belgium, Slovakia); no cadence is expected.",
     "Swiss BGE backfill": "run by hand on the Mac Mini (jobs/ch-bge-backfill.sh, "
                           "15 December 2026): the Federal Court's leading decisions 2010 "
                           "to May 2025; no cadence is expected.",
