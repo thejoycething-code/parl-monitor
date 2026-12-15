@@ -75,7 +75,7 @@ import time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import courts, db, mx_store  # noqa: E402
+from src import chamber_store as cs, courts, db, mx_store  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -315,11 +315,26 @@ def run(conn, client, today, tax, budget=None, log=print):
     """(votes read, reservas stored, gaps)."""
     started = time.monotonic()
     todo = candidates(conn)
+    # Never-asked votes first, then the longest since asked (15 December 2026:
+    # with the LXI-LXIII added, every run spent its clock re-asking the same
+    # newest gaps and never reached 2009). Each ask is noted in mx_record_reads
+    # ('reservas/<division_key>', status 'asked'); a vote with reservas stored
+    # leaves the candidates as before.
+    cs.ensure_schema(conn, ("mx",))
+    asked = dict(conn.execute("SELECT doc_id, read_on FROM mx_record_reads WHERE doc_id LIKE 'reservas/%'"))
     by_date = {}
     for c in todo:
         by_date.setdefault(c["date"], []).append(c)
+    rank = {d: min(asked.get("reservas/" + c["division_key"], "") for c in cs_) for d, cs_ in by_date.items()}
+    order = sorted(by_date, key=lambda d: (rank[d], [-ord(ch) for ch in d]))
+
+    def note(c, outcome, n=0):
+        cs.mark_read(conn, "mx", "reservas/" + c["division_key"], "reservas", c["date"], outcome, n, 0, 0,
+                     today, "asked")
+        conn.commit()
+
     read = stored = gaps = 0
-    for date in sorted(by_date, reverse=True):
+    for date in order:
         if budget and time.monotonic() - started > budget:
             log("  mx-reservas: budget spent; {0} vote day(s) wait for next run".format(len(by_date)))
             break
@@ -350,7 +365,9 @@ def run(conn, client, today, tax, budget=None, log=print):
                 if all(any(match(b, divs) == c["division_key"] for _, b in blocks) for c in by_date[date]):
                     break               # every vote of the day has its block
         if not blocks:
-            continue                    # no acta yet (or none narrated): asked again next run
+            for c in by_date[date]:     # no acta yet (or none narrated): asked again, after the others
+                note(c, "no acta")
+            continue
         for c in by_date[date]:
             read += 1
             hits = [(day, b) for day, b in blocks if match(b, divs) == c["division_key"]]
@@ -360,10 +377,12 @@ def run(conn, client, today, tax, budget=None, log=print):
                 db.record_gap(conn, FEED, "{0} ({1}): no acta block of {2} matches its tally {3}-{4}".format(
                     c["division_key"], date, ", ".join(days), c["favor"], c["contra"]), today)
                 gaps += 1
+                note(c, "no matching acta block")
                 continue
             day, hit = hits[0]
             store(conn, c["division_key"], hit, day_url(day), tax, today)
             stored += len(hit["reservas"])
+            note(c, "read", len(hit["reservas"]))
             log("  [reservas] {0} {1}: {2} reserva(s)".format(c["division_key"], date, len(hit["reservas"])))
     return read, stored, gaps
 
