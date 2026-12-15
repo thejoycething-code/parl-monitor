@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8967843840,
+  "bytes": 8959950848,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1801525069,
-  "manifest_sha256": "658203ed25d518831351d52ceb8e90ee43fdb5f29a129d33f1a702f29f4f85d9",
+  "gz_total_bytes": 1801571371,
+  "manifest_sha256": "3c58ac66eee75d9efa6ed792872ce678ea4c453ee8466d048a9e0dc96a0a169a",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-15T21:06:18Z",
-  "sha256": "251a54a20d3f97dffd8d3b1a6abf68f08ce361d4094fa6e018402e8f9332c111",
+  "published_utc": "2026-12-15T21:25:47Z",
+  "sha256": "a00cbb8c3329e4abf511037b57ef679bc82f3043b8016a8aae5c1fd18c794a3a",
   "shards": {
     "ar": {
       "asset": "store-ar-8d29ae80634fe2e9.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "fe2bee192914c658df4469e20bcf8d0f66387d9a86daa12ebae539bea9a5d9ac"
     },
     "core": {
-      "asset": "store-core-2d9231b0e7e4f409.db.gz",
-      "bytes": 391741440,
-      "gz_bytes": 69202862,
-      "gz_sha256": "2d9231b0e7e4f409c49f38d7949bd72dff3ed51c142f2ee3da616ed1fb4c681e",
-      "sha256": "1173a2c23d7e4344b4c7d8fb8bcc5d84b3b9ae676814b91c33bfa5c6049ae464"
+      "asset": "store-core-0ba9b2ba1ccc1f3f.db.gz",
+      "bytes": 391745536,
+      "gz_bytes": 69203270,
+      "gz_sha256": "0ba9b2ba1ccc1f3f8210af006ecb3ea1923082eafb12795534d53e1a1c7f9500",
+      "sha256": "8ea32ace6f8eb1baed52633644bb0553eb779fac1ed60ca0355b11c5e02d3530"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -152,11 +152,11 @@
       "sha256": "60bbff81a7031f80e63b4547b029806993eac83fdf69366cb5043d7c92a0fa57"
     },
     "esr": {
-      "asset": "store-esr-c40a90ab58a1e1b2.db.gz",
-      "bytes": 107474944,
-      "gz_bytes": 33877721,
-      "gz_sha256": "c40a90ab58a1e1b2c45039de411131354b203819bb02461c06ffe62308b62754",
-      "sha256": "54a0cc0e0f0ebd06dab04f5fee6635ba3b6931e848d231ba37ddcf354b16dfc3"
+      "asset": "store-esr-79c8f02295788da7.db.gz",
+      "bytes": 107737088,
+      "gz_bytes": 33923574,
+      "gz_sha256": "79c8f02295788da71df0b5b0dc70add0146df001aa365f2e4496ac46388b2713",
+      "sha256": "f89384406c9b0a34f2c9bd79aef1a5c09d068f65ddf36cee912decf7f5a3a44b"
     },
     "eu": {
       "asset": "store-eu-a37b468982b875a8.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "f3197226979379584085bf0b9b3ae17341488bca23a1578b797047f54ca5cf22"
     },
     "runs": {
-      "asset": "store-runs-dc0475a9a641e2be.db.gz",
+      "asset": "store-runs-1d485da6dc0c120b.db.gz",
       "bytes": 196608,
-      "gz_bytes": 60786,
-      "gz_sha256": "dc0475a9a641e2befae4bcd47f4ac59862183b3275af8edeafe87d3954b421c5",
-      "sha256": "c47b19c8bad391001e16d906b9c40a61f63a71384c4802c613241032b8027f25"
+      "gz_bytes": 60827,
+      "gz_sha256": "1d485da6dc0c120b18c0c955fb8849c63769b11abef3e5e92ff0ba928855a054",
+      "sha256": "81c5b03de9603ed7370f2611dda0ab75890a539d672093b58e9343a0c5f548da"
     },
     "sk": {
       "asset": "store-sk-c6b9f167b90d2a5e.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "cd68280d9431861609cde342c6134825d0d4fc0d30827465b6b631526c2e7b8e",
+  "store_sha": "846d59879bc98e963b9031c14d4a5b03b50baf0858e15ab535edad5e4158e963",
   "tables": {
-    "_delta_applied": 1367,
+    "_delta_applied": 1368,
     "ad_spend": 1569,
     "amendment_text": 124286,
     "amendment_text_tries": 10001,
@@ -646,9 +646,9 @@
     "esr_bills": 4240,
     "esr_laws": 33,
     "esr_members": 1395,
-    "esr_questions": 6340,
+    "esr_questions": 6812,
     "esr_reads": 24,
-    "esr_record_reads": 3367,
+    "esr_record_reads": 3500,
     "esr_speeches": 14021,
     "eu_agenda": 411,
     "eu_cmte_agenda": 1248,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 69174,
+    "gaps": 69179,
     "gov_departments": 27,
     "gov_doc_runs": 865,
     "gov_doc_text_reads": 5173,
