@@ -589,6 +589,47 @@ def _sk_questions(conn, wl):
         role=lambda r: "interpellation to {0}".format(ce.clean(r["addressee"]) or "?"))
 
 
+def _hu_strip_party(r):
+    """hu_papers' submitters, '["Dr. Bárándy Gergely (MSZP)"]', as names."""
+    return [re.sub(r"\s*\([^()]*\)\s*$", "", n).strip()
+            for n in split_names("submitters")(r) if n]
+
+
+HU_QUESTION_KINDS = ("K", "I", "A")
+HU_QUESTION_WORDS = {"K": "written question", "I": "interpellation", "A": "urgent question"}
+
+
+def _hu_question_role(r):
+    return HU_QUESTION_WORDS.get(r["kind"], "question")
+
+
+def _hu_questions(conn, wl):
+    """Hungary's questions (15 December 2026): the sitting term's from hu_papers
+    (submitters by name), earlier terms' from hu_past_papers (by member id,
+    the W-API's p_azon, keyed 'term:K/123' so no two terms share a key)."""
+    kinds = ", ".join("'{0}'".format(k) for k in HU_QUESTION_KINDS)
+    out = _authored_rows(
+        conn, wl, "SELECT paper_key AS key, submitted_on AS date, title, areas, tier, kind, "
+                  "submitters FROM hu_papers WHERE kind IN ({0})".format(kinds),
+        names=_hu_strip_party, role=_hu_question_role)
+    if _rows(conn, "SELECT name FROM sqlite_master WHERE name = 'hu_past_papers'"):
+        out += _authored_rows(
+            conn, {}, "SELECT term || ':' || paper_key AS key, submitted_on AS date, title, areas, "
+                      "tier, kind, submitter_ids FROM hu_past_papers WHERE kind IN ({0})".format(kinds),
+            ids=json_list("submitter_ids"), role=_hu_question_role)
+    return out
+
+
+def _hu_authored(conn, wl):
+    """Earlier terms' bills and resolutions (hu_past_papers kinds T and H), by member id."""
+    if not _rows(conn, "SELECT name FROM sqlite_master WHERE name = 'hu_past_papers'"):
+        return []
+    return _authored_rows(
+        conn, {}, "SELECT term || ':' || paper_key AS key, submitted_on AS date, title, areas, tier, "
+                  "submitter_ids FROM hu_past_papers WHERE kind IN ('T', 'H')",
+        ids=json_list("submitter_ids"))
+
+
 def _uy_questions(conn, wl):
     return _authored_rows(
         conn, wl, "SELECT question_key AS key, date, tema AS title, areas, tier, autores, "
@@ -1137,7 +1178,8 @@ SPECS = {
                      "hu_votes v JOIN hu_divisions d USING (vote_ts) GROUP BY 1, 3",
         party_note="The faction the vote record names at each vote, from the Országgyűlés's own "
                    "record (its W-API, since 20 October 2026; karzat's open data before it where "
-                   "the W-API has not replaced a row)."),
+                   "the W-API has not replaced a row).",
+        authored=_hu_authored, questions=_hu_questions),
     "br": Spec(
         "br", "SELECT member_key, name, party, chamber, uf, in_office FROM br_members",
         sql_positions("SELECT v.member_key, m.name, v.party, v.position FROM br_votes v "
