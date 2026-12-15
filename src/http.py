@@ -100,6 +100,9 @@ from urllib.parse import urlsplit
 # edziennik.malopolska.uw.gov.pl).
 # 10 December 2026, one more the same way: GlobalSign GCC R46 AlphaSSL CA 2025
 # (Sardegna's www.consregsardegna.it; GlobalSign's own file, valid to 2029).
+# 15 December 2026, one more: FNMT's new root "SERVIDORES SEGUROS G2R" is on no trust list yet, and Aragon's
+# bases.cortesaragon.es took a certificate under it the day before. This is FNMT's own cross-signed copy of it
+# (sede.fnmt.gob.es, "CRUZADO"), checked to verify against the AC RAIZ FNMT-RCM already trusted; valid to December 2029.
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 
