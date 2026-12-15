@@ -1,7 +1,15 @@
 #!/bin/bash
 # Deploy tracker: rebuild the staff site from the store, run the suite as the
-# gate, deploy partner_site/ to Vercel ("CitizenGO Teammates", the project
-# serving parliamentary-monitor.vercel.app), then publish the raw archive.
+# gate, deploy it to Vercel ("CitizenGO Teammates", project
+# cgo-political-monitor-mcp, serving parliamentary-monitor.vercel.app and the
+# staff connector at parl-monitor-mcp.vercel.app), then publish the raw archive.
+#
+# ONE DEPLOYMENT, TWO ADDRESSES (15 December 2026, Chris: "I want to merge
+# also for efficiency so the one project houses everything"): the upload is
+# tools/vercel_bundle.py's tree, the built partner_site/ plus the connector
+# (mcp_server/), never partner_site/ alone, which would take the connector
+# down. The project builds nothing from GitHub pushes: this job is the only
+# way either side reaches production.
 #
 # ON THE MAC MINI FIRST (22 October 2026: Chris, "go ahead with 1-3" -- repo
 # going private, Actions minutes). On a GitHub runner the suite alone took
@@ -92,7 +100,7 @@ slowest() {
 # 20 October 2026: "Turn the country tracker pages on"). Unset or 0 turns them off.
 export TRACKER_COUNTRIES="${TRACKER_COUNTRIES-all}"
 export VERCEL_ORG_ID="${VERCEL_ORG_ID:-team_rpnwoDBcJ5Wz1K5P8UCTGY2k}"
-export VERCEL_PROJECT_ID="${VERCEL_PROJECT_ID:-prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr}"
+export VERCEL_PROJECT_ID="${VERCEL_PROJECT_ID:-prj_Cv2N8QJyqEKqdtphNT5X79sIVYsq}"
 RUNNER="${RUNNER_HOME:-$HOME/runner}"
 # The CLI is pinned (13 November 2026): vercel@latest looked the newest one
 # up on npm every deploy and could change under us. Raise VERCEL_CLI on purpose.
@@ -522,14 +530,18 @@ t python3 tools/wrap_site.py partner_site --share-committed "$WORK/committed-pag
 # live and the API deploys a preview beside it, a test that never fails the
 # deploy; 1, the API deploys production, and if Vercel refuses it before a
 # deployment exists (exit 3: a file limit, an API change) the archive goes up.
+# The website and the connector as one tree (tools/vercel_bundle.py): hard
+# links into $WORK, so it costs seconds. Everything below uploads this.
+DEPLOY_DIR="$WORK/bundle"
+t python3 tools/vercel_bundle.py partner_site "$DEPLOY_DIR" || exit 1
 archive_deploy() {
-  t npx --yes "$VERCEL_CLI" deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
+  t npx --yes "$VERCEL_CLI" deploy "$DEPLOY_DIR" --prod --yes --archive=tgz --token "$VERCEL_TOKEN" 2>&1 | tee "$WORK/deploy.log"
   [ "${PIPESTATUS[0]}" -eq 0 ] || { echo "vercel deploy failed"; exit 1; }
 }
 slowest
 if [ -n "$SITE_PID" ] && [ "${VERCEL_API_DEPLOY:-0}" = 0 ]; then
   # Staged: production files without the domains, promoted once the gate is green.
-  t npx --yes "$VERCEL_CLI" deploy partner_site --prod --skip-domain --yes --archive=tgz \
+  t npx --yes "$VERCEL_CLI" deploy "$DEPLOY_DIR" --prod --skip-domain --yes --archive=tgz \
     --token "$VERCEL_TOKEN" > "$WORK/deploy.out" 2> "$WORK/deploy.log"
   rc=$?
   cat "$WORK/deploy.out" >> "$WORK/deploy.log"
@@ -545,7 +557,7 @@ else
 gate_finish
 case "${VERCEL_API_DEPLOY:-0}" in
   1)
-    t python3 tools/vercel_deploy.py partner_site --prod 2>&1 | tee "$WORK/deploy.log"
+    t python3 tools/vercel_deploy.py "$DEPLOY_DIR" --prod 2>&1 | tee "$WORK/deploy.log"
     rc=${PIPESTATUS[0]}
     if [ "$rc" -eq 3 ]; then
       echo "  [gap] Vercel refused the file-by-file deploy; the archive goes up instead"
@@ -557,11 +569,11 @@ case "${VERCEL_API_DEPLOY:-0}" in
     archive_deploy
     # Vercel refuses a file-by-file deploy of more than 15,000 files; the site
     # is over 45,000, so the preview only failed every run (19 November 2026).
-    n_files=$(find partner_site -type f | wc -l | tr -d ' ')
+    n_files=$(find "$DEPLOY_DIR" -type f | wc -l | tr -d ' ')
     if [ "$n_files" -gt 15000 ]; then
       echo "  file-by-file preview skipped: $n_files files, Vercel takes at most 15,000; the site is live from the archive"
     else
-      t python3 tools/vercel_deploy.py partner_site 2>&1 | tee "$WORK/preview.log" \
+      t python3 tools/vercel_deploy.py "$DEPLOY_DIR" 2>&1 | tee "$WORK/preview.log" \
         || echo "  [gap] the file-by-file preview deploy did not finish (see above); the site is live from the archive"
     fi ;;
   *)

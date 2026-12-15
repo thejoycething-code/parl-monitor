@@ -146,18 +146,11 @@ jobs:
           # step reports the missing key and the run carries on.
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: python3 run_monday.py
-      - name: Deploy partner site
-        if: env.SKIP != '1'
-        env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-          VERCEL_ORG_ID: team_rpnwoDBcJ5Wz1K5P8UCTGY2k
-          VERCEL_PROJECT_ID: prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr
-        run: |
-          if [ -z "$VERCEL_TOKEN" ]; then
-            echo "VERCEL_TOKEN secret not set - partner site deploy skipped (deploy in-session instead)"
-          else
-            npx --yes vercel@65.8.0 deploy partner_site --prod --yes --archive=tgz --token "$VERCEL_TOKEN"
-          fi
+      # No deploy here since 15 December 2026: the website and the staff
+      # connector are one Vercel deployment (tools/vercel_bundle.py), and a
+      # deploy of partner_site/ alone would take the connector down. As on
+      # the Mini, where the deploy is its own job queued after this one, run
+      # deploy-tracker.yml (the manual fallback) once this has finished.
       - name: Judge evaluation
         # The eval loop was in NO workflow until 2026-09-25: the sample was
         # written and the report regenerated only when somebody remembered,

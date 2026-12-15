@@ -12,8 +12,9 @@ including priority tags and why-lines, with the internal layer removed:
     site (a partner layer comes later), so the note is a staff note
     (STAFF_NOTE), in line with home_page and make_5ca_tracker's BANNER_STAFF.
 
-The site is static HTML behind a shared passphrase (Vercel edge middleware,
-PARTNER_PASSPHRASE env var, fail-closed).
+The site is static HTML behind a staff sign-in (Vercel edge middleware,
+citizengo.net Google accounts through the connector's sign-in; since 15
+December 2026, replacing the shared passphrase; fail-closed).
 """
 
 from __future__ import annotations
@@ -651,47 +652,47 @@ def write_home(site_dir):
 
 def _write_scaffold(site_dir):
     with open(os.path.join(site_dir, "middleware.js"), "w", encoding="utf-8") as handle:
-        handle.write('''// Password-only gate: one box, no username (Christopher, 2026-08-05).
-// Fails closed -- no PARTNER_PASSPHRASE env var, no access.
+        handle.write(MIDDLEWARE)
+    with open(os.path.join(site_dir, "vercel.json"), "w", encoding="utf-8") as handle:
+        handle.write(vercel_json())
+
+
+# The site's gate (15 December 2026, Chris: "one project houses everything";
+# partners get access another way, staff through their Google account). The
+# website and the staff connector (mcp_server/) are one Vercel deployment
+# (tools/vercel_bundle.py) answering at two addresses. This middleware:
+#   - forwards the site's old address to its current one, path kept;
+#   - lets the connector's own paths through untouched, on any address: the
+#     connector does its own sign-in (mcp_server/lib/oauth.js);
+#   - on the connector's address, shows the connector's page at / and sends
+#     everything else to the website's address, so no page is ever served
+#     there outside the gate;
+#   - opens the calendar and RSS feeds with ?key=CALENDAR_KEY (a calendar app
+#     cannot sign in), or to a signed-in browser;
+#   - and lets in a browser holding a valid pm_staff session: an HS256 token
+#     signed with OAUTH_SIGNING_SECRET, typ "staff-site" (mcp_server/lib/staff.js).
+#     Anyone else is sent to sign in with a citizengo.net Google account.
+# Fails closed: no OAUTH_SIGNING_SECRET, no session is ever valid.
+MIDDLEWARE = r'''// Staff sign-in gate for the Political Monitor website (src/partner.py MIDDLEWARE).
+// Generated: edit src/partner.py, not this file.
 export const config = { matcher: ["/((?!favicon.ico).*)"] };
 
-const FORM = (retry) => `<!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parliamentary Monitor</title>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-body { font: 15px/1.6 Roboto, sans-serif; color:#52575C; display:flex; min-height:90vh;
-       align-items:center; justify-content:center; margin:0; padding:1rem; }
-.card { border:1px solid #EEEEEE; border-radius:8px; padding:2rem; max-width:24rem; width:100%; }
-h1 { font-size:1.15rem; color:#52575C; border-bottom:4px solid #4285f4;
-     padding-bottom:.4rem; margin:0 0 .3rem; }
-p { font-size:.9em; }
-input { width:100%; padding:.6rem; font:inherit; border:1px solid #C8D0DC;
-        border-radius:4px; box-sizing:border-box; }
-button { margin-top:.7rem; width:100%; padding:.6rem; font:inherit; font-weight:700;
-         background:#4285f4; color:#FFF; border:0; border-radius:4px; cursor:pointer; }
-.err { color:#DB544F; font-size:.86em; font-weight:700; }
-</style></head><body>
-<div class="card">
-<h1>Parliamentary Monitor</h1>
-<p>CitizenGO staff edition. Please enter the password you were given.</p>
-${retry ? '<p class="err">That password was not recognised.</p>' : ''}
-<form method="POST">
-<input type="password" name="password" placeholder="Password" autofocus autocomplete="current-password">
-<button type="submit">Open the monitor</button>
-</form>
-</div></body></html>`;
-
-// The site's address since 19 October 2026; the old one forwards here,
-// path and query kept, before the password box.
 const HOME = "parliamentary-monitor.vercel.app";
 const OLD = ["parl-monitor-partner.vercel.app"];
+const CONNECTOR = "parl-monitor-mcp.vercel.app";
+const CONNECTOR_PATHS = [
+  /^\/api\/(mcp|allies)(\/|$)/,
+  /^\/api\/oauth\//,
+  /^\/api\/staff\/(login|session)$/,
+  /^\/\.well-known\//,
+  /^\/allies\/\.well-known\//,
+];
+
+const enc = new TextEncoder();
 
 // Constant-time key check: both sides hashed to 32 bytes first, so neither
 // the length nor the first differing character shows in the timing.
 async function sameKey(given, expected) {
-  const enc = new TextEncoder();
   const [a, b] = await Promise.all([given, expected].map(
     (s) => crypto.subtle.digest("SHA-256", enc.encode(s))));
   const x = new Uint8Array(a), y = new Uint8Array(b);
@@ -700,72 +701,90 @@ async function sameKey(given, expected) {
   return diff === 0;
 }
 
+function b64url(bytes) {
+  let s = "";
+  for (const c of new Uint8Array(bytes)) s += String.fromCharCode(c);
+  return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+
+// The pm_staff cookie: this server's own HS256 token (mcp_server/lib/oauth.js).
+async function staffSession(cookieHeader) {
+  const secret = process.env.OAUTH_SIGNING_SECRET;
+  if (!secret) return null;
+  const pair = cookieHeader.split(/;\s*/).find((c) => c.startsWith("pm_staff="));
+  if (!pair) return null;
+  const parts = pair.slice("pm_staff=".length).split(".");
+  if (parts.length !== 3) return null;
+  const key = await crypto.subtle.importKey("raw", enc.encode(secret),
+    { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const sig = b64url(await crypto.subtle.sign("HMAC", key, enc.encode(parts[0] + "." + parts[1])));
+  if (!(await sameKey(sig, parts[2]))) return null;
+  let claims;
+  try {
+    claims = JSON.parse(atob(parts[1].replace(/-/g, "+").replace(/_/g, "/")));
+  } catch (e) {
+    return null;
+  }
+  if (claims.typ !== "staff-site" || !claims.who) return null;
+  if (!claims.exp || claims.exp < Math.floor(Date.now() / 1000)) return null;
+  return claims;
+}
+
+function rewrite(url, path) {
+  const to = new URL(path, url);
+  return new Response(null, { headers: { "x-middleware-rewrite": to.toString() } });
+}
+
 export default async function middleware(request) {
   const url = new URL(request.url);
+  const p = url.pathname;
   if (OLD.includes(url.hostname)) {
     url.hostname = HOME;
     return Response.redirect(url.toString(), 308);
   }
-  // The campaigns calendar feed (src/moments.py; 22 November 2026, Chris:
-  // "build 5"): a calendar app cannot type the password, so /calendar.ics
-  // opens with ?key= matching CALENDAR_KEY. Only that one file; the key
-  // opens nothing else. A missing or wrong key (or no CALENDAR_KEY set) gets
-  // a plain 401, never the password page: a calendar app cannot use the page
-  // and would only store it as a broken feed (22 November 2026).
-  // The tracker's feeds too, /tracker/calendar.ics and each country's
-  // /<code>/tracker/calendar.ics, with the same key; and a browser already
-  // signed in opens any of them, so the tracker's own links download the
-  // file (22 November 2026, Chris: "fix the tracker calendar.ics links too").
-  // The what-changed RSS, /tracker/feed.xml and /<code>/tracker/feed.xml,
-  // opens the same way: a feed reader cannot type the password either
-  // (23 November 2026, Chris: "open the RSS feed with the key too").
-  const phrase = process.env.PARTNER_PASSPHRASE;
-  const cookie = request.headers.get("cookie") || "";
-  const unlocked = !!phrase && cookie.split(/;\\s*/).includes("pm_access=" + encodeURIComponent(phrase));
-  const p = url.pathname;
+  if (CONNECTOR_PATHS.some((re) => re.test(p))) {
+    return; // the connector's own endpoints: they do their own sign-in
+  }
+  if (url.hostname === CONNECTOR) {
+    if (p === "/" || p === "/connector.html") return rewrite(url, "/connector.html");
+    url.hostname = HOME;
+    return Response.redirect(url.toString(), 308);
+  }
+  const signedIn = await staffSession(request.headers.get("cookie") || "");
+  // The campaigns calendar feed (src/moments.py; 22 November 2026) and the
+  // tracker's feeds: a calendar app or feed reader cannot sign in, so they
+  // open with ?key= matching CALENDAR_KEY. Only those files; the key opens
+  // nothing else. A wrong or missing key gets a plain 401, never the sign-in
+  // page, which a calendar app would only store as a broken feed.
   const trackerFeed = (p.endsWith("/tracker/calendar.ics") || p.endsWith("/tracker/feed.xml")) && p.split("/").length <= 4;
   if (p === "/calendar.ics" || trackerFeed) {
     const ckey = process.env.CALENDAR_KEY;
     if (ckey && ckey.length >= 16 && await sameKey(url.searchParams.get("key") || "", ckey)) {
       return; // serve the static feed
     }
-    if (unlocked) {
-      return; // a signed-in browser
-    }
+    if (signedIn) return; // a signed-in browser
     return new Response("Unauthorized", {
       status: 401,
       headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" },
     });
   }
-  if (!phrase) {
-    return new Response("Access is not configured.", { status: 503 });
-  }
-  if (unlocked) {
-    return; // already unlocked: serve the static page
-  }
-  if (request.method === "POST") {
-    const body = await request.formData().catch(() => null);
-    if (body && body.get("password") === phrase) {
-      return new Response(null, {
-        status: 303,
-        headers: {
-          location: new URL(request.url).pathname,
-          "set-cookie": "pm_access=" + encodeURIComponent(phrase) +
-            "; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=7776000",
-        },
-      });
-    }
-    return new Response(FORM(true), {
-      status: 401, headers: { "content-type": "text/html; charset=utf-8" },
+  if (signedIn) return; // serve the page
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response("Sign in first.", {
+      status: 401,
+      headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" },
     });
   }
-  return new Response(FORM(false), {
-    status: 401, headers: { "content-type": "text/html; charset=utf-8" },
+  // Signed out: sign in with Google on the connector's address (the only one
+  // Google knows), then come back here.
+  const login = new URL("https://" + CONNECTOR + "/api/staff/login");
+  login.searchParams.set("next", url.toString());
+  return new Response(null, {
+    status: 302,
+    headers: { location: login.toString(), "cache-control": "no-store" },
   });
 }
-''')
-    with open(os.path.join(site_dir, "vercel.json"), "w", encoding="utf-8") as handle:
-        handle.write(vercel_json())
+'''
 
 
 # Issue pages were removed from the UK and every country edition on 23
@@ -786,16 +805,38 @@ ISSUE_REDIRECTS = (
 def vercel_json():
     """partner_site/vercel.json: the deploy settings, and the permanent
     redirects from retired addresses (ISSUE_REDIRECTS). The page a
-    redirect lands on sits behind the passphrase gate (middleware.js) like
-    every other page."""
+    redirect lands on sits behind the staff sign-in gate (middleware.js)
+    like every other page."""
     conf = {"version": 2, "public": False, "github": {"enabled": False},
+            "git": {"deploymentEnabled": False},
             "redirects": [{"source": a, "destination": b, "permanent": False} for a, b in ISSUE_REDIRECTS]}
     # /uk/ is the United Kingdom edition, which is the site's root (23 October
     # 2026: Chris, the UK dashboard as the template): every country edition
     # lives at /<code>/, so the UK answers at /uk/ too. Not permanent, so the
     # UK can move under /uk/ one day without browsers holding the old answer.
     conf["redirects"] += [{"source": a, "destination": b, "permanent": False} for a, b in UK_ALIAS]
+    # The staff connector ships in the same deployment (15 December 2026,
+    # tools/vercel_bundle.py): its OAuth discovery rewrites come from
+    # mcp_server/vercel.json, so the two cannot drift, and its page's headers
+    # follow the page to /connector.html (middleware.js shows it at the
+    # connector's /).
+    conf.update(connector_routes())
     return json.dumps(conf, indent=2) + "\n"
+
+
+def connector_routes():
+    """The connector's rewrites and its page's headers, from mcp_server/vercel.json."""
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "mcp_server", "vercel.json")
+    with open(path, encoding="utf-8") as handle:
+        mcp = json.load(handle)
+    headers = []
+    for h in mcp.get("headers", []):
+        if h.get("source") == "/":
+            headers.append(dict(h, source="/connector.html"))
+            headers.append(dict(h, has=[{"type": "host", "value": "parl-monitor-mcp.vercel.app"}]))
+        else:
+            headers.append(h)
+    return {"rewrites": list(mcp.get("rewrites", [])), "headers": headers}
 
 
 UK_ALIAS = (("/uk", "/"), ("/uk/:path*", "/:path*"))

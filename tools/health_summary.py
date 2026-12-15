@@ -475,7 +475,7 @@ def monthly_cost_lines(now=None, db_path=None, marker_dir=None, minutes=None, ht
         if not token:
             raise ValueError("no VERCEL_TOKEN on this machine")
         team = os.environ.get("VERCEL_ORG_ID") or "team_rpnwoDBcJ5Wz1K5P8UCTGY2k"
-        project = os.environ.get("VERCEL_PROJECT_ID") or "prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr"
+        project = os.environ.get("VERCEL_PROJECT_ID") or "prj_Cv2N8QJyqEKqdtphNT5X79sIVYsq"
         got = http("https://api.vercel.com/v6/deployments?projectId={0}&teamId={1}&since={2}&limit=100".format(
             project, team, int(since.timestamp() * 1000)), {"Authorization": "Bearer " + token})
         deps = got.get("deployments") or []
