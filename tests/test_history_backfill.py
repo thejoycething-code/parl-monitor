@@ -774,3 +774,26 @@ class HeartbeatTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SupersededTests(unittest.TestCase):
+    """15 December 2026: a period no plan names any more stops reading as a gap."""
+
+    def test_an_unfinished_period_left_out_of_the_plan_is_retired_not_deleted(self):
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        p = plan([(1, "2020-01-01", "2021-01-01"), (2, "2019-01-01", "2020-01-01")])
+        hb.record(conn, p, p.periods[0], "partial", 3, 10, "half read")
+        old = hb.Period("old-label", "2010-01-01", "2011-01-01", ("tools/x.py",), 10)
+        hb.record(conn, p, old, "failed", 1, 5, "host closed")
+        gone = hb.Period("gone-done", "2009-01-01", "2010-01-01", ("tools/x.py",), 10)
+        hb.record(conn, p, gone, "done", 0, 5, "fine")
+        n = hb.retire_orphans(conn, {(p.cc, p.kind): p}, log=lambda *_: None)
+        self.assertEqual(n, 1)
+        rows = hb.progress(conn)
+        self.assertEqual(rows[("pl", "votes", "old-label")]["status"], hb.SUPERSEDED)
+        self.assertIn("was failed", rows[("pl", "votes", "old-label")]["note"])
+        self.assertIn("host closed", rows[("pl", "votes", "old-label")]["note"])
+        self.assertEqual(rows[("pl", "votes", p.periods[0].label)]["status"], "partial")
+        self.assertEqual(rows[("pl", "votes", "gone-done")]["status"], "done")
+        self.assertEqual(hb.retire_orphans(conn, {(p.cc, p.kind): p}, log=lambda *_: None), 0)

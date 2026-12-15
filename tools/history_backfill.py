@@ -197,6 +197,7 @@ def main(argv=None):
     if args.plans and args.plans.strip().lower() == "auto":
         conn = db.connect(args.db)
         hb.ensure_schema(conn)
+        hb.retire_orphans(conn, plans)
         skip = tuple((os.environ.get("HB_AUTO_SKIP") or "").replace(",", " ").split())
         keys = auto_keys(conn, plans, args.since,
                          limit=int(os.environ.get("HB_AUTO_LIMIT") or AUTO_LIMIT),
@@ -235,6 +236,7 @@ def main(argv=None):
             print("\n".join(history_inventory.report(conn, plans)))
         else:
             hb.ensure_schema(conn)
+            hb.retire_orphans(conn, plans)
             print("\n".join(status_lines(conn, plans, args.since)))
         conn.close()
         return 0
