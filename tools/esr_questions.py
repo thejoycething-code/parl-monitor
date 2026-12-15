@@ -1789,7 +1789,8 @@ def parse_nc_bulletin(lines):
 
 def parse_nc_bulletin_10(lines):
     """The same of the X's bulletins, whose summary gives no number ('— Pregunta sobre ..., formulada por la Ilma.
-    Sra. D.ª X (Pág. 10).'): the question is known by its own words, so its answer, listed in a later number, finds it."""
+    Sra. D.ª X (Pág. 10).'): the question is known by its own words, so its answer, listed in a later number, finds it.
+    From some time in 2022 the number is there ('— 10-22/PES-00123. Pregunta sobre ...') and is used."""
     lines = [" ".join((x or "").split()) for x in lines]
     text = " ".join(lines)
     if not re.search(r"\bX Legislatura", text):
@@ -1798,14 +1799,15 @@ def parse_nc_bulletin_10(lines):
     date = esr_diario.first_date(head.group(1)) if head else None
     out = {}
     for e in nc_entries(lines):
-        m = re.match(r"Pregunta (.+?) ?\((?:Pág|pág)s?\.? ?[\d y-]+\)", e)
-        if not m:
+        m = re.match(r"(?:(10 ?-\d{2}/(PES|POR|POC)-\d{5})\. )?(?:Pregunta )?(.+?) ?\((?:Pág|pág)s?\.? ?[\d y-]+\)", e)
+        if not m or not (m.group(1) or e.startswith("Pregunta ")):
             continue
-        title, _, asker = re.sub(r" ([,.])", r"\1", m.group(1)).partition(", formulada por ")
+        title, _, asker = re.sub(r" ([,.])", r"\1", m.group(3)).partition(", formulada por ")
         title, answered, _ = title.partition(". Contestación")
         title = title.strip(" .")
-        key = hashlib.sha1(re.sub(r"\W+", " ", esr_diario.fold(title)).strip().encode()).hexdigest()[:10]
-        out.setdefault(key, {"question_id": "nc:10/" + key, "kind": "question", "date": None if answered else date,
+        key = "nc:" + m.group(1).replace(" ", "") if m.group(1) else "nc:10/" + hashlib.sha1(
+            re.sub(r"\W+", " ", esr_diario.fold(title)).strip().encode()).hexdigest()[:10]
+        out.setdefault(key, {"question_id": key, "kind": NC_KINDS[m.group(2)] if m.group(2) else "question", "date": None if answered else date,
                              "title": title, "url": None, "asker": nc_asker(asker)})
     return date, list(out.values())
 
