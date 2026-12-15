@@ -176,6 +176,24 @@ class AddedEighthDecember(unittest.TestCase):
         self.assertNotEqual("mx-gro", fc.named_country("clip Xavier Guerrero on 9 December, Mexico's Chamber of Deputies"))
         self.assertIn("br-go", yt.HEAR_ON_REQUEST)
 
+    def test_a_thanks_to_the_chair_does_not_end_a_turn(self):    # Guerrero, 9 December 2026
+        from src import latam_turns as lt
+        ws = said("concede el uso de la palabra al diputado Vladimir Barrera Fuerte, quien expondrá los dictámenes de " +
+                  "varios municipios " * 80 + ". Gracias, diputada presidenta. Con el permiso del pueblo " + "de Guerrero " * 60 +
+                  ". Gracias, diputado. Se concede el uso de la palabra al diputado Pánfilo Sánchez. Gracias")
+        (lo, hi, _heard), = lt.turns(ws, "Vladimir Barrera Fuerte")[0]
+        self.assertGreater(hi, next(t for t, w in ws if w == "pueblo") + 20)
+
+    def test_the_colleague_who_greets_her_is_not_her(self):    # Pernambuco, 9 December 2026
+        ws = said("Grande expediente com a palavra a deputada Simone Santana. >> Senhor Presidente, " + "a saúde " * 30 +
+                  ". Com a palavra, o meu amigo deputado Diogo Moraes. >> Deputada Simone Santana, primeiro, lhe parabenizar " +
+                  "a vida " * 30 + ". Com a palavra a deputada Rosa Amorim. >> Obrigada. " + "boa tarde " * 30)
+        from src import latam_turns as lt
+        self.assertEqual(1, len(lt.turns(ws, "Simone Santana")[0]))
+        self.assertEqual(1, len(yt.turns_en(ws, "Simone Santana", marker=yt.mark_palavra)))
+        self.assertEqual(1, len(yt.turns_en(ws, "Diogo Moraes", marker=yt.mark_palavra)))
+        self.assertTrue({"br-pe", "br-pb", "mx-bc"} <= yt.READ_AS_LATAM)
+
     def test_uncaptioned_ones_heard_on_request(self):
         self.assertTrue({"it-lz", "it-ml"} <= yt.HEAR_ON_REQUEST)
         self.assertEqual("es-ex", fc.named_country("clip Ana Pérez in the Asamblea de Extremadura on 3 December"))

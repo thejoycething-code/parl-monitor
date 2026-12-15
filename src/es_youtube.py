@@ -320,6 +320,8 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # channels whose sittings carry no captions (6 December 2026: none on the Fédération Wallonie-Bruxelles', Nuevo
 # León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
 # the Mini first (src/heard.py), and the request answered when it has been
+# their chairs are read by src/latam_turns.py, as the national ones' are (the states added on 15 December 2026)
+READ_AS_LATAM = {"br", "br-senado", "br-go", "br-pb", "br-ro", "br-pe", "mx-yuc", "mx-gro", "mx-bc"}
 HEAR_ON_REQUEST = {"au-vic", "be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru",
                    "de-he", "it-lz", "it-ml", "br-go"}
 # channels that post a sitting as one video per agenda item, uncaptioned (8 December 2026: the Hessischer
@@ -810,6 +812,12 @@ def mark_prosze(words, i):
     return (6, 6) if any(_w(words, k) in PL_TITLES for k in range(i - 3, i + 4) if k != i) else None
 
 
+def _to_change(words, i, reach):
+    """`reach`, or fewer words where the captions change speaker first: "Com a palavra, o meu amigo deputado Diogo Moraes.
+    >> Deputada Simone Santana, primeiro, lhe parabenizar" gives Moraes the floor, not Santana (Pernambuco, 9 December 2026)."""
+    return next((k - 1 for k in range(1, reach + 1) if i + k < len(words) and words[i + k][1] == ">>"), reach)
+
+
 def mark_palavra(words, i):
     """A Brazilian chair: "Concedo a palavra ao senador Paulo Paim" (the name after) or "Senador Izalci Lucas.
     Com a palavra, Vossa Excelência." (before); "o uso da palavra" is no handover."""
@@ -818,7 +826,7 @@ def mark_palavra(words, i):
     nxt = _w(words, i + 1)
     if nxt in ("vossa", "v", "v.", "voce"):
         return (8, 0)
-    return (0, 12) if nxt in ("ao", "a", "o", "pela", "para", "à") else (8, 10)
+    return (0, _to_change(words, i, 12)) if nxt in ("ao", "a", "o", "pela", "para", "à") else (8, _to_change(words, i, 10))
 
 
 def mark_assembly_member(words, i):
@@ -958,7 +966,7 @@ def mark_voz(words, i):
         return None
     if _w(words, i) == "tribuna" and _w(words, i - 2) != "de":    # "tiene el uso de la tribuna el diputado ..."
         return None
-    return (0, 10) if _w(words, i + 1) in ("a", "al", "la", "el", "del") else None
+    return (0, _to_change(words, i, 10)) if _w(words, i + 1) in ("a", "al", "la", "el", "del") else None
 
 
 def mark_au_senator(words, i):
@@ -1379,7 +1387,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
         secs = facts_fn(alone[0], lang)[1] or 600.0
         return [{"video": alone[0], "title": alone[1], "at": 0.0, "end": secs, "whole_video": True}]
     out = []
-    latam = cc in LATAM_CHANNELS or cc in ("br", "br-senado")
+    latam = cc in LATAM_CHANNELS or cc in READ_AS_LATAM
     kept = []                         # read again the Latin American way when a local chair's own finds nobody
     silent = []                       # a Latin American sitting with no captions: heard only if the others lack them
     with tempfile.TemporaryDirectory() as folder:
