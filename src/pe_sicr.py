@@ -53,6 +53,7 @@ COLUMN_STARTS = (0.0, 0.338, 0.634)     # fractions of the page width
 TOTAL_X = (0.25, 0.34)                  # where the totals' numbers sit (to 0.35 in 2026)
 ABSENT_LATER = ("L25A", "COM", "CEI", "JP", "BAN", "REP")   # categories a year's form may not print: 0
 SIZES = (129, 130, 131, 119, 120)       # members printed: the Congress's size, one out
+CONGRESS = 130                          # its members since July 2011
 OWN_ROW_UNTIL = "2016-01-01"             # the form that leaves the presiding member out of its totals
 CODE = re.compile(r"^[A-Z][A-Z0-9-]{0,9}$")
 
@@ -285,6 +286,20 @@ def _number(text):
     return int(t) if t.isdigit() else None
 
 
+def _less_the_seal(cells):
+    """The cells without a row made of the seal's ink: no comma and four letters
+    at most ('ES', '¿3%', 'ás DE') in a page that has the whole Congress's 130
+    rows without it. Ten votes of 2023 to 2026 and one of October 2024 not
+    trusted had such a 131st member, on leave by a stray 'LE' or 'LO' (15
+    December 2026). With fewer rows it may be a member whose name was lost,
+    as one of 10 May 2012 is, and stays."""
+    def ink(c):
+        name = c["name_raw"] or ""
+        return "," not in name and sum(1 for x in name if x.isalpha()) <= 4
+    real = [c for c in cells if not ink(c)]
+    return real if len(real) == CONGRESS else cells
+
+
 def parse_page(tsv):
     """One page's TSV -> a record dict, or None for a page that is neither."""
     width, lines = read_tsv(tsv)
@@ -363,6 +378,8 @@ def parse_page(tsv):
             t = texts[i]
             if not re.match(r"\s*Asunto\s*:?\s*$", t):
                 subject.append(re.sub(r"^\s*Asunto\s*:\s*", "", t))
+    cells = _less_the_seal(cells)
+    unread = sum(1 for c in cells if c["position"] is None or not c["name_raw"])
     _mend_bancadas(cells)
     if kind == "vote" and not any(c["position"] == "PRES" for c in cells):
         chair = _in_the_chair([c for c in cells if not c["position"]], texts[:6])
