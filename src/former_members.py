@@ -91,6 +91,26 @@ def misread(name, date, members):
     return fits.pop()[1] if len(fits) == 1 else None
 
 
+SPLIT = {"do"}                  # whose PDFs break a word in two
+
+
+def _run_on(name):
+    flat = unicodedata.normalize("NFD", (name or "").lower())
+    return re.sub(r"[^a-z]", "", "".join(c for c in flat if not unicodedata.combining(c)))
+
+
+def split(name, date, cc, path=PATH):
+    """The party of the one member whose letters, spaces aside, open the printed
+    name or are opened by it: 'Luis Manuel He nríquez Beato', 'Jesús Bi envenido
+    Ogando Gil', 'Luis Antonio Varga s Ramírez participó en el debate y'."""
+    said = _run_on(name)
+    fits = {(known, party) for term, parties in (_file(path).get(cc) or {}).items()
+            if term.split("/")[0] <= (date or "") <= term.split("/")[1]
+            for party, names in parties.items() for known in map(_run_on, names)
+            if min(len(said), len(known)) >= 14 and (said.startswith(known) or known.startswith(said))}
+    return fits.pop()[1] if len(fits) == 1 else None
+
+
 def fill(conn, cc, path=PATH):
     """How many stored member speeches gained their speaker's party."""
     members, n = load(cc, path), 0
@@ -100,7 +120,8 @@ def fill(conn, cc, path=PATH):
             "SELECT speech_id, speaker, date, person_id FROM {0}_speeches WHERE party IS NULL AND role='member'".format(cc)).fetchall():
         if cc == "cl" and "?" in (person or ""):       # joined to a vote's 'Harboe B., Felipe'; the diary prints 'Harboe'
             speaker = re.sub(r"\b\w\.", " ", person.split("?", 1)[1])
-        party = party_of(speaker, date, members) or (misread(speaker, date, members) if cc in SCANNED else None)
+        party = party_of(speaker, date, members) or (misread(speaker, date, members) if cc in SCANNED else
+                                                      split(speaker, date, cc, path) if cc in SPLIT else None)
         if party:
             n += conn.execute("UPDATE {0}_speeches SET party=? WHERE speech_id=?".format(cc), (party, speech_id)).rowcount
     return n
