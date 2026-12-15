@@ -6,6 +6,7 @@ import os
 import sqlite3
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -217,6 +218,20 @@ class CanadaRollCallTests(unittest.TestCase):
         keys = [r[0] for r in conn.execute("SELECT bill_key FROM ca_bills ORDER BY bill_key")]
         self.assertEqual(keys, ["45-1/C-266", "45-1/C-34"], "S-1 is pro forma")
         self.assertEqual(conn.execute("SELECT is_government FROM ca_bills WHERE number='C-34'").fetchone()[0], 1)
+
+    def test_a_stored_sponsor_outlives_a_list_that_names_none(self):
+        """LEGISinfo's session list printed no sponsor for any bill on 15 December 2026."""
+        conn = store()
+        car.pull_bills(conn, FakeClient(""), "2026-12-15", tax=TAX, wl=WL)
+        conn.execute("UPDATE ca_bills SET sponsor='Jo Mason', sponsor_person_id='7', introduced_at=NULL")
+        with mock.patch.object(car, "introduced_at", return_value="2025-06-20"):
+            blank = FakeClient("")
+            listed = [dict(b, SponsorPersonName=" ", SponsorPersonId=None) for b in blank.get_json(
+                car.BILLS.format("45-1"), car.FEED, "x", archive=False)]
+            with mock.patch.object(blank, "get_json", return_value=listed):
+                car.pull_bills(conn, blank, "2026-12-16", tax=TAX, wl=WL)
+        self.assertEqual({tuple(r) for r in conn.execute(
+            "SELECT sponsor, sponsor_person_id, introduced_at FROM ca_bills")}, {("Jo Mason", "7", "2025-06-20")})
 
     def test_stage_dates_and_type_come_from_the_list(self):
         """The list's LatestBillEventDateTime is a placeholder and its

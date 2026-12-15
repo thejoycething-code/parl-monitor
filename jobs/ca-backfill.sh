@@ -13,6 +13,7 @@
 #                               and petitions below the highest held, the Gazette)
 #     CA_ROLLCALL_SESSIONS="…"  re-tag and fetch roll-calls (no Hansard)
 #     CA_OLDER_SESSIONS="…"     earlier sessions: divisions, bills, Senate, Hansard
+#     CA_BILL_SESSIONS="…"      bills only: types, dates, stages, sponsors on our ground
 #     CA_OLDER_PETITIONS=true   ...and their presented petitions (~105 min for three)
 #     CA_GAZETTE_SINCE=YYYY-MM-DD   Gazette back to this date
 #     CA_GAZETTE_FORGET="p1-2011-*" Gazette issues to drop and re-read (globs)
@@ -33,9 +34,9 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Canada backfill}"
 export PYTHONUNBUFFERED=1
 on() { [ "${1:-}" = "true" ] || [ "${1:-}" = "1" ]; }
-if ! on "${CA_BACKFILL:-}" && [ -z "${CA_ROLLCALL_SESSIONS:-}${CA_OLDER_SESSIONS:-}${CA_GAZETTE_SINCE:-}${CA_FEDERAL_BACKFILL:-}${CA_SENATE_JOURNALS:-}" ] \
+if ! on "${CA_BACKFILL:-}" && [ -z "${CA_ROLLCALL_SESSIONS:-}${CA_OLDER_SESSIONS:-}${CA_GAZETTE_SINCE:-}${CA_FEDERAL_BACKFILL:-}${CA_SENATE_JOURNALS:-}${CA_BILL_SESSIONS:-}" ] \
    && ! on "${CA_REFRESH_MEMBERS:-}" && ! on "${CA_RETAG:-}"; then
-  echo "nothing asked for: set CA_BACKFILL, CA_OLDER_SESSIONS, CA_ROLLCALL_SESSIONS, CA_GAZETTE_SINCE,"
+  echo "nothing asked for: set CA_BACKFILL, CA_BILL_SESSIONS, CA_OLDER_SESSIONS, CA_ROLLCALL_SESSIONS, CA_GAZETTE_SINCE,"
   echo "CA_FEDERAL_BACKFILL, CA_SENATE_JOURNALS, CA_REFRESH_MEMBERS or CA_RETAG (see the head of this script)"
   exit 2
 fi
@@ -51,6 +52,9 @@ fi
 for s in ${CA_ROLLCALL_SESSIONS:-}; do
   python3 tools/ca_rollcalls.py --session "$s" --no-bills || rc=1
   python3 tools/ca_senate.py --session "$s" || rc=1
+done
+for s in ${CA_BILL_SESSIONS:-}; do
+  python3 tools/ca_rollcalls.py --session "$s" --bills-only || rc=1
 done
 for s in ${CA_OLDER_SESSIONS:-}; do
   python3 tools/ca_rollcalls.py --session "$s" || rc=1

@@ -327,7 +327,8 @@ def is_government(b):
 
 
 def pull_bills(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None):
-    """Store every bill of one session. Returns (listed, ours)."""
+    """Store every bill of one session. Returns (listed, ours). The list names
+    no sponsor (every session, 15 December 2026), so one already stored stands."""
     tax = tax if tax is not None else filt.load_taxonomy(TAXONOMY)
     wl = wl if wl is not None else filt.load_watchlist(WATCHLIST)
     parl, sess = parse_session(session)
@@ -350,12 +351,12 @@ def pull_bills(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None):
             "bill_type, introduced_at, last_stage, last_stage_at) "
             "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
             "ON CONFLICT(bill_key) DO UPDATE SET long_title=excluded.long_title, "
-            "sponsor_person_id=excluded.sponsor_person_id, "
+            "sponsor_person_id=COALESCE(excluded.sponsor_person_id, sponsor_person_id), "
             "short_title=excluded.short_title, status=excluded.status, "
             "is_government=excluded.is_government, bill_type=excluded.bill_type, "
             "introduced_at=excluded.introduced_at, last_stage=excluded.last_stage, "
             "last_stage_at=excluded.last_stage_at, "
-            "sponsor=excluded.sponsor, latest_event=excluded.latest_event, "
+            "sponsor=COALESCE(excluded.sponsor, sponsor), latest_event=excluded.latest_event, "
             "latest_event_at=excluded.latest_event_at, "
             "royal_assent_at=excluded.royal_assent_at, areas=excluded.areas, "
             "matched_terms=excluded.matched_terms, tier=excluded.tier, "
@@ -462,6 +463,8 @@ def main():
     ap.add_argument("--all-positions", action="store_true",
                     help="fetch member positions for EVERY division (a backfill: CI, paced, announced)")
     ap.add_argument("--no-bills", action="store_true")
+    ap.add_argument("--bills-only", action="store_true",
+                    help="the session's bills and the sponsors of those on our ground; no votes")
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive areas for stored divisions, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
@@ -491,11 +494,13 @@ def main():
     # A list the House will not give is ONE gap and the run goes on (22
     # October 2026: www.ourcommons.ca answered 403 and this step died with a
     # traceback before the bills were asked for). What is stored stands.
+    listed = ours = fetched = gaps = 0
     try:
-        listed, ours, fetched, gaps = pull_divisions(
-            conn, client, today, session=args.session, tax=tax, wl=wl,
-            limit=args.limit, budget=drain.Budget(args.budget_seconds),
-            all_positions=args.all_positions)
+        if not args.bills_only:
+            listed, ours, fetched, gaps = pull_divisions(
+                conn, client, today, session=args.session, tax=tax, wl=wl,
+                limit=args.limit, budget=drain.Budget(args.budget_seconds),
+                all_positions=args.all_positions)
     except (FetchError, ET.ParseError) as exc:
         _gap(conn, today, "division list {0}: {1}".format(args.session, exc))
         conn.commit()
@@ -503,9 +508,10 @@ def main():
               "divisions stored stand".format(args.session, str(exc)[:120]))
         listed = ours = fetched = 0
         gaps = 1
-    print("ca-rollcalls: {0}: {1} division(s) listed, {2} on our ground, "
-          "{3} position fetch(es), {4} gap(s).".format(args.session, listed, ours,
-                                                        fetched, gaps))
+    if not args.bills_only:
+        print("ca-rollcalls: {0}: {1} division(s) listed, {2} on our ground, "
+              "{3} position fetch(es), {4} gap(s).".format(args.session, listed, ours,
+                                                            fetched, gaps))
     if not args.no_bills:
         try:
             blisted, bours = pull_bills(conn, client, today, session=args.session,
