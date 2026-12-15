@@ -221,6 +221,26 @@ class Walk(unittest.TestCase):
             tool.run(conn, None, 17, TAX, WL, "2026-12-11")
             self.assertEqual(asked, [620])
 
+    def test_the_sitting_legislature_from_the_newest_sitting_held_to_the_first_unpublished(self):
+        conn = db.init_db(db.connect(":memory:"))
+        conn.execute("INSERT INTO it_divisions (division_key, chamber, legislature, sitting, number, date, "
+                     "positions_source) VALUES ('camera-vs19_756_001', 'camera', 19, 756, 1, '2026-12-02', "
+                     "'openpolis')")
+        asked = []
+
+        def fetch(_client, leg, n):
+            asked.append(n)
+            return {"index": "", "header": ("2026-12-0" + str(n - 754), n), "bbox": "", "url": "u"} \
+                if n < 759 else None
+        with mock.patch.object(tool, "fetch", fetch):
+            total, done = tool.run(conn, None, 19, TAX, WL, "2026-12-15")
+            self.assertEqual(asked, [757, 758, 759])
+            self.assertEqual(conn.execute("SELECT COUNT(*) FROM it_steno_sittings WHERE status='missing'")
+                             .fetchone()[0], 0)
+            asked.clear()
+            tool.run(conn, None, 19, TAX, WL, "2026-12-15")
+            self.assertEqual(asked, [759])          # read ones are not asked again
+
     def test_old_missing_sittings_of_the_16th_asked_again_at_the_new_address(self):
         conn = db.init_db(db.connect(":memory:"))
         old = "https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed{0:03d}/SINTERO.pdf"
