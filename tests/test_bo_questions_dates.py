@@ -33,5 +33,27 @@ class DateTests(unittest.TestCase):
                          .fetchone()[0], 2)
 
 
+class SenadoPagingTests(unittest.TestCase):
+    def test_the_weekly_reads_every_senado_page(self):
+        # 15 December 2026: the Senado's API is not in date order, so the
+        # weekly's newest-pages read missed October's questions on page 25.
+        from unittest import mock
+        asked = []
+
+        class Client:
+            def get_json(self, url, feed, slug):
+                asked.append(slug)
+                if slug.startswith("sen"):
+                    return {"data": {"data": [{}] * bq.PER_PAGE, "last_page": 5}}
+                return []
+
+        with mock.patch.object(bq, "members", return_value=({}, {})), \
+                mock.patch.object(bq, "parse_senado", return_value=[]), \
+                mock.patch.object(bq, "parse_diputados", return_value=[]):
+            bq.pull(sqlite3.connect(":memory:"), Client(), "2026-12-15", None)
+        self.assertEqual([s for s in asked if s.startswith("sen")],
+                         ["sen-p{0}".format(n) for n in range(1, 6)])
+
+
 if __name__ == "__main__":
     unittest.main()
