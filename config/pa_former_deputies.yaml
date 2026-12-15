@@ -7,7 +7,10 @@
 # Machine keeps them, read 15 December 2026. Two parties: a joint ticket, as printed.
 # The substitutes of 2019 and those who won a repeated election then ("Surname, Given"), with the
 # bench they sat on: the Asamblea's own attendance report of January 2024 (asamblea.gob.pa,
-# Transparencia, articulo_228_0.pdf), read 15 December 2026. Not here: the substitutes of 2014.
+# Transparencia, articulo_228_0.pdf), read 15 December 2026. The substitutes of 2014 stand
+# under the party of the deputy they were elected with: TVN's list of the 49 pairs sworn in on
+# 1 July 2014 (tvn-2.com, 1_1872283), and for circuits 2-1 and 9-1 La Estrella of 30 August 2014.
+# Not here: the substitutes of the seats still contested that July.
 # first year of the term (from 1 July) -> party -> names
 "2009":
   "Partido Revolucionario Democrático":
@@ -162,9 +165,27 @@
     - "VILMA MONTEZUMA AGUILAR"
 "2014":
   "Partido Revolucionario Democrático":
+    - "Mónica Quintero Miranda"
+    - "Ricardo Zoilo Cerezo Rodríguez"
+    - "Abilio Anel Corrales Frías"
+    - "José Higinio González Bedoya"
+    - "Juan José Ayola Thompson"
+    - "Diomedes Jacinto Díaz Sánchez"
+    - "César Diomedes Sanjur Otero"
+    - "Enrique Abdiel Plata Hernández"
+    - "Cristian Nivaldo Caballero Hurtado"
+    - "Edgardo Alfonso Forero Gómez"
+    - "Irving Ameth Ríos Herazo"
+    - "Vielka Edith Oro Solís de Torrijos"
+    - "Jorge Enrique Dutary Maylin"
+    - "Milciades Osvaldo Navarro De Gracia"
+    - "Carlos Enrique Puga García"
+    - "Alex Bolívar"
+    - "Daniel Ramos Tuñón"
+    - "José Tristán Benavides"
     - "BENICIO ROBINSON"
     - "NÉSTOR GUARDIA"
-    - "IRACEMA AYARZA"
+    - "IRACEMA AYARZA PARRA DE DALE"
     - "MARÍA DELGADO"
     - "SAMIR GOZAINE"
     - "CARLOS MOTTA NUQUES"
@@ -188,6 +209,25 @@
     - "JAIME PEDROL"
     - "CRESCENCIA PRADO"
   "Partido Cambio Democrático":
+    - "Celestino Baker Ábrego"
+    - "Eric Alberto León González"
+    - "Gregori Pino Chanis"
+    - "Samuel Ricardo Bennett Rivera"
+    - "Pascual Mack"
+    - "Eric Nelson Araúz"
+    - "Naiper Rosales Guainora"
+    - "Agustín Ramón Sellhorn Carrillo"
+    - "Maximino Rodríguez Medina"
+    - "Ana Tilsia Frías Ortega de Herrera"
+    - "Nubia Starnes Polanco de De Icaza"
+    - "Boris Edgardo Moreno Olivares"
+    - "Víctor Manuel Lee Vásquez"
+    - "Diego Enrique Lombana Franceschi"
+    - "Carlos Delano Ringrose Wynter"
+    - "Mabia María Muñoz Molina de Ramírez"
+    - "Lucio Gálvez Trujillo"
+    - "Ernesto Martínez Guevara"
+    - "Ubaldino Morris Arias"
     - "MARIO MILLER"
     - "OMAR CASTILLO"
     - "RAÚL HERNÁNDEZ"
@@ -219,6 +259,17 @@
     - "JUAN POVEDA"
     - "ABSALON HERRERA"
   "Partido Panameñista":
+    - "Juan Eloy Mitre Tejada"
+    - "Carlos Eugenio Aguilera Franceschi"
+    - "Jacobo Pérez Famanía"
+    - "Alberto Aristides Arosemena Athanasiadis"
+    - "Luis Alberto Vega Tello"
+    - "Luis Adriano Toribio Samaniego"
+    - "Jorge Aquiles Domínguez Barahona"
+    - "Santiago Alexis Tejada Pérez"
+    - "Juan Bautista Moya Montes"
+    - "Edison Augusto Broce Urriola"
+    - "Dimas Ascanio Oda"
     - "MIGUEL SALAS"
     - "JOSE LUIS CASTILLO"
     - "JUAN SERRANO"
@@ -232,11 +283,14 @@
     - "LUÍS BARRÍA"
     - "KATLEEN LEVY GARCÍA"
   "Partido Molirena":
+    - "Maira Esther González Camarena"
     - "MIGUEL FANOVICH"
     - "FRANCISCO ALEMÁN"
   "Partido Popular":
+    - "Edwin Emilio Vergara Cárdenas"
     - "JUAN CARLOS ARANGO"
   "Libre Postulación":
+    - "Alida Spadafora Mejía de Coles"
     - "ANA MATILDE GÓMEZ"
 "2019":
   "Partido Revolucionario Democrático":
