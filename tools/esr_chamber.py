@@ -129,7 +129,7 @@ OFFICERS = "officers-2026-12-14"      # the acting chair's words no longer follo
 # In the current legislature's 234 Diarios of three of them: 388 turns (ib), 253 (as), 145 (md); cm, 26 in 19.
 HEADS = "heads-2026-12-15"
 JOINED = {"ib", "as", "md", "cm"}
-REREAD = {"as": HEADS, "md": HEADS, "cm": HEADS, "ct": CA_VERSION, "ib": HEADS, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
+REREAD = {"as": HEADS, "md": HEADS, "cm": HEADS, "ct": "ct-2026-12-15", "ib": HEADS, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
           "pv": EU_VERSION, "nc": OFFICERS, "ri": OFFICERS, "ar": "ar-2026-12-15", "cl": "cl-2026-12-14"}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
 TAXONOMY_GL = os.path.join(ROOT, "config", "taxonomy-gl.yaml")
@@ -787,15 +787,19 @@ def _ct_key(name):
 # A person's name alone on its line: three capitalised words or more. In 27 Diaris of the XIV every such line was a speaker but
 # for the names of bodies ("Esquerra Republicana de Catalunya").
 CT_PERSON = re.compile(r"^(?!El |La |Els |Les )(?:[A-ZÀ-Ú][\wà-ÿ'’·-]+(?: (?:i|de|del|la|el))*(?: |$)){3,6}$")
-CT_BODY = re.compile(r"Catalunya|Parlament|Generalitat|Govern|Departament|Comissió|Consell|Grup|Llei|Pla |Partit|Barcelona|Europe", re.I)
+CT_BODY = re.compile(r"Catalunya|Parlament|Generalitat|Govern|Departament|Comissió|Consell|Grup|Llei|Pla |Partit|Barcelona|Europe|"
+                     r"Justícia|Social|Transició|Permanent|Greuges|Alimentació|Salou|^Report|^Informe|Nacional|Finances", re.I)
 
 
-def catalan_turns(lines, names, anyone=False):
+def catalan_turns(lines, names, anyone=False, more=()):
     """Turns of a Parlament de Catalunya Diari: a head is a line that is a deputy's name (the roster's,
     'i' between surnames ignored), or the chair's or a government member's office on its own. `anyone`: a
-    person's name that is not on the roster too, for a legislature whose roster may be short."""
+    person's name that is not on the roster too, for a legislature whose roster may be short. `more`: names the
+    roster lacks; with it each turn carries an `id`, the number the roster alone gave it or 'g1', 'g2', ... for the
+    new ones, so that a Diari read again corrects its stored speeches in place."""
     known = {_ct_key(n): n for n in names}
-    out, cur = [], None
+    also = {_ct_key(n): n for n in more if _ct_key(n) not in known}
+    out, cur, n, g = [], None, 0, 0
     for raw in lines:
         line = raw.strip()
         if not line or re.match(r"^(DSPC-P \d+|Sessió [\d.]+\s+\d+|\d{1,2} d['’e].* de \d{4})$", line):
@@ -807,10 +811,15 @@ def catalan_turns(lines, names, anyone=False):
             role, speaker = "government", line
         elif len(line) < 70 and _ct_key(line) in known:
             role, speaker = "member", known[_ct_key(line)]
+        elif len(line) < 70 and _ct_key(line) in also:
+            role, speaker = "member", also[_ct_key(line)]
         elif anyone and len(line) < 60 and line != line.upper() and CT_PERSON.match(line) and not CT_BODY.search(line):
             role, speaker = "member", line
         if role:
             cur = {"speaker": speaker, "role": role, "debate": None, "text": ""}
+            if more:
+                g, n = (g + 1, n) if _ct_key(line) in also else (g, n + 1)
+                cur["id"] = "g{0}".format(g) if _ct_key(line) in also else str(n)
             out.append(cur)
         elif cur is not None:
             cur["text"] = (cur["text"] + " " + line).strip() if not cur["text"].endswith("-") else cur["text"][:-1] + line
@@ -834,8 +843,9 @@ def catalonia(ctx):
     except FetchError as e:
         ctx.gap("ct: transcripcions-ple did not answer ({0})".format(str(e)[:120]))
     with open(CT_SEED, encoding="utf-8") as fh:
-        items += [("ct:" + d["number"].replace(" ", "-"), CT_DOC.format(id=d["id"])) for d in json.load(fh)["diaris"]]
-    ct_read(ctx, items, names)
+        seed = json.load(fh)
+    items += [("ct:" + d["number"].replace(" ", "-"), CT_DOC.format(id=d["id"])) for d in seed["diaris"]]
+    ct_read(ctx, items, names, more=seed["names"])
 
 
 def catalonia_past(ctx):
@@ -846,7 +856,19 @@ def catalonia_past(ctx):
             seed["names"], anyone=True)
 
 
-def ct_read(ctx, items, names, anyone=False):
+def ct_unknown(lines, names):
+    """Persons' names alone on a line, twice or more, that nobody on the list has: their words go to the speaker
+    before, so they are said as a gap (Silvia Orriols was missed in 99 Diaris until 15 December 2026)."""
+    known = {_ct_key(n) for n in names}
+    seen = {}
+    for line in (x.strip() for x in lines):
+        if (len(line) < 60 and line != line.upper() and CT_PERSON.match(line) and not CT_BODY.search(line)
+                and _ct_key(line) not in known):
+            seen[line] = seen.get(line, 0) + 1
+    return sorted(n for n, k in seen.items() if k > 1)
+
+
+def ct_read(ctx, items, names, anyone=False, more=()):
     todo = [(d, u) for d, u in items if not ctx.done(d)]
     for doc_id, url in todo[:ctx.max_docs]:
         if ctx.budget.exhausted():
@@ -861,7 +883,9 @@ def ct_read(ctx, items, names, anyone=False):
             ctx.gap("ct {0}: no text in the PDF".format(doc_id))
             continue
         store_doc(ctx, "ct", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
-                  turns=catalan_turns(lines, names, anyone))
+                  turns=catalan_turns(lines, names, anyone, more))
+        for name in [] if anyone else ct_unknown(lines, list(names) + list(more)):
+            ctx.gap("ct {0}: {1} speaks but is on no list (config/esr-ct-diaris.json, names)".format(doc_id, name))
     ctx.left += len([d for d, _ in todo if not ctx.done(d)])
 
 

@@ -1,6 +1,32 @@
 {
  "_note": "Parlament de Catalunya, XV legislature: plenary Diaris (DSPC-P) and their document ids, from the public search (siap-cerca) on 11 December 2026. tools/esr_chamber.py reads newer ones from transcripcions-ple.",
  "legislature": 15,
+ "_names": "Deputies and ministers the Diaris name but the roster in esr_members does not, or spells otherwise: every person's name alone on a line of the first 120 Diaris that was not recognised (15 December 2026).",
+ "names": [
+  "Sílvia Orriols Serra",
+  "Sílvia Orriols i Serra",
+  "Laia Estrada Cañón",
+  "Lorena Roldán Suárez",
+  "Pere Lluís Huguet Tous",
+  "Jeannine Abella i Chica",
+  "Tània Verge Mestre",
+  "Jordi Viñas i Xifra",
+  "Anna Feliu i Moragues",
+  "Anna Navarro i Descals",
+  "Maite Selva i Huertas",
+  "Jaume Giró i Ribas",
+  "Laura Vilagrà i Pons",
+  "Manuel Reyes López",
+  "Ruben Wagensberg Ramon",
+  "Joaquim Calatayud Casals",
+  "David Saldoni i de Tena",
+  "Josep Vidal Bringué",
+  "Belén Pajares Ribas",
+  "Susana Segovia Sánchez",
+  "Christian Escribano Ramírez",
+  "Rosa Maria Ibarra Oller",
+  "Rosa Maria Subirana i Bonet"
+ ],
  "diaris": [
   {
    "number": "DSPC-P 122",

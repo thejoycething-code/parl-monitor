@@ -252,6 +252,19 @@ class Reader(unittest.TestCase):
                          ["La presidenta", "Ignacio Garriga Vaz de Concicao"])
         self.assertEqual(len(ch.catalan_turns(lines, [])), 1)
 
+    def test_a_catalan_name_the_roster_lacks_keeps_the_others_numbers(self):
+        lines = ["La presidenta", "Té la paraula.", "Juan Fernández Benítez", "Gràcies.", "Sílvia Orriols Serra",
+                 "Bon dia.", "Juan Fernández Benítez", "Acabo.", "Sílvia Orriols Serra", "Sí."]
+        roster = ["Juan Fernández Benítez"]
+        new = ch.catalan_turns(lines, roster, more=["Sílvia Orriols Serra"])
+        self.assertEqual([(t["id"], t["speaker"][:6], t["text"]) for t in new],
+                         [("1", "La pre", "Té la paraula."), ("2", "Juan F", "Gràcies."), ("g1", "Sílvia", "Bon dia."),
+                          ("3", "Juan F", "Acabo."), ("g2", "Sílvia", "Sí.")])
+        self.assertEqual([t["speaker"][:6] for t in ch.catalan_turns(lines, roster)], ["La pre", "Juan F", "Juan F"])
+        self.assertEqual(ch.ct_unknown(lines, roster), ["Sílvia Orriols Serra"])
+        with open(ch.CT_SEED, encoding="utf-8") as fh:
+            self.assertIn("Sílvia Orriols Serra", ch.json.load(fh)["names"])
+
     def test_the_xiv_s_diaris_do_not_share_a_number_with_the_xv_s(self):
         asked = []
 
