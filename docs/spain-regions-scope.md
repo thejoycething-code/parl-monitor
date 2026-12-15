@@ -615,3 +615,13 @@ and all 6 of Aragón every turn already known kept its number. All three are rea
 **Headings still missed (14 December 2026).** A deputy or minister whose office in brackets runs on to the next line
 (`EL SEÑOR DOMÍNGUEZ SIMÓN (consejero de Hacienda, ... y / Portavocía del Gobierno):`) is not a turn of their own in
 La Rioja. One stored speech was affected that evening.
+
+**The legislature before, back to January 2022 (15 December 2026).** `--only` reads it for `cm-10`, `as-11`, `ri-10`,
+`cn-10` (their own sites, same addresses with the older number), `pv-12` (through the Spanish route) and, from the
+Wayback Machine's copies, `ib-10` (178 files for 2019-23), `md-12` (144), `ga-11` (150) and `nc-10` (71). Extremadura's older site
+answers 404, Aragón lists no older Diarios, and Valencia's archive holds five plenary Diarios of 2021-23. These Diarios break many
+ministers' heads over two lines, so they are put back together first (`esr_diario.join_heads`). Some Galician PDFs come
+out with their letters spaced apart in pypdf; those go through `pdftotext`.
+
+**Balears: sittings of several days (15 December 2026).** The archive holds them as a file a day (`PL-11-002-01.pdf`),
+which the reader passed over: sittings 2, 22 and 47 of the XI, ten files.
