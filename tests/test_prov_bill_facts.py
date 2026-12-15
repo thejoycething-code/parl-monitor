@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import prov_bill_facts as pbf  # noqa: E402
 from src import db, prov_names as pn, prov_store as ps  # noqa: E402
-from src.ingest import prov_nl, prov_sk  # noqa: E402
+from src.ingest import prov_mb, prov_nl, prov_sk  # noqa: E402
 
 PAD = " " * 70
 # Rows as pdf_rows gives them for the 27-3 and 26-3 charts (read 15 December 2026).
@@ -157,6 +157,60 @@ class ReviewedSponsors(unittest.TestCase):
 
     def test_a_footnote_mark_is_not_part_of_the_name(self):
         self.assertEqual(pn.sponsor_label("McPhee 2"), "McPhee")
+
+
+HEAD = [(493, [(26, 41, "Bill "), (206, 240, "Sponsor"), (314, 320, "2"), (269, 274, "1"), (359, 400, "Committee/"),
+               (431, 470, "Amended"), (530, 580, "Concurrence "), (593, 640, "Royal Assent"), (656, 660, "In")]),
+        (484, [(26, 42, "No."), (269, 300, "Reading"), (314, 345, "Reading"), (359, 395, "Reported"),
+               (481, 505, "Stage "), (530, 551, "and 3"), (656, 680, "Effect")])]
+# Rows as pdf_rows gives them for the 42-4 and 40-4 charts (read 15 December 2026), moved to one set of columns.
+CHART = [HEAD + [
+    (424, [(26, 30, "1"), (58, 188, "An Act respecting the Administration of "), (269, 291, "Nov. 2"), (291, 295, "5"),
+           (295, 315, ", 2021"), (359, 415, "FORMAL BILL ")]),
+    (387, [(26, 30, "2"), (58, 195, "The Public Services Sustainability Repeal "), (206, 238, "Hon. Mr. "),
+           (269, 310, "Nov. 25, 2021"), (314, 342, "Apr. 26, "), (359, 381, "Justice"), (431, 440, "No"), (481, 490, "No"),
+           (530, 570, "June 1, 2022"), (593, 633, "June 1, 2022"), (662, 673, "RA")]),
+    (378, [(58, 198, "Act/Loi abrogeant"), (206, 236, "HELWER "), (314, 330, "2022"), (359, 405, "May 17, 2022")]),
+    (300, [(26, 206, "26" + " " * 22 + "The Child and Family Services Amendment"), (269, 310, "May 19, 2022"),
+           (314, 350, "NOT PROCEEDED WITH")]),
+    (200, [(26, 30, "27"), (269, 310, "May 20, 2022"), (314, 350, "May 2, 2022")]),
+    (150, [(26, 34, "201"), (269, 290, "Nov. 30, ")])],
+    [(484, [(269, 285, "2021")]), (410, [(28, 40, "KEY:"), (59, 65, "RA")]), (400, [(26, 30, "9"), (269, 300, "May 1, 2022")])]]
+
+
+class ManitobaChart(unittest.TestCase):
+    def test_the_dates_are_read_from_their_own_columns(self):
+        got, problems = prov_mb.parse_status_chart(CHART)
+        self.assertEqual(sorted(got), ["1", "2", "201", "26"])
+        self.assertEqual(got["1"], {"First Reading": "2021-11-25"})
+        self.assertEqual(got["2"], {"First Reading": "2021-11-25", "Second Reading": "2022-04-26",
+                                    "Committee Report": "2022-05-17", "Third Reading": "2022-06-01",
+                                    "Royal Assent": "2022-06-01"})
+        self.assertEqual(got["26"], {"First Reading": "2022-05-19"})     # its cells drawn as one fragment
+        self.assertEqual(got["201"], {"First Reading": "2021-11-30"})    # its date's year is over the page
+        self.assertEqual(len(problems), 1)                                 # 27 runs backwards: left out, and said
+        self.assertIn("bill 27", problems[0])
+
+    def test_a_chart_without_its_heads_is_a_problem_and_nothing_is_read(self):
+        self.assertEqual(prov_mb.parse_status_chart([CHART[0][2:]]), ({}, ["page 1: the column heads were not found"]))
+
+    def test_the_english_chart_is_the_one_linked(self):
+        html = '<a href="/x/billstatus.fr.pdf">F</a> <a href="//manitoba.ca/legislature/business/billstatus.pdf">E</a>'
+        self.assertEqual(prov_mb.status_link(html, "https://web2.gov.mb.ca/bills/43-4/index.php"),
+                         "https://manitoba.ca/legislature/business/billstatus.pdf")
+
+    def test_only_the_sessions_own_stored_bills_are_dated(self):
+        conn = db.init_db(db.connect(":memory:"))
+        ctx = mock.Mock(conn=conn)
+        for sess, number in ((4, "2"), (5, "2")):
+            ps.store_bill(conn, {"bill_key": ps.bill_key("mb", 42, sess, number), "prov": "mb", "legislature": 42,
+                                 "session": sess, "number": number, "title_en": "x", "areas": ["1"]})
+        with mock.patch.object(prov_mb, "pdf_rows", return_value=CHART):
+            n = prov_mb.store_status(ctx, 42, 4, '<a href="billstatus.en.pdf">', "https://web2.gov.mb.ca/bills/42-4/index.php")
+        self.assertEqual(n, 1)
+        rows = conn.execute("SELECT stages, latest_stage, royal_assent, areas FROM prov_bills ORDER BY session").fetchall()
+        self.assertEqual((rows[0][1], rows[0][2], json.loads(rows[0][3])), ("Royal Assent", "2022-06-01", ["1"]))
+        self.assertIn(rows[1][0], (None, "[]"))
 
 
 if __name__ == "__main__":

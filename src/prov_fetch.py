@@ -849,7 +849,7 @@ def pdf_fragments(raw, pages=None, want=None, extents=False):
         raise Unreadable("PDF could not be read: {0}".format(exc))
 
 
-def pdf_rows(raw, pages=None):
+def pdf_rows(raw, pages=None, turned=False):
     """The text fragments of a PDF's pages WITH their x positions: for the
     tables whose columns plain extraction runs together (New Brunswick's
     members list, Newfoundland's attendance summary, where a name column
@@ -858,7 +858,11 @@ def pdf_rows(raw, pages=None):
     [[(y, [(x0, x1, text), ...]), ...] per page], lines top to bottom,
     fragments left to right. Built on pypdf's layout engine, the private
     interface src/ca_gazette_pdf.py already uses; if it moves, the parse
-    comes back empty and the caller records a gap."""
+    comes back empty and the caller records a gap.
+
+    turned=True also reads a page stored sideways (/Rotate 90, its text
+    drawn at 90 degrees), in the coordinates a reader sees; without it such
+    text is left out, as always."""
     if not raw or not raw[:5] == b"%PDF-":
         raise Unreadable("not a PDF ({0} bytes)".format(len(raw or b"")))
     if b"%%EOF" not in raw[-2048:]:
@@ -880,7 +884,11 @@ def pdf_rows(raw, pages=None):
                 out.append([])
                 continue
             ops = iter(pypdf.generic.ContentStream(contents, reader, "bytes").operations)
-            frags = fw.text_show_operations(ops, page._layout_mode_fonts(), True, None)
+            side = turned and page.get("/Rotate") == 90
+            frags = fw.text_show_operations(ops, page._layout_mode_fonts(), not side, None)
+            if side:
+                frags = [{"text": f["text"], "ty": -float(f["tx"]), "tx": float(f["ty"]),
+                          "displaced_tx": float(f["ty"]) + 0.5 * f["font_size"] * len(f["text"])} for f in frags or []]
             lines = {}
             for f in frags or []:
                 if f["text"].strip():

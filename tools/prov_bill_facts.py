@@ -6,7 +6,8 @@
     python3 tools/prov_bill_facts.py --prov sk ns --dry-run  # read and count, store nothing
     python3 tools/prov_bill_facts.py --texts --prov sk nl    # the texts of bills never read
     python3 tools/prov_bill_facts.py --prov nl               # sponsors, from the covers of the bills' texts
-    python3 tools/prov_bill_facts.py --prov nb mb on yt      # no fetch: link printed sponsors to members
+    python3 tools/prov_bill_facts.py --prov mb               # dates, from each session's Status of Bills
+    python3 tools/prov_bill_facts.py --prov nb on yt         # no fetch: link printed sponsors to members
 
 The weekly reads a bill's dates and sponsor for the current session
 (Saskatchewan) or for bills on our ground (Nova Scotia), so the rest of the
@@ -43,13 +44,13 @@ sys.path.insert(0, ROOT)
 
 from src import db, drain, prov_classify as pc, prov_names as pn, prov_store as ps  # noqa: E402
 from src.http import HttpClient  # noqa: E402
-from src.ingest import prov_nl, prov_ns, prov_sk  # noqa: E402
+from src.ingest import prov_mb, prov_nl, prov_ns, prov_sk  # noqa: E402
 from src.prov_fetch import Context, Unreadable, pdf_rows  # noqa: E402
 
 SINCE = (26, 3)                 # Saskatchewan's first session in the store (2009-2010)
 AGREE, MIN_CHECKED = 0.9, 10
 THROTTLE = 2.0
-LINK_ONLY = ("bc", "mb", "nb", "on", "pe", "yt")   # nothing fetched: printed sponsors asked of the roster again
+LINK_ONLY = ("bc", "nb", "on", "pe", "yt")   # nothing fetched: printed sponsors asked of the roster again
 READING_ORDER = ("First Reading", "Second Reading", "Third Reading", "Royal Assent")
 
 
@@ -224,6 +225,25 @@ def run_nl(ctx):
     return filled
 
 
+def run_mb(ctx):
+    """The dates of every Manitoba bill, from each session's Status of Bills."""
+    listing = ctx.text(prov_mb.BILL_SESSIONS, "bill-sessions")
+    pages = prov_mb.session_pages(listing, prov_mb.BILL_SESSIONS, "bills") if listing else {}
+    filled = 0
+    for leg, sess in ctx.conn.execute("SELECT DISTINCT legislature, session FROM prov_bills WHERE prov='mb' "
+                                      "ORDER BY legislature DESC, session DESC").fetchall():
+        if ctx.stop():
+            break
+        url = pages.get((leg, sess))
+        if not url:
+            ctx.gap("mb bills: session {0}-{1} not on the bills sessions page".format(leg, sess))
+            continue
+        html = ctx.text(url, "bills-{0}-{1}".format(leg, sess))
+        if html and not ctx.dry_run:
+            filled += prov_mb.store_status(ctx, leg, sess, html, url)
+    return filled
+
+
 def run_texts(ctx, prov):
     conn, tax, wl = ctx.conn, pc.load_taxonomy(), pc.load_watchlist(prov)
     cur = conn.execute("SELECT * FROM prov_bills WHERE prov=? AND COALESCE(text_read, 0)=0 "
@@ -265,7 +285,7 @@ def run_texts(ctx, prov):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--prov", nargs="+", choices=("sk", "ns", "nl") + LINK_ONLY, required=True)
+    ap.add_argument("--prov", nargs="+", choices=("sk", "ns", "nl", "mb") + LINK_ONLY, required=True)
     ap.add_argument("--texts", action="store_true", help="read the texts never read (sk, nl)")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
@@ -282,7 +302,7 @@ def main(argv=None):
         if args.texts:
             print("{0}: {1} bill text(s) read".format(prov, run_texts(ctx, prov)))
             continue
-        n = {"sk": run_sk, "ns": run_ns, "nl": run_nl}.get(prov, lambda _ctx: 0)(ctx)
+        n = {"sk": run_sk, "ns": run_ns, "nl": run_nl, "mb": run_mb}.get(prov, lambda _ctx: 0)(ctx)
         if not args.dry_run:
             pn.link_sponsors(conn, prov)
             conn.commit()
