@@ -29,6 +29,15 @@ Each name is added only when it fits ONE Cámara member (every word of it
 close to a different word of the member's name, and no other member's)
 who has no position in that vote yet. A name that fits no one, or two,
 is left out and counted in the note: the electronic votes stay as stored.
+
+A REGISTER WHOSE PRINTED TOTALS THE OCR COULD NOT READ (status 'gap',
+"totals unreadable") takes its totals from the announcement only when the
+order leaves no choice: it is the one register between two paired ones (or
+an end of the issue) and the announcement between their announcements is
+the only one there; a count the OCR did read must be the announced one; and
+its rows, read against the roster, must tally EXACTLY to the announced
+electronic counts (no asterisk). Then it is stored like any register and
+the announcement's manual votes are added to it.
 """
 
 from __future__ import annotations
@@ -259,14 +268,15 @@ def members(conn):
 def registers_of(conn, gkey):
     from tools import co_camara_ocr as cam
     out = []
-    for key, status, note, dkey, tot, manual in conn.execute(
+    for key, status, note, dkey, raw, manual in conn.execute(
             "SELECT register_key, status, note, division_key, totals, manual FROM co_registers "
             "WHERE gaceta_key=? AND register_key NOT LIKE '%#v%' ORDER BY ordinal", (gkey,)):
         if manual or status == "attendance":
             continue
-        t = cam.totals({"totals": json.loads(tot or "{}"), "rows": [], "numbers": []})
+        printed = json.loads(raw or "{}")
+        t = cam.totals({"totals": printed, "rows": [], "numbers": []})
         out.append({"key": key, "status": status, "note": note or "", "division": dkey,
-                    "totals": (t[0], t[1]) if t else None})
+                    "totals": (t[0], t[1]) if t else None, "printed": printed})
     return out
 
 
@@ -317,13 +327,85 @@ def add(conn, reg, ann, people, today):
     return added, len(left)
 
 
-def apply_issue(conn, gkey, text, today, people=None, log=print):
-    """Add the manual votes of one issue's stored registers. -> (registers
-    done, votes added, names left out)."""
+UNREAD = "totals unreadable"
+FROM_TEXT = ("totals unreadable, taken from the acta text's announced electronic count "
+             "({0} S\u00ed, {1} No); the rows tally to it exactly")
+
+
+def _agrees(printed, ann):
+    """No count the OCR read contradicts the announcement: a side read
+    whole (its count and its percentage of the announced total agree) must
+    be the announced count."""
+    y, n = ann["yes"][1], ann["no"][1]
+    for side, want in (("yes", y), ("no", n)):
+        got = printed.get(side)
+        if got and y + n and abs(100.0 * got[0] / (y + n) - got[1]) <= 0.6 and got[0] != want:
+            return False
+    return True
+
+
+def unread_pairs(regs, anns, pairs):
+    """[(register, announcement)] for registers with unreadable totals that
+    sit alone between two paired registers (or an end), with exactly one
+    announcement between theirs."""
+    anns = [a for a in anns if a["yes"] and a["no"]]
+    where = {id(r): i for i, r in enumerate(regs)}
+    told = {id(a): i for i, a in enumerate(anns)}
+    marks = [(-1, -1)] + sorted((where[id(r)], told[id(a)]) for r, a in pairs) + [(len(regs), len(anns))]
+    out = []
+    for (r0, a0), (r1, a1) in zip(marks, marks[1:]):
+        between, said = regs[r0 + 1:r1], anns[a0 + 1:a1]
+        if len(between) == 1 and len(said) == 1 and between[0]["status"] == "gap" \
+                and between[0]["note"].startswith(UNREAD) and _agrees(between[0]["printed"], said[0]):
+            out.append((between[0], said[0]))
+    return out
+
+
+def store_unread(conn, reg, ann, ros, today):
+    """Settle a register on the announced electronic counts; store it only
+    when its rows tally to them exactly. -> the stored register, or None."""
+    from tools import co_camara_ocr as cam
+    full = cam._load(conn.execute(
+        "SELECT register_key, gaceta_key, date, time, question, totals, rows, manual, status "
+        "FROM co_registers WHERE register_key=?", (reg["key"],)).fetchone())
+    y, n = ann["yes"][1], ann["no"][1]
+    if not y + n:
+        return None
+    full["totals"] = {side: [c, round(100.0 * c / (y + n), 2)] for side, c in (("yes", y), ("no", n)) if c}
+    full["numbers"] = []
+    votes, why = cam.settle(full, ros)
+    if votes is None or why is not None or full.get("deduced"):
+        return None
+    dkey = cam.store_register(conn, full, votes, None, ros, today)
+    note = FROM_TEXT.format(y, n)
+    conn.execute("UPDATE co_registers SET status='stored', note=?, division_key=? WHERE register_key=?",
+                 (note, dkey, reg["key"]))
+    return dict(reg, status="stored", note=note, division=dkey)
+
+
+def apply_issue(conn, gkey, text, today, people=None, log=print, ros=None):
+    """Add the manual votes of one issue's stored registers, storing first
+    any register whose unreadable totals the announcements settle. ->
+    (registers done, votes added, names left out)."""
+    from tools import co_camara_ocr as cam
     people = people or members(conn)
     regs = registers_of(conn, gkey)
+    anns = announcements(text)
+    pairs = pair(regs, anns)
+    unread = unread_pairs(regs, anns, pairs)
+    settled = 0
+    if unread:
+        ros = ros or cam.roster(conn, cam.all_registers(conn))
+        for reg, ann in unread:
+            done_reg = store_unread(conn, reg, ann, ros, today)
+            if done_reg:
+                pairs.append((done_reg, ann))
+                settled += 1
+        if settled:
+            log("co-gaceta: {0}: {1} register(s) with unreadable totals stored on the announced "
+                "counts".format(gkey, settled))
     done = votes = left = 0
-    for reg, ann in pair(regs, announcements(text)):
+    for reg, ann in pairs:
         if reg["status"] != "stored" or MARK in reg["note"] or not reg["division"]:
             continue
         a, l = add(conn, reg, ann, people, today)
@@ -335,10 +417,15 @@ def apply_issue(conn, gkey, text, today, people=None, log=print):
 
 
 def owed(conn):
-    """Issues with a stored register the manual votes have not been added to."""
+    """Issues with a stored register the manual votes have not been added
+    to, or a register with unreadable totals the text was not yet read for
+    (co_gacetas.note carries MARK once it was)."""
     return [r[0] for r in conn.execute(
         "SELECT DISTINCT gaceta_key FROM co_registers WHERE status='stored' AND register_key NOT LIKE '%#v%' "
-        "AND (note IS NULL OR note NOT LIKE ?) ORDER BY gaceta_key", ("%" + MARK + "%",))]
+        "AND (note IS NULL OR note NOT LIKE ?) UNION SELECT DISTINCT r.gaceta_key FROM co_registers r "
+        "LEFT JOIN co_gacetas g ON g.gaceta_key=r.gaceta_key WHERE r.status='gap' AND r.note LIKE ? "
+        "AND r.register_key NOT LIKE '%#v%' AND (g.note IS NULL OR g.note NOT LIKE ?) ORDER BY 1",
+        ("%" + MARK + "%", UNREAD + "%", "%" + MARK + "%"))]
 
 
 def close_issue(conn, gkey):
@@ -348,3 +435,5 @@ def close_issue(conn, gkey):
     conn.execute("UPDATE co_registers SET note=TRIM(COALESCE(note || '; ', '') || ?) WHERE gaceta_key=? "
                  "AND status='stored' AND register_key NOT LIKE '%#v%' AND (note IS NULL OR note NOT LIKE ?)",
                  (MARK + ": no announcement fits", gkey, "%" + MARK + "%"))
+    conn.execute("UPDATE co_gacetas SET note=TRIM(COALESCE(note || '; ', '') || ?) WHERE gaceta_key=? "
+                 "AND (note IS NULL OR note NOT LIKE ?)", (MARK + ": read", gkey, "%" + MARK + "%"))
