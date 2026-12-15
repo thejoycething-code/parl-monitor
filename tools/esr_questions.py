@@ -38,11 +38,13 @@ from __future__ import annotations
 import argparse
 import base64
 import datetime
+import hashlib
 import html as htmlmod
 import io
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.parse
@@ -1313,23 +1315,23 @@ def parse_bopib(lines):
     return out, summary
 
 
-def balears_bulletins(ctx):
+def balears_bulletins(ctx, leg=11, first=1):
     """The Parlament does not answer the Mini, but the Wayback Machine keeps its bulletins: every number of
     the XI from June 2023 to 5 June 2026 (141) on 13 December 2026, each with every question admitted, whole.
     The register's number is the one webGTP uses, so `balears` would update the same rows."""
-    q = urllib.parse.urlencode([("url", IB_BOPIB), ("matchType", "prefix"), ("filter", "statuscode:200"),
+    q = urllib.parse.urlencode([("url", IB_BOPIB.replace("11", str(leg))), ("matchType", "prefix"), ("filter", "statuscode:200"),
                                 ("fl", "timestamp,original")])
     try:
-        rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED, "ib-bopib-wayback-cdx",
+        rows = esr_chamber.parse_cdx(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED, "ib-bopib-wayback-cdx" + ("" if leg == 11 else "-" + str(leg)),
                                                          timeout=180))
     except FetchError as e:
         ctx.gap("ib bulletins: Wayback index: {0}".format(str(e)[:120]))
         return
     copies = {}
     for ts, url in sorted(rows, reverse=True):
-        m = re.search(r"/bopib-11-(\d{3})\.pdf$", url, re.I)
-        if m:
-            copies.setdefault("ib-q:" + m.group(1), []).append(esr_chamber.RAW.format(ts=ts, url=url))
+        m = re.search(r"/bopib-{0}-(\d{{3}})\.pdf$".format(leg), url, re.I)
+        if m and int(m.group(1)) >= first:
+            copies.setdefault("ib-q:" + ("" if leg == 11 else str(leg) + "-") + m.group(1), []).append(esr_chamber.RAW.format(ts=ts, url=url))
     for doc in sorted(copies, reverse=True):
         held = ctx.conn.execute("SELECT status FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone()
         if held and not (doc in IB_AGAIN and held[0] == "read"):
@@ -1452,10 +1454,10 @@ def valencia_archived(ctx):
 
 GA_BULLETINS = "parlamentodegalicia.es/sitios/web/BibliotecaBoletinsOficiais/B12"     # the XII legislature's
 GA_KINDS = {"PRE": "written", "POC": "oral-committee", "POP": "oral", "PUP": "oral", "POPX": "oral-president"}
-GA_ITEM = re.compile(r"^\W{0,3}[ıi•]?\s*\d{1,6}(?: ?- ?\d{1,6})? \(12/(P[A-Z]{2,3})-(\d{6})\)\s*$")
+GA_ITEM = re.compile(r"^\W{0,3}[ıi•]?\s*\d{1,6}(?: ?- ?\d{1,6})? \((1[12])/(P[A-Z]{2,3})-(\d{6})\)\s*$")
 
 GA_ABOUT = re.compile(r"(?i)(?:sobre|acerca|en relación|relativ)")
-GA_FURNITURE = re.compile(r"(?:\d{5,6}$|CSV:|Verificación:|https://sede\.|XII lexislatura\. Número)")
+GA_FURNITURE = re.compile(r"(?:\d{5,6}$|CSV:|Verificación:|https://sede\.|XII? lexislatura\. Número)")
 
 
 def ga_summary_lines(raw):
@@ -1466,10 +1468,16 @@ def ga_summary_lines(raw):
     for n, page in enumerate(pypdf.PdfReader(io.BytesIO(raw)).pages):
         text = page.extract_text() or ""
         out += text.splitlines()
-        bare = 0 if re.search(r"\(12/[A-Z]{2,5}-\d{6}\)", text) else bare + 1
+        bare = 0 if re.search(r"\(1[12]/[A-Z]{2,5}-\d{6}\)", text) else bare + 1
         if n > 3 and bare > 1:
             break
     return out
+
+
+def ga_first_pages(raw):
+    """The XI's: pypdf gives many of 2022 as 'PA R LA M EN TO', so pdftotext reads them."""
+    out = subprocess.run(["pdftotext", "-l", "40", "-", "-"], input=raw, capture_output=True, timeout=120)
+    return out.stdout.decode("utf-8", "replace").split("\n")
 
 
 def parse_ga_bulletin(lines):
@@ -1485,7 +1493,7 @@ def parse_ga_bulletin(lines):
         if re.match(r"\d\.\d\.\d+\.", line):
             answered = "respostas a preguntas" in line.lower()
         m = GA_ITEM.match(line)
-        if not m or m.group(1) not in GA_KINDS:
+        if not m or m.group(2) not in GA_KINDS:
             continue
         block, about, broken = [], False, False
         for x in lines[k + 1:k + 45]:             # a page may end inside an entry: its furniture is stepped over
@@ -1502,13 +1510,13 @@ def parse_ga_bulletin(lines):
                 about = about or (len(block) > 1 and bool(GA_ABOUT.match(x)))
                 broken = False
                 block.append(x)
-        qid = "ga:12/{0}-{1}".format(*m.groups())
+        qid = "ga:{0}/{1}-{2}".format(*m.groups())
         if qid in seen or len(block) < 3 or not re.match(r"(?i)grupo|deputad", block[0]):
             continue
         start = next((n for n, x in enumerate(block) if n > 1 and GA_ABOUT.match(x)), 2)
         seen.add(qid)
-        out.append({"question_id": qid, "kind": GA_KINDS[m.group(1)], "date": None if answered else date,
-                    "title": re.sub(r"(?<=[a-zà-ÿ])- (?=[a-zà-ÿ])", "", " ".join(block[start:])),
+        out.append({"question_id": qid, "kind": GA_KINDS[m.group(2)], "date": None if answered else date,
+                    "title": re.sub(r" \d{5,6}$", "", re.sub(r"(?<=[a-zà-ÿ])- (?=[a-zà-ÿ])", "", " ".join(block[start:]))),
                     "asker": " ".join(block[1:start]), "party": block[0]})
     return date, out
 
@@ -1555,7 +1563,7 @@ def read_copy(read, raw):
     return (lines, None) if any(x.strip() for x in lines) else (None, "no text in the copy")
 
 
-def archived_bulletins(ctx, region, prefix, pattern, read, parse):
+def archived_bulletins(ctx, region, prefix, pattern, read, parse, first="", slug=""):
     """Every bulletin the Wayback Machine holds under `prefix`, newest first, each read once. The PDFs (several
     GB in all) are not copied into our raw archive: each row names its copy there."""
     q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("filter", "statuscode:200"),
@@ -1566,14 +1574,14 @@ def archived_bulletins(ctx, region, prefix, pattern, read, parse):
             # its own name: until 14 December 2026 a refused index was answered from the same day's older one,
             # which named one copy of each bulletin
             copies = bulletin_copies(ctx.client.get_text(esr_chamber.CDX + "?" + q, FEED,
-                                                         region + "-bulletins-copies-cdx", timeout=180), pattern)
+                                                         region + slug + "-bulletins-copies-cdx", timeout=180), pattern)
             break
         except FetchError as e:
             if wait is None or ctx.budget.exhausted():
                 ctx.gap("{0} bulletins: Wayback index: {1}".format(region, str(e)[:120]))
                 return
             ctx.sleep(wait)
-    for key in sorted(copies, reverse=True):
+    for key in sorted((k for k in copies if k >= first), reverse=True):
         doc = "{0}-q:{1}".format(region, key)
         if already_read(ctx, doc, region):
             continue
@@ -1684,6 +1692,21 @@ NC_BULLETINS = "parlamentodenavarra.es/sites/default/files/boletines/B202"
 NC_ENTRY = re.compile(r"^(11-\d{2}/(PES|POR|POC)-\d{5})\. (?:Pregunta )?(.+?) ?\((?:Pág|pág)s?\.? ?[\d y-]+\)")
 
 
+def nc_entries(lines):
+    """The summary's entries, each made one line."""
+    entries = []
+    for x in lines:
+        if re.match(r"—|SERIE ", x):
+            entries.append(re.sub(r"^— ?", "", x))
+        elif entries and x and not x.isdigit() and "(Pág" not in entries[-1]:
+            entries[-1] += x if re.search(r"[a-zà-ÿ] ?-$", entries[-1]) else " " + x
+    return [re.sub(r"(?<=[a-zà-ÿ]) ?-(?=[a-zà-ÿ])", "", e) for e in entries]       # words split at the end of a line
+
+
+def nc_asker(s):
+    return re.sub(r"(?:el|la|los|las|l[oa]s)? ?Ilm[oa]s?\. ?Sra?e?s?\. ?D\.?ª?\.? ?", "", s).strip(" .") or None
+
+
 def parse_nc_bulletin(lines):
     """(date, rows): the questions in the summary of one Boletín Oficial ('— 11-24/PES-00401. Pregunta sobre
     ..., formulada por la Ilma. Sra. D.ª X (Pág. 15).'), or answered ('. Contestación de la Diputación Foral'),
@@ -1691,15 +1714,9 @@ def parse_nc_bulletin(lines):
     lines = [" ".join((x or "").split()) for x in lines]
     head = re.search(r"Pamplona, (\d{1,2} de [a-z]+ de \d{4}) NÚM", " ".join(lines))
     date = esr_diario.first_date(head.group(1)) if head else None
-    entries = []
-    for x in lines:
-        if re.match(r"—|SERIE ", x):
-            entries.append(re.sub(r"^— ?", "", x))
-        elif entries and x and not x.isdigit() and "(Pág" not in entries[-1]:
-            entries[-1] += x if re.search(r"[a-zà-ÿ] ?-$", entries[-1]) else " " + x
+    entries = nc_entries(lines)
     out, seen = [], set()
     for e in entries:
-        e = re.sub(r"(?<=[a-zà-ÿ]) ?-(?=[a-zà-ÿ])", "", e)       # words split at the end of a line
         m = NC_ENTRY.match(re.sub(r"^11 -", "11-", e))
         if not m or m.group(1) in seen:
             continue
@@ -1708,9 +1725,31 @@ def parse_nc_bulletin(lines):
         title, answered, _ = title.partition(". Contestación")
         out.append({"question_id": "nc:" + m.group(1), "kind": NC_KINDS[m.group(2)], "date": None if answered else date,
                     "title": title.strip(" ."), "url": None,
-                    "asker": re.sub(r"(?:el|la|los|las|l[oa]s)? ?Ilm[oa]s?\. ?Sra?e?s?\. ?D\.?ª?\.? ?", "", asker).strip(" .")
-                    or None})
+                    "asker": nc_asker(asker)})
     return date, out
+
+
+def parse_nc_bulletin_10(lines):
+    """The same of the X's bulletins, whose summary gives no number ('— Pregunta sobre ..., formulada por la Ilma.
+    Sra. D.ª X (Pág. 10).'): the question is known by its own words, so its answer, listed in a later number, finds it."""
+    lines = [" ".join((x or "").split()) for x in lines]
+    text = " ".join(lines)
+    if not re.search(r"\bX Legislatura", text):
+        return None, []
+    head = re.search(r"Pamplona, (\d{1,2} de [a-z]+ de \d{4}) NÚM", text)
+    date = esr_diario.first_date(head.group(1)) if head else None
+    out = {}
+    for e in nc_entries(lines):
+        m = re.match(r"Pregunta (.+?) ?\((?:Pág|pág)s?\.? ?[\d y-]+\)", e)
+        if not m:
+            continue
+        title, _, asker = re.sub(r" ([,.])", r"\1", m.group(1)).partition(", formulada por ")
+        title, answered, _ = title.partition(". Contestación")
+        title = title.strip(" .")
+        key = hashlib.sha1(re.sub(r"\W+", " ", esr_diario.fold(title)).strip().encode()).hexdigest()[:10]
+        out.setdefault(key, {"question_id": "nc:10/" + key, "kind": "question", "date": None if answered else date,
+                             "title": title, "url": None, "asker": nc_asker(asker)})
+    return date, list(out.values())
 
 
 def navarra_bulletins(ctx):
@@ -1727,6 +1766,7 @@ READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn
 # The legislatures that were sitting in January 2022 (15 December 2026), by --only alone: no weekly run reads them.
 # Castilla y León's XI and Extremadura's XI also cover 2023 to 2025, as both voted again since.
 SINCE = "2022-01-01"
+GA_11_FIRST = "110240"
 
 
 def past(fn, **kw):
@@ -1744,7 +1784,16 @@ PAST = {"an-12": past(andalucia, leg=12), "ri-10": past(la_rioja, leg=10),
         "ex-11": past(extremadura, leg=11), "ex-10": past(extremadura, leg=10), "cl-11": past(castilla_leon, leg=11),
         "cm-10": past(castilla_la_mancha, leg="10+.O+X", years=(2023, 2022)), "as-11": past(asturias, leg=11),
         "cb-10": past(cantabria, narrow="&field_legislatura_agora_target_id=87019", slug="cb-q-10-{0}-{1}"),
-        "ct-14": past(catalonia, leg=13), "pv-12": past(pais_vasco, leg=12)}
+        "ct-14": past(catalonia, leg=13), "pv-12": past(pais_vasco, leg=12),
+        # from the Wayback Machine's copies alone, each from the first bulletin of 2022 or a little before
+        "ib-bopib-10": past(balears_bulletins, leg=10, first=134),
+        "md-12": past(archived_bulletins, region="md", prefix=MD_BULLETINS.replace("_13_", "_12_"), slug="-12",
+                      pattern=r"/BOAM_(12_\d{5})\.pdf$", read=md_summary_lines, parse=parse_md_bulletin, first="12_00026"),
+        "nc-b-10": past(archived_bulletins, region="nc-b10", prefix=NC_BULLETINS, pattern=r"/B(202[23]\d{3})\.pdf$",
+                        read=esr_chamber._pdf_lines, parse=parse_nc_bulletin_10),
+        "ga-11": past(archived_bulletins, region="ga", prefix=GA_BULLETINS[:-1] + "1", slug="-11",
+                      pattern=r"/B(11\d{4}(?:_\d+)?)\.pdf$", read=ga_first_pages, parse=parse_ga_bulletin,
+                      first=GA_11_FIRST)}
 
 
 def main(argv=None):
