@@ -19,8 +19,8 @@ meaning is not published (docs/honduras-scope.md lists the codes seen).
 
 BUT THE CONGRESO OF 2010 TO 2014 PUBLISHED ITS VOTING BOARD, name by name, on
 its former site; the Internet Archive kept the files (tools/hn_votes.py, 15
-December 2026). hn_divisions and hn_votes hold those votes of 2012 and 2013
-and nothing later.
+December 2026). hn_divisions and hn_votes hold those votes of 2012 to
+January 2014 and nothing later.
 
 KEYS. A legislative file is keyed on the Congreso's own internal id
 (`legislativeProjectId`, 1319) and carries its public number
@@ -134,7 +134,7 @@ SCHEMA = (
         yes          INTEGER,             -- the board's totals; hn_votes holds as many names
         no           INTEGER,
         abstain      INTEGER,
-        not_voting   INTEGER,             -- printed without names
+        not_voting   INTEGER,             -- printed without names; NULL from a drawn report
         url          TEXT,                -- the Internet Archive's copy
         areas        TEXT,                -- JSON list; taxonomy-es
         matched_terms TEXT,
