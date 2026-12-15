@@ -11,22 +11,20 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PD: 19 March 2013 to 22 March 2018 (the Senate's group spells)
+- PD: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: PD (first 19 June 2013, last 27 October 2021); PD-IDP (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (238)
+## Votes on our ground (1146)
 
-Recorded positions (238): “aye” 153, “mission” 35, “abstain” 31, “no” 19.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 111, “abstain” 26, “mission” 24, “no” 11; parental rights and education: “aye” 15, “no” 5; religious freedom: “aye” 94, “abstain” 25, “no” 8; marriage and family: “aye” 86, “abstain” 25, “no” 8; surrogacy and embryology: “aye” 18, “abstain” 4, “no” 2; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “mission” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 172 vote(s): with their party's majority 172, against it 0.
+Recorded positions (1146): “no” 759, “aye” 231, “present” 84, “mission” 37, “abstain” 31, “secret” 4.
+By area (every vote): assisted dying: “no” 612, “present” 72, “aye” 10, “secret” 3; sex-based rights: “aye” 154, “no” 86, “abstain” 26, “mission” 24, “present” 2, “secret” 1; parental rights and education: “aye” 20, “no” 7; free speech and civil liberties: “no” 9, “aye” 1; religious freedom: “aye” 98, “abstain” 25, “no” 8; marriage and family: “aye” 94, “no” 48, “abstain” 25, “present” 9, “mission” 2; surrogacy and embryology: “aye” 18, “abstain” 4, “no” 2; prostitution and trafficking: “no” 3, “aye” 2, “abstain” 1; organ donation: “mission” 11, “aye” 6, “present” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 990 vote(s): with their party's majority 989, against it 1.
 With us or against us, on the 34 recorded vote(s) with a verdict: with us 1, against us 33 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +52,7 @@ The latest 20:
 | 12 Feb 2025 | abstain | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | aye | PD-IDP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

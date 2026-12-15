@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1553)
 
-Recorded positions (443): “aye” 295, “absent” 115, “abstain” 17, “no” 11, “mission” 3, “secret” 2.
-By area (every vote): abortion: “aye” 11, “absent” 4, “mission” 1; assisted dying: “aye” 14, “absent” 3, “abstain” 2, “mission” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 89, “absent” 43, “abstain” 1; parental rights and education: “aye” 51, “absent” 44, “no” 2, “secret” 2, “abstain” 1; free speech and civil liberties: “aye” 22, “absent” 12, “no” 1; religious freedom: “aye” 17, “absent” 10; marriage and family: “aye” 59, “abstain” 14, “absent” 8, “no” 5, “mission” 1; surrogacy and embryology: “aye” 40, “no” 3, “absent” 2; prostitution and trafficking: “aye” 17, “absent” 4, “abstain” 1, “no” 1.
+Recorded positions (1553): “absent” 552, “aye” 473, “no” 250, “abstain” 216, “mission” 37, “secret” 25.
+By area (every vote): abortion: “aye” 15, “absent” 4, “abstain” 3, “mission” 1; assisted dying: “absent” 212, “abstain” 176, “aye” 23, “secret” 19, “no” 3, “mission” 1; gender medicine and children: “aye” 1; sex-based rights: “absent” 171, “aye” 133, “no” 112, “mission” 34, “abstain” 8, “secret” 1; parental rights and education: “aye” 70, “absent” 47, “no” 3, “secret” 2, “abstain” 1; free speech and civil liberties: “absent” 27, “aye” 26, “no” 11, “abstain” 2; religious freedom: “aye” 66, “no” 31, “absent” 23, “abstain” 7, “secret” 1; marriage and family: “aye” 74, “no” 55, “absent” 33, “abstain” 14, “mission” 1; surrogacy and embryology: “aye” 40, “absent” 19, “no” 10; prostitution and trafficking: “aye” 50, “no” 26, “abstain” 7, “absent” 6, “secret” 2; organ donation: “absent” 25, “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 306 vote(s): with their party's majority 306, against it 0.
 With us or against us, on the 114 recorded vote(s) with a verdict: with us 25, against us 89 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -49,7 +49,7 @@ The latest 20:
 | 13 Oct 2026 | absent | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1533 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

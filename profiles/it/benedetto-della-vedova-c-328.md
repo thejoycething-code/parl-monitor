@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: MISTO (first 10 November 2022, last 2 December 2026); M-+EUR (first 17 December 2024, last 16 April 2026); M-+E-S (first 13 October 2026, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (776)
 
-Recorded positions (443): “aye” 191, “mission” 174, “absent” 35, “abstain” 30, “no” 11, “secret” 2.
-By area (every vote): abortion: “mission” 7, “aye” 5, “absent” 3, “abstain” 1; assisted dying: “aye” 9, “mission” 5, “absent” 3, “no” 2, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “aye” 70, “mission” 57, “abstain” 5, “no” 1; parental rights and education: “mission” 58, “aye” 27, “absent” 7, “abstain” 3, “no” 3, “secret” 2; free speech and civil liberties: “absent” 12, “aye” 9, “abstain” 6, “mission” 5, “no” 3; religious freedom: “mission” 27; marriage and family: “aye” 46, “mission” 19, “abstain” 14, “absent” 5, “no” 3; surrogacy and embryology: “aye” 39, “absent” 3, “abstain” 1, “mission” 1, “no” 1; prostitution and trafficking: “aye” 9, “mission” 9, “absent” 2, “abstain” 2, “no” 1.
+Recorded positions (776): “aye” 258, “mission” 190, “secret” 131, “no” 78, “absent” 77, “abstain” 42.
+By area (every vote): abortion: “aye” 12, “mission” 7, “absent” 3, “abstain” 1; assisted dying: “secret” 127, “absent” 35, “no” 31, “aye” 29, “abstain” 11, “mission” 11; gender medicine and children: “mission” 1; sex-based rights: “aye” 87, “mission” 57, “no” 19, “abstain” 5; parental rights and education: “mission” 58, “aye” 28, “absent” 7, “no” 5, “abstain” 3, “secret” 2; free speech and civil liberties: “aye” 13, “absent” 12, “abstain” 7, “mission” 5, “no” 4; religious freedom: “mission” 37; marriage and family: “aye” 46, “mission” 19, “abstain” 14, “absent” 5, “no” 3; surrogacy and embryology: “aye” 39, “absent” 3, “abstain” 1, “mission” 1, “no” 1; prostitution and trafficking: “aye” 25, “no” 18, “absent” 11, “mission” 9, “abstain” 3, “secret” 2; organ donation: “aye” 2, “absent” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 With us or against us, on the 73 recorded vote(s) with a verdict: with us 7, against us 66 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -49,7 +49,7 @@ The latest 20:
 | 13 Oct 2026 | aye | M-+E-S (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | MISTO (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+756 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

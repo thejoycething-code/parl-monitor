@@ -14,7 +14,7 @@ Group spells, as the source dates them: FORZA ITALIA (3 May 2006 to 28 April 200
 
 ## 5CA placement
 
-- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-25; weak (automatic verdict, not signed off)).
@@ -26,21 +26,21 @@ Group spells, as the source dates them: FORZA ITALIA (3 May 2006 to 28 April 200
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 11 September 2024); FI-PPE (first 18 September 2024, last 2 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 4 August 2020); MISTO (first 27 October 2020, last 20 May 2021); AZ-PER-RE (first 10 November 2022, last 11 September 2024); FI-PPE (first 18 September 2024, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “no” 147, “mission” 129, “absent” 87, “aye” 63, “abstain” 15, “secret” 2.
-By area (every vote): abortion: “mission” 8, “aye” 3, “absent” 2, “no” 2, “abstain” 1; assisted dying: “mission” 10, “no” 6, “absent” 2, “aye” 2; gender medicine and children: “no” 1; sex-based rights: “mission” 81, “no” 34, “aye” 10, “absent” 8; parental rights and education: “absent” 43, “no” 40, “mission” 9, “abstain” 3, “aye” 3, “secret” 2; free speech and civil liberties: “no” 18, “absent” 9, “aye” 5, “mission” 2, “abstain” 1; religious freedom: “aye” 14, “mission” 10, “absent” 3; marriage and family: “no” 48, “absent” 15, “mission” 11, “aye” 10, “abstain” 3; surrogacy and embryology: “aye” 16, “abstain” 9, “no” 9, “mission” 7, “absent” 4; prostitution and trafficking: “no” 8, “absent” 7, “mission” 4, “aye” 3, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 207 vote(s): with their party's majority 193, against it 14.
+Recorded positions (1920): “mission” 755, “no” 399, “absent” 335, “aye” 231, “secret” 170, “abstain” 30.
+By area (every vote): abortion: “mission” 8, “abstain” 6, “aye” 5, “absent” 2, “no” 2; assisted dying: “mission” 200, “secret” 158, “no” 49, “aye” 23, “absent” 4; gender medicine and children: “no” 1; sex-based rights: “mission” 231, “no” 219, “absent” 216, “aye” 74, “secret” 8, “abstain” 7; parental rights and education: “absent” 46, “no” 40, “mission” 29, “abstain” 3, “aye” 3, “secret” 2; free speech and civil liberties: “mission” 27, “no” 19, “absent” 9, “aye” 7, “abstain” 4; religious freedom: “mission” 92, “aye” 36, “absent” 5, “no” 3; marriage and family: “mission” 100, “absent” 48, “no” 48, “aye” 36, “abstain” 3; surrogacy and embryology: “mission” 31, “aye” 16, “abstain” 9, “no” 9, “absent” 4; prostitution and trafficking: “aye” 31, “no” 28, “mission” 27, “absent” 7, “secret” 2, “abstain” 1; organ donation: “mission” 23, “aye” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 567 vote(s): with their party's majority 549, against it 18.
 With us or against us, on the 81 recorded vote(s) with a verdict: with us 47, against us 34 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/114, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/88, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FI-PPE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FI-PPE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

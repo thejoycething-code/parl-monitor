@@ -18,14 +18,18 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- PD: 27 March 2018 to 1 May 2018 (the Senate's group spells)
+- PD: 2 May 2018 to 12 February 2020 (the Senate's group spells)
+- PD: 13 February 2020 to 24 March 2021 (the Senate's group spells)
+- PD: 25 March 2021 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to 27 March 2023 (the Senate's group spells)
 - PD-IDP: 28 March 2023 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 25 November 2026).
+- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 25 November 2026); PD (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (238)
+## Votes on our ground (239)
 
-Recorded positions (238): “aye” 114, “present” 64, “mission” 24, “abstain” 20, “no” 16.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 81, “present” 62, “abstain” 19, “no” 10; parental rights and education: “aye” 15, “no” 5; religious freedom: “present” 63, “aye” 42, “abstain” 17, “no” 5; marriage and family: “present” 61, “aye” 36, “abstain” 17, “no” 5; surrogacy and embryology: “mission” 24; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
+Recorded positions (239): “aye” 114, “present” 64, “mission” 24, “abstain” 20, “no” 16, “secret” 1.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 81, “present” 62, “abstain” 19, “no” 10, “secret” 1; parental rights and education: “aye” 15, “no” 5; religious freedom: “present” 63, “aye” 42, “abstain” 17, “no” 5; marriage and family: “present” 61, “aye” 36, “abstain” 17, “no” 5; surrogacy and embryology: “mission” 24; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 130 vote(s): with their party's majority 130, against it 0.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 1, against us 13 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +58,7 @@ The latest 20:
 | 12 Feb 2025 | abstain | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | PD-IDP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -16,14 +16,17 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- Misto: 4 September 2013 to 26 November 2013 (the Senate's group spells)
+- Aut (SVP, UV, PATT, UPT)-PSI-MAIE: 27 November 2013 to 22 March 2018 (the Senate's group spells)
+- Aut (SVP-PATT, UV): 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Aut (SVP-PATT, Cb): 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Aut (SVP-PATT, Cb) (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: Aut (SVP, UV, PATT, UPT)-PSI-MAIE (first 19 March 2014, last 21 December 2017); Aut (SVP-PATT, Cb) (first 20 November 2018, last 26 November 2026); Aut (SVP-PATT, UV) (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (238)
+## Votes on our ground (1102)
 
-Recorded positions (238): “abstain” 88, “mission” 70, “aye” 45, “present” 33, “no” 2.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “abstain” 78, “mission” 42, “present” 31, “aye” 21; parental rights and education: “mission” 15, “abstain” 5; religious freedom: “abstain” 78, “present” 30, “aye” 19; marriage and family: “abstain” 78, “present” 28, “aye” 13; surrogacy and embryology: “aye” 17, “abstain” 4, “no” 2, “mission” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “mission” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+Recorded positions (1102): “mission” 615, “present” 213, “no” 121, “abstain” 89, “aye” 61, “secret” 3.
+By area (every vote): assisted dying: “mission” 469, “present” 143, “no” 80, “aye” 3, “secret” 2; sex-based rights: “mission” 98, “abstain” 78, “present” 54, “aye” 21, “secret” 1; parental rights and education: “mission” 23, “abstain” 5; free speech and civil liberties: “present” 9, “abstain” 1; religious freedom: “abstain” 78, “present” 30, “aye” 19, “mission” 4; marriage and family: “abstain” 78, “no” 39, “present” 33, “aye” 26, “mission” 2; surrogacy and embryology: “aye” 17, “abstain” 4, “no” 2, “mission” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “mission” 18.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 181 vote(s): with their party's majority 180, against it 1.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 0, against us 19.
 
 The latest 20:
@@ -51,7 +54,7 @@ The latest 20:
 | 12 Feb 2025 | abstain | Aut (SVP-PATT, Cb) (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | aye | Aut (SVP-PATT, Cb) (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1082 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

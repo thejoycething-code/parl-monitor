@@ -15,10 +15,10 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 ## 5CA placement
 
 - abortion (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-21; weak (automatic verdict, not signed off)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
 - sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: LEGA (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “absent” 205, “no” 162, “aye” 58, “mission” 15, “secret” 2, “abstain” 1.
-By area (every vote): abortion: “no” 6, “aye” 5, “mission” 3, “absent” 2; assisted dying: “no” 12, “absent” 7, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “absent” 79, “no” 25, “aye” 18, “mission” 11; parental rights and education: “absent” 68, “no” 28, “secret” 2, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 20, “no” 11, “aye” 4; religious freedom: “absent” 16, “aye” 10, “no” 1; marriage and family: “no” 46, “absent” 26, “aye” 12, “mission” 2, “abstain” 1; surrogacy and embryology: “no” 36, “aye” 6, “absent” 3; prostitution and trafficking: “absent” 11, “no” 6, “aye” 5, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 220 vote(s): with their party's majority 220, against it 0.
+Recorded positions (810): “no” 269, “aye” 246, “absent” 207, “mission” 80, “secret” 5, “abstain” 3.
+By area (every vote): abortion: “no” 6, “aye” 5, “mission” 3, “absent” 2; assisted dying: “no” 12, “absent” 7, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 159, “no” 108, “absent” 81, “mission” 76, “secret” 3, “abstain” 2; parental rights and education: “absent” 68, “no” 28, “secret” 2, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 20, “no” 11, “aye” 4; religious freedom: “aye” 18, “absent” 16, “no” 1; marriage and family: “no” 70, “aye” 46, “absent” 26, “mission” 2, “abstain” 1; surrogacy and embryology: “no” 36, “aye” 6, “absent” 3; prostitution and trafficking: “absent” 11, “aye” 10, “no” 6, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 515 vote(s): with their party's majority 515, against it 0.
 With us or against us, on the 71 recorded vote(s) with a verdict: with us 63, against us 8 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | absent | LEGA (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | absent | LEGA (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 

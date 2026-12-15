@@ -16,19 +16,22 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- PD: 19 March 2013 to 26 October 2017 (the Senate's group spells)
+- Misto: 27 October 2017 to 22 March 2018 (the Senate's group spells)
 - Misto: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: Misto (first 20 November 2018, last 13 September 2022).
 
-## Votes on our ground (148)
+## Votes on our ground (149)
 
-Recorded positions (148): “aye” 105, “abstain” 26, “no” 15, “present” 2.
-By area (every vote): sex-based rights: “aye” 95, “abstain” 26, “no” 12, “present” 2; parental rights and education: “no” 3, “aye” 2; religious freedom: “aye” 91, “abstain” 25, “no” 8, “present” 2; marriage and family: “aye” 83, “abstain” 25, “no” 8, “present” 2.
+Recorded positions (149): “aye” 105, “abstain” 26, “no” 15, “present” 2, “secret” 1.
+By area (every vote): sex-based rights: “aye” 95, “abstain” 26, “no” 12, “present” 2, “secret” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “aye” 91, “abstain” 25, “no” 8, “present” 2; marriage and family: “aye” 83, “abstain” 25, “no” 8, “present” 2.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2021 | secret | Misto (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 14 Jul 2021 | no | Misto (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 13 Jul 2021 | no | Misto (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 25 Nov 2020 | aye | Misto (at the vote) | [Articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
@@ -48,9 +51,8 @@ The latest 20:
 | 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 6 Aug 2020 | aye | Misto (at the vote) | [Votazione finale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parità di ge…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
-| 21 Jul 2020 | aye | Misto (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 275 (testo 2), Sbrollini e altri | parental rights and education, tier 2 |
 
-128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+129 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

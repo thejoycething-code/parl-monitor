@@ -79,6 +79,11 @@
   "last": "2026-12-08",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
+ "https://www.assemblea.emr.it": {
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "reason": "Remote end closed connection without response"
+ },
  "https://www.chrisevansmp.com": {
   "first": "2026-11-22",
   "last": "2026-12-08",

@@ -17,20 +17,20 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 19
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-28; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 31 July 2024); MISTO (first 11 September 2024, last 2 December 2026); M-ALT (first 17 December 2024, last 1 December 2026).
+- Recorded at votes in the store: PD (first 27 February 2019, last 14 May 2019); IV (first 21 July 2020, last 20 May 2021); AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 31 July 2024); MISTO (first 11 September 2024, last 2 December 2026); M-ALT (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “absent” 237, “aye” 92, “mission” 70, “abstain” 27, “no” 17.
-By area (every vote): abortion: “absent” 7, “aye” 7, “no” 2; assisted dying: “absent” 11, “aye” 6, “no” 3; gender medicine and children: “aye” 1; sex-based rights: “mission” 70, “absent” 50, “aye” 11, “abstain” 1, “no” 1; parental rights and education: “absent” 67, “aye” 18, “abstain” 8, “mission” 4, “no” 3; free speech and civil liberties: “absent” 20, “aye” 8, “no” 4, “abstain” 3; religious freedom: “absent” 26, “aye” 1; marriage and family: “absent” 49, “aye” 15, “abstain” 14, “no” 5, “mission” 4; surrogacy and embryology: “aye” 28, “absent” 10, “abstain” 4, “no” 3; prostitution and trafficking: “absent” 10, “aye” 9, “mission” 2, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 74, against it 7.
+Recorded positions (810): “absent” 344, “mission” 220, “aye” 158, “abstain” 44, “no” 41, “secret” 3.
+By area (every vote): abortion: “absent” 7, “aye” 7, “no” 2; assisted dying: “absent” 11, “aye” 6, “no” 3; gender medicine and children: “aye” 1; sex-based rights: “mission” 220, “absent” 101, “aye” 62, “no” 25, “abstain” 18, “secret” 3; parental rights and education: “absent” 67, “aye” 18, “abstain” 8, “mission” 4, “no” 3; free speech and civil liberties: “absent” 20, “aye” 8, “no” 4, “abstain” 3; religious freedom: “absent” 26, “aye” 9; marriage and family: “absent” 105, “aye” 17, “abstain” 14, “no” 5, “mission” 4; surrogacy and embryology: “aye” 28, “absent” 10, “abstain” 4, “no” 3; prostitution and trafficking: “aye” 14, “absent” 10, “mission” 2, “abstain” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 171 vote(s): with their party's majority 164, against it 7.
 With us or against us, on the 47 recorded vote(s) with a verdict: with us 6, against us 41 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 13 Oct 2026 | abstain | M-ALT (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | absent | MISTO (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

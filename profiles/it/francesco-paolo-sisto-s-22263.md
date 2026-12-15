@@ -11,8 +11,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- surrogacy and embryology (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 

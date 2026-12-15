@@ -19,13 +19,14 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- FdI: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - FdI: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: FdI (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (238)
+## Votes on our ground (239)
 
-Recorded positions (238): “aye” 106, “present” 73, “mission” 26, “no” 19, “abstain” 14.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 77, “present” 51, “mission” 26, “abstain” 14, “no” 4; parental rights and education: “no” 14, “aye” 6; religious freedom: “aye” 63, “present” 51, “abstain” 11, “no” 2; marriage and family: “aye” 55, “present” 51, “abstain” 11, “no” 2; surrogacy and embryology: “present” 22, “aye” 1, “no” 1; prostitution and trafficking: “aye” 2; organ donation: “aye” 11.
+Recorded positions (239): “aye” 106, “present” 73, “mission” 26, “no” 19, “abstain” 14, “secret” 1.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 77, “present” 51, “mission” 26, “abstain” 14, “no” 4, “secret” 1; parental rights and education: “no” 14, “aye” 6; religious freedom: “aye” 63, “present” 51, “abstain” 11, “no” 2; marriage and family: “aye” 55, “present” 51, “abstain” 11, “no” 2; surrogacy and embryology: “present” 22, “aye” 1, “no” 1; prostitution and trafficking: “aye” 2; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 125 vote(s): with their party's majority 125, against it 0.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +55,7 @@ The latest 20:
 | 12 Feb 2025 | aye | FdI (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | present | FdI (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

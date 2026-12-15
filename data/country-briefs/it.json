@@ -270,13 +270,14 @@
  "it-modifiche-alla-legge-19-febbraio-2004-n-40-in-ma-19-s-2101": {
   "changelog": [
    "2026-11-28 tools/country_briefs.py drafted every cell",
-   "2026-12-05 tools/country_briefs.py refreshed by the builder"
+   "2026-12-05 tools/country_briefs.py refreshed by the builder",
+   "2026-12-15 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "da4df490e2d37bef75852e9f33318b9193b15d90b58dd45cb4209f8290775455",
+  "content": "61b07affda9e1d506b38b0a3cd138c3f282f4677e4e4e72d8a1c4ef0c1e83e84",
   "generated": "2026-11-28",
   "key": "19/S.2101",
   "ready": false,
-  "sha": "7ca68e1ec44f19ef9386c7fc05ef516491871a5617f2d181a3036f646ca00c4a",
+  "sha": "c4cf06491c15727370cbb134ef3421864d9047ce1b6214d6e36c63696a135488",
   "title": "Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita"
  },
  "it-modifiche-alla-legge-4-maggio-1983-n-184-in-mate-19-c-3003": {

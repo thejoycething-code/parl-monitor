@@ -18,14 +18,16 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- FI-PdL XVII: 26 September 2014 to 9 October 2017 (the Senate's group spells)
+- Misto: 10 October 2017 to 22 March 2018 (the Senate's group spells)
 - FdI: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FdI (first 24 November 2022, last 26 November 2026).
+- Recorded at votes in the store: FI-PdL XVII (first 11 February 2015, last 13 October 2016); Misto (first 12 December 2017, last 21 December 2017); FdI (first 24 November 2022, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (830)
 
-Recorded positions (77): “aye” 40, “no” 36, “present” 1.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 33, “no” 1, “present” 1; parental rights and education: “no” 13, “aye” 2; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 76 vote(s): with their party's majority 76, against it 0.
+Recorded positions (830): “aye” 723, “no” 75, “abstain” 16, “present” 16.
+By area (every vote): assisted dying: “aye” 593, “present” 13, “no” 9, “abstain” 1; sex-based rights: “aye” 72, “abstain” 6, “present” 3, “no” 1; parental rights and education: “no” 18, “aye” 3, “abstain” 2; free speech and civil liberties: “no” 9, “aye” 1; religious freedom: “aye” 4; marriage and family: “aye” 36, “no” 15, “abstain” 7; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 5, “no” 1; organ donation: “aye” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 160 vote(s): with their party's majority 159, against it 1.
 With us or against us, on the 37 recorded vote(s) with a verdict: with us 37, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +55,7 @@ The latest 20:
 | 12 Feb 2025 | aye | FdI (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | no | FdI (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.13, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+810 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

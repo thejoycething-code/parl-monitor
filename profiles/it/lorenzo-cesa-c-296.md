@@ -25,10 +25,10 @@ Group spells, as the source dates them: UDC (CCD-CDU) (3 May 2006 to 28 April 20
 
 - Recorded at votes in the store: NM(N-C-U-I)-M (first 10 November 2022, last 18 April 2024); MISTO (first 7 May 2024, last 2 December 2026); M-ALT (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (959)
 
-Recorded positions (443): “mission” 328, “absent” 81, “no” 24, “aye” 9, “abstain” 1.
-By area (every vote): abortion: “absent” 8, “mission” 5, “aye” 2, “no” 1; assisted dying: “no” 10, “mission” 6, “absent” 3, “aye” 1; gender medicine and children: “mission” 1; sex-based rights: “mission” 118, “absent” 15; parental rights and education: “mission” 72, “absent” 22, “no” 5, “abstain” 1; free speech and civil liberties: “absent” 21, “mission” 13, “aye” 1; religious freedom: “mission” 27; marriage and family: “mission” 65, “absent” 11, “aye” 5, “no” 5, “abstain” 1; surrogacy and embryology: “mission” 41, “absent” 3, “no” 1; prostitution and trafficking: “mission” 12, “absent” 6, “no” 3, “abstain” 1, “aye” 1.
+Recorded positions (959): “absent” 356, “mission” 328, “no” 124, “secret” 100, “aye” 47, “abstain” 4.
+By area (every vote): abortion: “absent” 15, “mission” 5, “aye” 2, “no” 1; assisted dying: “secret” 99, “absent” 89, “no” 32, “aye” 16, “mission” 6, “abstain” 2; gender medicine and children: “mission” 1; sex-based rights: “absent” 125, “mission” 118, “no” 77, “aye” 21, “abstain” 1, “secret” 1; parental rights and education: “mission” 72, “absent” 25, “no” 5, “abstain” 1; free speech and civil liberties: “absent” 27, “mission” 13, “aye” 1; religious freedom: “mission” 27, “absent” 17, “aye” 1; marriage and family: “mission” 65, “absent” 11, “aye” 5, “no” 5, “abstain” 1; surrogacy and embryology: “mission” 41, “absent” 3, “no” 1; prostitution and trafficking: “absent” 49, “mission” 12, “no” 4, “aye” 2, “abstain” 1; organ donation: “absent” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -57,7 +57,7 @@ The latest 20:
 | 13 Oct 2026 | absent | M-ALT (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | MISTO (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+939 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

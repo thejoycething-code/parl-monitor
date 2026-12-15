@@ -15,7 +15,7 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 ## 5CA placement
 
 - abortion (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-17; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021); FI-PPE (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “no” 210, “absent” 92, “mission” 74, “aye” 64, “secret” 2, “abstain” 1.
-By area (every vote): abortion: “aye” 7, “no” 7, “absent” 2; assisted dying: “no” 12, “absent” 8; gender medicine and children: “no” 1; sex-based rights: “mission” 70, “no” 37, “aye” 25, “absent” 1; parental rights and education: “no” 74, “absent” 19, “mission” 5, “secret” 2; free speech and civil liberties: “no” 17, “absent” 13, “aye” 3, “abstain” 1, “mission” 1; religious freedom: “aye” 20, “absent” 5, “no” 2; marriage and family: “no” 57, “absent” 15, “aye” 8, “mission” 7; surrogacy and embryology: “absent” 27, “no” 18; prostitution and trafficking: “no” 10, “absent” 6, “mission” 4, “aye” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 274 vote(s): with their party's majority 271, against it 3.
+Recorded positions (810): “aye” 361, “no” 249, “absent” 110, “mission” 74, “abstain” 8, “secret” 8.
+By area (every vote): abortion: “aye” 7, “no” 7, “absent” 2; assisted dying: “no” 12, “absent” 8; gender medicine and children: “no” 1; sex-based rights: “aye” 254, “no” 76, “mission” 70, “absent” 17, “abstain” 6, “secret” 6; parental rights and education: “no” 74, “absent” 19, “mission” 5, “secret” 2; free speech and civil liberties: “no” 17, “absent” 13, “aye” 3, “abstain” 1, “mission” 1; religious freedom: “aye” 28, “absent” 5, “no” 2; marriage and family: “aye” 63, “no” 57, “absent” 17, “mission” 7, “abstain” 1; surrogacy and embryology: “absent” 27, “no” 18; prostitution and trafficking: “no” 10, “aye” 8, “absent” 6, “mission” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 610 vote(s): with their party's majority 606, against it 4.
 With us or against us, on the 110 recorded vote(s) with a verdict: with us 94, against us 16 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | no | FI-PPE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | no | FI-PPE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

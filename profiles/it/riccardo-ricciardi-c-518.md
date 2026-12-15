@@ -15,10 +15,10 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 ## 5CA placement
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: M5S (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “mission” 177, “aye” 136, “absent” 120, “no” 6, “abstain” 4.
-By area (every vote): abortion: “aye” 9, “absent” 6, “abstain” 1; assisted dying: “absent” 14, “aye” 5, “mission” 1; gender medicine and children: “absent” 1; sex-based rights: “aye” 57, “mission” 46, “absent” 28, “abstain” 2; parental rights and education: “mission” 59, “absent” 24, “aye” 16, “no” 1; free speech and civil liberties: “absent” 26, “aye” 6, “mission” 3; religious freedom: “mission” 26, “absent” 1; marriage and family: “mission” 50, “aye” 21, “absent” 12, “no” 3, “abstain” 1; surrogacy and embryology: “aye” 34, “absent” 8, “no” 2, “abstain” 1; prostitution and trafficking: “absent” 10, “aye” 7, “mission” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 142 vote(s): with their party's majority 142, against it 0.
+Recorded positions (810): “no” 244, “aye” 207, “mission” 177, “absent” 171, “secret” 7, “abstain” 4.
+By area (every vote): abortion: “aye” 9, “absent” 6, “abstain” 1; assisted dying: “absent” 14, “aye” 5, “mission” 1; gender medicine and children: “absent” 1; sex-based rights: “no” 202, “aye” 108, “absent” 64, “mission” 46, “secret” 7, “abstain” 2; parental rights and education: “mission” 59, “absent” 24, “aye” 16, “no” 1; free speech and civil liberties: “absent” 26, “aye” 6, “mission” 3; religious freedom: “mission” 26, “absent” 8, “aye” 1; marriage and family: “mission” 50, “no” 39, “aye” 37, “absent” 18, “abstain” 1; surrogacy and embryology: “aye” 34, “absent” 8, “no” 2, “abstain” 1; prostitution and trafficking: “absent” 12, “aye” 10, “mission” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 451 vote(s): with their party's majority 451, against it 0.
 With us or against us, on the 52 recorded vote(s) with a verdict: with us 6, against us 46 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | absent | M5S (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | absent | M5S (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

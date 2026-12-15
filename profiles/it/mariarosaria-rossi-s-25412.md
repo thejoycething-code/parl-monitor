@@ -11,48 +11,51 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PdL: 19 March 2013 to 14 July 2016 (the Senate's group spells)
+- FI-PdL XVII: 15 July 2016 to 22 March 2018 (the Senate's group spells)
 - FI-BP-PPE: 27 March 2018 to 25 January 2021 (the Senate's group spells)
+- FI-BP: 27 March 2018 to 25 January 2021 (the Senate's group spells)
+- Eu-MAIE-CD: 26 January 2021 to 29 March 2021 (the Senate's group spells)
 - Misto: 30 March 2021 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 20 January 2021); Misto (first 30 March 2021, last 13 September 2022).
+- Recorded at votes in the store: PdL (first 19 March 2014, last 28 June 2016); FI-PdL XVII (first 21 December 2017, last 21 December 2017); FI-BP-PPE (first 20 November 2018, last 20 January 2021); FI-BP (first 29 April 2019, last 9 September 2020); Misto (first 30 March 2021, last 13 September 2022).
 
-## Votes on our ground (151)
+## Votes on our ground (236)
 
-Recorded positions (151): “aye” 78, “abstain” 42, “present” 27, “no” 4.
-By area (every vote): sex-based rights: “aye” 55, “abstain” 42, “present” 27, “no” 3; parental rights and education: “aye” 4, “no” 1; religious freedom: “aye” 58, “abstain” 41, “present” 27, “no” 1; marriage and family: “aye” 50, “abstain” 41, “present” 27, “no” 1; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 80, against it 0.
+Recorded positions (236): “present” 94, “aye” 88, “abstain” 43, “no” 10, “secret” 1.
+By area (every vote): sex-based rights: “present” 94, “aye” 60, “abstain” 43, “no” 9, “secret” 1; parental rights and education: “aye” 4, “no” 1; religious freedom: “aye” 62, “abstain” 41, “present” 27, “no” 1; marriage and family: “aye” 51, “abstain” 41, “present” 27, “no” 1; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 96, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2021 | secret | Misto (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 14 Jul 2021 | aye | Misto (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 13 Jul 2021 | aye | Misto (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 9 Sep 2020 | aye | FI-BP-PPE (at the vote) | [Votazione finale; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
-| 9 Sep 2020 | aye | FI-BP-PPE (at the vote) | [Articolo 7; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | FI-BP-PPE (at the vote) | [Articolo 6; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | FI-BP-PPE (at the vote) | [Articolo 5; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | FI-BP-PPE (at the vote) | [Articolo 4; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | FI-BP-PPE (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | FI-BP-PPE (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | FI-BP-PPE (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 21 Jul 2020 | aye | FI-BP-PPE (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 275 (testo 2), Sbrollini e altri | parental rights and education, tier 2 |
-| 21 Jul 2020 | aye | FI-BP-PPE (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 267, Pittoni e altri | parental rights and education, tier 2 |
-| 21 Jul 2020 | aye | FI-BP-PPE (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 259, Iannone e altri | parental rights and education, tier 2 |
-| 21 Jul 2020 | no | FI-BP-PPE (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 256 (testo 2), Granato e altri | parental rights and education, tier 2 |
-| 21 Jul 2020 | aye | FI-BP-PPE (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 232, Bernini e altri | parental rights and education, tier 2 |
-| 13 May 2020 | aye | FI-BP-PPE (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 2 e 3 dispositivo | sex-based rights, tier 2 |
-| 13 May 2020 | aye | FI-BP-PPE (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 1, 3 e 4 dispositivo | sex-based rights, tier 2 |
-| 13 May 2020 | aye | FI-BP-PPE (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Premesse | sex-based rights, tier 2 |
-| 13 May 2020 | abstain | FI-BP-PPE (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00227 p.a. (testo 4). Punti 1-5 e 7-17 dispos. | sex-based rights, tier 2 |
-| 13 May 2020 | no | FI-BP-PPE (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00227 p.a. (testo 4). Punto 6 dispositivo | sex-based rights, tier 2 |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Votazione finale; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 7; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 6; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 5; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 4; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 21 Jul 2020 | aye | FI-BP (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 275 (testo 2), Sbrollini e altri | parental rights and education, tier 2 |
+| 21 Jul 2020 | aye | FI-BP (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 267, Pittoni e altri | parental rights and education, tier 2 |
+| 21 Jul 2020 | aye | FI-BP (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 259, Iannone e altri | parental rights and education, tier 2 |
+| 21 Jul 2020 | no | FI-BP (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 256 (testo 2), Granato e altri | parental rights and education, tier 2 |
+| 21 Jul 2020 | aye | FI-BP (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 232, Bernini e altri | parental rights and education, tier 2 |
+| 13 May 2020 | aye | FI-BP (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 2 e 3 dispositivo | sex-based rights, tier 2 |
+| 13 May 2020 | aye | FI-BP (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 1, 3 e 4 dispositivo | sex-based rights, tier 2 |
+| 13 May 2020 | aye | FI-BP (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Premesse | sex-based rights, tier 2 |
+| 13 May 2020 | abstain | FI-BP (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00227 p.a. (testo 4). Punti 1-5 e 7-17 dispos. | sex-based rights, tier 2 |
 
-131 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

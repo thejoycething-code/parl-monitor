@@ -15,13 +15,19 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- Misto: 17 November 2011 to 14 March 2013 (the Senate's group spells)
+- SCpI: 19 March 2013 to 9 December 2013 (the Senate's group spells)
+- SCMpI: 10 December 2013 to 25 February 2015 (the Senate's group spells)
+- Misto: 26 February 2015 to 22 March 2018 (the Senate's group spells)
+- Misto: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Misto: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Misto (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: Misto (first 15 May 2012, last 26 November 2026); SCpI (first 19 June 2013, last 11 October 2013); SCMpI (first 19 March 2014, last 11 February 2015).
 
-## Votes on our ground (239)
+## Votes on our ground (1315)
 
-Recorded positions (239): “mission” 239.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “mission” 173; parental rights and education: “mission” 20; religious freedom: “mission” 127; marriage and family: “mission” 119; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2; organ donation: “mission” 11.
+Recorded positions (1315): “mission” 1313, “aye” 2.
+By area (every vote): assisted dying: “mission” 696, “aye” 1; sex-based rights: “mission” 415, “aye” 1; parental rights and education: “mission” 28; free speech and civil liberties: “mission” 46; religious freedom: “mission” 131; marriage and family: “mission” 186; surrogacy and embryology: “mission” 33; prostitution and trafficking: “mission” 6; organ donation: “mission” 19.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 The latest 20:
 
@@ -48,7 +54,7 @@ The latest 20:
 | 12 Feb 2025 | mission | Misto (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | Misto (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1295 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

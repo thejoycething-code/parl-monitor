@@ -18,7 +18,7 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-10; weak (automatic verdict, not signed off)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 24 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 10 November 2022, last 12 March 2025).
+- Recorded at votes in the store: M5S (first 27 February 2019, last 12 March 2025).
 
-## Votes on our ground (211)
+## Votes on our ground (578)
 
-Recorded positions (211): “aye” 102, “absent” 96, “no” 7, “abstain” 4, “mission” 2.
-By area (every vote): abortion: “aye” 11, “absent” 1, “abstain” 1; assisted dying: “aye” 10, “absent” 4, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “absent” 71, “aye” 12, “mission” 1; parental rights and education: “aye” 12, “absent” 9, “mission” 1, “no” 1; free speech and civil liberties: “aye” 7, “absent” 3, “no” 1; religious freedom: “aye” 1; marriage and family: “absent” 13, “aye” 13, “no” 3, “abstain” 1; surrogacy and embryology: “aye” 39, “absent” 2, “no” 2, “abstain” 1; prostitution and trafficking: “aye” 6, “absent” 3, “abstain” 1, “mission” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 109, against it 0.
+Recorded positions (578): “no” 267, “aye” 164, “absent” 134, “secret” 7, “abstain” 4, “mission” 2.
+By area (every vote): abortion: “aye” 11, “absent” 1, “abstain” 1; assisted dying: “aye” 10, “absent” 4, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “no” 236, “absent” 73, “aye” 63, “secret” 7, “mission” 1; parental rights and education: “aye” 12, “absent” 9, “mission” 1, “no” 1; free speech and civil liberties: “aye” 7, “absent” 3, “no” 1; religious freedom: “absent” 8, “aye” 1; marriage and family: “absent” 41, “no” 27, “aye” 19, “abstain” 1; surrogacy and embryology: “aye” 39, “absent” 2, “no” 2, “abstain” 1; prostitution and trafficking: “aye” 11, “absent” 3, “abstain” 1, “mission” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 431 vote(s): with their party's majority 431, against it 0.
 With us or against us, on the 56 recorded vote(s) with a verdict: with us 7, against us 49 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Sep 2024 | aye | M5S (at the vote) | [Articolo aggiuntivo 1.01 AMATO GAETANO (M5S); on: Revisione della disciplina in materia di valutazione delle studentesse e degli studenti,…](https://www.camera.it/leg19/126?leg=19&idDocumento=1830) · bill's areas · their vote meant: a Yes vote backed additional article 1.01 by Amato, which would add a new provision to the school reform bill on student assessment and teacher authority (read by the free session judge) | gender medicine and children, tier 1 |
 | 24 Sep 2024 | aye | M5S (at the vote) | [Emendamento 1.59 CASO ANTONIO (M5S); on: Revisione della disciplina in materia di valutazione delle studentesse e degli studenti, di tutela…](https://www.camera.it/leg19/126?leg=19&idDocumento=1830) · bill's areas · their vote meant: a Yes vote backed amendment 1.59 by Caso to the school reform bill on student assessment, teacher authority and differentiated school tracks (read by the free session judge) | parental rights and education, tier 1 |
 
-191 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+558 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

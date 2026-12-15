@@ -18,13 +18,14 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- M5S: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - M5S: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (237)
+## Votes on our ground (238)
 
-Recorded positions (237): “aye” 124, “no” 100, “present” 10, “abstain” 3.
-By area (every vote): sex-based rights: “no” 93, “aye” 68, “present” 10, “abstain” 1; parental rights and education: “aye” 15, “no” 5; religious freedom: “no” 88, “aye” 30, “present” 9; marriage and family: “no” 88, “aye” 22, “present” 9; surrogacy and embryology: “aye” 21, “no” 2, “abstain” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
+Recorded positions (238): “aye” 124, “no” 100, “present” 10, “abstain” 3, “secret” 1.
+By area (every vote): sex-based rights: “no” 93, “aye” 68, “present” 10, “abstain” 1, “secret” 1; parental rights and education: “aye” 15, “no” 5; religious freedom: “no” 88, “aye” 30, “present” 9; marriage and family: “no” 88, “aye” 22, “present” 9; surrogacy and embryology: “aye” 21, “no” 2, “abstain” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 223 vote(s): with their party's majority 223, against it 0.
 With us or against us, on the 36 recorded vote(s) with a verdict: with us 1, against us 35 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -53,7 +54,7 @@ The latest 20:
 | 16 Oct 2024 | aye | M5S (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 | 16 Oct 2024 | aye | M5S (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.12, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

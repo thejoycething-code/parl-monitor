@@ -16,7 +16,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (19 March 2013 to 22
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
@@ -25,13 +25,13 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (19 March 2013 to 22
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 2 December 2026); IVICRE (first 17 December 2024, last 16 April 2026); IV-CR (first 13 October 2026, last 1 December 2026).
+- Recorded at votes in the store: PD (first 27 February 2019, last 14 May 2019); IV (first 21 July 2020, last 20 May 2021); AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 2 December 2026); IVICRE (first 17 December 2024, last 16 April 2026); IV-CR (first 13 October 2026, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1587)
 
-Recorded positions (443): “mission” 174, “absent” 127, “aye” 112, “no” 17, “abstain” 13.
-By area (every vote): abortion: “absent” 13, “no” 2, “aye” 1; assisted dying: “absent” 13, “aye” 5, “mission” 1, “no” 1; gender medicine and children: “aye” 1; sex-based rights: “mission” 46, “absent” 42, “aye” 40, “abstain” 5; parental rights and education: “mission” 57, “absent” 24, “aye” 15, “no” 3, “abstain” 1; free speech and civil liberties: “absent” 25, “aye” 4, “mission” 3, “no” 3; religious freedom: “mission” 26, “aye” 1; marriage and family: “mission” 50, “absent” 15, “aye” 14, “abstain” 4, “no” 4; surrogacy and embryology: “aye” 35, “no” 5, “abstain” 3, “absent” 2; prostitution and trafficking: “absent” 10, “aye” 8, “mission” 3, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 119, against it 7.
+Recorded positions (1587): “mission” 1025, “absent” 198, “aye” 192, “no” 127, “abstain” 41, “secret” 4.
+By area (every vote): abortion: “absent” 13, “no” 2, “aye” 1; assisted dying: “mission” 191, “absent” 13, “aye” 5, “no” 1; gender medicine and children: “aye” 1; sex-based rights: “mission” 384, “aye” 113, “no” 110, “absent” 83, “abstain” 26, “secret” 4; parental rights and education: “mission” 77, “absent” 24, “aye” 15, “no” 3, “abstain” 1; free speech and civil liberties: “mission” 28, “absent” 25, “aye” 4, “no” 3; religious freedom: “mission” 117, “abstain” 7, “aye” 2; marriage and family: “mission” 167, “absent” 45, “aye” 15, “abstain” 4, “no” 4; surrogacy and embryology: “aye” 35, “mission” 24, “no” 5, “abstain” 3, “absent” 2; prostitution and trafficking: “mission” 26, “aye” 13, “absent” 10, “abstain” 1, “no” 1; organ donation: “mission” 23.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 315 vote(s): with their party's majority 308, against it 7.
 With us or against us, on the 55 recorded vote(s) with a verdict: with us 6, against us 49 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Oct 2026 | absent | IV-CR (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | IV-C-RE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1567 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

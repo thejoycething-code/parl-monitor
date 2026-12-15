@@ -26,21 +26,21 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021); FI-PPE (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “no” 201, “absent” 169, “aye” 71, “secret” 2.
-By area (every vote): abortion: “absent” 11, “aye” 4, “no” 1; assisted dying: “no” 14, “absent” 5, “aye” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 62, “no” 43, “aye” 28; parental rights and education: “no” 76, “absent” 18, “aye” 4, “secret” 2; free speech and civil liberties: “no” 17, “absent” 16, “aye” 2; religious freedom: “aye” 19, “absent” 7, “no” 1; marriage and family: “no” 55, “absent” 21, “aye” 11; surrogacy and embryology: “absent” 44, “no” 1; prostitution and trafficking: “no” 11, “absent” 9, “aye” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 272 vote(s): with their party's majority 268, against it 4.
+Recorded positions (810): “absent” 433, “no” 228, “aye” 140, “abstain” 6, “secret” 3.
+By area (every vote): abortion: “absent” 11, “aye” 4, “no” 1; assisted dying: “no” 14, “absent” 5, “aye” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 255, “aye” 97, “no” 70, “abstain” 6, “secret” 1; parental rights and education: “no” 76, “absent” 18, “aye” 4, “secret” 2; free speech and civil liberties: “no” 17, “absent” 16, “aye” 2; religious freedom: “aye” 19, “absent” 15, “no” 1; marriage and family: “absent” 79, “no” 55, “aye” 11; surrogacy and embryology: “absent” 44, “no” 1; prostitution and trafficking: “absent” 14, “no” 11, “aye” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 368 vote(s): with their party's majority 362, against it 6.
 With us or against us, on the 93 recorded vote(s) with a verdict: with us 77, against us 16 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/114, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/88, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FI-PPE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | no | FI-PPE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

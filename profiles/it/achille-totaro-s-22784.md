@@ -15,14 +15,16 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PdL: 29 April 2008 to 19 December 2012 (the Senate's group spells)
+- CDN: 20 December 2012 to 14 March 2013 (the Senate's group spells)
 - FdI: 27 March 2018 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: FdI (first 20 November 2018, last 13 September 2022).
+- Recorded at votes in the store: PdL (first 24 March 2009, last 22 November 2012); FdI (first 20 November 2018, last 13 September 2022).
 
-## Votes on our ground (135)
+## Votes on our ground (626)
 
-Recorded positions (135): “aye” 100, “abstain” 32, “no” 2, “present” 1.
-By area (every vote): sex-based rights: “aye” 89, “abstain” 32, “no” 2, “present” 1; religious freedom: “aye” 87, “abstain” 30, “no” 2; marriage and family: “aye” 87, “abstain” 30, “no” 2; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 102 vote(s): with their party's majority 102, against it 0.
+Recorded positions (626): “no” 376, “aye” 204, “abstain” 32, “present” 7, “secret” 7.
+By area (every vote): abortion: “no” 203, “aye” 22, “secret” 7, “present” 2; assisted dying: “no” 223, “aye” 24, “secret” 7, “present” 2; sex-based rights: “aye” 143, “no” 75, “abstain” 32, “present” 1; parental rights and education: “no” 4, “aye” 2; free speech and civil liberties: “no” 21, “aye” 14, “present” 1; religious freedom: “aye” 87, “abstain” 30, “no” 2; marriage and family: “aye” 97, “abstain” 30, “no” 7; surrogacy and embryology: “aye” 8, “no” 1; prostitution and trafficking: “no” 52, “present” 3, “aye” 1; organ donation: “aye” 12.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 580 vote(s): with their party's majority 574, against it 6.
 
 The latest 20:
 
@@ -49,7 +51,7 @@ The latest 20:
 | 17 Jul 2019 | abstain | FdI (at the vote) | [Em. 14.1, Grasso e altri; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché dispos…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
 | 17 Jul 2019 | aye | FdI (at the vote) | [Articolo 13; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché disposizioni in mat…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
 
-115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+606 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

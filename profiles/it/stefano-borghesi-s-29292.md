@@ -11,18 +11,15 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Senato): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
-- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv): 1 of these 5 rest on speech readings.
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- L-SP: 27 March 2018 to 19 June 2018 (the Senate's group spells)
+- L-SP: 20 June 2018 to 12 October 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to 24 February 2025 (the Senate's group spells)
 - LSP-PSd'Az: 25 February 2025 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 24 November 2026).
+- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 24 November 2026); L-SP (first 29 April 2019, last 27 October 2021).
 
 ## Votes on our ground (231)
 

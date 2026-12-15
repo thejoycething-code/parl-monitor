@@ -15,15 +15,18 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- M5S: 19 March 2013 to 13 April 2014 (the Senate's group spells)
+- M5S: 14 April 2014 to 14 July 2014 (the Senate's group spells)
+- M5S: 15 July 2014 to 22 March 2018 (the Senate's group spells)
 - M5S: 27 March 2018 to 5 November 2019 (the Senate's group spells)
 - Misto: 6 November 2019 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 20 November 2018, last 5 November 2019); Misto (first 6 November 2019, last 13 September 2022).
+- Recorded at votes in the store: M5S (first 19 June 2013, last 5 November 2019); Misto (first 6 November 2019, last 13 September 2022).
 
-## Votes on our ground (125)
+## Votes on our ground (938)
 
-Recorded positions (125): “no” 76, “aye” 25, “mission” 17, “abstain” 6, “present” 1.
-By area (every vote): sex-based rights: “no” 73, “aye” 23, “abstain” 6, “mission” 6, “present” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “no” 70, “aye” 14, “abstain” 6, “present” 1; marriage and family: “no” 70, “aye” 14, “abstain” 6, “present” 1; organ donation: “mission” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 84, against it 0.
+Recorded positions (938): “no” 689, “present” 90, “aye” 83, “mission” 61, “abstain” 10, “secret” 5.
+By area (every vote): assisted dying: “no” 587, “present” 89, “aye” 8, “secret” 5, “abstain” 1; sex-based rights: “no” 85, “aye” 48, “abstain” 6, “mission” 6, “present” 1; parental rights and education: “mission” 8, “no” 3, “aye” 2; free speech and civil liberties: “no” 7, “aye” 3; religious freedom: “no” 74, “aye” 14, “abstain” 6, “present” 1; marriage and family: “no” 73, “mission” 36, “aye” 29, “abstain” 9, “present” 1; organ donation: “mission” 11, “aye” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 755 vote(s): with their party's majority 755, against it 0.
 
 The latest 20:
 
@@ -50,7 +53,7 @@ The latest 20:
 | 13 May 2020 | mission | Misto (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 1, 3 e 4 dispositivo | sex-based rights, tier 2 |
 | 13 May 2020 | mission | Misto (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Premesse | sex-based rights, tier 2 |
 
-105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+918 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

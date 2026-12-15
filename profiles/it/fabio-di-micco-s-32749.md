@@ -18,6 +18,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - M5S: 27 March 2018 to 18 February 2021 (the Senate's group spells)
 - Misto: 19 February 2021 to 26 January 2022 (the Senate's group spells)
+- C.A.L.-Idv: 27 January 2022 to 27 January 2022 (the Senate's group spells)
 - Misto: 28 January 2022 to 17 July 2022 (the Senate's group spells)
 - M5S: 18 July 2022 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 13 September 2022); Misto (first 24 February 2021, last 13 July 2022).

@@ -17,13 +17,14 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- M5S: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - M5S: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (212)
+## Votes on our ground (213)
 
-Recorded positions (212): “no” 98, “aye” 42, “present” 39, “mission” 32, “abstain” 1.
-By area (every vote): sex-based rights: “no” 98, “aye” 29, “mission” 19, “present” 1; parental rights and education: “present” 14, “mission” 5, “aye” 1; religious freedom: “no” 96, “aye” 22, “mission” 8, “present” 1; marriage and family: “no” 96, “aye” 22, “present” 1; surrogacy and embryology: “present” 23, “aye” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 10, “present” 1.
+Recorded positions (213): “no” 98, “aye” 42, “present” 39, “mission” 32, “abstain” 1, “secret” 1.
+By area (every vote): sex-based rights: “no” 98, “aye” 29, “mission” 19, “present” 1, “secret” 1; parental rights and education: “present” 14, “mission” 5, “aye” 1; religious freedom: “no” 96, “aye” 22, “mission” 8, “present” 1; marriage and family: “no” 96, “aye” 22, “present” 1; surrogacy and embryology: “present” 23, “aye” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 10, “present” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 140, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2.
 
@@ -52,7 +53,7 @@ The latest 20:
 | 16 Oct 2024 | present | M5S (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 | 16 Oct 2024 | present | M5S (at the vote) | [Em. 1.11, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-192 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+193 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

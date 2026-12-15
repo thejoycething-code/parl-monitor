@@ -18,14 +18,17 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- M5S: 27 March 2018 to 27 October 2020 (the Senate's group spells)
+- M5S: 28 October 2020 to 9 November 2021 (the Senate's group spells)
+- M5S: 10 November 2021 to 12 October 2022 (the Senate's group spells)
 - M5S: 18 October 2022 to 25 February 2026 (the Senate's group spells)
 - M5S: 26 February 2026 to now (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (238)
+## Votes on our ground (239)
 
-Recorded positions (238): “aye” 123, “no” 111, “abstain” 3, “present” 1.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “no” 103, “aye” 67, “abstain” 2; parental rights and education: “aye” 15, “no” 5; religious freedom: “no” 98, “aye” 28, “present” 1; marriage and family: “no” 98, “aye” 21; surrogacy and embryology: “aye” 22, “no” 2; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
+Recorded positions (239): “aye” 123, “no” 111, “abstain” 3, “present” 1, “secret” 1.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “no” 103, “aye” 67, “abstain” 2, “secret” 1; parental rights and education: “aye” 15, “no” 5; religious freedom: “no” 98, “aye” 28, “present” 1; marriage and family: “no” 98, “aye” 21; surrogacy and embryology: “aye” 22, “no” 2; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 234 vote(s): with their party's majority 233, against it 1.
 With us or against us, on the 37 recorded vote(s) with a verdict: with us 0, against us 37 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +57,7 @@ The latest 20:
 | 12 Feb 2025 | abstain | M5S (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | aye | M5S (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

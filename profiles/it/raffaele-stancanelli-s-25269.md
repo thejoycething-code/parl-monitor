@@ -15,15 +15,17 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PdL: 6 May 2008 to 31 October 2011 (the Senate's group spells)
 - FdI: 27 March 2018 to 1 July 2019 (the Senate's group spells)
-- Recorded at votes in the store: FdI (first 20 November 2018, last 12 June 2019).
+- Recorded at votes in the store: PdL (first 24 March 2009, last 6 October 2010); FdI (first 20 November 2018, last 12 June 2019).
 
-## Votes on our ground (11)
+## Votes on our ground (306)
 
-Recorded positions (11): “mission” 11.
-By area (every vote): organ donation: “mission” 11.
+Recorded positions (306): “no” 217, “mission” 47, “aye” 25, “present” 9, “secret” 8.
+By area (every vote): abortion: “no” 189, “aye” 23, “present” 9, “secret” 8; assisted dying: “no” 189, “aye” 23, “mission” 22, “present” 9, “secret” 8; parental rights and education: “no” 4, “aye” 2; marriage and family: “no” 4, “aye” 2; prostitution and trafficking: “no” 24, “mission” 14; organ donation: “mission” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 242 vote(s): with their party's majority 241, against it 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -38,6 +40,17 @@ Every vote:
 | 29 Apr 2019 | mission | FdI (at the vote) | [Votazione finale; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca sc…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
 | 29 Apr 2019 | mission | FdI (at the vote) | [Articolo 10; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scienti…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
 | 29 Apr 2019 | mission | FdI (at the vote) | [Articolo 1; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 6 Oct 2010 | aye | PdL (at the vote) | [Articolo 4; on: Modifica alla disciplina in materia di esercizio della potestà genitoriale](https://www.senato.it/leg/16/BGT/Schede/Ddliter/30244.htm) · bill's areas | parental rights and education, marriage and family |
+| 6 Oct 2010 | no | PdL (at the vote) | [Em. 3.0.100, Serafini Annamaria e altri; on: Modifica alla disciplina in materia di esercizio della potestà genitoriale](https://www.senato.it/leg/16/BGT/Schede/Ddliter/30244.htm) · bill's areas | parental rights and education, marriage and family |
+| 6 Oct 2010 | no | PdL (at the vote) | [Em. 3.103, Della Monica e altri; on: Modifica alla disciplina in materia di esercizio della potestà genitoriale](https://www.senato.it/leg/16/BGT/Schede/Ddliter/30244.htm) · bill's areas | parental rights and education, marriage and family |
+| 6 Oct 2010 | aye | PdL (at the vote) | [Articolo 2 nel testo emendato; on: Modifica alla disciplina in materia di esercizio della potestà genitoriale](https://www.senato.it/leg/16/BGT/Schede/Ddliter/30244.htm) · bill's areas | parental rights and education, marriage and family |
+| 6 Oct 2010 | no | PdL (at the vote) | [Em. 2.101, Serafini Annamaria e altri; on: Modifica alla disciplina in materia di esercizio della potestà genitoriale](https://www.senato.it/leg/16/BGT/Schede/Ddliter/30244.htm) · bill's areas | parental rights and education, marriage and family |
+| 6 Oct 2010 | no | PdL (at the vote) | [Em. 2.100, Serafini Annamariae altri; on: Modifica alla disciplina in materia di esercizio della potestà genitoriale](https://www.senato.it/leg/16/BGT/Schede/Ddliter/30244.htm) · bill's areas | parental rights and education, marriage and family |
+| 14 Apr 2010 | no | PdL (at the vote) | [Em. 3.0.3, Della Monica e altri; on: Ratifica ed esecuzione della Convenzione n. 197 del Consiglio d'Europa sulla lotta contro la tratta di…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/28401.htm) · bill's areas | prostitution and trafficking |
+| 14 Apr 2010 | no | PdL (at the vote) | [Em. 3.0.7, Della Monica e altri; on: Ratifica ed esecuzione della Convenzione n. 197 del Consiglio d'Europa sulla lotta contro la tratta di…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/28401.htm) · bill's areas | prostitution and trafficking |
+| 14 Apr 2010 | no | PdL (at the vote) | [Em. 3.0.1, Finocchiaro e altri; on: Ratifica ed esecuzione della Convenzione n. 197 del Consiglio d'Europa sulla lotta contro la tratta di…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/28401.htm) · bill's areas | prostitution and trafficking |
+
+286 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

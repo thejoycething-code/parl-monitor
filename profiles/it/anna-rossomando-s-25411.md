@@ -11,21 +11,18 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Senato): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
-- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv): 1 of these 4 rest on speech readings.
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PD: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 5 August 2026).
+- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 5 August 2026); PD (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (196)
+## Votes on our ground (197)
 
-Recorded positions (196): “aye” 140, “abstain” 26, “no” 18, “mission” 11, “present” 1.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 129, “abstain” 26, “no” 13, “present” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “aye” 94, “abstain” 24, “no” 8, “present” 1; marriage and family: “aye” 86, “abstain” 24, “no” 8, “present” 1; surrogacy and embryology: “aye” 1, “no” 1; organ donation: “mission” 11.
+Recorded positions (197): “aye” 140, “abstain” 26, “no” 18, “mission” 11, “present” 1, “secret” 1.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 129, “abstain” 26, “no” 13, “present” 1, “secret” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “aye” 94, “abstain” 24, “no” 8, “present” 1; marriage and family: “aye” 86, “abstain” 24, “no” 8, “present” 1; surrogacy and embryology: “aye” 1, “no” 1; organ donation: “mission” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 157 vote(s): with their party's majority 157, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +51,7 @@ The latest 20:
 | 22 Nov 2023 | aye | PD-IDP (at the vote) | [Articolo 14; on: Modifiche al codice di procedura penale, al codice penale e ulteriori disposizioni in materia di contrasto alla violenza d…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50951.htm) · bill's areas | sex-based rights |
 | 22 Nov 2023 | aye | PD-IDP (at the vote) | [Articolo 13; on: Modifiche al codice di procedura penale, al codice penale e ulteriori disposizioni in materia di contrasto alla violenza d…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50951.htm) · bill's areas | sex-based rights |
 
-176 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

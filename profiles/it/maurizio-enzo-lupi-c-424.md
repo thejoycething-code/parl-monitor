@@ -14,24 +14,24 @@ Group spells, as the source dates them: FORZA ITALIA (4 June 2001 to 27 April 20
 
 ## 5CA placement
 
-- abortion (Camera): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
+- abortion (Camera): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; neutral (spoke, no stance)).
 - assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (2 items)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv): 2 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NM(N-C-U-I)-M (first 10 November 2022, last 2 December 2026); NM-M-C (first 17 December 2024, last 1 December 2026).
+- Recorded at votes in the store: MISTO (first 27 February 2019, last 20 May 2021); NM(N-C-U-I)-M (first 10 November 2022, last 2 December 2026); NM-M-C (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “mission” 228, “no” 106, “absent” 75, “aye” 34.
-By area (every vote): abortion: “mission” 12, “absent” 3, “no” 1; assisted dying: “absent” 8, “no” 8, “mission” 4; gender medicine and children: “mission” 1; sex-based rights: “mission” 58, “no” 45, “aye” 23, “absent” 7; parental rights and education: “mission” 62, “absent” 23, “no” 15; free speech and civil liberties: “absent” 21, “mission” 12, “no” 2; religious freedom: “mission” 27; marriage and family: “mission” 37, “no” 32, “absent” 10, “aye” 8; surrogacy and embryology: “no” 18, “mission” 16, “absent” 8, “aye” 3; prostitution and trafficking: “mission” 13, “absent” 6, “no” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 140, against it 0.
+Recorded positions (1920): “mission” 1220, “aye” 218, “absent” 191, “no” 140, “present” 99, “secret” 49, “abstain” 3.
+By area (every vote): abortion: “mission” 12, “present” 7, “absent” 3, “no” 1; assisted dying: “mission” 225, “present” 79, “secret” 44, “absent” 38, “no” 25, “aye” 23; gender medicine and children: “mission” 1; sex-based rights: “mission” 459, “aye” 140, “absent” 92, “no” 54, “present” 4, “secret” 4, “abstain” 2; parental rights and education: “mission” 85, “absent” 23, “no” 15; free speech and civil liberties: “mission” 43, “absent” 21, “no” 2; religious freedom: “mission” 136; marriage and family: “mission” 156, “aye” 36, “no” 32, “absent” 11; surrogacy and embryology: “no” 26, “aye” 18, “mission” 16, “absent” 8, “abstain” 1; prostitution and trafficking: “mission” 75, “present” 9, “absent” 6, “no” 4, “aye” 1, “secret” 1; organ donation: “mission” 26.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 153 vote(s): with their party's majority 153, against it 0.
 With us or against us, on the 32 recorded vote(s) with a verdict: with us 30, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Oct 2026 | absent | NM-M-C (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | NM(N-C-U-I)-M (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

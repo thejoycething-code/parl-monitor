@@ -17,13 +17,16 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- Misto: 19 March 2013 to 9 April 2013 (the Senate's group spells)
+- Misto: 10 April 2013 to 16 September 2015 (the Senate's group spells)
+- Misto: 17 September 2015 to 22 March 2018 (the Senate's group spells)
 - Misto: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Misto (first 24 November 2022, last 25 November 2026).
+- Recorded at votes in the store: Misto (first 19 June 2013, last 25 November 2026).
 
-## Votes on our ground (74)
+## Votes on our ground (724)
 
-Recorded positions (74): “aye” 62, “present” 6, “no” 4, “abstain” 2.
-By area (every vote): sex-based rights: “aye” 29, “present” 5, “abstain” 1; parental rights and education: “aye” 13, “no” 2; surrogacy and embryology: “aye” 20, “no” 2, “abstain” 1, “present” 1.
+Recorded positions (724): “no” 527, “aye” 148, “present” 37, “mission” 7, “abstain” 5.
+By area (every vote): assisted dying: “no” 452, “present” 28, “aye” 7; sex-based rights: “aye” 85, “no” 15, “present” 6, “abstain” 4; parental rights and education: “aye” 19, “no” 4; free speech and civil liberties: “no” 9, “aye” 1; marriage and family: “no” 42, “aye” 15, “present” 2; surrogacy and embryology: “aye” 20, “no” 2, “abstain” 1, “present” 1; prostitution and trafficking: “no” 3, “aye” 1; organ donation: “mission” 7.
 With us or against us, on the 34 recorded vote(s) with a verdict: with us 0, against us 34 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +54,7 @@ The latest 20:
 | 16 Oct 2024 | aye | Misto (at the vote) | [Em. 1.11, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.11, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 | 16 Oct 2024 | aye | Misto (at the vote) | [Em. 1.10, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.10, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-54 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+704 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

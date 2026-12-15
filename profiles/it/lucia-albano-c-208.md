@@ -21,13 +21,13 @@ Group spells, as the source dates them: FRATELLI D'ITALIA (22 October 2020 to 12
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FDI (first 27 October 2020, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (641)
 
-Recorded positions (443): “mission” 367, “absent” 57, “no” 15, “aye” 4.
-By area (every vote): abortion: “mission” 10, “absent” 3, “aye” 3; assisted dying: “mission” 14, “absent” 6; gender medicine and children: “mission” 1; sex-based rights: “mission” 130, “absent” 3; parental rights and education: “mission” 73, “absent” 19, “no” 8; free speech and civil liberties: “absent” 20, “mission” 14, “no” 1; religious freedom: “mission” 27; marriage and family: “mission” 74, “absent” 7, “no” 5, “aye” 1; surrogacy and embryology: “mission” 43, “absent” 1, “no” 1; prostitution and trafficking: “mission” 17, “absent” 5, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 19, against it 0.
+Recorded positions (641): “mission” 367, “aye” 171, “absent” 66, “no” 29, “secret” 6, “abstain” 2.
+By area (every vote): abortion: “mission” 10, “absent” 3, “aye” 3; assisted dying: “mission” 14, “absent” 6; gender medicine and children: “mission” 1; sex-based rights: “aye” 159, “mission” 130, “no” 14, “absent” 12, “secret” 6, “abstain” 2; parental rights and education: “mission” 73, “absent” 19, “no” 8; free speech and civil liberties: “absent” 20, “mission” 14, “no” 1; religious freedom: “mission” 27, “aye” 8; marriage and family: “mission” 74, “absent” 7, “no” 5, “aye” 1; surrogacy and embryology: “mission” 43, “absent” 1, “no” 1; prostitution and trafficking: “mission” 17, “absent” 5, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 200 vote(s): with their party's majority 200, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+621 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

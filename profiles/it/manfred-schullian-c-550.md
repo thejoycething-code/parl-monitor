@@ -14,7 +14,7 @@ Group spells, as the source dates them: MISTO (19 March 2013 to 22 March 2018); 
 
 ## 5CA placement
 
-- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
@@ -25,12 +25,12 @@ Group spells, as the source dates them: MISTO (19 March 2013 to 22 March 2018); 
 
 ## Party history
 
-- Recorded at votes in the store: MISTO (first 10 November 2022, last 2 December 2026); M-MIN (first 17 December 2024, last 1 December 2026).
+- Recorded at votes in the store: MISTO (first 27 February 2019, last 2 December 2026); M-MIN (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1587)
 
-Recorded positions (443): “aye” 120, “mission” 119, “absent” 108, “abstain” 83, “no” 13.
-By area (every vote): abortion: “absent” 6, “aye” 6, “abstain” 3, “no” 1; assisted dying: “abstain” 13, “aye” 3, “absent” 2, “mission” 1, “no” 1; gender medicine and children: “mission” 1; sex-based rights: “mission” 68, “aye” 41, “absent” 14, “abstain” 10; parental rights and education: “absent” 50, “aye” 24, “mission” 15, “abstain” 8, “no” 3; free speech and civil liberties: “absent” 14, “abstain” 10, “aye” 6, “no” 4, “mission” 1; religious freedom: “aye” 19, “mission” 5, “absent” 2, “abstain” 1; marriage and family: “abstain” 32, “mission” 22, “absent” 19, “aye” 12, “no” 2; surrogacy and embryology: “mission” 17, “aye” 14, “absent” 6, “abstain” 4, “no” 4; prostitution and trafficking: “mission” 8, “aye” 7, “abstain” 6, “absent” 1, “no” 1.
+Recorded positions (1587): “mission” 797, “absent” 266, “aye” 258, “no” 161, “abstain” 104, “secret” 1.
+By area (every vote): abortion: “absent” 6, “aye” 6, “abstain” 3, “no” 1; assisted dying: “mission” 100, “absent” 43, “no” 41, “abstain” 13, “aye” 13; gender medicine and children: “mission” 1; sex-based rights: “mission” 432, “absent” 120, “aye” 118, “abstain” 27, “no” 22, “secret” 1; parental rights and education: “absent” 51, “aye” 43, “mission” 15, “abstain” 8, “no” 3; free speech and civil liberties: “mission” 15, “absent” 14, “no” 14, “abstain” 10, “aye” 7; religious freedom: “mission” 87, “aye” 31, “abstain” 4, “absent” 3, “no” 1; marriage and family: “mission” 112, “no” 40, “abstain” 33, “absent” 26, “aye” 24; surrogacy and embryology: “mission” 34, “aye” 14, “no” 10, “absent” 7, “abstain” 4; prostitution and trafficking: “no” 23, “mission” 13, “aye” 8, “abstain” 6, “absent” 1; organ donation: “no” 9, “mission” 7, “aye” 6, “absent” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
 With us or against us, on the 50 recorded vote(s) with a verdict: with us 16, against us 34 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Oct 2026 | abstain | M-MIN (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | abstain | MISTO (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1567 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

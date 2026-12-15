@@ -24,21 +24,21 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 
 ## Party history
 
-- Recorded at votes in the store: ------ (first 22 July 2025, last 22 July 2025); M5S (first 23 July 2025, last 2 December 2026).
+- Recorded at votes in the store: M5S (first 27 February 2019, last 2 December 2026); ------ (first 22 July 2025, last 22 July 2025).
 
-## Votes on our ground (211)
+## Votes on our ground (578)
 
-Recorded positions (211): “aye” 174, “absent” 12, “abstain” 12, “no” 11, “secret” 2.
-By area (every vote): abortion: “absent” 1, “abstain” 1, “aye” 1; assisted dying: “absent” 2, “aye” 1; sex-based rights: “aye” 45, “absent” 3; parental rights and education: “aye” 60, “absent” 5, “no” 4, “abstain” 2, “secret” 2; free speech and civil liberties: “aye” 13, “no” 3, “absent” 1, “abstain” 1; religious freedom: “aye” 20; marriage and family: “aye” 39, “abstain” 8, “absent” 4, “no” 4; surrogacy and embryology: “absent” 1; prostitution and trafficking: “aye” 10.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 185 vote(s): with their party's majority 185, against it 0.
+Recorded positions (578): “no” 290, “aye” 245, “absent” 13, “abstain” 12, “mission” 9, “secret” 9.
+By area (every vote): abortion: “absent” 1, “abstain” 1, “aye” 1; assisted dying: “absent” 2, “aye” 1; sex-based rights: “no” 237, “aye” 95, “secret” 7, “absent” 4, “mission” 1; parental rights and education: “aye” 60, “absent” 5, “no” 4, “abstain” 2, “secret” 2; free speech and civil liberties: “aye” 13, “no” 3, “absent” 1, “abstain” 1; religious freedom: “aye” 20, “mission” 8; marriage and family: “aye” 55, “no” 46, “abstain” 8, “absent” 4; surrogacy and embryology: “absent” 1; prostitution and trafficking: “aye” 15.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 535 vote(s): with their party's majority 535, against it 0.
 With us or against us, on the 81 recorded vote(s) with a verdict: with us 26, against us 55 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | aye | M5S (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | aye | M5S (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | M5S (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/114, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | M5S (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/88, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | M5S (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | M5S (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | M5S (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -58,7 +58,7 @@ The latest 20:
 | 13 Oct 2026 | absent | M5S (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | M5S (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-191 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+558 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

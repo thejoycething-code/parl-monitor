@@ -15,8 +15,8 @@ Group spells, as the source dates them: MISTO (27 March 2018 to 12 October 2022)
 ## 5CA placement
 
 - abortion (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
@@ -25,12 +25,12 @@ Group spells, as the source dates them: MISTO (27 March 2018 to 12 October 2022)
 
 ## Party history
 
-- Recorded at votes in the store: NM(N-C-U-I)-M (first 10 November 2022, last 2 December 2026); NM-M-C (first 17 December 2024, last 1 December 2026).
+- Recorded at votes in the store: MISTO (first 27 February 2019, last 20 May 2021); NM(N-C-U-I)-M (first 10 November 2022, last 2 December 2026); NM-M-C (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “mission” 202, “no” 154, “aye” 44, “absent” 43.
-By area (every vote): abortion: “mission” 7, “no” 5, “absent” 3, “aye” 1; assisted dying: “mission” 11, “no” 7, “absent” 2; gender medicine and children: “mission” 1; sex-based rights: “mission” 71, “no” 34, “aye” 25, “absent” 3; parental rights and education: “mission” 63, “no” 24, “absent” 13; free speech and civil liberties: “absent” 16, “no” 10, “mission” 7, “aye” 2; religious freedom: “mission” 27; marriage and family: “no” 53, “mission” 17, “aye” 11, “absent” 6; surrogacy and embryology: “no” 35, “aye” 6, “mission” 3, “absent” 1; prostitution and trafficking: “mission” 13, “absent” 5, “no” 4, “aye” 1.
+Recorded positions (810): “mission” 474, “no” 166, “aye” 120, “absent” 47, “abstain” 2, “secret” 1.
+By area (every vote): abortion: “mission” 7, “no” 5, “absent” 3, “aye” 1; assisted dying: “mission” 11, “no” 7, “absent” 2; gender medicine and children: “mission” 1; sex-based rights: “mission” 301, “aye” 72, “no” 46, “absent” 7, “abstain” 2, “secret” 1; parental rights and education: “mission” 63, “no” 24, “absent” 13; free speech and civil liberties: “absent” 16, “no” 10, “mission” 7, “aye” 2; religious freedom: “mission” 35; marriage and family: “no” 53, “mission” 47, “aye” 39, “absent” 6; surrogacy and embryology: “no” 35, “aye” 6, “mission” 3, “absent” 1; prostitution and trafficking: “mission” 17, “absent” 5, “no” 4, “aye” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 192, against it 0.
 With us or against us, on the 77 recorded vote(s) with a verdict: with us 67, against us 10 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -38,8 +38,8 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/114, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | NM-M-C (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/88, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | absent | NM-M-C (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Oct 2026 | no | NM-M-C (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | no | NM(N-C-U-I)-M (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

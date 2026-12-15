@@ -16,41 +16,44 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - PD-IDP: 27 March 2018 to 17 September 2019 (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 13 August 2019).
+- PD: 27 March 2018 to 17 September 2019 (the Senate's group spells)
+- IV-PSI: 18 September 2019 to 25 September 2019 (the Senate's group spells)
+- IV-PSI: 25 September 2019 to 12 October 2022 (the Senate's group spells)
+- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 13 August 2019); PD (first 29 April 2019, last 17 July 2019); IV-PSI (first 13 May 2020, last 27 October 2021).
 
-## Votes on our ground (154)
+## Votes on our ground (155)
 
-Recorded positions (154): “present” 63, “aye” 49, “mission” 21, “abstain” 15, “no” 6.
-By area (every vote): sex-based rights: “present” 63, “aye” 41, “abstain” 15, “mission” 10, “no” 6; religious freedom: “present” 63, “aye” 46, “abstain” 14, “no” 4; marriage and family: “present” 63, “aye” 38, “abstain” 14, “no” 4; organ donation: “mission” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 42, against it 0.
+Recorded positions (155): “present” 63, “aye” 49, “mission” 21, “abstain” 15, “no” 6, “secret” 1.
+By area (every vote): sex-based rights: “present” 63, “aye” 41, “abstain” 15, “mission” 10, “no” 6, “secret” 1; religious freedom: “present” 63, “aye” 46, “abstain” 14, “no” 4; marriage and family: “present” 63, “aye” 38, “abstain” 14, “no” 4; organ donation: “mission” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Jul 2021 | mission | not known (as listed, not at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 13 Jul 2021 | mission | not known (as listed, not at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | mission | not known (as listed, not at the vote) | [Articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | mission | not known (as listed, not at the vote) | [Articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | mission | not known (as listed, not at the vote) | [Articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | mission | not known (as listed, not at the vote) | [Articolo 4; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | mission | not known (as listed, not at the vote) | [Articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | mission | not known (as listed, not at the vote) | [Articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | mission | not known (as listed, not at the vote) | [Articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | mission | not known (as listed, not at the vote) | [Votazione finale; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 9 Sep 2020 | aye | not known (as listed, not at the vote) | [Votazione finale; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
-| 9 Sep 2020 | aye | not known (as listed, not at the vote) | [Articolo 7; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | not known (as listed, not at the vote) | [Articolo 6; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | not known (as listed, not at the vote) | [Articolo 5; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | not known (as listed, not at the vote) | [Articolo 4; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | not known (as listed, not at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | not known (as listed, not at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | not known (as listed, not at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 13 May 2020 | abstain | not known (as listed, not at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 2 e 3 dispositivo | sex-based rights, tier 2 |
-| 13 May 2020 | no | not known (as listed, not at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 1, 3 e 4 dispositivo | sex-based rights, tier 2 |
+| 27 Oct 2021 | secret | IV-PSI (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 14 Jul 2021 | mission | IV-PSI (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 13 Jul 2021 | mission | IV-PSI (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | mission | IV-PSI (at the vote) | [Articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | mission | IV-PSI (at the vote) | [Articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | mission | IV-PSI (at the vote) | [Articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | mission | IV-PSI (at the vote) | [Articolo 4; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | mission | IV-PSI (at the vote) | [Articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | mission | IV-PSI (at the vote) | [Articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | mission | IV-PSI (at the vote) | [Articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | mission | IV-PSI (at the vote) | [Votazione finale; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 9 Sep 2020 | aye | IV-PSI (at the vote) | [Votazione finale; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Sep 2020 | aye | IV-PSI (at the vote) | [Articolo 7; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | IV-PSI (at the vote) | [Articolo 6; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | IV-PSI (at the vote) | [Articolo 5; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | IV-PSI (at the vote) | [Articolo 4; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | IV-PSI (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | IV-PSI (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | IV-PSI (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 13 May 2020 | abstain | IV-PSI (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 2 e 3 dispositivo | sex-based rights, tier 2 |
 
-134 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+135 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

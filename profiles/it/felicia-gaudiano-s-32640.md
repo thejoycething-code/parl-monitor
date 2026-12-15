@@ -18,6 +18,8 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- M5S: 27 March 2018 to 9 November 2021 (the Senate's group spells)
+- M5S: 10 November 2021 to 12 October 2022 (the Senate's group spells)
 - M5S: 9 January 2025 to now (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 25 November 2026).
 

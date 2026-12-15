@@ -27,13 +27,13 @@ Group spells, as the source dates them: MARGHERITA, DL-L'ULIVO (29 October 2003 
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 2 December 2026); APERRE (first 17 December 2024, last 1 December 2026).
+- Recorded at votes in the store: PD (first 27 February 2019, last 14 May 2019); IV (first 21 July 2020, last 20 May 2021); AZ-PER-RE (first 10 November 2022, last 2 December 2026); APERRE (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “mission” 320, “absent” 66, “aye” 37, “abstain” 10, “no” 10.
-By area (every vote): abortion: “mission” 9, “aye” 4, “absent” 3; assisted dying: “mission” 12, “absent” 4, “no” 3, “aye” 1; gender medicine and children: “mission” 1; sex-based rights: “mission” 116, “aye” 12, “absent” 4, “abstain” 1; parental rights and education: “mission” 65, “absent” 25, “aye” 7, “abstain” 2, “no” 1; free speech and civil liberties: “absent” 22, “mission” 10, “no” 2, “aye” 1; religious freedom: “mission” 20, “aye” 7; marriage and family: “mission” 64, “abstain” 10, “absent” 7, “aye” 3, “no” 3; surrogacy and embryology: “mission” 40, “absent” 2, “aye” 2, “no” 1; prostitution and trafficking: “mission” 11, “absent” 9, “no” 2, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 44, against it 3.
+Recorded positions (1920): “mission” 799, “no” 460, “aye” 319, “secret” 141, “absent” 123, “abstain” 49, “present” 29.
+By area (every vote): abortion: “mission” 9, “aye” 8, “absent” 3, “abstain” 3; assisted dying: “secret” 135, “no” 121, “aye” 93, “mission” 42, “absent” 30, “abstain” 13; gender medicine and children: “mission” 1; sex-based rights: “mission” 392, “no” 219, “aye” 97, “present” 25, “absent” 10, “abstain” 7, “secret” 5; parental rights and education: “mission” 65, “absent” 30, “aye” 24, “abstain” 2, “no” 2; free speech and civil liberties: “absent” 22, “no” 22, “mission” 11, “aye” 9, “abstain” 2; religious freedom: “mission” 107, “aye” 21, “abstain” 7, “no” 1; marriage and family: “mission” 121, “no” 62, “aye” 27, “absent” 11, “abstain” 10, “present” 4; surrogacy and embryology: “mission” 40, “no” 15, “aye” 8, “abstain” 4, “absent” 2; prostitution and trafficking: “aye” 30, “absent” 25, “no” 20, “mission” 16, “abstain” 4, “secret” 1; organ donation: “mission” 23, “aye” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 777 vote(s): with their party's majority 774, against it 3.
 With us or against us, on the 20 recorded vote(s) with a verdict: with us 10, against us 10 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | absent | APERRE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | AZ-PER-RE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

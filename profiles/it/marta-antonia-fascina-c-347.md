@@ -14,19 +14,19 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 
 ## 5CA placement
 
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021); FI-PPE (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “absent” 427, “no” 15, “abstain” 1.
-By area (every vote): abortion: “absent” 16; assisted dying: “absent” 19, “no” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 133; parental rights and education: “absent” 91, “no” 9; free speech and civil liberties: “absent” 30, “no” 4, “abstain” 1; religious freedom: “absent” 27; marriage and family: “absent” 86, “no” 1; surrogacy and embryology: “absent” 44, “no” 1; prostitution and trafficking: “absent” 23.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
+Recorded positions (810): “absent” 685, “aye” 82, “no” 38, “abstain” 5.
+By area (every vote): abortion: “absent” 16; assisted dying: “absent” 19, “no” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 349, “aye” 54, “no” 23, “abstain” 3; parental rights and education: “absent” 91, “no” 9; free speech and civil liberties: “absent” 30, “no” 4, “abstain” 1; religious freedom: “absent” 35; marriage and family: “absent” 115, “aye” 28, “abstain” 1, “no” 1; surrogacy and embryology: “absent” 44, “no” 1; prostitution and trafficking: “absent” 28.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 120 vote(s): with their party's majority 120, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 4, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FI-PPE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | absent | FI-PPE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

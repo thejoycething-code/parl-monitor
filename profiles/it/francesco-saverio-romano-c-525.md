@@ -28,11 +28,11 @@ Group spells, as the source dates them: CCD-CDU BIANCOFIORE (4 June 2001 to 27 A
 
 - Recorded at votes in the store: NM(N-C-U-I)-M (first 10 November 2022, last 2 December 2026); NM-M-C (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1553)
 
-Recorded positions (443): “absent” 156, “mission” 129, “no” 125, “aye” 33.
-By area (every vote): abortion: “absent” 9, “mission” 4, “no” 2, “aye” 1; assisted dying: “mission” 11, “absent” 6, “no” 3; gender medicine and children: “mission” 1; sex-based rights: “absent” 50, “no” 44, “aye” 20, “mission” 19; parental rights and education: “no” 49, “absent” 35, “mission” 13, “aye” 3; free speech and civil liberties: “absent” 22, “mission” 8, “no” 5; religious freedom: “mission” 21, “absent” 6; marriage and family: “mission” 54, “absent” 16, “no” 12, “aye” 5; surrogacy and embryology: “no” 26, “absent” 15, “aye” 4; prostitution and trafficking: “absent” 10, “no” 8, “aye” 3, “mission” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 147 vote(s): with their party's majority 144, against it 3.
+Recorded positions (1553): “absent” 622, “mission” 528, “no” 267, “aye” 130, “abstain” 4, “secret” 2.
+By area (every vote): abortion: “absent” 15, “mission” 4, “aye” 2, “no” 2; assisted dying: “mission” 371, “absent” 43, “no” 15, “aye” 4, “secret” 1; gender medicine and children: “mission” 1; sex-based rights: “absent” 244, “no” 139, “aye” 51, “mission” 24, “abstain” 1; parental rights and education: “absent” 57, “no” 49, “mission” 13, “aye” 4; free speech and civil liberties: “absent” 41, “no” 12, “mission” 8, “aye” 5; religious freedom: “absent” 49, “aye” 37, “mission” 32, “no” 10; marriage and family: “absent” 91, “mission” 54, “no” 22, “aye” 10; surrogacy and embryology: “no” 34, “aye” 17, “absent” 15, “abstain” 3; prostitution and trafficking: “absent” 77, “no” 8, “aye” 3, “mission” 2, “secret” 1; organ donation: “mission” 23, “absent” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 231 vote(s): with their party's majority 227, against it 4.
 With us or against us, on the 70 recorded vote(s) with a verdict: with us 62, against us 8 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | absent | NM-M-C (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | NM(N-C-U-I)-M (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1533 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (5)
 

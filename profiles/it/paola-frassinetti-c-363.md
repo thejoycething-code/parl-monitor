@@ -21,21 +21,21 @@ Group spells, as the source dates them: ALLEANZA NAZIONALE (3 May 2006 to 28 Apr
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FDI (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1143)
 
-Recorded positions (443): “mission” 296, “absent” 68, “no” 68, “aye” 8, “secret” 2, “abstain” 1.
-By area (every vote): abortion: “mission” 10, “absent” 6; assisted dying: “absent” 12, “mission” 6, “no” 2; gender medicine and children: “no” 1; sex-based rights: “mission” 129, “absent” 3, “no” 1; parental rights and education: “no” 59, “mission” 21, “absent” 12, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “absent” 22, “mission” 11, “aye” 1, “no” 1; religious freedom: “mission” 21, “absent” 6; marriage and family: “mission” 75, “absent” 7, “no” 3, “abstain” 1, “aye” 1; surrogacy and embryology: “mission” 43, “absent” 1, “no” 1; prostitution and trafficking: “mission” 13, “absent” 6, “aye” 2, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 76 vote(s): with their party's majority 76, against it 0.
+Recorded positions (1143): “aye” 378, “mission” 297, “no” 204, “secret” 170, “absent” 78, “abstain” 16.
+By area (every vote): abortion: “mission” 10, “absent” 6, “no” 4, “aye” 3; assisted dying: “secret” 160, “no” 45, “aye” 21, “absent” 12, “mission” 6; gender medicine and children: “no” 1; sex-based rights: “aye” 255, “mission” 129, “no” 64, “secret” 7, “absent” 6, “abstain” 3; parental rights and education: “no” 61, “mission” 21, “absent” 12, “aye” 6, “secret” 2, “abstain” 1; free speech and civil liberties: “absent” 22, “mission” 11, “abstain” 3, “aye” 3, “no” 2; religious freedom: “mission” 21, “aye” 15, “absent” 6, “no” 3; marriage and family: “mission” 75, “aye” 50, “absent” 10, “abstain” 7, “no” 3; surrogacy and embryology: “mission” 43, “absent” 1, “no” 1; prostitution and trafficking: “aye” 23, “no” 21, “mission” 14, “absent” 10, “abstain” 4, “secret” 1; organ donation: “aye” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 582 vote(s): with their party's majority 582, against it 0.
 With us or against us, on the 47 recorded vote(s) with a verdict: with us 45, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | no | FDI (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | no | FDI (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FDI (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/114, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FDI (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/88, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | absent | FDI (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | absent | FDI (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | absent | FDI (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -55,7 +55,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1123 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

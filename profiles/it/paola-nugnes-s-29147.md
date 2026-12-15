@@ -15,15 +15,18 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- M5S: 19 March 2013 to 27 March 2017 (the Senate's group spells)
+- M5S: 28 March 2017 to 26 June 2017 (the Senate's group spells)
+- M5S: 27 June 2017 to 22 March 2018 (the Senate's group spells)
 - M5S: 27 March 2018 to 28 June 2019 (the Senate's group spells)
 - Misto: 29 June 2019 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 20 November 2018, last 19 June 2019); Misto (first 9 July 2019, last 3 August 2022).
+- Recorded at votes in the store: M5S (first 19 June 2013, last 19 June 2019); Misto (first 9 July 2019, last 3 August 2022).
 
-## Votes on our ground (155)
+## Votes on our ground (938)
 
-Recorded positions (155): “aye” 98, “abstain” 26, “no” 18, “mission” 8, “present” 5.
-By area (every vote): sex-based rights: “aye” 85, “abstain” 26, “no” 15, “present” 5; parental rights and education: “no” 3, “aye” 2; religious freedom: “aye” 75, “abstain” 23, “no” 10, “mission” 8, “present” 4; marriage and family: “aye” 75, “abstain” 23, “no” 10, “present” 4; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+Recorded positions (938): “no” 596, “aye” 154, “present” 131, “abstain” 41, “mission” 12, “secret” 4.
+By area (every vote): assisted dying: “no” 535, “present” 116, “aye” 6, “secret” 4, “abstain” 1; sex-based rights: “aye” 110, “abstain” 30, “no” 25, “present” 7; parental rights and education: “no” 6, “aye” 5, “present” 2; free speech and civil liberties: “no” 7, “aye” 2; religious freedom: “aye” 75, “abstain” 23, “no” 10, “mission” 8, “present” 4; marriage and family: “aye” 95, “abstain” 33, “no” 33, “present” 10; prostitution and trafficking: “mission” 4; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 645 vote(s): with their party's majority 644, against it 1.
 
 The latest 20:
 
@@ -50,7 +53,7 @@ The latest 20:
 | 9 Sep 2020 | mission | Misto (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 6 Aug 2020 | aye | Misto (at the vote) | [Votazione finale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parità di ge…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
 
-135 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+918 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

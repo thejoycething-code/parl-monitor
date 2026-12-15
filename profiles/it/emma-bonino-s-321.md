@@ -15,19 +15,22 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PD: 6 May 2008 to 14 March 2013 (the Senate's group spells)
 - Misto: 27 March 2018 to 10 January 2019 (the Senate's group spells)
 - Misto: 11 January 2019 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: Misto (first 5 December 2018, last 13 September 2022).
+- Recorded at votes in the store: PD (first 24 March 2009, last 22 November 2012); Misto (first 5 December 2018, last 13 September 2022).
 
-## Votes on our ground (146)
+## Votes on our ground (468)
 
-Recorded positions (146): “aye” 94, “abstain” 31, “no” 11, “present” 10.
-By area (every vote): sex-based rights: “aye” 82, “abstain” 26, “no” 11, “present” 8; religious freedom: “aye” 80, “abstain” 30, “present” 10, “no” 7; marriage and family: “aye” 79, “abstain” 25, “present” 8, “no” 7; organ donation: “aye” 11.
+Recorded positions (468): “aye” 207, “present” 99, “mission” 74, “abstain” 48, “no” 32, “secret” 8.
+By area (every vote): abortion: “aye” 107, “present” 69, “no” 14, “secret” 7; assisted dying: “aye” 107, “present” 69, “no” 14, “secret” 7; sex-based rights: “aye” 84, “mission” 65, “abstain” 26, “present” 25, “no” 18, “secret” 1; parental rights and education: “aye” 4, “abstain” 2; free speech and civil liberties: “abstain” 15, “present” 3; religious freedom: “aye” 80, “abstain” 30, “present” 10, “no” 7; marriage and family: “aye” 83, “abstain” 27, “mission” 9, “present” 8, “no” 7; surrogacy and embryology: “mission” 9; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 117, against it 17.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2021 | secret | Misto (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 14 Jul 2021 | no | Misto (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 13 Jul 2021 | no | Misto (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 9 Sep 2020 | abstain | Misto (at the vote) | [Votazione finale; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
@@ -47,9 +50,8 @@ The latest 20:
 | 17 Jul 2019 | aye | Misto (at the vote) | [Em. 15.7, Caliendo e altri; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché disp…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
 | 17 Jul 2019 | aye | Misto (at the vote) | [Em. 15.5, Fedeli e altri; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché dispos…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
 | 17 Jul 2019 | aye | Misto (at the vote) | [Em. 15.6, Fedeli e altri; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché dispos…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
-| 17 Jul 2019 | aye | Misto (at the vote) | [Em. 15.4, Fedeli e altri; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché dispos…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
 
-126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+448 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

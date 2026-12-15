@@ -15,13 +15,16 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PdL: 29 April 2008 to 19 December 2012 (the Senate's group spells)
+- CDN: 20 December 2012 to 14 March 2013 (the Senate's group spells)
 - FdI: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FdI (first 24 November 2022, last 26 November 2026).
+- Recorded at votes in the store: PdL (first 24 March 2009, last 22 November 2012); FdI (first 24 November 2022, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (568)
 
-Recorded positions (77): “mission” 77.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “mission” 35; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2.
+Recorded positions (568): “no” 355, “mission” 134, “aye” 61, “present” 14, “abstain” 2, “secret” 2.
+By area (every vote): abortion: “no” 199, “aye” 19, “present” 12, “abstain” 2, “secret” 2; assisted dying: “no” 219, “aye” 21, “present” 12, “abstain” 2, “secret” 2, “mission” 1; sex-based rights: “mission” 82, “no” 60, “aye” 18, “present” 2; parental rights and education: “mission” 15, “no” 4, “aye” 2; free speech and civil liberties: “no” 16, “aye” 11, “mission” 9; marriage and family: “aye” 10, “no” 5; surrogacy and embryology: “mission” 24, “aye” 8, “no” 1; prostitution and trafficking: “no” 55, “mission” 2, “aye” 1; organ donation: “mission” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 416 vote(s): with their party's majority 412, against it 4.
 
 The latest 20:
 
@@ -48,7 +51,7 @@ The latest 20:
 | 12 Feb 2025 | mission | FdI (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | FdI (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+548 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

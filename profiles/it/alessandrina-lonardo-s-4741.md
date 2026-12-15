@@ -17,9 +17,11 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 ## Party history
 
 - FI-BP-PPE: 27 March 2018 to 8 November 2018 (the Senate's group spells)
+- FI-BP: 27 March 2018 to 8 November 2018 (the Senate's group spells)
 - FI-BP-PPE: 9 November 2018 to 28 July 2020 (the Senate's group spells)
+- FI-BP: 9 November 2018 to 28 July 2020 (the Senate's group spells)
 - Misto: 29 July 2020 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 21 July 2020); Misto (first 29 July 2020, last 20 July 2022).
+- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 21 July 2020); FI-BP (first 29 April 2019, last 21 July 2020); Misto (first 29 July 2020, last 20 July 2022).
 
 ## Votes on our ground (41)
 
@@ -51,7 +53,7 @@ The latest 20:
 | 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 21 Jul 2020 | aye | FI-BP-PPE (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 275 (testo 2), Sbrollini e altri | parental rights and education, tier 2 |
+| 21 Jul 2020 | aye | FI-BP (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 275 (testo 2), Sbrollini e altri | parental rights and education, tier 2 |
 
 21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

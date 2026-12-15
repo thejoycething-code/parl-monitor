@@ -24,21 +24,21 @@ Group spells, as the source dates them: POPOLO DELLA LIBERTA' (5 May 2008 to 30 
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021); FI-PPE (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “absent” 170, “mission” 122, “no” 116, “aye” 34, “abstain” 1.
-By area (every vote): abortion: “mission” 9, “absent” 4, “aye” 3; assisted dying: “mission” 10, “absent” 5, “no” 5; gender medicine and children: “absent” 1; sex-based rights: “absent” 62, “no” 45, “aye” 13, “mission” 13; parental rights and education: “mission” 58, “no” 22, “absent” 19, “abstain” 1; free speech and civil liberties: “absent” 16, “no” 11, “mission” 7, “aye” 1; religious freedom: “absent” 13, “mission” 7, “aye” 6, “no” 1; marriage and family: “no” 43, “mission” 17, “absent” 15, “aye” 11, “abstain” 1; surrogacy and embryology: “absent” 44, “no” 1; prostitution and trafficking: “absent” 7, “no” 7, “mission” 6, “aye” 2, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 150 vote(s): with their party's majority 145, against it 5.
+Recorded positions (1920): “absent” 703, “aye” 455, “no” 409, “mission” 259, “secret” 63, “abstain” 31.
+By area (every vote): abortion: “mission” 9, “aye” 6, “absent” 4, “no” 4; assisted dying: “absent” 211, “mission” 133, “secret” 55, “no” 19, “aye” 16; gender medicine and children: “absent” 1; sex-based rights: “aye” 260, “no” 257, “absent” 210, “mission” 17, “secret” 6, “abstain” 5; parental rights and education: “mission” 58, “absent” 39, “no” 24, “abstain” 1, “aye” 1; free speech and civil liberties: “no” 27, “absent” 18, “aye” 8, “mission” 7, “abstain” 6; religious freedom: “absent” 64, “aye” 40, “mission” 17, “abstain” 9, “no” 6; marriage and family: “absent” 84, “aye” 72, “no” 52, “mission” 17, “abstain” 10; surrogacy and embryology: “absent” 61, “aye” 4, “no” 4; prostitution and trafficking: “no” 35, “aye” 30, “absent” 21, “mission” 6, “abstain” 2, “secret” 2; organ donation: “aye” 20, “absent” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 793 vote(s): with their party's majority 775, against it 18.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 17, against us 9 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/114, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/88, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -58,7 +58,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FI-PPE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | no | FI-PPE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

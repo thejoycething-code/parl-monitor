@@ -27,21 +27,21 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (19 March 2013 to 22
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 2 December 2026); IVICRE (first 17 December 2024, last 16 April 2026); IV-CR (first 13 October 2026, last 1 December 2026).
+- Recorded at votes in the store: PD (first 27 February 2019, last 14 May 2019); IV (first 21 July 2020, last 20 May 2021); AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 2 December 2026); IVICRE (first 17 December 2024, last 16 April 2026); IV-CR (first 13 October 2026, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1587)
 
-Recorded positions (443): “aye” 222, “absent” 132, “abstain” 43, “no” 42, “mission” 3, “secret” 1.
-By area (every vote): abortion: “aye” 11, “absent” 2, “no” 2, “abstain” 1; assisted dying: “aye” 14, “no” 3, “absent” 2, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “aye” 65, “absent” 56, “abstain” 7, “no” 5; parental rights and education: “absent” 53, “aye” 34, “abstain” 6, “no” 5, “mission” 1, “secret” 1; free speech and civil liberties: “aye” 17, “absent” 9, “no” 6, “abstain” 2, “mission” 1; religious freedom: “aye” 18, “absent” 9; marriage and family: “aye” 52, “abstain” 19, “absent” 10, “no” 6; surrogacy and embryology: “no” 17, “aye” 15, “abstain” 10, “absent” 3; prostitution and trafficking: “aye” 16, “absent” 3, “abstain” 2, “no” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 251 vote(s): with their party's majority 244, against it 7.
+Recorded positions (1587): “no” 780, “aye” 551, “absent” 166, “abstain” 76, “secret” 9, “mission” 5.
+By area (every vote): abortion: “aye” 11, “absent” 2, “no” 2, “abstain” 1; assisted dying: “no” 147, “aye” 57, “absent” 5, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “no” 394, “aye” 217, “absent” 70, “abstain” 32, “secret” 7; parental rights and education: “absent” 55, “aye” 51, “abstain” 6, “no” 6, “mission” 1, “secret” 1; free speech and civil liberties: “aye” 24, “no” 24, “absent” 9, “abstain” 2, “mission” 1; religious freedom: “aye” 75, “no” 35, “absent” 11, “abstain” 4, “secret” 1; marriage and family: “no” 107, “aye” 84, “absent” 23, “abstain” 19, “mission” 2; surrogacy and embryology: “no” 31, “aye” 21, “abstain” 14, “absent” 3; prostitution and trafficking: “no” 24, “aye” 22, “absent” 3, “abstain” 2; organ donation: “no” 14, “aye” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1316 vote(s): with their party's majority 1309, against it 7.
 With us or against us, on the 89 recorded vote(s) with a verdict: with us 40, against us 49 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | aye | IV-CR (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | aye | IV-CR (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | IV-CR (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/114, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | IV-CR (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/88, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | IV-CR (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | IV-CR (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | IV-CR (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | aye | IV-CR (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | IV-C-RE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1567 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

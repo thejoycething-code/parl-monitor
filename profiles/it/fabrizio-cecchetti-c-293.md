@@ -15,21 +15,21 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 ## 5CA placement
 
 - abortion (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: LEGA (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “mission” 350, “absent” 46, “no” 31, “aye” 15, “abstain” 1.
-By area (every vote): abortion: “mission” 9, “absent” 3, “aye” 2, “no” 2; assisted dying: “mission” 13, “no” 4, “absent” 3; gender medicine and children: “no” 1; sex-based rights: “mission” 129, “absent” 3, “no” 1; parental rights and education: “mission” 72, “absent” 17, “no” 9, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 17, “no” 10, “mission” 5, “aye” 3; religious freedom: “mission” 22, “aye” 5; marriage and family: “mission” 74, “no” 5, “absent” 4, “aye” 3, “abstain” 1; surrogacy and embryology: “mission” 43, “absent” 1, “aye” 1; prostitution and trafficking: “mission” 16, “absent” 5, “abstain” 1, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+Recorded positions (810): “mission” 350, “absent” 177, “aye” 147, “no” 128, “secret” 5, “abstain” 3.
+By area (every vote): abortion: “mission” 9, “absent” 3, “aye” 2, “no” 2; assisted dying: “mission” 13, “no” 4, “absent” 3; gender medicine and children: “no” 1; sex-based rights: “absent” 133, “mission” 129, “aye” 85, “no” 75, “secret” 5, “abstain” 2; parental rights and education: “mission” 72, “absent” 17, “no” 9, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 17, “no” 10, “mission” 5, “aye” 3; religious freedom: “mission” 22, “aye” 13; marriage and family: “mission” 74, “aye” 37, “no” 28, “absent” 5, “abstain” 1; surrogacy and embryology: “mission” 43, “absent” 1, “aye” 1; prostitution and trafficking: “mission” 16, “aye” 6, “absent” 5, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 275 vote(s): with their party's majority 274, against it 1.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 7, against us 5 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 13 Oct 2026 | absent | LEGA (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | LEGA (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

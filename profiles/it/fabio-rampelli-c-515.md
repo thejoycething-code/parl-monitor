@@ -14,20 +14,20 @@ Group spells, as the source dates them: ALLEANZA NAZIONALE (21 December 2005 to 
 
 ## 5CA placement
 
-- marriage and family (Camera): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
+- marriage and family (Camera): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; neutral (spoke, no stance)).
 - parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Camera): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
+- sex-based rights (Camera): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/it-5ca-*.csv): 2 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FDI (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “mission” 265, “present” 114, “absent” 57, “no” 6, “aye” 1.
-By area (every vote): abortion: “mission” 13, “absent” 3; assisted dying: “mission” 12, “absent” 4, “present” 4; gender medicine and children: “mission” 1; sex-based rights: “mission” 81, “present” 48, “absent” 3, “no” 1; parental rights and education: “present” 53, “mission” 25, “absent” 20, “no” 2; free speech and civil liberties: “absent” 21, “mission” 13, “present” 1; religious freedom: “mission” 21, “present” 6; marriage and family: “mission” 67, “present” 10, “absent” 6, “no” 3, “aye” 1; surrogacy and embryology: “mission” 42, “absent” 2, “present” 1; prostitution and trafficking: “mission” 14, “absent” 5, “no” 2, “present” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Recorded positions (1920): “mission” 799, “absent” 313, “present” 258, “aye” 203, “no” 169, “secret” 149, “abstain” 29.
+By area (every vote): abortion: “mission” 13, “no” 4, “absent” 3, “aye” 3; assisted dying: “mission” 146, “secret” 146, “absent” 61, “no” 49, “aye” 26, “present” 4, “abstain” 2; gender medicine and children: “mission” 1; sex-based rights: “mission” 349, “present” 192, “absent” 136, “no” 40, “aye” 38; parental rights and education: “present” 53, “mission” 27, “absent” 23, “no” 19, “aye” 1; free speech and civil liberties: “absent” 24, “abstain” 14, “mission” 13, “aye” 12, “no” 2, “present” 1; religious freedom: “aye” 48, “mission” 35, “no” 17, “absent” 16, “abstain” 13, “present” 6, “secret” 1; marriage and family: “mission” 137, “aye” 42, “absent” 35, “no” 11, “present” 10; surrogacy and embryology: “mission” 59, “aye” 4, “no” 3, “absent” 2, “present” 1; prostitution and trafficking: “aye” 26, “no” 26, “absent” 20, “mission” 20, “present” 2, “secret” 2; organ donation: “mission” 23, “aye” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 156 vote(s): with their party's majority 156, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

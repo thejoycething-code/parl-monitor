@@ -16,11 +16,11 @@ Group spells, as the source dates them: L'ULIVO (3 May 2006 to 16 May 2007); SIN
 ## 5CA placement
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-17; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
@@ -30,11 +30,11 @@ Group spells, as the source dates them: L'ULIVO (3 May 2006 to 16 May 2007); SIN
 
 - Recorded at votes in the store: PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1220)
 
-Recorded positions (443): “aye” 276, “absent” 133, “no” 19, “abstain” 15.
-By area (every vote): abortion: “aye” 12, “absent” 4; assisted dying: “aye” 16, “absent” 3, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 72, “absent” 59, “abstain” 1, “no” 1; parental rights and education: “aye” 59, “absent” 36, “no” 4, “abstain” 1; free speech and civil liberties: “aye” 25, “absent” 6, “no” 4; religious freedom: “aye” 14, “absent” 13; marriage and family: “aye” 55, “abstain” 13, “absent” 12, “no” 7; surrogacy and embryology: “aye” 32, “absent” 10, “no” 3; prostitution and trafficking: “aye” 18, “absent” 3, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 295 vote(s): with their party's majority 295, against it 0.
+Recorded positions (1220): “aye” 494, “absent” 431, “no” 176, “mission” 69, “abstain” 49, “secret” 1.
+By area (every vote): abortion: “aye” 12, “absent” 4; assisted dying: “absent” 174, “aye” 21, “no” 14, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 181, “absent” 131, “no” 65, “mission” 31, “abstain” 16; parental rights and education: “aye” 59, “absent” 55, “no” 4, “abstain” 2; free speech and civil liberties: “aye” 34, “mission” 11, “absent” 6, “no” 5, “abstain” 4; religious freedom: “aye” 44, “absent” 42, “no” 23, “mission” 6, “abstain” 2, “secret” 1; marriage and family: “aye” 97, “no” 30, “abstain” 22, “absent” 16, “mission” 12; surrogacy and embryology: “aye” 39, “no” 19, “absent” 10, “abstain” 1; prostitution and trafficking: “aye” 25, “mission” 9, “absent” 6, “abstain” 3, “no” 3; organ donation: “no” 14, “aye” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 526 vote(s): with their party's majority 526, against it 0.
 With us or against us, on the 110 recorded vote(s) with a verdict: with us 23, against us 87 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 13 Oct 2026 | aye | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

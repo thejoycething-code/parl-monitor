@@ -19,7 +19,7 @@ Group spells, as the source dates them: CENTRO CRISTIANO DEMOCRATICO (21 April 1
 - free speech and civil liberties (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-17; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-25; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 20 months ago; strong (recorded vote, signed reading)).
+- prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
@@ -29,11 +29,11 @@ Group spells, as the source dates them: CENTRO CRISTIANO DEMOCRATICO (21 April 1
 
 - Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (524)
 
-Recorded positions (443): “no” 310, “aye” 112, “absent” 18, “secret” 2, “abstain” 1.
-By area (every vote): abortion: “no” 9, “aye” 6, “absent” 1; assisted dying: “no” 18, “absent” 1, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “no” 76, “aye” 50, “absent” 7; parental rights and education: “no” 86, “absent” 7, “aye” 4, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 28, “aye” 6, “absent” 1; religious freedom: “aye” 24, “no” 2, “absent” 1; marriage and family: “no” 71, “aye” 14, “absent” 1, “abstain” 1; surrogacy and embryology: “no” 39, “aye” 5, “absent” 1; prostitution and trafficking: “no” 14, “aye” 6, “absent” 2, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 422 vote(s): with their party's majority 422, against it 0.
+Recorded positions (524): “no” 319, “aye” 142, “absent” 50, “abstain” 10, “secret” 3.
+By area (every vote): abortion: “no” 12, “aye” 10, “absent” 1; assisted dying: “no” 20, “absent” 14, “aye” 2; gender medicine and children: “no” 1; sex-based rights: “no” 76, “aye” 51, “absent” 7, “abstain” 3; parental rights and education: “no” 86, “absent” 10, “aye” 4, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 28, “aye” 9, “abstain” 3, “absent” 1; religious freedom: “aye” 24, “no” 2, “absent” 1; marriage and family: “no” 71, “aye” 14, “absent” 1, “abstain” 1; surrogacy and embryology: “no” 39, “aye” 5, “absent” 1; prostitution and trafficking: “aye” 27, “absent” 18, “no” 18, “abstain” 4, “secret” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 423 vote(s): with their party's majority 423, against it 0.
 With us or against us, on the 155 recorded vote(s) with a verdict: with us 130, against us 25 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | no | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | no | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

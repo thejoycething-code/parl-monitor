@@ -15,7 +15,7 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 ## 5CA placement
 
 - abortion (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-25; weak (automatic verdict, not signed off)).
 - religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
@@ -25,21 +25,21 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: LEGA (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “no” 213, “absent” 152, “aye” 74, “abstain” 2, “secret” 2.
-By area (every vote): abortion: “no” 8, “aye” 6, “absent” 2; assisted dying: “no” 16, “absent” 3, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “absent” 72, “no” 36, “aye” 25; parental rights and education: “no” 80, “absent” 12, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 17, “absent” 13, “aye” 5; religious freedom: “aye” 19, “absent” 6, “no” 2; marriage and family: “absent” 49, “no” 30, “aye” 7, “abstain” 1; surrogacy and embryology: “no” 37, “aye” 5, “absent” 2, “abstain” 1; prostitution and trafficking: “no” 12, “aye” 6, “absent” 4, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 287 vote(s): with their party's majority 287, against it 0.
+Recorded positions (810): “no” 325, “aye” 311, “absent” 162, “secret” 7, “abstain” 5.
+By area (every vote): abortion: “no” 8, “aye” 6, “absent” 2; assisted dying: “no” 16, “absent” 3, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 215, “no” 124, “absent” 82, “secret” 5, “abstain” 3; parental rights and education: “no” 80, “absent” 12, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 17, “absent” 13, “aye” 5; religious freedom: “aye” 27, “absent” 6, “no” 2; marriage and family: “no” 54, “absent” 49, “aye” 41, “abstain” 1; surrogacy and embryology: “no” 37, “aye” 5, “absent” 2, “abstain” 1; prostitution and trafficking: “no” 12, “aye” 11, “absent” 4, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 636 vote(s): with their party's majority 636, against it 0.
 With us or against us, on the 134 recorded vote(s) with a verdict: with us 119, against us 15 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | no | LEGA (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | no | LEGA (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | LEGA (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/114, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | LEGA (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/88, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | LEGA (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | LEGA (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | LEGA (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Oct 2026 | no | LEGA (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | absent | LEGA (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

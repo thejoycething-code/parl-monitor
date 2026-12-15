@@ -11,21 +11,18 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PD: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 26 November 2026); PD (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (237)
+## Votes on our ground (238)
 
-Recorded positions (237): “aye” 175, “abstain” 32, “no” 20, “present” 10.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 124, “abstain” 27, “no” 13, “present” 7; parental rights and education: “aye” 14, “no” 4, “abstain” 1, “present” 1; religious freedom: “aye” 89, “abstain” 25, “no” 8, “present” 4; marriage and family: “aye” 81, “abstain” 25, “no” 8, “present” 4; surrogacy and embryology: “aye” 18, “abstain” 3, “no” 2, “present” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 10, “present” 1.
+Recorded positions (238): “aye” 175, “abstain” 32, “no” 20, “present” 10, “secret” 1.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 124, “abstain” 27, “no” 13, “present” 7, “secret” 1; parental rights and education: “aye” 14, “no” 4, “abstain” 1, “present” 1; religious freedom: “aye” 89, “abstain” 25, “no” 8, “present” 4; marriage and family: “aye” 81, “abstain” 25, “no” 8, “present” 4; surrogacy and embryology: “aye” 18, “abstain” 3, “no” 2, “present” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 10, “present” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 193 vote(s): with their party's majority 193, against it 0.
 With us or against us, on the 32 recorded vote(s) with a verdict: with us 1, against us 31 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +51,7 @@ The latest 20:
 | 12 Feb 2025 | abstain | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | aye | PD-IDP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

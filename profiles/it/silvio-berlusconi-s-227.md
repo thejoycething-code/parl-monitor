@@ -15,6 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PdL: 19 March 2013 to 27 November 2013 (the Senate's group spells)
 - FI-BP-PPE: 18 October 2022 to 12 June 2023 (the Senate's group spells)
 - Recorded at votes in the store: FI-BP-PPE (first 1 February 2023, last 1 February 2023).
 

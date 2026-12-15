@@ -15,20 +15,23 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- M5S: 19 March 2013 to 22 March 2018 (the Senate's group spells)
 - M5S: 27 March 2018 to 21 June 2022 (the Senate's group spells)
 - Misto: 22 June 2022 to 28 June 2022 (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 20 November 2018, last 21 June 2022); Misto (first 22 June 2022, last 22 June 2022).
+- Ipf-CD: 29 June 2022 to 12 October 2022 (the Senate's group spells)
+- Recorded at votes in the store: M5S (first 19 June 2013, last 21 June 2022); Misto (first 22 June 2022, last 22 June 2022).
 
-## Votes on our ground (153)
+## Votes on our ground (922)
 
-Recorded positions (153): “no” 101, “aye” 35, “mission” 16, “present” 1.
-By area (every vote): sex-based rights: “no” 98, “aye” 22, “mission” 8, “present” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “no” 97, “aye” 21, “mission” 8, “present” 1; marriage and family: “no” 97, “aye” 21, “present” 1; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 136, against it 0.
+Recorded positions (922): “no” 725, “aye” 104, “present” 52, “mission” 30, “abstain” 6, “secret” 5.
+By area (every vote): assisted dying: “no” 591, “present” 23, “aye” 8, “secret” 4, “abstain” 1; sex-based rights: “no” 119, “aye” 62, “mission” 8, “abstain” 4, “present” 1, “secret” 1; parental rights and education: “aye” 7, “no” 5, “present” 1; free speech and civil liberties: “mission” 10; religious freedom: “no” 97, “aye” 21, “mission” 12, “present” 1; marriage and family: “no” 107, “aye” 30, “present” 28, “abstain” 1; organ donation: “aye” 18.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 829 vote(s): with their party's majority 829, against it 0.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2021 | secret | M5S (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 14 Jul 2021 | mission | M5S (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 13 Jul 2021 | mission | M5S (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 9 Sep 2020 | mission | M5S (at the vote) | [Votazione finale; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
@@ -48,9 +51,8 @@ The latest 20:
 | 21 Jul 2020 | no | M5S (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 232, Bernini e altri | parental rights and education, tier 2 |
 | 13 May 2020 | mission | M5S (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 2 e 3 dispositivo | sex-based rights, tier 2 |
 | 13 May 2020 | mission | M5S (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 1, 3 e 4 dispositivo | sex-based rights, tier 2 |
-| 13 May 2020 | mission | M5S (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Premesse | sex-based rights, tier 2 |
 
-133 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+902 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -15,13 +15,16 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- Misto: 4 September 2013 to 26 November 2013 (the Senate's group spells)
+- Aut (SVP, UV, PATT, UPT)-PSI-MAIE: 27 November 2013 to 22 March 2018 (the Senate's group spells)
 - Aut (SVP-PATT, Cb): 9 November 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Aut (SVP-PATT, Cb) (first 24 November 2022, last 26 November 2026).
+- Recorded at votes in the store: Aut (SVP, UV, PATT, UPT)-PSI-MAIE (first 11 February 2015, last 21 December 2017); Aut (SVP-PATT, Cb) (first 24 November 2022, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (912)
 
-Recorded positions (77): “mission” 77.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “mission” 35; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2.
+Recorded positions (912): “mission” 908, “aye” 3, “no” 1.
+By area (every vote): assisted dying: “mission” 697; sex-based rights: “mission” 78, “aye” 3, “no” 1; parental rights and education: “mission” 23; free speech and civil liberties: “mission” 10; religious freedom: “mission” 4; marriage and family: “mission” 59; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 6; organ donation: “mission” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 The latest 20:
 
@@ -48,7 +51,7 @@ The latest 20:
 | 12 Feb 2025 | mission | Aut (SVP-PATT, Cb) (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | Aut (SVP-PATT, Cb) (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+892 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

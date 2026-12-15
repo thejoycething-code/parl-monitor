@@ -2,7 +2,7 @@
 
 Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
-- **Party:** FI-PPE; latest seen in the member list
+- **Party:** MISTO; latest seen in the member list
 - **Source id:** `C:461`
 
 ## Length of service
@@ -14,19 +14,19 @@ Group spells, as the source dates them: POPOLO DELLA LIBERTA' (5 May 2008 to 14 
 
 ## 5CA placement
 
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 10 November 2022, last 18 April 2024); MISTO (first 7 May 2024, last 6 May 2025); M-ALT (first 17 December 2024, last 17 July 2025); FI-PPE (first 22 July 2025, last 2 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 14 May 2019); LEGA (first 21 July 2020, last 18 April 2024); MISTO (first 7 May 2024, last 6 May 2025); M-ALT (first 17 December 2024, last 17 July 2025); FI-PPE (first 22 July 2025, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “mission” 369, “absent” 52, “no” 13, “aye” 9.
-By area (every vote): abortion: “mission” 12, “absent” 3, “no” 1; assisted dying: “mission” 16, “absent” 4; gender medicine and children: “mission” 1; sex-based rights: “mission” 119, “aye” 8, “absent” 4, “no” 2; parental rights and education: “mission” 77, “absent” 16, “no” 7; free speech and civil liberties: “absent” 20, “mission” 13, “no” 2; religious freedom: “mission” 27; marriage and family: “mission” 80, “absent” 5, “no” 2; surrogacy and embryology: “mission” 44, “no” 1; prostitution and trafficking: “mission” 14, “absent” 5, “no” 3, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
+Recorded positions (1920): “absent” 539, “no” 435, “aye” 395, “mission” 369, “secret” 166, “abstain” 16.
+By area (every vote): abortion: “mission” 12, “absent” 10, “no” 1; assisted dying: “secret” 160, “absent” 135, “aye” 68, “no” 55, “mission” 16; gender medicine and children: “mission” 1; sex-based rights: “absent” 245, “no” 227, “aye” 158, “mission” 119, “abstain” 3, “secret” 3; parental rights and education: “mission” 77, “absent” 21, “aye” 17, “no” 8; free speech and civil liberties: “absent” 31, “mission” 13, “no” 11, “aye” 8, “abstain” 3; religious freedom: “aye” 71, “mission” 27, “no” 15, “absent” 13, “abstain” 9, “secret” 1; marriage and family: “mission” 80, “absent” 64, “no” 62, “aye” 29; surrogacy and embryology: “mission” 44, “aye” 11, “absent” 7, “no” 6, “abstain” 1; prostitution and trafficking: “no” 43, “aye” 19, “absent” 18, “mission” 14, “secret” 2; organ donation: “aye” 14, “no” 12.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 387 vote(s): with their party's majority 384, against it 3.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1.
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 13 Oct 2026 | no | FI-PPE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FI-PPE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

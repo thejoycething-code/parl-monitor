@@ -19,8 +19,9 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- Aut (SVP-PATT, UV): 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Aut (SVP-PATT, Cb): 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Aut (SVP-PATT, Cb) (first 27 November 2018, last 26 November 2026).
+- Recorded at votes in the store: Aut (SVP-PATT, Cb) (first 27 November 2018, last 26 November 2026); Aut (SVP-PATT, UV) (first 17 July 2019, last 27 October 2021).
 
 ## Votes on our ground (220)
 

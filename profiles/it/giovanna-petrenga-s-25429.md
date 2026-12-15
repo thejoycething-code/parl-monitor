@@ -11,13 +11,11 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- FdI: 2 July 2019 to 12 October 2022 (the Senate's group spells)
 - Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 18 October 2022 to 7 November 2022 (the Senate's group spells)
 - Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 8 November 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: FdI (first 9 July 2019, last 13 September 2022); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 1 February 2023, last 19 November 2026); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN (first 11 December 2024, last 25 November 2026).

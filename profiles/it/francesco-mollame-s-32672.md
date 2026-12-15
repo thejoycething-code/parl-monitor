@@ -19,8 +19,9 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 - M5S: 27 March 2018 to 8 March 2021 (the Senate's group spells)
 - Misto: 9 March 2021 to 13 April 2021 (the Senate's group spells)
 - LSP-PSd'Az: 14 April 2021 to 5 May 2022 (the Senate's group spells)
+- L-SP-PSd'Az: 14 April 2021 to 5 May 2022 (the Senate's group spells)
 - Misto: 6 May 2022 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 20 November 2018, last 3 March 2021); Misto (first 9 March 2021, last 13 September 2022); LSP-PSd'Az (first 20 April 2021, last 27 April 2022).
+- Recorded at votes in the store: M5S (first 20 November 2018, last 3 March 2021); Misto (first 9 March 2021, last 13 September 2022); LSP-PSd'Az (first 20 April 2021, last 27 April 2022); L-SP-PSd'Az (first 13 July 2021, last 27 October 2021).
 
 ## Votes on our ground (162)
 
@@ -33,9 +34,9 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Oct 2021 | present | LSP-PSd'Az (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 14 Jul 2021 | aye | LSP-PSd'Az (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 13 Jul 2021 | aye | LSP-PSd'Az (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 27 Oct 2021 | present | L-SP-PSd'Az (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 14 Jul 2021 | aye | L-SP-PSd'Az (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 13 Jul 2021 | aye | L-SP-PSd'Az (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 25 Nov 2020 | aye | M5S (at the vote) | [Articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
 | 25 Nov 2020 | aye | M5S (at the vote) | [Articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
 | 25 Nov 2020 | aye | M5S (at the vote) | [Articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |

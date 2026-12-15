@@ -16,15 +16,23 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- M5S: 19 March 2013 to 16 June 2013 (the Senate's group spells)
+- M5S: 17 June 2013 to 23 July 2015 (the Senate's group spells)
+- M5S: 24 July 2015 to 2 November 2015 (the Senate's group spells)
+- M5S: 2 November 2015 to 2 February 2016 (the Senate's group spells)
+- M5S: 2 February 2016 to 12 September 2016 (the Senate's group spells)
+- M5S: 13 September 2016 to 4 October 2017 (the Senate's group spells)
+- M5S: 5 October 2017 to 20 December 2017 (the Senate's group spells)
+- M5S: 21 December 2017 to 22 March 2018 (the Senate's group spells)
 - M5S: 27 March 2018 to 3 July 2018 (the Senate's group spells)
 - M5S: 3 July 2018 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 20 November 2018, last 13 September 2022).
+- Recorded at votes in the store: M5S (first 19 June 2013, last 13 September 2022).
 
-## Votes on our ground (162)
+## Votes on our ground (1040)
 
-Recorded positions (162): “mission” 148, “aye” 9, “no” 3, “present” 2.
-By area (every vote): sex-based rights: “mission” 137, “present” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “mission” 119, “aye” 7, “present” 1; marriage and family: “mission” 119; organ donation: “mission” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
+Recorded positions (1040): “no” 710, “mission” 204, “aye” 73, “present” 33, “abstain” 16, “secret” 4.
+By area (every vote): assisted dying: “no” 664, “present” 18, “aye” 9, “secret” 4, “abstain” 1; sex-based rights: “mission” 160, “aye” 39, “no” 13, “present” 9, “abstain” 7; parental rights and education: “mission” 8, “no” 3, “aye” 2; free speech and civil liberties: “no” 7, “aye” 3; religious freedom: “mission” 123, “aye” 7, “present” 1; marriage and family: “mission” 140, “no” 22, “aye” 9, “abstain” 7; prostitution and trafficking: “aye” 2, “abstain” 1, “no” 1; organ donation: “mission” 11, “present” 5, “aye” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 783 vote(s): with their party's majority 782, against it 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +60,7 @@ The latest 20:
 | 9 Sep 2020 | aye | M5S (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 6 Aug 2020 | mission | M5S (at the vote) | [Votazione finale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parità di ge…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
 
-142 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1020 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

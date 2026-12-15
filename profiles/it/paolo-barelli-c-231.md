@@ -15,13 +15,13 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021); FI-PPE (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “mission” 309, “absent” 63, “no” 54, “aye” 15, “abstain” 2.
-By area (every vote): abortion: “no” 6, “absent” 5, “aye” 3, “mission” 2; assisted dying: “mission” 11, “no” 6, “absent” 3; gender medicine and children: “absent” 1; sex-based rights: “mission” 117, “absent” 12, “no” 4; parental rights and education: “mission” 64, “absent” 18, “no” 17, “abstain” 1; free speech and civil liberties: “absent” 14, “no” 10, “mission” 7, “aye” 3, “abstain” 1; religious freedom: “mission” 21, “aye” 4, “no” 2; marriage and family: “mission” 65, “no” 12, “absent” 5, “aye” 4, “abstain” 1; surrogacy and embryology: “mission” 42, “no” 2, “absent” 1; prostitution and trafficking: “mission” 10, “absent” 5, “no” 4, “aye” 3, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 69 vote(s): with their party's majority 69, against it 0.
+Recorded positions (810): “absent” 426, “mission” 309, “no” 55, “aye” 16, “abstain” 2, “secret” 2.
+By area (every vote): abortion: “no” 6, “absent” 5, “aye” 3, “mission” 2; assisted dying: “mission” 11, “no” 6, “absent” 3; gender medicine and children: “absent” 1; sex-based rights: “absent” 304, “mission” 117, “no” 5, “secret” 2, “aye” 1; parental rights and education: “mission” 64, “absent” 18, “no” 17, “abstain” 1; free speech and civil liberties: “absent” 14, “no” 10, “mission” 7, “aye” 3, “abstain” 1; religious freedom: “mission” 21, “absent” 8, “aye” 4, “no” 2; marriage and family: “mission” 65, “absent” 63, “no” 12, “aye” 4, “abstain” 1; surrogacy and embryology: “mission” 42, “no” 2, “absent” 1; prostitution and trafficking: “absent” 10, “mission” 10, “no” 4, “aye” 3, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 71 vote(s): with their party's majority 71, against it 0.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 13, against us 9 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -49,7 +49,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FI-PPE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FI-PPE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

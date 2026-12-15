@@ -21,11 +21,11 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (776)
 
-Recorded positions (443): “mission” 374, “absent” 58, “no” 9, “aye” 2.
-By area (every vote): abortion: “mission” 12, “absent” 3, “no” 1; assisted dying: “mission” 14, “absent” 5, “no” 1; gender medicine and children: “mission” 1; sex-based rights: “mission” 130, “absent” 3; parental rights and education: “mission” 80, “absent” 19, “no” 1; free speech and civil liberties: “absent” 21, “mission” 14; religious freedom: “mission” 27; marriage and family: “mission” 72, “absent” 8, “no” 5, “aye” 2; surrogacy and embryology: “mission” 44, “absent” 1; prostitution and trafficking: “mission” 17, “absent” 5, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+Recorded positions (776): “mission” 480, “secret” 129, “absent” 76, “no” 63, “aye” 28.
+By area (every vote): abortion: “mission” 19, “absent” 3, “no” 1; assisted dying: “secret” 128, “mission” 59, “no” 33, “absent” 18, “aye” 6; gender medicine and children: “mission” 1; sex-based rights: “mission” 135, “no” 17, “aye” 9, “absent” 7; parental rights and education: “mission” 83, “absent” 19, “no” 1; free speech and civil liberties: “absent” 21, “mission” 20; religious freedom: “mission” 27, “aye” 6, “no” 3, “absent” 1; marriage and family: “mission” 72, “absent” 8, “no” 5, “aye” 2; surrogacy and embryology: “mission” 44, “absent” 1; prostitution and trafficking: “mission” 57, “absent” 5, “no” 3, “aye” 2, “secret” 1; organ donation: “aye” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 91, against it 0.
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+756 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

@@ -11,21 +11,19 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PdL: 19 March 2013 to 25 September 2014 (the Senate's group spells)
 - FI-BP-PPE: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 24 November 2022, last 26 November 2026).
+- Recorded at votes in the store: PdL (first 19 June 2013, last 20 March 2014); FI-BP-PPE (first 24 November 2022, last 26 November 2026).
 
-## Votes on our ground (77)
+## Votes on our ground (150)
 
-Recorded positions (77): “aye” 39, “no” 36, “present” 2.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 32, “present” 2, “no” 1; parental rights and education: “no” 13, “aye” 2; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 75, against it 0.
+Recorded positions (150): “no” 92, “aye” 49, “present” 9.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “no” 57, “aye” 42, “present” 9; parental rights and education: “no” 13, “aye” 2; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 140, against it 1.
 With us or against us, on the 37 recorded vote(s) with a verdict: with us 37, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +51,7 @@ The latest 20:
 | 12 Feb 2025 | aye | FI-BP-PPE (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.13, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+130 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

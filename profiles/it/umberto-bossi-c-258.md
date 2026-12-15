@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: LEGA (first 10 November 2022, last 11 March 2026).
 
-## Votes on our ground (392)
+## Votes on our ground (1502)
 
-Recorded positions (392): “absent” 392.
-By area (every vote): abortion: “absent” 16; assisted dying: “absent” 18; gender medicine and children: “absent” 1; sex-based rights: “absent” 131; parental rights and education: “absent” 90; free speech and civil liberties: “absent” 24; religious freedom: “absent” 13; marriage and family: “absent” 74; surrogacy and embryology: “absent” 45; prostitution and trafficking: “absent” 22.
+Recorded positions (1502): “absent” 814, “mission” 304, “aye” 219, “no” 131, “abstain” 32, “secret” 2.
+By area (every vote): abortion: “absent” 16, “mission” 7; assisted dying: “mission” 224, “aye” 91, “absent” 77, “no” 33, “abstain” 7; gender medicine and children: “absent” 1; sex-based rights: “absent” 349, “aye” 46, “no” 43, “abstain” 9, “mission” 9, “secret” 1; parental rights and education: “absent” 94, “no” 16, “mission” 3; free speech and civil liberties: “absent” 32, “abstain” 10, “mission” 6, “aye” 5, “no” 2; religious freedom: “absent” 79, “aye” 13, “mission” 10, “no” 9, “abstain” 2, “secret” 1; marriage and family: “absent” 113, “aye” 30, “no” 20, “abstain” 1; surrogacy and embryology: “absent” 45, “aye” 14, “no” 8, “abstain” 2; prostitution and trafficking: “absent” 45, “mission” 45; organ donation: “aye” 20, “absent” 5, “abstain” 1.
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 11 Dec 2025 | absent | LEGA (at the vote) | MOZ 1-524 - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 11 Dec 2025 | absent | LEGA (at the vote) | MOZ 1-519 NF - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 
-372 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1482 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

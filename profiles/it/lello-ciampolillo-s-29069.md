@@ -15,15 +15,16 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- M5S: 19 March 2013 to 22 March 2018 (the Senate's group spells)
 - M5S: 27 March 2018 to 4 February 2020 (the Senate's group spells)
 - Misto: 5 February 2020 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 27 November 2018, last 30 January 2020); Misto (first 21 April 2020, last 2 August 2022).
+- Recorded at votes in the store: M5S (first 19 June 2013, last 30 January 2020); Misto (first 21 April 2020, last 2 August 2022).
 
-## Votes on our ground (145)
+## Votes on our ground (1037)
 
-Recorded positions (145): “mission” 127, “aye” 12, “no” 5, “abstain” 1.
-By area (every vote): sex-based rights: “mission” 127, “no” 2; parental rights and education: “no” 3, “abstain” 1, “aye” 1; religious freedom: “mission” 119; marriage and family: “mission” 119; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+Recorded positions (1037): “no” 720, “aye” 134, “mission” 127, “present” 29, “abstain” 21, “secret” 6.
+By area (every vote): assisted dying: “no” 654, “present” 22, “aye” 11, “secret” 6, “abstain” 2; sex-based rights: “mission” 127, “aye” 81, “no” 29, “abstain” 8, “present” 2; parental rights and education: “no” 6, “aye” 5, “abstain” 1, “present” 1; free speech and civil liberties: “no” 7, “aye” 3; religious freedom: “mission” 119, “no” 3, “present” 1; marriage and family: “mission” 119, “aye” 23, “no” 21, “abstain” 10, “present” 3; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 848 vote(s): with their party's majority 845, against it 3.
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 17 Jul 2019 | mission | M5S (at the vote) | [Em. 15.4, Fedeli e altri; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché dispos…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
 | 17 Jul 2019 | mission | M5S (at the vote) | [Em. 15.3, Caliendo e altri; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché disp…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
 
-125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1017 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

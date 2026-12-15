@@ -51,12 +51,6 @@ The latest 20:
 
 57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (1)
-
-- **Cross-party groups:** Sezione bilaterale di amicizia ARGENTINA (Presidente).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
 ## Attendance
 
 - **Plenary votes** (derived): cast a vote in 319 of 742 recorded vote(s) (268 excused or on leave, 155 present, not voting), 2025-12-03 to 2026-11-26.

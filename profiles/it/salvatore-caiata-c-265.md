@@ -25,13 +25,13 @@ Group spells, as the source dates them: MISTO (27 March 2018 to 14 May 2019); FR
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: MISTO (first 27 February 2019, last 14 May 2019); FDI (first 21 July 2020, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “no” 175, “mission” 126, “aye” 75, “absent” 64, “secret” 2, “abstain” 1.
-By area (every vote): abortion: “aye” 7, “no” 6, “absent” 2, “mission” 1; assisted dying: “no” 15, “mission” 4, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “mission” 72, “no” 35, “aye” 25, “absent” 1; parental rights and education: “no” 48, “absent” 33, “mission” 11, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 18, “absent” 9, “aye” 5, “mission” 3; religious freedom: “aye” 18, “mission” 7, “absent” 1, “no” 1; marriage and family: “no” 49, “mission” 23, “aye” 12, “absent” 2, “abstain” 1; surrogacy and embryology: “absent” 17, “mission” 17, “no” 11; prostitution and trafficking: “no” 10, “aye” 6, “mission” 4, “absent” 2, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 250 vote(s): with their party's majority 250, against it 0.
+Recorded positions (810): “aye” 259, “absent” 207, “no” 207, “mission” 126, “abstain” 6, “secret” 5.
+By area (every vote): abortion: “aye” 7, “no” 6, “absent” 2, “mission” 1; assisted dying: “no” 15, “mission” 4, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 173, “absent” 109, “mission” 72, “no” 67, “abstain” 5, “secret” 3; parental rights and education: “no” 48, “absent” 33, “mission” 11, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 18, “absent” 9, “aye” 5, “mission” 3; religious freedom: “aye” 26, “mission” 7, “absent” 1, “no” 1; marriage and family: “no” 49, “aye” 40, “absent” 32, “mission” 23, “abstain” 1; surrogacy and embryology: “absent” 17, “mission” 17, “no” 11; prostitution and trafficking: “no” 10, “absent” 7, “aye” 6, “mission” 4, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 399 vote(s): with their party's majority 399, against it 0.
 With us or against us, on the 81 recorded vote(s) with a verdict: with us 60, against us 21 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Oct 2026 | no | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

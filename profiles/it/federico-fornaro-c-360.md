@@ -15,21 +15,21 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: LEU-ART 1-SI (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “aye” 393, “no” 20, “abstain” 17, “absent” 8, “mission” 5.
-By area (every vote): abortion: “aye” 15, “absent” 1; assisted dying: “aye” 18, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “aye” 131, “abstain” 1, “no” 1; parental rights and education: “aye” 85, “mission” 5, “no” 5, “absent” 4, “abstain” 1; free speech and civil liberties: “aye” 31, “no” 4; religious freedom: “aye” 26, “absent” 1; marriage and family: “aye” 64, “abstain” 14, “no” 7, “absent” 2; surrogacy and embryology: “aye” 41, “no” 3, “absent” 1; prostitution and trafficking: “aye” 21, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 413 vote(s): with their party's majority 413, against it 0.
+Recorded positions (810): “aye” 512, “no” 230, “abstain” 44, “absent” 12, “secret” 7, “mission” 5.
+By area (every vote): abortion: “aye” 15, “absent” 1; assisted dying: “aye” 18, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “aye” 223, “no” 169, “abstain” 26, “secret” 7, “absent” 4; parental rights and education: “aye” 85, “mission” 5, “no” 5, “absent” 4, “abstain” 1; free speech and civil liberties: “aye” 31, “no” 4; religious freedom: “aye” 34, “absent” 1; marriage and family: “aye” 78, “no” 49, “abstain” 16, “absent” 2; surrogacy and embryology: “aye” 41, “no” 3, “absent” 1; prostitution and trafficking: “aye” 26, “abstain” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 742 vote(s): with their party's majority 742, against it 0.
 With us or against us, on the 156 recorded vote(s) with a verdict: with us 39, against us 117 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/114, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/88, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | PD-IDP (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | PD-IDP (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | PD-IDP (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -49,7 +49,7 @@ The latest 20:
 | 13 Oct 2026 | aye | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

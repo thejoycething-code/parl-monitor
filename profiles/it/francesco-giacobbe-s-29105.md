@@ -15,14 +15,16 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PD: 19 March 2013 to 22 March 2018 (the Senate's group spells)
+- PD: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: PD (first 19 June 2013, last 27 October 2021); PD-IDP (first 20 November 2018, last 26 November 2026).
 
-## Votes on our ground (114)
+## Votes on our ground (1018)
 
-Recorded positions (114): “mission” 75, “aye” 36, “abstain” 2, “no” 1.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 35, “mission” 16, “abstain” 1, “no” 1; parental rights and education: “mission” 15; religious freedom: “mission” 8; surrogacy and embryology: “mission” 24; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “mission” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 37, against it 0.
+Recorded positions (1018): “no” 734, “mission” 155, “aye” 100, “present” 20, “secret” 6, “abstain” 3.
+By area (every vote): assisted dying: “no” 656, “present” 18, “aye” 12, “secret” 5, “mission” 1; sex-based rights: “aye” 77, “mission” 52, “no” 41, “abstain” 2, “present” 1, “secret” 1; parental rights and education: “mission” 23; free speech and civil liberties: “mission” 10; religious freedom: “mission” 8, “aye” 3, “present” 1; marriage and family: “no” 34, “mission” 19, “aye” 6; surrogacy and embryology: “mission” 24; prostitution and trafficking: “no” 3, “aye” 2, “abstain” 1; organ donation: “mission” 18.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 834 vote(s): with their party's majority 833, against it 1.
 
 The latest 20:
 
@@ -49,7 +51,7 @@ The latest 20:
 | 12 Feb 2025 | abstain | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | PD-IDP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+998 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

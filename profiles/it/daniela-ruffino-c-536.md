@@ -18,7 +18,7 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 - assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-13; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-28; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
@@ -26,13 +26,13 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 2 December 2026); APERRE (first 17 December 2024, last 1 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 4 November 2020); MISTO (first 14 April 2021, last 20 May 2021); AZ-PER-RE (first 10 November 2022, last 2 December 2026); APERRE (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “aye” 217, “absent” 143, “abstain” 56, “no” 27.
-By area (every vote): abortion: “aye” 8, “absent” 6, “no” 2; assisted dying: “aye” 15, “no” 3, “absent” 1, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “absent” 71, “aye” 60, “abstain” 2; parental rights and education: “absent” 51, “aye” 39, “abstain” 6, “no” 4; free speech and civil liberties: “aye” 19, “absent” 9, “no” 4, “abstain” 3; religious freedom: “aye” 27; marriage and family: “aye” 46, “abstain” 26, “absent” 10, “no” 5; surrogacy and embryology: “abstain” 21, “no” 12, “aye” 11, “absent” 1; prostitution and trafficking: “aye” 10, “absent” 9, “abstain” 3, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 242 vote(s): with their party's majority 242, against it 0.
+Recorded positions (810): “aye” 479, “absent” 202, “no” 64, “abstain” 61, “secret” 4.
+By area (every vote): abortion: “aye” 8, “absent” 6, “no” 2; assisted dying: “aye” 15, “no” 3, “absent” 1, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 281, “absent” 100, “no” 37, “abstain” 7, “secret” 4; parental rights and education: “absent” 51, “aye” 39, “abstain” 6, “no” 4; free speech and civil liberties: “aye” 19, “absent” 9, “no” 4, “abstain” 3; religious freedom: “aye” 35; marriage and family: “aye” 74, “absent” 40, “abstain” 26, “no” 5; surrogacy and embryology: “abstain” 21, “no” 12, “aye” 11, “absent” 1; prostitution and trafficking: “aye” 15, “absent” 9, “abstain” 3, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 533 vote(s): with their party's majority 530, against it 3.
 With us or against us, on the 84 recorded vote(s) with a verdict: with us 45, against us 39 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | aye | APERRE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | AZ-PER-RE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

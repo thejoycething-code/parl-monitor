@@ -19,15 +19,20 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- PdL: 6 May 2008 to 14 March 2013 (the Senate's group spells)
+- PdL: 19 March 2013 to 22 March 2018 (the Senate's group spells)
+- FI-BP: 27 March 2018 to 10 April 2018 (the Senate's group spells)
+- FI-BP: 11 April 2018 to 18 July 2021 (the Senate's group spells)
+- FdI: 19 July 2021 to 12 October 2022 (the Senate's group spells)
 - FdI: 18 October 2022 to 8 November 2022 (the Senate's group spells)
 - FdI: 9 November 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 14 July 2021); FdI (first 22 July 2021, last 26 November 2026).
+- Recorded at votes in the store: PdL (first 24 March 2009, last 21 December 2017); FI-BP-PPE (first 20 November 2018, last 8 July 2021); FI-BP (first 29 April 2019, last 14 July 2021); FdI (first 22 July 2021, last 26 November 2026).
 
-## Votes on our ground (217)
+## Votes on our ground (1561)
 
-Recorded positions (217): “aye” 121, “abstain” 43, “no” 42, “present” 11.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 92, “abstain” 43, “present” 10, “no” 6; parental rights and education: “no” 14, “aye” 6; religious freedom: “aye” 53, “abstain” 40, “present” 11, “no” 2; marriage and family: “aye” 46, “abstain” 40, “present” 10, “no” 2; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 2; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 163 vote(s): with their party's majority 161, against it 2.
+Recorded positions (1561): “aye” 903, “no” 323, “abstain” 167, “present” 109, “mission” 47, “secret” 12.
+By area (every vote): abortion: “abstain” 89, “no” 81, “aye” 54, “secret” 9, “present” 1; assisted dying: “aye” 626, “no” 103, “abstain” 92, “present” 73, “secret” 11; sex-based rights: “aye” 176, “no” 96, “abstain” 55, “mission” 36, “present” 28, “secret” 1; parental rights and education: “no” 19, “aye” 7, “mission” 6, “abstain” 2; free speech and civil liberties: “no” 27, “aye” 17, “abstain” 1, “present” 1; religious freedom: “aye” 57, “abstain” 40, “present” 11, “no” 2; marriage and family: “aye” 87, “abstain” 57, “present” 15, “mission” 6, “no” 6; surrogacy and embryology: “no” 22, “aye” 11; prostitution and trafficking: “no” 52, “aye” 6, “mission” 4; organ donation: “aye” 17, “mission” 1, “present” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1226 vote(s): with their party's majority 1149, against it 77.
 With us or against us, on the 38 recorded vote(s) with a verdict: with us 38, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +60,7 @@ The latest 20:
 | 12 Feb 2025 | aye | FdI (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | no | FdI (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.13, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 
-197 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1541 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

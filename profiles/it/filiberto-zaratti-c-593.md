@@ -29,19 +29,19 @@ Group spells, as the source dates them: SINISTRA ECOLOGIA LIBERTA' (17 April 201
 
 - Recorded at votes in the store: AVS (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1220)
 
-Recorded positions (443): “aye” 308, “mission” 51, “absent” 47, “no” 21, “abstain” 16.
-By area (every vote): abortion: “aye” 9, “mission” 4, “absent” 3; assisted dying: “mission” 12, “aye” 8; gender medicine and children: “aye” 1; sex-based rights: “aye” 122, “absent” 7, “no” 2, “abstain” 1, “mission” 1; parental rights and education: “aye” 74, “mission” 10, “absent” 8, “no” 6, “abstain” 2; free speech and civil liberties: “aye” 20, “mission” 7, “absent” 6, “no” 2; religious freedom: “absent” 15, “aye” 12; marriage and family: “aye” 57, “abstain” 11, “mission” 7, “no” 7, “absent” 5; surrogacy and embryology: “aye” 23, “mission” 11, “no” 5, “absent” 3, “abstain” 3; prostitution and trafficking: “aye” 16, “absent” 4, “mission” 2, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 328 vote(s): with their party's majority 327, against it 1.
+Recorded positions (1220): “aye” 628, “no” 250, “absent” 220, “abstain” 69, “mission” 51, “secret” 2.
+By area (every vote): abortion: “aye” 9, “mission” 4, “absent” 3; assisted dying: “no” 87, “aye” 70, “absent” 39, “mission” 12, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “aye” 268, “no” 83, “absent” 43, “abstain” 28, “mission” 1, “secret” 1; parental rights and education: “aye” 91, “mission” 10, “absent” 8, “no” 8, “abstain” 3; free speech and civil liberties: “aye” 23, “absent” 20, “abstain” 8, “mission” 7, “no” 2; religious freedom: “aye” 57, “no” 32, “absent” 25, “abstain” 3, “secret” 1; marriage and family: “aye” 80, “absent” 55, “abstain” 20, “no” 15, “mission” 7; surrogacy and embryology: “aye” 30, “no” 21, “mission” 11, “abstain” 4, “absent” 3; prostitution and trafficking: “aye” 32, “absent” 6, “abstain” 3, “no” 3, “mission” 2; organ donation: “absent” 22, “aye” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 568 vote(s): with their party's majority 567, against it 1.
 With us or against us, on the 117 recorded vote(s) with a verdict: with us 22, against us 95 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | aye | AVS (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | aye | AVS (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | AVS (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/114, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | AVS (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/88, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | AVS (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | AVS (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | AVS (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | aye | AVS (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | AVS (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

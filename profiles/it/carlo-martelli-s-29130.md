@@ -15,13 +15,21 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- M5S: 19 March 2013 to 15 January 2015 (the Senate's group spells)
+- M5S: 16 January 2015 to 22 April 2015 (the Senate's group spells)
+- M5S: 22 April 2015 to 2 November 2015 (the Senate's group spells)
+- M5S: 2 November 2015 to 2 February 2016 (the Senate's group spells)
+- M5S: 2 February 2016 to 27 March 2017 (the Senate's group spells)
+- M5S: 28 March 2017 to 26 June 2017 (the Senate's group spells)
+- M5S: 27 June 2017 to 22 March 2018 (the Senate's group spells)
 - Misto: 27 March 2018 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: Misto (first 20 November 2018, last 27 July 2022).
+- Recorded at votes in the store: M5S (first 19 June 2013, last 21 December 2017); Misto (first 20 November 2018, last 27 July 2022).
 
-## Votes on our ground (161)
+## Votes on our ground (1001)
 
-Recorded positions (161): “aye” 108, “abstain” 42, “no” 11.
-By area (every vote): sex-based rights: “aye” 96, “abstain” 33, “no” 8; parental rights and education: “no” 3, “abstain” 1, “aye” 1; religious freedom: “aye” 85, “abstain” 34, “no” 8; marriage and family: “aye” 85, “abstain” 26, “no” 8; organ donation: “aye” 11.
+Recorded positions (1001): “mission” 679, “aye” 202, “abstain” 60, “no” 59, “present” 1.
+By area (every vote): assisted dying: “mission” 636; sex-based rights: “aye” 147, “mission” 43, “abstain” 40, “no” 23; parental rights and education: “aye” 6, “no” 6, “abstain” 1; free speech and civil liberties: “no” 7, “aye” 3; religious freedom: “aye” 85, “abstain” 34, “no” 8; marriage and family: “aye” 111, “abstain” 36, “no” 31; prostitution and trafficking: “aye” 2, “abstain” 1, “present” 1; organ donation: “aye” 18.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 142 vote(s): with their party's majority 142, against it 0.
 
 The latest 20:
 
@@ -48,7 +56,7 @@ The latest 20:
 | 6 Aug 2020 | abstain | Misto (at the vote) | [Votazione finale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parità di ge…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
 | 6 Aug 2020 | aye | Misto (at the vote) | [Votazione questione pregiudiziale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materi…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
 
-141 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+981 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

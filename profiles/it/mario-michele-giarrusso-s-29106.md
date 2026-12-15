@@ -15,15 +15,20 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- M5S: 19 March 2013 to 31 July 2013 (the Senate's group spells)
+- M5S: 1 August 2013 to 9 January 2014 (the Senate's group spells)
+- M5S: 10 January 2014 to 2 November 2015 (the Senate's group spells)
+- M5S: 2 November 2015 to 2 February 2016 (the Senate's group spells)
+- M5S: 2 February 2016 to 22 March 2018 (the Senate's group spells)
 - M5S: 27 March 2018 to 23 April 2020 (the Senate's group spells)
 - Misto: 24 April 2020 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 20 November 2018, last 21 April 2020); Misto (first 30 April 2020, last 27 July 2022).
+- Recorded at votes in the store: M5S (first 11 October 2013, last 21 April 2020); Misto (first 30 April 2020, last 27 July 2022).
 
-## Votes on our ground (133)
+## Votes on our ground (807)
 
-Recorded positions (133): “no” 91, “aye” 39, “abstain” 1, “mission” 1, “present” 1.
-By area (every vote): sex-based rights: “no” 91, “aye” 28, “abstain” 1, “mission” 1, “present” 1; religious freedom: “no” 91, “aye” 20, “abstain” 1, “present” 1; marriage and family: “no” 91, “aye” 20, “abstain” 1, “present” 1; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 122 vote(s): with their party's majority 122, against it 0.
+Recorded positions (807): “no” 653, “aye” 98, “present” 23, “mission” 17, “abstain” 11, “secret” 5.
+By area (every vote): assisted dying: “no” 542, “present” 21, “aye” 9, “secret” 5, “abstain” 1; sex-based rights: “no” 99, “aye” 74, “mission” 10, “abstain” 8, “present” 2; free speech and civil liberties: “no” 7, “aye” 2; religious freedom: “no” 95, “aye” 20, “abstain” 1, “present” 1; marriage and family: “no” 92, “aye” 20, “abstain” 2, “present” 1; prostitution and trafficking: “aye” 2, “abstain” 1; organ donation: “aye” 11, “mission” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 743 vote(s): with their party's majority 743, against it 0.
 
 The latest 20:
 
@@ -50,7 +55,7 @@ The latest 20:
 | 17 Jul 2019 | no | M5S (at the vote) | [Em. 13.1, Ginetti e altri; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché dispo…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
 | 17 Jul 2019 | aye | M5S (at the vote) | [Articolo 12; on: Introduzione nel codice penale degli articoli 609-terdecies, 609-quaterdecies e 609-quindecies, nonché disposizioni in mat…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45294.htm) · bill's areas | sex-based rights, religious freedom, marriage and family |
 
-113 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+787 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

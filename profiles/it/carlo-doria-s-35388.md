@@ -16,7 +16,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - LSP-PSd'Az: 5 October 2020 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 6 October 2020, last 13 September 2022).
+- L-SP-PSd'Az: 5 October 2020 to 12 October 2022 (the Senate's group spells)
+- Recorded at votes in the store: LSP-PSd'Az (first 6 October 2020, last 13 September 2022); L-SP-PSd'Az (first 25 November 2020, last 27 October 2021).
 
 ## Votes on our ground (10)
 
@@ -28,16 +29,16 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Oct 2021 | present | LSP-PSd'Az (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 14 Jul 2021 | aye | LSP-PSd'Az (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 13 Jul 2021 | aye | LSP-PSd'Az (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | aye | LSP-PSd'Az (at the vote) | [Articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | aye | LSP-PSd'Az (at the vote) | [Articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | aye | LSP-PSd'Az (at the vote) | [Articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | aye | LSP-PSd'Az (at the vote) | [Articolo 4; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | aye | LSP-PSd'Az (at the vote) | [Articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | aye | LSP-PSd'Az (at the vote) | [Articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
-| 25 Nov 2020 | aye | LSP-PSd'Az (at the vote) | [Articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 27 Oct 2021 | present | L-SP-PSd'Az (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 14 Jul 2021 | aye | L-SP-PSd'Az (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 13 Jul 2021 | aye | L-SP-PSd'Az (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | aye | L-SP-PSd'Az (at the vote) | [Articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | aye | L-SP-PSd'Az (at the vote) | [Articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | aye | L-SP-PSd'Az (at the vote) | [Articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | aye | L-SP-PSd'Az (at the vote) | [Articolo 4; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | aye | L-SP-PSd'Az (at the vote) | [Articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | aye | L-SP-PSd'Az (at the vote) | [Articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
+| 25 Nov 2020 | aye | L-SP-PSd'Az (at the vote) | [Articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
 
 ## Notes
 

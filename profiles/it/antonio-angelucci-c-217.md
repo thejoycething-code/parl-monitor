@@ -14,19 +14,19 @@ Group spells, as the source dates them: POPOLO DELLA LIBERTA' (5 May 2008 to 14 
 
 ## 5CA placement
 
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021); LEGA (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “absent” 440, “no” 3.
-By area (every vote): abortion: “absent” 16; assisted dying: “absent” 20; gender medicine and children: “absent” 1; sex-based rights: “absent” 133; parental rights and education: “absent” 98, “no” 2; free speech and civil liberties: “absent” 34, “no” 1; religious freedom: “absent” 27; marriage and family: “absent” 87; surrogacy and embryology: “absent” 45; prostitution and trafficking: “absent” 23.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (1920): “absent” 1889, “aye” 22, “no” 6, “abstain” 3.
+By area (every vote): abortion: “absent” 23; assisted dying: “absent” 422, “aye” 12; gender medicine and children: “absent” 1; sex-based rights: “absent” 754, “aye” 1; parental rights and education: “absent” 121, “no” 2; free speech and civil liberties: “absent” 59, “abstain” 3, “aye” 2, “no” 2; religious freedom: “absent” 136; marriage and family: “absent” 235; surrogacy and embryology: “absent” 69; prostitution and trafficking: “absent” 87, “aye” 7, “no” 2; organ donation: “absent” 26.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 28, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1.
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 13 Oct 2026 | absent | LEGA (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | absent | LEGA (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

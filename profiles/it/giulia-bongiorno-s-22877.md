@@ -11,13 +11,13 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- L-SP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 26 November 2026); L-SP (first 29 April 2019, last 27 October 2021).
 
 ## Votes on our ground (216)
 

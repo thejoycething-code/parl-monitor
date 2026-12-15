@@ -15,14 +15,17 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- M5S: 19 March 2013 to 15 October 2014 (the Senate's group spells)
+- M5S: 16 October 2014 to 15 January 2015 (the Senate's group spells)
+- M5S: 16 January 2015 to 22 March 2018 (the Senate's group spells)
 - M5S: 27 March 2018 to 12 October 2022 (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 20 November 2018, last 13 September 2022).
+- Recorded at votes in the store: M5S (first 19 June 2013, last 13 September 2022).
 
-## Votes on our ground (136)
+## Votes on our ground (1026)
 
-Recorded positions (136): “no” 84, “aye” 40, “abstain” 9, “mission” 2, “present” 1.
-By area (every vote): sex-based rights: “no” 81, “aye” 27, “mission” 2, “abstain” 1, “present” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “no” 78, “aye” 15, “abstain” 8; marriage and family: “no” 78, “aye” 15; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 124 vote(s): with their party's majority 124, against it 0.
+Recorded positions (1026): “no” 797, “aye” 169, “present” 27, “abstain” 26, “secret” 5, “mission” 2.
+By area (every vote): assisted dying: “no” 640, “present” 23, “aye” 9, “secret” 5, “abstain” 1; sex-based rights: “no” 110, “aye” 109, “abstain” 9, “mission” 2, “present” 2; parental rights and education: “aye” 6, “no” 6, “abstain” 1; free speech and civil liberties: “no” 6, “aye” 4; religious freedom: “no” 82, “aye” 15, “abstain” 8; marriage and family: “no” 108, “aye” 36, “abstain” 6, “present” 2; prostitution and trafficking: “aye” 2, “abstain” 1, “no” 1; organ donation: “aye” 18.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 962 vote(s): with their party's majority 957, against it 5.
 
 The latest 20:
 
@@ -49,7 +52,7 @@ The latest 20:
 | 9 Sep 2020 | abstain | M5S (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 6 Aug 2020 | aye | M5S (at the vote) | [Votazione finale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parità di ge…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
 
-116 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1006 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

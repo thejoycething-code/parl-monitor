@@ -21,11 +21,11 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: FDI (first 10 November 2022, last 27 November 2024).
 
-## Votes on our ground (200)
+## Votes on our ground (716)
 
-Recorded positions (200): “mission” 199, “no” 1.
-By area (every vote): abortion: “mission” 13; assisted dying: “mission” 12, “no” 1; gender medicine and children: “mission” 1; sex-based rights: “mission” 84; parental rights and education: “mission” 20; free speech and civil liberties: “mission” 10; religious freedom: “mission” 1; marriage and family: “mission” 26; surrogacy and embryology: “mission” 43; prostitution and trafficking: “mission” 12.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (716): “mission” 409, “absent” 198, “secret” 53, “no” 49, “aye” 7.
+By area (every vote): abortion: “mission” 20; assisted dying: “mission” 147, “secret” 52, “absent” 24, “no” 13, “aye” 1; gender medicine and children: “mission” 1; sex-based rights: “absent” 163, “mission” 89, “no” 36, “aye” 6; parental rights and education: “mission” 23; free speech and civil liberties: “mission” 16; religious freedom: “mission” 11, “absent” 8; marriage and family: “mission” 26; surrogacy and embryology: “mission” 43; prostitution and trafficking: “mission” 56, “secret” 1; organ donation: “absent” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 56 vote(s): with their party's majority 55, against it 1.
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 30 Jul 2024 | mission | FDI (at the vote) | [Articolo aggiuntivo 9.04 PAVANELLI EMMA (M5S) - Votazione Emendamento 9.04 DDL n. 1930; on: Conversione in legge, con modificazioni, del de…](https://www.camera.it/leg19/126?leg=19&idDocumento=1930) · bill's areas | assisted dying, tier 1 |
 | 30 Jul 2024 | mission | FDI (at the vote) | [Emendamento 6.1001 DEL BARBA MAURO (IVICRE); on: Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…](https://www.camera.it/leg19/126?leg=19&idDocumento=1930) · bill's areas | assisted dying, tier 1 |
 
-180 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+696 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

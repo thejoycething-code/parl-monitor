@@ -11,21 +11,21 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PD: 27 March 2018 to 17 September 2019 (the Senate's group spells)
+- IV-PSI: 18 September 2019 to 25 September 2019 (the Senate's group spells)
+- IV-PSI: 25 September 2019 to 12 October 2022 (the Senate's group spells)
 - IV-CR: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 13 August 2019); IV-CR (first 24 November 2022, last 19 November 2026).
+- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 13 August 2019); PD (first 29 April 2019, last 17 July 2019); IV-PSI (first 13 May 2020, last 27 October 2021); IV-CR (first 24 November 2022, last 19 November 2026).
 
-## Votes on our ground (228)
+## Votes on our ground (229)
 
-Recorded positions (228): “aye” 162, “abstain” 33, “no” 17, “mission” 15, “present” 1.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 123, “abstain” 26, “no” 12, “mission” 10, “present” 1; parental rights and education: “aye” 12, “mission” 5, “no” 2, “abstain” 1; religious freedom: “aye” 85, “abstain” 25, “no” 8, “present” 1; marriage and family: “aye” 85, “abstain” 25, “no” 8, “present” 1; surrogacy and embryology: “aye” 16, “abstain” 6, “no” 2; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 160 vote(s): with their party's majority 160, against it 0.
+Recorded positions (229): “aye” 162, “abstain” 33, “no” 17, “mission” 15, “present” 1, “secret” 1.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 123, “abstain” 26, “no” 12, “mission” 10, “present” 1, “secret” 1; parental rights and education: “aye” 12, “mission” 5, “no” 2, “abstain” 1; religious freedom: “aye” 85, “abstain” 25, “no” 8, “present” 1; marriage and family: “aye” 85, “abstain” 25, “no” 8, “present” 1; surrogacy and embryology: “aye” 16, “abstain” 6, “no” 2; organ donation: “aye” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 175 vote(s): with their party's majority 175, against it 0.
 With us or against us, on the 30 recorded vote(s) with a verdict: with us 0, against us 30 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 16 Oct 2024 | abstain | IV-CR (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 | 16 Oct 2024 | abstain | IV-CR (at the vote) | [Em. 1.11, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+209 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

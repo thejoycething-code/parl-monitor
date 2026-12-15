@@ -15,8 +15,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PD: 27 March 2018 to 17 September 2019 (the Senate's group spells)
+- IV-PSI: 18 September 2019 to 12 October 2022 (the Senate's group spells)
 - IV-CR: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 27 November 2018, last 13 August 2019); IV-CR (first 24 November 2022, last 19 November 2026).
+- Recorded at votes in the store: PD-IDP (first 27 November 2018, last 13 August 2019); PD (first 29 April 2019, last 29 April 2019); IV-PSI (first 14 July 2021, last 27 October 2021); IV-CR (first 24 November 2022, last 19 November 2026).
 
 ## Votes on our ground (21)
 
@@ -35,18 +37,18 @@ The latest 20:
 | 24 Nov 2022 | mission | IV-CR (at the vote) | [Articolo 3; on: Istituzione di una Commissione parlamentare di inchiesta sul femminicidio, nonché su ogni forma di violenza di genere](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50953.htm) · bill's areas | sex-based rights |
 | 24 Nov 2022 | mission | IV-CR (at the vote) | [Articolo 2; on: Istituzione di una Commissione parlamentare di inchiesta sul femminicidio, nonché su ogni forma di violenza di genere](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50953.htm) · bill's areas | sex-based rights |
 | 24 Nov 2022 | mission | IV-CR (at the vote) | [Articolo 1; on: Istituzione di una Commissione parlamentare di inchiesta sul femminicidio, nonché su ogni forma di violenza di genere](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50953.htm) · bill's areas | sex-based rights |
-| 27 Oct 2021 | mission | IV-CR (as listed, not at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 14 Jul 2021 | mission | IV-CR (as listed, not at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 9; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 8; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 7; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 6; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 5; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 4; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 3; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 2; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Votazione finale; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca sc…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
-| 29 Apr 2019 | mission | PD-IDP (at the vote) | [Articolo 10; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scienti…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 27 Oct 2021 | mission | IV-PSI (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 14 Jul 2021 | mission | IV-PSI (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
+| 29 Apr 2019 | mission | PD (at the vote) | [Articolo 9; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD (at the vote) | [Articolo 8; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD (at the vote) | [Articolo 7; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD (at the vote) | [Articolo 6; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD (at the vote) | [Articolo 5; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD (at the vote) | [Articolo 4; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD (at the vote) | [Articolo 3; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD (at the vote) | [Articolo 2; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scientif…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD (at the vote) | [Votazione finale; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca sc…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
+| 29 Apr 2019 | mission | PD (at the vote) | [Articolo 10; on: Disposizioni in materia di donazione del corpo post mortem e di utilizzo dei cadaveri a fini di studio, di ricerca scienti…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/44865.htm) · bill's areas | organ donation |
 
 1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

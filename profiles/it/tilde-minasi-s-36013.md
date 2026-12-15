@@ -18,6 +18,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- L-SP-PSd'Az: 15 December 2021 to 29 March 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to 29 June 2026 (the Senate's group spells)
 - LSP-PSd'Az: 30 June 2026 to now (the Senate's group spells)
 - Recorded at votes in the store: LSP-PSd'Az (first 10 February 2022, last 26 November 2026).

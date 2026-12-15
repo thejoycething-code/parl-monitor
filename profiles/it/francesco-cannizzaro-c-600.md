@@ -17,7 +17,7 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 17 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
@@ -27,13 +27,13 @@ Group spells, as the source dates them: FORZA ITALIA - BERLUSCONI PRESIDENTE (27
 
 ## Party history
 
-- Recorded at votes in the store: FI-PPE (first 10 November 2022, last 21 July 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021); FI-PPE (first 10 November 2022, last 21 July 2026).
 
-## Votes on our ground (422)
+## Votes on our ground (789)
 
-Recorded positions (422): “absent” 230, “no” 140, “aye” 51, “abstain” 1.
-By area (every vote): abortion: “absent” 11, “aye” 3, “no” 2; assisted dying: “no” 11, “absent” 5, “aye” 2; gender medicine and children: “no” 1; sex-based rights: “absent” 59, “no” 43, “aye” 30; parental rights and education: “absent” 52, “no” 40, “aye” 2, “abstain” 1; free speech and civil liberties: “absent” 16, “no” 6, “aye” 5; religious freedom: “absent” 26; marriage and family: “absent” 64, “no” 14, “aye” 5, “abstain” 1; surrogacy and embryology: “no” 34, “aye” 6, “absent” 5; prostitution and trafficking: “absent” 9, “no” 7, “aye” 5, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 191 vote(s): with their party's majority 183, against it 8.
+Recorded positions (789): “absent” 318, “aye” 279, “no” 178, “abstain” 7, “secret” 7.
+By area (every vote): abortion: “absent” 11, “aye” 3, “no” 2; assisted dying: “no” 11, “absent” 5, “aye” 2; gender medicine and children: “no” 1; sex-based rights: “aye” 226, “absent” 110, “no” 80, “secret” 7, “abstain” 5; parental rights and education: “absent” 52, “no” 40, “aye” 2, “abstain” 1; free speech and civil liberties: “absent” 16, “no” 6, “aye” 5; religious freedom: “absent” 26, “aye” 8; marriage and family: “absent” 101, “aye” 24, “no” 15, “abstain” 2; surrogacy and embryology: “no” 34, “aye” 6, “absent” 5; prostitution and trafficking: “aye” 10, “absent” 9, “no” 7, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 457 vote(s): with their party's majority 438, against it 19.
 With us or against us, on the 71 recorded vote(s) with a verdict: with us 64, against us 7 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 29 Apr 2026 | absent | FI-PPE (at the vote) | [ARTICOLO 4 - Votazione Articolo 4; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | FI-PPE (at the vote) | [ARTICOLO 3 - Votazione Articolo 3; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 
-402 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+769 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

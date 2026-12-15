@@ -15,14 +15,17 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PdL: 19 March 2013 to 24 November 2013 (the Senate's group spells)
+- FI-PdL XVII: 25 November 2013 to 22 March 2018 (the Senate's group spells)
+- FI-BP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - FI-BP-PPE: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 27 November 2018, last 26 November 2026).
+- Recorded at votes in the store: PdL (first 19 June 2013, last 11 October 2013); FI-PdL XVII (first 19 March 2014, last 21 December 2017); FI-BP-PPE (first 27 November 2018, last 26 November 2026); FI-BP (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (226)
+## Votes on our ground (991)
 
-Recorded positions (226): “mission” 76, “aye” 67, “abstain” 41, “present” 40, “no” 2.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 57, “abstain” 41, “mission” 34, “present” 31, “no” 2; parental rights and education: “mission” 15; religious freedom: “aye” 47, “abstain” 41, “present” 37, “no” 2; marriage and family: “aye” 47, “abstain” 41, “present” 29, “no” 2; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2; organ donation: “aye” 10, “present” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 69 vote(s): with their party's majority 68, against it 1.
+Recorded positions (991): “abstain” 486, “present” 239, “aye” 126, “mission” 76, “no” 63, “secret” 1.
+By area (every vote): assisted dying: “abstain” 443, “present” 138, “aye” 17, “mission” 1, “secret” 1; sex-based rights: “present” 77, “aye” 63, “no” 57, “abstain” 41, “mission” 34; parental rights and education: “mission” 15, “no” 3, “abstain” 2, “present” 2, “aye” 1; religious freedom: “aye” 47, “abstain” 41, “present” 37, “no” 2; marriage and family: “aye” 76, “abstain” 41, “present” 37, “no” 5; surrogacy and embryology: “mission” 24; prostitution and trafficking: “present” 4, “mission” 2; organ donation: “aye” 16, “present” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 189 vote(s): with their party's majority 185, against it 4.
 
 The latest 20:
 
@@ -49,7 +52,7 @@ The latest 20:
 | 12 Feb 2025 | mission | FI-BP-PPE (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | FI-BP-PPE (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-206 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+971 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

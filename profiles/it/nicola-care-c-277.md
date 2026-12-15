@@ -15,7 +15,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 19
 ## 5CA placement
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-28; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
@@ -25,13 +25,13 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 19
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021); IV (first 21 July 2020, last 4 August 2020); PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “absent” 287, “aye” 122, “abstain” 16, “mission” 10, “no” 8.
-By area (every vote): abortion: “aye” 11, “absent” 5; assisted dying: “aye” 11, “absent” 7, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “absent” 118, “aye” 14, “mission” 1; parental rights and education: “absent” 76, “aye” 17, “mission” 4, “no” 3; free speech and civil liberties: “absent” 17, “aye” 14, “mission” 2, “no” 2; religious freedom: “absent” 15, “aye” 11, “mission” 1; marriage and family: “aye” 41, “absent” 27, “abstain” 14, “no” 3, “mission” 2; surrogacy and embryology: “absent” 43, “aye” 2; prostitution and trafficking: “absent” 16, “aye” 5, “mission” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 130 vote(s): with their party's majority 130, against it 0.
+Recorded positions (810): “absent” 388, “aye” 219, “no” 154, “abstain” 37, “mission” 10, “secret” 2.
+By area (every vote): abortion: “aye” 11, “absent” 5; assisted dying: “aye” 11, “absent” 7, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “absent” 180, “no” 129, “aye” 96, “abstain” 21, “secret” 2, “mission” 1; parental rights and education: “absent” 76, “aye” 17, “mission” 4, “no” 3; free speech and civil liberties: “absent” 17, “aye” 14, “mission” 2, “no” 2; religious freedom: “absent” 23, “aye” 11, “mission” 1; marriage and family: “absent” 58, “aye” 51, “no” 20, “abstain” 14, “mission” 2; surrogacy and embryology: “absent” 43, “aye” 2; prostitution and trafficking: “absent” 16, “aye” 10, “mission” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 372 vote(s): with their party's majority 372, against it 0.
 With us or against us, on the 44 recorded vote(s) with a verdict: with us 18, against us 26 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Oct 2026 | absent | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

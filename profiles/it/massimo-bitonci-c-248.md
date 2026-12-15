@@ -15,13 +15,13 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 10 November 2022, last 18 December 2025).
+- Recorded at votes in the store: LEGA (first 27 February 2019, last 18 December 2025).
 
-## Votes on our ground (376)
+## Votes on our ground (1076)
 
-Recorded positions (376): “mission” 335, “absent” 31, “no” 8, “abstain” 1, “aye” 1.
-By area (every vote): abortion: “mission” 13, “absent” 2; assisted dying: “mission” 13, “absent” 2, “no” 2; gender medicine and children: “mission” 1; sex-based rights: “mission” 128, “absent” 1, “no” 1; parental rights and education: “mission” 68, “absent” 12, “no” 4, “abstain” 1; free speech and civil liberties: “absent” 10, “mission” 10, “aye” 1; religious freedom: “mission” 7; marriage and family: “mission” 67, “absent” 3, “abstain” 1, “no” 1; surrogacy and embryology: “mission” 43, “no” 1; prostitution and trafficking: “mission” 15, “absent” 2, “abstain” 1, “aye” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+Recorded positions (1076): “mission” 444, “aye” 244, “secret” 164, “absent” 114, “no” 95, “abstain” 15.
+By area (every vote): abortion: “mission” 13, “no” 4, “aye” 3, “absent” 2; assisted dying: “secret” 157, “no” 44, “aye” 20, “mission” 13, “absent” 7; gender medicine and children: “mission” 1; sex-based rights: “mission” 232, “aye” 162, “absent” 44, “no” 15, “secret” 6, “abstain” 2; parental rights and education: “mission” 68, “absent” 12, “no” 6, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 10, “mission” 10, “abstain” 5, “aye” 2; religious freedom: “aye” 15, “mission” 7, “no” 3; marriage and family: “mission” 67, “absent” 33, “aye” 28, “abstain” 1, “no” 1; surrogacy and embryology: “mission” 43, “no” 1; prostitution and trafficking: “no” 23, “mission” 20, “aye” 14, “abstain” 8, “absent” 4, “secret” 1; organ donation: “absent” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 212 vote(s): with their party's majority 212, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
 The latest 20:
@@ -49,7 +49,7 @@ The latest 20:
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/12 - Votazione Ordine del giorno 9/2423-A E ABB/12; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/11 - Votazione Ordine del giorno 9/2423-A E ABB/11; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 
-356 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1056 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

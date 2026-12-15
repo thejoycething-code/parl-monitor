@@ -2,7 +2,7 @@
 
 Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
-- **Party:** FDI; latest seen in the member list
+- **Party:** IV-C-RE; latest seen in the member list
 - **Source id:** `C:395`
 
 ## Length of service

@@ -19,8 +19,10 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- FI-BP: 27 March 2018 to 2 June 2020 (the Senate's group spells)
+- L-SP-PSd'Az: 3 June 2020 to 12 October 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 27 May 2020); LSP-PSd'Az (first 9 June 2020, last 26 November 2026).
+- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 27 May 2020); FI-BP (first 29 April 2019, last 13 May 2020); LSP-PSd'Az (first 9 June 2020, last 26 November 2026); L-SP-PSd'Az (first 21 July 2020, last 27 October 2021).
 
 ## Votes on our ground (238)
 

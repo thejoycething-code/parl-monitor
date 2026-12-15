@@ -19,6 +19,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- FdI: 20 March 2019 to 12 October 2022 (the Senate's group spells)
 - FdI: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: FdI (first 20 March 2019, last 26 November 2026).
 

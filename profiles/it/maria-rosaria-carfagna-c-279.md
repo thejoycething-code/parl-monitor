@@ -26,13 +26,13 @@ Group spells, as the source dates them: FORZA ITALIA (3 May 2006 to 28 April 200
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 24 September 2024); MISTO (first 25 September 2024, last 17 October 2024); NM(N-C-U-I)-M (first 19 November 2024, last 2 December 2026); NM-M-C (first 17 December 2024, last 1 December 2026).
+- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021); AZ-PER-RE (first 10 November 2022, last 24 September 2024); MISTO (first 25 September 2024, last 17 October 2024); NM(N-C-U-I)-M (first 19 November 2024, last 2 December 2026); NM-M-C (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “absent” 239, “no” 111, “aye” 63, “mission” 20, “abstain” 8, “secret” 2.
-By area (every vote): abortion: “absent” 5, “mission” 5, “aye” 4, “no” 2; assisted dying: “absent” 7, “no” 7, “aye” 3, “mission” 2, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “absent” 93, “no” 24, “aye” 16; parental rights and education: “absent” 54, “no” 34, “aye” 4, “abstain” 3, “mission” 3, “secret” 2; free speech and civil liberties: “no” 18, “absent” 11, “aye” 3, “mission” 3; religious freedom: “aye” 15, “absent” 11, “mission” 1; marriage and family: “absent” 51, “no” 19, “abstain” 6, “aye” 6, “mission” 5; surrogacy and embryology: “no” 20, “absent” 18, “aye” 7; prostitution and trafficking: “absent” 8, “aye” 7, “no” 6, “abstain” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 159 vote(s): with their party's majority 151, against it 8.
+Recorded positions (1920): “absent” 678, “mission” 427, “no” 325, “aye” 316, “secret” 87, “present” 59, “abstain” 28.
+By area (every vote): abortion: “mission” 12, “absent” 5, “aye” 4, “no” 2; assisted dying: “absent” 136, “mission” 116, “secret” 80, “aye” 65, “no” 31, “abstain” 6; gender medicine and children: “mission” 1; sex-based rights: “mission” 249, “absent” 232, “no” 169, “aye” 93, “abstain” 5, “present” 5, “secret” 2; parental rights and education: “absent” 57, “no” 34, “aye” 21, “mission” 6, “abstain” 3, “secret” 2; free speech and civil liberties: “no” 26, “absent” 22, “aye” 9, “mission” 9; religious freedom: “absent” 60, “aye” 43, “mission” 19, “no” 10, “abstain” 3, “secret” 1; marriage and family: “absent” 104, “present” 54, “no” 29, “aye” 26, “abstain” 13, “mission” 9; surrogacy and embryology: “absent” 42, “no” 20, “aye” 7; prostitution and trafficking: “absent” 37, “aye” 26, “no” 23, “mission” 6, “abstain” 2, “secret” 2; organ donation: “aye” 24, “absent” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 570 vote(s): with their party's majority 560, against it 10.
 With us or against us, on the 79 recorded vote(s) with a verdict: with us 60, against us 19 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | no | NM-M-C (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | no | NM(N-C-U-I)-M (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

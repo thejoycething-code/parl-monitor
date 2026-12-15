@@ -17,14 +17,17 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- L-SP: 27 March 2018 to 10 July 2018 (the Senate's group spells)
+- L-SP: 11 July 2018 to 19 November 2018 (the Senate's group spells)
+- L-SP-PSd'Az: 20 November 2018 to 12 October 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 26 November 2026); L-SP-PSd'Az (first 29 April 2019, last 27 October 2021).
 
 ## Votes on our ground (236)
 
 Recorded positions (236): “no” 99, “aye” 93, “mission” 41, “present” 2, “abstain” 1.
 By area (every vote): assisted dying: “aye” 1; sex-based rights: “no” 98, “aye” 67, “mission” 2, “present” 2, “abstain” 1; parental rights and education: “mission” 15, “aye” 4, “no” 1; religious freedom: “no” 97, “aye” 30; marriage and family: “no” 97, “aye” 22; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2; organ donation: “aye” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 192 vote(s): with their party's majority 192, against it 0.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 177 vote(s): with their party's majority 177, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:

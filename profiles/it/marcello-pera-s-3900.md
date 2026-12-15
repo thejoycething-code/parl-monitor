@@ -15,14 +15,15 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- PdL: 6 May 2008 to 14 March 2013 (the Senate's group spells)
 - FdI: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FdI (first 22 November 2023, last 26 November 2026).
+- Recorded at votes in the store: PdL (first 24 March 2009, last 22 November 2012); FdI (first 22 November 2023, last 26 November 2026).
 
-## Votes on our ground (43)
+## Votes on our ground (466)
 
-Recorded positions (43): “mission” 40, “aye” 3.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “aye” 1; parental rights and education: “mission” 15; surrogacy and embryology: “mission” 24; prostitution and trafficking: “aye” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (466): “mission” 350, “no” 72, “present” 31, “aye” 7, “secret” 5, “abstain” 1.
+By area (every vote): abortion: “mission” 80, “no” 63, “present” 21, “secret” 5, “aye” 4; assisted dying: “mission” 103, “no” 63, “present” 21, “secret” 5, “aye” 4; sex-based rights: “mission” 106, “no” 9, “present” 8, “abstain” 1, “aye” 1; parental rights and education: “mission” 21; free speech and civil liberties: “mission” 30, “present” 2; marriage and family: “mission” 15; surrogacy and embryology: “mission” 33; prostitution and trafficking: “mission” 56, “aye” 2; organ donation: “mission” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 79 vote(s): with their party's majority 71, against it 8.
 
 The latest 20:
 
@@ -49,7 +50,7 @@ The latest 20:
 | 16 Oct 2024 | mission | FdI (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 | 16 Oct 2024 | mission | FdI (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+446 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

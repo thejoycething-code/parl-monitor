@@ -18,13 +18,15 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - M5S: 27 March 2018 to 18 February 2021 (the Senate's group spells)
 - Misto: 19 February 2021 to 26 January 2022 (the Senate's group spells)
+- C.A.L.-Idv: 27 January 2022 to 27 January 2022 (the Senate's group spells)
 - Misto: 28 January 2022 to 26 April 2022 (the Senate's group spells)
+- CAL-Pc-Idv: 27 April 2022 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 27 January 2021); Misto (first 24 February 2021, last 26 April 2022).
 
-## Votes on our ground (159)
+## Votes on our ground (160)
 
-Recorded positions (159): “no” 99, “aye” 57, “abstain” 2, “present” 1.
-By area (every vote): sex-based rights: “no” 96, “aye” 36, “abstain” 2, “present” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “no” 93, “aye” 33, “present” 1; marriage and family: “no” 93, “aye” 25, “present” 1; organ donation: “aye” 11.
+Recorded positions (160): “no” 99, “aye” 57, “abstain” 2, “present” 1, “secret” 1.
+By area (every vote): sex-based rights: “no” 96, “aye” 36, “abstain” 2, “present” 1, “secret” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “no” 93, “aye” 33, “present” 1; marriage and family: “no” 93, “aye” 25, “present” 1; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 155 vote(s): with their party's majority 152, against it 3.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -32,6 +34,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2021 | secret | Misto (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 14 Jul 2021 | aye | Misto (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 13 Jul 2021 | abstain | Misto (at the vote) | [Votazione questione pregiudiziale; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sess…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 25 Nov 2020 | aye | M5S (at the vote) | [Articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
@@ -51,9 +54,8 @@ The latest 20:
 | 6 Aug 2020 | aye | M5S (at the vote) | [Votazione finale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parità di ge…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
 | 6 Aug 2020 | no | M5S (at the vote) | [Votazione questione pregiudiziale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materi…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
 | 21 Jul 2020 | aye | M5S (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 275 (testo 2), Sbrollini e altri | parental rights and education, tier 2 |
-| 21 Jul 2020 | no | M5S (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 267, Pittoni e altri | parental rights and education, tier 2 |
 
-139 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+140 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

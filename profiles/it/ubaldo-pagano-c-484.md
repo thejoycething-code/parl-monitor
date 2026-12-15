@@ -16,7 +16,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 12
 ## 5CA placement
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 12
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 29 January 2026).
+- Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 29 January 2026).
 
-## Votes on our ground (380)
+## Votes on our ground (747)
 
-Recorded positions (380): “aye” 245, “absent” 116, “no” 12, “abstain” 6, “mission” 1.
-By area (every vote): abortion: “aye” 12, “absent” 3; assisted dying: “aye” 15, “absent” 2, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 69, “absent” 59, “abstain” 1, “no” 1; parental rights and education: “aye” 65, “absent” 17, “no” 4, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 19, “absent” 1, “no” 1; religious freedom: “aye” 7; marriage and family: “absent” 40, “aye” 26, “abstain” 4, “no” 3; surrogacy and embryology: “aye” 40, “no” 3, “absent” 1; prostitution and trafficking: “aye” 11, “absent” 7, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 257 vote(s): with their party's majority 257, against it 0.
+Recorded positions (747): “aye” 351, “no” 213, “absent” 143, “abstain” 32, “secret” 7, “mission” 1.
+By area (every vote): abortion: “aye” 12, “absent” 3; assisted dying: “aye” 15, “absent” 2, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “no” 160, “aye” 148, “absent” 84, “abstain” 27, “secret” 7; parental rights and education: “aye” 65, “absent” 17, “no” 4, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 19, “absent” 1, “no” 1; religious freedom: “aye” 15; marriage and family: “no” 45, “absent” 42, “aye” 40, “abstain” 4; surrogacy and embryology: “aye” 40, “no” 3, “absent” 1; prostitution and trafficking: “aye” 16, “absent” 7, “abstain” 1, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 564 vote(s): with their party's majority 563, against it 1.
 With us or against us, on the 108 recorded vote(s) with a verdict: with us 16, against us 92 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,7 @@ The latest 20:
 | 2 Dec 2025 | aye | PD-IDP (at the vote) | [ODG 9/2423-A E ABB/18 - Votazione Ordine del giorno 9/2423-A E ABB/18; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 2 Dec 2025 | aye | PD-IDP (at the vote) | [ODG 9/2423-A E ABB/17 - Votazione Ordine del giorno 9/2423-A E ABB/17; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
-360 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+727 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

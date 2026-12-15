@@ -18,12 +18,13 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: LEGA (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (389)
+## Votes on our ground (756)
 
-Recorded positions (389): “absent” 386, “present” 3.
-By area (every vote): abortion: “absent” 13; assisted dying: “absent” 16; gender medicine and children: “absent” 1; sex-based rights: “absent” 130; parental rights and education: “absent” 81, “present” 1; free speech and civil liberties: “absent” 13, “present” 1; religious freedom: “absent” 27; marriage and family: “absent” 79, “present” 2; surrogacy and embryology: “absent” 44; prostitution and trafficking: “absent” 16, “present” 2.
+Recorded positions (756): “absent” 511, “mission” 140, “aye” 90, “no” 6, “secret” 4, “present” 3, “abstain” 2.
+By area (every vote): abortion: “absent” 13; assisted dying: “absent” 16; gender medicine and children: “absent” 1; sex-based rights: “absent” 255, “mission” 105, “aye” 54, “no” 6, “secret” 4, “abstain” 2; parental rights and education: “absent” 81, “present” 1; free speech and civil liberties: “absent” 13, “present” 1; religious freedom: “absent” 27, “aye” 8; marriage and family: “absent” 79, “mission” 30, “aye” 28, “present” 2; surrogacy and embryology: “absent” 44; prostitution and trafficking: “absent” 16, “mission” 5, “present” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 96, against it 0.
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 
-369 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+736 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

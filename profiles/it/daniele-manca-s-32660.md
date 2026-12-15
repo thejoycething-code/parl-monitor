@@ -19,13 +19,14 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- PD: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: PD-IDP (first 20 November 2018, last 26 November 2026); PD (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (237)
+## Votes on our ground (238)
 
-Recorded positions (237): “aye” 175, “abstain” 32, “no” 22, “present” 8.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 131, “abstain” 27, “no” 13; parental rights and education: “aye” 8, “present” 7, “no” 5; religious freedom: “aye” 93, “abstain” 25, “no” 8; marriage and family: “aye” 85, “abstain” 25, “no” 8; surrogacy and embryology: “aye” 16, “abstain” 4, “no” 3, “present” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
+Recorded positions (238): “aye” 175, “abstain” 32, “no” 22, “present” 8, “secret” 1.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 131, “abstain” 27, “no” 13, “secret” 1; parental rights and education: “aye” 8, “present” 7, “no” 5; religious freedom: “aye” 93, “abstain” 25, “no” 8; marriage and family: “aye” 85, “abstain” 25, “no” 8; surrogacy and embryology: “aye” 16, “abstain” 4, “no” 3, “present” 1; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 196 vote(s): with their party's majority 196, against it 0.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 2, against us 24 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -54,7 +55,7 @@ The latest 20:
 | 12 Feb 2025 | abstain | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | aye | PD-IDP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+218 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

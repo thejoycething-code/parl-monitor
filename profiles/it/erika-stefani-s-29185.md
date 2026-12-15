@@ -19,14 +19,18 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- LN-Aut: 19 March 2013 to 14 July 2014 (the Senate's group spells)
+- LN-Aut: 15 July 2014 to 22 March 2018 (the Senate's group spells)
+- L-SP: 27 March 2018 to 19 June 2018 (the Senate's group spells)
+- L-SP: 20 June 2018 to 12 October 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: LN-Aut (first 19 June 2013, last 21 December 2017); LSP-PSd'Az (first 20 November 2018, last 26 November 2026); L-SP (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (239)
+## Votes on our ground (1146)
 
-Recorded positions (239): “no” 117, “aye” 82, “mission” 37, “abstain” 2, “present” 1.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “no” 81, “aye” 63, “mission” 26, “abstain” 2, “present” 1; parental rights and education: “no” 14, “aye” 6; religious freedom: “no” 78, “mission” 26, “aye” 23; marriage and family: “no” 78, “mission” 26, “aye” 15; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 2; organ donation: “mission” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 199 vote(s): with their party's majority 199, against it 0.
+Recorded positions (1146): “aye” 848, “no” 159, “mission” 80, “abstain” 46, “present” 12, “secret” 1.
+By area (every vote): assisted dying: “aye” 674, “present” 11, “no” 10, “abstain” 1, “secret” 1; sex-based rights: “no” 100, “aye” 94, “mission” 69, “abstain” 28, “present” 1; parental rights and education: “no” 19, “aye” 8, “abstain” 1; free speech and civil liberties: “aye” 7, “no” 3; religious freedom: “no” 78, “aye” 27, “mission” 26; marriage and family: “no” 83, “aye” 55, “mission” 26, “abstain” 14; surrogacy and embryology: “no” 22, “aye” 2; prostitution and trafficking: “aye” 4, “abstain” 2; organ donation: “mission” 11, “aye” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1006 vote(s): with their party's majority 1005, against it 1.
 With us or against us, on the 38 recorded vote(s) with a verdict: with us 38, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +58,7 @@ The latest 20:
 | 12 Feb 2025 | aye | LSP-PSd'Az (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | no | LSP-PSd'Az (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.13, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 
-219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

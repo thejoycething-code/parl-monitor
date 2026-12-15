@@ -27,13 +27,13 @@ Group spells, as the source dates them: MARGHERITA, DL-L'ULIVO (4 June 2001 to 2
 
 ## Party history
 
-- Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 2 December 2026); IVICRE (first 17 December 2024, last 16 April 2026); IV-CR (first 13 October 2026, last 1 December 2026).
+- Recorded at votes in the store: PD (first 27 February 2019, last 14 May 2019); IV (first 21 July 2020, last 20 May 2021); AZ-PER-RE (first 10 November 2022, last 7 November 2023); IV-C-RE (first 19 December 2023, last 2 December 2026); IVICRE (first 17 December 2024, last 16 April 2026); IV-CR (first 13 October 2026, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “aye” 248, “mission” 85, “abstain” 51, “absent” 36, “no” 22, “secret” 1.
-By area (every vote): abortion: “absent” 7, “aye” 4, “mission” 4, “no” 1; assisted dying: “aye” 13, “no” 3, “mission” 2, “absent” 1, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 76, “abstain” 22, “mission” 22, “absent” 12, “no” 1; parental rights and education: “aye” 76, “abstain” 8, “no” 6, “absent” 5, “mission” 4, “secret” 1; free speech and civil liberties: “aye” 22, “no” 6, “abstain” 4, “absent” 2, “mission” 1; religious freedom: “aye” 11, “mission” 10, “absent” 6; marriage and family: “aye” 46, “abstain” 23, “mission” 7, “no” 6, “absent” 5; surrogacy and embryology: “mission” 41, “aye” 4; prostitution and trafficking: “aye” 15, “absent” 3, “abstain” 2, “mission” 2, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 256 vote(s): with their party's majority 256, against it 0.
+Recorded positions (1920): “aye” 550, “no” 541, “absent” 239, “present” 174, “secret” 154, “mission” 146, “abstain” 116.
+By area (every vote): abortion: “aye” 8, “absent” 7, “mission” 4, “abstain” 3, “no” 1; assisted dying: “secret” 143, “no” 140, “aye” 110, “absent” 21, “abstain” 18, “mission” 2; gender medicine and children: “aye” 1; sex-based rights: “no” 274, “aye” 190, “absent” 132, “mission” 68, “abstain” 45, “present” 38, “secret” 8; parental rights and education: “aye” 76, “present” 20, “absent” 8, “abstain” 8, “no” 6, “mission” 4, “secret” 1; free speech and civil liberties: “aye” 24, “present” 14, “absent” 13, “abstain” 8, “no” 6, “mission” 1; religious freedom: “present” 58, “aye” 29, “mission” 20, “abstain” 14, “absent” 12, “no” 3; marriage and family: “no” 72, “aye” 69, “present” 37, “absent” 27, “abstain” 23, “mission” 7; surrogacy and embryology: “mission” 41, “absent” 17, “present” 7, “aye” 4; prostitution and trafficking: “aye” 47, “no” 27, “absent” 7, “mission” 7, “abstain” 6, “secret” 2; organ donation: “no” 14, “aye” 12.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1075 vote(s): with their party's majority 1073, against it 2.
 With us or against us, on the 92 recorded vote(s) with a verdict: with us 26, against us 66 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | aye | IV-CR (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | IV-C-RE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

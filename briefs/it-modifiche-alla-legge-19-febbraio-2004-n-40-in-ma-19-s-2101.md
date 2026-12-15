@@ -35,13 +35,13 @@ Life
 
 What: Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita. Who: Popolare. The decision lies with the Camera dei deputati. Where it stands: da assegn. a commis. (last recorded event: 2026-11-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 213 with us, 137 against, 68 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 213 with us, 137 against, 542 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita (19/S.2101)
 - Who: Popolare; Camera dei deputati
 - Stage: da assegn. a commis. (2026-11-16)
 - Next date: none published
-- 5CA summary: 213 with us, 137 against, 68 undecided or with no record (Camera dei deputati).
+- 5CA summary: 213 with us, 137 against, 542 undecided or with no record (Camera dei deputati).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Camera dei deputati (parlamentari).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 383; allies (++): 0; firm opponents (--): 35, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 857; allies (++): 0; firm opponents (--): 35, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 383; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 213 with us, 137 against, 68 undecided or with no record (Camera dei deputati).
+1. **Vote arithmetic:** 213 with us, 137 against, 542 undecided or with no record (Camera dei deputati).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Camera dei deputati): ++ x0  + x213  0 x68  - x102  -- x35. Targets (Y): 383. The sheet is beside this file: it-modifiche-alla-legge-19-febbraio-2004-n-40-in-ma-19-s-2101-5ca.csv.
+Five Column Analysis (Camera dei deputati): ++ x0  + x213  0 x542  - x102  -- x35. Targets (Y): 857. The sheet is beside this file: it-modifiche-alla-legge-19-febbraio-2004-n-40-in-ma-19-s-2101-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,7 +167,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-12-02; delivery 2026-12-23 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `19/S.2101`. Add a `bill_directions` line (direction with/against, why) to config/it_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc it --confirm-direction 19/S.2101 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: camera surrogacy and embryology, from CONFIRMED readings only. Readings for area 10: 45 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: camera surrogacy and embryology, from CONFIRMED readings only. Readings for area 10: 45 signed, 17 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Italian.
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -176,3 +176,4 @@ Changelog:
 
 - 2026-11-28 tools/country_briefs.py drafted every cell
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
+- 2026-12-15 tools/country_briefs.py refreshed by the builder

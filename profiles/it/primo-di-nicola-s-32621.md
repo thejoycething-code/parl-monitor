@@ -20,12 +20,13 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 - M5S: 3 July 2018 to 30 October 2019 (the Senate's group spells)
 - M5S: 31 October 2019 to 21 June 2022 (the Senate's group spells)
 - Misto: 22 June 2022 to 28 June 2022 (the Senate's group spells)
+- Ipf-CD: 29 June 2022 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 21 June 2022); Misto (first 22 June 2022, last 28 June 2022).
 
-## Votes on our ground (155)
+## Votes on our ground (156)
 
-Recorded positions (155): “no” 101, “aye” 53, “abstain” 1.
-By area (every vote): sex-based rights: “no” 101, “aye” 34, “abstain” 1; religious freedom: “no” 97, “aye” 30; marriage and family: “no” 97, “aye” 22; organ donation: “aye” 11.
+Recorded positions (156): “no” 101, “aye” 53, “abstain” 1, “secret” 1.
+By area (every vote): sex-based rights: “no” 101, “aye” 34, “abstain” 1, “secret” 1; religious freedom: “no” 97, “aye” 30; marriage and family: “no” 97, “aye” 22; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 154, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -33,6 +34,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 27 Oct 2021 | secret | M5S (at the vote) | [Votazione di non passaggio ad esame articoli; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fonda…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 14 Jul 2021 | no | M5S (at the vote) | [Votazione questione sospensiva; on: Misure di prevenzione e contrasto della discriminazione e della violenza per motivi fondati sul sesso,…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/45139.htm) · bill's areas | sex-based rights |
 | 25 Nov 2020 | aye | M5S (at the vote) | [Articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
 | 25 Nov 2020 | aye | M5S (at the vote) | [Articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48792.htm) · bill's areas | sex-based rights |
@@ -52,9 +54,8 @@ The latest 20:
 | 9 Sep 2020 | aye | M5S (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 6 Aug 2020 | aye | M5S (at the vote) | [Votazione finale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parità di ge…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
 | 6 Aug 2020 | no | M5S (at the vote) | [Votazione questione pregiudiziale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materi…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
-| 13 May 2020 | abstain | M5S (at the vote) | Mozioni su parità di genere e sostegno a donne lavoratrici. Mozione n. 1-00231 p.a. Punti 2 e 3 dispositivo | sex-based rights, tier 2 |
 
-135 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+136 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

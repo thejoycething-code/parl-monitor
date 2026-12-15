@@ -26,13 +26,13 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (19 March 2013 to 22
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1587)
 
-Recorded positions (443): “aye” 339, “absent” 70, “abstain” 17, “no” 17.
-By area (every vote): abortion: “aye” 13, “absent” 3; assisted dying: “aye” 12, “absent” 7, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 125, “absent” 6, “abstain” 1, “no” 1; parental rights and education: “aye” 72, “absent” 23, “no” 4, “abstain” 1; free speech and civil liberties: “aye” 22, “absent” 10, “no” 3; religious freedom: “aye” 18, “absent” 9; marriage and family: “aye” 56, “abstain” 15, “absent” 10, “no” 6; surrogacy and embryology: “aye” 40, “no” 3, “absent” 2; prostitution and trafficking: “aye” 19, “absent” 2, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 356 vote(s): with their party's majority 356, against it 0.
+Recorded positions (1587): “aye” 547, “no” 505, “absent” 476, “abstain” 50, “secret” 9.
+By area (every vote): abortion: “aye” 13, “absent” 3; assisted dying: “no” 89, “absent” 79, “aye” 41, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “no” 322, “aye” 236, “absent” 126, “abstain” 27, “secret” 9; parental rights and education: “aye” 89, “absent” 25, “no” 5, “abstain” 1; free speech and civil liberties: “aye” 28, “no” 18, “absent” 14; religious freedom: “absent” 63, “aye” 48, “no” 8, “abstain” 7; marriage and family: “absent” 121, “aye” 60, “no” 39, “abstain” 15; surrogacy and embryology: “aye” 40, “absent” 26, “no” 3; prostitution and trafficking: “aye” 25, “no” 21, “absent” 4, “abstain” 1; organ donation: “absent” 17, “aye” 5, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1052 vote(s): with their party's majority 1052, against it 0.
 With us or against us, on the 125 recorded vote(s) with a verdict: with us 23, against us 102 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | absent | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1567 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

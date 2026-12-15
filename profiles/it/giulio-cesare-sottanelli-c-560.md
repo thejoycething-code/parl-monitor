@@ -19,7 +19,7 @@ Group spells, as the source dates them: SCELTA CIVICA PER L'ITALIA (19 March 201
 - assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-13; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-28; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
@@ -30,10 +30,10 @@ Group spells, as the source dates them: SCELTA CIVICA PER L'ITALIA (19 March 201
 
 - Recorded at votes in the store: AZ-PER-RE (first 10 November 2022, last 2 December 2026); APERRE (first 17 December 2024, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1220)
 
-Recorded positions (443): “absent” 222, “aye” 152, “abstain” 43, “no” 26.
-By area (every vote): abortion: “aye” 9, “absent” 4, “no” 3; assisted dying: “aye” 14, “absent” 2, “abstain” 2, “no” 2; gender medicine and children: “aye” 1; sex-based rights: “absent” 85, “aye” 46, “abstain” 2; parental rights and education: “absent” 63, “aye” 30, “abstain” 4, “no” 3; free speech and civil liberties: “absent” 18, “aye” 13, “no” 3, “abstain” 1; religious freedom: “absent” 15, “aye” 12; marriage and family: “absent” 48, “aye” 19, “abstain” 16, “no” 4; surrogacy and embryology: “abstain” 21, “aye” 12, “no” 11, “absent” 1; prostitution and trafficking: “aye” 13, “absent” 5, “abstain” 3, “no” 2.
+Recorded positions (1220): “absent” 359, “no” 321, “aye” 298, “mission” 189, “abstain” 53.
+By area (every vote): abortion: “aye” 9, “absent” 4, “no” 3; assisted dying: “mission” 133, “aye” 31, “no” 28, “absent” 16, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “absent” 171, “no” 151, “aye” 99, “abstain” 3; parental rights and education: “absent” 63, “aye” 49, “abstain” 4, “no” 4; free speech and civil liberties: “aye” 20, “no” 20, “absent” 19, “abstain” 1; religious freedom: “aye” 38, “mission” 33, “absent” 22, “no” 20, “abstain” 5; marriage and family: “no” 60, “absent” 59, “aye” 42, “abstain” 16; surrogacy and embryology: “abstain” 25, “absent” 18, “no” 14, “aye” 12; prostitution and trafficking: “no” 23, “aye” 14, “absent” 6, “abstain” 3; organ donation: “mission” 23.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 178 vote(s): with their party's majority 177, against it 1.
 With us or against us, on the 69 recorded vote(s) with a verdict: with us 29, against us 40 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -41,8 +41,8 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | aye | APERRE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | aye | APERRE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | APERRE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/114, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | APERRE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/88, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | APERRE (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | APERRE (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | APERRE (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -62,7 +62,7 @@ The latest 20:
 | 13 Oct 2026 | aye | APERRE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | AZ-PER-RE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

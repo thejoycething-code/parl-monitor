@@ -2,7 +2,7 @@
 
 Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
-- **Party:** FI-PPE; latest seen in the member list
+- **Party:** LEGA; latest seen in the member list
 - **Source id:** `C:508`
 
 ## Length of service
@@ -25,21 +25,21 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 10 November 2022, last 4 June 2026); MISTO (first 10 June 2026, last 1 July 2026); FI-PPE (first 7 July 2026, last 2 December 2026).
+- Recorded at votes in the store: LEGA (first 27 February 2019, last 4 June 2026); MISTO (first 10 June 2026, last 1 July 2026); FI-PPE (first 7 July 2026, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “no” 199, “absent” 189, “aye” 53, “secret” 2.
-By area (every vote): abortion: “no” 9, “aye” 4, “absent” 3; assisted dying: “no” 17, “absent” 2, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “absent” 116, “aye” 10, “no” 7; parental rights and education: “no” 77, “absent” 16, “aye” 5, “secret” 2; free speech and civil liberties: “no” 20, “absent” 12, “aye” 3; religious freedom: “aye” 16, “absent” 9, “no” 2; marriage and family: “absent” 46, “no” 33, “aye” 8; surrogacy and embryology: “no” 39, “aye” 6; prostitution and trafficking: “absent” 12, “no” 7, “aye” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 251 vote(s): with their party's majority 251, against it 0.
+Recorded positions (810): “no” 311, “absent” 259, “aye” 220, “secret” 9, “mission” 8, “abstain” 3.
+By area (every vote): abortion: “no” 9, “aye” 4, “absent” 3; assisted dying: “no” 17, “absent” 2, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 166, “absent” 158, “no” 95, “secret” 7, “abstain” 3; parental rights and education: “no” 77, “absent” 16, “aye” 5, “secret” 2; free speech and civil liberties: “no” 20, “absent” 12, “aye” 3; religious freedom: “aye” 16, “absent” 9, “mission” 8, “no” 2; marriage and family: “absent” 74, “no” 57, “aye” 14; surrogacy and embryology: “no” 39, “aye” 6; prostitution and trafficking: “absent” 12, “aye” 9, “no” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 530 vote(s): with their party's majority 530, against it 0.
 With us or against us, on the 132 recorded vote(s) with a verdict: with us 115, against us 17 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
-| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/114, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
+| 25 Nov 2026 | no | FI-PPE (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted against order of the day 9/3189/88, so that non-binding request was not adopted (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | FI-PPE (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Oct 2026 | no | FI-PPE (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | no | FI-PPE (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

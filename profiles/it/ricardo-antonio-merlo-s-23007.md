@@ -16,6 +16,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - Misto: 27 March 2018 to 25 January 2021 (the Senate's group spells)
+- Eu-MAIE-CD: 26 January 2021 to 28 March 2021 (the Senate's group spells)
 - Misto: 29 March 2021 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: Misto (first 20 November 2018, last 13 September 2022).
 

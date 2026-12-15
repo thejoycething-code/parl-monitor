@@ -18,14 +18,15 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- FI-BP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - FI-BP-PPE: 18 October 2022 to 25 March 2026 (the Senate's group spells)
 - FI-BP-PPE: 26 March 2026 to now (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 25 November 2026).
+- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 25 November 2026); FI-BP (first 17 July 2019, last 27 October 2021).
 
-## Votes on our ground (214)
+## Votes on our ground (215)
 
-Recorded positions (214): “aye” 114, “abstain” 43, “present” 29, “no” 24, “mission” 4.
-By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 111, “abstain” 43, “present” 7, “mission” 4, “no” 1; parental rights and education: “present” 14, “no” 1; religious freedom: “aye” 71, “abstain” 42, “present” 14; marriage and family: “aye” 71, “abstain” 42, “present” 6; surrogacy and embryology: “no” 22, “aye” 2.
+Recorded positions (215): “aye” 114, “abstain” 43, “present” 29, “no” 24, “mission” 4, “secret” 1.
+By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 111, “abstain” 43, “present” 7, “mission” 4, “no” 1, “secret” 1; parental rights and education: “present” 14, “no” 1; religious freedom: “aye” 71, “abstain” 42, “present” 14; marriage and family: “aye” 71, “abstain” 42, “present” 6; surrogacy and embryology: “no” 22, “aye” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 137 vote(s): with their party's majority 136, against it 1.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 26, against us 0.
 
@@ -54,7 +55,7 @@ The latest 20:
 | 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.12, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 | 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.11, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.11, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 
-194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+195 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

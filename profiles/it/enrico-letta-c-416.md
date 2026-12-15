@@ -24,11 +24,11 @@ Group spells, as the source dates them: MARGHERITA, DL-L'ULIVO (4 June 2001 to 1
 
 - Recorded at votes in the store: PD-IDP (first 10 November 2022, last 20 December 2024).
 
-## Votes on our ground (200)
+## Votes on our ground (783)
 
-Recorded positions (200): “mission” 140, “absent” 44, “aye” 13, “abstain” 3.
-By area (every vote): abortion: “absent” 7, “mission” 6; assisted dying: “mission” 11, “aye” 2; gender medicine and children: “absent” 1; sex-based rights: “mission” 70, “absent” 13, “aye” 1; parental rights and education: “absent” 9, “mission” 8, “aye” 2, “abstain” 1; free speech and civil liberties: “mission” 5, “absent” 4, “aye” 1; religious freedom: “mission” 1; marriage and family: “mission” 11, “absent” 6, “aye” 6, “abstain” 3; surrogacy and embryology: “mission” 41, “absent” 2; prostitution and trafficking: “absent” 4, “mission” 4, “aye” 3, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
+Recorded positions (783): “absent” 310, “mission” 289, “aye” 77, “secret” 64, “no” 35, “abstain” 8.
+By area (every vote): abortion: “absent” 14, “mission” 6; assisted dying: “absent” 130, “secret” 63, “aye” 30, “mission” 11, “abstain” 2, “no” 1; gender medicine and children: “absent” 1; sex-based rights: “mission” 211, “absent” 61, “no” 13, “aye” 8, “abstain” 1; parental rights and education: “absent” 32, “mission” 8, “aye” 2, “abstain” 1; free speech and civil liberties: “absent” 10, “mission” 5, “aye” 1; religious freedom: “mission” 9, “aye” 8, “absent” 2, “abstain” 1, “no” 1; marriage and family: “absent” 18, “no” 18, “aye” 14, “mission” 11, “abstain” 3; surrogacy and embryology: “mission” 41, “absent” 9; prostitution and trafficking: “absent” 32, “aye” 16, “mission” 4, “abstain” 2, “no” 2, “secret” 1; organ donation: “absent” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 111, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 30 Jul 2024 | mission | PD-IDP (at the vote) | [Articolo aggiuntivo 9.04 PAVANELLI EMMA (M5S) - Votazione Emendamento 9.04 DDL n. 1930; on: Conversione in legge, con modificazioni, del de…](https://www.camera.it/leg19/126?leg=19&idDocumento=1930) · bill's areas | assisted dying, tier 1 |
 | 30 Jul 2024 | mission | PD-IDP (at the vote) | [Emendamento 6.1001 DEL BARBA MAURO (IVICRE); on: Conversione in legge, con modificazioni, del decreto-legge 25 giugno 2024, n. 84, recante…](https://www.camera.it/leg19/126?leg=19&idDocumento=1930) · bill's areas | assisted dying, tier 1 |
 
-180 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+763 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

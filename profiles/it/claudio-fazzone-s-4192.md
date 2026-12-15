@@ -16,14 +16,17 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- PdL: 6 May 2008 to 14 March 2013 (the Senate's group spells)
+- PdL: 19 March 2013 to 22 March 2018 (the Senate's group spells)
+- FI-BP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - FI-BP-PPE: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: PdL (first 24 March 2009, last 21 December 2017); FI-BP-PPE (first 20 November 2018, last 26 November 2026); FI-BP (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (208)
+## Votes on our ground (1564)
 
-Recorded positions (208): “mission” 146, “aye” 33, “no” 16, “present” 12, “abstain” 1.
-By area (every vote): assisted dying: “mission” 1; sex-based rights: “mission” 122, “aye” 32, “no” 3, “present” 2, “abstain” 1; parental rights and education: “mission” 15; religious freedom: “mission” 127; marriage and family: “mission” 119; surrogacy and embryology: “no” 13, “present” 10; organ donation: “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
+Recorded positions (1564): “mission” 819, “no” 448, “aye” 237, “present” 39, “abstain” 21.
+By area (every vote): abortion: “no” 204, “aye” 20, “present” 9, “abstain” 1; assisted dying: “mission” 604, “no” 224, “aye” 65, “abstain” 12, “present” 9; sex-based rights: “no” 136, “mission” 126, “aye” 125, “present” 12, “abstain” 8; parental rights and education: “mission” 23, “no” 3, “aye” 2, “present” 1; free speech and civil liberties: “no” 23, “aye” 22, “abstain” 1; religious freedom: “mission” 127; marriage and family: “mission” 177, “aye” 12, “no” 3, “present” 1; surrogacy and embryology: “no” 13, “present” 10, “aye” 9; prostitution and trafficking: “no” 49, “present” 7, “aye” 4; organ donation: “aye” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 685 vote(s): with their party's majority 661, against it 24.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0.
 
 The latest 20:
@@ -51,7 +54,7 @@ The latest 20:
 | 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.12, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 | 16 Oct 2024 | no | FI-BP-PPE (at the vote) | [Em. 1.11, Castellone e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso al…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: against adopting amendment 1.11, leaving the bill's text as it stood (read by the free session judge) | surrogacy and embryology |
 
-188 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1544 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -18,14 +18,22 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- M5S: 19 March 2013 to 14 July 2014 (the Senate's group spells)
+- M5S: 15 July 2014 to 15 October 2014 (the Senate's group spells)
+- M5S: 16 October 2014 to 15 January 2015 (the Senate's group spells)
+- M5S: 16 January 2015 to 22 April 2015 (the Senate's group spells)
+- M5S: 22 April 2015 to 23 July 2015 (the Senate's group spells)
+- M5S: 24 July 2015 to 26 June 2017 (the Senate's group spells)
+- M5S: 27 June 2017 to 5 October 2017 (the Senate's group spells)
+- M5S: 5 October 2017 to 22 March 2018 (the Senate's group spells)
 - M5S: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: M5S (first 22 November 2023, last 26 November 2026).
+- Recorded at votes in the store: M5S (first 19 June 2013, last 26 November 2026).
 
-## Votes on our ground (65)
+## Votes on our ground (969)
 
-Recorded positions (65): “aye” 58, “no” 5, “abstain” 2.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 22, “abstain” 1; parental rights and education: “aye” 13, “no” 2; surrogacy and embryology: “aye” 22, “no” 2; prostitution and trafficking: “abstain” 1, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 63, against it 0.
+Recorded positions (969): “mission” 671, “no” 139, “aye” 138, “abstain” 12, “present” 9.
+By area (every vote): assisted dying: “mission” 599, “no” 89, “present” 8, “aye” 1; sex-based rights: “aye” 76, “mission” 47, “no” 15, “abstain” 4, “present” 1; parental rights and education: “aye” 18, “no” 5; free speech and civil liberties: “no” 7, “aye” 3; religious freedom: “mission” 4; marriage and family: “mission” 21, “no” 21, “aye” 10, “abstain” 7; surrogacy and embryology: “aye” 22, “no” 2; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 277 vote(s): with their party's majority 277, against it 0.
 With us or against us, on the 37 recorded vote(s) with a verdict: with us 0, against us 37 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +61,7 @@ The latest 20:
 | 12 Feb 2025 | abstain | M5S (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | aye | M5S (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-45 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+949 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

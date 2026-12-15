@@ -2,7 +2,7 @@
 
 Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
-- **Party:** MISTO; latest seen in the member list
+- **Party:** PD-IDP; latest seen in the member list
 - **Source id:** `C:570`
 
 ## Length of service
@@ -16,7 +16,7 @@ Group spells, as the source dates them: DEMOCRATICO CRISTIANO (30 April 1992 to 
 ## 5CA placement
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-17; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-25; weak (automatic verdict, not signed off)).
@@ -28,13 +28,13 @@ Group spells, as the source dates them: DEMOCRATICO CRISTIANO (30 April 1992 to 
 
 ## Party history
 
-- Recorded at votes in the store: PD-IDP (first 10 November 2022, last 8 July 2026); MISTO (first 14 July 2026, last 2 December 2026); M-ALT (first 13 October 2026, last 1 December 2026).
+- Recorded at votes in the store: MISTO (first 27 February 2019, last 2 December 2026); PD-IDP (first 10 November 2022, last 8 July 2026); M-ALT (first 13 October 2026, last 1 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “aye” 320, “absent” 81, “abstain” 20, “no” 17, “mission” 3, “secret” 2.
-By area (every vote): abortion: “aye” 11, “absent” 3, “abstain” 1, “mission” 1; assisted dying: “aye” 14, “absent” 4, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “aye” 115, “absent” 15, “abstain” 2, “no” 1; parental rights and education: “aye” 60, “absent” 31, “no” 5, “secret” 2, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 27, “absent” 5, “no” 3; religious freedom: “absent” 15, “aye” 12; marriage and family: “aye” 57, “abstain” 15, “absent” 9, “no” 5, “mission” 1; surrogacy and embryology: “aye” 38, “absent” 3, “no” 3, “abstain” 1; prostitution and trafficking: “aye” 20, “absent” 1, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 330 vote(s): with their party's majority 330, against it 0.
+Recorded positions (1920): “aye” 586, “no” 500, “mission” 439, “absent” 310, “abstain” 64, “secret” 21.
+By area (every vote): abortion: “aye” 15, “absent” 3, “no” 3, “abstain” 1, “mission” 1; assisted dying: “mission” 267, “no” 59, “aye” 48, “absent” 33, “abstain” 16, “secret” 11; gender medicine and children: “aye” 1; sex-based rights: “no” 303, “aye” 244, “absent” 167, “abstain” 19, “mission” 15, “secret” 7; parental rights and education: “aye” 62, “absent” 34, “mission” 19, “no” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “aye” 33, “absent” 11, “mission” 11, “no” 11; religious freedom: “mission” 49, “aye” 43, “no” 23, “absent” 18, “abstain” 3; marriage and family: “aye” 84, “no” 73, “absent” 35, “mission” 25, “abstain” 18; surrogacy and embryology: “aye” 38, “mission” 24, “absent” 3, “no” 3, “abstain” 1; prostitution and trafficking: “aye” 50, “no” 21, “absent” 11, “abstain” 8, “mission” 5, “secret” 1; organ donation: “mission” 23, “aye” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 331 vote(s): with their party's majority 331, against it 0.
 With us or against us, on the 122 recorded vote(s) with a verdict: with us 27, against us 95 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -42,7 +42,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 25 Nov 2026 | absent | M-ALT (at the vote) | [ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026,…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas | parental rights and education, tier 1 |
-| 25 Nov 2026 | aye | M-ALT (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n. 170…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 25 Nov 2026 | aye | M-ALT (at the vote) | [ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88; on: Conversione in legge, con modificazioni, del decreto-legge 30 settembre 2026, n.…](https://www.camera.it/leg19/126?leg=19&idDocumento=3189) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt order of the day 9/3189/88, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures (read by the free session judge) | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | M-ALT (at the vote) | MOZ 1-619 CPV 39 DISP - Votazione · bill's areas | free speech and civil liberties, tier 1 |
 | 25 Nov 2026 | no | M-ALT (at the vote) | MOZ 1-619 CPV 38 DISP - Votazione · bill's areas | parental rights and education, tier 1 |
 | 25 Nov 2026 | no | M-ALT (at the vote) | MOZ 1-619 CPV 7 DISP - Votazione · bill's areas | marriage and family, tier 1 |
@@ -62,7 +62,7 @@ The latest 20:
 | 13 Oct 2026 | aye | M-ALT (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | MISTO (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

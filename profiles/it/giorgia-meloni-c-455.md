@@ -14,21 +14,22 @@ Group spells, as the source dates them: ALLEANZA NAZIONALE (3 May 2006 to 28 Apr
 
 ## 5CA placement
 
-- abortion (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (2 items)).
-- marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (2 items)).
+- abortion (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; consistent (2 items)).
+- marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; consistent (2 items)).
 - prostitution and trafficking (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
-- religious freedom (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/it-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FDI (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (1920)
 
-Recorded positions (443): “mission” 386, “absent” 57.
-By area (every vote): abortion: “mission” 13, “absent” 3; assisted dying: “mission” 16, “absent” 4; gender medicine and children: “mission” 1; sex-based rights: “mission” 129, “absent” 4; parental rights and education: “mission” 81, “absent” 19; free speech and civil liberties: “absent” 21, “mission” 14; religious freedom: “mission” 27; marriage and family: “mission” 80, “absent” 7; surrogacy and embryology: “mission” 44, “absent” 1; prostitution and trafficking: “mission” 17, “absent” 6.
+Recorded positions (1920): “absent” 838, “mission” 723, “aye” 184, “no” 97, “secret” 74, “abstain” 4.
+By area (every vote): abortion: “mission” 20, “absent” 3; assisted dying: “absent” 204, “mission” 99, “secret” 68, “no” 40, “aye” 23; gender medicine and children: “mission” 1; sex-based rights: “mission” 312, “absent” 242, “aye” 149, “no” 44, “secret” 5, “abstain” 3; parental rights and education: “mission” 84, “absent” 39; free speech and civil liberties: “absent” 46, “mission” 20; religious freedom: “absent” 92, “mission” 38, “aye” 4, “no” 2; marriage and family: “absent” 155, “mission” 80; surrogacy and embryology: “mission” 44, “absent” 25; prostitution and trafficking: “mission” 61, “absent” 17, “no” 11, “aye” 5, “abstain” 1, “secret” 1; organ donation: “absent” 23, “aye” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 245 vote(s): with their party's majority 244, against it 1.
 
 The latest 20:
 
@@ -55,7 +56,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1900 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

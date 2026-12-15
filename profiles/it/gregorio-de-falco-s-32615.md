@@ -18,6 +18,8 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - M5S: 27 March 2018 to 3 January 2019 (the Senate's group spells)
 - Misto: 4 January 2019 to 25 January 2021 (the Senate's group spells)
+- Eu-MAIE-CD: 26 January 2021 to 24 February 2021 (the Senate's group spells)
+- Europeisti-MAIE-CD: 25 February 2021 to 29 March 2021 (the Senate's group spells)
 - Misto: 30 March 2021 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 22 December 2018); Misto (first 9 January 2019, last 13 September 2022).
 

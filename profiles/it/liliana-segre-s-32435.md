@@ -15,6 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- Misto: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Misto: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: Misto (first 27 November 2018, last 26 November 2026).
 

@@ -19,12 +19,13 @@ Group spells, as the source dates them: FRATELLI D'ITALIA (27 March 2018 to 12 O
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: FDI (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (443)
+## Votes on our ground (810)
 
-Recorded positions (443): “mission” 389, “absent” 54.
-By area (every vote): abortion: “mission” 13, “absent” 3; assisted dying: “mission” 16, “absent” 4; gender medicine and children: “mission” 1; sex-based rights: “mission” 130, “absent” 3; parental rights and education: “mission” 82, “absent” 18; free speech and civil liberties: “absent” 21, “mission” 14; religious freedom: “mission” 27; marriage and family: “mission” 81, “absent” 6; surrogacy and embryology: “mission” 44, “absent” 1; prostitution and trafficking: “mission” 18, “absent” 5.
+Recorded positions (810): “mission” 654, “absent” 65, “aye” 62, “no” 23, “abstain” 5, “secret” 1.
+By area (every vote): abortion: “mission” 13, “absent” 3; assisted dying: “mission” 16, “absent” 4; gender medicine and children: “mission” 1; sex-based rights: “mission” 337, “aye” 58, “no” 23, “absent” 10, “secret” 1; parental rights and education: “mission” 82, “absent” 18; free speech and civil liberties: “absent” 21, “mission” 14; religious freedom: “mission” 27, “absent” 4, “aye” 4; marriage and family: “mission” 139, “absent” 6; surrogacy and embryology: “mission” 44, “absent” 1; prostitution and trafficking: “mission” 18, “absent” 5, “abstain” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 85, against it 0.
 
 The latest 20:
 
@@ -51,7 +52,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-423 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

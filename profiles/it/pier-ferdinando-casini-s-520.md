@@ -11,21 +11,21 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/it-5ca-*.csv).
+Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- SCpI: 19 March 2013 to 15 December 2014 (the Senate's group spells)
+- AP (NCD-UDC): 16 December 2014 to 22 March 2018 (the Senate's group spells)
+- Aut (SVP-PATT, UV): 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Aut (SVP-PATT, Cb) (first 20 November 2018, last 13 September 2022); PD-IDP (first 24 November 2022, last 26 November 2026).
+- Recorded at votes in the store: SCpI (first 19 June 2013, last 20 March 2014); AP (NCD-UDC) (first 11 February 2015, last 21 December 2017); Aut (SVP-PATT, Cb) (first 20 November 2018, last 13 September 2022); Aut (SVP-PATT, UV) (first 29 April 2019, last 27 October 2021); PD-IDP (first 24 November 2022, last 26 November 2026).
 
-## Votes on our ground (236)
+## Votes on our ground (1050)
 
-Recorded positions (236): “aye” 154, “abstain” 25, “mission” 24, “present” 17, “no” 16.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 123, “abstain” 24, “no” 12, “present” 11; parental rights and education: “aye” 12, “present” 5, “no” 3; religious freedom: “aye” 87, “abstain” 22, “present” 10, “no” 8; marriage and family: “aye” 79, “abstain” 22, “present” 10, “no” 8; surrogacy and embryology: “mission” 24; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 10, “present” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 160 vote(s): with their party's majority 145, against it 15.
+Recorded positions (1050): “mission” 786, “aye” 169, “no” 51, “abstain” 25, “present” 18, “secret” 1.
+By area (every vote): assisted dying: “mission” 636, “no” 1; sex-based rights: “aye” 124, “mission” 115, “abstain” 24, “no” 12, “present” 11, “secret” 1; parental rights and education: “aye” 18, “no” 5, “present” 5; free speech and civil liberties: “aye” 1; religious freedom: “aye” 87, “abstain” 22, “present” 10, “no” 8, “mission” 4; marriage and family: “aye” 86, “no” 41, “abstain” 22, “present” 11; surrogacy and embryology: “mission” 24; prostitution and trafficking: “abstain” 1, “aye” 1; organ donation: “aye” 10, “mission” 7, “present” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 210 vote(s): with their party's majority 195, against it 15.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 1, against us 9 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 12 Feb 2025 | abstain | PD-IDP (at the vote) | Mozione n. 109 (testo 2) (prem.), Pucciarelli ed altri, sui reati di violenza sessuale con ausilio sostanze stupefacenti | prostitution and trafficking, tier 2 |
 | 16 Oct 2024 | mission | PD-IDP (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas | surrogacy and embryology |
 
-216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1030 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

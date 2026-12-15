@@ -18,13 +18,15 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
+- Aut (SVP-PATT, UV): 27 March 2018 to 27 March 2018 (the Senate's group spells)
+- Aut (SVP-PATT, UV): 28 March 2018 to 12 October 2022 (the Senate's group spells)
 - Aut (SVP-PATT, Cb): 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: Aut (SVP-PATT, Cb) (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: Aut (SVP-PATT, Cb) (first 20 November 2018, last 26 November 2026); Aut (SVP-PATT, UV) (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (228)
+## Votes on our ground (229)
 
-Recorded positions (228): “aye” 157, “abstain” 23, “mission” 23, “no” 22, “present” 3.
-By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 119, “abstain” 19, “no” 19, “mission” 8, “present” 3; parental rights and education: “mission” 15; religious freedom: “aye” 92, “abstain” 17, “no” 17; marriage and family: “aye” 84, “abstain” 17, “no” 17; surrogacy and embryology: “aye” 17, “abstain” 4, “no” 2; prostitution and trafficking: “aye” 2; organ donation: “aye” 11.
+Recorded positions (229): “aye” 157, “abstain” 23, “mission” 23, “no” 22, “present” 3, “secret” 1.
+By area (every vote): assisted dying: “no” 1; sex-based rights: “aye” 119, “abstain” 19, “no” 19, “mission” 8, “present” 3, “secret” 1; parental rights and education: “mission” 15; religious freedom: “aye” 92, “abstain” 17, “no” 17; marriage and family: “aye” 84, “abstain” 17, “no” 17; surrogacy and embryology: “aye” 17, “abstain” 4, “no” 2; prostitution and trafficking: “aye” 2; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 179 vote(s): with their party's majority 177, against it 2.
 With us or against us, on the 21 recorded vote(s) with a verdict: with us 1, against us 20 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -53,7 +55,7 @@ The latest 20:
 | 16 Oct 2024 | aye | Aut (SVP-PATT, Cb) (at the vote) | [Em. 1.13, Bilotti e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'e…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.13, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 | 16 Oct 2024 | aye | Aut (SVP-PATT, Cb) (at the vote) | [Em. 1.12, Maiorino e altri; on: Modifica alla legge 19 febbraio 2004, n. 40, in materia di reato di surrogazione di maternità commesso all'…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/51025.htm) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt amendment 1.12, a change to the bill that makes surrogacy carried out abroad a criminal offence (read by the free session judge) | surrogacy and embryology |
 
-208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+209 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

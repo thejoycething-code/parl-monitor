@@ -15,14 +15,20 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
+- LN-Aut: 19 March 2013 to 19 March 2013 (the Senate's group spells)
+- GAL: 20 March 2013 to 7 May 2013 (the Senate's group spells)
+- LN-Aut: 8 May 2013 to 7 July 2014 (the Senate's group spells)
+- LN-Aut: 8 July 2014 to 22 March 2018 (the Senate's group spells)
+- L-SP: 27 March 2018 to 19 June 2018 (the Senate's group spells)
+- L-SP: 20 June 2018 to 12 October 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to now (the Senate's group spells)
-- Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 26 November 2026).
+- Recorded at votes in the store: LN-Aut (first 19 June 2013, last 21 December 2017); LSP-PSd'Az (first 20 November 2018, last 26 November 2026); L-SP (first 29 April 2019, last 27 October 2021).
 
-## Votes on our ground (186)
+## Votes on our ground (1086)
 
-Recorded positions (186): “mission” 133, “aye” 47, “no” 4, “abstain” 1, “present” 1.
-By area (every vote): sex-based rights: “mission” 121, “aye” 43, “no” 3, “abstain” 1, “present” 1; parental rights and education: “aye” 4, “no” 1; religious freedom: “mission” 119; marriage and family: “mission” 119; surrogacy and embryology: “mission” 1; organ donation: “mission” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 51, against it 0.
+Recorded positions (1086): “aye” 779, “mission” 176, “present” 54, “no” 42, “abstain” 35.
+By area (every vote): assisted dying: “aye” 677, “present” 10, “no” 9; sex-based rights: “mission” 164, “aye” 70, “abstain” 25, “no” 23, “present” 6; parental rights and education: “aye” 6, “no” 5, “abstain” 1, “present” 1; free speech and civil liberties: “aye” 7, “no” 3; religious freedom: “mission” 119, “aye” 4; marriage and family: “mission” 119, “present” 37, “aye” 12, “abstain” 7, “no” 2; surrogacy and embryology: “mission” 1; prostitution and trafficking: “abstain” 2, “aye” 2; organ donation: “mission” 11, “aye” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 819 vote(s): with their party's majority 817, against it 2.
 
 The latest 20:
 
@@ -49,7 +55,7 @@ The latest 20:
 | 22 Nov 2023 | aye | LSP-PSd'Az (at the vote) | [Articolo 11; on: Modifiche al codice di procedura penale, al codice penale e ulteriori disposizioni in materia di contrasto alla violenza d…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50951.htm) · bill's areas | sex-based rights |
 | 22 Nov 2023 | aye | LSP-PSd'Az (at the vote) | [Articolo 10; on: Modifiche al codice di procedura penale, al codice penale e ulteriori disposizioni in materia di contrasto alla violenza d…](https://www.senato.it/leg/19/BGT/Schede/Ddliter/50951.htm) · bill's areas | sex-based rights |
 
-166 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1066 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
