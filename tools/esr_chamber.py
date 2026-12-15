@@ -123,7 +123,11 @@ BASQUE_REGIONS = ("pv", "nc")
 GL_VERSION = "gl-2026-12-14"
 EU_VERSION = "eu-2026-12-14"
 OFFICERS = "officers-2026-12-14"      # the acting chair's words no longer follow the deputy's
-REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
+# 15 December 2026: ministers' heads broken over two lines were missed, and their words went to the speaker before.
+# In the current legislature's 234 Diarios of three of them: 388 turns (ib), 253 (as), 145 (md); cm, 26 in 19.
+HEADS = "heads-2026-12-15"
+JOINED = {"ib", "as", "md", "cm"}
+REREAD = {"as": HEADS, "md": HEADS, "cm": HEADS, "ct": CA_VERSION, "ib": HEADS, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
           "pv": EU_VERSION, "nc": OFFICERS, "ri": OFFICERS, "ar": OFFICERS, "cl": "cl-2026-12-14"}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
 TAXONOMY_GL = os.path.join(ROOT, "config", "taxonomy-gl.yaml")
@@ -184,7 +188,8 @@ class Ctx:
 
 def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
     """Cut one transcript into turns, keep the turns on our ground, note the read. Returns speeches kept."""
-    turns = esr_diario.turns(lines) if turns is None else turns
+    if turns is None:
+        turns = (esr_diario.joined_turns if region in JOINED and not ctx.past else esr_diario.turns)(lines)
     kept, title_cache = 0, {}
     taxes = taxes_for(ctx.taxes, region)
     if version is None:

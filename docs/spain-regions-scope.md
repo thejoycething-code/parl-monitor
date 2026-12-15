@@ -625,3 +625,7 @@ out with their letters spaced apart in pypdf; those go through `pdftotext`.
 
 **Balears: sittings of several days (15 December 2026).** The archive holds them as a file a day (`PL-11-002-01.pdf`),
 which the reader passed over: sittings 2, 22 and 47 of the XI, ten files.
+
+**Broken heads in this legislature too (15 December 2026).** The same two-line heads were missed in the current Diarios of
+the Balears (388 turns in 80), Asturias (253 in 129), Madrid (145 in 25) and Castilla-La Mancha (26 in a sample of 19),
+nearly all ministers. `esr_diario.joined_turns` puts them back and keeps every stored turn's number; those four are read once more (`HEADS`).
