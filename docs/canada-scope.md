@@ -1807,3 +1807,11 @@ Brunswick, PEI, Yukon, BC.
 
 Tests: tests/test_ca_elections.py, tests/test_country_elections_page.py
 (fixtures in tests/fixtures/ca_elections/, read on the Mini on 28 October 2026).
+
+### Federal bills of earlier sessions: types, dates and stages (15 December 2026)
+
+The 2,709 bills of 40-3 to 44-1 were stored before `ca_bills` had its type, first-reading and stage columns, so none carried a date.
+`tools/ca_rollcalls.py --session 41-2 --bills-only` (on the Mini: `CA_BILL_SESSIONS="44-1 43-2 ..."` with `ca-backfill`) reads LEGISinfo's
+session list, one request a session. LEGISinfo prints no first-reading date for a bill carried over from the session before (about
+270 each in 41-2 and 40-3, all reinstated private members' bills in the sample read); they stay undated here and the earlier
+session's row holds the date. The list names no sponsor for any session now, so a stored sponsor is never overwritten by a blank.
