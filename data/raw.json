@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 522320986,
+      "bytes": 550062969,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6749,11 +6749,11 @@
         "us-senate-record",
         "ve-rulings"
       ],
-      "files": 13902,
-      "parts": 19,
+      "files": 15056,
+      "parts": 20,
       "published_by": "local",
-      "published_utc": "2026-12-15T04:25:31Z",
-      "sha256": "11796a5ec1261cdefbe7026da142aa7565995b74132974681a67dbe1c13d67de"
+      "published_utc": "2026-12-15T04:34:27Z",
+      "sha256": "40b51cc2f1aa4d051e71067c7027e30f92238b7bdb61d8b769dd27acc4612992"
     },
     "captions": {
       "bytes": 2035476,
