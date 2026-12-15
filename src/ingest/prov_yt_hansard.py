@@ -37,6 +37,7 @@ text layer, so a turn is one paragraph.
 
 from __future__ import annotations
 
+import email
 import os
 import re
 
@@ -350,11 +351,24 @@ def list_days(ctx, session):
     return out
 
 
+def mht_text(raw):
+    """The text of a sitting's web-archive edition (.mht), a line a
+    paragraph, which the site publishes beside the PDF. 18 April 2013's PDF
+    has fonts that name no letters, so this is the only readable copy."""
+    for part in email.message_from_bytes(raw).walk():
+        if part.get_content_type() == "text/html":
+            page = part.get_payload(decode=True).decode("cp1252", "replace")
+            body = re.sub(r"(?is)^.*?<body[^>]*>|<!--.*?-->", "", page)
+            paras = re.findall(r"(?is)<(?:p|h\d)\b[^>]*>(.*?)</(?:p|h\d)>", body)
+            return "\n".join(_clean(sp.text_of(p)) for p in paras)
+    raise Unreadable("the .mht holds no HTML page")
+
+
 def read_day(ctx, day):
     raw = ctx.bytes(day["url"], "hansard-yt-{0}".format(day["key"]), archive=True)
     if raw is None:
         return None, ["the sitting's Hansard PDF was not fetched"]
-    text = pdf_text(raw)                           # Unreadable propagates: read again next run
+    text = mht_text(raw) if raw[:12] == b"MIME-Version" else pdf_text(raw)      # Unreadable propagates: read again next run
     # "The House adjourned at 5:30 p.m." on a line of its own; in the 2010
     # layout "House adjourned at 5:28 p.m." after the Speaker's words, mid-line
     # (32-1-252, 8 November 2010).
