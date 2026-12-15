@@ -23,6 +23,9 @@
 #     COURTS_IT      1 to read Italy's Corte costituzionale from its open data
 #                    (tools/it_court_od.py: 4,723 pronunce since 2010, 186 on our
 #                    ground in a dry run; default 1, empty to skip)
+#     COURTS_PAGED   countries whose reader walks a listing back page by page,
+#                    read with COURTS_PAGE_CAP=2000 so the walk ends at the start
+#                    date, not the weekly cap (default "pl ar br"; empty to skip)
 #     COURTS_AT_YEARS  Austria's years, a half-year a read (default 2010-2026;
 #                      empty to skip)
 #
@@ -55,6 +58,15 @@ for y in ${COURTS_AT_YEARS-$(seq 2010 2026)}; do
       *) echo "  [gap] at-courts $y-$1 failed"; rc=1 ;;
     esac
   done
+done
+for cc in ${COURTS_PAGED-pl ar br}; do
+  COURTS_PAGE_CAP=2000 python3 tools/country_courts.py "$cc" --since "${COURTS_SINCE:-2010-01-01}" \
+    --budget-seconds 3600
+  case $? in
+    0) ;;
+    3) echo "  [gap] $cc-courts recorded gaps (gaps table); publishing what it stored. Not a failure." ;;
+    *) echo "  [gap] $cc-courts failed"; rc=1 ;;
+  esac
 done
 if [ -n "${COURTS_IT-1}" ]; then
   python3 tools/it_court_od.py --since "${COURTS_SINCE:-2010-01-01}"
