@@ -1844,6 +1844,9 @@ ON_DEMAND = {
                      "no cadence is expected.",
     "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
                                  "the Court's case pages 2009 on; 15 Dec 2026)",
+    "Swiss BGE backfill": "run by hand on the Mac Mini (jobs/ch-bge-backfill.sh, "
+                          "15 December 2026): the Federal Court's leading decisions 2010 "
+                          "to May 2025; no cadence is expected.",
     "UK courts backfill": "run by hand on the Mac Mini (jobs/uk-courts-backfill.sh, "
                           "14 December 2026): Scottish and NI court rulings back to 2010; "
                           "no cadence is expected.",
