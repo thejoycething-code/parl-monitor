@@ -308,6 +308,25 @@ class LegislatureBefore(unittest.TestCase):
         self.assertEqual(a[0]["title"], "sobre el aborto en los hospitales públicos")
         self.assertEqual(q.parse_nc_bulletin_10([x.replace("X Leg", "XI Leg") for x in asked]), (None, []))
 
+    def test_andalusia_is_asked_a_month_at_a_time_and_once(self):
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(url)
+                return ('Resultados de la b&uacute;squeda: 2 <dl class="row mt-3"><dt>Número expediente:</dt><dd>12-22/PE-000001</dd>'
+                        '<dt>Fecha creación:</dt><dd>10/01/2022</dd><dt>Extracto:</dt><dd>Pregunta sobre el aborto</dd>'
+                        '<dt>Proponente:</dt><dd>Ana Pérez [G.P. Vox]</dd></dl>') if "especifico=PE&" in url else ""
+        c = self.ctx(Client())
+        q.andalucia_months(c, first=(2021, 12), last=(2022, 1))
+        self.assertEqual(len(asked), 6)
+        self.assertIn("seleccion=publicadosdesde&legislatura=&desdemes=0&desdeanyo=2022&hastames=0&hastaanyo=2022", asked[0])
+        self.assertIn("desdemes=11&desdeanyo=2021", asked[3])
+        self.assertEqual([r[0] for r in self.conn.execute("SELECT question_id FROM esr_questions")], ["an:12-22/PE-000001"])
+        self.assertEqual(c.gaps, 2)                       # 1 of 2 came, in each month
+        q.andalucia_months(self.ctx(Client()), first=(2021, 12), last=(2022, 1))
+        self.assertEqual(len(asked), 6)
+
     def test_galicia_s_xi_numbers(self):
         rows = q.parse_ga_bulletin(["Número 600", "23 de novembro de 2023", "ı 62462 (11/POP-009716)", "Grupo Parlamentario Popular",
                                     "Pérez, Ana", "Sobre o aborto nos hospitais 228739", ""])[1]
