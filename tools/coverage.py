@@ -1342,6 +1342,8 @@ EXEMPT = {
                                 "the stored rows",
     "pe_divisions_set_aside": "Peru's vote records of 2017 stored twice, the totals-only copies moved out of the live "
                               "table by hand (jobs/votes-set-aside.sh) and kept; their dates are those of the stored rows",
+    "pe_votes_corrections": "Peru's listed vote positions put right from the sheet by hand (jobs/pe-votes-correct.sh), "
+                            "one line per change with what stood before; no source writes it",
     "ch_canton_divisions_set_aside": "Bern's votes stored more than once, moved out of the live table by hand "
                                      "(jobs/votes-set-aside.sh) and kept; their dates are those of the stored rows",
     # 25 November 2026: past state legislators, read by hand on the Mini
@@ -1521,6 +1523,8 @@ ON_DEMAND = {
                          "record of sitting days from the chambers' broadcast captions (Hungary, Portugal, Yukon)",
     "Votes set aside": "Mac Mini only, by hand (jobs/votes-set-aside.sh, 11 December 2026): duplicate vote rows "
                        "moved to their side tables (src/votes_set_aside.py), or put back",
+    "Peru votes corrections": "Mac Mini only, by hand (jobs/pe-votes-correct.sh, 15 December 2026): listed positions "
+                              "put right from the scanned sheet (src/pe_votes_corrections.py), or put back",
     "Italy regions backfill": "Mac Mini only, by hand (jobs/it-regions-backfill.sh, 13 December 2026): the first read "
                               "of a regional council (tools/it_regions.py), or of those the Italy weekly, which "
                               "reads them every Saturday, had no time for",
