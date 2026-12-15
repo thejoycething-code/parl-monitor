@@ -299,7 +299,7 @@ def soft_key(name):
 
 
 def former_members():
-    """[(first day, last day, chamber, words, party)] of 2010 to 2022."""
+    """[(first day, last day, chamber, words, party)] from 2010 on."""
     with open(FORMER, encoding="utf-8") as fh:
         terms = yaml.safe_load(fh)
     return [(term[:4] + "-07-20", term[5:] + "-07-19", chamber, soft_key(name), party)
@@ -318,11 +318,11 @@ def former_party(name, chamber, date, former):
 
 
 def fill_parties(conn, former):
-    """The party on stored speeches of those years that had none."""
+    """The party on stored speeches that had none."""
     houses, n = {label: ch for ch, label in KINDS.values()}, 0
     for speech_id, speaker, house, date in conn.execute(
-            "SELECT speech_id, speaker, chamber, date FROM co_speeches WHERE party IS NULL AND person_id IS NULL "
-            "AND role='member' AND date < '2022-07-20'").fetchall():
+            "SELECT speech_id, speaker, chamber, date FROM co_speeches WHERE party IS NULL "
+            "AND role='member'").fetchall():
         party = former_party(speaker, houses.get(house), date, former)
         if party:
             n += conn.execute("UPDATE co_speeches SET party=? WHERE speech_id=?", (party, speech_id)).rowcount
@@ -419,9 +419,9 @@ def process(run, doc_id, key, url, kind, text, rolls, former=()):
         chars += len(t["text"])
         hit = resolve(t["name"], chamber, rolls) if t["role"] == "member" else None
         acta, date = sitting_of(t["offset"], actas)
-        if not hit and t["role"] == "member":
+        if t["role"] == "member" and not (hit and hit[1]):      # the register has no party for a senator
             party = former_party(t["name"], chamber, date, former)
-            hit = (None, party) if party else None
+            hit = (hit[0] if hit else None, party) if hit or party else None
         named += hit is not None
         m = cs.classify_speech(run.taxes, t["text"], none)
         if not m:

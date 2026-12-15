@@ -6,6 +6,7 @@ import argparse
 import gzip
 import importlib.util
 import os
+import re
 import sys
 import tempfile
 import unittest
@@ -49,6 +50,16 @@ Amendment to Motion No. 198 agreed to
 """
 MEMBERS = (("currie-dixon", "Currie", "Dixon"), ("scott-kent", "Scott", "Kent"), ("kate-white", "Kate", "White"),
            ("justin-ziegler", "Justin", "Ziegler"), ("debra-leigh-reti", "Debra-Leigh", "Reti"))
+
+
+class TheJob(unittest.TestCase):
+    def test_every_one_off_the_backfill_runs_is_one_it_accepts(self):
+        with open(os.path.join(ROOT, "jobs", "prov-backfill.sh"), encoding="utf-8") as handle:
+            script = handle.read()
+        accepted = set(re.search(r'case "\$\{ONE_OFF:-\}" in\s*([^)]*)\)', script).group(1).replace('""', "").split("|"))
+        run = set(re.findall(r'"\$\{ONE_OFF:-\}" = "([a-z0-9-]+)"', script))
+        self.assertIn("yt-hansard-votes", run)
+        self.assertEqual(run - accepted, set())
 
 
 class Polls(unittest.TestCase):

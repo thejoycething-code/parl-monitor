@@ -257,16 +257,19 @@ def archived(listing):
 
 
 def fetch(run, diario, url):
-    """(the PDF, the address it was read from). A file the site no longer has is
-    asked of the Internet Archive."""
+    """(the PDF, the address it was read from). A file the site no longer has, or
+    cannot give now (502 all round on 15 December 2026), is asked of the Internet
+    Archive; with no copy there, the site's own answer stands."""
     try:
         return run.client.get_bytes(url, FEED, "d{0}".format(diario), timeout=TIMEOUT, archive=False), url
     except FetchError as exc:
-        if not cs.not_found(exc):
-            raise
         if getattr(run, "copies", None) is None:
-            run.copies = archived(run.client.get_bytes(CDX, FEED, "archive-list", timeout=TIMEOUT,
-                                                       archive=False).decode("utf-8", "replace"))
+            try:
+                run.copies = archived(run.client.get_bytes(CDX, FEED, "archive-list", timeout=TIMEOUT,
+                                                           archive=False).decode("utf-8", "replace"))
+            except FetchError as why:
+                run.gap("the Internet Archive's list of copies is unreadable: {0}".format(str(why)[:100]))
+                run.copies = {}
         if diario not in run.copies:
             raise exc
         copy = run.copies[diario]

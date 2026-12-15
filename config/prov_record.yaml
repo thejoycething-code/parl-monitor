@@ -93,6 +93,19 @@
 
 provinces:
   "nt":
+    label_aliases:
+      - printed: "MR. M CNEELY"
+        member: "daniel-mcneely"
+        date: 2016-06-14
+        document: https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn160614.pdf
+        verified_against: "The 18th Assembly's one McNeely is Daniel, Sahtu; the question is about Sahtu graduates."
+        why: "The PDF's text breaks the surname after its first letter."
+      - printed: "MR. NA KIMAYAK"
+        member: "herbert-nakimayak"
+        date: 2018-10-26
+        document: https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn181026.pdf
+        verified_against: "The 18th Assembly's one Nakimayak is Herbert, Nunakput; the question is about housing in Nunakput."
+        why: "The PDF's text breaks the surname after its second letter."
     empty_files:
       - date: "2014-10-17"
         listed: "https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn141017.pdf"
@@ -106,6 +119,13 @@ provinces:
           March 2026), as did every copy the Wayback Machine kept from 2020 on.
           This one, of the same file name on the Assembly's former site, is whole.
   "ab":
+    label_aliases:
+      - printed: "Ms Smith"
+        member: "0814"
+        date: 2022-11-30
+        document: https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_30/session_4/20221130_1330_01_han.pdf
+        verified_against: "Her page on assembly.ab.ca calls Danielle Smith \"Ms. Smith\" and Premier; the 30th Legislature's other Smith is Mark. Read 15 December 2026."
+        why: "The Premier's speech on second reading of Bill 1, the Sovereignty Act, on her return to the House that week."
     titles:
       # The title the Assembly's own member page gives each of two members of
       # one surname who sat together. Used by prov_names.Titled, for speeches
@@ -269,6 +289,13 @@ provinces:
           The 39th Parliament's division lists print the surname he then
           sat under; the roster carries only the later one.
   "mb":
+    label_aliases:
+      - printed: "(Borderland)"
+        member: "josh-guenter"
+        date: 2024-05-13
+        document: https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_55/h55.html
+        verified_against: "The 43rd Legislature's one member for Borderland is Josh Guenter."
+        why: "The label keeps only the riding of the member who reads the petition; the name before it was not in the label's markup."
     # A day the Hansard calendar links that the House did not sit (13 October
     # 2026). Read by src/ingest/prov_mb_hansard.read_day: the day is stored as
     # no sitting, not owed.
@@ -403,6 +430,18 @@ provinces:
           correctly.
   "ns":
     label_aliases:
+      - printed: "MS. ELIZABETH SMITH-MCROSSIN"
+        member: "elizabeth-smith-mccrossin"
+        date: 2018-03-02
+        document: https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02
+        verified_against: "The 63rd Assembly's one Smith-McCrossin is Elizabeth, Cumberland North."
+        why: "Hansard drops a C of the surname on the second reading of Bill 72."
+      - printed: "RAFAH DICONSTANZO"
+        member: "rafah-dicostanzo"
+        date: 2019-10-29
+        document: https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_19oct29
+        verified_against: "The 63rd Assembly's one DiCostanzo is Rafah, Clayton Park West."
+        why: "Hansard prints an N the surname does not have."
       - printed: "Tom Taggar"
         member: tom-taggart
         date: 2025-03-25
@@ -762,6 +801,24 @@ provinces:
           Journal is served at 29190528e.pdf, found by the file-name pattern (sitting
           number, yymmdd) and confirmed by its heading.
     label_aliases:
+      - printed: "Hon. Ms. Anderson-Mason gave the following explanations"
+        member: "andrea-anderson-mason"
+        date: 2019-05-10
+        document: https://www.legnb.ca/content/house_business/59/2/hansard/24%202019-05-10b.pdf
+        verified_against: "The 59th Legislature's one Anderson-Mason is Andrea."
+        why: "The label runs on into the words that introduce the statement on Bill 30."
+      - printed: "Ms. Thé"
+        member: "isabelle-theriault"
+        date: 2020-12-17
+        document: https://www.legnb.ca/content/house_business/60/1/hansard/13%202020-12-17bil.pdf
+        verified_against: "The French column of the same turn prints \"Mme Thériault\"; the 60th Legislature's one is Isabelle, Caraquet. Read 15 December 2026."
+        why: "The PDF's text breaks the surname after \"Thé\" (\"Ms. Thé riault\")."
+      - printed: "Mr. D"
+        member: "jean-claude-d-amours"
+        date: 2023-05-11
+        document: https://www.legnb.ca/content/house_business/60/2/hansard/35%202023-05-11bil.pdf
+        verified_against: "The French column of the same turn prints \"M. D’Amours\". Read 15 December 2026."
+        why: "The PDF's text breaks the surname before its apostrophe (\"Mr. D ’Amours\")."
       - printed: "Mr. Russel"
         member: kevin-russell
         date: 2025-11-20
@@ -1535,6 +1592,13 @@ provinces:
   # contradicts it is replaced (hansard_totals, replaces:); an annex list
   # that contradicts it stays a gap (config/prov_known_gaps.yaml).
   "qc":
+    label_aliases:
+      - printed: "17851 17881 M. Chassin"
+        member: "17881"
+        date: 2026-03-31
+        document: https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20260331/431421.html
+        verified_against: "17881 is the Assembly's own number for Youri Chassin, Saint-Jérôme, the 43rd Legislature's one Chassin."
+        why: "The page prints two member numbers inside the label."
     titles:
       # Each member's own biography on assnat.qc.ca says "Élu député" or "Élue
       # députée", under the member's full name: 'M.' and 'Mme' in the Journal

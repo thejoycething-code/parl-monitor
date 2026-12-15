@@ -245,6 +245,36 @@ class Reader(unittest.TestCase):
         self.assertEqual([u.rsplit("/", 1)[1] for u in read], ["DSCA_58_Pleno_2022-02-10y11.pdf", "DSCA_62_2022-04-7y8.pdf"])
         self.assertEqual(ch.ar_date("ar:DSCA_62_2022-04-7y8.pdf"), "2022-04-07")
 
+    def test_catalan_names_missing_from_the_roster_are_heads_when_asked(self):
+        lines = ["La presidenta", "Té la paraula.", "Ignacio Garriga Vaz de Concicao", "Gràcies.",
+                 "Esquerra Republicana de Catalunya", "Ple del Parlament", "I acabo."]
+        self.assertEqual([t["speaker"] for t in ch.catalan_turns(lines, [], anyone=True)],
+                         ["La presidenta", "Ignacio Garriga Vaz de Concicao"])
+        self.assertEqual(len(ch.catalan_turns(lines, [])), 1)
+
+    def test_a_catalan_name_the_roster_lacks_keeps_the_others_numbers(self):
+        lines = ["La presidenta", "Té la paraula.", "Juan Fernández Benítez", "Gràcies.", "Sílvia Orriols Serra",
+                 "Bon dia.", "Juan Fernández Benítez", "Acabo.", "Sílvia Orriols Serra", "Sí."]
+        roster = ["Juan Fernández Benítez"]
+        new = ch.catalan_turns(lines, roster, more=["Sílvia Orriols Serra"])
+        self.assertEqual([(t["id"], t["speaker"][:6], t["text"]) for t in new],
+                         [("1", "La pre", "Té la paraula."), ("2", "Juan F", "Gràcies."), ("g1", "Sílvia", "Bon dia."),
+                          ("3", "Juan F", "Acabo."), ("g2", "Sílvia", "Sí.")])
+        self.assertEqual([t["speaker"][:6] for t in ch.catalan_turns(lines, roster)], ["La pre", "Juan F", "Juan F"])
+        self.assertEqual(ch.ct_unknown(lines, roster), ["Sílvia Orriols Serra"])
+        with open(ch.CT_SEED, encoding="utf-8") as fh:
+            self.assertIn("Sílvia Orriols Serra", ch.json.load(fh)["names"])
+
+    def test_the_xiv_s_diaris_do_not_share_a_number_with_the_xv_s(self):
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, feed, slug, **kw):
+                asked.append(slug)
+                raise ch.FetchError("u", "f", "s", 1, "no")
+        ch.PAST["ct-14"](self.ctx(Client()))
+        self.assertEqual(asked[0], "ct-14-DSPC-P-150")
+
     def test_numbers_of_the_legislature_before(self):
         self.assertEqual([ch.past_number(x) for x in ("md:XII-DS-142", "nc:Plen10111")], [142, 111])
 

@@ -43,6 +43,19 @@ class Reattribute(unittest.TestCase):
         self.assertEqual(self.conn.execute("SELECT resolved, unresolved FROM prov_speech_sittings").fetchone()[:],
                          (7, 1))
 
+    def test_a_reviewed_label_names_its_member_on_its_own_day_and_document_only(self):
+        from unittest import mock
+        alias = [{"printed": "Ms Smith", "member": "0814", "date": "2019-11-28", "document": "h.pdf"}]
+        with mock.patch.object(tool.sp.pn, "load_aliases", return_value=alias):
+            ask = lambda label, day, leg, doc: tool.sp.reviewed_label(self.conn, "ab", label, day, leg, doc)[0]
+            self.assertEqual(ask("Ms  Smith", "2019-11-28", 30, "h.pdf"), "0814")
+            self.assertIsNone(ask("Ms Smith", "2019-11-29", 30, "h.pdf"))
+            self.assertIsNone(ask("Ms Smith", "2019-11-28", 30, "other.pdf"))
+            self.assertIsNone(ask("Mr. Smith", "2019-11-28", 30, "h.pdf"))
+            self.assertIsNone(ask("Ms Smith", "2019-11-28", 31, "h.pdf"))       # holds no term of the 31st
+            self.conn.execute("UPDATE prov_speeches SET speaker_label='Ms Smith', source_url='h.pdf' WHERE speech_id='3'")
+            self.assertEqual(tool.run(self.conn, "ab", log=lambda *_: None), (4, 4))
+
     def test_a_name_cut_at_its_own_colon_is_made_whole_in_place(self):
         c = self.conn
         c.execute("INSERT INTO prov_members (prov, member_key, name, surname, given) "

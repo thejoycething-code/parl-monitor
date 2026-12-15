@@ -37,6 +37,7 @@ text layer, so a turn is one paragraph.
 
 from __future__ import annotations
 
+import email
 import os
 import re
 
@@ -312,13 +313,30 @@ def fill_reviewed_parties(conn, reviewed=None):
     return count() - before
 
 
+def index_rows(html):
+    """[(date, href, legislature, session)] of the index page. The session is
+    read in the file's name, and the site has misnamed some: 3-34-037.pdf for
+    34-3, 34-0-045.pdf, 33-3-75.pdf (2020). A name that disagrees with the
+    sittings on both sides, which agree with each other, takes theirs."""
+    rows = sorted((d, u, int(l), int(s)) for d, u, l, s, _n in _ROW.findall(html or ""))
+    out = []
+    for n, (date, href, leg, sess) in enumerate(rows):
+        if 0 < n < len(rows) - 1:
+            before, after = rows[n - 1][2:], rows[n + 1][2:]
+            if before == after != (leg, sess):
+                leg, sess = before
+        out.append((date, href, leg, sess))
+    return out
+
+
 def list_days(ctx, session):
     leg, sess = base.parse_session(session)
     html = ctx.text(LISTING, "hansard-listing")
     if html is None:
         return []
-    rows = [(d, u) for d, u, l, s, _n in _ROW.findall(html) if (int(l), int(s)) == (leg, sess)]
-    if not _ROW.findall(html):
+    listed = index_rows(html)
+    rows = [(d, u) for d, u, l, s in listed if (l, s) == (leg, sess)]
+    if not listed:
         ctx.gap("yt Hansard: no sitting parsed from {0}".format(LISTING))
     out, seen, per_date = [], set(), {}
     for date, href in sorted(rows):
@@ -333,11 +351,24 @@ def list_days(ctx, session):
     return out
 
 
+def mht_text(raw):
+    """The text of a sitting's web-archive edition (.mht), a line a
+    paragraph, which the site publishes beside the PDF. 18 April 2013's PDF
+    has fonts that name no letters, so this is the only readable copy."""
+    for part in email.message_from_bytes(raw).walk():
+        if part.get_content_type() == "text/html":
+            page = part.get_payload(decode=True).decode("cp1252", "replace")
+            body = re.sub(r"(?is)^.*?<body[^>]*>|<!--.*?-->", "", page)
+            paras = re.findall(r"(?is)<(?:p|h\d)\b[^>]*>(.*?)</(?:p|h\d)>", body)
+            return "\n".join(_clean(sp.text_of(p)) for p in paras)
+    raise Unreadable("the .mht holds no HTML page")
+
+
 def read_day(ctx, day):
     raw = ctx.bytes(day["url"], "hansard-yt-{0}".format(day["key"]), archive=True)
     if raw is None:
         return None, ["the sitting's Hansard PDF was not fetched"]
-    text = pdf_text(raw)                           # Unreadable propagates: read again next run
+    text = mht_text(raw) if raw[:12] == b"MIME-Version" else pdf_text(raw)      # Unreadable propagates: read again next run
     # "The House adjourned at 5:30 p.m." on a line of its own; in the 2010
     # layout "House adjourned at 5:28 p.m." after the Speaker's words, mid-line
     # (32-1-252, 8 November 2010).

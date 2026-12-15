@@ -72,6 +72,9 @@ def run(conn, prov, client=None, dry_run=False, budget_seconds=drain.DEFAULT_S, 
                     conn.execute("UPDATE prov_speeches SET speaker_label=?, text=?, excerpt=? WHERE speech_id=? "
                                  "AND member_key IS NULL", whole + (speech_id,))
         if not key:
+            found, why = sp.reviewed_label(conn, prov, label, date, leg, url)
+            key, how = (found, why) if found else (key, how)
+        if not key:
             log("  {0} {1} {2!r}: {3}".format(prov, date, label, how))
             continue
         named += 1
