@@ -937,12 +937,17 @@ QUESTIONS = [
                     "--until", WEEKLIES_FROM, "--budget-seconds", B), 5000,
                    env={"HR_Q_FLOOR": "pitanja-floor-sabor-11"}),),
          hosts=("edoc.sabor.hr",), after=answers("hr")),
-    Plan("hu", "questions", "na", "W-API iromanyok (K and I papers)", "1990",
-         note="Current term only (23 October 2026): the written questions and interpellations "
-              "are papers (kinds K and I) from the W-API's iromanyok, documented as 'every paper "
-              "of the current term' with no term parameter (src/hu_wapi.py); the W-API's public "
-              "page answers the laptop with a CAPTCHA (docs/hungary-scope.md), and karzat's "
-              "mirror holds the current term only."),
+    Plan("hu", "questions", "ready", "felicitas papers by term (K, I and every other paper)", "2006",
+         "tools/hu_past_papers.py --term N: the public site's papers query takes the term "
+         "(pMultiCiklus), so an earlier term's written questions, interpellations and bills are "
+         "listed a month at a time into hu_past_papers (15 December 2026; the W-API's iromanyok "
+         "lists the sitting term only). One request a month at 2 s.",
+         periods=tuple(Period("papers-term-{0}".format(t), s0, e0,
+                              ("tools/hu_past_papers.py", "--term", str(t), "--budget-seconds", B), 60)
+                       for t, s0, e0 in ((42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
+                                         (40, "2014-05-06", "2018-05-07"), (39, "2010-05-14", "2014-05-05"),
+                                         (38, "2006-05-16", "2010-05-13"))),
+         hosts=("www.parlament.hu",)),
     Plan("sk", "questions", "ready", "NR SR open data interpellations (/opendata/ only)", "1994",
          "sk_rollcalls --term reads each term's interpellations with the votes plan; this reads "
          "their answers from the open data of their own term (pq_answers_sk). The pages under "
