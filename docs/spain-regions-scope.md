@@ -630,3 +630,7 @@ which the reader passed over: sittings 2, 22 and 47 of the XI, ten files.
 **Broken heads in this legislature too (15 December 2026).** The same two-line heads were missed in the current Diarios of
 the Balears (388 turns in 80), Asturias (253 in 129), Madrid (145 in 25) and Castilla-La Mancha (26 in a sample of 19),
 nearly all ministers. `esr_diario.joined_turns` puts them back and keeps every stored turn's number; those four are read once more (`HEADS`).
+
+**Catalonia's XIV (15 December 2026).** The public search lists plenary Diaris of earlier legislatures too
+(`cerca-de-documents`, type `PUB_DSPCP`; the XIII and XIV share the value 13). The 110 from January 2022 to March 2024 are in
+`config/esr-ct-diaris-14.json` with their deputies' names; `--only ct-14` reads them.

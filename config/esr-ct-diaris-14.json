@@ -1,0 +1,856 @@
+{
+ "_note": "Parlament de Catalunya, XIV legislature (2021-24) from January 2022: plenary Diaris (DSPC-P) and their document ids, from the public search (siap-cerca, cerca-de-documents, PUB_DSPCP, legislature value 13) on 15 December 2026. `names`: the deputies' names, from Wikidata and, where the Diari spells them otherwise, from the Diari.",
+ "legislature": 14,
+ "names": [
+  "Adrià Guevara i Figueras",
+  "Alba Camps i Roca",
+  "Alba Vergés i Bosch",
+  "Albert Batet i Canadell",
+  "Albert Tarradas Paneque",
+  "Alberto Tarradas Paneque",
+  "Alejandro Fernández Álvarez",
+  "Alícia Romero Llano",
+  "Ana Balsera i Marín",
+  "Ana Maria Balsera i Marín",
+  "Andrés Bello Sanz",
+  "Andrés Félix Bello Sanz",
+  "Anna Caula i Paretas",
+  "Anna Erra i Solà",
+  "Anna Feliu i Moragues",
+  "Anna Grau i Àrias",
+  "Anna Maria Erra i Solà",
+  "Anna Torrentà i Costa",
+  "Antoni Castellà i Clavé",
+  "Antoni Flores i Ardiaca",
+  "Antonio Gallego Burgos",
+  "Antonio Ramón López Gómez",
+  "Assumpció Laïlla i Jou",
+  "Assumpta Escarp Gibert",
+  "Aurora Madaula i Giménez",
+  "Bartomeu Compte i Masmitjà",
+  "Basha Changue Canalejo",
+  "Basharat Changue i Canalejo",
+  "Beatriz Silva Gallardo",
+  "Carles Campuzano i Canadés",
+  "Carles Castillo Rosique",
+  "Carles Riera i Albert",
+  "Carlos Carrizosa Torres",
+  "Chakir El Homrani Lesfar",
+  "Cristina Casol Segués",
+  "Cristòfol Gimeno Iglesias",
+  "Damià Calvet i Valera",
+  "Dani Cornellà Detrell",
+  "Daniel Cornellà i Detrell",
+  "Daniel Serrano Coronado",
+  "David Cid Colomer",
+  "David González Chanca",
+  "David Pérez i Ibáñez",
+  "David Saldoni i de Tena",
+  "Dolors Carreras i Casany",
+  "Elena Díaz Torrevejano",
+  "Elsa Artadi i Vila",
+  "Engelbert Montalà i Pla",
+  "Enric Bárcena Roig",
+  "Ernest Maragall i Mira",
+  "Ernesto Carrión Sablich",
+  "Ester Capella i Farré",
+  "Ester Vallès Pelay",
+  "Esther Niubó Cidoncha",
+  "Eugeni Villalbí i Godes",
+  "Eulàlia Reguant i Cura",
+  "Eusebi Campdepadrós i Pucurull",
+  "Eva Candela López",
+  "Eva Granados Galiano",
+  "Eva Parera i Escrichs",
+  "Ferran Estruch i Torrents",
+  "Ferran Pedret i Santos",
+  "Ferran Roquer i Padrosa",
+  "Francesc Ten i Costa",
+  "Francesc Xavier Ten i Costa",
+  "Francesc de Dalmases i Thió",
+  "Gemma Geis i Carreras",
+  "Gemma Lienas i Massot",
+  "Georgina Ebrí Rodríguez",
+  "Glòria Freixa i Vilardell",
+  "Helena Bayo Delgado",
+  "Ignacio Garriga Vaz de Conceição",
+  "Ignacio Garriga Vaz de Concicao",
+  "Ignacio Martín Blanco",
+  "Irene Aragonès Gràcia",
+  "Irene Negre i Estorach",
+  "Isabel Lázaro Pina",
+  "Jaume Alonso-Cuevillas Sayrol",
+  "Jaume Butinyà i Sitjà",
+  "Jeannine Abella i Chica",
+  "Jenn Díaz Ruiz",
+  "Jessica González Herrera",
+  "Joan Canadell i Bruguera",
+  "Joan Carles Gallego i Herrera",
+  "Joan Carles Garcia Guillamon",
+  "Joan García González",
+  "Joan Garriga Doménech",
+  "Joaquim Calatayud Casals",
+  "Joaquim Josep Paladella Curto",
+  "Joaquim Jubert Montaperto",
+  "Joaquim Paladella Curto",
+  "Jordi Albert i Caballero",
+  "Jordi Fàbrega i Sabaté",
+  "Jordi Jordan i Farnós",
+  "Jordi Munell i Garcia",
+  "Jordi Orobitg i Solé",
+  "Jordi Puigneró i Ferrer",
+  "Jordi Riba i Colom",
+  "Jordi Terrades i Santacreu",
+  "Jordina Freixanet Pardo",
+  "Josep Lluís Salvadó i Tenesa",
+  "Josep Maria Jové i Lladó",
+  "Josep Riera i Font",
+  "Josep Rius i Alcaraz",
+  "José Rodríguez Fernández",
+  "Juan Luis Ruiz López",
+  "Juan de la Cruz Garriga Dómenech",
+  "Judit Alcalá González",
+  "Judit Guàrdia i Torrents",
+  "Judith Alcalá González",
+  "Judith Toronjo i Nofuentes",
+  "Juli Fernàndez i Olivares",
+  "Jéssica Albiach Satorres",
+  "Laia Estrada i Cañón",
+  "Laura Borràs i Castanyer",
+  "Laura Fernández Vega",
+  "Laura Vilagrà i Pons",
+  "Lluís Puig i Gordi",
+  "Lluïsa Llop i Fernàndez",
+  "Lorena Roldán Suárez",
+  "Lourdes Ciuró i Buldó",
+  "Lucas Silvano Ferro Solé",
+  "Maite Selva Huertas",
+  "Manuel Jesús Acosta Elías",
+  "Mar Ampurdanès i Gutiérrez",
+  "Marc Parés Franzi",
+  "Margarida Feliu i Portabella",
+  "Maria Antònia Batlle Andreu",
+  "Maria Dolors Sabater i Puig",
+  "Maria Jesús Viña i Ariño",
+  "Maria Mercè Esteve i Pi",
+  "Marina Bravo Sobrino",
+  "Mario García Gómez",
+  "Marta Madrenas i Mir",
+  "Marta Moreta Rovira",
+  "Marta Vilalta i Torres",
+  "María Elisa García Fuster",
+  "Matías Alonso Ruiz",
+  "Mercè Esteve i Pi",
+  "Meritxell Budó i Pla",
+  "Meritxell Serret i Aleu",
+  "Mireia Dionisio Calé",
+  "Montserrat Fornells i Soler",
+  "Montserrat Fornells i Solé",
+  "Montserrat Vinyets i Pagès",
+  "Mònica Lora Cisquer",
+  "Mònica Palacín i París",
+  "Mònica Sales de la Cruz",
+  "Mónica Ríos i García",
+  "Nacho Martín Blanco",
+  "Najat Driouech Ben Moussa",
+  "Neus Ramonet i Sucarrat",
+  "Noemí de la Calle Sifré",
+  "Nogay Ndiaye i Mir",
+  "Núria Lozano Montoya",
+  "Núria Picas i Albets",
+  "Oriol Pallissó i Balanyà",
+  "Pau Juvillà i Ballester",
+  "Pau Morales i Romero",
+  "Pere Albó i Marlés",
+  "Pere Aragonès i Garcia",
+  "Pol Gibert Horcas",
+  "Ramon Espadaler i Parcerisas",
+  "Ramon Tremosa i Balcells",
+  "Raquel Sans i Guerra",
+  "Raúl Moreno Montaña",
+  "Rocío García Pérez",
+  "Roger Torrent i Ramió",
+  "Rosa Maria Ibarra Ollé",
+  "Ruben Wagensberg Ramon",
+  "Rubén Viñuales i Elías",
+  "Salvador Illa i Roca",
+  "Salvador Vergés i Tejero",
+  "Salvadó Vergés i Tejero",
+  "Sergi Sabrià i Benito",
+  "Sergio Macián de Greef",
+  "Susana Segovia Sánchez",
+  "Susanna Bazán i López",
+  "Susanna Segovia Sánchez",
+  "Sílvia Paneque i Sureda",
+  "Sílvia Romero Galera",
+  "Teresa Jordà i Roura",
+  "Teresa Pallarès i Piqué",
+  "Xavier Pellicer i Pareja",
+  "Yolanda López Fernández",
+  "Ángeles Llive Cruz",
+  "Òscar Aparicio Pedrosa",
+  "Òscar Ordeig i Molist"
+ ],
+ "diaris": [
+  {
+   "number": "DSPC-P 150",
+   "date": "13/03/2024",
+   "sitting": "72.1, ordinària",
+   "id": "3290478"
+  },
+  {
+   "number": "DSPC-P 149",
+   "date": "07/03/2024",
+   "sitting": "71.3, ordinària",
+   "id": "3286092"
+  },
+  {
+   "number": "DSPC-P 148",
+   "date": "06/03/2024",
+   "sitting": "71.2, ordinària",
+   "id": "3287030"
+  },
+  {
+   "number": "DSPC-P 147",
+   "date": "05/03/2024",
+   "sitting": "71.1, ordinària",
+   "id": "3290848"
+  },
+  {
+   "number": "DSPC-P 146",
+   "date": "22/02/2024",
+   "sitting": "70.3, ordinària",
+   "id": "3286252"
+  },
+  {
+   "number": "DSPC-P 145",
+   "date": "21/02/2024",
+   "sitting": "70.2, ordinària",
+   "id": "3291326"
+  },
+  {
+   "number": "DSPC-P 144",
+   "date": "20/02/2024",
+   "sitting": "70.1, ordinària",
+   "id": "3287908"
+  },
+  {
+   "number": "DSPC-P 143",
+   "date": "08/02/2024",
+   "sitting": "69.2, ordinària",
+   "id": "3290846"
+  },
+  {
+   "number": "DSPC-P 142",
+   "date": "07/02/2024",
+   "sitting": "69.1, ordinària",
+   "id": "3290642"
+  },
+  {
+   "number": "DSPC-P 141",
+   "date": "25/01/2024",
+   "sitting": "67.2, ordinària 68.1, específica",
+   "id": "3291034"
+  },
+  {
+   "number": "DSPC-P 140",
+   "date": "24/01/2024",
+   "sitting": "67.1, ordinària",
+   "id": "3287010"
+  },
+  {
+   "number": "DSPC-P 139",
+   "date": "21/12/2023",
+   "sitting": "66.3, ordinària",
+   "id": "3291240"
+  },
+  {
+   "number": "DSPC-P 138",
+   "date": "20/12/2023",
+   "sitting": "66.2, ordinària",
+   "id": "3291506"
+  },
+  {
+   "number": "DSPC-P 137",
+   "date": "19/12/2023",
+   "sitting": "66.1, ordinària",
+   "id": "3291504"
+  },
+  {
+   "number": "DSPC-P 136",
+   "date": "14/12/2023",
+   "sitting": "65.2, ordinària",
+   "id": "3286846"
+  },
+  {
+   "number": "DSPC-P 135",
+   "date": "13/12/2023",
+   "sitting": "65.1, ordinària",
+   "id": "3287026"
+  },
+  {
+   "number": "DSPC-P 134",
+   "date": "23/11/2023",
+   "sitting": "64.2, ordinària",
+   "id": "3286940"
+  },
+  {
+   "number": "DSPC-P 133",
+   "date": "22/11/2023",
+   "sitting": "64.1, ordinària",
+   "id": "3286694"
+  },
+  {
+   "number": "DSPC-P 132",
+   "date": "09/11/2023",
+   "sitting": "63.3, ordinària",
+   "id": "3290554"
+  },
+  {
+   "number": "DSPC-P 131",
+   "date": "08/11/2023",
+   "sitting": "63.2, ordinària",
+   "id": "3291028"
+  },
+  {
+   "number": "DSPC-P 130",
+   "date": "07/11/2023",
+   "sitting": "63.1, ordinària",
+   "id": "3286212"
+  },
+  {
+   "number": "DSPC-P 129",
+   "date": "26/10/2023",
+   "sitting": "62.3, ordinària",
+   "id": "3290418"
+  },
+  {
+   "number": "DSPC-P 128",
+   "date": "25/10/2023",
+   "sitting": "62.2, ordinària",
+   "id": "3291188"
+  },
+  {
+   "number": "DSPC-P 127",
+   "date": "24/10/2023",
+   "sitting": "62.1, ordinària",
+   "id": "3286086"
+  },
+  {
+   "number": "DSPC-P 126",
+   "date": "05/10/2023",
+   "sitting": "61.2, ordinària",
+   "id": "3291502"
+  },
+  {
+   "number": "DSPC-P 125",
+   "date": "04/10/2023",
+   "sitting": "61.1, ordinària",
+   "id": "3290858"
+  },
+  {
+   "number": "DSPC-P 124",
+   "date": "29/09/2023",
+   "sitting": "60.3, específica",
+   "id": "3286802"
+  },
+  {
+   "number": "DSPC-P 123",
+   "date": "27/09/2023",
+   "sitting": "60.2, específica",
+   "id": "3287862"
+  },
+  {
+   "number": "DSPC-P 122",
+   "date": "26/09/2023",
+   "sitting": "60.1, específica",
+   "id": "3287788"
+  },
+  {
+   "number": "DSPC-P 121",
+   "date": "01/09/2023",
+   "sitting": "58.1, ordinària 59.1, específica",
+   "id": "3285964"
+  },
+  {
+   "number": "DSPC-P 120",
+   "date": "27/07/2023",
+   "sitting": "57.2, ordinària",
+   "id": "3291180"
+  },
+  {
+   "number": "DSPC-P 119",
+   "date": "26/07/2023",
+   "sitting": "56.1, específica 57.1, ordinària",
+   "id": "3285950"
+  },
+  {
+   "number": "DSPC-P 118",
+   "date": "29/06/2023",
+   "sitting": "55.3, ordinària",
+   "id": "3286676"
+  },
+  {
+   "number": "DSPC-P 117",
+   "date": "28/06/2023",
+   "sitting": "55.2, ordinària",
+   "id": "3286798"
+  },
+  {
+   "number": "DSPC-P 116",
+   "date": "27/06/2023",
+   "sitting": "55.1, ordinària",
+   "id": "3287870"
+  },
+  {
+   "number": "DSPC-P 115",
+   "date": "15/06/2023",
+   "sitting": "54.2, ordinària",
+   "id": "3291282"
+  },
+  {
+   "number": "DSPC-P 114",
+   "date": "14/06/2023",
+   "sitting": "54.1, ordinària",
+   "id": "3290322"
+  },
+  {
+   "number": "DSPC-P 113",
+   "date": "09/06/2023",
+   "sitting": "53.1, ordinària",
+   "id": "3291450"
+  },
+  {
+   "number": "DSPC-P 112",
+   "date": "01/06/2023",
+   "sitting": "52.2, ordinària",
+   "id": "3290794"
+  },
+  {
+   "number": "DSPC-P 111",
+   "date": "31/05/2023",
+   "sitting": "52.1, ordinària",
+   "id": "3286152"
+  },
+  {
+   "number": "DSPC-P 110",
+   "date": "04/05/2023",
+   "sitting": "51.3, ordinària",
+   "id": "3286674"
+  },
+  {
+   "number": "DSPC-P 109",
+   "date": "03/05/2023",
+   "sitting": "51.2, ordinària",
+   "id": "3291394"
+  },
+  {
+   "number": "DSPC-P 108",
+   "date": "02/05/2023",
+   "sitting": "51.1, ordinària",
+   "id": "3291332"
+  },
+  {
+   "number": "DSPC-P 107",
+   "date": "20/04/2023",
+   "sitting": "50.2, ordinària",
+   "id": "3291438"
+  },
+  {
+   "number": "DSPC-P 106",
+   "date": "19/04/2023",
+   "sitting": "50.1, ordinària",
+   "id": "3285726"
+  },
+  {
+   "number": "DSPC-P 105",
+   "date": "23/03/2023",
+   "sitting": "49.3, ordinària",
+   "id": "3287104"
+  },
+  {
+   "number": "DSPC-P 104",
+   "date": "22/03/2023",
+   "sitting": "49.2, ordinària",
+   "id": "3287102"
+  },
+  {
+   "number": "DSPC-P 103",
+   "date": "21/03/2023",
+   "sitting": "49.1, ordinària",
+   "id": "3291070"
+  },
+  {
+   "number": "DSPC-P 102",
+   "date": "10/03/2023",
+   "sitting": "48.3, ordinària",
+   "id": "3287646"
+  },
+  {
+   "number": "DSPC-P 101",
+   "date": "09/03/2023",
+   "sitting": "48.2, ordinària",
+   "id": "3287648"
+  },
+  {
+   "number": "DSPC-P 100",
+   "date": "07/03/2023",
+   "sitting": "48.1, ordinària",
+   "id": "3287078"
+  },
+  {
+   "number": "DSPC-P 099",
+   "date": "14/02/2023",
+   "sitting": "47.1, ordinària",
+   "id": "3290340"
+  },
+  {
+   "number": "DSPC-P 098",
+   "date": "09/02/2023",
+   "sitting": "46.2, ordinària",
+   "id": "3287316"
+  },
+  {
+   "number": "DSPC-P 097",
+   "date": "08/02/2023",
+   "sitting": "46.1, ordinària",
+   "id": "3290910"
+  },
+  {
+   "number": "DSPC-P 096",
+   "date": "26/01/2023",
+   "sitting": "45.3, ordinària",
+   "id": "3286492"
+  },
+  {
+   "number": "DSPC-P 095",
+   "date": "25/01/2023",
+   "sitting": "45.2, ordinària",
+   "id": "3287428"
+  },
+  {
+   "number": "DSPC-P 094",
+   "date": "24/01/2023",
+   "sitting": "45.1, ordinària",
+   "id": "3286606"
+  },
+  {
+   "number": "DSPC-P 093",
+   "date": "22/12/2022",
+   "sitting": "44.2, ordinària",
+   "id": "3287688"
+  },
+  {
+   "number": "DSPC-P 092",
+   "date": "21/12/2022",
+   "sitting": "44.1, ordinària",
+   "id": "3287538"
+  },
+  {
+   "number": "DSPC-P 091",
+   "date": "15/12/2022",
+   "sitting": "42.3, ordinària",
+   "id": "3290452"
+  },
+  {
+   "number": "DSPC-P 090",
+   "date": "14/12/2022",
+   "sitting": "42.2, ordinària",
+   "id": "3286068"
+  },
+  {
+   "number": "DSPC-P 089",
+   "date": "13/12/2022",
+   "sitting": "43.1, ordinària",
+   "id": "3286002"
+  },
+  {
+   "number": "DSPC-P 088",
+   "date": "13/12/2022",
+   "sitting": "42.1, ordinària",
+   "id": "3287784"
+  },
+  {
+   "number": "DSPC-P 087",
+   "date": "24/11/2022",
+   "sitting": "41.3, ordinària",
+   "id": "3291278"
+  },
+  {
+   "number": "DSPC-P 086",
+   "date": "23/11/2022",
+   "sitting": "41.2, ordinària",
+   "id": "3286456"
+  },
+  {
+   "number": "DSPC-P 085",
+   "date": "22/11/2022",
+   "sitting": "41.1, ordinària",
+   "id": "3286816"
+  },
+  {
+   "number": "DSPC-P 084",
+   "date": "10/11/2022",
+   "sitting": "40.3, ordinària",
+   "id": "3287682"
+  },
+  {
+   "number": "DSPC-P 083",
+   "date": "09/11/2022",
+   "sitting": "40.2, ordinària",
+   "id": "3287370"
+  },
+  {
+   "number": "DSPC-P 082",
+   "date": "08/11/2022",
+   "sitting": "40.1, ordinària",
+   "id": "3291368"
+  },
+  {
+   "number": "DSPC-P 081",
+   "date": "21/10/2022",
+   "sitting": "39.3, ordinària",
+   "id": "3287068"
+  },
+  {
+   "number": "DSPC-P 080",
+   "date": "20/10/2022",
+   "sitting": "39.2, ordinària",
+   "id": "3286758"
+  },
+  {
+   "number": "DSPC-P 079",
+   "date": "19/10/2022",
+   "sitting": "39.1, ordinària",
+   "id": "3287424"
+  },
+  {
+   "number": "DSPC-P 078",
+   "date": "06/10/2022",
+   "sitting": "38.3, ordinària",
+   "id": "3290450"
+  },
+  {
+   "number": "DSPC-P 077",
+   "date": "05/10/2022",
+   "sitting": "38.2, ordinària",
+   "id": "3290790"
+  },
+  {
+   "number": "DSPC-P 076",
+   "date": "04/10/2022",
+   "sitting": "38.1, ordinària",
+   "id": "3286914"
+  },
+  {
+   "number": "DSPC-P 075",
+   "date": "30/09/2022",
+   "sitting": "37.2, específica",
+   "id": "3287620"
+  },
+  {
+   "number": "DSPC-P 074",
+   "date": "27/09/2022",
+   "sitting": "37.1, específica",
+   "id": "3287304"
+  },
+  {
+   "number": "DSPC-P 073",
+   "date": "21/07/2022",
+   "sitting": "36.2, ordinària",
+   "id": "3287196"
+  },
+  {
+   "number": "DSPC-P 072",
+   "date": "20/07/2022",
+   "sitting": "36.1, ordinària",
+   "id": "3287272"
+  },
+  {
+   "number": "DSPC-P 071",
+   "date": "07/07/2022",
+   "sitting": "35.2, ordinària",
+   "id": "3287178"
+  },
+  {
+   "number": "DSPC-P 070",
+   "date": "06/07/2022",
+   "sitting": "35.1, ordinària",
+   "id": "3287088"
+  },
+  {
+   "number": "DSPC-P 069",
+   "date": "30/06/2022",
+   "sitting": "33.3, ordinària 34.1, específica",
+   "id": "3287570"
+  },
+  {
+   "number": "DSPC-P 068",
+   "date": "29/06/2022",
+   "sitting": "33.2, ordinària",
+   "id": "3287420"
+  },
+  {
+   "number": "DSPC-P 067",
+   "date": "28/06/2022",
+   "sitting": "33.1, ordinària",
+   "id": "3286544"
+  },
+  {
+   "number": "DSPC-P 066",
+   "date": "09/06/2022",
+   "sitting": "32.2, ordinària",
+   "id": "3287522"
+  },
+  {
+   "number": "DSPC-P 065",
+   "date": "08/06/2022",
+   "sitting": "31.3, ordinària 32.1, ordinària",
+   "id": "3290484"
+  },
+  {
+   "number": "DSPC-P 064",
+   "date": "26/05/2022",
+   "sitting": "31.2, ordinària",
+   "id": "3287458"
+  },
+  {
+   "number": "DSPC-P 063",
+   "date": "25/05/2022",
+   "sitting": "31.1, ordinària",
+   "id": "3287262"
+  },
+  {
+   "number": "DSPC-P 062",
+   "date": "12/05/2022",
+   "sitting": "30.3, ordinària",
+   "id": "3287566"
+  },
+  {
+   "number": "DSPC-P 061",
+   "date": "11/05/2022",
+   "sitting": "30.2, ordinària",
+   "id": "3287300"
+  },
+  {
+   "number": "DSPC-P 060",
+   "date": "10/05/2022",
+   "sitting": "30.1, ordinària",
+   "id": "3286484"
+  },
+  {
+   "number": "DSPC-P 059",
+   "date": "28/04/2022",
+   "sitting": "29.2, ordinària",
+   "id": "3287568"
+  },
+  {
+   "number": "DSPC-P 058",
+   "date": "27/04/2022",
+   "sitting": "29.1, ordinària",
+   "id": "3279850"
+  },
+  {
+   "number": "DSPC-P 057",
+   "date": "07/04/2022",
+   "sitting": "28.2, ordinària",
+   "id": "3286450"
+  },
+  {
+   "number": "DSPC-P 056",
+   "date": "06/04/2022",
+   "sitting": "28.1, ordinària",
+   "id": "3287728"
+  },
+  {
+   "number": "DSPC-P 055",
+   "date": "24/03/2022",
+   "sitting": "27.3, ordinària",
+   "id": "3279848"
+  },
+  {
+   "number": "DSPC-P 054",
+   "date": "23/03/2022",
+   "sitting": "27.2, ordinària",
+   "id": "3287298"
+  },
+  {
+   "number": "DSPC-P 053",
+   "date": "22/03/2022",
+   "sitting": "27.1, ordinària",
+   "id": "3291062"
+  },
+  {
+   "number": "DSPC-P 052",
+   "date": "10/03/2022",
+   "sitting": "26.2, ordinària",
+   "id": "3287240"
+  },
+  {
+   "number": "DSPC-P 051",
+   "date": "09/03/2022",
+   "sitting": "26.1, ordinària",
+   "id": "3285786"
+  },
+  {
+   "number": "DSPC-P 050",
+   "date": "24/02/2022",
+   "sitting": "25.3, ordinària",
+   "id": "3287850"
+  },
+  {
+   "number": "DSPC-P 049",
+   "date": "23/02/2022",
+   "sitting": "25.2, ordinària",
+   "id": "3287356"
+  },
+  {
+   "number": "DSPC-P 048",
+   "date": "22/02/2022",
+   "sitting": "25.1, ordinària",
+   "id": "3287674"
+  },
+  {
+   "number": "DSPC-P 047",
+   "date": "10/02/2022",
+   "sitting": "24.3, ordinària",
+   "id": "3286444"
+  },
+  {
+   "number": "DSPC-P 046",
+   "date": "09/02/2022",
+   "sitting": "24.2, ordinària",
+   "id": "3287166"
+  },
+  {
+   "number": "DSPC-P 045",
+   "date": "08/02/2022",
+   "sitting": "24.1, ordinària",
+   "id": "3291316"
+  },
+  {
+   "number": "DSPC-P 044",
+   "date": "03/02/2022",
+   "sitting": "23.1, ordinària",
+   "id": "3290784"
+  },
+  {
+   "number": "DSPC-P 043",
+   "date": "27/01/2022",
+   "sitting": "22.3, ordinària",
+   "id": "3290404"
+  },
+  {
+   "number": "DSPC-P 042",
+   "date": "26/01/2022",
+   "sitting": "22.2, ordinària",
+   "id": "3287296"
+  },
+  {
+   "number": "DSPC-P 041",
+   "date": "25/01/2022",
+   "sitting": "22.1, ordinària",
+   "id": "3279840"
+  }
+ ]
+}
