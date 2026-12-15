@@ -12,7 +12,9 @@ THE SOURCE: the Diario de Sesiones PDFs tools/uy_diario.py reads the vote
 totals from, found the same way (uy_sittings, filled by tools/uy_rollcalls.py
 from the Cámara's own index). The Diario is the whole transcript. It appears
 months after the sitting, so these speeches are for the record, not for alerts.
-Files before February 2020 are no longer on the site (404). The Senate is not
+Files before February 2020, and a few since, are no longer on the site (404):
+those are read from the Internet Archive's copy where it took one (archived();
+15 December 2026: 298 of the 682 listed, all 43 of 2019 and 21 of 2018). The Senate is not
 read: parlamento.gub.uy refuses us.
 
 THE TEXT. Two layouts: two columns to 2021 or so, one column since. pypdf's
@@ -59,6 +61,11 @@ HOST = "www.diputados.gub.uy"
 READER = "uy-1"
 TIMEOUT = 180
 THROTTLE_S = 2.0
+ARCHIVE = "web.archive.org"
+ARCHIVE_S = 4.0
+CDX = ("https://web.archive.org/cdx/search/cdx?url=diputados.gub.uy/wp-content/uploads/&matchType=prefix"
+       "&filter=original:.*/d%5B0-9%5D%7B4%7D%5B%5E/%5D*%5C.pdf&filter=statuscode:200&collapse=urlkey&fl=timestamp,original")
+COPY = "https://web.archive.org/web/{0}id_/{1}"
 MAX_PDFS = 4               # Diarios a weekly run reads, at most
 WEEKLY_DAYS = 400          # the index runs months behind the sittings
 ROLL_FROM = "2025-02-15"   # the L legislature, whose roll uy_members holds
@@ -67,6 +74,7 @@ ROLL_FROM = "2025-02-15"   # the L legislature, whose roll uy_members holds
 def configure(client):
     if hasattr(client, "set_host_throttle"):
         client.set_host_throttle(HOST, THROTTLE_S)
+        client.set_host_throttle(ARCHIVE, ARCHIVE_S)
 
 
 def fold(text):
@@ -237,6 +245,34 @@ def speaker(t):
     return "{0} {1}".format(t["given"], title_case(t["label"])).strip()
 
 
+def archived(listing):
+    """{Diario number: address of the archive's copy} from its list of captures;
+    the file under its plain name before a second upload ('d4221-1.pdf')."""
+    out = {}
+    for line in listing.splitlines():
+        m = re.match(r"(\d{14}) (https?://\S+/d(\d{4})(\D[^/]*)?\.pdf)$", line.strip())
+        if m and (int(m.group(3)) not in out or not m.group(4)):
+            out[int(m.group(3))] = COPY.format(m.group(1), m.group(2))
+    return out
+
+
+def fetch(run, diario, url):
+    """(the PDF, the address it was read from). A file the site no longer has is
+    asked of the Internet Archive."""
+    try:
+        return run.client.get_bytes(url, FEED, "d{0}".format(diario), timeout=TIMEOUT, archive=False), url
+    except FetchError as exc:
+        if not cs.not_found(exc):
+            raise
+        if getattr(run, "copies", None) is None:
+            run.copies = archived(run.client.get_bytes(CDX, FEED, "archive-list", timeout=TIMEOUT,
+                                                       archive=False).decode("utf-8", "replace"))
+        if diario not in run.copies:
+            raise exc
+        copy = run.copies[diario]
+        return run.client.get_bytes(copy, FEED, "d{0}".format(diario), timeout=TIMEOUT, archive=False), copy
+
+
 # --- the run -----------------------------------------------------------------------------
 
 def due(conn, doc_id):
@@ -274,7 +310,7 @@ def speeches(run):
             return
         done += 1
         try:
-            raw = run.client.get_bytes(url, FEED, "d{0}".format(diario), timeout=TIMEOUT, archive=False)
+            raw, url = fetch(run, diario, url)
         except FetchError as exc:
             run.gap("Diario {0} ({1}) is unreadable: {2}".format(diario, date, str(exc)[:100]),
                     permanent=cs.not_found(exc))
