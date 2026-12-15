@@ -86,7 +86,7 @@
  },
  "https://www.annaturley.org": {
   "first": "2026-11-22",
-  "last": "2026-12-08",
+  "last": "2026-12-15",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://www.assemblea.emr.it": {
@@ -96,7 +96,7 @@
  },
  "https://www.chrisevansmp.com": {
   "first": "2026-11-22",
-  "last": "2026-12-08",
+  "last": "2026-12-15",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://www.cortsvalencianes.es": {
@@ -104,9 +104,19 @@
   "last": "2026-12-12",
   "reason": "<urlopen error timed out>"
  },
+ "https://www.dannykruger.org.uk": {
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
  "https://www.ianlavery.co.uk": {
   "first": "2026-11-22",
-  "last": "2026-12-08",
+  "last": "2026-12-15",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)>"
+ },
+ "https://www.jimallister.org": {
+  "first": "2026-12-15",
+  "last": "2026-12-15",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)>"
  },
  "https://www.juventudeinfancia.gob.es": {
