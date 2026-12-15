@@ -27,17 +27,6 @@ on:
         description: "The Mini's half only: the Federal Supreme Court's new decisions"
         type: boolean
         default: false
-      courts_since:
-        # jobs/ch-courts-backfill.sh (15 December 2026): with courts_github,
-        # walk the court's daily lists back to this date (ch_rulings held
-        # almost nothing from 26 May 2025 to May 2026). Empty: the window.
-        description: "With courts_github: read the daily lists from this ISO date"
-        type: string
-        default: ''
-      courts_until:
-        description: "With courts_since: read the daily lists up to this ISO date"
-        type: string
-        default: ''
       reclassify:
         # After a taxonomy or watchlist-ch change: re-read the legislature's
         # businesses and re-derive every stored CH area before the pull.
@@ -157,8 +146,6 @@ jobs:
           CH_RECLASSIFY: ${{ inputs.reclassify }}
           CH_TI_GITHUB: ${{ inputs.ti_github }}
           CH_COURTS_GITHUB: ${{ inputs.courts_github }}
-          CH_COURTS_SINCE: ${{ inputs.courts_since }}
-          CH_COURTS_UNTIL: ${{ inputs.courts_until }}
         run: bash jobs/ch-weekly.sh | tee /tmp/ch-weekly.log
       - name: Stage the change for the Mini's save
         if: always() && inputs.stage_only == true && steps.fetch.outcome == 'success'
