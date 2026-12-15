@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8966377472,
+  "bytes": 8967290880,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1801432046,
-  "manifest_sha256": "d5fb864d789a30a9f6633819702d471f67d4302b49446f239a967f0faf14895c",
+  "gz_total_bytes": 1801470506,
+  "manifest_sha256": "6470a1002d987d9616f43b537a755bcf2828c843e6fd6049c04ed14604634902",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-15T20:51:42Z",
-  "sha256": "e93de84d011f81369782d18ba8187bc0e8df3554fd8d72de28729aaf9f5451c6",
+  "published_utc": "2026-12-15T20:55:38Z",
+  "sha256": "6adfe51e3273a8e9fd4542be1f24c0449b5d61b57d5e4df373f64a55a6b239cb",
   "shards": {
     "ar": {
       "asset": "store-ar-8d29ae80634fe2e9.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "fe2bee192914c658df4469e20bcf8d0f66387d9a86daa12ebae539bea9a5d9ac"
     },
     "core": {
-      "asset": "store-core-d7ffcc0a47c86036.db.gz",
-      "bytes": 391737344,
-      "gz_bytes": 69200152,
-      "gz_sha256": "d7ffcc0a47c860363c8683755384bea6c81a2ebc8d76c5ea79706a8cbe05ffbf",
-      "sha256": "f7279696522a5c1db213a58b4e3b4136ab96308cb74738cf603e4a32475905a7"
+      "asset": "store-core-6d8dfe7599b0727b.db.gz",
+      "bytes": 391741440,
+      "gz_bytes": 69201718,
+      "gz_sha256": "6d8dfe7599b0727b68c9ccd53bfa5baa50bc4624c1e6feb85ab2218238ad2c0f",
+      "sha256": "f493058f010111ea1c4743d342f43f38f0e7548b2200916057292c0a23991a81"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -250,11 +250,11 @@
       "sha256": "b1ee4e88a29f4532a3efc7095a3fcb44860f53d311bc6641da45baa892bf9dcc"
     },
     "pe": {
-      "asset": "store-pe-ba03b9732b69c5d4.db.gz",
-      "bytes": 374419456,
-      "gz_bytes": 41094981,
-      "gz_sha256": "ba03b9732b69c5d46cca0aeca19133165cb29b63e8dc82d58792a105ed22db26",
-      "sha256": "26905213d77e93070f66a7bbb527dce99ffe422f2bc294c901f238efe7690830"
+      "asset": "store-pe-26e377f5f1f92055.db.gz",
+      "bytes": 374673408,
+      "gz_bytes": 41131829,
+      "gz_sha256": "26e377f5f1f920553eefe8c03d52d706a2e6e72ffbc295bd5a6f9205b5f2829e",
+      "sha256": "62687b738ef4d695733bfa5e9cfa14f787699d0370d90064ef8b3c723c789ee6"
     },
     "pl": {
       "asset": "store-pl-d13f3a3a755639f9.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "f3197226979379584085bf0b9b3ae17341488bca23a1578b797047f54ca5cf22"
     },
     "runs": {
-      "asset": "store-runs-5b6d388a3f7cf56a.db.gz",
+      "asset": "store-runs-4419be94a85314d9.db.gz",
       "bytes": 196608,
-      "gz_bytes": 60598,
-      "gz_sha256": "5b6d388a3f7cf56a0421de8da4f79916cb90f58a602ccf36489b31f621a80c2c",
-      "sha256": "1cd42d735ac438be3219a1cbeb2c866eb93d208be11e916f26457f36ce26606f"
+      "gz_bytes": 60644,
+      "gz_sha256": "4419be94a85314d99ab5e0829766e519e31d97c4e33050585f95f227f63f387d",
+      "sha256": "dfcb23af1c27ea1385c54524979b47dc3baa00de08f342b40b82436ea931d897"
     },
     "sk": {
       "asset": "store-sk-c6b9f167b90d2a5e.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "3beb0c7a403ebd98f078d2e444aaa0bf5a55ab8dd33ae78f8625f980252c6aca",
+  "store_sha": "75c047391c7d62119f7aefd7223ff0bda4d6cbe60ec1840751d79fac43a5cfb3",
   "tables": {
-    "_delta_applied": 1362,
+    "_delta_applied": 1363,
     "ad_spend": 1569,
     "amendment_text": 124286,
     "amendment_text_tries": 10001,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 69167,
+    "gaps": 69172,
     "gov_departments": 27,
     "gov_doc_runs": 865,
     "gov_doc_text_reads": 5148,
@@ -896,7 +896,7 @@
     "pe_speeches": 7607,
     "pe_vote_files": 1031,
     "pe_vote_ocr": 27,
-    "pe_votes": 1258166,
+    "pe_votes": 1259336,
     "pe_votes_corrections": 20,
     "pe_votes_set_aside": 3209,
     "petition_alerts": 4,
