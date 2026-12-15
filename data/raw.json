@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 1823525843,
+      "bytes": 1823568219,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6717,6 +6717,7 @@
         "be-regions",
         "be-rollcalls",
         "be-senators",
+        "bills",
         "bo-chamber",
         "bo-questions",
         "bo-rollcalls",
@@ -6741,6 +6742,7 @@
         "ch-rollcalls",
         "co-gaceta",
         "co-rollcalls",
+        "consultation",
         "de-agenda",
         "do-rollcalls",
         "ec-rollcalls",
@@ -6796,6 +6798,7 @@
         "prov-nt",
         "pt-govdocs",
         "sd-speeches",
+        "si",
         "sk-agenda",
         "sk-govdocs",
         "sk-parlamentsr-export",
@@ -6814,11 +6817,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 40269,
-      "parts": 5,
+      "files": 40296,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-15T15:31:13Z",
-      "sha256": "f5b25db3824deac79e08726845f2cf229e1970776115c4014f4084fbb7e029b0"
+      "published_utc": "2026-12-15T17:11:01Z",
+      "sha256": "86cd7149b75c28b301d4a14c6a327eacb8bae19d88a83d4b13de44fbfeb113b6"
     },
     "captions": {
       "bytes": 2035476,
