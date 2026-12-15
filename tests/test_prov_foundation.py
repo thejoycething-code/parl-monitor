@@ -157,10 +157,12 @@ class OneMemberUnknownTests(unittest.TestCase):
     def v(self, pos, label, key, n=0):
         return {"position": pos, "raw_label": label, "member_key": key, "ordinal": n}
 
-    def store(self, printed, votes):
+    def store(self, printed, votes, prov="ab"):
         conn = _conn()
+        if prov != "ab":                          # one row each: the votes' key is (division, position, ordinal)
+            votes = [dict(v, ordinal=n) for n, v in enumerate(votes, 1)]
         ok, note = ps.tally(printed, votes)
-        ps.store_division(conn, {"division_key": "ab-31-1-2026-01-01-1", "prov": "ab", "kind": "recorded",
+        ps.store_division(conn, {"division_key": prov + "-31-1-2026-01-01-1", "prov": prov, "kind": "recorded",
                                  "yeas": printed.get("Yea"), "nays": printed.get("Nay"),
                                  "abstentions": printed.get("Abstain"),
                                  "positions_ok": 1 if ok else 0, "tally_note": note, "votes": votes})
@@ -196,6 +198,28 @@ class OneMemberUnknownTests(unittest.TestCase):
             _ok, row = self.store(printed, votes)
             self.assertEqual(row[0], 0, printed)
             self.assertFalse(ps.is_partial(row[1]))
+
+    def test_one_name_too_many_is_trusted_in_the_northwest_territories_only(self):
+        one_more = ({"Yea": 1, "Nay": 1}, [self.v("Yea", "Smith", "a"), self.v("Yea", "Amery", "b"),
+                                           self.v("Nay", "Notley", "c")])
+        _ok, row = self.store(*one_more, prov="nt")
+        self.assertEqual(row[0], 1)
+        self.assertTrue(ps.is_partial(row[1]))
+        self.assertIn(ps.ONE_EXTRA_WORDS, row[1])
+        self.assertEqual(self.store(one_more[0], [dict(v, ordinal=n) for n, v in enumerate(one_more[1], 1)])[1][0],
+                         0)                                                # Alberta: unchanged
+        for printed, votes in (
+                ({"Yea": 1, "Nay": 1}, [self.v("Yea", "Smith", "a"), self.v("Yea", "Amery", "b"),
+                                        self.v("Nay", "Notley", "c"), self.v("Nay", "Hoffman", "d")]),
+                ({"Yea": 1, "Nay": 1}, [self.v("Yea", "Smith", "a"), self.v("Yea", "Who", None),
+                                        self.v("Nay", "Notley", "c")]),
+                ({"Yea": 1, "Nay": 1}, [self.v("Yea", "Smith", "a"), self.v("Yea", "Smith", "a", 2),
+                                        self.v("Nay", "Notley", "c")]),
+                ({"Yea": 1, "Nay": 1}, [self.v("Yea", "Smith", "a"), self.v("Yea", "Amery", "b"),
+                                        self.v("Nay", "Smith", "a", 2)]),
+                ({"Yea": 1, "Nay": 2}, [self.v("Yea", "Smith", "a"), self.v("Yea", "Amery", "b"),
+                                        self.v("Nay", "Notley", "c")])):
+            self.assertEqual(self.store(printed, votes, prov="nt")[1][0], 0, votes)
 
     def test_a_readers_other_doubt_keeps_it_untrusted(self):
         conn = _conn()

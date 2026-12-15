@@ -1314,3 +1314,7 @@ The 39th Legislature's annexes print surnames and no party, so its 20,618 votes 
 ## Nova Scotia: changes of party dated to the day (14 December 2026)
 
 A Member's profile dates each party by year only, so every vote in a year of change had none (80 votes, nine Members). The archived biography, `/members/profiles/<key>/history`, prints the same history to the day ("Independent (June 13, 2014 — February 17, 2016)"). `prov_ns.date_switchers` reads it, once, for a Member with more than one party, and runs with the roster in every collect. On a copy of the store all 80 votes gained a party and no other vote changed.
+
+## Northwest Territories: one name too many (15 December 2026)
+
+Chris, on a decision card (15 December 2026): "Yes, trust them". A recorded vote whose record prints exactly one name more than the Clerk's count on one side is trusted, with the same asterisk as a vote one name short. Every other side must match, every name must resolve, and no member may be printed twice (`prov_store.one_extra`, Northwest Territories only). Which name the Clerk did not count cannot be read, so the vote carries the asterisk. It settles 7 of the territory's 14 untrusted votes. The other 7 print a member twice or are off by more than one name, and stay untrusted.
