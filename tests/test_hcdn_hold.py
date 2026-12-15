@@ -94,7 +94,9 @@ class StepsTests(unittest.TestCase):
         self.assertEqual(job.count("python3 -m src.hcdn_hold"), 2)
         self.assertIn('hold=(--no-hcdn)', job)
         self.assertIn("ar-hcdn-actas: held", job)
-        self.assertIn("ar-jgm-informes: held", job)
+        # the JGM step reads the Jefatura's list (not hcdn) and never falls back
+        # to the Chamber's index while held (15 December 2026)
+        self.assertIn('if [ "${HCDN_HELD:-}" = "true" ] || [ "${HCDN_ON_GITHUB:-}" = "true" ]; then jgm_args+=(--no-hcdn); fi', job)
         self.assertIn("NEED_REGISTER=false", job)
 
 

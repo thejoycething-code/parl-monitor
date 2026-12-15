@@ -39,7 +39,14 @@ DEPUTIES = os.path.join(ROOT, "config", "it-camera-deputies.json")
 URLS = {16: ("https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed{0:03d}/SINTERO.pdf",
              "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf"),
         17: ("https://documenti.camera.it/leg17/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf",),
-        18: ("https://documenti.camera.it/leg18/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf",)}
+        18: ("https://documenti.camera.it/leg18/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf",),
+        19: ("https://documenti.camera.it/leg19/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf",)}
+
+# The sitting legislature (15 December 2026): dati.camera.it, the weekly's
+# source, has been down since 6 December, so its newest votes are read from
+# the sitting records too, from the sitting after the newest one any other
+# source holds (tools/it_stenografici.py --legislature 19).
+CURRENT = 19
 
 
 def urls(leg, sitting):
@@ -49,8 +56,8 @@ def urls(leg, sitting):
 # www.camera.it/leg17/207): 22 January 2013 and 17 January 2018.
 # The 18th (15 December 2026): sitting 741 of 28 September 2022 is its last
 # record at that address (742 on answer 404).
-LAST = {16: 739, 17: 905, 18: 741}
-END = {16: "2013-03-14", 17: "2018-03-22", 18: "2022-10-12"}
+LAST = {16: 739, 17: 905, 18: 741, 19: 9999}
+END = {16: "2013-03-14", 17: "2018-03-22", 18: "2022-10-12", 19: None}
 
 LETTERS = {"F": "aye", "C": "no", "A": "abstain", "M": "mission", "V": "secret",
            "T": "present", "P": "present"}
@@ -459,4 +466,6 @@ class Deputies:
         return self.rows[cid][1]
 
     def last_day(self, cid, leg):
+        if END[leg] is None:                  # the sitting legislature
+            return self.rows[cid][3]
         return min(self.rows[cid][3] or END[leg], END[leg])

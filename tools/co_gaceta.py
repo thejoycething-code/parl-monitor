@@ -764,6 +764,11 @@ def read_camara(conn, client, year, number, today, log=print, image_text=None):
         raise ValueError("issue {0} is {1} bytes, over the cap".format(slug, len(raw)))
     texts, capped = cam.ocr_issue(raw, image_text=image_text, log=log)
     client.archive(json.dumps(texts, ensure_ascii=False).encode("utf-8"), FEED, slug + "-ocr")
+    # The acta's own text names the manual votes (tools/co_manual_votes.py).
+    try:
+        client.archive(all_text(raw).encode("utf-8"), FEED, slug + "-text")
+    except Exception as exc:                             # noqa: BLE001 - the registers still count
+        log("  [gap] gaceta {0}: text layer unreadable ({1})".format(gaceta_key(year, number), exc))
     registers = cam.parse_registers(texts)
     key = gaceta_key(year, number)
     cam.save_registers(conn, key, registers, today)
@@ -1019,6 +1024,39 @@ def run(conn, client, today, budget, log=print, reread=False, years=None, read=T
     co_camara_ocr.settle_all(conn, today, log=log)
     _ledger_camara(conn)
     conn.commit()
+    if read:
+        gaps += manual_votes(conn, client, today, budget, log=log)
+    return gaps
+
+
+def manual_votes(conn, client, today, budget, log=print):
+    """The manual votes each Cámara acta's text names, added to its stored
+    board registers (tools/co_manual_votes.py). An issue read before the text
+    was archived is downloaded again for it, within the budget."""
+    from tools import co_manual_votes as man
+    raw_dir = getattr(client, "raw_dir", None) or os.path.join(ROOT, "data", "raw")
+    from tools import co_camara_ocr as cam
+    owed = man.owed(conn)
+    people, gaps, added = man.members(conn), 0, 0
+    ros = cam.roster(conn, cam.all_registers(conn)) if owed else None
+    for gkey in owed:
+        if budget.exhausted():
+            log("co-gaceta: manual votes:" + budget.disclose("issues owed", len(man.owed(conn))))
+            break
+        year, number = int(gkey[:4]), int(gkey[5:])
+        text = archived_text(raw_dir, year, number)
+        if text is None:
+            try:
+                text, _size = read_issue(client, year, number)
+            except (FetchError, ValueError) as exc:
+                _gap(conn, today, "gaceta {0}: text for manual votes: {1}".format(gkey, exc)[:300])
+                gaps += 1
+                continue
+        added += man.apply_issue(conn, gkey, text, today, people=people, log=log, ros=ros)[1]
+        man.close_issue(conn, gkey)
+        conn.commit()
+    if added:
+        log("co-gaceta: manual votes added: {0}".format(added))
     return gaps
 
 

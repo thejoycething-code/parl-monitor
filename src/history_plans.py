@@ -477,7 +477,13 @@ VOTES = [
          "carry no tallies or positions before 2024 (8 December 2026): the rcv- periods read "
          "the 9th term's roll calls from the minutes' RCV annex XML (tools/eu_rcv.py, 10 "
          "December 2026).",
-         periods=years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
+         # 15 December 2026: the adopted texts FIRST. eu_texts read only the sitting
+         # year, so no roll call of 2019-25 could take its text's areas (a vote
+         # titled "Gender Equality Strategy 2025" names nothing; its text names
+         # SRHR and the global gag rule). Re-run the vote years after these.
+         periods=years("eu_texts.py", lambda y, s0, e0: ["--year", str(y), "--bodies", "900"],
+                       first=2019, last=2025, per=300, prefix="texts-")
+         + years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
                        first=2019, last=2024, per=250, prefix="rcv-")
          # The sitting year too (14 December 2026): the weekly looks back 60
          # days only, so with no period for it 2026's January to April were
@@ -654,7 +660,13 @@ VOTES = [
          "Disallow: /."),
     Plan("bo", "votes", "na", "", note="Only the rolls called aloud are published, in El Redactor: read with "
          "the speeches (tools/bo_chamber.py)."),
-    Plan("hn", "votes", "na", "", note="Honduras publishes no roll calls."),
+    Plan("hn", "votes", "ready", "The voting board's reports, as the Internet Archive kept them", "2012",
+         "hn_votes: the 1,221 PDFs of config/hn_vote_files.txt, 2012 and 2013, about four seconds each. "
+         "Nothing later was published.",
+         periods=(Period("board-2012-2013", "2012-01-01", "2013-12-31",
+                         ("tools/hn_votes.py", "--only", "votes", "--since", "2012-01-01",
+                          "--until", "2013-12-31", "--budget-seconds", B), 1221),),
+         hosts=("web.archive.org",)),
     Plan("pa", "votes", "na", "", note="Panama publishes no per-member votes."),
     Plan("ar", "votes", "excluded", "senado.gob.ar actas by year", "2004",
          "ar_rollcalls always knocks votaciones.hcdn.gob.ar (knock_votaciones); AR4 keeps the "
@@ -937,12 +949,17 @@ QUESTIONS = [
                     "--until", WEEKLIES_FROM, "--budget-seconds", B), 5000,
                    env={"HR_Q_FLOOR": "pitanja-floor-sabor-11"}),),
          hosts=("edoc.sabor.hr",), after=answers("hr")),
-    Plan("hu", "questions", "na", "W-API iromanyok (K and I papers)", "1990",
-         note="Current term only (23 October 2026): the written questions and interpellations "
-              "are papers (kinds K and I) from the W-API's iromanyok, documented as 'every paper "
-              "of the current term' with no term parameter (src/hu_wapi.py); the W-API's public "
-              "page answers the laptop with a CAPTCHA (docs/hungary-scope.md), and karzat's "
-              "mirror holds the current term only."),
+    Plan("hu", "questions", "ready", "felicitas papers by term (K, I and every other paper)", "2006",
+         "tools/hu_past_papers.py --term N: the public site's papers query takes the term "
+         "(pMultiCiklus), so an earlier term's written questions, interpellations and bills are "
+         "listed a month at a time into hu_past_papers (15 December 2026; the W-API's iromanyok "
+         "lists the sitting term only). One request a month at 2 s.",
+         periods=tuple(Period("papers-term-{0}".format(t), s0, e0,
+                              ("tools/hu_past_papers.py", "--term", str(t), "--budget-seconds", B), 60)
+                       for t, s0, e0 in ((42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
+                                         (40, "2014-05-06", "2018-05-07"), (39, "2010-05-14", "2014-05-05"),
+                                         (38, "2006-05-16", "2010-05-13"))),
+         hosts=("www.parlament.hu",)),
     Plan("sk", "questions", "ready", "NR SR open data interpellations (/opendata/ only)", "1994",
          "sk_rollcalls --term reads each term's interpellations with the votes plan; this reads "
          "their answers from the open data of their own term (pq_answers_sk). The pages under "
@@ -1279,9 +1296,20 @@ SPEECHES.append(
                               ("tools/pt_chamber.py", "--only", "interventions", "--term", leg,
                                "--since", s0, "--until", e0, "--budget-seconds", B), 3,
                               hosts=("www.parlamento.pt",))
-                       for leg, s0, e0 in (("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
+                       # 15 December 2026: the sitting XVII's past (Jun 2025 to Sep 2026) had no
+                       # period: the weekly reads its summaries only with the Diário's lookback,
+                       # so the store held no Portuguese speech from May 2025 to June 2026.
+                       for leg, s0, e0 in (("XVII", "2025-06-03", "2026-11-30"),
+                                     ("XVI", "2024-03-26", "2025-06-02"), ("XV", "2022-03-29", "2024-03-25"),
                                      ("XIV", "2019-10-25", "2022-03-28"), ("XIII", "2015-10-23", "2019-10-24"),
                                      ("XII", "2011-06-20", "2015-10-22"), ("XI", "2009-10-15", "2011-06-19")))
+         # 15 December 2026: the summaries of the XII and the XI are empty, but the
+         # Internet Archive copied the Diário itself before the browser check.
+         + tuple(Period("copies-" + leg, s0, e0,
+                        ("tools/pt_wayback.py", "--only", "speeches", "--term", leg,
+                         "--since", s0, "--until", e0, "--budget-seconds", B), n, hosts=("web.archive.org",))
+                 for leg, s0, e0, n in (("XII", "2011-06-20", "2015-10-22", 340),
+                                        ("XI", "2009-10-15", "2011-06-19", 150)))
          + tuple(Period("leg-" + leg, s0, e0,
                         ("tools/pt_chamber.py", "--only", "speeches", "--term", leg,
                          "--since", s0, "--until", e0, "--budget-seconds", B), 450)

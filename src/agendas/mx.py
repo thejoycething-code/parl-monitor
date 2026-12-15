@@ -150,7 +150,9 @@ def time_of(text):
 
 # --- the day issue -------------------------------------------------------------------
 
-ANEXO = re.compile(r'<a href="([^"]+)"[^>]*>\s*Anexo ([A-Z0-9-]+)\s*</a>(.*?)</p>', re.S | re.I)
+# The LXI's issues (2009-12) set each anexo in its own table row, its title
+# in the next cell and no </p> (15 December 2026): a title ends at either.
+ANEXO = re.compile(r'<a href="([^"]+)"[^>]*>\s*Anexo ([A-Z0-9-]+)\s*</a>(.*?)(?:</p>|</table>)', re.S | re.I)
 
 
 def anexos(page):

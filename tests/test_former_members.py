@@ -48,6 +48,23 @@ class FormerMembersTests(unittest.TestCase):
         self.assertEqual({cc for cc, n in got.items() if n}, {"hn", "pa"})
         self.assertEqual(sum(speech_parties.run(conn).values()), 0)                      # nothing left the second time
 
+    def test_chiles_senators_by_the_vote_they_are_joined_to(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for sid, speaker, person, date in (("1", "Harboe", "S-?harboe b., felipe", "2019-07-03"), ("2", "Harboe", None, "2019-07-03"),
+                                           ("3", "Edwards", "S-?edwards s., rojo", "2023-01-04"), ("4", "Edwards", "S-?edwards s., rojo", "2023-12-15"),
+                                           ("5", "Edwards", "S-?edwards s., rojo", "2025-01-27")):
+            conn.execute("INSERT INTO cl_speeches (speech_id, speaker, person_id, role, date) VALUES (?,?,?,'member',?)", (sid, speaker, person, date))
+        self.assertEqual(fm.fill(conn, "cl"), 3)
+        self.assertEqual([r[0] for r in conn.execute("SELECT party FROM cl_speeches ORDER BY speech_id")],
+                         ["Partido Por la Democracia", None, "Partido republicano de chile", None, "Partido social cristiano"])
+
+    def test_ecuadors_split_of_january_2018(self):
+        ec = fm.load("ec")
+        who = "Aguiñaga Vallejo Marcela Paola"                 # elected for Alianza PAIS, left with Correa
+        self.assertEqual(fm.party_of(who, "2017-11-01", ec), "Alianza PAIS")
+        self.assertEqual(fm.party_of(who, "2019-11-01", ec), "Revolución Ciudadana")
+        self.assertEqual(fm.party_of("Bustamante Ponce Fernando Xavier", "2010-08-03", ec), "Alianza PAIS")
+
 
 if __name__ == "__main__":
     unittest.main()

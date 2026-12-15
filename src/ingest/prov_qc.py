@@ -929,6 +929,11 @@ def parse_bill_page(page):
             href = _html.unescape(link.group(1)) if link else ""
             if "Process.aspx" in href:
                 docs.append(urljoin(BASE, href))
+                # A private bill's page lists the legislation director's report
+                # on its notices BEFORE the bill: that letter was stored as the
+                # text of 156 bills until 15 December 2026.
+                if name == "Présentation" and not out["text_url"] and not _REPORT.match(html_text(li).strip()):
+                    out["text_url"] = docs[-1]
                 continue
             jd = _JD.search(href)
             if not jd:
@@ -942,9 +947,24 @@ def parse_bill_page(page):
                              "note": note or None, "jd_url": urljoin(BASE, href),
                              "tally": [int(x) for x in tally.groups()] if tally else None})
         out["stages"].append({"stage": name, "sittings": sittings, "docs": docs})
-        if name == "Présentation" and docs and not out["text_url"]:
-            out["text_url"] = docs[0]
     return out
+
+
+_REPORT = re.compile(r"(?:le\s+)?rapport\s+d(?:u|e\s+la)\s+direct", re.I)
+_COVER = re.compile(r"Présentée?\s+par\s+(?:M\.|Mme|Madame|Monsieur)\s+(.{3,60}?)\s+Députée?\s+d", re.S)
+
+
+def cover_sponsor(body):
+    """The member a private bill's cover names ("Présenté par M. Daniel
+    Bernard Député de ..."): its page gives no author. None unless the cover
+    names exactly one."""
+    names = {re.sub(r"\s+", " ", n).strip() for n in _COVER.findall((body or "")[:2500])}
+    return names.pop() if len(names) == 1 else None
+
+
+def media_id(url):
+    m = re.search(r"MediaId=([^&]+)", url or "")
+    return m.group(1) if m else None
 
 
 def parse_en_title(page):
@@ -1007,8 +1027,10 @@ def fetch_bills(ctx, legislature, session, tax, fr_tax, wl):
             continue
         bill = parse_bill_page(bpage)
         read += 1
-        have = ctx.conn.execute("SELECT text_read, title_en FROM prov_bills WHERE bill_key=?",
+        have = ctx.conn.execute("SELECT text_read, title_en, text_url FROM prov_bills WHERE bill_key=?",
                                 (it["key"],)).fetchone()
+        if have and have[0] and bill["text_url"] and media_id(have[2]) != media_id(bill["text_url"]):
+            have = (0, have[1], None)       # the text read was another document
         title_en = have[1] if have and have[1] and not ctx.refresh else None
         if bill["en_url"] and not title_en:
             title_en = parse_en_title(ctx.text(bill["en_url"], "bill-en-" + it["key"].replace("/", "-")))
@@ -1028,6 +1050,8 @@ def fetch_bills(ctx, legislature, session, tax, fr_tax, wl):
         stages = [{"stage": st["stage"], "date": s["date"], "status": s["note"],
                    "session": "{0}-{1}".format(s["legislature"], s["session"]), "tally": s["tally"]}
                   for st in bill["stages"] for s in st["sittings"]]
+        if body and not bill["author"]:
+            bill["author"] = cover_sponsor(body)
         record = {"bill_key": it["key"], "prov": PROV, "legislature": it["legislature"],
                   "session": it["session"], "number": it["number"], "title_fr": it["title"],
                   "title_en": title_en, "sponsor": bill["author"], "sponsor_key": bill["author_key"],

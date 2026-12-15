@@ -35,6 +35,17 @@ Two real representatives with near names are both learned, and a row that
 fits both equally is left unread (MATCH_MARGIN), never given to either. Each printed
 row is matched to the roster by spelling similarity (difflib) and must beat
 the next-best candidate clearly.
+
+ONE PERSON, TWO KEYS (15 December 2026). Learning kept some OCR misreadings
+as members of their own when both spellings were printed often ("AUURE" and
+"ALJURE MARTINEZ WILLIAM FERNEY", "CRISTO CORREAJAIRO" and "CRISTO CORREA
+JAIRO HUMBERTO"): that split a member's record in two, and a row spelled a
+third way fitted both, so it was left unread and its register with it.
+same_people() names such pairs: spelled the same without spaces, or as close
+as SAME_PERSON word for word, AND never both in one vote (two real members
+with near names vote in the same sittings). The spelling with more votes is
+the member; the other's votes are moved to it (never deleted) and its
+printed form is read as the member's.
 """
 
 from __future__ import annotations
@@ -335,8 +346,9 @@ class Roster:
     """Folded name -> member key, from the stored Cámara members plus the
     names learned from the registers (module head)."""
 
-    def __init__(self, members, printed_counts):
+    def __init__(self, members, printed_counts, same=None):
         from tools.co_rollcalls import name_key
+        same = same or {}
         self.keys = {}
         self.names = {}
         self.learned = set()
@@ -368,6 +380,7 @@ class Roster:
             self.keys[f] = key
             self.names.setdefault(key, name)
             self.learned.add(key)
+        self.keys = {f: same.get(k, k) for f, k in self.keys.items()}
 
     def _best(self, f):
         """(best roster fold, its score, the runner-up's score); see score()."""
@@ -616,9 +629,54 @@ def all_registers(conn):
         "FROM co_registers ORDER BY register_key")]
 
 
+def same_people(conn):
+    """{key: the key of the same person}, for Cámara member keys that are
+    one person spelled two ways (module head)."""
+    votes = dict(conn.execute("SELECT member_key, COUNT(*) FROM co_votes WHERE member_key LIKE 'camara/%' "
+                              "GROUP BY member_key"))
+    keys = sorted(r[0] for r in conn.execute("SELECT member_key FROM co_members WHERE chamber='camara'"))
+    same = {}
+    for i, a in enumerate(keys):
+        ta, wa = a.split("/", 1)[1], len(a.split())
+        for b in keys[i + 1:]:
+            tb = b.split("/", 1)[1]
+            if ta.replace(" ", "") != tb.replace(" ", "") and not (
+                    wa == len(b.split()) and difflib.SequenceMatcher(
+                        None, ta.replace(" ", ""), tb.replace(" ", ""), autojunk=False).ratio() >= SAME_PERSON):
+                continue
+            if not votes.get(a) or not votes.get(b):
+                continue
+            if conn.execute("SELECT 1 FROM co_votes x JOIN co_votes y ON x.division_key=y.division_key "
+                            "WHERE x.member_key=? AND y.member_key=? LIMIT 1", (a, b)).fetchone():
+                continue
+            keep, drop = sorted((a, b), key=lambda k: (-votes[k], k))
+            same[drop] = keep
+    for k in list(same):                     # a chain of three spellings ends at one key
+        seen = {k}
+        while same[k] in same and same[k] not in seen:
+            seen.add(same[k])
+            same[k] = same[same[k]]
+    return same
+
+
+def merge_same_people(conn, same, log=print):
+    """Move each misspelled key's votes to the member's key. Never deletes:
+    a vote the member already has in that division stays where it is."""
+    moved = 0
+    for drop, keep in sorted(same.items()):
+        moved += conn.execute(
+            "UPDATE co_votes SET member_key=? WHERE member_key=? AND division_key NOT IN "
+            "(SELECT division_key FROM co_votes WHERE member_key=?)", (keep, drop, keep)).rowcount
+    if moved:
+        log("co-gaceta: Cámara: {0} vote(s) moved from {1} misspelled member key(s) to the member's own".format(
+            moved, len(same)))
+    return moved
+
+
 def roster(conn, registers):
     members = conn.execute("SELECT member_key, name FROM co_members WHERE chamber='camara'").fetchall()
-    return Roster([tuple(m) for m in members], printed_counts(r for r in registers if not r["manual"]))
+    return Roster([tuple(m) for m in members], printed_counts(r for r in registers if not r["manual"]),
+                  same=same_people(conn))
 
 
 def store_register(conn, reg, votes, note, roster_, today):
@@ -690,6 +748,7 @@ def settle_all(conn, today, log=print):
         if reg["status"] == "stored":        # its key keeps the misread date; the date shown is right
             conn.execute("UPDATE co_divisions SET date=? WHERE division_key=(SELECT division_key FROM "
                          "co_registers WHERE register_key=?)", (reg["date"], reg["register_key"]))
+    merge_same_people(conn, same_people(conn), log=log)
     ros = roster(conn, registers)
     stored, still, printed = 0, 0, set()
     for reg in registers:

@@ -55,6 +55,14 @@ rc=0
 # The third argument keeps the regional councils' 25 minutes and the later
 # steps' 20 (below) out of it; the plist gives the job 90 minutes.
 python3 tools/it_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 2700)" || rc=$?
+# The Camera's newest votes from its sitting records (15 December 2026):
+# dati.camera.it has been down since 6 December, so votes after the newest
+# sitting any other source holds are read from documenti.camera.it, up to the
+# first record not yet published (one request in a week it answers again).
+# Its failure is a [gap] line, never the run's.
+r=0
+python3 tools/it_stenografici.py --legislature 19 --budget-seconds 600 || r=$?
+[ "$r" -eq 0 ] || [ "$r" -eq 3 ] || echo "  [gap] the Camera sitting-record step failed (exit $r)"
 # The regional councils (IT3, tools/it_regions.py, docs/italy-regions-scope.md):
 # Lombardia, Lazio, Campania, Toscana, Marche and the Provincia autonoma di
 # Trento into it_reg_acts, before the edition, which shows them in a section of

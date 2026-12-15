@@ -306,6 +306,19 @@ def owed(conn, leg):
         (leg,)) if rc.on_our_ground(json.loads(areas or "[]"))}, reverse=True)
 
 
+AHEAD = 40      # sittings past the newest held, at most, one run of the sitting legislature asks
+
+
+def newest(conn, leg, held):
+    """The sitting legislature's sittings after the newest one another source
+    holds, oldest first; the walk stops at the first with no record yet."""
+    top = conn.execute("SELECT MAX(sitting) FROM it_divisions WHERE chamber='camera' AND legislature=? "
+                       "AND COALESCE(positions_source,'') NOT LIKE 'stenografico%'", (leg,)).fetchone()[0]
+    if not top:
+        return []
+    return [s for s in range(top + 1, top + 1 + AHEAD) if s not in held]
+
+
 def run(conn, client, leg, tax, wl, today, budget=None, sittings=None, positions="ground"):
     """(totals, finished)."""
     total = {"sittings": 0, "votes": 0, "untrusted": 0, "positions": 0, "ground": 0, "gaps": 0}
@@ -328,6 +341,8 @@ def run(conn, client, leg, tax, wl, today, budget=None, sittings=None, positions
         "AND sitting IS NOT NULL AND COALESCE(positions_source,'') NOT LIKE 'stenografico%'", (leg,))}
     if sittings:
         rounds = [list(sittings)]
+    elif leg == st.CURRENT:
+        rounds = [newest(conn, leg, held)]
     else:
         rounds = [[s for s in range(TOP[leg], 0, -1) if s not in held], None]
     failures, tried, finished = 0, set(), True
@@ -362,6 +377,8 @@ def run(conn, client, leg, tax, wl, today, budget=None, sittings=None, positions
                 continue
             failures = 0
             if parts is None:
+                if leg == st.CURRENT and not sittings:
+                    break                   # the newest record published; the rest come later
                 if sitting not in held:
                     conn.execute("INSERT OR REPLACE INTO it_steno_sittings (legislature, sitting, votes, "
                                  "status, url, read_at) VALUES (?,?,0,'missing',?,?)",
@@ -389,7 +406,7 @@ def missing_inside(conn, leg):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--legislature", type=int, choices=(16, 17, 18), required=True)
+    ap.add_argument("--legislature", type=int, choices=(16, 17, 18, 19), required=True)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--sittings", help="only these, comma-separated (read again if held)")
     ap.add_argument("--positions", choices=("ground", "all"), default="ground")

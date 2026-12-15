@@ -126,6 +126,46 @@ class ParseTests(unittest.TestCase):
         self.assertEqual([r["presenter"] for r in got[0]["reservas"]],
                          ["Claudia Pastor Badilla", "Kehila Abigail Ku Escalante"])
 
+    def test_old_acta_wording(self):
+        # LXI-LXIII actas (15 December 2026): spelled-out heading dates, "Se
+        # aprobaron ... los artículos no reservados por N votos", reservas in
+        # prose, the reserved articles' vote "en votación nominal se aprobó".
+        page = ("<p>Acta de la sesión de la Cámara de Diputados del Congreso de la Unión, celebrada el martes "
+                "dieciséis de febrero de dos mil doce. Se aprobaron en lo general y en lo particular los "
+                "artículos no reservados por 359 votos, 3 en contra. Se concedió el uso de la palabra al "
+                "diputado Juan Enrique Ibarra Pedroza, del Partido del Trabajo, para presentar propuesta de "
+                "modificación al artículo 20 Bis, que en votación económica se desechó. En votación nominal "
+                "se aprobó el artículo 20 Bis, en términos del dictamen por 358 votos a favor, 18 en contra. "
+                "El siguiente punto del orden del día.</p>")
+        blocks = mr.parse_acta(page, "2012-02-16")
+        self.assertEqual(len(blocks), 1)
+        b = blocks[0]
+        self.assertEqual([(v["favor"], v["contra"]) for v in b["votes"]], [(359, 3), (358, 18)])
+        self.assertEqual([(r["presenter"], r["party"], r["fate"]) for r in b["reservas"]],
+                         [("Juan Enrique Ibarra Pedroza", "Partido del Trabajo", "desechada")])
+        divs = [{"division_key": "dip-61-1", "favor": 358, "contra": 18},
+                {"division_key": "dip-61-2", "favor": 359, "contra": 3}]
+        self.assertEqual(mr.match(b, divs), "dip-61-1")
+        self.assertEqual(mr.parse_acta(page, "2012-02-17"), [])
+
+    def test_old_acta_votes_article_by_article(self):
+        # The LXII actas vote reserved articles one by one, bulleting the
+        # reservas: each vote owns the reservas narrated since the vote before.
+        page = ("Cámara de Diputados del Congreso de la Unión, celebrada el jueves veintidós de noviembre de dos "
+                "mil doce. Se aprobaron en lo general y en lo particular los artículos no reservados por 333 votos "
+                "a favor, 50 en contra. • Lilia Aguilar Gil, del Partido del Trabajo, para presentar propuesta de "
+                "modificación al artículo 32. En votación económica no se admitió a discusión. En votación nominal "
+                "se aprobó en lo particular el artículo 32 en los términos del dictamen por 383 votos a favor y 22 "
+                "en contra. • Rocío Esmeralda Reza Gallegos, del Partido Acción Nacional, para presentar propuesta "
+                "de modificación al artículo 37. En votación económica se aceptó. En votación nominal se aprobó en "
+                "lo particular el artículo 37 por 219 votos a favor, 133 en contra. El siguiente punto del orden "
+                "del día.")
+        blocks = mr.parse_acta(page, "2012-11-22")
+        self.assertEqual([[(v["favor"], v["contra"]) for v in b["votes"]] for b in blocks],
+                         [[(333, 50), (383, 22)], [(333, 50), (219, 133)]])
+        self.assertEqual([[(r["presenter"], r["fate"]) for r in b["reservas"]] for b in blocks],
+                         [[("Lilia Aguilar Gil", "desechada")], [("Rocío Esmeralda Reza Gallegos", "aceptada")]])
+
     def test_is_reserved_in_every_wording(self):
         # 15 December 2026: back to the LXI; mixed case, unaccented, one article.
         yes = ["X (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",
@@ -198,6 +238,26 @@ class RunTests(unittest.TestCase):
         conn.commit()
         read, stored, gaps = mr.run(conn, Client(), "2026-10-26", None, log=lambda *a: None)
         self.assertEqual((read, stored, gaps), (1, 46, 0))
+
+    def test_never_asked_votes_first(self):
+        # 15 December 2026: a vote asked before waits behind one never asked, whatever their dates.
+        from src import chamber_store as cs
+        conn = db.init_db(db.connect(":memory:"))
+        mx_store.ensure_schema(conn)
+        cs.ensure_schema(conn, ("mx",))
+        ins = ("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, title, favor, "
+               "contra) VALUES (?,?,?,?,?,?,?,?)")
+        conn.execute(ins, ("dip-66-9", "diputados", 66, 9, "2025-06-10", "X (EN LO PARTICULAR LOS ARTÍCULOS "
+                           "RESERVADOS)", 300, 100))
+        conn.execute(ins, ("dip-62-9", "diputados", 62, 9, "2013-04-02", "Y (en lo particular los artículos "
+                           "reservados, en sus términos)", 300, 100))
+        cs.mark_read(conn, "mx", "reservas/dip-66-9", "reservas", "2025-06-10", "no acta", 0, 0, 0,
+                     "2026-12-01", "asked")
+        conn.commit()
+        client = Client()
+        mr.run(conn, client, "2026-12-15", None, log=lambda *a: None)
+        self.assertIn("/Gaceta/62/2013/abr/20130403.html", client.asked[0])
+        self.assertEqual(cs.read_state(conn, "mx", "reservas/dip-62-9"), ("no acta", "asked"))
 
 
 if __name__ == "__main__":

@@ -67,11 +67,15 @@ class WiringTests(unittest.TestCase):
         self.assertEqual(len(hcdn), 2, "the half's HCDN steps sit behind AR_HCDN_HALF")
         self.assertNotIn("ar_hcdn_actas", hcdn[0])
         self.assertIn("ar_hcdn_actas.py", hcdn[1])
-        self.assertIn("ar_jgm_informes.py", hcdn[1])
+        # 15 December 2026: the JGM informes come from the Jefatura's own list
+        # (argentina.gob.ar) on the Mini; the half no longer reads them.
+        self.assertNotIn("ar_jgm_informes.py", hcdn[1])
         self.assertIn('-f hcdn_half="$NEED_HCDN"', job)
         self.assertIn("AR_HCDN_HALF: ${{ inputs.github_half == true && inputs.hcdn_half == true }}", wf)
         # the Mini skips its own HCDN steps when GitHub read the host
-        self.assertEqual(job.count('if [ "${HCDN_ON_GITHUB:-}" = "true" ]; then'), 2)
+        # (the JGM step since 15 December 2026 reads the Jefatura's list instead,
+        # with --no-hcdn when GitHub read the host)
+        self.assertEqual(job.count('if [ "${HCDN_ON_GITHUB:-}" = "true" ]; then'), 1)
 
     def test_gov_docs_step_passes_options(self):
         step = self.read("tools", "gov_docs_step.sh")

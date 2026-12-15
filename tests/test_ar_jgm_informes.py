@@ -110,19 +110,76 @@ class WiringTests(unittest.TestCase):
     def test_mini_only(self):
         job = open(os.path.join(ROOT, "jobs", "ar-weekly.sh"), encoding="utf-8").read()
         lines = [l for l in job.splitlines() if "ar_jgm_informes.py" in l and "python3" in l]
-        before = job[:job.index(lines[-1])]
-        self.assertTrue(before.rstrip().endswith('elif [ "${GITHUB_ACTIONS:-}" != "true" ]; then'))
-        # On GitHub only as the half, behind AR_HCDN_HALF (AR4 as changed by
-        # Chris, 22 November 2026).
+        self.assertEqual(len(lines), 1)
+        before = job[:job.index(lines[0])]
+        self.assertIn('if [ "${GITHUB_ACTIONS:-}" != "true" ]; then', before.rsplit("\nfi\n", 1)[-1])
+        # 15 December 2026: no GitHub half any more (the Jefatura's list is not
+        # an hcdn host); held weeks read it with --no-hcdn.
         half = job.split('if [ "${AR_GITHUB_HALF:-}" = "true" ]; then', 1)[1].split("\nfi\n", 1)[0]
-        self.assertIn("ar_jgm_informes", half.split('if [ "${AR_HCDN_HALF:-}" = "true" ]; then', 1)[1])
-        self.assertNotIn("ar_jgm_informes", half.split('if [ "${AR_HCDN_HALF:-}" = "true" ]; then', 1)[0])
+        self.assertNotIn("ar_jgm_informes.py", half)
+        self.assertIn("--no-hcdn", before.rsplit("\nfi\n", 1)[-1])
         os.environ["GITHUB_ACTIONS"] = "true"
         os.environ.pop("AR_HCDN_HALF", None)
         try:
             self.assertEqual(jgm.main(["--db", "/nonexistent/x.db"]), 0)
         finally:
             del os.environ["GITHUB_ACTIONS"]
+
+
+CSV = ('"filtro-año Año","filtro-cámara Cámara","numero Número","Observaciones Observaciones","btn-Informe Informe"\n'
+       '"2026","Diputados","146","","https://www.argentina.gob.ar/sites/default/files/informe_jgm_n_146.pdf"\n'
+       '"2023","Diputados","137","Parte n°1","https://www.argentina.gob.ar/sites/default/files/informe_137_-_hcdn-parte_1.pdf"\n'
+       '"2023","Diputados","137","Parte n°2","https://www.argentina.gob.ar/sites/default/files/informe_137_-_hcdn-_parte_2.pdf"\n'
+       '"2010","Senadores","77","","https://www.argentina.gob.ar/sites/default/files/2021/12/Informe%2077%20-%20Senado.pdf"\n'
+       '"2010","Senadores","76","","https://example.org/x.pdf"\n')
+
+OLD = """INFORME DEL JEFE DE GABINETE DE MINISTROS
+INFORME Nº 78
+SEPTIEMBRE DE 2010
+NUEVO ENCUENTRO POPULAR Y SOLIDARIO
+Preguntas 1 a 2
+PRO
+Preguntas 3 a 3
+
+1. ¿Cuál es la evaluación del programa de aborto no punible?
+RESPUESTA: MINISTERIO DE SALUD
+El protocolo se aplica.
+1. Primer punto de la respuesta que no es una pregunta.
+2. ¿Qué plazo se prevé para la reglamentación?
+RESPUESTA: MINISTERIO DEL INTERIOR
+Antes del 31 de diciembre de 2010.
+3. Sírvase informar sobre la eutanasia.
+RESPUESTA: MINISTERIO DE SALUD
+No hay proyecto.
+"""
+
+
+class JefaturaTests(unittest.TestCase):
+    """15 December 2026: the Jefatura's own list and the older layout."""
+
+    def test_list_keeps_parts_years_and_its_own_host(self):
+        links, years = jgm.jefatura_links(CSV)
+        self.assertEqual(sorted(links), [77, 137, 146])
+        self.assertEqual(len(links[137]), 2)
+        self.assertEqual(years[146], 2026)
+
+    def test_older_layout_numbers_blocs_and_cover_month(self):
+        items = jgm.parse_questions(OLD)
+        self.assertEqual([i["n"] for i in items], [1, 2, 3])
+        self.assertEqual(items[0]["bloc"], "NUEVO ENCUENTRO POPULAR Y SOLIDARIO")
+        self.assertEqual(items[2]["bloc"], "PRO")
+        self.assertTrue(items[0]["answer"].startswith("MINISTERIO DE SALUD"))
+        self.assertEqual(jgm.informe_date(OLD, "X", 2010), "2010-09-01")
+
+    def test_date_without_cover_is_a_late_date_of_the_year(self):
+        text = "x " * 2000 + "el 20 de julio de 2021, el 9 de octubre de 2021, hasta el 31 de diciembre de 2030"
+        self.assertEqual(jgm.informe_date(text, "X", 2021), "2021-07-20")
+        self.assertEqual(jgm.informe_date("nada", "X", 2021), "2021-01-01")
+
+    def test_read_marks_round_trip(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        jgm.mark_read(conn, 100, {"reader": jgm.READER, "questions": 3}, "2026-12-15")
+        self.assertIn("100", jgm.read_marks(conn))
 
 
 if __name__ == "__main__":

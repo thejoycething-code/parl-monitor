@@ -1,0 +1,74 @@
+"""src/pe_votes_corrections.py: listed positions put right from the sheet."""
+
+import os
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, pe_store, pe_votes_corrections as fixes  # noqa: E402
+
+K = "congreso/v"
+
+
+def row(change, was, now, key, name="", bancada="F"):
+    return dict(division_key=K, change=change, was=was, now=now, member_key=key, bancada=bancada, name_raw=name)
+
+
+class CorrectionTests(unittest.TestCase):
+    def setUp(self):
+        self.conn = pe_store.ensure_schema(db.init_db(db.connect(":memory:")))
+        self.addCleanup(self.conn.close)
+        self.conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, yes, no, abstain, no_answer, counts_match) "
+                          "VALUES (?,'congreso','2011-12-01',2,0,NULL,2,1)", (K,))
+        self.conn.executemany("INSERT INTO pe_votes (division_key, name_raw, member_key, position) VALUES (?,?,?,?)",
+                              [(K, "A", "m/a", "SI"), (K, "B", "m/b", "SI"), (K, "C?", None, "SI"), (K, "P", "m/p", "PRES")])
+        self.before = self.votes()
+
+    def votes(self):
+        return [tuple(r) for r in self.conn.execute(
+            "SELECT name_raw, member_key, position FROM pe_votes ORDER BY 1")]
+
+    def run_list(self, *rows, **kw):
+        with mock.patch.object(fixes, "wanted", return_value={K: list(rows)}):
+            return fixes.apply(self.conn, "2026-12-15", **kw)
+
+    def test_a_vote_is_put_right_and_back(self):
+        listed = (row("position", "SI", "SR", "m/b"), row("add", "", "SR", "m/d", "D"), row("link", "", "SI", "m/c", "C?"))
+        self.assertEqual(self.run_list(*listed, dry_run=True)[:2], (3, 1))
+        self.assertEqual(self.votes(), self.before)
+        self.assertEqual(self.run_list(*listed), (3, 1, []))
+        self.assertEqual(self.votes(), [("A", "m/a", "SI"), ("B", "m/b", "SR"), ("C?", "m/c", "SI"), ("D", "m/d", "SR"),
+                                        ("P", "m/p", "PRES")])
+        self.assertEqual([tuple(r) for r in self.conn.execute(
+            "SELECT name_raw, change, was, now FROM pe_votes_corrections ORDER BY 1")],
+            [("B", "position", "SI", "SR"), ("C?", "link", "SI", "SI"), ("D", "add", None, "SR")])
+        self.assertEqual(self.run_list(*listed)[2], [(K, "already corrected")])
+        self.assertEqual(fixes.restore(self.conn), 3)
+        self.assertEqual(self.votes(), self.before)
+
+    def test_totals_that_would_not_agree_change_nothing(self):
+        self.assertEqual(self.run_list(row("position", "SI", "SR", "m/b")),
+                         (0, 0, [(K, "would not give the printed totals")]))
+        self.assertEqual(self.votes(), self.before)
+
+    def test_a_vote_not_as_listed_is_left(self):
+        for bad in (row("position", "NO", "SR", "m/b"), row("add", "", "SR", "m/a", "A2"), row("link", "", "SI", "m/a", "A"),
+                    row("position", "SI", "SR", "m/nobody")):
+            self.assertEqual(self.run_list(row("add", "", "SR", "m/d", "D"), bad), (0, 0, [(K, "not as listed")]))
+            self.assertEqual(self.votes(), self.before)
+
+    def test_the_list_itself(self):
+        listed = fixes.wanted()
+        self.assertEqual((sum(map(len, listed.values())), len(listed)), (20, 14))
+        for rows in listed.values():
+            for r in rows:
+                self.assertIn(r["change"], ("position", "add", "link"))
+                self.assertTrue(r["member_key"].startswith("congreso/20"))
+                self.assertEqual(bool(r["name_raw"]), r["change"] != "position")
+
+
+if __name__ == "__main__":
+    unittest.main()

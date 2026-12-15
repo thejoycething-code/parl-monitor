@@ -1331,6 +1331,8 @@ EXEMPT = {
                     "without a plenary add none (la_members is the heartbeat)",
     "bo_divisions": "rolls called aloud in the Bolivian Diputados, read with the monthly Redactor (tools/bo_chamber.py); "
                     "months pass with none, so an old last_seen is not a fault",
+    "hn_divisions": "the Honduran Congreso's voting board of 2012 and 2013, read once from archived copies "
+                    "(tools/hn_votes.py); nothing later was ever published",
     "la_votes": "members' names on London Assembly votes, written with their la_divisions row",
     "uk_court_rulings": "Scottish and NI court rulings, one row per opinion, written once when the Sunday pull "
                         "(tools/uk_courts.py) first lists it; a week without a published opinion adds none",
@@ -1342,6 +1344,8 @@ EXEMPT = {
                                 "the stored rows",
     "pe_divisions_set_aside": "Peru's vote records of 2017 stored twice, the totals-only copies moved out of the live "
                               "table by hand (jobs/votes-set-aside.sh) and kept; their dates are those of the stored rows",
+    "pe_votes_corrections": "Peru's listed vote positions put right from the sheet by hand (jobs/pe-votes-correct.sh), "
+                            "one line per change with what stood before; no source writes it",
     "ch_canton_divisions_set_aside": "Bern's votes stored more than once, moved out of the live table by hand "
                                      "(jobs/votes-set-aside.sh) and kept; their dates are those of the stored rows",
     # 25 November 2026: past state legislators, read by hand on the Mini
@@ -1521,6 +1525,8 @@ ON_DEMAND = {
                          "record of sitting days from the chambers' broadcast captions (Hungary, Portugal, Yukon)",
     "Votes set aside": "Mac Mini only, by hand (jobs/votes-set-aside.sh, 11 December 2026): duplicate vote rows "
                        "moved to their side tables (src/votes_set_aside.py), or put back",
+    "Peru votes corrections": "Mac Mini only, by hand (jobs/pe-votes-correct.sh, 15 December 2026): listed positions "
+                              "put right from the scanned sheet (src/pe_votes_corrections.py), or put back",
     "Italy regions backfill": "Mac Mini only, by hand (jobs/it-regions-backfill.sh, 13 December 2026): the first read "
                               "of a regional council (tools/it_regions.py), or of those the Italy weekly, which "
                               "reads them every Saturday, had no time for",
@@ -1542,6 +1548,9 @@ ON_DEMAND = {
                          "the Croatian Sabor's new sittings for the clip lane; never publishes the store",
     "Clip requests": "Mac Mini only (jobs/clip-requests.sh, daily 07:30 to 23:30, 29 November 2026): cuts "
                      "the clips staff ask for on the Key debate today page; never publishes the store",
+    "Argentina JGM informes backfill": "Mac Mini only, by hand (jobs/ar-jgm-backfill.sh, "
+                                       "15 December 2026): the Jefe de Gabinete's informes 77 "
+                                       "(2010) on from the Jefatura's own list",
     "Argentina Senate backfill": "Mac Mini only, by hand (jobs/ar-senate-backfill.sh, "
                                  "13 December 2026): the Senate roll calls of 2010 to 2021, "
                                  "the walk the Argentina weekly makes a year at a time",
@@ -1835,6 +1844,16 @@ ON_DEMAND = {
                      "12 October 2026): the vote tables rebuilt WITHOUT ROWID "
                      "and the store vacuumed (docs/store-split-plan.md Stage 1); "
                      "no cadence is expected.",
+    "UK debates TWFY backfill": "run by hand on the Mac Mini (jobs/uk-debates-twfy-backfill.sh, "
+                                "Westminster speeches from the full Hansard scrape; 15 Dec 2026)",
+    "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
+                                 "the Court's case pages 2009 on; 15 Dec 2026)",
+    "Country courts backfill": "run by hand on the Mac Mini (jobs/country-courts-backfill.sh, "
+                               "15 December 2026): constitutional court rulings back to 2010 "
+                               "(Belgium, Slovakia); no cadence is expected.",
+    "Swiss BGE backfill": "run by hand on the Mac Mini (jobs/ch-bge-backfill.sh, "
+                          "15 December 2026): the Federal Court's leading decisions 2010 "
+                          "to May 2025; no cadence is expected.",
     "UK courts backfill": "run by hand on the Mac Mini (jobs/uk-courts-backfill.sh, "
                           "14 December 2026): Scottish and NI court rulings back to 2010; "
                           "no cadence is expected.",
@@ -1899,6 +1918,9 @@ ON_DEMAND = {
 # only gains rows goes quiet in recess through no fault of anyone, and
 # alarming on it would train people to ignore the alert.
 ONCE_EVER = {
+    # Hungary's earlier terms' papers (15 December 2026, tools/hu_past_papers.py
+    # via the history backfill): closed terms, read once a month at a time.
+    "hu_past_papers": "closed terms' papers, read once by the history backfill; nothing new arrives",
     # UY5 (10 October 2026): one row per vote total, written once when its
     # Diario is read (tools/uy_diario.py); the Diario index lags by months, so
     # weeks pass with nothing new.

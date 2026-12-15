@@ -1002,6 +1002,7 @@ def vocab_tokens(vocab):
 # -- bill sponsors -------------------------------------------------------------
 
 _SPONSOR_SUFFIX = re.compile(r",?\s*\b(?:Q\.?\s?C|K\.?\s?C|E\.?C\.?A)\.?\s*$", re.I)
+_SPONSOR_NOTE = re.compile(r"\s+\d$")     # a footnote mark: Yukon's "McPhee 2"
 _SPONSOR_PAREN = re.compile(r"\s*\([^()]*\)")
 
 
@@ -1012,6 +1013,7 @@ def sponsor_label(printed):
     ('Stevens, Jennifer (Jennie)')."""
     s = _SPONSOR_PAREN.sub("", printed or "")
     s = _SPONSOR_SUFFIX.sub("", s.strip())
+    s = _SPONSOR_NOTE.sub("", s)
     return s.strip(" ,")
 
 
@@ -1027,6 +1029,15 @@ def first_reading(stages):
     return (first or dated or [None])[0]
 
 
+def load_sponsors(prov, path=None):
+    """`sponsors:` -- a name the bill pages print for a member the roster knows
+    by another ("Miller, Norman" is Norm Miller), or a bare surname two members
+    share, settled by its title. Each entry lists the legislatures it was read
+    for and is asked only when the resolver has found nobody. Needs printed,
+    member, legislatures, verified_against and why."""
+    return _reviewed(prov, "sponsors", ("printed", "member", "legislatures", "verified_against", "why"), path)
+
+
 def link_sponsors(conn, prov, log=print, resolver=None):
     """Set prov_bills.sponsor_key where the printed sponsor names exactly one
     member holding a term in the bill's legislature on its first-reading day
@@ -1035,6 +1046,7 @@ def link_sponsors(conn, prov, log=print, resolver=None):
     NULL and is counted, never guessed. A key already set is never changed.
     Returns {'sponsors_linked': n, 'sponsors_unlinked': m}."""
     r = resolver or Resolver.from_conn(conn, prov).with_record(prov)
+    reviewed = {(a["printed"], int(leg)): str(a["member"]) for a in load_sponsors(prov) for leg in a["legislatures"]}
     linked, unlinked, why = 0, 0, {}
     rows = conn.execute(
         "SELECT bill_key, legislature, sponsor, stages FROM prov_bills WHERE prov=? "
@@ -1046,6 +1058,11 @@ def link_sponsors(conn, prov, log=print, resolver=None):
             # a sponsor first read before a by-election, say, whose roster
             # term in that legislature starts later: the legislature alone.
             member, how = r.resolve(label, None, leg)
+        if member is None:
+            known = reviewed.get((sponsor, int(leg)))
+            if known and conn.execute("SELECT 1 FROM prov_member_terms WHERE prov=? AND member_key=? AND "
+                                      "(legislature=? OR legislature IS NULL)", (prov, known, leg)).fetchone():
+                member = known
         if member:
             conn.execute("UPDATE prov_bills SET sponsor_key=? WHERE bill_key=?", (member, key))
             linked += 1

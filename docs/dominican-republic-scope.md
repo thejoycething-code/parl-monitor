@@ -629,10 +629,20 @@ route (thread "Find another route to Dominican Senate votes"):
   the four No as Bournigal, Raful, Lorenzo and Medrano, not Dionis Sánchez as
   the press had it. On 23 and 29 April and 6 May 2026 the board was drawn
   some 20 pixels higher; the reader knows that design since 15 December 2026.
-  Three sittings never show the board (NO_BOARD): 6 April and 17 May 2022
-  (the camera stays on the hall) and 20 March 2024 (held away from the
-  chamber, by a show of hands). Nothing is read from the other five sittings
-  of 20 April to 25 May 2022 either. The actas with no final roll call hold nothing more:
+  Eight sittings never show the board (NO_BOARD, a frame every 15 seconds
+  looked at): the seven from 6 April to 25 May 2022 (the camera stays on the
+  hall; the first board is on 1 June 2022) and 20 March 2024 (held away from
+  the chamber, by a show of hands). A vote number missing from the acta takes
+  its own board, and with a spare board between two sure ones only an exact
+  one that can go nowhere else is placed (beside()). Tested by hiding boards
+  already sure, these put back 2,490 right and 2 wrong where every vote had
+  its board. Where a vote's board was never shown and another was shown
+  twice in the same stretch, about a third of the exact ones were wrong (121
+  right, 63 wrong), as under the rule before it. About 330 boards still match no vote: more than one could be the
+  vote, or the acta counts it otherwise. The board prints its initiative
+  number, which may settle many of them (untested), but only the pictures' colours were kept,
+  so reading it means fetching those videos again.
+  The actas with no final roll call hold nothing more:
   four sittings without a quorum or a vote, and three installation sittings
   whose one vote was not unanimous or was not printed.
 - **The 2020-21 actas and the last board gaps** (13 December 2026).

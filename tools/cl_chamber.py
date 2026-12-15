@@ -308,6 +308,31 @@ def from_sections(client, n):
     return "<diary>{0}</diary>".format("".join(xml for _, xml in sorted(parts)))
 
 
+def from_text(client, n):
+    """The diary's XML made from its plain text, for one with no XML file (three
+    of the 27 without one since 2018 have their whole text so, 15 December
+    2026; the library answers the rest with an error or one line), or None.
+    The sitting runs from the opening to the editor's signature or the papers;
+    a line of its own in capitals is a heading."""
+    text = client.get_bytes(DOC.format(n) + ".txt", FEED, "texto-" + n, archive=False,
+                            timeout=TIMEOUT).decode("utf-8-sig", "replace")
+    lines = [" ".join(line.split()) for line in text.splitlines()]
+    opens = [i for i, line in enumerate(lines) if re.match(r"^II\.\s+APERTURA DE LA SESI[ÓO]N$", line)]
+    if not opens:
+        return None
+    out, heading = [], ""
+    for line in lines[opens[-1]:]:
+        if re.match(r"^[IVX]+\.\s*(?:OTROS )?DOCUMENTOS DE LA CUENTA", line) or re.match(r"^[A-ZÁÉÍÓÚÑ ]{8,40},$", line):
+            break
+        letters = [c for c in line if c.isalpha()]
+        if len(letters) >= 10 and sum(c.isupper() for c in letters) > 0.9 * len(letters) and not label(line):
+            heading = re.sub(r"^[IVX]+\.\s*", "", line)
+            out.append("</debateSection><debateSection><heading>{0}</heading>".format(html.escape(heading)))
+        elif line:
+            out.append("<p>{0}</p>".format(html.escape(line)))
+    return "<diary><debateSection>{0}</debateSection></diary>".format("".join(out))
+
+
 def text_of(client, n):
     """The diary's XML: its file, else its sections."""
     try:
@@ -343,7 +368,7 @@ def speeches(run):
         version, status = cs.read_state(run.conn, CC, "bcn/" + d[0])
         if status == "read" and version == READER:
             continue
-        if d[4]:
+        if d[4] or run.until:                      # a past year's without XML: its plain text, if any
             todo.append(d)
         else:
             waiting += 1
@@ -358,13 +383,18 @@ def speeches(run):
         try:
             process(run, d, roll)
         except (FetchError, ET.ParseError) as exc:
+            if not d[4] and isinstance(exc, FetchError):
+                waiting += 1
+                continue
             run.gap("Diario {0} of {1}: {2}: {3}".format(d[0], d[1], type(exc).__name__, str(exc)[:120]))
 
 
 def process(run, diary, roll):
-    n, date, who, title, _xml = diary
+    n, date, who, title, has_xml = diary
     house, chamber = CHAMBERS[who]
-    raw = text_of(run.client, n)
+    raw = text_of(run.client, n) if has_xml else from_text(run.client, n)
+    if not raw:
+        return                                     # one line saying there is no official version
     said = contributions(raw)
     people = roll.near(house, date)
     doc_id = "bcn/" + n

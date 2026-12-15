@@ -201,7 +201,7 @@ elif [ "${ONE_OFF:-}" = "reviewed-votes" ]; then
 elif [ "${ONE_OFF:-}" = "bill-facts" ]; then
   # Stages and sponsors for the stored bills that have none (tools/prov_bill_facts.py, 15 December 2026).
   # BILL_TEXTS=1 (sk, nl): the texts of the stored bills never read, instead.
-  [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=bill-facts needs PROVINCES (sk, ns)"; exit 2; }
+  [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=bill-facts needs PROVINCES (sk, ns, nl, mb, bc, qc; nb, on, yt to link only)"; exit 2; }
   echo "one-off bill-facts: ${PROVINCES}, ${MINUTES} minutes of clock"
   # shellcheck disable=SC2086
   step python3 tools/prov_bill_facts.py ${BILL_TEXTS:+--texts} --prov ${PROVINCES} --budget-seconds $(( MINUTES * 60 - 300 ))

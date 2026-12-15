@@ -79,7 +79,8 @@ class Deadline:
         return self._end is not None and self._clock() >= self._end
 
 
-def collect(conn, cc, client, today, since=None, deadline=None, log=print, dry_run=False):
+def collect(conn, cc, client, today, since=None, deadline=None, log=print, dry_run=False,
+            until=None):
     """Read one country's court and store what it found. Returns
     (read, new, ours, gaps): rows the reader returned, rows new to the
     table, rows on our ground, gap lines recorded."""
@@ -102,7 +103,11 @@ def collect(conn, cc, client, today, since=None, deadline=None, log=print, dry_r
                 .format(courts.table(cc))).fetchall()}
         except Exception:                                   # noqa: BLE001
             kwargs["known"] = {}
-    rows, gaps = mod.read(client, since, today, log=log, out_of_time=deadline.out, **kwargs)
+    # until (15 December 2026): the reader's window ends there instead of today, so a
+    # reader that stops after a fixed number of pages (Austria's ten) can be walked
+    # back a half-year at a time; rows are still stamped as seen today.
+    rows, gaps = mod.read(client, since, min(until, today) if until else today, log=log,
+                          out_of_time=deadline.out, **kwargs)
     new = ours = 0
     for row in rows:
         row.setdefault("court", mod.COURT)
@@ -138,6 +143,7 @@ def main(argv=None):
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--date", help="read as if on this ISO date")
     ap.add_argument("--since", help="read decisions from this ISO date (default: the window)")
+    ap.add_argument("--until", help="end the reader's window on this ISO date (default: today)")
     ap.add_argument("--budget-seconds", type=int, default=None,
                     help="stop reading after this many seconds (tools/collector_budget.sh)")
     ap.add_argument("--dry-run", action="store_true", help="read and report, store nothing")
@@ -183,7 +189,7 @@ def main(argv=None):
         since = args.since or starts.get(cc)
         try:
             read, new, ours, gaps = collect(conn, cc, client, today, since=since,
-                                            deadline=deadline, dry_run=args.dry_run)
+                                            deadline=deadline, dry_run=args.dry_run, until=args.until)
         except Exception as exc:                            # noqa: BLE001
             if args.dry_run:
                 print("  [gap] {0}: failed: {1}".format(feed, str(exc)[:200]))

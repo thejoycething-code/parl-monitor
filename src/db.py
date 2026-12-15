@@ -2904,6 +2904,9 @@ TABLES = (
     # invitations (21 October 2026, UK-parity package 7, the W-API's bizottsag).
     "hu_committees",
     "hu_committee_meetings",
+    # Earlier terms' papers (15 December 2026, tools/hu_past_papers.py).
+    "hu_past_papers",
+    "hu_past_paper_months",
     # Italy's Parliament (tools/it_rollcalls.py), created by
     # src/it_store.ensure_schema -- declared from day one.
     "it_members",
@@ -3190,6 +3193,8 @@ TABLES = (
     "hn_bills",
     "hn_news",
     "hn_gazette",
+    "hn_divisions",                 # the voting board of 2012 and 2013 (tools/hn_votes.py)
+    "hn_votes",
     # Uruguay (tools/uy_rollcalls.py), created by
     # src/uy_store.ensure_schema -- declared from day one.
     "uy_members",

@@ -564,3 +564,19 @@ class HistoryAnexo(unittest.TestCase):
         self.assertIn("/Gaceta/64/2019/", g.mxa.day_url("2019-10-01"))
         self.assertIn("/Gaceta/65/2021/", g.mxa.day_url("2021-09-01"))
         self.assertIn("/Gaceta/66/2026/", g.mxa.day_url("2026-10-13"))
+
+
+class LxiIndexTests(unittest.TestCase):
+    def test_lxi_issue_anexos_titled_in_table_cells_relative_links(self):
+        # 15 December 2026: the LXI sets each anexo in its own table, no </p>,
+        # sometimes listing the next day's anexos first.
+        page = ('<table><tr><td><a href="20091111-III.html">Anexo III</a></td><td><font>Proposiciones</font>'
+                '</td></tr></table><table><tr><td><a href="20091110-II.html">Anexo II</a></td><td><font>Iniciativas'
+                '\r\n</font></td></tr></table><table><tr><td><a href="20091110-III.html">Anexo III</a></td><td>'
+                '<font>Proposiciones\r\n</font></td></tr></table><table><tr><td><a href="20091110-IV.html">Anexo IV'
+                '</a></td><td><font>Proposiciones II</font></td></tr></table>')
+        self.assertEqual(g.proposiciones_anexo(page, "2009-11-10")[:2], ("III", "20091110-III.html"))
+        self.assertEqual(g.absolute("20091110-III.html", "2009-11-10"), "/Gaceta/61/2009/nov/20091110-III.html")
+        self.assertEqual(g.absolute("/Gaceta/62/x.html", "2012-10-02"), "/Gaceta/62/x.html")
+        self.assertEqual([a[:2] for a in g.more_anexos(page, "2009-11-10", "III")],
+                         [("IV", "/Gaceta/61/2009/nov/20091110-IV.html")])

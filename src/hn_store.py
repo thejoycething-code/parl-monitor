@@ -14,9 +14,13 @@ THERE ARE NO RECORDED VOTES. The Congreso's own system (the "matizzo" API
 behind congresonacional.hn) has a `resultado` field on every agenda item and
 a `totalVotaciones` counter on its dashboard; on 9 October 2026 the first
 was null on all 1,000-odd items and the second was 0 for the whole year.
-So there is no hn_divisions and no hn_votes: an item's `status` code is the
-only trace of what happened to it, and its meaning is not published
-(docs/honduras-scope.md lists the codes seen).
+An item's `status` code is the only trace of what happened to it, and its
+meaning is not published (docs/honduras-scope.md lists the codes seen).
+
+BUT THE CONGRESO OF 2010 TO 2014 PUBLISHED ITS VOTING BOARD, name by name, on
+its former site; the Internet Archive kept the files (tools/hn_votes.py, 15
+December 2026). hn_divisions and hn_votes hold those votes of 2012 and 2013
+and nothing later.
 
 KEYS. A legislative file is keyed on the Congreso's own internal id
 (`legislativeProjectId`, 1319) and carries its public number
@@ -120,13 +124,41 @@ SCHEMA = (
         first_seen   TEXT,
         last_seen    TEXT
     )""",
+    """CREATE TABLE IF NOT EXISTS hn_divisions (
+        division_key TEXT PRIMARY KEY,    -- 'hn-2013-01-18-1334-1a2b3c': when it was taken, and what on
+        date         TEXT NOT NULL,
+        time         TEXT,                -- '13:34', the board's
+        sitting      TEXT,                -- 'SESION ORDINARIA DIA VIERNES 18 DE ENERO 2013'
+        title        TEXT,                -- the board's TEMA, verbatim
+        result       TEXT,                -- 'ARTICULO APROBADO', verbatim
+        yes          INTEGER,             -- the board's totals; hn_votes holds as many names
+        no           INTEGER,
+        abstain      INTEGER,
+        not_voting   INTEGER,             -- printed without names
+        url          TEXT,                -- the Internet Archive's copy
+        areas        TEXT,                -- JSON list; taxonomy-es
+        matched_terms TEXT,
+        tier         INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS hn_votes (
+        division_key TEXT NOT NULL,
+        member_key   TEXT NOT NULL,       -- 'name/<words>': that Congreso has no roster here
+        name         TEXT,                -- as the board prints it
+        party        TEXT,                -- the heading the name stands under, verbatim
+        position     TEXT NOT NULL,       -- 'Sí' / 'No' / 'Abstención'
+        PRIMARY KEY (division_key, member_key)
+    ) WITHOUT ROWID""",
+    "CREATE INDEX IF NOT EXISTS hn_divisions_date ON hn_divisions (date)",
+    "CREATE INDEX IF NOT EXISTS hn_votes_member ON hn_votes (member_key)",
     "CREATE INDEX IF NOT EXISTS hn_agenda_items_room ON hn_agenda_items (room_id)",
     "CREATE INDEX IF NOT EXISTS hn_agenda_items_project ON hn_agenda_items (project_id)",
     "CREATE INDEX IF NOT EXISTS hn_bills_numero ON hn_bills (numero)",
 )
 
 TABLES = ("hn_members", "hn_sessions", "hn_agenda_items", "hn_bills", "hn_news",
-          "hn_gazette")
+          "hn_gazette", "hn_divisions", "hn_votes")
 
 
 def ensure_schema(conn):

@@ -256,6 +256,89 @@ class Reader(unittest.TestCase):
         self.assertTrue(all(int(u.rsplit("=", 1)[1]) >= 4 for u in Client.asked if "CodigoIniciativa=PE" in u))
 
 
+class LegislatureBefore(unittest.TestCase):
+    """15 December 2026: questions back to January 2022, by --only alone."""
+    setUp, ctx = Reader.setUp, Reader.ctx
+
+    def test_only_by_name(self):
+        self.assertFalse(set(q.PAST) & set(q.READERS))
+
+    def test_la_rioja_stops_at_2022_and_stores_nothing_older(self):
+        row = ('<p class="tileItem"><span class="muestra-block">10L/PE-{0}</span><span class="discreet muestra-block">'
+               '{1}</span><a href="https://x/{0}">PREGUNTA sobre el aborto en los hospitales de La Rioja</a></p>')
+        pages = [row.format(3, "01/02/2022") + row.format(2, "30/12/2021"), row.format(1, "01/12/2021"),
+                 row.format(0, "01/11/2021")]
+
+        class Client:
+            asked = []
+
+            def get_text(self, url, feed, slug, **kw):
+                Client.asked.append(url)
+                if url.startswith("https://x/"):
+                    return "<html></html>"
+                return pages[int(url.rsplit("=", 1)[1]) // 10] if "tipologia=PE&" in url else ""
+        c = self.ctx(Client())
+        c.pages = 9
+        q.PAST["ri-10"](c)
+        self.assertEqual([r[0] for r in self.conn.execute("SELECT question_id FROM esr_questions")], ["ri:10L/PE-3"])
+        lists = [u for u in Client.asked if "tipologia=PE&" in u]
+        self.assertEqual(len(lists), 2)
+        self.assertTrue(all("legislaturas=10" in u for u in lists))
+        self.assertIsNone(c.since)
+
+    def test_extremadura_numbers_carry_the_legislature(self):
+        self.assertEqual(q.ex_type("MTJ8MTE=", 11), "MTF8MTE=")
+        self.assertEqual(q.ex_type("MTJ8MTE=", 12), "MTJ8MTE=")
+        row = ('<li><a href="gdocparlamentario-1" class="pn-title">Sobre el aborto</a> <strong>Expediente</strong> '
+               'PREE-7</li>')
+        self.assertEqual([q.parse_ex_list(row, "written", n)[0]["question_id"] for n in (12, 11)],
+                         ["ex:PREE-7", "ex:11-PREE-7"])
+
+    def test_navarre_s_x_questions_are_known_by_their_words(self):
+        head = ["SERIE F: ", "Preguntas: "]
+        tail = [" ", "X Legislatura      Pamplona, {0} de febrero de 2022      NÚM. 12 "]
+        asked = head + ["— Pregunta sobre el aborto en los hospitales públi -", "cos, formulada por la Ilma. Sra. D.ª Raquel Garba -",
+                        "yo Berdonces (Pág. 10). "] + [tail[0], tail[1].format(1)]
+        answer = head + ["—Pregunta  sobre el aborto en los hospitales públicos . Contestación de la Diputa -",
+                         "ción Foral (Pág. 4). ", tail[0], tail[1].format(20)]
+        (d1, a), (d2, b) = q.parse_nc_bulletin_10(asked), q.parse_nc_bulletin_10(answer)
+        self.assertEqual((d1, d2), ("2022-02-01", "2022-02-20"))
+        self.assertEqual(a[0]["question_id"], b[0]["question_id"])
+        self.assertEqual((a[0]["asker"], a[0]["date"], b[0]["date"]), ("Raquel Garbayo Berdonces", "2022-02-01", None))
+        self.assertEqual(a[0]["title"], "sobre el aborto en los hospitales públicos")
+        self.assertEqual(q.parse_nc_bulletin_10([x.replace("X Leg", "XI Leg") for x in asked]), (None, []))
+
+    def test_andalusia_is_asked_a_month_at_a_time_and_once(self):
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(url)
+                return ('Resultados de la b&uacute;squeda: 2 <dl class="row mt-3"><dt>Número expediente:</dt><dd>12-22/PE-000001</dd>'
+                        '<dt>Fecha creación:</dt><dd>10/01/2022</dd><dt>Extracto:</dt><dd>Pregunta sobre el aborto</dd>'
+                        '<dt>Proponente:</dt><dd>Ana Pérez [G.P. Vox]</dd></dl>') if "especifico=PE&" in url else ""
+        c = self.ctx(Client())
+        q.andalucia_months(c, first=(2021, 12), last=(2022, 1))
+        self.assertEqual(len(asked), 6)
+        self.assertIn("seleccion=publicadosdesde&legislatura=&desdemes=0&desdeanyo=2022&hastames=0&hastaanyo=2022", asked[0])
+        self.assertIn("desdemes=11&desdeanyo=2021", asked[3])
+        self.assertEqual([r[0] for r in self.conn.execute("SELECT question_id FROM esr_questions")], ["an:12-22/PE-000001"])
+        self.assertEqual(c.gaps, 2)                       # 1 of 2 came, in each month
+        q.andalucia_months(self.ctx(Client()), first=(2021, 12), last=(2022, 1))
+        self.assertEqual(len(asked), 6)
+
+    def test_galicia_s_xi_numbers(self):
+        rows = q.parse_ga_bulletin(["Número 600", "23 de novembro de 2023", "ı 62462 (11/POP-009716)", "Grupo Parlamentario Popular",
+                                    "Pérez, Ana", "Sobre o aborto nos hospitais 228739", ""])[1]
+        self.assertEqual([(r["question_id"], r["asker"], r["title"]) for r in rows],
+                         [("ga:11/POP-009716", "Pérez, Ana", "Sobre o aborto nos hospitais")])
+
+    def test_addresses_of_this_legislature_have_not_moved(self):
+        self.assertIn("LEGISLATURA&VLCMP_2=11+.O+XI&OPCMP_2", q.CM_LIST.format(p=1, leg=q.CM_LEG))
+        self.assertIn("/2026/11/PE?", q.CN_YEAR.format(y=2026, leg=11, t="PE"))
+        self.assertIn("_data_13_", q.PV_FILE)
+
+
 class CatalanParts(unittest.TestCase):
     def test_parts(self):
         self.assertEqual(q.ct_parts("314:120,310"), [("314-", 120), ("310-", 0)])
@@ -267,7 +350,7 @@ class CatalanParts(unittest.TestCase):
         asked = []
         c = q.Ctx(None, None, [], "2026-12-13", drain.Budget(60), 1500, 5, dry_run=True, log=lambda *_: None)
         c.ct_from = [("314-", 120)]
-        real, q.ct_page = q.ct_page, lambda ctx, prefix, p: asked.append((prefix, p)) or ""
+        real, q.ct_page = q.ct_page, lambda ctx, prefix, p, leg: asked.append((prefix, p)) or ""
         try:
             q.catalonia(c)
         finally:

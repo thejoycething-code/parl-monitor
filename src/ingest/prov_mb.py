@@ -65,11 +65,12 @@ from __future__ import annotations
 
 import datetime
 import html as _html
+import json
 import re
 from urllib.parse import urljoin
 
 from src import prov_classify as pc, prov_names as pn, prov_store as ps
-from src.prov_fetch import Unreadable, html_text, pdf_text, sessions_sorted, slug, year_span
+from src.prov_fetch import Unreadable, html_text, pdf_rows, pdf_text, sessions_sorted, slug, year_span
 
 PROV = "mb"
 CURRENT_SESSION = "43-4"
@@ -866,6 +867,159 @@ def bill_text(html):
     return "\n".join(html_text(p) for p in body.split("\n\n") if html_text(p))
 
 
+# -- the Status of Bills chart (15 December 2026) ----------------------------
+# Every session's bills page links one PDF, "Status of Bills" (before 41-1
+# "Bills Dealt With in the House"): a table whose columns keep their places on
+# every page, headed "1st Reading | 2nd Reading | Committee/Reported | Amended |
+# Report Stage | Concurrence and 3rd Reading | Royal Assent | In Effect".
+
+_CHART_DATE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s*\.?\s*(\d{1,2})\s*,\s*"
+                         r"((?:19|20)\d\d)\b", re.I)
+_SHORT = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
+CHART_STAGES = (("first", "First Reading"), ("second", "Second Reading"), ("committee", "Committee Report"),
+                ("third", "Third Reading"), ("assent", "Royal Assent"))
+
+
+def status_link(html, base):
+    """The session page's link to its English status chart."""
+    for href in re.findall(r'href="([^"]*billstatus[^"]*\.pdf)"', html or "", re.I):
+        if ".fr." not in href.lower():
+            return urljoin(base, href.strip())
+    return None
+
+
+def _split_cells(frags):
+    """A line's fragments, one drawn across several columns (40-4 pads its
+    cells with spaces) cut at the padding and placed by its length."""
+    out = []
+    for x0, x1, t in frags:
+        if not re.search(r"\S\s{3,}\S", t):
+            out.append((x0, x1, t))
+            continue
+        width = [0.0]
+        for ch in t:
+            width.append(width[-1] + (0.25 if ch.isspace() else 0.47))
+        scale = (x1 - x0) / width[-1]
+        for m in re.finditer(r"\S+(?:\s{1,2}\S+)*", t):
+            out.append((x0 + width[m.start()] * scale, x0 + width[m.end()] * scale, m.group(0) + " "))
+    return sorted(out)
+
+
+def _chart_columns(page):
+    """({column: left edge}, y of the header's last line) of one page."""
+    for y, frags in page:
+        words = [(x0, t.strip()) for x0, _x1, t in frags if t.strip()]
+        col = {name: x for x, t in words for name, head in (("committee", "Reported"), ("third", "and"),
+                                                            ("effect", "Effect")) if t.startswith(head)}
+        if "committee" not in col or "third" not in col:
+            continue
+        near = [(yy, x0, t.strip()) for yy, fr in page if y - 14 <= yy <= y + 14 for x0, _x1, t in fr]
+        for _yy, x0, t in near:
+            for name, head in (("first", r"1(st)?$"), ("second", r"2(nd)?$"), ("assent", "Royal"),
+                               ("amended", "Amended")):
+                if name not in col and re.match(head, t):
+                    col[name] = x0
+        reading = [x for x, t in words if t == "Reading"]
+        if len(reading) == 2:
+            col["first"], col["second"] = reading
+        col.setdefault("effect", col.get("assent", 0) + 62)
+        if len(col) == 7:
+            return col, min(yy for yy, _x, _t in near)
+    return None, None
+
+
+def parse_status_chart(pages):
+    """({number: {stage name: ISO date}}, problems) from the chart's rows. A
+    cell that does not hold exactly one date gives none (a committee cell with
+    several: the last, the report); a bill whose readings run backwards is
+    left out and named."""
+    bills, problems, current, last = {}, [], None, None
+    for n, page in enumerate(pages, 1):
+        page = [(y, _split_cells(frags)) for y, frags in page]
+        col, foot = _chart_columns(page)
+        if col is None:
+            if last is None:
+                problems.append("page {0}: the column heads were not found".format(n))
+                continue
+            col, foot = last, float("inf")       # the last bill's tail, over the key to the chart
+        last = col
+        edges = sorted((x, name) for name, x in col.items())
+        for y, frags in page:
+            if y >= foot - 1:
+                continue
+            head = frags[0]
+            if any(t.strip().startswith("KEY:") for _a, _b, t in frags):
+                break
+            if head[0] < edges[0][0] - 150 and re.match(r"\d{1,3}$", head[2].strip()):
+                current = head[2].strip()
+                if current in bills:
+                    problems.append("bill {0} is on the chart twice".format(current))
+                bills[current] = {}
+            if current is None:
+                continue
+            line = {}
+            for x0, _x1, t in frags:
+                name = next((c for x, c in reversed(edges) if x0 >= x - 6), None)
+                if name:
+                    line[name] = line.get(name, "") + t
+            for name, t in line.items():
+                bills[current][name] = bills[current].get(name, "") + " " + t
+    out = {}
+    for number, cells in bills.items():
+        dates = {}
+        for name, stage in CHART_STAGES:
+            found = [(int(y), _SHORT[m.lower()], int(d)) for m, d, y in _CHART_DATE.findall(cells.get(name, ""))]
+            if len(found) == 1 or (found and name == "committee"):
+                try:
+                    dates[stage] = datetime.date(*found[-1]).isoformat()
+                except ValueError:
+                    problems.append("bill {0}: {1} is not a date".format(number, cells[name].strip()))
+        order = [dates[s] for _c, s in CHART_STAGES if s in dates]
+        if order != sorted(order):
+            problems.append("bill {0}: its dates run backwards ({1}); not stored".format(number, ", ".join(order)))
+            continue
+        out[number] = dates
+    return out, problems
+
+
+def store_status(ctx, legislature, session, html, base):
+    """Write the chart's dates to the session's stored bills. The chart is
+    the Assembly's own and the latest word, so it replaces what it gave before;
+    a bill it does not list keeps what it has. Returns the bills dated."""
+    url = status_link(html, base)
+    if not url:
+        ctx.gap("mb bills {0}-{1}: no status chart linked from {2}".format(legislature, session, base))
+        return 0
+    raw = ctx.bytes(url, "billstatus-{0}-{1}".format(legislature, session))
+    if raw is None:
+        return 0
+    try:
+        chart, problems = parse_status_chart(pdf_rows(raw, turned=True))
+    except Unreadable as exc:
+        ctx.gap("mb status chart {0}: {1}".format(url, exc))
+        return 0
+    for p in problems:
+        ctx.gap("mb status chart {0}: {1}".format(url, p))
+    dated = unknown = 0
+    for number, dates in chart.items():
+        if not dates:
+            continue
+        stages = [{"stage": s, "date": dates[s], "status": "passed", "division": None}
+                  for _c, s in CHART_STAGES if s in dates]
+        n = ctx.conn.execute(
+            "UPDATE prov_bills SET stages=?, latest_stage=?, royal_assent=? WHERE bill_key=?",
+            (json.dumps(stages), stages[-1]["stage"], dates.get("Royal Assent"),
+             ps.bill_key(PROV, legislature, session, number))).rowcount
+        dated += n
+        unknown += 1 - n
+    if unknown:
+        ctx.gap("mb status chart {0}: {1} bill(s) on the chart are not in the store".format(url, unknown))
+    ctx.conn.commit()
+    ctx.log("  mb bills {0}-{1}: {2} dated from the status chart of {3} bill(s)".format(
+        legislature, session, dated, len(chart)))
+    return dated
+
+
 def fetch_bills(ctx, legislature, session, wl):
     sessions = ctx.text(BILL_SESSIONS, "bill-sessions")
     url = session_pages(sessions, BILL_SESSIONS, "bills").get((legislature, session)) if sessions else None
@@ -902,6 +1056,8 @@ def fetch_bills(ctx, legislature, session, wl):
                                      matched_terms=res.terms, tier=res.tier, excerpt=res.excerpt))
         texts += 1 if body else 0
     ctx.conn.commit()
+    if items:
+        store_status(ctx, legislature, session, html, url)
     ctx.log("  mb bills {0}-{1}: {2} listed, {3} text(s) read".format(legislature, session, len(items), texts))
     return {"bills": len(items), "bill_texts": texts}
 

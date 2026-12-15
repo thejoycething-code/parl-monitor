@@ -5,6 +5,7 @@
     python3 tools/pull_judgments.py                # the weekly run: listings + 3 months of permission decisions
     python3 tools/pull_judgments.py --months 12    # a deeper history of permission decisions
     python3 tools/pull_judgments.py --if-empty     # the deploy: only if uksc_cases has no rows yet
+    python3 tools/pull_judgments.py --years 2009-2024   # history: walk each year's case numbers
 
 SOURCES. The Supreme Court's own website (www.supremecourt.uk; robots.txt
 allows all but its room-booking page). Its terms put Crown copyright text under
@@ -236,12 +237,82 @@ def store(conn, case, r, today, extra=None):
          r.tier if r else None, prior[0] if prior else today, today))
 
 
+WALK_MAX = 600          # case numbers tried a year at most
+WALK_MISSES = 150       # consecutive missing numbers that end a year (applications refused
+                        # unpublished leave runs of 404s; 15 December 2026: 2018 reaches 0200+)
+
+
+def year_range(text):
+    """'2009-2024' or '2015' -> [2009, ..., 2024]."""
+    m = re.match(r"^(\d{4})(?:-(\d{4}))?$", (text or "").strip())
+    if not m:
+        raise ValueError("--years takes YYYY or YYYY-YYYY")
+    a, b = int(m.group(1)), int(m.group(2) or m.group(1))
+    return list(range(min(a, b), max(a, b) + 1))
+
+
+def walk_ids(year, held, fetch):
+    """Case ids of a year by number: fetch(case_id) -> page or None (missing).
+    Yields (case_id, page) for the pages found; held ids are not fetched again."""
+    misses = 0
+    for n in range(1, WALK_MAX + 1):
+        cid = "UKSC/{0}/{1:04d}".format(year, n)
+        if cid in held:
+            misses = 0
+            continue
+        page = fetch(cid)
+        if page is None:
+            misses += 1
+            if misses >= WALK_MISSES:
+                return
+            continue
+        misses = 0
+        yield cid, page
+
+
+def history(conn, client, tax, wl, years, today):
+    """15 December 2026: the store held about 20 cases from before 2025, all reached
+    through the current listings. The Court's site keeps a page for each case it
+    published, by number, from 2009 (not every number: refused applications are not
+    published). Each year is walked; decided cases already stored are skipped."""
+    held = {r[0] for r in conn.execute("SELECT case_id, status, judgment_date FROM uksc_cases")
+            if settled({"status": r[1], "judgment_date": r[2]})}
+    gaps = []
+
+    def fetch(cid):
+        try:
+            return client.get_text(case_url(cid), FEED, "case-" + cid.replace("/", "-"), archive=False)
+        except FetchError as exc:
+            if "404" in str(exc.cause) or "404" in str(exc):
+                return None
+            gaps.append("{0} ({1})".format(cid, str(exc)[:120]))
+            return None
+
+    for year in years:
+        read = kept = 0
+        for cid, page in walk_ids(year, held, fetch):
+            case = parse_case(page)
+            if not case:
+                gaps.append("{0}: not a case page".format(cid))
+                continue
+            read += 1
+            r = on_our_ground(tax, wl, case)
+            kept += 1 if r else 0
+            store(conn, case, r, today.isoformat())
+            conn.commit()
+        print("uksc history {0}: {1} case page(s) read, {2} on our issues".format(year, read, kept), flush=True)
+    for g in gaps:
+        print("  [gap] " + g)
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--months", type=int, default=0, help="months of permission decisions to read (default 3; 12 on a first fill)")
     ap.add_argument("--if-empty", action="store_true", help="do nothing if uksc_cases already has rows (the deploy)")
     ap.add_argument("--limit", type=int, default=0, help="case pages to read at most (0: all)")
+    ap.add_argument("--years", help="history: walk the case numbers of these years (YYYY or YYYY-YYYY)")
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))   # uksc_cases is in src/db.py's schema
     first = not conn.execute("SELECT 1 FROM uksc_cases LIMIT 1").fetchone()
@@ -253,6 +324,8 @@ def main(argv=None):
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=1.0)
     today = datetime.date.today()
+    if args.years:
+        return history(conn, client, tax, wl, year_range(args.years), today)
     gaps, listed, extra = [], set(), {}
 
     for slug, url in LISTINGS:

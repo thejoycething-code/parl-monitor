@@ -419,7 +419,8 @@ class CollectTests(unittest.TestCase):
         terms = conn.execute("SELECT start, end, party FROM prov_member_terms WHERE member_key='wab-kinew'").fetchall()
         self.assertEqual([tuple(t) for t in terms], [(DATE, DATE, "NDP")])
         self.assertNotIn("https://www.gov.mb.ca/legislature/business/42nd/3rd/votes_029.pdf", client.asked)
-        self.assertEqual(ctx.gaps, [])
+        # the saved bills page is an excerpt without its status chart's link
+        self.assertEqual([g for g in ctx.gaps if "no status chart linked" not in g], [])
         # a second run reads nothing again: the record was read cleanly
         stats = mb.collect(ctx, session="42-3", bills=False)
         self.assertEqual(stats["records_read"], 0)

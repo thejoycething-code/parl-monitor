@@ -52,7 +52,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from src import db, ocr, pe_nominal, pe_shapes, pe_sicr, pe_store  # noqa: E402
+from src import db, ocr, pe_nominal, pe_shapes, pe_sicr, pe_store, pe_under  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 import pe_rollcalls as rc  # noqa: E402
@@ -75,7 +75,8 @@ FILE_TIMEOUT_S = 300
 # last read before it, so it comes to an end: what this reader could not read
 # it will not read the second time. Move it on with every reader fix. (read_at
 # was a bare date to 13 December 2026, which sorts before any time of that day.)
-READER_SINCE = "2026-12-13T08:08"
+# (15 December 2026: once more for the marks told by shape and under the stamp.)
+READER_SINCE = "2026-12-15T20:25"
 # The virtual sessions' files are read again once whatever they hold: until then
 # a sheet scanned crooked was passed over with nothing said (four of the eleven
 # votes of 2 December 2020).
@@ -84,15 +85,21 @@ VIRTUAL_SINCE = "2026-12-13T10:30"
 # The same sessions' files with a vote still untrusted, once more: the sheets of
 # May 2020 (group before number, a wider results' box, a pen across the marks;
 # on the 7th, each vote over two pages).
-VIRTUAL_READER = "2026-12-14T22:10"
+VIRTUAL_READER = "2026-12-15T20:20"
 # And the typewriter forms' files with one, for the lines read alone (read_rows).
 TYPED = ("2011-01-01", "2020-04-01")
-TYPED_READER = "2026-12-14T21:55"
+TYPED_READER = "2026-12-15T20:25"
 # 2011 from July: marks told by shape (src/pe_shapes.py); 2018 again: 26 September's form prints 'CO' and 'FA' (15 December 2026).
 SHORT = ("2018-01-01", "2019-01-01")
-SHORT_READER = "2026-12-15T05:50"
+SHORT_READER = "2026-12-15T20:25"
 SHAPED = ("2011-08-01", "2012-01-01")
 SHAPED_READER = "2026-12-15T06:30"
+# The ruled sheets' words and totals (src/pe_nominal.py), 17 February 2026 the first.
+RULED = ("2026-01-01", "2026-07-27")
+RULED_READER = "2026-12-15T20:20"
+# Two or more marks under the stamp (src/pe_under.py).
+STAMPED = ("2025-01-01", "2026-01-01")
+STAMPED_READER = "2026-12-15T20:15"
 
 
 def list_files(page):
@@ -133,7 +140,8 @@ def file_done(conn, url, redo_untrusted=False):
             return False
         since = next((when for (a, b), when in (
             (VIRTUAL, VIRTUAL_READER), (SHORT, SHORT_READER),
-            (SHAPED, SHAPED_READER), (TYPED, TYPED_READER))
+            (SHAPED, SHAPED_READER), (RULED, RULED_READER), (STAMPED, STAMPED_READER),
+            (TYPED, TYPED_READER))
                       if a <= (row[2] or "") < b), READER_SINCE)
         if row[0] >= since:
             return True         # this reader has had its turn
@@ -169,6 +177,10 @@ def read_page(data, name):
         if pe_sicr.infer_one(got):
             return got
     whole = pe_sicr.combine(reads)
+    for got in [whole] + reads:
+        got = pe_under.settle(data, name, got)          # two or more marks under the stamp
+        if got:
+            return got
     totals, marks = read_crops(data, name, whole)
     got = pe_sicr.settle(reads, totals, marks)
     if got is None:
@@ -179,7 +191,7 @@ def read_page(data, name):
             # still count as readings.
             got = pe_sicr.settle([full], totals + [r["totals"] for r in reads], marks + more)
         if got is None:
-            got = pe_shapes.settle(data, name, full, totals + [r["totals"] for r in reads], marks + more)
+            got = pe_shapes.settle(data, name, full, totals + [r["totals"] for r in reads], marks + more) or pe_under.settle(data, name, full)
     return got or rec
 
 

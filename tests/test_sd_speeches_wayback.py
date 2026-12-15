@@ -163,6 +163,33 @@ class AspxTests(unittest.TestCase):
         self.assertEqual(len(got["4304"]), 1)
 
 
+class ThirdAssemblyTests(unittest.TestCase):
+    def test_third_assembly_pages_listed(self):
+        cdx = ("20130601023355 http://assemblywales.org/bus-home/bus-third-assembly/bus-chamber/"
+               "bus-chamber-third-assembly-rop.htm?act=dis&id=215849&ds=3/2011")
+        self.assertEqual(list(w.parse_html_cdx(cdx)), ["215849"])
+        self.assertEqual(len(w.HTML_PREFIXES), 3)
+
+
+class ContinuationTests(unittest.TestCase):
+    def test_html_unnamed_rows_join_the_speaker(self):
+        page = PAGE.replace("</table>", """<tr><td><p>2.15 p.m.</p></td></tr>
+<tr><td><p>I add that the people will decide.</p></td></tr></table>
+<h2>Datganiad<br/>Statement</h2><table><tr><td><p>Stray line.</p></td></tr></table>""")
+        day, got = w.parse_rop_html(page)
+        self.assertEqual(len(got), 3)
+        self.assertEqual(got[2][3], "I very much hope so.\n\nI add that the people will decide.")
+
+    def test_aspx_unnamed_paragraphs_join_the_speaker(self):
+        page = ASPX + """<div id="c6" class="contributionContainer"><div class="contribContainer leftDiv">Ac yr ydym ni yn y Cynulliad.</div><div class="contribContainer rightDiv">And we in the Assembly agree.</div></div>
+<div id="c7" class="contributionContainer"><div class="contribContainer leftDiv"><span class="contributeTypeI">Cynigiwyd.</span></div><div class="contribContainer rightDiv"><span class="contributeTypeI">Moved.</span></div></div>
+<div id="c8" class="contributionContainer"><div class="contribContainer leftDiv"><span class="agendaSubHeading">Grwp 2</span></div></div>
+<div id="c9" class="contributionContainer"><div class="contribContainer leftDiv">Not hers.</div></div>"""
+        day, got = w.parse_rop_aspx(page)
+        self.assertEqual(len(got), 1)
+        self.assertEqual(got[0][4], "Does the First Minister see a comparison here with our call?\n\nAnd we in the Assembly agree.")
+
+
 class LordTests(unittest.TestCase):
     def test_lord_with_first_name(self):
         page = VOTES.replace("Elis-Thomas, Yr Arglwydd/Lord<br/>", "Elis-Thomas, Yr Arglwydd/Lord Dafydd<br/>")
