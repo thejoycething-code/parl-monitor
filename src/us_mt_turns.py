@@ -19,7 +19,7 @@ import re
 
 from src import es_video as ev
 
-TITLES = ("representative", "senator", "rep", "sen")
+TITLES = ("representative", "senator", "rep", "sen", "delegate")     # Maryland's and Virginia's Houses: delegates
 NOT_CALLED = {"by", "of", "to", "from", "thank", "thanks", "the", "signed", "good", "and", "with", "my", "as", "for",
               "that", "chair", "speaker", "president", "was", "wasn't", "wasnt", "is", "isn't", "isnt"}     # "sponsored by", "the motion of", "Madam Chair, Representative Sullivan votes no"
 OPENERS = {"thank", "thanks", "madam", "mr", "mister", "what", "good", "members", "you"}

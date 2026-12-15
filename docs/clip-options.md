@@ -1271,6 +1271,9 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
   about half a megabyte a second, so a long hearing takes over an hour to hear. **Virginia's House**: video.house.virginia.gov
   lists committees and subcommittees by day since 2021, its recordings on YouTube. The floors of all four stay on YouTube.
   Oklahoma's Senate names no archive we could find. Illinois has none.
+  Maryland's and Virginia's Houses call their members "Delegate" (src/us_mt_turns.py `TITLES`). Clips checked: Virginia's
+  House (Karrie Delaney, General Laws, 10 February 2026: her name on screen) and Maryland's Senate (Sara Love, Judicial
+  Proceedings, 12 March 2026).
 - Floors of these five stay in their own lanes; those answer nothing when a committee is named, and this one does.
 - South Carolina's committees are in the Legislature's own feeds, but the files sit behind the same Cloudflare check.
 - A clip whose opening couldn't be matched to the official record (a French speech against Canada's English evidence) now
