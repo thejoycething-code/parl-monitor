@@ -645,3 +645,5 @@ so a question is stored under its own words (`nc:10/` and a hash of the title), 
 XI is read with pdftotext, as pypdf spaces the letters of many 2022 files apart.
 Aragon (`bases.cortesaragon.es`) put up a certificate on 14 December 2026 from FNMT's new root, "AC RAIZ FNMT-RCM SERVIDORES
 SEGUROS G2R", which neither macOS nor Python's list trusts yet: every request fails, and the check is not turned off.
+Andalusia's XII is too long for one page (28,906 written questions), so `an-12` asks the same form for what was published in
+one month at a time, January 2022 to June 2026.

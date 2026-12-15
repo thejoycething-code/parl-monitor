@@ -75,6 +75,12 @@ AN_ALL = ("https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlament
           "todaslasiniciativas/portipo.do?seleccion=publicadosen&legislatura={leg}&desdemes=null&desdeanyo=null"
           "&hastames=null&hastaanyo=null&tipogeneral=3&tipoespecifico={t}&estado=&situacion="
           "&accion=Ver+iniciativas&sinpaginacion=1")
+# An earlier legislature is too long for one page (the XII has 28,906 written questions, and the server takes a tenth of
+# a second for each), so it is asked a month at a time, of any legislature. The form counts its months from 0.
+AN_MONTH = (AN_ALL.replace("seleccion=publicadosen&legislatura={leg}", "seleccion=publicadosdesde&legislatura=")
+            .replace("desdemes=null&desdeanyo=null&hastames=null&hastaanyo=null",
+                     "desdemes={m}&desdeanyo={y}&hastames={m}&hastaanyo={y}"))
+AN_PAST_LAST = (2026, 6)       # the XIII, read by `an`, began in June 2026
 AN_LEG = 13
 AN_TYPES = {"PE": "written", "POP": "oral", "POC": "oral-committee"}
 RI_LIST = ("https://www.parlamento-larioja.org/actividad-parlamentaria/iniciativas?legislaturas={leg}"
@@ -350,6 +356,37 @@ def andalucia(ctx, leg=AN_LEG):
         for r in rows:
             r["kind"] = kind
             consider(ctx, r)
+
+
+def andalucia_months(ctx, first=(2022, 1), last=AN_PAST_LAST):
+    """Every question published from `first` to `last`, newest month first, one page per type and month."""
+    y, m = last
+    while (y, m) >= first:
+        for t, kind in AN_TYPES.items():
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                return
+            doc = "an-q:{0}-{1:02d}-{2}".format(y, m, t)
+            if already_read(ctx, doc, "an"):
+                continue
+            try:
+                page = ctx.client.get_text(AN_MONTH.format(t=t, m=m - 1, y=y), FEED, doc.replace(":", "-"), timeout=300,
+                                           fallback_encoding="latin-1")
+            except FetchError as e:
+                ctx.gap("an {0} {1}-{2:02d}: {3}".format(t, y, m, str(e)[:120]))
+                continue
+            rows = parse_an_list(page)
+            total = re.search(r"Resultados de la b(?:&uacute;|\u00fa)squeda: (\d+)", page or "")
+            if rows and total and int(total.group(1)) > len(rows):
+                ctx.gap("an {0} {1}-{2:02d}: {3} of {4} questions came".format(t, y, m, len(rows), total.group(1)))
+            kept = 0
+            for r in rows:
+                r["kind"] = kind
+                kept += consider(ctx, r)
+            if not ctx.dry_run:
+                cs.mark_read(ctx.conn, CC, doc, "questions", "{0}-{1:02d}-01".format(y, m), None, len(rows), kept, 0, ctx.today)
+                ctx.conn.commit()
+        y, m = (y - 1, 12) if m == 1 else (y, m - 1)
 
 
 # --- La Rioja ----------------------------------------------------------------------------------------
@@ -1779,7 +1816,7 @@ def past(fn, **kw):
     return read
 
 
-PAST = {"an-12": past(andalucia, leg=12), "ri-10": past(la_rioja, leg=10),
+PAST = {"an-12": past(andalucia_months), "ri-10": past(la_rioja, leg=10),
         "cn-10": past(canarias, this_year=2023, leg=10, first_year=2022), "cn-10-oral": past(canarias_oral, leg=10),
         "ex-11": past(extremadura, leg=11), "ex-10": past(extremadura, leg=10), "cl-11": past(castilla_leon, leg=11),
         "cm-10": past(castilla_la_mancha, leg="10+.O+X", years=(2023, 2022)), "as-11": past(asturias, leg=11),
