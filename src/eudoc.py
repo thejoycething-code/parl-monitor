@@ -74,6 +74,19 @@ def url_for(identifier, fmt="docx"):
     return HOST + shelf.format(id=identifier, fmt=fmt)
 
 
+# The 9th term's adopted texts are not on the TA shelf (15 December 2026: TA-9-2022-0243
+# answers 404 there); their record names reds_iPlTa_Itm/<id>/<id>-FNL_en.docx.
+OLDER_SHELVES = {
+    "TA": "distribution/reds_iPlTa_Itm/{id}/{id}-FNL_en.{fmt}",
+}
+
+
+def older_url_for(identifier, fmt="docx"):
+    """Where an older document of the type sits when url_for's shelf has none; or None."""
+    shelf = OLDER_SHELVES.get(kind(identifier))
+    return HOST + shelf.format(id=identifier, fmt=fmt) if shelf else None
+
+
 def url_from_record(record, fmt="docx", lang="en"):
     """The distribution URL named in a documents/<id> API record: the
     manifestation whose path ends _<lang>.<fmt>. None when there is none."""

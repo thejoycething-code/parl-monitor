@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from src import db
+from src import db, eudoc
 from src.http import FetchError
 
 
@@ -143,6 +143,29 @@ class TextsTests(unittest.TestCase):
         total, _ours = eut.pull(conn, client, "2026-09-01", log=lambda *a: None)
         self.assertEqual(client.offsets, [0, 500])
         self.assertGreaterEqual(total, 1)
+
+
+    def test_a_past_year_is_read_whole_and_dated_today(self):
+        # --year (15 December 2026): only the sitting year was ever read, so
+        # 2019-25's texts were missing and their roll calls inherited nothing.
+        conn = store()
+        client = FakeClient()
+        urls = []
+        get = client.get_json
+        client.get_json = lambda url, *a, **k: (urls.append(url), get(url, *a, **k))[1]
+        total, ours = eut.pull(conn, client, "2027-03-01", log=lambda *a: None, year=2026)
+        self.assertTrue(urls[0].startswith(eut.TEXTS.format(2026, 0)[:80]))
+        self.assertTrue(all("year=2026" in u for u in urls if "adopted-texts" in u))
+        self.assertEqual(total, 3)          # January's text is in the year, not the window
+        row = conn.execute("SELECT first_seen FROM eu_texts WHERE identifier = "
+                           "'TA-10-2026-0001'").fetchone()
+        self.assertEqual(row["first_seen"], "2027-03-01")
+
+    def test_an_older_text_is_read_from_its_own_shelf(self):
+        self.assertEqual(eudoc.older_url_for("TA-9-2022-0243"),
+                         "https://data.europarl.europa.eu/distribution/reds_iPlTa_Itm/"
+                         "TA-9-2022-0243/TA-9-2022-0243-FNL_en.docx")
+        self.assertIsNone(eudoc.older_url_for("A-9-2022-0001"))
 
 
 if __name__ == "__main__":

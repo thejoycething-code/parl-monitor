@@ -57,12 +57,20 @@ def procedure_ref(item):
     return None
 
 
-def pull(conn, client, today, log=print, days=None, on_day=None):
+def pull(conn, client, today, log=print, days=None, on_day=None, year=None):
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     t = datetime.date.fromisoformat(today)
     cutoff = on_day if on_day else (t - datetime.timedelta(days=days or WINDOW_DAYS)).isoformat()
     years = sorted({int(cutoff[:4]), t.year})
+    upper = today
+    if year:
+        # --year Y, the history backfill (15 December 2026): only the sitting
+        # year was ever read, so eu_texts held nothing before 2026 and no roll
+        # call of 2019-25 could inherit its text's areas (inherit_from_text):
+        # "Gender Equality Strategy 2025" (13 November 2025) was never stored.
+        cutoff, years = "{0}-01-01".format(year), [int(year)]
+        upper = min(today, "{0}-12-31".format(year))
     items = []
     for y in years:
         for n in range(MAX_PAGES):
@@ -87,7 +95,7 @@ def pull(conn, client, today, log=print, days=None, on_day=None):
         date = a.get("document_date")
         # on_day narrows to ONE sitting day (the per-day sweep); otherwise the
         # window runs from cutoff to today as before.
-        if not date or (date != on_day if on_day else (date < cutoff or date > today)):
+        if not date or (date != on_day if on_day else (date < cutoff or date > upper)):
             continue
         title = eulabel.english(a.get("title_dcterms"))
         if not title:
@@ -149,7 +157,13 @@ def read_bodies(conn, client, today, log=print, limit=BODY_LIMIT):
     for r in rows:
         ident = r["identifier"]
         try:
-            blob = client.get_bytes(eudoc.url_for(ident), "eu-texts", "doc-" + ident)
+            try:
+                blob = client.get_bytes(eudoc.url_for(ident), "eu-texts", "doc-" + ident)
+            except FetchError:
+                older = eudoc.older_url_for(ident)
+                if not older:
+                    raise
+                blob = client.get_bytes(older, "eu-texts", "doc-" + ident)
             body = eudoc.body_text(blob)
         except Exception as exc:                            # noqa: BLE001
             log("  [body] {0}: unreadable ({1})".format(ident, str(exc)[:60]))
@@ -224,7 +238,10 @@ def main():
     # recover it. A gap needs a wider window, the way the Westminster
     # backfills do.
     days = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else WINDOW_DAYS
-    total, ours = pull(conn, client, today, days=days)
+    year = int(sys.argv[sys.argv.index("--year") + 1]) if "--year" in sys.argv else None
+    total, ours = pull(conn, client, today, days=days, year=year)
+    if year:
+        days = "{0}'s".format(year)
     print("eu-texts: {0} adopted in the last {1} days, {2} on our ground."
           .format(total, days, ours))
     if "--no-body" not in sys.argv:
