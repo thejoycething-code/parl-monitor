@@ -1726,6 +1726,13 @@ venv path changes. Two macOS privacy rules decide this shape, both learnt on
   (`mkdir` there, `ln -s` into `~/runner`).
 - The lanes' disk floor (`MINI_COLLECT_MIN_FREE_GB`) and `tools/disk_check.py`
   measure the volume of `~/runner/parl-monitor` (the SSD), not of `~/runner`.
+  The check also DMs when the internal disk is under 12 GB
+  (`DISK_WARN_INTERNAL_GB`).
+- **A trial copy of the store (9 GB) goes on the SSD, cloned with `cp -c`,
+  never in `~/runner`.** On 15 December 2026 two trial copies in a folder made
+  in `~/runner` filled the internal disk, and eight jobs stopped with "no space
+  left on device". `tools/raw_state.py` now downloads archives into
+  `data/.raw-scratch` beside the raw archive, not `/tmp`.
 
 **Run the whole sequence as one script on the Mini** (`nohup`, log on the
 internal disk, `resume` in a trap), never step by step from another machine:

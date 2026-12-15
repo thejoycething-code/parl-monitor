@@ -27,6 +27,10 @@ import time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RUNNER = os.environ.get("RUNNER_HOME") or os.path.join(os.path.expanduser("~"), "runner")
 WARN_GB = float(os.environ.get("DISK_WARN_GB") or 20)
+# The internal disk (logs, /tmp, the system), when ~/runner's data is on the
+# SSD: on 15 December 2026 it filled up and eight jobs stopped, while this
+# check, which read only the SSD, saw 661 GB free.
+INTERNAL_WARN_GB = float(os.environ.get("DISK_WARN_INTERNAL_GB") or 12)
 EVERY_H = float(os.environ.get("DISK_ALERT_EVERY_H") or 6)
 STAMP = os.path.join(RUNNER, "locks", "disk-alerted")
 # Outside ~/runner, the caches that filled the disk before (12 November 2026:
@@ -49,6 +53,18 @@ def free_gb(path=None):
     except OSError:
         return None, None
     return usage.free / 1e9, usage.total / 1e9
+
+
+def internal_free(runner=RUNNER):
+    """(free, total) GB of the disk ~/runner's logs are on, or (None, None)
+    when the data is on that same disk and free_gb has already measured it."""
+    logs = os.path.join(runner, "logs")
+    try:
+        if not os.path.isdir(logs) or os.stat(logs).st_dev == os.stat(data_path(runner)).st_dev:
+            return None, None
+    except OSError:
+        return None, None
+    return free_gb(logs)
 
 
 def biggest(runner=RUNNER, n=6, timeout=120):
@@ -92,6 +108,11 @@ def health_line(free=None, total=None):
         free, total = free_gb()
     if free is None:
         return None
+    inner, _ = internal_free()
+    if inner is not None and inner < INTERNAL_WARN_GB:
+        return ("• :warning: Mini internal disk: {0:.0f} GB free, under {1:.0f} GB "
+                "(data disk: {2:.0f} GB free; docs/mac-mini.md \"Disk\")").format(
+                    inner, INTERNAL_WARN_GB, free)
     if free < WARN_GB:
         return ("• :warning: Mini disk: {0:.0f} GB free of {1:.0f} GB, under {2:.0f} GB "
                 "(lanes collect under the lock below 15 GB; docs/mac-mini.md \"Disk\")").format(
@@ -119,17 +140,24 @@ def due(stamp=None, every_h=None, now=None):
 
 def alert(send=None, now=None):
     free, total = free_gb()
-    if free is None or free >= WARN_GB:
+    inner, inner_total = internal_free()
+    low_inside = inner is not None and inner < INTERNAL_WARN_GB
+    if not low_inside and (free is None or free >= WARN_GB):
         return 0
     if not due(now=now):
         return 0
     try:
         os.makedirs(os.path.dirname(STAMP), exist_ok=True)
         with open(STAMP, "w") as handle:
-            handle.write("{0:.1f}\n".format(free))
+            handle.write("{0:.1f}\n".format(inner if low_inside else free))
     except OSError:
         pass
-    text = alert_text(free, total, biggest())
+    if low_inside:
+        text = (":warning: Mac Mini internal disk: {0:.1f} GB free of {1:.0f} GB (under {2:.0f} GB). "
+                "Nothing was deleted. It holds /tmp, the logs and any folder made straight in ~/runner; "
+                "the jobs' data is on the SSD.".format(inner, inner_total, INTERNAL_WARN_GB))
+    else:
+        text = alert_text(free, total, biggest())
     print(text)
     if send is None:
         sys.path.insert(0, ROOT)
