@@ -1284,10 +1284,10 @@ provinces:
         why: The bill page gives a middle initial or another form of the given name.
       - printed: "THOMAS J. HEDDERSON"
         member: tom-hedderson
-        legislatures: [47]
+        legislatures: [46, 47]
         verified_against: >-
-          The summaries list Tom Hedderson for Harbour Main in 2011-2015, the only
-          Hedderson.
+          The summaries list Tom Hedderson for Harbour Main in 2010-2015, the only
+          Hedderson; the same member's votes are in both Assemblies' Hansard.
         why: The bill page gives a middle initial or another form of the given name.
     # A record our completeness check calls truncated that the House of
     # Assembly has confirmed complete (13 October 2026). Read by
@@ -1307,6 +1307,17 @@ provinces:
           With no closing </html> the day was stored unreadable (votes and
           speeches) and listed as a known gap ("served truncated").
     label_aliases:
+      - printed: "Lloyd Parrot"
+        member: lloyd-parrott
+        date: 2022-10-12
+        document: https://www.assembly.nl.ca/HouseBusiness/Hansard/ga50session2/22-10-12.htm
+        verified_against: >-
+          The next division the same day, in the same Hansard, prints "Lloyd Parrott"
+          at the same place in the Ayes (4th, between Paul Dinn and Tony Wakeham);
+          the 2022 Members' Attendance summary has one Parrott and no Parrot.
+        why: >-
+          The day's third stored division prints "Lloyd Parrot", its only unresolved
+          label (read 15 December 2026).
       - printed: "Lloyd Parrot"
         member: lloyd-parrott
         date: 2022-10-19
