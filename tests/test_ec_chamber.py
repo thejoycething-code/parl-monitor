@@ -13,6 +13,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import ec_chamber as ec  # noqa: E402
+import ec_wayback as ecw  # noqa: E402
 from src import chamber_store as cs, db, ec_store  # noqa: E402
 
 # The shape of acta 898 (8 February 2024) as the scanner read it, cut down; the words on our ground added.
@@ -143,6 +144,53 @@ class RunTests(unittest.TestCase):
             ("Perez Lopez Juan", None, "member")])
         self.assertEqual(rows[0][3:], ("2024-02-08", "https://archivo.asambleanacional.gob.ec/index.php/acta-a"))
         self.assertIn(1, json.loads(conn.execute("SELECT areas FROM ec_speeches").fetchone()[0]))
+
+
+class CopyTests(unittest.TestCase):
+    """tools/ec_wayback.py: the Internet Archive's copies, under the same ids."""
+    BASE = "http://archivo.asambleanacional.gob.ec/uploads/r/archivo/a/b/c/"
+
+    def line(self, sha, name, size=100, day="20240609"):
+        return "{0}010203 {1}{2}/{3}.pdf {4}".format(day, self.BASE, sha * 64, name, size)
+
+    def test_only_the_plenarys_minutes(self):
+        got = ecw.copies("\n".join([
+            self.line("a", "AN-09-11-083", 5, "20200101"), self.line("a", "AN-09-11-083"),
+            self.line("a", "AN-09-11-083", 7, "20250101"), self.line("b", "AN-19-21-170_681_20200909"),
+            self.line("c", "AN-21-23-027_717_20210714"), self.line("9", "2._Acta_de_la_sesi__n_No._2023-2025-045"),
+            self.line("d", "AN-2015-1343-A"), self.line("e", "ACTA_192"), self.line("f", "CD-CE-1875-070")]))
+        self.assertEqual([(e["id"], e["acta"], e["filed"], e["term"][0]) for e in got], [
+            ("archivo/" + "c" * 16, "027", "2021-07-14", "2021-05-14"),
+            ("archivo/" + "b" * 16, "170", "2020-09-09", "2019-05-14"),
+            ("archivo/" + "a" * 16, "083", None, "2009-05-14")])
+        self.assertIn("/20240609010203id_/", got[2]["copy"])                  # the largest capture of the three
+        self.assertTrue(got[0]["copy"].startswith("https://web.archive.org/web/20240609010203id_/http://archivo."))
+
+    def test_a_run(self):
+        conn = db.init_db(db.connect(":memory:"))
+        ec_store.ensure_schema(conn)
+        listing = "\n".join([self.line("c", "AN-23-25-027"), self.line("a", "AN-09-11-083"),
+                             self.line("b", "AN-23-25-028")])
+
+        class Client:
+            def get_bytes(self, url, *a, **k):
+                if "/cdx/" in url:
+                    return listing.encode()
+                return b"%PDF-1.4 cut" if "AN-23-25-028" in url else b"%PDF-1.4 %%EOF\n"
+        gaps = []
+        for _ in range(2):
+            run = cs.Run("ec", conn, Client(), "2026-12-15", "2009-07-31", SimpleNamespace(exhausted=lambda: False),
+                         cs.load_taxonomies("ec"), log=lambda *_: None)
+            run.until = "2025-12-31"
+            run.gap = lambda text, **k: gaps.append(text)
+            with mock.patch.object(ec, "pdf_text", lambda raw: (ACTA, 1)):
+                ecw.speeches(run)
+        read = conn.execute("SELECT doc_id, date FROM ec_record_reads").fetchall()
+        self.assertEqual([tuple(r) for r in read], [("archivo/" + "c" * 16, "2024-02-08")])
+        # The same text under a file of 2009 to 2011: its day is not in that term, so nothing is stored.
+        self.assertIn("cut short", gaps[0])
+        self.assertIn("no date", gaps[1])
+        self.assertTrue(conn.execute("SELECT url FROM ec_speeches").fetchone()[0].startswith("https://web.archive.org/"))
 
 
 class SlowTests(unittest.TestCase):
