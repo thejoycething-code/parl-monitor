@@ -53,6 +53,7 @@ COLUMN_STARTS = (0.0, 0.338, 0.634)     # fractions of the page width
 TOTAL_X = (0.25, 0.34)                  # where the totals' numbers sit (to 0.35 in 2026)
 ABSENT_LATER = ("L25A", "COM", "CEI", "JP", "BAN", "REP")   # categories a year's form may not print: 0
 SIZES = (129, 130, 131, 119, 120)       # members printed: the Congress's size, one out
+OWN_ROW_UNTIL = "2016-01-01"             # the form that leaves the presiding member out of its totals
 CODE = re.compile(r"^[A-Z][A-Z0-9-]{0,9}$")
 
 
@@ -797,10 +798,13 @@ def adds_up(rec):
     that position; the cells must also number the sum of the totals read."""
     if rec["unread"] or not rec["cells"] or not rec["totals"]:
         return False
-    if not _matches(rec):
-        apart = _apart(rec)
-        return apart is not None and _matches(apart)
-    return True
+    apart = _apart(rec)
+    if apart and (rec.get("apart") or "" < (rec.get("date") or "") < OWN_ROW_UNTIL):
+        # This form's totals never count the member presiding. Counted as a
+        # 'SinRes' they hid a real one read as 'SI': 77 for a printed 76, and
+        # the 6 'SinRes' printed (10 November 2011, 10:44; 15 December 2026).
+        return _matches(apart)
+    return _matches(rec) or (apart is not None and _matches(apart))
 
 
 def _matches(rec):
