@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8883695616,
+  "bytes": 8884039680,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1775343552,
-  "manifest_sha256": "1926765af781de5fa534c9fdd2419cd0e5afee46e08e4cc264183bf531b60148",
+  "gz_total_bytes": 1775343399,
+  "manifest_sha256": "d7b04012d56940965af81e1f39e8809fae7c051d23c026fe098c4d8f3e8404b4",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-15T07:45:50Z",
-  "sha256": "7d61b4ccf16f4b15e6b792dba16f7d7404ee35e97a6bfb9677a4573bd222747a",
+  "published_utc": "2026-12-15T07:48:21Z",
+  "sha256": "896ff33f8eae8710f40bf834bf9df7d83d88a569cf2332976bcc818ce2f55b74",
   "shards": {
     "ar": {
       "asset": "store-ar-239063b5fd5fd1c4.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "9deacbc89ff791977038bc55928da981c1a1dc7abc6d1e2dca47aea1b8562ac9"
     },
     "core": {
-      "asset": "store-core-ed4538452ad76243.db.gz",
-      "bytes": 390512640,
-      "gz_bytes": 68983595,
-      "gz_sha256": "ed4538452ad76243fb021c0e3aa481d733c3b0d8f6266f9f774929d19efb793d",
-      "sha256": "c54be4423717cc01f850a30b2498d1bb9ccc131c31520b1fd68ff1bc8d1cfc23"
+      "asset": "store-core-e31d4dd67b336ad1.db.gz",
+      "bytes": 390516736,
+      "gz_bytes": 68985101,
+      "gz_sha256": "e31d4dd67b336ad1143631e378949d4550e9fc9e01ee984233a77ac92f5acedf",
+      "sha256": "facfd7babecaf1aef818d8c31c0e51090b4905b1cd7c49d9f418a49f282f8ac9"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -250,11 +250,11 @@
       "sha256": "b1ee4e88a29f4532a3efc7095a3fcb44860f53d311bc6641da45baa892bf9dcc"
     },
     "pe": {
-      "asset": "store-pe-deb752ac432eccdd.db.gz",
-      "bytes": 367190016,
-      "gz_bytes": 39452935,
-      "gz_sha256": "deb752ac432eccdda2b32ba16ccfdf99d2c5253406e39eaebfee7906aa1540db",
-      "sha256": "f844c691d86a6dfe0ed0e0dd9f18580197f61c00b3a3daf234b60ddb87e7041a"
+      "asset": "store-pe-484545b552e6c3ee.db.gz",
+      "bytes": 367493120,
+      "gz_bytes": 39451235,
+      "gz_sha256": "484545b552e6c3eef19d1741d278dd21c25fd182184b23d188942b494d41fe13",
+      "sha256": "01eb86191ab44ce05e1f496492c6e4bd32c9f8e5404ad67e6ba769d46cd15a27"
     },
     "pl": {
       "asset": "store-pl-0119f7e78b53ad5b.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "1df6c979ef61abc741943a2112da4e4f8d1ce787f0f30c0d36914e4da0764b80"
     },
     "runs": {
-      "asset": "store-runs-c59e4447410b2328.db.gz",
+      "asset": "store-runs-74f79bd0312aad37.db.gz",
       "bytes": 184320,
-      "gz_bytes": 57835,
-      "gz_sha256": "c59e4447410b2328101758066a0dcfa73ae115b57c45bb0c14488bad24c255c8",
-      "sha256": "543f9a96b180fedf908d560fbd1dd69f01e59eb6be20ab32b178a20553e02025"
+      "gz_bytes": 57876,
+      "gz_sha256": "74f79bd0312aad37b9132e544054c62328da0ff1d4bd50813e6cc6b587aa39f1",
+      "sha256": "457593ca2a701afbdc67c102b3ffed1fa96aafdb71f0c04576b3e163bc9ab0a0"
     },
     "sk": {
       "asset": "store-sk-c6b9f167b90d2a5e.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "bcd096b8b910a242b2827d639cbc9f201590bf310b806368690ef02745a34f98",
+  "store_sha": "b447131014073a24b4eee0cd1e240ae1133480d4a13edfd38ea3a2c33438809e",
   "tables": {
-    "_delta_applied": 1291,
+    "_delta_applied": 1292,
     "ad_spend": 1569,
     "amendment_text": 124281,
     "amendment_text_tries": 9908,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 68676,
+    "gaps": 68677,
     "gov_departments": 27,
     "gov_doc_runs": 862,
     "gov_doc_text_reads": 5084,
@@ -883,7 +883,7 @@
     "pe_bills": 1199,
     "pe_divisions": 9971,
     "pe_divisions_set_aside": 28,
-    "pe_members": 848,
+    "pe_members": 850,
     "pe_questions": 13067,
     "pe_record_reads": 1672,
     "pe_regional_norms": 1794,
