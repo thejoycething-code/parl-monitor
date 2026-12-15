@@ -9,6 +9,15 @@ from src import db, former_members as fm  # noqa: E402
 
 
 class FormerMembersTests(unittest.TestCase):
+    def test_a_word_broken_in_two(self):
+        for name, date, found in (("Luis Manuel He nríquez Beato", "2020-12-03", True),
+                                  ("José Horac io Rodríguez", "2020-11-18", True),
+                                  ("Jesús Bi envenido Ogando Gil", "2021-12-16", True),
+                                  ("Luis Antonio Varga s Ramírez participó en el debate y", "2021-07-21", True),
+                                  ("Luis Manuel He nríquez Beato", "2010-12-03", False),
+                                  ("Máximo", "2022-08-24", False)):
+            self.assertEqual(fm.split(name, date, "do") is not None, found, name)
+
     def test_bolivias_substitutes(self):
         known = fm.load("bo")
         for name, date, party in (("Villarroel Salvatierra Caleb", "2025-10-01", "Creemos"),
