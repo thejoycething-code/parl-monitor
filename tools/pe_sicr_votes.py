@@ -88,6 +88,9 @@ VIRTUAL_READER = "2026-12-14T22:10"
 # And the typewriter forms' files with one, for the lines read alone (read_rows).
 TYPED = ("2011-01-01", "2020-04-01")
 TYPED_READER = "2026-12-14T21:55"
+# 2018 again: 26 September's form prints 'CO' and 'FA' (15 December 2026).
+SHORT = ("2018-01-01", "2019-01-01")
+SHORT_READER = "2026-12-15T05:50"
 
 
 def list_files(page):
@@ -126,7 +129,8 @@ def file_done(conn, url, redo_untrusted=False):
     if redo_untrusted:
         if VIRTUAL[0] <= (row[2] or "") < VIRTUAL[1] and row[0] < VIRTUAL_SINCE:
             return False
-        since = next((when for (a, b), when in ((VIRTUAL, VIRTUAL_READER), (TYPED, TYPED_READER))
+        since = next((when for (a, b), when in (
+            (VIRTUAL, VIRTUAL_READER), (SHORT, SHORT_READER), (TYPED, TYPED_READER))
                       if a <= (row[2] or "") < b), READER_SINCE)
         if row[0] >= since:
             return True         # this reader has had its turn

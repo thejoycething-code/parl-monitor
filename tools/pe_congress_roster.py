@@ -38,13 +38,15 @@ period '2021-2026'. Never deleted; a name seen again is stamped last_seen.
 
 LINKING (--relink). A printed vote name is linked to a member only when it
 matches exactly one member of the period, accent-folded, surnames and given
-names as prefixes (the record cuts long names to its column); anything else
-stays unlinked (member_key NULL, the name as printed) and is a gap, never a
+names as prefixes (the record cuts long names to its column), or is so few
+letters from one member, and so many from every other, that it can be no one
+else's (resolve_near, resolve_loose); anything else stays unlinked (member_key NULL, the name as printed) and is a gap, never a
 guess. Only votes still unlinked are touched.
 """
 from __future__ import annotations
 
 import argparse
+import collections
 import datetime
 import functools
 import json
@@ -77,6 +79,17 @@ FORMS = {2020: ("2016-2021", "CLProLey2016.nsf/searchFormv2?OpenForm"),
          2006: ("2006-2011", "CLProLey2006.nsf/searchForm?OpenForm")}
 # SICR's file periods that hold more than one Congress's votes.
 SICR_SPLIT = {2016: (2016, 2020)}
+# 2006-2011 authors no vote record says where to cut, as it spells them another
+# way ('Pérez Treviño', 'Claudio Mauricio', 'Teixeira') or prints no comma
+# (Valle Riestra); cut by hand, 15 December 2026.
+CUTS = {2006: ("Bedoya de Vivanco, Javier Alonso", "Fujimori Fujimori, Santiago",
+               "Hildebrandt Pérez-Treviño, Martha", "Mulder Bedoya, Claude Maurice",
+               "Rivas Texeira, Martín Amado",
+               "Valle Riestra Gonzales Olaechea, Javier Maximiliano Alfredo Hipól")}
+# Members the register's authors list leaves out, though the Congress's records
+# print them in every vote of their time: Javier Diez Canseco (died in May 2013)
+# and Michael Urtecho (to December 2013).
+EXTRA = {2011: ("DIEZ CANSECO CISNEROS, JAVIER", "URTECHO MEDINA, WILSON MICHAEL")}
 THROTTLE_S = 2.0
 REGISTERS = "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/"
 REGISTER = REGISTERS + "CLProLey2016.nsf/"
@@ -304,11 +317,26 @@ def roster_index(conn, period):
 # (checked 13 December 2026). Keys are written as _key reads them.
 ALIASES = {2021: {"ECHAIZ RAMOS": "congreso/2021-2026/echaiz-de-nunez-izaga-gladys-margot"},
            2020: {"CESPEDES CARDENAS DE": "congreso/2020-2021/cespedes-cardenas-maria-teresa"},
-           2016: {"MULDER BEDOYA": "congreso/2016-2019/mulder-bedoya-claude-maurice"},
+           2016: {"MULDER BEDOYA": "congreso/2016-2019/mulder-bedoya-claude-maurice",
+                  "HERESI CHICOMA": "congreso/2016-2019/heresi-chicoma-saleh-carlos-salvador",
+                  "CHOQUEHUANCA DE": "congreso/2016-2019/choquehuanca-de-villanueva-ana-maria",
+                  "PONCE VILLARREAL": "congreso/2016-2019/ponce-villarreal-de-vargas-yesenia"},
+           2006: {"MULDER BEDOYA": "congreso/2006-2011/mulder-bedoya-claude-maurice",
+                  "BELMONI CASSINELLI": "congreso/2006-2011/belmont-cassinelli-ricardo"},
            2011: {"MULDER BEDOYA": "congreso/2011-2016/mulder-bedoya-claude-maurice",
+                  "OMONIE DURAND": "congreso/2011-2016/omonte-durand-maria-del-carmen",
+                  "ANDRADE CARMONA": "congreso/2011-2016/andrade-carmona-fernando",
+                  "PEREZ IELLO DE": "congreso/2011-2016/perez-tello-de-rodriguez-maria-soledad",
                   "VALLE RAMIREZ": "congreso/2011-2016/valle-ramirez-tito",
                   "NUNEZ DE ACUNA": "congreso/2011-2016/nunez-campos-carmen-rosa",
                   "NUNEZ CAMPOS": "congreso/2011-2016/nunez-campos-carmen-rosa"}}
+# The same members' names as the records print them in full, for a misread one.
+PRINTED = {2006: ("MULDER BEDOYA CLAUDIO MAURICIO", "BELMONT CASSINELLI RICARDO PABLO"),
+           2011: ("OMONTE DURAND DE DYER MARIA", "ANDRADE CARMONA FERNANDO JUAN", "VALLE RAMIREZ WILLYAM TITO",
+                  "NUNEZ DE ACUNA ROSA", "PEREZ TELLO DE RODRIGUEZ MARIA SOL"),
+           2016: ("CHOQUEHUANCA DE V ANA MARIA", "PONCE VILLARREAL DE V YESENIA"),
+           2020: ("CESPEDES CARDENAS DE VELASQUEZ M",),
+           2021: ("ECHAIZ RAMOS VDA DE NUNEZ GLADYS",)}
 NEAR = 3        # letters a misread name may differ by ...
 CLEAR = 4       # ... when the next member is at least this many further off
 
@@ -324,8 +352,13 @@ def _distance(a, b):
     return row[-1]
 
 
+DIGITS = str.maketrans("013458", "OLJASB")
+
+
 def _read(text):
-    """_key, with the V Tesseract reads as 'VW' or 'WV' put back."""
+    """_key, with the V Tesseract reads as 'VW' or 'WV' put back, and a digit
+    inside a word as the letter it stands for ('Cassine11i', '305É')."""
+    text = re.sub(r"(?=\S*[^\W\d_])\S+", lambda m: m.group(0).translate(DIGITS), text or "")
     return _key(text).replace("VV", "V")
 
 
@@ -349,6 +382,62 @@ def resolve_near(members, name_raw):
     return None
 
 
+def _far(a, b, most):
+    """True when the letters alone put two names more than `most` apart."""
+    return abs(len(a) - len(b)) > most or sum((_letters(a) - _letters(b)).values()) > most
+
+
+_letters = functools.lru_cache(maxsize=None)(collections.Counter)
+
+
+def printings(members, period):
+    """{member key: [(a name the record may print for them, its given names)]}:
+    the surnames with the given names cut after each, with any one of them, or
+    alone (the sheets of 2020-21), and PRINTED."""
+    out = {}
+    for m in members:
+        s, g = _read(m[1]), _read(m[2]).split()
+        out[m[0]] = [(s + " " + " ".join(g[:j]), j) for j in range(1, len(g) + 1)] + [
+            (s + " " + x, 1) for x in g[1:]] + [(s, 0)]
+    for name in PRINTED.get(period, ()):
+        for start, key in ALIASES[period].items():
+            if _key(name).startswith(start) and key in out:
+                out[key].append((_read(name), 1))
+    return out
+
+
+def resolve_loose(names, name_raw):
+    """The member a badly misread name can only be, from printings(): whatever
+    stands for the comma ('DIEZ CANSECO CISNEROS. JAVIER'), with the group read
+    into it ('AP-FA DIEZ ...'), a letter or two off in surnames alone ('HUAMAN
+    MACHACA'), or the front lost or spoilt and the rest, a surname and the given
+    names, exact ('ROQUE, JESÚS ORLANDO', 'LAR IDES GAVIDIA, WALTER').
+    Every other member has to be CLEAR letters further off, or not to end so."""
+    toks = _read(name_raw).split()
+    for cut in (0, 1, 2):
+        t = " ".join(toks[cut:])
+        if len(t) < 10 or len(toks) < cut + 2 or any(len(w) > 6 for w in toks[:cut]):
+            break
+        found = []
+        for key, prints in names.items():
+            near = [(_distance(t, x), not given) for x, given in prints if not _far(t, x, NEAR + CLEAR)]
+            if near:
+                found.append(min(near) + (key,))
+        found.sort()
+        if found and found[0][0] <= min(len(t) // 6, NEAR - found[0][1]) and (
+                len(found) == 1 or found[1][0] >= found[0][0] + CLEAR):
+            return found[0][2]
+    for cut in range(len(toks) - 1):
+        t = " ".join(toks[cut:])
+        if len(t) < 12:
+            break
+        hits = {key for key, prints in names.items() for x, given in prints
+                if 0 < given < len(toks) - cut and (" " + x if cut else x).endswith((" " if cut else "") + t)}
+        if hits:
+            return hits.pop() if len(hits) == 1 else None
+    return None
+
+
 def relink(conn, period):
     """Link the period's unlinked SICR votes; (linked, still unlinked names).
     Never a second row of one vote to the same member: a misread name's row may
@@ -361,13 +450,14 @@ def relink(conn, period):
         "WHERE v.member_key IS NULL AND d.chamber='congreso' AND d.date >= ? AND d.date < ?",
         (start, end)).fetchall()
     aliases = {a: k for a, k in ALIASES.get(period, {}).items() if any(m[0] == k for m in members)}
-    near = {}
+    near, names = {}, printings(members, period)
     for key, name in rows:
         mkey = resolve(members, name or "")
         if not mkey:
             if name not in near:
                 near[name] = resolve_near(members, name) or next(
-                    (k for a, k in aliases.items() if _key(name).startswith(a)), None)
+                    (k for a, k in aliases.items() if _key(name).startswith(a)), None) or resolve_loose(
+                        names, name)
             mkey = near[name]
         if mkey and not conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? AND member_key=? "
                                      "LIMIT 1", (key, mkey)).fetchone():
@@ -433,6 +523,10 @@ def pull_register(conn, client, period, today, budget_s=None, log=print):
                 "WHERE d.chamber='congreso' AND d.counts_match=1 AND d.date>=? AND d.date<? "
                 "AND v.name_raw LIKE '%,%'", (start, end))]
             names, left = split_by_votes(form_unsplit(page), printed)
+            for cut in CUTS.get(period, ()):
+                if cut.replace(",", "") in left:
+                    left.remove(cut.replace(",", ""))
+                    names[cut] = 1
             if left:
                 gaps = 1
                 db.record_gap(conn, FEED, "{0} register: {1} author(s) printed with no mark between "
@@ -441,6 +535,7 @@ def pull_register(conn, client, period, today, budget_s=None, log=print):
         if not names:
             db.record_gap(conn, FEED, "{0} register's form lists no author".format(years), today)
             return 0, 1, True
+        names = dict(names, **{x: 1 for x in EXTRA.get(period, ())})
         n = store_roster(conn, period, names, today)
         log("pe-congress-roster {0}: {1} member(s) on the register's authors list".format(period, n))
         return n, gaps, True

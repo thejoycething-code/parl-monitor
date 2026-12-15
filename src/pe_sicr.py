@@ -194,6 +194,8 @@ def zone_position(text):
         return "L25A"
     if u in ("COM", "CEI", "JP", "BAN", "PRE"):
         return u
+    if re.fullmatch(r"(?:C[O0]|FA)[.,]?", u):
+        return "COM" if u[0] == "C" else "F"         # 26 September 2018's form cuts 'Com' and prints 'FA'
     if re.match(r"[^\W\d_]{3,}\s", (text or "").strip()) and (text or "").strip()[:3].isupper():
         return None                                  # 'SOL SI+++': a name's word first (parse_cell)
     return _loose_mark(u)
