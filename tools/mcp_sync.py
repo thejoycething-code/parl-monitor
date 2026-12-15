@@ -127,7 +127,8 @@ HIDDEN = ("api_spend", "looker_campaigns")
 # key (see the module notes).
 BIG_ROWS = 1_000_000
 BRIN_PAGES = 32
-MIGRATE_PER_RUN = 3
+# MCP_MIGRATE_PER_RUN (~/runner/settings) lifts it for a one-off catch-up.
+MIGRATE_PER_RUN = int(os.environ.get("MCP_MIGRATE_PER_RUN") or 3)
 # Big tables copied as per-division arrays behind a view (module notes).
 ARRAY_SUFFIX = "__arr"
 KEYS_SUFFIX = "__keys"
