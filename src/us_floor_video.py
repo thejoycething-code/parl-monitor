@@ -231,11 +231,11 @@ TXH_LIST = "https://www.house.texas.gov/api/GetVideoEvents/%d/%s/published/floor
 TXH_CALLED = ("R", "1", "2", "3", "4")          # the regular session and the special ones; four at most so far
 
 
-def txh_sitting(day, get):
+def txh_sitting(day, get, kind="floor"):
     """The Texas House's sessions on `day`, in order. Its site refuses the UK, so its own page's list of a
     legislature's floor videos is read by a GitHub runner (src/us_relay.py); the recordings answer the UK. A
     special session that was never called answers 400 and is left out."""
-    urls = [TXH_LIST % (tx_legislature(day), s) for s in TXH_CALLED]
+    urls = [(TXH_LIST % (tx_legislature(day), s)).replace("/floor", "/" + kind) for s in TXH_CALLED]
     read, out = _relayed(urls, "", get, optional=urls[1:]), {}
     for url in urls:
         for r in json.loads(read(url) or "[]"):
@@ -368,8 +368,8 @@ def ct_page(page):
             html.unescape(t.group(1)).strip(), h.group(1) if h else None)
 
 
-def ct_sitting(cc, day, get, hops=8, around=14):
-    """The chamber's floor sessions on the day: step from the estimate by the dates the pages give, then read
+def ct_sitting(cc, day, get, hops=8, around=14, want=None):
+    """The chamber's floor sessions on the day (or the programmes whose titles fit `want`): step from the estimate by the dates the pages give, then read
     the pages around the first one on the day."""
     seen = {}
 
@@ -398,7 +398,7 @@ def ct_sitting(cc, day, get, hops=8, around=14):
             return []
     hits = [k for k, v in seen.items() if v and v[0] == day] or [n]
     lo, hi = min(hits) - around, max(hits) + around
-    pat = re.compile(CT_FLOOR[cc], re.I)
+    pat = re.compile(want or CT_FLOOR[cc], re.I)
     out = []
     for k in range(lo, hi + 1):
         v = read(k)

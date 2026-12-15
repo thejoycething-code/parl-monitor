@@ -1223,9 +1223,30 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
   ("the senator from Brooke"), so a county is never read as a surname; src/us_places.py finds who sits for it.
 - Nobody calls a witness who answers, so a senator's turn may take in some of the answer: the reply says to check the end.
 - Read on real hearings: Colorado Senate Education (4 March 2026), Missouri House Agriculture (3 March 2026), New Mexico
-  House Judiciary (4 February 2026), West Virginia Senate Judiciary (4 March 2026).
+  House Judiciary (4 February 2026), West Virginia Senate Judiciary (4 March 2026). Test clips cut: Colorado, West Virginia,
+  Missouri, Arkansas, Delaware, Oregon, Arizona, Rhode Island, Iowa, Pennsylvania,
+  Washington, Florida and California.
 - Nebraska's hearings and Massachusetts's joint and other committees too, their lists read through the US relay like their
   floors'. New Jersey's committees are sound only (ten read on its list, 15 December 2026), so they aren't offered.
+- **Pennsylvania** (later on 15 December 2026): its Sliq site holds only the floor and the budget hearings, but the Assembly's
+  own archive (palegis.us, committee-archives) lists every committee meeting since 2019 by day. The page of each embeds its
+  recording: the House's on YouTube, heard on the Mini, the Senate's on Vimeo, whose captions are read at once. Meetings
+  held off the floor in a conference room have none.
+- **Connecticut**: CT-N's list of the day names its joint committees' hearings and meetings; the same list serves either
+  house. **Washington**: TVW's day list names each committee, and its own captions are read, so nothing is transcribed.
+- **Idaho**: a page a year for each standing committee on the Media Archive, through the US relay, heard an hour at a time
+  ("hour 2") like its floor: an hour costs about 13 Actions minutes, so one or two a day.
+- **Iowa**: the archive films Senate committee rooms only and titles them without the chamber ("Commerce"), so a request for
+  a House committee is turned down and not handed the Senate's.
+- **California** (both houses): senate.ca.gov/media-archive and assembly.ca.gov/events/past answer for one day; each hearing's
+  page names its MP4 and the captioner's WebVTT, so nothing is transcribed. "Assembly Member Dixon" is the call.
+- **Florida** (both houses): The Florida Channel names a page by day and committee and lists none by day, so the committee's
+  full name is needed ("the Florida House Health and Human Services committee", "the Florida Senate Committee on Judiciary").
+  Its own captions are read. Its terms' warning goes with the clip, as on the floor.
+- **Louisiana** (both houses): the month page that lists the floor lists every committee, each with an MP4, heard on the Mini.
+- **The Texas House**: its site's list has a "committee" type beside "floor", read through the US relay; heard on the Mini.
+- Floors of these four stay in their own lanes; those answer nothing when a committee is named, and this one does.
+- South Carolina's committees are in the Legislature's own feeds, but the files sit behind the same Cloudflare check.
 - A clip whose opening couldn't be matched to the official record (a French speech against Canada's English evidence) now
   says so in its note.
 

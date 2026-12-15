@@ -7,6 +7,7 @@ import unittest
 
 from src import clip_describe as cd
 from src import file_clips as fc
+from src import heard
 from src import us_committees as uc
 from src import us_floor_video as uv
 from src import us_mt_turns as mt
@@ -103,7 +104,7 @@ class ByName(unittest.TestCase):
 
     def test_a_chamber_without_a_committee_list_says_so(self):
         with self.assertRaises(ValueError) as e:
-            fc.us_heard_floor({"text": "clip Jane Doe in the Idaho Senate Education committee on 4 March 2026"}, store(),
+            fc.us_heard_floor({"text": "clip Jane Doe in the North Carolina House Education committee on 4 March 2025"}, store(),
                               today=datetime.date(2026, 12, 15), src={}, get=lambda *_a: "")
         self.assertIn("not its committees", str(e.exception))
 
@@ -135,6 +136,208 @@ class Relayed(unittest.TestCase):
         self.assertEqual(parts[0][:2], ("https://x.test/t.mp4", 5674.0))
         self.assertEqual([t for t, _f in uc.listing("us-ma-sen", day, get)], ["Joint Committee on Transportation"])
         self.assertTrue(asked[0].endswith("/03-03-2026/03-03-2026"))
+
+
+class MoreStates(unittest.TestCase):
+    """Connecticut, Washington and Idaho (15 December 2026)."""
+
+    def test_connecticuts_committees_and_not_its_floor_or_task_forces(self):
+        day = datetime.date(2026, 3, 19)
+        titles = ["Labor and Public Employees Committee March 19th Meeting", "Judiciary Committee March 19th Public Hearing",
+                  "Juvenile Justice Policy and Oversight Committee March 19th Meeting",
+                  "Connecticut House of Representatives March 19th Session"]
+
+        def get(url):
+            n = int(url.rsplit("=", 1)[-1]) - uv.ct_guess(day)
+            if not 0 <= n < len(titles):
+                return ""
+            return ("<title>CT-N Video Player: %s</title> Recorded On:&nbsp;3/19/2026 file: 'https://video.ct-n.com/%d.m3u8'" % (titles[n], n))
+        self.assertEqual([t for t, _f in uc.listing("us-ct-sen", day, get)],
+                         ["Labor and Public Employees Committee Meeting", "Judiciary Committee Public Hearing"])
+        where, _key, parts = uc.sitting("us-ct-house", day, "in the Connecticut House Judiciary committee", get)
+        self.assertEqual((where, parts[0][0]), ("Connecticut Judiciary Committee", "https://video.ct-n.com/1.m3u8"))
+
+    def test_washingtons_committee_is_read_from_tvws_captions(self):
+        def post(title, eid):
+            return {"title": {"rendered": title}, "date": "2026-02-04T13:30:00",
+                    "content": {"rendered": '<div data-eventid="%d">' % eid}}
+        said = "Any remarks Representative Marshall Thank you, Mr. Chair. " + "so I agree with the sponsor " * 8
+        vtt = "WEBVTT\n\n00:00:01.000 --> 00:00:40.000\n%s\n\n" % said
+
+        def get(url, data=None, headers=None):
+            if "player" in url:
+                return 'embedderAuth:{vendorName:"a",vendorKey:"b"}'
+            if data:
+                return json.dumps({"data": {"downloadLinks": {"videoDownloadURI": "https://x.test/v.mp4"}, "captionPath": "https://x.test/c.vtt"}})
+            if url.endswith(".vtt"):
+                return vtt
+            return json.dumps([post("House Health Care &#038; Wellness", 1), post("House Floor Session", 2), post("Inside Olympia", 3)])
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Matt Marshall', 'Republican', 'wa')")
+        req = fc.us_heard_floor({"text": "clip Matt Marshall in the Washington House Health Care & Wellness committee on 4 February 2026"},
+                                conn, today=datetime.date(2026, 12, 15), src={}, get=get)
+        self.assertEqual((req["name"], req["member"]["party"], req["source"]["mp4"]), ("Matt Marshall", "Republican", "https://x.test/v.mp4"))
+
+    def test_washingtons_floor_and_committees_are_told_apart(self):
+        self.assertIsNone(fc.us_heard_floor({"text": "clip Drew Hansen in the Washington House on 12 March 2026"}, None))
+        self.assertIsNone(fc.wa_floor({"text": "clip Matt Marshall in the Washington House Housing committee on 4 February 2026"}, None))
+
+    def test_idahos_committee_is_opened_for_the_day(self):
+        row = ('<tr><td> January 15, 2026 </td><td><a href="https://insession.idaho.gov/IIS/2026/House/Committee/Judiciary, '
+               'Rules & Administration/260115.mp4">Download</a></td></tr>')
+        day = datetime.date(2026, 1, 15)
+        _w, _k, parts = uc.sitting("us-id-house", day, "in the Idaho House Judiciary, Rules and Administration committee", lambda _u: row)
+        self.assertEqual(parts[0][0], "https://insession.idaho.gov/IIS/2026/House/Committee/Judiciary,%20Rules%20&%20Administration/260115.mp4")
+        with self.assertRaisesRegex(uv.Told, "no recording in the archive"):
+            uc.sitting("us-id-house", datetime.date(2026, 1, 16), "in the Idaho House Judiciary committee", lambda _u: row)
+
+
+class Pennsylvania(unittest.TestCase):
+    """palegis.us lists every committee meeting since 2019; the House's are on YouTube, the Senate's on Vimeo."""
+    DAY = datetime.date(2026, 10, 20)
+
+    def page(self, who, mid, day="2026-10-20"):
+        return '<div class="row meetingRow" data-attendees="%s" data-location="Room 1" data-date="%s"><a href="/x?MeetingId=%d">' % (
+            who, day, mid)
+
+    def test_the_house_is_heard_from_youtube(self):
+        def get(url):
+            if "archive-results" in url:
+                return self.page("HOUSE&nbsp;AGING AND OLDER ADULT SERVICES", 7) + self.page("HOUSE JUDICIARY", 8, "2026-10-19")
+            return '<iframe src="https://www.youtube.com/embed/FEC6YwNewUU?si=x">'
+        self.assertEqual([t for t, _f in uc.listing("us-pa-house", self.DAY, get)], ["House Aging and Older Adult Services"])
+        asked = {}
+
+        def ask(key, source, label, tag=None, seconds=None):
+            asked.update(source)
+            raise heard.Queued("queued")
+        with self.assertRaises(heard.Queued):
+            fc.us_heard_floor({"text": "clip Tim Briggs in the Pennsylvania House Aging and Older Adult Services committee on 20 October 2026"},
+                              store(), today=datetime.date(2026, 12, 15), src={}, get=get, heard_words=lambda _k: None, ask=ask)
+        self.assertEqual((asked["youtube"], "url" in asked), ("FEC6YwNewUU", False))
+
+    def test_the_senate_is_read_from_vimeos_captions(self):
+        said = "Thank you. Senator Argall. Thank you, Madam Chair. " + "so I agree with the sponsor " * 8
+
+        def get(url):
+            if "archive-results" in url:
+                return self.page("SENATE EDUCATION", 7)
+            if "/config" in url:
+                return json.dumps({"request": {"files": {"hls": {"default_cdn": "a", "cdns": {"a": {"url": "https://x.test/v.m3u8"}}}},
+                                               "text_tracks": [{"lang": "en-x-autogen", "url": "https://x.test/c.vtt"}]}})
+            if url.endswith(".vtt"):
+                return "WEBVTT\n\n00:00:01.000 --> 00:00:40.000\n%s\n\n" % said
+            return '<iframe src="https://player.vimeo.com/video/1237692054?h=23f50eaed6&amp;badge=0">'
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Dave Argall', 'Republican', 'pa')")
+        req = fc.us_heard_floor({"text": "clip Dave Argall in the Pennsylvania Senate Education committee on 20 October 2026"},
+                                conn, today=datetime.date(2026, 12, 15), src={}, get=get)
+        self.assertEqual((req["kind"], req["source"]), ("utleg", {"vimeo": "https://player.vimeo.com/video/1237692054?h=23f50eaed6"}))
+
+
+class Iowa(unittest.TestCase):
+    def test_a_senate_room_makes_it_the_senates(self):
+        doc = json.dumps({"ContentEntityDatas": [{"Id": 1, "Title": "Commerce", "Location": "SCR116"},
+                                                 {"Id": 2, "Title": "House in Session", "Location": "House"}]})
+        day = datetime.date(2026, 3, 3)
+        self.assertEqual([t for t, _f in uc.listing("us-ia-sen", day, lambda _u: doc)], ["Senate Commerce"])
+        with self.assertRaises(uv.Told):        # not handed the Senate's
+            uc.pick("us-ia-house", "in the Iowa House Commerce committee", uc.listing("us-ia-house", day, lambda _u: doc))
+
+
+class OtherLanesStates(unittest.TestCase):
+    """California, Louisiana and the Texas House: the floor has its own lane, the committees are read here."""
+    DAY = datetime.date(2026, 4, 14)
+
+    def test_californias_hearing_comes_with_its_captions(self):
+        row = ('<tr><td headers="x" class="views-field views-field-title">%s </td><td><a href="/media/%s-20260414">watch</a></td></tr>')
+
+        def get(url):
+            if "events/past" in url:
+                return ('<th class="views-field views-field-title">Title</th>' + row % ("Assembly Judiciary Committee", "assembly-judiciary-committee")
+                        + row % ("Assembly Floor Session", "assembly-floor-session")) if url.endswith("page=0") else ""
+            if "/media/" in url:
+                return ('<a href="https://vod.assembly.ca.gov/videos/2026/20260414_Judiciary_audio.mp4">'
+                        '<a href="https://vod.assembly.ca.gov/videos/2026/20260414_Judiciary.mp4">')
+            return "WEBVTT\n\n00:00:10.000 --> 00:00:50.000\nANY QUESTIONS? ASSEMBLY MEMBER DIXON. THANK YOU, MR. CHAIR. " + "I SUPPORT THIS BILL " * 9 + "\n\n"
+        self.assertEqual([t for t, _f in uc.listing("us-ca-asm", self.DAY, get)], ["Assembly Judiciary Committee"])
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Diane Dixon', 'Republican', 'ca')")
+        text = "clip Diane Dixon in the California Assembly Judiciary committee on 14 April 2026"
+        self.assertIsNone(fc.us_ca_floor({"text": text}, conn))
+        req = fc.us_heard_floor({"text": text}, conn, today=datetime.date(2026, 12, 15), src={}, get=get)
+        self.assertEqual((req["name"], req["member"]["party"], req["source"]["mp4"]),
+                         ("Diane Dixon", "Republican", "https://vod.assembly.ca.gov/videos/2026/20260414_Judiciary.mp4"))
+        self.assertAlmostEqual(req["from_s"], 6, delta=8)       # the captioner runs four seconds behind
+
+    def test_louisianas_rows_are_named_and_the_floor_left_out(self):
+        row = ('<span id="r_dtlLabel1_0">%s</span><span id="r_dtlLabel_0">%s</span>'
+               "<a href='/H_Video/VideoArchivePlayer.aspx?v=house/2026/apr/%s'></a>")
+        page = (row % ("House of Representatives", "Apr 14, 1:00 PM, HCHAM", "0414_26_26RS")
+                + row % ("Health and Welfare", "Apr 14, 9:00 AM, HCR-5", "0414_26_HW")
+                + row % ("Education", "Apr 15, 9:00 AM, HCR-1", "0415_26_ED"))
+        got = uc.listing("us-la-house", self.DAY, lambda _u: page.encode())
+        self.assertEqual([(t, f()) for t, f in got],
+                         [("Health and Welfare", ("https://house.louisiana.gov/VOD/house/2026/apr/0414_26_hw.mp4", None))])
+        self.assertIsNone(fc.us_la_floor({"text": "clip Jane Doe in the Louisiana House Education committee on 14 April 2026"}, None))
+
+    def test_the_texas_houses_committees_are_asked_for_by_type(self):
+        seen = []
+
+        def get(url):
+            seen.append(url)
+            return json.dumps([{"id": 1, "date": "04/14/26", "time": "9:00AM", "name": "Insurance", "duration": "02:51:04",
+                                "videoUrl": "https://x.test/1/index.m3u8"}])
+        _w, _k, parts = uc.sitting("us-tx-house", self.DAY, "in the Texas House Insurance committee", get)
+        self.assertEqual(parts, [("https://x.test/1/index.m3u8", 10264.0, "Insurance")])
+        self.assertTrue(all(u.endswith("/published/committee") for u in seen))
+
+
+class Florida(unittest.TestCase):
+    """The Florida Channel's pages are named by day and committee; its captions mark speakers with ">>"."""
+
+    def test_the_page_is_found_by_name_and_read_from_its_captions(self):
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            if "/videos/1-21-26-house-health-human-services-committee/" in url:
+                return "entry_id/1_cizo6hhr"
+            if "/videos/" in url:
+                raise OSError("404")
+            if "playManifest" in url:
+                return ('#EXT-X-MEDIA:TYPE=SUBTITLES,LANGUAGE="en",URI="https://x.test/s/c.m3u8"\n'
+                        "#EXT-X-STREAM-INF:RESOLUTION=1280x720\nhttps://x.test/v.m3u8\n")
+            if url.endswith("c.m3u8"):
+                return "#EXTM3U\n1.vtt\n"
+            return ("WEBVTT\n\n00:00:10.000 --> 00:00:50.000\n&gt;&gt; HERE. &gt;&gt; REPRESENTATIVE KENDALL&nbsp; IN DEBATE. "
+                    "&gt;&gt; THANK YOU, CHAIR. " + "I SUPPORT THIS BILL " * 9 + "\n\n")
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Kim Kendall', 'Republican', 'fl')")
+        text = "clip Kim Kendall in the Florida House Health and Human Services committee on 21 January 2026"
+        self.assertIsNone(fc.fl_floor({"text": text}, conn))
+        req = fc.us_heard_floor({"text": text}, conn, today=datetime.date(2026, 12, 15), src={}, get=get)
+        self.assertEqual((req["kind"], req["source"], req["name"]), ("flchannel", {"entry": "1_cizo6hhr"}, "Kim Kendall"))
+
+    def test_the_senates_committees_are_called_committee_on(self):
+        tried = []
+
+        def get(url):
+            tried.append(url)
+            raise OSError("404")
+        with self.assertRaisesRegex(uv.Told, "has no page for that committee"):
+            uc.sitting("us-fl-sen", datetime.date(2026, 2, 3), "clip X in the Florida Senate Committee on Judiciary on 3 February 2026", get)
+        self.assertIn("https://thefloridachannel.org/videos/2-3-26-senate-committee-on-judiciary/", tried)
+
+
+class Captions(unittest.TestCase):
+    def test_marks_and_entities_are_dropped(self):
+        got = uc._clean([(0, "&gt;&gt;"), (1, "SENATOR"), (2, "BERMAN?"), (3, "&gt;&gt;"), (4, "YES.&nbsp;"), (5, ">>"), (6, "you\u2019re")])
+        self.assertEqual([w for _t, w in got], ["SENATOR", "BERMAN?", "YES.", "you"])
 
 
 class NotAName(unittest.TestCase):
