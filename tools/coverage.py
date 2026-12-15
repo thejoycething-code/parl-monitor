@@ -1844,6 +1844,8 @@ ON_DEMAND = {
                      "12 October 2026): the vote tables rebuilt WITHOUT ROWID "
                      "and the store vacuumed (docs/store-split-plan.md Stage 1); "
                      "no cadence is expected.",
+    "UK debates TWFY backfill": "run by hand on the Mac Mini (jobs/uk-debates-twfy-backfill.sh, "
+                                "Westminster speeches from the full Hansard scrape; 15 Dec 2026)",
     "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
                                  "the Court's case pages 2009 on; 15 Dec 2026)",
     "Swiss BGE backfill": "run by hand on the Mac Mini (jobs/ch-bge-backfill.sh, "
