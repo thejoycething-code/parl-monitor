@@ -51,6 +51,10 @@ class UnderTests(unittest.TestCase):
         self.assertTrue(pe_sicr.adds_up(got))
         self.assertIsNone(rec["cells"][18]["position"])
 
+    def test_a_kind_with_no_clean_mark_tells_nothing(self):
+        ink, rec = self.page(["SI", "NO"] * 9 + ["AUS", "SI"], (18, 19))
+        self.assertIsNone(self.settle(self.stamp(ink), rec))
+
     def test_ink_that_hides_them_tells_nothing(self):
         ink, rec = self.page(self.MARKS, (18, 19))
         ink[100 + 60 * 18 - 20:100 + 60 * 19 + 40, X - 40:X + 150] = True

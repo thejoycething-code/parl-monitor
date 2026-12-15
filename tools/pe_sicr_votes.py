@@ -77,7 +77,7 @@ FILE_TIMEOUT_S = 300
 # was a bare date to 13 December 2026, which sorts before any time of that day.)
 # (15 December 2026: once more for the marks told by shape and under the stamp,
 # and for the seal's ink read as a 131st member.)
-READER_SINCE = "2026-12-15T20:50"
+READER_SINCE = "2026-12-15T21:51"
 EMPTY_SINCE = "2026-12-13T08:08"        # and a file no vote was read from: attendance alone, nearly always
 # The virtual sessions' files are read again once whatever they hold: until then
 # a sheet scanned crooked was passed over with nothing said (four of the eleven
