@@ -23,6 +23,7 @@ from __future__ import annotations
 import html
 import json
 import re
+import tempfile
 import urllib.parse
 
 from src import us_floor_video as uv
@@ -51,6 +52,25 @@ PA = {"us-pa-house": ("house", "H", "/house/committees/meeting-archive?MeetingId
       "us-pa-sen": ("senate", "S", "/senate/committees/committee-archives/meeting-archive?MeetingId=")}
 PA_LIST = "https://www.palegis.us/%s/committees/committee-archives/archive-results?year=%d&chamber=%s&searchDate=%s"
 LONGEST = 240                   # a senator's question, not the twenty minutes of witnesses nobody called (Colorado, 2026)
+
+
+# Legislatures that put every committee meeting on the YouTube channel that has their floor, titled with its day
+# (15 December 2026): "House Committee on Judiciary 03/17/2026", "House Standing Committee on Health Services (2-26-26)"
+TUBE = {"us-mi-house": "Michigan House", "us-ks-house": "Kansas House", "us-ks-sen": "Kansas Senate",
+        "us-ky-house": "Kentucky House", "us-ky-sen": "Kentucky Senate", "us-nv-asm": "Nevada Assembly",
+        "us-nv-sen": "Nevada Senate", "us-nh-house": "New Hampshire House", "us-sd-house": "South Dakota House",
+        "us-sd-sen": "South Dakota Senate", "us-ms-house": "Mississippi House", "us-ms-sen": "Mississippi Senate",
+        "us-ga-house": "Georgia House", "us-ga-sen": "Georgia Senate", "us-hi-house": "Hawaii House",
+        "us-nh-sen": "New Hampshire Senate", "us-mn-sen": "Minnesota Senate", "us-va-sen": "Virginia Senate",
+        "us-wy-house": "Wyoming House", "us-wy-sen": "Wyoming Senate"}
+ELSEWHERE.update(TUBE)
+TUBE_DEPTH = (600, 2000)        # the newest videos first, then further back
+TUBE_FLOOR = re.compile(r"\b(?:house|senate|assembly|legislative|floor|joint) session\b|\b(?:house|senate|assembly) chamber\b|^SD (?:Senate|House of Representatives)\b|\bfloor\b|live ?stream", re.I)
+HI_CODES = {"AGR": "Agriculture and Food Systems", "CPC": "Consumer Protection and Commerce", "EDN": "Education",
+            "ECD": "Economic Development and Technology", "EEP": "Energy and Environmental Protection", "FIN": "Finance",
+            "HED": "Higher Education", "HLT": "Health", "HSG": "Housing", "HSH": "Human Services and Homelessness",
+            "JHA": "Judiciary and Hawaiian Affairs", "LAB": "Labor", "LMG": "Legislative Management", "PBS": "Public Safety",
+            "TOU": "Tourism", "TRN": "Transportation", "WAL": "Water and Land"}
 
 
 def asked(text):
@@ -212,11 +232,30 @@ def _clean(words):
     return out
 
 
+def in_roll(words, at):
+    """Whether the call before a turn is the last of a roll: "Representative Olds. Aye. Representative Souza. Aye. Thank
+    you, chair. Recommendation's adopted" was cut as Souza's speech (Hawaii, 12 February 2026; Connecticut the same).
+    The member's answer comes just before it: "Senator Sundareshan? Mr. Chair, explain" (Arizona) is a turn."""
+    from src import us_mt_turns as mt
+    before = [re.sub(r"\W", "", w).lower() for t, w in words if at - 40 <= t < at - 0.001]
+    return bool(before) and before[-1] in mt.ROLL | {"i", "hi", "ay", "yeah"} and sum(w in mt.TITLES for w in before) >= 3
+
+
+def sat_as(words):
+    """"senate" | "house" | "" by how the members are addressed: Mississippi's titles don't say whose committee it was,
+    and its Senate's "Senator Barrett" was nearly cut as the House's Shane Barnett (3 February 2026)."""
+    said = [re.sub(r"\W", "", w).lower() for _t, w in words]
+    sen, rep = (sum(w in k for w in said) for k in (("senator", "senators"), ("representative", "representatives")))
+    return "senate" if sen > 2 * rep and sen > 2 else "house" if rep > 2 * sen and rep > 2 else ""
+
+
 def opens(words, at):
     """Whether the words from `at` open as a member's own turn does ("Thank you, Mr. Chair"). California's captioner puts
     a full stop after a name spoken to as well: "where you're coming from, Senator Choi. I just unfortunately feel" was
-    Senator Durazo's (14 April 2026)."""
-    said = [re.sub(r"\W", "", w).lower() for t, w in words if at - 0.01 <= t < at + 8][:4]
+    Senator Durazo's (14 April 2026). Nor is a vote called ("Representative Garcia. Any with reservations?", Hawaii) or a
+    joke ("can you wake up Senator Lucas?", Georgia) a turn."""
+    said = [re.sub(r"\W", "", w).lower() for t, w in words if at - 0.01 <= t < at + 8]
+    said = [w for w in said if w not in ("uh", "um", "yes", "yeah", "okay", "well", "so", "and")][:4]
     return bool({"thank", "thanks", "chair", "good", "mr", "mister", "madam"} & set(said))
 
 
@@ -335,6 +374,50 @@ def _ut(cc, day, get):
     return [(c["description"].strip(), lambda k=c["ownerid"]: find(k)) for c in rows]
 
 
+def tube_title(cc, title):
+    """The committee in a channel's title, without its day, hour, room and part."""
+    t = re.sub(r"\b\d{4}-\d\d-\d\d\b|\(?\b\d{1,2}([./-])\d{1,2}\1\d{2,4}\b\)?", " ", title)
+    t = re.sub(r"\b(?:(?:mon|tue|wed|thu|fri|sat|sun)\w*,? )?(?:%s)\w*\.? \d{1,2},? \d{4}|\b\d{1,2} (?:%s)\w*,? \d{4}"
+               % (("jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec",) * 2), " ", t, flags=re.I)
+    t = re.sub(r"@?\s*\b\d{1,2}:\d\d\s*(?:[ap]\.?m\b\.?)?(?:\s*HST|/?[CM]T)?|-?\s*\broom \w+\b|\(?\bp(?:art|t\.?) \d+\)?|\b\d{4} RS\b"
+               r"|\bpublic hearing\b|\bupon adjournment.*$", " ", t, flags=re.I)
+    t = re.sub(r"\(\s*\)?|[|;@]|\[\w+\]|^\s*Senate of Virginia:|\bon\s+(?=\[|$)", " ", t)
+    if cc.startswith("us-hi-"):
+        t = re.sub(r"\b[A-Z]{3}\b", lambda m: HI_CODES.get(m.group(0), m.group(0)), t)
+    t = re.sub(r",?\s+-\s*[ap]m\s*$", "", t.strip(), flags=re.I)
+    t = re.sub(r"(?:\s+[-,])+\s*$|^\s*(?:[-,]\s*)+", "", re.sub(r"\s+", " ", t).strip())
+    return t.strip(" -,.:")
+
+
+def _tube(cc, day):
+    """That day's committee meetings on the legislature's own channel, read from YouTube's captions where it has them
+    and heard on the Mini where it doesn't."""
+    from src import es_youtube as yt
+    channel, _name, lang = yt.CHANNELS[cc]
+    got = []
+    for depth in TUBE_DEPTH:
+        listed = yt.listing(channel, lang, depth, ("streams",))
+        if not listed:
+            raise OSError("YouTube gave no list of the channel's videos")
+        got = yt.on_day(listed, day, "us-")             # not the chamber's own code: a shared channel's is floor only
+        if got:
+            break
+
+    def find(video):
+        url = "https://www.youtube.com/watch?v=" + video
+        HEAR[url] = {"youtube": video}
+        try:
+            with tempfile.TemporaryDirectory() as folder:
+                words = _clean(yt.captions(video, lang, folder))
+        except OSError:
+            words = []
+        if words:
+            CAPTIONED[url] = _ca_words(words, 0.0) if cc.startswith("us-nv-") else words    # "Assemblywoman Cohen"
+        return url, None
+    part = lambda t: int((re.search(r"\bp(?:art|t\.?) (\d+)", t, re.I) or [0, 1])[1])
+    return [(tube_title(cc, t), lambda v=v: find(v)) for v, t in sorted(got, key=lambda g: part(g[1])) if not TUBE_FLOOR.search(t)]
+
+
 def _txh(day, get):
     """The Texas House's own list, by way of a US runner as its floor's is; the recordings answer the UK."""
     return [(t, lambda u=u, s=s: (u, s)) for u, s, t in uv.txh_sitting(day, get, kind="committee")]
@@ -406,6 +489,8 @@ def _id(cc, day, get):
 
 
 def listing(cc, day, get, text=""):
+    if cc in TUBE:
+        return _tube(cc, day)
     if cc.startswith("us-fl-"):
         return _fl(cc, day, lambda u: (lambda b: b.decode("utf-8", "replace") if isinstance(b, bytes) else b)(get(u)), text)
     if cc in uv.BY_HOUR:
@@ -441,6 +526,7 @@ def plain(title):
     """The committee's name without the archive's additions: "WV Senate Judiciary Committee in Session",
     "House Judiciary [Mar 04, 2026 - Upon Adjournment]", "... (Part II)", "... 03/04/2025 3:00 PM"."""
     t = re.sub(r"\[[^\]]*\]|\((?:Part|Day)[^)]*\)|\s-\s*Room \w+\s*$|:?\s*\d{1,2}[/-]\d{1,2}[/-]\d{4}.*$", " ", title)
+    t = re.sub(r"\s+-\s*\d\w\w meeting\s*$", "", t, flags=re.I)
     t = re.sub(r"^\s*WV\s+|\s+in session\s*$|\s+meeting\s*$|(?:\s+public)?\s+hearing\s*$", " ", t, flags=re.I)
     t = re.sub(r"\bcommittee on\b", "Committee on", t, flags=re.I)
     return re.sub(r"\s+", " ", t).strip(" -:,")
@@ -502,11 +588,22 @@ def sitting(cc, day, text, get=uv._get):
 
 
 def members(conn, cc):
-    """[{name, party}] of the state's legislators, both chambers: a joint committee has both."""
+    """[{name, party, chamber}] of the state's legislators, both chambers: a joint committee has both."""
     if conn is None:
         return []
     try:
-        return [{"name": n, "party": p} for n, p in
-                conn.execute("SELECT name, party FROM uss_people WHERE state = ?", (cc.split("-")[1],))]
+        return [{"name": n, "party": p, "chamber": {"upper": "senate", "lower": "house"}.get(c, "")} for n, p, c in
+                conn.execute("SELECT name, party, chamber FROM uss_people WHERE state = ?", (cc.split("-")[1],))]
     except Exception:                                       # noqa: BLE001 - a store without the roster
         return []
+
+
+def sitting_members(roster, cc, where, name):
+    """The roster a committee's calls are read against: its own chamber's when the member asked for sits there
+    ("Senator Howard" in Georgia is one of three Howards, and one senator), else everyone's."""
+    if re.search(r"\bjoint\b|\binterim\b|\bconference\b", where, re.I):
+        return roster
+    house = "senate" if re.search(r"\bsenate\b", where, re.I) or cc.endswith("-sen") else "house"
+    own = [m for m in roster if m.get("chamber") == house]
+    from src import us_mt_turns as mt
+    return own if any(mt._letters(m["name"]) == mt._letters(name) for m in own) else roster

@@ -173,8 +173,8 @@ class MoreStates(unittest.TestCase):
                 return vtt
             return json.dumps([post("House Health Care &#038; Wellness", 1), post("House Floor Session", 2), post("Inside Olympia", 3)])
         conn = sqlite3.connect(":memory:")
-        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
-        conn.execute("INSERT INTO uss_people VALUES ('Matt Marshall', 'Republican', 'wa')")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT, chamber TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Matt Marshall', 'Republican', 'wa', 'lower')")
         req = fc.us_heard_floor({"text": "clip Matt Marshall in the Washington House Health Care & Wellness committee on 4 February 2026"},
                                 conn, today=datetime.date(2026, 12, 15), src={}, get=get)
         self.assertEqual((req["name"], req["member"]["party"], req["source"]["mp4"]), ("Matt Marshall", "Republican", "https://x.test/v.mp4"))
@@ -230,8 +230,8 @@ class Pennsylvania(unittest.TestCase):
                 return "WEBVTT\n\n00:00:01.000 --> 00:00:40.000\n%s\n\n" % said
             return '<iframe src="https://player.vimeo.com/video/1237692054?h=23f50eaed6&amp;badge=0">'
         conn = sqlite3.connect(":memory:")
-        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
-        conn.execute("INSERT INTO uss_people VALUES ('Dave Argall', 'Republican', 'pa')")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT, chamber TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Dave Argall', 'Republican', 'pa', 'lower')")
         req = fc.us_heard_floor({"text": "clip Dave Argall in the Pennsylvania Senate Education committee on 20 October 2026"},
                                 conn, today=datetime.date(2026, 12, 15), src={}, get=get)
         self.assertEqual((req["kind"], req["source"]), ("utleg", {"vimeo": "https://player.vimeo.com/video/1237692054?h=23f50eaed6"}))
@@ -264,8 +264,8 @@ class OtherLanesStates(unittest.TestCase):
             return "WEBVTT\n\n00:00:10.000 --> 00:00:50.000\nANY QUESTIONS? ASSEMBLY MEMBER DIXON. THANK YOU, MR. CHAIR. " + "I SUPPORT THIS BILL " * 9 + "\n\n"
         self.assertEqual([t for t, _f in uc.listing("us-ca-asm", self.DAY, get)], ["Assembly Judiciary Committee"])
         conn = sqlite3.connect(":memory:")
-        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
-        conn.execute("INSERT INTO uss_people VALUES ('Diane Dixon', 'Republican', 'ca')")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT, chamber TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Diane Dixon', 'Republican', 'ca', 'lower')")
         text = "clip Diane Dixon in the California Assembly Judiciary committee on 14 April 2026"
         self.assertIsNone(fc.us_ca_floor({"text": text}, conn))
         req = fc.us_heard_floor({"text": text}, conn, today=datetime.date(2026, 12, 15), src={}, get=get)
@@ -277,6 +277,9 @@ class OtherLanesStates(unittest.TestCase):
         own = [(1.0, "THANK"), (1.3, "YOU,"), (1.6, "COMMITTEE"), (2.0, "CHAIR")]
         spoken_to = [(1.0, "I"), (1.3, "JUST"), (1.6, "UNFORTUNATELY"), (2.0, "FEEL")]
         self.assertEqual((uc.opens(own, 1.0), uc.opens(spoken_to, 1.0)), (True, False))
+        for said, want in (("Uh, yes, um, thank you, Madam Chair.", True), ("Any with reservations? The recommendation is", False),
+                           ("All those in favor of the amendment", False)):
+            self.assertEqual(uc.opens([(1.0 + n * 0.3, w) for n, w in enumerate(said.split())], 1.0), want)
 
     def test_louisianas_rows_are_named_and_the_floor_left_out(self):
         row = ('<span id="r_dtlLabel1_0">%s</span><span id="r_dtlLabel_0">%s</span>'
@@ -321,8 +324,8 @@ class Florida(unittest.TestCase):
             return ("WEBVTT\n\n00:00:10.000 --> 00:00:50.000\n&gt;&gt; HERE. &gt;&gt; REPRESENTATIVE KENDALL&nbsp; IN DEBATE. "
                     "&gt;&gt; THANK YOU, CHAIR. " + "I SUPPORT THIS BILL " * 9 + "\n\n")
         conn = sqlite3.connect(":memory:")
-        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
-        conn.execute("INSERT INTO uss_people VALUES ('Kim Kendall', 'Republican', 'fl')")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT, chamber TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Kim Kendall', 'Republican', 'fl', 'lower')")
         text = "clip Kim Kendall in the Florida House Health and Human Services committee on 21 January 2026"
         self.assertIsNone(fc.fl_floor({"text": text}, conn))
         req = fc.us_heard_floor({"text": text}, conn, today=datetime.date(2026, 12, 15), src={}, get=get)
@@ -372,6 +375,82 @@ class TexasSenate(unittest.TestCase):
                 + "this bill is a good one " * 10).split()
         got, who, _o = mt.turns([(float(n), w) for n, w in enumerate(said)], "Tan Parker", ["Tan Parker", "Judith Zaffirini"])
         self.assertEqual((who, round(got[0][0])), ("Tan Parker", 14))
+
+
+class OnYouTube(unittest.TestCase):
+    DAY = datetime.date(2026, 3, 17)
+
+    def test_the_channels_titles_are_read_as_committees(self):
+        for cc, title, want in (
+                ("us-ks-house", "House Committee on K-12 Education Budget 03/17/2026", "House Committee on K-12 Education Budget"),
+                ("us-ky-house", "2026 RS House Impeachment Committee (2-26-26) - Part 2", "House Impeachment Committee"),
+                ("us-nv-sen", "5/22/2025 - Senate Committee on Commerce and Labor", "Senate Committee on Commerce and Labor"),
+                ("us-nv-asm", "5/23/2025 - Assembly Committee on Ways and Means, Pt. 2", "Assembly Committee on Ways and Means"),
+                ("us-hi-house", "JHA Public Hearing - Tue Mar 3, 2026 @ 2:00 PM HST", "Judiciary and Hawaiian Affairs"),
+                ("us-ms-house", "Judiciary, Division A - Room 409, 3 February, 2026; 2:00 P.M.", "Judiciary, Division A"),
+                ("us-ga-house", "Judiciary Non-Civil 3.5.26 (Part 2)", "Judiciary Non-Civil"),
+                ("us-sd-sen", "Senate Judiciary | 2026-03-03", "Senate Judiciary"),
+                ("us-va-sen", "Senate of Virginia: Health Professions Subcommittee on 2026-01-30 [Finished]", "Health Professions Subcommittee"),
+                ("us-wy-house", "Joint Minerals Committee, April 27, 2026 - AM", "Joint Minerals Committee")):
+            self.assertEqual(uc.tube_title(cc, title), want)
+
+    def test_a_committee_is_found_by_its_day_and_the_floor_left_alone(self):
+        from unittest import mock
+        from src import es_youtube as yt
+        shown = [("a" * 11, "House Chamber Proceedings 03/17/2026"), ("b" * 11, "House Committee on Judiciary 03/17/2026"),
+                 ("c" * 11, "Senate Committee on Judiciary 03/17/2026"),
+                 ("h" * 11, "House Chamber - Tue Mar 17, 2026 - Day 14"), ("d" * 11, "House Committee on Judiciary 03/16/2026")]
+        with mock.patch.object(yt, "listing", lambda *_a: shown), \
+                mock.patch.object(yt, "captions", lambda *_a: [(1.0, "Representative"), (2.0, "Osman.")]):
+            where, _k, parts = uc.sitting("us-ks-house", self.DAY, "in the Kansas House Judiciary committee")
+            url = "https://www.youtube.com/watch?v=" + "b" * 11
+            self.assertEqual((where, [p[0] for p in parts]), ("Kansas House Committee on Judiciary", [url]))
+            self.assertEqual(uc.CAPTIONED.pop(url)[0][1], "Representative")
+            self.assertEqual(len(uc.listing("us-ks-house", self.DAY, None)), 2)
+        with mock.patch.object(yt, "listing", lambda *_a: shown), mock.patch.object(yt, "captions", mock.Mock(side_effect=OSError)):
+            uc.sitting("us-ks-house", self.DAY, "in the Kansas House Judiciary committee")
+            self.assertNotIn(url, uc.CAPTIONED)                 # refused: the Mini hears it
+            self.assertEqual(uc.HEAR[url], {"youtube": "b" * 11})
+
+    def test_a_shared_channel_gives_its_committees_too(self):
+        from unittest import mock
+        from src import es_youtube as yt
+        shown = [("e" * 11, "SD House of Representatives | 2026-03-03"), ("f" * 11, "Senate Judiciary | 2026-03-03"),
+                 ("g" * 11, "Judiciary, Division A - Room 409, 3 March, 2026; 2:00 P.M.")]
+        with mock.patch.object(yt, "listing", lambda *_a: shown):
+            self.assertEqual([t for t, _f in uc.listing("us-sd-sen", datetime.date(2026, 3, 3), None)],
+                             ["Senate Judiciary", "Judiciary, Division A"])
+
+    def test_a_surname_in_both_chambers_is_read_in_the_committees_own(self):
+        all_ = [{"name": "Jaha Howard", "chamber": "senate"}, {"name": "Karlton Howard", "chamber": "house"}]
+        read = lambda cc, where, name: [m["name"] for m in uc.sitting_members(all_, cc, where, name)]
+        self.assertEqual(read("us-ga-sen", "Georgia Senate Committee on Rules", "Jaha Howard"), ["Jaha Howard"])
+        self.assertEqual(len(read("us-ga-sen", "Georgia Senate Committee on Rules", "Karlton Howard")), 2)
+        self.assertEqual(len(read("us-ky-sen", "Kentucky Interim Joint Committee on Education", "Jaha Howard")), 2)
+
+    def test_the_end_of_a_roll_is_not_a_turn(self):
+        roll = words("Representative Garrett. Aye. Representative Kila. Aye. Representative Olds. Aye. Representative Souza. Aye. "
+                     "Thank you, chair. Recommendation's adopted. " + "Next bill is House Bill 1778 today " * 8)
+        at = next(t for t, w in roll if w == "Thank")
+        self.assertTrue(uc.in_roll(roll, at))
+        slow = [(t * 5, w) for t, w in roll]
+        self.assertTrue(uc.in_roll(slow, at * 5))
+        explained = words("Senator Gallin? Aye. Senator Hathaway? Aye. Senator Schiff? Aye. Senator Sundareshan? Mr. Chair, explain.")
+        self.assertFalse(uc.in_roll(explained, next(t for t, w in explained if w == "Mr.")))
+        asked = words("That is how it works. Representative Souza. Thank you, chair. My question is about the fiscal note. " * 2)
+        self.assertFalse(uc.in_roll(asked, next(t for t, w in asked if w == "Thank")))
+
+    def test_mississippis_chamber_is_told_by_its_titles(self):
+        self.assertEqual(uc.sat_as(words("Senator Barrett. Senator Hopson. Thank you, Senator. The Representative is here.")), "senate")
+        self.assertEqual(uc.sat_as(words("Thank you. Any questions?")), "")
+
+    def test_a_name_with_initials_is_read_whole(self):
+        for name in ("D.J. Johnson", "D. J. Johnson", "John Q. Smith", "C. Ed Massey", "Dan Osman", "Ria Oomen-Ruijten", "Jan van der Berg"):
+            self.assertEqual(fc._asked_name("clip %s in the Kentucky House on 26 February 2026" % name), name)
+        self.assertEqual(fc._asked_name("clip Rep. Jane Doe, then post it"), "Jane Doe")
+
+    def test_the_floor_lane_leaves_committees_alone(self):
+        self.assertIsNone(fc.es_yt_floor({"text": "clip Dan Osman in the Kansas House Judiciary committee on 17 March 2026"}, None))
 
 
 class NotAName(unittest.TestCase):

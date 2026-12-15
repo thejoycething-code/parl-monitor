@@ -831,8 +831,9 @@ def _asked_name(text):
     t = re.sub(r"<@[^>]+>", " ", text or "")
     t = re.sub(r"\b(clip\s+(?:of\s+)?)(?:senator|sen\.|representative|rep\.|delegate|del\.|assemblymember|"
                r"assembly(?:wo)?man|councilmember|senadora?|representante)\s+", r"\1", t, flags=re.I)
-    m = re.search(r"\bclip\s+(?:of\s+)?((?:[A-ZÀ-Þ][\w'’\-]+|van|de|der|den|ten|ter|het)"
-                  r"(?:\s+(?:[A-ZÀ-Þ][\w'’\-]+|van|de|der|den|ten|ter|het))*)", t)
+    # initials too: "D.J. Johnson", "John Q. Smith"
+    m = re.search(r"\bclip\s+(?:of\s+)?((?:[A-ZÀ-Þ][\w'’\-]+|(?:[A-Z]\.\s?)+(?=\s?[A-ZÀ-Þ])|(?:van|der|den|de|ten|ter|het)\b)"
+                  r"(?:\s*(?<=[\s.])(?:[A-ZÀ-Þ][\w'’\-]+|(?:[A-Z]\.\s?)+(?=\s?[A-ZÀ-Þ])|(?:van|der|den|de|ten|ter|het)\b))*)", t)
     if not m:
         return ""
     words = m.group(1).split()
@@ -1256,6 +1257,9 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
     if cc == "au" and link is None:     # the federal Parliament: the member's own chamber, by the roster
         cc = _au_chamber(conn, name, text)
     if link is None and cc not in yt.CHANNELS:
+        return None
+    from src import us_committees as uc
+    if link is None and cc in uc.TUBE and uc.asked(text):       # us_heard_floor's
         return None
     today = today or datetime.date.today()
     au_party = None
@@ -2279,12 +2283,19 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         heard_all.append((n, url, [(t + (hour - 1) * 3600, w) for t, w in words] if hour else words))
     if queued:
         raise queued
+    if room and cc.startswith("us-ms-") and not given:
+        mine = "senate" if cc.endswith("-sen") else "house"
+        own = [h for h in heard_all if uc.sat_as(h[2]) in (mine, "")]
+        if heard_all and not own:
+            raise ValueError("That was the other chamber's: in %s the members are addressed as %s. Name the %s instead." % (
+                label, "senators" if mine == "house" else "representatives", "Mississippi Senate" if mine == "house" else "Mississippi House"))
+        heard_all = own
     montana = mod is uv and (cc in uv.MT_FLOOR or room)      # read against a roster, as Montana's are
     party, note = "", ""
     if montana:                             # called by name; a sponsor's answer is called by nobody
         from src import us_mt_turns as mt
         call = get or uv._mt_call
-        roster = uc.members(conn, cc) if room else uv.mt_members(last, call)
+        roster = uc.sitting_members(uc.members(conn, cc), cc, committee, name) if room else uv.mt_members(last, call)
         turns, others, heard_as = [], [], {}
         for n, url, words in heard_all:
             mine, who, others = mt.turns(words, name, [m["name"] for m in roster])
@@ -2292,10 +2303,11 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
             heard_as.update({(n,) + t[:2]: t[2] for t in mine})
             name = who
         party = next((PARTY_US.get(m["party"], m["party"]) for m in roster if m["name"] == name), "")
-    if room and cc in uc.CA and turns and not given:
-        sure = [t for t in turns if uc.opens(t[2], t[3][0])]
+    if room and turns and not given:
+        strict = cc in uc.CA or cc in uc.TUBE
+        sure = [t for t in turns if not uc.in_roll(t[2], t[3][0]) and (not strict or uc.opens(t[2], t[3][0]))]
         if not sure:
-            raise ValueError("%s is named in %s at %s, but I can't tell from its captions that they were given the floor. "
+            raise ValueError("%s is named in %s at %s, but I can't tell from the words that they were given the floor. "
                              "Send the times of the one you want (\"from 1:02:10 to 1:05:00\")." % (name, label, ", ".join(
                                  "%d:%02d:%02d" % (int(t[3][0]) // 3600, int(t[3][0]) % 3600 // 60, int(t[3][0]) % 60) for t in turns[:12])))
         turns = sure

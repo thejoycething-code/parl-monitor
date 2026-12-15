@@ -1254,6 +1254,17 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
 - **The Texas House**: its site's list has a "committee" type beside "floor", read through the US relay; heard on the Mini.
 - **Utah** (both houses, interim and appropriations committees too): le.utah.gov lists each committee's meetings, whose
   streaming page names the recording on Vimeo, with captions, as the floor's does.
+- **On the legislature's YouTube channel** (`TUBE`, 15 December 2026): Michigan's House, Kansas, Kentucky, Nevada, New
+  Hampshire, South Dakota, Mississippi, Georgia, Hawaii's House, Minnesota's Senate, Virginia's Senate and Wyoming title each
+  committee's video with its name and day. YouTube's captions are read first; where it refuses them the Mini hears it.
+  Hawaii's titles are codes ("JHA"), read by `HI_CODES`. A call counts only when what follows opens as the member's
+  own turn ("Thank you, Mr. Chair"): the first tries took a vote being called (Hawaii) and a joke about waking a senator
+  (Georgia) for speeches. A surname is read in the committee's own chamber first, and Mississippi's chamber from how the
+  members are addressed, as its titles don't say. Clips cut: Kansas, Kentucky, Michigan, New Hampshire (both houses), Minnesota,
+  Wyoming, Georgia's House, Virginia, Nevada and Mississippi's Senate. Not yet: Georgia's Senate, Hawaii and South Dakota
+  (no captions, so heard on the Mini). The last line of a roll call is not a turn either (`in_roll`), in any state. YouTube
+  asked the Mini to prove it isn't a bot after that evening's tests: that isn't worked around, so space requests out. Not there: Alabama (its titles carry no day), Maryland and
+  Vermont (floors only on these channels), Oklahoma, Virginia's House, Minnesota's House, New York's Senate.
 - Floors of these five stay in their own lanes; those answer nothing when a committee is named, and this one does.
 - South Carolina's committees are in the Legislature's own feeds, but the files sit behind the same Cloudflare check.
 - A clip whose opening couldn't be matched to the official record (a French speech against Canada's English evidence) now
