@@ -162,3 +162,76 @@ def relink(conn, prov, log=print, dry_run=False):
     log("  {0}: {1} vote(s) given the bill they name, {2} moved from another bill; {3} of them on our ground; "
         "{4} name a bill we do not hold".format(prov, linked, moved, ours, unheld))
     return linked + moved
+
+
+# -- bills held only by the votes on them -------------------------------------
+
+# "BILL 16: AN ACT TO AMEND THE EDUCATION ACT – AMENDMENT TO CLAUSE 4 (RE: ...)"
+# (Northwest Territories), "BILL 3 — ELECTION AMENDMENT ACT, 2017 | Hon. A.
+# Wilkinson: I move ..." (British Columbia).
+_HEADED = re.compile(r"^BILL\s+(\d+)\s*[:\u2014]\s*(\S.*)$", re.S)
+_HEADED_END = re.compile(r"\s+[\u2013\u2014-]\s+|\s*\|", re.S)
+_ON_TITLE_END = r"(?=,?\s+(?:it\s+)?(?:was|which|having)\b|,?\s*\.\s+(?:The|After)\b)"
+_SMALL = {"a", "an", "and", "as", "by", "for", "in", "of", "on", "or", "the", "to", "with", "without"}
+
+
+def _cased(title):
+    """A heading printed in capitals, as the Assembly's own list casts it."""
+    words = title.lower().split(" ")
+    return " ".join(w if i and w in _SMALL else re.sub(r"(^|[-(/])([a-z])", lambda m: m.group(1) + m.group(2).upper(), w)
+                    for i, w in enumerate(words))
+
+
+def printed_title(prov, number, question):
+    """The title the vote's own question prints for bill `number`, or None."""
+    q = " ".join((question or "").split())
+    if prov in ("nt", "bc"):
+        m = _HEADED.match(q)
+        if not m or m.group(1) != str(number):
+            return None
+        title = re.sub(r",? as amended$", "", _HEADED_END.split(m.group(2))[0], flags=re.I)
+        title = re.sub(r"(\d{4})- (\d{4})", r"\1-\2", title).strip(" ,.")
+        return (_cased(title) if title == title.upper() else title) or None
+    if prov == "on":
+        found = re.findall(r"\bBill " + re.escape(str(number)) + r", (An Act\b(?:(?!\bBill \d).)+?)" + _ON_TITLE_END, q)
+        return found[-1].strip(" ,.") if found else None
+    return None
+
+
+def add_named(conn, prov, log=print, dry_run=False):
+    """Give each bill that recorded votes name and the store does not hold a
+    record of its own: its number and the title those votes print, nothing
+    else. Votes that print different titles for one number add nothing. A bill
+    already held is never touched, and the Assembly's own list, if it is ever
+    read, replaces the title. Returns the bills added."""
+    if prov not in ("nt", "bc", "on"):
+        return 0
+    titles = {}
+    for bkey, leg, sess, question in conn.execute(
+            "SELECT d.bill_key, d.legislature, d.session, d.question FROM prov_divisions d WHERE d.prov=? "
+            "AND d.bill_key IS NOT NULL AND NOT EXISTS (SELECT 1 FROM prov_bills b WHERE b.bill_key=d.bill_key) "
+            "ORDER BY d.date, d.division_key", (prov,)).fetchall():
+        number = bkey.rsplit("/", 1)[1]
+        title = printed_title(prov, number, question)
+        entry = titles.setdefault(bkey, (leg, sess, number, {}))
+        if title:
+            entry[3].setdefault(re.sub(r"\W+", " ", title).lower().strip(), title)
+    tax = wl = None
+    added = 0
+    for bkey, (leg, sess, number, found) in sorted(titles.items()):
+        if len(found) != 1:
+            log("  {0}: not added, its votes print {1}".format(bkey, "no title" if not found else sorted(found.values())))
+            continue
+        title = next(iter(found.values()))
+        added += 1
+        if dry_run:
+            log("  {0}: {1}".format(bkey, title))
+            continue
+        if tax is None:
+            tax, wl = pc.load_taxonomy(), pc.load_watchlist(prov)
+        res = pc.classify(tax, wl, prov, title=title, bill_key=bkey)
+        ps.store_bill(conn, {"bill_key": bkey, "prov": prov, "legislature": leg, "session": sess, "number": number,
+                             "title_en": title, "text_read": 0, "areas": res.areas, "matched_terms": res.terms,
+                             "tier": res.tier, "excerpt": res.excerpt})
+    log("  {0}: {1} bill(s) added from the votes that name them".format(prov, added))
+    return added
