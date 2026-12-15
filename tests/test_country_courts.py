@@ -301,6 +301,34 @@ class ReaderTests(unittest.TestCase):
         self.assertTrue(rows[0]["url"].startswith("https://alkotmanybirosag.hu/a-legfrissebb-dontesek/"))
         self.assertIsNone(hu.parse("<html>no data</html>"))
 
+    def test_hu_case_database_for_earlier_years(self):
+        from src.court_sources import hu
+        xml = text("hu_casedb_2012.xml")
+        rows = hu.parse_case_db(xml)
+        self.assertEqual(len(rows), 4)
+        r = rows[0]
+        self.assertEqual(r["ruling_key"], "hu:II/2559/2012")      # zero padding dropped, as the posts key
+        self.assertEqual(r["date"], "2012-12-28")                 # the decision date, sor5
+        self.assertEqual(r["formation"], "határozat")
+        self.assertTrue(r["title"].startswith("45/2012. (XII. 29.) AB határozat: "))
+        self.assertEqual(r["url"], "https://alkotmanybirosag.hu/ugyadatlap/?id=B139EF59DD213D0BC1257ADA00524EC0")
+        self.assertEqual(rows[2]["formation"], "végzés")
+        self.assertIsNone(hu.parse_case_db("<html>no list</html>"))
+        # A deep --since reads the database a year at a time, skips cases already held,
+        # and still reads the posts; an unreadable year is a gap, not a stop.
+        client = FakeClient([("hatarozat_evszam=2012", xml), ("legfrissebb", text("hu_latest.html"))])
+        rows, gaps = hu.read(client, "2011-01-01", TODAY, log=lambda *a: None,
+                             known={"hu:II/2602/2012": "2012-12-18"})
+        keys = [x["ruling_key"] for x in rows]
+        self.assertIn("hu:II/2559/2012", keys)
+        self.assertNotIn("hu:II/2602/2012", keys)
+        self.assertTrue(any("2011" in g for g in gaps))
+        self.assertTrue(any("evszam=2026" in u for u in client.asked))
+        # The weekly window never touches the database.
+        client = FakeClient([("legfrissebb", text("hu_latest.html"))])
+        hu.read(client, "2026-11-20", TODAY, log=lambda *a: None)
+        self.assertFalse(any("mkab" in u for u in client.asked))
+
     def test_sk_register_and_text(self):
         from src.court_sources import sk
         rows = sk.parse_register(text("sk_register.html"))
