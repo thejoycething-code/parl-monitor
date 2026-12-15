@@ -578,11 +578,22 @@ def sitting(cc, day, text, get=uv._get):
 
 
 def members(conn, cc):
-    """[{name, party}] of the state's legislators, both chambers: a joint committee has both."""
+    """[{name, party, chamber}] of the state's legislators, both chambers: a joint committee has both."""
     if conn is None:
         return []
     try:
-        return [{"name": n, "party": p} for n, p in
-                conn.execute("SELECT name, party FROM uss_people WHERE state = ?", (cc.split("-")[1],))]
+        return [{"name": n, "party": p, "chamber": {"upper": "senate", "lower": "house"}.get(c, "")} for n, p, c in
+                conn.execute("SELECT name, party, chamber FROM uss_people WHERE state = ?", (cc.split("-")[1],))]
     except Exception:                                       # noqa: BLE001 - a store without the roster
         return []
+
+
+def sitting_members(roster, cc, where, name):
+    """The roster a committee's calls are read against: its own chamber's when the member asked for sits there
+    ("Senator Howard" in Georgia is one of three Howards, and one senator), else everyone's."""
+    if re.search(r"\bjoint\b|\binterim\b|\bconference\b", where, re.I):
+        return roster
+    house = "senate" if re.search(r"\bsenate\b", where, re.I) or cc.endswith("-sen") else "house"
+    own = [m for m in roster if m.get("chamber") == house]
+    from src import us_mt_turns as mt
+    return own if any(mt._letters(m["name"]) == mt._letters(name) for m in own) else roster

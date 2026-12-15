@@ -173,8 +173,8 @@ class MoreStates(unittest.TestCase):
                 return vtt
             return json.dumps([post("House Health Care &#038; Wellness", 1), post("House Floor Session", 2), post("Inside Olympia", 3)])
         conn = sqlite3.connect(":memory:")
-        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
-        conn.execute("INSERT INTO uss_people VALUES ('Matt Marshall', 'Republican', 'wa')")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT, chamber TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Matt Marshall', 'Republican', 'wa', 'lower')")
         req = fc.us_heard_floor({"text": "clip Matt Marshall in the Washington House Health Care & Wellness committee on 4 February 2026"},
                                 conn, today=datetime.date(2026, 12, 15), src={}, get=get)
         self.assertEqual((req["name"], req["member"]["party"], req["source"]["mp4"]), ("Matt Marshall", "Republican", "https://x.test/v.mp4"))
@@ -230,8 +230,8 @@ class Pennsylvania(unittest.TestCase):
                 return "WEBVTT\n\n00:00:01.000 --> 00:00:40.000\n%s\n\n" % said
             return '<iframe src="https://player.vimeo.com/video/1237692054?h=23f50eaed6&amp;badge=0">'
         conn = sqlite3.connect(":memory:")
-        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
-        conn.execute("INSERT INTO uss_people VALUES ('Dave Argall', 'Republican', 'pa')")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT, chamber TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Dave Argall', 'Republican', 'pa', 'lower')")
         req = fc.us_heard_floor({"text": "clip Dave Argall in the Pennsylvania Senate Education committee on 20 October 2026"},
                                 conn, today=datetime.date(2026, 12, 15), src={}, get=get)
         self.assertEqual((req["kind"], req["source"]), ("utleg", {"vimeo": "https://player.vimeo.com/video/1237692054?h=23f50eaed6"}))
@@ -264,8 +264,8 @@ class OtherLanesStates(unittest.TestCase):
             return "WEBVTT\n\n00:00:10.000 --> 00:00:50.000\nANY QUESTIONS? ASSEMBLY MEMBER DIXON. THANK YOU, MR. CHAIR. " + "I SUPPORT THIS BILL " * 9 + "\n\n"
         self.assertEqual([t for t, _f in uc.listing("us-ca-asm", self.DAY, get)], ["Assembly Judiciary Committee"])
         conn = sqlite3.connect(":memory:")
-        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
-        conn.execute("INSERT INTO uss_people VALUES ('Diane Dixon', 'Republican', 'ca')")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT, chamber TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Diane Dixon', 'Republican', 'ca', 'lower')")
         text = "clip Diane Dixon in the California Assembly Judiciary committee on 14 April 2026"
         self.assertIsNone(fc.us_ca_floor({"text": text}, conn))
         req = fc.us_heard_floor({"text": text}, conn, today=datetime.date(2026, 12, 15), src={}, get=get)
@@ -324,8 +324,8 @@ class Florida(unittest.TestCase):
             return ("WEBVTT\n\n00:00:10.000 --> 00:00:50.000\n&gt;&gt; HERE. &gt;&gt; REPRESENTATIVE KENDALL&nbsp; IN DEBATE. "
                     "&gt;&gt; THANK YOU, CHAIR. " + "I SUPPORT THIS BILL " * 9 + "\n\n")
         conn = sqlite3.connect(":memory:")
-        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT)")
-        conn.execute("INSERT INTO uss_people VALUES ('Kim Kendall', 'Republican', 'fl')")
+        conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT, chamber TEXT)")
+        conn.execute("INSERT INTO uss_people VALUES ('Kim Kendall', 'Republican', 'fl', 'lower')")
         text = "clip Kim Kendall in the Florida House Health and Human Services committee on 21 January 2026"
         self.assertIsNone(fc.fl_floor({"text": text}, conn))
         req = fc.us_heard_floor({"text": text}, conn, today=datetime.date(2026, 12, 15), src={}, get=get)
@@ -417,6 +417,13 @@ class OnYouTube(unittest.TestCase):
         with mock.patch.object(yt, "listing", lambda *_a: shown):
             self.assertEqual([t for t, _f in uc.listing("us-sd-sen", datetime.date(2026, 3, 3), None)][1:],
                              ["Senate Judiciary", "Judiciary, Division A"])
+
+    def test_a_surname_in_both_chambers_is_read_in_the_committees_own(self):
+        all_ = [{"name": "Jaha Howard", "chamber": "senate"}, {"name": "Karlton Howard", "chamber": "house"}]
+        read = lambda cc, where, name: [m["name"] for m in uc.sitting_members(all_, cc, where, name)]
+        self.assertEqual(read("us-ga-sen", "Georgia Senate Committee on Rules", "Jaha Howard"), ["Jaha Howard"])
+        self.assertEqual(len(read("us-ga-sen", "Georgia Senate Committee on Rules", "Karlton Howard")), 2)
+        self.assertEqual(len(read("us-ky-sen", "Kentucky Interim Joint Committee on Education", "Jaha Howard")), 2)
 
     def test_mississippis_chamber_is_told_by_its_titles(self):
         self.assertEqual(uc.sat_as(words("Senator Barrett. Senator Hopson. Thank you, Senator. The Representative is here.")), "senate")

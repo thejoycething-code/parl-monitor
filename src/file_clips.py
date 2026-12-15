@@ -2295,7 +2295,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     if montana:                             # called by name; a sponsor's answer is called by nobody
         from src import us_mt_turns as mt
         call = get or uv._mt_call
-        roster = uc.members(conn, cc) if room else uv.mt_members(last, call)
+        roster = uc.sitting_members(uc.members(conn, cc), cc, committee, name) if room else uv.mt_members(last, call)
         turns, others, heard_as = [], [], {}
         for n, url, words in heard_all:
             mine, who, others = mt.turns(words, name, [m["name"] for m in roster])
