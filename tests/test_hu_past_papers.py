@@ -72,5 +72,22 @@ class PastPapers(unittest.TestCase):
         self.assertEqual(months, {"2012-02"})
 
 
+    def test_member_profiles_take_past_and_current_questions(self):
+        from src import member_profiles as mp
+        site = FakeSite({"2012-01": [row(1, "K/5737", "Az abortusz szabályozásáról", "2012-01-30"),
+                                     dict(row(2, "T/10", "A magzati élet védelméről", "2012-01-29"),
+                                          iromanyFotipus="törvényjavaslat")]})
+        self.run_(site)
+        self.conn.execute("INSERT INTO hu_papers (paper_key, izon, kind, title, submitted_on, submitters, "
+                          "areas, source) VALUES ('K/12', '12', 'K', 'Az abortuszról', '2026-06-01', "
+                          "'[\"Dr. Kiss Anna (Fidesz)\"]', '[1]', 'wapi')")
+        qs = mp.SPECS["hu"].questions(self.conn, {})
+        got = sorted((q["key"], q["member_id"], q["name"], q["role"]) for q in qs)
+        self.assertEqual(got, [("39:K/5737", "b055", None, "written question"),
+                               ("K/12", None, "Dr. Kiss Anna", "written question")])
+        bills = mp.SPECS["hu"].authored(self.conn, {})
+        self.assertEqual([(b["key"], b["member_id"]) for b in bills], [("39:T/10", "b055")])
+
+
 if __name__ == "__main__":
     unittest.main()
