@@ -50,8 +50,9 @@ roll-call vote copied as one row each costs 50 to 100 bytes however its
 columns are typed: the vote tables were 7.1 GB of the 12 GB copy. A big table
 whose key has two or more columns (the vote tables, us_cosponsors) is now
 copied as ONE row per value of the key's first column (a division), every
-other column an integer array pointing into a small dictionary
-(pm.<table>__keys), in pm.<table>__arr. pm.<table> is a VIEW that unnests
+other text column an integer array pointing into a small dictionary
+(pm.<table>__keys) and every number column an array of its own type, in
+pm.<table>__arr. pm.<table> is a VIEW that unnests
 it back into the old columns, in the old order and types, so every query
 reads what it read before (Chile on 15 December: 191 MB to 37 MB; one
 division's votes 4 ms; one member's every vote 1.0 s against 1.5 s). A
@@ -472,9 +473,14 @@ def array_view_sql(dest, cols):
         if c == g:
             sel.append("d.{0} AS {0}".format(q(c)))
             continue
+        if t != "text":
+            # Numbers are stored as themselves, never through the dictionary:
+            # a cast over the shared dictionary would be tried on every
+            # string in it once a filter is pushed into the join.
+            sel.append("u.{0} AS {0}".format(q(c)))
+            continue
         alias = "k{0}".format(i)
-        cast = "" if t == "text" else "::" + t
-        sel.append("{0}.k{1} AS {2}".format(alias, cast, q(c)))
+        sel.append("{0}.k AS {1}".format(alias, q(c)))
         joins.append("{0} {1}.{2} {3} ON {3}.id = u.{4}".format(
             "JOIN" if c in pk else "LEFT JOIN", SCHEMA, q(dest + KEYS_SUFFIX), alias, q(c)))
     return ("CREATE VIEW {0}.{1} AS SELECT {2} FROM {0}.{3} d CROSS JOIN LATERAL unnest({4}) "
@@ -502,7 +508,8 @@ def copy_array_table(pg, store, table, cols, dest=None, run_tag=None):
         for t in (arr, keys):
             cur.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(t)))
         cur.execute("CREATE TABLE {0}.{1} ({2} {3}, {4})".format(
-            SCHEMA, q(arr), q(g), gtype, ", ".join("{0} integer[]".format(q(cols[i][0])) for i in rest)))
+            SCHEMA, q(arr), q(g), gtype, ", ".join("{0} {1}[]".format(q(cols[i][0]), "integer" if cols[i][1] == "text" else cols[i][1])
+                      for i in rest)))
         with cur.copy("COPY {0}.{1} ({2}) FROM STDIN".format(
                 SCHEMA, q(arr), ", ".join(q(c) for c in [g] + [cols[i][0] for i in rest]))) as cp:
             group, arrays = object(), None
@@ -513,10 +520,10 @@ def copy_array_table(pg, store, table, cols, dest=None, run_tag=None):
                     group, arrays = row[gi], [[] for _ in rest]
                 for a, i in zip(arrays, rest):
                     v = row[i]
-                    if v is None:
-                        a.append(None)
+                    if v is None or cols[i][1] != "text":
+                        a.append(v)
                         continue
-                    v = text_value(v) if not isinstance(v, float) else repr(v)
+                    v = text_value(v)
                     k = ids.get(v)
                     if k is None:
                         k = ids[v] = len(ids) + 1
