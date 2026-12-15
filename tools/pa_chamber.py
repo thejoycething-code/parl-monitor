@@ -192,8 +192,9 @@ def contributions(content):
 # --- who spoke ---------------------------------------------------------------------------
 
 def words(name):
-    """A double letter is one: the roster's 'ISSAC' is the acta's 'Isaac'."""
-    return frozenset(re.sub(r"(.)\1", r"\1", w) for w in re.findall(r"[a-z]+", fold(name)) if w not in _PARTICLES)
+    """A double letter is one: the roster's 'ISSAC' is the acta's 'Isaac'.
+    An initial says nothing ('LENIN A ULATE')."""
+    return frozenset(re.sub(r"(.)\1", r"\1", w) for w in re.findall(r"[a-z]+", fold(name)) if w not in _PARTICLES and len(w) > 1)
 
 
 def roll(conn):

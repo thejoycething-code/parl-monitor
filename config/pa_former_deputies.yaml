@@ -5,7 +5,9 @@
 # From the Tribunal Electoral's tables of deputies proclaimed after the general
 # elections of 2009 (with their substitutes), 2014 and 2019, as the Wayback
 # Machine keeps them, read 15 December 2026. Two parties: a joint ticket, as printed.
-# Not here: the substitutes of 2014 and 2019 and who won a repeated election.
+# The substitutes of 2019 and those who won a repeated election then ("Surname, Given"), with the
+# bench they sat on: the Asamblea's own attendance report of January 2024 (asamblea.gob.pa,
+# Transparencia, articulo_228_0.pdf), read 15 December 2026. Not here: the substitutes of 2014.
 # first year of the term (from 1 July) -> party -> names
 "2009":
   "Partido Revolucionario Democrático":
@@ -238,6 +240,40 @@
     - "ANA MATILDE GÓMEZ"
 "2019":
   "Partido Revolucionario Democrático":
+    - "Montenegro Pérez, Sara M."
+    - "Camarena Montenegro, Albis A."
+    - "Torres Vargas, Elba Esther"
+    - "Martelo Robinson, Renilio"
+    - "Montenegro Cedeño, Norma O."
+    - "Alvarado Ávila, Alexis Oriel"
+    - "Chávez Moreno, Rosa A."
+    - "González, Irvin G."
+    - "García Miró, Emelie I."
+    - "Amaya Montenegro, Rigoberto"
+    - "Arenas Peña, Marcelino"
+    - "García Cedeño, Robin E."
+    - "Lau Cruz, Federico"
+    - "Athanasiadis Atencio, Raquel"
+    - "Domínguez Correa, Rosa Y."
+    - "Berard Miranda, Ranth K."
+    - "Watson Tiela, Aydee Edith"
+    - "Moreno Flores, Berta N."
+    - "Hendricks Martínez, Jaime D."
+    - "Santamaría, Carlos E."
+    - "Senclier Trail, Marcela"
+    - "López Vargas, Francisco A."
+    - "Ayala Bazán, Alexis A."
+    - "Lombardo, Anabela M."
+    - "Ábrego Santos, Rupilio"
+    - "Cook, Félix C."
+    - "Santo Montezuma, Ricardo"
+    - "Jiménez Acosta, Clementina"
+    - "Castillo López, Omar E."
+    - "García Martínez, Dayra N."
+    - "Chocho Chiripua, Arquimirio"
+    - "Vargas Grajales, Cenobia Haydee"
+    - "Vergara Beitía, Cecilio E."
+    - "Ábrego Carreño, Alejandra A."
     - "Benicio Robinson"
     - "Abel Beker"
     - "Daniel Ramos"
@@ -265,6 +301,7 @@
     - "Petita Ayarza"
     - "Ricardo Santos"
   "Partido Revolucionario Democrático/Molirena":
+    - "Herrera Espinosa, Melchor"
     - "Melchor Herrera Espinosa"
     - "Manolo Ruíz"
     - "Alejandro Magno Castillero"
@@ -281,6 +318,20 @@
   "Partido Popular/Panameñista":
     - "Jorge Luis Herrera"
   "Partido Cambio Democrático":
+    - "Agrazal, Fátima"
+    - "Vallarino Bartuano, Marylín E."
+    - "Sellhorn Carrillo, Agustín R."
+    - "Delgado Guerra, Ana I."
+    - "Duffy Velásquez, Harding G."
+    - "Araúz, Eric Nelson"
+    - "Rodríguez Virzi, Raúl A."
+    - "Caraquito Perea, Antonio"
+    - "De Gracia Delgado, Moisés A."
+    - "Gálvez Useda, Mercedes A."
+    - "Vargas Oporta, Adolfo O."
+    - "Ríos, Milagros Yisel"
+    - "Cortés Ovalle, Vielka"
+    - "Quijano, Abelardo E."
     - "Leopoldo Benedetti"
     - "Nelson Jackson"
     - "Rony Araúz"
@@ -296,6 +347,14 @@
     - "Alain Cedeño"
     - "Samid Sandoval"
   "Partido Panameñista":
+    - "González González, Bernardino"
+    - "Atencio González, Itzi Nailyn"
+    - "Camargo Vergara, Andrés E."
+    - "Oses Vargas, Vielka Del C."
+    - "Coba Martínez, Ariana M."
+    - "Nieto Sánchez, Francisco M."
+    - "Meneses Arrasti, Tilio V."
+    - "Gútierrez Medina, Karen L."
     - "Pedro Torres"
     - "Hugo Méndez"
     - "Everardo Concepción"
@@ -303,6 +362,11 @@
     - "Itzy Atencio"
     - "Elías Vigil"
   "Partido Molirena":
+    - "González, Maira Esther"
+    - "De León Yanis, Manuel H."
+    - "Saldaña Carrasco, Lourdes M."
+    - "Rodríguez Espinosa, Rolando"
+    - "Moreno, Samuel A."
     - "Miguel Fanovich"
     - "Francisco Pancho Alemán"
     - "Tito Rodríguez Mena"
@@ -312,6 +376,10 @@
     - "Junier Herrera"
     - "Leopoldo Archibold Hooke"
   "Libre Postulación":
+    - "Carpintero De Gracia, Edilma"
+    - "González Fuentes, Yaidelis M."
+    - "Chandler D´orcy, Walkiria A."
+    - "Peren González, Yahaira L."
     - "Juan Diego Vásquez"
     - "Gabriel Silva"
     - "Edison Broce"
