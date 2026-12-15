@@ -94,6 +94,7 @@ class RunTests(unittest.TestCase):
         self.assertEqual(cc.resolve("García", "", senate)[0], "S-2")
         self.assertEqual(cc.resolve("García-Huidobro", "", senate)[0], "S-6")
         self.assertEqual(cc.resolve("Pérez Varela", "", senate)[0], "S-7")
+        self.assertEqual(cc.resolve("Prokurica", "", senate + [("S-8", "Baldo Prokurica", None, None)])[0], "S-8")
         self.assertIsNone(cc.resolve("García", "", senate + [("S-5", "Pedro García Rojas", None, None)]))
         self.assertEqual(roll.near("camara", "2015-06-24"), [])
         self.assertEqual(roll.near("senado", "2021-06-24"), [])
