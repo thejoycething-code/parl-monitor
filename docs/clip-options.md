@@ -1224,6 +1224,8 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
 - Nobody calls a witness who answers, so a senator's turn may take in some of the answer: the reply says to check the end.
 - Read on real hearings: Colorado Senate Education (4 March 2026), Missouri House Agriculture (3 March 2026), New Mexico
   House Judiciary (4 February 2026), West Virginia Senate Judiciary (4 March 2026).
+- Nebraska's hearings and Massachusetts's joint and other committees too, their lists read through the US relay like their
+  floors'. New Jersey's committees are sound only (ten read on its list, 15 December 2026), so they aren't offered.
 - A clip whose opening couldn't be matched to the official record (a French speech against Canada's English evidence) now
   says so in its note.
 
@@ -1234,3 +1236,7 @@ public hearings and a few open committee meetings on the plenary's YouTube chann
 up to three days later: they are found by halving the list on the videos' own dates. Most committee meetings are closed
 and have no video. The chair names the group and the member; the witnesses answer uncalled out of the same minutes, so a
 turn is held to three minutes and the reply says to check the end. webtv.bundestag.de is still not fetched.
+
+Several committees sit on one day: the one named is looked for in each video's title and the chair's opening. A call is
+the member's only if the group named with it is theirs, and not when the surname is another member's to the letter. The
+first live try took the AfD's Ronald Gläser (culture) for Die Linke's Vinzenz Glaser (transport).
