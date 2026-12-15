@@ -255,7 +255,9 @@ class Resolver:
                 for i in range(n):
                     if " ".join(lab.tokens[i:]) != sur:
                         continue
-                    giv = lab.tokens[:i]
+                    # "Debra-Leigh Reti" is one token here and two in the
+                    # given names below: cut both at the hyphen.
+                    giv = " ".join(lab.tokens[:i]).replace("-", " ").split()
                     if giv:
                         gtoks = given.replace("-", " ").split()
                         if not gtoks or not all(

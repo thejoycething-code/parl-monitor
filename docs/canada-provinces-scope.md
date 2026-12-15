@@ -1327,3 +1327,9 @@ Chris, on a decision card (15 December 2026): "Yes, trust them". A recorded vote
 - **Nova Scotia:** each bill's own page, read by the weekly only for bills on our ground. robots.txt asks for 10 seconds between requests, so the 2,064 pages take about six hours; a re-run carries on.
 - **Newfoundland and Labrador:** its bill list names no sponsor, so its 725 bills stay without one.
 - **Bill texts** (`--texts`, `BILL_TEXTS=1`, sk and nl): the bills held by title alone are read and classified on their text. Saskatchewan's come from the Publications Centre by year and number, and only when the published title is the bill's own (`same_title`); Newfoundland's are the links its bill list gave.
+
+## Yukon: votes read from Hansard where the Votes and Proceedings are refused (15 December 2026)
+
+yukonassembly.ca answers the Mini 403, and the Votes and Proceedings had been read only to 10 November 2026. `tools/yt_hansard_votes.py` (`ONE_OFF=yt-hansard-votes`) reads the polls in the Hansards already in our raw archive: seven sitting days, 16 to 25 November, four recorded votes. It writes only days with no stored sitting, under the keys the Votes and Proceedings would give, so that record replaces these when it can be read.
+
+A label with a hyphenated first name ("Debra-Leigh Reti") did not resolve in any province (`prov_names.Resolver.resolve` cut the stored name at the hyphen and not the label). Fixed the same day; no stored vote or speech had been lost to it.

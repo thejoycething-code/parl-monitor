@@ -207,6 +207,11 @@ elif [ "${ONE_OFF:-}" = "bill-facts" ]; then
   step python3 tools/prov_bill_facts.py ${BILL_TEXTS:+--texts} --prov ${PROVINCES} --budget-seconds $(( MINUTES * 60 - 300 ))
   # shellcheck disable=SC2086
   set -- ${PROVINCES}
+elif [ "${ONE_OFF:-}" = "yt-hansard-votes" ]; then
+  # Yukon's recorded votes on days whose Votes and Proceedings the site refuses (tools/yt_hansard_votes.py,
+  # 15 December 2026), from the Hansards in our own raw archive. No request to any site.
+  step python3 tools/yt_hansard_votes.py
+  set -- yt
 elif [ "${ONE_OFF:-}" = "reattribute" ]; then
   # Who spoke, asked again for the speeches that name nobody (tools/prov_reattribute.py).
   [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=reattribute needs PROVINCES"; exit 2; }
