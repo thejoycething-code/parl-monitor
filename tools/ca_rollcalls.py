@@ -295,10 +295,15 @@ def _day(value):
 
 
 def introduced_at(b):
-    """First reading in the chamber the bill started in."""
-    days = [_day(b.get(k)) for k in ("PassedHouseFirstReadingDateTime",
-                                      "PassedSenateFirstReadingDateTime")]
-    days = [d for d in days if d]
+    """First reading in the chamber the bill started in. A bill revived from
+    the session before has none in this one (first_read finds it); the OTHER
+    chamber's is not it: 43-2's C-210 was dated 25 May 2021, the day the
+    Senate first saw a bill introduced in February 2020."""
+    number = b.get("NumberCode") or ""
+    keys = ["PassedHouseFirstReadingDateTime", "PassedSenateFirstReadingDateTime"]
+    if number[:1] in ("C", "S"):
+        keys = keys[:1] if number[0] == "C" else keys[1:]
+    days = [d for d in (_day(b.get(k)) for k in keys) if d]
     return min(days) if days else None
 
 
@@ -354,7 +359,8 @@ def pull_bills(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None):
             "sponsor_person_id=COALESCE(excluded.sponsor_person_id, sponsor_person_id), "
             "short_title=excluded.short_title, status=excluded.status, "
             "is_government=excluded.is_government, bill_type=excluded.bill_type, "
-            "introduced_at=excluded.introduced_at, last_stage=excluded.last_stage, "
+            "introduced_at=COALESCE(excluded.introduced_at, NULLIF(introduced_at, ?)), "
+            "last_stage=excluded.last_stage, "
             "last_stage_at=excluded.last_stage_at, "
             "sponsor=COALESCE(excluded.sponsor, sponsor), latest_event=excluded.latest_event, "
             "latest_event_at=excluded.latest_event_at, "
@@ -373,7 +379,9 @@ def pull_bills(conn, client, today, session=CURRENT_SESSION, tax=None, wl=None):
              str(b.get("SponsorPersonId")) if b.get("SponsorPersonId") else None,
              b.get("BillDocumentTypeNameEn"), introduced_at(b),
              b.get("LatestCompletedMajorStageNameWithChamberSuffix")
-             or b.get("LatestCompletedMajorStageNameEn"), last_stage_at(b)))
+             or b.get("LatestCompletedMajorStageNameEn"), last_stage_at(b),
+             # a revived House bill stored with the Senate's date, or the reverse
+             _day(b.get("Passed{0}FirstReadingDateTime".format("Senate" if (number or "").startswith("C") else "House")))))
     conn.commit()
     return len(bills), ours
 
@@ -411,6 +419,71 @@ def fill_sponsors(conn, client, today, session=CURRENT_SESSION, log=print, budge
         conn.execute("UPDATE ca_bills SET sponsor=?, sponsor_person_id=? WHERE bill_key=?",
                      ((d.get("SponsorPersonName") or "").strip() or None, str(pid), key))
         filled += 1
+    conn.commit()
+    return filled, gaps
+
+
+def first_read(client, session, detail, lists):
+    """The day a bill was first introduced. A bill revived after a prorogation
+    names the bill it was (ReinstatedFromBillDocumentId) in the session before
+    of the same Parliament, whose own record has the date, or names its own
+    predecessor in turn. None when no record gives one."""
+    parl, sess = parse_session(session)
+    while True:
+        day = introduced_at(detail)
+        was = detail.get("ReinstatedFromBillDocumentId")
+        if day or not was or sess <= 1:
+            return day
+        sess -= 1
+        before = "{0}-{1}".format(parl, sess)
+        if before not in lists:
+            lists[before] = {b.get("Id"): b for b in client.get_json(BILLS.format(before), FEED, "bills-" + before,
+                                                                     archive=False) or []}
+        old = lists[before].get(was)
+        if not old:
+            return None
+        if introduced_at(old):
+            return introduced_at(old)
+        d = client.get_json(BILL.format(before, old["NumberCode"].lower()), FEED,
+                            "bill-{0}-{1}".format(before, old["NumberCode"]), archive=False)
+        detail = (d[0] if isinstance(d, list) and d else d) or {}
+
+
+def fill_details(conn, client, today, session=CURRENT_SESSION, log=print, budget=None):
+    """The sponsor, and the first reading of a revived bill, of every stored
+    bill without them, ours or not, from its own record (the list gives
+    neither). Returns (bills filled, gaps). One call a bill, once: a bill
+    whose record names no sponsor is asked again."""
+    parl, sess = parse_session(session)
+    rows = conn.execute("SELECT bill_key, number, introduced_at FROM ca_bills WHERE parliament=? AND session=? "
+                        "AND (sponsor_person_id IS NULL OR introduced_at IS NULL) ORDER BY number", (parl, sess)).fetchall()
+    filled = gaps = 0
+    lists = {}
+    for n, (key, number, introduced) in enumerate(rows):
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("bill records", n))
+            break
+        try:
+            d = client.get_json(BILL.format(session, number.lower()), FEED,
+                                "bill-{0}-{1}".format(session, number), archive=False)
+            d = (d[0] if isinstance(d, list) and d else d) or {}
+            if d.get("NumberCode") != number:
+                raise ValueError("LEGISinfo answered with bill {0!r}".format(d.get("NumberCode")))
+            day = introduced or first_read(client, session, d, lists)
+        except (FetchError, ValueError) as exc:
+            _gap(conn, today, "{0}: {1}".format(key, exc))
+            gaps += 1
+            if getattr(exc, "host_closed", False):
+                break
+            continue
+        pid = d.get("SponsorPersonId")
+        filled += conn.execute(
+            "UPDATE ca_bills SET sponsor=COALESCE(sponsor, ?), sponsor_person_id=COALESCE(sponsor_person_id, ?), "
+            "introduced_at=COALESCE(introduced_at, ?) WHERE bill_key=? AND (? IS NOT NULL OR ? IS NOT NULL)",
+            ((d.get("SponsorPersonName") or "").strip() or None if pid else None, str(pid) if pid else None, day, key,
+             pid, day if not introduced else None)).rowcount
+        if filled % 50 == 0:
+            conn.commit()
     conn.commit()
     return filled, gaps
 
@@ -464,7 +537,7 @@ def main():
                     help="fetch member positions for EVERY division (a backfill: CI, paced, announced)")
     ap.add_argument("--no-bills", action="store_true")
     ap.add_argument("--bills-only", action="store_true",
-                    help="the session's bills and the sponsors of those on our ground; no votes")
+                    help="the session's bills, with every sponsor and first reading; no votes")
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive areas for stored divisions, offline")
     ap.add_argument("--budget-seconds", type=float, default=BUDGET_S)
@@ -517,6 +590,11 @@ def main():
             blisted, bours = pull_bills(conn, client, today, session=args.session,
                                         tax=tax, wl=wl)
             filled, sgaps = fill_sponsors(conn, client, today, session=args.session)
+            # the rest of the session's bills: all of them when asked for the
+            # bills alone, else as many as two minutes allow
+            more, dgaps = fill_details(conn, client, today, session=args.session, budget=drain.Budget(
+                args.budget_seconds if args.bills_only else min(args.budget_seconds, 120)))
+            filled, sgaps = filled + more, sgaps + dgaps
         except (FetchError, ValueError) as exc:
             _gap(conn, today, "bills {0}: {1}".format(args.session, exc))
             conn.commit()
@@ -525,7 +603,7 @@ def main():
             blisted = bours = filled = 0
             sgaps = 1
         gaps += sgaps
-        print("  {0} bill(s) listed, {1} on our ground, {2} sponsor(s) filled.".format(
+        print("  {0} bill(s) listed, {1} on our ground, {2} sponsor(s) or date(s) filled.".format(
             blisted, bours, filled))
     summary(conn)
     conn.close()

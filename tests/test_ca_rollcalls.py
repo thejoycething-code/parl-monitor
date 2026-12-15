@@ -233,6 +233,38 @@ class CanadaRollCallTests(unittest.TestCase):
         self.assertEqual({tuple(r) for r in conn.execute(
             "SELECT sponsor, sponsor_person_id, introduced_at FROM ca_bills")}, {("Jo Mason", "7", "2025-06-20")})
 
+    def test_every_bill_gets_its_sponsor_and_a_revived_one_its_first_introduction(self):
+        """LEGISinfo, 15 December 2026: 43-2's C-210 (from 43-1) has no House first
+        reading of its own, and the list's only first reading is the Senate's."""
+        senate = {"PassedSenateFirstReadingDateTime": "2021-05-25T00:00:00", "PassedHouseFirstReadingDateTime": None}
+        item = {"Id": 2, "NumberCode": "C-210", "LongTitleEn": "An Act to amend the Canada Revenue Agency Act",
+                "BillDocumentTypeNameEn": "Private Member\u2019s Bill", **senate}
+        detail = dict(item, SponsorPersonName="Len Webber", SponsorPersonId=89116, ReinstatedFromBillDocumentId=1)
+        pages = {
+            car.BILLS.format("43-2"): [item], car.BILL.format("43-2", "c-210"): [detail],
+            car.BILLS.format("43-1"): [{"Id": 1, "NumberCode": "C-210",
+                                        "PassedHouseFirstReadingDateTime": "2020-02-24T15:05:00"}]}
+        client = mock.Mock()
+        client.get_json.side_effect = lambda url, *_a, **_k: pages[url]
+        conn = store()
+        car.pull_bills(conn, client, "2026-12-15", session="43-2", tax=TAX, wl=WL)
+        row = lambda: tuple(conn.execute("SELECT sponsor, sponsor_person_id, introduced_at FROM ca_bills").fetchone())  # noqa: E731
+        self.assertEqual(row(), (None, None, None))
+        # as stored until 15 December 2026, with the Senate's day
+        conn.execute("UPDATE ca_bills SET introduced_at='2021-05-25'")
+        car.pull_bills(conn, client, "2026-12-15", session="43-2", tax=TAX, wl=WL)
+        self.assertEqual(row()[2], None)
+        self.assertEqual(car.fill_details(conn, client, "2026-12-15", session="43-2", log=quiet), (1, 0))
+        self.assertEqual(row(), ("Len Webber", "89116", "2020-02-24"))
+        # the list read again keeps both, and nothing more is asked
+        car.pull_bills(conn, client, "2026-12-15", session="43-2", tax=TAX, wl=WL)
+        self.assertEqual(row(), ("Len Webber", "89116", "2020-02-24"))
+        self.assertEqual(car.fill_details(conn, client, "2026-12-15", session="43-2", log=quiet), (0, 0))
+        # another bill's record is a gap, never a sponsor
+        conn.execute("UPDATE ca_bills SET sponsor_person_id=NULL, sponsor=NULL")
+        pages[car.BILL.format("43-2", "c-210")] = [dict(detail, NumberCode="C-211")]
+        self.assertEqual(car.fill_details(conn, client, "2026-12-15", session="43-2", log=quiet), (0, 1))
+
     def test_stage_dates_and_type_come_from_the_list(self):
         """The list's LatestBillEventDateTime is a placeholder and its
         IsGovernmentBill is False for every bill (9 October 2026)."""
