@@ -773,8 +773,14 @@ QUESTIONS = [
          "only finishes what is left.",
          periods=once("since-2010", "2010-01-01", ["tools/ca_openparliament.py",
                                                    "--backfill-questions", "--since", "2010-01-01",
-                                                   "--minutes", "{minutes}"], 2000),
-         hosts=("api.openparliament.ca",)),
+                                                   "--minutes", "{minutes}"], 2000)
+         # 15 December 2026: from the 45th Parliament the Hansard prints no question
+         # (openparliament has one sitting's, 15 September 2025), and the weekly reads
+         # only the last three weeks of the House's Written Questions site: Q-225 to
+         # Q-1415 were never read. The ledger skips a question page already read.
+         + (Period("house-45-1", "2025-05-26", "",
+                   ("tools/ca_chamber.py", "--since", "2025-05-26", "--budget-seconds", B), 1900),),
+         hosts=("api.openparliament.ca", "www.ourcommons.ca")),
     Plan("de", "questions", "ready",
          "DIP: Vorgänge and Drucksachen (Kleine Anfragen and their Antworten) by title term",
          "2009-10-27",
