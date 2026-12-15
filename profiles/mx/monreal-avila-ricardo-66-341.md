@@ -8,7 +8,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Length of service
 
-- **Terms in the source:** legislature 62, MORENA; legislature 66, MORENA (the source says which terms the member sat in, not when they took or left the seat)
+- **Terms in the source:** legislature 62, MC; legislature 66, MORENA (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement

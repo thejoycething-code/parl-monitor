@@ -8,7 +8,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Length of service
 
-- Not in the service source read (mx-sitl, 5 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas): nothing is said about this member's service.
+- Not in the service source read (mx-sitl, 15 December 2026: the legislatures the store has read from SITL; the day a deputy who took the seat mid-term was sworn in, from the Gaceta's actas): nothing is said about this member's service.
 
 ## 5CA placement
 
