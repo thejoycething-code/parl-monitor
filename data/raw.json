@@ -6685,9 +6685,10 @@
       "sha256": "3f514ffa004341396fb84de83eabdddb50e516208cc539e0fcec05925dff4ce4"
     },
     "2026-12-15": {
-      "bytes": 162105795,
+      "bytes": 163001792,
       "feeds": [
         "at-chamber",
+        "au-rollcalls",
         "hr-pq-answers",
         "hr-questions",
         "it-agenda",
@@ -6701,13 +6702,16 @@
         "it-rollcalls",
         "it-secleg",
         "mx-senate",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record",
         "ve-rulings"
       ],
-      "files": 3575,
-      "parts": 7,
+      "files": 3619,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-15T01:32:12Z",
-      "sha256": "02fddd3b86cb1f1b39399dc75eb3416b934bed42d642a81e437c686fc3043f6a"
+      "published_utc": "2026-12-15T01:39:12Z",
+      "sha256": "843252914159f4164c587eba7243f412024cac7077c10fb851c9ebeecfeaa43c"
     },
     "captions": {
       "bytes": 2035476,
