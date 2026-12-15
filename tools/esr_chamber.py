@@ -66,6 +66,7 @@ RAW = "https://web.archive.org/web/{ts}id_/{url}"
 
 CN_API = "https://www.parcan.es/api/pub/{leg}/ds/texto/?format=json"
 CN_LEG = 11
+CN_PDF = "https://www.parcan.es/files/pub/diarios/{leg}l/{n:03d}/ds{n:03d}.pdf"
 AN_BASE = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/recursosdeinformacion/diariosdesesiones/"
 # The page on its own shows only the last four Diarios (14 December 2026: 5 of 16 had been read); its search
 # by legislature and number range, unpaged, gives them all
@@ -290,6 +291,64 @@ def canarias(ctx, leg=CN_LEG, since=""):
         paras = [p.get("texto") or "" for p in sorted(d.get("parrafos") or [],
                                                       key=lambda p: (p.get("n_linea") or 0))]
         store_doc(ctx, "cn", doc_id, d.get("f_publicacion"), url, paras)
+    numbers = [int(n) for n in (str(d.get("n_ds") or "") for d in docs) if n.isdigit()]
+    if leg == CN_LEG and numbers:
+        canarias_unlisted(ctx, leg, max(numbers) + 1)
+
+
+CN_OFFICE = r"(?:vice)?(?:president|consejer|secretari)[^\W\d_]+"
+CN_NAME = r"[A-Z\u00c1\u00c9\u00cd\u00d3\u00da\u00d1][^\W\d_]+(?:[ -](?:de|del|la|las|los|y|e|[A-Z\u00c1\u00c9\u00cd\u00d3\u00da\u00d1][^\W\d_]+))*"
+CN_HEAD = re.compile(r"^\s*(El|La) (se\u00f1ora?) (" + CN_OFFICE + r"[^:.;()]{0,150}?|" + CN_NAME + r")\.?\s*(\([^)]{3,80}\))?(?:\s*\(desde [^)]*\))?\s*: ?(.*)$")
+CN_BROKEN = re.compile(r"^\s*(?:El|La) se\u00f1ora? " + CN_OFFICE + r"[^:;]*$")
+CN_PAGE = re.compile(r"^\s*(?:Diario de Sesiones del Parlamento de Canarias|\d{1,2} de [a-z]+ de 20\d\d|N\u00fam\. \d+ ?/ ?\d+|\d+ ?/ ?N\u00fam\. \d+)\s*$")
+
+
+def cn_lines(lines):
+    """The PDF prints a speaker's name in ordinary case ('El se\u00f1or Barrag\u00e1n Cabrera: Gracias'), the API in capitals,
+    which the shared splitter reads. A minister's long title runs over two or three lines; pages' running heads go."""
+    lines = [re.sub(r"^\s*[\u00b7\u2022\u02d9]\s*(?=\d{1,2}L/)", "", " ".join(x.split())) for x in lines if not CN_PAGE.match(x)]
+    out, k = [], 0
+    while k < len(lines):
+        line, used = lines[k], 1
+        if CN_BROKEN.match(line):
+            for more in (2, 3):
+                joined = " ".join(lines[k:k + more])
+                if CN_HEAD.match(joined):
+                    line, used = joined, more
+                    break
+        elif re.match(r"\d{1,2}L/\S+ ", line):      # an item's title: up to the next speaker, blank line or full stop
+            while (not line.endswith(".") and used < 8 and k + used < len(lines) and lines[k + used]
+                   and not re.match(r"(?:El|La) se\u00f1ora? |\(|\d{1,2}L/\S+ ", lines[k + used])):
+                line, used = line + " " + lines[k + used], used + 1
+        m = CN_HEAD.match(line)
+        out.append("{0} {1} {2}{3}: {4}".format(m.group(1), m.group(2), m.group(3).upper(),
+                                                 " " + m.group(4) if m.group(4) else "", m.group(5)) if m else line)
+        k += used
+    return out
+
+
+def canarias_unlisted(ctx, leg, first):
+    """The Diarios after the last one the API gives, as PDFs at their usual address: number 119 (13 May 2026) was put
+    there on 30 September 2026 and is on no list of the site's (15 December 2026). The first one missing ends it."""
+    for n in range(first, first + 60):
+        doc_id, url = "cn:ds-{0}-{1}".format(leg, n), CN_PDF.format(leg=leg, n=n)
+        if ctx.done(doc_id):
+            continue
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        try:
+            raw = ctx.client.get_bytes(url, FEED, doc_id.replace(":", "-") + "-pdf")
+        except FetchError as e:
+            if not cs.not_found(e):
+                ctx.gap("cn {0}: {1}".format(doc_id, str(e)[:120]))
+            return
+        lines = cn_lines(_pdftotext(raw))          # pypdf breaks the words ('Gusta vo')
+        if not lines:
+            ctx.gap("cn {0}: no text in the PDF".format(doc_id))
+            continue
+        store_doc(ctx, "cn", doc_id, esr_diario.cover_date("\n".join(_pdftotext(raw)[:400]))
+                  or esr_diario.first_date("\n".join(lines[:200])), url, lines)
 
 
 def parse_an_list(page):
