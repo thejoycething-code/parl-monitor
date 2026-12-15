@@ -25,7 +25,7 @@ Opportunity: the default; nothing on the record points to Obligatory or Survival
 
 ### 🔒 Topic
 
-Other
+Life
 
 ### ✏️ Main Purposes
 
@@ -159,7 +159,8 @@ Left blank at build time (rulebook cell 35).
 ## Builder tab
 
 - Tier: B (open parliamentary data, the US store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
-- Subject: tier 1 `119/s/4009`, https://www.congress.gov/bill/119th-congress/senate-bill/4009, areas 13 (organ donation).
+- Subject: tier 1 `119/s/4009`, https://www.congress.gov/bill/119th-congress/senate-bill/4009, areas 2 (assisted dying), 13 (organ donation).
+- Topic runner-up: Other.
 - Store takeaway: Sponsored by Sen. Cruz, Ted [R-TX]
 - Key dates: introduced 2026-10-05; last recorded event 2026-10-05; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
@@ -172,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-12-14 tools/country_briefs.py refreshed by the builder

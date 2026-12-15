@@ -12,13 +12,14 @@
  },
  "us-h-r-10052-right-to-worship-act-119-hr-10052": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2a294d15c8a546e5ed5584cb9a9c99137a4fb4b344c45c4b5a7cf2d3c6a50b2c",
+  "content": "372aa9c040e26bd6ad932404d06d63c08910d7ca36498d139c2ac1e6fda03bf6",
   "generated": "2026-10-21",
   "key": "119/hr/10052",
   "ready": false,
-  "sha": "fec2a11cf912693b004e665303e908b5e6c2ad7c6e040e03ab243c70c3aad772",
+  "sha": "2df0a1b3a1e7845ff666562c8ec24befac2c108b1fd22df062274704fd815201",
   "title": "H.R. 10052: Right to Worship Act"
  },
  "us-h-r-10127-trans-government-research-act-119-hr-10127": {
@@ -131,6 +132,28 @@
   "sha": "bf4612b919dd63378c7502211f583d73855d6536717b47c83068f3f7463d73af",
   "title": "H.R. 11050: Support Through Loss Act"
  },
+ "us-h-r-11244-michael-d-rogers-national-defense-auth-119-hr-11244": {
+  "changelog": [
+   "2026-12-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "e0ba35e407cd67b6d26bb7e171074aa0703da18c3a6f1bcaea47fd2bef6699fb",
+  "generated": "2026-12-14",
+  "key": "119/hr/11244",
+  "ready": false,
+  "sha": "7aee4130214b0bcbd7bf79e3a80c22ae9f8209c9e2fc60576a0fd56ed1a1f2e8",
+  "title": "H.R. 11244: Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
+ },
+ "us-h-r-11258-abortion-justice-act-of-2026-119-hr-11258": {
+  "changelog": [
+   "2026-12-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "fa2b7e4df17f038a0d4c2de94fdcadc259192fa84f5334327f253ce5b6565316",
+  "generated": "2026-12-14",
+  "key": "119/hr/11258",
+  "ready": false,
+  "sha": "740d21face59d7d6495a6198e2555b264d339a7cea8503decf0d13c0ac309604",
+  "title": "H.R. 11258: Abortion Justice Act of 2026"
+ },
  "us-h-r-1520-charlotte-woodward-organ-transplant-dis-119-hr-1520": {
   "changelog": [
    "2026-11-27 tools/country_briefs.py drafted every cell"
@@ -141,6 +164,17 @@
   "ready": false,
   "sha": "9590cad327f525d35bc9ceb1003470f7930bcdec1546587ed1a393224f994dc6",
   "title": "H.R. 1520: Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+ },
+ "us-h-r-1520-further-continuing-appropriations-legis-119-hr-1520": {
+  "changelog": [
+   "2026-12-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "8876e029d425953f53cda78d154b475af01c3217910923c6ad87eebd734d4ebb",
+  "generated": "2026-12-14",
+  "key": "119/hr/1520",
+  "ready": false,
+  "sha": "9892b5d0259487453013d9a81a228ae5bf61519a63dea4e5c6c8962c75b276b9",
+  "title": "H.R. 1520: Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027"
  },
  "us-h-r-8705-charlie-act-119-hr-8705": {
   "changelog": [
@@ -186,37 +220,51 @@
   "sha": "7f1be4d4c4b9a8c02b1c4b95c73a0464611dfc8255c7b87c4d820f698ded8ce2",
   "title": "H.Res. 1663: Expressing opposition to the use of State power against people in the United States seeking essential health care, including criminalization of the full range of sexual and reproductive health care such as abortion, gender-affirming care, and contraceptive care, and disapproving of State punishment of people for their pregnancy outcomes."
  },
+ "us-s-1552-living-donor-protection-act-of-2025-119-s-1552": {
+  "changelog": [
+   "2026-12-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "9497be8b27e3a0fd3b82baf2f1f296a85ecf2b78a6cb18632df9f5c356291c19",
+  "generated": "2026-12-14",
+  "key": "119/s/1552",
+  "ready": false,
+  "sha": "964df8360fc94cf6eeb566f60cd407514ea6f631a5bd4dcb3ccac2c8f53bccad",
+  "title": "S. 1552: Living Donor Protection Act of 2025"
+ },
  "us-s-1748-kids-online-safety-act-119-s-1748": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "1ce550ee97f3bfa40c47df33735cf1fdee42b48d43e9ba0df03f8bd83e26e850",
+  "content": "d0823c5bdb5e0d41fa434b63c59b49c0b6f61000fe8c9a8805f9cb86dd803dce",
   "generated": "2026-10-21",
   "key": "119/s/1748",
   "ready": false,
-  "sha": "256b1f87796a680d9eb540f28a193532a84c06bb8c876687d1334c6f016a4391",
+  "sha": "9566ca4be77e75a9e7a8c1ffb0341b3e6395006618299f8423429cd2c814f14a",
   "title": "S. 1748: Kids Online Safety Act"
  },
  "us-s-4009-falun-gong-and-victims-of-forced-organ-ha-119-s-4009": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "627c24863b3dfdbe08c174df4e764fd492cea488dca0826fa1926c93f61b7dd4",
+  "content": "d6a26a42202aef959e10aa53e860d62f5791926134a1827c9e5df09958e0e93a",
   "generated": "2026-10-21",
   "key": "119/s/4009",
   "ready": false,
-  "sha": "791e137cd52b08ac11db35bdfbf4badc7c0754db0a771702ae120a757db44510",
+  "sha": "90e6057aa1f38c0297b4291972bcd2b42a597aea74cd10739a89d85e86cf53ed",
   "title": "S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act"
  },
  "us-s-4407-chatbot-act-119-s-4407": {
   "changelog": [
-   "2026-10-21 tools/country_briefs.py drafted every cell"
+   "2026-10-21 tools/country_briefs.py drafted every cell",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a74d8383a34339d88c5ad3a7cf15ec95a03474ff77d2bf0079c24ac8ae27890a",
+  "content": "6a551c1369afe965d0b7269495642e61676ec5c38731ea2d23b4ae3170dd10ce",
   "generated": "2026-10-21",
   "key": "119/s/4407",
   "ready": false,
-  "sha": "637f4721cfb0006b29b13493cd10f4ec2e26660a3d88f317744955d7ab3debef",
+  "sha": "0cf3e02de16f2f1520ea1e4eb48133353f0f4c2790aac41c9b21239e8198b52a",
   "title": "S. 4407: CHATBOT Act"
  },
  "us-s-5179-title-ix-clarification-act-of-2026-119-s-5179": {
@@ -244,13 +292,14 @@
  "us-s-5289-right-to-worship-act-119-s-5289": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
-   "2026-12-04 tools/country_briefs.py refreshed by the builder"
+   "2026-12-04 tools/country_briefs.py refreshed by the builder",
+   "2026-12-14 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "42c62f5abfb1c0877fc8197bb20bf4ef3f42788844e6b9a80455ba341ee81b4f",
+  "content": "2e89e1605b7702f1b6bf9faa41f927631c594c67212225a3fbcaeae882dbb34b",
   "generated": "2026-10-21",
   "key": "119/s/5289",
   "ready": false,
-  "sha": "0ce8f0bdb92ee7d2b81ec36feb6d366a8aa89342e30e02c140d3785e05ff3e14",
+  "sha": "b838a6d3d9f9a0650a86ffbc89c40299e101a4f4835b7ebb0f7b9d4c878d9cdf",
   "title": "S. 5289: Right to Worship Act"
  },
  "us-s-5565-abortion-is-health-care-everywhere-act-of-119-s-5565": {
@@ -307,5 +356,16 @@
   "ready": false,
   "sha": "861b0bf7870b5377cd7b1358b4ca358cb0997f0ca718337c4d183fbaae07e4ef",
   "title": "S.Res. 912: A resolution recognizing the 50th anniversary of the Hyde Amendment and its enduring legacy of saving the lives of more than 2,600,000 unborn children and respecting the conscience rights of the American people."
+ },
+ "us-s-res-996-a-resolution-condemning-the-persecutio-119-sres-996": {
+  "changelog": [
+   "2026-12-14 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "9424f534c62c8bea8f17fc85eef508ff8ce94240a223f0087298c4bbbd136a28",
+  "generated": "2026-12-14",
+  "key": "119/sres/996",
+  "ready": false,
+  "sha": "41742efcdc298fdf608a05e5fe6044dec1c68eb6175fdaf779324e4532a8a00c",
+  "title": "S.Res. 996: A resolution condemning the persecution of Christians worldwide."
  }
 }

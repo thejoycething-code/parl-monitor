@@ -97,7 +97,7 @@ Other comments,
 Moving forward,
 BUILDER TAB
 "Tier: B (open parliamentary data, the US store). Drafted by tools/country_briefs.py (rules and the record; no AI model)."
-"Subject: tier 1 `119/s/5289`, https://www.congress.gov/bill/119th-congress/senate-bill/5289, areas 8 (religious freedom)."
+"Subject: tier 1 `119/s/5289`, https://www.congress.gov/bill/119th-congress/senate-bill/5289, areas 7 (free speech and civil liberties), 8 (religious freedom)."
 "Store takeaway: Sponsored by Sen. Cruz, Ted [R-TX]"
 Key dates: introduced 2026-12-01; last recorded event 2026-12-01; next none in the store (no Urgent proposed: news-only dates never trigger it).
 Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
@@ -109,3 +109,4 @@ Possible Survival: a free-speech or religious-freedom measure can reach CitizenG
 Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 Changelog: 2026-10-21 tools/country_briefs.py drafted every cell
 Changelog: 2026-12-04 tools/country_briefs.py refreshed by the builder
+Changelog: 2026-12-14 tools/country_briefs.py refreshed by the builder

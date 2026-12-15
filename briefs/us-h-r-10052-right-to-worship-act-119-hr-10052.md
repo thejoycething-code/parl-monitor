@@ -159,7 +159,7 @@ Left blank at build time (rulebook cell 35).
 ## Builder tab
 
 - Tier: B (open parliamentary data, the US store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
-- Subject: tier 1 `119/hr/10052`, https://www.congress.gov/bill/119th-congress/house-bill/10052, areas 8 (religious freedom).
+- Subject: tier 1 `119/hr/10052`, https://www.congress.gov/bill/119th-congress/house-bill/10052, areas 7 (free speech and civil liberties), 8 (religious freedom).
 - Store takeaway: Sponsored by Rep. Knott, Brad [R-NC-13]
 - Key dates: introduced 2026-08-06; last recorded event 2026-08-06; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
@@ -173,3 +173,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-12-14 tools/country_briefs.py refreshed by the builder

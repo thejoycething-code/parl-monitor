@@ -33,13 +33,13 @@ Family & Education
 
 ### 🔒 Background / Context
 
-What: S. 4407: CHATBOT Act. Who: Sen. Cruz, Ted [R-TX]. The decision lies with the United States Congress. Where it stands: Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably. (last recorded event: 2026-08-05). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: S. 4407: CHATBOT Act. Who: Sen. Cruz, Ted [R-TX]. The decision lies with the United States Congress. Where it stands: Placed on Senate Legislative Calendar under General Orders. Calendar No. 754. (last recorded event: 2026-12-03). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: S. 4407: CHATBOT Act (119/s/4407)
 - Who: Sen. Cruz, Ted [R-TX]; United States Congress
-- Stage: Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably. (2026-08-05)
+- Stage: Placed on Senate Legislative Calendar under General Orders. Calendar No. 754. (2026-12-03)
 - Next date: none published
 - 5CA summary: In this edition's own 5CA sheets (data/5ca/us-5ca-*.csv, signed readings only); not copied into this brief.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the United States Congress (members of Congress).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-08-05: S. 4407: CHATBOT Act, stage 'Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.'.
+2026-12-03: S. 4407: CHATBOT Act, stage 'Placed on Senate Legislative Calendar under General Orders. Calendar No. 754.'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,7 +161,7 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the US store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `119/s/4407`, https://www.congress.gov/bill/119th-congress/senate-bill/4407, areas 6 (parental rights and education).
 - Store takeaway: Sponsored by Sen. Cruz, Ted [R-TX]
-- Key dates: introduced 2026-08-05; last recorded event 2026-08-05; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-12-03; last recorded event 2026-12-03; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `119/s/4407`. Add a `bill_directions` line (direction with/against, why) to config/us_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc us --confirm-direction 119/s/4407 --by NAME`.
 - 5CA: In this edition's own 5CA sheets (data/5ca/us-5ca-*.csv, signed readings only); not copied into this brief.
@@ -172,3 +172,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
+- 2026-12-14 tools/country_briefs.py refreshed by the builder

@@ -2,7 +2,7 @@ Campaign Name,Campaigner,Date of Submission,Urgency,List,Sub-List,Notes,Approval
 "[CAMPAIGNER: campaign name, English, max 60 characters, CitizenGO framing]",cjoyce@citizengo.net,(set by Zapier when the form is submitted),Non-Urgent,EN US,,"Drafted with brief builder, see Builder tab · NOT READY: awaiting sign-off",
 GENERAL INFORMATION
 Type of Campaign,Opportunity: the default; nothing on the record points to Obligatory or Survival.
-Topic,Other
+Topic,Life
 Main Purposes,[CAMPAIGNER: no decision date in the record: confirm the purpose]
 Background / Context,"What: S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act. Who: Sen. Cruz, Ted [R-TX]. The decision lies with the United States Congress. Where it stands: Held at the desk. (last recorded event: 2026-10-05). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
@@ -97,7 +97,8 @@ Other comments,
 Moving forward,
 BUILDER TAB
 "Tier: B (open parliamentary data, the US store). Drafted by tools/country_briefs.py (rules and the record; no AI model)."
-"Subject: tier 1 `119/s/4009`, https://www.congress.gov/bill/119th-congress/senate-bill/4009, areas 13 (organ donation)."
+"Subject: tier 1 `119/s/4009`, https://www.congress.gov/bill/119th-congress/senate-bill/4009, areas 2 (assisted dying), 13 (organ donation)."
+Topic runner-up: Other.
 "Store takeaway: Sponsored by Sen. Cruz, Ted [R-TX]"
 Key dates: introduced 2026-10-05; last recorded event 2026-10-05; next none in the store (no Urgent proposed: news-only dates never trigger it).
 Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
@@ -107,3 +108,4 @@ Language: campaigner text in English (rulebook rule 6); the petition itself is i
 "Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list."
 Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 Changelog: 2026-10-21 tools/country_briefs.py drafted every cell
+Changelog: 2026-12-14 tools/country_briefs.py refreshed by the builder
