@@ -126,6 +126,19 @@ class ParseTests(unittest.TestCase):
         self.assertEqual([r["presenter"] for r in got[0]["reservas"]],
                          ["Claudia Pastor Badilla", "Kehila Abigail Ku Escalante"])
 
+    def test_is_reserved_in_every_wording(self):
+        # 15 December 2026: back to the LXI; mixed case, unaccented, one article.
+        yes = ["X (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",
+               "X (en lo particular los artículos reservados, en sus términos)",
+               "X (en lo particular, el artículo 35, fracción VIII, reservado, en sus términos)",
+               "X (EN LO PARTICULAR LOS ARTICULOS RESERVADOS EN TERMINOS DEL DICTAMEN)"]
+        no = ["X (en lo general y en lo particular los artículos no reservados)",
+              "X (EN LO GENERAL Y EN LO PARTICULAR LOS ARTÍCULOS NO RESERVADOS)", "X (en lo general)"]
+        self.assertTrue(all(mr.is_reserved(t) for t in yes))
+        self.assertFalse(any(mr.is_reserved(t) for t in no))
+        self.assertEqual(mr.leg_of("2010-03-09"), 61)
+        self.assertIn("/Gaceta/62/2014/", mr.day_url("2014-03-04"))
+
 
 class Client:
     def __init__(self):
