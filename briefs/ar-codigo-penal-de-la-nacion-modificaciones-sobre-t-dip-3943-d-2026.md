@@ -33,15 +33,15 @@ Other
 
 ### 🔒 Background / Context
 
-What: CODIGO PENAL DE LA NACION. MODIFICACIONES SOBRE TIPIFICACION DE LA COMPRAVENTA DE NIÑAS Y NIÑOS COMO DELITO AUTONOMO Y COMO MODALIDAD DEL DELITO DE TRATA DE PERSONAS. MODIFICACION DE LA LEY 27146, DE ORGANIZACION Y COMPETENCIA DE LA JUSTICIA FEDERAL Y NACIONAL PENAL. Who: Tolosa Paz, Victoria. The decision lies with the Senado de la Nación. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-08-12). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: CODIGO PENAL DE LA NACION. MODIFICACIONES SOBRE TIPIFICACION DE LA COMPRAVENTA DE NIÑAS Y NIÑOS COMO DELITO AUTONOMO Y COMO MODALIDAD DEL DELITO DE TRATA DE PERSONAS. MODIFICACION DE LA LEY 27146, DE ORGANIZACION Y COMPETENCIA DE LA JUSTICIA FEDERAL Y NACIONAL PENAL. Who: Tolosa Paz, Victoria. The decision lies with the Cámara de Diputados de la Nación. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-08-12). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 51 with us, 1 against, 20 undecided or with no record (Senado de la Nación). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 124 with us, 58 against, 1860 undecided or with no record (Cámara de Diputados de la Nación). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: CODIGO PENAL DE LA NACION. MODIFICACIONES SOBRE TIPIFICACION DE LA COMPRAVENTA DE NIÑAS Y NIÑOS COMO DELITO AUTONOMO Y COMO MODALIDAD DEL DELITO DE TRATA DE PERSONAS. MODIFICACION DE LA LEY 27146, DE ORGANIZACION Y COMPETENCIA DE LA JUSTICIA FEDERAL Y NACIONAL PENAL. (dip/3943-D-2026)
-- Who: Tolosa Paz, Victoria; Senado de la Nación
+- Who: Tolosa Paz, Victoria; Cámara de Diputados de la Nación
 - Stage: ? (2026-08-12)
 - Next date: none published
-- 5CA summary: 51 with us, 1 against, 20 undecided or with no record (Senado de la Nación).
+- 5CA summary: 124 with us, 58 against, 1860 undecided or with no record (Cámara de Diputados de la Nación).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: 51 with us, 1 against, 20 undecided or with no record (Senado d
 Method:
 1. emails to the legisladores during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Senado de la Nación and a PDF of the total for every member
+3. a photographed handover at the Cámara de Diputados de la Nación and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Senado de la Nación on 2026-11-24. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Cámara de Diputados de la Nación on 2026-11-24. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own legisladores in the week before 2026-11-24. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Senado de la Nación. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Cámara de Diputados de la Nación. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-24. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Senado de la Nación on the eve of 2026-11-24, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Cámara de Diputados de la Nación on the eve of 2026-11-24, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,8 +80,8 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Senado de la Nación (legisladores).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 71; allies (++): 0; firm opponents (--): 1, no petition.
+All members of the Cámara de Diputados de la Nación (legisladores).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 2040; allies (++): 0; firm opponents (--): 2, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 71; all
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 51 with us, 1 against, 20 undecided or with no record (Senado de la Nación).
+1. **Vote arithmetic:** 124 with us, 58 against, 1860 undecided or with no record (Cámara de Diputados de la Nación).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -134,7 +134,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Senado de la Nación in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Cámara de Diputados de la Nación in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Senado de la Nación): ++ x0  + x51  0 x20  - x0  -- x1. Targets (Y): 71. The sheet is beside this file: ar-codigo-penal-de-la-nacion-modificaciones-sobre-t-dip-3943-d-2026-5ca.csv.
+Five Column Analysis (Cámara de Diputados de la Nación): ++ x0  + x124  0 x1860  - x56  -- x2. Targets (Y): 2040. The sheet is beside this file: ar-codigo-penal-de-la-nacion-modificaciones-sobre-t-dip-3943-d-2026-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -168,7 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-11-03; delivery 2026-11-24 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `dip/3943-D-2026` = with is a DRAFT (Penal Code: the buying and selling of children as an autonomous offence and as a form of trafficking.). Confirm with `python3 tools/country_5ca.py --cc ar --confirm-direction dip/3943-D-2026 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: senado prostitution and trafficking, from CONFIRMED readings only. Readings for area 12: 2 signed, 0 unsigned. Only signed readings place anyone; unsigned divisions appear in Comments as evidence.
+- 5CA: diputados prostitution and trafficking, from CONFIRMED readings only. NO SIGNED READINGS for area 12: 7 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Argentina).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -180,3 +180,4 @@ Changelog:
 - 2026-11-14 tools/country_briefs.py refreshed by the builder
 - 2026-11-24 tools/country_briefs.py refreshed by the builder
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
+- 2026-12-15 tools/country_briefs.py refreshed by the builder

@@ -14,7 +14,8 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-27; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
@@ -24,6 +25,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 Recorded positions (18): “AFIRMATIVO” 12, “AUSENTE” 6.
 By area (every vote): sex-based rights: “AFIRMATIVO” 2, “AUSENTE” 1; free speech and civil liberties: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 6; prostitution and trafficking: “AUSENTE” 4, “AFIRMATIVO” 3; organ donation: “AUSENTE” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -43,9 +45,9 @@ Every vote:
 | 5 Jun 2013 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Técnicas de reproducción humana asistida. Aceptación de las modificaciones introducidas por el Honorable Senado.](https://votaciones.hcdn.gob.ar/pdf/acta/231) | surrogacy and embryology, tier 2 |
 | 13 Mar 2013 | AUSENTE | Unidad Popular (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) | organ donation, tier 1 |
 | 28 Nov 2012 | AUSENTE | Unidad Popular (as listed, not at the vote) | [Ley 24.660, sobre reincidencia y re inserción al medio social de condenados por delitos contra la integridad sexual. aceptación de las modi…](https://votaciones.hcdn.gob.ar/pdf/acta/290) | prostitution and trafficking, tier 2 |
-| 14 Nov 2012 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) | prostitution and trafficking, tier 1 |
-| 27 Jun 2012 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) | free speech and civil liberties, tier 1 |
-| 27 Jun 2012 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputada…](https://votaciones.hcdn.gob.ar/pdf/acta/353) | surrogacy and embryology, tier 1 |
+| 14 Nov 2012 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) · their vote meant: a Yes vote approved informational and preventive measures on the prohibition and consequences of child and adolescent sexual exploitation and human trafficking in Argentina (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 27 Jun 2012 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) · their vote meant: a Yes vote approved amending the Employment Contract Act on prohibition and freedom of expression, though the record does not say what is prohibited (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 27 Jun 2012 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputada…](https://votaciones.hcdn.gob.ar/pdf/acta/353) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote approved the majority committee report guaranteeing comprehensive access to medical treatments for assisted reproduction (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 21 Mar 2012 | AFIRMATIVO | Unidad Popular (as listed, not at the vote) | [Proyecto de Ley en Revisión por el que se sustituye el Artículo 132 del Código Penal sobre ejercicio de la acción penal pública en los deli…](https://votaciones.hcdn.gob.ar/pdf/acta/385) | prostitution and trafficking, tier 2 |
 
 ## Notes

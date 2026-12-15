@@ -14,17 +14,20 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- prostitution and trafficking (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-13; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-27; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente Cívico por Santiago (first 18 March 2010, last 8 November 2017).
+- Recorded at votes in the store: Justicialista (first 27 December 1995, last 6 December 2005); F.F.J. Azul y Blanco (first 12 March 2003, last 28 May 2003); Frente para la Victoria - PJ (first 14 December 2005, last 25 November 2009); Frente Cívico por Santiago (first 18 March 2010, last 8 November 2017).
 
-## Votes on our ground (29)
+## Votes on our ground (40)
 
-Recorded positions (29): “AFIRMATIVO” 15, “AUSENTE” 13, “NEGATIVO” 1.
-By area (every vote): assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 5, “AFIRMATIVO” 2; parental rights and education: “AUSENTE” 1; free speech and civil liberties: “AFIRMATIVO” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 5, “AUSENTE” 2; prostitution and trafficking: “AFIRMATIVO” 6, “AUSENTE” 4; organ donation: “AFIRMATIVO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (40): “AFIRMATIVO” 23, “AUSENTE” 15, “NEGATIVO” 2.
+By area (every vote): abortion: “AFIRMATIVO” 1, “NEGATIVO” 1; assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 5, “AFIRMATIVO” 3; parental rights and education: “AFIRMATIVO” 2, “AUSENTE” 2; free speech and civil liberties: “AFIRMATIVO” 2, “AUSENTE” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 5, “AUSENTE” 2; prostitution and trafficking: “AFIRMATIVO” 9, “AUSENTE” 4; organ donation: “AFIRMATIVO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +40,7 @@ The latest 20:
 | 8 Oct 2015 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |
 | 26 Aug 2015 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Día nacional de la lucha contra la violencia de género en los medios de comunicación, el 11 de Marzo de cada año. Institución.](https://votaciones.hcdn.gob.ar/pdf/acta/22) | sex-based rights, tier 2 |
 | 19 Nov 2014 | AUSENTE | Frente Civico por Santiago (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) | sex-based rights, tier 1 |
-| 13 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) | prostitution and trafficking, tier 1 |
+| 13 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote approved banning advertising and messages in any media that promote sexual services or trafficking for sexual exploitation (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 12 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/70) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/69) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/68) | surrogacy and embryology, tier 1 |
@@ -46,12 +49,12 @@ The latest 20:
 | 11 Sep 2013 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Código Penal. Modificación en materia de delitos contra la integridad sexual de un menor utilizando medios de comunicación electrónica.](https://votaciones.hcdn.gob.ar/pdf/acta/216) | prostitution and trafficking, tier 2 |
 | 3 Jul 2013 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Creación del registro nacional de datos genéticos vinculados a delitos contra la integridad sexual, en el ámbito del Ministerio de Justicia…](https://votaciones.hcdn.gob.ar/pdf/acta/224) | prostitution and trafficking, tier 2 |
 | 5 Jun 2013 | AUSENTE | Frente Civico por Santiago (as listed, not at the vote) | [Técnicas de reproducción humana asistida. Aceptación de las modificaciones introducidas por el Honorable Senado.](https://votaciones.hcdn.gob.ar/pdf/acta/231) | surrogacy and embryology, tier 2 |
-| 13 Mar 2013 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) | organ donation, tier 1 |
+| 13 Mar 2013 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) · their vote meant: a Yes vote approved education to promote the donation of organs and anatomical material for transplant (read by the free session judge) | organ donation, tier 1 |
 | 28 Nov 2012 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Ley 24.660, sobre reincidencia y re inserción al medio social de condenados por delitos contra la integridad sexual. aceptación de las modi…](https://votaciones.hcdn.gob.ar/pdf/acta/290) | prostitution and trafficking, tier 2 |
-| 14 Nov 2012 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) | prostitution and trafficking, tier 1 |
-| 27 Jun 2012 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) | free speech and civil liberties, tier 1 |
+| 14 Nov 2012 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) · their vote meant: a Yes vote approved informational and preventive measures on the prohibition and consequences of child and adolescent sexual exploitation and human trafficking in Argentina (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 27 Jun 2012 | AFIRMATIVO | Frente Civico por Santiago (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) · their vote meant: a Yes vote approved amending the Employment Contract Act on prohibition and freedom of expression, though the record does not say what is prohibited (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

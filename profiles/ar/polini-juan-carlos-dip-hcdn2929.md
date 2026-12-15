@@ -16,10 +16,15 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
-## Votes on our ground (11)
+## Party history
 
-Recorded positions (11): “AUSENTE” 10, “AFIRMATIVO” 1.
-By area (every vote): assisted dying: “AUSENTE” 1; sex-based rights: “AFIRMATIVO” 1; prostitution and trafficking: “AUSENTE” 9.
+- Recorded at votes in the store: Unión Cívica Radical (first 16 December 2021, last 6 July 2022); Ucr (first 15 September 2022, last 11 October 2023).
+
+## Votes on our ground (14)
+
+Recorded positions (14): “AUSENTE” 10, “AFIRMATIVO” 4.
+By area (every vote): abortion: “AFIRMATIVO” 1; assisted dying: “AUSENTE” 1; sex-based rights: “AFIRMATIVO” 2; prostitution and trafficking: “AUSENTE” 9, “AFIRMATIVO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -34,6 +39,9 @@ Every vote:
 | 14 Aug 2024 | AUSENTE | Democracia para Siempre (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 3.](https://votaciones.hcdn.gob.ar/pdf/acta/5288) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | AUSENTE | Democracia para Siempre (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | AUSENTE | Democracia para Siempre (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
+| 11 Oct 2023 | AFIRMATIVO | Ucr (at the vote) | [O.D. 852 - PROTOCOLO DE PROTECCION Y DETECCION DE ABUSO SEXUAL CONTRA NIÑAS, NIÑOS Y ADOLESCENTES. CREACION. VOT. EN GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4871) | prostitution and trafficking, tier 2 |
+| 24 Nov 2022 | AFIRMATIVO | Ucr (at the vote) | [O.D. 530 - Ley de Procedimientos Médico-Asistenciales Atención de Mujeres y Personas Gestantes ante la Muerte Perinatal VOT GRAL Y PART](https://votaciones.hcdn.gob.ar/votacion/4695) | abortion, tier 2 |
+| 10 Nov 2022 | AFIRMATIVO | Ucr (at the vote) | [O.D. 412 - Sistema Integral de Igualdad y Paridad de Género en el Deporte - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4657) | sex-based rights, tier 2 |
 | 10 Nov 2022 | AFIRMATIVO | Democracia para Siempre (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
 | 6 Jul 2022 | AUSENTE | Democracia para Siempre (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) | assisted dying, tier 2 |
 

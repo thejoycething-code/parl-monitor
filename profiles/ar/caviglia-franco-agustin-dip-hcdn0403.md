@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: No Integra Bloque (first 15 March 2016, last 16 March 2016); Juntos por Argentina (first 6 April 2016, last 23 November 2017).
+- Recorded at votes in the store: Acción por la República (first 24 February 2000, last 1 March 2002); Justicialista (first 14 March 2002, last 4 December 2003); No Integra Bloque (first 15 March 2016, last 16 March 2016); Juntos por Argentina (first 6 April 2016, last 23 November 2017).
 
 ## Votes on our ground (7)
 

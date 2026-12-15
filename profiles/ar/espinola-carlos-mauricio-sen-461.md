@@ -19,15 +19,16 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 ## Party history
 
-- Recorded at votes in the store: PROVINCIAS UNIDAS (first 13 April 2023, last 26 November 2026).
+- Recorded at votes in the store: FRENTE DE TODOS (first 30 March 2016, last 9 December 2021); PROVINCIAS UNIDAS (first 29 December 2021, last 26 November 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (51)
 
-Recorded positions (8): “AFIRMATIVO” 6, “NEGATIVO” 2.
-By area (every vote): abortion: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 1; free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “NEGATIVO” 1.
+Recorded positions (51): “AFIRMATIVO” 32, “AUSENTE” 15, “NEGATIVO” 4.
+By area (every vote): abortion: “NEGATIVO” 2, “AFIRMATIVO” 1; assisted dying: “AFIRMATIVO” 2; sex-based rights: “AUSENTE” 12, “AFIRMATIVO” 11; parental rights and education: “AFIRMATIVO” 3, “AUSENTE” 2; free speech and civil liberties: “AFIRMATIVO” 5, “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 2, “AUSENTE” 1; marriage and family: “AFIRMATIVO” 2, “AUSENTE” 1; surrogacy and embryology: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 13, “AUSENTE” 3, “NEGATIVO” 1; organ donation: “AFIRMATIVO” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 25, against it 2.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -39,6 +40,20 @@ Every vote:
 | 18 Apr 2024 | AFIRMATIVO | PROVINCIAS UNIDAS (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AFIRMATIVO | PROVINCIAS UNIDAS (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AFIRMATIVO | PROVINCIAS UNIDAS (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
+| 27 Oct 2022 | AUSENTE | PROVINCIAS UNIDAS (at the vote) | [Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Médico Obligatorio (PMO).; on: PROYECTO DE…](https://www.senado.gob.ar/votaciones/detalleActa/2398) | sex-based rights, tier 2 |
+| 22 Sep 2022 | AFIRMATIVO | PROVINCIAS UNIDAS (at the vote) | [Ampliación de la Corte Suprema de Justicia de la Nación. (; on: MAYANS Y FERNANDEZ SAGASTI: PROYECTO DE LEY QUE MODIFICA EL ART. 21 DEL DEC…](https://www.senado.gob.ar/votaciones/detalleActa/2382) · bill's areas | sex-based rights |
+| 9 Dec 2021 | AFIRMATIVO | FRENTE DE TODOS (at the vote) | [(; on: RODRÍGUEZ: PROYECTO DE LEY QUE DECLARA DE INTERÉS LA "RUTA DE LA CENTOLLA" COMPRENDIDA ENTRE PUERTO ALMANZA Y PUNTA PARANÁ, QUE ABAR…](https://www.senado.gob.ar/votaciones/detalleActa/1348) · bill's areas | prostitution and trafficking |
+| 24 Jun 2021 | AUSENTE | FRENTE DE TODOS (at the vote) | [Ley de promoción del acceso al empleo formal para personas travestis, transexuales y transgénero "Diana Sacayán-Lohana Berkins".; on: PROYE…](https://www.senado.gob.ar/votaciones/detalleActa/1304) | sex-based rights, tier 1 |
+| 20 May 2021 | AUSENTE | FRENTE DE TODOS (at the vote) | [Régimen de Promoción y Participación de las Mujeres y Diversidades en el Sector Pesquero.; on: GONZALEZ N.Y OTROS: PROYECTO DE LEY QUE ESTA…](https://www.senado.gob.ar/votaciones/detalleActa/1296) | sex-based rights, tier 2 |
+| 8 Apr 2021 | AFIRMATIVO | FRENTE DE TODOS (at the vote) | [Prevención y sanción del acoso sexual en espacios públicos.; on: PROYECTO DE LEY EN REVISION QUE INCORPORA EL ART. 129 BIS AL CÓDIGO PENAL…](https://www.senado.gob.ar/votaciones/detalleActa/1281) | prostitution and trafficking, tier 2 |
+| 25 Mar 2021 | AFIRMATIVO | FRENTE DE TODOS (at the vote) | [Proyectos de declaración. (; on: BLANCO Y OTROS: PROYECTO DE DECLARACION QUE EXPRESA PESAR POR EL FALLECIMIENTO DEL DR. TABARÉ RAMÓN VÁZQUE…](https://www.senado.gob.ar/votaciones/detalleActa/1277) · bill's areas | sex-based rights, marriage and family, prostitution and trafficking |
+| 29 Dec 2020 | NEGATIVO | FRENTE DE TODOS (at the vote) | [Interrupción voluntaria del embarazo.; on: PROYECTO DE LEY EN REVISION DE REGULACIÓN DEL ACCESO A LA INTERRUPCIÓN VOLUNTARIA DEL EMBARAZO Y…](https://www.senado.gob.ar/votaciones/detalleActa/1260) · **against their party's majority** (derived from the roll call) · their vote meant: against approving it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 30 Nov 2020 | AFIRMATIVO | FRENTE DE TODOS (at the vote) | [Modificación de la Ley de Tránsito para habilitar la circulación de vehículos de emergencia con más de 15 años de antigüedad que cuenten co…](https://www.senado.gob.ar/votaciones/detalleActa/1251) · bill's areas | sex-based rights |
+| 30 Nov 2020 | AFIRMATIVO | FRENTE DE TODOS (at the vote) | [Día de la Mujer Aeronáutica. Día de las Futbolistas Argentinas. Día Nacional de las Mujeres y las Diversidades en el ámbito marítimo. Decla…](https://www.senado.gob.ar/votaciones/detalleActa/1249) | sex-based rights, tier 2 |
+| 27 Nov 2020 | AFIRMATIVO | FRENTE DE TODOS (at the vote) | [Designación de representantes en el Consejo Federal de Lucha contra la Trata y Explotación de Personas y para la Protección y Asistencia a…](https://www.senado.gob.ar/votaciones/detalleActa/1245) · bill's areas | prostitution and trafficking |
+| 5 Nov 2020 | AFIRMATIVO | FRENTE DE TODOS (at the vote) | [Declaración del Día del Donante de Órganos y del Braille. Creación del Foro Permanente de Niñas, Niños y Adolescentes. Uso de máscara o bar…](https://www.senado.gob.ar/votaciones/detalleActa/1238) | organ donation, tier 2 |
+
+31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 

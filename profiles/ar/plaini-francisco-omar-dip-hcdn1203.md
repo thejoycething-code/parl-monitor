@@ -14,7 +14,8 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-01; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
@@ -25,6 +26,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 Recorded positions (32): “AFIRMATIVO” 16, “AUSENTE” 15, “NEGATIVO” 1.
 By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AUSENTE” 4, “AFIRMATIVO” 3, “NEGATIVO” 1; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AUSENTE” 2; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 6, “AUSENTE” 1; prostitution and trafficking: “AUSENTE” 7, “AFIRMATIVO” 4; organ donation: “AUSENTE” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 6, against it 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,7 +36,7 @@ The latest 20:
 | 23 Nov 2017 | AUSENTE | Cultura, Educación y Trabajo (at the vote) | [Establecimiento de paridad de género en ámbitos de representación política. Dictamen de Mayoría. Expediente 90-S-2016 - Orden del Día 1621.…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_34_R20.pdf) | sex-based rights, tier 2 |
 | 23 Nov 2017 | AUSENTE | Cultura, Educación y Trabajo (at the vote) | [Convenio sobre ciberdelito del Consejo de Europa, adoptado en la ciudad de Budapest, Hungría el 23 de Noviembre de 2001. Aprobación. Expedi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_12_R20.pdf) | free speech and civil liberties, tier 2 |
 | 8 Nov 2017 | AUSENTE | Cultura, Educación y Trabajo (at the vote) | [Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata de personas y la asi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE13_05_R19.pdf) | prostitution and trafficking, tier 1 |
-| 26 Apr 2017 | AFIRMATIVO | Cultura, Educación y Trabajo (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: to change the order of business to take the text “Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 26 Apr 2017 | AFIRMATIVO | Cultura, Educación y Trabajo (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: yes meant approving in general the majority committee report's change to the Civil and Commercial Code on removing parental responsibility (read by the free session judge) | parental rights and education, tier 1 |
 | 24 Nov 2016 | AUSENTE | Cultura, Educación y Trabajo (at the vote) | [Expediente 3805-D-2016 y otro Orden del Día 924 - Votación en General. Ley 24.660 de Pena Privativa de la Libertad. Modificación sobre rein…](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_11_R21.pdf) | prostitution and trafficking, tier 2 |
 | 23 Nov 2016 | AUSENTE | Cultura, Educación y Trabajo (at the vote) | [Expediente 5789-D-2016 Orden del Día 887 - Votación en General y Particular. Código Penal. Modificación sobre Abuso Sexual.](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_10_R21.pdf) | prostitution and trafficking, tier 2 |
 | 8 Oct 2015 | AFIRMATIVO | Cultura, Educacion y Trabajo (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |

@@ -16,7 +16,7 @@ Argentina, Senado. From the parliamentary monitor's store; positions are as the 
 
 - free speech and civil liberties (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Senado): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; neutral (spoke, no stance)).
+- religious freedom (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 20 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ar-5ca-*.csv): 2 of these 3 rest on speech readings.
 
 ## Party history

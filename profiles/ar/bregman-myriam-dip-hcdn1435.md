@@ -14,22 +14,27 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- assisted dying (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PTS - Frente de Izquierda (first 11 June 2015, last 24 November 2016).
+- Recorded at votes in the store: PTS - Frente de Izquierda (first 11 June 2015, last 24 November 2016); Pts - Frente De Izquierda Y De Trabajadores - Unidad (first 16 December 2021, last 11 October 2023); PTS - Frente De Izquierda Y De Trabajadores - Unidad (first 26 October 2022, last 26 October 2022).
 
-## Votes on our ground (6)
+## Votes on our ground (9)
 
-Recorded positions (6): “AFIRMATIVO” 4, “AUSENTE” 1, “NEGATIVO” 1.
-By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 2; prostitution and trafficking: “AFIRMATIVO” 1, “AUSENTE” 1, “NEGATIVO” 1.
+Recorded positions (9): “AFIRMATIVO” 6, “AUSENTE” 2, “NEGATIVO” 1.
+By area (every vote): abortion: “AFIRMATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 3; prostitution and trafficking: “AUSENTE” 2, “AFIRMATIVO” 1, “NEGATIVO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 11 Oct 2023 | AUSENTE | Pts - Frente De Izquierda Y De Trabajadores - Unidad (at the vote) | [O.D. 852 - PROTOCOLO DE PROTECCION Y DETECCION DE ABUSO SEXUAL CONTRA NIÑAS, NIÑOS Y ADOLESCENTES. CREACION. VOT. EN GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4871) | prostitution and trafficking, tier 2 |
+| 24 Nov 2022 | AFIRMATIVO | Pts - Frente De Izquierda Y De Trabajadores - Unidad (at the vote) | [O.D. 530 - Ley de Procedimientos Médico-Asistenciales Atención de Mujeres y Personas Gestantes ante la Muerte Perinatal VOT GRAL Y PART](https://votaciones.hcdn.gob.ar/votacion/4695) | abortion, tier 2 |
+| 10 Nov 2022 | AFIRMATIVO | Pts - Frente De Izquierda Y De Trabajadores - Unidad (at the vote) | [O.D. 412 - Sistema Integral de Igualdad y Paridad de Género en el Deporte - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4657) | sex-based rights, tier 2 |
 | 10 Nov 2022 | AFIRMATIVO | PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
 | 6 Jul 2022 | AFIRMATIVO | PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 24 Nov 2016 | NEGATIVO | PTS - Frente de Izquierda (at the vote) | [Expediente 3805-D-2016 y otro Orden del Día 924 - Votación en General. Ley 24.660 de Pena Privativa de la Libertad. Modificación sobre rein…](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_11_R21.pdf) | prostitution and trafficking, tier 2 |

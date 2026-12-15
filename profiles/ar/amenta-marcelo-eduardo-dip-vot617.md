@@ -1,0 +1,38 @@
+# AMENTA, MARCELO EDUARDO
+
+Argentina, Cámara de Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Argentina members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `dip/VOT617`
+
+## Length of service
+
+- Not in the service source read (ar-roster, 12 December 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: Propuesta Republicana (first 26 December 2007, last 26 December 2007); Recrear para el Crecimiento (first 28 February 2008, last 17 December 2008); Convergencia Federal (first 11 March 2009, last 25 November 2009).
+
+## Votes on our ground (5)
+
+Recorded positions (5): “AFIRMATIVO” 4, “AUSENTE” 1.
+By area (every vote): sex-based rights: “AFIRMATIVO” 1; parental rights and education: “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 3.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 11 Mar 2009 | AFIRMATIVO | Convergencia Federal (at the vote) | [Registro Nacional de condenados por delitos contra la integridad sexual.](https://votaciones.hcdn.gob.ar/votacion/2030) | prostitution and trafficking, tier 2 |
+| 11 Mar 2009 | AFIRMATIVO | Convergencia Federal (at the vote) | [Proyecto de Ley por el cual se crea un régimen de protección integral para prevenir, sancionar y erradicar la violencia contra las mujeres…](https://votaciones.hcdn.gob.ar/votacion/2022) | sex-based rights, tier 2 |
+| 17 Dec 2008 | AUSENTE | Recrear para el Crecimiento (at the vote) | [Exp. 146-S-07 - Orden del Día 1529 - Derechos del Paciente, historia clínica y consentimiento informado. Implementación. Votación en Genera…](https://votaciones.hcdn.gob.ar/votacion/2132) | parental rights and education, tier 2 |
+| 20 Aug 2008 | AFIRMATIVO | Recrear para el Crecimiento (at the vote) | [Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41 ter, sobre el delito de trata de personas.Votació…](https://votaciones.hcdn.gob.ar/votacion/2094) · their vote meant: to change the order of business to take the text “Exp. 2213-D-08 - Orden del Día 500 - De Ley. Código Penal. Modificación de su Artículo 41…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 9 Apr 2008 | AFIRMATIVO | Recrear para el Crecimiento (at the vote) | [Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y sanción de la trata de personas y asistencia a sus vícti…](https://votaciones.hcdn.gob.ar/votacion/2139) · their vote meant: to change the order of business to take the text “Exp. 257-S-06 - Orden del Día 76 - Votación en General.De Ley. Ley de prevención y…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+
+## Notes
+
+- Party: The bloc the Senate's acta names at each vote. Diputados votes are not collected (the chamber's site answers from nowhere we can reach).
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

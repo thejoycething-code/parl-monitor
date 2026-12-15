@@ -384,14 +384,15 @@ class ArrayFormTests(unittest.TestCase):
         pg = _Pg()
         self.assertEqual(mcp_sync.copy_array_table(pg, self.store, "ch", cols), 3)
         # Two divisions: two array rows; then the dictionary.
-        self.assertEqual(pg.rows[:2], [["d1", [1, 4], [2, None], [3, 5]], ["d2", [1], [6], [3]]])
-        self.assertIn([1, "7"], pg.rows)
+        # Numbers stay numbers; text points into the dictionary.
+        self.assertEqual(pg.rows[:2], [["d1", [7, 12], [0.5, None], [1, 2]], ["d2", [7], [1.25], [1]]])
+        self.assertIn([1, "yes"], pg.rows)
         sql = "\n".join(pg.sql)
         self.assertIn('CREATE VIEW pm."ch" AS SELECT d."division_key" AS "division_key", '
-                      'k1.k::bigint AS "person_number", k2.k::double precision AS "share", '
+                      'u."person_number" AS "person_number", u."share" AS "share", '
                       'k3.k AS "position"', sql)
-        self.assertIn('JOIN pm."ch__keys" k1', sql)
-        self.assertIn('LEFT JOIN pm."ch__keys" k2', sql)
+        self.assertIn('"person_number" bigint[]', sql)
+        self.assertIn('LEFT JOIN pm."ch__keys" k3', sql)
 
 
 @unittest.skipUnless(os.environ.get("PM_SYNC_TEST_DSN"), "PM_SYNC_TEST_DSN not set")
@@ -407,6 +408,11 @@ class ArrayFormPostgresTests(ArrayFormTests):
                 want = list(self.store.execute("SELECT * FROM {0}".format(mcp_sync.q(table))))
                 self.assertEqual(sorted(got, key=repr), sorted(want, key=repr))
                 self.assertIn(table, mcp_sync.array_tables(pg))
+            # A filter on a number column (15 December: a cast over the shared
+            # dictionary failed on the first string it met).
+            self.assertEqual(pg.execute("SELECT position FROM pm.ch WHERE person_number = 12").fetchall(),
+                             [("no",)])
+            self.assertEqual(pg.execute("SELECT count(*) FROM pm.it_votes WHERE member_key = 'C:1'").fetchone()[0], 2)
             # Copied again (the store changed): swapped in cleanly over the view.
             mcp_sync.copy_array_table(pg, self.store, "ch", mcp_sync.columns(self.store, "ch"))
             pg.commit()

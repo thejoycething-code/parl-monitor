@@ -14,22 +14,27 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- religious freedom (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-11-20; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente para la Victoria - PJ (first 15 March 2016, last 15 May 2019).
+- Recorded at votes in the store: Frente para la Victoria - PJ (first 15 March 2016, last 20 November 2019).
 
-## Votes on our ground (11)
+## Votes on our ground (14)
 
-Recorded positions (11): “AFIRMATIVO” 5, “AUSENTE” 4, “ABSTENCION” 1, “NEGATIVO” 1.
-By area (every vote): abortion: “AFIRMATIVO” 1; sex-based rights: “AUSENTE” 2, “AFIRMATIVO” 1; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “ABSTENCION” 1; surrogacy and embryology: “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 2, “AUSENTE” 1, “NEGATIVO” 1; organ donation: “AUSENTE” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+Recorded positions (14): “AFIRMATIVO” 7, “AUSENTE” 5, “ABSTENCION” 1, “NEGATIVO” 1.
+By area (every vote): abortion: “AFIRMATIVO” 1; sex-based rights: “AUSENTE” 2, “AFIRMATIVO” 1; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “ABSTENCION” 1; religious freedom: “AFIRMATIVO” 1; surrogacy and embryology: “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 3, “AUSENTE” 2, “NEGATIVO” 1; organ donation: “AUSENTE” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Nov 2019 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a celebrarse el 25 de Noviembre de cada año. Votación en Gen…](https://votaciones.hcdn.gob.ar/137OE08_26_R08.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve the text “Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a…” in general (its broad terms, before the articles) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 20 Nov 2019 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Exp. 963-D-2019 y 1294-D-2019 - OD. 1017. De Ley. Código Penal de la Nación. Modificación sobre la prevención y sanción del acoso sexual en…](https://votaciones.hcdn.gob.ar/votacion/3921) | prostitution and trafficking, tier 2 |
+| 26 Jun 2019 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado "Fondo de asistencia…](https://votaciones.hcdn.gob.ar/votacion/3901) | prostitution and trafficking, tier 1 |
 | 24 Apr 2019 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -…](https://votaciones.hcdn.gob.ar/136OE08_12_R10.pdf) | surrogacy and embryology, organ donation, tier 1 |
@@ -38,7 +43,7 @@ Every vote:
 | 23 Nov 2017 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Establecimiento de paridad de género en ámbitos de representación política. Dictamen de Mayoría. Expediente 90-S-2016 - Orden del Día 1621.…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_34_R20.pdf) | sex-based rights, tier 2 |
 | 23 Nov 2017 | ABSTENCION | Frente para la Victoria - PJ (at the vote) | [Convenio sobre ciberdelito del Consejo de Europa, adoptado en la ciudad de Budapest, Hungría el 23 de Noviembre de 2001. Aprobación. Expedi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_12_R20.pdf) | free speech and civil liberties, tier 2 |
 | 8 Nov 2017 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata de personas y la asi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE13_05_R19.pdf) · their vote meant: to change the order of business to take the text “Acuerdo entre la República Argentina y la República de Colombia para la prevención e…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 26 Apr 2017 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: to change the order of business to take the text “Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 26 Apr 2017 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: yes meant approving in general the majority committee report's change to the Civil and Commercial Code on removing parental responsibility (read by the free session judge) | parental rights and education, tier 1 |
 | 24 Nov 2016 | NEGATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 3805-D-2016 y otro Orden del Día 924 - Votación en General. Ley 24.660 de Pena Privativa de la Libertad. Modificación sobre rein…](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_11_R21.pdf) | prostitution and trafficking, tier 2 |
 | 23 Nov 2016 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 5789-D-2016 Orden del Día 887 - Votación en General y Particular. Código Penal. Modificación sobre Abuso Sexual.](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_10_R21.pdf) | prostitution and trafficking, tier 2 |
 

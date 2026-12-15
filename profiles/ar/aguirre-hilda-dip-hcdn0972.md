@@ -14,15 +14,21 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- assisted dying (Diputados): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-06; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
-## Votes on our ground (12)
+## Party history
 
-Recorded positions (12): “AFIRMATIVO” 6, “NEGATIVO” 6.
-By area (every vote): assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 1; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 1; prostitution and trafficking: “NEGATIVO” 6, “AFIRMATIVO” 4.
+- Recorded at votes in the store: Frente para la Victoria - PJ (first 26 December 2007, last 25 November 2009); Frente de Todos (first 19 December 2019, last 26 October 2022); Frente De Todos (first 20 December 2019, last 11 October 2023).
+
+## Votes on our ground (22)
+
+Recorded positions (22): “AFIRMATIVO” 13, “NEGATIVO” 6, “AUSENTE” 2, “ABSTENCION” 1.
+By area (every vote): abortion: “AFIRMATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 4, “AUSENTE” 1; parental rights and education: “AFIRMATIVO” 2; free speech and civil liberties: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 6, “NEGATIVO” 6, “ABSTENCION” 1, “AUSENTE” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -35,9 +41,19 @@ Every vote:
 | 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 3.](https://votaciones.hcdn.gob.ar/pdf/acta/5288) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
+| 11 Oct 2023 | AFIRMATIVO | Frente De Todos (at the vote) | [O.D. 852 - PROTOCOLO DE PROTECCION Y DETECCION DE ABUSO SEXUAL CONTRA NIÑAS, NIÑOS Y ADOLESCENTES. CREACION. VOT. EN GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4871) | prostitution and trafficking, tier 2 |
+| 24 Nov 2022 | AFIRMATIVO | Frente De Todos (at the vote) | [O.D. 530 - Ley de Procedimientos Médico-Asistenciales Atención de Mujeres y Personas Gestantes ante la Muerte Perinatal VOT GRAL Y PART](https://votaciones.hcdn.gob.ar/votacion/4695) | abortion, tier 2 |
+| 10 Nov 2022 | AFIRMATIVO | Frente De Todos (at the vote) | [O.D. 412 - Sistema Integral de Igualdad y Paridad de Género en el Deporte - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4657) | sex-based rights, tier 2 |
 | 10 Nov 2022 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
 | 6 Jul 2022 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
-| 12 Nov 2020 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.](https://votaciones.hcdn.gob.ar/pdf/acta/4040) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
+| 11 Jun 2021 | AFIRMATIVO | Frente De Todos (at the vote) | [OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO](https://votaciones.hcdn.gob.ar/votacion/4113) | sex-based rights, tier 1 |
+| 12 Nov 2020 | AFIRMATIVO | Frente De Todos (at the vote) | [Exp. 2518-D-20. Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Medico Obligatorio (PMO)](https://votaciones.hcdn.gob.ar/votacion/4041) | sex-based rights, tier 2 |
+| 12 Nov 2020 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [Exp. 84-S-20. Programa Nacional de concientización del Grooming o ciberacoso contra niños, niñas y adolescentes.](https://votaciones.hcdn.gob.ar/pdf/acta/4040) · their vote meant: a Yes vote approved the bill creating a national programme to raise awareness of grooming and online harassment of children and adolescents (read by the free session judge) | parental rights and education, free speech and civil liberties, prostitution and trafficking, tier 1 |
+| 11 Mar 2009 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Registro Nacional de condenados por delitos contra la integridad sexual.](https://votaciones.hcdn.gob.ar/votacion/2030) | prostitution and trafficking, tier 2 |
+| 11 Mar 2009 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Proyecto de Ley por el cual se crea un régimen de protección integral para prevenir, sancionar y erradicar la violencia contra las mujeres…](https://votaciones.hcdn.gob.ar/votacion/2022) | sex-based rights, tier 2 |
+| 17 Dec 2008 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Exp. 146-S-07 - Orden del Día 1529 - Derechos del Paciente, historia clínica y consentimiento informado. Implementación. Votación en Genera…](https://votaciones.hcdn.gob.ar/votacion/2132) | parental rights and education, tier 2 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -18,13 +18,13 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: JUSTICIALISTA (first 13 April 2023, last 26 November 2026).
+- Recorded at votes in the store: PJ FRENTE PARA LA VICTORIA (first 14 April 2010, last 2 November 2011); JUSTICIALISTA (first 29 December 2021, last 26 November 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (16)
 
-Recorded positions (8): “AFIRMATIVO” 6, “ABSTENCIÓN” 1, “NEGATIVO” 1.
-By area (every vote): abortion: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 1; free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “ABSTENCIÓN” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Recorded positions (16): “AFIRMATIVO” 11, “AUSENTE” 2, “NEGATIVO” 2, “ABSTENCIÓN” 1.
+By area (every vote): abortion: “AFIRMATIVO” 1; sex-based rights: “AFIRMATIVO” 3; free speech and civil liberties: “AUSENTE” 1, “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 1; marriage and family: “AFIRMATIVO” 1, “NEGATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 5, “AUSENTE” 2, “ABSTENCIÓN” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
 Every vote:
@@ -39,6 +39,14 @@ Every vote:
 | 18 Apr 2024 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
+| 27 Oct 2022 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Médico Obligatorio (PMO).; on: PROYECTO DE…](https://www.senado.gob.ar/votaciones/detalleActa/2398) | sex-based rights, tier 2 |
+| 22 Sep 2022 | AFIRMATIVO | JUSTICIALISTA (at the vote) | [Ampliación de la Corte Suprema de Justicia de la Nación. (; on: MAYANS Y FERNANDEZ SAGASTI: PROYECTO DE LEY QUE MODIFICA EL ART. 21 DEL DEC…](https://www.senado.gob.ar/votaciones/detalleActa/2382) · bill's areas | sex-based rights |
+| 31 Aug 2011 | AFIRMATIVO | PJ FRENTE PARA LA VICTORIA (at the vote) | [Temas Varios Expedientes (; on: MESTRE : PROYECTO DE LEY MODIFICANDO LA LEY 22117 ( REGISTRO NACIONAL DE REINCIDENCIA ) RESPECTO DE LA CREA…](https://www.senado.gob.ar/votaciones/detalleActa/961) · bill's areas | prostitution and trafficking |
+| 31 Aug 2011 | AFIRMATIVO | PJ FRENTE PARA LA VICTORIA (at the vote) | [Temas Varios Expedientes (; on: ROJKES DE ALPEROVICH Y MANSILLA : PROYECTO DE LEY CREANDO LA UNIDAD DE ENLACE PARA EL SEGUIMIENTO Y TRATAMI…](https://www.senado.gob.ar/votaciones/detalleActa/960) · bill's areas | prostitution and trafficking |
+| 16 Mar 2011 | AUSENTE | PJ FRENTE PARA LA VICTORIA (at the vote) | [ESTENSSORO Y OTROS : PROYECTO DE LEY INCORPORANDO UN PARRAFO AL ART.63 DEL CODIGO PENAL, ACERCA DE LA EXTENSION DEL PLAZO DE PRESCRIPCION D…](https://www.senado.gob.ar/votaciones/detalleActa/968) | prostitution and trafficking, tier 2 |
+| 16 Mar 2011 | AUSENTE | PJ FRENTE PARA LA VICTORIA (at the vote) | [JENEFES : PROYECTO DE LEY MODIFICANDO LA LEY 25.065 (TARJETAS DE CREDITO) RESPECTO DE INFORMAR AL TITULAR EL MONTO TOTAL ADEUDADO EN CONCEP…](https://www.senado.gob.ar/votaciones/detalleActa/910) · bill's areas | free speech and civil liberties, prostitution and trafficking |
+| 14 Jul 2010 | AFIRMATIVO | PJ FRENTE PARA LA VICTORIA (at the vote) | [Dictamen de minoría.; on: PROYECTO DE LEY EN REVISION MODIFICANDO DIVERSOS ARTICULOS DEL CODIGO CIVIL RESPECTO A INCLUIR EL MATRIMONIO DE P…](https://www.senado.gob.ar/votaciones/detalleActa/1092) · bill's areas | marriage and family |
+| 14 Jul 2010 | NEGATIVO | PJ FRENTE PARA LA VICTORIA (at the vote) | [Dictamen de mayoría.; on: PROYECTO DE LEY EN REVISION MODIFICANDO DIVERSOS ARTICULOS DEL CODIGO CIVIL RESPECTO A INCLUIR EL MATRIMONIO DE P…](https://www.senado.gob.ar/votaciones/detalleActa/1091) · bill's areas | marriage and family |
 
 ## Committees and groups (12)
 

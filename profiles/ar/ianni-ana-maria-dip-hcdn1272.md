@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 Recorded positions (27): “AFIRMATIVO” 15, “AUSENTE” 6, “NEGATIVO” 6.
 By area (every vote): sex-based rights: “AFIRMATIVO” 3; free speech and civil liberties: “AFIRMATIVO” 1; surrogacy and embryology: “AUSENTE” 4, “AFIRMATIVO” 2; prostitution and trafficking: “AFIRMATIVO” 9, “NEGATIVO” 6, “AUSENTE” 1; organ donation: “AUSENTE” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +41,7 @@ The latest 20:
 | 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
 | 8 Oct 2015 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |
 | 26 Aug 2015 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [Día nacional de la lucha contra la violencia de género en los medios de comunicación, el 11 de Marzo de cada año. Institución.](https://votaciones.hcdn.gob.ar/pdf/acta/22) | sex-based rights, tier 2 |
-| 19 Nov 2014 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) | sex-based rights, tier 1 |
+| 19 Nov 2014 | AFIRMATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) · their vote meant: a Yes vote approved amending the Employment Contract Act so that it uses non-sexist language (read by the free session judge) | sex-based rights, tier 1 |
 | 13 Nov 2014 | AUSENTE | UNIN POR LA PATRIA (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) | prostitution and trafficking, tier 1 |
 | 12 Nov 2014 | AUSENTE | UNIN POR LA PATRIA (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/70) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | AUSENTE | UNIN POR LA PATRIA (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/69) | surrogacy and embryology, tier 1 |

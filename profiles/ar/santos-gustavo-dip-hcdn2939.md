@@ -16,15 +16,21 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
-## Votes on our ground (2)
+## Party history
 
-Recorded positions (2): “AUSENTE” 2.
-By area (every vote): assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 1.
+- Recorded at votes in the store: Pro (first 16 December 2021, last 6 July 2023); PRO (first 26 October 2022, last 26 October 2022).
+
+## Votes on our ground (4)
+
+Recorded positions (4): “AUSENTE” 4.
+By area (every vote): abortion: “AUSENTE” 1; assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 2.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 24 Nov 2022 | AUSENTE | Pro (at the vote) | [O.D. 530 - Ley de Procedimientos Médico-Asistenciales Atención de Mujeres y Personas Gestantes ante la Muerte Perinatal VOT GRAL Y PART](https://votaciones.hcdn.gob.ar/votacion/4695) | abortion, tier 2 |
+| 10 Nov 2022 | AUSENTE | Pro (at the vote) | [O.D. 412 - Sistema Integral de Igualdad y Paridad de Género en el Deporte - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4657) | sex-based rights, tier 2 |
 | 10 Nov 2022 | AUSENTE | Pro (as listed, not at the vote) | [O.D. 388 - PROTOCOLO VIOLENCIA DE GÉNERO Y/O DISCRIMINACIÓN EN EL DEPORTE - VOT. GRAL. Y PART.](https://votaciones.hcdn.gob.ar/pdf/acta/4659) | sex-based rights, tier 2 |
 | 6 Jul 2022 | AUSENTE | Pro (as listed, not at the vote) | [o.d. 65 - Acceso de los pacientes a las prestaciones integrales sobre cuidados paliativos en sus distintas modalidades.](https://votaciones.hcdn.gob.ar/pdf/acta/4556) | assisted dying, tier 2 |
 

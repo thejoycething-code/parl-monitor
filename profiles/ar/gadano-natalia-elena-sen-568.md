@@ -38,9 +38,9 @@ Every vote:
 | 4 Jul 2024 | AFIRMATIVO | MOVERE SANTA CRUZ (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (confirmed reading) · their vote meant: a Yes vote approved, in general, the bill amending article 139 of the Criminal Code to make the taking and trading of minors a specific offence (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 18 Apr 2024 | AFIRMATIVO | MOVERE SANTA CRUZ (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 
-## Committees and groups (16)
+## Committees and groups (15)
 
-- **Committees:** Banca de la Mujer (Vocal); De Agricultura, Ganadería y Pesca (Vocal); De Ambiente y Desarrollo Sustentable (Vocal); De Defensa Nacional (Vocal); De Industria y Comercio (Vicepresidenta); De Legislación General (Vocal); De Población y Desarrollo Humano (Vocal).
+- **Committees:** Banca de la Mujer (Vocal); De Agricultura, Ganadería y Pesca (Vocal); De Ambiente y Desarrollo Sustentable (Vocal); De Defensa Nacional (Vocal); De Industria y Comercio (Vicepresidenta); De Población y Desarrollo Humano (Vocal).
 - **Cross-party groups:** Grupo de Amistad con África del Norte y Medio Oriente (Integrante); Grupo de Amistad con Canadá (Presidencia); Grupo de Amistad con Estados Unidos de América (Integrante); Grupo de Amistad con Japón (Integrante); Grupo de Amistad con Reino de España (Integrante); Grupo de Amistad con Reino Unido de Gran Bretaña e Irlanda del Norte (Integrante); Grupo de Amistad con República de la India (Integrante); Grupo de Amistad con República Federal de Alemania (Integrante); Grupo de Amistad con República Popular China (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

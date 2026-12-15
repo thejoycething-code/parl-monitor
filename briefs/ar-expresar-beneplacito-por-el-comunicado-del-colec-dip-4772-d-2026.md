@@ -33,15 +33,15 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: EXPRESAR BENEPLACITO POR EL COMUNICADO DEL COLECTIVO ECUMENICO "SORORIDAD Y FE" MENIFESTANDO SU RECHAZO A LAS LLAMADAS "TERAPIAS DE CONVERSION". Who: Estevez, Gabriela Beatriz. The decision lies with the Congreso de la Nación. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-09-15). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: EXPRESAR BENEPLACITO POR EL COMUNICADO DEL COLECTIVO ECUMENICO "SORORIDAD Y FE" MENIFESTANDO SU RECHAZO A LAS LLAMADAS "TERAPIAS DE CONVERSION". Who: Estevez, Gabriela Beatriz. The decision lies with the Cámara de Diputados de la Nación. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-09-15). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 137 with us, 10 against, 1895 undecided or with no record (Cámara de Diputados de la Nación). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: EXPRESAR BENEPLACITO POR EL COMUNICADO DEL COLECTIVO ECUMENICO "SORORIDAD Y FE" MENIFESTANDO SU RECHAZO A LAS LLAMADAS "TERAPIAS DE CONVERSION". (dip/4772-D-2026)
-- Who: Estevez, Gabriela Beatriz; Congreso de la Nación
+- Who: Estevez, Gabriela Beatriz; Cámara de Diputados de la Nación
 - Stage: ? (2026-09-15)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Cámara de Diputados de la Nación: Frente para la Victoria - Pj 176, Ucr 114, Frente de Todos 110, LA LIBERTAD AVANZA 94, UNIN POR LA PATRIA 92, Pro 88, Unión por la Patria 41, Coalicion Civica 24, PROVINCIAS UNIDAS 18, Union Pro 18, Justicialista 17, Federal Unidos por una Nueva Argentina 13, PRO 12, Partido Socialista 12, Ucr - Unión Cívica Radical 12, La Libertad Avanza 10, Argentina Federal 9, Frente Renovador 9, Compromiso Federal 9, Frente Civico por Santiago 9, Democracia para Siempre 9, Consenso Federal 8, Unidad Popular 7, Frente de la Concordia Misionero 7, Encuentro Federal 7, Cordoba Federal 7, Frente Peronista 6, Frente Civico y Social de Catamarca 6, Mov Pop Neuquino 6, Evolucion Radical 6, Gen 5, Frente Civico - Cordoba 5, Peronismo Federal 4, Coalicion Civica - Ari 4, Unidos por una Nueva Argentina 4, ELIJO CATAMARCA 3, UCR - UNIN CVICA RADICAL 3, INDEPENDENCIA 3, Trabajo y Dignidad 3, Juntos por Argentina 3, Union Peronista 3, Nucleo Unidad Peronista 3, Libres del Sur 3, Movimiento Evita 3, Frente de Izquierda y de los Trabajadores 3, Produccion y Trabajo 3, Liga del Interior Eli 3, Innovación Federal 3, PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD 2, MID - MOVIMIENTO DE INTEGRACIN Y DESARROLLO 2, COALICION CIVICA 2, PRODUCCION Y TRABAJO 2, ENCUENTRO FEDERAL 2, Peronista 2, Por Santa Cruz 2, Solidario Si 2, Nuevo Encuentro Popular y Solidario 2, Unidad Justicialista 2, De la Concertacion 2, Renovador de Salta 2, Movimiento Proyecto Sur 2, Democrata Progresista 2, Cultura, Educacion y Trabajo 2, Partido Justicialista la Pampa 2, Frente Nuevo Encuentro 2, Mov Pop Fueguino 2, Brigadier General Juan Bautista Bustos 2, Izquierda Socialista Fit-Unidad 2, Ser - Somos Energia para Renovar 2, Movimiento Popular Neuquino 2, Pts-Frente de Izquierda Unidad 2, Primero San Luis 1, PRIMERO SAN LUIS 1, ADELANTE BUENOS AIRES 1, Cambia Tucumán 1, DEFENDAMOS CRDOBA 1, Partido Obrero en el Frente de Izquierda y de Trabajadores-Unidad 1, POR SANTA CRUZ 1, Izquierda Socialista - Frente de Izquierda Unidad 1, LA NEUQUINIDAD 1, COHERENCIA 1, Partido de la Concertacion - Forja 1, Movimiento Nacional Alfonsinista 1, El Chacho 1, Fe 1, Democracia Igualitaria y Participativa (D.i.p.) 1, Union por Cordoba 1, Pro y Union por entre Rios 1, Dialogo por Buenos Aires 1, Avanzar San Luis 1, Peronismo para la Victoria 1, Union Celeste y Blanco 1, Misiones 1, Partido Liberal de Corrientes 1, Social Patagonico 1, Union por entre Rios 1, Valores para Mi Pais 1, Peronismo Mas al Sur 1, Peronismo Jujeño 1, Corriente de Pensamiento Federal 1, Frente Peronista Federal 1, Proyecto Sur - Unen 1, Del Bicentenario 1, Partido Federal Fueguino 1, Union por San Juan 1, Salta Somos Todos 1, Libertad Valores y Cambio 1, Udeso Salta 1, Democrata de Mendoza 1, Frente por la Inclusion Social 1, Bloque de los Trabajadores 1, Frente Norte 1, Coalicion Civica Ari - Unen 1, Movimiento Solidario Popular 1, Compromiso con San Juan 1, Primero Argentina 1, Justicialista por Tucuman 1, Concertacion Forja 1, Dialogo y Trabajo 1, Somos San Juan 1, Pts - Frente de Izquierda 1, Partido por la Justicia Social 1, Accion Federal 1, Frente Progresista Civico y Social 1, Unidad y Equidad Federal 1, Elijo Catamarca 1, Red por Argentina 1, Defendamos Santa Fe 1, Socialista 1, Juntos por el Cambio Chubut 1, Juntos Somos Rio Negro 1, Valores Republicanos 1, Republicanos Unidos 1, Independencia 1, Unidos 1, Creo 1, Futuro y Libertad 1, Coherencia 1, Partido Obrero -Frente de Izquierda y de Trabajadores -Unida 1, Somos Fueguinos 1, Mst - Frente de Izquierda y Trabajadores Unidad 1, Partido Obrero en el Frente de Izquierda y de Trabajadores 1, ? 1. seats in the Senado de la Nación: JUSTICIALISTA 22, LA LIBERTAD AVANZA 21, UCR - UNIÓN CÍVICA RADICAL 10, CONVICCIÓN FEDERAL 3, FRENTE PRO 3, MOVIMIENTO POR MISIONES 2, MOVERE SANTA CRUZ 2, PROVINCIAS UNIDAS 2, FRENTE CÍVICO POR SANTIAGO 2, INDEPENDENCIA 1, LA NEUQUINIDAD 1, PRIMERO LOS SALTEÑOS 1, JUSTICIA SOCIAL FEDERAL 1, DESPIERTA CHUBUT 1.
+- 5CA summary: 137 with us, 10 against, 1895 undecided or with no record (Cámara de Diputados de la Nación).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -54,15 +54,15 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 Method:
 1. emails to the legisladores during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
-3. a photographed handover at the Congreso de la Nación and a PDF of the total for every member
+3. a photographed handover at the Cámara de Diputados de la Nación and a PDF of the total for every member
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Congreso de la Nación on 2026-11-24. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Cámara de Diputados de la Nación on 2026-11-24. Cost: €. Owner: Media Campaigner.
 2. **Constituency letters.** Supporters write to their own legisladores in the week before 2026-11-24. Cost: €. Owner: Media Campaigner.
-3. **Press conference.** With allied experts on the day of the handover, in front of the Congreso de la Nación. Cost: €€. Owner: Media Campaigner.
+3. **Press conference.** With allied experts on the day of the handover, in front of the Cámara de Diputados de la Nación. Cost: €€. Owner: Media Campaigner.
 4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-11-24. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Congreso de la Nación on the eve of 2026-11-24, where it fits the list. Cost: €. Owner: Media Campaigner.
+5. **Vigil.** Near the Cámara de Diputados de la Nación on the eve of 2026-11-24, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -80,7 +80,8 @@ Christopher Joyce
 
 ### ✏️ Who is the petition addressed to?
 
-All members of the Congreso de la Nación (legisladores).
+All members of the Cámara de Diputados de la Nación (legisladores).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 2033; allies (++): 1; firm opponents (--): 8, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Congreso de la Nación (legisladores).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Cámara de Diputados de la Nación: Frente para la Victoria - Pj 176, Ucr 114, Frente de Todos 110, LA LIBERTAD AVANZA 94, UNIN POR LA PATRIA 92, Pro 88, Unión por la Patria 41, Coalicion Civica 24, PROVINCIAS UNIDAS 18, Union Pro 18, Justicialista 17, Federal Unidos por una Nueva Argentina 13, PRO 12, Partido Socialista 12, Ucr - Unión Cívica Radical 12, La Libertad Avanza 10, Argentina Federal 9, Frente Renovador 9, Compromiso Federal 9, Frente Civico por Santiago 9, Democracia para Siempre 9, Consenso Federal 8, Unidad Popular 7, Frente de la Concordia Misionero 7, Encuentro Federal 7, Cordoba Federal 7, Frente Peronista 6, Frente Civico y Social de Catamarca 6, Mov Pop Neuquino 6, Evolucion Radical 6, Gen 5, Frente Civico - Cordoba 5, Peronismo Federal 4, Coalicion Civica - Ari 4, Unidos por una Nueva Argentina 4, ELIJO CATAMARCA 3, UCR - UNIN CVICA RADICAL 3, INDEPENDENCIA 3, Trabajo y Dignidad 3, Juntos por Argentina 3, Union Peronista 3, Nucleo Unidad Peronista 3, Libres del Sur 3, Movimiento Evita 3, Frente de Izquierda y de los Trabajadores 3, Produccion y Trabajo 3, Liga del Interior Eli 3, Innovación Federal 3, PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD 2, MID - MOVIMIENTO DE INTEGRACIN Y DESARROLLO 2, COALICION CIVICA 2, PRODUCCION Y TRABAJO 2, ENCUENTRO FEDERAL 2, Peronista 2, Por Santa Cruz 2, Solidario Si 2, Nuevo Encuentro Popular y Solidario 2, Unidad Justicialista 2, De la Concertacion 2, Renovador de Salta 2, Movimiento Proyecto Sur 2, Democrata Progresista 2, Cultura, Educacion y Trabajo 2, Partido Justicialista la Pampa 2, Frente Nuevo Encuentro 2, Mov Pop Fueguino 2, Brigadier General Juan Bautista Bustos 2, Izquierda Socialista Fit-Unidad 2, Ser - Somos Energia para Renovar 2, Movimiento Popular Neuquino 2, Pts-Frente de Izquierda Unidad 2, Primero San Luis 1, PRIMERO SAN LUIS 1, ADELANTE BUENOS AIRES 1, Cambia Tucumán 1, DEFENDAMOS CRDOBA 1, Partido Obrero en el Frente de Izquierda y de Trabajadores-Unidad 1, POR SANTA CRUZ 1, Izquierda Socialista - Frente de Izquierda Unidad 1, LA NEUQUINIDAD 1, COHERENCIA 1, Partido de la Concertacion - Forja 1, Movimiento Nacional Alfonsinista 1, El Chacho 1, Fe 1, Democracia Igualitaria y Participativa (D.i.p.) 1, Union por Cordoba 1, Pro y Union por entre Rios 1, Dialogo por Buenos Aires 1, Avanzar San Luis 1, Peronismo para la Victoria 1, Union Celeste y Blanco 1, Misiones 1, Partido Liberal de Corrientes 1, Social Patagonico 1, Union por entre Rios 1, Valores para Mi Pais 1, Peronismo Mas al Sur 1, Peronismo Jujeño 1, Corriente de Pensamiento Federal 1, Frente Peronista Federal 1, Proyecto Sur - Unen 1, Del Bicentenario 1, Partido Federal Fueguino 1, Union por San Juan 1, Salta Somos Todos 1, Libertad Valores y Cambio 1, Udeso Salta 1, Democrata de Mendoza 1, Frente por la Inclusion Social 1, Bloque de los Trabajadores 1, Frente Norte 1, Coalicion Civica Ari - Unen 1, Movimiento Solidario Popular 1, Compromiso con San Juan 1, Primero Argentina 1, Justicialista por Tucuman 1, Concertacion Forja 1, Dialogo y Trabajo 1, Somos San Juan 1, Pts - Frente de Izquierda 1, Partido por la Justicia Social 1, Accion Federal 1, Frente Progresista Civico y Social 1, Unidad y Equidad Federal 1, Elijo Catamarca 1, Red por Argentina 1, Defendamos Santa Fe 1, Socialista 1, Juntos por el Cambio Chubut 1, Juntos Somos Rio Negro 1, Valores Republicanos 1, Republicanos Unidos 1, Independencia 1, Unidos 1, Creo 1, Futuro y Libertad 1, Coherencia 1, Partido Obrero -Frente de Izquierda y de Trabajadores -Unida 1, Somos Fueguinos 1, Mst - Frente de Izquierda y Trabajadores Unidad 1, Partido Obrero en el Frente de Izquierda y de Trabajadores 1, ? 1. seats in the Senado de la Nación: JUSTICIALISTA 22, LA LIBERTAD AVANZA 21, UCR - UNIÓN CÍVICA RADICAL 10, CONVICCIÓN FEDERAL 3, FRENTE PRO 3, MOVIMIENTO POR MISIONES 2, MOVERE SANTA CRUZ 2, PROVINCIAS UNIDAS 2, FRENTE CÍVICO POR SANTIAGO 2, INDEPENDENCIA 1, LA NEUQUINIDAD 1, PRIMERO LOS SALTEÑOS 1, JUSTICIA SOCIAL FEDERAL 1, DESPIERTA CHUBUT 1.
+1. **Vote arithmetic:** 137 with us, 10 against, 1895 undecided or with no record (Cámara de Diputados de la Nación).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -133,7 +134,7 @@ N/A: AA emails carry the generic monthly-donation footer only.
 
 ### ✏️ What should the image for this campaign look like?
 
-Text-free 16:9 editorial photograph: the empty chamber of the Congreso de la Nación in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
+Text-free 16:9 editorial photograph: the empty chamber of the Cámara de Diputados de la Nación in soft morning light, papers on a desk in the foreground. Mood: a decision is coming. Avoid: identifiable real people, party colours or logos, anything graphic.
 Alternative 1: a close-up of a voting button panel, shallow depth of field.
 Alternative 2: the building's facade at dusk, lights on in the windows.
 Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
@@ -151,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Cámara de Diputados de la Nación): ++ x1  + x136  0 x1895  - x2  -- x8. Targets (Y): 2033. The sheet is beside this file: ar-expresar-beneplacito-por-el-comunicado-del-colec-dip-4772-d-2026-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,6 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-11-03; delivery 2026-11-24 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `dip/4772-D-2026` = against is a DRAFT (Declaración welcoming an ecumenical group's statement against 'terapias de conversión'.). Confirm with `python3 tools/country_5ca.py --cc ar --confirm-direction dip/4772-D-2026 --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: diputados religious freedom, from CONFIRMED readings only. NO SIGNED READINGS for area 8: 1 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Argentina).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -178,3 +180,4 @@ Changelog:
 - 2026-10-31 tools/country_briefs.py refreshed by the builder
 - 2026-11-28 tools/country_briefs.py refreshed by the builder
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
+- 2026-12-15 tools/country_briefs.py refreshed by the builder

@@ -14,21 +14,26 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-27; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Salta Somos Todos (first 18 March 2010, last 15 May 2019).
+- Recorded at votes in the store: Salta Somos Todos (first 18 March 2010, last 20 November 2019).
 
-## Votes on our ground (27)
+## Votes on our ground (30)
 
-Recorded positions (27): “AFIRMATIVO” 16, “AUSENTE” 7, “NEGATIVO” 4.
-By area (every vote): abortion: “NEGATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AUSENTE” 4, “NEGATIVO” 2, “AFIRMATIVO” 1; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 1, “AUSENTE” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 3, “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 8, “AUSENTE” 1; organ donation: “AFIRMATIVO” 1, “AUSENTE” 1.
+Recorded positions (30): “AFIRMATIVO” 16, “AUSENTE” 10, “NEGATIVO” 4.
+By area (every vote): abortion: “NEGATIVO” 1; assisted dying: “AFIRMATIVO” 1; sex-based rights: “AUSENTE” 4, “NEGATIVO” 2, “AFIRMATIVO” 1; parental rights and education: “AFIRMATIVO” 1; free speech and civil liberties: “AFIRMATIVO” 1, “AUSENTE” 1; religious freedom: “AUSENTE” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 3, “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 8, “AUSENTE” 3; organ donation: “AFIRMATIVO” 1, “AUSENTE” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Nov 2019 | AUSENTE | Salta Somos Todos (at the vote) | [Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a celebrarse el 25 de Noviembre de cada año. Votación en Gen…](https://votaciones.hcdn.gob.ar/137OE08_26_R08.pdf) | religious freedom, tier 1 |
+| 20 Nov 2019 | AUSENTE | Salta Somos Todos (at the vote) | [Exp. 963-D-2019 y 1294-D-2019 - OD. 1017. De Ley. Código Penal de la Nación. Modificación sobre la prevención y sanción del acoso sexual en…](https://votaciones.hcdn.gob.ar/votacion/3921) | prostitution and trafficking, tier 2 |
+| 26 Jun 2019 | AUSENTE | Salta Somos Todos (at the vote) | [Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado "Fondo de asistencia…](https://votaciones.hcdn.gob.ar/votacion/3901) | prostitution and trafficking, tier 1 |
 | 24 Apr 2019 | AUSENTE | Salta Somos Todos (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Salta Somos Todos (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Salta Somos Todos (at the vote) | [Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -…](https://votaciones.hcdn.gob.ar/136OE08_12_R10.pdf) | surrogacy and embryology, organ donation, tier 1 |
@@ -37,20 +42,17 @@ The latest 20:
 | 23 Nov 2017 | AUSENTE | Salta Somos Todos (at the vote) | [Establecimiento de paridad de género en ámbitos de representación política. Dictamen de Mayoría. Expediente 90-S-2016 - Orden del Día 1621.…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_34_R20.pdf) | sex-based rights, tier 2 |
 | 23 Nov 2017 | AFIRMATIVO | Salta Somos Todos (at the vote) | [Convenio sobre ciberdelito del Consejo de Europa, adoptado en la ciudad de Budapest, Hungría el 23 de Noviembre de 2001. Aprobación. Expedi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_12_R20.pdf) | free speech and civil liberties, tier 2 |
 | 8 Nov 2017 | AFIRMATIVO | Salta Somos Todos (at the vote) | [Acuerdo entre la República Argentina y la República de Colombia para la prevención e investigación del delito de trata de personas y la asi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE13_05_R19.pdf) · their vote meant: to change the order of business to take the text “Acuerdo entre la República Argentina y la República de Colombia para la prevención e…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
-| 26 Apr 2017 | AFIRMATIVO | Salta Somos Todos (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: to change the order of business to take the text “Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+| 26 Apr 2017 | AFIRMATIVO | Salta Somos Todos (at the vote) | [Expediente 0149-S-2015 - Orden del Día 912. Votación en General. Código Civil y Comercial de la Nación. Modificación sobre privación de res…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE03_01_R05.pdf) · their vote meant: yes meant approving in general the majority committee report's change to the Civil and Commercial Code on removing parental responsibility (read by the free session judge) | parental rights and education, tier 1 |
 | 24 Nov 2016 | AFIRMATIVO | Salta Somos Todos (at the vote) | [Expediente 3805-D-2016 y otro Orden del Día 924 - Votación en General. Ley 24.660 de Pena Privativa de la Libertad. Modificación sobre rein…](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_11_R21.pdf) | prostitution and trafficking, tier 2 |
 | 23 Nov 2016 | AFIRMATIVO | Salta Somos Todos (at the vote) | [Expediente 5789-D-2016 Orden del Día 887 - Votación en General y Particular. Código Penal. Modificación sobre Abuso Sexual.](https://votaciones.hcdn.gob.ar/proxy/pdf/2016/134OE20_10_R21.pdf) | prostitution and trafficking, tier 2 |
 | 11 Sep 2013 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Código Penal. Modificación en materia de delitos contra la integridad sexual de un menor utilizando medios de comunicación electrónica.](https://votaciones.hcdn.gob.ar/pdf/acta/216) | prostitution and trafficking, tier 2 |
 | 3 Jul 2013 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Creación del registro nacional de datos genéticos vinculados a delitos contra la integridad sexual, en el ámbito del Ministerio de Justicia…](https://votaciones.hcdn.gob.ar/pdf/acta/224) | prostitution and trafficking, tier 2 |
 | 5 Jun 2013 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Técnicas de reproducción humana asistida. Aceptación de las modificaciones introducidas por el Honorable Senado.](https://votaciones.hcdn.gob.ar/pdf/acta/231) | surrogacy and embryology, tier 2 |
-| 13 Mar 2013 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) | organ donation, tier 1 |
+| 13 Mar 2013 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) · their vote meant: a Yes vote approved education to promote the donation of organs and anatomical material for transplant (read by the free session judge) | organ donation, tier 1 |
 | 28 Nov 2012 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Ley 24.660, sobre reincidencia y re inserción al medio social de condenados por delitos contra la integridad sexual. aceptación de las modi…](https://votaciones.hcdn.gob.ar/pdf/acta/290) | prostitution and trafficking, tier 2 |
-| 14 Nov 2012 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) | prostitution and trafficking, tier 1 |
-| 27 Jun 2012 | AUSENTE | Salta Somos Todos (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) | free speech and civil liberties, tier 1 |
-| 27 Jun 2012 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputada…](https://votaciones.hcdn.gob.ar/pdf/acta/353) | surrogacy and embryology, tier 1 |
-| 21 Mar 2012 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Proyecto de Ley en Revisión por el que se sustituye el Artículo 132 del Código Penal sobre ejercicio de la acción penal pública en los deli…](https://votaciones.hcdn.gob.ar/pdf/acta/385) | prostitution and trafficking, tier 2 |
+| 14 Nov 2012 | AFIRMATIVO | Salta Somos Todos (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) · their vote meant: a Yes vote approved informational and preventive measures on the prohibition and consequences of child and adolescent sexual exploitation and human trafficking in Argentina (read by the free session judge) | prostitution and trafficking, tier 1 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

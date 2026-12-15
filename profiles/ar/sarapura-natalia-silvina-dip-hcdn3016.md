@@ -16,10 +16,15 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
-## Votes on our ground (9)
+## Party history
 
-Recorded positions (9): “AFIRMATIVO” 9.
-By area (every vote): prostitution and trafficking: “AFIRMATIVO” 9.
+- Recorded at votes in the store: Ucr (first 5 July 2023, last 11 October 2023).
+
+## Votes on our ground (10)
+
+Recorded positions (10): “AFIRMATIVO” 10.
+By area (every vote): prostitution and trafficking: “AFIRMATIVO” 10.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -34,6 +39,7 @@ Every vote:
 | 14 Aug 2024 | AFIRMATIVO | Ucr - Unión Cívica Radical (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 3.](https://votaciones.hcdn.gob.ar/pdf/acta/5288) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | AFIRMATIVO | Ucr - Unión Cívica Radical (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | AFIRMATIVO | Ucr - Unión Cívica Radical (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
+| 11 Oct 2023 | AFIRMATIVO | Ucr (at the vote) | [O.D. 852 - PROTOCOLO DE PROTECCION Y DETECCION DE ABUSO SEXUAL CONTRA NIÑAS, NIÑOS Y ADOLESCENTES. CREACION. VOT. EN GRAL. Y PART.](https://votaciones.hcdn.gob.ar/votacion/4871) | prostitution and trafficking, tier 2 |
 
 ## Declared interests (7)
 

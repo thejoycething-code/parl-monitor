@@ -35,9 +35,9 @@ Every vote:
 | 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (1)
 
-- **Committees:** Bicameral Permanente de Fiscalización de los Organismos y Actividades de Inteligencia (Ley 25.520) (Vocal); Bicameral Permanente de Seguimiento y Control de la Gestión de Contratación y De Pago de la Deuda Exterior de la Nación (Ley 27.249) (Vocal).
+- **Committees:** Bicameral Permanente de Seguimiento y Control de la Gestión de Contratación y De Pago de la Deuda Exterior de la Nación (Ley 27.249) (Vocal).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

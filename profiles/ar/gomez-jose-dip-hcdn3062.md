@@ -16,10 +16,15 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
-## Votes on our ground (9)
+## Party history
 
-Recorded positions (9): “NEGATIVO” 6, “AFIRMATIVO” 3.
-By area (every vote): prostitution and trafficking: “NEGATIVO” 6, “AFIRMATIVO” 3.
+- Recorded at votes in the store: Justicialista (first 30 June 1993, last 10 November 1993).
+
+## Votes on our ground (10)
+
+Recorded positions (10): “NEGATIVO” 7, “AFIRMATIVO” 3.
+By area (every vote): marriage and family: “NEGATIVO” 1; prostitution and trafficking: “NEGATIVO” 6, “AFIRMATIVO” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -34,6 +39,7 @@ Every vote:
 | 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 3.](https://votaciones.hcdn.gob.ar/pdf/acta/5288) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. ART. 2.](https://votaciones.hcdn.gob.ar/pdf/acta/5286) | prostitution and trafficking, tier 2 |
 | 14 Aug 2024 | NEGATIVO | UNIN POR LA PATRIA (as listed, not at the vote) | [O.D. 73 - LEY 26.879, DE CREACIÓN DEL REG. NACIONAL DE DATOS GENÉTICOS VINCULADOS A DELITOS CONTRA LA INTEGRIDAD SEXUAL. MOD. VOT EN GRAL.](https://votaciones.hcdn.gob.ar/pdf/acta/5285) | prostitution and trafficking, tier 2 |
+| 30 Jun 1993 | NEGATIVO | Justicialista (at the vote) | [Moción de Orden del Diputado Spinosa solicitando el tratamiento sobre Tabla del Exp. 1550-D-93, que solicita Informe Verbales al Señor Mini…](https://votaciones.hcdn.gob.ar/proxy/pdf/1993/111OT01_02_R10.pdf) | marriage and family, tier 2 |
 
 ## Attendance
 

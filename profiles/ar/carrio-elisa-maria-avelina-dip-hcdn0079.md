@@ -14,25 +14,30 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2012-06-27; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Coalición Cívica (first 18 March 2010, last 15 May 2019); Diálogo y Trabajo (first 14 December 2011, last 28 November 2013); Coalición Cívica - ARI - UNEN (first 14 May 2014, last 26 November 2015).
+- Recorded at votes in the store: Unión Cívica Radical (first 27 December 1995, last 12 December 2000); A.R.I (first 3 May 2001, last 15 March 2007); Coalición Cívica (first 18 March 2010, last 29 January 2020); Diálogo y Trabajo (first 14 December 2011, last 28 November 2013); Coalición Cívica - ARI - UNEN (first 14 May 2014, last 26 November 2015); Coalicion Civica (first 26 June 2019, last 27 February 2020).
 
-## Votes on our ground (36)
+## Votes on our ground (44)
 
-Recorded positions (36): “AUSENTE” 21, “AFIRMATIVO” 10, “NEGATIVO” 4, “ABSTENCION” 1.
-By area (every vote): abortion: “NEGATIVO” 1; assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 6, “AFIRMATIVO” 4; parental rights and education: “AUSENTE” 1; free speech and civil liberties: “AUSENTE” 2; marriage and family: “ABSTENCION” 1; surrogacy and embryology: “AFIRMATIVO” 4, “NEGATIVO” 3, “AUSENTE” 1; prostitution and trafficking: “AUSENTE” 9, “AFIRMATIVO” 2; organ donation: “AFIRMATIVO” 1, “AUSENTE” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+Recorded positions (44): “AUSENTE” 28, “AFIRMATIVO” 11, “NEGATIVO” 4, “ABSTENCION” 1.
+By area (every vote): abortion: “AUSENTE” 2, “NEGATIVO” 1; assisted dying: “AUSENTE” 1; sex-based rights: “AUSENTE” 6, “AFIRMATIVO” 4; parental rights and education: “AUSENTE” 2; free speech and civil liberties: “AUSENTE” 3, “AFIRMATIVO” 1; religious freedom: “AUSENTE” 1; marriage and family: “ABSTENCION” 1; surrogacy and embryology: “AFIRMATIVO” 4, “NEGATIVO” 3, “AUSENTE” 1; prostitution and trafficking: “AUSENTE” 11, “AFIRMATIVO” 2; organ donation: “AFIRMATIVO” 1, “AUSENTE” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Nov 2019 | AUSENTE | Coalición Cívica (at the vote) | [Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a celebrarse el 25 de Noviembre de cada año. Votación en Gen…](https://votaciones.hcdn.gob.ar/137OE08_26_R08.pdf) | religious freedom, tier 1 |
+| 20 Nov 2019 | AUSENTE | Coalicion Civica (at the vote) | [Exp. 963-D-2019 y 1294-D-2019 - OD. 1017. De Ley. Código Penal de la Nación. Modificación sobre la prevención y sanción del acoso sexual en…](https://votaciones.hcdn.gob.ar/votacion/3921) | prostitution and trafficking, tier 2 |
+| 26 Jun 2019 | AUSENTE | Coalicion Civica (at the vote) | [Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado "Fondo de asistencia…](https://votaciones.hcdn.gob.ar/votacion/3901) | prostitution and trafficking, tier 1 |
 | 24 Apr 2019 | AFIRMATIVO | Coalición Cívica (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AFIRMATIVO | Coalición Cívica (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |
-| 4 Jul 2018 | AFIRMATIVO | Coalición Cívica (at the vote) | [Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -…](https://votaciones.hcdn.gob.ar/136OE08_12_R10.pdf) · their vote meant: to approve the text “Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193…” in general (its broad terms, before the articles) (by rule, from the vote's wording and the bill) | surrogacy and embryology, organ donation, tier 1 |
+| 4 Jul 2018 | AFIRMATIVO | Coalición Cívica (at the vote) | [Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -…](https://votaciones.hcdn.gob.ar/136OE08_12_R10.pdf) · their vote meant: a Yes vote approved, in general, the bill amending the organ transplant law on stem cell collection and storage and the functions of INCUCAI (read by the free session judge) | surrogacy and embryology, organ donation, tier 1 |
 | 14 Jun 2018 | NEGATIVO | Coalición Cívica (at the vote) | [Interrupción voluntaria del embarazo. Régimen. Dictamen de Mayoría. Expediente 230-D-2018 y otros. Orden del Día 155.](https://votaciones.hcdn.gob.ar/3805.pdf) · their vote meant: against that change to the order of business (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 23 Nov 2017 | AUSENTE | Coalición Cívica (at the vote) | [Registro Nacional de condenados por delitos contra la integridad sexual. Creación. Dictamen de Mayoría. Expediente 689-D-2017 - Orden del D…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_37_R20.pdf) | prostitution and trafficking, tier 2 |
 | 23 Nov 2017 | AUSENTE | Coalición Cívica (at the vote) | [Establecimiento de paridad de género en ámbitos de representación política. Dictamen de Mayoría. Expediente 90-S-2016 - Orden del Día 1621.…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_34_R20.pdf) | sex-based rights, tier 2 |
@@ -47,11 +52,8 @@ The latest 20:
 | 13 Nov 2014 | AUSENTE | Coalicion Civica (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) | prostitution and trafficking, tier 1 |
 | 12 Nov 2014 | NEGATIVO | Coalicion Civica (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/70) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | NEGATIVO | Coalicion Civica (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/69) | surrogacy and embryology, tier 1 |
-| 12 Nov 2014 | NEGATIVO | Coalicion Civica (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/68) | surrogacy and embryology, tier 1 |
-| 12 Nov 2014 | AFIRMATIVO | Coalicion Civica (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/67) | surrogacy and embryology, tier 1 |
-| 23 Oct 2014 | AFIRMATIVO | Coalicion Civica (as listed, not at the vote) | [Convención Interamericana para prevenir, sancionar y erradicar la violencia contra la mujer.](https://votaciones.hcdn.gob.ar/pdf/acta/99) | sex-based rights, tier 2 |
 
-16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

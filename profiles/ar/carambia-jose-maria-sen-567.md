@@ -38,9 +38,9 @@ Every vote:
 | 4 Jul 2024 | AFIRMATIVO | MOVERE SANTA CRUZ (at the vote) | [Modificación del art. 139 del Código Penal tipificando la sustracción y/o comercialización de menores de edad.; on: LOSADA Y GALARETTO: PRO…](https://www.senado.gob.ar/votaciones/detalleActa/2480) · **with us** (confirmed reading) · their vote meant: a Yes vote approved, in general, the bill amending article 139 of the Criminal Code to make the taking and trading of minors a specific offence (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 18 Apr 2024 | AFIRMATIVO | MOVERE SANTA CRUZ (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** De Infraestructura, Vivienda y Transporte (Vocal); De Minería, Energía y Combustibles (Vocal); De Trabajo y Previsión Social (Vocal).
+- **Committees:** De Infraestructura, Vivienda y Transporte (Vocal); De Legislación General (Vocal); De Minería, Energía y Combustibles (Vocal); De Trabajo y Previsión Social (Vocal).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -18,12 +18,13 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente Peronista (first 14 December 2011, last 3 July 2013); Fe (first 27 November 2013, last 26 November 2015).
+- Recorded at votes in the store: Justicialista (first 1 March 2002, last 7 September 2005); Frente Peronista (first 14 December 2011, last 3 July 2013); Fe (first 27 November 2013, last 26 November 2015).
 
-## Votes on our ground (18)
+## Votes on our ground (19)
 
-Recorded positions (18): “AUSENTE” 8, “AFIRMATIVO” 7, “NEGATIVO” 3.
-By area (every vote): sex-based rights: “AUSENTE” 2, “AFIRMATIVO” 1; free speech and civil liberties: “AUSENTE” 1; surrogacy and embryology: “NEGATIVO” 3, “AFIRMATIVO” 2, “AUSENTE” 1; prostitution and trafficking: “AUSENTE” 4, “AFIRMATIVO” 3; organ donation: “AFIRMATIVO” 1.
+Recorded positions (19): “AFIRMATIVO” 8, “AUSENTE” 8, “NEGATIVO” 3.
+By area (every vote): sex-based rights: “AUSENTE” 2, “AFIRMATIVO” 1; free speech and civil liberties: “AUSENTE” 1; marriage and family: “AFIRMATIVO” 1; surrogacy and embryology: “NEGATIVO” 3, “AFIRMATIVO” 2, “AUSENTE” 1; prostitution and trafficking: “AUSENTE” 4, “AFIRMATIVO” 3; organ donation: “AFIRMATIVO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -31,7 +32,7 @@ Every vote:
 |---|---|---|---|---|
 | 8 Oct 2015 | AUSENTE | Fe (as listed, not at the vote) | [Imprescriptibilidad de la acción penal en los delitos contra la integridad sexual cuyas víctimas sean menores de edad.](https://votaciones.hcdn.gob.ar/pdf/acta/8) | prostitution and trafficking, tier 2 |
 | 26 Aug 2015 | AUSENTE | Fe (as listed, not at the vote) | [Día nacional de la lucha contra la violencia de género en los medios de comunicación, el 11 de Marzo de cada año. Institución.](https://votaciones.hcdn.gob.ar/pdf/acta/22) | sex-based rights, tier 2 |
-| 19 Nov 2014 | AFIRMATIVO | Fe (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) | sex-based rights, tier 1 |
+| 19 Nov 2014 | AFIRMATIVO | Fe (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre uso de lenguaje no sexista.](https://votaciones.hcdn.gob.ar/pdf/acta/61) · their vote meant: a Yes vote approved amending the Employment Contract Act so that it uses non-sexist language (read by the free session judge) | sex-based rights, tier 1 |
 | 13 Nov 2014 | AUSENTE | Fe (as listed, not at the vote) | [Prohibición en cualquier medio de comunicación de todo aviso, publicación, publicidad y mensaje que fomente la oferta sexual y la trata de…](https://votaciones.hcdn.gob.ar/pdf/acta/75) | prostitution and trafficking, tier 1 |
 | 12 Nov 2014 | NEGATIVO | Fe (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/70) | surrogacy and embryology, tier 1 |
 | 12 Nov 2014 | NEGATIVO | Fe (as listed, not at the vote) | [Alcances, derechos y relaciones jurídicas derivadas del empleo de las Técnicas de Reproducción Humana Asistida (TRHA) y la protección del E…](https://votaciones.hcdn.gob.ar/pdf/acta/69) | surrogacy and embryology, tier 1 |
@@ -41,12 +42,13 @@ Every vote:
 | 11 Sep 2013 | AFIRMATIVO | Fe (as listed, not at the vote) | [Código Penal. Modificación en materia de delitos contra la integridad sexual de un menor utilizando medios de comunicación electrónica.](https://votaciones.hcdn.gob.ar/pdf/acta/216) | prostitution and trafficking, tier 2 |
 | 3 Jul 2013 | AFIRMATIVO | Fe (as listed, not at the vote) | [Creación del registro nacional de datos genéticos vinculados a delitos contra la integridad sexual, en el ámbito del Ministerio de Justicia…](https://votaciones.hcdn.gob.ar/pdf/acta/224) | prostitution and trafficking, tier 2 |
 | 5 Jun 2013 | AFIRMATIVO | Fe (as listed, not at the vote) | [Técnicas de reproducción humana asistida. Aceptación de las modificaciones introducidas por el Honorable Senado.](https://votaciones.hcdn.gob.ar/pdf/acta/231) | surrogacy and embryology, tier 2 |
-| 13 Mar 2013 | AFIRMATIVO | Fe (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) | organ donation, tier 1 |
+| 13 Mar 2013 | AFIRMATIVO | Fe (as listed, not at the vote) | [Donación de órganos y material anatómico para trasplante: educación para su promoción.](https://votaciones.hcdn.gob.ar/pdf/acta/284) · their vote meant: a Yes vote approved education to promote the donation of organs and anatomical material for transplant (read by the free session judge) | organ donation, tier 1 |
 | 28 Nov 2012 | AFIRMATIVO | Fe (as listed, not at the vote) | [Ley 24.660, sobre reincidencia y re inserción al medio social de condenados por delitos contra la integridad sexual. aceptación de las modi…](https://votaciones.hcdn.gob.ar/pdf/acta/290) | prostitution and trafficking, tier 2 |
 | 14 Nov 2012 | AUSENTE | Fe (as listed, not at the vote) | [Medidas informativas y preventivas sobre la prohibición y las consecuencias de la explotación sexual de niños, niñas y adolescentes y la tr…](https://votaciones.hcdn.gob.ar/pdf/acta/319) | prostitution and trafficking, tier 1 |
 | 27 Jun 2012 | AUSENTE | Fe (as listed, not at the vote) | [Régimen de Contrato de Trabajo. Modificación sobre prohibición y libertad de expresión.](https://votaciones.hcdn.gob.ar/pdf/acta/357) | free speech and civil liberties, tier 1 |
 | 27 Jun 2012 | AUSENTE | Fe (as listed, not at the vote) | [Reproducción Médicamente Asistida. Garantizar el acceso integral a los tratamientos médico asistenciales. Dictamen de Mayoría. Las Diputada…](https://votaciones.hcdn.gob.ar/pdf/acta/353) | surrogacy and embryology, tier 1 |
 | 21 Mar 2012 | AUSENTE | Fe (as listed, not at the vote) | [Proyecto de Ley en Revisión por el que se sustituye el Artículo 132 del Código Penal sobre ejercicio de la acción penal pública en los deli…](https://votaciones.hcdn.gob.ar/pdf/acta/385) | prostitution and trafficking, tier 2 |
+| 3 Nov 2004 | AFIRMATIVO | Justicialista (at the vote) | [Expediente 258 - S - 03 ∗∗∗ Orden del día 1410. Proyecto de ley registrado bajo el número 25.666 (no extinción de la pensión por matrimonio…](https://votaciones.hcdn.gob.ar/votacion/2872) | marriage and family, tier 2 |
 
 ## Notes
 

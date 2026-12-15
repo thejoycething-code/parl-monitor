@@ -18,16 +18,16 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LA LIBERTAD AVANZA (first 13 April 2023, last 26 November 2026).
+- Recorded at votes in the store: FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (first 14 April 2010, last 25 November 2015); LA LIBERTAD AVANZA (first 29 December 2021, last 26 November 2026).
 
-## Votes on our ground (8)
+## Votes on our ground (46)
 
-Recorded positions (8): “AFIRMATIVO” 4, “AUSENTE” 2, “NEGATIVO” 2.
-By area (every vote): abortion: “AUSENTE” 1; sex-based rights: “AUSENTE” 1; free speech and civil liberties: “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 1; prostitution and trafficking: “AFIRMATIVO” 3, “NEGATIVO” 1.
+Recorded positions (46): “AFIRMATIVO” 21, “AUSENTE” 20, “NEGATIVO” 5.
+By area (every vote): abortion: “AUSENTE” 1; assisted dying: “AFIRMATIVO” 4; sex-based rights: “AUSENTE” 8, “AFIRMATIVO” 1; parental rights and education: “AUSENTE” 2; free speech and civil liberties: “AUSENTE” 2, “AFIRMATIVO” 1, “NEGATIVO” 1; religious freedom: “AFIRMATIVO” 2; marriage and family: “AFIRMATIVO” 2, “AUSENTE” 1, “NEGATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 5, “NEGATIVO” 2; prostitution and trafficking: “AFIRMATIVO” 9, “AUSENTE” 9, “NEGATIVO” 1; organ donation: “AUSENTE” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 5, against it 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -39,6 +39,20 @@ Every vote:
 | 18 Apr 2024 | AFIRMATIVO | LA LIBERTAD AVANZA (at the vote) | [Acuerdos internacionales relacionados con el Mercosur, servicios aéreos, asistencia jurídica y tratados de extradición. Establecimiento del…](https://www.senado.gob.ar/votaciones/detalleActa/2443) | religious freedom, tier 2 |
 | 28 Sep 2023 | AUSENTE | LA LIBERTAD AVANZA (at the vote) | [Violencia digital hacia las mujeres. (ley Olimpia); on: PROYECTO DE LEY EN REVISION QUE MODIFICA SU SIMILAR 26.485 (PROTECCION INTEGRAL A L…](https://www.senado.gob.ar/votaciones/detalleActa/2429) · bill's areas | sex-based rights |
 | 28 Sep 2023 | AUSENTE | LA LIBERTAD AVANZA (at the vote) | [Proyectos varios relacionados a la salud. (; on: CATALFAMO Y OTROS: PROYECTO DE LEY QUE CREA EL "PROGRAMA NACIONAL REMEDIAR".](https://www.senado.gob.ar/votaciones/detalleActa/2427) · bill's areas | abortion |
+| 27 Oct 2022 | AUSENTE | LA LIBERTAD AVANZA (at the vote) | [Incorporación de prestaciones asociadas al abordaje integral de violencia de género al Programa Médico Obligatorio (PMO).; on: PROYECTO DE…](https://www.senado.gob.ar/votaciones/detalleActa/2398) | sex-based rights, tier 2 |
+| 22 Sep 2022 | AUSENTE | LA LIBERTAD AVANZA (at the vote) | [Ampliación de la Corte Suprema de Justicia de la Nación. (; on: MAYANS Y FERNANDEZ SAGASTI: PROYECTO DE LEY QUE MODIFICA EL ART. 21 DEL DEC…](https://www.senado.gob.ar/votaciones/detalleActa/2382) · bill's areas | sex-based rights |
+| 25 Nov 2015 | AUSENTE | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios Expedientes (; on: BARRIONUEVO: PROYECTO DE LEY MODIFICANDO EL ART. 5º DE LA LEY 23.867 - CREACION DE LA CAMARA FEDERAL DE APE…](https://www.senado.gob.ar/votaciones/detalleActa/491) · bill's areas | sex-based rights, parental rights and education |
+| 25 Nov 2015 | AUSENTE | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios O.D. (; on: PROYECTO DE LEY EN REVISION CREANDO LA UNIVERSIDAD NACIONAL RAUL SCALABRINI ORTIZ, CON SEDE CENTRAL EN LA CIUDAD D…](https://www.senado.gob.ar/votaciones/detalleActa/488) · bill's areas | prostitution and trafficking |
+| 28 Oct 2015 | AUSENTE | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios Expedientes (; on: MORANDINI: PROYECTO DE LEY DE PRESUPUESTOS MINIMOS DE PROTECCION AMBIENTAL DE LA CALIDAD ACUSTICA.](https://www.senado.gob.ar/votaciones/detalleActa/482) · bill's areas | prostitution and trafficking |
+| 7 Oct 2015 | AUSENTE | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios O.D. (; on: ARTAZA: PROYECTO DE LEY INSTITUYENDO Y REGULANDO EL DERECHO DE FORMACION DEPORTIVA.](https://www.senado.gob.ar/votaciones/detalleActa/502) · bill's areas | sex-based rights, organ donation |
+| 27 May 2015 | AUSENTE | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios O.D. (; on: MONLLAU: PROYECTO DE LEY DECLARANDO A LA RODOCROSITA (MNCO3) COMO PIEDRA NACIONAL ARGENTINA.](https://www.senado.gob.ar/votaciones/detalleActa/430) · bill's areas | prostitution and trafficking |
+| 11 Mar 2015 | AFIRMATIVO | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios Expedientes (; on: PROYECTO DE LEY EN REVISION DECLARANDO MONUMENTO HISTORICO NACIONAL, EN LOS TERMINOS DE LA LEY 12.665, A LA…](https://www.senado.gob.ar/votaciones/detalleActa/425) · bill's areas | assisted dying |
+| 17 Dec 2014 | AFIRMATIVO | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios Expedientes (; on: FELLNER : PROYECTO DE LEY CREANDO LA COMISION NACIONAL DE MONUMENTOS, DE LUGARES Y DE BIENES HISTORICOS DEP…](https://www.senado.gob.ar/votaciones/detalleActa/605) · bill's areas | religious freedom |
+| 3 Dec 2014 | AFIRMATIVO | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios O.D. (; on: PROYECTO DE LEY EN REVISION ESTABLECIENDO LA OBLIGATORIEDAD DE LA EDUCACION INICIAL PARA NIÑOS DE CUATRO AÑOS EN E…](https://www.senado.gob.ar/votaciones/detalleActa/598) · bill's areas | assisted dying, marriage and family, prostitution and trafficking |
+| 17 Sep 2014 | AUSENTE | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios Expedientes (; on: GIUSTINIANI Y OTROS: PROYECTO DE LEY SOBRE EXTINCION DE DOMINIO SOBRE LOS BIENES PROVENIENTES DEL NARCOTRAF…](https://www.senado.gob.ar/votaciones/detalleActa/560) · bill's areas | prostitution and trafficking |
+| 28 May 2014 | AUSENTE | FRENTE CIVICO DE LA PROVINCIA DE CORDOBA (at the vote) | [Temas Varios O.D. (; on: AGUILAR Y PILATTI VERGARA: PROYECTO DE LEY ACEPTANDO LA CESION DE JURISDICCION EFECTUADA POR LA PCIA. DEL CHACO AL…](https://www.senado.gob.ar/votaciones/detalleActa/537) · bill's areas | sex-based rights |
+
+26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

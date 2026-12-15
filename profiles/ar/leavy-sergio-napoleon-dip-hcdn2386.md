@@ -18,18 +18,22 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente para la Victoria - PJ (first 18 December 2017, last 15 May 2019).
+- Recorded at votes in the store: Frente para la Victoria - PJ (first 18 December 2017, last 20 November 2019).
 
-## Votes on our ground (4)
+## Votes on our ground (7)
 
-Recorded positions (4): “AUSENTE” 2, “AFIRMATIVO” 1, “NEGATIVO” 1.
-By area (every vote): abortion: “NEGATIVO” 1; sex-based rights: “AFIRMATIVO” 1, “AUSENTE” 1; surrogacy and embryology: “AUSENTE” 1; organ donation: “AUSENTE” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 1, against it 1.
+Recorded positions (7): “AFIRMATIVO” 3, “AUSENTE” 3, “NEGATIVO” 1.
+By area (every vote): abortion: “NEGATIVO” 1; sex-based rights: “AFIRMATIVO” 1, “AUSENTE” 1; religious freedom: “AFIRMATIVO” 1; surrogacy and embryology: “AUSENTE” 1; prostitution and trafficking: “AFIRMATIVO” 1, “AUSENTE” 1; organ donation: “AUSENTE” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 3, against it 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Nov 2019 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a celebrarse el 25 de Noviembre de cada año. Votación en Gen…](https://votaciones.hcdn.gob.ar/137OE08_26_R08.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve the text “Expediente 1548-D-2019. De Ley. Institúyase el "Dia de la Libertad Religiosa", a…” in general (its broad terms, before the articles) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 20 Nov 2019 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Exp. 963-D-2019 y 1294-D-2019 - OD. 1017. De Ley. Código Penal de la Nación. Modificación sobre la prevención y sanción del acoso sexual en…](https://votaciones.hcdn.gob.ar/votacion/3921) | prostitution and trafficking, tier 2 |
+| 26 Jun 2019 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Expediente 0021-S-2019. De Ley. Proyecto de ley en revisión por el cual se crea el fondo fiduciario público denominado "Fondo de asistencia…](https://votaciones.hcdn.gob.ar/votacion/3901) | prostitution and trafficking, tier 1 |
 | 24 Apr 2019 | AFIRMATIVO | Frente para la Victoria - PJ (at the vote) | [Expedientes 1203-D-18 OD: 586, 536-D-18 OD: 799, 859-D-17 OD: 541. Votación en general y particular.Modificación sobre garantía extendida.M…](https://votaciones.hcdn.gob.ar/137OT03_06_R03.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Expediente 27-S-2017. Votación en General y Particular - Régimen de subsidios especiales para los menores huérfanos de madre por causa de f…](https://votaciones.hcdn.gob.ar/136OE08_22_R10.pdf) | sex-based rights, tier 2 |
 | 4 Jul 2018 | AUSENTE | Frente para la Victoria - PJ (at the vote) | [Expediente 039-S-2018 - Votación en General y Particular. - Modificación de la ley 24193 - Trasplantes de órganos y materiales anatómicos -…](https://votaciones.hcdn.gob.ar/136OE08_12_R10.pdf) | surrogacy and embryology, organ donation, tier 1 |

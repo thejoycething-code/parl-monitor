@@ -14,23 +14,25 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
+- surrogacy and embryology (Diputados): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-12-01; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Unión Cívica Radical (first 18 March 2010, last 1 December 2011).
+- Recorded at votes in the store: Unión Cívica Radical (first 5 August 2009, last 1 December 2011).
 
 ## Votes on our ground (7)
 
 Recorded positions (7): “NEGATIVO” 3, “ABSTENCION” 2, “AFIRMATIVO” 2.
 By area (every vote): assisted dying: “ABSTENCION” 1; sex-based rights: “NEGATIVO” 2, “ABSTENCION” 1, “AFIRMATIVO” 1; marriage and family: “NEGATIVO” 1; surrogacy and embryology: “AFIRMATIVO” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 3, against it 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 1 Dec 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_09_R10.pdf) | surrogacy and embryology, tier 1 |
+| 1 Dec 2011 | AFIRMATIVO | Unión Cívica Radical (at the vote) | [Fertilización Asistida. Incorporar al programa médico obligatorio la infertilidad como enfermedad y su tratamiento.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_09_R10.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote approved adding infertility and its treatment to the compulsory medical programme as a recognised disease (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 1 Dec 2011 | ABSTENCION | Unión Cívica Radical (at the vote) | [Ley 26.529 - derechos del paciente en su relación con los profesionales e instituciones de la salud-. Incorporación de la muerte digna. Dic…](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_08_R10.pdf) | assisted dying, tier 1 |
 | 30 Nov 2011 | NEGATIVO | Unión Cívica Radical (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_06_R10.pdf) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 1 |
 | 30 Nov 2011 | ABSTENCION | Unión Cívica Radical (at the vote) | [Derecho a la Identidad de Género.](https://votaciones.hcdn.gob.ar/proxy/pdf/2011/129OE07_05_R10.pdf) | sex-based rights, tier 1 |

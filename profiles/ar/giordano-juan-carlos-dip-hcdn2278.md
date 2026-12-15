@@ -18,17 +18,18 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Izquierda Socialista - Frente de Izquierda (first 6 December 2016, last 23 November 2017).
+- Recorded at votes in the store: Izquierda Socialista - Frente de Izquierda (first 6 December 2016, last 27 October 2021).
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “NEGATIVO” 4, “ABSTENCION” 1.
-By area (every vote): sex-based rights: “NEGATIVO” 1; parental rights and education: “ABSTENCION” 1; free speech and civil liberties: “NEGATIVO” 1; prostitution and trafficking: “NEGATIVO” 2.
+Recorded positions (6): “NEGATIVO” 4, “ABSTENCION” 1, “AFIRMATIVO” 1.
+By area (every vote): sex-based rights: “AFIRMATIVO” 1, “NEGATIVO” 1; parental rights and education: “ABSTENCION” 1; free speech and civil liberties: “NEGATIVO” 1; prostitution and trafficking: “NEGATIVO” 2.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 11 Jun 2021 | AFIRMATIVO | Izquierda Socialista - Frente de Izquierda (at the vote) | [OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO](https://votaciones.hcdn.gob.ar/votacion/4113) | sex-based rights, tier 1 |
 | 23 Nov 2017 | NEGATIVO | Izquierda Socialista - Frente de Izquierda (at the vote) | [Registro Nacional de condenados por delitos contra la integridad sexual. Creación. Dictamen de Mayoría. Expediente 689-D-2017 - Orden del D…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_37_R20.pdf) | prostitution and trafficking, tier 2 |
 | 23 Nov 2017 | NEGATIVO | Izquierda Socialista - Frente de Izquierda (at the vote) | [Establecimiento de paridad de género en ámbitos de representación política. Dictamen de Mayoría. Expediente 90-S-2016 - Orden del Día 1621.…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_34_R20.pdf) | sex-based rights, tier 2 |
 | 23 Nov 2017 | NEGATIVO | Izquierda Socialista - Frente de Izquierda (at the vote) | [Convenio sobre ciberdelito del Consejo de Europa, adoptado en la ciudad de Budapest, Hungría el 23 de Noviembre de 2001. Aprobación. Expedi…](https://votaciones.hcdn.gob.ar/proxy/pdf/2017/135OE14_12_R20.pdf) | free speech and civil liberties, tier 2 |
