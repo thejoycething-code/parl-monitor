@@ -78,7 +78,7 @@ FEED = "ar-jgm-informes"
 KIND = "jgm-informe"
 READER = "jgm-3"                     # bump when the parser changes: informes are read again
 # earlier readers whose reads still stand, but for the informes listed (read again)
-STILL_GOOD = {"jgm-2": set(range(109, 125))}
+STILL_GOOD = {"jgm-2": set(range(109, 125)) | {84}}   # 84: the sheet gives the wrong year
 KIND_REPLACED = "jgm-informe-replaced"
 INDEX = "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html"
 HOSTS = ("www.hcdn.gob.ar", "www2.hcdn.gob.ar", "www3.hcdn.gob.ar", "www4.hcdn.gob.ar")
