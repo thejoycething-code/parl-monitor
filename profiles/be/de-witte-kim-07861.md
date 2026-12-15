@@ -13,16 +13,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, signed reading)).
+- abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (16)
+## Votes on our ground (17)
 
-Recorded positions (16): “yes” 9, “no” 7.
-By area (every vote): abortion: “no” 1; assisted dying: “yes” 3; sex-based rights: “yes” 3, “no” 2; free speech and civil liberties: “yes” 1; religious freedom: “no” 2; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 1.
+Recorded positions (17): “yes” 9, “no” 8.
+By area (every vote): abortion: “no” 1; assisted dying: “yes” 3; sex-based rights: “yes” 3, “no” 2; free speech and civil liberties: “yes” 1; religious freedom: “no” 2; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 2.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -38,6 +38,7 @@ Every vote:
 | 11 Jun 2026 | no | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
 | 21 May 2026 | no | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 19 Mar 2026 | no | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp houdende de Algemene uitgavenbegroting voor het begrotingsjaar 2026 (1280/1-45) S…](https://www.lachambre.be/doc/PCRI/html/56/ip102x.html) | prostitution and trafficking |
 | 12 Mar 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |

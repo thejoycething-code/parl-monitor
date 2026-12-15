@@ -19,7 +19,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - free speech and civil liberties (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-02-09; weak (automatic verdict, not signed off)).
 - marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-14; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
 ## Votes on our ground (179)

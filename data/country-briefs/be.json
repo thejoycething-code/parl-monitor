@@ -32,6 +32,17 @@
   "sha": "88c3d3f8a016da582230fb837970f6a8718e2cc9dab99c8ef1c4e507ae23ad81",
   "title": "Samengevoegde vragen:"
  },
+ "be-samengevoegde-vragen-5385947-28": {
+  "changelog": [
+   "2026-12-15 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "09f7817f1ba5ff5ef75a0dfccb5552ccfb431d708e21c6119235efdc998f63e3",
+  "generated": "2026-12-15",
+  "key": "5385947-28",
+  "ready": false,
+  "sha": "d9c5b835cc94b4b6e912314ebf5d8a25ecade231711de7f630d05f59f91c9b40",
+  "title": "Samengevoegde vragen:"
+ },
  "be-voorstel-francois-de-smet-tot-herziening-van-de-160015120-6": {
   "changelog": [
    "2026-10-24 tools/country_briefs.py drafted every cell"
@@ -68,6 +79,28 @@
   "ready": false,
   "sha": "574831445db52178294635405afc5bd9f374292cb82f93b8bbf4470d18d05640",
   "title": "Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat."
+ },
+ "be-vraag-van-achraf-el-yakhloufi-vooruit-over-de-nb-5386183-20": {
+  "changelog": [
+   "2026-12-15 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "d89697ad1bdc03a3bf7c77ba0895d7ee4184a9749a0d7929549a4f9b8ad6ba9b",
+  "generated": "2026-12-15",
+  "key": "5386183-20",
+  "ready": false,
+  "sha": "c53809b48f339f93843f89e2da5e1ad515a2fa9e151ad47d4a3469e1b8d2e201",
+  "title": "Vraag van Achraf El Yakhloufi (Vooruit) over \"De NBMV-plaatsen en de beveiligde opvang voor minderjarige slachtoffers van mensenhandel\" (56021702C)"
+ },
+ "be-vraag-van-alexander-van-hoecke-vb-over-chat-cont-5386183-11": {
+  "changelog": [
+   "2026-12-15 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "cfcd470989b7c56936da114adb976f942f96d769de7fe58901f99ffb2fc1e883",
+  "generated": "2026-12-15",
+  "key": "5386183-11",
+  "ready": false,
+  "sha": "eb7dc67992f91941e345853bb35e6d1d8479bd1752b07e8106cedfc666a1c0b8",
+  "title": "Vraag van Alexander Van Hoecke (VB) over \"Chat Control\" (56021566C)"
  },
  "be-vraag-van-aurore-tourneur-les-engages-over-seksu-112440084-40": {
   "changelog": [
@@ -167,6 +200,17 @@
   "ready": false,
   "sha": "d827ddbd9bd5e983ff1bee2cd4fa958ec46a3f9cc3760b792fb04559a0aef699",
   "title": "Vraag van Dieter Keuten (VB) over \"De onthouding van België bij de stemming in verband met de Chat Control-verordening in de Raad\" (56018760C)"
+ },
+ "be-vraag-van-els-van-hoof-cd-v-over-de-leeftijdsgre-5386100-36": {
+  "changelog": [
+   "2026-12-15 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "3376c685082cbbbbfebc38e34d3acce2c76afa88b9789a908d5da68494be5e0a",
+  "generated": "2026-12-15",
+  "key": "5386100-36",
+  "ready": false,
+  "sha": "f488136cc303aac9fcda16132d590b286fa65d36b2000f8380e128dad57bc4d0",
+  "title": "Vraag van Els Van Hoof (cd&v) over \"De leeftijdsgrens bij spermadonaties\" (56021738C)"
  },
  "be-vraag-van-frieda-gijbels-n-va-over-de-toename-va-160014630-82": {
   "changelog": [
@@ -355,6 +399,39 @@
   "sha": "1bcb882504aa57385658710d92f3f16dec350c7e7b8e9cfd8e8f0613776c1426",
   "title": "Vraag van Katleen Bury (VB) over \"De spermadonorproblematiek en de ondersteuning van de getroffen gezinnen\" (56021144C)"
  },
+ "be-vraag-van-kjell-vander-elst-anders-over-het-stan-5386010-97": {
+  "changelog": [
+   "2026-12-15 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f4569a4bcf3549d784eafba28f0f380b67565f8dc487b57e3e3a25c9cc2118ba",
+  "generated": "2026-12-15",
+  "key": "5386010-97",
+  "ready": false,
+  "sha": "40fff71b8ecb96d3882caa2e40710149346406a8980789fc78655b65c22007bc",
+  "title": "Vraag van Kjell Vander Elst (Anders.) over \"Het standpunt van België over Chat Control met het oog op de trialoog\" (56021559C)"
+ },
+ "be-vraag-van-matti-vandemaele-ecolo-groen-over-chat-5386010-98": {
+  "changelog": [
+   "2026-12-15 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "32d5deeb42ce9e6a7ee33455a1e281eb4c0ab89a3282349c4b82b525bdd51197",
+  "generated": "2026-12-15",
+  "key": "5386010-98",
+  "ready": false,
+  "sha": "1065081d154dfcdc2003c46dee375b478d781ee7a944f94bddfdbc716ddf1104",
+  "title": "Vraag van Matti Vandemaele (Ecolo-Groen) over \"Chat Control\" (56021610C)"
+ },
+ "be-vraag-van-meyrem-almaci-ecolo-groen-over-de-impa-5385947-41": {
+  "changelog": [
+   "2026-12-15 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "30fa38dc71b38da2929a9cd21ea5ae11f3738e58dbb0dceb4a1a4b31d722f40f",
+  "generated": "2026-12-15",
+  "key": "5385947-41",
+  "ready": false,
+  "sha": "a301d193ad74305fbe81e04cb9b868fe70c965079807132339cff7ebf0be79d4",
+  "title": "Vraag van Meyrem Almaci (Ecolo-Groen) over \"De impact van klimaatrampen op gendergerelateerd geweld en kindhuwelijken\" (56021535C)"
+ },
  "be-vraag-van-michel-de-maegd-les-engages-over-de-do-29859971-37": {
   "changelog": [
    "2026-11-14 tools/country_briefs.py drafted every cell"
@@ -434,6 +511,17 @@
   "ready": false,
   "sha": "fa8a05839ed9bfe6f06046e6381396818fa1de14e7e02778f3136272872cf171",
   "title": "Wetsvoorstel (Katja Gabriëls, Irina De Knop) betreffende de zwangerschapsafbreking, nrs. 44/1 en 2."
+ },
+ "be-wetsvoorstel-nahima-lanjri-nathalie-muylle-sammy-5386228-6": {
+  "changelog": [
+   "2026-12-15 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c2747daa350915fd65e801909e675f91fe4efa7c176898f33059a30cd082acfd",
+  "generated": "2026-12-15",
+  "key": "5386228-6",
+  "ready": false,
+  "sha": "8859cf678ff9db496d2674cc3a116c236a3d5d3e69755115477fae9fa0caf1a4",
+  "title": "Wetsvoorstel (Nahima Lanjri, Nathalie Muylle, Sammy Mahdi, Franky Demon, Els Van Hoof, Nawal Farih, Tine Gielis, Koen Van den Heuvel, Steven Matheï) tot wijziging van diverse bepalingen teneinde de erkenning en ondersteuning van ouders van levenloos geboren kinderen te verbeteren en tot uitbreiding van het rouwverlof bij het verlies van een kind, nr. 170/1."
  },
  "be-wetsvoorstel-sofie-merckx-greet-daems-nadia-mosc-697184-1": {
   "changelog": [

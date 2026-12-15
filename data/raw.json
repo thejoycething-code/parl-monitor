@@ -6685,11 +6685,23 @@
       "sha256": "c214a1d290d2398419a460c699f937caaaee5603b7073a212607b684dd1f3763"
     },
     "2026-12-15": {
-      "bytes": 215933918,
+      "bytes": 221360486,
       "feeds": [
         "ar-rollcalls",
         "at-chamber",
         "au-rollcalls",
+        "be-agenda",
+        "be-chamber",
+        "be-govdocs-health",
+        "be-govdocs-iefh",
+        "be-govdocs-justice",
+        "be-govdocs-portal",
+        "be-ministers",
+        "be-petitions",
+        "be-regional-agenda",
+        "be-regions",
+        "be-rollcalls",
+        "be-senators",
         "hr-pq-answers",
         "hr-questions",
         "it-agenda",
@@ -6702,6 +6714,8 @@
         "it-regions",
         "it-rollcalls",
         "it-secleg",
+        "member-intel",
+        "member-service",
         "mx-senate",
         "prov-nt",
         "us-division-brief",
@@ -6709,11 +6723,11 @@
         "us-senate-record",
         "ve-rulings"
       ],
-      "files": 6536,
-      "parts": 10,
+      "files": 6821,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-15T01:50:34Z",
-      "sha256": "aac4feb295a7fea69bb28218e1ac2420e90839e23f9510761fb82cb6efa6e7c9"
+      "published_utc": "2026-12-15T02:02:12Z",
+      "sha256": "04c60b752a4055369a959b8919f0494a35ef297e01af1585dcfc1fc1e3c839b4"
     },
     "captions": {
       "bytes": 2035476,

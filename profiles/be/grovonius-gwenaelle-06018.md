@@ -15,9 +15,9 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 - abortion (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
 - assisted dying (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-07-20; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-14; weak (automatic verdict, not signed off)).
-- parental rights and education (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
+- parental rights and education (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-25; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv): 3 of these 6 rest on speech readings.
 

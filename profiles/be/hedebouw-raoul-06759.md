@@ -13,8 +13,8 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, signed reading)).
+- abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
 - marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
@@ -24,10 +24,10 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/be-5ca-*.csv): 3 of these 9 rest on speech readings.
 
-## Votes on our ground (110)
+## Votes on our ground (111)
 
-Recorded positions (110): “yes” 82, “no” 22, “abstain” 6.
-By area (every vote): abortion: “yes” 13, “no” 2; assisted dying: “yes” 15, “no” 4, “abstain” 3; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 14, “no” 8; parental rights and education: “yes” 2; free speech and civil liberties: “yes” 3, “abstain” 1; religious freedom: “yes” 10, “abstain” 3, “no” 1; marriage and family: “yes” 23, “no” 3; surrogacy and embryology: “yes” 6, “no” 3; prostitution and trafficking: “yes” 3, “abstain” 1, “no” 1; organ donation: “yes” 4, “no” 3, “abstain” 1.
+Recorded positions (111): “yes” 82, “no” 23, “abstain” 6.
+By area (every vote): abortion: “yes” 13, “no” 2; assisted dying: “yes” 15, “no” 4, “abstain” 3; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 14, “no” 8; parental rights and education: “yes” 2; free speech and civil liberties: “yes” 3, “abstain” 1; religious freedom: “yes” 10, “abstain” 3, “no” 1; marriage and family: “yes” 23, “no” 3; surrogacy and embryology: “yes” 6, “no” 3; prostitution and trafficking: “yes” 3, “no” 2, “abstain” 1; organ donation: “yes” 4, “no” 3, “abstain” 1.
 With us or against us, on the 23 recorded vote(s) with a verdict: with us 11, against us 12 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -42,6 +42,7 @@ The latest 20:
 | 11 Jun 2026 | no | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
 | 21 May 2026 | no | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 19 Mar 2026 | no | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp houdende de Algemene uitgavenbegroting voor het begrotingsjaar 2026 (1280/1-45) S…](https://www.lachambre.be/doc/PCRI/html/56/ip102x.html) | prostitution and trafficking |
 | 26 Feb 2026 | yes | PVDA-PTB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/56/ip095x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to reject 56/149 (Ban on visible religious or philosophical symbols (signes convictionnels) for federal civil servants) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | religious freedom |
 | 18 Dec 2025 | no | PVDA-PTB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel teneinde vrouwenmoord in het Strafwetboek op te nemen (355/1-2…](https://www.lachambre.be/doc/PCRI/html/56/ip088x.html) | sex-based rights |
 | 4 Dec 2025 | yes | PVDA-PTB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
@@ -53,9 +54,8 @@ The latest 20:
 | 16 Nov 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | abstain | PVDA-PTB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 9 Nov 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
-| 21 Sep 2023 | yes | PVDA-PTB (as listed, not at the vote) | [Voorstel van resolutie betreffende het veroordelen en het aanklagen van de door Hongarije genomen vrijheidsvernietigende en discriminerende…](https://www.lachambre.be/doc/PCRI/html/55/ip259x.html) | sex-based rights |
 
-90 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (5)
 

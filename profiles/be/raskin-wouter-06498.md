@@ -18,14 +18,14 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-07-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-11-24; weak (automatic verdict, not signed off)).
-- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (121)
+## Votes on our ground (122)
 
-Recorded positions (121): “yes” 67, “no” 37, “abstain” 17.
-By area (every vote): abortion: “no” 15, “yes” 10; assisted dying: “yes” 10, “no” 2, “abstain” 1; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “yes” 15, “no” 11, “abstain” 5; free speech and civil liberties: “abstain” 3, “yes” 2; religious freedom: “yes” 4, “no” 2; marriage and family: “yes” 17, “no” 6, “abstain” 3; surrogacy and embryology: “abstain” 5, “yes” 3; prostitution and trafficking: “yes” 3, “abstain” 2, “no” 1; organ donation: “yes” 4, “abstain” 3.
+Recorded positions (122): “yes” 67, “no” 38, “abstain” 17.
+By area (every vote): abortion: “no” 15, “yes” 10; assisted dying: “yes” 10, “no” 2, “abstain” 1; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “yes” 15, “no” 11, “abstain” 5; free speech and civil liberties: “abstain” 3, “yes” 2; religious freedom: “yes” 4, “no” 2; marriage and family: “yes” 17, “no” 6, “abstain” 3; surrogacy and embryology: “abstain” 5, “yes” 3; prostitution and trafficking: “yes” 3, “abstain” 2, “no” 2; organ donation: “yes” 4, “abstain” 3.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 10, against us 12 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -41,6 +41,7 @@ The latest 20:
 | 11 Jun 2026 | no | N-VA (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | N-VA (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
 | 21 May 2026 | no | N-VA (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 19 Mar 2026 | no | N-VA (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp houdende de Algemene uitgavenbegroting voor het begrotingsjaar 2026 (1280/1-45) S…](https://www.lachambre.be/doc/PCRI/html/56/ip102x.html) | prostitution and trafficking |
 | 12 Mar 2026 | yes | N-VA (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | N-VA (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | N-VA (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -51,9 +52,8 @@ The latest 20:
 | 4 Dec 2025 | yes | N-VA (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 2 May 2024 | abstain | N-VA (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) | prostitution and trafficking |
 | 21 Mar 2024 | yes | N-VA (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
-| 1 Feb 2024 | abstain | N-VA (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
 
-101 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+102 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

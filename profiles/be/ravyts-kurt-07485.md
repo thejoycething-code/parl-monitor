@@ -13,16 +13,16 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-05-02; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-21; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (72)
+## Votes on our ground (73)
 
-Recorded positions (72): “yes” 45, “abstain” 16, “no” 11.
-By area (every vote): abortion: “yes” 5, “no” 4, “abstain” 2; assisted dying: “yes” 6, “abstain” 1, “no” 1; gender medicine and children: “abstain” 1; conversion practices: “abstain” 1; sex-based rights: “yes” 14, “abstain” 6, “no” 4; free speech and civil liberties: “abstain” 2, “yes” 2; religious freedom: “yes” 3, “no” 2, “abstain” 1; marriage and family: “yes” 7, “abstain” 1; surrogacy and embryology: “yes” 6, “abstain” 1; prostitution and trafficking: “yes” 3, “abstain” 1; organ donation: “yes” 4, “abstain” 1.
+Recorded positions (73): “yes” 46, “abstain” 16, “no” 11.
+By area (every vote): abortion: “yes” 5, “no” 4, “abstain” 2; assisted dying: “yes” 6, “abstain” 1, “no” 1; gender medicine and children: “abstain” 1; conversion practices: “abstain” 1; sex-based rights: “yes” 14, “abstain” 6, “no” 4; free speech and civil liberties: “abstain” 2, “yes” 2; religious freedom: “yes” 3, “no” 2, “abstain” 1; marriage and family: “yes” 7, “abstain” 1; surrogacy and embryology: “yes” 6, “abstain” 1; prostitution and trafficking: “yes” 4, “abstain” 1; organ donation: “yes” 4, “abstain” 1.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -35,6 +35,7 @@ The latest 20:
 | 25 Jun 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 21 May 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 19 Mar 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp houdende de Algemene uitgavenbegroting voor het begrotingsjaar 2026 (1280/1-45) S…](https://www.lachambre.be/doc/PCRI/html/56/ip102x.html) | prostitution and trafficking |
 | 12 Mar 2026 | yes | VB (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | abstain | VB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -48,9 +49,8 @@ The latest 20:
 | 14 Dec 2023 | yes | VB (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 14 Dec 2023 | abstain | VB (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 | 16 Nov 2023 | abstain | VB (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
-| 16 Nov 2023 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 
-52 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

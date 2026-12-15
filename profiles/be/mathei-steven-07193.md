@@ -13,17 +13,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 7 weeks ago; strong (recorded vote, signed reading)).
+- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
-- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (43)
+## Votes on our ground (44)
 
-Recorded positions (43): “yes” 25, “no” 16, “abstain” 2.
-By area (every vote): abortion: “yes” 3, “no” 1; assisted dying: “yes” 5, “no” 2, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “no” 7, “yes” 5; free speech and civil liberties: “yes” 1; religious freedom: “yes” 4, “no” 1; marriage and family: “yes” 6, “abstain” 1, “no” 1; surrogacy and embryology: “no” 3, “yes” 3, “abstain” 1; prostitution and trafficking: “no” 1; organ donation: “no” 3, “yes” 2.
+Recorded positions (44): “yes” 25, “no” 17, “abstain” 2.
+By area (every vote): abortion: “yes” 3, “no” 1; assisted dying: “yes” 5, “no” 2, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “no” 7, “yes” 5; free speech and civil liberties: “yes” 1; religious freedom: “yes” 4, “no” 1; marriage and family: “yes” 6, “abstain” 1, “no” 1; surrogacy and embryology: “no” 3, “yes” 3, “abstain” 1; prostitution and trafficking: “no” 2; organ donation: “no” 3, “yes” 2.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -39,6 +39,7 @@ The latest 20:
 | 11 Jun 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |
 | 4 Jun 2026 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, teneinde de uitsluiting van de poging tot zelfdoding o…](https://www.lachambre.be/doc/PCRI/html/56/ip124x.html) | assisted dying |
 | 21 May 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de politieke, veiligheids- en humanitaire situatie in Libanon (1514/1-3)…](https://www.lachambre.be/doc/PCRI/html/56/ip118x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 19 Mar 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp houdende de Algemene uitgavenbegroting voor het begrotingsjaar 2026 (1280/1-45) S…](https://www.lachambre.be/doc/PCRI/html/56/ip102x.html) | prostitution and trafficking |
 | 12 Mar 2026 | yes | cd&v (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van daders van seksuele mi…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
 | 12 Mar 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de preventie van partner- en seksueel geweld en de begeleiding van dader…](https://www.lachambre.be/doc/PCRI/html/56/ip097x.html) | sex-based rights |
@@ -49,9 +50,8 @@ The latest 20:
 | 4 Dec 2025 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 17 Feb 2022 | yes | cd&v (as listed, not at the vote) | [Geheel van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gameten (nieuw opschrift) (112/11);…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 | 17 Feb 2022 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
-| 17 Feb 2022 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 
-23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (10)
 

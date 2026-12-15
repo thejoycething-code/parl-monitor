@@ -1,0 +1,39 @@
+{
+ "cc": "be",
+ "date": "2026-12-16",
+ "built": "2026-12-15",
+ "sample": false,
+ "subject": "56/170",
+ "title": "Wetsvoorstel (Nahima Lanjri, Nathalie Muylle, Sammy Mahdi, Franky Demon, Els Van Hoof, Nawal Farih, Tine Gielis, Koen Van den Heuvel, Steven Matheï) tot wijziging van diverse bepalingen teneinde de erkenning en ondersteuning van ouders van levenloos geboren kinderen te verbeteren en tot uitbreiding van het rouwverlof bij het verlies van een kind, nr. 170/1.",
+ "ids": [
+  "56/170",
+  "agenda:1245651-6",
+  "agenda:5386228-6"
+ ],
+ "areas": [
+  1
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "56/131/27"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "1245651-6",
+  "5386228-6"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 1,
+ "members": 130,
+ "watch": [],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "watched_unread",
+  "score": null,
+  "where": "CHAMBER",
+  "matched_by": "56/170"
+ }
+}
