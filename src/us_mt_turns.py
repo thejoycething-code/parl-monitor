@@ -113,11 +113,14 @@ def marks(words):
             out.append((i, got[0], got[1], "call"))
             i = got[0]
             continue
-        if _w(words, i) in ("recognizes", "recognize") and _w(words, i - 1) in ("chair", "will"):
+        if _w(words, i) in ("recognizes", "recognize") and (
+                _w(words, i - 1) in ("chair", "will") or _w(words, i - 1) == "and" and _w(words, i + 1) in TITLES):
             # "Chair recognizes Majority leader Fitzpatrick. Thank you"
             end = next((k for k in range(i + 1, min(i + 8, len(words))) if _raw(words, k)[-1:] in ".?!"), None)
             if end:
-                out.append((i, end + 1, [_w(words, k) for k in range(i + 1, end + 1) if _w(words, k) not in TITLES], "call"))
+                # "... and recognizes Senator Parker to explain the substitute." (the Texas Senate, 23 April 2025)
+                stop = next((k for k in range(i + 1, end + 1) if _w(words, k) in ("to", "for", "on")), end + 1)
+                out.append((i, end + 1, [_w(words, k) for k in range(i + 1, stop) if _w(words, k) not in TITLES], "call"))
                 i = end + 1
                 continue
         kind = _ends(words, i)

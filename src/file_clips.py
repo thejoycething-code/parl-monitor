@@ -1706,7 +1706,8 @@ def ut_floor(tag, conn, today=None, src=None, find=None, **_):
     from src import ut_video as ut
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in ut.CHAMBERS or not re.search(r"\bclip\b", text, re.I):
+    from src import us_committees as uc
+    if cc not in ut.CHAMBERS or not re.search(r"\bclip\b", text, re.I) or uc.asked(text):     # us_heard_floor's
         return None
     house = ut.CHAMBERS[cc][2]
     today = today or datetime.date.today()

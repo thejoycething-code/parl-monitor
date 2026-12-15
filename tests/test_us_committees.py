@@ -345,6 +345,35 @@ class Captions(unittest.TestCase):
         self.assertEqual([w for _t, w in got], ["SENATOR", "BERMAN?", "YES.", "you"])
 
 
+class Utah(unittest.TestCase):
+    def test_the_committees_meeting_that_day_is_opened(self):
+        def get(url):
+            if "ajaxLoadCommittees" in url:
+                return json.dumps({"committees": [{"ownerid": "INTJUD", "description": "Judiciary Interim Committee"},
+                                                  {"ownerid": "HSTJUD", "description": "House Judiciary Committee"}]})
+            if "getMeetingInfo" in url:
+                self.assertIn("com=HSTJUD&yr=2026", url)
+                return json.dumps({"meetings": [{"mtgid": "1", "mtgTimeStr": "Tue. Mar 24, 4:00 PM", "status": "O"},
+                                                {"mtgid": "2", "mtgTimeStr": "Mon. Mar 2, 8:40 AM", "status": "O"}]})
+            if "event-streaming/committee/2" in url:
+                return '<a data-vodurl="https://player.vimeo.com/video/11?h=ab">'
+            if "/config" in url:
+                return json.dumps({"request": {"files": {"hls": {"default_cdn": "a", "cdns": {"a": {"url": "https://x.test/v.m3u8"}}}}}})
+            raise AssertionError(url)
+        where, _k, parts = uc.sitting("us-ut-house", datetime.date(2026, 3, 2), "in the Utah House Judiciary committee", get)
+        self.assertEqual((where, parts[0][0]), ("Utah House Judiciary Committee", "https://player.vimeo.com/video/11?h=ab"))
+        self.assertEqual(uc.HEAR[parts[0][0]], {"url": "https://x.test/v.m3u8"})        # no captions: the Mini hears it
+
+
+class TexasSenate(unittest.TestCase):
+    def test_the_chair_lays_out_a_bill_and_recognizes_its_author(self):
+        from src import us_mt_turns as mt
+        said = ("The chair lays out the bill and recognizes Senator Parker to explain the substitute. Well Mr. Chairman members "
+                + "this bill is a good one " * 10).split()
+        got, who, _o = mt.turns([(float(n), w) for n, w in enumerate(said)], "Tan Parker", ["Tan Parker", "Judith Zaffirini"])
+        self.assertEqual((who, round(got[0][0])), ("Tan Parker", 14))
+
+
 class NotAName(unittest.TestCase):
     TALK = "this bill would change the rule for every county and it needs another look before we vote on it " * 4
 

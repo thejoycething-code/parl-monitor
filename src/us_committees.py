@@ -39,7 +39,9 @@ CA["us-ca-house"] = CA["us-ca-asm"]
 # chambers whose floor another lane reads; their committees are read here
 ELSEWHERE = {"us-wa-house": "Washington House", "us-wa-sen": "Washington Senate", "us-ca-sen": "California Senate",
              "us-ca-asm": "California Assembly", "us-ca-house": "California Assembly", "us-la-house": "Louisiana House",
-             "us-la-sen": "Louisiana Senate", "us-fl-house": "Florida House", "us-fl-sen": "Florida Senate"}
+             "us-la-sen": "Louisiana Senate", "us-fl-house": "Florida House", "us-fl-sen": "Florida Senate",
+             "us-ut-house": "Utah House", "us-ut-sen": "Utah Senate"}
+UT = "https://le.utah.gov/"
 FL_NAMED = re.compile(r"\bin the florida (?:state )?(?:house|senate)(?: of representatives)?(?:'s)? (.+?)"
                       r"(?=,? (?:on|from|at) (?:the )?(?:\d|mon|tue|wed|thu|fri|sat|sun|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)"
                       r"|,? (?:yesterday|today|last)\b|[.?!]|$)", re.I)
@@ -315,6 +317,24 @@ def _fl(cc, day, get, text):
     return [("%s %s" % (fv.CHAMBERS[cc][0].title(), title), lambda e=e: find(e)) for e in dict.fromkeys(out)]
 
 
+def _ut(cc, day, get):
+    """Utah's standing, interim and appropriations committees: the one asked for has its year's meetings read, and that
+    day's streaming page names the recording, on Vimeo with captions, as the floor's does."""
+    from src import ut_video as ut
+
+    def find(code):
+        doc = json.loads(get(UT + "committee/getMeetingInfo.jsp?com=%s&yr=%d" % (code, day.year)))
+        want = re.compile(r"\b%s %d," % (day.strftime("%b"), day.day))
+        for m in doc.get("meetings") or []:
+            if want.search(m.get("mtgTimeStr") or "") and m.get("status") != "C":
+                vods = ut.recordings(get("https://www.utleg.gov/event-streaming/committee/%s" % m["mtgid"]))
+                if vods:
+                    return _vimeo(vods[0], get)
+        return None
+    rows = json.loads(get(UT + "ajax/ajaxLoadCommittees.jsp?yr=%d" % day.year)).get("committees") or []
+    return [(c["description"].strip(), lambda k=c["ownerid"]: find(k)) for c in rows]
+
+
 def _txh(day, get):
     """The Texas House's own list, by way of a US runner as its floor's is; the recordings answer the UK."""
     return [(t, lambda u=u, s=s: (u, s)) for u, s, t in uv.txh_sitting(day, get, kind="committee")]
@@ -397,6 +417,8 @@ def listing(cc, day, get, text=""):
         return (_ca if cc in CA else _la)(cc, day, call)
     if cc == "us-tx-house":
         return _txh(day, get)
+    if cc.startswith("us-ut-"):
+        return _ut(cc, day, lambda u: (lambda b: b.decode("utf-8", "replace") if isinstance(b, bytes) else b)(get(u)))
     if cc in PA:
         return _pa(cc, day, get)
     if cc in uv.CT_FLOOR:
@@ -473,7 +495,7 @@ def sitting(cc, day, text, get=uv._get):
         if got and got[0]:
             out.append((got[0], got[1], title))
     if not out:
-        raise uv.Told("The %s %s %s" % (state(cc), name, "has no recording in the archive for that day." if cc in uv.BY_HOUR
+        raise uv.Told("The %s %s %s" % (state(cc), name, "has no recording in the archive for that day." if cc in uv.BY_HOUR or cc.startswith("us-ut-")
                                        else "met that day, but its archive gives no recording of it."))
     where = name if re.search(r"ommittee|ommission", name) else name + " committee"
     return "%s %s" % (state(cc), where), re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:40], out

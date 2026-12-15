@@ -1252,7 +1252,9 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
   Its own captions are read. Its terms' warning goes with the clip, as on the floor.
 - **Louisiana** (both houses): the month page that lists the floor lists every committee, each with an MP4, heard on the Mini.
 - **The Texas House**: its site's list has a "committee" type beside "floor", read through the US relay; heard on the Mini.
-- Floors of these four stay in their own lanes; those answer nothing when a committee is named, and this one does.
+- **Utah** (both houses, interim and appropriations committees too): le.utah.gov lists each committee's meetings, whose
+  streaming page names the recording on Vimeo, with captions, as the floor's does.
+- Floors of these five stay in their own lanes; those answer nothing when a committee is named, and this one does.
 - South Carolina's committees are in the Legislature's own feeds, but the files sit behind the same Cloudflare check.
 - A clip whose opening couldn't be matched to the official record (a French speech against Canada's English evidence) now
   says so in its note.
