@@ -20,6 +20,13 @@ Only these, and nothing else:
       senators stand under two ids. Same vote, same person, same position: the
       first id stays.
 
+  perow  Peru, 72 rows by name (Chris, 15 December 2026): pe_rows_set_aside.tsv.
+      Fifty votes of 2023 to 2026 held more rows than Congress has members: 52
+      a member a second time under a name not linked to them, same position; 19
+      the seal's ink read as a member ('ES DE LA'); one a line of the heading.
+      Without them the rows agree with the printed totals. A row no longer as
+      listed, or whose member's own row is not there at that position, is left.
+
   pediv  Peru's vote records (Chris, 13 December 2026). The re-read of 2017
       read 23 votes' record numbers another way and stored each a second time.
       Same scan, date and minute: the old row, which holds totals and no
@@ -49,7 +56,7 @@ import os
 import re
 import unicodedata
 
-APPROVED = {"be": 26375, "pe": 3080, "cl": 412, "ca": 10, "pediv": 28, "co": 122}
+APPROVED = {"be": 26375, "pe": 3080, "perow": 72, "cl": 412, "ca": 10, "pediv": 28, "co": 122}
 
 SCHEMA = {
     "be": """CREATE TABLE IF NOT EXISTS ch_canton_divisions_set_aside (
@@ -145,6 +152,9 @@ SPEC = {
             "source_url", "areas", "matched_terms", "tier", "excerpt", "positions_ok",
             "tally_note", "first_seen", "last_seen")),
 }
+
+SPEC["perow"] = SPEC["pe"]
+SCHEMA["perow"] = SCHEMA["pe"]
 
 
 class Unknown(Exception):
@@ -245,6 +255,9 @@ def find_pediv(conn):
 # pe_votes_set_aside, reason WHOLE) only while it is the very same record as
 # the one that stays: same scan and minute, same totals, the same rows of
 # votes (Chris, 15 December 2026).
+ROWS = {"repeat": "the same member again, the name not linked",
+        "ink": "the seal's ink read as a member",
+        "heading": "a line of the sheet's heading read as a member"}
 WHOLE = "the votes of a record set aside whole"
 WHOLE_COPIES = (
     ("congreso/sicr-2011-11-03-1517-p5", "congreso/sicr-2011-11-09-1517-p5",
@@ -345,6 +358,7 @@ def find_ca(conn):
 
 
 CO_LIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), "co_votes_set_aside.tsv")
+PE_LIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pe_rows_set_aside.tsv")
 
 
 def find_co(conn):
@@ -362,7 +376,26 @@ def find_co(conn):
     return out
 
 
-FIND = {"be": find_be, "pe": find_pe, "pediv": find_pediv, "cl": find_cl, "ca": find_ca, "co": find_co}
+def find_perow(conn):
+    """The listed rows still stored as listed and linked to nobody; a repeat
+    only beside its member's own row, linked, at the same position."""
+    out = []
+    with open(PE_LIST, encoding="utf-8") as fh:
+        for line in fh:
+            div, raw, pos, kind, kept = line.rstrip("\n").split("\t")
+            row = conn.execute("SELECT position, member_key FROM pe_votes WHERE division_key=? AND name_raw=?",
+                               (div, raw)).fetchone()
+            if not row or row[0] != pos or row[1] is not None:
+                continue
+            if kind == "repeat" and not conn.execute(
+                    "SELECT 1 FROM pe_votes WHERE division_key=? AND name_raw=? AND position=? "
+                    "AND member_key IS NOT NULL", (div, kept, pos)).fetchone():
+                continue
+            out.append(((div, raw), ROWS[kind], kept or None))
+    return out
+
+
+FIND = {"be": find_be, "pe": find_pe, "perow": find_perow, "pediv": find_pediv, "cl": find_cl, "ca": find_ca, "co": find_co}
 
 
 # --- the move and the way back ------------------------------------------------
@@ -371,12 +404,17 @@ def _count(conn, table):
     return conn.execute("SELECT COUNT(*) FROM {0}".format(table)).fetchone()[0]
 
 
+def _mine(cc):
+    """Peru's side table holds three sorts of row, told apart by their reason:
+    a record's own votes (pediv), the listed rows (perow), and the rest (pe)."""
+    listed = ", ".join("'{0}'".format(x.replace("'", "''")) for x in sorted(ROWS.values()))
+    return {"pe": " WHERE COALESCE(reason, '') NOT IN ('{0}', {1})".format(WHOLE, listed),
+            "perow": " WHERE reason IN ({0})".format(listed)}.get(cc, "")
+
+
 def _aside(conn, cc, side):
-    """Rows set aside against the cap: a record's own votes (pediv) are not
-    Peru's duplicate rows (pe)."""
-    if cc != "pe":
-        return _count(conn, side)
-    return conn.execute("SELECT COUNT(*) FROM {0} WHERE reason IS NOT ?".format(side), (WHOLE,)).fetchone()[0]
+    """Rows set aside against the cap."""
+    return conn.execute("SELECT COUNT(*) FROM {0}{1}".format(side, _mine(cc))).fetchone()[0]
 
 
 def _columns(conn, cc):
@@ -465,8 +503,7 @@ def restore(conn, cc):
     table, keys, cols = _columns(conn, cc)
     side = table + "_set_aside"
     back = left = 0
-    # A record's own votes come back with it (pediv), never alone (pe).
-    mine = " WHERE reason IS NOT '{0}'".format(WHOLE) if cc == "pe" else ""
+    mine = _mine(cc)        # a record's own votes come back with it (pediv), never alone
     for key in conn.execute("SELECT {0} FROM {1}{2}".format(", ".join(keys), side, mine)).fetchall():
         key = tuple(key)
         if conn.execute("SELECT 1 FROM {0} WHERE {1}".format(table, _where(keys)), key).fetchone():

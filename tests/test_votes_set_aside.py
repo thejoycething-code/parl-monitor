@@ -139,6 +139,27 @@ class PeruTests(Base):
                 ("TORRES SALINAS, ROSIO", "m4", None, "SI"),           # not their name
                 ("UNKNOWN, A", None, None, "SI"), ("UNKNOWN, B", None, None, "SI")])
 
+    def test_the_listed_rows_move_and_come_back(self):
+        with open(vsa.PE_LIST, encoding="utf-8") as fh:
+            listed = [line.rstrip("\n").split("\t") for line in fh]
+        self.assertEqual((len(listed), len({r[0] for r in listed}), vsa.APPROVED["perow"]), (72, 50, 72))
+        self.assertEqual([sum(r[3] == k for r in listed) for k in ("repeat", "ink", "heading")], [52, 19, 1])
+        for n, (div, raw, pos, kind, kept) in enumerate(listed):
+            self.conn.execute("INSERT INTO pe_votes (division_key, name_raw, position) VALUES (?,?,?)", (div, raw, pos))
+            if kept:
+                self.conn.execute("INSERT INTO pe_votes (division_key, name_raw, member_key, position) "
+                                  "VALUES (?,?,?,?)", (div, kept, "m{0}".format(n), pos))
+        repeat = [r for r in listed if r[3] == "repeat"]
+        self.conn.execute("UPDATE pe_votes SET position='X' WHERE division_key=? AND name_raw=?", (repeat[0][0], repeat[0][4]))
+        self.conn.execute("UPDATE pe_votes SET member_key='m' WHERE division_key=? AND name_raw=?", tuple(repeat[1][:2]))
+        before = rows(self.conn, "SELECT * FROM pe_votes ORDER BY 1, 2")
+        self.assertEqual(vsa.move(self.conn, "perow", TODAY)["moved"], 70)      # the two no longer as listed stay
+        self.assertEqual(len(rows(self.conn, "SELECT * FROM pe_votes")), len(before) - 70)
+        self.assertEqual(vsa.move(self.conn, "pe", TODAY, dry_run=True)["aside"], 0)
+        self.assertEqual(vsa.restore(self.conn, "pe"), (0, 0))
+        self.assertEqual(vsa.restore(self.conn, "perow"), (70, 0))
+        self.assertEqual(rows(self.conn, "SELECT * FROM pe_votes ORDER BY 1, 2"), before)
+
     def test_only_the_same_member_at_the_same_position_moves(self):
         st = vsa.move(self.conn, "pe", TODAY)
         self.assertEqual(st["moved"], 2)
