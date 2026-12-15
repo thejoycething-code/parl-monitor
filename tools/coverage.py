@@ -1835,6 +1835,8 @@ ON_DEMAND = {
                      "12 October 2026): the vote tables rebuilt WITHOUT ROWID "
                      "and the store vacuumed (docs/store-split-plan.md Stage 1); "
                      "no cadence is expected.",
+    "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
+                                 "the Court's case pages 2009 on; 15 Dec 2026)",
     "UK courts backfill": "run by hand on the Mac Mini (jobs/uk-courts-backfill.sh, "
                           "14 December 2026): Scottish and NI court rulings back to 2010; "
                           "no cadence is expected.",
