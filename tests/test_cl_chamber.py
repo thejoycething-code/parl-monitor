@@ -85,6 +85,16 @@ class RunTests(unittest.TestCase):
         self.assertIsNone(cc.resolve("Pérez", "", near, False))              # two, sex not on file
         self.assertEqual(cc.resolve("Pérez", "Leopoldo", near, False)[0], "D-4")
         self.assertIsNone(cc.resolve("Arriagada", "", near))                  # a mother's surname
+        senate = [("S-1", "García R., José", "", None), ("S-2", "José García Ruminot", None, None),
+                  ("S-3", "Juan Luis Castro González", None, "PS"), ("S-4", "Castro P., Juan", None, None)]
+        self.assertEqual(cc.resolve("García", "", senate)[0], "S-2")          # one senator, listed twice
+        self.assertEqual(cc.resolve("Castro", "Juan Luis", senate)[0], "S-3")
+        self.assertIsNone(cc.resolve("Castro", "Juan", senate))
+        senate += [("S-6", "Alejandro García-Huidobro Sanfuentes", None, None), ("S-7", "Víctor Pérez Varela", None, None)]
+        self.assertEqual(cc.resolve("García", "", senate)[0], "S-2")
+        self.assertEqual(cc.resolve("García-Huidobro", "", senate)[0], "S-6")
+        self.assertEqual(cc.resolve("Pérez Varela", "", senate)[0], "S-7")
+        self.assertIsNone(cc.resolve("García", "", senate + [("S-5", "Pedro García Rojas", None, None)]))
         self.assertEqual(roll.near("camara", "2015-06-24"), [])
         self.assertEqual(roll.near("senado", "2021-06-24"), [])
         self.assertEqual((roll.party("D-1", "2021-06-24", "X"), roll.party("D-2", "2021-06-24", "X")), ("RN", "X"))
