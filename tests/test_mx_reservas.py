@@ -199,6 +199,26 @@ class RunTests(unittest.TestCase):
         read, stored, gaps = mr.run(conn, Client(), "2026-10-26", None, log=lambda *a: None)
         self.assertEqual((read, stored, gaps), (1, 46, 0))
 
+    def test_never_asked_votes_first(self):
+        # 15 December 2026: a vote asked before waits behind one never asked, whatever their dates.
+        from src import chamber_store as cs
+        conn = db.init_db(db.connect(":memory:"))
+        mx_store.ensure_schema(conn)
+        cs.ensure_schema(conn, ("mx",))
+        ins = ("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, title, favor, "
+               "contra) VALUES (?,?,?,?,?,?,?,?)")
+        conn.execute(ins, ("dip-66-9", "diputados", 66, 9, "2025-06-10", "X (EN LO PARTICULAR LOS ARTÍCULOS "
+                           "RESERVADOS)", 300, 100))
+        conn.execute(ins, ("dip-62-9", "diputados", 62, 9, "2013-04-02", "Y (en lo particular los artículos "
+                           "reservados, en sus términos)", 300, 100))
+        cs.mark_read(conn, "mx", "reservas/dip-66-9", "reservas", "2025-06-10", "no acta", 0, 0, 0,
+                     "2026-12-01", "asked")
+        conn.commit()
+        client = Client()
+        mr.run(conn, client, "2026-12-15", None, log=lambda *a: None)
+        self.assertIn("/Gaceta/62/2013/abr/20130403.html", client.asked[0])
+        self.assertEqual(cs.read_state(conn, "mx", "reservas/dip-62-9"), ("no acta", "asked"))
+
 
 if __name__ == "__main__":
     unittest.main()
