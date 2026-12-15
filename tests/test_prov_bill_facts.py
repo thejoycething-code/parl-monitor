@@ -4,6 +4,7 @@ import json
 import os
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -74,6 +75,36 @@ class Fill(unittest.TestCase):
         ps.store_sitting(self.conn, "sk", "sk-27-2-2012-10-25", "2012-10-25", "u")
         recs = [{"stages": [{"stage": "First Reading", "date": d}]} for d in ("2013-10-31", "2013-11-02", "2012-10-25")]
         self.assertEqual(pbf.on_sitting_days(self.conn, "27-3", recs), (1, 2))   # none before the first stored day
+
+
+class Texts(unittest.TestCase):
+    def test_a_title_cut_short_is_the_same_bill_and_another_bill_is_not(self):
+        self.assertTrue(pbf.same_title("The Automobile Accident Insurance",
+                                       "The Automobile Accident Insurance (Benefits) Amendment Act, 2016"))
+        self.assertTrue(pbf.same_title("The Appropriation Act, 2024 (No. 2) be introduced and read the first time",
+                                       "The Appropriation Act, 2024 (No. 2)"))
+        self.assertFalse(pbf.same_title("The Tobacco Tax Amendment Act, 2017", "The Income Tax Amendment Act, 2017"))
+        self.assertFalse(pbf.same_title("", "The Legislation Act"))
+
+    def test_a_published_text_of_another_bill_is_not_read(self):
+        conn = db.init_db(db.connect(":memory:"))
+        ctx = mock.Mock(conn=conn, dry_run=False)
+        ctx.stop.return_value = False
+        key = ps.bill_key("sk", 28, 1, "57")
+        ps.store_bill(conn, {"bill_key": key, "prov": "sk", "legislature": 28, "session": 1, "number": "57",
+                             "title_en": "The Tobacco Tax Amendment Act, 2017",
+                             "stages": [{"stage": "First Reading", "date": "2017-03-22"}]})
+        pubs = mock.Mock()
+        with mock.patch.object(prov_sk, "Publications", return_value=pubs), \
+                mock.patch.object(prov_sk, "text_source", return_value=(9, "bill", "Bill 57 (2017)")), \
+                mock.patch.object(prov_sk, "read_text", return_value=("https://x/9.pdf", "An abortion clinic")):
+            pubs.bill.return_value = [{"product_id": 9, "title_en": "The Income Tax Amendment Act, 2017"}]
+            self.assertEqual(pbf.run_texts(ctx, "sk"), 0)
+            pubs.bill.return_value = [{"product_id": 9, "title_en": "The Tobacco Tax Amendment Act, 2017"}]
+            self.assertEqual(pbf.run_texts(ctx, "sk"), 1)
+        row = conn.execute("SELECT text_read, text_url, title_en, stages FROM prov_bills").fetchone()
+        self.assertEqual((row[0], row[1], row[2]), (1, "https://x/9.pdf", "The Tobacco Tax Amendment Act, 2017"))
+        self.assertIn("2017-03-22", row[3])
 
 
 if __name__ == "__main__":
