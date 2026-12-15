@@ -108,6 +108,35 @@ class ByName(unittest.TestCase):
         self.assertIn("not its committees", str(e.exception))
 
 
+class Relayed(unittest.TestCase):
+    """Nebraska's and Massachusetts's lists, as their sites gave them on 15 December 2026, cut down."""
+
+    def test_nebraskas_hearing_and_not_its_floor(self):
+        row = {"start_date": "2026-02-04T19:30:00Z", "url": "https://x.test/judiciary.m3u8"}
+        doc = json.dumps({"sessions": [dict(row, series_title="Legislative Hearing", title="Judiciary Committee  - Room 1525"),
+                                       dict(row, series_title="Unicameral", title="Legislative Morning Session")]})
+        where, _key, parts = uc.sitting("us-ne", datetime.date(2026, 2, 4), "in the Nebraska Judiciary committee", lambda _u: doc)
+        self.assertEqual((where, len(parts)), ("Nebraska Judiciary Committee", 1))
+
+    def test_a_massachusetts_hearing_is_opened_for_its_recording(self):
+        def row(n, name, video):
+            return '<tr><td>1:00 pm</td><td><a href="/Events/Hearings/Detail/%d"><span>%s</span></a></td><td>%s</td></tr>' % (
+                n, name, video)
+        page = row(1, "Joint Committee on Transportation", "Archived video") + row(2, "Joint Committee on Health", "No video")
+        detail = ("<td>Transport.mp4</td> <td>3/3/2026 1:00 PM</td> <td> 01:34:34 </td> <td class=\"x\"> <button onclick=\""
+                  "switchVideo('https://x.test/t.mp4', '1')\">")
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            return detail if "Detail" in url else page
+        day = datetime.date(2026, 3, 3)
+        where, _key, parts = uc.sitting("us-ma-house", day, "in the Massachusetts Joint Committee on Transportation", get)
+        self.assertEqual(parts[0][:2], ("https://x.test/t.mp4", 5674.0))
+        self.assertEqual([t for t, _f in uc.listing("us-ma-sen", day, get)], ["Joint Committee on Transportation"])
+        self.assertTrue(asked[0].endswith("/03-03-2026/03-03-2026"))
+
+
 class NotAName(unittest.TestCase):
     TALK = "this bill would change the rule for every county and it needs another look before we vote on it " * 4
 

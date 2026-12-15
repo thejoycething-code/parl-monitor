@@ -1112,6 +1112,13 @@ def _de_party(conn, name):
     return party.replace("\u00ad", "") if party else None
 
 
+def _de_names(conn):
+    try:
+        return [n for (n,) in conn.execute("SELECT name FROM de_members WHERE parliament_label = 'Bundestag'")]
+    except Exception:                                       # noqa: BLE001 - a store without the roster
+        return []
+
+
 def warned(warning):
     """A warning put after a request's "found", which the reply ends with its own full stop: "... into the
     video. Warning: ... Check before posting." """
@@ -1264,7 +1271,9 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         title, found = "", "%s, %d:%02d to %d:%02d into the video" % (yt.CHANNELS[cc][1], lo // 60, lo % 60,
                                                                        hi // 60, hi % 60)
     else:
-        house = yt.CHANNELS[cc][1]
+        from src import de_hearings
+        hearing = cc == "de" and bool(re.search(de_hearings.WORDS, text, re.I))     # a Bundestag committee, not its floor
+        house = yt.CHANNELS[yt.HEARINGS if hearing else cc][1]
         if not name:
             raise ValueError("Whose speech? Name the member (\"clip <name> on 11 November, %s\")." % house)
         first, last = cd.when(text, today)
@@ -1282,6 +1291,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
             extra = {"riding": riding, "ridings": [r for _n, r in ridings]}
         from src import latam_turns as lt
         latam = []
+        if hearing:
+            extra["hearing"] = {"about": de_hearings.about(text, name), "party": _de_party(conn, name), "others": _de_names(conn)}
         if cc in yt.LATAM_CHANNELS or str(cc)[:2] in ("ar", "br", "mx"):
             latam = lt.roster(conn, cc, last)
             extra["roster"] = [n for n, _p in latam]
@@ -1292,7 +1303,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                 "yt-" + video, {"youtube": video, "lang": yt.CHANNELS[cc][2]},
                 "the %s's sitting (%s)" % (yt.CHANNELS[cc][1], title), tag=tag, seconds=seconds)
         try:
-            got = (speeches or yt.speeches)(cc, last, name, **extra)
+            got = (speeches or yt.speeches)(yt.HEARINGS if hearing else cc, last, name, **extra)
         except OSError as e:
             raise ValueError("YouTube didn't answer for the %s (%s)." % (house, e))
         if not got:
@@ -1305,7 +1316,12 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         found = "%s in the %s, %s (%s), %d:%02d to %d:%02d into the video%s" % (
             name, house, last.strftime("%-d %B %Y"), title, turn["at"] // 60, turn["at"] % 60,
             turn["end"] // 60, turn["end"] % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
-        if cc in yt.ASSEMBLY_CHANNELS and lt.misheard(turn["heard"], name, ()):
+        if hearing and extra["hearing"]["about"] and not turn.get("fits"):
+            found += ". I couldn't tell that it's the committee you named: check it"
+        if hearing:
+            found += ". It's the day the video went up or up to three days before. The witnesses' answers follow the " \
+                     "question, so check the end"
+        if (hearing or cc in yt.ASSEMBLY_CHANNELS) and lt.misheard(turn["heard"], name, ()):
             found += ". The name was heard as \"%s\": check it's the right member" % turn["heard"]
         elif turn.get("heard") and extra.get("roster") is not None and lt.misheard(turn["heard"], name, extra["roster"]):
             found += ". The name was heard as \"%s\": check it's the right member" % turn["heard"]

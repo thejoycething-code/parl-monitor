@@ -8,6 +8,8 @@ list and the title that matches. Nothing here asks a host the floor lane does no
     Arkansas, New Mexico, North Dakota): every event of the day, with its stream.
   * The Texas Senate's archive, Oregon's Invintus list, Arizona's archive, WisconsinEye, and Rhode Island's
     Capitol TV: the same day's list, its committees kept instead of its floor.
+  * Nebraska's hearings (its video site's list) and Massachusetts's (the General Court's hearing pages), both read
+    through the US relay as their floors are. New Jersey's Senate committees are sound only: not here.
 
 A committee is heard on the Mini like the floor, and the member found by the chair's call (src/us_mt_turns.py)
 against the state's roster (uss_people), so a misheard name is said as such.
@@ -38,7 +40,7 @@ def asked(text):
 
 def covers(cc):
     return cc in uv.SLIQ or cc == "us-tx-sen" or cc in uv.AZ_FLOOR or cc in uv.WI_FLOOR or cc in uv.OR_FLOOR \
-        or cc in uv.RI_FLOOR
+        or cc in uv.RI_FLOOR or cc == "us-ne" or cc in uv.MA_FLOOR
 
 
 def state(cc):
@@ -111,11 +113,36 @@ def _ri(_cc, day, get):
     return [(t, lambda s=s: ("%svod/%d-v2/vod.m3u8" % (uv.RI_HOME, s), None)) for s, t in sorted(rows.items())]
 
 
+def _ne(_cc, day, get):
+    doc = json.loads(uv._relayed([uv.ne_day_url(day)], "", get)(uv.ne_day_url(day)))
+    return [(s["title"].strip(), lambda u=s["url"]: (u, None)) for s in doc.get("sessions") or []
+            if s.get("series_title") == "Legislative Hearing" and (s.get("start_date") or "").startswith(day.isoformat())
+            and (s.get("url") or "").startswith("https://") and (s.get("title") or "").strip()]
+
+
+def _ma(_cc, day, get):
+    """The day's hearings with a recording; the one picked is opened for it, so a day costs two pages."""
+    url = uv.MA + "/Events/Hearings/List/%s/%s" % ((day.strftime("%m-%d-%Y"),) * 2)
+    out = []
+    for row in re.split(r"<tr\b", uv._relayed([url], "", get)(url) or ""):
+        m = re.search(r'href="(/Events/Hearings/Detail/\d+)"[^>]*>\s*(?:<span[^>]*>)?([^<]+)', row)
+        if m and "Archived" in row:
+            def find(u=uv.MA + m.group(1)):
+                got = uv.ma_videos(uv._relayed([u], "", get)(u), day)
+                return (got[0][1], got[0][2]) if got else None
+            out.append((re.sub(r"\s+", " ", html.unescape(m.group(2))).strip(), find))
+    return out
+
+
 def listing(cc, day, get):
     if cc in uv.SLIQ:
         return _sliq(cc, day, get)
     if cc == "us-tx-sen":
         return _tx(cc, day, get)
+    if cc == "us-ne":
+        return _ne(cc, day, get)
+    if cc in uv.MA_FLOOR:
+        return _ma(cc, day, get)
     read = _az if cc in uv.AZ_FLOOR else _wi if cc in uv.WI_FLOOR else _or if cc in uv.OR_FLOOR else _ri
     return read(cc, day, get)
 
@@ -125,7 +152,7 @@ def listing(cc, day, get):
 def plain(title):
     """The committee's name without the archive's additions: "WV Senate Judiciary Committee in Session",
     "House Judiciary [Mar 04, 2026 - Upon Adjournment]", "... (Part II)", "... 03/04/2025 3:00 PM"."""
-    t = re.sub(r"\[[^\]]*\]|\((?:Part|Day)[^)]*\)|:?\s*\d{1,2}[/-]\d{1,2}[/-]\d{4}.*$", " ", title)
+    t = re.sub(r"\[[^\]]*\]|\((?:Part|Day)[^)]*\)|\s-\s*Room \w+\s*$|:?\s*\d{1,2}[/-]\d{1,2}[/-]\d{4}.*$", " ", title)
     t = re.sub(r"^\s*WV\s+|\s+in session\s*$|\s+meeting\s*$|\s+hearing\s*$", " ", t, flags=re.I)
     t = re.sub(r"\bcommittee on\b", "Committee on", t, flags=re.I)
     return re.sub(r"\s+", " ", t).strip(" -:,")
