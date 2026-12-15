@@ -833,7 +833,7 @@ def reclassify(conn, cc, taxes=None, log=print, route=None):
     mine = tables(cc)
     speeches_sql = ("SELECT speech_id, debate, text, areas FROM {0}_speeches".format(cc)
                     if "{0}_speeches".format(cc) in mine else "SELECT 1, 2, 3, 4 WHERE 0")
-    questions_sql = ("SELECT question_id, title, text, areas FROM {0}_questions".format(cc)
+    questions_sql = ("SELECT question_id, title, text, areas FROM {0}_questions WHERE kind IS NULL OR kind NOT LIKE '%-replaced'".format(cc)
                      if "{0}_questions".format(cc) in mine else "SELECT 1, 2, 3, 4 WHERE 0")
     for sid, debate, text, areas in conn.execute(speeches_sql).fetchall():
         use, words = route(text) if route else (taxes, text)

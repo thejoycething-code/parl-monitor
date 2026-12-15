@@ -76,7 +76,10 @@ import ar_hcdn_actas as hca  # noqa: E402  (link, date and refusal helpers)
 CC = "ar"
 FEED = "ar-jgm-informes"
 KIND = "jgm-informe"
-READER = "jgm-2"                     # bump when the parser changes: informes are read again
+READER = "jgm-3"                     # bump when the parser changes: informes are read again
+# earlier readers whose reads still stand, but for the informes listed (read again)
+STILL_GOOD = {"jgm-2": set(range(109, 125))}
+KIND_REPLACED = "jgm-informe-replaced"
 INDEX = "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html"
 HOSTS = ("www.hcdn.gob.ar", "www2.hcdn.gob.ar", "www3.hcdn.gob.ar", "www4.hcdn.gob.ar")
 # 15 December 2026: the Jefatura's own list. Its page (argentina.gob.ar/jefatura/
@@ -150,7 +153,22 @@ def jefatura_links(text):
             links[int(num)].append(url)
         if year.isdigit():
             years[int(num)] = int(year)
-    return links, years
+    return links, sane_years(years)
+
+
+def sane_years(years):
+    """Drop a year the sheet gets wrong: informes are numbered in time order,
+    so a year later than the next informe's or earlier than the previous
+    one's (N° 84 listed as 2017 between 2014s) is not trusted."""
+    out = dict(years)
+    nums = sorted(years)
+    for i, n in enumerate(nums):
+        prev = years[nums[i - 1]] if i else None
+        nxt = years[nums[i + 1]] if i + 1 < len(nums) else None
+        if (prev is not None and years[n] < prev) or (nxt is not None and years[n] > nxt):
+            if prev is not None and nxt is not None and prev <= nxt:
+                out[n] = None
+    return {k: v for k, v in out.items() if v}
 
 
 def due(links, done, max_n=MAX_PER_RUN, min_number=MIN_NUMBER):
@@ -276,7 +294,7 @@ def answers_only(text):
         a = _clean(body)
         if a:
             out.append({"n": int(m.group(1)), "bloc": None,
-                        "question": "{0}: {1}".format(q, a[:600]) if q else a[:600],
+                        "question": "{0}: {1}".format(q, a) if q else a,
                         "answer": a})
     return out
 
@@ -300,7 +318,7 @@ def parse_questions(text):
     return old
 
 
-def latest_date_in_year(text, year):
+def latest_date_in_year(text, year, before=None):
     """A stand-in for the informe's date when its cover prints none: the
     answers are dated up to the report, so the 90th-percentile date of `year`
     printed in it (a few later deadlines are mentioned too). None when no date
@@ -319,7 +337,7 @@ def latest_date_in_year(text, year):
                 d = datetime.date(int(m.group(6)), int(m.group(5)), int(m.group(4)))
         except ValueError:
             continue
-        if d.year == year:
+        if d.year == year and (before is None or d.isoformat() <= before):
             seen.append(d)
     if not seen:
         return None
@@ -373,7 +391,7 @@ def bloc_ranges(text):
     return out
 
 
-def informe_date(text, fallback, year=None):
+def informe_date(text, fallback, year=None, before=None):
     """The first date printed on the first pages when it is of the informe's
     year (or no year is known); else the cover's month ('SEPTIEMBRE DE 2010');
     else a late date of that year in the text (latest_date_in_year);
@@ -389,7 +407,7 @@ def informe_date(text, fallback, year=None):
     if cover and (not year or cover.startswith(str(year))):
         return cover
     if year:
-        return latest_date_in_year(text, year) or "{0}-01-01".format(year)
+        return latest_date_in_year(text, year, before) or "{0}-01-01".format(year)
     return first or fallback
 
 
@@ -411,13 +429,14 @@ def store(conn, number, url, date, items, taxes, today, log=print):
     """Store the questions on our ground; returns how many."""
     reader = JgmReader()
     _, wl, mask = reader.taxonomy()
-    kept = 0
+    kept, keys = 0, set()
     for it in items:
         m = cs.classify_question(taxes, it["question"])
         if not m:
             continue
         kept += 1
         key = "JGM-{0}-{1}".format(number, it["n"])
+        keys.add(key)
         first = " ".join(it["question"].split())
         title = "Informe JGM N° {0}, pregunta {1}: {2}".format(number, it["n"], first)[:600]
         rec = {"question_id": key, "kind": KIND, "date": date, "title": title,
@@ -432,8 +451,31 @@ def store(conn, number, url, date, items, taxes, today, log=print):
                "asker": it["bloc"], "addressee": ADDRESSEE, "url": url,
                "areas": cs.dumps(m.areas)}
         pq_answers.process(conn, reader, row, a, taxes, wl, mask, today=today)
+    retire(conn, number, keys, log)
     conn.commit()
     return kept
+
+
+def retire(conn, number, keys, log=print):
+    """Rows an earlier read of informe `number` stored that this read does not
+    keep (a misread layout, 15 December 2026) are marked replaced, never
+    deleted: kind 'jgm-informe-replaced' and no areas, so editions and
+    profiles skip them. Returns how many."""
+    rows = [r[0] for r in conn.execute(
+        "SELECT question_id FROM ar_questions WHERE question_id LIKE ? AND kind = ?",
+        ("JGM-{0}-%".format(number), KIND)).fetchall()]
+    old = [k for k in rows if k not in keys]
+    for k in old:
+        conn.execute("UPDATE ar_questions SET kind=?, areas='[]', matched_terms='[]' WHERE question_id=?",
+                     (KIND_REPLACED, k))
+        try:
+            conn.execute("UPDATE pq_answers SET areas='[]', answer_areas='[]', reader_version=? "
+                         "WHERE cc='ar' AND question_key=?", (READER + "-replaced", k))
+        except Exception:  # noqa: BLE001 - no pq_answers table
+            pass
+    if old:
+        log("  informe N° {0}: {1} earlier row(s) marked replaced".format(number, len(old)))
+    return len(old)
 
 
 # --- the run ------------------------------------------------------------------------
@@ -505,7 +547,7 @@ class Run:
 
     def run(self):
         done = dict(self.state.get("read") or {})
-        done = {k: v for k, v in done.items() if (v or {}).get("reader") == READER}
+        done = {k: v for k, v in done.items() if current(k, v)}
         done.update(read_marks(self.conn))
         links, years = self.jefatura()
         if not links and self.no_hcdn:
@@ -557,7 +599,9 @@ class Run:
                 continue
             text = "\n".join(texts)
             items = parse_questions(text)
-            date = informe_date(text, self.today, years.get(n))
+            later = [v.get("date") for k, v in done.items()
+                     if str(k).isdigit() and int(k) > n and (v or {}).get("date")]
+            date = informe_date(text, self.today, years.get(n), min(later) if later else None)
             rec = {"reader": READER, "url": url, "date": date, "bytes": size,
                    "chars": len(text), "questions": len(items),
                    "answered": sum(1 for i in items if i["answer"]),
@@ -596,9 +640,18 @@ def read_marks(conn):
             rec = json.loads(payload or "{}")
         except ValueError:
             continue
-        if rec.get("reader") == READER:
-            out[key.rsplit("/", 1)[-1]] = rec
+        n = key.rsplit("/", 1)[-1]
+        if current(n, rec):
+            out[n] = rec
     return out
+
+
+def current(n, rec):
+    """True when informe `n`'s read by `rec` still stands."""
+    r = (rec or {}).get("reader")
+    if r == READER:
+        return True
+    return r in STILL_GOOD and str(n).isdigit() and int(n) not in STILL_GOOD[r]
 
 
 def mark_read(conn, n, rec, today):
