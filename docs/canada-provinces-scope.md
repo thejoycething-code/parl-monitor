@@ -867,6 +867,8 @@ A further 29 items stay in with one noise area taken off (Ontario's Combating Hu
 
 **Saskatchewan's full texts (28 October 2026).** Reading bill texts (#511) put four 30-2 bills on our ground that are not: Bill 26 (Miscellaneous Statutes Repeal Act: repeals the 1927 Act incorporating the Religious Education Council), Bill 31 (Defamation Act: the old "seditious, blasphemous or indecent matter" exception to privilege), Bill 40 (Animal Protection Amendment Act: animal euthanasia, already muted) and Bill 44 (Co-operatives Act: "l'article 7-10" and "notwithstanding clause (a)", both cross-references). Three rules were added for them, each limited to bills and to its titles (a blasphemous-libel repeal still shows); measured on the store of 27 October they mute nothing else. At the source, the watchlist's "notwithstanding clause" now takes `not_before` (src/prov_classify.py `_Guarded`): a hit followed by a clause reference such as "(a)" or "(ii)" is not a hit. Stored terms are not re-read (a bill's text is fetched once), which is why the rules are needed for the rows already stored.
 
+**Saskatchewan's older texts (15 December 2026).** The publications API prints the format type of products of 2018 and before as "PDF " with a trailing space, so the reader passed over 434 published texts as "no PDF format listed". It now trims the type; `ONE_OFF=bill-facts BILL_TEXTS=1 PROVINCES=sk` reads what is unread.
+
 To add a rule: measure it on a scratch copy of the store, give it a reason, and add a case to `tests/test_prov_noise.py`. The judge does not need it; it is what the edition shows while the judge is off.
 
 ---

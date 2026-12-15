@@ -577,6 +577,15 @@ class PublicationsTests(unittest.TestCase):
         self.assertEqual([(p["number"], p["title_en"]) for p in got],
                          [("612", "The Lower Power Bills and Car Insurance Act")])
 
+    def test_an_older_product_prints_its_type_with_a_space(self):
+        """Product 30189 (Bill 612 of 2010) as the API answers: "PDF ", not
+        "PDF"; 434 bills' texts were passed over for it (15 December 2026)."""
+        product = {"productId": 30189, "productFormats": [
+            {"productFormatId": 37165, "productFormatType": "PDF ", "isPrimary": True, "language": "English"}]}
+        self.assertTrue(sk.pdf_format_url(product).endswith("/products/30189/formats/37165/download"))
+        product["productFormats"][0]["productFormatType"] = "EPUB "
+        self.assertIsNone(sk.pdf_format_url(product))
+
     def test_the_pdf_format(self):
         self.assertEqual(sk.pdf_format_url(fxjson("sk_pub_product_128925.json")),
                          "https://publications.saskatchewan.ca/api/v1/products/128925/formats/154709/download")

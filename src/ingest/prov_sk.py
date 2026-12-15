@@ -1036,9 +1036,10 @@ def parse_products(items):
 
 
 def pdf_format_url(product):
-    """The download URL of a product's PDF (the primary English one first)."""
+    """The download URL of a product's PDF (the primary English one first).
+    Products of 2018 and before print the type as "PDF " (15 December 2026)."""
     formats = [f for f in (product or {}).get("productFormats") or []
-               if (f.get("productFormatType") or "").upper() == "PDF" and f.get("productFormatId")]
+               if (f.get("productFormatType") or "").strip().upper() == "PDF" and f.get("productFormatId")]
     if not formats:
         return None
     formats.sort(key=lambda f: (not f.get("isPrimary"), (f.get("language") or "English") != "English"))
