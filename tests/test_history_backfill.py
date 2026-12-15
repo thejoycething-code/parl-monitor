@@ -628,10 +628,33 @@ class AutoDrainTests(unittest.TestCase):
         hb.record(conn, plans[("pl", "votes")], plans[("pl", "votes")].periods[0], "done", 0, 1, "")
         lines = []
         keys = tool.auto_keys(conn, plans, "2010-01-01", log=lines.append)
-        self.assertEqual(keys, [("fr", "votes"), ("pl", "votes"), ("pl", "speeches")])
+        # Plans never run go first (15 December 2026: starved plans first),
+        # in the usual order, votes first; pl:votes ran just now.
+        self.assertEqual(keys, [("fr", "votes"), ("pl", "speeches"), ("pl", "votes")])
         self.assertIn("it:votes", lines[0])
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", limit=1), [("fr", "votes")])
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", skip=("fr", "pl")), [])
+
+    def test_a_plan_left_waiting_for_two_days_goes_first(self):
+        # 15 December 2026: twelve plans a night, votes first then the alphabet,
+        # left later plans (uy speeches, every questions plan) waiting for days.
+        tool = self._load_tool()
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        plans = self._plans()
+        now = datetime.datetime(2026, 12, 15, 6, 0)
+        for key, when in ((("fr", "votes"), "2026-12-15T01:00:00Z"),
+                          (("it", "votes"), "2026-12-15T02:00:00Z"),
+                          (("pl", "votes"), "2026-12-15T03:00:00Z"),
+                          (("de", "votes"), "2026-12-14T23:00:00Z"),
+                          (("pl", "speeches"), "2026-12-12T10:00:00Z")):
+            for period in plans[key].periods:
+                hb.record(conn, plans[key], period, "partial", 3, 1, "", now=when)
+        lines = []
+        keys = tool.auto_keys(conn, plans, "2010-01-01", now=now, log=lines.append)
+        self.assertEqual(keys[0], ("pl", "speeches"))
+        self.assertEqual(keys[1:], [("de", "votes"), ("fr", "votes"), ("it", "votes"), ("pl", "votes")])
+        self.assertIn("pl:speeches", lines[-1])
 
     def test_a_country_whose_site_showed_a_captcha_is_left_out(self):
         # 13 December 2026: parlament.hu answered a CAPTCHA to the history
