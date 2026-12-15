@@ -16,28 +16,35 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - free speech and civil liberties (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
 - religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SMER - SD (first 27 November 2012, last 12 February 2016); SMER - SD (first 14 November 2023, last 15 October 2026).
+- Recorded at votes in the store: SMER - SD (first 27 November 2012, last 12 February 2016); SMER - SD (first 14 November 2023, last 18 November 2026).
 
-## Votes on our ground (876)
+## Votes on our ground (883)
 
-Recorded positions (876): “P (proti)” 548, “Z (za)” 242, “? (zdržal sa)” 83, “0 (neprítomný)” 3.
-By area (every vote): abortion: “Z (za)” 20, “? (zdržal sa)” 16, “P (proti)” 9; sex-based rights: “Z (za)” 29, “? (zdržal sa)” 14, “P (proti)” 9; parental rights and education: “Z (za)” 104, “P (proti)” 69, “? (zdržal sa)” 41, “0 (neprítomný)” 1; free speech and civil liberties: “P (proti)” 37, “Z (za)” 37, “? (zdržal sa)” 4; religious freedom: “P (proti)” 23, “Z (za)” 23, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “P (proti)” 458, “Z (za)” 125, “? (zdržal sa)” 42, “0 (neprítomný)” 1; surrogacy and embryology: “Z (za)” 11, “? (zdržal sa)” 5, “P (proti)” 3; prostitution and trafficking: “Z (za)” 4, “? (zdržal sa)” 1; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 790 vote(s): with their party's majority 790, against it 0.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 12, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (883): “P (proti)” 550, “Z (za)” 244, “? (zdržal sa)” 86, “0 (neprítomný)” 3.
+By area (every vote): abortion: “Z (za)” 20, “? (zdržal sa)” 16, “P (proti)” 9; sex-based rights: “Z (za)” 29, “? (zdržal sa)” 15, “P (proti)” 9; parental rights and education: “Z (za)” 106, “P (proti)” 69, “? (zdržal sa)” 44, “0 (neprítomný)” 1; free speech and civil liberties: “P (proti)” 39, “Z (za)” 37, “? (zdržal sa)” 5; religious freedom: “P (proti)” 23, “Z (za)” 23, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “P (proti)” 458, “Z (za)” 126, “? (zdržal sa)” 42, “0 (neprítomný)” 1; surrogacy and embryology: “Z (za)” 12, “? (zdržal sa)” 5, “P (proti)” 3; prostitution and trafficking: “Z (za)” 5, “? (zdržal sa)” 1; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 794 vote(s): with their party's majority 794, against it 0.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 13, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 18 Nov 2026 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na v…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58553) · bill's areas | parental rights and education |
+| 18 Nov 2026 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na v…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58550) | parental rights and education, tier 2 |
+| 18 Nov 2026 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ, Zu…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58547) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 18 Nov 2026 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58545) · bill's areas | sex-based rights, parental rights and education, free speech and civil liberties |
+| 18 Nov 2026 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ireny BIHARIOVEJ, Lu…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58544) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 11 Nov 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Tr…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58530) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass 9/1439 (Government bill amending the Criminal Procedure Code (Trestný poriadok) and other acts, delivered 27 August…) as a whole (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, surrogacy and embryology, prostitution and trafficking |
+| 10 Nov 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58507) | parental rights and education, tier 2 |
 | 14 Oct 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58479) · bill's areas | free speech and civil liberties |
 | 24 Sep 2026 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Tiny GAŽOVIČOVEJ a V…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58367) | parental rights and education, tier 2 |
 | 23 Sep 2026 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o návrhu posl. Lackoviča nepokračovať v rokovaní o návrhu zákona. Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58353) · bill's areas | marriage and family |
@@ -51,15 +58,8 @@ The latest 20:
 | 15 Sep 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Puškárová. Návrh poslancov Národnej rady Slovenskej republiky Pauly P…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58251) · their vote meant: to adopt the amendments put forward in the debate by deputy Puškárová to the Family Act amendment bill (print 1252) (read by the free session judge) | marriage and family, tier 1 |
 | 15 Sep 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁK…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58252) · their vote meant: to pass, as a whole at second reading, the Family Act amendment bill (print 1252) as amended in debate (read by the free session judge) | marriage and family, tier 1 |
 | 10 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4, 6 až 12, 15. Návrh poslanca Národnej rady Slovenskej republi…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58169) · bill's areas | organ donation |
-| 10 Jun 2026 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 5, 13, 14 a 16. Návrh poslanca Národnej rady Slovenskej republiky Zd…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58170) · bill's areas | organ donation |
-| 10 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - Z. Svoboda. Návrh poslanca Národnej rady Slovenskej republiky Zdenka SVOBOD…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58171) · bill's areas | organ donation |
-| 10 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o procedurálnom návrhu predsedu NR SR - R. Rašiho. Návrh poslanca Národnej rady Slovenskej republiky Zdenka SVOBODU na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58173) · bill's areas | organ donation |
-| 10 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslanca Národnej rady Slovenskej republiky Zdenka SVOBODU na vydanie zákona, ktorým sa dopĺň…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58174) · bill's areas | organ donation |
-| 9 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - 1 až 32. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/2007 Z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58143) · bill's areas | marriage and family |
-| 9 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Svoboda. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/20…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58144) · bill's areas | marriage and family |
-| 9 Jun 2026 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. A. Lučanský. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 35…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58145) · bill's areas | marriage and family |
 
-856 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+863 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

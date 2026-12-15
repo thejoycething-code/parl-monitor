@@ -17,28 +17,35 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 - abortion (Národná rada): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-11-27; weak (automatic verdict, not signed off)).
-- marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 14 months ago; strong (recorded vote, signed reading)).
+- sex-based rights (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: KDH (first 14 November 2023, last 15 October 2026).
+- Recorded at votes in the store: KDH (first 14 November 2023, last 18 November 2026).
 
-## Votes on our ground (778)
+## Votes on our ground (785)
 
-Recorded positions (778): “? (zdržal sa)” 267, “Z (za)” 267, “0 (neprítomný)” 166, “P (proti)” 76, “N (nehlasoval)” 2.
-By area (every vote): abortion: “? (zdržal sa)” 23, “Z (za)” 17, “0 (neprítomný)” 3; sex-based rights: “? (zdržal sa)” 21, “Z (za)” 10, “0 (neprítomný)” 8, “P (proti)” 4; parental rights and education: “Z (za)” 76, “? (zdržal sa)” 54, “P (proti)” 17, “0 (neprítomný)” 13, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 47, “? (zdržal sa)” 11, “0 (neprítomný)” 10, “Z (za)” 10; religious freedom: “Z (za)” 28, “? (zdržal sa)” 17, “0 (neprítomný)” 4, “P (proti)” 3; marriage and family: “? (zdržal sa)” 216, “Z (za)” 207, “0 (neprítomný)” 146, “P (proti)” 23, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 8, “? (zdržal sa)” 7, “P (proti)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “? (zdržal sa)” 2, “0 (neprítomný)” 1, “Z (za)” 1; organ donation: “? (zdržal sa)” 15, “Z (za)” 5, “0 (neprítomný)” 3, “P (proti)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 343 vote(s): with their party's majority 340, against it 3.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (785): “? (zdržal sa)” 270, “Z (za)” 270, “0 (neprítomný)” 166, “P (proti)” 77, “N (nehlasoval)” 2.
+By area (every vote): abortion: “? (zdržal sa)” 23, “Z (za)” 17, “0 (neprítomný)” 3; sex-based rights: “? (zdržal sa)” 22, “Z (za)” 10, “0 (neprítomný)” 8, “P (proti)” 4; parental rights and education: “Z (za)” 78, “? (zdržal sa)” 56, “P (proti)” 18, “0 (neprítomný)” 13, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 47, “? (zdržal sa)” 13, “Z (za)” 11, “0 (neprítomný)” 10; religious freedom: “Z (za)” 28, “? (zdržal sa)” 17, “0 (neprítomný)” 4, “P (proti)” 3; marriage and family: “? (zdržal sa)” 216, “Z (za)” 208, “0 (neprítomný)” 146, “P (proti)” 23, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 9, “? (zdržal sa)” 7, “P (proti)” 3, “0 (neprítomný)” 1; prostitution and trafficking: “? (zdržal sa)” 2, “Z (za)” 2, “0 (neprítomný)” 1; organ donation: “? (zdržal sa)” 15, “Z (za)” 5, “0 (neprítomný)” 3, “P (proti)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 347 vote(s): with their party's majority 344, against it 3.
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 15, against us 2 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 18 Nov 2026 | Z (za) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na v…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58553) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
+| 18 Nov 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Ingrid KOSOVEJ na v…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58550) | parental rights and education, tier 2 |
+| 18 Nov 2026 | Z (za) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ, Zu…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58547) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 18 Nov 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58545) · bill's areas | sex-based rights, parental rights and education, free speech and civil liberties |
+| 18 Nov 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ireny BIHARIOVEJ, Lu…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58544) · bill's areas | free speech and civil liberties |
+| 11 Nov 2026 | Z (za) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Tr…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58530) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass 9/1439 (Government bill amending the Criminal Procedure Code (Trestný poriadok) and other acts, delivered 27 August…) as a whole (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, surrogacy and embryology, prostitution and trafficking |
+| 10 Nov 2026 | P (proti) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58507) | parental rights and education, tier 2 |
 | 14 Oct 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Karola FARKAŠOVSKÉHO…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58479) · bill's areas | free speech and civil liberties |
 | 24 Sep 2026 | Z (za) | KDH (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Tiny GAŽOVIČOVEJ a V…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58367) | parental rights and education, tier 2 |
 | 23 Sep 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o návrhu posl. Lackoviča nepokračovať v rokovaní o návrhu zákona. Návrh poslancov Národnej rady Slovenskej republiky Ľubice LAŠŠ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58353) · bill's areas | marriage and family |
@@ -52,15 +59,8 @@ The latest 20:
 | 15 Sep 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Puškárová. Návrh poslancov Národnej rady Slovenskej republiky Pauly P…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58251) | marriage and family, tier 1 |
 | 15 Sep 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Pauly PUŠKÁROVEJ, Ľubice LAŠŠÁKOVEJ, Aleny NOVÁK…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58252) | marriage and family, tier 1 |
 | 10 Jun 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4, 6 až 12, 15. Návrh poslanca Národnej rady Slovenskej republi…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58169) · bill's areas | organ donation |
-| 10 Jun 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 5, 13, 14 a 16. Návrh poslanca Národnej rady Slovenskej republiky Zd…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58170) · bill's areas | organ donation |
-| 10 Jun 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - Z. Svoboda. Návrh poslanca Národnej rady Slovenskej republiky Zdenka SVOBOD…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58171) · bill's areas | organ donation |
-| 10 Jun 2026 | P (proti) | KDH (at the vote) | [Hlasovanie o procedurálnom návrhu predsedu NR SR - R. Rašiho. Návrh poslanca Národnej rady Slovenskej republiky Zdenka SVOBODU na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58173) · bill's areas | organ donation |
-| 10 Jun 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslanca Národnej rady Slovenskej republiky Zdenka SVOBODU na vydanie zákona, ktorým sa dopĺň…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58174) · bill's areas | organ donation |
-| 9 Jun 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - 1 až 32. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/2007 Z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58143) · bill's areas | marriage and family |
-| 9 Jun 2026 | ? (zdržal sa) | KDH (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Svoboda. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 355/20…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58144) · bill's areas | marriage and family |
-| 9 Jun 2026 | P (proti) | KDH (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. A. Lučanský. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 35…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58145) · bill's areas | marriage and family |
 
-758 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+765 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

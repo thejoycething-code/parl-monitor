@@ -6685,7 +6685,7 @@
       "sha256": "c214a1d290d2398419a460c699f937caaaee5603b7073a212607b684dd1f3763"
     },
     "2026-12-15": {
-      "bytes": 221360486,
+      "bytes": 223105544,
       "feeds": [
         "ar-rollcalls",
         "at-chamber",
@@ -6718,16 +6718,23 @@
         "member-service",
         "mx-senate",
         "prov-nt",
+        "sk-agenda",
+        "sk-govdocs",
+        "sk-parlamentsr-export",
+        "sk-petitions",
+        "sk-pq-answers",
+        "sk-rollcalls",
+        "sk-slovlex",
         "us-division-brief",
         "us-record",
         "us-senate-record",
         "ve-rulings"
       ],
-      "files": 6821,
-      "parts": 11,
+      "files": 7016,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-15T02:02:12Z",
-      "sha256": "04c60b752a4055369a959b8919f0494a35ef297e01af1585dcfc1fc1e3c839b4"
+      "published_utc": "2026-12-15T02:07:04Z",
+      "sha256": "3c0a8045b7fc022baabc73f3af8702c838b3544db03c0f370bd27e122ed4181a"
     },
     "captions": {
       "bytes": 2035476,
