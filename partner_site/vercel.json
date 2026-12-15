@@ -4,6 +4,9 @@
   "github": {
     "enabled": false
   },
+  "git": {
+    "deploymentEnabled": false
+  },
   "redirects": [
     {
       "source": "/issues.html",
@@ -44,6 +47,94 @@
       "source": "/uk/:path*",
       "destination": "/:path*",
       "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/.well-known/oauth-protected-resource/api/allies",
+      "destination": "/api/oauth/metadata?doc=protected-resource&aud=allies"
+    },
+    {
+      "source": "/.well-known/oauth-authorization-server/allies",
+      "destination": "/api/oauth/metadata?doc=authorization-server&aud=allies"
+    },
+    {
+      "source": "/.well-known/openid-configuration/allies",
+      "destination": "/api/oauth/metadata?doc=authorization-server&aud=allies"
+    },
+    {
+      "source": "/allies/.well-known/oauth-authorization-server",
+      "destination": "/api/oauth/metadata?doc=authorization-server&aud=allies"
+    },
+    {
+      "source": "/allies/.well-known/openid-configuration",
+      "destination": "/api/oauth/metadata?doc=authorization-server&aud=allies"
+    },
+    {
+      "source": "/.well-known/oauth-protected-resource/api/mcp",
+      "destination": "/api/oauth/metadata?doc=protected-resource"
+    },
+    {
+      "source": "/.well-known/oauth-protected-resource",
+      "destination": "/api/oauth/metadata?doc=protected-resource"
+    },
+    {
+      "source": "/.well-known/oauth-authorization-server",
+      "destination": "/api/oauth/metadata?doc=authorization-server"
+    },
+    {
+      "source": "/.well-known/openid-configuration",
+      "destination": "/api/oauth/metadata?doc=authorization-server"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/connector.html",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ],
+      "has": [
+        {
+          "type": "host",
+          "value": "parl-monitor-mcp.vercel.app"
+        }
+      ]
     }
   ]
 }

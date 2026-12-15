@@ -106,7 +106,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_ORG_ID: team_rpnwoDBcJ5Wz1K5P8UCTGY2k
-          VERCEL_PROJECT_ID: prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr
+          VERCEL_PROJECT_ID: prj_Cv2N8QJyqEKqdtphNT5X79sIVYsq
           SKIP_SUITE: ${{ inputs.skip_suite }}
         run: |
           bash jobs/deploy-tracker.sh 2>&1 | tee /tmp/deploy-tracker.log

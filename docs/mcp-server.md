@@ -27,7 +27,7 @@ Supabase "parl-monitor" (London)
   public.pm_access_tokens, public.pm_auth_failures   sign-in state
                     ^
                     |
-Vercel "parl-monitor-mcp" (mcp_server/)
+Vercel "cgo-political-monitor-mcp" (mcp_server/ + the website, docs/one-vercel-project.md)
   /api/mcp         MCP over HTTP: the tools in mcp_server/mcp/tools.js
   /api/oauth/*     OAuth 2.1 with Google sign-in for citizengo.net accounts
 ```

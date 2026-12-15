@@ -8,6 +8,7 @@ const { sign, verify, claimsFor, originOf, seal } = require('../../../lib/oauth'
 const { corsFor } = require('../../../lib/origin');
 const guard = require('../../../lib/guard');
 const google = require('../../../lib/google');
+const staff = require('../../../lib/staff');
 
 const esc = (s) => String(s || '').replace(/[&<>"']/g, (c) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -44,6 +45,11 @@ module.exports = async function handler(req, res) {
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
     res.status(status).send(page(title, text));
   };
+
+  // The staff website's sign-in comes back through here too (lib/staff.js):
+  // its state is an sstate token, never a gstate one.
+  const site = verify(q.state, staff.STATE_TYP);
+  if (site) { await staffSignIn(req, res, q, site, html); return; }
 
   // The parked request must verify before anything Google sent is looked at.
   const parked = verify(q.state, 'gstate');
@@ -98,3 +104,36 @@ module.exports = async function handler(req, res) {
   res.writeHead(302, { Location: dest.toString() });
   res.end();
 };
+
+// The staff website (lib/staff.js): verify the person exactly as for the
+// connector, then send the browser back to the website with a 60-second
+// ticket bound to that address. No refresh token is asked for or kept.
+async function staffSignIn(req, res, q, site, html) {
+  const next = staff.nextAllowed(site.next);
+  if (!next) { html(400, 'This sign-in link has expired', 'Open the site again to sign in.'); return; }
+  if (q.error) { html(400, 'Google did not complete the sign-in', `Google reported: ${q.error}. Open the site again to sign in.`); return; }
+  if (!q.code) { html(400, 'Missing sign-in code', 'Open the site again to sign in.'); return; }
+  const source = guard.clientIp(req);
+  if (await guard.failureLimited(source)) {
+    res.setHeader('Retry-After', '600');
+    html(429, 'Too many attempts', 'Wait a few minutes and try again.'); return;
+  }
+  let who;
+  try {
+    const { idToken } = await google.exchangeCode({ origin: originOf(req), code: q.code });
+    who = (await google.verifyIdToken(idToken, { nonce: site.nonce })).email;
+  } catch (e) {
+    await guard.recordFailure(source, 'google');
+    console.warn(JSON.stringify({ at: new Date().toISOString(), event: 'google_refused', via: 'site', reason: e.reason || e.code || e.message }));
+    const domainProblem = e.code === 'GOOGLE_REFUSED' && /domain|Workspace/.test(e.reason || '');
+    html(403, 'Sign-in refused', domainProblem
+      ? `Only ${google.allowedDomains().join(', ')} Google accounts can open the Political Monitor. Sign in with your work account.`
+      : 'The sign-in could not be verified. Open the site again and try once more.');
+    return;
+  }
+  const ticket = sign({ typ: staff.TICKET_TYP, who, host: next.host, path: next.pathname + next.search }, 60);
+  const dest = new URL('/api/staff/session', next.origin);
+  dest.searchParams.set('t', ticket);
+  res.writeHead(302, { Location: dest.toString() });
+  res.end();
+}

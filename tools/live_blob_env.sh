@@ -6,7 +6,7 @@
 # The site's project, as jobs/deploy-tracker.sh names it (not secrets).
 VERCEL_CLI="${VERCEL_CLI:-vercel@65.8.0}"
 export VERCEL_ORG_ID="${VERCEL_ORG_ID:-team_rpnwoDBcJ5Wz1K5P8UCTGY2k}"
-export VERCEL_PROJECT_ID="${VERCEL_PROJECT_ID:-prj_S8GXaZdccVrPLzoXQdWaiq1MyZGr}"
+export VERCEL_PROJECT_ID="${VERCEL_PROJECT_ID:-prj_Cv2N8QJyqEKqdtphNT5X79sIVYsq}"
 WORK=$(mktemp -d)
 trap 'rm -rf "$WORK"' EXIT
 if [ -n "${VERCEL_TOKEN:-}" ] && command -v npx >/dev/null 2>&1; then

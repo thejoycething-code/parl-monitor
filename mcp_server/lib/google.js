@@ -40,7 +40,7 @@ function allowedDomains() {
 
 function callbackUrl(origin) { return `${origin}/api/oauth/google/callback`; }
 
-function authUrl({ origin, state, nonce }) {
+function authUrl({ origin, state, nonce, offline = true }) {
   const u = new URL(AUTH_URL());
   u.searchParams.set('client_id', process.env.GOOGLE_CLIENT_ID);
   u.searchParams.set('redirect_uri', callbackUrl(origin));
@@ -58,8 +58,15 @@ function authUrl({ origin, state, nonce }) {
   // within the hour (Chris, 10 Nov 2026, after Carlo Manuali's review). No
   // regular re-sign-in is needed. consent is what makes Google return the
   // token every time rather than only on the first sign-in.
-  u.searchParams.set('access_type', 'offline');
-  u.searchParams.set('prompt', 'consent select_account');
+  // The staff website's sign-in (api/staff/login.js, 15 Dec 2026) passes
+  // offline: false: a browser session needs no refresh token, so Google shows
+  // only the account picker, not a consent screen every time.
+  if (offline) {
+    u.searchParams.set('access_type', 'offline');
+    u.searchParams.set('prompt', 'consent select_account');
+  } else {
+    u.searchParams.set('prompt', 'select_account');
+  }
   return u.toString();
 }
 

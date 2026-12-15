@@ -2,6 +2,7 @@
 
 import os
 import re
+import shutil
 import sys
 import tempfile
 import unittest
@@ -251,35 +252,88 @@ class SiteTests(unittest.TestCase):
         self.assertTrue(os.path.exists(os.path.join(tmp, "archive", "2026-08-10.html")))
         with open(os.path.join(tmp, "middleware.js")) as handle:
             middleware = handle.read()
-        self.assertIn("PARTNER_PASSPHRASE", middleware)
-        self.assertIn("401", middleware)
-        # Password-only gate (Christopher, 2026-08-05): one box, no username,
-        # and it fails closed when the passphrase is not configured.
-        self.assertNotIn("WWW-Authenticate", middleware)
-        self.assertIn('type="password"', middleware)
-        self.assertIn("503", middleware)
-        # The old address forwards to the new one, before the password box (19 October 2026).
+        # The staff sign-in gate (15 December 2026): Google sign-in through the
+        # connector replaces the shared passphrase, which is gone entirely.
+        self.assertNotIn("PARTNER_PASSPHRASE", middleware)
+        self.assertNotIn('type="password"', middleware)
+        self.assertIn("OAUTH_SIGNING_SECRET", middleware)
+        self.assertIn('claims.typ !== "staff-site"', middleware)
+        # The old address forwards to the new one, before anything else (19 October 2026).
         self.assertIn('const HOME = "parliamentary-monitor.vercel.app";', middleware)
         self.assertIn('const OLD = ["parl-monitor-partner.vercel.app"];', middleware)
-        self.assertLess(middleware.index("Response.redirect(url.toString(), 308)"), middleware.index("PARTNER_PASSPHRASE;"))
-        # The calendar feed passes the gate only with the CALENDAR_KEY, before the password check (22 November 2026).
-        self.assertIn('p === "/calendar.ics"', middleware)
-        self.assertIn('(p.endsWith("/tracker/calendar.ics") || p.endsWith("/tracker/feed.xml")) && p.split("/").length <= 4', middleware)
+        self.assertLess(middleware.index("Response.redirect(url.toString(), 308)"), middleware.index("CONNECTOR_PATHS.some"))
+        # The calendar feed passes the gate only with the CALENDAR_KEY (22 November 2026).
         self.assertIn('if (p === "/calendar.ics" || trackerFeed)', middleware)
         self.assertIn("ckey.length >= 16", middleware)
         self.assertIn("await sameKey(", middleware)
         self.assertNotIn('url.searchParams.get("key") === ckey', middleware)
-        # A missing or wrong key is a plain 401 from the calendar block itself, not the password page.
-        cal = middleware[middleware.index('p === "/calendar.ics"'):middleware.index('"Access is not configured."')]
-        self.assertIn('new Response("Unauthorized"', cal)
-        self.assertIn("text/plain", cal)
-        self.assertLess(middleware.index("process.env.CALENDAR_KEY"), middleware.index('"Access is not configured."'))
         with open(os.path.join(tmp, "edition.html")) as handle:
             edition = handle.read()
         self.assertIn('href="/archive/2026-08-03.html"', edition)
         # No tracker built: the edition is the home page, so / never 404s.
         with open(os.path.join(tmp, "index.html")) as handle:
             self.assertEqual(handle.read(), edition)
+
+    @unittest.skipUnless(shutil.which("node"), "node is not installed")
+    def test_staff_gate_behaviour(self):
+        # Runs the generated middleware in Node against real requests.
+        import base64, hashlib, hmac, json as _json, subprocess, time
+        tmp = tempfile.mkdtemp()
+        partner._write_scaffold(tmp)
+        secret = "test-secret"
+
+        def token(claims):
+            b = lambda d: base64.urlsafe_b64encode(d).rstrip(b"=").decode()
+            data = b(b'{"alg":"HS256","typ":"JWT"}') + "." + b(_json.dumps(claims).encode())
+            return data + "." + b(hmac.new(secret.encode(), data.encode(), hashlib.sha256).digest())
+
+        now = int(time.time())
+        good = token({"typ": "staff-site", "who": "a@citizengo.net", "exp": now + 600})
+        expired = token({"typ": "staff-site", "who": "a@citizengo.net", "exp": now - 1})
+        mcp_tok = token({"typ": "access", "who": "a@citizengo.net", "exp": now + 600})
+        home, conn = "https://parliamentary-monitor.vercel.app", "https://parl-monitor-mcp.vercel.app"
+        key = "k" * 20
+        cases = [
+            {"url": home + "/debate-packs/x.html"},                                           # 0 signed out
+            {"url": home + "/debate-packs/x.html", "headers": {"cookie": "pm_staff=" + good}},  # 1 signed in
+            {"url": home + "/", "headers": {"cookie": "pm_staff=" + expired}},                # 2 expired
+            {"url": home + "/", "headers": {"cookie": "pm_staff=" + mcp_tok}},                # 3 wrong typ
+            {"url": home + "/", "headers": {"cookie": "pm_staff=" + good[:-2] + "xx"}},       # 4 forged
+            {"url": home + "/calendar.ics?key=" + key},                                       # 5 feed key
+            {"url": home + "/calendar.ics?key=wrong"},                                        # 6 feed wrong key
+            {"url": home + "/api/packs", "method": "POST"},                                   # 7 POST signed out
+            {"url": "https://parl-monitor-partner.vercel.app/a?b=1"},                         # 8 old address
+            {"url": conn + "/"},                                                              # 9 connector page
+            {"url": conn + "/api/mcp", "method": "POST"},                                     # 10 connector API
+            {"url": conn + "/.well-known/oauth-authorization-server"},                        # 11 discovery
+            {"url": conn + "/debate-packs/x.html", "headers": {"cookie": "pm_staff=" + good}},  # 12 site page on connector
+            {"url": home + "/api/staff/session?t=x"},                                         # 13 session endpoint
+            {"url": "https://parl-monitor-abc123-citizen-go-teammates.vercel.app/x.html"},    # 14 preview, signed out
+        ]
+        cfile = os.path.join(tmp, "cases.json")
+        with open(cfile, "w") as handle:
+            _json.dump({"env": {"OAUTH_SIGNING_SECRET": secret, "CALENDAR_KEY": key}, "cases": cases}, handle)
+        out = subprocess.run(["node", os.path.join(ROOT, "tests", "middleware_harness.mjs"),
+                              os.path.join(tmp, "middleware.js"), cfile],
+                             capture_output=True, text=True, check=True).stdout
+        r = _json.loads(out)
+        login = conn + "/api/staff/login?next="
+        self.assertEqual(r[0]["status"], 302)
+        self.assertTrue(r[0]["location"].startswith(login))
+        self.assertIn("debate-packs%2Fx.html", r[0]["location"])
+        self.assertEqual(r[1], {"pass": True})
+        for i in (2, 3, 4):
+            self.assertEqual(r[i]["status"], 302, i)
+        self.assertEqual(r[5], {"pass": True})
+        self.assertEqual(r[6]["status"], 401)
+        self.assertEqual(r[7]["status"], 401)
+        self.assertEqual((r[8]["status"], r[8]["location"]), (308, home + "/a?b=1"))
+        self.assertEqual(r[9]["rewrite"], conn + "/connector.html")
+        self.assertEqual(r[10], {"pass": True})
+        self.assertEqual(r[11], {"pass": True})
+        self.assertEqual((r[12]["status"], r[12]["location"]), (308, home + "/debate-packs/x.html"))
+        self.assertEqual(r[13], {"pass": True})
+        self.assertTrue(r[14]["location"].startswith(login))
 
     def test_favicon_is_committed_and_outside_the_password_gate(self):
         # Chris, 3 November 2026: the "Chamber" icon. Browsers fetch
