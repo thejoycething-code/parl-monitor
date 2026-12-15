@@ -1360,7 +1360,13 @@ SPEECHES.append(
          # (901 never read for speeches; tools/hr_chamber.py sitting_speeches).
          + (Period("sabor-11", "2024-05-22", "2026-09-30",
                    ("tools/hr_chamber.py", "--only", "speeches", "--since", "2024-05-22",
-                    "--until", "2026-09-30", "--budget-seconds", B), 60),),
+                    "--until", "2026-09-30", "--budget-seconds", B), 60),
+            # 15 December 2026: the 6th and 7th Sabor's transcripts are low ids
+            # (about 3,000 to 15,660), which the walk above never reaches.
+            Period("sazivi-6-7", "2010-01-01", "2015-12-27",
+                   ("tools/hr_chamber.py", "--only", "speeches", "--since", "2010-01-01",
+                    "--until", "2015-12-27", "--budget-seconds", B), 600,
+                   env={"HR_TD_TOP": "15800"})),
          hosts=("edoc.sabor.hr",)))
 SPEECHES.append(
     Plan("es", "speeches", "ready",

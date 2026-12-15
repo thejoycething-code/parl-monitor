@@ -40,6 +40,31 @@ class CroatiaSpeechesTests(unittest.TestCase):
         self.assertEqual(floor, start - 41)
 
 
+    def test_a_named_top_walks_the_low_block_with_a_floor_of_its_own(self):
+        # 15 December 2026: the 6th and 7th Sabor's transcripts are ids ~3,000 to 15,660.
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        asked = []
+        client = mock.Mock()
+        client.get_text.side_effect = lambda url, feed, slug: asked.append(slug) or "page"
+        days = iter(["2015-09-23"] + ["2009-06-01"] * 50)
+        run = mock.Mock(conn=conn, client=client, since="2010-01-01", until="2015-12-27",
+                        today="2026-12-15", dry_run=False)
+        run.out_of_time.return_value = False
+        processed = []
+        with mock.patch.dict(os.environ, {"HR_TD_TOP": "15660"}), \
+                mock.patch.object(hr_chamber, "turns_of",
+                                  side_effect=lambda page: {"turns": [{"date": next(days)}]}), \
+                mock.patch.object(hr_chamber, "process",
+                                  side_effect=lambda r, t, g, m: processed.append(t)), \
+                mock.patch.object(hr_chamber, "roster", return_value={}):
+            hr_chamber.speeches(run)
+        self.assertEqual(asked[0], "fonogram-15660")
+        self.assertEqual(processed, [15660])
+        self.assertEqual(conn.execute("SELECT segments FROM hr_record_reads WHERE doc_id=?",
+                                      ("fonogrami-floor-v2-from-15660",)).fetchone()[0], 15660 - 40)
+        self.assertIsNone(conn.execute("SELECT 1 FROM hr_record_reads WHERE doc_id=?",
+                                       (hr_chamber.TD_FLOOR_DOC,)).fetchone())
+
     def test_the_sitting_sabors_known_but_unread_transcripts_are_read(self):
         # 14 December 2026: 901 of the 11th's transcripts were known (party history)
         # and never read for speeches.
