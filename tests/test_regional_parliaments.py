@@ -150,6 +150,32 @@ class AddedEighthDecember(unittest.TestCase):
         self.assertTrue(yt.name_after("es-md"))
         self.assertEqual(1, len(yt.turns(ws, "Fernández Lara", after=True)))
 
+    def test_brazil_and_mexico_15_december(self):
+        import re
+        d = datetime.date
+        for text, cc, title, day, other in (
+                ("clip Ana Lima in the Assembleia de Goiás on 15 December", "br-go", "Sessão ordinária - 15/12/2026", d(2026, 12, 15),
+                 "Sessão solene de entrega do Certificado do Mérito Legislativo."),
+                ("clip Evásio Bezerra in the Paraíba assembly on 9 December", "br-pb", "09/12/2026 – SESSÃO ORDINÁRIA", d(2026, 12, 9),
+                 "09/12/2026 – SESSÃO SOLENE | ENTREGA DE MEDALHAS"),
+                ("clip Pedro Fernandes in the Rondônia assembly on 1 December", "br-ro",
+                 "SESSÃO ORDINÁRIA | Deliberações de matérias e projetos 1/12/2026", d(2026, 12, 1), "ATO SOLENE | Título Honorífico"),
+                ("clip Simone Santana in the Pernambuco assembly on 9 December", "br-pe", "REUNIÃO PLENÁRIA | 09/12/2026", d(2026, 12, 9),
+                 "REUNIÃO SOLENE: PRÊMIO PAÍS AMIGO | 10/12/2026"),
+                ("clip Itzel Falla Uribe in the Congreso de Yucatán on 10 December", "mx-yuc", "10/12/2026 Sesión del Pleno", d(2026, 12, 10),
+                 "27/11/2026 Comisión de Puntos Constitucionales y Gobernación."),
+                ("clip Claudia Sierra in the Congreso de Guerrero on 9 December", "mx-gro", "Sesión 09 diciembre 2026.", d(2026, 12, 9),
+                 "Comparecencia de la titular de la Secretaría de Turismo 2026"),
+                ("clip Michel Tejeda in the Baja California congress on 30 November", "mx-bc", "Reanudación de Sesión Ordinaria Nov 30 2026",
+                 d(2026, 11, 30), "Sesión de la Comisión de Hacienda y Presupuesto Dic 18 2026")):
+            self.assertEqual(cc, fc.named_country(text), text)
+            self.assertTrue(yt.on_day([("a", title)], day, cc), cc)
+            self.assertTrue(re.search(yt.SITTING[cc], title, re.I), cc)
+            self.assertFalse(re.search(yt.SITTING[cc], other, re.I), cc)
+        self.assertTrue(yt.on_day([("a", "Sesión Ordinaria 2da Parte Nov 06 26")], d(2026, 11, 6), "mx-bc"))
+        self.assertNotEqual("mx-gro", fc.named_country("clip Xavier Guerrero on 9 December, Mexico's Chamber of Deputies"))
+        self.assertIn("br-go", yt.HEAR_ON_REQUEST)
+
     def test_uncaptioned_ones_heard_on_request(self):
         self.assertTrue({"it-lz", "it-ml"} <= yt.HEAR_ON_REQUEST)
         self.assertEqual("es-ex", fc.named_country("clip Ana Pérez in the Asamblea de Extremadura on 3 December"))
