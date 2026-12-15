@@ -208,10 +208,41 @@ class Reader(unittest.TestCase):
             def get_bytes(self, url, feed, slug, **kw):
                 asked.append(url)
                 return b"<html>"
-        for fn in ch.PAST.values():
-            fn(self.ctx(Client()))
+            def get_json(self, url, feed, slug, **kw):
+                asked.append(url)
+                return []
+        for key in ("an-12", "cl-11"):
+            ch.PAST[key](self.ctx(Client()))
         self.assertIn("legislatura=12&", asked[0])
         self.assertEqual(asked[1], "https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/11L/DSPLN1100001A.pdf")
+        for key, part in (("cm-10", "pleno10/pdf/064.pdf"), ("as-11", "11J091.pdf"), ("ri-10", "dspr-10-59"),
+                          ("cn-10", "/pub/10/ds/"), ("ib-10", "PL-10-"), ("ga-11", "D11"), ("md-12", "XII-DS-"),
+                          ("nc-10", "Plen10")):
+            del asked[:]
+            ch.PAST[key](self.ctx(Client()))
+            self.assertIn(part, asked[0])
+
+    def test_balears_sitting_of_several_days_is_a_file_a_day(self):
+        base = "https://web.parlamentib.es/repositori/PUBLICACIONS/11/ple/PL-11-"
+        rows = [("20240101000000", base + n + ".pdf") for n in ("002-01", "002-02", "003")]
+        self.assertEqual([i for i, _ in ch.ib_items(rows)], ["ib:PL-11-003", "ib:PL-11-002-02", "ib:PL-11-002-01"])
+
+    def test_numbers_of_the_legislature_before(self):
+        self.assertEqual([ch.past_number(x) for x in ("md:XII-DS-142", "nc:Plen10111")], [142, 111])
+
+    def test_a_head_broken_over_lines_is_put_back(self):
+        lines = ["SEÑORA CONSEJERA DE EDUCACIÓN, CULTURA Y DEPORTES (Doña Rosa Ana Rodríguez ", "Pérez): Muchas gracias.",
+                 "O señor CONSELLEIRO DE CULTURA, EDUCACIÓN E UNIVER -", "SIDADES (Rodríguez González): Moitas grazas.",
+                 "es para el SR.", "SR.  ", "ARAIZ FLAMARIQUE: Eskerrik asko.", "SEÑOR MORA RODRÍGUEZ: Uno.", "Dos."]
+        self.assertEqual([(t["role"], t["speaker"], t["text"]) for t in d.turns(d.join_heads(lines))],
+                         [("government", "Rosa Ana Rodríguez Pérez", "Muchas gracias."),
+                          ("government", "Rodríguez González", "Moitas grazas.\nes para el SR."),
+                          ("member", "ARAIZ FLAMARIQUE", "Eskerrik asko."), ("member", "MORA RODRÍGUEZ", "Uno.\nDos.")])
+
+    def test_a_galician_diario_with_its_letters_spaced_apart_is_not_stored(self):
+        self.assertTrue(ch.spaced_out([{"speaker": "PR ESID EN T E"}, {"speaker": "Á LVA R EZ M A R T ÍN EZ"}]))
+        self.assertFalse(ch.spaced_out([{"speaker": "ÁLVAREZ MARTÍNEZ"}, {"speaker": "DE LA O Y PI"},
+                                        {"speaker": "PRESIDENTE"}]))
 
     CL = ["EL PRESIDENTE (SEÑOR POLLÁN FERNÁNDEZ):", "Se abre la sesión.", "LA SEÑORA RUBIO MARTÍN:",
           "¿Qué hará la Junta con el aborto?", "EL PRESIDENTE (SEÑOR POLLÁN FERNÁNDEZ):", "Tiene la palabra.",

@@ -206,6 +206,33 @@ OFFICER = re.compile(r"^\s*(?:(?i:el|la)\s+)?(?i:señora?|sra?\.?)\s+(?P<office>
 OFFICER_START = re.compile(r"^\s*(?:(?i:el|la)\s+)?(?i:señora?|sra?\.?)\s+(?i:vice)?(?i:president|secretari|consejer)")
 
 
+# 2022-23 Diarios (15 December 2026) break a minister's head over lines, or leave "SR." alone at the end of one:
+#     SEÑORA CONSEJERA DE EDUCACIÓN, CULTURA Y DEPORTES (Doña Rosa Ana Rodríguez / Pérez): Muchas gracias.
+#     O señor CONSELLEIRO DE CULTURA, EDUCACIÓN, FORMACIÓN PROFESIONAL E UNIVER - / SIDADES (Rodríguez González): ...
+BROKEN_HEAD = re.compile(r"^\s*(?:(?i:el|la|o|a)\s+)?(?i:señora?|sra?\.?)\s*(?:$|[" + _UP + r"][" + _UP
+                         + r"'’.,\- ]{3,}(?:\([^):]*)?$)")
+
+
+def join_heads(lines):
+    """The lines, with each broken head put back on one. Only for transcripts never read before: a head found that
+    was not found before changes the numbers of the turns after it."""
+    out, k = [], 0
+    while k < len(lines):
+        line, k = lines[k], k + 1
+        if BROKEN_HEAD.match((line or "").rstrip()):
+            for more in range(1, 4):
+                joined = re.sub(r"\s+", " ", re.sub(r" ?-\s+", "", " ".join(x.strip() + " " for x in
+                                                                        [line] + lines[k:k + more]))).strip()
+                m = HEAD.match(joined)
+                if m and m.group("rest") is not None:
+                    line, k = joined, k + more
+                    break
+                if ":" in joined or k + more >= len(lines) or HEAD.match(lines[k + more - 1] or ""):
+                    break
+        out.append(line)
+    return out
+
+
 def castilla_leon_turns(lines):
     return office_turns(lines, CL_OFFICE, CL_OFFICE_START)
 
