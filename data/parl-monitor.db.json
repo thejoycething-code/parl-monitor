@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8837451776,
+  "bytes": 8837459968,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1762282159,
-  "manifest_sha256": "dd38d97bd3a50b616ce3c01f8edb0a8aad5754b56d9aaf63f76f3f55c1b7a26c",
+  "gz_total_bytes": 1762282642,
+  "manifest_sha256": "a6a6627dec39247061a09f15f45350388aab9fbe0ef6aa0e4968002a06894fe6",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-15T05:53:26Z",
-  "sha256": "41e7830a0882a573cd842fc9749952f505a9a87e6b59884607b8ab77c914b6df",
+  "published_utc": "2026-12-15T05:57:12Z",
+  "sha256": "f0ef2a1af52a092e29db2d1596026b73d85e1a9c63625a38df3aad34689b0774",
   "shards": {
     "ar": {
       "asset": "store-ar-239063b5fd5fd1c4.db.gz",
@@ -89,11 +89,11 @@
       "sha256": "9debfab9e941060d94264fc5b14100c2a2f4399296a89d93964a1932dccbd0ef"
     },
     "ca": {
-      "asset": "store-ca-1af0b2954c299fe4.db.gz",
+      "asset": "store-ca-e469da993f451f6b.db.gz",
       "bytes": 256344064,
-      "gz_bytes": 64243576,
-      "gz_sha256": "1af0b2954c299fe4b137ee2386def72a2c9b48cb390b6284543e957158637239",
-      "sha256": "c33aac3c1a100327563d0bdd24ee136dda39e64b9b53497b6884efa581968f61"
+      "gz_bytes": 64244002,
+      "gz_sha256": "e469da993f451f6bfc3e086655c670a3df39ab615511f8444f66a14810855e5c",
+      "sha256": "2bbdd3d0d7d13938c1b32d7f5ed11b217a6d1188db085e1c76ee310189484e09"
     },
     "ch": {
       "asset": "store-ch-ae618a5dfd109eb7.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "1df6c979ef61abc741943a2112da4e4f8d1ce787f0f30c0d36914e4da0764b80"
     },
     "runs": {
-      "asset": "store-runs-4d87c1cbc092faa7.db.gz",
+      "asset": "store-runs-ece9624c90380ed2.db.gz",
       "bytes": 184320,
-      "gz_bytes": 56486,
-      "gz_sha256": "4d87c1cbc092faa72dadb8440a52c10dc0bd41dceecec91d22a95fadb289be90",
-      "sha256": "f13e90422911146ee32630492a06ade76ec048bb27a7057e016a1f948e96d881"
+      "gz_bytes": 56543,
+      "gz_sha256": "ece9624c90380ed2147f9023d0c442741a3e6b6d924c7da808c6f79ef4a72f9f",
+      "sha256": "a96bcdaf2f762b2cb4ee38ec2d6a7479dd5e3e08ff1765a5b35fcc7884b15167"
     },
     "sk": {
       "asset": "store-sk-c6b9f167b90d2a5e.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "999de86bc9ec5046acb7044ca07d1adb8f1a892f23c5246da143fe8830f1fd48"
     }
   },
-  "store_sha": "54f8a7207bae5d764b99ec8bde66c2e0d6c049e367b2e2841e35d99421a5ab42",
+  "store_sha": "afc5c7aba002e8a47b8842a416ccc3b92dc95e8d968d39eb0bbcc356786ca18f",
   "tables": {
-    "_delta_applied": 1254,
+    "_delta_applied": 1255,
     "ad_spend": 1569,
     "amendment_text": 124281,
     "amendment_text_tries": 9908,
@@ -494,7 +494,7 @@
     "ca_openparl_meeting_studies": 47,
     "ca_openparl_meetings": 95,
     "ca_openparl_politicians": 775,
-    "ca_openparl_qbackfill": 1824,
+    "ca_openparl_qbackfill": 1842,
     "ca_openparl_qsessions": 8,
     "ca_parlinfo_ids": 329,
     "ca_petitions": 6516,
