@@ -184,3 +184,35 @@ class JefaturaTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AnswersOnlyLayoutTest(unittest.TestCase):
+    """N° 109-124 print a topic heading, 'PREGUNTA N° x' and the answer only."""
+
+    def test_heading_is_question_body_is_answer(self):
+        import ar_jgm_informes as j
+        parts = []
+        for n in range(1, 25):
+            parts.append("\nTema numero {0}\nPREGUNTA N° {1}\nSe informa que el asunto {0} "
+                         "esta en tramite.\n".format(n, 400 + n))
+        items = j.parse_questions("".join(parts))
+        self.assertEqual(len(items), 24)
+        self.assertTrue(all(i["answer"] for i in items))
+        self.assertTrue(items[0]["question"].startswith("Tema numero 1:"))
+        self.assertNotIn("Tema numero 2", items[0]["answer"])
+
+
+class MissingInformeTest(unittest.TestCase):
+    def test_404_skips_and_goes_on(self):
+        import ar_jgm_informes as j
+        from src.http import FetchError
+        import urllib.error
+
+        class C:
+            def allowed(self, url):
+                return True
+
+            def get_bytes(self, *a, **k):
+                raise FetchError("u", "f", "s", 1, urllib.error.HTTPError("u", 404, "nf", {}, None))
+        r = j.Run(None, C(), "2026-12-15", log=lambda *a: None)
+        self.assertIs(r.fetch("https://www.argentina.gob.ar/x.pdf", "s", "informe N° 88"), j.MISSING)
