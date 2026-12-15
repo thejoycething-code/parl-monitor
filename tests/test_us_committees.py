@@ -277,6 +277,9 @@ class OtherLanesStates(unittest.TestCase):
         own = [(1.0, "THANK"), (1.3, "YOU,"), (1.6, "COMMITTEE"), (2.0, "CHAIR")]
         spoken_to = [(1.0, "I"), (1.3, "JUST"), (1.6, "UNFORTUNATELY"), (2.0, "FEEL")]
         self.assertEqual((uc.opens(own, 1.0), uc.opens(spoken_to, 1.0)), (True, False))
+        for said, want in (("Uh, yes, um, thank you, Madam Chair.", True), ("Any with reservations? The recommendation is", False),
+                           ("All those in favor of the amendment", False)):
+            self.assertEqual(uc.opens([(1.0 + n * 0.3, w) for n, w in enumerate(said.split())], 1.0), want)
 
     def test_louisianas_rows_are_named_and_the_floor_left_out(self):
         row = ('<span id="r_dtlLabel1_0">%s</span><span id="r_dtlLabel_0">%s</span>'
@@ -372,6 +375,60 @@ class TexasSenate(unittest.TestCase):
                 + "this bill is a good one " * 10).split()
         got, who, _o = mt.turns([(float(n), w) for n, w in enumerate(said)], "Tan Parker", ["Tan Parker", "Judith Zaffirini"])
         self.assertEqual((who, round(got[0][0])), ("Tan Parker", 14))
+
+
+class OnYouTube(unittest.TestCase):
+    DAY = datetime.date(2026, 3, 17)
+
+    def test_the_channels_titles_are_read_as_committees(self):
+        for cc, title, want in (
+                ("us-ks-house", "House Committee on K-12 Education Budget 03/17/2026", "House Committee on K-12 Education Budget"),
+                ("us-ky-house", "2026 RS House Impeachment Committee (2-26-26) - Part 2", "House Impeachment Committee"),
+                ("us-nv-sen", "5/22/2025 - Senate Committee on Commerce and Labor", "Senate Committee on Commerce and Labor"),
+                ("us-hi-house", "JHA Public Hearing - Tue Mar 3, 2026 @ 2:00 PM HST", "Judiciary and Hawaiian Affairs"),
+                ("us-ms-house", "Judiciary, Division A - Room 409, 3 February, 2026; 2:00 P.M.", "Judiciary, Division A"),
+                ("us-ga-house", "Judiciary Non-Civil 3.5.26 (Part 2)", "Judiciary Non-Civil"),
+                ("us-sd-sen", "Senate Judiciary | 2026-03-03", "Senate Judiciary"),
+                ("us-va-sen", "Senate of Virginia: Health Professions Subcommittee on 2026-01-30 [Finished]", "Health Professions Subcommittee"),
+                ("us-wy-house", "Joint Minerals Committee, April 27, 2026 - AM", "Joint Minerals Committee")):
+            self.assertEqual(uc.tube_title(cc, title), want)
+
+    def test_a_committee_is_found_by_its_day_and_the_floor_left_alone(self):
+        from unittest import mock
+        from src import es_youtube as yt
+        shown = [("a" * 11, "House Chamber Proceedings 03/17/2026"), ("b" * 11, "House Committee on Judiciary 03/17/2026"),
+                 ("c" * 11, "Senate Committee on Judiciary 03/17/2026"), ("d" * 11, "House Committee on Judiciary 03/16/2026")]
+        with mock.patch.object(yt, "listing", lambda *_a: shown), \
+                mock.patch.object(yt, "captions", lambda *_a: [(1.0, "Representative"), (2.0, "Osman.")]):
+            where, _k, parts = uc.sitting("us-ks-house", self.DAY, "in the Kansas House Judiciary committee")
+            url = "https://www.youtube.com/watch?v=" + "b" * 11
+            self.assertEqual((where, [p[0] for p in parts]), ("Kansas House Committee on Judiciary", [url]))
+            self.assertEqual(uc.CAPTIONED.pop(url)[0][1], "Representative")
+        with mock.patch.object(yt, "listing", lambda *_a: shown), mock.patch.object(yt, "captions", mock.Mock(side_effect=OSError)):
+            uc.sitting("us-ks-house", self.DAY, "in the Kansas House Judiciary committee")
+            self.assertNotIn(url, uc.CAPTIONED)                 # refused: the Mini hears it
+            self.assertEqual(uc.HEAR[url], {"youtube": "b" * 11})
+
+    def test_a_shared_channel_gives_its_committees_too(self):
+        from unittest import mock
+        from src import es_youtube as yt
+        shown = [("e" * 11, "SD House of Representatives | 2026-03-03"), ("f" * 11, "Senate Judiciary | 2026-03-03"),
+                 ("g" * 11, "Judiciary, Division A - Room 409, 3 March, 2026; 2:00 P.M.")]
+        with mock.patch.object(yt, "listing", lambda *_a: shown):
+            self.assertEqual([t for t, _f in uc.listing("us-sd-sen", datetime.date(2026, 3, 3), None)][1:],
+                             ["Senate Judiciary", "Judiciary, Division A"])
+
+    def test_mississippis_chamber_is_told_by_its_titles(self):
+        self.assertEqual(uc.sat_as(words("Senator Barrett. Senator Hopson. Thank you, Senator. The Representative is here.")), "senate")
+        self.assertEqual(uc.sat_as(words("Thank you. Any questions?")), "")
+
+    def test_a_name_with_initials_is_read_whole(self):
+        for name in ("D.J. Johnson", "D. J. Johnson", "John Q. Smith", "C. Ed Massey", "Dan Osman", "Ria Oomen-Ruijten", "Jan van der Berg"):
+            self.assertEqual(fc._asked_name("clip %s in the Kentucky House on 26 February 2026" % name), name)
+        self.assertEqual(fc._asked_name("clip Rep. Jane Doe, then post it"), "Jane Doe")
+
+    def test_the_floor_lane_leaves_committees_alone(self):
+        self.assertIsNone(fc.es_yt_floor({"text": "clip Dan Osman in the Kansas House Judiciary committee on 17 March 2026"}, None))
 
 
 class NotAName(unittest.TestCase):

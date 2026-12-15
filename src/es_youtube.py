@@ -564,7 +564,8 @@ def us_date_forms(day):
             "%d/%d/%02d" % (day.month, day.day, day.year % 100), "%02d/%02d/%02d" % (day.month, day.day, day.year % 100),
             "%d-%d-%d" % (day.month, day.day, day.year), "%02d-%02d-%d" % (day.month, day.day, day.year),
             "%d-%d-%02d" % (day.month, day.day, day.year % 100),              # Kentucky's "(2-26-26)"
-            "%02d.%02d.%02d" % (day.month, day.day, day.year % 100), day.isoformat(), day.strftime("%Y%m%d")}
+            "%02d.%02d.%02d" % (day.month, day.day, day.year % 100), day.isoformat(), day.strftime("%Y%m%d"),
+            "%d.%d.%02d" % (day.month, day.day, day.year % 100), "%s %02d, %d" % (month[:3], day.day, day.year)}
 
 
 def uk_date_forms(day):
