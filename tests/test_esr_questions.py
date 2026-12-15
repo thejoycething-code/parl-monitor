@@ -379,6 +379,8 @@ class LegislatureBefore(unittest.TestCase):
                                     + row.format("A3", "PREGUNTA N.º 12/26 relativa al aborto", "XII"))
         self.assertEqual([(r["question_id"], r["title"]) for r in rows], [("ar:11-12/24", "relativa al aborto")])
         self.assertEqual(legs, {"XI", "XII"})
+        self.assertEqual(q.parse_ar_item("Formulada por: Sr. Contín Trillo, Diputado del G. P. G.P. Popular.<br>")[:2],
+                         ("Contín Trillo", "Popular"))
 
     def test_galicia_s_xi_numbers(self):
         rows = q.parse_ga_bulletin(["Número 600", "23 de novembro de 2023", "ı 62462 (11/POP-009716)", "Grupo Parlamentario Popular",
