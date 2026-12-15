@@ -1065,5 +1065,34 @@ class Backfill2010RepairTests(unittest.TestCase):
         self.assertTrue(any("not the reviewed" in g for g in ctx2.gaps))
 
 
+
+class OneMemberOneKeyTests(unittest.TestCase):
+    """15 December 2026: Bill Oliver and Robert McKee were two members each."""
+
+    def test_kings_counsel_is_no_given_name(self):
+        self.assertEqual(nb.member_key("K.C., Robert", "McKee"), "robert-mckee")
+        self.assertEqual(nb.clean_given("K.C., Robert"), "Robert")
+        self.assertEqual(nb.member_key("K. Dorothy", "Shephard"), "dorothy-shephard")
+
+    def test_the_sitting_members_row_is_the_one_kept(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for key, given, surname, sitting in (("k-c-mckee", "K.C., Robert", "McKee", 1), ("robert-mckee", "Robert", "McKee", 0),
+                                             ("donald-arseneault", "Donald", "Arseneault", 0),
+                                             ("guy-arseneault", "Guy", "Arseneault", 1)):
+            ps.upsert_member(conn, "nb", key, name=given + " " + surname, surname=surname, given=given, sitting=sitting,
+                             riding="Moncton Centre" if sitting else None, party="Liberal Party" if sitting else None)
+        ps.store_division(conn, {"division_key": "nb-61-1-2024-12-01-1", "prov": "nb", "date": "2024-12-01", "seq": "1",
+                                 "kind": "recorded", "votes": [{"position": "Yea", "ordinal": 1, "raw_label": "Hon. Mr. McKee",
+                                                                "member_key": "k-c-mckee"}]})
+        self.assertEqual(ps.merge_reviewed(conn, "nb", log=lambda *_: None), [("robert-mckee", ["k-c-mckee"])])
+        self.assertEqual([tuple(r) for r in conn.execute(
+            "SELECT member_key, name, riding, party, sitting FROM prov_members ORDER BY member_key")][2:],
+            [("robert-mckee", "Robert McKee", "Moncton Centre", "Liberal Party", 1)])
+        # a row a running job saved later under the old key follows
+        conn.execute("UPDATE prov_votes SET member_key='k-c-mckee'")
+        self.assertEqual(ps.merge_reviewed(conn, "nb", log=lambda *_: None), [])
+        self.assertEqual(conn.execute("SELECT member_key FROM prov_votes").fetchone()[0], "robert-mckee")
+
+
 if __name__ == "__main__":
     unittest.main()

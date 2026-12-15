@@ -743,7 +743,11 @@ class MergeTests(unittest.TestCase):
 
     PEOPLE = {"joan-shea": ["joan-burke"], "thomas-osborne": ["tom-osborne"],
               "sherry-gambin-walsh": ["sherry-walsh", "sheryl-gambin-walsh"],
-              "jordan-brown": ["jordon-brown"], "james-dinn": ["jim-dinn"]}
+              "jordan-brown": ["jordon-brown"], "james-dinn": ["jim-dinn"],
+              # 15 December 2026, the same rule
+              "jeff-dwyer": ["jeffrey-dwyer"], "pam-parsons": ["pamela-parsons"], "chris-tibbs": ["christopher-tibbs"],
+              "joseph-power": ["joesph-power"], "thomas-marshall": ["tom-marshall"],
+              "vaughn-granter": ["vaughan-granter"], "christopher-mitchelmore": ["chris-mitchelmore"]}
 
     def store(self):
         conn = db.init_db(db.connect(":memory:"))
@@ -763,7 +767,7 @@ class MergeTests(unittest.TestCase):
         conn.commit()
         return conn
 
-    def test_the_five_merge_and_nothing_else(self):
+    def test_the_reviewed_merge_and_nothing_else(self):
         conn = self.store()
         done = dict(nl.merge_members(conn, log=lambda *a: None))
         self.assertEqual({k: sorted(v) for k, v in done.items()},

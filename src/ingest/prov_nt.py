@@ -1045,7 +1045,7 @@ def collect(ctx, session=None, roster=True, bills=True):
     stats.update({"days_read": read, "divisions": divs, "tally_gaps": gaps})
     # second keys for one seat, from covers read before keys were settled
     # by seat (R.J. Simpson, 22 November 2026)
-    stats["merged_keys"] = len(ps.merge_split_members(ctx.conn, PROV, log=ctx.log))
+    stats["merged_keys"] = len(ps.merge_reviewed(ctx.conn, PROV, log=ctx.log))
     if bills:
         from src.ingest import prov_ter_bills
         stats.update(prov_ter_bills.fetch_nt(ctx, wl))
