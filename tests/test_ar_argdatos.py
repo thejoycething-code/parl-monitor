@@ -75,6 +75,15 @@ class ArgDatosTests(unittest.TestCase):
         self.conn.execute("INSERT INTO ar_reads VALUES ('argdatos-year/2024','argdatos-year',?,'2024-12-01')", (done,))
         self.assertEqual(AD.years_to_read(self.conn, "2026-11-27", 2023), [2026, 2025, 2024])
 
+    def test_a_past_year_missing_from_the_source_is_noted_once(self):
+        from src.http import FetchError
+        err = FetchError("u", "f", "s", 1, "HTTP 404")
+        self.assertTrue(AD.not_in_source(err, 2018, "2026-12-15"))
+        self.assertFalse(AD.not_in_source(err, 2025, "2026-12-15"))
+        self.assertFalse(AD.not_in_source(FetchError("u", "f", "s", 1, "timed out"), 2018, "2026-12-15"))
+        AD.mark_not_in_source(self.conn, 2023, "2026-12-15")
+        self.assertEqual(AD.years_to_read(self.conn, "2026-12-15", 2023), [2026, 2025, 2024])
+
     def test_a_year_read_with_an_older_matcher_is_read_again(self):
         self.conn.execute("INSERT INTO ar_reads VALUES ('argdatos-year/2023','argdatos-year','{}','2026-11-27')")
         self.assertEqual(AD.years_to_read(self.conn, "2026-11-27", 2023), [2026, 2025, 2024, 2023])

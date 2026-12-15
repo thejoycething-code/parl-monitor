@@ -321,6 +321,24 @@ def years_to_read(conn, today, since_year=FIRST_YEAR):
     return out
 
 
+def not_in_source(exc, year, today):
+    """A 404 for a finished year (before last year): the source has no such year."""
+    if not isinstance(exc, FetchError):
+        return False
+    cause = getattr(exc, "cause", None)
+    is_404 = getattr(cause, "code", None) == 404 or bool(re.search(r"\b404\b", str(cause)))
+    return is_404 and int(year) < int(today[:4]) - 1
+
+
+def mark_not_in_source(conn, year, today):
+    conn.execute("INSERT INTO ar_reads (read_key, kind, payload, read_on) VALUES (?,?,?,?) "
+                 "ON CONFLICT(read_key) DO UPDATE SET payload=excluded.payload, read_on=excluded.read_on",
+                 ("argdatos-year/{0}".format(year), "argdatos-year",
+                  json.dumps({"source": SOURCE, "cite": CITE, "matcher": MATCHER, "status": "not-in-source",
+                              "listed": 0, "stored": 0, "votes": 0, "dropped": 0}), today))
+    conn.commit()
+
+
 def make_client(raw_dir=None):
     return guard(HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), max_retries=1), FEED)
 
@@ -364,6 +382,13 @@ def main(argv=None):
             if not isinstance(actas, list):
                 raise ValueError("not a list of actas")
         except (FetchError, ValueError, TypeError) as exc:
+            if not_in_source(exc, year, today):
+                # 15 December 2026: ArgentinaDatos has no 2016-2019 (404 every
+                # week since 27 November); votaciones-ar-datasets and the actas
+                # the Chamber emails us hold those years. Noted once, not a gap.
+                mark_not_in_source(conn, year, today)
+                print("ar-argdatos: {0}: not in ArgentinaDatos (404); noted, not asked again".format(year))
+                continue
             arr._gap(conn, today, "argdatos actas {0}: {1}".format(year, str(exc)[:160]))  # noqa: SLF001
             print("  [gap] argdatos actas {0}: {1}".format(year, str(exc)[:120]))
             gaps += 1
