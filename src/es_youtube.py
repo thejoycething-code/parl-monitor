@@ -1313,7 +1313,7 @@ def own_index(cc, day):
 
 
 def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=(),
-             hear=None, own=None, roster=()):
+             hear=None, own=None, roster=(), hearing=None):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched (by
     `riding` among `ridings` where the Speaker calls members by riding)."""
@@ -1401,9 +1401,14 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 continue
             if cc == HEARINGS:
                 from src import de_hearings
-                out += [{"video": video, "title": title, "at": a, "end": b, "heard": said}
-                        for a, b, said in de_hearings.turns(heard or [], name)]
-                if out:
+                ask = hearing or {}
+                fits = de_hearings.fits(ask.get("about"), title, heard or [])
+                if fits:
+                    out = [k for k in out if k["fits"]]     # the committee asked for, so no other's
+                if fits or not any(k["fits"] for k in out):
+                    out += [{"video": video, "title": title, "at": a, "end": b, "heard": said, "fits": fits}
+                            for a, b, said in de_hearings.turns(heard or [], name, ask.get("party"), ask.get("others") or ())]
+                if fits and out:
                     break
                 continue
             if cc in ASSEMBLY_CHANNELS:

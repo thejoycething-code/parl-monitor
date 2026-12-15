@@ -33,6 +33,33 @@ class Turns(unittest.TestCase):
         (lo, hi, _h), = dh.turns(words("Herr Glaser, bitte sehr. " + FILL * 8), "Vincent Glaser")
         self.assertEqual(hi - lo, dh.LONGEST)
 
+    def test_another_groups_member_of_nearly_the_name_is_not_theirs(self):
+        w = words("Die AfD als Oppositionsfraktion startet mit dem Kollegen Gläser. Bitteschön. Vielen Dank. " + FILL)
+        self.assertEqual(dh.turns(w, "Vinzenz Glaser", "Die Linke"), [])
+        self.assertEqual(dh.turns(w, "Vinzenz Glaser", "", ["Ronald Gläser", "Vinzenz Glaser"]), [])
+        self.assertEqual(len(dh.turns(w, "Ronald Gläser", "AfD", ["Ronald Gläser", "Vinzenz Glaser"])), 1)
+
+    def test_the_committee_asked_for(self):
+        self.assertEqual(dh.about("clip Lars Haise im Verkehrsausschuss on 8 December 2026, Bundestag", "Lars Haise"), {"verkehr"})
+        self.assertEqual(dh.about("clip X im Ausschuss für Kultur und Medien am 8. Dezember"), {"kultur", "medien"})
+        self.assertEqual(dh.about("clip X in der Anhörung zur BAföG-Novelle on 8 December"), {"bafog", "novelle"})
+        opening = words("Ich begrüße Sie zur 45. Sitzung des Verkehrsausschusses")
+        self.assertTrue(dh.fits({"verkehr"}, "Anhörung zur Bahn-Neubaustrecke", opening))
+        self.assertFalse(dh.fits({"verkehr"}, "32. Sitzung des Ausschusses für Kultur und Medien", []))
+
+    def test_the_named_committees_video_wins_over_an_earlier_one(self):
+        said = "Herr Haise, bitte sehr. Vielen Dank, Herr Vorsitzender. " + FILL
+        heard = {"k": words(said), "v": words("Willkommen zur Sitzung des Verkehrsausschusses. " + said)}
+        real = yt.streamed_on
+        yt.streamed_on = lambda *_a, **_k: [("k", "32. Sitzung des Ausschusses für Kultur"), ("v", "Anhörung zur Bahn")]
+        listing, yt.listing = yt.listing, lambda *_a, **_k: []
+        try:
+            got = yt.speeches(yt.HEARINGS, datetime.date(2026, 12, 8), "Lars Haise", list_fn=yt.listing, hearing={"about": {"verkehr"}},
+                              captions_fn=lambda v, *_a: heard[v])
+        finally:
+            yt.streamed_on, yt.listing = real, listing
+        self.assertEqual([k["video"] for k in got], ["v"])
+
 
 class Asked(unittest.TestCase):
     def test_a_hearing_is_asked_for_and_the_floor_is_not(self):
