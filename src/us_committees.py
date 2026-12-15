@@ -8,6 +8,9 @@ list and the title that matches. Nothing here asks a host the floor lane does no
     Arkansas, New Mexico, North Dakota): every event of the day, with its stream.
   * The Texas Senate's archive, Oregon's Invintus list, Arizona's archive, WisconsinEye, and Rhode Island's
     Capitol TV: the same day's list, its committees kept instead of its floor.
+  * Connecticut's joint committees (CT-N, the floor's own list) and Washington's (TVW, whose captions are read,
+    so nothing is transcribed).
+  * Idaho's standing committees, a page each, read and heard (an hour at a time) through the US relay as its floor is.
   * Nebraska's hearings (its video site's list) and Massachusetts's (the General Court's hearing pages), both read
     through the US relay as their floors are. New Jersey's Senate committees are sound only: not here.
 
@@ -29,6 +32,24 @@ PLAIN = {"and", "the", "of", "on", "committee", "committees", "house", "senate",
          "at", "for", "a", "s", "standing", "meeting", "hearing", "public", "session", "subcommittee", "wv"}
 KINDS = {"joint", "subcommittee", "division"}
 ROOM = "ommittee"
+WA = {"us-wa-house": "House", "us-wa-sen": "Senate"}
+CA = {"us-ca-sen": "https://www.senate.ca.gov/media-archive?start_date=%s&end_date=%s&page=%d",
+      "us-ca-asm": "https://www.assembly.ca.gov/events/past?date_range=%s+to+%s&page=%d"}
+CA["us-ca-house"] = CA["us-ca-asm"]
+# chambers whose floor another lane reads; their committees are read here
+ELSEWHERE = {"us-wa-house": "Washington House", "us-wa-sen": "Washington Senate", "us-ca-sen": "California Senate",
+             "us-ca-asm": "California Assembly", "us-ca-house": "California Assembly", "us-la-house": "Louisiana House",
+             "us-la-sen": "Louisiana Senate", "us-fl-house": "Florida House", "us-fl-sen": "Florida Senate",
+             "us-ut-house": "Utah House", "us-ut-sen": "Utah Senate"}
+UT = "https://le.utah.gov/"
+FL_NAMED = re.compile(r"\bin the florida (?:state )?(?:house|senate)(?: of representatives)?(?:'s)? (.+?)"
+                      r"(?=,? (?:on|from|at) (?:the )?(?:\d|mon|tue|wed|thu|fri|sat|sun|jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)"
+                      r"|,? (?:yesterday|today|last)\b|[.?!]|$)", re.I)
+CAPTIONED = {}                  # a recording -> its words, from its own captions (TVW, Vimeo): nothing to transcribe
+HEAR = {}                       # a recording's page -> what the Mini hears instead (src/heard.py's source)
+PA = {"us-pa-house": ("house", "H", "/house/committees/meeting-archive?MeetingId="),
+      "us-pa-sen": ("senate", "S", "/senate/committees/committee-archives/meeting-archive?MeetingId=")}
+PA_LIST = "https://www.palegis.us/%s/committees/committee-archives/archive-results?year=%d&chamber=%s&searchDate=%s"
 LONGEST = 240                   # a senator's question, not the twenty minutes of witnesses nobody called (Colorado, 2026)
 
 
@@ -40,18 +61,21 @@ def asked(text):
 
 def covers(cc):
     return cc in uv.SLIQ or cc == "us-tx-sen" or cc in uv.AZ_FLOOR or cc in uv.WI_FLOOR or cc in uv.OR_FLOOR \
-        or cc in uv.RI_FLOOR or cc == "us-ne" or cc in uv.MA_FLOOR
+        or cc in uv.RI_FLOOR or cc == "us-ne" or cc in uv.MA_FLOOR or cc in uv.CT_FLOOR or cc in ELSEWHERE \
+        or cc in uv.BY_HOUR or cc == "us-tx-house"
 
 
 def state(cc):
     """The state's name, from the chamber's: "Maine House of Representatives" -> "Maine"."""
-    return re.sub(r"\s+(?:State\s+)?(?:House|Senate|Assembly|General|Legislature).*$", "", uv.HOUSES[cc])
+    return re.sub(r"\s+(?:State\s+)?(?:House|Senate|Assembly|General|Legislature).*$", "", uv.HOUSES.get(cc) or ELSEWHERE[cc])
 
 
 # --- a day's committees on each archive: [(title, recording or a call that finds it)] ------------------------------
 
 def _sliq(cc, day, get):
-    rows = [(e.get("ActualStart") or e.get("ScheduledStart") or "", e["Id"], (e.get("Title") or "").strip())
+    # Iowa's "Commerce" says whose only by its room: SCR116 is the Senate's (every one read in 2025 and 2026 was)
+    whose = lambda e: "Senate " if cc.startswith("us-ia-") and (e.get("Location") or "").startswith("SCR") else ""
+    rows = [(e.get("ActualStart") or e.get("ScheduledStart") or "", e["Id"], whose(e) + (e.get("Title") or "").strip())
             for e in json.loads(get(uv.day_url(cc, day))).get("ContentEntityDatas") or []]
     return [(t, lambda i=i: uv.hls(json.loads(get(uv.stream_url(cc, i))))) for _s, i, t in sorted(rows)
             if t and (re.search(ROOM, t) or not re.search(SLIQ_FLOOR, t, re.I))]
@@ -134,7 +158,271 @@ def _ma(_cc, day, get):
     return out
 
 
-def listing(cc, day, get):
+CT_ROOM = r"\bcommittee\b.*\b(?:hearing|meeting)\b"
+
+
+def _ct(cc, day, get):
+    """Connecticut's committees are joint ones: the same list for either house."""
+    return [(re.sub(r"\s+(?:January|February|March|April|May|June|July|August|September|October|November|December) \d+\w*"
+                    r"(?=\s+(?:Public |Committee )?(?:Meeting|Hearing))", "", t), lambda u=u: (u, None))
+            for u, _s, t in uv.ct_sitting(cc, day, get, want=CT_ROOM)
+            if not re.search(r"oversight committee|advisory|news briefing", t, re.I)]
+
+
+def _wa(_cc, day, get):
+    """TVW's day: "House Capital Budget", "Senate Housing". A post names its event, which has an MP4 and captions."""
+    from src import tvw_video as tv
+    from src import us_ca_video as cv
+    call = tv._get if get is uv._get else get
+    out = []
+    posts = json.loads(call(tv.WP + "?" + urllib.parse.urlencode({
+        "after": "%sT00:00:00" % day, "before": "%sT23:59:59" % day, "per_page": 100})))
+    for p in posts if isinstance(posts, list) else []:
+        title = html.unescape((p.get("title") or {}).get("rendered") or "").strip()
+        ids = re.findall(r'data-eventid=\\?"(\d+)', (p.get("content") or {}).get("rendered") or "")
+        if not ids or not re.match(r"(?:House|Senate|Joint)\b", title) or re.search(r"floor session|press|caucus|republican|democrat", title, re.I):
+            continue
+
+        def find(eid=ids[0]):
+            mp4, captions = tv.event(eid, call)
+            if not mp4 or not captions:
+                return None
+            CAPTIONED[mp4] = _clean(cv.words(call(captions)))
+            return mp4, None
+        out.append((title, find))
+    return out
+
+
+def _clean(words):
+    """Captions as plain words: ">>" and its "&gt;&gt;" dropped, "&nbsp;" split, so a roll call reads as one, and
+    Florida's "Representative Overdorf in debate" and "you're recognized" as calls."""
+    flat = [(t, p) for t, w in words for p in html.unescape(w).replace("\xa0", " ").replace("\u2019", "'").split()
+            if re.search(r"\w", p)]
+    out = []
+    for n, (t, w) in enumerate(flat):
+        low = re.sub(r"[^\w']", "", w).lower()
+        before, after = (re.sub(r"\W", "", flat[k][1]).lower() if 0 <= k < len(flat) else "" for k in (n - 1, n + 1))
+        if low == "in" and after == "debate":
+            continue
+        if low == "debate" and before == "in" and out:
+            if w[-1:] in ".?!,":
+                out[-1] = (out[-1][0], out[-1][1].rstrip(".?!,") + w[-1])
+            continue
+        out.append((t, "you" if low == "you're" else w))
+    return out
+
+
+def opens(words, at):
+    """Whether the words from `at` open as a member's own turn does ("Thank you, Mr. Chair"). California's captioner puts
+    a full stop after a name spoken to as well: "where you're coming from, Senator Choi. I just unfortunately feel" was
+    Senator Durazo's (14 April 2026)."""
+    said = [re.sub(r"\W", "", w).lower() for t, w in words if at - 0.01 <= t < at + 8][:4]
+    return bool({"thank", "thanks", "chair", "good", "mr", "mister", "madam"} & set(said))
+
+
+def _ca_words(words, lag):
+    """The captioner's words on the sound's clock, "Assembly Member Dixon" told as the title the call-reader knows."""
+    out = []
+    for n, (t, w) in enumerate(words):
+        bare = re.sub(r"\W", "", w).lower()
+        before = re.sub(r"\W", "", words[n - 1][1]).lower() if n else ""
+        if bare == "member" and before == "assembly":
+            out.pop()
+            w = "Representative"
+        elif re.match(r"assembly(?:member|man|woman)$", bare):
+            w = "Representative" + w[len(w.rstrip(".,?!")):]
+        out.append((max(0.0, t - lag), w))
+    return out
+
+
+def _ca(cc, day, get):
+    """California's media archives, asked for one day: each hearing's page names its MP4 and the captioner's WebVTT."""
+    from src import us_ca_video as cv
+    base = re.match(r"https://[^/]+", CA[cc]).group(0)
+    seen = {}
+    for n in range(6):                      # twelve or so to a page
+        page = get(CA[cc] % (day.isoformat(), day.isoformat(), n)) or ""
+        new = [(u, re.sub(r"<[^>]+>", " ", t)) for t, u in re.findall(
+            r'<td[^>]*views-field-title"[^>]*>(.*?)</td>.*?href="(/media/[^"?]+-%s[^"?]*)"' % day.strftime("%Y%m%d"), page, re.S) if u not in seen]
+        if not new:
+            break
+        seen.update(new)
+
+    def find(u):
+        m = re.search(r"https://vod\.(?:senate|assembly)\.ca\.gov/videos/[^\s\"'<>]+?\.mp4", re.sub(r"[^\s\"'<>]+_audio\.mp4", "", get(base + u) or ""))
+        if not m:
+            return None
+        try:
+            CAPTIONED[m.group(0)] = _ca_words(_clean(cv.words(get(m.group(0)[:-4] + ".vtt") or "")), cv.LAG)
+        except OSError:
+            pass                            # not captioned: the Mini hears it
+        return m.group(0), None
+    return [(re.sub(r"\s+", " ", html.unescape(t)).strip(), lambda u=u: find(u)) for u, t in seen.items()
+            if not re.search(r"floor session", t, re.I)]
+
+
+def _la(cc, day, get):
+    """Louisiana's month page: a row a meeting (its name, then "Apr 14, 9:00 AM, HCR-4") with the player's path."""
+    from src import us_la_video as la
+    page = get(la.month_page(cc, day)) or ""
+    marks = list(re.finditer(r'<span id="[^"]*dtlLabel[^"]*">(.*?)</span>', page, re.S))
+    text = lambda m: " ".join(html.unescape(re.sub(r"<[^>]+>", " ", m.group(1))).split())
+    out = {}
+    for n, m in enumerate(marks[1:], 1):
+        when = re.match(r"(\w{3})\w* (\d{1,2}), [\d:]+ [AP]M, (.+)$", text(m))
+        if not when or (when.group(1), int(when.group(2))) != (day.strftime("%b"), day.day) or when.group(3) == la.HOUSES[cc][2]:
+            continue
+        stop = marks[n + 1].start() if n + 1 < len(marks) else len(page)
+        for v in dict.fromkeys(re.findall(r"VideoArchivePlayer\.aspx\?v=([A-Za-z0-9_/]+)", page[m.end():stop])):
+            out[v] = text(marks[n - 1])
+    return [(t, lambda v=v: (la.mp4(cc, v), None)) for v, t in out.items()]
+
+
+def _fl(cc, day, get, text):
+    """The Florida Channel names a page by day and committee ("2-3-26-senate-committee-on-judiciary",
+    "1-21-26-house-health-human-services-committee") and lists none by day: the one asked for is looked for by name."""
+    from src import fl_video as fv
+    from src import us_ca_video as cv
+    m = FL_NAMED.search(text)
+    said = re.sub(r"[^a-z0-9]+", "-", (m.group(1) if m else "").lower().replace("&", " and ")).strip("-")
+    if not said:
+        return []
+    base = re.sub(r"^(?:appropriations-)?committee-on-(?:the-)?|-?(?:sub)?committee$", "", said)
+    whole = ["%s-%s" % (base, k) for k in ("committee", "subcommittee")]
+    if cc == "us-fl-sen":
+        whole = ["committee-on-" + base, "appropriations-committee-on-" + base] + whole
+    start = "%d-%d-%s-%s-" % (day.month, day.day, day.strftime("%y"), fv.CHAMBERS[cc][0])
+    slugs = dict.fromkeys(start + v for w in whole for v in (w.replace("-and-", "-"), w))
+    out = []
+    for slug in slugs:
+        for part in ("", "-part-1", "-part-2", "-part-3"):
+            try:
+                eid = fv.entry(get(fv.PAGE % (slug + part)))
+            except OSError:             # no such page
+                eid = None
+            if eid:
+                out.append(eid)
+            elif part:
+                break
+        if out:
+            break
+
+    def find(eid):
+        hls, subs = fv.media(get(fv.MANIFEST % eid))
+        if subs:
+            CAPTIONED[fv.MANIFEST % eid] = _clean(cv.words(fv.captions(subs, get)))
+        HEAR[fv.MANIFEST % eid] = {"url": hls}
+        return (fv.MANIFEST % eid, None) if hls else None
+    title = (m.group(1)[:1].upper() + m.group(1)[1:]) if m else ""
+    return [("%s %s" % (fv.CHAMBERS[cc][0].title(), title), lambda e=e: find(e)) for e in dict.fromkeys(out)]
+
+
+def _ut(cc, day, get):
+    """Utah's standing, interim and appropriations committees: the one asked for has its year's meetings read, and that
+    day's streaming page names the recording, on Vimeo with captions, as the floor's does."""
+    from src import ut_video as ut
+
+    def find(code):
+        doc = json.loads(get(UT + "committee/getMeetingInfo.jsp?com=%s&yr=%d" % (code, day.year)))
+        want = re.compile(r"\b%s %d," % (day.strftime("%b"), day.day))
+        for m in doc.get("meetings") or []:
+            if want.search(m.get("mtgTimeStr") or "") and m.get("status") != "C":
+                vods = ut.recordings(get("https://www.utleg.gov/event-streaming/committee/%s" % m["mtgid"]))
+                if vods:
+                    return _vimeo(vods[0], get)
+        return None
+    rows = json.loads(get(UT + "ajax/ajaxLoadCommittees.jsp?yr=%d" % day.year)).get("committees") or []
+    return [(c["description"].strip(), lambda k=c["ownerid"]: find(k)) for c in rows]
+
+
+def _txh(day, get):
+    """The Texas House's own list, by way of a US runner as its floor's is; the recordings answer the UK."""
+    return [(t, lambda u=u, s=s: (u, s)) for u, s, t in uv.txh_sitting(day, get, kind="committee")]
+
+
+def _pa(cc, day, get):
+    """Pennsylvania's own archive of committee meetings (palegis.us, 2019 on): each meeting's page embeds its recording,
+    the House's on YouTube and the Senate's on Vimeo, with captions. Its Sliq site has only the floor and the budget."""
+    chamber_, letter, page = PA[cc]
+    out = []
+    for row in (get(PA_LIST % (chamber_, day.year, letter, day.isoformat())) or "").split("meetingRow")[1:]:
+        who, when = re.search(r'data-attendees="([^"]*)"', row), re.search(r'data-date="([^"]*)"', row)
+        mid = re.search(r"MeetingId=(\d+)", row)
+        if not (who and when and mid) or when.group(1) != day.isoformat():
+            continue
+        title = re.sub(r"\s+", " ", html.unescape(who.group(1))).strip().title()
+        title = re.sub(r"\b(And|Of|On|The)\b", lambda m: m.group(1).lower(), title)
+
+        def find(u="https://www.palegis.us" + page + mid.group(1)):
+            body = html.unescape(get(u) or "")
+            tube = re.search(r"youtube(?:-nocookie)?\.com/embed/([\w-]{11})", body)
+            if tube:
+                url = "https://www.youtube.com/watch?v=" + tube.group(1)
+                HEAR[url] = {"youtube": tube.group(1)}
+                return url, None
+            vod = re.search(r"https://player\.vimeo\.com/video/\d+(?:\?h=[0-9a-f]+)?", body)
+            return _vimeo(vod.group(0), get) if vod else None
+        out.append((title, find))
+    return out
+
+
+def _vimeo(vod, get):
+    from src import us_ca_video as cv
+    from src import ut_video as ut
+    hls, captions = ut.media(json.loads(get(ut.config_url(vod))))
+    if captions:
+        CAPTIONED[vod] = _clean(cv.words(get(captions)))
+    HEAR[vod] = {"url": hls}
+    return (vod, None) if hls else None
+
+
+# Idaho's Media Archive has a page a year for each standing committee, by number (read 15 December 2026)
+ID_ROOMS = {"us-id-house": {11: "Agricultural Affairs", 12: "Appropriations", 13: "Business", 14: "Commerce & Human Resources",
+                            15: "Education", 16: "Environment, Energy & Technology", 144: "Ethics and House Policy",
+                            17: "Health & Welfare", 18: "Judiciary, Rules & Administration", 19: "Local Government",
+                            20: "Resources & Conservation", 21: "Revenue & Taxation", 22: "State Affairs",
+                            23: "Transportation & Defense", 24: "Ways & Means"},
+            "us-id-sen": {1: "Agricultural Affairs", 2: "Commerce & Human Resources", 3: "Education", 4: "Finance",
+                          5: "Health & Welfare", 6: "Judiciary & Rules", 7: "Local Government & Taxation",
+                          8: "Resources & Environment", 9: "State Affairs", 10: "Transportation"}}
+ID_PAGE = "https://lso.legislature.idaho.gov/MediaArchive/ShowMediaByCommittee.do?year=%d&category=%s%%20Standing%%20Committees" \
+          "&committeeId=%d"
+
+
+def _id(cc, day, get):
+    """Every standing committee of the chamber: only the one asked for has its page opened, for that day's recording."""
+    house = "Senate" if cc == "us-id-sen" else "House"
+
+    def find(n):
+        url = ID_PAGE % (day.year, house, n)
+        page = uv._relayed([url], "", get)(url) or ""
+        for row in re.findall(r"(?s)<tr.*?</tr>", page):
+            when = re.search(r"<td>\s*(\w+) (\d{1,2}), (\d{4})\s*</td>", row)
+            media = re.search(r'href="(https://insession\.idaho\.gov/[^"]+\.mp4)"', row)
+            if when and media and " ".join(when.groups()) == "%s %d %d" % (day.strftime("%B"), day.day, day.year):
+                return urllib.parse.quote(html.unescape(media.group(1)), safe=":/%,&"), None
+        return None
+    return [("%s %s" % (house, t), lambda n=n: find(n)) for n, t in ID_ROOMS[cc].items()]
+
+
+def listing(cc, day, get, text=""):
+    if cc.startswith("us-fl-"):
+        return _fl(cc, day, lambda u: (lambda b: b.decode("utf-8", "replace") if isinstance(b, bytes) else b)(get(u)), text)
+    if cc in uv.BY_HOUR:
+        return _id(cc, day, get)
+    if cc in WA:
+        return _wa(cc, day, get)
+    if cc in CA or cc.startswith("us-la-"):
+        call = lambda u: (lambda b: b.decode("utf-8", "replace") if isinstance(b, bytes) else b)(get(u))
+        return (_ca if cc in CA else _la)(cc, day, call)
+    if cc == "us-tx-house":
+        return _txh(day, get)
+    if cc.startswith("us-ut-"):
+        return _ut(cc, day, lambda u: (lambda b: b.decode("utf-8", "replace") if isinstance(b, bytes) else b)(get(u)))
+    if cc in PA:
+        return _pa(cc, day, get)
+    if cc in uv.CT_FLOOR:
+        return _ct(cc, day, get)
     if cc in uv.SLIQ:
         return _sliq(cc, day, get)
     if cc == "us-tx-sen":
@@ -153,7 +441,7 @@ def plain(title):
     """The committee's name without the archive's additions: "WV Senate Judiciary Committee in Session",
     "House Judiciary [Mar 04, 2026 - Upon Adjournment]", "... (Part II)", "... 03/04/2025 3:00 PM"."""
     t = re.sub(r"\[[^\]]*\]|\((?:Part|Day)[^)]*\)|\s-\s*Room \w+\s*$|:?\s*\d{1,2}[/-]\d{1,2}[/-]\d{4}.*$", " ", title)
-    t = re.sub(r"^\s*WV\s+|\s+in session\s*$|\s+meeting\s*$|\s+hearing\s*$", " ", t, flags=re.I)
+    t = re.sub(r"^\s*WV\s+|\s+in session\s*$|\s+meeting\s*$|(?:\s+public)?\s+hearing\s*$", " ", t, flags=re.I)
     t = re.sub(r"\bcommittee on\b", "Committee on", t, flags=re.I)
     return re.sub(r"\s+", " ", t).strip(" -:,")
 
@@ -195,7 +483,11 @@ def pick(cc, text, rows):
 
 def sitting(cc, day, text, get=uv._get):
     """(where, key part, [(url, seconds, title)]) of the committee the message names, its parts in order."""
-    won = pick(cc, text, listing(cc, day, get))
+    rows = listing(cc, day, get, text)
+    if not rows and cc.startswith("us-fl-"):
+        raise uv.Told("The Florida Channel has no page for that committee on that day. Give its full name (\"the Florida House "
+                      "Health and Human Services committee\", \"the Florida Senate Committee on Judiciary\").")
+    won = pick(cc, text, rows)
     name = plain(won[0][0])
     out = []
     for title, find in won:
@@ -203,7 +495,8 @@ def sitting(cc, day, text, get=uv._get):
         if got and got[0]:
             out.append((got[0], got[1], title))
     if not out:
-        raise uv.Told("The %s %s met that day, but its archive gives no recording of it." % (state(cc), name))
+        raise uv.Told("The %s %s %s" % (state(cc), name, "has no recording in the archive for that day." if cc in uv.BY_HOUR or cc.startswith("us-ut-")
+                                       else "met that day, but its archive gives no recording of it."))
     where = name if re.search(r"ommittee|ommission", name) else name + " committee"
     return "%s %s" % (state(cc), where), re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:40], out
 

@@ -102,6 +102,76 @@ def sk_sitting(day, get):
     return None
 
 
+# Saskatchewan's committees (15 December 2026) are on the same site, titled "20261202Debates-IAJ", in Room 8 or the Chamber
+SK_ROOMS = {"IAJ": "Intergovernmental Affairs and Justice", "ECO": "the Economy", "HUS": "Human Services",
+            "CCA": "Crown and Central Agencies", "PAC": "Public Accounts", "HOS": "House Services", "PRB": "Private Bills"}
+SK_LONGEST = 240.0
+
+
+def sk_committee(day, text, get=_get):
+    """(name, key, HLS) of the committee the message names that day; ValueError with the day's own to choose from."""
+    import json
+    from src import us_floor_video as uv
+    rows = {}
+    for e in (json.loads(_text(get(SK_DAY % day.strftime("%Y%m%d")))) or {}).get("ContentEntityDatas") or []:
+        m = re.match(r"^\d{8}Debates-([A-Z]{3})$", (e.get("Title") or "").strip())
+        if m:
+            rows.setdefault(m.group(1), e["Id"])
+    if not rows:
+        raise ValueError("Saskatchewan's Assembly has no committee meeting on %s in its archive." % day.strftime("%-d %B"))
+    plain = {"the", "and", "committee", "standing", "on", "of"}
+    said = set(re.findall(r"[a-z]+", text.lower())) - plain
+    score = {c: len(said & (set(re.findall(r"[a-z]+", SK_ROOMS.get(c, c).lower())) | {c.lower()}) - plain) for c in rows}
+    best = [c for c in rows if score[c] == max(score.values()) and score[c]]
+    if len(best) != 1:
+        raise ValueError("Which committee? Saskatchewan's met that day: %s." % "; ".join(SK_ROOMS.get(c, c) for c in rows))
+    urls = uv.hls(json.loads(_text(get(SK_STREAM % rows[best[0]]))))
+    if not urls:
+        raise ValueError("Saskatchewan's archive gives no recording of that committee's meeting.")
+    return "Standing Committee on " + SK_ROOMS.get(best[0], best[0]), "ca-sk-%s-%s-0" % (best[0].lower(), day.isoformat()), urls[0]
+
+
+def _ratio(a, b):
+    import difflib
+    return difflib.SequenceMatcher(None, re.sub(r"[^a-z]", "", _fold(a)), re.sub(r"[^a-z]", "", _fold(b))).ratio()
+
+
+def turns_sk(words, name, roster):
+    """([(from, to, name as heard)], [everyone introduced]) of a member's turns in a Saskatchewan committee. The chair
+    introduces who is there ("MLA Jordan McPhail") and then calls "MLA McPhail", which the transcriber also hears as
+    "Emily McVeigh": a call is read against those present and not the chair, and the reply says what was heard."""
+    said = [re.sub(r"[^\w'-]", "", w) for _t, w in words]
+    there, chair = [], None
+    for i in range(min(len(said) - 1, 500)):
+        near = [(max(_ratio(" ".join(said[i:i + n]), r) for n in (2, 3)), r) for r in roster if said[i][:1].isupper()]
+        top = max(near or [(0, None)])
+        if top[0] >= 0.72:
+            if [w.lower() for w in said[max(0, i - 3):i]] == ["my", "name", "is"]:
+                chair = top[1]
+            elif top[1] not in there and "for" not in said[max(0, i - 1):i]:        # "sitting in for Leroy Laliberte"
+                there.append(top[1])
+    there = [r for r in there if r != chair]
+    pool = there if len(there) > 1 else [r for r in roster if r != chair]
+    floor = 0.4 if len(there) > 1 else 0.65
+    calls = []
+    for i, w in enumerate(said[:-1]):
+        if w.lower() not in ("mla", "emily") or not said[i + 1][:1].isupper():
+            continue
+        end = words[i + 1][1][-1:] in ".?,!"
+        full = " ".join(said[i + 1:i + 3])
+        near = sorted(((max(_ratio(said[i + 1], r.split()[-1]), 0 if end else _ratio(full, r)), r) for r in pool), reverse=True)
+        at = i + (2 if end else 3)
+        if near[0][0] >= floor and at < len(words):
+            calls.append((words[at][0], near[0][1], said[i + 1] if end else full, words[i][0]))
+    out = []
+    for n, (t0, who, heard, _t) in enumerate(calls):
+        if who != name or n and calls[n][3] - calls[n - 1][3] < 12 or n + 1 < len(calls) and calls[n + 1][3] - t0 < 12:
+            continue                        # the introductions, one after another
+        t1 = calls[n + 1][3] if n + 1 < len(calls) else words[-1][0] + 1
+        out.append((t0, min(t1, t0 + SK_LONGEST), heard))
+    return out, there
+
+
 def bc_sittings(day, get):
     """The HLS of each of British Columbia's House sittings on `day`, morning first: [(entity id, url)]."""
     import json

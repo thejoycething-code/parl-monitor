@@ -1617,9 +1617,10 @@ def us_ca_floor(tag, conn, today=None, src=None, find=None):
     either house."""
     from src import clip_describe as cd
     from src import us_ca_video as cv
+    from src import us_committees as uc
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in cv.HOSTS or not re.search(r"\bclip\b", text, re.I):
+    if cc not in cv.HOSTS or not re.search(r"\bclip\b", text, re.I) or uc.asked(text):     # us_heard_floor's
         return None
     house = "California Senate" if cc == "us-ca-sen" else "California Assembly"
     today = today or datetime.date.today()
@@ -1660,7 +1661,8 @@ def wa_floor(tag, conn, today=None, src=None, find=None, **_):
     from src import tvw_video as tv
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in tv.CHAMBERS or not re.search(r"\bclip\b", text, re.I):
+    from src import us_committees as uc
+    if cc not in tv.CHAMBERS or not re.search(r"\bclip\b", text, re.I) or uc.asked(text):     # us_heard_floor's
         return None
     house = tv.CHAMBERS[cc][2]
     today = today or datetime.date.today()
@@ -1704,7 +1706,8 @@ def ut_floor(tag, conn, today=None, src=None, find=None, **_):
     from src import ut_video as ut
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in ut.CHAMBERS or not re.search(r"\bclip\b", text, re.I):
+    from src import us_committees as uc
+    if cc not in ut.CHAMBERS or not re.search(r"\bclip\b", text, re.I) or uc.asked(text):     # us_heard_floor's
         return None
     house = ut.CHAMBERS[cc][2]
     today = today or datetime.date.today()
@@ -1750,7 +1753,8 @@ def fl_floor(tag, conn, today=None, src=None, find=None, **_):
     from src import fl_video as fv
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in fv.CHAMBERS or not re.search(r"\bclip\b", text, re.I):
+    from src import us_committees as uc
+    if cc not in fv.CHAMBERS or not re.search(r"\bclip\b", text, re.I) or uc.asked(text):     # us_heard_floor's
         return None
     house = fv.CHAMBERS[cc][1]
     today = today or datetime.date.today()
@@ -2044,6 +2048,9 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
         raise ValueError("Which day? Give the sitting's date (\"clip %s on 4 December, %s\")." % (name, house))
     roster = ridings if ridings is not None else _prov_ridings(conn, cc)
     riding = esm_match(roster, name)
+    from src import us_committees as uc
+    if cc == "ca-sk" and uc.asked(text):
+        return _sk_committee(tag, conn, text, last, name, roster, riding, src, get or iv._get, heard_words, ask)
     if not riding:
         raise ValueError("I couldn't find %s among the sitting members of %s, whose Speaker calls them by riding. "
                          "Give their full name as the Assembly lists it." % (name, house))
@@ -2091,6 +2098,42 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
     return req
 
 
+def _sk_committee(tag, conn, text, day, name, roster, riding, src, get, heard_words, ask):
+    """A member's turn in one of Saskatchewan's standing committees (src/isilive_video.py: sk_committee, turns_sk)."""
+    from src import clip_describe as cd
+    from src import heard
+    from src import isilive_video as iv
+    if not riding:
+        raise ValueError("I couldn't find %s among the sitting members of Saskatchewan's Assembly. Give their full name." % name)
+    name = next(n for n, r in roster if r == riding)
+    try:
+        where, key, url = iv.sk_committee(day, text.replace(name, " "), get)
+    except OSError as e:
+        raise ValueError("Saskatchewan's archive didn't answer (%s)." % e)
+    label = "Saskatchewan's %s meeting of %s" % (where, day.strftime("%-d %B"))
+    words = (heard_words or heard.words)(key)
+    if words is None:
+        (ask or heard.ask)(key, {"url": url, "lang": "en"}, label, tag=tag, seconds=None)
+        return None
+    got, there = iv.turns_sk(words, name, [n for n, _r in roster])
+    if not got:
+        raise ValueError("I couldn't hear %s called in %s%s. Send the times instead (\"from 1:02:10 to 1:05:00\")." % (
+            name, label, ", whose chair introduced %s" % ", ".join(there) if there else ""))
+    lo, hi, said = max(got, key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get("ca-sk") or {}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "ca-sk", "name": name,
+           "member": {"id": "", "name": name, "party": "", "seat": riding, "house": "the Legislative Assembly of Saskatchewan", "x": ""},
+           "source": {"mp4": url}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("ca-sk", cfg), "link": url, "date": day.isoformat()}
+    req["found"] = ("%s (the member for %s) in Saskatchewan's %s, %s, %s to %s into the meeting%s. The name was heard as \"%s\", and "
+                    "nobody calls the minister who answers: check who is speaking and where it ends" % (
+                        name, riding, where, day.strftime("%-d %B %Y"), clock(lo), clock(hi),
+                        " (%d turns: the longest)" % len(got) if len(got) > 1 else "", said)) + warned(terms_warning(cfg))
+    return req
+
+
 def us_la_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None):
     """A member's speech in Louisiana's House or Senate by name and day: the floor session's own MP4s
     (src/us_la_video.py), heard on the Mini on first request (src/heard.py) and read for the chair's
@@ -2099,10 +2142,11 @@ def us_la_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask
     from src import clip_describe as cd
     from src import es_youtube as yt
     from src import heard
+    from src import us_committees as uc
     from src import us_la_video as la
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in la.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+    if cc not in la.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text) or uc.asked(text):
         return None
     house = la.HOUSES[cc][0]
     today = today or datetime.date.today()
@@ -2167,11 +2211,13 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     from src import us_places as up
     text = tag.get("text") or ""
     cc = named_country(text)
-    if cc not in uv.HOUSES and cc not in av.HOUSES or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+    other = cc in uc.ELSEWHERE and uc.asked(text)    # their floors are other lanes'
+    if cc not in uv.HOUSES and cc not in av.HOUSES and not other or not re.search(r"\bclip\b", text, re.I) \
+            or yt.linked_quietly(text):
         return None
     mod = av if cc in av.HOUSES else uv     # the Sicilian Assembly's own archive (src/ars_video.py), in Italian
     lang = getattr(mod, "LANG", "en")
-    house = mod.HOUSES[cc]
+    house = uc.ELSEWHERE[cc] if other else mod.HOUSES[cc]
     today = today or datetime.date.today()
     name = _asked_name(text)
     if not name:
@@ -2220,12 +2266,12 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     heard_all, queued = [], None
     for n, (url, secs, _title) in enumerate([] if given else parts):
         k = mod.key(cc + ("-" + code if committee else ""), last, n) + ("-h%d" % hour if hour else "")
-        words = (heard_words or heard.words)(k)
+        words = uc.CAPTIONED.get(url) or (heard_words or heard.words)(k)
         if words is None:
             try:
                 span = {"span": [(hour - 1) * 3600, hour * 3600]} if hour else {}
                 secs = 3600.0 if hour else secs
-                (ask or heard.ask)(k, dict({"url": getattr(mod, "hear_url", str)(url), "lang": lang}, **span),
+                (ask or heard.ask)(k, dict(uc.HEAR.get(url) or {"url": getattr(mod, "hear_url", str)(url)}, lang=lang, **span),
                                    label + (" (part %d)" % (n + 1) if len(parts) > 1 else ""), tag=tag, seconds=secs)
             except heard.Queued as e:       # every unheard part queued at once; the first message answers
                 queued = queued or e
@@ -2246,6 +2292,13 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
             heard_as.update({(n,) + t[:2]: t[2] for t in mine})
             name = who
         party = next((PARTY_US.get(m["party"], m["party"]) for m in roster if m["name"] == name), "")
+    if room and cc in uc.CA and turns and not given:
+        sure = [t for t in turns if uc.opens(t[2], t[3][0])]
+        if not sure:
+            raise ValueError("%s is named in %s at %s, but I can't tell from its captions that they were given the floor. "
+                             "Send the times of the one you want (\"from 1:02:10 to 1:05:00\")." % (name, label, ", ".join(
+                                 "%d:%02d:%02d" % (int(t[3][0]) // 3600, int(t[3][0]) % 3600 // 60, int(t[3][0]) % 60) for t in turns[:12])))
+        turns = sure
     if room and not turns and cc in up.HOUSES:       # West Virginia's chairs say "the Senator from Greenbrier" in committee too
         montana, note = False, ""
     by_place = mod is uv and cc in up.HOUSES and not montana
@@ -2325,6 +2378,13 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
            "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
            "settings": settings(cc, cfg), "date": last.isoformat(),
            "link": uv.mt_page(url) if mod is uv and cc in uv.MT_FLOOR else url}
+    tube = re.match(r"https://www\.youtube\.com/watch\?v=([\w-]{11})$", url)
+    if tube:                                    # Pennsylvania's House committees; its Senate's are on Vimeo
+        req.update({"kind": "es-youtube", "video": tube.group(1), "link": "%s&t=%ds" % (url, lo)})
+    elif url.startswith("https://player.vimeo.com/"):
+        req.update({"kind": "utleg", "source": {"vimeo": url}})
+    elif "/playManifest/entryId/" in url:       # The Florida Channel's
+        req.update({"kind": "flchannel", "source": {"entry": re.search(r"/entryId/(\w+)", url).group(1)}})
     if mod is uv and cc == "us-nc-house":       # the House's own sound, not its YouTube
         req["settings"]["post_credit"] = "Audio: " + house
     req["found"] = "%s in the %s, %s, %s to %s into the %s%s" % (
