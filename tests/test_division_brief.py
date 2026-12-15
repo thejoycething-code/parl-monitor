@@ -228,7 +228,7 @@ class DeployTrackerTests(unittest.TestCase):
         gate = "python3 -m pytest -q -n auto -p no:cacheprovider"   # in parallel since 20 October 2026
         # The build is make_country_votes.py since the MP tracker went (23 October 2026: Chris, "Remove the partner vote trackers").
         self.assertLess(src.index("make_country_votes.py"), src.index(gate))
-        self.assertLess(src.index(gate), src.index("deploy partner_site --prod"))
+        self.assertLess(src.index(gate), src.index('deploy "$DEPLOY_DIR" --prod'))
         # The runner has neither by default: the workflow installs both.
         self.assertIn("pytest-xdist==", self._src())
 
@@ -241,7 +241,7 @@ class DeployTrackerTests(unittest.TestCase):
         self.assertLess(early, src.index("tools/raw_state.py --pull"))
         self.assertIn("$CODE_TESTS", src[early:early + 200])
         self.assertLess(src.index("make_country_votes.py"), src.index('t wait "$EARLY_PID"'))
-        self.assertLess(src.index('t wait "$EARLY_PID"'), src.index("deploy partner_site --prod"))
+        self.assertLess(src.index('t wait "$EARLY_PID"'), src.index('deploy "$DEPLOY_DIR" --prod'))
         self.assertIn('[ "$rc" -eq 0 ] && rc=$code_rc', src)
         self.assertIn('EARLY_CODE_TESTS:-1', src)
         # An early stop takes the running code tests with it.
