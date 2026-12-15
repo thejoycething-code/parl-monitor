@@ -601,6 +601,7 @@ The reading of 21 October left this source because its 2026 files mark up no spe
 - **Who spoke** is joined to a member who voted in that chamber within three months of the sitting, when exactly one fits (surname, given name where printed, then "El señor" / "La señora"). Otherwise the diary's name stands with no party. No votes are held before January 2010 (Cámara) or May 2007 (Senate), so earlier speakers are never joined.
 - **Not stored:** the Presidency, the secretaries, and the documents printed after the sitting.
 - A few diaries are listed with no text file yet; they are counted in the log and tried again.
+- Some files the library cannot serve (HTTP 500; 17 of 2024 to 2026 on 15 December 2026, 16 of them the Cámara's). The same XML sits section by section in its SPARQL database (`bcn:descripcionXML`), so the diary is put together from there (`from_sections`), in the order of the paragraphs' running numbers, when the pieces hold 70% of them or more. Tried: 249 of a good Cámara sitting's 249 turns; 97 to 99.9% of the paragraphs of three broken ones.
 - www.camara.cl still refuses us and is not touched.
 
 ## Written requests (oficios de fiscalización): blocked (23 October 2026, branch `tier2-pq-secleg`)
