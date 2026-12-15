@@ -139,14 +139,18 @@ def html_date(page):
     return "{0}-{1:02d}-{2:02d}".format(m.group(3), _MONTHS[m.group(2)], int(m.group(1)))
 
 
+_HTML_TIME = re.compile(r"^\d{1,2}[.:]\d{2}\s*(?:a\.m\.|p\.m\.|am|pm)?$", re.I)
+
+
 def parse_rop_html(page):
     """(date, [(n, speaker, heading, english text)]) of a Record web page, chair left out."""
     day = html_date(page)
-    out, heading, n = [], None, 0
+    out, heading, n, current = [], None, 0, None
     tokens = re.split(r"(<h2[^>]*>.*?</h2>|<tr[^>]*>.*?</tr>)", page, flags=re.S | re.I)
     for tok in tokens:
         if tok[:3].lower() == "<h2":
             heading = _english_of(re.sub(r"^<h2[^>]*>|</h2>$", "", tok, flags=re.I)) or heading
+            current = None
             continue
         if tok[:3].lower() != "<tr":
             continue
@@ -157,13 +161,25 @@ def parse_rop_html(page):
             if m and _plain(m.group(1)).endswith(":"):
                 said.append((_plain(m.group(1)).rstrip(":").strip(), _plain(m.group(2))))
         if not said:
+            # 15 December 2026: a speech runs on over unnamed rows; join them to the speaker above.
+            # Time stamps ("2.15 p.m.") and bold-only rows (votes, procedure) are not speech.
+            plain = [_plain(c) for c in cells if "<strong" not in c.lower()]
+            plain = [t for t in plain if t and not _HTML_TIME.match(t)]
+            if current is not None and plain:
+                text = min(plain, key=lambda t: len(_WELSH.findall(t)) / max(1, len(t.split())))
+                k, who, head, body = out[current]
+                out[current] = (k, who, head, body + "\n\n" + text)
+            elif any("<strong" in c.lower() for c in cells):
+                current = None
             continue
         name, text = min(said, key=lambda st: len(_WELSH.findall(st[1])) / max(1, len(st[1].split())))
         n += 1
         name = re.sub(r"^\d+\.\s*", "", name)      # "1. Lord Elis-Thomas": the question number
         if not text or _HTML_CHAIR.search(name):
+            current = None
             continue
         out.append((n, name, heading, text))
+        current = len(out) - 1
     return day, out
 
 
@@ -253,6 +269,7 @@ def parse_rop_votes(page):
     for tok in re.split(r"(<h2[^>]*>.*?</h2>)", page, flags=re.S | re.I):
         if tok[:3].lower() == "<h2":
             heading = _english_of(re.sub(r"^<h2[^>]*>|</h2>$", "", tok, flags=re.I)) or heading
+            current = None
             continue
         for ref in _NDM.findall(tok):
             first_heading.setdefault(ref, heading)
@@ -507,26 +524,42 @@ def parse_rop_aspx(page):
         return None, []
     day = "{0}-{1}-{2}".format(m.group(3), m.group(2), m.group(1))
     out, heading, n = [], None, 0
+    current = None          # the speech an unnamed paragraph continues; None after a heading or chair
     for block in _CONTRIB.findall(page):
         heads = re.findall(r'class="agendaHeading">(.*?)</span>', block, re.S)
         if heads:
             heading = _plain(heads[-1])     # Welsh in the left column, English in the right
             heading = re.sub(r"^\d+\.\s*", "", heading).strip() or heading
+            current = None
             continue
+        if "agendaSubHeading" in block:
+            current = None
+            continue
+        texts = [_plain(t) for t in re.findall(r'class="contribContainer[^"]*">(.*?)</div>', block, re.S)
+                 if "contributeTypeI" not in t and "contributeTypeV" not in t]
+        texts = [t for t in texts if t]
         who = re.search(r'class="memberName">(.*?)</span>.*?mgUserInfo\.aspx\?UID=(\d+)', block, re.S)
         if not who:
+            # 15 December 2026: a long speech runs on over several unnamed paragraphs, each its own
+            # contribution; the chair's name carries no UID, so a chair's run-on stays left out.
+            if re.search(r'class="memberName">', block):
+                current = None
+            elif current is not None and texts:
+                text = min(texts, key=lambda t: len(_WELSH.findall(t)) / max(1, len(t.split())))
+                k, uid, name, head, body = out[current]
+                out[current] = (k, uid, name, head, body + "\n\n" + text)
             continue
-        texts = [_plain(t) for t in re.findall(r'class="contribContainer[^"]*">(.*?)</div>', block, re.S)]
-        texts = [t for t in texts if t]
         if not texts:
             continue
         n += 1
         name = _plain(who.group(1))
         job = re.search(r'class="memberJob">(.*?)</span>', block, re.S)
         if _HTML_CHAIR.search(name) or (job and _HTML_CHAIR.search(_plain(job.group(1)))):
+            current = None
             continue
         text = min(texts, key=lambda t: len(_WELSH.findall(t)) / max(1, len(t.split())))
         out.append((n, who.group(2), name, heading, text))
+        current = len(out) - 1
     return day, out
 
 
