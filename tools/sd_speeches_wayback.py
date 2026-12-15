@@ -101,6 +101,11 @@ def parse_bilingual(text):
 
 
 HTML_PREFIX = "assemblywales.org/bus-home/bus-chamber-fourth-assembly-rop.htm"
+# 15 December 2026: the Third Assembly's Record (to March 2011) sat on the same kind of pages, under
+# bus-third-assembly; page ids are one series, so 'sdh<id>' keys never clash.
+HTML_PREFIXES = (HTML_PREFIX,
+                 "assemblywales.org/bus-home/bus-third-assembly/bus-chamber/bus-chamber-third-assembly-rop.htm",
+                 "assemblywales.org/bus-home/bus-chamber/bus-chamber-third-assembly-rop.htm")
 _PAGE_ID = re.compile(r"[?&]id=(\d+)")
 _DATE = re.compile(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday),?\s+(\d{1,2})\s+([A-Z][a-z]+)\s+(20\d\d)")
 _MONTHS = {m: i for i, m in enumerate(("January February March April May June July August September "
@@ -427,14 +432,20 @@ def main(argv=None):
     return 0
 
 def html_pass(conn, client, tax, wl, now, started, budget, gaps):
-    """The Record web pages of 2011 to 2013: (pages read, speeches stored, unplaced)."""
-    q = urllib.parse.urlencode([("url", HTML_PREFIX), ("matchType", "prefix"), ("filter", "statuscode:200"),
-                                ("fl", "timestamp,original")])
-    try:
-        pages = parse_html_cdx(client.get_text(CDX + "?" + q, FEED, "wayback-cdx-rop-html", timeout=300))
-    except FetchError as exc:
-        gaps.append("html index: {0}".format(str(exc)[:120]))
+    """The Record web pages of 2010 to 2013 (Third and Fourth Assembly): (pages read, speeches stored, unplaced)."""
+    pages = {}
+    for i, prefix in enumerate(HTML_PREFIXES):
+        q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("filter", "statuscode:200"),
+                                    ("fl", "timestamp,original")])
+        name = "wayback-cdx-rop-html" + ("" if i == 0 else "-" + str(i))
+        try:
+            for k, v in parse_html_cdx(client.get_text(CDX + "?" + q, FEED, name, timeout=300)).items():
+                pages.setdefault(k, []).extend(v)
+        except FetchError as exc:
+            gaps.append("html index {0}: {1}".format(i, str(exc)[:120]))
+    if not pages:
         return 0, 0, 0
+    pages = {k: sorted(set(v), reverse=True) for k, v in pages.items()}
     held = {r[0].split("-")[0][3:] for r in conn.execute("SELECT key FROM sd_events WHERE key LIKE 'sdh%'")}
     held &= {r[0].split("-")[0][3:] for r in conn.execute("SELECT key FROM sd_divisions WHERE key LIKE 'sdw%'")}
     if os.environ.get("SD_WAYBACK_REDO") == "1":    # re-read every page after a reader fix
