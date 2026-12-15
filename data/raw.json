@@ -6685,7 +6685,7 @@
       "sha256": "176d9659709529d38a26ae52308dd36df5cb005d2f1259c6fa76b79a3ded3ffc"
     },
     "2026-12-15": {
-      "bytes": 223217488,
+      "bytes": 278031265,
       "feeds": [
         "ar-rollcalls",
         "at-chamber",
@@ -6731,11 +6731,11 @@
         "us-senate-record",
         "ve-rulings"
       ],
-      "files": 7021,
-      "parts": 13,
+      "files": 10313,
+      "parts": 14,
       "published_by": "local",
-      "published_utc": "2026-12-15T02:27:28Z",
-      "sha256": "4e7f03324d6d470072059043713dac990449ee5de9cfc8281441f1ec729c0b05"
+      "published_utc": "2026-12-15T02:33:36Z",
+      "sha256": "19438e273a0df6acefdd078be8dc3a9bc62092c0e9534cd81441d7d7c0828933"
     },
     "captions": {
       "bytes": 2035476,
