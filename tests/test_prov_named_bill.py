@@ -74,5 +74,37 @@ class NamedBill(unittest.TestCase):
         self.assertEqual(nb.relink(conn, "on", log=lambda _m: None), 0)      # nothing left to do
 
 
+PUT = "the question being put, it was agreed to on the following recorded "
+YT = (
+    # (the question as stored, its bill and stage as stored before, what it is on)
+    ("ADJOURNMENT Chair of Committee of the Whole, reported progress on Bill No. 14, First Appropriation Act. A debate "
+     "arising on Motion No. 612, and " + PUT + "Division:", ("yt-33-1/14", "Committee of the Whole"), (None, None)),
+    ("INTRODUCTION OF BILLS The following bills were introduced and read a first time: Bill No. 6, Act to \u2026 The debate "
+     "continuing on the Address in Reply to the Speech from the Throne and " + PUT + "division:", ("yt-33-1/6", None), (None, None)),
+    ("A debate arising on Bill No. 20, accordingly, passed the House. ADJOURNMENT Moved by the Hon. Mr. Streicker: THAT the "
+     "House do now adjourn. The question being put, it was negatived on the following recorded division:",
+     ("yt-33-1/20", None), (None, None)),
+    ("The following bill was called for Third Reading: Bill #7 - First Appropriation Act, 2012-13 -Hon. Mr. Pasloski, "
+     "Premier The question being put on the motion for Third Reading of Bill #7, it was agreed to on the following recorded "
+     "Division:", (None, "Third Reading"), ("yt-33-1/7", "Third Reading")),
+    ("Motion No. 195 \u2014 THAT the Third Reading of Bill No. 8 be rescinded. A debate arising on the motion and " + PUT
+     + "division:", ("yt-33-1/8", None), ("yt-33-1/8", None)),
+)
+
+
+class Yukon(unittest.TestCase):
+    def test_a_motion_leaves_the_bill_mentioned_earlier_and_a_reading_finds_its_own(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for seq, (q, (bill, stage), _want) in enumerate(YT, 1):
+            ps.store_division(conn, {
+                "division_key": "y{0}".format(seq), "prov": "yt", "legislature": 33, "session": 1, "date": "2014-04-09",
+                "seq": seq, "kind": "recorded", "question": q, "bill_key": bill, "stage": stage, "yeas": 1, "nays": 0,
+                "source_url": "u", "areas": [], "matched_terms": [], "tier": None, "positions_ok": 1, "votes": []})
+        self.assertEqual(nb.relink(conn, "yt", log=lambda _m: None), 4)
+        rows = conn.execute("SELECT bill_key, stage FROM prov_divisions ORDER BY division_key").fetchall()
+        self.assertEqual([tuple(r) for r in rows], [want for _q, _was, want in YT])
+        self.assertEqual(nb.relink(conn, "yt", log=lambda _m: None), 0)
+
+
 if __name__ == "__main__":
     unittest.main()
