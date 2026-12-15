@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import prov_bill_facts as pbf  # noqa: E402
 from src import db, prov_names as pn, prov_store as ps  # noqa: E402
-from src.ingest import prov_bc, prov_mb, prov_nl, prov_sk  # noqa: E402
+from src.ingest import prov_bc, prov_mb, prov_qc, prov_nl, prov_sk  # noqa: E402
 
 PAD = " " * 70
 # Rows as pdf_rows gives them for the 27-3 and 26-3 charts (read 15 December 2026).
@@ -233,6 +233,43 @@ class BritishColumbiaFirstReadings(unittest.TestCase):
         self.assertEqual(pbf.run_bc(ctx), 1)
         self.assertEqual([r[0] for r in conn.execute("SELECT latest_stage FROM prov_bills ORDER BY number")],
                          ["First Reading", None])
+
+
+QC_PAGE = """<h2>Étapes de cheminement</h2><h3>Présentation</h3><ul>
+<li><a href='https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_219695&amp;process=Default'>
+ Le rapport de la directrice de la législation sur le projet de loi d’intérêt privé n° 204 (PDF, 358 Ko)</a></li>
+<li><a href='https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_219327&amp;process=Default'>
+ Loi concernant la Ville de Gatineau (PDF, 245 Ko)</a></li></ul>En complément"""
+QC_COVER = ("Projet de loi n o 204 (Privé) Loi concernant la Ville de Gatineau Présentation Présenté par M. Mathieu Lévesque\n"
+            "Député de Chapleau Éditeur officiel du Québec 2026")
+
+
+class QuebecPrivateBills(unittest.TestCase):
+    def test_the_bill_is_read_not_the_directors_report(self):
+        page = prov_qc.parse_bill_page(QC_PAGE)
+        self.assertIn("219327", page["text_url"])
+        self.assertEqual(len(page["stages"][0]["docs"]), 2)
+        self.assertIsNone(prov_qc.parse_bill_page(QC_PAGE.split("<li><a")[0] + "<li><a" + QC_PAGE.split("<li><a")[1]
+                                                  + "En complément")["text_url"])
+
+    def test_the_cover_names_the_sponsor(self):
+        self.assertEqual(prov_qc.cover_sponsor(QC_COVER), "Mathieu Lévesque")
+        self.assertEqual(prov_qc.cover_sponsor("Présenté par Madame Méganne Perry Mélançon Députée de Gaspé"),
+                         "Méganne Perry Mélançon")
+        self.assertIsNone(prov_qc.cover_sponsor("Présenté par M. A B Député de C Présenté par M. D E Député de F"))
+        self.assertIsNone(prov_qc.cover_sponsor("Monsieur le Président, Conformément aux Règles"))
+
+    def test_the_stored_letter_is_replaced(self):
+        conn = db.init_db(db.connect(":memory:"))
+        ps.store_bill(conn, {"bill_key": "qc-43-2/204", "prov": "qc", "legislature": 43, "session": 2, "number": "204",
+                             "title_fr": "Loi concernant la Ville de Gatineau", "page_url": "https://x/204", "text_read": 1,
+                             "text_url": "https://x/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_219695"})
+        ctx = mock.Mock(conn=conn, dry_run=False, stop=lambda: False, text=lambda *a: QC_PAGE, bytes=lambda *a: b"pdf")
+        with mock.patch.object(pbf, "pdf_text", return_value=QC_COVER):
+            self.assertEqual(pbf.run_qc(ctx), 1)
+        row = conn.execute("SELECT sponsor, text_url, text_read FROM prov_bills").fetchone()
+        self.assertEqual((row[0], row[2]), ("Mathieu Lévesque", 1))
+        self.assertIn("219327", row[1])
 
 
 if __name__ == "__main__":
