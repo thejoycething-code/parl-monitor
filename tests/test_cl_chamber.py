@@ -104,6 +104,8 @@ class RunTests(unittest.TestCase):
                                                  row(9, "2021-06-23", "congreso-pleno")]}}
 
             def get_bytes(self, url, *a, **k):
+                if url.endswith("/8.txt"):                   # no XML, and no plain text either: no gap
+                    raise FetchError(url, "cl-chamber", "texto-8", 1, "HTTP Error 500")
                 asked.append(url)
                 return DIARY
         run = cs.Run("cl", self.conn, Client(), "2021-09-13", since,
@@ -111,6 +113,20 @@ class RunTests(unittest.TestCase):
         run.until = until
         cc.speeches(run)
         return asked, run
+
+    def test_a_diary_with_no_xml_is_read_from_its_plain_text(self):
+        text = ("\ufeffÍNDICE GENERAL\nII. APERTURA DE LA SESIÓN13\nI. ASISTENCIA\nEl señor NADIE.- No.\n"
+                "II. APERTURA DE LA SESIÓN \nLa señora FERNÁNDEZ, doña Maya (Presidenta).- Se abre la sesión.\n"
+                "V. OBJETO DE LA SESIÓN\nANÁLISIS DE LA LEY DE ABORTO EN TRES CAUSALES\n"
+                "El señor DÍAZ.- Señora Presidenta, el aborto.\n\nSigo.\n"
+                "GUILLERMO CUMMING DÍAZ,\nJefe de la Redacción de Sesiones.\nVI. DOCUMENTOS DE LA CUENTA\nEl señor OTRO.- No.\n")
+        client = SimpleNamespace(get_bytes=lambda *a, **k: text.encode("utf-8"))
+        got = cc.contributions(cc.from_text(client, "8"))
+        self.assertEqual([(c["name"], c["role"], c["debate"], c["text"]) for c in got], [
+            ("Fernández", "chair", "APERTURA DE LA SESIÓN", "Se abre la sesión."),
+            ("Díaz", "member", "ANÁLISIS DE LA LEY DE ABORTO EN TRES CAUSALES", "Señora Presidenta, el aborto.\nSigo.")])
+        text = "En estos momentos no se encuentra disponible la Versión Oficial de la presente sesión."
+        self.assertIsNone(cc.from_text(client, "8"))
 
     def test_a_file_the_library_cannot_serve_is_read_from_its_sections(self):
         def section(name, first, words):
