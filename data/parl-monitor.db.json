@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 8920686592,
+  "bytes": 8922230784,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1790495182,
-  "manifest_sha256": "f24c07c677a30e3c72d7f1974f1c208ec536a6488930285a70f5695e66c01994",
+  "gz_total_bytes": 1790560184,
+  "manifest_sha256": "fdc836d7b234524d907abcf47c23277b825adcd10be946f437eff48f54bf40a4",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-15T09:07:06Z",
-  "sha256": "812a3b6ec48687f2e42c05aaae66c75c72753d9f03fe1c47d88763d44fbd043b",
+  "published_utc": "2026-12-15T09:10:23Z",
+  "sha256": "cfbad8d502a3d499ca627a32266618fbfc6136f7cb77d16d2c16f6ddf433acd2",
   "shards": {
     "ar": {
       "asset": "store-ar-239063b5fd5fd1c4.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "5ad3b6696d3036a5b93d939154ef5e82334a7c4d57537b94f75d22716faa477a"
     },
     "core": {
-      "asset": "store-core-0a2093215109348b.db.gz",
-      "bytes": 390529024,
-      "gz_bytes": 68988349,
-      "gz_sha256": "0a2093215109348b3155c2d73647fee988bd29ea27043e65385542c614ff24e9",
-      "sha256": "62233375de7199f6d0fd4b296847cf41634234ac24522d4a5c2562411e3fb14b"
+      "asset": "store-core-8e7c5359c248616f.db.gz",
+      "bytes": 390545408,
+      "gz_bytes": 68989866,
+      "gz_sha256": "8e7c5359c248616f10175596cef4c2031a158d7be2602853fe295051896af6b6",
+      "sha256": "93b60700e08b69f5b3af035434250046c14abd5f2f2273781b49341425cc39be"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -250,11 +250,11 @@
       "sha256": "b1ee4e88a29f4532a3efc7095a3fcb44860f53d311bc6641da45baa892bf9dcc"
     },
     "pe": {
-      "asset": "store-pe-054fceb50d879849.db.gz",
-      "bytes": 373166080,
-      "gz_bytes": 41003925,
-      "gz_sha256": "054fceb50d879849844ad78e625fe6e3876cc49b8fa75ba1a8ecd61629ac1030",
-      "sha256": "bf531d272e32302e3b3553f087621cf03cb7c1a76273f1c99f0e7b3c6750a8ff"
+      "asset": "store-pe-fd704eaa0ea78cb2.db.gz",
+      "bytes": 373751808,
+      "gz_bytes": 41067378,
+      "gz_sha256": "fd704eaa0ea78cb25496d4ede301ba891aa2553b1045144ede346a986783f896",
+      "sha256": "d89625e6c45525b552722e02476d2f2502d9a3410bedacb89f7cd0209ee0b08f"
     },
     "pl": {
       "asset": "store-pl-d13f3a3a755639f9.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "1df6c979ef61abc741943a2112da4e4f8d1ce787f0f30c0d36914e4da0764b80"
     },
     "runs": {
-      "asset": "store-runs-597d954d6fb88e28.db.gz",
+      "asset": "store-runs-c2849685e1ef5ac2.db.gz",
       "bytes": 188416,
-      "gz_bytes": 58664,
-      "gz_sha256": "597d954d6fb88e28b2775495722625a1e5b8805856cf4fb2c754813470b4a4f9",
-      "sha256": "f1ef7c8e0b913d38b62cf7d72845a2ef381f3a9115cf0493771173f4984c1093"
+      "gz_bytes": 58696,
+      "gz_sha256": "c2849685e1ef5ac29ecea7e58ca0b5224558bf92b2fc5666b54053f376dd38a8",
+      "sha256": "90c4f48181901d9380ed634a44b6754586fb20458425f348d47f1153f4b85630"
     },
     "sk": {
       "asset": "store-sk-c6b9f167b90d2a5e.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "f8d4c3ba21fe906a781ea6e531697f1c0091bb6f2bc16191d58c07d898a6c949",
+  "store_sha": "c4e9c826e71352c7860a2f194709dd81c56d701c1137a819578cf83b73e5c701",
   "tables": {
-    "_delta_applied": 1311,
+    "_delta_applied": 1312,
     "ad_spend": 1569,
     "amendment_text": 124281,
     "amendment_text_tries": 9908,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 68707,
+    "gaps": 68717,
     "gov_departments": 27,
     "gov_doc_runs": 862,
     "gov_doc_text_reads": 5084,
@@ -892,7 +892,7 @@
     "pe_speeches": 7607,
     "pe_vote_files": 1031,
     "pe_vote_ocr": 27,
-    "pe_votes": 1254771,
+    "pe_votes": 1257111,
     "pe_votes_set_aside": 3209,
     "petition_alerts": 4,
     "petition_snapshots": 1418,
