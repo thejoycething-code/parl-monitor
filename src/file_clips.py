@@ -1264,7 +1264,9 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         title, found = "", "%s, %d:%02d to %d:%02d into the video" % (yt.CHANNELS[cc][1], lo // 60, lo % 60,
                                                                        hi // 60, hi % 60)
     else:
-        house = yt.CHANNELS[cc][1]
+        from src import de_hearings
+        hearing = cc == "de" and bool(re.search(de_hearings.WORDS, text, re.I))     # a Bundestag committee, not its floor
+        house = yt.CHANNELS[yt.HEARINGS if hearing else cc][1]
         if not name:
             raise ValueError("Whose speech? Name the member (\"clip <name> on 11 November, %s\")." % house)
         first, last = cd.when(text, today)
@@ -1292,7 +1294,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                 "yt-" + video, {"youtube": video, "lang": yt.CHANNELS[cc][2]},
                 "the %s's sitting (%s)" % (yt.CHANNELS[cc][1], title), tag=tag, seconds=seconds)
         try:
-            got = (speeches or yt.speeches)(cc, last, name, **extra)
+            got = (speeches or yt.speeches)(yt.HEARINGS if hearing else cc, last, name, **extra)
         except OSError as e:
             raise ValueError("YouTube didn't answer for the %s (%s)." % (house, e))
         if not got:
@@ -1305,7 +1307,10 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         found = "%s in the %s, %s (%s), %d:%02d to %d:%02d into the video%s" % (
             name, house, last.strftime("%-d %B %Y"), title, turn["at"] // 60, turn["at"] % 60,
             turn["end"] // 60, turn["end"] % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
-        if cc in yt.ASSEMBLY_CHANNELS and lt.misheard(turn["heard"], name, ()):
+        if hearing:
+            found += ". It's the day the video went up or up to three days before. The witnesses' answers follow the " \
+                     "question, so check the end"
+        if (hearing or cc in yt.ASSEMBLY_CHANNELS) and lt.misheard(turn["heard"], name, ()):
             found += ". The name was heard as \"%s\": check it's the right member" % turn["heard"]
         elif turn.get("heard") and extra.get("roster") is not None and lt.misheard(turn["heard"], name, extra["roster"]):
             found += ". The name was heard as \"%s\": check it's the right member" % turn["heard"]

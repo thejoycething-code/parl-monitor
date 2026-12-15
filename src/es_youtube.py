@@ -287,6 +287,11 @@ ASSEMBLY_CHANNELS = {
     "oscepa": ("UCThKCTu7zkfJn0KgaYufK9g", "OSCE Parliamentary Assembly", "en"),
 }
 CHANNELS.update(ASSEMBLY_CHANNELS)
+# the Bundestag's public committee meetings, on the plenary's channel under their subject ("Anhörung zur
+# BAföG-Novelle"), put up that day or in the days after; read by src/de_hearings.py
+HEARINGS = "de-aus"
+CHANNELS[HEARINGS] = (CHANNELS["de"][0], "Bundestag's committees", "de")
+PUT_UP_WITHIN = 3                   # days
 # Slovakia's National Council (5 December 2026; Chris, 17:36: "Try and solve ways around Slovakia (its
 # robots.txt names Claude directly)"). nrsr.sk is never fetched, and STVR's NR SR live channel reads its stream
 # from /json/, which stvr.sk's robots.txt disallows. "Skrátená politika" streams every sitting day whole from
@@ -392,6 +397,7 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "au-nt": r"^question time \d{1,2}/\d{1,2}/\d{4} - nt legislative assembly$", "au-vic": r"^question time: legislative assembly - ", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
+    "de-aus": r"\banhörung\b|\bausschuss|\bausschusses\b",
     "pace": r"\bsitting\b|standing committee meeting(?!.*original)",
     "oscepa": r"session|committee|forum|conference",
     "be-fwb": r"s[ée]ance pl[ée]ni[èe]re",
@@ -1259,10 +1265,11 @@ def _day_of(facts_fn, video, lang):
         return None
 
 
-def streamed_on(cc, day, channel, lang, facts_fn=video_facts, list_fn=listing):
+def streamed_on(cc, day, channel, lang, facts_fn=video_facts, list_fn=listing, tabs=("streams",), within=0):
     """The streams of `day` on a channel whose titles carry no date, found by halving its list (newest first) on the
-    videos' own dates: a day months back costs about ten lookups."""
-    looks = [(i, t) for i, t in list_fn(channel, lang, DEEP, ("streams",))
+    videos' own dates: a day months back costs about ten lookups. `within`: days after it a video may be put up."""
+    last = day + datetime.timedelta(days=within)
+    looks = [(i, t) for i, t in list_fn(channel, lang, DEEP, tabs)
              if re.search(SITTING.get(cc, r"sesi[oó]n"), t, re.I)]
     dates = {}
 
@@ -1279,7 +1286,7 @@ def streamed_on(cc, day, channel, lang, facts_fn=video_facts, list_fn=listing):
     while lo < hi:                                   # the first that is not after the day
         mid = (lo + hi) // 2
         when = at(mid)
-        if when is not None and when > day:
+        if when is not None and when > last:
             lo = mid + 1
         else:
             hi = mid
@@ -1288,7 +1295,7 @@ def streamed_on(cc, day, channel, lang, facts_fn=video_facts, list_fn=listing):
         when = at(lo)
         if when is None or when < day:
             break
-        if dates.get(lo) == day:
+        if dates.get(lo) and day <= dates[lo] <= last:
             out.append(looks[lo])
         lo += 1
     return out
@@ -1336,10 +1343,12 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
         except OSError as e:
             refusals.append(e)
             raise
-    if not days and (cc in UNDATED or cc in SITTING):
+    if cc == HEARINGS and list_fn is listing:
+        days = streamed_on(cc, day, channel, lang, facts_fn, tabs=("streams", "videos"), within=PUT_UP_WITHIN)
+    elif not days and (cc in UNDATED or cc in SITTING):
         looks = [(i, t) for i, t in listed if re.search(SITTING.get(cc, r"sesi[oó]n"), t, re.I)][:UNDATED_LOOKS]
         days = [(i, t) for i, t in looks if _day_of(facts_fn, i, lang) == day]
-    if not days and list_fn is listing and lang in ("es", "pt") and (datetime.date.today() - day).days > 7:
+    if not days and cc != HEARINGS and list_fn is listing and lang in ("es", "pt") and (datetime.date.today() - day).days > 7:
         deep = [(i, t) for i, t in listing(channel, lang, DEEP) if re.search(SITTING.get(cc, "."), t, re.I)]
         days = on_day(deep, day, cc)                     # further back than the newest LISTED
         if not days and (cc in UNDATED or cc in SITTING):
@@ -1389,6 +1398,13 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                         heard = hear(video, title)   # the words heard on the Mini, or raises heard.Queued
             if latam:
                 out += latam_found(video, title, heard, name, roster)
+                continue
+            if cc == HEARINGS:
+                from src import de_hearings
+                out += [{"video": video, "title": title, "at": a, "end": b, "heard": said}
+                        for a, b, said in de_hearings.turns(heard or [], name)]
+                if out:
+                    break
                 continue
             if cc in ASSEMBLY_CHANNELS:
                 from src import assembly_turns

@@ -1226,3 +1226,11 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
   House Judiciary (4 February 2026), West Virginia Senate Judiciary (4 March 2026).
 - A clip whose opening couldn't be matched to the official record (a French speech against Canada's English evidence) now
   says so in its note.
+
+## The Bundestag's committee hearings, by name (15 December 2026)
+
+"clip Lars Haise in the Verkehrsausschuss hearing on 8 December, Bundestag" (src/de_hearings.py). The Bundestag puts its
+public hearings and a few open committee meetings on the plenary's YouTube channel, titled by subject and without a date,
+up to three days later: they are found by halving the list on the videos' own dates. Most committee meetings are closed
+and have no video. The chair names the group and the member; the witnesses answer uncalled out of the same minutes, so a
+turn is held to three minutes and the reply says to check the end. webtv.bundestag.de is still not fetched.
