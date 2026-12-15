@@ -122,5 +122,42 @@ class Yukon(unittest.TestCase):
         self.assertEqual(nb.relink(conn, "yt", log=lambda _m: None), 0)
 
 
+class AddNamed(unittest.TestCase):
+    def test_the_title_a_vote_prints(self):
+        for prov, number, question, title in (
+            ("nt", "16", "BILL 16: AN ACT TO AMEND THE EDUCATION ACT \u2013 AMENDMENT TO CLAUSE 4 (RE: MANDATORY REVIEW)",
+             "An Act to Amend the Education Act"),
+            ("nt", "5", "BILL 5: AN ACT TO AMEND THE SUMMARY CONVICTION PROCEDURES ACT, AS AMENDED",
+             "An Act to Amend the Summary Conviction Procedures Act"),
+            ("nt", "11", "BILL 11: SUPPLEMENTARY APPROPRIATION ACT (OPERATIONS EXPENDITURES), NO. 1, 2016- 2017",
+             "Supplementary Appropriation Act (Operations Expenditures), No. 1, 2016-2017"),
+            ("nt", "48", "BILL 48: POST-SECONDARY EDUCATION ACT", "Post-Secondary Education Act"),
+            ("nt", "7", "BILL 48: POST-SECONDARY EDUCATION ACT", None),
+            ("bc", "3", "BILL 3 \u2014 ELECTION AMENDMENT ACT, 2017 | Hon. A. Wilkinson: I move that the bill be introduced",
+             "Election Amendment Act, 2017"),
+            ("on", "16", "The deferred vote on the motion for Second Reading of Bill 16, An Act to implement 2010 Budget "
+             "measures and to enact or amend various Acts. The motion having been put," + WAS,
+             "An Act to implement 2010 Budget measures and to enact or amend various Acts"),
+            ("on", "72", "Bill 72, An Act to enact the Water Opportunities Act, 2010 and to amend other Acts was introduced "
+             "and read the first time on the following division:-",
+             "An Act to enact the Water Opportunities Act, 2010 and to amend other Acts"),
+            ("on", "44", "Second Reading of Bill 44 having been read, the question" + WAS, None),
+        ):
+            self.assertEqual(nb.printed_title(prov, number, question), title)
+
+    def test_only_unheld_bills_with_one_title_are_added(self):
+        conn = db.init_db(db.connect(":memory:"))
+        ps.store_bill(conn, {"bill_key": "nt-18-2/13", "prov": "nt", "legislature": 18, "session": 2, "number": "13",
+                             "title_en": "Held", "areas": []})
+        for i, (n, q) in enumerate((("13", "BILL 13: MARRIAGE ACT"), ("16", "BILL 16: EDUCATION ACT"),
+                                    ("16", "BILL 16: EDUCATION ACT \u2013 CLAUSE 4"), ("20", "BILL 20: OMBUD ACT"),
+                                    ("20", "BILL 20: CORONERS ACT"))):
+            conn.execute("INSERT INTO prov_divisions (division_key, prov, legislature, session, date, kind, bill_key, question) "
+                         "VALUES (?,'nt',18,2,'2017-03-07','recorded',?,?)", ("v%d" % i, "nt-18-2/" + n, q))
+        self.assertEqual(nb.add_named(conn, "nt", log=lambda *a: None), 1)
+        self.assertEqual([tuple(r) for r in conn.execute("SELECT bill_key, title_en FROM prov_bills ORDER BY 1")],
+                         [("nt-18-2/13", "Held"), ("nt-18-2/16", "Education Act")])
+
+
 if __name__ == "__main__":
     unittest.main()

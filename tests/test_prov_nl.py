@@ -90,6 +90,12 @@ class ListingTests(unittest.TestCase):
         self.assertIn(1, res.areas)
         self.assertEqual(res.tier, 1)
 
+    def test_a_row_with_no_opening_tag_is_still_a_bill(self):
+        # the 51st Assembly's list, from Bill 20 on
+        cells = "<td>{0}.</td><td><a href='x'>An Act</a></td>" + "<td>June 1, 2026</td>" * 6 + "<td>c.1</td>"
+        html = "<table><tr>" + cells.format(19) + "</tr>\n" + cells.format(20) + "</tr>\n" + cells.format(21) + "</tr></table>"
+        self.assertEqual([b["number"] for b in nl.parse_bill_list(html, BILLS_481)], ["19", "20", "21"])
+
 
 class RosterTests(unittest.TestCase):
     def test_the_current_members_script(self):
