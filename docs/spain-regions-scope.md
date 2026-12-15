@@ -618,8 +618,9 @@ La Rioja. One stored speech was affected that evening.
 
 **The legislature before, back to January 2022 (15 December 2026).** `--only` reads it for `cm-10`, `as-11`, `ri-10`,
 `cn-10` (their own sites, same addresses with the older number), `pv-12` (through the Spanish route) and, from the
-Wayback Machine's copies, `ib-10` (178 files for 2019-23), `md-12` (144), `ga-11` (150) and `nc-10` (71). Extremadura's older site
-answers 404, Aragón lists no older Diarios, and Valencia's archive holds five plenary Diarios of 2021-23. These Diarios break many
+Wayback Machine's copies, `ib-10` (178 files for 2019-23), `md-12` (144), `ga-11` (150) and `nc-10` (71). Aragón lists
+its X and XI on pages of their own (`X-Legislatura.2824`, `XI-Legislatura.3151`: `ar-10`, `ar-11`), and Extremadura's are PDFs by number on
+its publications application (`imagen2pub.php?pub=11DSAE5.PDF`: `ex-10`, `ex-11`). Valencia's archive holds five plenary Diarios of 2021-23. These Diarios break many
 ministers' heads over two lines, so they are put back together first (`esr_diario.join_heads`). Some Galician PDFs come
 out with their letters spaced apart in pypdf; those go through `pdftotext`.
 

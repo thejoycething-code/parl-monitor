@@ -90,6 +90,7 @@ CB_OLD = re.compile(r"(?:a|b|c|supl|extra|fasc)-?\d?10$")
 EX_BASE = "https://www.asambleaex.es/publicacionesxii/"
 EX_LIST = EX_BASE + "?cat=21&paged={0}"
 EX_PAGES = 5
+EX_PDF = "https://www.asambleaex.es/apps/publicaciones/imagen2pub.php?pub={0}DSAE{1}.PDF"
 AS_BASE = "https://agoranet.jgpa.es/documentos/Diarios/PDF/"
 AS_LEG = 12
 IB_PREFIX = "web.parlamentib.es/repositori/PUBLICACIONS/{leg}/ple/PL-{leg:02d}-"
@@ -128,7 +129,7 @@ OFFICERS = "officers-2026-12-14"      # the acting chair's words no longer follo
 HEADS = "heads-2026-12-15"
 JOINED = {"ib", "as", "md", "cm"}
 REREAD = {"as": HEADS, "md": HEADS, "cm": HEADS, "ct": CA_VERSION, "ib": HEADS, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
-          "pv": EU_VERSION, "nc": OFFICERS, "ri": OFFICERS, "ar": OFFICERS, "cl": "cl-2026-12-14"}
+          "pv": EU_VERSION, "nc": OFFICERS, "ri": OFFICERS, "ar": "ar-2026-12-15", "cl": "cl-2026-12-14"}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
 TAXONOMY_GL = os.path.join(ROOT, "config", "taxonomy-gl.yaml")
 TAXONOMY_EU = os.path.join(ROOT, "config", "taxonomy-eu.yaml")
@@ -231,7 +232,14 @@ def _pdf_lines(raw):
     return pdf_text(raw).splitlines()
 
 
-def read_pdfs(ctx, region, items, cut=None):
+def ar_date(doc_id):
+    """The first day in an Aragón file name (DSCA_33_Pleno_2024-11-27y28.pdf), or None: the text's first date can
+    be another sitting's."""
+    m = re.search(r"_(20\d\d)-(\d{1,2})-(\d{1,2})", doc_id)
+    return "{0}-{1:02d}-{2:02d}".format(m.group(1), int(m.group(2)), int(m.group(3))) if m else None
+
+
+def read_pdfs(ctx, region, items, cut=None, date_of=lambda doc_id: None):
     """items: [(doc_id, url)], newest first. Each unread one fetched, read, noted. `cut`: the region's own
     way of cutting lines into turns."""
     todo = [(d, u) for d, u in items if not ctx.done(d)]
@@ -247,7 +255,7 @@ def read_pdfs(ctx, region, items, cut=None):
         if not lines:
             ctx.gap("{0} {1}: no text in the PDF".format(region, doc_id))
             continue
-        store_doc(ctx, region, doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
+        store_doc(ctx, region, doc_id, date_of(doc_id) or esr_diario.first_date("\n".join(lines[:200])), url, lines,
                   turns=cut(lines) if cut else None)
     ctx.left += max(0, len([d for d, _ in todo if not ctx.done(d)]))
 
@@ -301,20 +309,29 @@ def parse_ar_list(page):
     out, seen = [], set()
     for m in re.finditer(r'href="(https://bases\.cortesaragon\.es/[^"]+?/\$File/([^"]+?\.pdf))"', page or ""):
         url, name = htmlmod.unescape(m.group(1)).replace("\\", "/"), htmlmod.unescape(m.group(2))
-        if not re.search(r"pleno|plenaria", name, re.I) or name in seen:
+        # a plenary is DSCA_<n>, with or without "Pleno"; a committee is DSCA_A-<n>
+        if not re.search(r"pleno|plenaria|^DSCA[_ ]+\d+(?!\d)", name, re.I) or name in seen:
             continue
         seen.add(name)
         out.append(("ar:" + name, urllib.parse.quote(url, safe=":/$()?&=%")))
     return out
 
 
-def aragon(ctx):
+AR_PAST = "https://www.cortesaragon.es/{0}-Legislatura.{1}.0.html?&no_cache=1"
+
+
+def aragon(ctx, url=AR_LIST, slug="ar-diarios", since="", until="2999"):
+    """`since`, `until`: the years wanted, read from the file name's date (the page of the XI shows the XII's too)."""
     try:
-        page = ctx.client.get_text(AR_LIST, FEED, "ar-diarios")
+        page = ctx.client.get_text(url, FEED, slug)
     except FetchError as e:
         ctx.gap("ar: the Diarios list did not answer ({0})".format(str(e)[:120]))
         return
-    read_pdfs(ctx, "ar", parse_ar_list(page), cut=esr_diario.officer_turns)
+    items = [(d, u) for d, u in parse_ar_list(page)
+             if not since or since <= (ar_date(d) or since)[:4] <= until]
+    if since and not items:
+        ctx.gap("ar: the list of an earlier legislature came back empty ({0})".format(url))
+    read_pdfs(ctx, "ar", items, cut=esr_diario.officer_turns, date_of=ar_date)
 
 
 def parse_cl_list(page):
@@ -565,6 +582,11 @@ def extremadura(ctx, pages=EX_PAGES):
         lines = lines[head:]
         store_doc(ctx, "ex", doc_id, esr_diario.first_date("\n".join(lines[:300])), url, lines)
     ctx.left += len([d for d, _ in todo if not ctx.done(d)])
+
+
+def extremadura_past(ctx, leg, first=1):
+    """The legislatures before the XII are PDFs on the publications application, by number."""
+    numbered(ctx, "ex", lambda n: "ex:{0}DSAE{1}".format(leg, n), lambda n: EX_PDF.format(leg, n), first, misses_end=5)
 
 
 def parse_cdx(text):
@@ -916,6 +938,9 @@ PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
         "ri-10": lambda ctx: la_rioja(ctx, 10, 59), "cn-10": lambda ctx: canarias(ctx, 10, "2022"),
         "ib-10": lambda ctx: balears(ctx, 10, 104), "ga-11": lambda ctx: galicia(ctx, 11, 68),
         "md-12": lambda ctx: wayback_only(ctx, "md", past=True), "nc-10": lambda ctx: wayback_only(ctx, "nc", past=True),
+        "ar-10": lambda ctx: aragon(ctx, AR_PAST.format("X", 2824), "ar-diarios-10", "2022", "2023"),
+        "ar-11": lambda ctx: aragon(ctx, AR_PAST.format("XI", 3151), "ar-diarios-11", "2023", "2025"),
+        "ex-10": lambda ctx: extremadura_past(ctx, 10, 66), "ex-11": lambda ctx: extremadura_past(ctx, 11),
         "pv-12": lambda ctx: pais_vasco(ctx, leg=12, first=2022, last=2024)}
 
 
