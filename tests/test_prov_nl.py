@@ -73,6 +73,8 @@ class ListingTests(unittest.TestCase):
     def test_the_progress_table_and_its_loose_dates(self):
         self.assertEqual(nl.table_date("Nov. 15/2016"), "2016-11-15")
         self.assertEqual(nl.table_date("June 6/2016"), "2016-06-06")
+        self.assertEqual(nl.table_date("Mar. 25/09"), "2009-03-25")
+        self.assertIsNone(nl.table_date("Mar. 25, 09"))
         self.assertEqual(nl.table_date("Apr. 13.2016"), "2016-04-13")
         self.assertEqual(nl.table_date("Decd. 14/2016"), "2016-12-14")
         self.assertEqual(nl.table_date("October 5, 2022"), "2022-10-05")

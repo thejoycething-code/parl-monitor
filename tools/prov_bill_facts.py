@@ -44,13 +44,13 @@ sys.path.insert(0, ROOT)
 
 from src import db, drain, prov_classify as pc, prov_names as pn, prov_store as ps  # noqa: E402
 from src.http import HttpClient  # noqa: E402
-from src.ingest import prov_mb, prov_nl, prov_ns, prov_sk  # noqa: E402
+from src.ingest import prov_bc, prov_mb, prov_nl, prov_ns, prov_sk  # noqa: E402
 from src.prov_fetch import Context, Unreadable, pdf_rows  # noqa: E402
 
 SINCE = (26, 3)                 # Saskatchewan's first session in the store (2009-2010)
 AGREE, MIN_CHECKED = 0.9, 10
 THROTTLE = 2.0
-LINK_ONLY = ("bc", "nb", "on", "pe", "yt")   # nothing fetched: printed sponsors asked of the roster again
+LINK_ONLY = ("nb", "on", "pe", "yt")   # nothing fetched: printed sponsors asked of the roster again
 READING_ORDER = ("First Reading", "Second Reading", "Third Reading", "Royal Assent")
 
 
@@ -200,7 +200,24 @@ def sk_text(ctx, pubs, record):
 
 
 def run_nl(ctx):
-    """The sponsor of each Newfoundland bill, from the cover of its own text."""
+    """The dates of each Newfoundland bill without any, from its session's
+    Progress of Bills; then each sponsor, from the cover of the bill's own text."""
+    undated = ctx.conn.execute("SELECT page_url, bill_key, number, title_en FROM prov_bills WHERE prov='nl' AND "
+                               "COALESCE(stages, '') IN ('', '[]') AND page_url IS NOT NULL").fetchall()
+    dated = 0
+    for url in sorted({r[0] for r in undated}):
+        if ctx.stop():
+            break
+        html = ctx.text(url, "progress-of-bills-" + url.rstrip("/").rsplit("/", 1)[-1])
+        listed = {(it["number"], it["title"]): it["stages"] for it in prov_nl.parse_bill_list(html, url)}
+        for page, key, number, title in undated:
+            stages = listed.get((number, title)) if page == url else None
+            if stages and not ctx.dry_run:
+                dated += fill(ctx.conn, key, {
+                    "stages": stages, "latest_stage": stages[-1]["stage"],
+                    "royal_assent": next((s["date"] for s in stages if s["stage"] == "Royal Assent"), None)})
+    ctx.conn.commit()
+    ctx.log("  nl: {0} bill(s) lacked dates, {1} dated from the Progress of Bills".format(len(undated), dated))
     rows = ctx.conn.execute(
         "SELECT bill_key, legislature, session, number, text_url FROM prov_bills WHERE prov='nl' "
         "AND COALESCE(sponsor, '')='' AND text_url IS NOT NULL AND COALESCE(text_read, 0)=1 "
@@ -222,6 +239,32 @@ def run_nl(ctx):
                 ctx.conn.commit()
     ctx.conn.commit()
     ctx.log("  nl: {0} bill(s) lacked a sponsor, {1} text(s) read, {2} filled".format(len(rows), read, filled))
+    return filled
+
+
+def run_bc(ctx):
+    """First readings LIMS prints only beside the bill's text (prov_bc.bill_stages)."""
+    rows = ctx.conn.execute("SELECT page_url, bill_key, number, title_en FROM prov_bills WHERE prov='bc' AND "
+                            "COALESCE(stages, '') IN ('', '[]') AND page_url IS NOT NULL").fetchall()
+    filled = 0
+    for url in sorted({r[0] for r in rows}):
+        if ctx.stop():
+            break
+        raw = ctx.text(url, "progress-of-bills-" + url.rsplit("/", 1)[-1])
+        try:
+            bills = json.loads(raw) if raw else []
+        except ValueError:
+            ctx.gap("bc bills {0}: reply is not JSON".format(url))
+            continue
+        # The endpoint can answer another session: a bill is the stored one by number AND title.
+        listed = {(("M" if b.get("billTypeId") == 2 else "") + str(b.get("billNumber")), (b.get("title") or "").strip()): b
+                  for b in bills}
+        for page, key, number, title in rows:
+            stages = prov_bc.bill_stages(listed.get((number, (title or "").strip()), {})) if page == url else []
+            if stages and not ctx.dry_run:
+                filled += fill(ctx.conn, key, {"stages": stages, "latest_stage": stages[-1]["stage"]})
+    ctx.conn.commit()
+    ctx.log("  bc: {0} bill(s) lacked stages, {1} filled".format(len(rows), filled))
     return filled
 
 
@@ -285,7 +328,7 @@ def run_texts(ctx, prov):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--prov", nargs="+", choices=("sk", "ns", "nl", "mb") + LINK_ONLY, required=True)
+    ap.add_argument("--prov", nargs="+", choices=("sk", "ns", "nl", "mb", "bc") + LINK_ONLY, required=True)
     ap.add_argument("--texts", action="store_true", help="read the texts never read (sk, nl)")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
@@ -302,7 +345,7 @@ def main(argv=None):
         if args.texts:
             print("{0}: {1} bill text(s) read".format(prov, run_texts(ctx, prov)))
             continue
-        n = {"sk": run_sk, "ns": run_ns, "nl": run_nl, "mb": run_mb}.get(prov, lambda _ctx: 0)(ctx)
+        n = {"sk": run_sk, "ns": run_ns, "nl": run_nl, "mb": run_mb, "bc": run_bc}.get(prov, lambda _ctx: 0)(ctx)
         if not args.dry_run:
             pn.link_sponsors(conn, prov)
             conn.commit()
