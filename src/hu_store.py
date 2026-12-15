@@ -301,6 +301,38 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS hu_divisions_date ON hu_divisions (date)",
     "CREATE INDEX IF NOT EXISTS hu_divisions_paper ON hu_divisions (paper_key)",
     "CREATE INDEX IF NOT EXISTS hu_papers_submitted ON hu_papers (submitted_on)",
+    # Earlier terms' papers from the public site's papers query
+    # (15 December 2026, tools/hu_past_papers.py; the W-API lists only the
+    # sitting term).
+    """CREATE TABLE IF NOT EXISTS hu_past_papers (
+        term         INTEGER NOT NULL,
+        paper_key    TEXT NOT NULL,      -- 'K/5737', the term's own number
+        izon         TEXT,
+        kind         TEXT,               -- the letter: T, H, I, K, J, ...
+        main_type    TEXT,               -- 'kérdés', 'interpelláció', 'törvényjavaslat', ...
+        title        TEXT,
+        status       TEXT,               -- verbatim ('tárgyalása lezárva')
+        submitted_on TEXT,               -- Budapest date
+        submitters   TEXT,               -- JSON list of names, verbatim ('Dr. X Y (MSZP)')
+        submitter_ids TEXT,              -- JSON list of member ids (p_azon), same order
+        felicitas_id TEXT,
+        areas        TEXT,               -- JSON list; [] = read and off our ground
+        matched_terms TEXT,
+        tier         INTEGER,
+        rule         TEXT,
+        watched      INTEGER,
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (term, paper_key)
+    )""",
+    "CREATE INDEX IF NOT EXISTS hu_past_papers_date ON hu_past_papers (submitted_on)",
+    """CREATE TABLE IF NOT EXISTS hu_past_paper_months (
+        term   INTEGER NOT NULL,
+        month  TEXT NOT NULL,            -- '2012-01'
+        papers INTEGER,
+        read_on TEXT,
+        PRIMARY KEY (term, month)
+    )""",
 )
 
 # Parity package 6 (21 October 2026): the top court's rulings on our ground,
@@ -312,7 +344,7 @@ SCHEMA = SCHEMA + _courts.schema("hu")
 TABLES = ("hu_gazette_issues", "hu_gazette_entries", "hu_members", "hu_papers",
           "hu_divisions", "hu_votes", "hu_sources", "hu_paper_events", "hu_sittings",
           "hu_mandates", "hu_group_spells", "hu_committees", "hu_committee_meetings",
-          "hu_rulings")
+          "hu_rulings", "hu_past_papers", "hu_past_paper_months")
 
 # Columns added after a table was first created (the W-API, 20 October 2026):
 # ensure_schema adds the ones a store lacks.

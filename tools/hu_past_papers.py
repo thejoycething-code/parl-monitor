@@ -43,43 +43,9 @@ from src import db, hu_felicitas, hu_store  # noqa: E402
 
 FEED = "hu-past-papers"
 
-SCHEMA = (
-    """CREATE TABLE IF NOT EXISTS hu_past_papers (
-        term         INTEGER NOT NULL,
-        paper_key    TEXT NOT NULL,      -- 'K/5737', the term's own number
-        izon         TEXT,
-        kind         TEXT,               -- the letter: T, H, I, K, J, ...
-        main_type    TEXT,               -- 'kérdés', 'interpelláció', 'törvényjavaslat', ...
-        title        TEXT,
-        status       TEXT,               -- verbatim ('tárgyalása lezárva')
-        submitted_on TEXT,               -- Budapest date
-        submitters   TEXT,               -- JSON list of names, verbatim ('Dr. X Y (MSZP)')
-        submitter_ids TEXT,              -- JSON list of member ids (p_azon), same order
-        felicitas_id TEXT,
-        areas        TEXT,               -- JSON list; [] = read and off our ground
-        matched_terms TEXT,
-        tier         INTEGER,
-        rule         TEXT,
-        watched      INTEGER,
-        first_seen   TEXT,
-        last_seen    TEXT,
-        PRIMARY KEY (term, paper_key)
-    )""",
-    "CREATE INDEX IF NOT EXISTS hu_past_papers_date ON hu_past_papers (submitted_on)",
-    """CREATE TABLE IF NOT EXISTS hu_past_paper_months (
-        term   INTEGER NOT NULL,
-        month  TEXT NOT NULL,            -- '2012-01'
-        papers INTEGER,
-        read_on TEXT,
-        PRIMARY KEY (term, month)
-    )""",
-)
-
-
 def ensure_schema(conn):
-    for stmt in SCHEMA:
-        conn.execute(stmt)
-    conn.commit()
+    """The tables live in src/hu_store's schema (the single source)."""
+    hu_store.ensure_schema(conn)
 
 
 def months(first, last):
