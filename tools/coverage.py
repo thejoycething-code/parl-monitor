@@ -1913,6 +1913,9 @@ ON_DEMAND = {
 # only gains rows goes quiet in recess through no fault of anyone, and
 # alarming on it would train people to ignore the alert.
 ONCE_EVER = {
+    # Hungary's earlier terms' papers (15 December 2026, tools/hu_past_papers.py
+    # via the history backfill): closed terms, read once a month at a time.
+    "hu_past_papers": "closed terms' papers, read once by the history backfill; nothing new arrives",
     # UY5 (10 October 2026): one row per vote total, written once when its
     # Diario is read (tools/uy_diario.py); the Diario index lags by months, so
     # weeks pass with nothing new.
