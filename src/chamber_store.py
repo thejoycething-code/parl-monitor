@@ -476,7 +476,8 @@ def store_speech(conn, cc, rec, match, today):
         "title_areas, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
         "ON CONFLICT(speech_id) DO UPDATE SET doc_id=excluded.doc_id, date=excluded.date, "
         "debate=excluded.debate, speaker=excluded.speaker, party=excluded.party, "
-        "role=excluded.role, excerpt=excluded.excerpt, text=excluded.text, url=excluded.url, "
+        "role=excluded.role, person_id=COALESCE(excluded.person_id, {0}_speeches.person_id), "
+        "excerpt=excluded.excerpt, text=excluded.text, url=excluded.url, "
         "areas=excluded.areas, matched_terms=excluded.matched_terms, tier=excluded.tier, "
         "title_areas=excluded.title_areas, last_seen=excluded.last_seen".format(cc),
         (rec["speech_id"], rec.get("doc_id"), rec.get("date"), rec.get("chamber"),
