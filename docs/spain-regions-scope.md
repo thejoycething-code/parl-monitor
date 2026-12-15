@@ -640,3 +640,8 @@ nearly all ministers. `esr_diario.joined_turns` puts them back and keeps every s
 legislature, keeping what was tabled from 1 January 2022. Castilla y León and Extremadura voted again in 2026, so their XI
 also fills 2023 to 2025. Catalonia's search holds the XIII and XIV together (value 13). Extremadura's numbers start again in
 each legislature, so the older ones are stored as `ex:11-PREE-3486`. No weekly run reads any of these.
+From the Wayback Machine's bulletins: `ib-bopib-10`, `md-12`, `nc-b-10`, `ga-11`. Navarre's X gives no number in its summary,
+so a question is stored under its own words (`nc:10/` and a hash of the title), which also matches it to its answer. Galicia's
+XI is read with pdftotext, as pypdf spaces the letters of many 2022 files apart.
+Aragon (`bases.cortesaragon.es`) put up a certificate on 14 December 2026 from FNMT's new root, "AC RAIZ FNMT-RCM SERVIDORES
+SEGUROS G2R", which neither macOS nor Python's list trusts yet: every request fails, and the check is not turned off.

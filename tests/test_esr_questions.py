@@ -294,6 +294,26 @@ class LegislatureBefore(unittest.TestCase):
         self.assertEqual([q.parse_ex_list(row, "written", n)[0]["question_id"] for n in (12, 11)],
                          ["ex:PREE-7", "ex:11-PREE-7"])
 
+    def test_navarre_s_x_questions_are_known_by_their_words(self):
+        head = ["SERIE F: ", "Preguntas: "]
+        tail = [" ", "X Legislatura      Pamplona, {0} de febrero de 2022      NÚM. 12 "]
+        asked = head + ["— Pregunta sobre el aborto en los hospitales públi -", "cos, formulada por la Ilma. Sra. D.ª Raquel Garba -",
+                        "yo Berdonces (Pág. 10). "] + [tail[0], tail[1].format(1)]
+        answer = head + ["—Pregunta  sobre el aborto en los hospitales públicos . Contestación de la Diputa -",
+                         "ción Foral (Pág. 4). ", tail[0], tail[1].format(20)]
+        (d1, a), (d2, b) = q.parse_nc_bulletin_10(asked), q.parse_nc_bulletin_10(answer)
+        self.assertEqual((d1, d2), ("2022-02-01", "2022-02-20"))
+        self.assertEqual(a[0]["question_id"], b[0]["question_id"])
+        self.assertEqual((a[0]["asker"], a[0]["date"], b[0]["date"]), ("Raquel Garbayo Berdonces", "2022-02-01", None))
+        self.assertEqual(a[0]["title"], "sobre el aborto en los hospitales públicos")
+        self.assertEqual(q.parse_nc_bulletin_10([x.replace("X Leg", "XI Leg") for x in asked]), (None, []))
+
+    def test_galicia_s_xi_numbers(self):
+        rows = q.parse_ga_bulletin(["Número 600", "23 de novembro de 2023", "ı 62462 (11/POP-009716)", "Grupo Parlamentario Popular",
+                                    "Pérez, Ana", "Sobre o aborto nos hospitais 228739", ""])[1]
+        self.assertEqual([(r["question_id"], r["asker"], r["title"]) for r in rows],
+                         [("ga:11/POP-009716", "Pérez, Ana", "Sobre o aborto nos hospitais")])
+
     def test_addresses_of_this_legislature_have_not_moved(self):
         self.assertIn("LEGISLATURA&VLCMP_2=11+.O+XI&OPCMP_2", q.CM_LIST.format(p=1, leg=q.CM_LEG))
         self.assertIn("/2026/11/PE?", q.CN_YEAR.format(y=2026, leg=11, t="PE"))
