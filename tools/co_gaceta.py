@@ -96,6 +96,7 @@ FIRST_YEAR = 2024
 CAMARA_FIRST_YEAR = 2018
 COVERED_UNTIL = "2024-09-25"     # ucmr-52df's last sitting: up to here it may hold a vote already
 MISS_RUN = 25                    # consecutive 404s that mean "the year ends here (for now)"
+LOOK_AHEAD = (10, 25, 50, 100, 200, 300)     # past such a run, before a year is called over
 BUDGET_S = 600
 GAPS_EXIT = 3
 NOTHING_EXIT = 10                # --quiet-exit: the backfill skips its publish
@@ -827,14 +828,28 @@ def list_early(conn, client, year, today, budget, log=print):
     return found
 
 
+def goes_on(client, year, number):
+    """The first of a few numbers further on that exists, or None. The copy
+    lacks 639 to 664 of 2022, and the year was taken to end there with a
+    thousand issues still to come (found 15 December 2026)."""
+    for step in LOOK_AHEAD:
+        if peek(client, year, number + step)[0] is not None:
+            return number + step
+    return None
+
+
 def scan_year(conn, client, year, today, budget, closed, log=print, read=True):
     """Ask for each number after the highest known one until MISS_RUN 404s
-    in a row. 404s below a later hit are holes ('missing'); the trailing ones
+    in a row with nothing further on (goes_on). 404s below a later hit are holes ('missing'); the trailing ones
     are not recorded, so next week asks again (the year may not be over)."""
     number = next_number(conn, year)
-    misses = []
+    misses, known = [], 0                # known: a later number that exists
     found = stored = gaps = 0
-    while len(misses) < MISS_RUN and not budget.exhausted():
+    while not budget.exhausted():
+        if len(misses) >= MISS_RUN and number > known:
+            known = goes_on(client, year, number) or 0
+            if not known:
+                break
         kind, _ = peek(client, year, number)
         if kind is None:
             misses.append(number)
@@ -860,7 +875,7 @@ def scan_year(conn, client, year, today, budget, closed, log=print, read=True):
                 ledger(conn, year, number, kind, today)
             conn.commit()
         number += 1
-    if closed and len(misses) >= MISS_RUN:
+    if closed and len(misses) >= MISS_RUN and number > known:
         for m in misses:
             ledger(conn, year, m, "missing", today)
         conn.commit()
