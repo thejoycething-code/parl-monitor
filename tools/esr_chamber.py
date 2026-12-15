@@ -733,7 +733,7 @@ WAYBACK_CUT = {"nc": esr_diario.officer_turns, "vc": esr_diario.valencian_turns}
 
 def past_number(doc_id):
     """The Diario's own number: md:XII-DS-142 is 142, nc:Plen10111 is 111."""
-    return int(re.sub(r"^.*Plen10", "", doc_id).rsplit("-", 1)[-1])
+    return int(re.sub(r"(?i)^.*Plen10", "", doc_id).rsplit("-", 1)[-1])
 
 
 def wayback_items(rows, pattern, region):

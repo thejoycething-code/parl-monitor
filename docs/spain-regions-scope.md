@@ -634,3 +634,9 @@ nearly all ministers. `esr_diario.joined_turns` puts them back and keeps every s
 **Catalonia's XIV (15 December 2026).** The public search lists plenary Diaris of earlier legislatures too
 (`cerca-de-documents`, type `PUB_DSPCP`; the XIII and XIV share the value 13). The 110 from January 2022 to March 2024 are in
 `config/esr-ct-diaris-14.json` with their deputies' names; `--only ct-14` reads them.
+
+**Questions of the legislature before (15 December 2026).** `tools/esr_questions.py --only` takes `ri-10`, `cn-10`, `cn-10-oral`,
+`ex-11`, `ex-10`, `cl-11`, `cm-10`, `as-11`, `cb-10`, `ct-14`, `an-12` and `pv-12`: the same lists asked for the earlier
+legislature, keeping what was tabled from 1 January 2022. Castilla y León and Extremadura voted again in 2026, so their XI
+also fills 2023 to 2025. Catalonia's search holds the XIII and XIV together (value 13). Extremadura's numbers start again in
+each legislature, so the older ones are stored as `ex:11-PREE-3486`. No weekly run reads any of these.

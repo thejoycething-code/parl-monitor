@@ -36,6 +36,7 @@ Never asks a host that refuses us; no challenge is ever answered.
 from __future__ import annotations
 
 import argparse
+import base64
 import datetime
 import html as htmlmod
 import io
@@ -74,10 +75,10 @@ AN_ALL = ("https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlament
           "&accion=Ver+iniciativas&sinpaginacion=1")
 AN_LEG = 13
 AN_TYPES = {"PE": "written", "POP": "oral", "POC": "oral-committee"}
-RI_LIST = ("https://www.parlamento-larioja.org/actividad-parlamentaria/iniciativas?legislaturas=11"
+RI_LIST = ("https://www.parlamento-larioja.org/actividad-parlamentaria/iniciativas?legislaturas={leg}"
            "&tipologia={t}&b_start:int={i}")
 RI_TYPES = {"PE": "written", "POP": "oral", "POPG": "oral-president", "POCO": "oral-committee"}
-CN_YEAR = "https://www.parcan.es/api/iniciativas/{y}/11/{t}?format=json"
+CN_YEAR = "https://www.parcan.es/api/iniciativas/{y}/{leg}/{t}?format=json"
 CN_ITEM = "https://www.parcan.es/iniciativas/tramites.py?id_iniciativa={id}"
 CN_TYPES = {"PE": "written"}
 CN_SEARCH = "https://www.parcan.es/iniciativas/index.py"
@@ -96,6 +97,7 @@ CL_ITEM = "https://www.ccyl.es/Publicaciones/PublicacionesIniciativa?Legislatura
 CL_LEG = 12
 CL_KINDS = {"POP": "oral", "PE": "written", "POC": "oral-committee"}
 EX_HOST = "https://www.asambleaex.es/"
+OLD_ENOUGH = 3         # lists without dates, newest first: so many questions on our ground found too old, and it ends
 EX_TYPES = {"MTJ8MTE=": "written", "MTJ8MTI=": "oral", "MTJ8MTM=": "oral-committee",
             "MTJ8MTQ=": "oral-president"}
 
@@ -103,7 +105,7 @@ EX_TYPES = {"MTJ8MTE=": "written", "MTJ8MTI=": "oral", "MTJ8MTM=": "oral-committ
 # (25 a page, the whole XI, not newest first) and Asturias's agoranet (20 a page, newest first, in an
 # anonymous session: SInicial sets the cookie the search needs)
 CM_LIST = ("https://www.cortesclm.es/kiniciativas/do/search?BBDD_alias=INICIATIVAS&domain=2&NMCMP_2=LEGISLATURA"
-           "&VLCMP_2=11+.O+XI&OPCMP_2=.Y&NMCMP_3=INICIATIVA&VLCMP_3=pregunta&page={p}")
+           "&VLCMP_2={leg}&OPCMP_2=.Y&NMCMP_3=INICIATIVA&VLCMP_3=pregunta&page={p}")
 CM_ITEM = ("https://www.cortesclm.es/kiniciativas/do/view?doc={doc}&qry=.EN+LEGISLATURA+%2811%29&order="
            "&BBDD_alias=INICIATIVAS&domain=2")
 # 14 December 2026: the search can't be sorted, but it can be narrowed to the files with steps in a year
@@ -119,7 +121,7 @@ AS_SEARCH = (AS_HOST + "/appAst/SConsIniciat?LB_RLEGIS={leg}&EF_TIPEXP=&EF_NUMEX
 # wwv_flow.ajax returns the report. The expedient filter is a substring: "314-" etc., rows checked.
 CT_LEG = 15
 CT_SEARCH = ("https://www.parlament.cat/ext/r/pcat_portal/siap-cerca/cerca-expedients?clear=10,RR"
-             "&p10_legislatura=15&p10_num_expedient={num}&p10_ordenacio=DATA_OBERTURA_DESC&p10_cerca_executada=S")
+             "&p10_legislatura={leg}&p10_num_expedient={num}&p10_ordenacio=DATA_OBERTURA_DESC&p10_cerca_executada=S")
 CT_AJAX = "https://www.parlament.cat/ext/wwv_flow.ajax"
 CT_ITEM = ("https://www.parlament.cat/ext/r/pcat_portal/siap-cerca/expedient?p15_num_expedient={num}"
            "&p15_branch=10&clear=15")
@@ -197,6 +199,8 @@ class Ctx:
         self._fetched = {}
         self.sleep = time.sleep
         self.ct_from = None       # [(type, first page)]: part of Catalonia's lists only
+        self.since = None         # an earlier legislature: nothing tabled before this day
+        self.old = 0              # questions on our ground left out for that
 
     def gap(self, detail):
         self.gaps += 1
@@ -212,6 +216,14 @@ class Ctx:
     def undated(self, qid):
         return bool(self.conn.execute("SELECT 1 FROM esr_questions WHERE question_id=? AND date IS NULL",
                                       (qid,)).fetchone())
+
+    def before(self, rows):
+        """True when every dated row of a page, newest first, was tabled before `since`: the list can stop."""
+        dates = [r["date"] for r in rows if r.get("date")]
+        return bool(self.since and dates and max(dates) < self.since)
+
+    def too_old(self, rec):
+        return bool(self.since and rec.get("date") and rec["date"] < self.since)
 
     def may_fetch(self, region):
         n = self._fetched.get(region, 0)
@@ -231,6 +243,8 @@ def consider(ctx, rec, detail=None):
     """Classify one listed question on its own words; keep it if on our ground. `detail(rec)` fills
     what the list lacks (asker, party, date), asked only for a question on our ground not yet held."""
     ctx.listed += 1
+    if ctx.too_old(rec):
+        return False
     region = rec["question_id"].split(":", 1)[0]
     match = cs.classify_question(esr_chamber.taxes_for(ctx.taxes, region), rec.get("title"), rec.get("text"))
     if not match.areas:
@@ -244,6 +258,9 @@ def consider(ctx, rec, detail=None):
             detail(rec)
         except FetchError as e:
             ctx.gap("{0}: {1}".format(rec["question_id"], str(e)[:120]))
+            return False
+        if ctx.too_old(rec):
+            ctx.old += 1
             return False
     ctx.kept += 1
     if not ctx.dry_run:
@@ -273,15 +290,15 @@ def parse_cb_list(page, kind):
     return out
 
 
-def cantabria(ctx):
+def cantabria(ctx, narrow="", slug="cb-q-{0}-{1}"):
     for t, kind in CB_TYPES.items():
         for p in range(ctx.pages):
             if ctx.budget.exhausted():
                 ctx.left += 1
                 return
             try:
-                rows = parse_cb_list(ctx.client.get_text(CB_LIST.format(t=t, p=p), FEED,
-                                                         "cb-q-{0}-{1}".format(t, p)), kind)
+                rows = parse_cb_list(ctx.client.get_text(CB_LIST.format(t=t, p=p) + narrow, FEED,
+                                                         slug.format(t, p)), kind)
             except FetchError as e:
                 ctx.gap("cb list {0} page {1}: {2}".format(t, p, str(e)[:120]))
                 break
@@ -289,6 +306,8 @@ def cantabria(ctx):
                 break
             for r in rows:
                 consider(ctx, r)
+            if ctx.before(rows):
+                break
             if p == ctx.pages - 1:
                 ctx.left += 1             # the list goes on past this run's pages
 
@@ -354,7 +373,7 @@ def parse_ri_item(page):
     return "; ".join(askers) or None, "; ".join(sorted(set(parties))) or None
 
 
-def la_rioja(ctx):
+def la_rioja(ctx, leg=11):
     def detail(rec):
         rec["asker"], rec["party"] = parse_ri_item(ctx.client.get_text(rec["url"], FEED, rec["question_id"]
                                                                        .replace(":", "-").replace("/", "-")))
@@ -364,8 +383,9 @@ def la_rioja(ctx):
                 ctx.left += 1
                 return
             try:
-                rows = parse_ri_list(ctx.client.get_text(RI_LIST.format(t=t, i=p * 10), FEED,
-                                                         "ri-q-{0}-{1}".format(t, p)), kind)
+                rows = parse_ri_list(ctx.client.get_text(RI_LIST.format(t=t, i=p * 10, leg=leg), FEED,
+                                                         "ri-q-{0}{1}-{2}".format("" if leg == 11 else str(leg) + "-", t, p)),
+                                     kind)
             except FetchError as e:
                 ctx.gap("ri list {0} page {1}: {2}".format(t, p, str(e)[:120]))
                 break
@@ -373,6 +393,8 @@ def la_rioja(ctx):
                 break
             for r in rows:
                 consider(ctx, r, detail)
+            if ctx.before(rows):
+                break
             if p == ctx.pages - 1 and len(rows) >= 10:
                 ctx.left += 1             # the list goes on past this run's pages
 
@@ -394,7 +416,7 @@ def parse_cn_item(page):
     return "; ".join(askers) or None, "; ".join(sorted(set(parties))) or None, esr_diario.first_date(dd("Fecha de alta"))
 
 
-def canarias(ctx, this_year=None):
+def canarias(ctx, this_year=None, leg=11, first_year=CN_FIRST_YEAR):
     this_year = this_year or int(ctx.today[:4])
 
     def detail(rec):
@@ -402,14 +424,15 @@ def canarias(ctx, this_year=None):
             CN_ITEM.format(id=urllib.parse.quote(rec["question_id"][3:], safe="")), FEED,
             rec["question_id"].replace(":", "-").replace("/", "-")))
         rec["date"] = rec.get("date") or date
-    years = list(range(this_year, CN_FIRST_YEAR - 1, -1))[:max(1, ctx.pages)]
+    years = list(range(this_year, first_year - 1, -1))[:max(1, ctx.pages)]
     for y in years:
         for t, kind in CN_TYPES.items():
             if ctx.budget.exhausted():
                 ctx.left += 1
                 return
             try:
-                data = ctx.client.get_json(CN_YEAR.format(y=y, t=t), FEED, "cn-q-{0}-{1}".format(y, t.replace("/", "")))
+                data = ctx.client.get_json(CN_YEAR.format(y=y, t=t, leg=leg), FEED, "cn-q-{0}{1}-{2}".format(
+                    "" if leg == 11 else str(leg) + "-", y, t.replace("/", "")))
             except (FetchError, ValueError) as e:
                 if not (isinstance(e, FetchError) and cs.not_found(e)):
                     ctx.gap("cn {0} {1}: {2}".format(y, t, str(e)[:120]))
@@ -451,7 +474,8 @@ def canarias_oral(ctx, leg=11):
         try:
             page = ctx.client.post_form(CN_SEARCH, {"LEGIS": str(leg), "TIPO": t, "EXTRACTO": "", "PROPONENTE": "",
                                                     "SITUACION": "*", "rango": "", "BUSCAR": "Buscar"},
-                                        FEED, "cn-q-{0}".format(t.replace("/", "")), timeout=600, archive=True)
+                                        FEED, "cn-q-{0}{1}".format("" if leg == 11 else str(leg) + "-", t.replace("/", "")),
+                                        timeout=600, archive=True)
         except FetchError as e:
             ctx.gap("cn {0} search: {1}".format(t, str(e)[:120]))
             continue
@@ -527,11 +551,11 @@ def aragon(ctx):
 
 # --- Extremadura -------------------------------------------------------------------------------------
 
-def parse_ex_list(page, kind):
+def parse_ex_list(page, kind, leg=12):
     out = []
     for href, title, num in re.findall(r'(?s)<li><a href="(gdocparlamentario-[^"]+)" class="pn-title">(.*?)</a>'
                                        r'.*?<strong>Expediente</strong>\s*([A-Z0-9]+-\d+)', page or ""):
-        out.append({"question_id": "ex:" + num, "kind": kind, "title": _text(title), "url": EX_HOST + href})
+        out.append({"question_id": "ex:" + ("" if leg == 12 else str(leg) + "-") + num, "kind": kind, "title": _text(title), "url": EX_HOST + href})
     return out
 
 
@@ -552,12 +576,19 @@ def ex_answered(page):
     return _dmy(m.group(1)) if m else None
 
 
-def extremadura(ctx):
+def ex_type(code, leg):
+    """The list's own code for a type in another legislature: '12|11' is written questions of the XII."""
+    return base64.b64encode("{0}|{1}".format(leg, base64.b64decode(code).decode().split("|")[1]).encode()).decode()
+
+
+def extremadura(ctx, leg=12):
+    """Past legislatures: the numbers start again in each, so theirs carry it ('ex:11-PREE-3486')."""
     def detail(rec):
         page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-"), fallback_encoding="cp1252")
         rec["asker"], rec["party"], rec["date"] = parse_ex_item(page)
         rec["answered"] = ex_answered(page)
     for t, kind in EX_TYPES.items():
+        t, old = ex_type(t, leg), ctx.old
         for p in range(ctx.pages):
             if ctx.budget.exhausted():
                 ctx.left += 1
@@ -565,7 +596,7 @@ def extremadura(ctx):
             url = EX_HOST + "gvertodos-" + t + ("-{0}".format(1 + p * 20) if p else "")
             try:
                 rows = parse_ex_list(ctx.client.get_text(url, FEED, "ex-q-{0}-{1}".format(t.strip("="), p),
-                                                         fallback_encoding="cp1252"), kind)
+                                                         fallback_encoding="cp1252"), kind, leg)
             except FetchError as e:
                 ctx.gap("ex list {0} page {1}: {2}".format(kind, p, str(e)[:120]))
                 break
@@ -575,7 +606,7 @@ def extremadura(ctx):
                 consider(ctx, r, detail)
             if p == ctx.pages - 1 and len(rows) >= 10:
                 ctx.left += 1             # the list goes on past this run's pages
-            if len(rows) < 20:
+            if len(rows) < 20 or ctx.old - old >= OLD_ENOUGH:
                 break
 
 
@@ -674,13 +705,18 @@ def parse_cm_item(page):
     return asker, party, _dmy(dates[0]) if dates else None, _dmy(ans.group(1)) if ans else None
 
 
-def castilla_la_mancha(ctx):
+CM_LEG = "11+.O+XI"
+
+
+def castilla_la_mancha(ctx, leg=CM_LEG, years=None):
     """The search isn't newest first. A backfill reads every page of the XI; any other run reads the pages of
     this year (and, in January, of the year before), or a new question could sit on a page never asked for."""
     def detail(rec):
         page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-").replace("/", "-"))
         rec["asker"], rec["party"], rec["date"], rec["answered"] = parse_cm_item(page)
-    if ctx.pages > BACKFILL_PAGES:
+    if years:
+        parts = [(CM_YEAR.format(y), "cm-q-past-" + str(y) + "-{0}", ctx.pages) for y in years]
+    elif ctx.pages > BACKFILL_PAGES:
         parts = [("", "cm-q-{0}", ctx.pages)]
     else:
         year = int(ctx.today[:4])
@@ -692,7 +728,7 @@ def castilla_la_mancha(ctx):
                 ctx.left += 1
                 return
             try:
-                rows = parse_cm_list(ctx.client.get_text(CM_LIST.format(p=p) + narrow, FEED, slug.format(p)))
+                rows = parse_cm_list(ctx.client.get_text(CM_LIST.format(p=p, leg=leg) + narrow, FEED, slug.format(p)))
             except FetchError as e:
                 ctx.gap("cm list page {0}: {1}".format(p, str(e)[:120]))
                 return
@@ -747,7 +783,7 @@ def asturias(ctx, leg=AS_LEG):
     """agoranet's search, newest first, 20 a page, inside its anonymous session (a JSESSIONID cookie).
     The session ends after about a quarter of an hour (11 December 2026: page 163 of 461 was its error
     page, read as the end of the list): an error page opens a new one, repeats the search and asks again."""
-    cookie = {}
+    cookie, own, old = {}, "" if leg == AS_LEG else str(leg) + "-", ctx.old
 
     def get(url, slug):
         return ctx.client.get_text(url, FEED, slug, fallback_encoding="latin-1", headers=dict(cookie) or None)
@@ -759,7 +795,7 @@ def asturias(ctx, leg=AS_LEG):
         got = cookie_header(getattr(ctx.client, "last_set_cookies", None))
         if got:
             cookie["Cookie"] = got
-        return get(AS_SEARCH.format(leg=leg), "as-q-0")
+        return get(AS_SEARCH.format(leg=leg), "as-q-" + own + "0")
 
     def ask(url, slug):
         page = get(url, slug)
@@ -787,7 +823,7 @@ def asturias(ctx, leg=AS_LEG):
             return
         try:
             page = first if p == 0 else ask(AS_HOST + "/appAst/SConsIniciat?M={0}".format(p * 20),
-                                            "as-q-{0}".format(p))
+                                            "as-q-{0}{1}".format(own, p))
         except FetchError as e:
             ctx.gap("as list page {0}: {1}".format(p, str(e)[:120]))
             return
@@ -799,6 +835,8 @@ def asturias(ctx, leg=AS_LEG):
         m = re.search(r"(\d+) resultados - Mostrando del \d+ al (\d+)", page or "")
         if not m or int(m.group(2)) >= int(m.group(1)):
             return                                    # the last page
+        if ctx.old - old >= OLD_ENOUGH:
+            return
         if p == ctx.pages - 1:
             ctx.left += 1
 
@@ -832,7 +870,7 @@ def _ct_input(page, ident):
     return htmlmod.unescape(v.group(1)) if v else ""
 
 
-def ct_request(page, prefix, offset, limit):
+def ct_request(page, prefix, offset, limit, leg=CT_LEG):
     """(url, fields) of the one wwv_flow.ajax POST that returns the search's report (Oracle APEX), built
     from the search page's own tokens, as the page's script would send it."""
     ms = re.findall(r'"?([\w-]*)"?,"(UkVH[^"]+)",\{"pageItems":"([^"]+)"', page or "")
@@ -843,7 +881,7 @@ def ct_request(page, prefix, offset, limit):
     items = [x[1:] for x in ms[0][2].split(",")]
     rid = re.search(r"report_(\d{10,})", page)
     cks = dict((a, htmlmod.unescape(b)) for a, b in re.findall(r'data-for="([^"]+)" value="([^"]+)"', page))
-    vals = {"P10_CERCA_EXECUTADA": "S", "P10_NUM_EXPEDIENT": prefix, "P10_LEGISLATURA": str(CT_LEG),
+    vals = {"P10_CERCA_EXECUTADA": "S", "P10_NUM_EXPEDIENT": prefix, "P10_LEGISLATURA": str(leg),
             "P10_PAGE_OFFSET": str(offset), "P10_ORDENACIO": "DATA_OBERTURA_DESC", "P10_PAGE_LIMIT": str(limit)}
     lst = []
     for n in items:
@@ -859,15 +897,15 @@ def ct_request(page, prefix, offset, limit):
     return CT_AJAX + "?p_context=" + urllib.parse.quote(_ct_input(page, "pContext"), safe=""), fields
 
 
-def ct_page(ctx, prefix, p):
+def ct_page(ctx, prefix, p, leg=CT_LEG):
     """One page's reply: a fresh search page (its tokens and cookie), then the POST."""
-    slug = "ct-q-{0}{1}".format(prefix.strip("-"), p)
+    slug = "ct-q-{0}{1}{2}".format("" if leg == CT_LEG else str(leg) + "-", prefix.strip("-"), p)
     for wait in CT_WAITS + (None,):
         try:
             # a slug of its own each time: a form served from today's archive has dead tokens
-            page = ctx.client.get_text(CT_SEARCH.format(num=prefix), FEED,
+            page = ctx.client.get_text(CT_SEARCH.format(num=prefix, leg=leg), FEED,
                                        "{0}-form-{1}".format(slug, int(time.time())))
-            url, fields = ct_request(page, prefix, p * CT_LIMIT, CT_LIMIT)
+            url, fields = ct_request(page, prefix, p * CT_LIMIT, CT_LIMIT, leg)
             cookies = cookie_header(getattr(ctx.client, "last_set_cookies", None))
             reply = ctx.client.post_form(url, fields, FEED, slug, timeout=120, archive=True,
                                          headers={"Cookie": cookies} if cookies else None)
@@ -889,7 +927,7 @@ def ct_parts(spec):
     return out or None
 
 
-def catalonia(ctx):
+def catalonia(ctx, leg=CT_LEG):
     """parlament.cat's siap-cerca, newest first: for each type, a fresh search page and one POST per page
     of CT_LIMIT rows. The site times out often: CT_WAITS, and a page missed is a gap, not the end."""
     for prefix, first in ctx.ct_from or [(k, 0) for k in CT_KINDS]:
@@ -899,7 +937,7 @@ def catalonia(ctx):
                 ctx.left += 1
                 return
             try:
-                reply = ct_page(ctx, prefix, p)
+                reply = ct_page(ctx, prefix, p, leg)
             except (FetchError, ValueError) as e:
                 ctx.gap("ct list {0} page {1}: {2}".format(prefix, p, str(e)[-120:]))
                 misses += 1
@@ -913,6 +951,8 @@ def catalonia(ctx):
                 break
             for r in rows:
                 consider(ctx, r)
+            if ctx.before(rows):
+                break
             if p == ctx.pages - 1 and len(rows) >= CT_LIMIT // 2:
                 ctx.left += 1
             if len(rows) < CT_LIMIT // 2:
@@ -1211,7 +1251,7 @@ def parse_pv(text, kind):
     return out
 
 
-def pais_vasco(ctx):
+def pais_vasco(ctx, leg=13):
     """Its open-data page, through the free Spanish route (config/geo_routes.yaml): a file per type holds the
     whole legislature, so every run reads all of it."""
     for n, kind in PV_TYPES.items():
@@ -1222,7 +1262,8 @@ def pais_vasco(ctx):
             try:
                 # Declared ISO-8859-1, with a few Windows-1252 quotation marks in it.
                 rows = parse_pv(re.sub("[\x80-\x9f]", "", ctx.client.get_text(
-                    PV_FILE.format(n), FEED, "pv-q-" + n, timeout=300, fallback_encoding="latin-1")), kind)
+                    PV_FILE.replace("_data_13_", "_data_{0}_".format(leg)).format(n), FEED,
+                    "pv-q-" + ("" if leg == 13 else str(leg) + "-") + n, timeout=300, fallback_encoding="latin-1")), kind)
                 break
             except (FetchError, ValueError) as e:
                 if wait is None:
@@ -1683,11 +1724,34 @@ READERS = {"cb": cantabria, "vc": valencia, "an": andalucia, "ri": la_rioja, "cn
            "vc-archive": valencia_archived, "ga": galicia_bulletins, "md": madrid_bulletins, "nc-b": navarra_bulletins}
 
 
+# The legislatures that were sitting in January 2022 (15 December 2026), by --only alone: no weekly run reads them.
+# Castilla y León's XI and Extremadura's XI also cover 2023 to 2025, as both voted again since.
+SINCE = "2022-01-01"
+
+
+def past(fn, **kw):
+    def read(ctx):
+        ctx.since = SINCE
+        try:
+            fn(ctx, **kw)
+        finally:
+            ctx.since = None
+    return read
+
+
+PAST = {"an-12": past(andalucia, leg=12), "ri-10": past(la_rioja, leg=10),
+        "cn-10": past(canarias, this_year=2023, leg=10, first_year=2022), "cn-10-oral": past(canarias_oral, leg=10),
+        "ex-11": past(extremadura, leg=11), "ex-10": past(extremadura, leg=10), "cl-11": past(castilla_leon, leg=11),
+        "cm-10": past(castilla_la_mancha, leg="10+.O+X", years=(2023, 2022)), "as-11": past(asturias, leg=11),
+        "cb-10": past(cantabria, narrow="&field_legislatura_agora_target_id=87019", slug="cb-q-10-{0}-{1}"),
+        "ct-14": past(catalonia, leg=13), "pv-12": past(pais_vasco, leg=12)}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir")
-    ap.add_argument("--only", help="comma-separated regions: " + ",".join(READERS))
+    ap.add_argument("--only", help="comma-separated regions: " + ",".join(list(READERS) + list(PAST)))
     ap.add_argument("--pages", type=int, default=PAGES, help="list pages per type per run")
     ap.add_argument("--max-items", type=int, default=MAX_ITEMS, help="item pages per region per run")
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
@@ -1699,8 +1763,9 @@ def main(argv=None):
               datetime.date.today().isoformat(), drain.Budget(args.budget_seconds), args.pages,
               args.max_items, dry_run=args.dry_run)
     ctx.ct_from = ct_parts(args.ct_from)
-    for region, fn in READERS.items():
-        if args.only and region not in args.only.split(","):
+    only = args.only.split(",") if args.only else list(READERS)
+    for region, fn in list(READERS.items()) + list(PAST.items()):
+        if region not in only:
             continue
         if ctx.budget.exhausted():
             ctx.left += 1
