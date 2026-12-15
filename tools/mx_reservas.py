@@ -115,7 +115,24 @@ NEAR = 3                                # SITL's tally and the acta's may differ
 NO_RESERVADO = re.compile(r"(?=[Ee]n votación nominal,? por [^.]{3,220}?,? se aprueban?,? en lo general y en lo "
                           r"particular,? (?:lo no reservado|los artículos no reservados))")
 SESSION = re.compile(r"Cámara de Diputados del Congreso de la Unión,? celebrada el (?:lunes|martes|miércoles|"
-                     r"jueves|viernes|sábado|domingo) (\d{1,2}|primero) de ([a-z]+) de (\d{4})")
+                     r"jueves|viernes|sábado|domingo) (\d{1,2}|primero|[a-záéíóúñ]+(?: y [a-z]+)?) de ([a-z]+) de "
+                     r"(\d{4}|dos mil(?: [a-záéíóúñ]+(?: y [a-z]+)?)?)")
+# THE LXI-LXIII's ACTAS (15 December 2026): dates spelled out ("celebrada el
+# miércoles diez de marzo de dos mil diez"), the votes told in the past or
+# present tense with the tally after the articles ("Se aprobaron en lo general
+# y en lo particular los artículos no reservados por 359 votos, 3 en contra",
+# "los artículos no impugnados por 380 votos en pro", "en votación nominal se
+# aprobó el artículo 20 Bis, en términos del dictamen por 358 votos a favor"),
+# and each reserva in prose ("Se concedió el uso de la palabra al diputado X,
+# del Partido Y, para presentar propuesta de modificación al artículo ..., en
+# votación económica ... se desechó"). Read only when no block opens the
+# newer way.
+OLD_VOTE = re.compile(r"(?:[Ee]n votación nominal,? )?(?:[Ss]e |[Ff]ue(?:ron)? )(?:aprueban?|aprob(?:ó|aron|ados?)),? "
+                      r"([^.;]{0,400}?),? por ((?:mayoría calificada de |unanimidad de )?[^.;]{1,160}?votos[^.;]{0,120})")
+OLD_OPENS = re.compile(r"no reservad|no impugnad")
+OLD_RESERVA = re.compile(r"(?:\bal|\ba la|[Ii]ntervin\w+ (?:el|la)) diputad[oa] ([A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?), " + PARTY +
+                         r"(,? (?:para (?:presentar|realizar|proponer|formular)|en relación)(?:.{0,1500}?))"
+                         r"(?=Se conced|Intervin|Rectific|[Ee]n votación nominal|Se aprueb|Se aprob|$)")
 MONTH_NAMES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
                "octubre", "noviembre", "diciembre"]
 UNITS = {"un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco": 5, "seis": 6, "siete": 7,
@@ -171,10 +188,12 @@ def fate_of(s):
     s = s.lower()
     if "se acepta y se incorpora" in s or ("se admite a discusión" in s and "se acepta" in s):
         return "aceptada"
-    if "no se admite" in s or "se desecha" in s:
+    if "no se admite" in s or "se desecha" in s or "se desechó" in s or "no se admitió" in s:
         return "desechada"
-    if "retira" in s:
+    if "retira" in s or "retiró" in s:
         return "retirada"
+    if "se aceptó" in s or "y acepta" in s:     # the LXI-LXIII, past tense (15 December 2026)
+        return "aceptada"
     if "se admite a discusión" in s:
         return "admitida"
     if "se acepta" in s:                # "la propuesta de modificación, que, en votación económica, se acepta"
@@ -219,6 +238,11 @@ def tally_of(counts, what):
         kind = m.group(0)
         key = "favor" if ("favor" in kind or "en pro" in kind) else "contra" if "contra" in kind else "abstencion"
         got.setdefault(key, n)
+    if got and "favor" not in got:      # "por 359 votos, 3 en contra y 2 abstenciones" (the LXI)
+        lead = re.match(r"(?:mayoría calificada de |unanimidad de )?(\S+(?: \S+){0,5}?) votos\b", counts)
+        n = number(lead.group(1)) if lead else None
+        if n:
+            got["favor"] = n
     if not got:                         # "por 483 votos, se aprueba"
         n = number(re.sub(r"^(?:mayoría calificada )?de ", "", counts)[:-len(" votos")]) \
             if counts.endswith(" votos") else None
@@ -229,13 +253,29 @@ def tally_of(counts, what):
             "what": what.strip()}
 
 
+def spelled(words):
+    """'10', 'primero', 'diez', 'veintiuno', '2010', 'dos mil diez' -> int, or None."""
+    w = (words or "").strip()
+    if w.isdigit():
+        return int(w)
+    if w == "primero":
+        return 1
+    if w.startswith("dos mil"):
+        rest = w[len("dos mil"):].strip()
+        n = number(rest) if rest else 0
+        return 2000 + n if n is not None else None
+    return number(w)
+
+
 def narrating(text, date):
     """The parts of an issue's text that narrate the sitting(s) of `date`:
     from each acta heading of that day to the next acta heading. None of the
     text when no acta of that day is printed."""
-    heads = [(m.start(), "{0}-{1:02d}-{2:02d}".format(m.group(3), MONTH_NAMES.index(m.group(2)) + 1,
-                                                    1 if m.group(1) == "primero" else int(m.group(1))))
-             for m in SESSION.finditer(text) if m.group(2) in MONTH_NAMES]
+    heads = []
+    for m in SESSION.finditer(text):
+        day, year = spelled(m.group(1)), spelled(m.group(3))
+        if m.group(2) in MONTH_NAMES and day and year:
+            heads.append((m.start(), "{0}-{1:02d}-{2:02d}".format(year, MONTH_NAMES.index(m.group(2)) + 1, day)))
     return " ".join(text[a:(heads[i + 1][0] if i + 1 < len(heads) else len(text))]
                     for i, (a, day) in enumerate(heads) if day == date)
 
@@ -251,6 +291,8 @@ def parse_acta(page, date=None):
         t = narrating(t, date)
     out = []
     starts = [m.start() for m in NO_RESERVADO.finditer(t)]
+    if not starts:
+        return parse_old(t)
     for i, a in enumerate(starts):
         blk = t[a:starts[i + 1] if i + 1 < len(starts) else len(t)]
         end = blk.find("El siguiente punto del orden del día")
@@ -271,6 +313,34 @@ def parse_acta(page, date=None):
                 break
         block = {"reserved": before[r:][:1500] if r >= 0 else "", "votes": votes, "reservas": reservas}
         if block not in out:            # an issue can print the same acta twice
+            out.append(block)
+    return out
+
+
+def parse_old(t):
+    """parse_acta for the LXI-LXIII's wording (OLD_VOTE, OLD_RESERVA): a block
+    opens at a vote on the articles "no reservados" / "no impugnados" and
+    closes at the next vote."""
+    votes = list(OLD_VOTE.finditer(t))
+    out = []
+    for i, m in enumerate(votes):
+        if not OLD_OPENS.search(m.group(1)):
+            continue
+        nxt = votes[i + 1] if i + 1 < len(votes) else None
+        if nxt is None or OLD_OPENS.search(nxt.group(1)):
+            continue                    # no vote on the reserved articles before the next dictamen
+        blk = t[m.end():nxt.start()]
+        cut = blk.find("El siguiente punto del orden del día")
+        if cut >= 0:
+            continue
+        opening = tally_of(m.group(2), "no reservado")
+        closing = tally_of(nxt.group(2), nxt.group(1))
+        reservas = [{"presenter": r.group(1).strip(), "party": r.group(2).strip(),
+                     "fate": fate_of(r.group(3)), "text": r.group(3).strip()[:600]}
+                    for r in OLD_RESERVA.finditer(blk)]
+        before = t[max(0, m.start() - 1500):m.start()]
+        block = {"reserved": before, "votes": [v for v in (opening, closing) if v], "reservas": reservas}
+        if block not in out:
             out.append(block)
     return out
 

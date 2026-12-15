@@ -126,6 +126,28 @@ class ParseTests(unittest.TestCase):
         self.assertEqual([r["presenter"] for r in got[0]["reservas"]],
                          ["Claudia Pastor Badilla", "Kehila Abigail Ku Escalante"])
 
+    def test_old_acta_wording(self):
+        # LXI-LXIII actas (15 December 2026): spelled-out heading dates, "Se
+        # aprobaron ... los artículos no reservados por N votos", reservas in
+        # prose, the reserved articles' vote "en votación nominal se aprobó".
+        page = ("<p>Acta de la sesión de la Cámara de Diputados del Congreso de la Unión, celebrada el martes "
+                "dieciséis de febrero de dos mil doce. Se aprobaron en lo general y en lo particular los "
+                "artículos no reservados por 359 votos, 3 en contra. Se concedió el uso de la palabra al "
+                "diputado Juan Enrique Ibarra Pedroza, del Partido del Trabajo, para presentar propuesta de "
+                "modificación al artículo 20 Bis, que en votación económica se desechó. En votación nominal "
+                "se aprobó el artículo 20 Bis, en términos del dictamen por 358 votos a favor, 18 en contra. "
+                "El siguiente punto del orden del día.</p>")
+        blocks = mr.parse_acta(page, "2012-02-16")
+        self.assertEqual(len(blocks), 1)
+        b = blocks[0]
+        self.assertEqual([(v["favor"], v["contra"]) for v in b["votes"]], [(359, 3), (358, 18)])
+        self.assertEqual([(r["presenter"], r["party"], r["fate"]) for r in b["reservas"]],
+                         [("Juan Enrique Ibarra Pedroza", "Partido del Trabajo", "desechada")])
+        divs = [{"division_key": "dip-61-1", "favor": 358, "contra": 18},
+                {"division_key": "dip-61-2", "favor": 359, "contra": 3}]
+        self.assertEqual(mr.match(b, divs), "dip-61-1")
+        self.assertEqual(mr.parse_acta(page, "2012-02-17"), [])
+
     def test_is_reserved_in_every_wording(self):
         # 15 December 2026: back to the LXI; mixed case, unaccented, one article.
         yes = ["X (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",
