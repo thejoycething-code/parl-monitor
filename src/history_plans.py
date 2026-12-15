@@ -1201,7 +1201,10 @@ SPEECHES += [
          hosts=("www2.congreso.gob.pe", "senado.congreso.gob.pe", "diputados.congreso.gob.pe")),
     Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
          "hu_chamber --term N (W-API token from ~/runner/env, never printed).",
-         periods=chamber_terms("hu", [(42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
+         # 15 December 2026: the sitting term's first months (May to September 2026,
+         # before the weeklies' window) were never read: 25 sitting days, no speech.
+         periods=chamber_terms("hu", [(43, "2026-05-09", WEEKLIES_FROM),
+                                      (42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
                                       (40, "2014-05-06", "2018-05-07"), (39, "2010-05-14", "2014-05-05"),
                                       (38, "2006-05-16", "2010-05-13")], "www.parlament.hu", 15000),
          hosts=("www.parlament.hu",)),
