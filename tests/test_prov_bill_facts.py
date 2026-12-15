@@ -11,8 +11,8 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import prov_bill_facts as pbf  # noqa: E402
-from src import db, prov_store as ps  # noqa: E402
-from src.ingest import prov_sk  # noqa: E402
+from src import db, prov_names as pn, prov_store as ps  # noqa: E402
+from src.ingest import prov_nl, prov_sk  # noqa: E402
 
 PAD = " " * 70
 # Rows as pdf_rows gives them for the 27-3 and 26-3 charts (read 15 December 2026).
@@ -97,6 +97,7 @@ class Texts(unittest.TestCase):
         pubs = mock.Mock()
         with mock.patch.object(prov_sk, "Publications", return_value=pubs), \
                 mock.patch.object(prov_sk, "text_source", return_value=(9, "bill", "Bill 57 (2017)")), \
+                mock.patch.object(prov_sk, "assembly_text", return_value=(None, None)), \
                 mock.patch.object(prov_sk, "read_text", return_value=("https://x/9.pdf", "An abortion clinic")):
             pubs.bill.return_value = [{"product_id": 9, "title_en": "The Income Tax Amendment Act, 2017"}]
             self.assertEqual(pbf.run_texts(ctx, "sk"), 0)
@@ -105,6 +106,57 @@ class Texts(unittest.TestCase):
         row = conn.execute("SELECT text_read, text_url, title_en, stages FROM prov_bills").fetchone()
         self.assertEqual((row[0], row[1], row[2]), (1, "https://x/9.pdf", "The Tobacco Tax Amendment Act, 2017"))
         self.assertIn("2017-03-22", row[3])
+
+    def test_a_bill_the_catalogue_lacks_is_read_from_the_assemblys_server(self):
+        conn = db.init_db(db.connect(":memory:"))
+        ctx = mock.Mock(conn=conn, dry_run=False)
+        ctx.stop.return_value = False
+        ps.store_bill(conn, {"bill_key": ps.bill_key("sk", 30, 3, "73"), "prov": "sk", "legislature": 30, "session": 3,
+                             "number": "73", "title_en": "The Medical Assistance in Dying Additional Safeguards Act"})
+        ctx.bytes_if_there.return_value = b"%PDF-"
+        with mock.patch.object(prov_sk, "Publications"), mock.patch.object(prov_sk, "pdf_text") as text:
+            text.return_value = "BILL No. 731 An Act about something else"
+            self.assertEqual(pbf.run_texts(ctx, "sk"), 0)
+            text.return_value = "BILL  No. 73 An Act respecting medical assistance in dying"
+            self.assertEqual(pbf.run_texts(ctx, "sk"), 1)
+        self.assertEqual(conn.execute("SELECT text_read, text_url FROM prov_bills").fetchone()[:],
+                         (1, "https://docs.legassembly.sk.ca/legdocs/Bills/30L3S/Bill30-73.pdf"))
+
+
+class Covers(unittest.TestCase):
+    def test_the_member_a_newfoundland_bill_names(self):
+        dots = "Royal Assent" + "." * 40
+        for body, want in (
+                ("\nHONOURABLE\nTHOMAS W. MARSHALL, Q.C.\nMinister\nof Finance\nOrdered\nto be printed", "THOMAS W. MARSHALL"),
+                ("\nHONOURABLE KATHY DUNDERDALE\nDeputy Premier\nOrdered\nto be printed", "KATHY DUNDERDALE"),
+                (" June 2, 2009\nHONOURABLE SHERRY GAMBIN-WALSH\nMinister\nof Service NL\nOrdered to be printed",
+                 "SHERRY GAMBIN-WALSH"),
+                ("\nMR. JAMES DINN\nMember for St. John's Centre\nOrdered to be printed", "JAMES DINN"),
+                ("\nHONOURABLE A. ONE, Minister\nHONOURABLE B. TWO, Minister\nOrdered to be printed", None),
+                ("\nMinister of Finance\nOrdered to be printed", None)):
+            self.assertEqual(prov_nl.cover_sponsor(dots + body), want)
+        self.assertIsNone(prov_nl.cover_sponsor("HONOURABLE KATHY DUNDERDALE"))
+
+
+class ReviewedSponsors(unittest.TestCase):
+    def test_a_reviewed_name_links_only_in_its_legislatures(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for key, name, sur, given in (("norm-miller", "Norm Miller", "Miller", "Norm"),
+                                      ("paul-miller", "Paul Miller", "Miller", "Paul")):
+            conn.execute("INSERT INTO prov_members (prov, member_key, name, surname, given) VALUES ('on',?,?,?,?)",
+                         (key, name, sur, given))
+            for leg in (41, 42):
+                conn.execute("INSERT INTO prov_member_terms (prov, member_key, legislature, source) "
+                             "VALUES ('on',?,?,'hansard-cover')", (key, leg))
+        for leg in (41, 42):
+            ps.store_bill(conn, {"bill_key": ps.bill_key("on", leg, 1, "58"), "prov": "on", "legislature": leg,
+                                 "session": 1, "number": "58", "title_en": "x", "sponsor": "Miller, Norman"})
+        pn.link_sponsors(conn, "on", log=lambda *_: None)
+        self.assertEqual([r[0] for r in conn.execute("SELECT sponsor_key FROM prov_bills ORDER BY legislature")],
+                         ["norm-miller", None])
+
+    def test_a_footnote_mark_is_not_part_of_the_name(self):
+        self.assertEqual(pn.sponsor_label("McPhee 2"), "McPhee")
 
 
 if __name__ == "__main__":

@@ -1147,6 +1147,30 @@ def read_text(ctx, product_id, label):
     return url, (body or "").strip() or None
 
 
+ASSEMBLY_BILL = "https://docs.legassembly.sk.ca/legdocs/Bills/{0}L{1}S/Bill{0}-{2}.pdf"
+
+
+def assembly_text(ctx, legislature, session, number):
+    """(url, text) of a bill as introduced, from the Assembly's own document
+    server, or (None, None). Its address is the session and the number, so no
+    title is needed; the bill must print that number. It holds a bill within
+    days of first reading, months before the Publications Centre (15 December
+    2026: 30-3's Bills 61 to 87 were there and in no catalogue)."""
+    url = ASSEMBLY_BILL.format(legislature, session, number)
+    raw = ctx.bytes_if_there(url, "assembly-bill-{0}-{1}-{2}".format(legislature, session, number))
+    if raw is None:
+        return None, None
+    try:
+        body = (pdf_text(raw) or "").strip()
+    except Unreadable as exc:
+        ctx.gap("sk bill {0}: {1}".format(url, exc))
+        return None, None
+    if not re.search(r"\bN\s*o\s*\.?\s*{0}\b".format(re.escape(str(number))), body[:3000], re.I):
+        ctx.gap("sk bill {0}: the text does not print No. {1}; not read".format(url, number))
+        return None, None
+    return url, body
+
+
 def fetch_bills(ctx, wl):
     """The Progress of Bills, then each bill's text. Returns (stats, records)."""
     page = ctx.text(BILLS_PAGE, "bills-page")
@@ -1202,9 +1226,11 @@ def fetch_bills(ctx, wl):
                                 (record["bill_key"],)).fetchone()
         done = bool(source and have and have[0] and have[1]
                     and "/products/{0}/formats/".format(source[0]) in have[1])
-        if source is None and not out_of_time:
-            pending += 1
-        if source is None or (done and not ctx.refresh):
+        early = (None, None)
+        if source is None and not out_of_time and not (have and have[0]):
+            early = assembly_text(ctx, leg, sess, record["number"])
+            pending += 0 if early[1] else 1
+        if (source is None and not early[1]) or (done and not ctx.refresh):
             if have and have[0]:
                 ps.store_bill(ctx.conn, dict(record, text_read=0, areas=None))
             else:
@@ -1212,9 +1238,9 @@ def fetch_bills(ctx, wl):
                 ps.store_bill(ctx.conn, dict(record, text_read=0, areas=res.areas, matched_terms=res.terms,
                                              tier=res.tier, excerpt=res.excerpt))
             continue
-        text_url, body = read_text(ctx, source[0], source[2])
+        text_url, body = early if source is None else read_text(ctx, source[0], source[2])
         texts += 1 if body else 0
-        chapters += 1 if body and source[1] == "chapter" else 0
+        chapters += 1 if body and source and source[1] == "chapter" else 0
         res = pc.classify(ctx.tax, wl, PROV, title=record["title_en"], texts=[body] if body else [],
                           bill_key=record["bill_key"])
         ps.store_bill(ctx.conn, dict(record, text_url=text_url if body else None,

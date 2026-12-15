@@ -571,6 +571,18 @@ class Context:
             self.gap("{0}: {1}".format(url, exc.cause))
             return None
 
+    def bytes_if_there(self, url, slug):
+        """bytes(), for an address that may not exist yet: a 404 is None and
+        no gap; every other failure is still one."""
+        if not self._guard(url):
+            return None
+        try:
+            return self.client.get_bytes(url, self.raw_feed, slug, archive=False)
+        except FetchError as exc:
+            if getattr(exc.cause, "code", None) != 404 and "404" not in str(exc.cause)[:20]:
+                self.gap("{0}: {1}".format(url, exc.cause))
+            return None
+
     def post_form(self, url, fields, slug):
         """An HTML form POST (Quebec's month-by-month sitting index)."""
         if not self._guard(url):
