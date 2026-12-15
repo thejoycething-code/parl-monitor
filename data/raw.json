@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 2393312171,
+      "bytes": 2409529012,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -6675,16 +6675,17 @@
         "us-senate-watchvote",
         "us-states",
         "uy-rollcalls",
+        "ve-rulings",
         "whatson"
       ],
-      "files": 33744,
-      "parts": 24,
+      "files": 34348,
+      "parts": 25,
       "published_by": "local",
-      "published_utc": "2026-12-15T00:36:49Z",
-      "sha256": "d4f05feeeb6b9640154f091400265c99904840ff17a2bd31b1ca75d86d8bbd4f"
+      "published_utc": "2026-12-15T01:28:46Z",
+      "sha256": "3f514ffa004341396fb84de83eabdddb50e516208cc539e0fcec05925dff4ce4"
     },
     "2026-12-15": {
-      "bytes": 145033029,
+      "bytes": 161560865,
       "feeds": [
         "at-chamber",
         "hr-pq-answers",
@@ -6698,13 +6699,14 @@
         "it-regional-agenda",
         "it-regions",
         "it-rollcalls",
-        "it-secleg"
+        "it-secleg",
+        "ve-rulings"
       ],
-      "files": 2782,
-      "parts": 5,
+      "files": 3461,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-15T01:24:20Z",
-      "sha256": "6fd4290d5b15141bd4a5c16bae67070fc8e386e7a7ff5716579581ad601b59d0"
+      "published_utc": "2026-12-15T01:28:46Z",
+      "sha256": "406171bb65c62446d891e4ae2d0dcdf0cc635dada7846de66c3111122a8e8a0e"
     },
     "captions": {
       "bytes": 2035476,
