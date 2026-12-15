@@ -438,6 +438,57 @@ def resolve_loose(names, name_raw):
     return None
 
 
+SPOILT = 0.4    # of a name's letters, at most, when only the day's few missing members can be meant
+
+
+def who_is_missing(names, free, members):
+    """{name: member_key}: whom each badly misread name of one vote can only be
+    (15 December 2026). Every sheet prints every member once, so a name the stamp
+    or a pen spoilt ('fono ASCONACEN DERÓN, WALTER YONNI') is one of free: the
+    members on that day's other sheets and not linked on this one. It has to be
+    within SPOILT of one, CLEAR letters further from each other, and no second
+    name of the vote may be that member's too."""
+    full = {m[0]: (_read(m[1] + " " + m[2]), _read(m[1])) for m in members if m[0] in free}
+    best = {}
+    for name in names:
+        t = _read(name)
+        if len(t) < 8:
+            continue
+        near = sorted((min([_distance(t, whole)] + ([] if "," in name else [_distance(t, alone)])), key)
+                      for key, (whole, alone) in full.items())
+        if near and near[0][0] <= len(t) * SPOILT and (len(near) == 1 or near[1][0] >= near[0][0] + CLEAR):
+            best[name] = near[0][1]
+    taken = collections.Counter(best.values())
+    return {name: key for name, key in best.items() if taken[key] == 1}
+
+
+def relink_by_sheet(conn, period):
+    """who_is_missing over the period's votes that still hold an unlinked name;
+    returns how many were linked."""
+    _, start, end = PERIODS[period]
+    members = roster_index(conn, period)
+    votes = collections.defaultdict(list)
+    for date, key, name in conn.execute(
+            "SELECT d.date, v.division_key, v.name_raw FROM pe_votes v JOIN pe_divisions d USING (division_key) "
+            "WHERE v.member_key IS NULL AND d.chamber='congreso' AND d.counts_match=1 AND d.date >= ? AND d.date < ?",
+            (start, end)).fetchall():
+        votes[date, key].append(name)
+    days, linked = {}, 0
+    for (date, key), names in sorted(votes.items()):
+        if date not in days:
+            days[date] = {k for k, in conn.execute(
+                "SELECT v.member_key FROM pe_votes v JOIN pe_divisions d USING (division_key) WHERE d.chamber='congreso' "
+                "AND d.date=? AND v.member_key IS NOT NULL GROUP BY v.member_key HAVING COUNT(*) > 1", (date,))}
+        here = {k for k, in conn.execute("SELECT member_key FROM pe_votes WHERE division_key=? AND member_key IS NOT NULL",
+                                         (key,))}
+        for name, mkey in who_is_missing(names, days[date] - here, members).items():
+            conn.execute("UPDATE pe_votes SET member_key=? WHERE division_key=? AND name_raw=? AND member_key IS NULL",
+                         (mkey, key, name))
+            linked += 1
+    conn.commit()
+    return linked
+
+
 def relink(conn, period):
     """Link the period's unlinked SICR votes; (linked, still unlinked names).
     Never a second row of one vote to the same member: a misread name's row may
@@ -467,7 +518,12 @@ def relink(conn, period):
         else:
             left.add(name)
     conn.commit()
-    return linked, left
+    by_sheet = relink_by_sheet(conn, period)
+    if by_sheet:
+        left = {n for n, in conn.execute(
+            "SELECT DISTINCT v.name_raw FROM pe_votes v JOIN pe_divisions d USING (division_key) "
+            "WHERE v.member_key IS NULL AND d.chamber='congreso' AND d.date >= ? AND d.date < ?", (start, end))}
+    return linked + by_sheet, left
 
 
 def relink_questions(conn, period=2021):

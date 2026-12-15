@@ -77,6 +77,7 @@ FILE_TIMEOUT_S = 300
 # was a bare date to 13 December 2026, which sorts before any time of that day.)
 # (15 December 2026: once more for the marks told by shape and under the stamp.)
 READER_SINCE = "2026-12-15T20:25"
+EMPTY_SINCE = "2026-12-13T08:08"        # and a file no vote was read from: attendance alone, nearly always
 # The virtual sessions' files are read again once whatever they hold: until then
 # a sheet scanned crooked was passed over with nothing said (four of the eleven
 # votes of 2 December 2020).
@@ -143,7 +144,7 @@ def file_done(conn, url, redo_untrusted=False):
             (SHAPED, SHAPED_READER), (RULED, RULED_READER), (STAMPED, STAMPED_READER),
             (TYPED, TYPED_READER))
                       if a <= (row[2] or "") < b), READER_SINCE)
-        if row[0] >= since:
+        if row[0] >= (since if row[1] else max(EMPTY_SINCE, VIRTUAL_READER if since == VIRTUAL_READER else "")):
             return True         # this reader has had its turn
         if not row[1]:
             return False        # no vote read from it at all: the sideways scans (10 December 2026)
