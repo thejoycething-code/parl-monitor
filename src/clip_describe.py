@@ -119,9 +119,8 @@ def when(text, today):
     if m:
         d = datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
         return d, d
-    m = re.search(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:of\s+)?([a-z]{3,9})\b", t) or \
-        re.search(r"\b([a-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?\b", t)
-    if m:
+    for m in (*re.finditer(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:of\s+)?([a-z]{3,9})\b", t),      # past "K-16 Education"
+              *re.finditer(r"\b([a-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?\b", t)):
         a, b = m.group(1), m.group(2)
         day, month = (a, b) if a.isdigit() else (b, a)
         if month in MONTHS and day.isdigit() and 1 <= int(day) <= 31:

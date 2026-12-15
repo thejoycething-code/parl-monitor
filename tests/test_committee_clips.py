@@ -128,6 +128,13 @@ class Ireland(unittest.TestCase):
         self.assertIsNone(otv.source_for("dail", "2025-11-24", at, at + 60, fetch=fetch))
 
 
+    def test_a_committees_own_straps_are_blurred(self):
+        from src import livewatch as lw
+        self.assertEqual(lw.ie_graphics("Joint Committee on Health"), lw.IE_COMMITTEE_GRAPHICS)
+        self.assertEqual(lw.ie_graphics("Dáil Éireann"), lw.IE_GRAPHICS)
+        self.assertEqual(lw.ie_graphics(""), lw.IE_GRAPHICS)
+
+
 class Republished(unittest.TestCase):
     def test_the_picture_is_named_by_the_master(self):
         from src import hlsfetch

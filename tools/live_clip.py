@@ -372,7 +372,8 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
     narrow = [k for k in keys if k not in ("raw", "landscape")] if mark else []
     if blurred and house_style:
         # Ireland: their burned-in graphics blurred in every social shape; raw stays as broadcast
-        regions = [tuple(int(v) for v in r) for r in cfg["blur"]] if cfg.get("blur") else lw.IE_GRAPHICS
+        regions = [tuple(int(v) for v in r) for r in cfg["blur"]] if cfg.get("blur") else (
+            lw.ie_graphics(clip.get("house_name")))
         graph = [base + ",split=2[sraw][pre]",
                  "[pre]%s,split=%d%s" % (lw.graphics_blur(regions), len(social), "".join("[s%s]" % k for k in social))]
     else:
@@ -1075,6 +1076,7 @@ def cut_file(req, ff, log=print):
     if not words:
         raise ValueError("I couldn't hear any speech in the video you sent.")
     dur = _duration(ff, path) or words[-1][2]
+    unmatched = False
     if req.get("start_in") and req.get("end_in"):
         start, end = lw.parse_in(str(req["start_in"])), lw.parse_in(str(req["end_in"]))
         if start is None or end is None or end <= start:
@@ -1084,6 +1086,8 @@ def cut_file(req, ff, log=print):
         a, b = 0.0, dur
         if req.get("speech_text"):
             a, b, _h, _t = speechcut.trim_bounds(words, req["speech_text"], 0.0, (0.0, dur), log=log)
+            # a French speech against Parliament's English record (Andréanne Larouche, 15 December 2026): the times only
+            unmatched = _h is None
             if req.get("must_find") and _h is None and _t is None:
                 raise ValueError("I fetched the video but couldn't hear that speech in it, so I haven't cut "
                                  "anything. Attach the video instead.")
@@ -1117,6 +1121,10 @@ def cut_file(req, ff, log=print):
             "date": req.get("date") or "", "from_file": True}
     if heard_note:
         clip["note"] = heard_note
+    if unmatched:
+        clip["note"] = (clip["note"] + "; " if clip.get("note") else "") + (
+            "I couldn't match its opening to the official record, so it's placed by the record's time alone: check it "
+            "starts with %s" % (req.get("name") or "the member"))
     if unsure:
         clip["note"] = (clip["note"] + "; " if clip.get("note") else "") + (
             "no name plate: the chair gives %s the floor partway through, so the opening is someone else's"

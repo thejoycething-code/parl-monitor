@@ -1209,3 +1209,20 @@ day: the floor is searched first, then that day's committees.
   Committee, 11 March 2025); Alice-Mary Higgins (Foreign Affairs and Trade, 24 November 2026); Sean Fraser (Justice,
   19 November 2026); Andréanne Larouche (Status of Women, 23 November 2026); Paula Simons (Senate Legal, 16 June 2026);
   Adam Bodnar and Albana Vokshi (PACE, 2 October 2026); Farah Karimi (OSCE PA, 8 July 2026).
+
+## US state committees, by name (15 December 2026)
+
+"clip Cathy Kipp in the Colorado Senate Education committee on 4 March 2026" (src/us_committees.py). The archives that give
+a chamber's floor list its committees beside it, so no new host is asked: Sliq (Colorado, Missouri's House, Delaware, West
+Virginia's Senate, Pennsylvania, Maine, Iowa, Arkansas, New Mexico, North Dakota), the Texas Senate, Oregon, Arizona,
+Wisconsin and Rhode Island. Montana's were already there. A hearing is transcribed on the Mini on first request.
+
+- A committee that didn't meet that day: the reply lists those that did. A chamber whose archive has no committee list says
+  that only its floor can be clipped by name.
+- The chair calls by name, read against the state's roster (uss_people). West Virginia's call by county in committee too
+  ("the senator from Brooke"), so a county is never read as a surname; src/us_places.py finds who sits for it.
+- Nobody calls a witness who answers, so a senator's turn may take in some of the answer: the reply says to check the end.
+- Read on real hearings: Colorado Senate Education (4 March 2026), Missouri House Agriculture (3 March 2026), New Mexico
+  House Judiciary (4 February 2026), West Virginia Senate Judiciary (4 March 2026).
+- A clip whose opening couldn't be matched to the official record (a French speech against Canada's English evidence) now
+  says so in its note.
