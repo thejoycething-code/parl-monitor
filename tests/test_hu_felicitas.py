@@ -145,6 +145,33 @@ class Collecting(unittest.TestCase):
                      log=lambda *a: None)
         return s, client
 
+    def test_a_list_cut_at_the_service_cap_is_asked_again_from_its_last_day(self):
+        # 15 December 2026: titles-term-38 listed the same first 5,100 votes on every run
+        def row(day, hh):
+            return {"id": "f{0}{1}".format(day, hh), "idopont": "2026-10-{0}T{1}:00:00Z".format(day, hh),
+                    "igen": 100, "nem": 50, "tartozkodas": 0, "szavazasTargya": []}
+
+        class Site:
+            def __init__(self):
+                self.starts = []
+
+            def votes(self, since, until, today, **kw):
+                self.starts.append(since)
+                if since == "2026-10-20":
+                    self.listed_total = 3
+                    return [row(20, 10), row(21, 10)]
+                self.listed_total = 2
+                return [row(21, 10), row(22, 10)]
+
+            def voters(self, vote_id, value=None):
+                return [], None
+
+        site = Site()
+        s = tool.run(self.conn, site, "2026-11-13", drain.Budget(600), self.tax, self.wl,
+                     since="2026-10-20", log=lambda *a: None)
+        self.assertEqual(site.starts, ["2026-10-20", "2026-10-21"])
+        self.assertEqual((s["listed"], s["new"]), (3, 3))
+
     def test_reads_from_fourteen_days_before_the_last_full_day(self):
         self.assertEqual(tool.start_date(self.conn), "2026-10-05")
         self.assertEqual(tool.start_date(self.conn, "2026-11-01"), "2026-11-01")

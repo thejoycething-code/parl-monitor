@@ -183,19 +183,38 @@ def run(conn, site, today, budget, tax, wl, since=None, until=None, log=print, t
     else:
         first = start_date(conn, since)
         last = until or today
-    try:
-        if term is not None:
-            listed = site.votes(first, last, today, term=term, term_start=term_start)
-        else:
-            listed = site.votes(first, last, today)
-    except (FetchError, ValueError, OSError) as exc:
-        gap("felicitas vote list {0} to {1} failed: {2}".format(first, last, exc))
-        listed = []
-    total = getattr(site, "listed_total", None)
-    if total is not None and total > len(listed):
-        log("  {0} of {1} vote(s) listed from {2}; the rest drains next run".format(
-            len(listed), total, first))
-    votes = [v for v in (hu_felicitas.parse_vote(d) for d in listed) if v]
+    # THE LIST IN WINDOWS (15 December 2026). The service stops a listing at
+    # 50 pages (5,100 votes), oldest first, so a term's history asked from its
+    # first day listed the same 5,100 votes on every run and never the rest
+    # (titles-term-38 and -39: "5100 of 11859 ... the rest drains next run",
+    # five runs, 0 new). The list is asked again from the last listed day
+    # until it is whole or the budget is spent; repeats are dropped by key.
+    votes, seen, start = [], set(), first
+    while True:
+        try:
+            if term is not None:
+                listed = site.votes(start, last, today, term=term, term_start=term_start)
+            else:
+                listed = site.votes(start, last, today)
+        except (FetchError, ValueError, OSError) as exc:
+            gap("felicitas vote list {0} to {1} failed: {2}".format(start, last, exc))
+            break
+        batch = [v for v in (hu_felicitas.parse_vote(d) for d in listed) if v]
+        for v in batch:
+            if v["ts"] not in seen:
+                seen.add(v["ts"])
+                votes.append(v)
+        total = getattr(site, "listed_total", None)
+        if total is None or total <= len(listed) or not batch:
+            break
+        nxt = batch[-1]["date"]
+        if nxt <= start or budget.exhausted():
+            log("  {0} of {1} vote(s) listed from {2}; the rest drains next run".format(
+                len(listed), total, start))
+            break
+        log("  {0} of {1} vote(s) listed from {2}; listing again from {3}".format(
+            len(listed), total, start, nxt))
+        start = nxt
     s["listed"] = len(votes)
     izon = izon_map(conn, votes)
     index = hu_rollcalls.member_index(conn)

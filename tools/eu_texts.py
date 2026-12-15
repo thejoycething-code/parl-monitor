@@ -169,6 +169,7 @@ def read_bodies(conn, client, today, log=print, limit=BODY_LIMIT):
             log("  [body] {0}: unreadable ({1})".format(ident, str(exc)[:60]))
             conn.execute("UPDATE eu_texts SET body_read = ? WHERE identifier = ?",
                          (today, ident))
+            conn.commit()
             failed += 1
             continue
         read += 1
@@ -185,6 +186,7 @@ def read_bodies(conn, client, today, log=print, limit=BODY_LIMIT):
             "body_read = ? WHERE identifier = ?",
             (json.dumps(merged), json.dumps(sorted(set(terms or []))),
              (excerpt or "")[:400] or None, today, ident))
+        conn.commit()
     conn.commit()
     return read, gained, failed
 
