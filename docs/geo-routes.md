@@ -123,7 +123,8 @@ config/geo_routes.yaml, about half a minute a run, kept six hours). Then:
 - **Oregon**: wired without the relay. Chris approved the Invintus player's key on 11 December 2026, as for
   Washington; the Legislature's event list and recordings there answer the UK (`src/us_floor_video.py`).
 - **Tennessee Senate**: Granicus lists every session to the UK, but its media answers CloudFront 403, as
-  for the New York Assembly. Left.
+  for the New York Assembly. Left. Both asked again on 15 December 2026 from GitHub's US runner: 403 there too, so it
+  isn't a country block and there is no route to take.
 
 ## What uses the routes
 
