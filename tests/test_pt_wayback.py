@@ -43,6 +43,11 @@ class CopyTests(unittest.TestCase):
     def test_a_copy_with_a_hole_is_refused(self):
         text = "Está encerrada a sessão."
         self.assertIsNone(pw.whole(page("a", "b"), text))
+        for close in ("Srs. Deputados, estão encerrados os nossos trabalhos. Eram 17 horas e 40 minutos.",
+                      "a Conferência de Líderes. Eram 12 horas e 38 minutos. Presenças e faltas dos Deputados",
+                      "o Sr. Primeiro-Ministro. Eram 18 horas e 24 minutos. Declarações de voto enviadas à Mesa"):
+            self.assertIsNone(pw.whole(page("a", "b"), close))
+        self.assertIsNotNone(pw.whole(page("a", "b"), "Está interrompida. Eram 12 horas e 48 minutos. Srs. Deputados"))
         self.assertIn("pages", pw.whole(page("a", "b").replace('"1"', '"3"'), text))
         self.assertIn("closed", pw.whole(page("a", "b"), "Eram 15 horas e 8 minutos."))
 

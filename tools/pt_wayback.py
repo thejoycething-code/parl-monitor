@@ -14,7 +14,8 @@ parameter beside it leaves the text whole).
 The reading, the ids ('XII/1/003') and the address a speech keeps are
 pt_chamber's, so an issue read here is never read or stored again there. Of an
 issue's copies the largest is read. It must hold its pages from 1 on without a
-hole and the chair closing the sitting ("Está encerrada a sessão."); a copy that
+hole and the sitting's close ("Está encerrada a sessão.", or the hour and the list of
+absentees); a copy that
 does not is a gap, and the issue stays unread. A day the store already holds
 the Assembleia's summaries for is left alone: the two would tell one speech twice.
 
@@ -41,7 +42,10 @@ CDX = ("https://web.archive.org/cdx/search/cdx?url=debates.parlamento.pt/catalog
 COPY = "https://web.archive.org/web/{0}id_/{1}"
 _LINE = re.compile(r"^(\d{14}) (https?://\S*(/catalogo/r3/dar/01/(\d+)/(\d+)/(\d+)/(\d{4}-\d\d-\d\d))\?\S*) (-?\d+)$")
 _PAGES = re.compile(r'class="waypointMarker" data-page="(\d+)"')
-_CLOSED = re.compile(r"(?i)\bencerrad[ao]\s+(?:a\s+|os?\s+)?(?:sessão|reunião|trabalhos)|\bencerrar\s+a\s+(?:sessão|reunião)")
+# Or, however the chair put it, the hour and then the lists printed after a sitting.
+_CLOSED = re.compile(r"(?i)\bencerrad[ao]\s+(?:a\s+|os?\s+)?(?:sessão|reunião|trabalhos)|\bencerrar\s+a\s+(?:sessão|reunião)|"
+                     r"\bencerrados\s+os\s+(?:nossos\s+)?trabalhos|"
+                     r"\bEram?\s[^.]{3,60}\.\s+(?:Deputados\s+(?:que|não)|Declaraç|Presenças\s+e\s+faltas)")
 
 
 def copies(listing):
