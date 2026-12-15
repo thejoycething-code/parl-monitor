@@ -127,9 +127,53 @@ SESSION = re.compile(r"Cámara de Diputados del Congreso de la Unión,? celebrad
 # del Partido Y, para presentar propuesta de modificación al artículo ..., en
 # votación económica ... se desechó"). Read only when no block opens the
 # newer way.
+# A sentence character, letting through an ordinal's point ("los artículos
+# 1o., 2o. y 6o.") and a semicolon before the contra/abstention counts
+# ("trescientos ochenta y nueve votos a favor; tres en contra").
+_CH = r"(?:[^.;]|(?<=\d[oa])\.|; (?=[^.;]{0,40}?(?:en contra|abstenc)))"
 OLD_VOTE = re.compile(r"(?:[Ee]n votación nominal,? )?(?:[Ss]e |[Ff]ue(?:ron)? )(?:aprueban?|aprob(?:ó|aron|ados?)),? "
-                      r"([^.;]{0,400}?),? por ((?:mayoría calificada de |unanimidad de )?[^.;]{1,160}?votos[^.;]{0,120})")
+                      r"(" + _CH + r"{0,400}?),? por ((?:mayoría calificada de |unanimidad de )?[^.;]{1,160}?votos"
+                      + _CH + r"{0,120})")
+# The count first: "En votación nominal, por 351 votos a favor, 130 en contra
+# y 10 abstenciones, se aprobó en lo general, y en lo particular los
+# artículos no impugnados ..." (the LXII, 28 September 2012).
+OLD_VOTE_PRE = re.compile(r"[Ee]n votación nominal,? por ([^.;]{1,160}?votos" + _CH + r"{0,120}?),? se "
+                          r"(?:aprueban?|aprob(?:ó|aron)),? (" + _CH + r"{0,400})")
+
+
+class _Vote:
+    """An OLD_VOTE_PRE match read like an OLD_VOTE one: group(1) what, group(2) count."""
+    def __init__(self, m):
+        self.m = m
+
+    def group(self, i):
+        return self.m.group(2 if i == 1 else 1)
+
+    def start(self):
+        return self.m.start()
+
+    def end(self):
+        return self.m.end()
+
+
+def old_votes(t):
+    out = list(OLD_VOTE.finditer(t)) + [_Vote(m) for m in OLD_VOTE_PRE.finditer(t)]
+    out.sort(key=lambda m: m.start())
+    keep = []
+    for m in out:                       # the two patterns can overlap on one sentence
+        if keep and m.start() < keep[-1].end():
+            continue
+        keep.append(m)
+    return keep
 OLD_OPENS = re.compile(r"no reservad|no impugnad")
+# The LXI also lists them: "Presentan propuestas de modificación los
+# diputados: X, del Partido Y, al artículo 5o., que ... se desechan; Z, ..."
+# (an item names the article it is about, so a list of general-debate
+# speakers never matches).
+OLD_LIST = re.compile(r"(?:(?<=: )|(?<=; )|(?<= y ))([A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?), " + PARTY +
+                      r"(,? (?:al artículo|a los artículos|en relación|con relación|para (?:presentar|proponer))"
+                      r"(?:[^;]|;(?! [A-ZÁÉÍÓÚÑ][^;,.:]{3,60}?, (?:de |del )(?:Morena|Partido|Movimiento))){0,1500}?)"
+                      r"(?=; [A-ZÁÉÍÓÚÑ]|\. En votación|\. Se aprob|$)")
 OLD_RESERVA = re.compile(r"(?:\bal|\ba la|[Ii]ntervin\w+ (?:el|la)) diputad[oa] ([A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?), " + PARTY +
                          r"(,? (?:para (?:presentar|realizar|proponer|formular)|en relación)(?:.{0,1500}?))"
                          r"(?=Se conced|Intervin|Rectific|[Ee]n votación nominal|Se aprueb|Se aprob|$)")
@@ -323,7 +367,7 @@ def parse_old(t):
     each later vote up to the next such vote (or the next point of business)
     is a vote on reserved articles, and owns the reservas narrated since the
     vote before it (the old actas vote article by article)."""
-    votes = list(OLD_VOTE.finditer(t))
+    votes = old_votes(t)
     out = []
     for i, m in enumerate(votes):
         if not OLD_OPENS.search(m.group(1)):
@@ -339,7 +383,7 @@ def parse_old(t):
                 break
             closing = tally_of(nxt.group(2), nxt.group(1))
             reservas = []
-            for rx in ((RESERVA, OLD_RESERVA) if "•" in seg else (OLD_RESERVA,)):   # LXII bullets some
+            for rx in ((RESERVA, OLD_RESERVA, OLD_LIST) if "•" in seg else (OLD_RESERVA, OLD_LIST)):
                 reservas = [{"presenter": re.sub(r"^(?:El|La) diputad[oa] ", "", r.group(1).strip()),
                              "party": r.group(2).strip(), "fate": fate_of(r.group(3)),
                              "text": r.group(3).strip()[:600]} for r in rx.finditer(seg)]

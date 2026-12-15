@@ -166,6 +166,26 @@ class ParseTests(unittest.TestCase):
         self.assertEqual([[(r["presenter"], r["fate"]) for r in b["reservas"]] for b in blocks],
                          [[("Lilia Aguilar Gil", "desechada")], [("Rocío Esmeralda Reza Gallegos", "aceptada")]])
 
+    def test_old_acta_count_first_ordinals_semicolons_and_lists(self):
+        # 15 December 2026: "por 403 votos; 32 en contra", "artículos 1o., 2o.",
+        # the count before the verb, and reservas listed with semicolons.
+        page = ("Cámara de Diputados del Congreso de la Unión, celebrada el martes diecinueve de octubre de dos mil "
+                "diez. Se aprobaron en lo general y en lo particular los artículos no impugnados del proyecto de "
+                "decreto por 403 votos; 32 en contra y 6 abstenciones. Presentan propuestas de modificación los "
+                "diputados: Ramón Jiménez López, del Partido de la Revolución Democrática, con relación a los "
+                "artículos 1o. y 2o., que en votación económica se desecha la propuesta; Laura Itzel Castillo "
+                "Juárez, del Partido del Trabajo, al artículo 3o., que en votación económica se desecha. "
+                "En votación nominal, se aprobaron en lo particular los artículos 1o., 2o. y 3o., en los términos "
+                "del dictamen, por 343 votos; 74 en contra y una abstención. Pasó al Senado. "
+                "En votación nominal, por 351 votos a favor, 130 en contra y 10 abstenciones, se aprobó en lo "
+                "general y en lo particular los artículos no impugnados del proyecto de decreto.")
+        blocks = mr.parse_acta(page, "2010-10-19")
+        self.assertEqual([(v["favor"], v["contra"]) for v in blocks[0]["votes"]], [(403, 32), (343, 74)])
+        self.assertEqual([(r["presenter"], r["fate"]) for r in blocks[0]["reservas"]],
+                         [("Ramón Jiménez López", "desechada"), ("Laura Itzel Castillo Juárez", "desechada")])
+        self.assertEqual([(m.group(1)[:12], m.group(2)[:7]) for m in mr.old_votes(page)][-1],
+                         ("en lo genera", "351 vot"))
+
     def test_is_reserved_in_every_wording(self):
         # 15 December 2026: back to the LXI; mixed case, unaccented, one article.
         yes = ["X (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",
