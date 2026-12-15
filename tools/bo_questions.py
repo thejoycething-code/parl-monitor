@@ -31,7 +31,8 @@ THE SOURCES, both keyless, probed 10 October 2026:
     took office (November 2025). Read anyway, so the edition notices when it
     resumes.
 
-WEEKLY: the newest WEEKLY_PAGES pages of each (Senado answers arrive weeks
+WEEKLY: every Senado page (its API is not in date order) and the newest
+WEEKLY_PAGES Diputados pages (Senado answers arrive weeks
 later, so recent pages are re-read to catch the answer dates). --backfill
 reads every page once.
 
@@ -71,6 +72,7 @@ DIP = "https://diputados.gob.bo/wp-json/wp/v2/peticiones-informe"
 DIP_FIELDS = "id,date,modified,slug,link,title,acf"
 PER_PAGE = 100
 WEEKLY_PAGES = 3
+SENADO_PAGES = 10 ** 6         # every page, every run: the API's order is not by date
 THROTTLE_S = 1.0
 
 NUMBER = re.compile(r"P\.?\s*I\.?\s*(?P<kind>[EO])\.?\s*N?\s*[°º]?\s*(?P<n>\d+)\s*/\s*"
@@ -254,9 +256,13 @@ def pull(conn, client, today, tax, backfill=False, log=print):
             return data.get("data") or [], int(data.get("last_page") or 1)
         return data or [], 1
 
+    # The Senado's API is NOT newest first (15 December 2026): page 1 held
+    # May 2026, and 359 questions of October 2026 sat on pages 25-26, so the
+    # weekly's three pages missed 322 questions (store 4,808, API 5,130).
+    # It is 52 pages of 100; the weekly reads them all.
     *res, g = _pages(conn, client, today, "sen",
                      lambda n: "{0}?per_page={1}&page={2}".format(SEN, PER_PAGE, n), sen_rows,
-                     lambda recs: parse_senado(recs, known), pages, tax, log)
+                     lambda recs: parse_senado(recs, known), SENADO_PAGES, tax, log)
     out["senado"], gaps = tuple(res), gaps + g
     *res, g = _pages(conn, client, today, "dip",
                      lambda n: "{0}?per_page={1}&page={2}&_fields={3}".format(
