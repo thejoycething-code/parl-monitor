@@ -298,6 +298,19 @@ def substitutes(conn):
     return [(TERM_FROM, "9999", words(name), party) for name, party in rows.fetchall()]
 
 
+def respell(name, people):
+    """A name of this term with each slip put right: a word of five letters or
+    more that nobody on the roster has becomes the only one there like it
+    ('Isaac Mosauera', 'Benisio'). Who it is, the usual rules then say."""
+    known = {w for who in people for w in who[2]}
+    out = []
+    for w in (name or "").split():
+        like = [] if len(w) < 5 or words(w) <= known else [
+            k for k in known if len(k) > 4 and difflib.SequenceMatcher(None, fold(w), k, autojunk=False).ratio() >= 0.8]
+        out.append(like[0] if len(like) == 1 else w)
+    return " ".join(out)
+
+
 def fill_parties(conn, former):
     """The party on stored speeches that have none: of 2009 to 2024 from the
     proclaimed lists, since then from the roster, with the deputy."""
@@ -306,6 +319,10 @@ def fill_parties(conn, former):
             "SELECT speech_id, speaker, date FROM pa_speeches WHERE party IS NULL AND role='member' AND date >= ?",
             (TERM_FROM,)).fetchall():
         hit = resolve(speaker, date, members)
+        if not hit and not former_party(speaker, date, subs):
+            speaker = respell(speaker, members + subs)
+            # A deputy and a substitute both fit: the party only, never a person.
+            hit = None if former_party(speaker, date, subs) else resolve(speaker, date, members)
         if not hit:
             party = former_party(speaker, date, subs)
             if party:
