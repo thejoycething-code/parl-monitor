@@ -949,6 +949,19 @@ def check_bills_session(bills, code):
     return bool(paths) and all("/{0}/".format(code) in p for p in paths)
 
 
+def bill_stages(b):
+    """One bill's readings from the JSON. 21 private members' bills of 42-5
+    have no reading field filled but date their first-reading text
+    (15 December 2026): that date is the first reading."""
+    dates = {field: b.get(field) for field, _label in READINGS}
+    if not dates["firstReading"]:
+        printed = {f.get("readingDate") for f in ((b.get("files") or {}).get("nodes") or [])
+                   if f.get("readingTypeId") == 1 and f.get("readingDate")}
+        if len(printed) == 1:
+            dates["firstReading"] = printed.pop()
+    return [{"stage": label, "date": dates[field]} for field, label in READINGS if dates[field]]
+
+
 def fetch_bills(ctx, s, wl):
     leg, sess, code = s["parliamentByParliamentId"]["number"], s["number"], session_code(s)
     url = BILLS.format(s["id"])
@@ -981,7 +994,7 @@ def fetch_bills(ctx, s, wl):
                 body = html_text(page)
                 text_read = 1
                 texts += 1
-        stages = [{"stage": label, "date": b.get(field)} for field, label in READINGS if b.get(field)]
+        stages = bill_stages(b)
         record = {"bill_key": key, "prov": PROV, "legislature": leg, "session": sess, "number": number,
                   "title_en": b.get("title"), "sponsor": b.get("memberAlias"),
                   "sponsor_key": str(b["memberId"]) if b.get("memberId") else None,

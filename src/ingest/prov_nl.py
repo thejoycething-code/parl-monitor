@@ -124,16 +124,17 @@ _MONTHS = {m: i for i, m in enumerate(
 
 def table_date(text):
     """'Nov. 15/2016', 'June 6/2016', 'Apr. 13.2016', 'Decd. 14/2016',
-    'October 5, 2022' -> ISO date, or None."""
+    'October 5, 2022' -> ISO date, or None. A two-digit year only after a slash,
+    as the 46th's second session prints every date ('Mar. 25/09')."""
     t = re.sub(r"\s+", " ", (text or "").strip())
-    m = re.match(r"^([A-Za-z]+)\.?\s*(\d{1,2})\s*[/.,]\s*(\d{4})$", t)
+    m = re.match(r"^([A-Za-z]+)\.?\s*(\d{1,2})\s*(?:[/.,]\s*(\d{4})|/\s*(\d{2}))$", t)
     if not m:
         return None
     mon = _MONTHS.get(m.group(1)[:3].lower())
     if not mon:
         return None
     try:
-        return datetime.date(int(m.group(3)), mon, int(m.group(2))).isoformat()
+        return datetime.date(int(m.group(3) or "20" + m.group(4)), mon, int(m.group(2))).isoformat()
     except ValueError:
         return None
 

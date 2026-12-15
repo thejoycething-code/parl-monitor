@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import prov_bill_facts as pbf  # noqa: E402
 from src import db, prov_names as pn, prov_store as ps  # noqa: E402
-from src.ingest import prov_mb, prov_nl, prov_sk  # noqa: E402
+from src.ingest import prov_bc, prov_mb, prov_nl, prov_sk  # noqa: E402
 
 PAD = " " * 70
 # Rows as pdf_rows gives them for the 27-3 and 26-3 charts (read 15 December 2026).
@@ -211,6 +211,28 @@ class ManitobaChart(unittest.TestCase):
         rows = conn.execute("SELECT stages, latest_stage, royal_assent, areas FROM prov_bills ORDER BY session").fetchall()
         self.assertEqual((rows[0][1], rows[0][2], json.loads(rows[0][3])), ("Royal Assent", "2022-06-01", ["1"]))
         self.assertIn(rows[1][0], (None, "[]"))
+
+
+class BritishColumbiaFirstReadings(unittest.TestCase):
+    BILL = {"billNumber": 209, "title": "Greenwashing Act", "billTypeId": 2, "firstReading": None, "secondReading": None,
+            "files": {"nodes": [{"readingTypeId": 1, "readingDate": "2024-04-09", "path": "/ldp/42nd5th/1st_read/m209-1.htm"}]}}
+
+    def test_the_date_beside_the_first_reading_text_is_the_first_reading(self):
+        self.assertEqual(prov_bc.bill_stages(self.BILL), [{"stage": "First Reading", "date": "2024-04-09"}])
+        self.assertEqual(prov_bc.bill_stages(dict(self.BILL, firstReading="2024-04-08")),
+                         [{"stage": "First Reading", "date": "2024-04-08"}])
+        self.assertEqual(prov_bc.bill_stages({}), [])
+
+    def test_a_bill_is_matched_on_its_number_and_its_title(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for number, title in (("M209", "Greenwashing Act"), ("M210", "Another Act")):
+            ps.store_bill(conn, {"bill_key": ps.bill_key("bc", 42, 5, number), "prov": "bc", "legislature": 42, "session": 5,
+                                 "number": number, "title_en": title, "page_url": "https://x/172"})
+        other = dict(self.BILL, billNumber=210)      # M210 under another session's title
+        ctx = mock.Mock(conn=conn, dry_run=False, stop=lambda: False, text=lambda *a: json.dumps([self.BILL, other]))
+        self.assertEqual(pbf.run_bc(ctx), 1)
+        self.assertEqual([r[0] for r in conn.execute("SELECT latest_stage FROM prov_bills ORDER BY number")],
+                         ["First Reading", None])
 
 
 if __name__ == "__main__":
