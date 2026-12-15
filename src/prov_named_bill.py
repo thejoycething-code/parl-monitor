@@ -71,12 +71,48 @@ def manitoba(question, stage):
     return numbers.pop(), stage
 
 
+def unheaded_yukon(conn, log=print, dry_run=False):
+    """Yukon's stored votes whose question has no heading of its own, read
+    again as prov_yt._question_on now reads them: a bill or stage that only
+    the day's earlier business named is taken off, and one the question
+    itself names is put on. Each change is logged. Returns the votes changed."""
+    from src.ingest import prov_yt as yt
+    tax = wl = None
+    off = on = 0
+    for dkey, leg, sess, question, stage, old, areas in conn.execute(
+            "SELECT division_key, legislature, session, question, stage, bill_key, areas FROM prov_divisions "
+            "WHERE prov='yt' AND kind='recorded' ORDER BY date, division_key").fetchall():
+        if not question or (yt._ITEM.search(question) and old):
+            continue
+        bills, stages = yt._question_on(question)
+        bkey = ps.bill_key("yt", leg, sess, bills[-1]) if bills else None
+        now = (stages[-1][0] + " Reading" if stages[-1][0] else stages[-1][1]) if stages else None
+        if yt._ITEM.search(question) and not bkey or (bkey, now) == (old, stage):
+            continue
+        log("  {0}: {1} {2} -> {3} {4}".format(dkey, old, stage, bkey, now))
+        off += bool(old and not bkey)
+        on += bool(bkey and bkey != old)
+        if dry_run:
+            continue
+        if tax is None:
+            tax, wl = pc.load_taxonomy(), pc.load_watchlist("yt")
+        b_areas, terms, tier = ps.bill_areas(conn, bkey)
+        res = pc.classify(tax, wl, "yt", texts=[question], bill_key=bkey,
+                          inherit=pc.Result(b_areas, terms, tier) if b_areas else None)
+        conn.execute("UPDATE prov_divisions SET bill_key=?, stage=?, areas=?, matched_terms=?, tier=? WHERE division_key=?",
+                     (bkey, now, json.dumps(res.areas or []), json.dumps(res.terms or []), res.tier, dkey))
+    log("  yt: {0} vote(s) taken off a bill the question does not name, {1} put on the one it does".format(off, on))
+    return off + on
+
+
 def relink(conn, prov, log=print, dry_run=False):
     """File each stored recorded vote under the bill its own question names,
     with the stage, and tag it as the reader would. A vote that already has
     another bill is moved only in Ontario, where the sentence is whole; each
     move is logged with the bill it left. Who voted which way is never
     touched. Returns the votes linked or moved."""
+    if prov == "yt":
+        return unheaded_yukon(conn, log, dry_run)
     if prov not in ("on", "mb"):
         return 0
     rows = conn.execute(

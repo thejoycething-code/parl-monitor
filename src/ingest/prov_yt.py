@@ -422,7 +422,7 @@ _LIST_HEAD = re.compile(r"^\s*(YEA|NAY)S?\s*(\d{1,3})?\s*$")
 _TOTAL_EDGE = re.compile(r"^\s*(\d{1,3})\s+|\s+(\d{1,3})\s*$|\s+(\d{1,3})\s+")
 _RESULT = re.compile(r"\b(agreed to|negatived|defeated|carried)\b", re.I)
 _STAGE = re.compile(r"\b(First|Second|Third) Reading\b|\b(Committee of the Whole)\b")
-_BILL = re.compile(r"\bBill No\.\s*(\d+)\b")
+_BILL = re.compile(r"\bBill (?:No\.\s*|#\s?)(\d+)\b")   # "Bill #6" until 2013
 # A heading after a list ("SPEAKER'S STATEMENT", "CASTING VOTE") ends it.
 # "PAIRED" (the pairs of the 2020 sittings, 8 and 22 December 2020) ends it
 # too: a pair is no vote.
@@ -493,17 +493,27 @@ _CLAUSE = re.compile(r"(?:\bA debate (?:arising|having started)|\bThe debate con
 _ITEM = re.compile(r"\bMotion No\.\s*\d+\s*[\u2014\u2013-]|\bThe following bill was called\b", re.I)
 
 
+_ADJOURN = re.compile(r"THAT (?:the House do now adjourn|debate be now adjourned)\W+The question being put[^.]*$")
+
+
 def _question_on(question):
     """(bills, stages) the division is on. The clause putting the question
     first; when it names no bill (an amendment, or a motion about a bill:
     Motion No. 195, rescinding Bill No. 8's Third Reading), the item since its
     heading gives the bill. A stage comes from the clause, or from a bill's
     item, never from a motion's text ("recommitted to Committee of the Whole"
-    is what the motion asks, not where the House is)."""
+    is what the motion asks, not where the House is).
+
+    With no heading above it, the question has only the day's earlier business
+    before it, so the clause alone is read: until 15 December 2026 some 70
+    votes on motions, amendments and the Address in Reply were stored on a
+    bill, or at a stage, that was merely mentioned earlier that day."""
+    if _ADJOURN.search(question):
+        return [], []
     clauses = list(_CLAUSE.finditer(question))
-    clause = question[clauses[-1].start():] if clauses else question
+    clause = question[clauses[-1].start():] if clauses else question[-250:]
     items = list(_ITEM.finditer(question))
-    item = question[items[-1].start():] if items else question
+    item = question[items[-1].start():] if items else clause
     bills = _BILL.findall(clause) or _BILL.findall(item)
     stages = _STAGE.findall(clause)
     if not stages and not re.match(r"Motion No\.", item):
