@@ -1272,8 +1272,10 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
   lists committees and subcommittees by day since 2021, its recordings on YouTube. The floors of all four stay on YouTube.
   Oklahoma's Senate names no archive we could find. Illinois has none.
   Maryland's and Virginia's Houses call their members "Delegate" (src/us_mt_turns.py `TITLES`). Clips checked: Virginia's
-  House (Karrie Delaney, General Laws, 10 February 2026: her name on screen) and Maryland's Senate (Sara Love, Judicial
-  Proceedings, 12 March 2026).
+  House (Karrie Delaney, General Laws, 10 February 2026), Maryland's Senate (Sara Love, Judicial
+  Proceedings, 12 March 2026) and House (Kym Taylor, Judiciary, the same day), and the Texas House (David Spiller,
+  Insurance, 5 October 2026), each named on screen or by their name plate. Oklahoma's stream reaches the Mini at about
+  its own speed, so an hour's meeting takes about an hour to fetch.
 - Floors of these five stay in their own lanes; those answer nothing when a committee is named, and this one does.
 - South Carolina's committees are in the Legislature's own feeds, but the files sit behind the same Cloudflare check.
 - A clip whose opening couldn't be matched to the official record (a French speech against Canada's English evidence) now
@@ -1301,3 +1303,5 @@ Each names its channel on its own website and streams its sittings there; one si
 - Looked at and not built: Rio de Janeiro and Sergipe (the channel is the TV station's, with no sittings), Liguria (the Region's
   own events), Trento (conferences), Sonora (nothing since August 2026), Sardinia and Puglia (no streams kept). Puebla, Santa
   Catarina and Maranhão didn't answer or refused. Bremen is on Vimeo only; Navarra sits behind a bot check.
+  Friuli Venezia Giulia's archive offers one-minute digests of the Aula. Not yet read: Salzburg (a YouTube playlist of
+  its Landtag's) and Vorarlberg (a Video-Archiv page that loads its list by script).
