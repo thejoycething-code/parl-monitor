@@ -6573,11 +6573,12 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 2050818345,
+      "bytes": 2202860809,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
         "at-agenda",
+        "at-chamber",
         "at-rollcalls",
         "attendance",
         "au-agenda",
@@ -6674,11 +6675,21 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 28068,
-      "parts": 21,
+      "files": 29476,
+      "parts": 22,
       "published_by": "local",
-      "published_utc": "2026-12-14T23:59:05Z",
-      "sha256": "8c66fcd18d9a2885ff80f17e3eb3224059186ff73fe37ee4869b2f7e5f975442"
+      "published_utc": "2026-12-15T00:12:50Z",
+      "sha256": "c98b2c2102f605890f937c4c8945e04b4be2c574a43ed92458c19ce0a874d3ee"
+    },
+    "2026-12-15": {
+      "bytes": 23403334,
+      "feeds": [
+        "at-chamber"
+      ],
+      "files": 208,
+      "published_by": "local",
+      "published_utc": "2026-12-15T00:12:50Z",
+      "sha256": "0298cb6dfa8da53b93ccc995d11ecc31c1ecebc52eb1f8223b9c7c200dc6c724"
     },
     "captions": {
       "bytes": 2035476,
