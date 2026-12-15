@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 1719367089,
+      "bytes": 1720780462,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6745,6 +6745,7 @@
         "hr-rollcalls",
         "hr-transcripts",
         "hu-wapi",
+        "igov",
         "it-agenda",
         "it-chamber",
         "it-courts",
@@ -6775,6 +6776,7 @@
         "pa-rollcalls",
         "pe-chamber",
         "pe-rollcalls",
+        "pga",
         "pl-agenda",
         "pl-chamber",
         "pl-rollcalls",
@@ -6790,6 +6792,7 @@
         "sk-slovlex",
         "sv-rollcalls",
         "uk-courts",
+        "uncal",
         "us-division-brief",
         "us-record",
         "us-schedule",
@@ -6798,11 +6801,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 32176,
-      "parts": 23,
+      "files": 32214,
+      "parts": 24,
       "published_by": "local",
-      "published_utc": "2026-12-15T09:00:00Z",
-      "sha256": "2009c40fb872df9139c778746c6ac500445ff0beb6fa4087f26fbe5c5db6d491"
+      "published_utc": "2026-12-15T09:14:52Z",
+      "sha256": "8f3d093dd35bdf22edd0e7c6ffe30dad8372cf47c03fca5186bc400f7b22e28e"
     },
     "captions": {
       "bytes": 2035476,
