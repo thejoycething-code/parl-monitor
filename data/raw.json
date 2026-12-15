@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 2429656379,
+      "bytes": 2430179383,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -6678,14 +6678,14 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 36064,
-      "parts": 27,
+      "files": 36104,
+      "parts": 28,
       "published_by": "local",
-      "published_utc": "2026-12-15T02:27:28Z",
-      "sha256": "176d9659709529d38a26ae52308dd36df5cb005d2f1259c6fa76b79a3ded3ffc"
+      "published_utc": "2026-12-15T02:44:10Z",
+      "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 278031265,
+      "bytes": 278553328,
       "feeds": [
         "ar-rollcalls",
         "at-chamber",
@@ -6726,16 +6726,17 @@
         "sk-pq-answers",
         "sk-rollcalls",
         "sk-slovlex",
+        "uk-courts",
         "us-division-brief",
         "us-record",
         "us-senate-record",
         "ve-rulings"
       ],
-      "files": 10313,
-      "parts": 14,
+      "files": 10353,
+      "parts": 15,
       "published_by": "local",
-      "published_utc": "2026-12-15T02:33:36Z",
-      "sha256": "19438e273a0df6acefdd078be8dc3a9bc62092c0e9534cd81441d7d7c0828933"
+      "published_utc": "2026-12-15T02:44:10Z",
+      "sha256": "7bfe6df5a26f94169e674257f132c1df2311033f2ccdb5e4285970f5eaf362ce"
     },
     "captions": {
       "bytes": 2035476,
