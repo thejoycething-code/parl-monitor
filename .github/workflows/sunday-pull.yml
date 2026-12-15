@@ -324,6 +324,13 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/uk_courts.py --gaps-ok
+      - name: Pull Westminster speeches the term search misses
+        # Every sitting day of the last three weeks from mySociety's Hansard
+        # scrape (tools/backfill_debates_twfy.py, 15 December 2026). Same
+        # failure rule.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/backfill_debates_twfy.py --days 21
       - name: Publish the raw archive
         # Before the store: a store that cites payloads the archive lacks
         # is the worse of the two failures. Merges, never clobbers.

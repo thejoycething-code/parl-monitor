@@ -2,6 +2,7 @@
 
     python3 tools/backfill_debates_twfy.py 2016-06-01 2016-06-30
     python3 tools/backfill_debates_twfy.py 2016-06-01 2016-06-30 --dry-run
+    python3 tools/backfill_debates_twfy.py --days 21     # the Sunday pull: the last three weeks
 
 The ledger's speeches (mp_events kind='debate', ref 'hansard:<id>') come from
 the Hansard API's contributions search, one search per sweep term
@@ -28,6 +29,7 @@ gap, never a guess.
 from __future__ import annotations
 
 import argparse
+import datetime
 import os
 import re
 import sys
@@ -82,11 +84,18 @@ def held_member_days(conn, start, end):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("start")
-    ap.add_argument("end")
+    ap.add_argument("start", nargs="?")
+    ap.add_argument("end", nargs="?")
+    ap.add_argument("--days", type=int, default=0,
+                    help="the last N days instead of START END (the Sunday pull: 21)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
+    if args.days:
+        today = datetime.date.today()
+        args.start, args.end = (today - datetime.timedelta(days=args.days)).isoformat(), today.isoformat()
+    if not (args.start and args.end):
+        ap.error("give START END or --days N")
     conn = db.init_db(db.connect(args.db))
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
