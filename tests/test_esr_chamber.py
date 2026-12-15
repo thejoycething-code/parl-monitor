@@ -245,6 +245,23 @@ class Reader(unittest.TestCase):
         self.assertEqual([u.rsplit("/", 1)[1] for u in read], ["DSCA_58_Pleno_2022-02-10y11.pdf", "DSCA_62_2022-04-7y8.pdf"])
         self.assertEqual(ch.ar_date("ar:DSCA_62_2022-04-7y8.pdf"), "2022-04-07")
 
+    def test_catalan_names_missing_from_the_roster_are_heads_when_asked(self):
+        lines = ["La presidenta", "Té la paraula.", "Ignacio Garriga Vaz de Concicao", "Gràcies.",
+                 "Esquerra Republicana de Catalunya", "Ple del Parlament", "I acabo."]
+        self.assertEqual([t["speaker"] for t in ch.catalan_turns(lines, [], anyone=True)],
+                         ["La presidenta", "Ignacio Garriga Vaz de Concicao"])
+        self.assertEqual(len(ch.catalan_turns(lines, [])), 1)
+
+    def test_the_xiv_s_diaris_do_not_share_a_number_with_the_xv_s(self):
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, feed, slug, **kw):
+                asked.append(slug)
+                raise ch.FetchError("u", "f", "s", 1, "no")
+        ch.PAST["ct-14"](self.ctx(Client()))
+        self.assertEqual(asked[0], "ct-14-DSPC-P-150")
+
     def test_numbers_of_the_legislature_before(self):
         self.assertEqual([ch.past_number(x) for x in ("md:XII-DS-142", "nc:Plen10111")], [142, 111])
 

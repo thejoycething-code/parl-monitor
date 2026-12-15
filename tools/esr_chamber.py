@@ -99,6 +99,7 @@ CT_HOST = "https://www.parlament.cat"
 CT_DOC = CT_HOST + "/api/siapcerca/v1/document?id_document={id}"
 CT_RECENT = CT_HOST + "/web/actualitat/transcripcions-ple/index.html"
 CT_SEED = os.path.join(ROOT, "config", "esr-ct-diaris.json")
+CT_SEED_14 = os.path.join(ROOT, "config", "esr-ct-diaris-14.json")
 GA_PREFIX = "parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D12"
 GA_HOSTS = ("www.parlamentodegalicia.es", "parlamentodegalicia.es", "www.parlamentodegalicia.gal",
             "www.es.parlamentodegalicia.es")
@@ -783,9 +784,16 @@ def _ct_key(name):
     return " ".join(w for w in esr_diario.fold(name).replace("’", "'").split() if w not in ("I",))
 
 
-def catalan_turns(lines, names):
+# A person's name alone on its line: three capitalised words or more. In 27 Diaris of the XIV every such line was a speaker but
+# for the names of bodies ("Esquerra Republicana de Catalunya").
+CT_PERSON = re.compile(r"^(?!El |La |Els |Les )(?:[A-ZÀ-Ú][\wà-ÿ'’·-]+(?: (?:i|de|del|la|el))*(?: |$)){3,6}$")
+CT_BODY = re.compile(r"Catalunya|Parlament|Generalitat|Govern|Departament|Comissió|Consell|Grup|Llei|Pla |Partit|Barcelona|Europe", re.I)
+
+
+def catalan_turns(lines, names, anyone=False):
     """Turns of a Parlament de Catalunya Diari: a head is a line that is a deputy's name (the roster's,
-    'i' between surnames ignored), or the chair's or a government member's office on its own."""
+    'i' between surnames ignored), or the chair's or a government member's office on its own. `anyone`: a
+    person's name that is not on the roster too, for a legislature whose roster may be short."""
     known = {_ct_key(n): n for n in names}
     out, cur = [], None
     for raw in lines:
@@ -799,6 +807,8 @@ def catalan_turns(lines, names):
             role, speaker = "government", line
         elif len(line) < 70 and _ct_key(line) in known:
             role, speaker = "member", known[_ct_key(line)]
+        elif anyone and len(line) < 60 and line != line.upper() and CT_PERSON.match(line) and not CT_BODY.search(line):
+            role, speaker = "member", line
         if role:
             cur = {"speaker": speaker, "role": role, "debate": None, "text": ""}
             out.append(cur)
@@ -825,6 +835,18 @@ def catalonia(ctx):
         ctx.gap("ct: transcripcions-ple did not answer ({0})".format(str(e)[:120]))
     with open(CT_SEED, encoding="utf-8") as fh:
         items += [("ct:" + d["number"].replace(" ", "-"), CT_DOC.format(id=d["id"])) for d in json.load(fh)["diaris"]]
+    ct_read(ctx, items, names)
+
+
+def catalonia_past(ctx):
+    """The XIV from January 2022: its Diaris' ids and deputies are in a file, as neither changes."""
+    with open(CT_SEED_14, encoding="utf-8") as fh:
+        seed = json.load(fh)
+    ct_read(ctx, [("ct:14-" + d["number"].replace(" ", "-"), CT_DOC.format(id=d["id"])) for d in seed["diaris"]],
+            seed["names"], anyone=True)
+
+
+def ct_read(ctx, items, names, anyone=False):
     todo = [(d, u) for d, u in items if not ctx.done(d)]
     for doc_id, url in todo[:ctx.max_docs]:
         if ctx.budget.exhausted():
@@ -839,7 +861,7 @@ def catalonia(ctx):
             ctx.gap("ct {0}: no text in the PDF".format(doc_id))
             continue
         store_doc(ctx, "ct", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
-                  turns=catalan_turns(lines, names))
+                  turns=catalan_turns(lines, names, anyone))
     ctx.left += len([d for d, _ in todo if not ctx.done(d)])
 
 
@@ -941,6 +963,7 @@ PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
         "ar-10": lambda ctx: aragon(ctx, AR_PAST.format("X", 2824), "ar-diarios-10", "2022", "2023"),
         "ar-11": lambda ctx: aragon(ctx, AR_PAST.format("XI", 3151), "ar-diarios-11", "2023", "2025"),
         "ex-10": lambda ctx: extremadura_past(ctx, 10, 66), "ex-11": lambda ctx: extremadura_past(ctx, 11),
+        "ct-14": catalonia_past,
         "pv-12": lambda ctx: pais_vasco(ctx, leg=12, first=2022, last=2024)}
 
 
