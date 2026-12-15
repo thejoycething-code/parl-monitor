@@ -167,7 +167,7 @@ class Argentina(unittest.TestCase):
         self.assertEqual(fc._ar_party(conn, "ar-q", "Darío Peralta"), "")              # a province: none
         req = fc.es_yt_floor({"text": "clip Maximiliano Abad on 3 December, Argentina"}, conn,
                              today=datetime.date(2026, 12, 5), src={},
-                             speeches=lambda cc, d, n: [{"video": "v", "title": "SESIÓN 03-12-26", "at": 10.0,
+                             speeches=lambda cc, d, n, **_: [{"video": "v", "title": "SESIÓN 03-12-26", "at": 10.0,
                                                          "end": 100.0, "cc": cc}])
         self.assertEqual((req["country"], req["member"]["party"]), ("ar-sen", "UCR"))   # the roster chose the Senate
 

@@ -1160,3 +1160,22 @@ Two keyless APIs, the ones the public pages call, give everything (src/us_floor_
   that greeting is clipped with it, so the reply says to check the end. A silence of 20 seconds (a recess) ends any turn.
 - Tested: Morgan Thiel on HB 552, House, 3 March 2025; Jeremy Trebas on SB 94, Senate, 19 February 2025; Cora Neumann on
   HB 104, Senate Judiciary, 11 February 2025.
+
+## Latin America: one reader for the chairs, in Spanish and Portuguese (15 December 2026)
+
+Every chamber already had a finder by name and day; config/clip-sources.yaml's `status: manual` and `route:
+attached-file` say only that a clip is cut on request and handed to a person. What failed was the finding. src/latam_turns.py
+now reads the chair's handover in either order ("Tiene la palabra el diputado X", "Diputado X, tiene la palabra", "Com a
+palavra o deputado X"), compares names by sound with the chamber's roster of that day (the captions write "Yamalliro" for
+Yamashiro), and ends a turn at the next handover or the chair's thanks.
+
+- The roster comes from the store: Chile, Colombia, Bolivia, Uruguay and Brazil (both houses), Argentina's Congress,
+  Peru (by period, two houses since 26 July 2026), Ecuador, Guatemala, Honduras, Panama, El Salvador and the Dominican
+  Republic. Paraguay, Costa Rica, Nicaragua and Venezuela have none in the store: the name heard has to be close, and the
+  reply quotes it when it isn't exact.
+- A name heard differently, a surname two members share, and a turn with no audible end (held to 10 or 15 minutes) are
+  each said in the reply.
+- Sittings whose titles carry no date (Honduras, Ecuador) are found by a halving search on the streams' own dates.
+- Paraguay's Diputados stream on TV Camara's channel (UCRVeQhiqhUAxRRUod7F-K3A), not the channel used before.
+- "Congreso Nacional" with Honduras, Chile or Paraguay beside it is theirs, not Argentina's.
+- YouTube's refusals ("confirm you're not a bot", 429) are reported as refusals, never as "no sitting that day".

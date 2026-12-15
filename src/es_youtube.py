@@ -180,7 +180,8 @@ LATAM_CHANNELS = {
     "uy": ("UCUxioxgZ7obrP3wVJApAK1w", "Cámara de Representantes del Uruguay", "es"),
     "bo": ("UCqdy6912wyJdrBjUx77PHhA", "Cámara de Diputados de Bolivia", "es"),
     "py-sen": ("UCMXLvWR4z1Z4P4JvubxMQtg", "Cámara de Senadores del Paraguay", "es"),
-    "py-dip": ("UCMXLvWR4z1Z4P4JvubxMQtg", "Cámara de Diputados del Paraguay", "es"),
+    # its own TV Cámara (15 December 2026; SenadoTV, used before, carries the Diputados only now and then)
+    "py-dip": ("UCRVeQhiqhUAxRRUod7F-K3A", "Cámara de Diputados del Paraguay", "es"),
     # and the rest (5 December 2026): Costa Rica ("Plenario Legislativo, Sesión Ordinaria #104, 03 Diciembre
     # 2026"), the Uruguayan and Bolivian senates ("Sesión de la Cámara de Senadores | 2/12/2026", "16ª sesion
     # ordinaria"), Nicaragua ("SESIÓN PLENARIA MIÉRCOLES 20 DE MAYO 2026") and Venezuela ("Sesión Ordinaria de
@@ -374,7 +375,7 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "ec": r"\bdel pleno\b|plenary session", "hn": r"transmisi[oó]n congreso|national congress broadcast",
            "pa": r"pleno de la asamblea", "sv": r"sesi[oó]n plenaria|plenary session", "uy": r"\bsesi[oó]n\b",
            "bo": r"\bsesi[oó]n\b", "py-sen": r"sesi[oó]n.*(senadores|sala del congreso)",
-           "py-dip": r"sesi[oó]n.*diputados",
+           "py-dip": r"sesi[oó]n|tv c[aá]mara",
            "cr": r"plenario legislativo", "uy-sen": r"sesi[oó]n de la c[aá]mara (de )?senadores|asamblea general",
            "bo-sen": r"sesi[oó]n (ordinaria|extraordinaria)", "ni": r"sesi[oó]n (plenaria|ordinaria)|plenary session",
            "ve": r"sesi[oó]n (ordinaria|especial|extraordinaria) de la asamblea nacional",
@@ -415,7 +416,8 @@ SITTING.update({
     "nl": r"^\d{4}-\d\d-\d\d - (?!.*(procedurevergadering|mededelingen|opening|regeling van werkzaamheden|stemmingen))",
     "es-ga": r"pleno|parlamento de galicia",
     "es-senado": r"sesi[oó]n plenaria(?!.*sonido sala)",
-    "br": r"plen[aá]rio|sess[aã]o (deliberativa|solene|ordin|extraordin)|\bc[aâ]mara (aprova|vota|analisa|debate)|\bdeputados (aprovam|votam|analisam|debatem)|\baprovad[ao]s?\b",
+    # not the radio bulletin or the day's digest, whose titles say the plenary too
+    "br": r"^(?!.*(?:voz do brasil|resumo do dia)).*(?:plen[aá]rio|sess[aã]o (deliberativa|solene|ordin|extraordin)|\bc[aâ]mara (aprova|vota|analisa|debate)|\bdeputados (aprovam|votam|analisam|debatem)|\baprovad[ao]s?\b)",
     "fr-senat": r"^(?!.*(audition|hearing|press|conf[ée]rence|interview|entretien)).*(questions|discussion|s[ée]ance|projet de loi|proposition de loi|d[ée]bat|debate|\bbill\b|budget)",
     "de-he": r"Plenarsitzung",
     "mx-sin": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
@@ -491,7 +493,10 @@ def _base():
     return cmd
 
 
-REFUSED_WEB = r"This video is not available|page needs to be reloaded"
+# in the channel's own language too, as titles are asked for in it (15 December 2026: Honduras's sittings answered
+# "Este vídeo no está disponible", so the Android client was never tried)
+REFUSED_WEB = r"This video is not available|page needs to be reloaded|v[ií]deo no est[aá] disponible|" \
+              r"v[ií]deo n[aã]o est[aá] dispon[ií]vel|evento en directo ha terminado"
 
 
 def _run(args, timeout=300, lang=None):
@@ -624,11 +629,14 @@ def on_day(listing, day, cc=""):
                                                      it[1], re.I) else 1)
 
 
-def listing(channel, lang=None):
+DEEP = 600                          # newest videos looked through for a day further back than LISTED reaches
+
+
+def listing(channel, lang=None, depth=None, tabs=("streams", "videos")):
     out = []
-    for tab in ("streams", "videos"):
+    for tab in tabs:
         try:
-            text = _run(["--flat-playlist", "-I", "1:%d" % LISTED, "--print", "%(id)s\t%(title)s",
+            text = _run(["--flat-playlist", "-I", "1:%d" % (depth or LISTED), "--print", "%(id)s\t%(title)s",
                          "https://www.youtube.com/channel/%s/%s" % (channel, tab)], lang=lang)
         except OSError:
             continue
@@ -1228,6 +1236,41 @@ def _day_of(facts_fn, video, lang):
         return None
 
 
+def streamed_on(cc, day, channel, lang, facts_fn=video_facts, list_fn=listing):
+    """The streams of `day` on a channel whose titles carry no date, found by halving its list (newest first) on the
+    videos' own dates: a day months back costs about ten lookups."""
+    looks = [(i, t) for i, t in list_fn(channel, lang, DEEP, ("streams",))
+             if re.search(SITTING.get(cc, r"sesi[oó]n"), t, re.I)]
+    dates = {}
+
+    def at(k):
+        """The date of the k-th, or of the nearest older one that has a date."""
+        while k < len(looks):
+            if k not in dates:
+                dates[k] = _day_of(facts_fn, looks[k][0], lang)
+            if dates[k]:
+                return dates[k]
+            k += 1
+        return None
+    lo, hi = 0, len(looks)
+    while lo < hi:                                   # the first that is not after the day
+        mid = (lo + hi) // 2
+        when = at(mid)
+        if when is not None and when > day:
+            lo = mid + 1
+        else:
+            hi = mid
+    out = []
+    while lo < len(looks) and len(out) < 8:
+        when = at(lo)
+        if when is None or when < day:
+            break
+        if dates.get(lo) == day:
+            out.append(looks[lo])
+        lo += 1
+    return out
+
+
 OWN_INDEX = {"be-vl"}      # chambers whose own open data names each sitting's YouTube video
 
 
@@ -1240,7 +1283,7 @@ def own_index(cc, day):
 
 
 def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=(),
-             hear=None, own=None):
+             hear=None, own=None, roster=()):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched (by
     `riding` among `ridings` where the Speaker calls members by riding)."""
@@ -1262,14 +1305,32 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     if cc in SITTING:
         listed = [(i, t) for i, t in listed if re.search(SITTING[cc], t, re.I)]
     days = on_day(listed, day, cc)
+    refusals = []
+
+    def facts_fn(video, lang=None, ask=facts_fn):        # a refusal is told apart from a day with no sitting
+        try:
+            return ask(video, lang)
+        except OSError as e:
+            refusals.append(e)
+            raise
     if not days and (cc in UNDATED or cc in SITTING):
         looks = [(i, t) for i, t in listed if re.search(SITTING.get(cc, r"sesi[oó]n"), t, re.I)][:UNDATED_LOOKS]
         days = [(i, t) for i, t in looks if _day_of(facts_fn, i, lang) == day]
+    if not days and list_fn is listing and lang in ("es", "pt") and (datetime.date.today() - day).days > 7:
+        deep = [(i, t) for i, t in listing(channel, lang, DEEP) if re.search(SITTING.get(cc, "."), t, re.I)]
+        days = on_day(deep, day, cc)                     # further back than the newest LISTED
+        if not days and (cc in UNDATED or cc in SITTING):
+            days = streamed_on(cc, day, channel, lang, facts_fn)
+    if not days and refusals and re.search(r"not a bot|429|Too Many", str(refusals[-1])):
+        raise refusals[-1]
     alone = own_video(days, name)
     if alone:
         secs = facts_fn(alone[0], lang)[1] or 600.0
         return [{"video": alone[0], "title": alone[1], "at": 0.0, "end": secs, "whole_video": True}]
     out = []
+    latam = cc in LATAM_CHANNELS or cc in ("br", "br-senado")
+    kept = []                         # read again the Latin American way when a local chair's own finds nobody
+    silent = []                       # a Latin American sitting with no captions: heard only if the others lack them
     with tempfile.TemporaryDirectory() as folder:
         unheard = []
         queued = None
@@ -1283,6 +1344,9 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
             else:
                 try:
                     heard = captions_fn(video, lang, folder)
+                    if cc in LATAM_CHANNELS and not heard:
+                        silent.append((video, title))
+                        continue
                 except CaptionsRefused:
                     if hear is None:
                         raise
@@ -1300,6 +1364,9 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                             continue
                     else:
                         heard = hear(video, title)   # the words heard on the Mini, or raises heard.Queued
+            if latam:
+                out += latam_found(video, title, heard, name, roster)
+                continue
             got = (turns_qc(heard, riding, ridings) if cc == "ca-qc"
                    else turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY, asked_only=cc in ASKED_ONLY,
                                      member_from=cc in MEMBER_FROM)
@@ -1308,10 +1375,18 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                    else turns_en(heard, name) if lang == "en"
                    else sorted(set(turns(heard, name, after=True)) | set(turns(heard, name))) if cc in BOTH_WAYS
                    else turns(heard, name, after=name_after(cc), galician=cc == "es-ga"))
+            if str(cc).startswith(("ar-", "br-", "mx-")):
+                kept.append((video, title, heard))
             for a, b in got:
                 out.append({"video": video, "title": title, "at": a, "end": b})
             if out and (cc in CALLED or cc in RIDING_CHANNELS) and cc not in SEARCH_ALL:
                 break        # the plenary heard first holds the turn; its committees and excerpts aren't asked
+    for video, title, heard in kept if not out else []:
+        out += latam_found(video, title, heard, name, roster)
+    for video, title in silent if not out and hear is not None else []:
+        out += latam_found(video, title, hear(video, title, seconds=facts_fn(video, lang)[1]), name, roster)
+        if out:
+            break
     if not out and queued is not None:
         raise queued
     if not out and cc in HEARD_OVERNIGHT and days and len(unheard) == len(days):
@@ -1319,6 +1394,13 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                          "so ask again tomorrow, or send the video file." % (_house, day.strftime("%-d %B")))
     # a turn the next handover ends before one only guessed at (the sitting's last: often the closing)
     return sorted(out, key=lambda k: (abs(k["end"] - k["at"] - OPEN_END) < 0.01, -(k["end"] - k["at"])))
+
+
+def latam_found(video, title, words, name, roster):
+    """The member's turns in a Latin American sitting's words (src/latam_turns.py), as `speeches` gives them."""
+    from src import latam_turns as lt
+    got, alike = lt.turns(words, name, roster)
+    return [{"video": video, "title": title, "at": a, "end": b, "heard": heard, "alike": alike} for a, b, heard in got]
 
 
 def channel_of(video):
