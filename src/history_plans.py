@@ -1036,7 +1036,12 @@ QUESTIONS = [
                               ("tools/ec_chamber.py", "--only", "speeches", "--since", a,
                                "--until", b, "--budget-seconds", B), 235)
                        for a, b in [("2025-01-01", "2026-12-12")] + [
-                           ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2024, 2008, -1)]),
+                           ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2024, 2008, -1)])
+         # The Internet Archive's copies of the same files (15 December 2026), under
+         # the same ids: what it holds needs no answer from the Asamblea's archive.
+         + (Period("copies", "2009-07-31", "2023-05-17",
+                   ("tools/ec_wayback.py", "--only", "speeches", "--since", "2009-07-31",
+                    "--until", "2023-05-17", "--budget-seconds", B), 220, hosts=("web.archive.org",)),),
          hosts=("archivo.asambleanacional.gob.ec",)),
     Plan("bo", "speeches", "ready", "The Diputados' El Redactor, one PDF a month", "2023",
          "bo_chamber: 29 volumes, November 2023 to December 2024 and September 2025 to September 2026, "

@@ -32,6 +32,9 @@ and the scanner misreads some letters ('ASAMBLEfSTA', 'pALAcIos orro'), so the
 opening words are compared, not matched. The chair and the secretaries, who read
 whole reports aloud, are never stored.
 
+When the archive is down (502 for most of 14 and 15 December 2026),
+tools/ec_wayback.py reads the Internet Archive's copies of the same files.
+
 WHO SPOKE. The minutes print two surnames and a given name. It is joined to a
 member when exactly one who voted within three months of the sitting (before
 June 2012, when the votes begin, one on the members' register) is close enough
@@ -504,18 +507,29 @@ def within(seconds):
 
 def process(run, entry, roll):
     with within(SLOW):
-        raw = run.client.get_bytes(BASE + entry["pdf"], FEED, "acta-" + entry["slug"][:60], archive=False,
+        raw = run.client.get_bytes(entry.get("copy") or BASE + entry["pdf"], FEED, "acta-" + entry["slug"][:60], archive=False,
                                    timeout=TIMEOUT)
-    doc_id, url = entry["id"], BASE + "/index.php/" + entry["slug"]
+    doc_id, url = entry["id"], entry.get("copy") or BASE + "/index.php/" + entry["slug"]
     if not raw.startswith(b"%PDF"):
         run.gap("acta {0} of {1} ({2}): the file is not a PDF".format(entry["acta"] or "?", entry["date"],
                                                                       entry["slug"]))
+        return
+    if entry.get("copy") and b"%%EOF" not in raw[-2048:]:
+        run.gap("acta {0} ({1}): the copy is cut short at {2} bytes".format(entry["acta"], entry["slug"], len(raw)),
+                permanent=True)
         return
     text, reader = minutes(raw)
     if text is None:
         run.gap("acta {0} of {1} ({2}): {3}".format(entry["acta"] or "?", entry["date"], entry["slug"], reader))
         return
-    date = sitting_date(printed_date(text), entry["filed"], entry["date"])
+    if entry.get("copy"):                  # no entry of the archive's beside it: the copy's own date, in its term
+        date = next((d for d in (printed_date(text), entry["filed"]) if d and entry["term"][0] <= d <= entry["term"][1]),
+                    None)
+        if not date:
+            run.gap("acta {0} ({1}): no date to be read in the copy".format(entry["acta"], entry["slug"]), permanent=True)
+            return
+    else:
+        date = sitting_date(printed_date(text), entry["filed"], entry["date"])
     said = contributions(text)
     people = roll.near(date)
     matched = chars = members = named = 0
