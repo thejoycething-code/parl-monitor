@@ -5,13 +5,17 @@
 # so most start in mid-2026. Some readers can read their court's whole list
 # from an early --since: Belgium's Constitutional Court (2,623 judgments since
 # 2012 in a dry run, 218 on our ground) and Slovakia's (108, 2). Re-running is
-# safe: the store upserts by ruling key.
+# safe: the store upserts by ruling key. Austria's reader stops after ten pages
+# of Rechtssätze a window (994 since 2012 in a dry run, 37 on our ground), so
+# it is walked a half-year at a time with --until (156 in Jan-Jun 2015).
 #
 #   cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh \
 #     country-courts-backfill >> ~/runner/logs/country-courts-backfill.log 2>&1 &
 #
 #     COURTS_CC      the countries (default "be sk")
 #     COURTS_SINCE   first date (default 2010-01-01)
+#     COURTS_AT_YEARS  Austria's years, a half-year a read (default 2010-2025;
+#                      empty to skip)
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish.
@@ -31,6 +35,17 @@ for cc in ${COURTS_CC:-be sk}; do
     3) echo "  [gap] $cc-courts recorded gaps (gaps table); publishing what it stored. Not a failure." ;;
     *) echo "  [gap] $cc-courts failed"; rc=1 ;;
   esac
+done
+for y in ${COURTS_AT_YEARS-$(seq 2010 2025)}; do
+  for half in "01-01 06-30" "07-01 12-31"; do
+    set -- $half
+    python3 tools/country_courts.py at --since "$y-$1" --until "$y-$2"
+    case $? in
+      0) ;;
+      3) echo "  [gap] at-courts $y-$1: gaps recorded; publishing what it stored." ;;
+      *) echo "  [gap] at-courts $y-$1 failed"; rc=1 ;;
+    esac
+  done
 done
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
