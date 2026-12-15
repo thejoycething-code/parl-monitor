@@ -226,6 +226,9 @@ def find_pediv(conn):
             "WHERE v.division_key=d.division_key)", (url, date, time, key)).fetchall()
         if len(full) == 1:
             out.append(((key,), "the same vote under another reading of its number", full[0][0]))
+    for key, kept, reason in WHOLE_COPIES:
+        if (key,) not in {k for k, _, _ in out} and same_record(conn, key, kept):
+            out.append(((key,), reason, kept))
     for key, kept, reason in NAMED:
         have = conn.execute("SELECT source_url, time FROM pe_divisions d WHERE division_key=? AND "
                             "chamber='congreso' AND counts_match=0 AND NOT EXISTS (SELECT 1 FROM pe_votes v "
@@ -236,6 +239,29 @@ def find_pediv(conn):
                 (kept,) + tuple(have)).fetchone():
             out.append(((key,), reason, kept))
     return out
+
+
+# Records that hold their members' votes too, each moved with them (to
+# pe_votes_set_aside, reason WHOLE) only while it is the very same record as
+# the one that stays: same scan and minute, same totals, the same rows of
+# votes (Chris, 15 December 2026).
+WHOLE = "the votes of a record set aside whole"
+WHOLE_COPIES = (
+    ("congreso/sicr-2011-11-03-1517-p5", "congreso/sicr-2011-11-09-1517-p5",
+     "the same sheet, read once under the file's date and once under the sitting's"),
+)
+SAME = "source_url, time, yes, no, abstain, no_answer, absent, on_leave, counts_match"
+
+
+def same_record(conn, key, kept):
+    a, b = (conn.execute("SELECT {0} FROM pe_divisions WHERE division_key=? AND chamber='congreso'".format(SAME),
+                         (k,)).fetchone() for k in (key, kept))
+    if not a or a != b or a[-1] != 1:
+        return False
+    votes = [sorted(tuple("" if v is None else v for v in r) for r in conn.execute(
+        "SELECT name_raw, member_key, bancada, position, inferred FROM pe_votes WHERE division_key=?", (k,)))
+        for k in (key, kept)]
+    return bool(votes[0]) and votes[0] == votes[1]
 
 
 # (moves, stays, why): read 14 December 2026, set aside on Chris's yes of 15 December.
@@ -345,6 +371,14 @@ def _count(conn, table):
     return conn.execute("SELECT COUNT(*) FROM {0}".format(table)).fetchone()[0]
 
 
+def _aside(conn, cc, side):
+    """Rows set aside against the cap: a record's own votes (pediv) are not
+    Peru's duplicate rows (pe)."""
+    if cc != "pe":
+        return _count(conn, side)
+    return conn.execute("SELECT COUNT(*) FROM {0} WHERE reason IS NOT ?".format(side), (WHOLE,)).fetchone()[0]
+
+
 def _columns(conn, cc):
     table, keys, cols = SPEC[cc]
     have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
@@ -379,7 +413,7 @@ def move(conn, cc, today, cap=None, dry_run=False):
     cap = APPROVED[cc] if cap is None else cap
     side = table + "_set_aside"
     found = FIND[cc](conn)
-    before, aside = _count(conn, table), _count(conn, side)
+    before, aside = _count(conn, table), _aside(conn, cc, side)
     st = {"table": table, "before": before, "after": before, "found": len(found), "moved": 0,
           "aside": aside, "cap": cap, "over": len(found) + aside > cap}
     if dry_run or st["over"] or not found:
@@ -392,8 +426,10 @@ def move(conn, cc, today, cap=None, dry_run=False):
                 "WHERE {3}".format(side, ", ".join(cols), table, _where(keys)),
                 (reason, today, kept) + key)
             _move_children(conn, cc, key)
+            if cc == "pediv":
+                _move_votes(conn, key[0], today)
             conn.execute("DELETE FROM {0} WHERE {1}".format(table, _where(keys)), key)
-        after, now = _count(conn, table), _count(conn, side)
+        after, now = _count(conn, table), _aside(conn, cc, side)
         if before - after != len(found) or now - aside != len(found):
             raise RuntimeError("{0}: {1} rows found, {2} left it, {3} arrived".format(
                 table, len(found), before - after, now - aside))
@@ -405,13 +441,33 @@ def move(conn, cc, today, cap=None, dry_run=False):
     return st
 
 
+def _move_votes(conn, key, today=None):
+    """A Peru record's members' votes to pe_votes_set_aside (today given) or
+    back from it, all of them or none."""
+    ensure_schema(conn, "pe")
+    cols = "division_key, name_raw, member_key, bancada, position, inferred"
+    if today:
+        n = conn.execute("INSERT INTO pe_votes_set_aside ({0}, reason, set_aside_on, kept) SELECT {0}, ?, ?, "
+                         "name_raw FROM pe_votes WHERE division_key=?".format(cols), (WHOLE, today, key)).rowcount
+        gone = conn.execute("DELETE FROM pe_votes WHERE division_key=?", (key,)).rowcount
+    else:
+        n = conn.execute("INSERT INTO pe_votes ({0}) SELECT {0} FROM pe_votes_set_aside WHERE division_key=? "
+                         "AND reason=?".format(cols), (key, WHOLE)).rowcount
+        gone = conn.execute("DELETE FROM pe_votes_set_aside WHERE division_key=? AND reason=?",
+                            (key, WHOLE)).rowcount
+    if n != gone:
+        raise RuntimeError("pe_votes: the votes of {0} did not all move".format(key))
+
+
 def restore(conn, cc):
     """Every row set aside, put back where its key is free. (back, left)."""
     ensure_schema(conn, cc)
     table, keys, cols = _columns(conn, cc)
     side = table + "_set_aside"
     back = left = 0
-    for key in conn.execute("SELECT {0} FROM {1}".format(", ".join(keys), side)).fetchall():
+    # A record's own votes come back with it (pediv), never alone (pe).
+    mine = " WHERE reason IS NOT '{0}'".format(WHOLE) if cc == "pe" else ""
+    for key in conn.execute("SELECT {0} FROM {1}{2}".format(", ".join(keys), side, mine)).fetchall():
         key = tuple(key)
         if conn.execute("SELECT 1 FROM {0} WHERE {1}".format(table, _where(keys)), key).fetchone():
             left += 1
@@ -419,6 +475,8 @@ def restore(conn, cc):
         conn.execute("INSERT INTO {0} ({1}) SELECT {1} FROM {2} WHERE {3}".format(
             table, ", ".join(cols), side, _where(keys)), key)
         _move_children(conn, cc, key, "{0}_set_aside", "{0}")
+        if cc == "pediv":
+            _move_votes(conn, key[0])
         conn.execute("DELETE FROM {0} WHERE {1}".format(side, _where(keys)), key)
         back += 1
     conn.commit()
