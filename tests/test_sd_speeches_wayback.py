@@ -131,3 +131,33 @@ class GluedNameTests(unittest.TestCase):
     def test_split_glued(self):
         self.assertEqual(w._split_glued(["Jones, ElinJones, Ieuan Wyn", "Jones, Ann Jones, Elin", "McDonald, Ann"]),
                          ["Jones, Elin", "Jones, Ieuan Wyn", "Jones, Ann", "Jones, Elin", "McDonald, Ann"])
+
+
+ASPX = """<span id="ctl00_PlaceHolderMain_enROPTitle" class="en">The Record of Proceedings</span>
+<div id="ropDate"><span id="ctl00_PlaceHolderMain_ropMeetingDateLabel">03/03/2015</span></div>
+<div id="c3" class="contributionContainer"><div class="contribContainer leftDiv"><span id="1" class="agendaHeading">1. Cwestiynau i'r Prif Weinidog</span></div><div class="contribContainer rightDiv"><span id="1" class="agendaHeading">1. Questions to the First Minister</span></div></div>
+<div id="c4" class="contributionContainer"><div class="memberNameContainer"><span class="memberName">Y Llywydd</span><a href="http://senedd.assemblywales.org/mgUserInfo.aspx?UID=1">Biography</a><span class="memberJob">Y Llywydd / The Presiding Officer</span></div><div class="contribContainer leftDiv">Question 1.</div></div>
+<div id="c5" class="contributionContainer"><div class="memberNameContainer"><span class="memberName">Rhun ap Iorwerth</span><a href="http://senedd.assemblywales.org/mgUserInfo.aspx?UID=4983">Biography</a></div><div class="contribContainer leftDiv">A ydy'r Prif Weinidog yn gweld cymhariaeth yn fan hyn efo'n galwad ni?</div><div class="contribContainer rightDiv">Does the First Minister see a comparison here with our call?</div></div>"""
+
+ASPX_CDX = """20150312162042 http://www.assembly.wales:80/en/bus-home/pages/rop.aspx?meetingid=3111&
+20170718081826 http://www.assembly.wales:80/en/bus-home/pages/rop.aspx?meetingid=4304&language=en&
+20170718081827 http://www.assembly.wales:80/en/bus-home/pages/rop.aspx?meetingid=4304&language=cy&
+20150308143138 http://www.assembly.wales:80/en/bus-home/pages/rop.aspx?"""
+
+
+class AspxTests(unittest.TestCase):
+    def test_parse_rop_aspx(self):
+        day, got = w.parse_rop_aspx(ASPX)
+        self.assertEqual(day, "2015-03-03")
+        self.assertEqual(len(got), 1)
+        n, uid, name, heading, text = got[0]
+        self.assertEqual((uid, name, heading), ("4983", "Rhun ap Iorwerth", "Questions to the First Minister"))
+        self.assertEqual(text, "Does the First Minister see a comparison here with our call?")
+
+    def test_not_a_record_page(self):
+        self.assertEqual(w.parse_rop_aspx("<html>committee</html>"), (None, []))
+
+    def test_parse_aspx_cdx(self):
+        got = w.parse_aspx_cdx(ASPX_CDX)
+        self.assertEqual(sorted(got), ["3111", "4304"])
+        self.assertEqual(len(got["4304"]), 1)
