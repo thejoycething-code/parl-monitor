@@ -286,6 +286,22 @@ class LegislatureBefore(unittest.TestCase):
         self.assertTrue(all("legislaturas=10" in u for u in lists))
         self.assertIsNone(c.since)
 
+    def test_extremadura_s_browser_check_is_a_gap_and_ends_the_run(self):
+        row = ('<li><a href="gdocparlamentario-{0}" class="pn-title">Sobre carreteras</a> <strong>Expediente</strong> '
+               'PREE-{0}</li>')
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(url)
+                if len(asked) == 2:
+                    return "<html><script>eval('fwb_dat')</script></html>"
+                return "".join(row.format(n) for n in range(20)) + '<a href="gvertodos-MTF8MTE=-61">'
+        c = self.ctx(Client())
+        c.pages = 9
+        q.extremadura(c, leg=11)
+        self.assertEqual((len(asked), c.gaps, c.left), (2, 1, 1))
+
     def test_extremadura_numbers_carry_the_legislature(self):
         self.assertEqual(q.ex_type("MTJ8MTE=", 11), "MTF8MTE=")
         self.assertEqual(q.ex_type("MTJ8MTE=", 12), "MTJ8MTE=")
@@ -306,6 +322,10 @@ class LegislatureBefore(unittest.TestCase):
         self.assertEqual(a[0]["question_id"], b[0]["question_id"])
         self.assertEqual((a[0]["asker"], a[0]["date"], b[0]["date"]), ("Raquel Garbayo Berdonces", "2022-02-01", None))
         self.assertEqual(a[0]["title"], "sobre el aborto en los hospitales públicos")
+        numbered = q.parse_nc_bulletin_10([x.replace("— Pregunta", "— 10-22/PES-00123. Pregunta") for x in asked])[1]
+        self.assertEqual([(r["question_id"], r["kind"], r["title"]) for r in numbered],
+                         [("nc:10-22/PES-00123", "written", a[0]["title"])])
+        self.assertEqual(q.parse_nc_bulletin_10(["— 10-22/LEY-00017. Ley Foral sobre el aborto (Pág. 2)."] + asked[-1:])[1], [])
         self.assertEqual(q.parse_nc_bulletin_10([x.replace("X Leg", "XI Leg") for x in asked]), (None, []))
 
     def test_andalusia_is_asked_a_month_at_a_time_and_once(self):

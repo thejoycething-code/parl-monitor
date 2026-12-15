@@ -60,6 +60,23 @@ class CorrectionTests(unittest.TestCase):
             self.assertEqual(self.run_list(row("add", "", "SR", "m/d", "D"), bad), (0, 0, [(K, "not as listed")]))
             self.assertEqual(self.votes(), self.before)
 
+    def test_sheets_read_by_eye_are_stored_whole_and_taken_back(self):
+        for key in fixes.PRINTED:
+            self.conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, yes, counts_match) "
+                              "VALUES (?,'congreso','2011-12-01',9,0)", (key,))
+        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15", dry_run=True), (4, []))
+        self.assertEqual(self.votes(), self.before)
+        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15"), (4, []))
+        self.assertEqual(tuple(self.conn.execute(
+            "SELECT yes, no, time, counts_match FROM pe_divisions WHERE division_key LIKE '%-0000-p13'").fetchone()),
+            (81, 4, "16:23", 1))
+        self.assertEqual(len(self.votes()), len(self.before) + 520)
+        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15")[0], 0)
+        self.assertEqual(fixes.restore_sheets(self.conn), 4)
+        self.assertEqual(self.votes(), self.before)
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM pe_divisions WHERE yes=9 AND counts_match=0 "
+                                           "AND time IS NULL").fetchone()[0], 4)
+
     def test_the_list_itself(self):
         listed = fixes.wanted()
         self.assertEqual((sum(map(len, listed.values())), len(listed)), (20, 14))

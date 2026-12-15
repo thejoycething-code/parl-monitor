@@ -620,25 +620,46 @@ def ex_type(code, leg):
     return base64.b64encode("{0}|{1}".format(leg, base64.b64decode(code).decode().split("|")[1]).encode()).decode()
 
 
+def ex_check(page):
+    """The firewall's browser check: a page of one script, served in place of any other (15 December 2026). It is
+    never answered, and not a list that has ended: until that day it was read as one, and 2,100 questions went unsaid."""
+    return "fwb_dat" in (page or "")
+
+
+def ex_last(page):
+    """The first row of the list's last page, from the page's own links; 0 when it has none."""
+    return max([int(n) for n in re.findall(r"gvertodos-[\w=]+-(\d+)", page or "")] or [0])
+
+
 def extremadura(ctx, leg=12):
     """Past legislatures: the numbers start again in each, so theirs carry it ('ex:11-PREE-3486')."""
     def detail(rec):
         page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-"), fallback_encoding="cp1252")
+        if ex_check(page):
+            raise FetchError(rec["url"], FEED, rec["question_id"], 1, "the site asks for a browser check")
         rec["asker"], rec["party"], rec["date"] = parse_ex_item(page)
         rec["answered"] = ex_answered(page)
     for t, kind in EX_TYPES.items():
-        t, old = ex_type(t, leg), ctx.old
+        t, old, last = ex_type(t, leg), ctx.old, 0
         for p in range(ctx.pages):
             if ctx.budget.exhausted():
                 ctx.left += 1
                 return
             url = EX_HOST + "gvertodos-" + t + ("-{0}".format(1 + p * 20) if p else "")
             try:
-                rows = parse_ex_list(ctx.client.get_text(url, FEED, "ex-q-{0}-{1}".format(t.strip("="), p),
-                                                         fallback_encoding="cp1252"), kind, leg)
+                page = ctx.client.get_text(url, FEED, "ex-q-{0}-{1}".format(t.strip("="), p), fallback_encoding="cp1252")
             except FetchError as e:
                 ctx.gap("ex list {0} page {1}: {2}".format(kind, p, str(e)[:120]))
                 break
+            if ex_check(page):
+                ctx.gap("ex list {0} page {1}: the site asks for a browser check, which is not answered; "
+                        "the rest is unread".format(kind, p))
+                ctx.left += 1
+                return
+            rows, last = parse_ex_list(page, kind, leg), max(last, ex_last(page))
+            if not rows and 1 + p * 20 <= last:
+                ctx.gap("ex list {0} page {1}: no questions, and the list goes on to {2}".format(kind, p, last))
+                continue
             if not rows:
                 break
             for r in rows:
@@ -1768,7 +1789,8 @@ def parse_nc_bulletin(lines):
 
 def parse_nc_bulletin_10(lines):
     """The same of the X's bulletins, whose summary gives no number ('— Pregunta sobre ..., formulada por la Ilma.
-    Sra. D.ª X (Pág. 10).'): the question is known by its own words, so its answer, listed in a later number, finds it."""
+    Sra. D.ª X (Pág. 10).'): the question is known by its own words, so its answer, listed in a later number, finds it.
+    From some time in 2022 the number is there ('— 10-22/PES-00123. Pregunta sobre ...') and is used."""
     lines = [" ".join((x or "").split()) for x in lines]
     text = " ".join(lines)
     if not re.search(r"\bX Legislatura", text):
@@ -1777,14 +1799,15 @@ def parse_nc_bulletin_10(lines):
     date = esr_diario.first_date(head.group(1)) if head else None
     out = {}
     for e in nc_entries(lines):
-        m = re.match(r"Pregunta (.+?) ?\((?:Pág|pág)s?\.? ?[\d y-]+\)", e)
-        if not m:
+        m = re.match(r"(?:(10 ?-\d{2}/(PES|POR|POC)-\d{5})\. )?(?:Pregunta )?(.+?) ?\((?:Pág|pág)s?\.? ?[\d y-]+\)", e)
+        if not m or not (m.group(1) or e.startswith("Pregunta ")):
             continue
-        title, _, asker = re.sub(r" ([,.])", r"\1", m.group(1)).partition(", formulada por ")
+        title, _, asker = re.sub(r" ([,.])", r"\1", m.group(3)).partition(", formulada por ")
         title, answered, _ = title.partition(". Contestación")
         title = title.strip(" .")
-        key = hashlib.sha1(re.sub(r"\W+", " ", esr_diario.fold(title)).strip().encode()).hexdigest()[:10]
-        out.setdefault(key, {"question_id": "nc:10/" + key, "kind": "question", "date": None if answered else date,
+        key = "nc:" + m.group(1).replace(" ", "") if m.group(1) else "nc:10/" + hashlib.sha1(
+            re.sub(r"\W+", " ", esr_diario.fold(title)).strip().encode()).hexdigest()[:10]
+        out.setdefault(key, {"question_id": key, "kind": NC_KINDS[m.group(2)] if m.group(2) else "question", "date": None if answered else date,
                              "title": title, "url": None, "asker": nc_asker(asker)})
     return date, list(out.values())
 

@@ -82,6 +82,15 @@ class RunTests(unittest.TestCase):
         self.assertIsNone(pc.resolve("Ruiz", "2024-08-28", roll))
         self.assertIsNone(pc.resolve("Manolo Ruiz", "2021-02-18", roll))        # no roster for that term
 
+    def test_a_roster_name_shorter_than_the_actas(self):
+        roll = [(i, "P", pc.words(n)) for i, n in enumerate(("LUIS EDUARDO CAMACHO", "JORGE ISSAC BLOISE IGLESIAS",
+                                                             "BENICIO ROBINSON"))]
+        for said, who in (("Luis Eduardo Camacho Castro", 0), ("Jorge Isaac Bloise Iglesias", 1),
+                          ("Benicio Robinson Grajales", 2)):
+            self.assertEqual(pc.resolve(said, "2025-01-10", roll)[0], who)
+        self.assertIsNone(pc.resolve("Benicio Enisio Robinson González", "2025-01-10", roll))   # somebody else
+        self.assertIsNone(pc.resolve("Luis Ernesto Camacho Castro", "2025-01-10", roll))
+
     def run_window(self, since, until=None):
         """Sixty plenary actas a month apart from December 2026 down, one committee acta."""
         dates = ["{0}-{1:02d}-18".format(2026 - i // 12, 12 - i % 12) for i in range(60)]
@@ -112,6 +121,9 @@ class RunTests(unittest.TestCase):
         self.assertEqual(pc.former_party("Hernán Delgado", "2010-02-18", former), "Partido Vanguardia Moral de la Patria")
         self.assertEqual(pc.former_party("Gabriel Silva", "2021-02-18", former), "Libre Postulación")
         self.assertIsNone(pc.former_party("Gabriel Silva", "2025-02-18", former))
+        self.assertEqual(pc.former_party("Marylín E. Vallarino B", "2020-10-13", former), "Partido Cambio Democrático")
+        self.assertEqual(pc.former_party("Arquimirio Chocho", "2021-10-13", former), "Partido Revolucionario Democrático")
+        self.assertEqual(pc.former_party("Melchor Herrera", "2021-02-18", former), "Partido Revolucionario Democrático/Molirena")
         self.assertIsNone(pc.former_party("Rodríguez", "2021-02-18", former))
 
     def test_a_past_period_starts_on_its_own_page(self):

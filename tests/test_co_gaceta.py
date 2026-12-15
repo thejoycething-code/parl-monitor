@@ -403,7 +403,8 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(client.sent.count((2, "whole")), 1)                 # only the Senate acta in full
         self.assertNotIn((4, "whole"), client.sent)
         self.assertEqual(client.archived, ["gc-2026-0002-text"])
-        self.assertEqual(sum(1 for n, p in client.sent if p == "head" and n > 4), g.MISS_RUN)
+        self.assertEqual(sum(1 for n, p in client.sent if p == "head" and n > 4),
+                         g.MISS_RUN + len(g.LOOK_AHEAD))
         # the next run starts after the highest issue that exists
         self.assertEqual(g.next_number(conn, 2026), 5)
 
@@ -451,6 +452,17 @@ class ScanTests(unittest.TestCase):
         g.scan_year(conn, client, 2025, TODAY, drain.Budget(60), True, log=lambda *_: None)
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_gacetas WHERE kind='missing'")
                          .fetchone()[0], g.MISS_RUN)
+
+    def test_a_long_hole_does_not_end_the_year(self):
+        """The copy lacks 639 to 664 of 2022: a thousand issues after it were never listed."""
+        last = 5 + g.MISS_RUN + 12
+        client = FakeClient({(2025, 1): b"%PDF-other", (2025, last): b"%PDF-camara"})
+        client.files.update({(2025, 2 + g.MISS_RUN + 25): b"%PDF-other"})       # what the look ahead finds
+        conn = store()
+        g.START[2025] = 1
+        self.addCleanup(g.START.pop, 2025)
+        self.assertEqual(g.scan_year(conn, client, 2025, TODAY, drain.Budget(60), True, log=lambda *_: None)[0], 3)
+        self.assertEqual(conn.execute("SELECT kind FROM co_gacetas WHERE number=?", (last,)).fetchone()[0], "camara_acta")
 
     def test_older_camara_actas_are_owed_but_not_older_senate_ones(self):
         """15 December 2026: the speeches walk classified 2022-23 issues; the

@@ -76,7 +76,7 @@ import re
 from collections import Counter
 from urllib.parse import urljoin
 
-from src import prov_classify as pc, prov_names as pn, prov_store as ps
+from src import prov_bill_dates, prov_classify as pc, prov_named_bill, prov_names as pn, prov_store as ps
 from src.prov_fetch import Unreadable, html_text, pdf_fragments, sessions_sorted, slug
 
 PROV = "on"
@@ -600,12 +600,14 @@ def parse_vp(events):
             problem = None if (yea and nay) else "an Ayes or Nays list is missing"
             if (yea and yea[2] is None) or (nay and nay[2] is None):
                 problem = "a list has no printed total"
+            # the bill the vote's own sentence names, not the item before's
+            own_bill, own_stage = prov_named_bill.ontario(ctx_text) or (bill, stage or "Motion")
             divisions.append({
                 "seq": len(divisions) + 1, "yeas": yea[2] if yea else None,
                 "nays": nay[2] if nay else None,
                 "yea_labels": list(yea[3]) if yea else [], "nay_labels": list(nay[3]) if nay else [],
                 "question": ctx_text[-700:] or None, "result": res[-1] if res else None,
-                "stage": stage or "Motion", "bill_number": bill,
+                "stage": own_stage, "bill_number": own_bill,
                 "vote_on": "amendment" if re.search(r"\bbe amended\b|\bon the amendment\b|"
                                                     r"\bamendment to the motion\b", ctx_text, re.I)
                            else "motion",
@@ -950,5 +952,6 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
     if bills:
         listed, pages = fetch_bills(ctx, legislature, sess, wl, named)
         stats.update({"bills_listed": listed, "bill_pages": pages})
+        stats["bills_dated"] = prov_bill_dates.from_decisions(ctx.conn, PROV, ctx.log)
     ctx.conn.commit()
     return stats

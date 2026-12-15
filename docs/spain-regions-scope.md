@@ -647,3 +647,6 @@ Aragon (`bases.cortesaragon.es`) put up a certificate on 14 December 2026 from F
 SEGUROS G2R", which neither macOS nor Python's list trusts yet: every request fails, and the check is not turned off.
 Andalusia's XII is too long for one page (28,906 written questions), so `an-12` asks the same form for what was published in
 one month at a time, January 2022 to June 2026.
+Extremadura's firewall put a browser check in place of page 71 of its XI's written questions (15 December 2026), after some 70
+list pages and their items. It is not answered: `ex:11-PREE` 1 to about 2,100 (July 2023 to February 2025) are unread, and a
+check is now a gap that ends the region's run, not the end of a list.

@@ -69,7 +69,7 @@ import json
 import re
 from urllib.parse import urljoin
 
-from src import prov_classify as pc, prov_names as pn, prov_store as ps
+from src import prov_classify as pc, prov_named_bill, prov_names as pn, prov_store as ps
 from src.prov_fetch import Unreadable, html_text, pdf_rows, pdf_text, sessions_sorted, slug, year_span
 
 PROV = "mb"
@@ -353,7 +353,6 @@ _LEADER = re.compile(r"^(.*?)\s*\.{4,}\s*(\d+)\s*$")
 _BARE_TOTAL = re.compile(r"^([A-ZÀ-Ý][A-ZÀ-Ý'’ .\-]*?(?:\s*\([^()]*\))?)\s+(\d{1,2})$")
 _NIL = re.compile(r"^\s*0\s*$")
 _SEPARATOR = re.compile(r"^\s*_{6,}\s*$")
-_BILL_NO = re.compile(r"Bill\s*\(No\.\s*(\d+)\)")
 _TITLE = re.compile(r"\(No\.\s*(\d+)\)\s*[–—-]\s*(.+?)\s*/\s*(?:Loi|Code)\b")
 _PUT = re.compile(r"And the Question being put(?: on the (amendment|sub-?amendment|main motion|motion))?\."
                   r"\s*It was (agreed to|negatived)(,\s*unanimously|,\s*on division|,\s*on the following division)?",
@@ -472,7 +471,7 @@ def parse_vp(text):
         # "Bill (No. 226)", or a motion naming the bill only by its titled
         # number: "THAT (No. 229) – The Intoxicated Persons Detention
         # Amendment Act/Loi ..., be now read a Second Time" (24 May 2018).
-        bill = (_BILL_NO.findall(joined) or [n for n, _t in _TITLE.findall(joined)] or [None])[-1]
+        bill = (prov_named_bill.manitoba_numbers(joined) or [n for n, _t in _TITLE.findall(joined)] or [None])[-1]
         context, i, n = [], 0, len(block)
         block_divs = []
         while i < n:
@@ -508,7 +507,7 @@ def parse_vp(text):
                  "result": "It was {0}{1}".format(puts[-1][1].lower(), re.sub(r"\s+", " ", puts[-1][2])
                                                   or ", on the following division") if puts else None,
                  "stage": _stage(upto) or "Motion",
-                 "bill_number": (_BILL_NO.findall(upto) or [bill])[-1],
+                 "bill_number": (prov_named_bill.manitoba_numbers(upto) or [bill])[-1],
                  "problem": problem}
             divisions.append(d)
             block_divs.append(d)

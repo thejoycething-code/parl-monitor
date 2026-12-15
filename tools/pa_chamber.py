@@ -43,6 +43,7 @@ from __future__ import annotations
 
 import datetime
 import difflib
+import functools
 import os
 import re
 import sys
@@ -191,7 +192,9 @@ def contributions(content):
 # --- who spoke ---------------------------------------------------------------------------
 
 def words(name):
-    return frozenset(w for w in re.findall(r"[a-z]+", fold(name)) if w not in _PARTICLES)
+    """A double letter is one: the roster's 'ISSAC' is the acta's 'Isaac'.
+    An initial says nothing ('LENIN A ULATE')."""
+    return frozenset(re.sub(r"(.)\1", r"\1", w) for w in re.findall(r"[a-z]+", fold(name)) if w not in _PARTICLES and len(w) > 1)
 
 
 def roll(conn):
@@ -202,16 +205,26 @@ def roll(conn):
 
 
 def resolve(name, date, members):
+    """The one deputy whose roster name has every word of the acta's, or who
+    stands in the roster with fewer ('LUIS EDUARDO CAMACHO' for the acta's 'Luis
+    Eduardo Camacho Castro', 15 December 2026). A short roster name is checked
+    against the fuller one the deputy was proclaimed under before: 'Benicio Enisio
+    Robinson González' is not the deputy Benicio Enacio Robinson Grajales."""
     said = words(name)
     if (date or "") < TERM_FROM or len(said) < 2:
         return None
     hits = [m for m in members if said <= m[2]]
+    if not hits:
+        full = [f[2] for f in former_deputies()]
+        hits = [m for m in members if len(m[2]) >= 2 and m[2] <= said
+                and all(said <= f or f <= said for f in full if m[2] < f)]
     return hits[0] if len(hits) == 1 else None
 
 
 FORMER = os.path.join(ROOT, "config", "pa_former_deputies.yaml")
 
 
+@functools.lru_cache(maxsize=1)
 def former_deputies():
     """[(first day, last day, words, party)] of 2009 to 2024."""
     with open(FORMER, encoding="utf-8") as fh:
@@ -230,8 +243,16 @@ def former_party(name, date, former):
 
 
 def fill_parties(conn, former):
-    """The party on stored speeches from before the roster that have none."""
-    n = 0
+    """The party on stored speeches that have none: of 2009 to 2024 from the
+    proclaimed lists, since then from the roster, with the deputy."""
+    n, members = 0, roll(conn)
+    for speech_id, speaker, date in conn.execute(
+            "SELECT speech_id, speaker, date FROM pa_speeches WHERE party IS NULL AND role='member' AND date >= ?",
+            (TERM_FROM,)).fetchall():
+        hit = resolve(speaker, date, members)
+        if hit:
+            n += conn.execute("UPDATE pa_speeches SET person_id=?, party=? WHERE speech_id=?",
+                              (str(hit[0]), hit[1], speech_id)).rowcount
     for speech_id, speaker, date in conn.execute(
             "SELECT speech_id, speaker, date FROM pa_speeches WHERE party IS NULL AND role='member' AND date < ?",
             (TERM_FROM,)).fetchall():

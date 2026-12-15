@@ -1344,6 +1344,8 @@ EXEMPT = {
                                 "the stored rows",
     "pe_divisions_set_aside": "Peru's vote records of 2017 stored twice, the totals-only copies moved out of the live "
                               "table by hand (jobs/votes-set-aside.sh) and kept; their dates are those of the stored rows",
+    "pe_votes_sheets": "Peru's votes of 2011 stored whole from a sheet read by eye (jobs/pe-votes-correct.sh), one line "
+                       "per vote with the record as it stood; no source writes it",
     "pe_votes_corrections": "Peru's listed vote positions put right from the sheet by hand (jobs/pe-votes-correct.sh), "
                             "one line per change with what stood before; no source writes it",
     "ch_canton_divisions_set_aside": "Bern's votes stored more than once, moved out of the live table by hand "

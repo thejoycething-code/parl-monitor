@@ -254,5 +254,40 @@ class Register2016Tests(unittest.TestCase):
         self.assertEqual((got, left), ({}, ["Díaz Dios Juan"]))
 
 
+class MissingFromTheSheetTests(unittest.TestCase):
+    """A badly misread name against the members missing from its own sheet."""
+    MEMBERS = [("m/ascona", "ASCONA CALDERON", "WALTER YONNI", None), ("m/ayquipa", "AYQUIPA TORRES", "JULIA BENIGNA", None),
+               ("m/cordero-l", "CORDERO JON TAY", "LUIS GUSTAVO", None), ("m/cordero-m", "CORDERO JON TAY", "MARIA", None)]
+
+    def told(self, names, free):
+        return roster.who_is_missing(names, set(free), self.MEMBERS)
+
+    def test_only_the_missing_can_be_meant(self):
+        bad = "fono ASCONACEN DERÓN, WALTER YONNI"
+        self.assertEqual(self.told([bad], ["m/ascona", "m/ayquipa"]), {bad: "m/ascona"})
+        self.assertEqual(self.told([bad], ["m/ayquipa"]), {})          # already on the sheet
+        self.assertEqual(self.told(["WALTER"], ["m/ascona"]), {})      # too little left of it
+        self.assertEqual(self.told([bad, "ASCONAGALDERÓN, WALTER YONN"], ["m/ascona"]), {})     # two would be one member
+
+    def test_two_of_a_surname_are_told_apart_by_the_sheet_or_not_at_all(self):
+        self.assertEqual(self.told(["CORDERO JON TAY"], ["m/cordero-l", "m/cordero-m"]), {})
+        self.assertEqual(self.told(["COAGERO JON TAY"], ["m/cordero-m", "m/ayquipa"]), {"COAGERO JON TAY": "m/cordero-m"})
+
+    def test_relink_by_sheet(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        per = roster.PERIODS[2021]
+        for key, sur, given, _ in self.MEMBERS[:2]:
+            conn.execute("INSERT INTO pe_members (member_key, chamber, name, period) VALUES (?,'congreso',?,?)",
+                         (key, sur + ", " + given, per[0]))
+        for n in (1, 2, 3):
+            conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, counts_match) VALUES (?,'congreso',?,1)",
+                         ("v{0}".format(n), per[1]))
+            conn.execute("INSERT INTO pe_votes (division_key, name_raw, member_key, position) VALUES (?,?,?,'SI')",
+                         ("v{0}".format(n), "ASCONACEN DERÓN, WALTER YONNI", None if n == 3 else "m/ascona"))
+        self.assertEqual(roster.relink_by_sheet(conn, 2021), 1)
+        self.assertEqual(conn.execute("SELECT member_key FROM pe_votes WHERE division_key='v3'").fetchone()[0], "m/ascona")
+
+
 if __name__ == "__main__":
     unittest.main()
