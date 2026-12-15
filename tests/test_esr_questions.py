@@ -286,6 +286,22 @@ class LegislatureBefore(unittest.TestCase):
         self.assertTrue(all("legislaturas=10" in u for u in lists))
         self.assertIsNone(c.since)
 
+    def test_extremadura_s_browser_check_is_a_gap_and_ends_the_run(self):
+        row = ('<li><a href="gdocparlamentario-{0}" class="pn-title">Sobre carreteras</a> <strong>Expediente</strong> '
+               'PREE-{0}</li>')
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(url)
+                if len(asked) == 2:
+                    return "<html><script>eval('fwb_dat')</script></html>"
+                return "".join(row.format(n) for n in range(20)) + '<a href="gvertodos-MTF8MTE=-61">'
+        c = self.ctx(Client())
+        c.pages = 9
+        q.extremadura(c, leg=11)
+        self.assertEqual((len(asked), c.gaps, c.left), (2, 1, 1))
+
     def test_extremadura_numbers_carry_the_legislature(self):
         self.assertEqual(q.ex_type("MTJ8MTE=", 11), "MTF8MTE=")
         self.assertEqual(q.ex_type("MTJ8MTE=", 12), "MTJ8MTE=")

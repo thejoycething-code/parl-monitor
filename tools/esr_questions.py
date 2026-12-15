@@ -620,25 +620,46 @@ def ex_type(code, leg):
     return base64.b64encode("{0}|{1}".format(leg, base64.b64decode(code).decode().split("|")[1]).encode()).decode()
 
 
+def ex_check(page):
+    """The firewall's browser check: a page of one script, served in place of any other (15 December 2026). It is
+    never answered, and not a list that has ended: until that day it was read as one, and 2,100 questions went unsaid."""
+    return "fwb_dat" in (page or "")
+
+
+def ex_last(page):
+    """The first row of the list's last page, from the page's own links; 0 when it has none."""
+    return max([int(n) for n in re.findall(r"gvertodos-[\w=]+-(\d+)", page or "")] or [0])
+
+
 def extremadura(ctx, leg=12):
     """Past legislatures: the numbers start again in each, so theirs carry it ('ex:11-PREE-3486')."""
     def detail(rec):
         page = ctx.client.get_text(rec["url"], FEED, rec["question_id"].replace(":", "-"), fallback_encoding="cp1252")
+        if ex_check(page):
+            raise FetchError(rec["url"], FEED, rec["question_id"], 1, "the site asks for a browser check")
         rec["asker"], rec["party"], rec["date"] = parse_ex_item(page)
         rec["answered"] = ex_answered(page)
     for t, kind in EX_TYPES.items():
-        t, old = ex_type(t, leg), ctx.old
+        t, old, last = ex_type(t, leg), ctx.old, 0
         for p in range(ctx.pages):
             if ctx.budget.exhausted():
                 ctx.left += 1
                 return
             url = EX_HOST + "gvertodos-" + t + ("-{0}".format(1 + p * 20) if p else "")
             try:
-                rows = parse_ex_list(ctx.client.get_text(url, FEED, "ex-q-{0}-{1}".format(t.strip("="), p),
-                                                         fallback_encoding="cp1252"), kind, leg)
+                page = ctx.client.get_text(url, FEED, "ex-q-{0}-{1}".format(t.strip("="), p), fallback_encoding="cp1252")
             except FetchError as e:
                 ctx.gap("ex list {0} page {1}: {2}".format(kind, p, str(e)[:120]))
                 break
+            if ex_check(page):
+                ctx.gap("ex list {0} page {1}: the site asks for a browser check, which is not answered; "
+                        "the rest is unread".format(kind, p))
+                ctx.left += 1
+                return
+            rows, last = parse_ex_list(page, kind, leg), max(last, ex_last(page))
+            if not rows and 1 + p * 20 <= last:
+                ctx.gap("ex list {0} page {1}: no questions, and the list goes on to {2}".format(kind, p, last))
+                continue
             if not rows:
                 break
             for r in rows:
