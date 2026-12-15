@@ -34,8 +34,9 @@ record of a vote.
     against the same day's cover (spaces, dashes and case ignored: the
     Clerk's "Deh Cho" is the cover's "Dehcho"); the printed result is the
     tally check.
-  * BILLS. Not collected yet: a division names its bill from the Hansard
-    ("BILL 59: ...", "Bill 66 has been read a second time").
+  * BILLS. src/ingest/prov_ter_bills.py (15 December 2026); a division names
+    its bill from the Hansard ("BILL 59: ...", "Bill 66 has been read a
+    second time").
 """
 
 from __future__ import annotations
@@ -1045,4 +1046,7 @@ def collect(ctx, session=None, roster=True, bills=True):
     # second keys for one seat, from covers read before keys were settled
     # by seat (R.J. Simpson, 22 November 2026)
     stats["merged_keys"] = len(ps.merge_split_members(ctx.conn, PROV, log=ctx.log))
+    if bills:
+        from src.ingest import prov_ter_bills
+        stats.update(prov_ter_bills.fetch_nt(ctx, wl))
     return stats

@@ -44,7 +44,7 @@ sys.path.insert(0, ROOT)
 
 from src import db, drain, prov_classify as pc, prov_names as pn, prov_store as ps  # noqa: E402
 from src.http import HttpClient  # noqa: E402
-from src.ingest import prov_bc, prov_mb, prov_nl, prov_ns, prov_qc, prov_sk  # noqa: E402
+from src.ingest import prov_bc, prov_mb, prov_nl, prov_ns, prov_qc, prov_sk, prov_ter_bills  # noqa: E402
 from src.prov_fetch import Context, Unreadable, pdf_rows, pdf_text  # noqa: E402
 
 SINCE = (26, 3)                 # Saskatchewan's first session in the store (2009-2010)
@@ -313,6 +313,15 @@ def run_qc(ctx):
     return filled
 
 
+def run_ter(ctx):
+    """Every bill the Northwest Territories or Nunavut lists."""
+    if ctx.dry_run:
+        return 0
+    ctx.tax, wl = pc.load_taxonomy(), pc.load_watchlist(ctx.prov)
+    stats = prov_ter_bills.fetch_nt(ctx, wl, every=True) if ctx.prov == "nt" else prov_ter_bills.fetch_nu(ctx, wl)
+    return stats["bills"]
+
+
 def run_mb(ctx):
     """The dates of every Manitoba bill, from each session's Status of Bills."""
     listing = ctx.text(prov_mb.BILL_SESSIONS, "bill-sessions")
@@ -373,7 +382,7 @@ def run_texts(ctx, prov):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--prov", nargs="+", choices=("sk", "ns", "nl", "mb", "bc", "qc") + LINK_ONLY, required=True)
+    ap.add_argument("--prov", nargs="+", choices=("sk", "ns", "nl", "mb", "bc", "qc", "nt", "nu") + LINK_ONLY, required=True)
     ap.add_argument("--texts", action="store_true", help="read the texts never read (sk, nl)")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
@@ -390,7 +399,7 @@ def main(argv=None):
         if args.texts:
             print("{0}: {1} bill text(s) read".format(prov, run_texts(ctx, prov)))
             continue
-        n = {"sk": run_sk, "ns": run_ns, "nl": run_nl, "mb": run_mb, "bc": run_bc, "qc": run_qc}.get(prov, lambda _ctx: 0)(ctx)
+        n = {"sk": run_sk, "ns": run_ns, "nl": run_nl, "mb": run_mb, "bc": run_bc, "qc": run_qc, "nt": run_ter, "nu": run_ter}.get(prov, lambda _ctx: 0)(ctx)
         if not args.dry_run:
             pn.link_sponsors(conn, prov)
             conn.commit()
