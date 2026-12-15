@@ -48,6 +48,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
+import yaml  # noqa: E402
+
 from src import chamber_store as cs  # noqa: E402
 from src.http import FetchError  # noqa: E402
 
@@ -285,6 +287,48 @@ def resolve(name, chamber, rolls):
     return hits[0] if hits else None
 
 
+FORMER = os.path.join(ROOT, "config", "co_former_members.yaml")
+
+
+def soft_key(name):
+    """The name's words with the letters Spanish spells either way made one
+    ('Losada' / 'Lozada', 'Besayle' / 'Besaile')."""
+    words = re.findall(r"[a-z]+", fold(name).replace("'", ""))
+    return frozenset(re.sub(r"(.)\1", r"\1", w.replace("z", "s").replace("v", "b").replace("y", "i").replace("h", ""))
+                     for w in words if w not in gaceta._PARTICLES)
+
+
+def former_members():
+    """[(first day, last day, chamber, words, party)] of 2010 to 2022."""
+    with open(FORMER, encoding="utf-8") as fh:
+        terms = yaml.safe_load(fh)
+    return [(term[:4] + "-07-20", term[5:] + "-07-19", chamber, soft_key(name), party)
+            for term, chambers in terms.items() for chamber, parties in chambers.items()
+            for party, names in parties.items() for name in names]
+
+
+def former_party(name, chamber, date, former):
+    """The party of the one member of that chamber and term whose name fits: one
+    of the two has every word of the other, two at least."""
+    words = soft_key(name)
+    fits = {(known, party) for start, end, ch, known, party in former
+            if ch == chamber and start <= (date or "") <= end and min(len(words), len(known)) >= 2
+            and (words <= known or known <= words)}
+    return fits.pop()[1] if len(fits) == 1 else None
+
+
+def fill_parties(conn, former):
+    """The party on stored speeches of those years that had none."""
+    houses, n = {label: ch for ch, label in KINDS.values()}, 0
+    for speech_id, speaker, house, date in conn.execute(
+            "SELECT speech_id, speaker, chamber, date FROM co_speeches WHERE party IS NULL AND person_id IS NULL "
+            "AND role='member' AND date < '2022-07-20'").fetchall():
+        party = former_party(speaker, houses.get(house), date, former)
+        if party:
+            n += conn.execute("UPDATE co_speeches SET party=? WHERE speech_id=?", (party, speech_id)).rowcount
+    return n
+
+
 # --- the run ---------------------------------------------------------------------------
 
 def due(conn, doc_id, kind):
@@ -301,6 +345,8 @@ def due(conn, doc_id, kind):
 
 
 def speeches(run):
+    if not run.dry_run:
+        fill_parties(run.conn, former_members())
     year = int(run.term) if run.term else None
     if year and (year < gaceta.FIRST_YEAR or year in gaceta.START):
         # An older year is not in the ledger yet (nor the first part of 2024):
@@ -322,7 +368,7 @@ def speeches(run):
     if not rows:
         run.gap("no plenary acta in co_gacetas; tools/co_gaceta.py lists them first")
         return
-    rolls, done = rosters(run.conn), 0
+    rolls, former, done = rosters(run.conn), former_members(), 0
     for key, year, number, kind in rows:
         doc_id = "gaceta/" + key
         if not due(run.conn, doc_id, kind):
@@ -341,7 +387,7 @@ def speeches(run):
         except Exception as exc:                    # noqa: BLE001 - a broken PDF is a gap
             run.gap("gaceta {0}: no text ({1})".format(key, str(exc)[:80]))
             continue
-        process(run, doc_id, key, gaceta.url_for(year, number), kind, text, rolls)
+        process(run, doc_id, key, gaceta.url_for(year, number), kind, text, rolls, former)
         run.conn.commit()
 
 
@@ -355,7 +401,7 @@ def numbered(doc_id, said):
     return out
 
 
-def process(run, doc_id, key, url, kind, text, rolls):
+def process(run, doc_id, key, url, kind, text, rolls, former=()):
     chamber, chamber_name = KINDS[kind]
     text = tidy(text)
     actas = actas_in(text, key.split("/")[0])
@@ -372,12 +418,15 @@ def process(run, doc_id, key, url, kind, text, rolls):
             continue
         chars += len(t["text"])
         hit = resolve(t["name"], chamber, rolls) if t["role"] == "member" else None
+        acta, date = sitting_of(t["offset"], actas)
+        if not hit and t["role"] == "member":
+            party = former_party(t["name"], chamber, date, former)
+            hit = (None, party) if party else None
         named += hit is not None
         m = cs.classify_speech(run.taxes, t["text"], none)
         if not m:
             continue
         matched += 1
-        acta, date = sitting_of(t["offset"], actas)
         run.speech({"speech_id": speech_id, "doc_id": doc_id, "date": date,
                     "chamber": chamber_name, "debate_id": cs.short_id(doc_id, str(acta)),
                     "debate": "{0}, plenaria{1}".format(chamber_name, ", acta {0}".format(acta) if acta else ""),

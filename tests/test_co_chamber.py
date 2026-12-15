@@ -74,6 +74,15 @@ class ActaTests(unittest.TestCase):
                           ("d#1", "Juan Carlos Lozada Vargas", "Señora Presidenta."),
                           ("d#1.1", "Inti Raúl Asprilla Reyes", "Gracias.")])
 
+    def test_the_party_of_a_member_of_2010_to_2022(self):
+        former = cc.former_members()
+        party = lambda name, date, ch="camara": cc.former_party(name, ch, date, former)
+        self.assertEqual(party("Inti Raúl Asprilla Reyes", "2021-11-10"), "Alianza Verde")        # 'Inti Asprilla'
+        self.assertEqual(party("Juan Carlos Lozada Vargas", "2021-11-10"), "Partido Liberal Colombiano")   # 'Losada'
+        self.assertIsNone(party("Inti Raúl Asprilla Reyes", "2023-11-10"))
+        self.assertIsNone(party("Inti Raúl Asprilla Reyes", "2021-11-10", "senado"))
+        self.assertIsNone(party("Juan Carlos", "2021-11-10"))                                     # several fit
+
     def test_dates(self):
         for text, want in (
                 ("Acta número 70 de la sesión plenaria presencial del miércoles 14\nde mayo de 2025", (0, 70, "2025-05-14")),
