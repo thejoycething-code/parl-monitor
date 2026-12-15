@@ -239,6 +239,17 @@ class Reader(unittest.TestCase):
                           ("government", "Rodríguez González", "Moitas grazas.\nes para el SR."),
                           ("member", "ARAIZ FLAMARIQUE", "Eskerrik asko."), ("member", "MORA RODRÍGUEZ", "Uno.\nDos.")])
 
+    def test_a_turn_keeps_its_number_when_broken_heads_are_put_back(self):
+        lines = ["LA SRA. COSTA I COSTA:", "Una pregunta.", "LA SRA. CONSELLERA DE SALUT I CONSUM (Manuela",
+                 "García i Romero):", "Gràcies.", "EL SR. CONSELLER DE TURISME", "(Jaume Bauzá i Mayol):", "Bé.",
+                 "EL SR. MAS I TUGORES: Sí."]
+        old, new = d.turns(lines), d.joined_turns(lines)
+        self.assertEqual([(t["id"], t["role"], t["speaker"], t["text"]) for t in new],
+                         [("1", "member", "COSTA I COSTA", "Una pregunta."),
+                          ("g1", "government", "Manuela García i Romero", "Gràcies."),
+                          ("2", "government", "Jaume Bauzá i Mayol", "Bé."), ("3", "member", "MAS I TUGORES", "Sí.")])
+        self.assertEqual([t["speaker"] for t in old], ["COSTA I COSTA", "CONSELLER DE TURISME", "MAS I TUGORES"])
+
     def test_a_galician_diario_with_its_letters_spaced_apart_is_not_stored(self):
         self.assertTrue(ch.spaced_out([{"speaker": "PR ESID EN T E"}, {"speaker": "Á LVA R EZ M A R T ÍN EZ"}]))
         self.assertFalse(ch.spaced_out([{"speaker": "ÁLVAREZ MARTÍNEZ"}, {"speaker": "DE LA O Y PI"},
