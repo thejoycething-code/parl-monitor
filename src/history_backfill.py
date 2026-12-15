@@ -10,7 +10,8 @@ runs those collectors as subprocesses, ONE PERIOD AT A TIME (a term, a
 legislature, a session, a year), newest first, and remembers what finished:
 
     history_backfill_progress   one row per (cc, kind, period): pending |
-                                partial | failed | done, with the runs, the
+                                partial | failed | done | superseded (no plan names
+                                the period any more), with the runs, the
                                 last exit code and the last line of note
 
 A period is DONE only when its collector exited 0 and did not say it stopped
@@ -260,7 +261,7 @@ CREATE TABLE IF NOT EXISTS history_backfill_progress (
   period TEXT NOT NULL,           -- Period.label
   period_from TEXT,               -- ISO
   period_to TEXT,                 -- ISO ('' while the period is open)
-  status TEXT NOT NULL,           -- pending | partial | failed | done
+  status TEXT NOT NULL,           -- pending | partial | failed | done | superseded
   runs INTEGER NOT NULL DEFAULT 0,
   exit_code INTEGER,
   seconds REAL,                   -- spent on it, all runs together
@@ -291,6 +292,40 @@ def progress(conn, cc=None, kind=None):
     cur = conn.execute(sql, args)
     cols = [c[0] for c in cur.description]
     return {(r[0], r[1], r[2]): dict(zip(cols, r)) for r in cur.fetchall()}
+
+
+SUPERSEDED = "superseded"
+
+
+def retire_orphans(conn, plans, log=print):
+    """Mark the unfinished rows whose (cc, kind, period) no plan names any more
+    'superseded' (15 December 2026). A period renamed or replaced ('since-2010'
+    by 'since-2010-ae2', a dead host's period by a new source) left its old
+    row 'partial' or 'failed' for ever, and the gaps page read it as a gap.
+    Nothing is deleted: the row keeps its runs and note, prefixed with what it
+    was. `plans` is history_plans.all_plans(). Returns how many were retired."""
+    ensure_schema(conn)
+    live = {(cc, kind, per.label) for (cc, kind), plan in plans.items() for per in plan.periods}
+    rows = conn.execute(
+        "SELECT cc, kind, period, status, note FROM history_backfill_progress "
+        "WHERE status NOT IN ('done', ?)", (SUPERSEDED,)).fetchall()
+    gone = [r for r in rows if (r[0], r[1], r[2]) not in live]
+    if not gone:
+        return 0
+    from src import db
+
+    def write():
+        for cc, kind, period, status, note in gone:
+            conn.execute(
+                "UPDATE history_backfill_progress SET status=?, note=? "
+                "WHERE cc=? AND kind=? AND period=?",
+                (SUPERSEDED, "no longer in the plan (was {0}): {1}".format(status, note or ""),
+                 cc, kind, period))
+        conn.commit()
+    db.write_retry(conn, write, log=log)
+    log("  superseded: {0} period(s) no plan names any more: {1}".format(
+        len(gone), ", ".join("{0}:{1}:{2}".format(*r[:3]) for r in gone)))
+    return len(gone)
 
 
 # The line src/drain.yield_now prints when a backfill gives up the lock.
