@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 1837729599,
+      "bytes": 1837925274,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6821,11 +6821,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 43378,
-      "parts": 11,
+      "files": 43385,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-15T19:31:34Z",
-      "sha256": "fec4a753323682c8d30777f9616358bf34d30c5c5e87d1ee457599815ec0c3a3"
+      "published_utc": "2026-12-15T19:46:35Z",
+      "sha256": "91958e33f4b72c6b30715effd247c009d2979bf0177a5ae2923332ce800809ba"
     },
     "captions": {
       "bytes": 2035476,
