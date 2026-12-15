@@ -352,19 +352,19 @@ def read_day(ctx, day):
 
 # -- recorded votes, as Hansard prints them -----------------------------------
 
-_POLL = re.compile(r"please poll the (?:House|Committee)\.?(.*?)the results are\s+(\S+)\s+yeas?,?\s+(?:and\s+)?(\S+)\s+nays?",
+_VOTE_POLL = re.compile(r"please poll the (?:House|Committee)\.?(.*?)the results are\s+(\S+)\s+yeas?,?\s+(?:and\s+)?(\S+)\s+nays?",
                    re.S | re.I)
-_BALLOT = re.compile(r"(?m)^\s*((?:Hon\.\s+)?[A-Z][^:\n]{2,40}):\s*(Agreed?|Disagreed?|Accord|D[\u2019']accord|D[\u00e9e]saccord)\s*\.?\s*$")
-_OUTCOME = re.compile(r"(?m)^\s*((?:Motion|Amendment|Subamendment|Bill|Committee of the Whole Motion)\b[^:]{0,220}?"
+_VOTE_BALLOT = re.compile(r"(?m)^\s*((?:Hon\.\s+)?[A-Z][^:\n]{2,40}):\s*(Agreed?|Disagreed?|Accord|D[\u2019']accord|D[\u00e9e]saccord)\s*\.?\s*$")
+_VOTE_OUTCOME = re.compile(r"(?m)^\s*((?:Motion|Amendment|Subamendment|Bill|Committee of the Whole Motion)\b[^:]{0,220}?"
                       r"\b(agreed to|negatived|defeated|carried))\s*$")
-_COUNT = {w: i for i, w in enumerate("nil one two three four five six seven eight nine ten eleven twelve thirteen "
+_VOTE_COUNT = {w: i for i, w in enumerate("nil one two three four five six seven eight nine ten eleven twelve thirteen "
                                      "fourteen fifteen sixteen seventeen eighteen nineteen twenty".split())}
-_COUNT.update({"zero": 0, "no": 0})
+_VOTE_COUNT.update({"zero": 0, "no": 0})
 
 
 def _count(word):
     word = word.strip(".,").lower()
-    return int(word) if word.isdigit() else _COUNT.get(word)
+    return int(word) if word.isdigit() else _VOTE_COUNT.get(word)
 
 
 def parse_polls(text):
@@ -374,9 +374,9 @@ def parse_polls(text):
     No. 11 agreed to"), with the heading of the motion voted on."""
     text = text or ""
     out = []
-    for m in _POLL.finditer(text):
-        ballots = [(re.sub(r"\s+", " ", a).strip(), b.lower()) for a, b in _BALLOT.findall(m.group(1))]
-        after = _OUTCOME.search(text, m.end(), m.end() + 700)
+    for m in _VOTE_POLL.finditer(text):
+        ballots = [(re.sub(r"\s+", " ", a).strip(), b.lower()) for a, b in _VOTE_BALLOT.findall(m.group(1))]
+        after = _VOTE_OUTCOME.search(text, m.end(), m.end() + 700)
         line = _clean(after.group(1)) if after else None
         bill = re.search(r"\bBill No\.\s*(\d+)", line or "")
         stage = re.search(r"\b(First|Second|Third) Reading\b", line or "", re.I)
