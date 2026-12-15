@@ -6573,7 +6573,7 @@
       "sha256": "519e1454ceedb92378db8b4f6b0eb5c87a5ff38481593a441479e5fa91703a69"
     },
     "2026-12-14": {
-      "bytes": 2429656374,
+      "bytes": 2429656379,
       "feeds": [
         "ar-agenda",
         "ar-rollcalls",
@@ -6679,13 +6679,13 @@
         "whatson"
       ],
       "files": 36064,
-      "parts": 26,
+      "parts": 27,
       "published_by": "local",
-      "published_utc": "2026-12-15T01:42:58Z",
-      "sha256": "c214a1d290d2398419a460c699f937caaaee5603b7073a212607b684dd1f3763"
+      "published_utc": "2026-12-15T02:27:28Z",
+      "sha256": "176d9659709529d38a26ae52308dd36df5cb005d2f1259c6fa76b79a3ded3ffc"
     },
     "2026-12-15": {
-      "bytes": 223105544,
+      "bytes": 223217488,
       "feeds": [
         "ar-rollcalls",
         "at-chamber",
@@ -6717,6 +6717,7 @@
         "member-intel",
         "member-service",
         "mx-senate",
+        "pe-chamber",
         "prov-nt",
         "sk-agenda",
         "sk-govdocs",
@@ -6730,11 +6731,11 @@
         "us-senate-record",
         "ve-rulings"
       ],
-      "files": 7016,
-      "parts": 12,
+      "files": 7021,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-12-15T02:07:04Z",
-      "sha256": "3c0a8045b7fc022baabc73f3af8702c838b3544db03c0f370bd27e122ed4181a"
+      "published_utc": "2026-12-15T02:27:28Z",
+      "sha256": "4e7f03324d6d470072059043713dac990449ee5de9cfc8281441f1ec729c0b05"
     },
     "captions": {
       "bytes": 2035476,
