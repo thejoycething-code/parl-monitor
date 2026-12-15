@@ -12,7 +12,8 @@
 #   cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh \
 #     country-courts-backfill >> ~/runner/logs/country-courts-backfill.log 2>&1 &
 #
-#     COURTS_CC      the countries (default "be sk")
+#     COURTS_CC      the countries (default "be sk fr"; France reads the DILA's full
+#                    CONSTIT dump: 3,542 decisions since 2010, 63 on our ground)
 #     COURTS_SINCE   first date (default 2010-01-01)
 #     COURTS_NL_YEARS  the Netherlands' years, a quarter a read (default 2010-2026;
 #                      empty to skip): Rechtspraak answers at most 1,000 a request
@@ -33,7 +34,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Country courts backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-for cc in ${COURTS_CC:-be sk}; do
+for cc in ${COURTS_CC:-be sk fr}; do
   python3 tools/country_courts.py "$cc" --since "${COURTS_SINCE:-2010-01-01}"
   case $? in
     0) ;;

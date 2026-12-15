@@ -226,6 +226,13 @@ class ReaderTests(unittest.TestCase):
         rows, gaps = fr.read(c, "2026-10-25", "2026-11-21", log=lambda *a: None)
         self.assertEqual(gaps, [])
         self.assertFalse([u for u in c.asked if "Freemium_" in u])
+        # A backfill from 2010 (15 December 2026) reads the dump, then the increments.
+        c = FakeClient([("Freemium_constit_global_20261108", raw("fr_increment.tar.gz")),
+                        ("CONSTIT_20261119", raw("fr_increment.tar.gz")), ("CONSTIT/", both)])
+        rows, gaps = fr.read(c, "2010-01-01", "2026-12-15", log=lambda *a: None)
+        self.assertEqual(gaps, [])
+        self.assertEqual(sum("Freemium_" in u for u in c.asked), 1)
+        self.assertIn("2026-1224 QPC", [r["case_no"] for r in rows])
         # Neither increments nor a dump: the layout gap.
         rows, gaps = fr.read(FakeClient([("CONSTIT/", "<html></html>")]), "2026-10-25", "2026-11-21")
         self.assertEqual(len(gaps), 1)

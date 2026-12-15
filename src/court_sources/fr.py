@@ -57,6 +57,8 @@ INCREMENT = re.compile(r'href="(CONSTIT_(\d{4})(\d{2})(\d{2})-\d{6}\.tar\.gz)"')
 GLOBAL = re.compile(r'href="(Freemium_constit_global_(\d{4})(\d{2})(\d{2})-\d{6}\.tar\.gz)"')
 GLOBAL_LOOKBACK_DAYS = 60
 MAX_ARCHIVE_BYTES = 20 * 1024 * 1024
+# A window starting this long before the newest full dump is a backfill: read the dump.
+DEEP_DAYS = 365
 SKIP_NATURES = ("ORGA",)
 SAISINE_CHARS = 1500
 DISPOSITIF = re.compile(r"(?:LE CONSEIL CONSTITUTIONNEL|le Conseil constitutionnel)\s+D[ÉE]CIDE\s*:", re.I)
@@ -148,6 +150,15 @@ def read(client, since, today, log=print, out_of_time=lambda: False):
                          - datetime.timedelta(days=GLOBAL_LOOKBACK_DAYS)).isoformat()
             log("  fr-courts: full dump {0} is newer than every increment; reading it for "
                 "decisions from {1}".format(dump_name, keep_from))
+        elif since < (datetime.date.fromisoformat(dump_date)
+                      - datetime.timedelta(days=DEEP_DAYS)).isoformat():
+            # A deep read (15 December 2026: the backfill from 2010): the increments
+            # start after the dump, so decisions before them are only in the dump.
+            # A weekly window never reaches back this far.
+            files.insert(0, (dump_date, dump_name))
+            keep_from = since
+            log("  fr-courts: reading the full dump {0} for decisions from {1}".format(
+                dump_name, since))
     rows, gaps = {}, []
     for d, name in files:
         is_dump = name.startswith("Freemium_")
