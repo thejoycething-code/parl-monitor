@@ -72,12 +72,14 @@ def drawn(np, ink, rec, kinds):
             t = box[line[0]:line[1], xs.min():xs.max() + 1]
             if t.sum() > 40:
                 seen.append((t, at[0] + line[0], at[1] + xs.min(), line[0], xs.min()))
-        seen = seen[-12:]                       # the nearest the list's end
+        every, seen = seen, seen[-12:]          # the nearest the list's end
         if len(seen) < 2:
             continue
         like = [sorted(_there(np, ink, s[0], o[1], o[2]) for o in seen if o is not s) for s in seen]
         i = max(range(len(seen)), key=lambda n: like[n][len(like[n]) // 2])
-        if like[i][len(like[i]) // 2] >= THERE:
+        # and found in most of its kind: an 'LE' with the stamp's ink on it was in 3 of 11
+        alike = [_there(np, ink, seen[i][0], o[1], o[2]) >= THERE - 0.06 for o in every[-30:]]
+        if like[i][len(like[i]) // 2] >= THERE and sum(alike) >= 0.75 * len(alike):
             out[kind] = (seen[i][0], int(np.median([s[3] for s in seen])), int(np.median([s[4] for s in seen])))
     return out
 
@@ -107,6 +109,9 @@ def tell(np, ink, rec, unread, marks):
         return {}
     kinds = drawn(np, ink, rec, sorted(set(marks)))
     if set(kinds) != set(marks):
+        # A kind with no clean mark on the page ('LO' on 30 April 2025, the one
+        # under the stamp) is not told by where the others fit: tried with one
+        # kind withheld, that gave 3 wrong in some 350 (15 December 2026).
         return {}
     fit = [{k: _there(np, ink, t, p[0] + a, p[1] + b) for k, (t, a, b) in kinds.items()} for p in places]
     ways = sorted(((min(f[k] for f, k in zip(fit, way)), way) for way in set(itertools.permutations(marks))), reverse=True)

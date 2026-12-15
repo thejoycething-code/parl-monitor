@@ -287,15 +287,15 @@ def _number(text):
 
 
 def _less_the_seal(cells):
-    """The cells without a row made of the seal's ink: no comma and four letters
-    at most ('ES', '¿3%', 'ás DE') in a page that has the whole Congress's 130
-    rows without it. Ten votes of 2023 to 2026 and one of October 2024 not
+    """The cells without a row made of the seal's ink: no comma and eight letters
+    at most ('ES', '¿3%', 'ES DE LA') in a page that has the whole Congress's 130
+    rows without it. Nineteen votes of 2023 to 2026 and one of October 2024 not
     trusted had such a 131st member, on leave by a stray 'LE' or 'LO' (15
     December 2026). With fewer rows it may be a member whose name was lost,
     as one of 10 May 2012 is, and stays."""
     def ink(c):
         name = c["name_raw"] or ""
-        return "," not in name and sum(1 for x in name if x.isalpha()) <= 4
+        return "," not in name and sum(1 for x in name if x.isalpha()) <= 8
     real = [c for c in cells if not ink(c)]
     return real if len(real) == CONGRESS else cells
 

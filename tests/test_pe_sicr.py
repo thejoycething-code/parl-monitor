@@ -40,7 +40,7 @@ class ParseTests(unittest.TestCase):
     def test_the_seals_ink_is_no_member_beside_a_whole_congress(self):
         row = lambda n: {"name_raw": n, "position": "LE", "bancada": None}
         whole = [row("APELLIDO, NOMBRE {0}".format(i)) for i in range(130)]
-        for ink in ("ES", "¿3%", "ás DE", None):
+        for ink in ("ES", "¿3%", "ES DE LA", None):
             self.assertEqual(pe_sicr._less_the_seal(whole + [row(ink)]), whole)
         self.assertEqual(len(pe_sicr._less_the_seal(whole[1:] + [row(",")])), 130)     # a name lost
         self.assertEqual(len(pe_sicr._less_the_seal(whole + [row("QUISPE MAMANI")])), 131)
