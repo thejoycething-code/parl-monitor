@@ -44,6 +44,22 @@ old form, keyed or with its key dropped by hand on 22 November) is copied
 again in the new form, MIGRATE_PER_RUN a night, so the one-off
 rewrite never piles up write-ahead log on the Supabase disk.
 
+VOTE ARRAYS (15 December 2026, Chris: "Do what's possible now" on Supabase
+size). Postgres spends about 28 bytes on every row before any data, so a
+roll-call vote copied as one row each costs 50 to 100 bytes however its
+columns are typed: the vote tables were 7.1 GB of the 12 GB copy. A big table
+whose key has two or more columns (the vote tables, us_cosponsors) is now
+copied as ONE row per value of the key's first column (a division), every
+other column an integer array pointing into a small dictionary
+(pm.<table>__keys), in pm.<table>__arr. pm.<table> is a VIEW that unnests
+it back into the old columns, in the old order and types, so every query
+reads what it read before (Chile on 15 December: 191 MB to 37 MB; one
+division's votes 4 ms; one member's every vote 1.0 s against 1.5 s). A
+changed table is copied whole in this form (no append): it is several times
+smaller than the row form it replaces. Old row-form copies move over
+MIGRATE_PER_RUN a night, like the BRIN move. ARRAY_SKIP keeps a table in the
+row form.
+
 Tables the store no longer has are dropped from pm. pm._tables records what
 each copy held; pm._sync_runs one row per run, for the MCP's freshness line.
 """
@@ -111,6 +127,10 @@ HIDDEN = ("api_spend", "looker_campaigns")
 BIG_ROWS = 1_000_000
 BRIN_PAGES = 32
 MIGRATE_PER_RUN = 3
+# Big tables copied as per-division arrays behind a view (module notes).
+ARRAY_SUFFIX = "__arr"
+KEYS_SUFFIX = "__keys"
+ARRAY_SKIP = ()
 PLACEMENTS = ("++", "+", "0", "-", "--")
 CSV_FIELD_LIMIT = 50 * 1024 * 1024
 
@@ -418,7 +438,119 @@ def pk_of(cols):
     return [c for c, _, k in sorted(cols, key=lambda c: c[2]) if k]
 
 
+def array_eligible(table, cols, rows):
+    """A big table with a key of two or more columns and no binary column
+    is copied in the array form."""
+    return (rows >= BIG_ROWS and table not in ARRAY_SKIP and len(pk_of(cols)) >= 2
+            and all(t != "bytea" for _c, t, _k in cols))
+
+
 # --- the Postgres side -------------------------------------------------------------
+
+def drop_rel(cur, name):
+    """Drop pm.<name> whatever it is now: a table, or an array-form view with
+    its arrays and dictionary."""
+    cur.execute("SELECT c.relkind FROM pg_class c JOIN pg_namespace n ON n.oid = c.relnamespace "
+                "WHERE n.nspname = %s AND c.relname = %s", (SCHEMA, name))
+    row = cur.fetchone()
+    kind = row[0] if row else None
+    if kind == "v":
+        cur.execute("DROP VIEW {0}.{1}".format(SCHEMA, q(name)))
+    elif kind is not None:
+        cur.execute("DROP TABLE {0}.{1}".format(SCHEMA, q(name)))
+    for suffix in (ARRAY_SUFFIX, KEYS_SUFFIX):
+        cur.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(name + suffix)))
+
+
+def array_view_sql(dest, cols):
+    """The view that reads pm.<dest>__arr back as the old table."""
+    g = pk_of(cols)[0]
+    pk = set(pk_of(cols))
+    rest = [(c, t) for c, t, _k in cols if c != g]
+    sel, joins = [], []
+    for i, (c, t, _k) in enumerate(cols):
+        if c == g:
+            sel.append("d.{0} AS {0}".format(q(c)))
+            continue
+        alias = "k{0}".format(i)
+        cast = "" if t == "text" else "::" + t
+        sel.append("{0}.k{1} AS {2}".format(alias, cast, q(c)))
+        joins.append("{0} {1}.{2} {3} ON {3}.id = u.{4}".format(
+            "JOIN" if c in pk else "LEFT JOIN", SCHEMA, q(dest + KEYS_SUFFIX), alias, q(c)))
+    return ("CREATE VIEW {0}.{1} AS SELECT {2} FROM {0}.{3} d CROSS JOIN LATERAL unnest({4}) "
+            "AS u({5}) {6}").format(
+                SCHEMA, q(dest), ", ".join(sel), q(dest + ARRAY_SUFFIX),
+                ", ".join("d." + q(c) for c, _t in rest), ", ".join(q(c) for c, _t in rest),
+                " ".join(joins))
+
+
+def copy_array_table(pg, store, table, cols, dest=None, run_tag=None):
+    """Copy a big table into the array form (module notes) and swap it in
+    for whatever pm.<dest> was. Returns the number of store rows."""
+    dest = dest or table
+    # Unique per copy: the live table's indexes keep their names until the swap.
+    run_tag = "{0}{1:x}".format(run_tag or "", time.time_ns())
+    pk = pk_of(cols)
+    g = pk[0]
+    gi = [c for c, _t, _k in cols].index(g)
+    gtype = dict((c, t) for c, t, _k in cols)[g]
+    rest = [i for i in range(len(cols)) if i != gi]
+    arr, keys = dest + ARRAY_SUFFIX + LOAD_SUFFIX, dest + KEYS_SUFFIX + LOAD_SUFFIX
+    ids = {}
+    n = 0
+    with pg.cursor() as cur:
+        for t in (arr, keys):
+            cur.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(t)))
+        cur.execute("CREATE TABLE {0}.{1} ({2} {3}, {4})".format(
+            SCHEMA, q(arr), q(g), gtype, ", ".join("{0} integer[]".format(q(cols[i][0])) for i in rest)))
+        with cur.copy("COPY {0}.{1} ({2}) FROM STDIN".format(
+                SCHEMA, q(arr), ", ".join(q(c) for c in [g] + [cols[i][0] for i in rest]))) as cp:
+            group, arrays = object(), None
+            for row in store.execute(key_order_select(store, table, cols, pk)):
+                if row[gi] != group:
+                    if arrays is not None:
+                        cp.write_row([text_value(group) if gtype == "text" else group] + arrays)
+                    group, arrays = row[gi], [[] for _ in rest]
+                for a, i in zip(arrays, rest):
+                    v = row[i]
+                    if v is None:
+                        a.append(None)
+                        continue
+                    v = text_value(v) if not isinstance(v, float) else repr(v)
+                    k = ids.get(v)
+                    if k is None:
+                        k = ids[v] = len(ids) + 1
+                    a.append(k)
+                n += 1
+            if arrays is not None:
+                cp.write_row([text_value(group) if gtype == "text" else group] + arrays)
+        cur.execute("CREATE TABLE {0}.{1} (id integer PRIMARY KEY, k text NOT NULL)".format(SCHEMA, q(keys)))
+        with cur.copy("COPY {0}.{1} (id, k) FROM STDIN".format(SCHEMA, q(keys))) as cp:
+            for k, i in ids.items():
+                cp.write_row([i, k])
+        cur.execute("CREATE UNIQUE INDEX {0} ON {1}.{2} (k)".format(
+            q("uk_{0}_{1}".format(hashlib.md5(dest.encode()).hexdigest()[:12], run_tag)), SCHEMA, q(keys)))
+        cur.execute("CREATE INDEX {0} ON {1}.{2} ({3})".format(
+            q("ix_{0}_{1}_a".format(hashlib.md5(dest.encode()).hexdigest()[:12], run_tag)), SCHEMA, q(arr), q(g)))
+        drop_rel(cur, dest)
+        cur.execute("ALTER TABLE {0}.{1} RENAME TO {2}".format(SCHEMA, q(arr), q(dest + ARRAY_SUFFIX)))
+        cur.execute("ALTER TABLE {0}.{1} RENAME TO {2}".format(SCHEMA, q(keys), q(dest + KEYS_SUFFIX)))
+        cur.execute(array_view_sql(dest, cols))
+        cur.execute("ANALYZE {0}.{1}".format(SCHEMA, q(dest + ARRAY_SUFFIX)))
+        cur.execute("ANALYZE {0}.{1}".format(SCHEMA, q(dest + KEYS_SUFFIX)))
+    return n
+
+
+def array_tables(pg):
+    """Names of the pm copies in the array form (a view over <name>__arr)."""
+    with pg.cursor() as cur:
+        cur.execute("SELECT viewname FROM pg_views WHERE schemaname = %s", (SCHEMA,))
+        views = {r[0] for r in cur.fetchall()}
+        cur.execute("SELECT tablename FROM pg_tables WHERE schemaname = %s AND tablename LIKE %s",
+                    (SCHEMA, "%" + ARRAY_SUFFIX))
+        arrs = {r[0][:-len(ARRAY_SUFFIX)] for r in cur.fetchall()}
+    return views & arrs
+
 
 def copy_table(pg, store, table, cols, big=False, dest=None):
     """Load a store table into pm.<dest>__load (a big one in key order);
@@ -472,7 +604,7 @@ def finish_table(pg, table, cols, idx, run_tag, big=False):
                                        "{0}_{1}".format(run_tag, i))
             cur.execute("CREATE INDEX {0} ON {1}.{2} ({3})".format(
                 q(name), SCHEMA, q(load), ", ".join(q(c) for c in icols)))
-        cur.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(table)))
+        drop_rel(cur, table)
         cur.execute("ALTER TABLE {0}.{1} RENAME TO {2}".format(SCHEMA, q(load), q(table)))
         cur.execute("ANALYZE {0}.{1}".format(SCHEMA, q(table)))
 
@@ -683,21 +815,26 @@ def ally_refresh(pg, reloaded=()):
                 print("  {0}: {1:,} rows (cleaned)".format(table, n))
         # The 5CA sheets without CitizenGO's campaign evaluation columns,
         # rebuilt server-side from _fiveca whenever it was reloaded.
-        cur.execute("SELECT to_regclass('pm._ally_fiveca') IS NOT NULL")
-        if "_fiveca" in reloaded or not cur.fetchone()[0]:
-            cur.execute("DROP TABLE IF EXISTS pm._ally_fiveca")
-            cur.execute("CREATE TABLE pm._ally_fiveca AS SELECT sheet, country, chamber, issue, sheet_date, "
-                        "row_no, decision_maker, placement, target, based_on, confidence, evidence_items, "
-                        "data - {0} AS data FROM pm._fiveca".format(
-                            " - ".join("'{0}'".format(k) for k in ally_policy.DENY_FIVECA_KEYS)))
-            cur.execute("ALTER TABLE pm._ally_fiveca ADD PRIMARY KEY (sheet, row_no)")
-            print("  _ally_fiveca: rebuilt")
+        # A view since 15 December 2026 (it was a 326 MB copy); rebuilt when
+        # the denied keys change, or while it is still the old table.
+        view_sql = ("SELECT sheet, country, chamber, issue, sheet_date, row_no, decision_maker, "
+                    "placement, target, based_on, confidence, evidence_items, data - {0} AS data "
+                    "FROM pm._fiveca").format(
+                        " - ".join("'{0}'".format(k) for k in ally_policy.DENY_FIVECA_KEYS))
+        cur.execute("SELECT definition FROM pg_views WHERE schemaname = 'pm' AND viewname = '_ally_fiveca'")
+        row = cur.fetchone()
+        if row is None or "_fiveca" in reloaded or \
+                any(k not in row[0] for k in ally_policy.DENY_FIVECA_KEYS):
+            drop_rel(cur, "_ally_fiveca")
+            cur.execute("CREATE VIEW pm._ally_fiveca AS " + view_sql)
+            print("  _ally_fiveca: view (re)made")
         want = allowed | set(ally_policy.ALLY_OWN)
-        cur.execute("SELECT tablename, has_table_privilege(%s, 'pm.' || quote_ident(tablename), 'SELECT') "
-                    "FROM pg_tables WHERE schemaname = 'pm'", (ALLY_ROLE,))
+        cur.execute("SELECT name, has_table_privilege(%s, 'pm.' || quote_ident(name), 'SELECT') FROM "
+                    "(SELECT tablename AS name FROM pg_tables WHERE schemaname = 'pm' UNION "
+                    "SELECT viewname FROM pg_views WHERE schemaname = 'pm') r", (ALLY_ROLE,))
         granted = revoked = 0
         for name, has in cur.fetchall():
-            if name.endswith(LOAD_SUFFIX):
+            if name.endswith((LOAD_SUFFIX, ARRAY_SUFFIX, KEYS_SUFFIX)):
                 continue
             if name in partial:
                 # Column by column, every run: a swapped-in copy starts with no
@@ -729,6 +866,7 @@ def sync(dsn, store_path=STORE, only=None):
         known = known_fingerprints(pg)
         known_cols = known_columns(pg)
         in_new_form = brin_tables(pg)
+        in_arrays = array_tables(pg)
         pg.commit()
         migrations = 0
         tables = store_tables(store)
@@ -741,18 +879,32 @@ def sync(dsn, store_path=STORE, only=None):
             t0 = time.time()
             rows, fp = fingerprint(store, table)
             big = rows >= BIG_ROWS
-            # A big copy not yet in the new form (no BRIN index) is copied
-            # again in it, a few a night (MIGRATE_PER_RUN).
-            migrate = big and dst not in in_new_form and migrations < MIGRATE_PER_RUN
+            cols = columns(store, table) if big else None
+            arrays = big and bool(cols) and array_eligible(table, cols, rows)
+            # A big copy not yet in its form (arrays, else a BRIN index) is
+            # copied again in it, a few a night (MIGRATE_PER_RUN).
+            form = in_arrays if arrays else in_new_form
+            migrate = big and dst not in form and migrations < MIGRATE_PER_RUN
             if known.get(dst) == fp and not migrate:
                 kept += 1
                 continue
-            cols = columns(store, table)
+            if dst not in form and not migrate and arrays:
+                # Changed, but tonight's migrations are used up: the row form
+                # still takes appended rows as before.
+                arrays = False
+            cols = cols or columns(store, table)
             if not cols:
                 continue
             if migrate:
                 migrations += 1
-            elif rows > int(str(known.get(dst) or "0:").split(":", 1)[0] or 0) and \
+            if arrays:
+                n = copy_array_table(pg, store, table, cols, dest=dst, run_tag=run_tag)
+                record_table(pg, dst, n, fp, cols, create_sql(store, table))
+                pg.commit()
+                loaded += 1
+                print("  {0}: {1:,} rows as division arrays in {2:.0f}s".format(dst, n, time.time() - t0))
+                continue
+            if not migrate and rows > int(str(known.get(dst) or "0:").split(":", 1)[0] or 0) and \
                     known_cols.get(dst) == [(c, t) for c, t, _ in cols]:
                 try:
                     got = append_rows(pg, store, table, cols, known.get(dst), dest=dst)
@@ -779,7 +931,8 @@ def sync(dsn, store_path=STORE, only=None):
         if not only:
             gone = sorted(set(known) - {LEGACY_NAMES.get(t, t) for t in tables} - set(OWN))
             for table in gone:
-                pg.execute("DROP TABLE IF EXISTS {0}.{1}".format(SCHEMA, q(table)))
+                with pg.cursor() as cur:
+                    drop_rel(cur, table)
                 pg.execute("DELETE FROM pm._tables WHERE name = %s", (table,))
                 print("  {0}: gone from the store, dropped".format(table))
             pg.commit()
