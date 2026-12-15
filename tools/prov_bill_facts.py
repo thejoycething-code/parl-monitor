@@ -42,7 +42,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, prov_classify as pc, prov_names as pn, prov_store as ps  # noqa: E402
+from src import db, drain, prov_classify as pc, prov_named_bill, prov_names as pn, prov_store as ps  # noqa: E402
 from src.http import HttpClient  # noqa: E402
 from src.ingest import prov_bc, prov_mb, prov_nl, prov_ns, prov_pe_bills, prov_qc, prov_sk, prov_ter_bills  # noqa: E402
 from src.prov_fetch import Context, Unreadable, pdf_rows, pdf_text  # noqa: E402
@@ -412,6 +412,7 @@ def main(argv=None):
         n = {"sk": run_sk, "ns": run_ns, "nl": run_nl, "mb": run_mb, "bc": run_bc, "qc": run_qc, "nt": run_ter, "nu": run_ter, "pe": run_pe}.get(prov, lambda _ctx: 0)(ctx)
         if not args.dry_run:
             pn.link_sponsors(conn, prov)
+            prov_named_bill.relink(conn, prov)
             conn.commit()
         print("{0}: {1} bill(s) filled".format(prov, n))
     conn.close()
