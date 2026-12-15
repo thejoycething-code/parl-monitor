@@ -125,3 +125,9 @@ class VoteTests(unittest.TestCase):
         rows = dict(conn.execute("SELECT member_name, member_id FROM sd_votes").fetchall())
         self.assertEqual(rows["Andrew R.T. Davies"], "143")
         self.assertEqual(rows["Ieuan Wyn Jones"], "name:ieuan wyn jones")
+
+
+class GluedNameTests(unittest.TestCase):
+    def test_split_glued(self):
+        self.assertEqual(w._split_glued(["Jones, ElinJones, Ieuan Wyn", "Jones, Ann Jones, Elin", "McDonald, Ann"]),
+                         ["Jones, Elin", "Jones, Ieuan Wyn", "Jones, Ann", "Jones, Elin", "McDonald, Ann"])
