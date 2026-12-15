@@ -99,6 +99,19 @@ class Reader(unittest.TestCase):
                                ("government", "Antonio Gómez Caamaño")])
         self.assertEqual(esr_diario.first_date("9 de setembro de 2026"), "2026-09-09")
 
+    def test_the_cover_dates_the_sitting(self):
+        for text, day in (("Sesión plenaria\n5 de outubro de 2022\nLei do 30 de marzo de 2001", "2022-10-05"),
+                          ("segona reunió, dimecres 2 juliol de 2025", "2025-07-02"),
+                          ("dimecres 7 d’otubre de 2026", "2026-10-07"),
+                          ("Data: 20/02/2025 10:30:17 Número 35 18 de decembro de 2025 celebrada o 18 de decembro de 2024",
+                           "2024-12-18"), ("Sumario", None)):
+            self.assertEqual(d.cover_date(text), day)
+
+    def test_only_the_misdated_transcripts_are_read_again(self):
+        self.assertEqual(ch.wanted("ga:D110097", "ga"), ch.GL_VERSION + "+cover")
+        self.assertEqual(ch.wanted("ga:D110096", "ga"), ch.GL_VERSION)
+        self.assertIsNone(ch.wanted("ex:1", "ex"))
+
     def test_cantabria_sidebar_pdfs_are_not_the_diario(self):
         page = ('<a href="/sites/default/files/Subsidiariedad.pdf">s</a><a href="/sites/default/files/Guia%20SBAD.pdf">g'
                 '</a><a href="/sites/default/files/DSPC-11-050-1.pdf">d</a>')

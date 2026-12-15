@@ -131,10 +131,19 @@ HEADS = "heads-2026-12-15"
 JOINED = {"ib", "as", "md", "cm"}
 REREAD = {"as": HEADS, "md": HEADS, "cm": HEADS, "ct": "ct-2026-12-15", "ib": HEADS, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
           "pv": EU_VERSION, "nc": OFFICERS, "ri": OFFICERS, "ar": "ar-2026-12-15", "cl": "cl-2026-12-14"}
+# Dated by a paper on the agenda, or not at all, until 15 December 2026: of 377 checked against their covers, these 13.
+REDATED = {"ct:14-DSPC-P-061", "ct:14-DSPC-P-069", "ct:DSPC-P-049", "ct:DSPC-P-116", "ga:D110097", "ga:D110103",
+           "ga:D110112", "ga:D110114", "ga:D110116", "ga:D110120", "ga:D110128", "ga:D110132", "ga:D120035"}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
 TAXONOMY_GL = os.path.join(ROOT, "config", "taxonomy-gl.yaml")
 TAXONOMY_EU = os.path.join(ROOT, "config", "taxonomy-eu.yaml")
 _LISTS = {}
+
+
+def wanted(doc_id, region):
+    """The reader's version a transcript must have been read by, or None when any will do."""
+    version = REREAD.get(region)
+    return version + "+cover" if version and doc_id in REDATED else version
 
 
 def _extra(path):
@@ -184,7 +193,7 @@ class Ctx:
         if row is None:
             return False
         # a transcript read before its region's reader was fixed is read once more (REREAD)
-        want = REREAD.get(doc_id.split(":", 1)[0])
+        want = wanted(doc_id, doc_id.split(":", 1)[0])
         return want is None or row[0] == want
 
 
@@ -195,7 +204,7 @@ def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
     kept, title_cache = 0, {}
     taxes = taxes_for(ctx.taxes, region)
     if version is None:
-        version = REREAD.get(region)
+        version = wanted(doc_id, region)
     chars = sum(len(t["text"]) for t in turns)
     for n, t in enumerate(turns, 1):
         if t["role"] == "chair":
@@ -634,6 +643,11 @@ def _pdftotext(raw):
     return out.stdout.decode("utf-8", "replace").split("\n")
 
 
+def cover_date(raw, lines):
+    """pypdf may give a cover's lines after the agenda's, and then a paper's date came first: pdftotext keeps the order."""
+    return esr_diario.cover_date("\n".join(_pdftotext(raw)[:400])) or esr_diario.first_date("\n".join(lines[:200]))
+
+
 def spaced_out(turns):
     """Some 2022 Diarios give 'PR ESID EN T E': no word of such a text can be trusted."""
     names = [t["speaker"] for t in turns]
@@ -682,7 +696,7 @@ def galicia(ctx, leg=12, first=0):
         if not turns or spaced_out(turns):
             ctx.gap("ga {0}: the PDF's letters come out spaced apart".format(doc_id))
             continue
-        store_doc(ctx, "ga", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, [], turns=turns)
+        store_doc(ctx, "ga", doc_id, cover_date(raw, lines), url, [], turns=turns)
     ctx.left += len([d for d in todo if not ctx.done(d)])
 
 
@@ -882,7 +896,7 @@ def ct_read(ctx, items, names, anyone=False, more=()):
         if not lines:
             ctx.gap("ct {0}: no text in the PDF".format(doc_id))
             continue
-        store_doc(ctx, "ct", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
+        store_doc(ctx, "ct", doc_id, cover_date(raw, lines), url, lines,
                   turns=catalan_turns(lines, names, anyone, more))
         for name in [] if anyone else ct_unknown(lines, list(names) + list(more)):
             ctx.gap("ct {0}: {1} speaks but is on no list (config/esr-ct-diaris.json, names)".format(doc_id, name))
