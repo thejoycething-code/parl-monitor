@@ -299,8 +299,39 @@ def answers_only(text):
     return out
 
 
+_NMARK = re.compile(r"(?m)^[ \t]*N[°º][ \t]*(\d{1,4})[ \t]*$")
+_BLOC_LINE = re.compile(r"(?im)^[ \t]*(?:Inter)?bloque[ \t]+([^\n.]{2,100}?)[ \t]*$")
+
+
+def questions_nmark(text):
+    """The N° 93 layout (2016): a line 'N°3', then 'Bloque X', the ministry,
+    the question, 'RESPUESTA' and the answer."""
+    t = text or ""
+    marks = list(_NMARK.finditer(t))
+    out = []
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(t)
+        body = t[m.end():end]
+        r = _RESPUESTA.search(body)
+        if r is None:
+            continue
+        head = body[:r.start()]
+        b = _BLOC_LINE.search(head[:300])
+        bloc = " ".join(b.group(1).split()) if b else None
+        if b:
+            head = head[b.end():]
+        q = _clean(head)
+        a = _clean(body[r.end():])
+        if q:
+            out.append({"n": int(m.group(1)), "bloc": bloc, "question": q, "answer": a or None})
+    return out
+
+
 def parse_questions(text):
     """The informe's questions in whichever layout it uses."""
+    marked = questions_nmark(text)
+    if len(marked) >= 20:
+        return marked
     items = questions_in(text)
     if len(items) >= 20 and sum(1 for i in items if i["answer"]) < len(items) / 10:
         return answers_only(text)
@@ -651,7 +682,9 @@ def current(n, rec):
     r = (rec or {}).get("reader")
     if r == READER:
         return True
-    return r in STILL_GOOD and str(n).isdigit() and int(n) not in STILL_GOOD[r]
+    # a read that found under 50 questions is read again (N° 93's layout, jgm-3)
+    return (r in STILL_GOOD and str(n).isdigit() and int(n) not in STILL_GOOD[r]
+            and (rec.get("questions") or 0) >= 50)
 
 
 def mark_read(conn, n, rec, today):

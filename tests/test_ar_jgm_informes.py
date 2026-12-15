@@ -229,7 +229,7 @@ class CleanUpTest(unittest.TestCase):
         self.assertEqual(jgm.latest_date_in_year(text, 2019, "2019-06-01"), "2019-05-01")
 
     def test_current(self):
-        self.assertTrue(jgm.current("130", {"reader": "jgm-2"}))
+        self.assertTrue(jgm.current("130", {"reader": "jgm-2", "questions": 2613}))
         self.assertFalse(jgm.current("110", {"reader": "jgm-2"}))
         self.assertFalse(jgm.current("130", {"reader": "jgm-1"}))
 
@@ -244,3 +244,20 @@ class CleanUpTest(unittest.TestCase):
         self.assertEqual(len(rows), 3)
         self.assertEqual(rows["JGM-110-2"], jgm.KIND_REPLACED)
         self.assertEqual(rows["JGM-111-1"], "jgm-informe")
+
+
+class NMarkLayoutTest(unittest.TestCase):
+    def test_n93_layout(self):
+        parts = []
+        for n in range(1, 25):
+            parts.append("\nN°{0}\nBloque Avanzar San Luis\nMinisterio de Salud\nPregunta sobre {0}?\n"
+                         "RESPUESTA\nSe informa {0}.\n".format(n))
+        items = jgm.parse_questions("".join(parts))
+        self.assertEqual(len(items), 24)
+        self.assertEqual(items[0]["bloc"], "Avanzar San Luis")
+        self.assertIn("Pregunta sobre 1?", items[0]["question"])
+        self.assertEqual(items[0]["answer"], "Se informa 1.")
+
+    def test_short_read_is_redone(self):
+        self.assertFalse(jgm.current("93", {"reader": "jgm-2", "questions": 4}))
+        self.assertTrue(jgm.current("130", {"reader": "jgm-2", "questions": 2613}))
