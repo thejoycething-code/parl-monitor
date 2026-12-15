@@ -30,12 +30,14 @@ def main(argv=None):
     conn = db.init_db(db.connect(args.db))
     pe_store.ensure_schema(conn)
     if args.restore:
-        print("Peru vote corrections: {0} put back".format(fixes.restore(conn)))
+        print("Peru vote corrections: {0} put back, and {1} sheet(s)".format(fixes.restore(conn), fixes.restore_sheets(conn)))
     else:
         made, votes, left = fixes.apply(conn, datetime.date.today().isoformat(), dry_run=args.dry_run)
         print("Peru vote corrections: {0} change(s) in {1} vote(s){2}".format(
             made, votes, " (dry run)" if args.dry_run else ""))
-        for key, why in left:
+        stored, more = fixes.store_sheets(conn, datetime.date.today().isoformat(), dry_run=args.dry_run)
+        print("Peru vote sheets read by eye: {0} stored whole".format(stored))
+        for key, why in left + more:
             print("  left {0}: {1}".format(key, why))
     conn.close()
     return 0

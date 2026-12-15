@@ -2375,7 +2375,11 @@ A Peruvian vote that adds up is never read again, so the few wrong or missing
 members found in one by a later check are listed in `src/pe_votes_corrections.tsv`,
 each checked by eye on the scan. `tools/mini_run.sh pe-votes-correct` applies the
 list (a vote only if it then gives the printed totals exactly), leaves a line per
-change in `pe_votes_corrections`, and `RESTORE=1` puts the old values back.
+change in `pe_votes_corrections`, and `RESTORE=1` puts the old values back. The same
+job stores four 2011 votes whole from `src/pe_votes_sheets.tsv`: sheets the reader
+could not make add up, read by eye, where the eight printed totals and the six
+parties' subtotals all come out (the femicide law twice, paternity suits, the
+censure of the Minister for Women); ledger `pe_votes_sheets`.
 
 The ruled table of 17 February 2026 marks unpaid leave with a bare `L`
 (`licencia sin goce de haber`), stored as `L25A`, the code the board's own
