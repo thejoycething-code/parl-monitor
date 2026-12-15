@@ -691,6 +691,13 @@ read. Three Senate sittings of 2011-13 (41-1 nos 16, 52, 142) and two of 2016
 (42-1 nos 69, 86) were gaps because their THE SENATE heading is an `<h3>` or a
 centred "The Senate"; `parse_sitting` reads them.
 
+**Senate votes of 2010-15, the same day.** 71 of the 156 divisions read from the
+Journals had no bill, because an amendment's vote names the bill only where the
+item opened: `item_bill` reads it there. Two more divisions on Bill C-304 (26 June
+2013) and one on C-36 (4 November 2014) now keep their positions. Each senator's
+party comes from the dated senators' list in the Debates PDF of the month's
+first sitting (`PartyLists`), never from today's affiliation.
+
 ### Committee reports, House and Senate, built 12 October 2026
 
 `tools/ca_committee_reports.py`, a step of the Canada weekly after the Senate
