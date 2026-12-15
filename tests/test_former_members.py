@@ -9,6 +9,17 @@ from src import db, former_members as fm  # noqa: E402
 
 
 class FormerMembersTests(unittest.TestCase):
+    def test_bolivias_substitutes(self):
+        known = fm.load("bo")
+        for name, date, party in (("Villarroel Salvatierra Caleb", "2025-10-01", "Creemos"),
+                                  ("Rodríguez Amurrio Juan Gonzalo", "2023-12-08", "Comunidad Ciudadana"),
+                                  ("Gabriel Corvera Sittyc", "2026-09-09", "Unidad"),
+                                  ("Lissa Amanda Claros Lora", "2024-10-10", "Comunidad Ciudadana"),
+                                  ("Lissa Amanda Claros Lora", "2026-02-05", "Alianza Libre"),     # moved between terms
+                                  ("Rodrigo Paz Pereira", "2026-02-05", None),                     # the President
+                                  ("Gimber Zeballos Lijeron", "2026-04-08", None)):
+            self.assertEqual(fm.party_of(name, date, known), party, name)
+
     def test_every_list_reads(self):
         for cc in ("bo", "do", "ec", "gt", "hn", "uy"):
             rows = fm.load(cc)
