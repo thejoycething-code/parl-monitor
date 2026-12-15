@@ -84,7 +84,7 @@ VIRTUAL_SINCE = "2026-12-13T10:30"
 # The same sessions' files with a vote still untrusted, once more: the sheets of
 # May 2020 (group before number, a wider results' box, a pen across the marks;
 # on the 7th, each vote over two pages).
-VIRTUAL_READER = "2026-12-14T22:10"
+VIRTUAL_READER = "2026-12-15T20:20"
 # And the typewriter forms' files with one, for the lines read alone (read_rows).
 TYPED = ("2011-01-01", "2020-04-01")
 TYPED_READER = "2026-12-14T21:55"
@@ -93,6 +93,9 @@ SHORT = ("2018-01-01", "2019-01-01")
 SHORT_READER = "2026-12-15T05:50"
 SHAPED = ("2011-08-01", "2012-01-01")
 SHAPED_READER = "2026-12-15T06:30"
+# The ruled sheets' words and totals (src/pe_nominal.py), 17 February 2026 the first.
+RULED = ("2026-01-01", "2026-07-27")
+RULED_READER = "2026-12-15T20:20"
 
 
 def list_files(page):
@@ -133,7 +136,7 @@ def file_done(conn, url, redo_untrusted=False):
             return False
         since = next((when for (a, b), when in (
             (VIRTUAL, VIRTUAL_READER), (SHORT, SHORT_READER),
-            (SHAPED, SHAPED_READER), (TYPED, TYPED_READER))
+            (SHAPED, SHAPED_READER), (RULED, RULED_READER), (TYPED, TYPED_READER))
                       if a <= (row[2] or "") < b), READER_SINCE)
         if row[0] >= since:
             return True         # this reader has had its turn

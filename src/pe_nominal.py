@@ -38,7 +38,8 @@ MONTHS = {m: i for i, m in enumerate(
     ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "setiembre",
      "octubre", "noviembre", "diciembre"), 1)}
 MONTHS["septiembre"] = 9
-LEAVES = ("LO", "LE", "LP")
+LIKE = 0.75             # a word is another again: typed, then scanned
+LEAVES = ("LO", "LE", "LP", "L25A")      # L25A: unpaid, a bare 'L' in February 2026
 
 
 def is_nominal(tsv):
@@ -282,12 +283,56 @@ def results_box(np, dark, ink, foot, right):
 
 
 def leave_of(text):
-    t = re.sub(r"[^A-Z0]", "", pe_sicr.fold(text or "").upper()).replace("0", "O")
-    if t in ("AUS", "AUSENTE") or re.match(r"^A[UV]S?$|^.US$|^AU.$", t):
+    t = re.sub(r"[^A-Z01]", "", pe_sicr.fold(text or "").upper()).replace("0", "O")
+    t = "LO" if t == "1O" else t.replace("1", "")
+    if t in ("AUS", "AUSENTE") or re.match(r"^A[UV]S?$|^.US$|^AU.$|^A[A-Z]{0,2}S$", t):
         return "AUS"
     if t in ("LO", "LE", "LP", "SUS"):
         return t
     return None
+
+
+def _tight(np, ink, u):
+    """The word in a cell, cut close and read again with room round it."""
+    ys, xs = np.nonzero(ink)
+    if not len(xs):
+        return ""
+    edge = int(30 * u)
+    box = np.pad(ink[ys.min():ys.max() + 1, xs.min():xs.max() + 1], edge)
+    return " ".join(w["text"] for ws in _words(np, box, 7) for w in ws)
+
+
+def _by_likeness(np, ink, drawn, u):
+    """Give a word that was not read the code of the page's words it matches
+    (pe_shapes.tell: clearly, and no other as well)."""
+    from src import pe_shapes                   # which reads its pixels here
+    def box(y, x, slack):
+        h, w = int(13 * u) + (int(5 * u) if slack else 0), int(34 * u) + (int(8 * u) if slack else 0)
+        return ink[y - h:y + h, x - w:x + w].astype(np.float64)
+    examples = {}
+    for c, y, x in drawn:
+        if c["position"]:
+            examples.setdefault(c["position"], []).append(box(y, x, False))
+    examples = {k: v for k, v in examples.items() if len(v) > 1}
+    if len(examples) > 1:
+        for c, y, x in drawn:
+            if not c["position"]:
+                c["position"] = pe_shapes.tell(np, examples, box(y, x, True), LIKE)
+
+
+def lone_l(np, ink, u):
+    """True when a cell's only ink is one narrow 'L': a stem, a foot, and
+    nothing beside the stem above it."""
+    ys, xs = np.nonzero(ink)
+    if not len(xs):
+        return False
+    box = ink[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+    h, w = box.shape
+    if not (14 * u <= h <= 30 * u and 6 * u <= w <= 18 * u):
+        return False
+    stem = max(1, int(round(w * 0.45)))
+    return bool(box[:, :stem].any(axis=1).mean() > 0.9 and box[int(h * 0.8):, stem:].any(axis=0).mean() > 0.7
+                and box[:int(h * 0.7), int(w * 0.6):].mean() < 0.05)
 
 
 def clean_name(text):
@@ -337,6 +382,11 @@ def read_sheet(np, dark):
     # May 2020: the group stands before the number, and the results' box is
     # wider than the names' column.
     group_first = xs[1] - xs[0] > xs[2] - xs[1]
+    # February 2026: 'Leyenda: ... L (licencia sin goce de haber)' under the table.
+    under = max(rows[-1][1] for rows in (left, right) if rows) if left or right else 0
+    unpaid = bool(under) and any(re.search(r"GOCE|HABER", pe_sicr.fold(pe_sicr.line_text(ws)).upper())
+                                 for ws in _words(np, ink[under:under + int(60 * u)]))
+    drawn = []                                  # (cell, its word's box), for the ones not read
     for rows, k in ((left, 0), (right, 6)) if right else ((left, 0),):
         names = _column(np, ink, rows, xs[k + 2] + int(3 * u), xs[k + 3] - pad)
         g = k if group_first else k + 1
@@ -354,6 +404,9 @@ def read_sheet(np, dark):
                 if pos is None:                 # the one word by itself
                     crop = ink[y0 - int(3 * u):y1, xs[k + 3] + pad:xs[k + 6] - pad]
                     pos = leave_of(" ".join(w["text"] for ws in _words(np, crop, 7) for w in ws))
+                if pos is None and unpaid:
+                    crop = ink[y0:y1, xs[k + 3] + pad:xs[k + 6] - pad]
+                    pos = "L25A" if lone_l(np, crop, u) else leave_of(_tight(np, crop, u))
                 blank = False
             else:
                 got = [int(ink[y0:y1, xs[k + j] + pad:xs[k + j + 1] - pad].sum()) for j in (3, 4, 5)]
@@ -370,6 +423,9 @@ def read_sheet(np, dark):
                     pos = ("SI", "NO", "ABST")[got.index(best)]
             cells.append({"bancada": clean_name(bloc[i]).replace(" ", "") or None,
                           "name_raw": clean_name(names[i]) or None, "position": pos, "blank": blank})
+            if unpaid and not blank and pos not in ("SI", "NO", "ABST"):
+                drawn.append((cells[-1], (a + b) // 2, (xs[k + 3] + xs[k + 6]) // 2))
+    _by_likeness(np, ink, drawn, u)
     heads = [" ".join(w["text"] for ws in _words(np, ink[rows[0][0] - int(50 * u):rows[0][0] - int(3 * u),
                                                          xs[k + 3] + pad:xs[k + 6] - pad]) for w in ws)
              for rows, k in ((left, 0), (right, 6)) if rows]
@@ -419,20 +475,26 @@ def record(cells, head, foot, heads=(), three=False):
             break
         if on:
             subject.append(t)
-    totals = {}
-    for ws in foot:
-        t = pe_sicr.fold(pe_sicr.line_text(ws)).upper()
+    totals, read = {}, {}
+    texts = [pe_sicr.fold(pe_sicr.line_text(ws)).upper() for ws in foot]
+    for i, t in enumerate(texts):
+        # 'SI' alone in its small cell reads 'El]', '5l', '$|'; 'NO' reads 'HO':
+        # they are the rows under the box's title (February 2026).
+        t = re.sub(r"^HO(?=\W+\d)", "NO", t)
+        if i and re.search(r"RESU", texts[i - 1]) and re.match(r"(NO|HO)\W", (texts + [""])[i + 1]):
+            t = re.sub(r"^\S{1,3}(?=\s+\d{1,3}$)", "SI", t)
         hit = re.match(r"\W*(SI|A FAVOR|NO|EN CONTRA|ABSTENCIONES|AUSENTES|LICENCIAS)\W+([0-9OIL|]{1,3})\b", t)
         if hit:
             code = {"A FAVOR": "SI", "EN CONTRA": "NO", "ABSTENCIONES": "ABST", "AUSENTES": "AUS",
                     "LICENCIAS": "LIC"}.get(hit.group(1), hit.group(1))
-            totals.setdefault(code, int(re.sub(r"[IL|]", "1", hit.group(2).upper().replace("O", "0"))))
+            read.setdefault(code, []).append(int(re.sub(r"[IL|]", "1", hit.group(2).upper().replace("O", "0"))))
+            totals.setdefault(code, read[code][0])
     # The three votes' totals stand in both halves' heads too: each is what most
     # of the three readings say, the foot's where they all differ.
     reads = [[int(x) for x in re.findall(r"\d{1,3}", h)] for h in heads]
     reads = [x for x in reads if len(x) == 3]
     for j, code in enumerate(("SI", "NO", "ABST")):
-        said = [x[j] for x in reads] + ([totals[code]] if code in totals else [])
+        said = [x[j] for x in reads] + (read.get(code) or [])
         top_two = [v for v in said if said.count(v) > 1]
         if top_two:
             totals[code] = top_two[0]
@@ -442,7 +504,7 @@ def record(cells, head, foot, heads=(), three=False):
     if three:
         # No row for the absent or on leave: one marked so would not add up.
         totals.update(AUS=0, LIC=0)
-    hour = re.search(r"(\d{1,2})[:.](\d{2})\s*h", tail)
+    hour = re.search(r"\b(\d{1,2})[:.]?([0-5]\d)\s*h", tail)
     return settle({"kind": "vote", "date": date, "record": None,
                    "time": "{0:02d}:{1}".format(int(hour.group(1)), hour.group(2)) if hour else None,
                    "presiding": pres.group(1).strip() if pres else None,
@@ -460,7 +522,7 @@ def settle(rec):
     blank = [c for c in cells if c.pop("blank", False)]
     def seated(c):
         words = [w for w in pe_sicr.fold(c["name_raw"] or "").upper().split() if len(w) > 3]
-        return bool(words) and all(any(w == x or x.endswith(w) and len(x) - len(w) < 3 for x in chair)
+        return bool(words) and all(any(w == x or (x.endswith(w) or x.startswith(w)) and len(x) - len(w) < 3 for x in chair)
                                    for w in words)
     who = [c for c in blank if seated(c)]
     if len(blank) == 1 and not who and not chair:

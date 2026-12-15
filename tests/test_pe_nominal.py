@@ -243,6 +243,37 @@ class RecordTests(unittest.TestCase):
                         ["2 1 1", "2 1 1"])
         self.assertEqual((rec["totals"]["NO"], rec["totals"]["ABST"]), (1, 1))
 
+    def test_the_box_of_february_2026(self):
+        # No LICENCIAS row; 'SI' alone in its cell reads as anything, 'NO' as 'HO'.
+        cells = [cell("ROSPIGLIOS CAPURRO", blank=True)] + [cell("M {0}".format(i), "SI") for i in range(76)] + \
+            [cell("N {0}".format(i), "NO") for i in range(24)] + [cell("B {0}".format(i), "ABST") for i in range(3)] + \
+            [cell("A {0}".format(i), "AUS") for i in range(12)] + [cell("L {0}".format(i), "L25A") for i in range(14)]
+        head = lines("Presidencia: Fernando Miguel Rospigliosi Capurro", "Sesión extraordinaria del 17 de febrero de 2026")
+        foot = lines("RESULTADO DE LA VOTACIÓN", "E] 76", "No 24", "ABSTENCIONES 3", "AUSENTES 12", "1425 h",
+                     "RESL T4D0", "5l 76", "HO 24", "ABSTENCIONES 3", "AUSENTES 12")
+        rec = pn.record([dict(c) for c in cells], head, foot, ["+6 24 3", "FO 24 3"])
+        self.assertEqual((rec["totals"]["SI"], rec["totals"]["NO"], rec["time"]), (76, 24, "14:25"))
+        self.assertEqual(rec["cells"][0]["position"], "PRES")
+        self.assertTrue(pe_sicr.adds_up(rec))
+        cells[5]["position"] = "L25A"           # a vote taken for leave is one short
+        self.assertFalse(pe_sicr.adds_up(pn.record(cells, head, foot, [])))
+
+    def test_words_of_leave(self):
+        for text, code in (("Aus", "AUS"), ("ALS", "AUS"), ("As", "AUS"), ("ALIS", "AUS"), ("LO", "LO"), ("10", "LO"),
+                           ("LE", "LE"), ("LP", "LP"), ("L", None), ("E", None), ("", None), ("RATE", None)):
+            self.assertEqual(pn.leave_of(text), code, text)
+
+    @unittest.skipIf(np is None, "numpy not installed")
+    def test_a_lone_l(self):
+        ink = np.zeros((30, 320), bool)
+        ink[6:24, 150:153] = ink[21:24, 150:161] = True
+        self.assertTrue(pn.lone_l(np, ink, 1.0))
+        for more in ((slice(6, 9), slice(150, 161)), (slice(6, 24), slice(166, 169))):     # an 'E', an 'LI'
+            other = ink.copy()
+            other[more] = True
+            self.assertFalse(pn.lone_l(np, other, 1.0))
+        self.assertFalse(pn.lone_l(np, np.zeros((30, 320), bool), 1.0))
+
     def test_the_form_is_known_by_its_head(self):
         head = "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext\n" \
                "1\t1\t0\t0\t0\t0\t0\t0\t2480\t3507\t-1\t\n"

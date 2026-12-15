@@ -2369,6 +2369,18 @@ config/eu-mep-ids.json). Labels of that time are a reference only
 `api/v2/documents/RC-9-2019-0193` (`title_dcterms`). C9- proposals answer 404
 there. 2020-10-07, 2021-05-21 and 2022-10-03 have no English XML.
 
+## Peru: positions put right from the sheet (15 December 2026)
+
+A Peruvian vote that adds up is never read again, so the few wrong or missing
+members found in one by a later check are listed in `src/pe_votes_corrections.tsv`,
+each checked by eye on the scan. `tools/mini_run.sh pe-votes-correct` applies the
+list (a vote only if it then gives the printed totals exactly), leaves a line per
+change in `pe_votes_corrections`, and `RESTORE=1` puts the old values back.
+
+The ruled table of 17 February 2026 marks unpaid leave with a bare `L`
+(`licencia sin goce de haber`), stored as `L25A`, the code the board's own
+"goce de haber" row has.
+
 ## Duplicate vote rows are set aside, never deleted (11 December 2026)
 
 Chris's decision: where the same vote, or the same member in one vote, is
