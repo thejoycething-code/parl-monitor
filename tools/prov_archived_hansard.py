@@ -11,6 +11,12 @@ the reader did not know, and by the time it was fixed the Mini's address had
 changed and yukonassembly.ca no longer let it in (config/ip_allowlists.yaml).
 The files were in data/raw from 15 November, when the site did let it in.
 
+Days the store never listed are read too when the folder's days.json names
+them (named_days). Yukon, 15 December 2026: the site's index links three 2020
+Hansards under misnamed files (3-34-037.pdf, 34-0-045.pdf, 33-3-75.pdf), so
+they were filed under sessions that do not exist and never read. The copies
+are the Wayback Machine's.
+
 --dir holds the archived replies as data/raw names them
 (<feed>_hansard-<prov>-<sitting key>.json.gz). data/raw keeps 30 days, so copy
 them out of it first. Only days the store already lists as not 'ok' are read;
@@ -24,6 +30,7 @@ import argparse
 import glob
 import gzip
 import importlib
+import json
 import os
 import sys
 
@@ -60,11 +67,26 @@ def owed_days(conn, prov, folder):
     return out
 
 
+def named_days(conn, prov, folder):
+    """[(day, path)] of the folder's days.json: days the store has never
+    listed, each {"key", "date", "legislature", "session", "url", "file"}.
+    `url` is where the copy came from (the Wayback Machine), and is stored as
+    the day's record. A day already read is passed over."""
+    listing = os.path.join(folder, "days.json")
+    if not os.path.exists(listing):
+        return []
+    with open(listing, encoding="utf-8") as handle:
+        days = json.load(handle)
+    return [({"key": d["key"], "date": d["date"], "legislature": d["legislature"], "session": d["session"],
+              "url": d["url"], "document": d["url"]}, os.path.join(folder, d["file"]))
+            for d in days if not sp.day_done(conn, d["key"])]
+
+
 def run(conn, prov, folder, budget_seconds=drain.DEFAULT_S, dry_run=False, log=print):
     reader = importlib.import_module("src.ingest.prov_{0}_hansard".format(prov))
     ctx = ArchiveContext(conn, None, prov, feed=sp.feed(prov), budget=drain.Budget(budget_seconds),
                          dry_run=dry_run, log=log, robots=False)
-    found = owed_days(conn, prov, folder)
+    found = owed_days(conn, prov, folder) + named_days(conn, prov, folder)
     ctx.files = {day["url"]: path for day, path in found}
     log("{0}: {1} owed day(s) with an archived copy in {2}: {3}".format(
         prov, len(found), folder, " ".join(d["date"] for d, _ in found) or "none"))

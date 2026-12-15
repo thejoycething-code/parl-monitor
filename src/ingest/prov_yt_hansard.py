@@ -312,13 +312,30 @@ def fill_reviewed_parties(conn, reviewed=None):
     return count() - before
 
 
+def index_rows(html):
+    """[(date, href, legislature, session)] of the index page. The session is
+    read in the file's name, and the site has misnamed some: 3-34-037.pdf for
+    34-3, 34-0-045.pdf, 33-3-75.pdf (2020). A name that disagrees with the
+    sittings on both sides, which agree with each other, takes theirs."""
+    rows = sorted((d, u, int(l), int(s)) for d, u, l, s, _n in _ROW.findall(html or ""))
+    out = []
+    for n, (date, href, leg, sess) in enumerate(rows):
+        if 0 < n < len(rows) - 1:
+            before, after = rows[n - 1][2:], rows[n + 1][2:]
+            if before == after != (leg, sess):
+                leg, sess = before
+        out.append((date, href, leg, sess))
+    return out
+
+
 def list_days(ctx, session):
     leg, sess = base.parse_session(session)
     html = ctx.text(LISTING, "hansard-listing")
     if html is None:
         return []
-    rows = [(d, u) for d, u, l, s, _n in _ROW.findall(html) if (int(l), int(s)) == (leg, sess)]
-    if not _ROW.findall(html):
+    listed = index_rows(html)
+    rows = [(d, u) for d, u, l, s in listed if (l, s) == (leg, sess)]
+    if not listed:
         ctx.gap("yt Hansard: no sitting parsed from {0}".format(LISTING))
     out, seen, per_date = [], set(), {}
     for date, href in sorted(rows):
