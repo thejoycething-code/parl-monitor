@@ -1,0 +1,91 @@
+# The 80 members of Peru's Congreso Constituyente Democrático (30 December 1992
+# to 26 July 1995), typed here because the Congress's bill register has no
+# authors list for it (CLProLey1992.nsf answers 404). 15 December 2026.
+#
+# 78 names and every party: es.wikipedia.org, "Congreso Constituyente
+# Democrático", the table of members. The table leaves out Juan Cruzado
+# Mantilla and Pablo Tello Tello, who answer the roll in the Diario de los
+# Debates (sittings of 1993 to 1995); their party is the only one whose seats
+# the table leaves short (42 of the 44 won in 1992).
+# `also`: the other surnames the Diario prints for the same person.
+members:
+  - {name: "Amuruz Gallegos, Roger", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Barba Caballero, José", party: "Coordinadora Democrática"}
+  - {name: "Barreto Estrada, Gamaliel", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Barrón Cebreros, Xavier", party: "Partido Popular Cristiano"}
+  - {name: "Bedoya de Vivanco, Luis", party: "Partido Popular Cristiano"}
+  - {name: "Blanco Oropeza, Carlos", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Carpio Muñoz, Juan", party: "Renovación"}
+  - {name: "Carrión Ruiz, Juan", party: "Renovación"}
+  - {name: "Castro Gómez, Julio", party: "Movimiento Democrático de Izquierda"}
+  - {name: "Chirinos Soto, Enrique", party: "Renovación"}
+  - {name: "Chávez Cossío, Martha", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Chávez Romero, Tito", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Chú Mériz, Julio", party: "Frente Independiente Moralizador"}
+  - {name: "Colchado Arellano, Genaro", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Cruz Arrunátegui, Pablo", party: "Partido Popular Cristiano"}
+  - {name: "Cruzado Mantilla, Juan", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Cuaresma Sánchez, Carlos", party: "Frente Independiente Moralizador"}
+  - {name: "Cáceres Velásquez, Roger", party: "Frente Nacional de Trabajadores y Campesinos"}
+  - {name: "Cáceres Velásquez, Pedro", party: "Frente Nacional de Trabajadores y Campesinos"}
+  - {name: "Donayre Lozano, Jorge", party: "Coordinadora Democrática"}
+  - {name: "Díaz Palacios, Julio", party: "Movimiento Democrático de Izquierda"}
+  - {name: "Fernández Arce, César", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Ferrero Costa, Carlos", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Figueroa Vizcarra, Jorge", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Flores Nano, Lourdes", party: "Partido Popular Cristiano"}
+  - {name: "Flores-Aráoz Esparza, Ántero", party: "Partido Popular Cristiano"}
+  - {name: "Freundt-Thurne Oyanguren, Jaime", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Gamarra Olivares, Ernesto", party: "Frente Independiente Moralizador"}
+  - {name: "Gamonal Cruz, José", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "García Mundaca, Gustavo", party: "Movimiento Independiente Agrario"}
+  - {name: "García Saavedra, Pedro", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Guerra Ayala, Rómulo", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Helfer Palacios, Gloria", party: "Movimiento Democrático de Izquierda"}
+  - {name: "Hermoza Ríos, Juan", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Huamanchumo Romero, Juan", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Joy Way Rojas, Víctor", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Kouri Bumachar, Alexander", party: "Partido Popular Cristiano"}
+  - {name: "La Torre Bardales, Manuel", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Larrabure Gálvez, César", party: "Frente Independiente Moralizador"}
+  - {name: "León Trelles, Carlos", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Lozada de Gamboa, Carmen", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Marcenaro Frers, Ricardo", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Matsuda Nishimura, Samuel", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Meléndez Campos, Víctor", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Moreyra Loredo, Manuel", party: "Solidaridad y Democracia"}
+  - {name: "Nakamura Hinostroza, Jorge", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Ocharán Zegarra, Mario", party: "Partido Popular Cristiano"}
+  - {name: "Olivera Vega, Fernando", party: "Frente Independiente Moralizador"}
+  - {name: "Ortiz de Zevallos Roedel, Gonzalo", party: "Renovación"}
+  - {name: "Pajares Ruíz, Miguel Ángel", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Paredes Cueva, Mario", party: "Frente Popular Agrícola del Perú"}
+  - {name: "Patsías Mella, Demetrio", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Pease García, Henry", party: "Movimiento Democrático de Izquierda"}
+  - {name: "Reggiardo Sayán, Andrés", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Rey Rey, Rafael", party: "Renovación"}
+  - {name: "Reátegui Trigozo, Carlos", party: "Cambio 90 - Nueva Mayoría", also: ["Reátegui Trigoso"]}
+  - {name: "Roberts Billig, José", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Salgado Rubianes, Luz", party: "Cambio 90 - Nueva Mayoría", also: ["Salgado Rubianes de Paredes"]}
+  - {name: "Sambucetti Pedraglio, Humberto", party: "Frente Independiente Moralizador", also: ["Sambuceti Pedraglio"]}
+  - {name: "Sandoval Aguirre, Oswaldo", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Serrato Puse, Willy", party: "Frente Independiente Moralizador"}
+  - {name: "Siura Céspedes, Gilberto", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Sotomarino Chávez, Celso", party: "Partido Popular Cristiano"}
+  - {name: "Tello Tello, Pablo", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Tord Romero, Luis Enrique", party: "Coordinadora Democrática"}
+  - {name: "Torres Vallejo, Jorge", party: "Coordinadora Democrática"}
+  - {name: "Torres y Torres Lara, Carlos", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Tudela van Breugel-Douglas, Francisco", party: "Renovación"}
+  - {name: "Vega Ascencio, Anastacio", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Velit Núñez, Miguel", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Velásquez Gonzales, Jorge", party: "Frente Nacional de Trabajadores y Campesinos"}
+  - {name: "Velásquez Ureta, Jorge", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Vicuña Vásquez, Eusebio", party: "Frente Popular Agrícola del Perú"}
+  - {name: "Vilchez Malpica, Pedro", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Villar Martínez de Posadas, Nicolasa", party: "Cambio 90 - Nueva Mayoría", also: ["Villar de Posadas"]}
+  - {name: "Vitor Alfaro, María Teresa", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Yoshiyama Tanaka, Jaime", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Ysisola Farfán, Guillermo", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Zamata Aguirre, Juan", party: "Cambio 90 - Nueva Mayoría"}
+  - {name: "Zevallos Ríos, Daniel", party: "Cambio 90 - Nueva Mayoría"}

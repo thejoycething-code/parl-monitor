@@ -169,6 +169,24 @@ class RunTests(unittest.TestCase):
                                 "ON m.member_key = s.person_id").fetchone()
         self.assertEqual(tuple(row), ("Javier Alva Orlandini", "Alva Orlandini, Javier", "1995-2000"))
 
+    def test_the_constituent_congress(self):
+        run = cs.Run("pe", self.conn, None, "2026-12-15", "1992-12-30", None, cs.load_taxonomies("pe"),
+                     log=lambda *_: None)
+        run.until = "1995-07-26"
+        early = pc.early_rosters(run)                       # no register is asked
+        self.assertEqual(list(early), ["1992-1995"])
+        self.assertEqual(len({name for _, name, _ in early["1992-1995"]}), 80)
+        who = lambda label: (pc.resolve_early(label, "1993-03-19", early) or (None, None))[1]
+        self.assertEqual(who("SAMBUCETI PEDRAGLIO"), "Sambucetti Pedraglio, Humberto")
+        self.assertEqual(who("CÁCERES VELÁSQUEZ, Róger"), "Cáceres Velásquez, Roger")
+        self.assertEqual(who("FLORES-ARAOZ ESPARZA"), "Flores-Aráoz Esparza, Ántero")
+        self.assertEqual(who("TORRES Y TORRES LARA"), "Torres y Torres Lara, Carlos")
+        for label in ("CÁCERES VELÁSQUEZ", "GARCÍA", "LEÓN ALEGRÍA, Rómulo"):
+            self.assertIsNone(who(label))
+        pc.early_member(run, "PEASE GARCÍA", "1993-03-19", early)
+        self.assertEqual(tuple(self.conn.execute("SELECT name, period, party FROM pe_members WHERE period = '1992-1995'").fetchone()),
+                         ("Pease García, Henry", "1992-1995", "Movimiento Democrático de Izquierda"))
+
     def test_the_two_chambers(self):
         page = ('<tr><td>12/12/2026</td><td><a href="https://s/2026/12/16_ctt_12.dic_.2026Senado.pdf">x</a></td></tr>'
                 '<tr><td data-search="02/12/2026">02/12/2026</td><td><span class="snp26-sesion-texto">Sesión del '
