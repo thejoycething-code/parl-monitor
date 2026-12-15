@@ -76,7 +76,7 @@ import ar_hcdn_actas as hca  # noqa: E402  (link, date and refusal helpers)
 CC = "ar"
 FEED = "ar-jgm-informes"
 KIND = "jgm-informe"
-READER = "jgm-1"                     # bump when the parser changes: informes are read again
+READER = "jgm-2"                     # bump when the parser changes: informes are read again
 INDEX = "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html"
 HOSTS = ("www.hcdn.gob.ar", "www2.hcdn.gob.ar", "www3.hcdn.gob.ar", "www4.hcdn.gob.ar")
 # 15 December 2026: the Jefatura's own list. Its page (argentina.gob.ar/jefatura/
@@ -90,6 +90,7 @@ JEFATURA_LIST = ("https://docs.google.com/spreadsheets/d/1mIdBUktztBamiB12FRcX7L
 JEFATURA_HOSTS = ("www.argentina.gob.ar", "argentina.gob.ar")
 STATE = os.path.join(ROOT, "data", "ar-jgm-informes.json")
 MAX_PER_RUN = 2
+MISSING = object()                   # fetch(): the file is not there (404); skip it
 MIN_NUMBER = 77                      # 2010, the history goal
 THROTTLE_S = 10.0
 TIMEOUT_S = 120                      # an informe runs to hundreds of pages
@@ -236,9 +237,55 @@ def questions_numbered(text):
     return out
 
 
+_HEADING = re.compile(r"^[^\n]{2,140}$")
+
+
+def answers_only(text):
+    """The 2018-19 layout (N° 109-124): a topic heading, 'PREGUNTA N° 467',
+    then the ANSWER, with no RESPUESTA and the question not printed. The
+    heading line(s) above each mark stand in for the question; the body is
+    the answer, less the next question's heading at its foot."""
+    t = text or ""
+    marks = list(_PREGUNTA.finditer(t))
+    heads = []
+    for m in marks:
+        before = t[:m.start()].rstrip().split("\n")
+        lines = []
+        for line in reversed(before[-4:]):
+            line = line.strip()
+            if not line:
+                if lines:
+                    break
+                continue
+            if not _HEADING.match(line) or line.endswith((".", ",", ";")) and len(line) > 60:
+                break
+            lines.insert(0, line)
+            if len(lines) == 2:
+                break
+        heads.append(lines)
+    out = []
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(t)
+        body = t[m.end():end].rstrip()
+        nxt = heads[i + 1] if i + 1 < len(marks) else []
+        for line in reversed(nxt):
+            k = body.rfind(line)
+            if k >= 0 and not body[k + len(line):].strip():
+                body = body[:k].rstrip()
+        q = " ".join(heads[i]).strip()
+        a = _clean(body)
+        if a:
+            out.append({"n": int(m.group(1)), "bloc": None,
+                        "question": "{0}: {1}".format(q, a[:600]) if q else a[:600],
+                        "answer": a})
+    return out
+
+
 def parse_questions(text):
     """The informe's questions in whichever layout it uses."""
     items = questions_in(text)
+    if len(items) >= 20 and sum(1 for i in items if i["answer"]) < len(items) / 10:
+        return answers_only(text)
     if len(items) >= 20:
         return items
     old = questions_numbered(text)
@@ -427,6 +474,10 @@ class Run:
                 what, str(getattr(exc, "reason", exc))[:160]))
             return None
         except FetchError as exc:
+            if hca._why(exc) in ("HTTP 404", "HTTP 410"):
+                self.gap("{0} not at {1} ({2}); skipped, the run goes on".format(
+                    what, url, hca._why(exc)))
+                return MISSING
             self.gap("{0} not read ({1}); the step stops for this run, never retried".format(
                 what, hca._why(exc)))
             return None
@@ -485,6 +536,9 @@ class Run:
                 data = self.fetch(part, slug, "informe N° {0}".format(n))
                 if data is None:
                     stop = True
+                    break
+                if data is MISSING:
+                    texts = None
                     break
                 if hca.sniff(data) != "pdf":
                     self.gap("informe N° {0} is not a PDF ({1})".format(n, part))
