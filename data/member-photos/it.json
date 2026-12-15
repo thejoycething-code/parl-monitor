@@ -58,7 +58,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=306395",
    "fetched": "2026-10-22",
    "bytes": 4584,
-   "sitting": true
+   "sitting": false
   },
   "C:1615": {
    "name": "Alberto Pandolfo",
@@ -68,7 +68,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309220",
    "fetched": "2026-10-22",
    "bytes": 4372,
-   "sitting": true
+   "sitting": false
   },
   "C:1617": {
    "name": "Andrea Gentile",
@@ -78,7 +78,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308620",
    "fetched": "2026-10-22",
    "bytes": 4117,
-   "sitting": true
+   "sitting": false
   },
   "C:1618": {
    "name": "Mario Perantoni",
@@ -88,7 +88,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307109",
    "fetched": "2026-10-22",
    "bytes": 7370,
-   "sitting": true
+   "sitting": false
   },
   "C:1619": {
    "name": "Irene Gori",
@@ -98,7 +98,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309260",
    "fetched": "2026-10-22",
    "bytes": 4965,
-   "sitting": true
+   "sitting": false
   },
   "C:1620": {
    "name": "Francesca Viggiano",
@@ -108,7 +108,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309280",
    "fetched": "2026-10-22",
    "bytes": 4459,
-   "sitting": true
+   "sitting": false
   },
   "C:1621": {
    "name": "Manuela Maffioli",
@@ -118,7 +118,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309300",
    "fetched": "2026-10-22",
    "bytes": 8398,
-   "sitting": true
+   "sitting": false
   },
   "C:1622": {
    "name": "Giulio Centenaro",
@@ -128,7 +128,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309321",
    "fetched": "2026-10-22",
    "bytes": 7239,
-   "sitting": true
+   "sitting": false
   },
   "C:1623": {
    "name": "Alberto Di Rubba",
@@ -138,7 +138,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309320",
    "fetched": "2026-10-22",
    "bytes": 7110,
-   "sitting": true
+   "sitting": false
   },
   "C:1624": {
    "name": "Fabio Roscioli",
@@ -148,7 +148,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309360",
    "fetched": "2026-10-22",
    "bytes": 5405,
-   "sitting": true
+   "sitting": false
   },
   "C:1625": {
    "name": "Luciano D'Amico",
@@ -158,7 +158,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Luciano_DAmico_XIX.jpg",
    "fetched": "2026-12-08",
    "bytes": 5170,
-   "sitting": true,
+   "sitting": false,
    "credit": "Camera dei deputati, CC BY-SA 4.0, via Wikimedia Commons",
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -344,7 +344,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307749",
    "fetched": "2026-10-22",
    "bytes": 5088,
-   "sitting": false
+   "sitting": true
   },
   "C:225": {
    "name": "Roberto Bagnasco",
@@ -584,7 +584,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=302824",
    "fetched": "2026-10-22",
    "bytes": 7594,
-   "sitting": false
+   "sitting": true
   },
   "C:249": {
    "name": "Gianangelo Bof",
@@ -684,7 +684,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=32460",
    "fetched": "2026-10-22",
    "bytes": 5008,
-   "sitting": false
+   "sitting": true
   },
   "C:259": {
    "name": "Chiara Braga",
@@ -904,7 +904,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308763",
    "fetched": "2026-10-22",
    "bytes": 5374,
-   "sitting": false
+   "sitting": true
   },
   "C:281": {
    "name": "Ida Carmina",
@@ -1044,7 +1044,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307632",
    "fetched": "2026-10-22",
    "bytes": 5110,
-   "sitting": false
+   "sitting": true
   },
   "C:295": {
    "name": "Marco Cerreto",
@@ -1604,7 +1604,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307804",
    "fetched": "2026-10-22",
    "bytes": 7781,
-   "sitting": false
+   "sitting": true
   },
   "C:351": {
    "name": "Tullio Ferrante",
@@ -2216,7 +2216,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=308883",
    "fetched": "2026-10-22",
    "bytes": 5029,
-   "sitting": false
+   "sitting": true
   },
   "C:411": {
    "name": "Giandonato La Salandra",
@@ -2276,7 +2276,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Former_Prime_Minister_of_Italy_Enrico_Letta_in_2024_(cropped).jpg",
    "fetched": "2026-10-23",
    "bytes": 5144,
-   "sitting": false,
+   "sitting": true,
    "credit": "FinnishGovernment, CC BY 2.0, via Wikimedia Commons",
    "licence": "CC BY 2.0",
    "licence_url": "https://creativecommons.org/licenses/by/2.0",
@@ -2952,7 +2952,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307304",
    "fetched": "2026-10-22",
    "bytes": 5177,
-   "sitting": false
+   "sitting": true
   },
   "C:485": {
    "name": "Alessandro Palombi",
@@ -3632,7 +3632,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307722",
    "fetched": "2026-10-22",
    "bytes": 7911,
-   "sitting": false
+   "sitting": true
   },
   "C:553": {
    "name": "Martina Semenzato",
@@ -3772,7 +3772,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307571",
    "fetched": "2026-10-22",
    "bytes": 5768,
-   "sitting": false
+   "sitting": true
   },
   "C:567": {
    "name": "Dieter Steger",
@@ -4136,7 +4136,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=307568",
    "fetched": "2026-10-22",
    "bytes": 7719,
-   "sitting": false
+   "sitting": true
   },
   "C:601": {
    "name": "Piero De Luca",
@@ -4206,7 +4206,7 @@
    "page_url": "https://www.camera.it/leg19/29?shadow_deputato=309380",
    "fetched": "2026-12-01",
    "bytes": 5170,
-   "sitting": true
+   "sitting": false
   },
   "S:1103": {
    "name": "Maurizio Gasparri",
@@ -4570,6 +4570,16 @@
    "page_url": "https://dati.senato.it/senatore/25402",
    "fetched": "2026-12-01",
    "bytes": 8732,
+   "sitting": true
+  },
+  "S:25407": {
+   "name": "Matteo Salvini",
+   "route": "senato-della-repubblica",
+   "file": "545a3eff4f22074c.jpg",
+   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00025407.jpg",
+   "page_url": "https://dati.senato.it/senatore/25407",
+   "fetched": "2026-12-15",
+   "bytes": 8753,
    "sitting": true
   },
   "S:25411": {
@@ -4984,6 +4994,16 @@
    "page_url": "https://dati.senato.it/senatore/30511",
    "fetched": "2026-12-08",
    "bytes": 9354,
+   "sitting": true
+  },
+  "S:30512": {
+   "name": "Renzo Piano",
+   "route": "senato-della-repubblica",
+   "file": "f69400c00476391c.jpg",
+   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00030512.jpg",
+   "page_url": "https://dati.senato.it/senatore/30512",
+   "fetched": "2026-12-15",
+   "bytes": 6980,
    "sitting": true
   },
   "S:30742": {
@@ -8453,14 +8473,6 @@
     "senato-della-repubblica-wikimedia-commons": "2026-11-15"
    }
   },
-  "S:25407": {
-   "checked": "2026-11-10",
-   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00025407.jpg",
-   "why": "not an image",
-   "checked_by": {
-    "senato-della-repubblica-wikimedia-commons": "2026-11-24"
-   }
-  },
   "S:25412": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
@@ -9823,14 +9835,6 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-11-15"
-   }
-  },
-  "S:30512": {
-   "checked": "2026-11-15",
-   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00030512.jpg",
-   "why": "not an image",
-   "checked_by": {
-    "senato-della-repubblica-wikimedia-commons": "2026-11-24"
    }
   },
   "S:30913": {

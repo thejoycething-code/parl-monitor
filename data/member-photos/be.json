@@ -1784,6 +1784,22 @@
    "source_file": "Jean-Paul WAHL.jpg",
    "wikidata": "Q3168714"
   },
+  "Q32315256": {
+   "name": "Eva De Bleeker",
+   "route": "senat-senaat",
+   "file": "b08acfaa82e73077.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eva_De_Bleeker.jpg/250px-Eva_De_Bleeker.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Eva_De_Bleeker.jpg",
+   "fetched": "2026-12-15",
+   "bytes": 4702,
+   "sitting": true,
+   "credit": "Nick Decombel, CC BY-SA 4.0, via Wikimedia Commons",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Nick Decombel",
+   "source_file": "Eva De Bleeker.jpg",
+   "wikidata": "Q32315256"
+  },
   "Q3334868": {
    "name": "Nadia El Yousfi",
    "route": "senat-senaat",
@@ -1856,7 +1872,7 @@
    "page_url": "https://commons.wikimedia.org/wiki/File:Stephanie_D%27Hose_2019.jpg",
    "fetched": "2026-11-03",
    "bytes": 6344,
-   "sitting": true,
+   "sitting": false,
    "credit": "Thomas Vanhaute, CC BY-SA 4.0, via Wikimedia Commons",
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",

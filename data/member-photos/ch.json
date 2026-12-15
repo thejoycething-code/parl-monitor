@@ -820,6 +820,16 @@
    "bytes": 4596,
    "sitting": true
   },
+  "18120": {
+   "name": "Adrian Schoop",
+   "route": "bundesversammlung",
+   "file": "e015d7ab077c7f08.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/18120.jpg",
+   "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=18120",
+   "fetched": "2026-12-15",
+   "bytes": 8166,
+   "sitting": true
+  },
   "3828": {
    "name": "Ignazio Cassis",
    "route": "bundesversammlung",
@@ -1358,7 +1368,7 @@
    "page_url": "https://www.parlament.ch/de/biografie?CouncillorId=4159",
    "fetched": "2026-10-22",
    "bytes": 4570,
-   "sitting": true
+   "sitting": false
   },
   "4160": {
    "name": "Marcel Dettling",

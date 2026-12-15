@@ -611,17 +611,17 @@
   "B001324": {
    "name": "Wesley Bell",
    "route": "congress-wikimedia-commons",
-   "file": "2b3a4ad6651eb1e6.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Rep._Wesley_Bell_Official_Portrait.jpg/250px-Rep._Wesley_Bell_Official_Portrait.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Rep._Wesley_Bell_Official_Portrait.jpg",
-   "fetched": "2026-10-23",
-   "bytes": 5873,
+   "file": "720a1ddca6f3b7b1.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Wesley_Bell%2C_official_portrait_%28119th_Congress%29.jpg/250px-Wesley_Bell%2C_official_portrait_%28119th_Congress%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Wesley_Bell,_official_portrait_(119th_Congress).jpg",
+   "fetched": "2026-12-15",
+   "bytes": 5547,
    "sitting": true,
-   "credit": "Ike Hayman, House Creative Services, Public domain, via Wikimedia Commons",
+   "credit": "Brian Thorpe, Public domain, via Wikimedia Commons",
    "licence": "Public domain",
    "licence_url": null,
-   "author": "Ike Hayman, House Creative Services",
-   "source_file": "Rep. Wesley Bell Official Portrait.jpg",
+   "author": "Brian Thorpe",
+   "source_file": "Wesley Bell, official portrait (119th Congress).jpg",
    "wikidata": "Q23806350"
   },
   "B001325": {
@@ -1833,17 +1833,17 @@
   "F000485": {
    "name": "Clay Fuller",
    "route": "congress-wikimedia-commons",
-   "file": "803c5dab9af7c929.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Clay_Fuller_official_congressional_photograph_119th_congress.jpg/250px-Clay_Fuller_official_congressional_photograph_119th_congress.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Clay_Fuller_official_congressional_photograph_119th_congress.jpg",
-   "fetched": "2026-10-23",
-   "bytes": 6056,
+   "file": "8ae1c59f1723a1db.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Clay_Fuller%2C_official_portrait_%28119th_Congress%29.jpg/250px-Clay_Fuller%2C_official_portrait_%28119th_Congress%29.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Clay_Fuller,_official_portrait_(119th_Congress).jpg",
+   "fetched": "2026-12-15",
+   "bytes": 5536,
    "sitting": true,
-   "credit": "Unknown author Unknown author, Public domain, via Wikimedia Commons",
+   "credit": "Brian Thorpe, Public domain, via Wikimedia Commons",
    "licence": "Public domain",
    "licence_url": null,
-   "author": "Unknown author Unknown author",
-   "source_file": "Clay Fuller official congressional photograph 119th congress.jpg",
+   "author": "Brian Thorpe",
+   "source_file": "Clay Fuller, official portrait (119th Congress).jpg",
    "wikidata": "Q138355765"
   },
   "G000359": {
@@ -5948,20 +5948,10 @@
    "image_url": "https://unitedstates.github.io/images/congress/225x275/B001321.jpg",
    "why": "fetch failed: r-photos/us-8d97cee40a88: https://unitedstates.github.io/images/congress/225x275/B001321.jpg (HTTP Error 404: Not Found)"
   },
-  "B001324": {
-   "checked": "2026-12-01",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/B001324.jpg",
-   "why": "fetch failed: r-photos/us-fb20d164e20f: https://unitedstates.github.io/images/congress/225x275/B001324.jpg (HTTP Error 404: Not Found)"
-  },
   "B001328": {
    "checked": "2026-12-01",
    "image_url": "https://unitedstates.github.io/images/congress/225x275/B001328.jpg",
    "why": "fetch failed: r-photos/us-dfccb3bad069: https://unitedstates.github.io/images/congress/225x275/B001328.jpg (HTTP Error 404: Not Found)"
-  },
-  "F000485": {
-   "checked": "2026-12-01",
-   "image_url": "https://unitedstates.github.io/images/congress/225x275/F000485.jpg",
-   "why": "fetch failed: r-photos/us-c503796152d2: https://unitedstates.github.io/images/congress/225x275/F000485.jpg (HTTP Error 404: Not Found)"
   },
   "G000606": {
    "checked": "2026-12-01",

@@ -4458,7 +4458,7 @@
    "page_url": "https://www.camara.leg.br/deputados/233218",
    "fetched": "2026-12-08",
    "bytes": 4799,
-   "sitting": true
+   "sitting": false
   },
   "camara-233592": {
    "name": "Paulo Lemos",
@@ -4478,6 +4478,16 @@
    "page_url": "https://www.camara.leg.br/deputados/233594",
    "fetched": "2026-10-22",
    "bytes": 4746,
+   "sitting": true
+  },
+  "camara-238160": {
+   "name": "Moaceny Félix",
+   "route": "camara-dos-deputados-and-senado-federal",
+   "file": "12fd3a7a3bc15ff2.jpg",
+   "image_url": "https://www.camara.leg.br/internet/deputado/bandep/238160.jpg",
+   "page_url": "https://www.camara.leg.br/deputados/238160",
+   "fetched": "2026-12-15",
+   "bytes": 4883,
    "sitting": true
   },
   "camara-62881": {
@@ -5738,6 +5748,16 @@
    "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5974",
    "fetched": "2026-10-22",
    "bytes": 5426,
+   "sitting": false
+  },
+  "senado-5976": {
+   "name": "Eduardo Girão",
+   "route": "camara-dos-deputados-and-senado-federal",
+   "file": "30ca4d3759bf6765.jpg",
+   "image_url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5976.jpg",
+   "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5976",
+   "fetched": "2026-12-15",
+   "bytes": 12235,
    "sitting": true
   },
   "senado-5977": {
@@ -5978,7 +5998,7 @@
    "page_url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/739",
    "fetched": "2026-10-22",
    "bytes": 5787,
-   "sitting": true
+   "sitting": false
   },
   "senado-742": {
    "name": "Marcelo Castro",

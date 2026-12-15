@@ -69,6 +69,11 @@
   "last": "2026-12-15",
   "reason": "500"
  },
+ "https://sitl.diputados.gob.mx": {
+  "first": "2026-12-15",
+  "last": "2026-12-15",
+  "reason": "<urlopen error timed out>"
+ },
  "https://sjconsulta.csjn.gov.ar": {
   "first": "2026-12-15",
   "last": "2026-12-15",

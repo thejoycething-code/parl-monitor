@@ -30,6 +30,16 @@
    "bytes": 5972,
    "sitting": true
   },
+  "diputados/albanil-carmona-henry-antonio": {
+   "name": "Albañil Carmona, Henry Antonio",
+   "route": "congreso-de-la-republica",
+   "file": "f6e401cfa03fc05a.jpg",
+   "image_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Albanil-Carmona-Henry-Antonio-1024x1024.png",
+   "page_url": "https://diputados.congreso.gob.pe/diputado/albanil-carmona-henry-antonio/",
+   "fetched": "2026-12-15",
+   "bytes": 5440,
+   "sitting": true
+  },
   "diputados/alegria-garcia-luis-arturo": {
    "name": "Alegría García, Luis Arturo",
    "route": "congreso-de-la-republica",
@@ -438,6 +448,16 @@
    "page_url": "https://diputados.congreso.gob.pe/diputado/gamarra-pita-luzmila-maria-del-carmen/",
    "fetched": "2026-10-22",
    "bytes": 5598,
+   "sitting": true
+  },
+  "diputados/garcia-huby-fernando-alberto": {
+   "name": "García Huby, Fernando Alberto",
+   "route": "congreso-de-la-republica",
+   "file": "50b8f73718721e3d.jpg",
+   "image_url": "https://diputados.congreso.gob.pe/wp-content/uploads/2026/07/Garcia-Huby-Fernando-1-1024x1024.png",
+   "page_url": "https://diputados.congreso.gob.pe/diputado/garcia-huby-fernando-alberto/",
+   "fetched": "2026-12-15",
+   "bytes": 6071,
    "sitting": true
   },
   "diputados/gatica-vega-francisco-javier": {

@@ -4675,17 +4675,17 @@
   "23816": {
    "name": "András GYÜRK",
    "route": "european-parliament-wikimedia-commons",
-   "file": "ce421ef5e7b1475d.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/GyurkAndras.jpg/250px-GyurkAndras.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:GyurkAndras.jpg",
-   "fetched": "2026-10-27",
-   "bytes": 4506,
+   "file": "21d250f5d2731b6a.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/1720439559309_20240708_GYURK_Andras_HU_009.jpg/250px-1720439559309_20240708_GYURK_Andras_HU_009.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:1720439559309_20240708_GYURK_Andras_HU_009.jpg",
+   "fetched": "2026-12-15",
+   "bytes": 4429,
    "sitting": true,
-   "credit": "Európa Pont, CC BY 2.0, via Wikimedia Commons",
-   "licence": "CC BY 2.0",
-   "licence_url": "https://creativecommons.org/licenses/by/2.0",
-   "author": "Európa Pont",
-   "source_file": "GyurkAndras.jpg",
+   "credit": "European Union 2024 - Source : EP, European Parliament, via Wikimedia Commons",
+   "licence": "European Parliament",
+   "licence_url": "https://www.europarl.europa.eu/legal-notice/",
+   "author": "European Union 2024 - Source : EP",
+   "source_file": "1720439559309 20240708 GYURK Andras HU 009.jpg",
    "wikidata": "Q281433"
   },
   "23868": {
@@ -12030,6 +12030,11 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/204346.jpg"
   },
+  "204400": {
+   "checked": "2026-12-15",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/204400.jpg",
+   "why": "fetch failed: www.europarl.europa.eu not asked: refused 3 request(s) in a row (HTTP 403)"
+  },
   "204418": {
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
@@ -12248,6 +12253,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/256840.jpg"
+  },
+  "256842": {
+   "checked": "2026-12-15",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/256842.jpg",
+   "why": "fetch failed: mpt(s) for member-photos/eu-96223a538dcb: https://www.europarl.europa.eu/mepphoto/256842.jpg (HTTP Error 403: Forbidden)"
   },
   "256844": {
    "checked": "2026-11-24",
@@ -12943,6 +12953,11 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/257099.jpg"
   },
+  "257100": {
+   "checked": "2026-12-15",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/257100.jpg",
+   "why": "fetch failed: www.europarl.europa.eu not asked: refused 3 request(s) in a row (HTTP 403)"
+  },
   "257101": {
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
@@ -13146,6 +13161,11 @@
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/257297.jpg"
   },
+  "257298": {
+   "checked": "2026-12-15",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/257298.jpg",
+   "why": "fetch failed: mpt(s) for member-photos/eu-8ab1c85bd32c: https://www.europarl.europa.eu/mepphoto/257298.jpg (HTTP Error 403: Forbidden)"
+  },
   "25758": {
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
@@ -13342,6 +13362,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/5392.jpg"
+  },
+  "86793": {
+   "checked": "2026-12-15",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/86793.jpg",
+   "why": "fetch failed: empt(s) for member-photos/eu-55e22de42963: https://www.europarl.europa.eu/mepphoto/86793.jpg (HTTP Error 403: Forbidden)"
   },
   "88882": {
    "checked": "2026-11-24",

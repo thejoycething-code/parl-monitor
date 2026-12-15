@@ -120,6 +120,16 @@
    "bytes": 11734,
    "sitting": true
   },
+  "104813": {
+   "name": "Nimâ Machouf",
+   "route": "house-of-commons",
+   "file": "a5ce3d6aae56254f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/Silhouette.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/104813",
+   "fetched": "2026-12-15",
+   "bytes": 2149,
+   "sitting": true
+  },
   "104947": {
    "name": "Christine Normandin",
    "route": "house-of-commons",
@@ -1270,6 +1280,16 @@
    "bytes": 11073,
    "sitting": true
   },
+  "122831": {
+   "name": "Joy O'Donnell",
+   "route": "house-of-commons",
+   "file": "a5ce3d6aae56254f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/Silhouette.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/122831",
+   "fetched": "2026-12-15",
+   "bytes": 2149,
+   "sitting": true
+  },
   "122850": {
    "name": "Bruce Fanjoy",
    "route": "house-of-commons",
@@ -1890,6 +1910,36 @@
    "bytes": 10634,
    "sitting": true
   },
+  "143827": {
+   "name": "Chantal Soucy",
+   "route": "house-of-commons",
+   "file": "a5ce3d6aae56254f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/Silhouette.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/143827",
+   "fetched": "2026-12-15",
+   "bytes": 2149,
+   "sitting": true
+  },
+  "143838": {
+   "name": "James Li",
+   "route": "house-of-commons",
+   "file": "a5ce3d6aae56254f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/Silhouette.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/143838",
+   "fetched": "2026-12-15",
+   "bytes": 2149,
+   "sitting": true
+  },
+  "143841": {
+   "name": "Nelson Pohl",
+   "route": "house-of-commons",
+   "file": "a5ce3d6aae56254f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/Silhouette.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/143841",
+   "fetched": "2026-12-15",
+   "bytes": 2149,
+   "sitting": true
+  },
   "1589": {
    "name": "Hedy Fry",
    "route": "house-of-commons",
@@ -2428,6 +2478,16 @@
    "page_url": "https://www.ourcommons.ca/Members/en/72035",
    "fetched": "2026-11-08",
    "bytes": 11068,
+   "sitting": true
+  },
+  "7904": {
+   "name": "Pierre Céré",
+   "route": "house-of-commons",
+   "file": "a5ce3d6aae56254f.jpg",
+   "image_url": "https://www.ourcommons.ca/Content/Parliamentarians/Images/OfficialMPPhotos/Silhouette.jpg",
+   "page_url": "https://www.ourcommons.ca/Members/en/7904",
+   "fetched": "2026-12-15",
+   "bytes": 2149,
    "sitting": true
   },
   "84672": {

@@ -6536,6 +6536,12 @@
     "assemblee-nationale-wikimedia-commons": "2026-12-01"
    }
   },
+  "PA793840": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "assemblee-nationale-wikimedia-commons": "2026-12-15"
+   }
+  },
   "PA793852": {
    "why": "no freely licensed photo listed now",
    "checked_by": {
@@ -7337,7 +7343,7 @@
   "PA796046": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
-    "assemblee-nationale-wikimedia-commons": "2026-11-15"
+    "assemblee-nationale-wikimedia-commons": "2026-12-15"
    }
   },
   "PA796050": {
