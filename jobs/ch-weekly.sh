@@ -66,7 +66,13 @@ if [ "${CH_TI_GITHUB:-}" = "true" ] || [ "${CH_COURTS_GITHUB:-}" = "true" ]; the
   fi
   if [ "${CH_COURTS_GITHUB:-}" = "true" ]; then
     echo "ch-weekly: the GitHub half: Federal Supreme Court (search.bger.ch refuses the Mini)"
-    python3 tools/country_courts.py ch --budget-seconds 300 \
+    # A backfill (jobs/ch-courts-backfill.sh) names a range of daily lists.
+    CH_COURTS_ARGS=(--budget-seconds 300)
+    if [ -n "${CH_COURTS_SINCE:-}" ]; then
+      CH_COURTS_ARGS=(--since "$CH_COURTS_SINCE" --budget-seconds 2700)
+      [ -n "${CH_COURTS_UNTIL:-}" ] && CH_COURTS_ARGS+=(--until "$CH_COURTS_UNTIL")
+    fi
+    python3 tools/country_courts.py ch "${CH_COURTS_ARGS[@]}" \
       || echo "  [gap] ch-courts (GitHub half) recorded gaps or failed"
   fi
   # The workflow publishes or stages (CH_PUBLISH=false there).
