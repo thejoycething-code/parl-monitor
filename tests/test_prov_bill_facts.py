@@ -1,0 +1,111 @@
+"""tools/prov_bill_facts.py: stages and sponsors for bills that had none."""
+
+import json
+import os
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import prov_bill_facts as pbf  # noqa: E402
+from src import db, prov_store as ps  # noqa: E402
+from src.ingest import prov_sk  # noqa: E402
+
+PAD = " " * 70
+# Rows as pdf_rows gives them for the 27-3 and 26-3 charts (read 15 December 2026).
+OLD = [[
+    (11579, [(0, 14997, "October 08, 2014" + PAD + "Page 1 of 6")]),
+    (11082, [(10298, 11126, "2014-03-12")]),
+    (10842, [(120, 390, "105"), (840, 10879, "*" + PAD + "IAJ"), (1200, 1821, " Appeals"),
+             (1236, 5257, " Act" + PAD + "Wyant"), (6351, 7179, "2013-10-31"), (9231, 10059, "2014-03-04"),
+             (12231, 13059, "2014-03-12"), (13191, 14019, "2014-03-12"), (14548, 14656, "P")]),
+    (10782, [(120, 378, "115"), (840, 10879, "*" + PAD + "IAJ"), (4800, 6771, "Wyant" + PAD[:24] + "2013-"),
+             (6357, 6759, "11-07"), (9231, 10059, "2014-03-05")]),
+    (7914, [(120, 390, "100"), (840, 903, "*"), (1200, 3919, "The Doukhobors of Canada C.C.U.B. "),
+            (4800, 5358, "Duncan"), (6351, 7179, "2009-10-27"), (7311, 8139, "2009-10-27")]),
+    (5529, [(120, 300, "97"), (1200, 5502, "The Agri-Food Amendment Act, 2009" + PAD[:20] + "Bjornerud"),
+            (6351, 7179, "2009-10-27")]),
+    (5000, [(120, 300, "96"), (4800, 5000, "ff"), (6351, 7179, "2009-10-27")]),
+    (4354, [(120, 399, "No."), (4800, 5456, "Member")]),
+]]
+
+
+class OldChart(unittest.TestCase):
+    def test_dates_and_sponsor_are_read_from_their_own_columns(self):
+        b = {x["number"]: x for x in prov_sk.parse_old_progress(OLD)}
+        self.assertEqual(sorted(b), ["100", "105", "115", "96", "97"])
+        self.assertEqual(b["105"]["member"], "Wyant")
+        self.assertEqual(b["105"]["stages"], {"First Reading": "2013-10-31", "Second Reading": "2014-03-04",
+                                              "Third Reading": "2014-03-12", "Royal Assent": "2014-03-12"})
+        self.assertEqual((b["115"]["member"], b["115"]["stages"]["First Reading"]), ("Wyant", "2013-11-07"))
+        self.assertEqual(b["100"]["stages"], {"First Reading": "2009-10-27"})   # the Crown column is not a reading
+        self.assertEqual(b["97"]["member"], "Bjornerud")
+        self.assertEqual(b["96"]["member"], "")
+
+    def test_the_charts_are_found_by_their_session(self):
+        html = ('<a href="/media/obro0uvn/progress-of-bills.pdf">Progress of Bills</a>'
+                '<a href="/media/1115/progress-of-bills-2013-2014.pdf">3rd Session 27th Legislature</a>')
+        self.assertEqual(list(prov_sk.older_charts(html)), ["27-3"])
+
+
+class Fill(unittest.TestCase):
+    def setUp(self):
+        self.conn = db.init_db(db.connect(":memory:"))
+
+    def test_only_empty_fields_are_filled_and_no_bill_is_added(self):
+        key = ps.bill_key("sk", 27, 3, "105")
+        ps.store_bill(self.conn, {"bill_key": key, "prov": "sk", "legislature": 27, "session": 3, "number": "105",
+                                  "title_en": "The Informal Public Appeals Act", "sponsor": "Gordon Wyant",
+                                  "areas": ["1"]})
+        rec = {"sponsor": "Wyant", "stages": [{"stage": "First Reading", "date": "2013-10-31"}],
+               "page_url": "https://x/105.pdf"}
+        self.assertTrue(pbf.fill(self.conn, key, rec))
+        row = self.conn.execute("SELECT sponsor, stages, page_url, areas FROM prov_bills").fetchone()
+        self.assertEqual((row[0], row[2], json.loads(row[3])), ("Gordon Wyant", "https://x/105.pdf", ["1"]))
+        self.assertEqual(json.loads(row[1])[0]["date"], "2013-10-31")
+        self.assertFalse(pbf.fill(self.conn, key, dict(rec, stages=[{"stage": "First Reading", "date": "2000-01-01"}])))
+        self.assertFalse(pbf.fill(self.conn, ps.bill_key("sk", 27, 3, "999"), rec))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM prov_bills").fetchone()[0], 1)
+
+    def test_first_readings_are_checked_against_the_sessions_own_sitting_days(self):
+        ps.store_sitting(self.conn, "sk", "sk-27-3-2013-10-31", "2013-10-31", "u")
+        ps.store_sitting(self.conn, "sk", "sk-27-2-2012-10-25", "2012-10-25", "u")
+        recs = [{"stages": [{"stage": "First Reading", "date": d}]} for d in ("2013-10-31", "2013-11-02", "2012-10-25")]
+        self.assertEqual(pbf.on_sitting_days(self.conn, "27-3", recs), (1, 2))   # none before the first stored day
+
+
+class Texts(unittest.TestCase):
+    def test_a_title_cut_short_is_the_same_bill_and_another_bill_is_not(self):
+        self.assertTrue(pbf.same_title("The Automobile Accident Insurance",
+                                       "The Automobile Accident Insurance (Benefits) Amendment Act, 2016"))
+        self.assertTrue(pbf.same_title("The Appropriation Act, 2024 (No. 2) be introduced and read the first time",
+                                       "The Appropriation Act, 2024 (No. 2)"))
+        self.assertFalse(pbf.same_title("The Tobacco Tax Amendment Act, 2017", "The Income Tax Amendment Act, 2017"))
+        self.assertFalse(pbf.same_title("", "The Legislation Act"))
+
+    def test_a_published_text_of_another_bill_is_not_read(self):
+        conn = db.init_db(db.connect(":memory:"))
+        ctx = mock.Mock(conn=conn, dry_run=False)
+        ctx.stop.return_value = False
+        key = ps.bill_key("sk", 28, 1, "57")
+        ps.store_bill(conn, {"bill_key": key, "prov": "sk", "legislature": 28, "session": 1, "number": "57",
+                             "title_en": "The Tobacco Tax Amendment Act, 2017",
+                             "stages": [{"stage": "First Reading", "date": "2017-03-22"}]})
+        pubs = mock.Mock()
+        with mock.patch.object(prov_sk, "Publications", return_value=pubs), \
+                mock.patch.object(prov_sk, "text_source", return_value=(9, "bill", "Bill 57 (2017)")), \
+                mock.patch.object(prov_sk, "read_text", return_value=("https://x/9.pdf", "An abortion clinic")):
+            pubs.bill.return_value = [{"product_id": 9, "title_en": "The Income Tax Amendment Act, 2017"}]
+            self.assertEqual(pbf.run_texts(ctx, "sk"), 0)
+            pubs.bill.return_value = [{"product_id": 9, "title_en": "The Tobacco Tax Amendment Act, 2017"}]
+            self.assertEqual(pbf.run_texts(ctx, "sk"), 1)
+        row = conn.execute("SELECT text_read, text_url, title_en, stages FROM prov_bills").fetchone()
+        self.assertEqual((row[0], row[1], row[2]), (1, "https://x/9.pdf", "The Tobacco Tax Amendment Act, 2017"))
+        self.assertIn("2017-03-22", row[3])
+
+
+if __name__ == "__main__":
+    unittest.main()

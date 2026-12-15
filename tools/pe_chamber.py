@@ -58,6 +58,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
+import yaml  # noqa: E402
+
 from src import chamber_store as cs  # noqa: E402
 from src import pe_store  # noqa: E402
 from src.http import FetchError  # noqa: E402
@@ -249,7 +251,26 @@ def role_of(label):
 # given names: 'Acuña Peralta César').
 EARLY = (("2001-2006", "2001-07-27", "2006-07-27", "CLProLey2001.nsf/searchForm?OpenForm"),
          ("2000-2001", "2000-07-27", "2001-07-27", "CLProLey2000.nsf/searchForm?OpenForm"),
-         ("1995-2000", "1995-07-27", "2000-07-27", "CLProLey1995.nsf/searchForm?OpenForm"))
+         ("1995-2000", "1995-07-27", "2000-07-27", "CLProLey1995.nsf/searchForm?OpenForm"),
+         ("1992-1995", "1992-12-01", "1995-07-27", None))     # no register: config/pe_ccd_members.yaml
+CCD = os.path.join(ROOT, "config", "pe_ccd_members.yaml")
+
+
+def ccd_members():
+    """[(surnames as printed, 'Surnames, Given names', party)] of the Congreso
+    Constituyente Democrático."""
+    with open(CCD, encoding="utf-8") as fh:
+        rows = yaml.safe_load(fh)["members"]
+    return [(fold(s).upper().split(), r["name"], r["party"])
+            for r in rows for s in [r["name"].split(",")[0]] + r.get("also", [])]
+
+
+def resolve_ccd(label, members):
+    want, given = split_label(label)
+    hits = {(name, party) for surnames, name, party in members if surnames == want}
+    if len(hits) > 1:
+        hits = {h for h in hits if given & set(fold(h[0].split(", ")[1]).upper().split())}
+    return hits.pop() if len(want) > 1 and len(hits) == 1 else None
 
 
 def early_rosters(run):
@@ -258,6 +279,9 @@ def early_rosters(run):
     out = {}
     for label, start, end, form in EARLY:
         if run.since >= end or (run.until and run.until < start):
+            continue
+        if not form:
+            out[label] = ccd_members()
             continue
         try:
             page = roster._decode(run.client.get_bytes(roster.REGISTERS + form, FEED, "register-" + label,
@@ -278,6 +302,9 @@ def resolve_early(label, date, early):
     want, given = split_label(label)
     if len(want) < 2 or not early.get(period):
         return None
+    if period == "1992-1995":
+        hit = resolve_ccd(label, early[period])
+        return (period, hit[0]) if hit else None
     hits = []
     for name in early[period]:
         words = name.split()
@@ -297,11 +324,12 @@ def early_member(run, label, date, early):
     surnames, given = name.split(", ", 1)
     name = "{0}, {1}".format(proper(surnames), proper(given))
     key = roster.member_key(period, name)
+    party = (resolve_ccd(label, early[period]) or (None, None))[1] if period == "1992-1995" else None
     if not run.dry_run:
         run.conn.execute(
-            "INSERT INTO pe_members (member_key, chamber, name, period, first_seen, last_seen) "
-            "VALUES (?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
-            (key, "congreso", name, period, run.today, run.today))
+            "INSERT INTO pe_members (member_key, chamber, name, period, party, first_seen, last_seen) "
+            "VALUES (?,?,?,?,?,?,?) ON CONFLICT(member_key) DO UPDATE SET last_seen=excluded.last_seen",
+            (key, "congreso", name, period, party, run.today, run.today))
     return key, surnames, given
 
 
@@ -331,17 +359,28 @@ def chamber_roster(conn, chamber):
     return out
 
 
+def period_of(date):
+    """The roster of that day. Between the dissolution of 30 September 2019 and
+    the next Congress the Permanent Commission of the old one went on sitting."""
+    return roster.period_of(date, ROSTERS) or (2016 if "2019-10-01" <= (date or "") < "2020-03-16" else None)
+
+
 def resolve(label, date, rolls):
     """`rolls`: the Congress's rosters by period, or one chamber's own list.
     (member_key, surnames, given names) of the one member sitting that day
     with those surnames (and the given name, where the record prints one), or
     None."""
-    members = rolls if isinstance(rolls, list) else rolls.get(roster.period_of(date, ROSTERS))
+    members = rolls if isinstance(rolls, list) else rolls.get(period_of(date))
     want, given = split_label(label)
     if len(want) < 2 or not members:
         return None
-    hits = [m for m in members
-            if fold("{0}".format(m[1] or "")).upper().split() == want]
+    named = lambda words: [m for m in members if fold("{0}".format(m[1] or "")).upper().split() == words]
+    hits = named(want)
+    if not hits and "DE" in want[2:]:           # 'CHÁVEZ COSSÍO DE OCAMPO': the list leaves the husband's name out
+        hits = named(want[:want.index("DE", 2)])
+    if not hits:                                # 'VALLE RIESTRA GONZÁLEZ' / 'Gonzales'
+        soft = [w.replace("Z", "S") for w in want]
+        hits = [m for m in members if fold("{0}".format(m[1] or "")).upper().replace("Z", "S").split() == soft]
     if len(hits) > 1 and given:
         hits = [m for m in hits if given & set(fold(m[2] or "").upper().split())]
     return hits[0] if len(hits) == 1 else None
@@ -349,6 +388,25 @@ def resolve(label, date, rolls):
 
 def person(hit):
     return "{0} {1}".format(proper(hit[2]), proper(hit[1])).strip()
+
+
+def link_stored(conn, rolls):
+    """The member on stored speeches that have none: their surnames as the
+    record prints them, or the name a later reading gave them (until 15 December
+    2026 a re-read kept the name and dropped the link)."""
+    names, n = {}, 0
+    for period in ROSTERS:
+        for m in rolls.get(period) or ():
+            names.setdefault((period, fold(person(m)).upper()), set()).add(m[0])
+    for speech_id, speaker, date in conn.execute(
+            "SELECT speech_id, speaker, date FROM pe_speeches WHERE person_id IS NULL AND role='member' "
+            "AND chamber=?", (CHAMBER,)).fetchall():
+        hit = resolve(speaker or "", date, rolls)
+        keys = {hit[0]} if hit else names.get((period_of(date), fold(speaker or "").upper()), ())
+        if len(keys) == 1:
+            n += conn.execute("UPDATE pe_speeches SET person_id=? WHERE speech_id=?",
+                              (next(iter(keys)), speech_id)).rowcount
+    return n
 
 
 # --- the run -------------------------------------------------------------------------
@@ -389,6 +447,12 @@ def transcript(client, unid, url, pdf):
 
 def speeches(run):
     pe_store.ensure_schema(run.conn)
+    if not run.dry_run:
+        for period in (2006, 2011):             # names the register's own list prints badly or leaves out
+            roster.store_roster(run.conn, period, roster.CUTS.get(period, ()) + roster.EXTRA.get(period, ()), run.today)
+        run.log("  [diario] {0} stored speech(es) linked to their member".format(
+            link_stored(run.conn, rosters(run.conn))))
+        run.conn.commit()
     if not run.until or run.until >= CHAMBERS_FROM:
         for chamber in CHAMBERS:
             chamber_speeches(run, chamber)

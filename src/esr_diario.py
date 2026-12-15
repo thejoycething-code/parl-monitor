@@ -206,6 +206,73 @@ OFFICER = re.compile(r"^\s*(?:(?i:el|la)\s+)?(?i:señora?|sra?\.?)\s+(?P<office>
 OFFICER_START = re.compile(r"^\s*(?:(?i:el|la)\s+)?(?i:señora?|sra?\.?)\s+(?i:vice)?(?i:president|secretari|consejer)")
 
 
+# 2022-23 Diarios (15 December 2026) break a minister's head over lines, or leave "SR." alone at the end of one:
+#     SEÑORA CONSEJERA DE EDUCACIÓN, CULTURA Y DEPORTES (Doña Rosa Ana Rodríguez / Pérez): Muchas gracias.
+#     O señor CONSELLEIRO DE CULTURA, EDUCACIÓN, FORMACIÓN PROFESIONAL E UNIVER - / SIDADES (Rodríguez González): ...
+BROKEN_HEAD = re.compile(r"^\s*(?:(?i:el|la|o|a)\s+)?(?i:señora?|sra?\.?)\s*(?:$|[" + _UP + r"][" + _UP
+                         + r"'’.,\- ]{3,}(?:\([^):]*)?$)")
+
+
+def _join_marked(lines):
+    """[(line, mark)]: each broken head put back on one line. mark: None, "old" for a head `turns` finds in pieces
+    (its first line alone is a head), "new" for one it does not."""
+    out, k = [], 0
+    while k < len(lines):
+        line, k = lines[k], k + 1
+        mark = None
+        if BROKEN_HEAD.match((line or "").rstrip()):
+            for more in range(1, 4):
+                joined = re.sub(r"\s+", " ", re.sub(r" ?-\s+", "", " ".join(x.strip() + " " for x in
+                                                                        [line] + lines[k:k + more]))).strip()
+                m = HEAD.match(joined)
+                if m and m.group("rest") is not None:
+                    first = HEAD.match(line.rstrip())
+                    mark = "old" if first and len(first.group("name").strip()) >= 4 else "new"
+                    line, k = joined, k + more
+                    break
+                if ":" in joined or k + more >= len(lines) or HEAD.match(lines[k + more - 1] or ""):
+                    break
+        out.append((line, mark))
+    return out
+
+
+def join_heads(lines):
+    """The lines, with each broken head put back on one. Only for transcripts never read before: a head found that
+    was not found before changes the numbers of the turns after it."""
+    return [line for line, _ in _join_marked(lines)]
+
+
+def joined_turns(lines):
+    """`turns` with the broken heads put back, for transcripts read before: a turn `turns` finds keeps its number as
+    `id`, so a re-read corrects the stored speech in place; a head it missed is 'g1', 'g2', ..."""
+    lines = [x for x in lines if (x or "").strip() and not NOISE.match(x)]
+    out, cur, debate, fresh = [], None, None, 0
+    for line, mark in _join_marked(lines):
+        line = line.rstrip()
+        m = HEAD.match(line)
+        if m and len(m.group("name").strip()) >= 4:
+            role, speaker = _role_and_name(m.group("name"), m.group("paren"))
+            fresh += mark == "new"
+            cur = {"speaker": speaker, "role": role, "debate": debate, "text": [], "mark": mark,
+                   "id": "g{0}".format(fresh) if mark == "new" else None}
+            out.append(cur)
+            if m.group("rest"):
+                cur["text"].append(m.group("rest").strip())
+        elif AGENDA.match(line):
+            debate = " ".join(line.split()).rstrip(".")
+            if cur is not None and cur["role"] != "chair":
+                cur["text"].append(line.strip())
+        elif cur is not None:
+            cur["text"].append(line.strip().lstrip("—–-").strip() if not cur["text"] else line.strip())
+    n = 0
+    for i, t in enumerate(out):
+        mark = t.pop("mark")
+        if t["id"] is None and (any(t["text"]) or mark == "old" or (i + 1 < len(out) and out[i + 1]["id"])):
+            n += 1                                # `turns` skips a head with no words at all
+            t["id"] = str(n)
+    return _join(out)
+
+
 def castilla_leon_turns(lines):
     return office_turns(lines, CL_OFFICE, CL_OFFICE_START)
 

@@ -44,6 +44,23 @@ export MINI_JOB="$JOB"
 # at once, and every holder is bounded by its own JOB_TIMEOUT.
 LOCK_WAIT="${LOCK_WAIT:-7200}"
 export PATH="$RUNNER/venv/bin:$HOME/.local/bin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+# TEMPORARY FILES ON THE DATA VOLUME (15 December 2026). Jobs started over
+# SSH have no TMPDIR, so Python's tempfile, gh downloads and mktemp wrote to
+# /tmp on the internal disk; with many lanes at once it filled (05:40 London:
+# a raw archive pull and the history pool's counts file failed with "No space
+# left on device"). ~/runner/tmp is made beside the writers' clone's target
+# (the SSD) and linked, as new lanes are; whatever in it is two days old is
+# cleared. MINI_KEEP_TMPDIR=1 keeps the caller's TMPDIR.
+if [ "${MINI_KEEP_TMPDIR:-0}" != 1 ]; then
+  if [ ! -e "$RUNNER/tmp" ] && [ -L "$RUNNER/parl-monitor" ]; then
+    tmp_home=$(dirname "$(cd "$RUNNER/parl-monitor" && pwd -P)")
+    mkdir -p "$tmp_home/tmp" && ln -s "$tmp_home/tmp" "$RUNNER/tmp" 2>/dev/null
+  fi
+  if [ -d "$RUNNER/tmp" ]; then
+    export TMPDIR="$RUNNER/tmp/"
+    find "$RUNNER/tmp/" -mindepth 1 -maxdepth 1 -mtime +2 -exec rm -rf {} + 2>/dev/null
+  fi
+fi
 # THE SECRETS FROM PROTON PASS (22 November 2026; Chris: "Yes, as proposed").
 # With the marker ~/runner/secrets-from-pass, tools/mini_secrets.sh (the
 # writers' clone's copy) rebuilds config/secrets.yaml, ~/runner/env and the

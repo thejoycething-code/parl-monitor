@@ -169,6 +169,24 @@ class RunTests(unittest.TestCase):
                                 "ON m.member_key = s.person_id").fetchone()
         self.assertEqual(tuple(row), ("Javier Alva Orlandini", "Alva Orlandini, Javier", "1995-2000"))
 
+    def test_the_constituent_congress(self):
+        run = cs.Run("pe", self.conn, None, "2026-12-15", "1992-12-30", None, cs.load_taxonomies("pe"),
+                     log=lambda *_: None)
+        run.until = "1995-07-26"
+        early = pc.early_rosters(run)                       # no register is asked
+        self.assertEqual(list(early), ["1992-1995"])
+        self.assertEqual(len({name for _, name, _ in early["1992-1995"]}), 80)
+        who = lambda label: (pc.resolve_early(label, "1993-03-19", early) or (None, None))[1]
+        self.assertEqual(who("SAMBUCETI PEDRAGLIO"), "Sambucetti Pedraglio, Humberto")
+        self.assertEqual(who("CÁCERES VELÁSQUEZ, Róger"), "Cáceres Velásquez, Roger")
+        self.assertEqual(who("FLORES-ARAOZ ESPARZA"), "Flores-Aráoz Esparza, Ántero")
+        self.assertEqual(who("TORRES Y TORRES LARA"), "Torres y Torres Lara, Carlos")
+        for label in ("CÁCERES VELÁSQUEZ", "GARCÍA", "LEÓN ALEGRÍA, Rómulo"):
+            self.assertIsNone(who(label))
+        pc.early_member(run, "PEASE GARCÍA", "1993-03-19", early)
+        self.assertEqual(tuple(self.conn.execute("SELECT name, period, party FROM pe_members WHERE period = '1992-1995'").fetchone()),
+                         ("Pease García, Henry", "1992-1995", "Movimiento Democrático de Izquierda"))
+
     def test_the_two_chambers(self):
         page = ('<tr><td>12/12/2026</td><td><a href="https://s/2026/12/16_ctt_12.dic_.2026Senado.pdf">x</a></td></tr>'
                 '<tr><td data-search="02/12/2026">02/12/2026</td><td><span class="snp26-sesion-texto">Sesión del '
@@ -193,6 +211,27 @@ class RunTests(unittest.TestCase):
                                 "WHERE doc_id='senado/PLO-2026-15-SENADO'").fetchone()
         self.assertEqual(tuple(row), ("Senado", "Senado, Sesión del miércoles", "Pablo Alfonso López Chau Nava", "AN",
                                "senado/lopez", "2026-12-02"))
+
+    def test_stored_speeches_are_linked_to_their_member(self):
+        roster.store_roster(self.conn, 2016, ["Heresi Chicoma, Saleh Carlos Salvador"], "2026-12-15")
+        roster.store_roster(self.conn, 2011, ["CHÁVEZ COSSÍO, MARTHA GLADYS", "MULDER BEDOYA, CLAUDE MAURICE"], "2026-12-15")
+        for n, speaker, date in ((1, "CHÁVEZ COSSÍO DE OCAMPO", "2013-09-01"), (2, "Claude Maurice Mulder Bedoya", "2015-12-09"),
+                                 (3, "HERESI CHICOMA", "2020-01-15"), (4, "VALLE RIESTRA GONZÁLEZ OLAECHEA", "2008-05-05"),
+                                 (5, "HERESI CHICOMA", "2013-01-15")):
+            self.conn.execute("INSERT INTO pe_speeches (speech_id, date, chamber, speaker, role) VALUES (?,?,?,?,'member')",
+                              (str(n), date, pc.CHAMBER, speaker))
+        roster.store_roster(self.conn, 2006, roster.CUTS[2006], "2026-12-15")
+        self.assertEqual(pc.link_stored(self.conn, pc.rosters(self.conn)), 4)
+        got = [r[0] and r[0].split("/", 1)[1][:22] for r in self.conn.execute("SELECT person_id FROM pe_speeches ORDER BY speech_id")]
+        self.assertEqual(got, ["2011-2016/chavez-cossi", "2011-2016/mulder-bedoy", "2016-2019/heresi-chico",
+                               "2006-2011/valle-riestr", None])
+
+    def test_a_speech_read_again_gains_its_member_and_never_loses_it(self):
+        match = cs.Match([1], ["aborto"], 1, "aborto")
+        for person_id in (None, "m1", None):
+            cs.store_speech(self.conn, "pe", {"speech_id": "s", "speaker": "X", "text": "aborto", "person_id": person_id},
+                            match, "2026-12-15")
+        self.assertEqual(self.conn.execute("SELECT person_id FROM pe_speeches WHERE speech_id='s'").fetchone()[0], "m1")
 
     def test_the_run_keeps_to_its_window(self):
         asked = []

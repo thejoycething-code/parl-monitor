@@ -16,7 +16,8 @@
 #     CA_OLDER_PETITIONS=true   ...and their presented petitions (~105 min for three)
 #     CA_GAZETTE_SINCE=YYYY-MM-DD   Gazette back to this date
 #     CA_GAZETTE_FORGET="p1-2011-*" Gazette issues to drop and re-read (globs)
-#     CA_FEDERAL_BACKFILL="senate committees courts"  (one part a run, as on GitHub)
+#     CA_FEDERAL_BACKFILL="senate committees courts senate-committees reports"
+#                               (one part a run; the last two: CA_PART_SECONDS, default 2700)
 #     CA_REFRESH_MEMBERS=true   repair names/parties/ridings from the rosters
 #     CA_SENATE_JOURNALS="40-3 41-1 41-2"  Senate recorded votes before 2016 from the
 #                               Journals of the Senate (tools/ca_senate_journals.py)
@@ -80,6 +81,22 @@ case " ${CA_FEDERAL_BACKFILL:-} " in *" committees "*)
   for s in 44-1 43-2 43-1 42-1 41-2 41-1 40-3; do
     left=$((end - SECONDS)); [ "$left" -lt 180 ] && { echo "  clock spent before $s; the next run carries on"; break; }
     python3 tools/ca_committees.py --session "$s" --limit 400 --budget-seconds "$left" || rc=1
+  done ;; esac
+# The Senate's committees and both chambers' committee reports before the
+# current Parliament (15 December 2026): the weekly reads 45-1 only. One clock
+# a part, newest session first; a meeting or report already held is not asked
+# again, so a re-run carries on.
+case " ${CA_FEDERAL_BACKFILL:-} " in *" senate-committees "*)
+  end=$((SECONDS + ${CA_PART_SECONDS:-2700}))
+  for s in 44-1 43-2 43-1 42-1 41-2; do
+    left=$((end - SECONDS)); [ "$left" -lt 180 ] && { echo "  clock spent before $s; the next run carries on"; break; }
+    python3 tools/ca_senate_committees.py --session "$s" --limit 500 --budget-seconds "$left" || rc=1
+  done ;; esac
+case " ${CA_FEDERAL_BACKFILL:-} " in *" reports "*)
+  end=$((SECONDS + ${CA_PART_SECONDS:-2700}))
+  for s in 44-1 43-2 43-1 42-1 41-2 41-1 40-3; do
+    left=$((end - SECONDS)); [ "$left" -lt 180 ] && { echo "  clock spent before $s; the next run carries on"; break; }
+    python3 tools/ca_committee_reports.py --session "$s" --limit 500 --budget-seconds "$left" || rc=1
   done ;; esac
 case " ${CA_FEDERAL_BACKFILL:-} " in *" courts "*)
   python3 tools/ca_courts.py --backfill --since 2010 --limit 200 --budget-seconds 2700 || rc=1 ;; esac

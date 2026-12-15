@@ -350,6 +350,58 @@ def read_day(ctx, day):
     return parse_day(text), []
 
 
+# -- recorded votes, as Hansard prints them -----------------------------------
+
+_VOTE_POLL = re.compile(r"please poll the (?:House|Committee)\.?(.*?)the results are\s+(\S+)\s+yeas?,?\s+(?:and\s+)?(\S+)\s+nays?",
+                   re.S | re.I)
+_VOTE_BALLOT = re.compile(r"(?m)^\s*((?:Hon\.\s+)?[A-Z][^:\n]{2,40}):\s*(Agreed?|Disagreed?|Accord|D[\u2019']accord|D[\u00e9e]saccord)\s*\.?\s*$")
+_VOTE_OUTCOME = re.compile(r"(?m)^\s*((?:Motion|Amendment|Subamendment|Bill|Committee of the Whole Motion)\b[^:]{0,220}?"
+                      r"\b(agreed to|negatived|defeated|carried))\s*$")
+_VOTE_COUNT = {w: i for i, w in enumerate("nil one two three four five six seven eight nine ten eleven twelve thirteen "
+                                     "fourteen fifteen sixteen seventeen eighteen nineteen twenty".split())}
+_VOTE_COUNT.update({"zero": 0, "no": 0})
+
+
+def _count(word):
+    word = word.strip(".,").lower()
+    return int(word) if word.isdigit() else _VOTE_COUNT.get(word)
+
+
+def parse_polls(text):
+    """[division] of a sitting's recorded votes, in the shape
+    prov_yt.parse_vp gives: the polled members, the Clerk's count, and the
+    outcome line Hansard prints after it ("Motion for Third Reading of Bill
+    No. 11 agreed to"), with the heading of the motion voted on."""
+    text = text or ""
+    out = []
+    for m in _VOTE_POLL.finditer(text):
+        ballots = [(re.sub(r"\s+", " ", a).strip(), b.lower()) for a, b in _VOTE_BALLOT.findall(m.group(1))]
+        after = _VOTE_OUTCOME.search(text, m.end(), m.end() + 700)
+        line = _clean(after.group(1)) if after else None
+        bill = re.search(r"\bBill No\.\s*(\d+)", line or "")
+        stage = re.search(r"\b(First|Second|Third) Reading\b", line or "", re.I)
+        question = line
+        motion = re.search(r"\bMotion No\.\s*(\d+)", line or "")
+        if bill or motion:
+            # "Motion No. 198 \u2014 Substance Use Health Emergency / Strategy recommendations"
+            heads = re.findall(r"(?m)^\s*({0} No\.\s*{1}\s*(?::[^\n\u2014]*)?\u2014[^\n]*(?:\n(?!Clerk:|Speaker:)[^\n:]*){{0,2}})".format(
+                "Bill" if bill else "Motion", (bill or motion).group(1)), text[:m.start()])
+            if heads:
+                head = re.sub(r"\s*\u2014\s*continued\b.*$", "", _clean(heads[-1].replace("\n", " ")))
+                question = "{0}. {1}".format(head, line)
+        out.append({
+            "seq": len(out) + 1, "yeas": _count(m.group(2)), "nays": _count(m.group(3)),
+            "yea_labels": [a for a, b in ballots if not b.startswith(("dis", "d\u00e9s", "des"))],
+            "nay_labels": [a for a, b in ballots if b.startswith(("dis", "d\u00e9s", "des"))],
+            "question": question or "Recorded vote; Hansard prints no outcome line",
+            "result": after.group(2) if after else None,
+            "stage": stage.group(1).title() + " Reading" if stage else None,
+            "bill_number": bill.group(1) if bill else None,
+            "vote_on": "amendment" if re.match(r"(?i)\s*(?:sub)?amendment", line or "") else "motion",
+            "problem": None if after else "no outcome line after the poll"})
+    return out
+
+
 def resolver(ctx):
     res = base.make_resolver(ctx.conn)
     return pn.Aliased(res, pn.load_aliases(PROV), base=res)

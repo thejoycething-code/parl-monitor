@@ -12,6 +12,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import cl_chamber as cc  # noqa: E402
 from src import chamber_store as cs, cl_store, db  # noqa: E402
+from src.http import FetchError  # noqa: E402
 
 # The shape of Diario 695053 (24 June 2021), cut down; the words on our ground added.
 DIARY = """<akomaNtoso xmlns="http://www.akomantoso.org/2.0" xmlns:bcn="http://datos.bcn.cl"><debate>
@@ -110,6 +111,27 @@ class RunTests(unittest.TestCase):
         run.until = until
         cc.speeches(run)
         return asked, run
+
+    def test_a_file_the_library_cannot_serve_is_read_from_its_sections(self):
+        def section(name, first, words):
+            return {"s": {"value": "http://datos.bcn.cl/recurso/cl/documento/7/seccion/akn7-" + name},
+                    "x": {"value": '<debateSection id="akn7-{0}" name="ProyectoDeLey"><heading>LEY {1}</heading>'
+                                   '<p id="akn7-{0}-p{2}">El señor {1}.-</p><p id="akn7-{0}-p{3}">Hola.</p>'
+                                   "</debateSection>".format(name, words, first, first + 1)}}
+
+        def refuse(*a, **k):
+            raise FetchError("u", "cl-chamber", "diario-7", 2, OSError("HTTP 500"))
+
+        def client(*sections):
+            return SimpleNamespace(get_bytes=refuse,
+                                   get_json=lambda *a, **k: {"results": {"bindings": list(sections)}})
+        whole = [section("ad1", 5, "TRES"), section("ds10", 3, "DOS"), section("ds9", 1, "UNO")]
+        got = cc.contributions(cc.text_of(client(section("ds9-ds2", 1, "UNO"), *whole), "7"))
+        self.assertEqual([(c["name"], c["debate"], c["text"]) for c in got],
+                         [("Uno", "LEY UNO", "Hola."), ("Dos", "LEY DOS", "Hola."), ("Tres", "LEY TRES", "Hola.")])
+        for part in ([], whole[:1]):                    # none, or paragraphs 5 and 6 alone
+            with self.assertRaises(FetchError):
+                cc.text_of(client(*part), "7")
 
     def test_a_run(self):
         asked, run = self.run_window("2021-01-01", "2021-12-31")

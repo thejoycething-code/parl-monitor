@@ -52,7 +52,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from src import db, ocr, pe_nominal, pe_sicr, pe_store  # noqa: E402
+from src import db, ocr, pe_nominal, pe_shapes, pe_sicr, pe_store  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 import pe_rollcalls as rc  # noqa: E402
@@ -88,6 +88,11 @@ VIRTUAL_READER = "2026-12-14T22:10"
 # And the typewriter forms' files with one, for the lines read alone (read_rows).
 TYPED = ("2011-01-01", "2020-04-01")
 TYPED_READER = "2026-12-14T21:55"
+# 2011 from July: marks told by shape (src/pe_shapes.py); 2018 again: 26 September's form prints 'CO' and 'FA' (15 December 2026).
+SHORT = ("2018-01-01", "2019-01-01")
+SHORT_READER = "2026-12-15T05:50"
+SHAPED = ("2011-08-01", "2012-01-01")
+SHAPED_READER = "2026-12-15T06:30"
 
 
 def list_files(page):
@@ -126,7 +131,9 @@ def file_done(conn, url, redo_untrusted=False):
     if redo_untrusted:
         if VIRTUAL[0] <= (row[2] or "") < VIRTUAL[1] and row[0] < VIRTUAL_SINCE:
             return False
-        since = next((when for (a, b), when in ((VIRTUAL, VIRTUAL_READER), (TYPED, TYPED_READER))
+        since = next((when for (a, b), when in (
+            (VIRTUAL, VIRTUAL_READER), (SHORT, SHORT_READER),
+            (SHAPED, SHAPED_READER), (TYPED, TYPED_READER))
                       if a <= (row[2] or "") < b), READER_SINCE)
         if row[0] >= since:
             return True         # this reader has had its turn
@@ -171,6 +178,8 @@ def read_page(data, name):
             # passes, so those count once, put together (full); their totals
             # still count as readings.
             got = pe_sicr.settle([full], totals + [r["totals"] for r in reads], marks + more)
+        if got is None:
+            got = pe_shapes.settle(data, name, full, totals + [r["totals"] for r in reads], marks + more)
     return got or rec
 
 

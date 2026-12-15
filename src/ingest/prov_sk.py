@@ -874,6 +874,64 @@ def parse_progress(pages):
     return session, out, problems
 
 
+# The charts before 2014-2015 (26-3 to 27-3) are another report: no session
+# printed, ISO dates, the sponsor's surname alone, and every cell drawn from a
+# fixed x. Title cells are overprinted, so no title is read from them.
+_OLD_DATES = ((6351, "First Reading"), (9231, "Second Reading"), (12231, "Third Reading"),
+              (13191, "Royal Assent"))
+_OLD_MEMBER_X, _OLD_FIRST_X = 4800, 6351
+_ISO = re.compile(r"\d{4}-\d{2}-\d{2}")
+
+
+def parse_old_progress(pages):
+    """[{number, member, stages: {stage: date}}] from a 2009-2014 chart. A
+    date the cell wraps ("2013-" over "11-07") is joined; a cell that is not
+    one whole date is left out. The committee's column is not read: its date
+    is drawn on the line above its bill."""
+    bills = []
+    for page in pages:
+        cur = None
+        for _y, frags in page:
+            number = next((t.strip() for a, b, t in frags if 60 <= a <= 180 and b < 700
+                           and re.fullmatch(r"\d{1,4}", t.strip())), None)
+            if number is None:
+                continue
+            cur = {"number": number, "member": "", "stages": {}}
+            bills.append(cur)
+            year = tail = None
+            for a, b, t in frags:
+                chunks = [c.strip() for c in re.split(r"\s{3,}", t.strip()) if c.strip()]
+                if not chunks:
+                    continue
+                if 1100 <= a <= _OLD_MEMBER_X + 20 and b > _OLD_MEMBER_X + 100 and not _ISO.fullmatch(chunks[0]):
+                    if re.fullmatch(r"\d{4}-", chunks[-1]):
+                        year = chunks.pop()
+                    name = chunks[0] if abs(a - _OLD_MEMBER_X) <= 20 else chunks[-1] if len(chunks) > 1 else ""
+                    if re.fullmatch(r"[^\W\d_a-z][^\d]{1,40}", name):
+                        cur["member"] = name
+                elif abs(a - _OLD_FIRST_X) <= 60 and re.fullmatch(r"\d{4}-", chunks[0]):
+                    year = chunks[0]
+                elif abs(a - _OLD_FIRST_X) <= 60 and re.fullmatch(r"\d{2}-\d{2}", chunks[0]):
+                    tail = chunks[0]
+                elif _ISO.fullmatch(chunks[0]):
+                    stage = next((n for x, n in _OLD_DATES if abs(a - x) <= 40), None)
+                    if stage:
+                        cur["stages"][stage] = chunks[0]
+            if year and tail and "First Reading" not in cur["stages"]:
+                cur["stages"]["First Reading"] = year + tail
+    return bills
+
+
+_SESSION_LINK = re.compile(r'<a\s[^>]*href="(/media/[^"]+\.pdf)"[^>]*>\s*(\d+)(?:st|nd|rd|th) Session '
+                           r'(\d+)(?:st|nd|rd|th) Legislature', re.I)
+
+
+def older_charts(html):
+    """{'29-4': url} from the bills page's list of earlier sessions' charts."""
+    return {"{0}-{1}".format(leg, sess): urljoin(BASE, _html.unescape(href))
+            for href, sess, leg in _SESSION_LINK.findall(html or "")}
+
+
 def english_title(title):
     """'The Tailgating Act / Loi sur les rassemblements...' -> 'The
     Tailgating Act'; the bilingual titles on Publications Saskatchewan have

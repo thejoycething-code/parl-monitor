@@ -36,6 +36,17 @@ name that matches two senators is treated the same way. The printed total
 after each list ("—28") is the tally check: a list whose count differs from
 it leaves the division's positions unread (a gap), never guessed.
 
+THE BILL. Often named only where the item opens ("Third reading of Bill
+C-304 ..."), far above the vote on an amendment to it; until 15 December 2026
+71 of the 156 divisions had none, and votes on C-304, C-36 and S-7 were kept
+without positions. item_bill reads the item the vote closes.
+
+PARTY. The Journals print none. The Debates of the Senate print the list of
+senators with their political affiliation in the month's first sitting, as an
+appendix to the PDF: a vote on our ground takes each senator's party from the
+list of its own month, or of the month before (PartyLists). A name the list
+does not settle keeps no party; today's affiliation is never used.
+
 THE SAME RULES AS tools/ca_senate.py: every vote stored, positions stored on
 our ground only (area 11 hidden), keys never reused: senate-<P>-<S>-j<NNN>-<n>.
 
@@ -59,6 +70,7 @@ sys.path.insert(0, ROOT)
 
 from src import ca_store, db, drain, filter as filt  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
+from src.prov_fetch import Unreadable, pdf_text  # noqa: E402
 
 FEED = "ca-senate-journals"
 BASE = "https://sencanada.ca"
@@ -82,6 +94,14 @@ _VOTE = re.compile(
 _TOTAL = re.compile(r"\s*[—–-]\s*(\d{1,3})$")
 _RESULT = re.compile(r"\bwas\s+(adopted|negatived|agreed to|defeated|carried|lost)\b", re.I)
 _BILL = re.compile(r"\bBill\s+([CS])-(\d{1,4})\b")
+
+# Where one item of business ends and the next begins, in the Journals' words.
+_ITEM = re.compile(r"o\s+o\s+o|Resuming debate on|\bOrders? No|\bwith leave of the Senate\b|presented the following|"
+                   r"\bwas called\b|\bOrdered, That|\bGovernment Notice|\bMotion No|\bthe adoption of the\b|"
+                   r"\bNOTICES? OF\b|\bINQUIRIES\b")
+DEBATES_PDF = BASE + "/content/sen/chamber/{ps}/debates/pdf/{number:03d}db_{date}-e.pdf"
+PARTIES = {"Conservative": "C", "Liberal": "Lib."}      # as the Senate's own vote pages print them
+MIN_LISTED = 80                                         # of 105 seats: a shorter list was misread
 
 
 def page_text(page):
@@ -112,6 +132,86 @@ def _names(block):
     return [x for x in labels if x], total
 
 
+def item_bill(before):
+    """The bill of the item a vote closes: the one named last since the item
+    opened, or None. `before` is the day's text up to the vote."""
+    last = None
+    for last in _ITEM.finditer(before):
+        pass
+    bills = _BILL.findall(before[last.start():]) if last else []
+    return "-".join(bills[-1]) if bills else None
+
+
+_PARTY_END = re.compile(r"[.\s]((?:Independent|Progressive Conservative|Conservative|Liberal)(?: [A-Za-z ().]*)?)$")
+
+
+def parse_senators_list(text):
+    """[(surname, the entry's whole text, affiliation)] from a Debates PDF's
+    alphabetical list; [] when the issue prints none or it reads short."""
+    out = []
+    for page in (text or "").split("=====PAGE"):
+        head = re.search(r"Political\s+Affiliation", page)
+        if not head:
+            continue
+        entry = ""
+        for line in page[head.end():].splitlines():
+            line = line.strip()
+            if not line or line == "The Honourable":
+                continue
+            entry = (entry + " " + line).strip()
+            m = _PARTY_END.search(entry)
+            if m:
+                name = re.split(r",|\s?\. ?\.", entry, maxsplit=1)[0].strip()
+                out.append((name, entry, m.group(1).strip()))
+                entry = ""
+    return out if len(out) >= MIN_LISTED else []
+
+
+def party_of(label, listed):
+    """The affiliation a senators' list prints for a Journal label, or None."""
+    base, _p, seat = label.partition("(")
+    want, seat = fold(base), fold(seat)
+    hits = [e for e in listed if fold(e[0]) == want]
+    if len(hits) > 1 and seat:
+        hits = [e for e in hits if seat in fold(e[1])]
+    found = {e[2] for e in hits}
+    return PARTIES.get(next(iter(found)), next(iter(found))) if len(found) == 1 else None
+
+
+class PartyLists:
+    """The senators' list in force on a date, read once a month."""
+
+    def __init__(self, conn, client, parl, sess, log=print):
+        self.conn, self.client, self.log = conn, client, log
+        self.parl, self.sess, self.read = parl, sess, {}
+
+    def _sitting(self, number, date):
+        key = (number, date)
+        if key not in self.read:
+            url = DEBATES_PDF.format(ps="{0}{1}".format(self.parl, self.sess), number=number, date=date)
+            try:
+                raw = self.client.get_bytes(url, FEED, "senators-{0}{1}-{2:03d}".format(self.parl, self.sess, number))
+                self.read[key] = parse_senators_list(pdf_text(raw))
+            except (FetchError, Unreadable) as exc:
+                self.log("  senators' list {0}: {1}".format(url, str(exc)[:100]))
+                self.read[key] = []
+        return self.read[key]
+
+    def on(self, date):
+        """The list printed at the first or second sitting of the date's own
+        month, else of the month before; [] when neither prints one."""
+        month = date[:7]
+        before = (datetime.date.fromisoformat(month + "-01") - datetime.timedelta(days=1)).isoformat()[:7]
+        for m in (month, before):
+            for number, day in self.conn.execute(
+                    "SELECT number, date FROM ca_senate_sittings WHERE parliament=? AND session=? AND date LIKE ? "
+                    "AND date<=? ORDER BY date LIMIT 2", (self.parl, self.sess, m + "%", date)).fetchall():
+                listed = self._sitting(number, day)
+                if listed:
+                    return listed
+        return []
+
+
 def parse_votes(text):
     """[{lead, result, bill_number, yea, nay, abstain, yeas, nays, abstentions, problem}]"""
     out = []
@@ -133,7 +233,8 @@ def parse_votes(text):
         out.append({
             "lead": re.sub(r"\s+", " ", lead).strip(),
             "result": res.group(1).capitalize() if res else None,
-            "bill_number": "{0}-{1}".format(bill.group(1), bill.group(2)) if bill else None,
+            "bill_number": ("{0}-{1}".format(bill.group(1), bill.group(2)) if bill
+                            else item_bill(text[:m.end("lead")])),
             "yea": lists["yea"][0], "nay": lists["nay"][0], "abstain": lists["abstain"][0],
             "yeas": lists["yea"][1], "nays": lists["nay"][1], "abstentions": lists["abstain"][1],
             "problem": "; ".join(problem) or None,
@@ -220,7 +321,7 @@ def _gap(conn, today, detail):
                  (today, FEED, detail))
 
 
-def store_day(conn, parl, sess, issue, date, votes, roster, tax, wl, titles, today, log=print):
+def store_day(conn, parl, sess, issue, date, votes, roster, tax, wl, titles, today, log=print, lists=None):
     """Store one day's divisions. Returns (stored, ours, gaps)."""
     stored = ours = gaps = 0
     for n, v in enumerate(votes, 1):
@@ -254,9 +355,16 @@ def store_day(conn, parl, sess, issue, date, votes, roster, tax, wl, titles, tod
             continue
         rows, note = positions(v, roster)
         conn.execute("DELETE FROM ca_votes WHERE division_key=?", (key,))
-        for pid, side, _label in rows:
+        listed = lists.on(date) if lists is not None else []
+        unknown = []
+        for pid, side, label in rows:
+            party = party_of(label, listed)
+            if party is None:
+                unknown.append(label)
             conn.execute("INSERT OR REPLACE INTO ca_votes (division_key, person_id, position, party) "
-                         "VALUES (?,?,?,?)", (key, pid, side, None))
+                         "VALUES (?,?,?,?)", (key, pid, side, party))
+        if unknown and lists is not None:
+            log("  {0}: no party for {1} of {2}: {3}".format(key, len(unknown), len(rows), ", ".join(unknown)[:120]))
         conn.execute("UPDATE ca_divisions SET positions_fetched=1 WHERE division_key=?", (key,))
         if note:
             log("  {0}: {1}".format(key, note[:160]))
@@ -273,6 +381,7 @@ def pull(conn, client, today, session, tax=None, wl=None, log=print, budget=None
     ps = "{0}{1}".format(parl, sess)
     roster = Roster.from_conn(conn)
     titles = long_titles(conn, parl, sess)
+    lists = PartyLists(conn, client, parl, sess, log=log)
     page, name = None, None
     first = datetime.date.fromisoformat(FIRST_DAY[session])
     for k in range(SEARCH_DAYS + 1):
@@ -290,7 +399,7 @@ def pull(conn, client, today, session, tax=None, wl=None, log=print, budget=None
     while page is not None:
         issue, date = int(name[:3]), name[6:]
         votes = parse_votes(page_text(page))
-        s, o, g = store_day(conn, parl, sess, issue, date, votes, roster, tax, wl, titles, today, log=log)
+        s, o, g = store_day(conn, parl, sess, issue, date, votes, roster, tax, wl, titles, today, log=log, lists=lists)
         conn.commit()
         days, divs, ours, gaps = days + 1, divs + s, ours + o, gaps + g
         nxt = next_day(page, ps)

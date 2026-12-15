@@ -4,6 +4,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
@@ -40,6 +41,24 @@ class TestGuard(unittest.TestCase):
                 rs._gh_download_guarded([sys.executable, "-c", code, dest], dest,
                                         stall_s=30, max_s=2, poll_s=0.5)
             self.assertIn("over", cm.exception.output)
+
+
+class TestScratch(unittest.TestCase):
+    """Archives are downloaded beside data/raw, not in /tmp (15 Dec 2026)."""
+
+    def test_the_folder_is_beside_the_raw_archive(self):
+        self.assertEqual(os.path.dirname(rs.SCRATCH), os.path.dirname(rs.RAW))
+        with open(os.path.join(ROOT, "tools", "raw_state.py")) as handle:
+            self.assertEqual(handle.read().count("tempfile.mkdtemp("), 1)
+
+    def test_a_killed_runs_leftover_goes_after_a_day(self):
+        with tempfile.TemporaryDirectory() as d:
+            with mock.patch.object(rs, "SCRATCH", os.path.join(d, "s")):
+                first = rs.scratch_dir("raw-pull-")
+                second = rs.scratch_dir("raw-push-")
+                self.assertTrue(os.path.isdir(first) and os.path.isdir(second))
+                rs.scratch_dir("raw-pull-", now=os.path.getmtime(first) + 2 * 86400)
+                self.assertFalse(os.path.exists(first))
 
 
 if __name__ == "__main__":

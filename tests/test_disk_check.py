@@ -44,6 +44,26 @@ class DiskCheckTests(unittest.TestCase):
         self.assertGreater(got[0][0], 0.0002)
         self.assertEqual(dc.data_path(runner), os.path.join(runner, "parl-monitor"))
 
+    def test_a_full_internal_disk_is_said_though_the_ssd_is_roomy(self):
+        # 15 December 2026: eight jobs stopped, the check saw 661 GB free.
+        stamp, sent = os.path.join(tempfile.mkdtemp(), "locks", "disk-alerted"), []
+        with mock.patch.object(dc, "STAMP", stamp), mock.patch.object(dc, "free_gb", lambda: (661.0, 931.0)):
+            with mock.patch.object(dc, "internal_free", lambda: (22.0, 228.0)):
+                dc.alert(send=sent.append)
+                self.assertEqual(dc.health_line(), "• Mini disk: 661 GB free of 931 GB")
+            self.assertEqual(sent, [])
+            with mock.patch.object(dc, "internal_free", lambda: (0.4, 228.0)):
+                dc.alert(send=sent.append)
+                self.assertIn("internal disk: 0 GB free", dc.health_line())
+        self.assertEqual(len(sent), 1)
+        self.assertIn("internal disk: 0.4 GB free", sent[0])
+
+    def test_one_disk_is_measured_once(self):
+        runner = tempfile.mkdtemp()
+        os.makedirs(os.path.join(runner, "logs"))
+        os.makedirs(os.path.join(runner, "parl-monitor"))
+        self.assertEqual(dc.internal_free(runner), (None, None))
+
     def test_alert_only_under_the_floor_and_once_in_the_window(self):
         stamp = os.path.join(tempfile.mkdtemp(), "locks", "disk-alerted")
         sent = []

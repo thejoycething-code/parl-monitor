@@ -25,6 +25,7 @@ import json
 import os
 import re
 import sys
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -34,7 +35,13 @@ from src.http import FetchError, HttpClient
 
 SEARCH = ("https://data.europarl.europa.eu/api/v2/speeches"
           "?text={0}&search-language=en&sitting-date={1}"
-          "&sitting-date-end={2}&limit=50&format=application%2Fld%2Bjson")
+          "&sitting-date-end={2}&limit=50&offset={3}&format=application%2Fld%2Bjson")
+PAGE = 50
+# The search answers at most 50 a call (15 December 2026): one quarter of
+# 2022 already filled 50 for "abortion", so a wide window kept only the
+# newest 50 per phrase and 2021-2023 held 20-90 speeches a year. Every
+# search now pages with offset until a short page, at most MAX_PAGES.
+MAX_PAGES = 200
 DETAIL = ("https://data.europarl.europa.eu/api/v2/speeches/{0}"
           "?include-output=xml_fragment&format=application%2Fld%2Bjson")
 LOOKBACK_DAYS = 60
@@ -81,7 +88,7 @@ def excerpt_en(detail_data):
     return pid, text[:700]
 
 
-def pull(conn, client, today, log=print, days=None):
+def pull(conn, client, today, log=print, days=None, out_of_time=None, state=None):
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     start = (datetime.date.fromisoformat(today)
@@ -89,25 +96,37 @@ def pull(conn, client, today, log=print, days=None):
     known = {r[0] for r in conn.execute("SELECT speech_id FROM eu_speeches")}
     candidates = {}
     gaps = 0
+    stopped = False
     for term in SEARCH_TERMS:
-        try:
-            reply = client.get_json(
-                SEARCH.format(term.replace(" ", "%20"), start, today),
-                "eu-speeches", term.replace(" ", "-"), archive=False)
-        except ValueError:
-            continue          # 204: no matches for this phrase
-        except FetchError as exc:
-            log("  [gap] search '{0}': {1}".format(term, exc.cause))
-            gaps += 1
-            continue
-        for s in reply.get("data") or []:
-            sid = s.get("activity_id")
-            if sid and sid not in known:
-                label = (s.get("activity_label") or {})
-                candidates[sid] = (s.get("activity_date"),
-                                   eulabel.english(label))
+        for page in range(MAX_PAGES):
+            if out_of_time and out_of_time():
+                stopped = True
+                break
+            try:
+                reply = client.get_json(
+                    SEARCH.format(term.replace(" ", "%20"), start, today, page * PAGE),
+                    "eu-speeches", "{0}-{1}".format(term.replace(" ", "-"), page),
+                    archive=False)
+            except ValueError:
+                break         # 204: no (more) matches for this phrase
+            except FetchError as exc:
+                log("  [gap] search '{0}' page {1}: {2}".format(term, page, exc.cause))
+                gaps += 1
+                break
+            rows = reply.get("data") or []
+            for s in rows:
+                sid = s.get("activity_id")
+                if sid and sid not in known:
+                    label = (s.get("activity_label") or {})
+                    candidates[sid] = (s.get("activity_date"),
+                                       eulabel.english(label))
+            if len(rows) < PAGE:
+                break
     stored = 0
     for sid, (date, debate) in candidates.items():
+        if out_of_time and out_of_time():
+            stopped = True
+            break
         try:
             det = client.get_json(DETAIL.format(sid), "eu-speeches", sid,
                                   archive=False)
@@ -141,6 +160,8 @@ def pull(conn, client, today, log=print, days=None):
         # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
         conn.commit()
     conn.commit()
+    if state is not None:
+        state["stopped"] = stopped
     return len(candidates), stored, gaps
 
 
@@ -172,7 +193,7 @@ def audit(conn, client, today, log=print):
     for phrase in phrases:
         try:
             reply = client.get_json(
-                SEARCH.format(phrase.replace(" ", "%20"), start, today),
+                SEARCH.format(phrase.replace(" ", "%20"), start, today, 0),
                 "eu-speeches", "audit-" + phrase.replace(" ", "-"),
                 archive=False)
         except ValueError:
@@ -213,11 +234,19 @@ def main():
     # recover it. A gap needs a wider window, the way the Westminster
     # backfills do.
     days = int(sys.argv[sys.argv.index("--days") + 1]) if "--days" in sys.argv else LOOKBACK_DAYS
-    cands, stored, gaps = pull(conn, client, today, days=days)
+    # --budget-seconds (15 December 2026): the history period pages every
+    # search back to 2019 now; what is left is found again next run (known
+    # speeches are skipped, so it resumes).
+    budget = int(sys.argv[sys.argv.index("--budget-seconds") + 1]) if "--budget-seconds" in sys.argv else 0
+    t0 = time.monotonic()
+    state = {}
+    cands, stored, gaps = pull(conn, client, today, days=days, state=state,
+                               out_of_time=(lambda: time.monotonic() - t0 > budget) if budget else None)
     total = conn.execute("SELECT COUNT(*) FROM eu_speeches").fetchone()[0]
     print("eu-speeches: {0} candidate(s) in {1} days, {2} stored on our "
-          "ground ({3} held in total); {4} gap(s).".format(
-              cands, days, stored, total, gaps))
+          "ground ({3} held in total); {4} gap(s){5}.".format(
+              cands, days, stored, total, gaps,
+              "; stopped by the time budget, the rest next run" if state.get("stopped") else ""))
     for r in conn.execute("SELECT s.date, s.debate, m.name FROM eu_speeches "
                           "s LEFT JOIN eu_meps m ON m.person_id = "
                           "s.person_id ORDER BY s.date DESC LIMIT 6"):

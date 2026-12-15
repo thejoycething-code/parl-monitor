@@ -43,6 +43,8 @@ import html as htmlmod
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 import time
 import urllib.parse
@@ -88,6 +90,7 @@ CB_OLD = re.compile(r"(?:a|b|c|supl|extra|fasc)-?\d?10$")
 EX_BASE = "https://www.asambleaex.es/publicacionesxii/"
 EX_LIST = EX_BASE + "?cat=21&paged={0}"
 EX_PAGES = 5
+EX_PDF = "https://www.asambleaex.es/apps/publicaciones/imagen2pub.php?pub={0}DSAE{1}.PDF"
 AS_BASE = "https://agoranet.jgpa.es/documentos/Diarios/PDF/"
 AS_LEG = 12
 IB_PREFIX = "web.parlamentib.es/repositori/PUBLICACIONS/{leg}/ple/PL-{leg:02d}-"
@@ -121,8 +124,12 @@ BASQUE_REGIONS = ("pv", "nc")
 GL_VERSION = "gl-2026-12-14"
 EU_VERSION = "eu-2026-12-14"
 OFFICERS = "officers-2026-12-14"      # the acting chair's words no longer follow the deputy's
-REREAD = {"ct": CA_VERSION, "ib": CA_VERSION, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
-          "pv": EU_VERSION, "nc": OFFICERS, "ri": OFFICERS, "ar": OFFICERS, "cl": "cl-2026-12-14"}
+# 15 December 2026: ministers' heads broken over two lines were missed, and their words went to the speaker before.
+# In the current legislature's 234 Diarios of three of them: 388 turns (ib), 253 (as), 145 (md); cm, 26 in 19.
+HEADS = "heads-2026-12-15"
+JOINED = {"ib", "as", "md", "cm"}
+REREAD = {"as": HEADS, "md": HEADS, "cm": HEADS, "ct": CA_VERSION, "ib": HEADS, "vc": "vc-2026-12-13", "cb": "cb-2026-12-11", "ga": GL_VERSION,
+          "pv": EU_VERSION, "nc": OFFICERS, "ri": OFFICERS, "ar": "ar-2026-12-15", "cl": "cl-2026-12-14"}
 TAXONOMY_CA = os.path.join(ROOT, "config", "taxonomy-ca.yaml")
 TAXONOMY_GL = os.path.join(ROOT, "config", "taxonomy-gl.yaml")
 TAXONOMY_EU = os.path.join(ROOT, "config", "taxonomy-eu.yaml")
@@ -157,6 +164,11 @@ class Ctx:
         self.conn, self.client, self.taxes, self.today = conn, client, taxes, today
         self.budget, self.max_docs, self.dry_run, self.log = budget, max_docs, dry_run, log
         self.docs = self.turns = self.speeches = self.gaps = self.left = 0
+        self.past = False          # a legislature never read before: broken heads are put back together
+
+    def lines(self, raw):
+        lines = _pdf_lines(raw)
+        return esr_diario.join_heads(lines) if self.past else lines
 
     def gap(self, detail):
         self.gaps += 1
@@ -177,7 +189,8 @@ class Ctx:
 
 def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
     """Cut one transcript into turns, keep the turns on our ground, note the read. Returns speeches kept."""
-    turns = esr_diario.turns(lines) if turns is None else turns
+    if turns is None:
+        turns = (esr_diario.joined_turns if region in JOINED and not ctx.past else esr_diario.turns)(lines)
     kept, title_cache = 0, {}
     taxes = taxes_for(ctx.taxes, region)
     if version is None:
@@ -219,7 +232,14 @@ def _pdf_lines(raw):
     return pdf_text(raw).splitlines()
 
 
-def read_pdfs(ctx, region, items, cut=None):
+def ar_date(doc_id):
+    """The first day in an Aragón file name (DSCA_33_Pleno_2024-11-27y28.pdf), or None: the text's first date can
+    be another sitting's."""
+    m = re.search(r"_(20\d\d)-(\d{1,2})-(\d{1,2})", doc_id)
+    return "{0}-{1:02d}-{2:02d}".format(m.group(1), int(m.group(2)), int(m.group(3))) if m else None
+
+
+def read_pdfs(ctx, region, items, cut=None, date_of=lambda doc_id: None):
     """items: [(doc_id, url)], newest first. Each unread one fetched, read, noted. `cut`: the region's own
     way of cutting lines into turns."""
     todo = [(d, u) for d, u in items if not ctx.done(d)]
@@ -231,18 +251,18 @@ def read_pdfs(ctx, region, items, cut=None):
         except FetchError as e:
             ctx.gap("{0} {1}: {2}".format(region, doc_id, str(e)[:120]))
             continue
-        lines = _pdf_lines(raw)
+        lines = ctx.lines(raw)
         if not lines:
             ctx.gap("{0} {1}: no text in the PDF".format(region, doc_id))
             continue
-        store_doc(ctx, region, doc_id, esr_diario.first_date("\n".join(lines[:200])), url, lines,
+        store_doc(ctx, region, doc_id, date_of(doc_id) or esr_diario.first_date("\n".join(lines[:200])), url, lines,
                   turns=cut(lines) if cut else None)
     ctx.left += max(0, len([d for d, _ in todo if not ctx.done(d)]))
 
 
 # --- the parliaments ---------------------------------------------------------------------------------
 
-def canarias(ctx, leg=CN_LEG):
+def canarias(ctx, leg=CN_LEG, since=""):
     url = CN_API.format(leg=leg)
     try:
         data = ctx.client.get_json(url, FEED, "cn-ds-{0}".format(leg), timeout=600)
@@ -252,7 +272,7 @@ def canarias(ctx, leg=CN_LEG):
     docs = data if isinstance(data, list) else (data or {}).get("results") or []
     for d in sorted(docs, key=lambda x: x.get("f_publicacion") or "", reverse=True):
         doc_id = "cn:ds-{0}-{1}".format(d.get("legislatura") or leg, d.get("n_ds") or d.get("id_ds"))
-        if ctx.done(doc_id):
+        if ctx.done(doc_id) or (d.get("f_publicacion") or "") < since:
             continue
         if ctx.budget.exhausted():
             ctx.left += 1
@@ -289,20 +309,29 @@ def parse_ar_list(page):
     out, seen = [], set()
     for m in re.finditer(r'href="(https://bases\.cortesaragon\.es/[^"]+?/\$File/([^"]+?\.pdf))"', page or ""):
         url, name = htmlmod.unescape(m.group(1)).replace("\\", "/"), htmlmod.unescape(m.group(2))
-        if not re.search(r"pleno|plenaria", name, re.I) or name in seen:
+        # a plenary is DSCA_<n>, with or without "Pleno"; a committee is DSCA_A-<n>
+        if not re.search(r"pleno|plenaria|^DSCA[_ ]+\d+(?!\d)", name, re.I) or name in seen:
             continue
         seen.add(name)
         out.append(("ar:" + name, urllib.parse.quote(url, safe=":/$()?&=%")))
     return out
 
 
-def aragon(ctx):
+AR_PAST = "https://www.cortesaragon.es/{0}-Legislatura.{1}.0.html?&no_cache=1"
+
+
+def aragon(ctx, url=AR_LIST, slug="ar-diarios", since="", until="2999"):
+    """`since`, `until`: the years wanted, read from the file name's date (the page of the XI shows the XII's too)."""
     try:
-        page = ctx.client.get_text(AR_LIST, FEED, "ar-diarios")
+        page = ctx.client.get_text(url, FEED, slug)
     except FetchError as e:
         ctx.gap("ar: the Diarios list did not answer ({0})".format(str(e)[:120]))
         return
-    read_pdfs(ctx, "ar", parse_ar_list(page), cut=esr_diario.officer_turns)
+    items = [(d, u) for d, u in parse_ar_list(page)
+             if not since or since <= (ar_date(d) or since)[:4] <= until]
+    if since and not items:
+        ctx.gap("ar: the list of an earlier legislature came back empty ({0})".format(url))
+    read_pdfs(ctx, "ar", items, cut=esr_diario.officer_turns, date_of=ar_date)
 
 
 def parse_cl_list(page):
@@ -371,7 +400,7 @@ def numbered(ctx, region, doc_id_of, url_of, first=1, last=400, misses_end=3, cu
                 return
             continue
         misses, fetched = 0, fetched + 1
-        lines = _pdf_lines(raw)
+        lines = ctx.lines(raw)
         if not lines:
             ctx.gap("{0} {1}: no text in the PDF".format(region, doc_id))
             continue
@@ -437,7 +466,7 @@ def la_rioja(ctx, leg=RI_LEG, first=1, last=300):
                 return
             continue
         misses, fetched = 0, fetched + 1
-        lines = _pdf_lines(raw)
+        lines = ctx.lines(raw)
         if not lines:
             ctx.gap("ri {0}: no text in the PDF".format(doc_id))
             continue
@@ -555,6 +584,11 @@ def extremadura(ctx, pages=EX_PAGES):
     ctx.left += len([d for d, _ in todo if not ctx.done(d)])
 
 
+def extremadura_past(ctx, leg, first=1):
+    """The legislatures before the XII are PDFs on the publications application, by number."""
+    numbered(ctx, "ex", lambda n: "ex:{0}DSAE{1}".format(leg, n), lambda n: EX_PDF.format(leg, n), first, misses_end=5)
+
+
 def parse_cdx(text):
     out = []
     for line in (text or "").splitlines():
@@ -582,14 +616,28 @@ def ga_lines(lines):
     return out
 
 
-def ga_captures(rows):
+def ga_captures(rows, leg=12):
     """{doc_id: [wayback raw url, newest capture first]} of Galicia's Diarios D12NNNN.pdf."""
     caps = {}
     for ts, url in rows:
-        m = re.search(r"/BibliotecaDiarioSesions/(D12\d{3,5})\.pdf$", url, re.I)
+        m = re.search(r"/BibliotecaDiarioSesions/(D%d\d{3,5})\.pdf$" % leg, url, re.I)
         if m:
             caps.setdefault("ga:" + m.group(1).upper(), set()).add((ts, url))
     return {k: [RAW.format(ts=t, url=u) for t, u in sorted(v, reverse=True)] for k, v in caps.items()}
+
+
+def _pdftotext(raw):
+    if not shutil.which("pdftotext"):
+        return []
+    out = subprocess.run(["pdftotext", "-", "-"], input=raw, capture_output=True, timeout=120)
+    return out.stdout.decode("utf-8", "replace").split("\n")
+
+
+def spaced_out(turns):
+    """Some 2022 Diarios give 'PR ESID EN T E': no word of such a text can be trusted."""
+    names = [t["speaker"] for t in turns]
+    return bool(names) and sum(len(n.split()) >= 4 and sum(len(w) < 3 for w in n.split()) * 2 >= len(n.split())
+                               for n in names) * 2 > len(names)
 
 
 def ga_items(rows):
@@ -598,42 +646,51 @@ def ga_items(rows):
     return [(k, caps[k][0]) for k in sorted(caps, reverse=True)]
 
 
-def galicia(ctx):
+def galicia(ctx, leg=12, first=0):
     rows = []
     for host in GA_HOSTS:
-        q = urllib.parse.urlencode([("url", host + "/sitios/web/BibliotecaDiarioSesions/D12"), ("matchType", "prefix"),
+        q = urllib.parse.urlencode([("url", host + "/sitios/web/BibliotecaDiarioSesions/D{0}".format(leg)), ("matchType", "prefix"),
                                     ("filter", "statuscode:200"), ("fl", "timestamp,original")])
         try:
-            rows += parse_cdx(ctx.client.get_text(CDX + "?" + q, FEED, "ga-wayback-cdx-" + host, timeout=180))
+            rows += parse_cdx(ctx.client.get_text(CDX + "?" + q, FEED, "ga-wayback-cdx-" + ("" if leg == 12 else "{0}-".format(leg)) + host,
+                                                  timeout=180))
         except FetchError as e:
             ctx.gap("ga: Wayback index for {0}: {1}".format(host, str(e)[:120]))
-    caps = ga_captures(rows)
-    todo = [k for k in sorted(caps, reverse=True) if not ctx.done(k)]
+    caps = ga_captures(rows, leg)
+    todo = [k for k in sorted(caps, reverse=True) if int(k[-4:]) >= first and not ctx.done(k)]
     for doc_id in todo[:ctx.max_docs]:
         if ctx.budget.exhausted():
             break
         lines, url, err = [], None, None
         for url in caps[doc_id][:3]:          # a capture cut short has no text: the next older one
             try:
-                lines = _pdf_lines(ctx.client.get_bytes(url, FEED, re.sub(r"[^A-Za-z0-9.-]+", "-", doc_id)[:80]))
+                raw = ctx.client.get_bytes(url, FEED, re.sub(r"[^A-Za-z0-9.-]+", "-", doc_id)[:80])
             except FetchError as e:
                 err = e
                 continue
+            lines = ctx.lines(raw)
             if lines:
                 break
         if not lines:
             ctx.gap("ga {0}: {1}".format(doc_id, str(err)[:120] if err else "no text in any capture"))
             continue
-        store_doc(ctx, "ga", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, ga_lines(lines))
+        turns = esr_diario.turns(ga_lines(lines))
+        if spaced_out(turns):                 # pdftotext reads what pypdf gives as 'PR ESID EN T E'
+            lines = esr_diario.join_heads(_pdftotext(raw))
+            turns = esr_diario.turns(ga_lines(lines))
+        if not turns or spaced_out(turns):
+            ctx.gap("ga {0}: the PDF's letters come out spaced apart".format(doc_id))
+            continue
+        store_doc(ctx, "ga", doc_id, esr_diario.first_date("\n".join(lines[:200])), url, [], turns=turns)
     ctx.left += len([d for d in todo if not ctx.done(d)])
 
 
 def ib_items(rows):
     """[(doc_id, wayback raw url)] of the Illes Balears' plenary Diarios PL-11-NNN.pdf, the newest capture
-    of each, newest issue first."""
+    of each, newest issue first. A sitting of several days is a file a day: PL-11-002-01.pdf, -02 ..."""
     best = {}
     for ts, url in rows:
-        m = re.search(r"/ple/(PL-\d{2}-\d{3,4})\.pdf$", url, re.I)
+        m = re.search(r"/ple/(PL-\d{2}-\d{3,4}(?:-\d{2})?)\.pdf$", url, re.I)
         if not m:
             continue
         key = m.group(1).upper()
@@ -642,7 +699,7 @@ def ib_items(rows):
     return [("ib:" + k, RAW.format(ts=best[k][0], url=best[k][1])) for k in sorted(best, reverse=True)]
 
 
-def balears(ctx, leg=IB_LEG):
+def balears(ctx, leg=IB_LEG, first=0):
     """The Parlament de les Illes Balears does not answer us (timeouts on every host, 11 December 2026):
     its plenary Diarios are read from the Wayback Machine's copies. Mostly in Catalan."""
     q = urllib.parse.urlencode([("url", IB_PREFIX.format(leg=leg)), ("matchType", "prefix"),
@@ -652,7 +709,7 @@ def balears(ctx, leg=IB_LEG):
     except FetchError as e:
         ctx.gap("ib: Wayback index: {0}".format(str(e)[:120]))
         return
-    read_pdfs(ctx, "ib", ib_items(rows))
+    read_pdfs(ctx, "ib", [i for i in ib_items(rows) if int(i[0].split("-")[2]) >= first])
 
 
 # Parliaments that refuse us (a browser check, which is never answered) but whose Diarios the Wayback
@@ -673,6 +730,11 @@ WAYBACK_ONLY = {
 WAYBACK_CUT = {"nc": esr_diario.officer_turns, "vc": esr_diario.valencian_turns}     # heads in ordinary case, alone on their line
 
 
+def past_number(doc_id):
+    """The Diario's own number: md:XII-DS-142 is 142, nc:Plen10111 is 111."""
+    return int(re.sub(r"^.*Plen10", "", doc_id).rsplit("-", 1)[-1])
+
+
 def wayback_items(rows, pattern, region):
     best = {}
     for ts, url in rows:
@@ -685,18 +747,28 @@ def wayback_items(rows, pattern, region):
     return [("{0}:{1}".format(region, k), RAW.format(ts=best[k][0], url=best[k][1])) for k in sorted(best, reverse=True)]
 
 
-def wayback_only(ctx, region):
-    url, match, pattern, original = WAYBACK_ONLY[region]
+# The legislature before: the same folders, from the first Diario of about 2022.
+WAYBACK_PAST = {
+    "md": ("asambleamadrid.es/static/doc/publicaciones/XII-DS-", "prefix", r"/(XII-DS-\d{1,4})\.pdf$", None, 120),
+    "nc": ("parlamentodenavarra.es/sites/default/files/diarios-sesiones/Plen10", "prefix",
+           r"/(Plen10\d{3,4})\.pdf$", None, 96),
+}
+
+
+def wayback_only(ctx, region, past=False):
+    url, match, pattern, original = (WAYBACK_PAST if past else WAYBACK_ONLY)[region][:4]
+    first = WAYBACK_PAST[region][4] if past else 0
     q = [("url", url), ("matchType", match), ("filter", "statuscode:200"), ("fl", "timestamp,original")]
     if original:
         q.append(("filter", "original:" + original))
     try:
         rows = parse_cdx(ctx.client.get_text(CDX + "?" + urllib.parse.urlencode(q), FEED,
-                                             "{0}-wayback-cdx".format(region), timeout=180))
+                                             "{0}-wayback-cdx{1}".format(region, "-past" if past else ""), timeout=180))
     except FetchError as e:
         ctx.gap("{0}: Wayback index: {1}".format(region, str(e)[:120]))
         return
-    read_pdfs(ctx, region, wayback_items(rows, pattern, region), WAYBACK_CUT.get(region))
+    items = [i for i in wayback_items(rows, pattern, region) if not past or past_number(i[0]) >= first]
+    read_pdfs(ctx, region, items, WAYBACK_CUT.get(region))
 
 
 # --- Catalonia: the Diari prints each speaker's name alone on a line ---------------------------------
@@ -781,7 +853,7 @@ PV_LIST = (PV_HOST + "/ords/f?p=120:7:::NO:RP,RIR:P7_LEGISLATURA,P7_NUM_SESION,P
 PV_WAITS = (5, 15, 40)          # an exit drops a long file about every other time
 
 
-def parse_pv_list(page):
+def parse_pv_list(page, leg=PV_LEG):
     """([(doc_id, date, url)], complete): the sittings of one page that have a transcript (the last column; the
     one before it is the minutes or a dash). `complete` is False when the list runs past its 50 rows."""
     out = []
@@ -792,7 +864,7 @@ def parse_pv_list(page):
         n, date = re.sub(r"<[^>]+>", "", cells[2]).strip(), re.search(r"(\d{2})\.(\d{2})\.(\d{4})", cells[3])
         link = re.search(r"/dok/restAPI/pvgune_descargar/default/[0-9a-f-]{36}", cells[-1])
         if n.isdigit() and date and link:
-            out.append(("pv:{0}-{1}".format(PV_LEG, n), "-".join(reversed(date.groups())), PV_HOST + link.group(0)))
+            out.append(("pv:{0}-{1}".format(leg, n), "-".join(reversed(date.groups())), PV_HOST + link.group(0)))
     m = re.search(r"\b\d+ - (\d+) de (\d+)\b", page or "")
     return out, bool(m) and m.group(1) == m.group(2)
 
@@ -801,7 +873,7 @@ def _letters(name):
     return re.sub(r"[^A-Z]", "", esr_diario.fold(name))
 
 
-def pais_vasco(ctx, sleep=time.sleep):
+def pais_vasco(ctx, sleep=time.sleep, leg=PV_LEG, first=PV_FIRST, last=None):
     """Every plenary sitting of the legislature, half a year a page. What is said in Basque is kept as spoken
     but has no word list, so only turns in Spanish can be found to be on our ground."""
     def ask(fn, ok):
@@ -817,19 +889,19 @@ def pais_vasco(ctx, sleep=time.sleep):
                 raise ValueError(err)
             sleep(wait)
     items = []
-    year = int(ctx.today[:4])
-    for y in range(year, PV_FIRST - 1, -1):
+    slug = "pv-plenos-" + ("" if leg == PV_LEG else "{0}-".format(leg))
+    for y in range(last or int(ctx.today[:4]), first - 1, -1):
         for start, end in (("01.07", "31.12"), ("01.01", "30.06")):
             if "{0}-{1}".format(y, start[3:]) > ctx.today[:7] or ctx.budget.exhausted():
                 continue
-            url = PV_LIST.format(leg=PV_LEG, start="{0}.{1}".format(start, y), end="{0}.{1}".format(end, y))
+            url = PV_LIST.format(leg=leg, start="{0}.{1}".format(start, y), end="{0}.{1}".format(end, y))
             try:
-                page = ask(lambda: ctx.client.get_text(url, FEED, "pv-plenos-{0}-{1}".format(y, start[3:]), timeout=120),
+                page = ask(lambda: ctx.client.get_text(url, FEED, slug + "{0}-{1}".format(y, start[3:]), timeout=120),
                            lambda p: "P7_LEGISLATURA" in p or "P15_SESION_ID" in htmlmod.unescape(p))
             except ValueError as e:
                 ctx.gap("pv: the sittings of {0} from {1}: {2}".format(y, start, e))
                 continue
-            rows, complete = parse_pv_list(page)
+            rows, complete = parse_pv_list(page, leg)
             if not complete and rows:
                 ctx.gap("pv: the list of {0} from {1} runs past its first page".format(y, start))
             items += rows
@@ -859,8 +931,17 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
            "vc": lambda ctx: wayback_only(ctx, "vc"),
            "ct": catalonia, "pv": pais_vasco}
 
-# The legislature before this one, for parliaments elected in 2026: read only when asked for by --only
-PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past}
+# The legislature before this one, back to about January 2022 (the number is the first Diario of then): read only
+# when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
+PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
+        "cm-10": lambda ctx: castilla_la_mancha(ctx, 10, 64), "as-11": lambda ctx: asturias(ctx, 11, 91),
+        "ri-10": lambda ctx: la_rioja(ctx, 10, 59), "cn-10": lambda ctx: canarias(ctx, 10, "2022"),
+        "ib-10": lambda ctx: balears(ctx, 10, 104), "ga-11": lambda ctx: galicia(ctx, 11, 68),
+        "md-12": lambda ctx: wayback_only(ctx, "md", past=True), "nc-10": lambda ctx: wayback_only(ctx, "nc", past=True),
+        "ar-10": lambda ctx: aragon(ctx, AR_PAST.format("X", 2824), "ar-diarios-10", "2022", "2023"),
+        "ar-11": lambda ctx: aragon(ctx, AR_PAST.format("XI", 3151), "ar-diarios-11", "2023", "2025"),
+        "ex-10": lambda ctx: extremadura_past(ctx, 10, 66), "ex-11": lambda ctx: extremadura_past(ctx, 11),
+        "pv-12": lambda ctx: pais_vasco(ctx, leg=12, first=2022, last=2024)}
 
 
 def make_client(raw_dir=None):
@@ -889,6 +970,7 @@ def main(argv=None):
             ctx.left += 1
             ctx.log("  esr-chamber: no time left for {0}; next run".format(region))
             continue
+        ctx.past = region in PAST and region not in ("an-12", "cl-11")      # those two were read before join_heads
         try:
             fn(ctx)
         except Exception as e:                       # noqa: BLE001

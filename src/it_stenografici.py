@@ -38,7 +38,8 @@ DEPUTIES = os.path.join(ROOT, "config", "it-camera-deputies.json")
 # answer 404 at the old address.
 URLS = {16: ("https://documenti.camera.it/_dati/leg16/lavori/stenografici/sed{0:03d}/SINTERO.pdf",
              "https://documenti.camera.it/leg16/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf"),
-        17: ("https://documenti.camera.it/leg17/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf",)}
+        17: ("https://documenti.camera.it/leg17/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf",),
+        18: ("https://documenti.camera.it/leg18/resoconti/assemblea/html/sed{0:04d}/stenografico.pdf",)}
 
 
 def urls(leg, sitting):
@@ -46,8 +47,10 @@ def urls(leg, sitting):
     return [u.format(sitting) for u in URLS[leg]]
 # Each legislature's last sitting on the Camera's own lists (leg16.camera.it/207,
 # www.camera.it/leg17/207): 22 January 2013 and 17 January 2018.
-LAST = {16: 739, 17: 905}
-END = {16: "2013-03-14", 17: "2018-03-22"}
+# The 18th (15 December 2026): sitting 741 of 28 September 2022 is its last
+# record at that address (742 on answer 404).
+LAST = {16: 739, 17: 905, 18: 741}
+END = {16: "2013-03-14", 17: "2018-03-22", 18: "2022-10-12"}
 
 LETTERS = {"F": "aye", "C": "no", "A": "abstain", "M": "mission", "V": "secret",
            "T": "present", "P": "present"}

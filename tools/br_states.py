@@ -196,6 +196,9 @@ SAPL_HOSTS = {
 SAPL_FIRST_DAYS = 30     # a first read: bills updated in the last month
 SAPL_REREAD_DAYS = 2     # later reads overlap the last by two days
 SAPL_MAX_PAGES = 3       # of 100 bills each, per run
+SAPL_VOTE_PAGES = 20     # of 100 plenary vote records each, per run (one page
+                         # only, until 15 Dec 2026, kept the first 100: Piauí's
+                         # first read stopped at exactly 100)
 SAPL_DETAIL_CAP = 3      # tramitação reads per house per run (a minute each)
 SAPL_AUTHOR_CAP = 2      # autor reads per house per run
 SAPL_TYPES_DAYS = 28     # the type list is re-read every four weeks
@@ -1312,8 +1315,16 @@ def fetch_sapl(client, ctx, uf):
             res.gap("{0}: more than {1} bills updated since {2}; the rest next run".format(
                 brs_store.assembly(uf), SAPL_MAX_PAGES * 100, since.isoformat()))
         bills = [b for b in (parse_sapl_materia(uf, host, r, types) for r in rows) if b]
-        votes = get("sessao/registrovotacao/?data_hora__gte={0}&page_size=100".format(
-            since.isoformat()), "votos")
+        votes = {"results": []}
+        for n in range(1, SAPL_VOTE_PAGES + 1):
+            data = get("sessao/registrovotacao/?data_hora__gte={0}&page_size=100&page={1}".format(
+                since.isoformat(), n), "votos" if n == 1 else "votos-{0}".format(n))
+            votes["results"] += data.get("results") or []
+            if not (data.get("pagination") or {}).get("next_page"):
+                break
+        else:
+            res.gap("{0}: more than {1} plenary votes since {2}; the rest next run".format(
+                brs_store.assembly(uf), SAPL_VOTE_PAGES * 100, since.isoformat()))
     except RobotsRefused as e:
         res.status, res.detail = ("unreachable" if e.host_skipped else "blocked"), gap_text(e)
         res.gap("{0}: {1}".format(brs_store.assembly(uf), res.detail))

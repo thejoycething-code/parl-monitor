@@ -7,7 +7,8 @@
 #   cd ~ && JOB_TIMEOUT=10800 nohup ~/runner/parl-monitor/tools/mini_run.sh \
 #     it-stenografici-backfill >> ~/runner/logs/it-stenografici-backfill.log 2>&1 &
 #
-#     LEGS      legislatures, in order (default "17 16")
+#     LEGS      legislatures, in order (default "17 16"; "18" for the
+#               18th's June 2021 to September 2022, held nowhere else)
 #     MINUTES   clock for the reading (default 160)
 #     SITTINGS  only these, read again if held: "16:10,674 17:320,774"
 #               (after a parser fix; LEGS is then not used)
@@ -26,7 +27,7 @@ MINUTES="${MINUTES:-160}"
 LEGS="${LEGS:-17 16}"
 SITTINGS="${SITTINGS:-}"
 for part in $SITTINGS; do
-  [[ "$part" =~ ^1[67]:[0-9]+(,[0-9]+)*$ ]] || { echo "SITTINGS must look like 16:10,674, not '$part'"; exit 2; }
+  [[ "$part" =~ ^1[678]:[0-9]+(,[0-9]+)*$ ]] || { echo "SITTINGS must look like 16:10,674, not '$part'"; exit 2; }
 done
 python3 tools/raw_state.py --pull || exit 1
 rc=0

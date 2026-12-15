@@ -43,6 +43,7 @@ Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
 from __future__ import annotations
 
 import datetime
+import html
 import os
 import re
 import sys
@@ -75,6 +76,16 @@ SELECT ?d ?date ?who ?title ?xml WHERE {{
  OPTIONAL {{ ?d bcn:tieneDocumentoAkomaNtoso ?xml }}
  FILTER(str(?date) >= "{0}" && str(?date) <= "{1}")
 }}"""
+# A diary's sections and the single voices in them, each with its XML, for the
+# few files the library cannot serve (HTTP 500 on 17 diaries of 2024 to 2026,
+# 15 December 2026); a short section is there as its voices and its title only.
+SECTIONS = """PREFIX bcn: <http://datos.bcn.cl/ontologies/bcn-resources#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+SELECT ?s ?x ?title WHERE {{
+ ?s bcn:esParteDe <http://datos.bcn.cl/recurso/cl/documento/{0}> ; bcn:descripcionXML ?x .
+ OPTIONAL {{ ?up bcn:tieneSeccionRecurso ?s ; dc:title ?title }}
+}}"""
+WHOLE = 0.7                    # the least share of a diary's numbered paragraphs its sections must hold
 
 
 def configure(client):
@@ -269,6 +280,45 @@ def diaries(run, since, until):
     return sorted(out.values(), key=lambda r: (r[1], r[0]), reverse=True)
 
 
+def from_sections(client, n):
+    """The diary's XML put together from its sections in the library's database,
+    or None when they do not hold the whole. Every paragraph is numbered through
+    the diary (id="akn706631-ds3-p31"), which gives the order and shows a hole;
+    a section inside another ('ds6-ds7-ds8' in 'ds6-ds7') comes with it."""
+    url = SPARQL + "?" + urllib.parse.urlencode(
+        {"query": SECTIONS.format(n), "format": "application/sparql-results+json"})
+    reply = client.get_json(url, FEED, "sections-" + n, archive=False, timeout=TIMEOUT)
+    found = {}
+    for b in ((reply or {}).get("results") or {}).get("bindings") or []:
+        title = (b.get("title") or {}).get("value") or ""
+        if title or b["s"]["value"] not in found:
+            found[b["s"]["value"]] = (re.sub(r"^\s*<\?xml[^>]*\?>", "", b["x"]["value"]), title)
+    parts, numbers = [], set()
+    for name, (xml, title) in found.items():
+        if any(name.startswith(other + "-") for other in found):
+            continue
+        held = [int(x) for x in re.findall(r'<p\b[^>]*\bid="[^"]*-p(\d+)"', xml)]
+        if held:
+            if title:
+                xml = "<debateSection><heading>{0}</heading>{1}</debateSection>".format(html.escape(title), xml)
+            parts.append((min(held), xml))
+            numbers.update(held)
+    if not numbers or len(numbers) < WHOLE * max(numbers):
+        return None
+    return "<diary>{0}</diary>".format("".join(xml for _, xml in sorted(parts)))
+
+
+def text_of(client, n):
+    """The diary's XML: its file, else its sections."""
+    try:
+        return client.get_bytes(DOC.format(n) + ".xml", FEED, "diario-" + n, archive=False, timeout=TIMEOUT)
+    except FetchError:
+        raw = from_sections(client, n)
+        if not raw:
+            raise
+        return raw
+
+
 def fill_parties(conn):
     """The party of the day on stored speeches joined to a member whose party
     was not on file when they were read."""
@@ -314,7 +364,7 @@ def speeches(run):
 def process(run, diary, roll):
     n, date, who, title, _xml = diary
     house, chamber = CHAMBERS[who]
-    raw = run.client.get_bytes(DOC.format(n) + ".xml", FEED, "diario-" + n, archive=False, timeout=TIMEOUT)
+    raw = text_of(run.client, n)
     said = contributions(raw)
     people = roll.near(house, date)
     doc_id = "bcn/" + n

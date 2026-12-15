@@ -628,10 +628,33 @@ class AutoDrainTests(unittest.TestCase):
         hb.record(conn, plans[("pl", "votes")], plans[("pl", "votes")].periods[0], "done", 0, 1, "")
         lines = []
         keys = tool.auto_keys(conn, plans, "2010-01-01", log=lines.append)
-        self.assertEqual(keys, [("fr", "votes"), ("pl", "votes"), ("pl", "speeches")])
+        # Plans never run go first (15 December 2026: starved plans first),
+        # in the usual order, votes first; pl:votes ran just now.
+        self.assertEqual(keys, [("fr", "votes"), ("pl", "speeches"), ("pl", "votes")])
         self.assertIn("it:votes", lines[0])
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", limit=1), [("fr", "votes")])
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", skip=("fr", "pl")), [])
+
+    def test_a_plan_left_waiting_for_two_days_goes_first(self):
+        # 15 December 2026: twelve plans a night, votes first then the alphabet,
+        # left later plans (uy speeches, every questions plan) waiting for days.
+        tool = self._load_tool()
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        plans = self._plans()
+        now = datetime.datetime(2026, 12, 15, 6, 0)
+        for key, when in ((("fr", "votes"), "2026-12-15T01:00:00Z"),
+                          (("it", "votes"), "2026-12-15T02:00:00Z"),
+                          (("pl", "votes"), "2026-12-15T03:00:00Z"),
+                          (("de", "votes"), "2026-12-14T23:00:00Z"),
+                          (("pl", "speeches"), "2026-12-12T10:00:00Z")):
+            for period in plans[key].periods:
+                hb.record(conn, plans[key], period, "partial", 3, 1, "", now=when)
+        lines = []
+        keys = tool.auto_keys(conn, plans, "2010-01-01", now=now, log=lines.append)
+        self.assertEqual(keys[0], ("pl", "speeches"))
+        self.assertEqual(keys[1:], [("de", "votes"), ("fr", "votes"), ("it", "votes"), ("pl", "votes")])
+        self.assertIn("pl:speeches", lines[-1])
 
     def test_a_country_whose_site_showed_a_captcha_is_left_out(self):
         # 13 December 2026: parlament.hu answered a CAPTCHA to the history
@@ -774,3 +797,26 @@ class HeartbeatTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SupersededTests(unittest.TestCase):
+    """15 December 2026: a period no plan names any more stops reading as a gap."""
+
+    def test_an_unfinished_period_left_out_of_the_plan_is_retired_not_deleted(self):
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        p = plan([(1, "2020-01-01", "2021-01-01"), (2, "2019-01-01", "2020-01-01")])
+        hb.record(conn, p, p.periods[0], "partial", 3, 10, "half read")
+        old = hb.Period("old-label", "2010-01-01", "2011-01-01", ("tools/x.py",), 10)
+        hb.record(conn, p, old, "failed", 1, 5, "host closed")
+        gone = hb.Period("gone-done", "2009-01-01", "2010-01-01", ("tools/x.py",), 10)
+        hb.record(conn, p, gone, "done", 0, 5, "fine")
+        n = hb.retire_orphans(conn, {(p.cc, p.kind): p}, log=lambda *_: None)
+        self.assertEqual(n, 1)
+        rows = hb.progress(conn)
+        self.assertEqual(rows[("pl", "votes", "old-label")]["status"], hb.SUPERSEDED)
+        self.assertIn("was failed", rows[("pl", "votes", "old-label")]["note"])
+        self.assertIn("host closed", rows[("pl", "votes", "old-label")]["note"])
+        self.assertEqual(rows[("pl", "votes", p.periods[0].label)]["status"], "partial")
+        self.assertEqual(rows[("pl", "votes", "gone-done")]["status"], "done")
+        self.assertEqual(hb.retire_orphans(conn, {(p.cc, p.kind): p}, log=lambda *_: None), 0)

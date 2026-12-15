@@ -476,7 +476,8 @@ def store_speech(conn, cc, rec, match, today):
         "title_areas, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) "
         "ON CONFLICT(speech_id) DO UPDATE SET doc_id=excluded.doc_id, date=excluded.date, "
         "debate=excluded.debate, speaker=excluded.speaker, party=excluded.party, "
-        "role=excluded.role, excerpt=excluded.excerpt, text=excluded.text, url=excluded.url, "
+        "role=excluded.role, person_id=COALESCE(excluded.person_id, {0}_speeches.person_id), "
+        "excerpt=excluded.excerpt, text=excluded.text, url=excluded.url, "
         "areas=excluded.areas, matched_terms=excluded.matched_terms, tier=excluded.tier, "
         "title_areas=excluded.title_areas, last_seen=excluded.last_seen".format(cc),
         (rec["speech_id"], rec.get("doc_id"), rec.get("date"), rec.get("chamber"),
@@ -938,6 +939,12 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
                         "again".format(cc))
         if not args.dry_run:
             conn.commit()
+    if not args.dry_run:
+        from src import former_members
+        n = former_members.fill(conn, cc)
+        conn.commit()
+        if n:
+            print("  {0}-chamber: {1} stored speech(es) given their speaker's party".format(cc, n))
     print("{0}-chamber: {1} document(s) read since {2}, {3} segment(s) in them; {4} speech(es) "
           "and {5} question(s) on our ground{6}; {7} gap(s){8}.".format(
               cc, run.docs, since, run.segments, run.speeches, run.questions,

@@ -570,6 +570,8 @@ class OlderFormTests(unittest.TestCase):
 
     def test_representation_is_a_mark(self):
         self.assertEqual(pe_sicr.zone_position("Rep"), "REP")
+        # 26 September 2018 prints 'CO' and 'FA' for its 'Com' and 'F' rows.
+        self.assertEqual([pe_sicr.zone_position(x) for x in ("CO", "FA", "LO", "CE")], ["COM", "F", "LO", "LE"])
 
 
 class FormsOf2011To2017Tests(unittest.TestCase):
@@ -631,6 +633,23 @@ class FormsOf2011To2017Tests(unittest.TestCase):
             r = self.rec(totals, n, **cells)
             self.assertFalse(pe_sicr.adds_up(r), totals)
         self.assertIsNone(pe_sicr.infer_one(self.rec({"SI": 90, "AUS": 39, "LP": None}, SI=90, AUS=39)))
+
+
+
+class ChairNotCountedTests(unittest.TestCase):
+    """2006-2015: the presiding member is in no printed total (15 December 2026)."""
+
+    def test_the_chair_never_stands_in_for_a_misread_member(self):
+        # 10 November 2011, 10:44: 76 'SI' and 6 'SinRes' printed; one 'SinRes'
+        # read as 'SI' used to pass with the chair as the sixth.
+        def rec(si, sr, date):
+            marks = ["PRES"] + ["SI"] * si + ["SR"] * sr + ["LO"] * 23 + ["AUS"] * 23 + ["SUS"]
+            return {"kind": "vote", "record": None, "date": date, "time": "10:44", "unread": 0,
+                    "cells": [{"name_raw": "M{0}, X".format(i), "position": m} for i, m in enumerate(marks)],
+                    "totals": dict({k: 0 for k in pe_sicr.TOTALS}, SI=76, SR=6, LO=23, AUS=23, SUS=1)}
+        self.assertFalse(pe_sicr.adds_up(rec(77, 5, "2011-11-10")))
+        self.assertFalse(pe_sicr.adds_up(dict(rec(77, 5, None), apart=True)))
+        self.assertTrue(pe_sicr.adds_up(rec(76, 6, "2011-11-10")))
 
 
 if __name__ == "__main__":

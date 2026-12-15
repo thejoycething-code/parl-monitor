@@ -66,6 +66,12 @@ class FrameTest(unittest.TestCase):
         self.assertEqual(B.board_of(frame("0127-002"))[1], 0)
         self.assertEqual(B.board_of(frame("not-a-board"))[1], 0)
 
+    def test_the_board_pushed_up_the_frame_is_read_too(self):
+        """23 April 2026, 108/003: 19 Sí in and four senators still to press."""
+        raw = frame("0108-higher", layout=2)
+        self.assertFalse(B.is_grid(B.tiles(raw)))
+        self.assertEqual(B.board_of(raw), ("GGGG.GG.YGY.GG..G.GGGY.GGGGYG.G.", 2))
+
     def test_the_board_as_it_closed_is_the_last_grid_frame_of_a_run(self):
         mid, done, other = frame("0127-002-mid-vote"), frame("0127-002"), frame("not-a-board")
 
@@ -304,6 +310,25 @@ class RunTest(StoreBase):
         finally:
             B.MAPS = saved
         self.assertTrue(any("no board found" in g for g in self.gaps()))
+
+
+class ThirdDesignTest(unittest.TestCase):
+    """23 and 29 April and 6 May 2026: the board pushed up the frame."""
+
+    def test_the_three_sittings_seat_every_senator_as_in_mid_april(self):
+        maps, reads = B.load_maps(), B.load_reads()
+        B.add_names(maps)
+        p = maps["periods"][0]
+        B.reseat(reads, p)
+        seat = lambda d: [p["tiles"][str(k)]["name"] for k in reads[d]["seats"]]
+        for d, n in (("2026-04-23", 20), ("2026-04-29", 30), ("2026-05-06", 20)):
+            self.assertEqual(len(reads[d]["boards"]), n)
+            self.assertEqual(seat(d), seat("2026-04-15"), d)
+
+    def test_a_sitting_with_no_board_on_screen_is_not_fetched_again(self):
+        reads = B.load_reads()
+        for d in B.NO_BOARD:
+            self.assertEqual(reads[d]["boards"], [], d)
 
 
 class DriftTest(unittest.TestCase):

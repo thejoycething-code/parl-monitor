@@ -452,6 +452,17 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM co_gacetas WHERE kind='missing'")
                          .fetchone()[0], g.MISS_RUN)
 
+    def test_older_camara_actas_are_owed_but_not_older_senate_ones(self):
+        """15 December 2026: the speeches walk classified 2022-23 issues; the
+        Cámara's votes are in no open data, the Senate's are (ucmr-52df)."""
+        conn = store()
+        for year, number, kind in ((2022, 5, "camara_acta"), (2022, 6, "senado_acta"),
+                                   (2017, 1, "camara_acta"), (2026, 1, "senado_acta")):
+            conn.execute("INSERT INTO co_gacetas (gaceta_key, year, number, kind) VALUES (?,?,?,?)",
+                         (g.gaceta_key(year, number), year, number, kind))
+        self.assertEqual(g.owed(conn, camara=True), [(2022, 5, "camara_acta"), (2026, 1, "senado_acta")])
+        self.assertEqual(g.owed(conn), [(2026, 1, "senado_acta")])
+
     def test_a_failed_read_stays_owed(self):
         class Flaky(FakeClient):
             def get_bytes(self, url, feed, slug, **kw):

@@ -773,8 +773,14 @@ QUESTIONS = [
          "only finishes what is left.",
          periods=once("since-2010", "2010-01-01", ["tools/ca_openparliament.py",
                                                    "--backfill-questions", "--since", "2010-01-01",
-                                                   "--minutes", "{minutes}"], 2000),
-         hosts=("api.openparliament.ca",)),
+                                                   "--minutes", "{minutes}"], 2000)
+         # 15 December 2026: from the 45th Parliament the Hansard prints no question
+         # (openparliament has one sitting's, 15 September 2025), and the weekly reads
+         # only the last three weeks of the House's Written Questions site: Q-225 to
+         # Q-1415 were never read. The ledger skips a question page already read.
+         + (Period("house-45-1", "2025-05-26", "",
+                   ("tools/ca_chamber.py", "--since", "2025-05-26", "--budget-seconds", B), 1900),),
+         hosts=("api.openparliament.ca", "www.ourcommons.ca")),
     Plan("de", "questions", "ready",
          "DIP: Vorgänge and Drucksachen (Kleine Anfragen and their Antworten) by title term",
          "2009-10-27",
@@ -1120,7 +1126,14 @@ SPEECHES = [
          "eu_speeches --days covering back to the 9th term's first sitting (2 July 2019).",
          periods=once("since-2019", "2019-07-02", [
              "tools/eu_speeches.py", "--days",
-             str((datetime.date.today() - datetime.date(2019, 7, 2)).days)], 3000),
+             str((datetime.date.today() - datetime.date(2019, 7, 2)).days)], 3000)
+         # 15 December 2026: each search kept only its newest 50 (no paging),
+         # so 2021-23 held 20-90 a year; a trial of the paged search found
+         # 1,857 speeches not yet read. The API holds none before July 2021.
+         + (Period("since-2021-r2", "2021-07-01", "",
+                   ("tools/eu_speeches.py", "--days",
+                    str((datetime.date.today() - datetime.date(2021, 7, 1)).days),
+                    "--budget-seconds", B), 4000),),
          hosts=("data.europarl.europa.eu",)),
     Plan("nl", "speeches", "ready", "Tweede Kamer OData Verslagen (VLOS), plenary", "2013",
          "One window from 2010 that resumes by the reports read; VLOS reports begin around "
@@ -1201,7 +1214,10 @@ SPEECHES += [
          hosts=("www2.congreso.gob.pe", "senado.congreso.gob.pe", "diputados.congreso.gob.pe")),
     Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
          "hu_chamber --term N (W-API token from ~/runner/env, never printed).",
-         periods=chamber_terms("hu", [(42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
+         # 15 December 2026: the sitting term's first months (May to September 2026,
+         # before the weeklies' window) were never read: 25 sitting days, no speech.
+         periods=chamber_terms("hu", [(43, "2026-05-09", WEEKLIES_FROM),
+                                      (42, "2022-05-02", "2026-05-08"), (41, "2018-05-08", "2022-05-01"),
                                       (40, "2014-05-06", "2018-05-07"), (39, "2010-05-14", "2014-05-05"),
                                       (38, "2006-05-16", "2010-05-13")], "www.parlament.hu", 15000),
          hosts=("www.parlament.hu",)),
@@ -1302,6 +1318,11 @@ SPEECHES.append(
                                                    "--budget-seconds", B], 670)
          # 14 December 2026 (UK gaps thread): January 2010 to 9 September 2012 from the
          # Assembly's own archived Official Reports (HTML to 2011, PDFs for 2012).
+         # 15 December 2026: the old plain "Speaker" format (141 sittings of Sep 2012 to
+         # Jul 2014 read as empty) and ministers' answers, read again from the raw archive.
+         + (Period("since-2012-r2", "2012-09-10", "2026-12-15",
+                   ("tools/ni_speeches.py", "--since", "2012-09-01", "--until", "2026-12-15",
+                    "--redo-before", "2026-12-15", "--budget-seconds", B), 670),)
          + (Period("archive-2010", "2010-01-01", "2012-09-09",
                    ("tools/ni_speeches_archive.py", "--since", "2010-01-01", "--budget-seconds", B),
                    330),),
@@ -1339,7 +1360,13 @@ SPEECHES.append(
          # (901 never read for speeches; tools/hr_chamber.py sitting_speeches).
          + (Period("sabor-11", "2024-05-22", "2026-09-30",
                    ("tools/hr_chamber.py", "--only", "speeches", "--since", "2024-05-22",
-                    "--until", "2026-09-30", "--budget-seconds", B), 60),),
+                    "--until", "2026-09-30", "--budget-seconds", B), 60),
+            # 15 December 2026: the 6th and 7th Sabor's transcripts are low ids
+            # (about 3,000 to 15,660), which the walk above never reaches.
+            Period("sazivi-6-7", "2010-01-01", "2015-12-27",
+                   ("tools/hr_chamber.py", "--only", "speeches", "--since", "2010-01-01",
+                    "--until", "2015-12-27", "--budget-seconds", B), 600,
+                   env={"HR_TD_TOP": "15800"})),
          hosts=("edoc.sabor.hr",)))
 SPEECHES.append(
     Plan("es", "speeches", "ready",

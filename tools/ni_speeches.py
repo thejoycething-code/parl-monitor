@@ -39,6 +39,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import sys
 import time
 
@@ -52,6 +53,18 @@ from src.ingest import ni_hansard, niassembly  # noqa: E402
 FEED = "ni-speeches"
 REPORTS = niassembly.BASE + "/hansard.asmx/GetAllHansardReports_JSON"
 MEMBER_SPEAKER = "Speaker (MlaName)"
+# 15 December 2026: before about July 2014 the open data types every speaker
+# plain "Speaker" (typeId 2), the chair included ("Mr Speaker:", RelatedItemId
+# 45), so 141 sittings of September 2012 to July 2014 read as 0 speeches.
+# Ministers answering ("Speaker (MinisterAndName)") are members too and were
+# left out in every year. The chair, "Some Members" and the like stay out.
+MEMBER_KINDS = {MEMBER_SPEAKER, "Speaker (MinisterAndName)"}
+PLAIN_SPEAKER = "Speaker"
+CHAIR = re.compile(r"^(?:Mr|Madam|Mrs|Ms)\s+(?:Principal\s+)?(?:Deputy\s+)?Speaker\b"
+                   r"|^Some\s+Members|^Members\b|^Several\s+Members", re.I)
+# Sittings read before this reader version are read again when they gave no
+# speech (the old format) or with --redo-before (ministers).
+READER_VERSION = "2026-12-15"
 HEADER_TYPE = "0"
 SPOKEN = "Spoken Text"
 
@@ -82,7 +95,8 @@ def speeches_of(sitting):
     for c in comps:
         if c.type_id == HEADER_TYPE and c.text:
             heading = c.text
-        elif c.kind == MEMBER_SPEAKER:
+        elif c.kind in MEMBER_KINDS or (c.kind == PLAIN_SPEAKER and c.type_id == "2"
+                                         and not CHAIR.match(c.text or "")):
             rec = {"key": "nis{0}".format(c.component_id), "person": c.related_id or None,
                    "speaker": c.text.rstrip(":").strip(), "heading": heading, "text": []}
             by_id[c.component_id] = rec
@@ -135,6 +149,8 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=3600)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
+    ap.add_argument("--redo-before", default=None,
+                    help="read again every sitting last read before this date (a reader fix)")
     args = ap.parse_args(argv)
     if args.since_days is not None:
         args.since = (datetime.date.today() - datetime.timedelta(days=args.since_days)).isoformat()
@@ -148,7 +164,9 @@ def main(argv=None):
     except (FetchError, ValueError) as exc:
         print("  [gap] {0}: the report list: {1}".format(FEED, str(exc)[:160]))
         return 1
-    done = {r[0] for r in conn.execute("SELECT dated FROM ni_speech_reads")}
+    done = {r[0] for r in conn.execute(
+        "SELECT dated FROM ni_speech_reads WHERE NOT (speeches = 0 AND read_on < ?) "
+        "AND read_on >= ?", (READER_VERSION, args.redo_before or ""))}
     todo = [d for d in days if args.since <= d <= (args.until or "9999") and d not in done]
     print("ni-speeches: {0} sitting(s) from {1} to {2}, {3} to read".format(
         sum(1 for d in days if args.since <= d <= (args.until or "9999")), args.since,

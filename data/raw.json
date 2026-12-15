@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 550074725,
+      "bytes": 551747798,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6714,6 +6714,10 @@
         "be-regions",
         "be-rollcalls",
         "be-senators",
+        "bo-chamber",
+        "bo-questions",
+        "bo-rollcalls",
+        "esr-chamber",
         "hn-chamber",
         "hr-pq-answers",
         "hr-questions",
@@ -6747,13 +6751,14 @@
         "us-division-brief",
         "us-record",
         "us-senate-record",
-        "ve-rulings"
+        "ve-rulings",
+        "whatson"
       ],
-      "files": 15058,
-      "parts": 21,
+      "files": 15137,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-15T04:47:39Z",
-      "sha256": "c4e48c81be633df35962dce4fae50ce90a6ea156cbc4377e60f582a62253cdbf"
+      "published_utc": "2026-12-15T05:58:11Z",
+      "sha256": "d2659dce6d0018b84f77555d72e7f24685b7be3cbc0ee27c139cee44ec7264dc"
     },
     "captions": {
       "bytes": 2035476,

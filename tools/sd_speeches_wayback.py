@@ -203,6 +203,25 @@ def resolve_name(name, idx, titles):
 
 _VOTE_LINE = re.compile(r"([^<>]*?):\s*For\s+(\d+),\s*Abstain\s+(\d+),\s*Against\s+(\d+)\.?", re.I)
 _ROLL_NAME = re.compile(r"^[A-Z][\w'’.-]+(?: [\w'’.-]+)?, [A-Z][\w'’. -]{0,30}$")
+_GLUED = re.compile(r"^(.+?, [^,]*?[a-z.])\s?([A-Z][\w'’.-]+(?: [\w'’.-]+)?, .+)$")
+
+
+def _split_glued(lines):
+    """Two roll-call names the Record printed with no break between them:
+    'Jones, ElinJones, Ieuan Wyn' -> 'Jones, Elin', 'Jones, Ieuan Wyn'."""
+    out = []
+    for line in lines:
+        text = _plain(line)
+        while True:
+            m = _GLUED.match(text)
+            if not m:
+                break
+            out.append(m.group(1))
+            text = m.group(2)
+        out.append(text)
+    return out
+
+
 _NDM = re.compile(r"\b(NDM\d+|OAQ\d+|LCM\d+)\b")
 
 
@@ -261,9 +280,9 @@ def parse_rop_votes(page):
             for side, cell in zip(sides, cells):
                 if not side:
                     continue
-                for nm in re.split(r"<br\s*/?>", cell, flags=re.I):
+                for nm in _split_glued(re.split(r"<br\s*/?>", cell, flags=re.I)):
                     nm = re.sub(r"^.*?(?:voted for|voted against|abstained):", "", _plain(nm), flags=re.I).strip()
-                    nm = re.sub(r",\s*(?:Yr Arglwydd/)?Lord$", ", Lord", nm)     # "Elis-Thomas, Yr Arglwydd/Lord"
+                    nm = re.sub(r",\s*(?:Yr Arglwydd/)?Lord(?: [A-Z][a-z]+)?$", ", Lord", nm)    # "Elis-Thomas, Yr Arglwydd/Lord Dafydd"
                     if _ROLL_NAME.match(nm):
                         votes.append((_surname_first(nm), side))
         if not result and i + 1 < len(parts):
@@ -380,6 +399,9 @@ def main(argv=None):
         read, ours = read + r2, ours + o2
         if unplaced:
             print("  {0} speech(es) on our ground left out: speaker not placed".format(unplaced))
+    if "--no-aspx" not in (argv if argv is not None else sys.argv):
+        r3, o3 = aspx_pass(conn, client, tax, wl, now, started, args.budget_seconds, gaps)
+        read, ours = read + r3, ours + o3
     print("sd-speeches-wayback: {0} sitting(s) read, {1} speech(es) on our ground; {2} gap(s)".format(
         read, ours, len(gaps)))
     conn.close()
@@ -453,6 +475,118 @@ def html_pass(conn, client, tax, wl, now, started, budget, gaps):
     print("sd-speeches-wayback: named votes {0} division(s), {1} on our ground, {2} name(s) with no Senedd number".format(
         *vote_totals))
     return read, ours, unplaced
+
+
+# 15 December 2026: the Record of 2014-16 sat at www.assembly.wales/en/bus-home/pages/rop.aspx
+# ?meetingid=N (Modern.gov meeting ids; the Fourth Assembly's run below 3600). Each contribution
+# names its member with a Modern.gov UID link, the Senedd's own member number.
+ASPX_PREFIXES = ("www.assembly.wales/en/bus-home/pages/rop.aspx", "assembly.wales/en/bus-home/pages/rop.aspx")
+_MEETING = re.compile(r"(?i)[?&]meetingid=(\d+)")
+_ASPX_DATE = re.compile(r'ropMeetingDateLabel">(\d{2})/(\d{2})/(20\d\d)<')
+_CONTRIB = re.compile(r'class="contributionContainer"(.*?)(?=class="contributionContainer"|\Z)', re.S)
+
+
+def parse_aspx_cdx(text):
+    """{meeting id: [(timestamp, url), ...] newest first} of archived 2014-16 Record pages."""
+    out = {}
+    for line in text.splitlines():
+        parts = line.split()
+        if len(parts) < 2:
+            continue
+        m = _MEETING.search(parts[1])
+        if m and "language=cy" not in parts[1].lower():
+            out.setdefault(m.group(1), []).append((parts[0], parts[1]))
+    return {k: sorted(set(v), reverse=True) for k, v in out.items()}
+
+
+def parse_rop_aspx(page):
+    """(date, [(n, member uid, name, heading, english text)]) of a 2014-16 Record page,
+    chair left out; (None, []) if it is not a plenary Record."""
+    m = _ASPX_DATE.search(page)
+    if not m or "The Record of Proceedings" not in page:
+        return None, []
+    day = "{0}-{1}-{2}".format(m.group(3), m.group(2), m.group(1))
+    out, heading, n = [], None, 0
+    for block in _CONTRIB.findall(page):
+        heads = re.findall(r'class="agendaHeading">(.*?)</span>', block, re.S)
+        if heads:
+            heading = _plain(heads[-1])     # Welsh in the left column, English in the right
+            heading = re.sub(r"^\d+\.\s*", "", heading).strip() or heading
+            continue
+        who = re.search(r'class="memberName">(.*?)</span>.*?mgUserInfo\.aspx\?UID=(\d+)', block, re.S)
+        if not who:
+            continue
+        texts = [_plain(t) for t in re.findall(r'class="contribContainer[^"]*">(.*?)</div>', block, re.S)]
+        texts = [t for t in texts if t]
+        if not texts:
+            continue
+        n += 1
+        name = _plain(who.group(1))
+        job = re.search(r'class="memberJob">(.*?)</span>', block, re.S)
+        if _HTML_CHAIR.search(name) or (job and _HTML_CHAIR.search(_plain(job.group(1)))):
+            continue
+        text = min(texts, key=lambda t: len(_WELSH.findall(t)) / max(1, len(t.split())))
+        out.append((n, who.group(2), name, heading, text))
+    return day, out
+
+
+def aspx_pass(conn, client, tax, wl, now, started, budget, gaps):
+    """The Record pages of 2014-16: (pages read, speeches stored)."""
+    pages = {}
+    for prefix in ASPX_PREFIXES:
+        q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("filter", "statuscode:200"),
+                                    ("fl", "timestamp,original")])
+        try:
+            for k, v in parse_aspx_cdx(client.get_text(CDX + "?" + q, FEED, "wayback-cdx-rop-aspx-" +
+                                                       prefix.split("/")[0], timeout=300)).items():
+                pages.setdefault(k, []).extend(v)
+        except FetchError as exc:
+            gaps.append("aspx index {0}: {1}".format(prefix, str(exc)[:120]))
+    pages = {k: sorted(set(v), reverse=True) for k, v in pages.items() if int(k) < 3600}
+    held = {r[0].split("-")[0][3:] for r in conn.execute("SELECT key FROM sd_events WHERE key LIKE 'sdx%'")}
+    if os.environ.get("SD_WAYBACK_REDO") == "1":
+        held = set()
+    todo = sorted((p for p in pages if p not in held), key=int, reverse=True)
+    print("sd-speeches-wayback: {0} archived 2014-16 Record page(s), {1} to read".format(len(pages), len(todo)))
+    read, ours, err = 0, 0, None
+    for mid in todo:
+        if time.monotonic() - started > budget:
+            gaps.append("budget")
+            break
+        page = None
+        for ts, url in pages[mid][:3]:
+            try:
+                page = client.get_text(RAW.format(ts=ts, url=url), FEED, "rop-aspx-" + mid, timeout=180)
+                break
+            except FetchError as exc:
+                err = exc
+        if page is None:
+            gaps.append(mid)
+            print("  [gap] {0}: Record meeting {1}: {2}".format(FEED, mid, str(err)[:120]))
+            continue
+        day, speeches = parse_rop_aspx(page)
+        if not day:
+            continue
+        read += 1
+        if not (FLOOR <= day <= CEILING):
+            continue
+        for n, uid, name, heading, body in speeches:
+            matches = filt.match_passages(tax, wl, body, title=heading or "")
+            if not matches:
+                continue
+            areas, terms, excerpt = filt.aggregate_passages(matches)
+            if not areas:
+                continue
+            ours += 1
+            conn.execute(
+                "INSERT INTO sd_events (key, member_id, member_name, dated, heading, areas, matched_terms, "
+                "excerpt, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) ON CONFLICT(key) DO UPDATE SET "
+                "areas=excluded.areas, matched_terms=excluded.matched_terms, excerpt=excluded.excerpt, "
+                "last_seen=excluded.last_seen",
+                ("sdx{0}-{1}".format(mid, n), uid, name, day, heading, json.dumps(areas), json.dumps(terms),
+                 excerpt, now, now))
+        conn.commit()
+    return read, ours
 
 
 if __name__ == "__main__":

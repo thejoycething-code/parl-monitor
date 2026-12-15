@@ -9,6 +9,7 @@ import os
 import sqlite3
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -122,6 +123,65 @@ class Pull(unittest.TestCase):
         row = conn.execute("SELECT chamber, yeas, nays, result, source FROM ca_divisions "
                            "WHERE division_key='senate-41-2-j007-1'").fetchone()
         self.assertEqual(row, ("senate", 28, 63, "Negatived", "senate-journals"))
+
+
+
+LISTED = """SENATORS OF CANADA
+ALPHABETICAL LIST
+(June 4, 2013)
+Senator Designation
+Post Office
+Address
+Political
+Affiliation
+The Honourable
+Andreychuk, A. Raynell . . . Saskatchewan . . . . . .Regina, Sask. . . . . . Conservative
+Charette-Poulin, Marie-P. . .
+Nord de l'Ontario/Northern Ontario . . . . . . . . . Ottawa, Ont. . . . . . . . . Liberal
+McCoy, Elaine . . . . . . . . . . . Alberta . . . . . . .Calgary, Alta. . . . . . . Independent (PC)
+Nancy Ruth. . . . . . . . . . . . . Cluny . . . . . . .Toronto, Ont. . . . . . . . . . . Conservative
+Smith, David P., P.C. . . . . . . . Cobourg . . . . . .Toronto, Ont. . . . . . . . Liberal
+Smith, Larry W. . . . . . . . . . . Saurel . . . . . . .Hudson, Que. . . . . . . . . Conservative
+Verner, Jos\u00e9e, P.C. . . . . . . . . Montarville . . . . . . . . . .
+Saint-Augustin-de-Desmaures, Que. . . . Conservative"""
+
+
+class BillAndParty(unittest.TestCase):
+    """15 December 2026: C-304's two amendments of 26 June 2013 had no bill,
+    and 311 positions had no party."""
+
+    def test_the_bill_is_the_one_the_item_opens_with(self):
+        day = ("Third reading of Bill C-419, An Act respecting language skills. Ordered, That it be placed on the Orders. "
+               "o o o Third reading of Bill C-304, An Act to amend the Canadian Human Rights Act. The Honourable Senator "
+               "Nancy Ruth moved in amendment, that it be amended in clause 2. " + "x " * 900)
+        self.assertEqual(sj.item_bill(day), "C-304")
+        self.assertIsNone(sj.item_bill(day + " o o o That the Senate call upon the Government to apologise."))
+        self.assertIsNone(sj.item_bill("Third reading of Bill C-304 with no item mark"))
+
+    def test_the_list_gives_each_senators_party_on_the_day(self):
+        with mock.patch.object(sj, "MIN_LISTED", 5):
+            listed = sj.parse_senators_list(LISTED)
+        self.assertEqual(len(listed), 7)
+        self.assertEqual([sj.party_of(x, listed) for x in (
+            "Andreychuk", "Charette-Poulin", "McCoy", "Nancy Ruth", "Smith (Cobourg)", "Smith (Saurel)", "Verner")],
+            ["C", "Lib.", "Independent (PC)", "C", "Lib.", "C", "C"])
+        self.assertIsNone(sj.party_of("Smith", listed))
+        self.assertIsNone(sj.party_of("Wells", listed))
+        self.assertEqual(sj.parse_senators_list(LISTED), [])       # seven names are not the Senate
+
+    def test_the_list_of_the_votes_own_month_is_read_once(self):
+        conn = store()
+        for n, d in ((168, "2013-05-30"), (169, "2013-06-04"), (170, "2013-06-05"), (181, "2013-06-26")):
+            conn.execute("INSERT INTO ca_senate_sittings (sitting_key, parliament, session, number, date) VALUES (?,41,1,?,?)",
+                         ("411-%d" % n, n, d))
+        client = mock.Mock()
+        client.get_bytes.return_value = b"%PDF"
+        with mock.patch.object(sj, "MIN_LISTED", 5), mock.patch.object(sj, "pdf_text", return_value=LISTED):
+            lists = sj.PartyLists(conn, client, 41, 1)
+            self.assertEqual(len(lists.on("2013-06-26")), 7)
+            self.assertEqual(len(lists.on("2013-06-17")), 7)
+        self.assertEqual(client.get_bytes.call_count, 1)
+        self.assertIn("/411/debates/pdf/169db_2013-06-04-e.pdf", client.get_bytes.call_args[0][0])
 
 
 if __name__ == "__main__":

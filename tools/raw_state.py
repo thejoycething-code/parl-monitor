@@ -117,6 +117,12 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
+# Where archives are downloaded and packed: beside data/raw, not in /tmp. On
+# the Mini /tmp is the small internal disk; on 15 December 2026 it filled up
+# and eight jobs stopped with "no space left on device" while the SSD that
+# holds data/raw had 661 GB free.
+SCRATCH = os.path.join(ROOT, "data", ".raw-scratch")
+SCRATCH_KEEP_S = 24 * 3600
 SIDECAR = os.path.join(ROOT, "data", "raw.json")
 PULLED = os.path.join(ROOT, "data", ".raw-pulled")      # local: {folder: [digests held]}
 # local: {folder: {"sha256": published digest, "files": {rel: bytes}}} for the
@@ -161,6 +167,20 @@ ASSET_LIMIT = int(1.9e9)
 # absent = 1). The digest is still the folder's content over every part.
 PART_BYTES = int(1.5e9)
 API = "https://api.github.com"
+
+
+def scratch_dir(prefix, now=None):
+    """A new folder under SCRATCH. One a killed run left behind goes after a
+    day: these hold only copies of published archives, or of data/raw."""
+    os.makedirs(SCRATCH, exist_ok=True)
+    for name in os.listdir(SCRATCH):
+        old = os.path.join(SCRATCH, name)
+        try:
+            if name.startswith("raw-") and (now or time.time()) - os.path.getmtime(old) > SCRATCH_KEEP_S:
+                shutil.rmtree(old, ignore_errors=True)
+        except OSError:
+            pass
+    return tempfile.mkdtemp(prefix=prefix, dir=SCRATCH)
 
 
 def asset_name(folder, part=1):
@@ -925,7 +945,7 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=
     seeded = 0
     held = _held()
     mismatched = []
-    tmp = tempfile.mkdtemp(prefix="raw-pull-")
+    tmp = scratch_dir("raw-pull-")
     try:
         for folder in whole + filtered:
             meta = side[folder]
@@ -1154,7 +1174,7 @@ def push(log=print, only=None):
     moved_record = {}     # {folder: the published file set}, for a folder merged this run
     now = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
     run = os.environ.get("GITHUB_RUN_ID") and "run " + os.environ["GITHUB_RUN_ID"] or "local"
-    tmp = tempfile.mkdtemp(prefix="raw-push-")
+    tmp = scratch_dir("raw-push-")
     try:
         for folder in folders:
             path = os.path.join(RAW, folder)
@@ -1363,7 +1383,7 @@ def fill_parts(folder, log=print):
     if digest_of(files, path)[0] != meta["sha256"]:
         log("  {0}: this copy is not the published content; nothing sent".format(folder))
         return 1
-    tmp = tempfile.mkdtemp(prefix="raw-fill-")
+    tmp = scratch_dir("raw-fill-")
     try:
         have, lost = {}, []
         for part in range(1, parts_of(meta) + 1):

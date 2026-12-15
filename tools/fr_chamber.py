@@ -462,6 +462,13 @@ def parse_question(q, kind, leg=None):
     num = (q.get("identifiant") or {}).get("numero")
     idx = q.get("indexationAN") or {}
     analyses = (idx.get("analyses") or {}).get("analyse")
+    if not analyses:
+        # The 15th legislature's dump spells it {"ANALYSE": {"ANA": ...}}
+        # (15 December 2026): read as missing, its 45,665 questions were
+        # classified on the one-word rubrique alone (0.7% on our ground,
+        # against 2 to 3% in the 14th and 16th).
+        analyses = (idx.get("ANALYSE") or {}).get("ANA") if isinstance(idx.get("ANALYSE"), dict) else None
+    analyses = [a for a in analyses if isinstance(a, str)] if isinstance(analyses, list) else analyses
     analyse = "; ".join(analyses) if isinstance(analyses, list) else (analyses or "")
     tq = _one((q.get("textesQuestion") or {}).get("texteQuestion")) or {}
     rep = _one((q.get("textesReponse") or {}).get("texteReponse")) or {}

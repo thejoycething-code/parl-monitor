@@ -62,6 +62,27 @@ class ActaTests(unittest.TestCase):
                           ("María del Rosario Guerra de la Espriella", "Le quiero pedir."),
                           ("Juan Carlos Restrepo Escobar", "De la oficina.")])
 
+    def test_the_camara_heading_of_2020_and_2021(self):
+        text = cc.tidy("Intervención Representante Fabio Fernando\nArroyave Rivas:\nEl aborto no.\n"
+                       "Dirección de Presidencia Jennifer Kristin Arias\nFalla:\nGracias.\n"
+                       "Intervención del Representante Juan Carlos Lozada Vargas:\nSeñora Presidenta.\n"
+                       "Intervención Representante Inti Raúl Asprilla Reyes:\nGracias.\n"
+                       "Intervención Representante César Augusto Lorduy Maldonado .......... 29\n")
+        said = cc.contributions(text, "camara_acta")
+        self.assertEqual([(i, t["name"], t["text"]) for i, t in cc.numbered("d", said)],
+                         [("d#0.1", "Fabio Fernando Arroyave Rivas", "El aborto no."),
+                          ("d#1", "Juan Carlos Lozada Vargas", "Señora Presidenta."),
+                          ("d#1.1", "Inti Raúl Asprilla Reyes", "Gracias.")])
+
+    def test_the_party_of_a_member_of_2010_to_2022(self):
+        former = cc.former_members()
+        party = lambda name, date, ch="camara": cc.former_party(name, ch, date, former)
+        self.assertEqual(party("Inti Raúl Asprilla Reyes", "2021-11-10"), "Alianza Verde")        # 'Inti Asprilla'
+        self.assertEqual(party("Juan Carlos Lozada Vargas", "2021-11-10"), "Partido Liberal Colombiano")   # 'Losada'
+        self.assertIsNone(party("Inti Raúl Asprilla Reyes", "2023-11-10"))
+        self.assertIsNone(party("Inti Raúl Asprilla Reyes", "2021-11-10", "senado"))
+        self.assertIsNone(party("Juan Carlos", "2021-11-10"))                                     # several fit
+
     def test_dates(self):
         for text, want in (
                 ("Acta número 70 de la sesión plenaria presencial del miércoles 14\nde mayo de 2025", (0, 70, "2025-05-14")),
@@ -81,10 +102,12 @@ class ActaTests(unittest.TestCase):
 
     def test_an_undated_issue_is_read_again_once(self):
         conn = db.init_db(db.connect(":memory:"))
-        for doc, date, version in (("a", None, "co-1"), ("b", None, "co-1" + cc.UNDATED), ("c", "2026-04-21", "co-1")):
-            conn.execute("INSERT INTO co_record_reads (doc_id, feed, date, version, status) VALUES (?,'speeches',?,?,'read')",
-                         (doc, date, version))
-        self.assertEqual([cc.due(conn, d, "camara_acta") for d in "abc"], [True, False, False])
+        day = "2026-04-21"
+        for doc, date, version, n in (("a", None, "co-1", 9), ("b", None, "co-1" + cc.UNDATED, 9), ("c", day, "co-1", 9),
+                                      ("d", day, "co-1", 0), ("e", day, "co-3", 0), ("f", None, "co-3", 9)):
+            conn.execute("INSERT INTO co_record_reads (doc_id, feed, date, version, segments, status) "
+                         "VALUES (?,'speeches',?,?,?,'read')", (doc, date, version, n))
+        self.assertEqual([cc.due(conn, d, "camara_acta") for d in "abcdef"], [True, False, False, True, False, True])
 
 
 class RunTests(unittest.TestCase):

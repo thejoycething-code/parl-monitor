@@ -1,0 +1,53 @@
+"""The party of speakers the rosters do not cover (src/former_members.py)."""
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from src import db, former_members as fm  # noqa: E402
+
+
+class FormerMembersTests(unittest.TestCase):
+    def test_every_list_reads(self):
+        for cc in ("bo", "do", "ec", "gt", "hn", "uy"):
+            rows = fm.load(cc)
+            self.assertGreater(len(rows), 100, cc)
+            for start, end, words, party in rows:
+                self.assertRegex(start, r"^\d{4}-\d\d-\d\d$")
+                self.assertLess(start, end)
+                self.assertTrue(len(words) and party)
+        self.assertEqual(fm.load("xx"), [])
+
+    def test_who_fits(self):
+        hn = fm.load("hn")
+        self.assertEqual(fm.party_of("José Celín Discua Elvir", "2012-07-20", hn), "PARTIDO NACIONAL DE HONDURAS")
+        self.assertIsNone(fm.party_of("José Celín Discua Elvir", "2023-07-20", hn))      # no list of that term
+        self.assertIsNone(fm.party_of("Discua", "2012-07-20", hn))                       # one word names nobody
+        two = [("2020-01-01", "2024-01-01", fm.key("Ana Ruiz Pérez"), "A"), ("2020-01-01", "2024-01-01", fm.key("Ana Ruiz Gil"), "B")]
+        self.assertIsNone(fm.party_of("Ana Ruiz", "2021-01-01", two))
+        self.assertEqual(fm.party_of("Ana Ruíz Gil", "2021-01-01", two), "B")
+
+    def test_fill_leaves_a_printed_party_alone(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for sid, speaker, party, role in (("1", "José Celín Discua Elvir", None, "member"), ("2", "José Celín Discua Elvir", "X", "member"),
+                                          ("3", "José Celín Discua Elvir", None, "guest"), ("4", "Nadie Conocido", None, "member")):
+            conn.execute("INSERT INTO hn_speeches (speech_id, speaker, party, role, date) VALUES (?,?,?,?,'2012-07-20')",
+                         (sid, speaker, party, role))
+        self.assertEqual(fm.fill(conn, "hn"), 1)
+        self.assertEqual([r[0] for r in conn.execute("SELECT party FROM hn_speeches ORDER BY speech_id")],
+                         ["PARTIDO NACIONAL DE HONDURAS", "X", None, None])
+
+    def test_the_tool_fills_every_country(self):
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+        import speech_parties
+        conn = db.init_db(db.connect(":memory:"))
+        for cc, speaker, date in (("hn", "José Celín Discua Elvir", "2012-07-20"), ("pa", "Zulay Rodríguez Lu", "2021-02-18")):
+            conn.execute("INSERT INTO {0}_speeches (speech_id, speaker, role, date) VALUES ('1',?,'member',?)".format(cc), (speaker, date))
+        got = speech_parties.run(conn)
+        self.assertEqual({cc for cc, n in got.items() if n}, {"hn", "pa"})
+        self.assertEqual(sum(speech_parties.run(conn).values()), 0)                      # nothing left the second time
+
+
+if __name__ == "__main__":
+    unittest.main()

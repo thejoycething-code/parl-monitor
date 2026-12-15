@@ -133,7 +133,7 @@ UNITS = {"un": 1, "uno": 1, "una": 1, "dos": 2, "tres": 3, "cuatro": 4, "cinco":
 # (10 December 2026: the LXIV's actas read too, and the LXV's once its votes
 # carry their real titles; before, every day was asked under /Gaceta/66/ and
 # the older votes' days were 404s or "unreadable").
-LEGISLATURES = (64, 65, 66)
+LEGISLATURES = (61, 62, 63, 64, 65, 66)   # back to 2009 (15 December 2026)
 LEGISLATURE = 66                        # the current one (kept for callers)
 
 
@@ -142,10 +142,24 @@ def day_url(iso):
     return "{0}/Gaceta/{1}/{2}/{3}/{2}{4}{5}.html".format(BASE, leg_of(iso), y, MONTHS[int(m) - 1], m, d)
 
 
+def is_reserved(title):
+    """A vote on reserved articles, in any legislature's wording: the LXVI's
+    "EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS", the LXI-LXIII's mixed-case
+    "en lo particular los artículos reservados, en sus términos" or "en lo
+    particular, el artículo 35, fracción VIII, reservado" (15 December 2026);
+    never the vote on "los artículos no reservados"."""
+    t = (title or "").upper()
+    return "EN LO PARTICULAR" in t and "RESERVAD" in t and "NO RESERVAD" not in t
+
+
 def leg_of(iso):
-    """The legislature sitting on an ISO date: LXIV from 1 Sept 2018, LXV from
-    1 Sept 2021, LXVI from 1 Sept 2024."""
-    return 66 if iso >= "2024-09-01" else 65 if iso >= "2021-09-01" else 64
+    """The legislature sitting on an ISO date (LXI from 1 Sept 2009 to LXVI
+    from 1 Sept 2024)."""
+    for leg, start in ((66, "2024-09-01"), (65, "2021-09-01"), (64, "2018-09-01"), (63, "2015-09-01"),
+                       (62, "2012-09-01")):
+        if iso >= start:
+            return leg
+    return 61
 
 
 def text_of(page):
@@ -278,12 +292,12 @@ def candidates(conn):
     """Reserved-articles votes with a tally and no reservas stored (or only
     reservas stored before REREAD_BEFORE: read once more, then restamped),
     newest first."""
-    return [dict(zip(("division_key", "date", "favor", "contra"), r)) for r in conn.execute(
-        "SELECT d.division_key, d.date, d.favor, d.contra FROM mx_divisions d WHERE d.chamber='diputados' "
-        "AND d.legislature IN ({0}) AND d.title LIKE ? AND d.favor IS NOT NULL AND COALESCE((SELECT MAX(r.first_seen) FROM mx_reservas r "
+    return [dict(zip(("division_key", "date", "favor", "contra"), r[:4])) for r in conn.execute(
+        "SELECT d.division_key, d.date, d.favor, d.contra, d.title FROM mx_divisions d WHERE d.chamber='diputados' "
+        "AND d.legislature IN ({0}) AND d.title LIKE '%reservad%' AND d.favor IS NOT NULL AND COALESCE((SELECT MAX(r.first_seen) FROM mx_reservas r "
         "WHERE r.division_key = d.division_key), '') < ? ORDER BY d.date DESC, d.division_key DESC".format(
         ",".join(str(n) for n in LEGISLATURES)),
-        (RESERVED, REREAD_BEFORE))]
+        (REREAD_BEFORE,)) if is_reserved(r[4])]
 
 
 def store(conn, key, block, url, tax, today):
@@ -312,9 +326,9 @@ def run(conn, client, today, tax, budget=None, log=print):
         # Only the day's reserved-articles votes: a "lo no reservado" vote or
         # another law's vote with the same tally (both unanimous, 481-0) made
         # the match ambiguous and left the reservas a gap (11 December 2026).
-        divs = [dict(zip(("division_key", "favor", "contra"), r)) for r in conn.execute(
-            "SELECT division_key, favor, contra FROM mx_divisions WHERE chamber='diputados' AND "
-            "legislature=? AND date=? AND title LIKE ?", (leg_of(date), date, RESERVED))]
+        divs = [dict(zip(("division_key", "favor", "contra"), r[:3])) for r in conn.execute(
+            "SELECT division_key, favor, contra, title FROM mx_divisions WHERE chamber='diputados' AND "
+            "legislature=? AND date=?", (leg_of(date), date)) if is_reserved(r[3])]
         blocks, days = [], []           # (issue day, block): every acta of `date`, wherever printed
         d = datetime.date.fromisoformat(date)
         for k in range(1, LOOKAHEAD + 1):

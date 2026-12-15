@@ -146,10 +146,12 @@ WITNESS_LI = re.compile(r"<li>\s*([^<]+?)\s*(?:<em[^>]*>([^<]*)</em>)?\s*</li>",
 COMMITTEE_ID = re.compile(r"CommitteeId&quot;:(\d+)", re.I)
 LIST_LINK = re.compile(r'href="/en/committees/([a-z]{4})/\d{2}-\d"', re.I)
 DOC_START = re.compile(r'id="content-viewer-document"', re.I)
-EVIDENCE_HEAD = re.compile(r"<b>\s*EVIDENCE\s*</b>", re.I)
+# Before the 43rd Parliament the heading is "Issue 1 - Evidence - November 21, 2013".
+EVIDENCE_HEAD = re.compile(r"<b>\s*EVIDENCE\s*</b>|<h[1-3]\b[^>]*>\s*(?:<[^>]+>\s*)*Issue\b(?:(?!</h[1-3]).){0,80}?"
+                           r"\bEvidence\b", re.I | re.S)
 DATELINE = re.compile(r"^[A-Z][A-Za-z .'\-]+, (?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|"
                       r"Sunday), ([A-Z][a-z]+) (\d{1,2}), (\d{4})$")
-MET_AT = re.compile(r"this day at (\d{1,2})(?::(\d{2}))?\s*([ap])\.m\.", re.I)
+MET_AT = re.compile(r"this day,?\s+at (\d{1,2})(?::(\d{2}))?\s*([ap])\.m\.", re.I)
 IN_THE_CHAIR = re.compile(r"^\(?\s*(?:Deputy |Acting )?Chair\s*\)?\s*,?\s*in the chair", re.I)
 OFFICER = re.compile(r"Clerk of the Committee|Committee Clerk|Library of Parliament|"
                      r"Legislative Clerk|Procedural Clerk", re.I)

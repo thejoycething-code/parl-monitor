@@ -31,6 +31,7 @@ with gaps or a refusal; what was stored is kept), 1 (nothing could run).
 from __future__ import annotations
 
 import argparse
+import datetime
 import os
 import sys
 
@@ -57,6 +58,7 @@ KIND_ORDER = ("votes", "speeches", "questions", "members", "bills", "committees"
               "secondary", "petitions", "registers", "states")
 AUTO_LIMIT = 12
 AUTO_MAX_RUNS = 3
+STARVED_HOURS = 48
 
 
 def _refused(row):
@@ -126,11 +128,28 @@ def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=
         if all(hb.stuck(r, max_runs) for r in owed):
             stuck.append("{0}:{1}".format(cc, kind))
             continue
-        out.append((cc, kind))
+        # The plan's latest run of any period: a plan that ran last night is
+        # not starved, however many periods it still owes.
+        last = max([(r.get("last_run") or "") for (c, k, _p), r in rows.items()
+                    if c == cc and k == kind] or [""])
+        out.append(((cc, kind), last))
+    # A plan that has not run for STARVED_HOURS goes first, longest waiting first
+    # (15 December 2026): with votes first and then the alphabet, twelve
+    # plans a night left later ones (pe, pl, uy speeches; every questions
+    # plan) waiting for days whenever twelve earlier ones owed anything.
+    stamp = (now or datetime.datetime.now(datetime.timezone.utc)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    cut = (datetime.datetime.strptime(stamp, "%Y-%m-%dT%H:%M:%SZ")
+           - datetime.timedelta(hours=STARVED_HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    starved = [(k, last) for k, last in out if last < cut]
+    starved.sort(key=lambda kl: kl[1])
+    rest = [k for k, last in out if last >= cut]
     if stuck and log:
         log("auto: left out, every owed period already ran {0} times without finishing "
             "(a refusal or a reader to fix): {1}".format(max_runs, " ".join(stuck)))
-    return out[:limit]
+    if starved and log:
+        log("auto: first, owing and not run for {0} hours: {1}".format(
+            STARVED_HOURS, " ".join("{0}:{1}".format(*k) for k, _l in starved)))
+    return ([k for k, _l in starved] + rest)[:limit]
 
 
 def status_lines(conn, plans, since):
@@ -197,6 +216,7 @@ def main(argv=None):
     if args.plans and args.plans.strip().lower() == "auto":
         conn = db.connect(args.db)
         hb.ensure_schema(conn)
+        hb.retire_orphans(conn, plans)
         skip = tuple((os.environ.get("HB_AUTO_SKIP") or "").replace(",", " ").split())
         keys = auto_keys(conn, plans, args.since,
                          limit=int(os.environ.get("HB_AUTO_LIMIT") or AUTO_LIMIT),
@@ -235,6 +255,7 @@ def main(argv=None):
             print("\n".join(history_inventory.report(conn, plans)))
         else:
             hb.ensure_schema(conn)
+            hb.retire_orphans(conn, plans)
             print("\n".join(status_lines(conn, plans, args.since)))
         conn.close()
         return 0

@@ -47,6 +47,8 @@ data/.store-pulled
 # A collect lane's start mark (tools/collect_stage.py, 14 November 2026).
 data/.collect-began
 data/raw/
+# Archives on their way in or out (tools/raw_state.py scratch_dir).
+data/.raw-scratch/
 data/.raw-pulled
 # What this copy published per raw folder (tools/raw_state.py add-ons).
 data/.raw-index.json
