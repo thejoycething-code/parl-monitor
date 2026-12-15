@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 1837354234,
+      "bytes": 1837354278,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6744,6 +6744,7 @@
         "co-rollcalls",
         "consultation",
         "de-agenda",
+        "division",
         "do-rollcalls",
         "ec-rollcalls",
         "esr-chamber",
@@ -6819,11 +6820,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 43318,
-      "parts": 8,
+      "files": 43320,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-15T17:35:33Z",
-      "sha256": "fd54defd9609dfdedd6bb63dae91a22f72e7afd3e4d0abc1963efcc83dc66991"
+      "published_utc": "2026-12-15T19:00:17Z",
+      "sha256": "4b043328e6d69e689e075e304820dfb57fb1f2ca1d22c2b8914ff66ac4353368"
     },
     "captions": {
       "bytes": 2035476,
