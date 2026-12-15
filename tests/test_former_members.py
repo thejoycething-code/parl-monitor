@@ -48,11 +48,11 @@ class FormerMembersTests(unittest.TestCase):
         self.assertEqual({cc for cc, n in got.items() if n}, {"hn", "pa"})
         self.assertEqual(sum(speech_parties.run(conn).values()), 0)                      # nothing left the second time
     def test_ecuadors_split_of_january_2018(self):
-        ec = ??.load("ec")
+        ec = fm.load("ec")
         who = "Aguiñaga Vallejo Marcela Paola"                 # elected for Alianza PAIS, left with Correa
-        self.assertEqual(??.party_of(who, "2017-11-01", ec), "Alianza PAIS")
-        self.assertEqual(??.party_of(who, "2019-11-01", ec), "Revolución Ciudadana")
-        self.assertEqual(??.party_of("Bustamante Ponce Fernando Xavier", "2010-08-03", ec), "Alianza PAIS")
+        self.assertEqual(fm.party_of(who, "2017-11-01", ec), "Alianza PAIS")
+        self.assertEqual(fm.party_of(who, "2019-11-01", ec), "Revolución Ciudadana")
+        self.assertEqual(fm.party_of("Bustamante Ponce Fernando Xavier", "2010-08-03", ec), "Alianza PAIS")
 
 
 if __name__ == "__main__":
