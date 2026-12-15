@@ -131,6 +131,24 @@ class TextTests(unittest.TestCase):
         self.assertEqual(len(bo.rolls(bo.sittings(HEAD + ROLL + TAIL)[0]["turns"])), 1)
 
 
+class YearTests(unittest.TestCase):
+    def test_a_year_misprinted(self):
+        self.assertEqual(bo.year_of("redactor/02-el-redactor-febrero-2026", "2025-02-05"), "2026-02-05")
+        self.assertEqual(bo.year_of("redactor/02-el-redactor-febrero-2026", "2026-02-26"), "2026-02-26")
+        self.assertEqual(bo.year_of("redactor/12-el-redactor-diciembre-2025", "2025-11-30"), "2025-11-30")   # another month stands
+
+    def test_stored_speeches(self):
+        conn = db.init_db(db.connect(":memory:"))
+        bo_store.ensure_schema(conn)
+        for key, doc, date in (("a", "redactor/02-el-redactor-febrero-2026", "2025-02-05"),
+                               ("b", "redactor/02-el-redactor-febrero-2026", "2026-02-26")):
+            conn.execute("INSERT INTO bo_speeches (speech_id, doc_id, date, speaker, role, party) VALUES (?,?,?,?,?,?)",
+                         (key, doc, date, "Carlos Alarcón Mondonio", "member", "Comunidad Ciudadana"))
+        self.assertEqual((bo.redate(conn), bo.redate(conn)), (1, 0))
+        self.assertEqual([tuple(r) for r in conn.execute("SELECT speech_id, date, party FROM bo_speeches ORDER BY 1")],
+                         [("a", "2026-02-05", None), ("b", "2026-02-26", "Comunidad Ciudadana")])
+
+
 class RunTests(unittest.TestCase):
     def test_a_volume(self):
         conn = db.init_db(db.connect(":memory:"))

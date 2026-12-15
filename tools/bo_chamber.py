@@ -144,6 +144,25 @@ def day_in(line):
         return None
 
 
+def year_of(volume_id, date):
+    """The date with its volume's year, when the heading prints the volume's month
+    of another year: '5 de febrero de 2025' in February 2026's."""
+    when = re.search(r"({0})\b.*?(20\d\d)".format("|".join(MONTHS)), fold(volume_id or ""))
+    if when and date and MONTHS.index(when.group(1)) + 1 == int(date[5:7]) and when.group(2) != date[:4]:
+        return when.group(2) + date[4:]
+    return date
+
+
+def redate(conn):
+    """Stored speeches of a sitting whose heading misprints the year: the date put
+    right, and the party, taken for the wrong Asamblea, left for former_members.fill.
+    The speech_id stands. Returns how many."""
+    wrong = [(year_of(doc, date), key) for key, doc, date in conn.execute("SELECT speech_id, doc_id, date FROM bo_speeches")
+             if year_of(doc, date) != date]
+    conn.executemany("UPDATE bo_speeches SET date=?, party=NULL WHERE speech_id=?", wrong)
+    return len(wrong)
+
+
 def opening(lines, i):
     """(title, date) when line i is a sitting's own heading: not the notice of
     the next one, which an 'ORDEN DEL DÍA' follows, nor the index's."""
@@ -405,6 +424,7 @@ def process(run, volume, roster):
     held = sittings(pdf_text(raw))
     said = matched = chars = members = named = votes = 0
     for s in held:
+        s["printed"], s["date"] = s["date"], year_of(volume["id"], s["date"])
         debate, about, bill = "", None, None
         titles = {"printed": printed_titles(s)}
         called_over = rolls(s["turns"])
@@ -432,7 +452,7 @@ def process(run, volume, roster):
                 continue
             matched += 1
             title = debate or s["title"]
-            run.speech({"speech_id": "{0}#{1}#{2}".format(doc_id, s["date"] + "-" + cs.short_id(s["title"])[:4], i),
+            run.speech({"speech_id": "{0}#{1}#{2}".format(doc_id, s["printed"] + "-" + cs.short_id(s["title"])[:4], i),
                         "doc_id": doc_id, "date": s["date"], "chamber": CHAMBER,
                         "debate_id": cs.short_id(doc_id, s["date"], title), "debate": title,
                         "speaker": who[1] if who else proper(t["name"]), "party": who[3] if who else None,
@@ -478,7 +498,7 @@ def store_roll(run, volume, sitting, first, last, answers, roster, titles):
                  if len(k) == 1), None)
     question = next((q for q in reversed(asked) if re.search(r"vota|nominal|consult", fold(q))), asked[-1] if asked else "")
     title = bill_title(run.conn, bill, titles) if bill else ""
-    key = "bo-dip-{0}-{1}".format(sitting["date"], cs.short_id(volume["id"], sitting["title"], first)[:6])
+    key = "bo-dip-{0}-{1}".format(sitting.get("printed", sitting["date"]), cs.short_id(volume["id"], sitting["title"], first)[:6])
     rows, seen = [], set()
     for i in sorted(answers):
         t = turns[i]
