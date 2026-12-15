@@ -7,6 +7,8 @@
 # From es.wikipedia.org, "Anexo:Congresistas colombianos 2010-2014", "2014-2018",
 # "2018-2022" and "2022-2026", and "Anexo:Congreso de la Republica de Colombia
 # 2026-2030" (CC BY-SA), read 15 December 2026; substitutes included.
+# Where the Gaceta spells a name otherwise ('Alex Javier' for 'Alex Xavier'), both stand;
+# the 2022 list has senator Meisel as 'Mesiel'.
 # term (from 20 July to 19 July) -> chamber -> party -> names
 "2010-2014":
   senado:
@@ -1012,6 +1014,7 @@
       - "Robert Daza Guevara"
       - "Julio César Estrada Cordero"
       - "Alex Xavier Flórez Hernández"
+      - "Alex Javier Flórez Hernández"
       - "Pedro Hernando Flórez Porras"
       - "Gloria Inés Flórez Schneider"
       - "Richard Humberto Fuelantala Delgado"
@@ -1043,6 +1046,7 @@
       - "Jonathan Ferney Pulido Hernández"
       - "Iván Leónidas Name Vásquez"
     "Centro Democrático":
+      - "Carlos Manuel Meisel Vergara"
       - "Josué Alirio Barrera Rodríguez"
       - "María Fernanda Cabal Molina"
       - "Enrique Cabrales Baquero"
@@ -1113,6 +1117,7 @@
       - "Hugo Danilo Lozano Pimiento"
       - "Edinson Vladimir Olaya Mancipe"
       - "Carlos Edward Osorio Aguiar"
+      - "Carlos Edward Osorio Aguilar"
       - "Óscar Darío Pérez Pineda"
       - "Yulieth Andrea Sánchez Carreño"
       - "Eduard Alexis Triana Rincón"
@@ -1138,6 +1143,7 @@
       - "Javier Alexander Sánchez Reyes"
       - "Julio César Triana Quintero"
       - "Jorge Wilson Murcia Olaya"
+      - "Jorge Dilson Murcia Olaya"
       - "Víctor Andrés Tovar Trujillo"
     "Fuerza Ciudadana":
       - "Íngrid Johana Aguirre Juvinao"
@@ -1206,6 +1212,7 @@
       - "Juan Carlos Wills Ospina"
       - "Gerardo Yepes Caro"
       - "Antonio Armando Zabaraín D'Arce"
+      - "Armando Antonio Zabaraín Arce"
       - "Yamil Hernando Arana Padauí"
     "Partido Liberal Colombiano":
       - "Hugo Alfonso Archila Suárez"
@@ -1249,6 +1256,7 @@
       - "Catherine Juvinao Clavijo"
       - "Juan Camilo Londoño Barrera"
       - "Luvi Katherin Miranda Peña"
+      - "Luvi Katherine Miranda Peña"
       - "Elkin Rodolfo Ospina Ospina"
       - "Gloria Liliana Rodríguez Valencia"
       - "Jaime Raúl Salamanca Torres"
