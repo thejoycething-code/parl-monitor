@@ -217,7 +217,8 @@ class Reader(unittest.TestCase):
         self.assertEqual(asked[1], "https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/PLN/11L/DSPLN1100001A.pdf")
         for key, part in (("cm-10", "pleno10/pdf/064.pdf"), ("as-11", "11J091.pdf"), ("ri-10", "dspr-10-59"),
                           ("cn-10", "/pub/10/ds/"), ("ib-10", "PL-10-"), ("ga-11", "D11"), ("md-12", "XII-DS-"),
-                          ("nc-10", "Plen10")):
+                          ("nc-10", "Plen10"), ("ar-10", "/X-Legislatura.2824"), ("ar-11", "/XI-Legislatura.3151"),
+                          ("ex-10", "pub=10DSAE66.PDF"), ("ex-11", "pub=11DSAE1.PDF")):
             del asked[:]
             ch.PAST[key](self.ctx(Client()))
             self.assertIn(part, asked[0])
@@ -226,6 +227,23 @@ class Reader(unittest.TestCase):
         base = "https://web.parlamentib.es/repositori/PUBLICACIONS/11/ple/PL-11-"
         rows = [("20240101000000", base + n + ".pdf") for n in ("002-01", "002-02", "003")]
         self.assertEqual([i for i, _ in ch.ib_items(rows)], ["ib:PL-11-003", "ib:PL-11-002-02", "ib:PL-11-002-01"])
+
+    def test_aragon_before_is_read_from_the_year_asked_for(self):
+        row = '<a href="https://bases.cortesaragon.es/bases/original.nsf/(DSCA11)/AA{0}/$File/DSCA_{0}_Pleno_{1}.pdf">'
+        read = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                return (row.format(50, "2021-10-07") + row.format(58, "2022-02-10y11")
+                        + row.format("A-17", "2022-03-01").replace("_Pleno", "_Hacienda")
+                        + row.format(62, "2022-04-7y8").replace("_Pleno", ""))
+
+            def get_bytes(self, url, feed, slug, **kw):
+                read.append(url)
+                raise ch.FetchError("u", "f", "s", 1, "no")
+        ch.PAST["ar-10"](self.ctx(Client()))
+        self.assertEqual([u.rsplit("/", 1)[1] for u in read], ["DSCA_58_Pleno_2022-02-10y11.pdf", "DSCA_62_2022-04-7y8.pdf"])
+        self.assertEqual(ch.ar_date("ar:DSCA_62_2022-04-7y8.pdf"), "2022-04-07")
 
     def test_numbers_of_the_legislature_before(self):
         self.assertEqual([ch.past_number(x) for x in ("md:XII-DS-142", "nc:Plen10111")], [142, 111])
