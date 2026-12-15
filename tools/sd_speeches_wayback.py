@@ -282,7 +282,7 @@ def parse_rop_votes(page):
                     continue
                 for nm in _split_glued(re.split(r"<br\s*/?>", cell, flags=re.I)):
                     nm = re.sub(r"^.*?(?:voted for|voted against|abstained):", "", _plain(nm), flags=re.I).strip()
-                    nm = re.sub(r",\s*(?:Yr Arglwydd/)?Lord$", ", Lord", nm)     # "Elis-Thomas, Yr Arglwydd/Lord"
+                    nm = re.sub(r",\s*(?:Yr Arglwydd/)?Lord(?: [A-Z][a-z]+)?$", ", Lord", nm)    # "Elis-Thomas, Yr Arglwydd/Lord Dafydd"
                     if _ROLL_NAME.match(nm):
                         votes.append((_surname_first(nm), side))
         if not result and i + 1 < len(parts):

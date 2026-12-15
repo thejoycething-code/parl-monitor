@@ -161,3 +161,10 @@ class AspxTests(unittest.TestCase):
         got = w.parse_aspx_cdx(ASPX_CDX)
         self.assertEqual(sorted(got), ["3111", "4304"])
         self.assertEqual(len(got["4304"]), 1)
+
+
+class LordTests(unittest.TestCase):
+    def test_lord_with_first_name(self):
+        page = VOTES.replace("Elis-Thomas, Yr Arglwydd/Lord<br/>", "Elis-Thomas, Yr Arglwydd/Lord Dafydd<br/>")
+        names = [nm for nm, _ in w.parse_rop_votes(page)[0][7]]
+        self.assertIn("Lord Elis-Thomas", names)
