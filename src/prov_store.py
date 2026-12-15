@@ -377,7 +377,42 @@ def tally(printed, votes):
 # members than its total, or no printed totals: still not trusted.
 PARTIAL = "*"
 PARTIAL_WORDS = "one member's vote unknown, the printed names trusted"
-PARTIAL_FOOTNOTE = "* One member's vote on this division is unknown (the names printed fall one short of the Clerk's count); the printed names are trusted."
+PARTIAL_FOOTNOTE = ("* The names printed for this division are one short of, or (Northwest Territories) one more than, "
+                    "the Clerk's count; the printed names are trusted, so one member's vote is uncertain.")
+
+
+# ONE NAME TOO MANY (15 December 2026, Chris on a decision card: "Yes, trust
+# them"), the Northwest Territories only. The mirror of the rule above: one
+# side prints exactly ONE name more than the Clerk's count, every other side
+# matches, every name resolves, and no member is printed twice or on two
+# sides. The printed names are trusted, with the same asterisk: which name the
+# Clerk did not count cannot be read from the record.
+ONE_EXTRA_PROVINCES = ("nt",)
+ONE_EXTRA_WORDS = "one name more than the Clerk's count, the printed names trusted"
+
+
+def one_extra(printed, votes):
+    """True when exactly one side prints one name more than its total and
+    nothing else is wrong (see ONE_EXTRA_PROVINCES)."""
+    if not printed or all(printed.get(p) is None for p in POSITIONS):
+        return False
+    if any(not v.get("member_key") for v in votes):
+        return False
+    keys = [v["member_key"] for v in votes]
+    if len(keys) != len(set(keys)):
+        return False                    # printed twice, on one side or on both
+    over = 0
+    for position in POSITIONS:
+        want = printed.get(position)
+        have = sum(1 for v in votes if v["position"] == position)
+        if want is None:
+            if have:
+                return False
+            continue
+        if have - want not in (0, 1):
+            return False
+        over += have - want
+    return over == 1
 
 
 def is_partial(note):
@@ -698,6 +733,8 @@ def partial_trust(d):
                     PARTIAL, PARTIAL_WORDS, own2, words, rest))
         if one_unknown(printed, votes):
             return dict(d, positions_ok=1, tally_note="{0} {1}: {2}".format(PARTIAL, PARTIAL_WORDS, note))
+        if d.get("prov") in ONE_EXTRA_PROVINCES and one_extra(printed, votes):
+            return dict(d, positions_ok=1, tally_note="{0} {1}: {2}".format(PARTIAL, ONE_EXTRA_WORDS, note))
     return d
 
 
