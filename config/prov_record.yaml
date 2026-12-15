@@ -431,6 +431,18 @@ provinces:
         why: >-
           The same member for Interlake; the seat rule's given-name guard
           (one name contained in the other) cannot match Tom and Thomas.
+  "pe":
+    sponsors:
+      - printed: "Bradley Trivers"
+        member: "brad-trivers"
+        legislatures: [65]
+        verified_against: "The Assembly's member pages, as stored: the Island's one Trivers is Brad, Rustico-Emerald."
+        why: "The bill pages print the member's full name."
+      - printed: "Hon. Wesley Sheridan"
+        member: "wes-sheridan"
+        legislatures: [63, 64]
+        verified_against: "The Assembly's record, as stored: the one Sheridan is Wes, Kensington-Malpeque."
+        why: "The bill pages print the member's full name."
   "on":
     sponsors:
       - printed: "Miller, Norman"

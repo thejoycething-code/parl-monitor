@@ -1038,12 +1038,32 @@ def load_sponsors(prov, path=None):
     return _reviewed(prov, "sponsors", ("printed", "member", "legislatures", "verified_against", "why"), path)
 
 
+def _plain_name(text):
+    return re.sub(r"\W+", " ", re.sub(r"^(?:Hon|Honourable|Mr|Mrs|Ms|Miss|Dr)\b\.?\s*", "", text or "", flags=re.I)).lower().strip()
+
+
+def voted_members(conn, prov):
+    """({printed name: {member_key}}, {(member_key, legislature)} who cast a
+    recorded vote there). Prince Edward Island's roster has no terms before
+    the 65th Assembly and only 15 of the 66th's, so 107 bills whose sponsor is
+    printed in full found nobody (15 December 2026)."""
+    names = {}
+    for key, name in conn.execute("SELECT member_key, name FROM prov_members WHERE prov=?", (prov,)):
+        names.setdefault(_plain_name(name), set()).add(key)
+    return names, {(k, int(leg)) for k, leg in conn.execute(
+        "SELECT DISTINCT v.member_key, d.legislature FROM prov_votes v JOIN prov_divisions d "
+        "ON d.division_key=v.division_key WHERE d.prov=? AND v.member_key IS NOT NULL AND d.legislature IS NOT NULL", (prov,))}
+
+
 def link_sponsors(conn, prov, log=print, resolver=None):
     """Set prov_bills.sponsor_key where the printed sponsor names exactly one
     member holding a term in the bill's legislature on its first-reading day
     (the legislature alone when the bill carries no date). The same
     unique-or-nothing rule as a vote: an ambiguous or unknown sponsor stays
     NULL and is counted, never guessed. A key already set is never changed.
+    Where the roster has no term, a recorded vote in that legislature stands
+    for one, for a sponsor printed with the member's whole name (never one
+    the resolver calls ambiguous: Quebec has two Eric Girards).
     Returns {'sponsors_linked': n, 'sponsors_unlinked': m}."""
     r = resolver or Resolver.from_conn(conn, prov).with_record(prov)
     reviewed = {(a["printed"], int(leg)): str(a["member"]) for a in load_sponsors(prov) for leg in a["legislatures"]}
@@ -1051,6 +1071,7 @@ def link_sponsors(conn, prov, log=print, resolver=None):
     rows = conn.execute(
         "SELECT bill_key, legislature, sponsor, stages FROM prov_bills WHERE prov=? "
         "AND sponsor_key IS NULL AND COALESCE(sponsor, '') != ''", (prov,)).fetchall()
+    names = voted = None
     for key, leg, sponsor, stages in rows:
         label = sponsor_label(sponsor)
         member, how = r.resolve(label, first_reading(stages), leg)
@@ -1059,8 +1080,15 @@ def link_sponsors(conn, prov, log=print, resolver=None):
             # term in that legislature starts later: the legislature alone.
             member, how = r.resolve(label, None, leg)
         if member is None:
+            if names is None:
+                names, voted = voted_members(conn, prov)
             known = reviewed.get((sponsor, int(leg)))
-            if known and conn.execute("SELECT 1 FROM prov_member_terms WHERE prov=? AND member_key=? AND "
+            whole = names.get(_plain_name(label), set()) if str(how).startswith("unknown") else set()
+            if len(whole) == 1 and (next(iter(whole)), int(leg)) in voted:
+                member = next(iter(whole))
+            elif known and (known, int(leg)) in voted:
+                member = known
+            elif known and conn.execute("SELECT 1 FROM prov_member_terms WHERE prov=? AND member_key=? AND "
                                       "(legislature=? OR legislature IS NULL)", (prov, known, leg)).fetchone():
                 member = known
         if member:

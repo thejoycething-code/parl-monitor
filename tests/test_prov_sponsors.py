@@ -58,6 +58,18 @@ class LinkSponsorsTests(unittest.TestCase):
         for k in ("mb-43-1/200", "mb-43-1/201", "mb-43-1/202"):
             self.assertEqual(key_of(conn, k), "nahanni-fontaine")
 
+    def test_a_vote_stands_for_a_missing_term(self):
+        conn = store()
+        ps.upsert_member(conn, "mb", "wade-mac", name="Wade MacLauchlan", surname="MacLauchlan", given="Wade")
+        conn.execute("INSERT INTO prov_divisions (division_key, prov, legislature, kind) VALUES ('d','mb',41,'recorded')")
+        conn.execute("INSERT INTO prov_votes (division_key, position, ordinal, raw_label, member_key) "
+                     "VALUES ('d','Yea',1,'MacLauchlan','wade-mac')")
+        bill(conn, "mb-41-1/300", 41, "Hon. Wade MacLauchlan", "2015-06-04")
+        bill(conn, "mb-40-1/301", 40, "Hon. Wade MacLauchlan", "2010-06-04")   # no vote there
+        bill(conn, "mb-41-1/302", 41, "Hon. MacLauchlan", "2015-06-04")        # a surname alone
+        self.run_link(conn)
+        self.assertEqual([key_of(conn, "mb-" + k) for k in ("41-1/300", "40-1/301", "41-1/302")], ["wade-mac", None, None])
+
     def test_two_namesakes_sitting_that_day_stay_unlinked(self):
         conn = store()
         bill(conn, "mb-42-2/210", 42, "Mr. Smith", "2018-03-01")
