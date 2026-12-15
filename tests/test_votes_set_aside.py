@@ -186,7 +186,24 @@ class PeruRecordTests(Base):
         self.assertEqual(rows(self.conn, "SELECT * FROM pe_votes ORDER BY 1, 2"), votes)
         self.assertEqual(vsa.restore(self.conn, "pediv"), (1, 0))
         self.assertEqual(rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1"), before)
-        self.assertEqual(vsa.APPROVED["pediv"], 23)
+        self.assertEqual(vsa.APPROVED["pediv"], 28)
+
+    def test_the_five_named_move_only_while_they_hold_no_vote(self):
+        now = "2026-12-15"
+        (gone, kept, _), (votes, kept2, _), (lone, _, _), (page, kept4, _), (dated, kept5, _) = vsa.NAMED
+        self.record(gone, "10:54", 0, date="2017-06-28", seen=now)
+        self.record(kept, "10:54", 1, 3, date="2017-06-28", seen=now)
+        self.record(votes, "12:57", 0, 1, date="2017-06-28", seen=now)     # a member's vote: stays
+        self.record(kept2, "12:57", 1, 3, date="2017-06-28", seen=now)
+        self.record(lone, "20:31", 0, date="2017-06-15", seen=now)         # its copy is gone: stays
+        self.record(page, "17:47", 0, date="2017-06-15", seen=now)
+        self.record(kept4, "17:48", 1, 3, date="2017-06-15", seen=now)      # another minute: stays
+        self.record(dated, "15:17", 0, date="2011-11-03", seen=now)
+        self.record(kept5, "15:17", 1, 3, date="2011-11-09", seen=now)
+        self.assertEqual(vsa.move(self.conn, "pediv", TODAY)["moved"], 2)
+        self.assertEqual(rows(self.conn, "SELECT division_key, kept FROM pe_divisions_set_aside ORDER BY 1"),
+                         sorted([(gone, kept), (dated, kept5)]))
+        self.assertEqual(vsa.restore(self.conn, "pediv"), (2, 0))
 
 
 class ChileTests(Base):

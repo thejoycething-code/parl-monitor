@@ -23,7 +23,10 @@ Only these, and nothing else:
   pediv  Peru's vote records (Chris, 13 December 2026). The re-read of 2017
       read 23 votes' record numbers another way and stored each a second time.
       Same scan, date and minute: the old row, which holds totals and no
-      member's vote, moves; the one that adds up stays.
+      member's vote, moves; the one that adds up stays. Five more by name
+      (Chris, 15 December 2026): NAMED below, each moved only while it still
+      holds totals and no member's vote and its full copy of the same scan and
+      minute is there.
 
   ca  Canada. Until 11 December 2026 a page break in a Prince Edward Island
       Journal split one division into two; the re-read makes it whole and
@@ -46,7 +49,7 @@ import os
 import re
 import unicodedata
 
-APPROVED = {"be": 26375, "pe": 3080, "cl": 412, "ca": 10, "pediv": 23, "co": 122}
+APPROVED = {"be": 26375, "pe": 3080, "cl": 412, "ca": 10, "pediv": 28, "co": 122}
 
 SCHEMA = {
     "be": """CREATE TABLE IF NOT EXISTS ch_canton_divisions_set_aside (
@@ -223,7 +226,31 @@ def find_pediv(conn):
             "WHERE v.division_key=d.division_key)", (url, date, time, key)).fetchall()
         if len(full) == 1:
             out.append(((key,), "the same vote under another reading of its number", full[0][0]))
+    for key, kept, reason in NAMED:
+        have = conn.execute("SELECT source_url, time FROM pe_divisions d WHERE division_key=? AND "
+                            "chamber='congreso' AND counts_match=0 AND NOT EXISTS (SELECT 1 FROM pe_votes v "
+                            "WHERE v.division_key=d.division_key)", (key,)).fetchone()
+        if have and (key,) not in {k for k, _, _ in out} and conn.execute(
+                "SELECT 1 FROM pe_divisions d WHERE division_key=? AND source_url=? AND time=? AND "
+                "counts_match=1 AND EXISTS (SELECT 1 FROM pe_votes v WHERE v.division_key=d.division_key)",
+                (kept,) + tuple(have)).fetchone():
+            out.append(((key,), reason, kept))
     return out
+
+
+# (moves, stays, why): read 14 December 2026, set aside on Chris's yes of 15 December.
+NAMED = (
+    ("congreso/01183-10260-00913", "congreso/04163-10260-00913",
+     "the same vote under another reading of its number"),
+    ("congreso/97163-10271-00924", "congreso/07163-10271-00924",
+     "the same vote under another reading of its number"),
+    ("congreso/07152-10194-00868", "congreso/97152-10194-00868",
+     "the same vote under another reading of its number"),
+    ("congreso/sicr-2017-06-15-1747-p16", "congreso/07152-10189-00861",
+     "the same vote, read once by its number and once by its page"),
+    ("congreso/sicr-2011-11-03-1517-p5", "congreso/sicr-2011-11-09-1517-p5",
+     "the same sheet, read once under the file's date and once under the sitting's"),
+)
 
 
 # José Manuel Rojo Edwards Silva, whom the Senate prints with no second surname.
