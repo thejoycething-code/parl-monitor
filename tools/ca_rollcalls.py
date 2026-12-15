@@ -51,7 +51,7 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import ca_store, db, drain, filter as filt  # noqa: E402
+from src import ca_speaker_names, ca_store, db, drain, filter as filt  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 
 FEED = "ca-rollcalls"
@@ -605,6 +605,7 @@ def main():
         gaps += sgaps
         print("  {0} bill(s) listed, {1} on our ground, {2} sponsor(s) or date(s) filled.".format(
             blisted, bours, filled))
+    ca_speaker_names.apply(conn, log=print)
     summary(conn)
     conn.close()
     # 3 = stored what it could, with gaps (the house pattern, 22 October 2026).
