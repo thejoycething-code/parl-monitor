@@ -14,20 +14,6 @@
    "title": "Resolução da Assembleia da República n.º 290/2026: Recomenda ao Governo que assegure a execução, na ordem jurídica interna, do Regulamento (UE) 2026/1386, relativo à análise dos investimentos estrangeiros na União Europeia.",
    "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/290-2026-1197651189"
   },
-  "dr2c:aviso/27980-2026-1192709956": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:aviso/27980-2026-1192709956",
-   "doc_type": "publication",
-   "published": "2026-11-10",
-   "refs": [],
-   "seen": "2026-11-10",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Secretaria-Geral Conclusão com sucesso do período experimental de Pedro Miguel Marcelo Diogo e Catila Bastos Marcelino.",
-   "title": "Aviso n.º 27980/2026/2: Negócios Estrangeiros - Secretaria-Geral Conclusão com sucesso do período experimental de Pedro Miguel Marcelo Diogo e Catila Bastos Marcelino.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/aviso/27980-2026-1192709956"
-  },
   "dr2c:aviso/28269-2026-1194799743": {
    "body": "Negócios Estrangeiros",
    "closing_date": null,
@@ -167,34 +153,6 @@
    "summary": "Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "title": "Despacho (extrato) n.º 14689/2026: Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14689-2026-1201986680"
-  },
-  "dr2c:despacho/13720-2026-1192709952": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13720-2026-1192709952",
-   "doc_type": "regulation",
-   "published": "2026-11-10",
-   "refs": [],
-   "seen": "2026-11-10",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Determino, a pedido do próprio, a saída efetiva de Daniel Monteiro Marinho Pires do cargo de adido técnico principal na Representação Permanente de Portugal junto da União Europeia (REPER), em Bruxelas.",
-   "title": "Despacho n.º 13720/2026: Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Determino, a pedido do próprio, a saída efetiva de Daniel Monteiro Marinho Pires do cargo de adido técnico principal na Representação Permanente de Portugal junto da União Europeia (REPER), em Bruxelas.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13720-2026-1192709952"
-  },
-  "dr2c:despacho/13721-2026-1192709953": {
-   "body": "Negócios Estrangeiros",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13721-2026-1192709953",
-   "doc_type": "regulation",
-   "published": "2026-11-10",
-   "refs": [],
-   "seen": "2026-11-10",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Exoneração do conselheiro de embaixada Henrique Carlos Morais Pestana Henriques no cargo de chefe da Divisão de Relações Bilaterais I da Direção-Geral dos Assuntos Europeus.",
-   "title": "Despacho n.º 13721/2026: Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros Exoneração do conselheiro de embaixada Henrique Carlos Morais Pestana Henriques no cargo de chefe da Divisão de Relações Bilaterais I da Direção-Geral dos Assuntos Europeus.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13721-2026-1192709953"
   },
   "dr2c:despacho/13775-2026-1193824015": {
    "body": "Presidência do Conselho de Ministros - Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração",
@@ -632,5 +590,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
