@@ -512,6 +512,76 @@ def party_of(paren):
     return paren if len(paren) <= 30 else None
 
 
+# SPEECHES WITH NO PARTY (16 December 2026, 243 stored): the record printed
+# none and the speaker's name did not key to the legislature's member list
+# ("Manuel Rafael Huerta Ladrón de Guevara" is "Huerta Ladrón de Guevara Manuel
+# R." there), or the member list has no party for them. Filled offline on every
+# run: the one member of the sitting's legislature whose name words (initials
+# for abbreviations) all appear in the speaker's, with that member's party, else
+# the group they voted with most often. Several candidates or none: left empty.
+_NAME_STOP = {"de", "la", "del", "y", "los", "las"}
+
+
+def _name_words(name):
+    return [w for w in re.split(r"[\s,]+", _fold(name or "")) if w and w not in _NAME_STOP]
+
+
+def _same_person(member, speaker):
+    words = set(_name_words(speaker))
+    full = 0
+    for w in _name_words(member):
+        if w.endswith(".") or w in ("ma", "j"):
+            if not any(x.startswith(w.rstrip(".")[:1]) for x in words):
+                return False
+        elif w in words:
+            full += 1
+        else:
+            return False
+    return full >= 3 or (full >= 2 and full == len(_name_words(speaker)) - 1)
+
+
+def _named_by(member, speaker):
+    """_same_person, or every word of the speaker's (3 or more) is in the
+    member's longer name ("Porfirio Muñoz Ledo" in "Muñoz Ledo y Lazo de la
+    Vega Porfirio Alejandro")."""
+    if _same_person(member, speaker):
+        return True
+    sw, mw = _name_words(speaker), set(_name_words(member))
+    return len(sw) >= 3 and all(w in mw for w in sw)
+
+
+def fill_parties(conn):
+    """Speeches with no party given the one matching member's (see above).
+    Returns how many were filled."""
+    leg_of = _mx_gaceta().mxa.leg_of
+    try:
+        rows = conn.execute("SELECT speech_id, date, speaker, person_id FROM mx_speeches WHERE chamber = "
+                            "'Cámara de Diputados' AND (party IS NULL OR party = '')").fetchall()
+    except Exception:                               # noqa: BLE001
+        return 0
+    lists, filled = {}, 0
+    for sid, date, speaker, person in rows:
+        leg = leg_of(date)
+        if leg not in lists:
+            lists[leg] = conn.execute("SELECT member_key, name, party FROM mx_members WHERE legislature = ?",
+                                      (leg,)).fetchall()
+        hits = {k: p for k, n, p in lists[leg] if (k == person if person else _named_by(n, speaker))}
+        if not hits or len(set(hits.values())) != 1:     # one member (or one listed twice, one party)
+            continue
+        key, party = sorted(hits.items())[0]
+        if not party:
+            got = conn.execute("SELECT v.party, COUNT(*) FROM mx_votes v JOIN mx_divisions d USING (division_key) "
+                               "WHERE v.member_key = ? AND d.legislature = ? AND v.party IS NOT NULL AND v.party "
+                               "<> '' GROUP BY 1 ORDER BY 2 DESC LIMIT 1", (key, leg)).fetchone()
+            party = got[0] if got else None
+        if party:
+            conn.execute("UPDATE mx_speeches SET party = ? WHERE speech_id = ?", (party, sid))
+            filled += 1
+    if filled:
+        conn.commit()
+    return filled
+
+
 def member_parties(conn, legislature=None):
     try:
         return {k: p for k, p in conn.execute(
@@ -1019,6 +1089,9 @@ def main(argv=None):
     if not args.dry_run:
         save_state(state, args.state)
         conn.commit()
+        filled = fill_parties(conn)
+        if filled:
+            print("mx-chamber: {0} speech(es) with no party given their member's".format(filled))
     print("mx-chamber: {0} document(s) read, {1} speech turn(s) by deputies, {2} speech(es) on our "
           "ground{3}; {4} gap(s){5}.".format(
               run.docs, run.segments, run.speeches, " (dry run, nothing stored)" if args.dry_run else "",

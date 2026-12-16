@@ -421,3 +421,33 @@ class Shards(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FillPartiesTests(unittest.TestCase):
+    def test_speeches_with_no_party_take_their_members(self):
+        # 16 December 2026: 243 stored speeches had no party.
+        conn = sqlite3.connect(":memory:")
+        conn.executescript(
+            "CREATE TABLE mx_speeches (speech_id TEXT, date TEXT, chamber TEXT, speaker TEXT, party TEXT, "
+            "person_id TEXT);"
+            "CREATE TABLE mx_members (member_key TEXT, legislature INT, name TEXT, party TEXT);"
+            "CREATE TABLE mx_votes (division_key TEXT, member_key TEXT, position TEXT, party TEXT);"
+            "CREATE TABLE mx_divisions (division_key TEXT, legislature INT);")
+        conn.executemany("INSERT INTO mx_members VALUES (?,?,?,?)", [
+            ("m1", 62, "Huerta Ladrón de Guevara Manuel R.", "PT"),
+            ("m2", 61, "Muñoz Ledo y Lazo de la Vega Porfirio Alejandro", "PT"),
+            ("m3", 61, "Muñoz Ledo y Lazo de la Vega Porfirio A.", "PT"),
+            ("m4", 64, "Barrera Badillo Rocío", None),
+            ("m5", 64, "Huerta Martínez Manuel", "PT"),
+            ("m6", 64, "Huerta Martínez Mario", "PAN")])
+        conn.execute("INSERT INTO mx_divisions VALUES ('d1', 64)")
+        conn.execute("INSERT INTO mx_votes VALUES ('d1', 'm4', 'favor', 'MORENA')")
+        cd = "Cámara de Diputados"
+        conn.executemany("INSERT INTO mx_speeches VALUES (?,?,?,?,?,?)", [
+            ("s1", "2012-12-04", cd, "Manuel Rafael Huerta Ladrón de Guevara", None, None),
+            ("s2", "2009-09-22", cd, "Porfirio Muñoz Ledo", None, None),
+            ("s3", "2019-02-07", cd, "Rocío Barrera Badillo", None, None),
+            ("s4", "2019-02-07", cd, "Huerta Martínez", None, None)])
+        self.assertEqual(mc.fill_parties(conn), 3)
+        self.assertEqual(dict(conn.execute("SELECT speech_id, party FROM mx_speeches")),
+                         {"s1": "PT", "s2": "PT", "s3": "MORENA", "s4": None})
