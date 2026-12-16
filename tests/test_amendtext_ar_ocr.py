@@ -41,3 +41,21 @@ class OcrTextTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RevisionTextTest(unittest.TestCase):
+    """OD-78/2024: the Deputies' text in revision, OCR'd article signs, and
+    senators' own bills after it ('PROYECTODELEY' run together)."""
+
+    def test_revision_text_read_not_senators_bill(self):
+        from src import amendtext_ar as a
+        t = ("el siguiente proyecto de ley que paso en revisión al H. Senado. Capítulo I "
+             "Artículo 1%- Índice. Artículo 2*- Haber mínimo. Artículo 3?- Otro. "
+             "Saludo a usted muy atentamente. PROYECTODELEY ARTÍCULO 1°- Otro proyecto.")
+        bill = a.bill_text(t)
+        self.assertNotIn("Otro proyecto", bill)
+        self.assertEqual(a.find_part(bill, "articulo", 2)[0], "Artículo 2*- Haber mínimo.")
+
+    def test_joined_phrase(self):
+        from src import amendtext_ar as a
+        self.assertTrue(a.bill_text("x PROYECTODELEY ARTÍCULO 1°- Algo.").startswith("PROYECTODELEY"))
