@@ -1852,10 +1852,13 @@ ON_DEMAND = {
                                  "the Court's case pages 2009 on; 15 Dec 2026)",
     "Country courts backfill": "run by hand on the Mac Mini (jobs/country-courts-backfill.sh, "
                                "15 December 2026): constitutional court rulings back to 2010 "
-                               "(Belgium, Slovakia); no cadence is expected.",
+                               "(Belgium, Slovakia, Austria, the Netherlands, Croatia); no cadence is expected.",
     "Swiss BGE backfill": "run by hand on the Mac Mini (jobs/ch-bge-backfill.sh, "
                           "15 December 2026): the Federal Court's leading decisions 2010 "
                           "to May 2025; no cadence is expected.",
+    "Swiss BGer backfill": "run by hand on the Mac Mini (jobs/ch-bger-backfill.sh, "
+                           "16 December 2026): the Federal Court's judgments May 2025 to "
+                           "June 2026 from entscheidsuche.ch; no cadence is expected.",
     "UK courts backfill": "run by hand on the Mac Mini (jobs/uk-courts-backfill.sh, "
                           "14 December 2026): Scottish and NI court rulings back to 2010; "
                           "no cadence is expected.",

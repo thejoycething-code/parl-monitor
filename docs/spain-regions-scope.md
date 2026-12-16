@@ -592,7 +592,9 @@ store that evening: none on our ground was missing. The newest questions have no
 them (19 that evening); they are asked again until they have one.
 
 **Canarias (14 December 2026).** The parliament has published no plenary transcript after number 118 (12 May
-2026): its API, its index page and its home page all stop there.
+2026): its API, its index page and its home page all stop there. Its file store goes one further: number 119 (13 May) was put at the
+usual address on 30 September and is listed nowhere (found 15 December 2026); 120 and ten of the numbers to 135 are 404. The weekly run
+now tries the numbers after the API's last. On number 118, which has both, the PDF gave all 103 deputies' turns the API gives.
 
 **Andalucía's debates (14 December 2026).** The Diarios page
 shows only the last four, so 5 of the XIII's 16 had been read. Its search by legislature and number range,

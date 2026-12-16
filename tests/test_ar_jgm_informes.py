@@ -216,3 +216,48 @@ class MissingInformeTest(unittest.TestCase):
                 raise FetchError("u", "f", "s", 1, urllib.error.HTTPError("u", 404, "nf", {}, None))
         r = j.Run(None, C(), "2026-12-15", log=lambda *a: None)
         self.assertIs(r.fetch("https://www.argentina.gob.ar/x.pdf", "s", "informe N° 88"), j.MISSING)
+
+
+class CleanUpTest(unittest.TestCase):
+    """15 December 2026: misread rows marked replaced, wrong sheet years, date bound."""
+
+    def test_sane_years_drops_out_of_order(self):
+        self.assertEqual(jgm.sane_years({83: 2014, 84: 2017, 85: 2014}), {83: 2014, 85: 2014})
+
+    def test_date_bound(self):
+        text = "1 de mayo de 2019 y 20 de diciembre de 2019"
+        self.assertEqual(jgm.latest_date_in_year(text, 2019, "2019-06-01"), "2019-05-01")
+
+    def test_current(self):
+        self.assertTrue(jgm.current("130", {"reader": "jgm-2", "questions": 2613}))
+        self.assertFalse(jgm.current("110", {"reader": "jgm-2"}))
+        self.assertFalse(jgm.current("130", {"reader": "jgm-1"}))
+
+    def test_retire_marks_not_deletes(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE ar_questions (question_id TEXT PRIMARY KEY, kind TEXT, areas TEXT, "
+                     "matched_terms TEXT)")
+        for k in ("JGM-110-1", "JGM-110-2", "JGM-111-1"):
+            conn.execute("INSERT INTO ar_questions VALUES (?, 'jgm-informe', '[\"x\"]', '[]')", (k,))
+        self.assertEqual(jgm.retire(conn, 110, {"JGM-110-1"}, log=lambda *a: None), 1)
+        rows = dict(conn.execute("SELECT question_id, kind FROM ar_questions").fetchall())
+        self.assertEqual(len(rows), 3)
+        self.assertEqual(rows["JGM-110-2"], jgm.KIND_REPLACED)
+        self.assertEqual(rows["JGM-111-1"], "jgm-informe")
+
+
+class NMarkLayoutTest(unittest.TestCase):
+    def test_n93_layout(self):
+        parts = []
+        for n in range(1, 25):
+            parts.append("\nN°{0}\nBloque Avanzar San Luis\nMinisterio de Salud\nPregunta sobre {0}?\n"
+                         "RESPUESTA\nSe informa {0}.\n".format(n))
+        items = jgm.parse_questions("".join(parts))
+        self.assertEqual(len(items), 24)
+        self.assertEqual(items[0]["bloc"], "Avanzar San Luis")
+        self.assertIn("Pregunta sobre 1?", items[0]["question"])
+        self.assertEqual(items[0]["answer"], "Se informa 1.")
+
+    def test_short_read_is_redone(self):
+        self.assertFalse(jgm.current("93", {"reader": "jgm-2", "questions": 4}))
+        self.assertTrue(jgm.current("130", {"reader": "jgm-2", "questions": 2613}))

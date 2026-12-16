@@ -146,6 +146,26 @@ class ToolTests(unittest.TestCase):
         self.assertEqual(seen["window"], ("2015-01-01", "2015-06-30"))
         self.assertEqual(conn.execute("SELECT first_seen FROM nl_rulings").fetchone()[0], TODAY)
 
+    def test_croatias_issue_cap_can_be_lifted_for_a_past_year(self):
+        import importlib
+        from unittest import mock
+        from src.court_sources import hr
+        with mock.patch.dict(os.environ, {"HR_COURTS_MAX_ISSUES": "400"}):
+            self.assertEqual(importlib.reload(hr).MAX_ISSUES, 400)
+        with mock.patch.dict(os.environ, {"HR_COURTS_MAX_ISSUES": ""}):
+            self.assertEqual(importlib.reload(hr).MAX_ISSUES, 45)
+
+    def test_a_backfill_lifts_a_readers_page_cap(self):
+        import types
+        from unittest import mock
+        cc_tool = tool()
+        mod = types.SimpleNamespace(COURT="X", SOURCE="s", MAX_PAGES=6,
+                                    read=lambda client, since, today, **k: ([], []))
+        with mock.patch.object(cc_tool.court_sources, "module", return_value=mod), \
+                mock.patch.dict(os.environ, {"COURTS_PAGE_CAP": "2000"}):
+            cc_tool.collect(store(), "nl", FakeClient([]), TODAY, since="2010-01-01", log=lambda *a: None)
+        self.assertEqual(mod.MAX_PAGES, 2000)
+
     def test_deadline(self):
         clock = iter([0, 5, 11]).__next__
         d = tool().Deadline(10, clock=clock)
@@ -217,6 +237,13 @@ class ReaderTests(unittest.TestCase):
         rows, gaps = fr.read(c, "2026-10-25", "2026-11-21", log=lambda *a: None)
         self.assertEqual(gaps, [])
         self.assertFalse([u for u in c.asked if "Freemium_" in u])
+        # A backfill from 2010 (15 December 2026) reads the dump, then the increments.
+        c = FakeClient([("Freemium_constit_global_20261108", raw("fr_increment.tar.gz")),
+                        ("CONSTIT_20261119", raw("fr_increment.tar.gz")), ("CONSTIT/", both)])
+        rows, gaps = fr.read(c, "2010-01-01", "2026-12-15", log=lambda *a: None)
+        self.assertEqual(gaps, [])
+        self.assertEqual(sum("Freemium_" in u for u in c.asked), 1)
+        self.assertIn("2026-1224 QPC", [r["case_no"] for r in rows])
         # Neither increments nor a dump: the layout gap.
         rows, gaps = fr.read(FakeClient([("CONSTIT/", "<html></html>")]), "2026-10-25", "2026-11-21")
         self.assertEqual(len(gaps), 1)
@@ -300,6 +327,34 @@ class ReaderTests(unittest.TestCase):
         self.assertTrue(rows[0]["ruling_key"].startswith("hu:"))
         self.assertTrue(rows[0]["url"].startswith("https://alkotmanybirosag.hu/a-legfrissebb-dontesek/"))
         self.assertIsNone(hu.parse("<html>no data</html>"))
+
+    def test_hu_case_database_for_earlier_years(self):
+        from src.court_sources import hu
+        xml = text("hu_casedb_2012.xml")
+        rows = hu.parse_case_db(xml)
+        self.assertEqual(len(rows), 4)
+        r = rows[0]
+        self.assertEqual(r["ruling_key"], "hu:II/2559/2012")      # zero padding dropped, as the posts key
+        self.assertEqual(r["date"], "2012-12-28")                 # the decision date, sor5
+        self.assertEqual(r["formation"], "határozat")
+        self.assertTrue(r["title"].startswith("45/2012. (XII. 29.) AB határozat: "))
+        self.assertEqual(r["url"], "https://alkotmanybirosag.hu/ugyadatlap/?id=B139EF59DD213D0BC1257ADA00524EC0")
+        self.assertEqual(rows[2]["formation"], "végzés")
+        self.assertIsNone(hu.parse_case_db("<html>no list</html>"))
+        # A deep --since reads the database a year at a time, skips cases already held,
+        # and still reads the posts; an unreadable year is a gap, not a stop.
+        client = FakeClient([("hatarozat_evszam=2012", xml), ("legfrissebb", text("hu_latest.html"))])
+        rows, gaps = hu.read(client, "2011-01-01", TODAY, log=lambda *a: None,
+                             known={"hu:II/2602/2012": "2012-12-18"})
+        keys = [x["ruling_key"] for x in rows]
+        self.assertIn("hu:II/2559/2012", keys)
+        self.assertNotIn("hu:II/2602/2012", keys)
+        self.assertTrue(any("2011" in g for g in gaps))
+        self.assertTrue(any("evszam=2026" in u for u in client.asked))
+        # The weekly window never touches the database.
+        client = FakeClient([("legfrissebb", text("hu_latest.html"))])
+        hu.read(client, "2026-11-20", TODAY, log=lambda *a: None)
+        self.assertFalse(any("mkab" in u for u in client.asked))
 
     def test_sk_register_and_text(self):
         from src.court_sources import sk

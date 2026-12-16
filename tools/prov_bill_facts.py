@@ -21,7 +21,9 @@ NOVA SCOTIA: each bill's own page, one request every two seconds, newest
 first; a re-run carries on where the clock stopped.
 
 Only empty fields are filled: a stored stage, sponsor, type, page or date is
-never replaced, no bill is added or removed, and no area is touched. The
+never replaced, no bill is removed, and no area is touched. The only bills
+added are those recorded votes name by number and title and the store does not
+hold (prov_named_bill.add_named: nt, bc, on). The
 sponsor is then linked to a member by prov_names.link_sponsors, unique or
 nothing.
 
@@ -415,6 +417,7 @@ def main(argv=None):
                 ps.merge_reviewed(conn, prov)
             pn.link_sponsors(conn, prov)
             prov_named_bill.relink(conn, prov)
+            prov_named_bill.add_named(conn, prov)
             if prov == "on":
                 prov_bill_dates.from_decisions(conn)
             conn.commit()

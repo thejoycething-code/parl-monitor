@@ -23,6 +23,13 @@ case $? in
   3) echo "  [gap] sd-wayback recorded gaps; publishing what it stored. Not a failure." ;;
   *) rc=1 ;;
 esac
+# Written questions before Nov 2017 from the old site's archived day pages (15 Dec 2026)
+python3 tools/sd_waq_wayback.py --budget-seconds "${SD_WAQ_SECONDS:-3600}"
+case $? in
+  0) ;;
+  3) echo "  [gap] sd-waq-wayback recorded gaps; publishing what it stored. Not a failure." ;;
+  *) rc=1 ;;
+esac
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc

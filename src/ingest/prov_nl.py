@@ -1035,7 +1035,10 @@ class NameResolver:
 
 # -- bills ------------------------------------------------------------------
 
-_ROW = re.compile(r"<tr>(.*?)</tr>", re.S | re.I)
+# A row is whatever lies between two row tags, opening or closing: from Bill 20
+# on the 51st Assembly's list leaves out the opening one, and 22 bills of the
+# sitting House went unread (15 December 2026).
+_ROW_TAG = re.compile(r"</?tr\b[^>]*>", re.I)
 _CELL = re.compile(r"<td[^>]*>(.*?)</td>", re.S | re.I)
 _COLUMNS = ("First Reading", "Second Reading", "Committee", "Amendments", "Third Reading", "Royal Assent")
 
@@ -1043,7 +1046,7 @@ _COLUMNS = ("First Reading", "Second Reading", "Committee", "Amendments", "Third
 def parse_bill_list(html, base_url):
     """[{number, title, href, stages: [{stage, date}], amendments, chapter}]"""
     out = []
-    for row in _ROW.findall(html or ""):
+    for row in _ROW_TAG.split(html or ""):
         cells = _CELL.findall(row)
         if len(cells) < 8:
             continue

@@ -6685,7 +6685,7 @@
       "sha256": "994addf0bd72ece3d55ef03849262d2d70a365e28ddc911d7b37458a92ff66ac"
     },
     "2026-12-15": {
-      "bytes": 2612794837,
+      "bytes": 2927962679,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6703,6 +6703,7 @@
         "ar-wayback-votes",
         "at-agenda",
         "at-chamber",
+        "at-courts",
         "at-rollcalls",
         "au-agenda",
         "au-rollcalls",
@@ -6750,6 +6751,7 @@
         "ec-rollcalls",
         "esr-chamber",
         "esr-questions",
+        "eu-texts",
         "fr-pq-answers",
         "fr-rollcalls",
         "hansard",
@@ -6761,6 +6763,7 @@
         "hr-transcripts",
         "hu-felicitas",
         "hu-wapi",
+        "ie-rollcalls",
         "igov",
         "it-agenda",
         "it-chamber",
@@ -6776,6 +6779,7 @@
         "la",
         "member-intel",
         "member-service",
+        "members",
         "mx-agenda",
         "mx-chamber",
         "mx-gaceta",
@@ -6789,6 +6793,7 @@
         "niassembly",
         "nl-agenda",
         "nl-chamber",
+        "nl-courts",
         "nl-rollcalls",
         "nl-sweep",
         "opposition",
@@ -6823,11 +6828,11 @@
         "ve-rulings",
         "whatson"
       ],
-      "files": 52587,
-      "parts": 3,
+      "files": 62519,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-12-15T23:04:46Z",
-      "sha256": "61a08f59d07b1c3253330027eed4dca69041db4ceb4e99bc2d383d3a4a022de7"
+      "published_utc": "2026-12-15T23:54:57Z",
+      "sha256": "c5015c8f062994653aba621bd8ac0dd147dd1c2a7dffad77db77e98c785607a7"
     },
     "captions": {
       "bytes": 2035476,

@@ -9,6 +9,26 @@ from src import db, former_members as fm  # noqa: E402
 
 
 class FormerMembersTests(unittest.TestCase):
+    def test_a_word_broken_in_two(self):
+        for name, date, found in (("Luis Manuel He nríquez Beato", "2020-12-03", True),
+                                  ("José Horac io Rodríguez", "2020-11-18", True),
+                                  ("Jesús Bi envenido Ogando Gil", "2021-12-16", True),
+                                  ("Luis Antonio Varga s Ramírez participó en el debate y", "2021-07-21", True),
+                                  ("Luis Manuel He nríquez Beato", "2010-12-03", False),
+                                  ("Máximo", "2022-08-24", False)):
+            self.assertEqual(fm.split(name, date, "do") is not None, found, name)
+
+    def test_bolivias_substitutes(self):
+        known = fm.load("bo")
+        for name, date, party in (("Villarroel Salvatierra Caleb", "2025-10-01", "Creemos"),
+                                  ("Rodríguez Amurrio Juan Gonzalo", "2023-12-08", "Comunidad Ciudadana"),
+                                  ("Gabriel Corvera Sittyc", "2026-09-09", "Unidad"),
+                                  ("Lissa Amanda Claros Lora", "2024-10-10", "Comunidad Ciudadana"),
+                                  ("Lissa Amanda Claros Lora", "2026-02-05", "Alianza Libre"),     # moved between terms
+                                  ("Rodrigo Paz Pereira", "2026-02-05", None),                     # the President
+                                  ("Gimber Zeballos Lijeron", "2026-04-08", None)):
+            self.assertEqual(fm.party_of(name, date, known), party, name)
+
     def test_every_list_reads(self):
         for cc in ("bo", "do", "ec", "gt", "hn", "uy"):
             rows = fm.load(cc)
@@ -27,6 +47,15 @@ class FormerMembersTests(unittest.TestCase):
         two = [("2020-01-01", "2024-01-01", fm.key("Ana Ruiz Pérez"), "A"), ("2020-01-01", "2024-01-01", fm.key("Ana Ruiz Gil"), "B")]
         self.assertIsNone(fm.party_of("Ana Ruiz", "2021-01-01", two))
         self.assertEqual(fm.party_of("Ana Ruíz Gil", "2021-01-01", two), "B")
+
+    def test_a_scans_slip(self):
+        ec = fm.load("ec")
+        for name, date, party in (("Maita Zapata Áivcni", "2022-06-01", "Pachakutik"), ("Gudiño Mena Zobe,ida", "2014-05-06", "Alianza PAIS"),
+                                  ("Samaniego Maigua Fré^nklin", "2018-05-31", "Revolución Ciudadana"),
+                                  ("Cárdenas Espinoza Juan Carlos", "2017-06-08", None),      # not Jorge Juan Cárdenas Espinosa
+                                  ("Carrión", "2017-09-07", None), ("Lopez Ruiz Betty Olilia", "2025-01-07", None)):
+            self.assertEqual(fm.misread(name, date, ec), party, name)
+        self.assertEqual(fm.party_of("Moncayo Paco Rosendo", "2010-09-09", ec), "Movimiento Municipalista")
 
     def test_fill_leaves_a_printed_party_alone(self):
         conn = db.init_db(db.connect(":memory:"))

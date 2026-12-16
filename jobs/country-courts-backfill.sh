@@ -12,11 +12,20 @@
 #   cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh \
 #     country-courts-backfill >> ~/runner/logs/country-courts-backfill.log 2>&1 &
 #
-#     COURTS_CC      the countries (default "be sk")
+#     COURTS_CC      the countries (default "be sk fr"; France reads the DILA's full
+#                    CONSTIT dump: 3,542 decisions since 2010, 63 on our ground)
 #     COURTS_SINCE   first date (default 2010-01-01)
 #     COURTS_NL_YEARS  the Netherlands' years, a quarter a read (default 2010-2026;
 #                      empty to skip): Rechtspraak answers at most 1,000 a request
 #                      (669 in Jan-Mar 2012, 13 on our ground)
+#     COURTS_HR_YEARS  Croatia's years, a year a read with no issue cap (default
+#                      2010-2025; empty to skip): Narodne novine, 81 decisions in 2015
+#     COURTS_IT      1 to read Italy's Corte costituzionale from its open data
+#                    (tools/it_court_od.py: 4,723 pronunce since 2010, 186 on our
+#                    ground in a dry run; default 1, empty to skip)
+#     COURTS_PAGED   countries whose reader walks a listing back page by page,
+#                    read with COURTS_PAGE_CAP=2000 so the walk ends at the start
+#                    date, not the weekly cap (default "pl ar br"; empty to skip)
 #     COURTS_AT_YEARS  Austria's years, a half-year a read (default 2010-2026;
 #                      empty to skip)
 #
@@ -31,7 +40,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Country courts backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-for cc in ${COURTS_CC:-be sk}; do
+for cc in ${COURTS_CC:-be sk fr}; do
   python3 tools/country_courts.py "$cc" --since "${COURTS_SINCE:-2010-01-01}"
   case $? in
     0) ;;
@@ -50,6 +59,23 @@ for y in ${COURTS_AT_YEARS-$(seq 2010 2026)}; do
     esac
   done
 done
+for cc in ${COURTS_PAGED-pl ar br}; do
+  COURTS_PAGE_CAP=2000 python3 tools/country_courts.py "$cc" --since "${COURTS_SINCE:-2010-01-01}" \
+    --budget-seconds 3600
+  case $? in
+    0) ;;
+    3) echo "  [gap] $cc-courts recorded gaps (gaps table); publishing what it stored. Not a failure." ;;
+    *) echo "  [gap] $cc-courts failed"; rc=1 ;;
+  esac
+done
+if [ -n "${COURTS_IT-1}" ]; then
+  python3 tools/it_court_od.py --since "${COURTS_SINCE:-2010-01-01}"
+  case $? in
+    0) ;;
+    3) echo "  [gap] it-courts open data: gaps recorded; publishing what it stored." ;;
+    *) echo "  [gap] it-courts open data failed"; rc=1 ;;
+  esac
+fi
 for y in ${COURTS_NL_YEARS-$(seq 2010 2026)}; do
   for q in "01-01 03-31" "04-01 06-30" "07-01 09-30" "10-01 12-31"; do
     set -- $q
@@ -60,6 +86,14 @@ for y in ${COURTS_NL_YEARS-$(seq 2010 2026)}; do
       *) echo "  [gap] nl-courts $y-$1 failed"; rc=1 ;;
     esac
   done
+done
+for y in ${COURTS_HR_YEARS-$(seq 2010 2025)}; do
+  HR_COURTS_MAX_ISSUES=400 python3 tools/country_courts.py hr --since "$y-01-01" --until "$y-12-31"
+  case $? in
+    0) ;;
+    3) echo "  [gap] hr-courts $y: gaps recorded; publishing what it stored." ;;
+    *) echo "  [gap] hr-courts $y failed"; rc=1 ;;
+  esac
 done
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1

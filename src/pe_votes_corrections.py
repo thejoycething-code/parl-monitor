@@ -22,6 +22,21 @@ the censure of the Minister for Women). Every member was read by eye; the eight
 printed totals and the six parties' subtotals all come out exactly, and on
 three of the four each name was compared with the reader's own reading too. One is stored only while its
 record has no member's vote.
+
+SHEETS_2025 (pe_votes_sheets_2025.tsv) are 17 votes of 30 April 2025, where the
+stamp and signature lie over the last four or five members. Those members'
+marks were read by eye, with one more the reader had missed; the other members
+are the reader's. All eight printed totals then come out on every sheet. These
+sheets count whoever presides under 'no response', so the totals make 130.
+
+SHEETS_MORE (pe_votes_sheets_more.tsv, one line per member) are single sheets of
+other sittings, finished the same way: 16 April 2025 (three marks under the
+stamp), 10 April 2019 (the first two lines, lost to a slanted heading) and 17
+February 2026 (every mark read, the totals box misread). On the last, one member
+has no mark at all and is left out. The fourth, read by eye throughout, is the
+vote of 7 December 2022 that removed President Castillo, on a page scanned
+sideways: eight members without a mark and one row blacked out are left out.
+12 October 2023 and 7 March 2024 lacked one and two marks.
 """
 
 import csv
@@ -37,6 +52,38 @@ PRINTED = {
     "congreso/sicr-2011-12-01-0000-p13": ((81, 4, 7, 12, 13, 7, 5, 0), "16:23"),
     "congreso/sicr-2011-12-01-1540-p9": ((22, 63, 4, 4, 24, 7, 5, 0), "15:40")}
 CODES = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "SUS")
+SHEETS_2025 = os.path.join(os.path.dirname(LIST), "pe_votes_sheets_2025.tsv")
+PRINTED_2025 = {
+    "congreso/31357-47817-08701": ((81, 0, 2, 10, 29, 1, 5, 2), "10:31"),
+    "congreso/31357-47818-08702": ((92, 0, 1, 2, 26, 1, 6, 2), "10:46"),
+    "congreso/31357-47820-08703": ((89, 3, 4, 2, 19, 1, 8, 4), "11:28"),
+    "congreso/31357-47823-08706": ((90, 1, 3, 3, 20, 1, 7, 5), "12:00"),
+    "congreso/31357-47824-08707": ((88, 1, 3, 5, 20, 1, 7, 5), "12:04"),
+    "congreso/31357-47825-08708": ((97, 0, 2, 4, 13, 1, 9, 4), "12:17"),
+    "congreso/31357-47826-08709": ((85, 0, 2, 16, 13, 1, 9, 4), "12:20"),
+    "congreso/31357-47829-08712": ((91, 0, 0, 8, 17, 1, 9, 4), "13:01"),
+    "congreso/31357-47830-08713": ((86, 0, 0, 13, 17, 1, 9, 4), "13:04"),
+    "congreso/31357-47833-08715": ((56, 12, 5, 24, 15, 1, 12, 5), "17:10"),
+    "congreso/31357-47834-08716": ((53, 10, 8, 27, 14, 1, 12, 5), "17:31"),
+    "congreso/31357-47835-08717": ((51, 9, 10, 25, 17, 1, 12, 5), "17:53"),
+    "congreso/31357-47836-08718": ((59, 8, 7, 22, 15, 1, 12, 6), "18:15"),
+    "congreso/31357-47837-08719": ((55, 9, 11, 26, 11, 1, 12, 5), "18:39"),
+    "congreso/31357-47839-08720": ((44, 41, 7, 5, 14, 1, 12, 6), "21:00"),
+    "congreso/31357-47840-08721": ((57, 11, 8, 25, 12, 1, 11, 5), "21:48"),
+    "congreso/31357-47841-08722": ((59, 11, 5, 26, 12, 1, 11, 5), "22:09")}
+SHEETS_MORE = os.path.join(os.path.dirname(LIST), "pe_votes_sheets_more.tsv")
+PRINTED_MORE = {        # every total the sheet prints, its time, and the members it marks
+    "congreso/31351-47779-08672": ({"SI": 79, "NO": 5, "ABST": 1, "SR": 16, "AUS": 18, "LO": 2, "LE": 5, "LP": 4},
+                                   "19:52", 130),
+    "congreso/15465-20174-02134": ({"SI": 62, "NO": 0, "ABST": 0, "SR": 7, "AUS": 48, "LO": 7, "LE": 3, "LP": 0,
+                                    "SUS": 3}, "09:36", 130),
+    "congreso/sicr-2026-02-17-1355-p9": ({"SI": 34, "NO": 71, "ABST": 1, "AUS": 8}, "13:55", 129),
+    "congreso/sicr-2022-12-07-1316-p2": ({"SI": 102, "NO": 6, "ABST": 10}, "13:16", 121),
+    "congreso/26127-38251-06624": ({"SI": 84, "NO": 0, "ABST": 1, "SR": 4, "AUS": 29, "LO": 6, "LE": 4, "LP": 1,
+                                    "SUS": 0}, "15:20", 129),       # one seat was vacant
+    "congreso/27182-40765-07025": ({"SI": 30, "NO": 29, "ABST": 1, "SR": 43, "AUS": 23, "LO": 0, "LE": 2, "LP": 1,
+                                    "SUS": 1}, "21:54", 130)}
+CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
     division_key TEXT PRIMARY KEY,
@@ -107,11 +154,43 @@ def _one(conn, r, today):
     return True
 
 
+def _read(path, keys):
+    with open(path, encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    return {k: [(r["name_raw"], r["member_key"], r["bancada"], r[k]) for r in rows] for k in keys}
+
+
 def sheets():
     """{division_key: [(name_raw, member_key, bancada, position), ...]}."""
-    with open(SHEETS, encoding="utf-8", newline="") as f:
-        rows = list(csv.DictReader(f, delimiter="\t"))
-    return {k: [(r["name_raw"], r["member_key"], r["bancada"], r[k]) for r in rows] for k in PRINTED}
+    out = dict(_read(SHEETS, PRINTED), **_read(SHEETS_2025, PRINTED_2025))
+    with open(SHEETS_MORE, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            out.setdefault(r["division_key"], []).append((r["name_raw"], r["member_key"], r["bancada"], r["position"]))
+    return out
+
+
+def _sheet(key, rows):
+    """(HELD's values for the record, the time), or None when the members do
+    not give every total the sheet prints."""
+    n = {}
+    for r in rows:
+        n[r[3]] = n.get(r[3], 0) + 1
+    if key in PRINTED:              # whoever presides is left out of these totals
+        totals, time = PRINTED[key]
+        printed, members = dict(zip(CODES, totals)), sum(totals) + 1
+    else:
+        n["SR"] = n.get("SR", 0) + n.pop("PRES", 0)
+        if key in PRINTED_2025:
+            totals, time = PRINTED_2025[key]
+            printed, members = dict(zip(CODES_2025, totals)), sum(totals)
+        else:
+            printed, time, members = PRINTED_MORE[key]
+    if len(rows) != members or len({r[1] for r in rows}) != members or any(
+            n.get(c, 0) != v for c, v in printed.items()):
+        return None
+    n.setdefault("AUS", 0 if "AUS" in printed else None)        # a sheet that does not count the absent
+    return tuple(n.get(c, 0) for c in ("SI", "NO", "ABST", "SR", "AUS")) + (
+        sum(n.get(c, 0) for c in ("LO", "LE", "LP", "L25A")), time, 1)
 
 
 def store_sheets(conn, today, dry_run=False):
@@ -120,13 +199,12 @@ def store_sheets(conn, today, dry_run=False):
     conn.commit()
     stored, left = 0, []
     for key, rows in sheets().items():
-        printed, time = PRINTED[key]
+        held = _sheet(key, rows)
         was = conn.execute("SELECT {0} FROM pe_divisions WHERE division_key=?".format(", ".join(HELD)), (key,)).fetchone()
-        tally = [sum(1 for r in rows if r[3] == c) for c in CODES]
         if was is None or was[-1] or conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? LIMIT 1", (key,)).fetchone():
             left.append((key, "not as listed"))
             continue
-        if tuple(tally) != printed or sum(printed) + 1 != len({r[1] for r in rows}):
+        if held is None:
             left.append((key, "would not give the printed totals"))
             continue
         stored += 1
@@ -137,7 +215,7 @@ def store_sheets(conn, today, dry_run=False):
         conn.executemany("INSERT INTO pe_votes (division_key, name_raw, member_key, bancada, position, inferred) "
                          "VALUES (?,?,?,?,?,0)", [(key,) + r for r in rows])
         conn.execute("UPDATE pe_divisions SET {0} WHERE division_key=?".format(", ".join(h + "=?" for h in HELD)),
-                     printed[:5] + (printed[5] + printed[6], time, 1, key))
+                     held + (key,))
     conn.commit()
     return stored, left
 

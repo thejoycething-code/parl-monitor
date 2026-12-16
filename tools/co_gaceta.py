@@ -1012,6 +1012,14 @@ def run(conn, client, today, budget, log=print, reread=False, years=None, read=T
     if reread:
         conn.execute("UPDATE co_gacetas SET read_at=NULL WHERE kind='senado_acta'")
     if read:
+        # The registers already stored get their manual votes FIRST, on a
+        # share of the clock (15 December 2026): reading older actas by OCR
+        # fills a three-hour run on its own, and an issue read before its text
+        # was archived needs a fresh download (about two minutes each).
+        from tools import co_camara_ocr
+        co_camara_ocr.settle_all(conn, today, log=log)
+        conn.commit()
+        gaps += manual_votes(conn, client, today, drain.Budget(budget.seconds * MANUAL_SHARE), log=log)
         camara = ocr_ready() if camara is None else camara
         if not camara:
             log("  [skip] Cámara actas: OCR not available here (tesseract with spa); they stay owed")
@@ -1044,6 +1052,9 @@ def run(conn, client, today, budget, log=print, reread=False, years=None, read=T
     return gaps
 
 
+MANUAL_SHARE = 1 / 3      # of a run's clock, for the manual votes of registers already stored
+
+
 def manual_votes(conn, client, today, budget, log=print):
     """The manual votes each Cámara acta's text names, added to its stored
     board registers (tools/co_manual_votes.py). An issue read before the text
@@ -1055,12 +1066,11 @@ def manual_votes(conn, client, today, budget, log=print):
     people, gaps, added = man.members(conn), 0, 0
     ros = cam.roster(conn, cam.all_registers(conn)) if owed else None
     for gkey in owed:
-        if budget.exhausted():
-            log("co-gaceta: manual votes:" + budget.disclose("issues owed", len(man.owed(conn))))
-            break
         year, number = int(gkey[:4]), int(gkey[5:])
         text = archived_text(raw_dir, year, number)
         if text is None:
+            if budget.exhausted():          # only a download waits for a later run
+                continue
             try:
                 text, _size = read_issue(client, year, number)
             except (FetchError, ValueError) as exc:
@@ -1070,6 +1080,9 @@ def manual_votes(conn, client, today, budget, log=print):
         added += man.apply_issue(conn, gkey, text, today, people=people, log=log, ros=ros)[1]
         man.close_issue(conn, gkey)
         conn.commit()
+    left = len(man.owed(conn))
+    if left:
+        log("co-gaceta: manual votes:" + budget.disclose("issues owed", left))
     if added:
         log("co-gaceta: manual votes added: {0}".format(added))
     return gaps

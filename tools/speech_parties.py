@@ -4,7 +4,8 @@ Dominican Republic, Ecuador, Guatemala, Honduras, Panama, Uruguay) and Peru's
 member, from the lists in config/ and the store's own rosters. Offline, no
 request; each collector does the same for its own country when it runs, and a
 finished backfill runs none, so jobs/history-backfill.sh calls this before it
-saves. Only blanks are filled (15 December 2026)."""
+saves. Only blanks are filled, but for
+Bolivia's two sittings printed under the wrong year (15 December 2026)."""
 import argparse
 import os
 import sys
@@ -18,13 +19,17 @@ from src import db, former_members  # noqa: E402
 
 def run(conn):
     """{country: speeches filled}"""
+    import bo_chamber
     import co_chamber
     import pa_chamber
     import pe_chamber
+    redated = bo_chamber.redate(conn)         # before the parties, which go by the date
     out = {cc: former_members.fill(conn, cc) for cc in former_members.countries()}
     out["co"] = co_chamber.fill_parties(conn, co_chamber.former_members())
     out["pa"] = pa_chamber.fill_parties(conn, pa_chamber.former_deputies())
     out["pe"] = pe_chamber.link_stored(conn, pe_chamber.rosters(conn))
+    out["pe groups"] = pe_chamber.fill_groups(conn)
+    out["bo dates"] = redated
     conn.commit()
     return out
 
