@@ -1873,6 +1873,9 @@ ON_DEMAND = {
     "US courts backfill": "run by hand on the Mac Mini (jobs/us-courts-backfill.sh, "
                           "16 December 2026): Supreme Court opinions OT2017-OT2023; "
                           "no cadence is expected.",
+    "EU HUDOC backfill": "run by hand on the Mac Mini (jobs/eu-hudoc-backfill.sh, "
+                         "16 December 2026): Strasbourg judgments 2010 on from HUDOC's RSS "
+                         "feed; no cadence is expected.",
     "EU CJEU backfill": "run by hand on the Mac Mini (jobs/eu-cjeu-backfill.sh, "
                         "16 December 2026): Court of Justice judgments 2010 on from "
                         "the Publications Office's open data; no cadence is expected.",
