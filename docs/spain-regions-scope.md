@@ -667,3 +667,4 @@ the register's stamp, in the same order. A question's own register number is in 
 just before and after it were stamped on one day, that day is its date; otherwise it keeps none. On one bulletin of August 2025,
 81 of 89 items had their title's words in the text matched to them. These are register days; the other Galician dates are the
 bulletin's, some two weeks later.
+Navarre's answers name the bulletin that first printed the question, with its date: `--only nc-dates` reads that. Madrid's print none.
