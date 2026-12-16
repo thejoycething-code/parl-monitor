@@ -29,6 +29,7 @@ def run(conn):
     import fr_chamber
     import pa_chamber
     import pe_chamber
+    import pl_chamber
     import pt_chamber
     import sk_chamber
     redated = bo_chamber.redate(conn)         # before the parties, which go by the date
@@ -43,6 +44,7 @@ def run(conn):
     out["pt"] = pt_chamber.relabel(conn)
     out["sk clubs"] = sk_chamber.fill_clubs(conn)
     out["be"] = be_chamber.fill_rapporteurs(conn)
+    out["pl clubs"] = pl_chamber.fill_clubs(conn)
     out["fr groups"] = fr_chamber.fill_groups(conn)
     out["bo dates"], out["cl members"] = redated, joined
     conn.commit()
