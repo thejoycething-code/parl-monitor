@@ -9,6 +9,7 @@ Bolivia's two sittings printed under the wrong year (15 December 2026) and the
 French speeches of earlier legislatures stored with today's group; Austria's
 speakers stored as 'Name (S)' get the name, the club and the role."""
 import argparse
+import datetime
 import os
 import sys
 import time
@@ -33,8 +34,9 @@ def run(conn):
     import pl_chamber
     import pt_chamber
     import sk_chamber
+    lately = (datetime.date.today() - datetime.timedelta(days=2)).isoformat()     # the weekly asks about all
     steps = [("bo dates", lambda: bo_chamber.redate(conn)),         # before the parties, which go by the date
-             ("cl members", lambda: cl_chamber.join_stored(conn, cl_chamber.Roll(conn)))]
+             ("cl members", lambda: cl_chamber.join_stored(conn, cl_chamber.Roll(conn), lately))]
     steps += [(cc, lambda cc=cc: former_members.fill(conn, cc)) for cc in former_members.countries() if cc != "pe"]
     steps += [("co", lambda: co_chamber.fill_parties(conn, co_chamber.former_members())),
               ("pa", lambda: pa_chamber.fill_parties(conn, pa_chamber.former_deputies())),

@@ -390,13 +390,16 @@ def fill_parties(conn):
         "WHERE party IS NULL AND person_id IN (SELECT member_key FROM cl_party_spells)").rowcount
 
 
-def join_stored(conn, roll):
+def join_stored(conn, roll, seen_since=""):
     """Stored speeches whose speaker was left without a member, asked again of
-    the roll: the label's words, the given names first where it has them."""
+    the roll: the label's words, the given names first where it has them.
+    `seen_since`: only those stored from that day on. Each month asked about reads
+    its votes, 107 s for the 46 nobody fits, and a save holds the Mini's lock."""
     n = 0
     houses = {label: key for key, label in CHAMBERS.values()}
     for speech_id, speaker, chamber, date in conn.execute(
-            "SELECT speech_id, speaker, chamber, date FROM cl_speeches WHERE role='member' AND person_id IS NULL").fetchall():
+            "SELECT speech_id, speaker, chamber, date FROM cl_speeches WHERE role='member' AND person_id IS NULL "
+            "AND COALESCE(first_seen,'9999') >= ?", (seen_since,)).fetchall():
         said, people = (speaker or "").split(), roll.near(houses.get(chamber), date)
         for i in range(len(said)):
             hit = resolve(" ".join(said[i:]), " ".join(said[:i]), people) or bare(
