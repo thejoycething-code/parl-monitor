@@ -52,7 +52,7 @@ SOURCE = "alkotmanybirosag.hu (a legfrissebb döntések)"
 BASE = "https://alkotmanybirosag.hu/a-legfrissebb-dontesek/"
 NEXT = re.compile(r'<script[^>]*id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 CATEGORY = {2: "határozat", 3: "végzés"}
-CASE_DB = "http://public.mkab.hu/dev/dontesek.nsf"
+CASE_DB = "https://public.mkab.hu/dev/dontesek.nsf"
 CASE_PAGE = "https://alkotmanybirosag.hu/ugyadatlap/?id="
 POSTS_FROM = "2026-09-28"        # the posts' first day; earlier comes from CASE_DB
 THROTTLE = {"public.mkab.hu": 2.0}
