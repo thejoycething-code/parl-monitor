@@ -58,5 +58,26 @@ class OlderTranscriptTests(unittest.TestCase):
                                  ("Jenny Jones", "On abortion clinics, a second line.")])
 
 
+class SquashedFallbackTests(unittest.TestCase):
+    def test_poppler_text_used_when_pypdf_loses_spaces(self):
+        from unittest import mock
+        from tools import la_pull
+        squashed = "JennyJonesAMmovedandAndrewBoffAMseconded " * 40
+        fine = "Jenny Jones AM moved and Andrew Boff AM seconded " * 40
+
+        class Client:
+            def get_bytes(self, url, feed, slug):
+                return b"%PDF-1.4 x %%EOF"
+
+        doc = la.Doc("Appendix 1 - Transcript", "https://example/s1/T.pdf")
+        with mock.patch.object(la_pull, "read_doc", return_value=squashed), \
+                mock.patch.object(la_pull, "poppler_text", return_value=fine):
+            self.assertEqual(la_pull.fetch_text(Client(), doc, "t"), fine)
+        with mock.patch.object(la_pull, "read_doc", return_value=squashed), \
+                mock.patch.object(la_pull, "poppler_text", return_value=None):
+            with self.assertRaises(ValueError):
+                la_pull.fetch_text(Client(), doc, "t")
+
+
 if __name__ == "__main__":
     unittest.main()
