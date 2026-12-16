@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 30 June 2013
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 4 (term 36, 37, 38, 39)
-- **Years of service:** 15 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 15 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 30 June 2013 (Országgyűlés; term 36, 37, 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 30 June 2013).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 27 June 2013).
 
-## Votes on our ground (693)
+## Votes on our ground (706)
 
-Recorded positions (693): “igen” 286, “nem” 266, “nem\_szavazott” 133, “tartozkodott” 5, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1.
-By area (every vote): abortion: “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 5, “nem” 2; parental rights and education: “nem\_szavazott” 115, “nem” 110, “igen” 91; free speech and civil liberties: “igen” 73, “nem” 70, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; religious freedom: “igen” 35, “nem” 29, “nem\_szavazott” 9, “tartozkodott” 4; marriage and family: “igen” 80, “nem” 55, “nem\_szavazott” 5, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 5, “nem\_szavazott” 1; watched only: “igen” 16, “nem” 12, “nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 552 vote(s): with their party's majority 551, against it 1.
+Recorded positions (706): “igen” 291, “nem” 273, “nem\_szavazott” 133, “tartozkodott” 6, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1.
+By area (every vote): abortion: “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 10, “nem” 9, “tartozkodott” 1; parental rights and education: “nem\_szavazott” 115, “nem” 110, “igen” 91; free speech and civil liberties: “igen” 73, “nem” 70, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; religious freedom: “igen” 35, “nem” 29, “nem\_szavazott” 9, “tartozkodott” 4; marriage and family: “igen” 80, “nem” 55, “nem\_szavazott” 5, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 5, “nem\_szavazott” 1; watched only: “igen” 16, “nem” 12, “nem\_szavazott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 564 vote(s): with their party's majority 562, against it 2.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,15 @@ The latest 20:
 | 21 May 2013 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 21 May 2013 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A vallási közösségek jogállásával és működésével összefüggő törvényeknek az Alaptörvény negyedik módosít… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-673 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+686 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Feb 2009 | A DUNAFERR Rt privatizátora 2004 óta milyen összegű támogatást nyújtott a Görög Katolikus Egyházközségnek térségfejlesztésre? | 38:K/8801 | written question | religious freedom |
+| 11 Feb 2009 | A DUNAFERR Rt privatizátora 2004 óta milyen összegű támogatást nyújtott a Pravoszláv Egyháznak térségfejlesztésre? | 38:K/8787 | written question | religious freedom |
+| 11 Feb 2009 | A DUNAFERR Rt privatizátora 2004 óta milyen összegű támogatást nyújtott az Ortodox Egyházközösségnek térségfejlesztésre? | 38:K/8784 | written question | religious freedom |
 
 ## Notes
 

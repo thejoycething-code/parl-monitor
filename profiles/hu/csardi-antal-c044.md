@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 2 (term 41, 42)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 8 May 2026 (Országgyűlés; term 41, 42; LMP / LMP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -31,11 +31,11 @@ Group spells, as the source dates them: LMP (8 May 2018 to 15 February 2025); f�
 
 - Recorded at votes in the store: LMP (first 8 May 2018, last 20 December 2024); független (first 24 February 2025, last 10 March 2026).
 
-## Votes on our ground (397)
+## Votes on our ground (399)
 
-Recorded positions (397): “nem” 138, “igen” 131, “tartozkodott” 44, “nem\_szavazott” 41, “bejelentett\_hianyzo” 23, “jelen\_nem\_szavazott” 20.
-By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 7, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “igen” 3, “nem\_szavazott” 1; parental rights and education: “igen” 28, “nem” 22, “bejelentett\_hianyzo” 9, “nem\_szavazott” 7, “tartozkodott” 7, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “nem” 35, “igen” 18, “tartozkodott” 14, “nem\_szavazott” 6, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3; religious freedom: “nem” 23, “nem\_szavazott” 17, “igen” 6, “tartozkodott” 6, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 70, “nem” 38, “tartozkodott” 19, “nem\_szavazott” 11, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 6; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 9, “igen” 8, “nem” 7; watched only: “nem” 13, “igen” 10, “jelen\_nem\_szavazott” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 213 vote(s): with their party's majority 213, against it 0.
+Recorded positions (399): “nem” 139, “igen” 132, “tartozkodott” 44, “nem\_szavazott” 41, “bejelentett\_hianyzo” 23, “jelen\_nem\_szavazott” 20.
+By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 7, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “igen” 3, “nem\_szavazott” 1; parental rights and education: “igen” 28, “nem” 22, “bejelentett\_hianyzo” 9, “nem\_szavazott” 7, “tartozkodott” 7, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “nem” 35, “igen” 18, “tartozkodott” 14, “nem\_szavazott” 6, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3; religious freedom: “nem” 23, “nem\_szavazott” 17, “igen” 7, “tartozkodott” 6, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 70, “nem” 39, “tartozkodott” 19, “nem\_szavazott” 11, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 6; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 9, “igen” 8, “nem” 7; watched only: “nem” 13, “igen” 10, “jelen\_nem\_szavazott” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 215 vote(s): with their party's majority 215, against it 0.
 With us or against us, on the 20 recorded vote(s) with a verdict: with us 17, against us 3 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,13 +63,37 @@ The latest 20:
 | 18 Nov 2025 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | nem | független (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-377 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+379 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Oct 2025 | Az Alkotmánybíróság 6/2025. (VI. 30.) AB határozatának végrehajtása érdekében a bejegyzett élettársi kapcsolatot érintő egyes törvények mód… | 42:T/12946 | author | marriage and family |
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 11 Mar 2024 | Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény módosításáról, a gyermekvédelmi rendszer forrásainak megdupláz… | 42:T/7691 | author | parental rights and education |
+| 11 Mar 2024 | Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény módosításáról, a gyermekvédelmi és gyermekjóléti rendszer forr… | 42:T/7690 | author | parental rights and education |
+| 9 Feb 2024 | A gyermekek védelméről | 42:H/7113 | author | parental rights and education |
+| 31 Mar 2023 | A gyermekek védelméről | 42:H/3436 | author | parental rights and education |
+| 3 Nov 2020 | A büntető törvénykönyvről szóló 2012. évi C. törvénynek a gyermekpornográfia áldozatai sértetti minőségének elismeréséhez szükséges módosít… | 41:T/13558 | author | prostitution and trafficking |
+| 28 Sep 2020 | Az Európai Parlament és a Tanács (EU) 2019/1158 irányelvében megfogalmazott négy hetes apasági szabadság magyar jogrendbe történő átültetés… | 41:H/13097 | author | marriage and family |
+| 18 Apr 2019 | A gyermekes családok hajléktalanságának a megelőzéséhez szükséges egyes törvénymódosításokról | 41:T/5905 | author | marriage and family |
+| 11 Apr 2019 | A népesedésért és a családok védelméért | 41:H/5727 | author | marriage and family |
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Jul 2025 | Mire számíthatnak az anyák? | 42:K/12370 | written question | marriage and family |
+| 8 May 2024 | Mikor hajlandóak érdemi válaszokkal és tettekkel pontot tenni a pedofil mentegető Balog Zoltán ügyében? | 42:K/8339 | written question | prostitution and trafficking |
+| 26 Mar 2024 | Miért érdeke Magyarország számára, hogy egy pedofil bűnelkövetőt tevőlegesen támogató személy képviselje Magyarországot? | 42:K/7929 | written question | parental rights and education, prostitution and trafficking |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 163 of 234 recorded vote(s) (11 absent, 22 excused or on leave, 38 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 30 of 66 recorded vote(s) (11 absent, 22 excused or on leave, 3 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

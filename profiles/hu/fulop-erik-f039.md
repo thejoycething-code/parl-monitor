@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 1 May 2022 (Országgyűlés; term 41; Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,10 +28,10 @@ Group spells, as the source dates them: Jobbik (8 May 2018 to 8 October 2018); f
 
 - Recorded at votes in the store: Jobbik (first 8 May 2018, last 2 October 2018); független (first 15 October 2018, last 10 March 2022).
 
-## Votes on our ground (219)
+## Votes on our ground (221)
 
-Recorded positions (219): “igen” 88, “nem\_szavazott” 42, “tartozkodott” 38, “nem” 32, “bejelentett\_hianyzo” 16, “jelen\_nem\_szavazott” 3.
-By area (every vote): sex-based rights: “igen” 4, “nem” 2, “nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “igen” 13, “nem” 7, “nem\_szavazott” 7, “bejelentett\_hianyzo” 4, “tartozkodott” 2; free speech and civil liberties: “igen” 25, “nem” 13, “tartozkodott” 9, “nem\_szavazott” 7, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 17, “nem\_szavazott” 14, “tartozkodott” 6, “nem” 3; marriage and family: “igen” 24, “tartozkodott” 13, “nem\_szavazott” 12, “bejelentett\_hianyzo” 10, “nem” 9, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “tartozkodott” 2; prostitution and trafficking: “igen” 6, “nem” 6, “tartozkodott” 3; watched only: “igen” 8, “nem\_szavazott” 3, “tartozkodott” 2, “jelen\_nem\_szavazott” 1.
+Recorded positions (221): “igen” 89, “nem\_szavazott” 42, “tartozkodott” 39, “nem” 32, “bejelentett\_hianyzo” 16, “jelen\_nem\_szavazott” 3.
+By area (every vote): sex-based rights: “igen” 4, “nem” 2, “nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “igen” 13, “nem” 7, “nem\_szavazott” 7, “bejelentett\_hianyzo” 4, “tartozkodott” 2; free speech and civil liberties: “igen” 25, “nem” 13, “tartozkodott” 9, “nem\_szavazott” 7, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 18, “nem\_szavazott” 14, “tartozkodott” 6, “nem” 3; marriage and family: “igen” 24, “tartozkodott” 14, “nem\_szavazott” 12, “bejelentett\_hianyzo” 10, “nem” 9, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “tartozkodott” 2; prostitution and trafficking: “igen” 6, “nem” 6, “tartozkodott” 3; watched only: “igen” 8, “nem\_szavazott” 3, “tartozkodott” 2, “jelen\_nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,7 +60,13 @@ The latest 20:
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-199 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Dec 2019 | Az aljas pedofilok köztünk járhatnak? | 41:K/8420 | written question | prostitution and trafficking |
 
 ## Notes
 

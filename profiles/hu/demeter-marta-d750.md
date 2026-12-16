@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 2 (term 40, 41)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 6 May 2014 to 1 May 2022 (Országgyűlés; term 40, 41; MSZP / független / LMP / LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: MSZP (6 May 2014 to 31 January 2017); f�
 
 - Recorded at votes in the store: MSZP (first 6 May 2014, last 13 December 2016); független (first 20 February 2017, last 21 August 2017); LMP (first 18 September 2017, last 10 March 2022).
 
-## Votes on our ground (433)
+## Votes on our ground (435)
 
-Recorded positions (433): “igen” 152, “nem” 120, “bejelentett\_hianyzo” 45, “tartozkodott” 43, “nem\_szavazott” 41, “jelen\_nem\_szavazott” 32.
-By area (every vote): sex-based rights: “igen” 6, “bejelentett\_hianyzo” 5, “nem” 5, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 49, “nem” 25, “tartozkodott” 14, “bejelentett\_hianyzo” 12, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 4; free speech and civil liberties: “nem” 43, “igen” 35, “tartozkodott” 17, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 4; religious freedom: “nem” 21, “nem\_szavazott” 19, “bejelentett\_hianyzo” 10, “igen” 9, “tartozkodott” 5; marriage and family: “igen” 49, “nem” 21, “bejelentett\_hianyzo” 14, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 8, “tartozkodott” 6; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 15, “igen” 3, “jelen\_nem\_szavazott” 1, “nem” 1; watched only: “jelen\_nem\_szavazott” 13, “igen” 10, “nem” 4, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 238 vote(s): with their party's majority 238, against it 0.
+Recorded positions (435): “igen” 153, “nem” 121, “bejelentett\_hianyzo” 45, “tartozkodott” 43, “nem\_szavazott” 41, “jelen\_nem\_szavazott” 32.
+By area (every vote): sex-based rights: “igen” 6, “bejelentett\_hianyzo” 5, “nem” 5, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 49, “nem” 25, “tartozkodott” 14, “bejelentett\_hianyzo” 12, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 4; free speech and civil liberties: “nem” 43, “igen” 35, “tartozkodott” 17, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 4; religious freedom: “nem” 21, “nem\_szavazott” 19, “bejelentett\_hianyzo” 10, “igen” 10, “tartozkodott” 5; marriage and family: “igen” 49, “nem” 22, “bejelentett\_hianyzo” 14, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 8, “tartozkodott” 6; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 15, “igen” 3, “jelen\_nem\_szavazott” 1, “nem” 1; watched only: “jelen\_nem\_szavazott” 13, “igen” 10, “nem” 4, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 240 vote(s): with their party's majority 240, against it 0.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 11, against us 4 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,55 @@ The latest 20:
 | 15 Jun 2021 | bejelentett\_hianyzo | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | bejelentett\_hianyzo | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-413 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+415 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (16)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Nov 2020 | A büntető törvénykönyvről szóló 2012. évi C. törvénynek a gyermekpornográfia áldozatai sértetti minőségének elismeréséhez szükséges módosít… | 41:T/13558 | author | prostitution and trafficking |
+| 8 Jun 2020 | A kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvénynek az ikergyermeket nevelő szülők csecsemőgondozási díja és gye… | 41:T/10936 | author | marriage and family |
+| 4 Jun 2020 | A kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvénynek az ikergyermeket nevelő szülők csecsemőgondozási díja és gye… | 41:T/10869 | author | marriage and family |
+| 2 Mar 2020 | Az Isztambuli Egyezményhez való halaszthatatlan csatlakozásról | 41:H/9446 | author | sex-based rights |
+| 11 Apr 2019 | A népesedésért és a családok védelméért | 41:H/5727 | author | marriage and family |
+| 9 Mar 2018 | A gyermekes családok hajléktalanságának a megelőzéséhez szükséges egyes törvénymódosításokról | 40:T/20124 | author | marriage and family |
+| 16 Feb 2018 | A nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvénynek és az Országgyűlésről szóló 2012. évi XXXVI. törvénynek a nemzetbiztonsá… | 40:T/19822 | author | free speech and civil liberties |
+| 12 Feb 2018 | A gyermekes családok hajléktalanságának a megelőzéséhez szükséges egyes törvénymódosításokról | 40:T/19750 | author | marriage and family |
+| 22 Nov 2017 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény intézményvezetői pályázatokkal összefüggő módosításáról | 40:T/18607 | author | parental rights and education |
+| 13 Nov 2017 | A természetes személyek adósságrendezéséről szóló 2015. évi CV. törvénynek az adósságcsapdába került családok hatékonyabb megsegítéséhez sz… | 40:T/18367 | author | marriage and family |
+| 7 Nov 2017 | Az Isztambuli Egyezmény elfogadásáról | 40:H/18293 | author | sex-based rights |
+| 17 Oct 2017 | A nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvénynek és az Országgyűlésről szóló 2012. évi XXXVI. törvénynek a nemzetbiztonsá… | 40:T/17898 | author | free speech and civil liberties |
+| 16 Oct 2017 | A nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvénynek és a Országgyűlésről szóló 2012. évi XXXVI. törvénynek a nemzetbiztonság… | 40:T/17867 | author | free speech and civil liberties |
+| 27 Oct 2016 | A tankötelezettség korhatárának tizenhatról tizennyolcadik életévre való felemelése érdekében a nemzeti köznevelésről szóló 2011. évi CXC.… | 40:T/12681 | author | parental rights and education |
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+
+## Questions on our ground (21)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Jul 2020 | Kényszermunkában gyártott maszkok is érkeztek Magyarországra? | 41:K/11406 | written question | prostitution and trafficking |
+| 20 May 2020 | Mikor emelik a gyermekgondozási díjat ikreket nevelő szülők esetében legalább a másfélszeresére? | 41:K/10645 | written question | marriage and family |
+| 18 Apr 2020 | Hogyan segítik azokat a családokat, ahol az ágyfelszabadítások miatt kórházból hazakerülő beteget ápolnak? | 41:K/10145 | written question | marriage and family |
+| 20 Feb 2020 | Megtették-e a szükséges lépéseket a gyermekpornográfiával gyanúsított volt nagykövet ügyében? | 41:K/9321 | written question | prostitution and trafficking |
+| 20 Feb 2020 | Megtette-e a szükséges lépéseket a gyermekpornográfiával gyanúsított volt nagykövet ügyében? | 41:K/9319 | written question | prostitution and trafficking |
+| 8 Jul 2019 | Szándékában áll-e a kormánynak, hogy végre érzékelhető segítséget nyújtson az egyszülős családok számára? | 41:K/6786 | written question | marriage and family |
+| 3 Jul 2019 | Szándékában áll-e a kormánynak, hogy végre érzékelhető segítséget nyújtson az egyszülős családok számára | 41:I/6719 | interpellation | marriage and family |
+| 31 Dec 2018 | Hány titkos információgyűjtést engedélyezett? | 41:K/4092 | written question | free speech and civil liberties |
+| 5 Dec 2018 | Szándékában áll-e a kormánynak, hogy érzékelhető segítséget nyújtson az egyszülős családok számára? | 41:I/3915 | interpellation | marriage and family |
+| 16 May 2018 | Hogyan védi meg a kormány a magyar családokat a kilakoltatástól? | 41:I/28 | interpellation | marriage and family |
+| 14 Feb 2018 | Kinek akar örömet szerezni az Orbán kormány - Vlagyimir Putyinnak, vagy a magyar családoknak? | 40:I/19792 | interpellation | marriage and family |
+| 22 Jan 2018 | Megfigyelik-e az ellenzéki országgyűlési képviselőket? | 40:K/19534 | written question | free speech and civil liberties |
+| 21 Nov 2017 | Miért alapítványellenes a hazai hospice-finanszírozás? | 40:K/18538 | written question | assisted dying |
+| 6 Nov 2017 | Miért fordít hátat a kormány az egyszülős családoknak? | 40:A/18170 | urgent question | marriage and family |
+| 2 Nov 2017 | Miért hagyja cserben a kormány a családok kétharmadát? | 40:K/18129 | written question | marriage and family |
+| 2 Nov 2017 | Miért nem enyhít a kormány családok százezreinek lakhatási gondjain? | 40:K/18127 | written question | marriage and family |
+| 18 Oct 2017 | Állt, vagy áll-e szerződéses kapcsolatban a Magyar Villamos Művek Zrt. az alább felsorolt civil szervezetekkel, illetve adott-e támogatást… | 40:K/17916 | written question | free speech and civil liberties |
+| 4 Sep 2017 | Hány titkos információgyűjtést engedélyezett? | 40:K/17220 | written question | free speech and civil liberties |
+| 24 Jul 2017 | Állt, vagy áll-e szerződéses kapcsolatban a Kisalföldi Erdőgazdaság Zrt. az alább felsorolt civil szervezetekkel, illetve adott-e támogatás… | 40:K/16704 | written question | free speech and civil liberties |
+| 24 Jul 2017 | Állt, vagy áll-e szerződéses kapcsolatban a Magyar Turisztikai Ügynökség az alább felsorolt civil szervezetekkel, illetve adott-e támogatás… | 40:K/16703 | written question | free speech and civil liberties |
+
+1 earlier item(s) are in the store.
 
 ## Notes
 

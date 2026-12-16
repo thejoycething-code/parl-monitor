@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -64,11 +64,35 @@ The latest 20:
 
 158 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 12 May 2025 | A családi támogatások emeléséről és a családi pótlék kiterjesztéséről | 42:T/11896 | author | marriage and family |
+| 26 Sep 2024 | A közfeladatot ellátó nonprofit civil szervezetek szabályozott áron való energiavételezésének megteremtése érdekében egyes törvények módosí… | 42:T/9300 | author | free speech and civil liberties |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 16 Jun 2023 | A családok fűtési és energiacélú kiadásainak mérséklése érdekében az általános forgalmi adóról szóló 2007. évi CXXVII. törvény módosításáról | 42:T/4358 | author | marriage and family |
+| 16 Jun 2023 | A családi támogatások értékállóságának biztosítása érdekében szükséges intézkedésekről | 42:H/4354 | author | marriage and family |
+| 7 Nov 2022 | A köznevelési, felsőoktatási és egészségügyi intézmények támogatásának lehetővé tétele érdekében a társasági adóról szóló 1996. évi LXXXI.… | 42:T/1915 | author | parental rights and education |
+
+## Questions on our ground (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Feb 2024 | Mikor kerül sor a gyermekjóléti, gyermekvédelmi területen történő ágazati béremelésre? | 42:K/7225 | written question | parental rights and education |
+| 12 Feb 2024 | Milyen alapon cenzúrázza a Miniszterelnöki Kabinetiroda az MTI közleményeket? | 42:K/7136 | written question | free speech and civil liberties |
+| 10 Aug 2023 | Hogy is van ez? Babaváróra és CSOK-ra nincs pénz, nagyobb luxusjachtra van? | 42:K/4911 | written question | marriage and family |
+| 27 Sep 2022 | Miért nyerészkedik a Kormány a családokon, vállalkozásokon és önkormányzatokon a rezsiszámlát terhelő 27%-os áfakulccsal? | 42:I/1310 | interpellation | marriage and family |
+| 20 Sep 2022 | Milyen intézkedéssel kívánja segíteni a közhasznú civil szervezeteket a megnövekedett rezsiköltségek fedezésében? | 42:K/1216 | written question | free speech and civil liberties |
+| 20 Sep 2022 | Mit tesznek a közhasznú civil szervezetek túléléséért? | 42:K/1215 | written question | free speech and civil liberties |
+| 27 May 2022 | Mi lesz a lefagyasztott embriókkal? | 42:K/92 | written question | surrogacy and embryology |
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 180 of 234 recorded vote(s) (20 absent, 24 excused or on leave, 10 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 20 of 66 recorded vote(s) (17 absent, 24 excused or on leave, 5 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 7 (term 35, 36, 37, 38, 39, 40, 41)
-- **Years of service:** 27.8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 27.8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 28 June 1994 to 1 May 2022 (Országgyűlés; term 35, 36, 37, 38, 39, 40, 41; MSZP / Párbeszéd)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 7 May 2018); Párb
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 21 March 2018); Párbeszéd (first 8 May 2018, last 10 March 2022).
 
-## Votes on our ground (1221)
+## Votes on our ground (1236)
 
-Recorded positions (1221): “nem” 415, “igen” 327, “nem\_szavazott” 308, “jelen\_nem\_szavazott” 72, “tartozkodott” 70, “bejelentett\_hianyzo” 29.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 8, “igen” 7, “bejelentett\_hianyzo” 6, “tartozkodott” 3, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; parental rights and education: “nem” 163, “igen” 141, “nem\_szavazott” 94, “tartozkodott” 30, “jelen\_nem\_szavazott” 25, “bejelentett\_hianyzo” 12; free speech and civil liberties: “nem” 105, “nem\_szavazott” 72, “igen” 66, “tartozkodott” 20, “jelen\_nem\_szavazott” 8, “bejelentett\_hianyzo” 2; religious freedom: “nem\_szavazott” 60, “nem” 40, “igen” 19, “jelen\_nem\_szavazott” 11, “tartozkodott” 10, “bejelentett\_hianyzo” 6; marriage and family: “igen” 92, “nem” 79, “nem\_szavazott” 72, “tartozkodott” 12, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 8; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 11, “bejelentett\_hianyzo” 8, “nem” 3, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; watched only: “nem” 29, “jelen\_nem\_szavazott” 16, “igen” 12, “nem\_szavazott” 10, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 736 vote(s): with their party's majority 733, against it 3.
+Recorded positions (1236): “nem” 427, “igen” 329, “nem\_szavazott” 308, “jelen\_nem\_szavazott” 72, “tartozkodott” 71, “bejelentett\_hianyzo” 29.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 19, “igen” 8, “bejelentett\_hianyzo” 6, “tartozkodott” 4, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; parental rights and education: “nem” 163, “igen” 141, “nem\_szavazott” 94, “tartozkodott” 30, “jelen\_nem\_szavazott” 25, “bejelentett\_hianyzo” 12; free speech and civil liberties: “nem” 105, “nem\_szavazott” 72, “igen” 66, “tartozkodott” 20, “jelen\_nem\_szavazott” 8, “bejelentett\_hianyzo” 2; religious freedom: “nem\_szavazott” 60, “nem” 40, “igen” 20, “jelen\_nem\_szavazott” 11, “tartozkodott” 10, “bejelentett\_hianyzo” 6; marriage and family: “igen” 92, “nem” 80, “nem\_szavazott” 72, “tartozkodott” 12, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 8; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 11, “bejelentett\_hianyzo” 8, “nem” 3, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; watched only: “nem” 29, “jelen\_nem\_szavazott” 16, “igen” 12, “nem\_szavazott” 10, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 750 vote(s): with their party's majority 747, against it 3.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 13, against us 5 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,30 @@ The latest 20:
 | 15 Jun 2021 | bejelentett\_hianyzo | Párbeszéd (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | bejelentett\_hianyzo | Párbeszéd (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-1201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Apr 2019 | A gyermekes családok hajléktalanságának a megelőzéséhez szükséges egyes törvénymódosításokról | 41:T/5905 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közöss… | 41:T/1513 | author | religious freedom |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskolakezdéshez nyújtott egy havi külön juttatás bevezetéséről | 41:T/1504 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása és a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges törvények módosításáról | 41:T/1499 | author | free speech and civil liberties |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében az Isztambuli Egyezmény elfogadásáról | 41:H/1503 | author | sex-based rights |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszüntetéséről | 41:H/1500 | author | free speech and civil liberties |
+| 27 Oct 2016 | A tankötelezettség korhatárának tizenhatról tizennyolcadik életévre való felemelése érdekében a nemzeti köznevelésről szóló 2011. évi CXC.… | 40:T/12681 | author | parental rights and education |
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Oct 2019 | Miért támogat a kormány egy háborút egy nemzeti kisebbség ellen, amelynek ráadásul keresztény civil családok esnek áldozatul? | 41:I/7715 | interpellation | marriage and family |
+| 25 Apr 2019 | Mi lesz a Hős utcai rombolásban érintett családokkal? | 41:K/5941 | written question | marriage and family |
+| 25 Apr 2019 | Mi lesz a Hős utcai rombolásban érintett családokkal? | 41:K/5940 | written question | marriage and family |
+| 24 Feb 2017 | Lassan bárki építhet családi házat uniós pénzből? | 40:K/14182 | written question | marriage and family |
 
 ## Notes
 

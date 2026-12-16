@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 25 October 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 9.5 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 9.5 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 25 October 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,26 @@ The latest 20:
 | 17 Jun 2019 | jelen\_nem\_szavazott | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nyaraljunk itthon, kivéve a rászoruló idősek, fogyatékosok és nagycsaládosok!? Avagy… | marriage and family, tier 2 |
 
 974 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Nov 2017 | A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény, valamint a médiaszolgáltatásokról és a tömegkom… | 40:T/18380 | author | free speech and civil liberties |
+| 3 Oct 2013 | A civil szervezetek külföldi bevételeinek nyilvántartásáról és nyilvánosságra hozásáról | 39:H/12588 | author | free speech and civil liberties |
+| 11 Feb 2011 | A magzati élet védelméről szóló 1992. évi LXXIX. törvény módosításáról | 39:T/2307 | author | abortion |
+
+## Questions on our ground (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Nov 2017 | Milyen további lépéseket kíván tenni a kormány a családok erősítése, a népességfogyás megállítása érdekében? | 40:K/18345 | written question | marriage and family |
+| 15 May 2017 | Hajlandóak végre érdemben a magzati élet védelme ügyében ránk váró feladatokról is beszélni? | 40:K/15653 | written question | abortion |
+| 20 Apr 2017 | Okoz-e nehézségeket a kormánynak, hogy fideszes EP-képviselők a gender ideológiát támogatják Brüsszelben? Miért kerülik a magzati élet véde… | 40:K/15279 | written question | abortion |
+| 29 Nov 2016 | Milyen volt a vatikáni fogadtatása és milyen konkrét feladatai lesznek a létrejövő keresztényüldözés elleni helyettes államtitkárságnak? | 40:K/13096 | written question | religious freedom |
+| 26 Aug 2016 | Mi a kormány álláspontja a társadalmi nemek eltörlését célul tűző ún. genderelméletről? | 40:K/11833 | written question | sex-based rights |
+| 14 Jun 2013 | Hogyan kíván a kormány érvényt szerezni az Alaptörvény IX. cikkében (5) foglaltaknak, mely szerint a véleménynyilvánítás szabadságának a gy… | 39:K/11558 | written question | free speech and civil liberties, religious freedom |
+| 20 Dec 2010 | Mit kíván tenni a kormány az abortuszok csökkentése érdekében? | 39:A/2047 | urgent question | abortion |
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 3 November 2023
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 7 (term 36, 37, 38, 39, 40, 41, 42)
-- **Years of service:** 25.4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 25.4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 3 November 2023 (Országgyűlés; term 36, 37, 38, 39, 40, 41, 42; FKGP / Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,11 +30,11 @@ Group spells, as the source dates them: FKGP (18 June 1998 to 14 May 2002); Fide
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 25 October 2023).
 
-## Votes on our ground (1272)
+## Votes on our ground (1287)
 
-Recorded positions (1272): “igen” 680, “nem” 507, “nem\_szavazott” 62, “bejelentett\_hianyzo” 11, “tartozkodott” 7, “jelen\_nem\_szavazott” 5.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 18, “nem” 11, “bejelentett\_hianyzo” 2; parental rights and education: “nem” 217, “igen” 190, “nem\_szavazott” 59, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 163, “nem” 116, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 101, “nem” 43, “tartozkodott” 6, “bejelentett\_hianyzo” 2; marriage and family: “igen” 187, “nem” 103, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2, “tartozkodott” 1; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 19, “nem” 7; watched only: “nem” 38, “igen” 35, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1187 vote(s): with their party's majority 1184, against it 3.
+Recorded positions (1287): “igen” 687, “nem” 514, “nem\_szavazott” 62, “bejelentett\_hianyzo” 11, “tartozkodott” 8, “jelen\_nem\_szavazott” 5.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 23, “nem” 18, “bejelentett\_hianyzo” 2, “tartozkodott” 1; parental rights and education: “nem” 217, “igen” 190, “nem\_szavazott” 59, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 163, “nem” 116, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 102, “nem” 43, “tartozkodott” 6, “bejelentett\_hianyzo” 2; marriage and family: “igen” 188, “nem” 103, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2, “tartozkodott” 1; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 19, “nem” 7; watched only: “nem” 38, “igen” 35, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1201 vote(s): with their party's majority 1197, against it 4.
 With us or against us, on the 33 recorded vote(s) with a verdict: with us 29, against us 4 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,19 @@ The latest 20:
 | 7 Dec 2022 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A belső piaci médiaszolgáltatások közös keretének létrehozásáról (az európai tömegtájékoztatás szabadságáró… | free speech and civil liberties, tier 2 |
 | 7 Dec 2022 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2021. évi központi költségvetéséről szóló 2020. évi XC. törvény végrehajtásáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A Magyarország 2021. évi központi költségvetéséről szóló 2020. évi XC. törvény…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-1252 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1267 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Dec 2008 | Mit kíván tenni a Kormány az agresszív, bizonytalan indíttatású, kártékony civil szervezetekkel szemben? | 38:K/7057 | written question | free speech and civil liberties |
 
 ## Notes
 

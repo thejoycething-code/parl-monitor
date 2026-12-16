@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,20 @@ The latest 20:
 | 2 Dec 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 Dec 2011 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról | 39:T/5315 | author | religious freedom |
+| 2 Dec 2011 | A családok védelméről | 39:T/5128 | author | marriage and family |
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 24 Nov 2010 | Véglegesen 10 millió alatt, avagy hogyan támogatja a kormány a gyermeket vállaló családokat? | 39:I/1786 | interpellation | marriage and family |
+| 24 Jun 2010 | Mikor jár ismét 3 éves korig a Gyermekgondozási segély? | 39:K/504 | written question | marriage and family |
 
 ## Notes
 

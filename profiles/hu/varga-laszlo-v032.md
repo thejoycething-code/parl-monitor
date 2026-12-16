@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 4 (term 38, 39, 40, 41)
-- **Years of service:** 16 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 16 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 1 May 2022 (Országgyűlés; term 38, 39, 40, 41; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -24,11 +24,11 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 10 March 2022).
 
-## Votes on our ground (1221)
+## Votes on our ground (1236)
 
-Recorded positions (1221): “nem” 434, “igen” 359, “nem\_szavazott” 294, “tartozkodott” 74, “jelen\_nem\_szavazott” 50, “bejelentett\_hianyzo” 10.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 10, “igen” 9, “nem\_szavazott” 6, “tartozkodott” 3; parental rights and education: “nem” 175, “nem\_szavazott” 138, “igen” 123, “tartozkodott” 22, “jelen\_nem\_szavazott” 7; free speech and civil liberties: “nem” 98, “igen” 72, “nem\_szavazott” 60, “tartozkodott” 33, “jelen\_nem\_szavazott” 8, “bejelentett\_hianyzo” 2; religious freedom: “nem” 49, “nem\_szavazott” 48, “igen” 23, “jelen\_nem\_szavazott” 13, “tartozkodott” 9, “bejelentett\_hianyzo” 4; marriage and family: “igen” 131, “nem” 94, “nem\_szavazott” 28, “tartozkodott” 10, “jelen\_nem\_szavazott” 7, “bejelentett\_hianyzo” 2; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 13, “nem\_szavazott” 8, “nem” 4, “jelen\_nem\_szavazott” 1; watched only: “nem” 22, “nem\_szavazott” 18, “jelen\_nem\_szavazott” 14, “igen” 11, “bejelentett\_hianyzo” 2, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 793 vote(s): with their party's majority 792, against it 1.
+Recorded positions (1236): “nem” 446, “igen” 361, “nem\_szavazott” 294, “tartozkodott” 75, “jelen\_nem\_szavazott” 50, “bejelentett\_hianyzo” 10.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 22, “igen” 10, “nem\_szavazott” 6, “tartozkodott” 3; parental rights and education: “nem” 175, “nem\_szavazott” 138, “igen” 123, “tartozkodott” 22, “jelen\_nem\_szavazott” 7; free speech and civil liberties: “nem” 98, “igen” 72, “nem\_szavazott” 60, “tartozkodott” 33, “jelen\_nem\_szavazott” 8, “bejelentett\_hianyzo” 2; religious freedom: “nem” 49, “nem\_szavazott” 48, “igen” 24, “jelen\_nem\_szavazott” 13, “tartozkodott” 9, “bejelentett\_hianyzo” 4; marriage and family: “igen” 131, “nem” 94, “nem\_szavazott” 28, “tartozkodott” 11, “jelen\_nem\_szavazott” 7, “bejelentett\_hianyzo” 2; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 13, “nem\_szavazott” 8, “nem” 4, “jelen\_nem\_szavazott” 1; watched only: “nem” 22, “nem\_szavazott” 18, “jelen\_nem\_szavazott” 14, “igen” 11, “bejelentett\_hianyzo” 2, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 807 vote(s): with their party's majority 806, against it 1.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 15, against us 7 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,40 @@ The latest 20:
 | 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-1201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 28 Sep 2020 | Az Európai Parlament és a Tanács (EU) 2019/1158 irányelvében megfogalmazott négy hetes apasági szabadság magyar jogrendbe történő átültetés… | 41:H/13097 | author | marriage and family |
+| 25 Mar 2020 | A koronavírus-járvány gazdasági hatásainak mérséklése, a magyar családok, vállalkozások és munkavállalók megsegítése érdekében egyes törvén… | 41:T/9838 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közöss… | 41:T/1513 | author | religious freedom |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskolakezdéshez nyújtott egy havi külön juttatás bevezetéséről | 41:T/1504 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása és a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges törvények módosításáról | 41:T/1499 | author | free speech and civil liberties |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében az Isztambuli Egyezmény elfogadásáról | 41:H/1503 | author | sex-based rights |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszüntetéséről | 41:H/1500 | author | free speech and civil liberties |
+| 27 Oct 2016 | A tankötelezettség korhatárának tizenhatról tizennyolcadik életévre való felemelése érdekében a nemzeti köznevelésről szóló 2011. évi CXC.… | 40:T/12681 | author | parental rights and education |
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+| 25 Jun 2007 | A születendő gyermek nemének megválasztásával kapcsolatos egészségügyi beavatkozásokkal összefüggő intézkedési terv kialakítására | 38:H/3397 | author | abortion |
+
+## Questions on our ground (12)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 May 2018 | Mikor fogja ratifikálni a Kormány az Isztambuli Egyezményt? | 41:K/166 | written question | sex-based rights |
+| 3 Feb 2014 | A két gyes is csak egy? Avagy miként kell értelmezi a törvényt, miszerint "a gyermekgondozási támogatás havi összege - függetlenül a gyerme… | 39:K/13663 | written question | marriage and family |
+| 9 Dec 2013 | Adókedvezmény csak az anyáknak? | 39:K/13324 | written question | marriage and family |
+| 25 Oct 2013 | Mi a helyzet a Gyermekvédelmi Lakás Alappal? | 39:K/12836 | written question | parental rights and education |
+| 30 Sep 2013 | Hány család nem kap családi adókedvezményt? | 39:K/12534 | written question | marriage and family |
+| 12 Oct 2012 | Miért lehetetlenítik el a civil szervezetek által fenntartott szociális szolgáltatásokat? | 39:K/8742 | written question | free speech and civil liberties |
+| 26 Sep 2012 | Választási ígéret marad a családi adókedvezmény rendszerének bővítése? | 39:I/8552 | interpellation | marriage and family |
+| 18 Nov 2011 | Szociális eutanázia? | 39:K/4990 | written question | assisted dying |
+| 12 Jul 2010 | Családbarát munkahely | 39:K/684 | written question | marriage and family |
+| 10 Jun 2010 | Népességfogyás megállítása és megfordítása | 39:K/349 | written question | marriage and family |
+| 7 Jun 2010 | Népességfogyás megállítása és megfordítása | 39:K/202 | written question | marriage and family |
+| 28 Aug 2006 | Kábítószer-fogyasztás visszaszorítása civil szervezetekkel és az egyházzal? | 38:K/897 | written question | free speech and civil liberties, religious freedom |
 
 ## Notes
 

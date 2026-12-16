@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -64,11 +64,52 @@ The latest 20:
 
 158 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Nov 2025 | A szociális és gyermekvédelmi területen dolgozók tisztességes béremeléséről és foglalkoztatási helyzetük javításáról | 42:H/13074 | author | parental rights and education |
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 12 May 2025 | A családi támogatások emeléséről és a családi pótlék kiterjesztéséről | 42:T/11896 | author | marriage and family |
+| 29 Oct 2024 | A családi támogatások értékállóságának biztosításáról | 42:T/9694 | author | marriage and family |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 16 Jun 2023 | A családok fűtési és energiacélú kiadásainak mérséklése érdekében az általános forgalmi adóról szóló 2007. évi CXXVII. törvény módosításáról | 42:T/4358 | author | marriage and family |
+| 16 Jun 2023 | A családi támogatások értékállóságának biztosítása érdekében szükséges intézkedésekről | 42:H/4354 | author | marriage and family |
+| 7 Nov 2022 | A köznevelési, felsőoktatási és egészségügyi intézmények támogatásának lehetővé tétele érdekében a társasági adóról szóló 1996. évi LXXXI.… | 42:T/1915 | author | parental rights and education |
+| 7 Sep 2022 | A családok fűtési kiadásainak mérséklése érdekében az általános forgalmi adóról szóló 2007. évi CXXVII. törvény módosításáról | 42:T/1042 | author | marriage and family |
+
+## Questions on our ground (53)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 Feb 2026 | Mire elegendő hétezer forint? Avagy miért a szegényebb családok a januári rezsistop vesztesei? | 42:K/13594 | written question | marriage and family |
+| 8 Dec 2025 | Pontosan milyen okokból maradnak az újszülöttek a kórházakban? Felmérték-e az összes lehetséges megoldást a helyzet kezelésére? Biztos, hog… | 42:K/13284 | written question | parental rights and education |
+| 12 Nov 2025 | Miért nem adnak tisztességes béremelést a szociális és gyermekvédelmi dolgozóknak? | 42:I/13070 | interpellation | parental rights and education |
+| 12 Nov 2025 | Miért nem adnak tisztességes béremelést a szociális és gyermekvédelmi dolgozóknak? | 42:I/13067 | interpellation | parental rights and education |
+| 10 Oct 2025 | Megfelelnek-e a valóságnak a gyermekvédelem kapcsán elhangzott állítások? | 42:K/12761 | written question | parental rights and education |
+| 16 Apr 2025 | Mennyi pénzt vontak el a családoktól az elmúlt években a Fidesz által bevezetett bölcsődei gondozási díj címén? Nem érzik álszentnek, hogy… | 42:K/11600 | written question | marriage and family |
+| 4 Mar 2025 | Kórházból kórházba? Avagy meddig kell kórházban élniük az otthagyott csecsemőknek? Ez maguknak a gyermekvédelem?! | 42:K/11076 | written question | parental rights and education |
+| 14 Jan 2025 | Mit tett a kormány az elmúlt egy évben annak érdekében, hogy az érintettek, valamint szakmai és civil szervezetek bevonásával kidolgozzon e… | 42:K/10528 | written question | parental rights and education, free speech and civil liberties |
+| 14 Jan 2025 | Mit tett a kormány az elmúlt egy évben annak érdekében, hogy biztosítsa az integrált, szakmailag magas színvonalú, átlátható gyermekjóléti… | 42:K/10525 | written question | parental rights and education |
+| 14 Jan 2025 | Mit tett a kormány az elmúlt egy évben annak érdekében, hogy biztosítsa a gyermekvédelem megfelelő finanszírozását, a gyermekközpontú költs… | 42:K/10524 | written question | parental rights and education, marriage and family |
+| 14 Jan 2025 | Mit tett a kormány az elmúlt egy évben annak érdekében, hogy segítse létrehozni az önálló Gyermekjogi Ombudsmant, valamint egy független sz… | 42:K/10523 | written question | parental rights and education |
+| 14 Jan 2025 | Mit tett a kormány az elmúlt egy évben annak érdekében, hogy biztosítsa a gyermekvédelmi rendszerben dolgozó, valamint a gyermekvédelmi ren… | 42:K/10522 | written question | parental rights and education |
+| 14 Jan 2025 | Mit tett a kormány az elmúlt egy évben annak érdekében, megszüntesse a gyermekvédelmi rendszer túlterheltségét, és biztosítsa a megfelelő m… | 42:K/10521 | written question | parental rights and education |
+| 14 Jan 2025 | Mit tett a kormány az elmúlt egy évben annak érdekében, hogy biztosítsa a gyermekvédelmi szakellátás működésének átláthatóvá tételét, a tra… | 42:K/10519 | written question | parental rights and education |
+| 10 Jan 2025 | Mikor emelik a tápszer támogatását annak érdekében, hogy segítsék azokat a családokat, akiknek súlyos terhet jelent ezeknek a nélkülözhetet… | 42:K/10497 | written question | marriage and family |
+| 27 Sep 2024 | Mennyivel kellene emelni a családi pótlékot? | 42:K/9308 | written question | marriage and family |
+| 12 Aug 2024 | Miért nem születik kétszer annyi, de legalábbis a korábbiaknál lényegesen több gyermek a megduplázott lombikprogram eredményeként? | 42:K/8871 | written question | surrogacy and embryology |
+| 8 Aug 2024 | Meg tudná mondani, hogy a 16 éve változatlan összegű, azaz 28 500 forintos GYES és GYET, vagy a 16 éve változatlan összegű családi pótlék,… | 42:K/8861 | written question | marriage and family |
+| 7 Aug 2024 | Ha nem ér véget a háború, akkor nem emelik a családi kedvezményt? | 42:K/8855 | written question | marriage and family |
+| 7 Aug 2024 | Miért módosítottak azon, hogy ki és mikor láthatja el a gyermekvédelmi gyám szerepét? | 42:K/8854 | written question | parental rights and education |
+
+33 earlier item(s) are in the store.
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 194 of 234 recorded vote(s) (21 absent, 11 excused or on leave, 8 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 34 of 66 recorded vote(s) (17 absent, 11 excused or on leave, 4 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

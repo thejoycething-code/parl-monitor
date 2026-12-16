@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2015 (the first mandate in the record, from 16 March 2015; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 3.1 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 3.1 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 March 2015 to 7 May 2018 (Országgyűlés; term 40; független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -60,6 +60,28 @@ The latest 20:
 | 18 Sep 2017 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 161 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Feb 2016 | A nemzeti köznevelésről szóló 2011. évi CXC. törvénynek az önkormányzati intézményfenntartást lehetővé tévő módosításáról | 40:T/9160 | author | parental rights and education |
+
+## Questions on our ground (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Nov 2017 | Mit kívánnak tenni, hogy az ingyenes tankönyvek tartósak is legyenek? | 40:K/18376 | written question | parental rights and education |
+| 14 Nov 2017 | Miért csak a 2018. január 1. után születendő gyermekek után engedhető el a hiteltartozás? | 40:K/18375 | written question | abortion |
+| 15 Sep 2017 | Akkor is Európa keresztény értékeit védte-e a magyar kormány, amikor a keresztény örményt meggyilkoló, muszlim Ramil Safarovot kiadta Azerb… | 40:K/17373 | written question | religious freedom |
+| 24 Apr 2017 | Magyarországnak milyen külpolitikai érdeke fűződik ahhoz, hogy a magyar diplomácia egy elvileg magyar civil szervezet külföldi partnerkeres… | 40:K/15308 | written question | free speech and civil liberties |
+| 24 Apr 2017 | Magyarországnak milyen külpolitikai érdeke fűződik ahhoz, hogy a magyar diplomácia egy elvileg magyar civil szervezet külföldi partnerkeres… | 40:K/15307 | written question | free speech and civil liberties |
+| 19 Apr 2017 | Mely külföldről támogatott szervezetek igyekeznek átláthatatlan módon beavatkozni Magyarország belügyeibe? Az átláthatatlanság pontosan mib… | 40:K/15134 | written question | free speech and civil liberties |
+| 19 Apr 2017 | Mely külföldről támogatott szervezetek igyekeznek átláthatatlan módon beavatkozni Magyarország belügyeibe? Az átláthatatlanság pontosan mib… | 40:K/15133 | written question | free speech and civil liberties |
+| 9 Feb 2017 | Milyen intézkedéseket terveznek a hazai hatóságok az orosz dezinformációs propaganda magyarországi terjedése ellen? | 40:K/13874 | written question | free speech and civil liberties |
+| 3 May 2016 | A tankönyvjegyzékben szereplő könyvek némelyike tiltólistán van? Miért nem rendelhetnek a pedagógusok az egyik kiadó könyveiből? | 40:K/10504 | written question | parental rights and education |
+| 4 Apr 2016 | Készíttetett-e tanulmányt 2014-ben az Emberi Erőforrások Minisztériuma a Körics Euroconsulting nevű céggel az 'Ifjúság.hu a sikeres nemzedé… | 40:K/9900 | written question | parental rights and education |
+| 29 Mar 2016 | Meddig húzódhat a bírósági eljárás egy gyermektartás nemzetközi végrehajtása iránti kérelem ügyében? | 40:K/9818 | written question | marriage and family |
 
 ## Notes
 

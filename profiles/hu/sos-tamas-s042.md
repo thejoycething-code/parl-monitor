@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 38, 39)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 15 May 2002 to 5 May 2014 (Országgyűlés; term 37, 38, 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: MSZP (15 May 2002 to 5 May 2014).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem” 315, “nem\_szavazott” 217, “igen” 197, “jelen\_nem\_szavazott” 34, “tartozkodott” 25.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 6, “igen” 2; parental rights and education: “nem” 147, “nem\_szavazott” 121, “igen” 69, “jelen\_nem\_szavazott” 10, “tartozkodott” 10; free speech and civil liberties: “nem” 59, “nem\_szavazott” 54, “igen” 39, “tartozkodott” 10, “jelen\_nem\_szavazott” 3; religious freedom: “nem\_szavazott” 31, “nem” 23, “igen” 14, “jelen\_nem\_szavazott” 10, “tartozkodott” 4; marriage and family: “igen” 77, “nem” 73, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 5, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “nem” 24, “igen” 5, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 512 vote(s): with their party's majority 511, against it 1.
+Recorded positions (801): “nem” 327, “nem\_szavazott” 217, “igen” 198, “jelen\_nem\_szavazott” 34, “tartozkodott” 25.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 18, “igen” 3; parental rights and education: “nem” 147, “nem\_szavazott” 121, “igen” 69, “jelen\_nem\_szavazott” 10, “tartozkodott” 10; free speech and civil liberties: “nem” 59, “nem\_szavazott” 54, “igen” 39, “tartozkodott” 10, “jelen\_nem\_szavazott” 3; religious freedom: “nem\_szavazott” 31, “nem” 23, “igen” 14, “jelen\_nem\_szavazott” 10, “tartozkodott” 4; marriage and family: “igen” 77, “nem” 73, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 5, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “nem” 24, “igen” 5, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 525 vote(s): with their party's majority 524, against it 1.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,15 @@ The latest 20:
 | 9 Dec 2013 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Sep 2013 | Mikorra készül el valamennyi szakiskolai szakmai tankönyv a 2013/2014-es tanévre? | 39:K/12184 | written question | parental rights and education |
+| 9 Sep 2013 | Mikor lesznek a közneveléshez kapcsolódó kormányzati, illetve tárca-végrehajtási utasítások? | 39:K/12110 | written question | parental rights and education |
+| 30 Jan 2012 | Hogyan kerülhet be egy magániskola a köznevelési-fejlesztési tervbe? | 39:K/5718 | written question | parental rights and education |
 
 ## Notes
 

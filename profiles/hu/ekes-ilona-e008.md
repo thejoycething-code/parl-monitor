@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 2 (term 38, 39)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 5 May 2014 (Országgyűlés; term 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 5 May 2014).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem” 397, “igen” 363, “jelen\_nem\_szavazott” 11, “nem\_szavazott” 10, “tartozkodott” 6, “bejelentett\_hianyzo” 1.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 2; parental rights and education: “nem” 220, “igen” 125, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 5; free speech and civil liberties: “igen” 83, “nem” 79, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; religious freedom: “igen” 47, “nem” 28, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; marriage and family: “igen” 95, “nem” 61, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 18, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 760 vote(s): with their party's majority 759, against it 1.
+Recorded positions (801): “nem” 406, “igen” 367, “jelen\_nem\_szavazott” 11, “nem\_szavazott” 10, “tartozkodott” 6, “bejelentett\_hianyzo” 1.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “nem” 11, “igen” 10; parental rights and education: “nem” 220, “igen” 125, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 5; free speech and civil liberties: “igen” 83, “nem” 79, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; religious freedom: “igen” 47, “nem” 28, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; marriage and family: “igen” 95, “nem” 61, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 18, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 773 vote(s): with their party's majority 772, against it 1.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,24 @@ The latest 20:
 | 9 Dec 2013 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 Dec 2011 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról | 39:T/5315 | author | religious freedom |
+
+## Questions on our ground (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Feb 2010 | Hogyan kívánja meggátolni sok ezer család szétesését, emberek tömegének hajléktalanná válását a szocialista kormány? | 38:I/11774 | interpellation | marriage and family |
+| 17 Dec 2009 | Miért csak most kerül sor a gyermekek védelme szempontjából alapvető fontosságú jegyzőkönyvek kötelező hatályának elismerésére és kihirdeté… | 38:K/11566 | written question | parental rights and education |
+| 30 Sep 2009 | Fontos az alapjogi és gyermekjogi ismeretek bővítése a fiatalok körében? | 38:K/10789 | written question | parental rights and education |
+| 26 Mar 2009 | Milyen konkrét lépéseket tervez a tárca 2009-ben a prostitúció és az emberkereskedelem visszaszorítása érdekében? | 38:K/9288 | written question | prostitution and trafficking |
+| 19 Dec 2008 | Mikor készíti el a kormány azt a törvényjavaslatot, amely végre összhangot teremt az adatvédelmi előírások és a közfeladatokat ellátó szemé… | 38:K/7444 | written question | free speech and civil liberties |
+| 10 Sep 2008 | Fel kíván-e lépni a szocialista kormány az emberkereskedelem és a prostitúció ellen? | 38:K/6209 | written question | prostitution and trafficking |
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; LMP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -58,6 +58,27 @@ The latest 20:
 | 2 Dec 2013 | bejelentett\_hianyzo | LMP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 8 Apr 2013 | A nemzeti köznevelésről szóló 2011. évi CXC. törvénynek az óvodák működőképességének megőrzése és a gyermekek védelmében szükséges módosítá… | 39:T/10682 | author | parental rights and education |
+
+## Questions on our ground (10)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Mar 2014 | Milyen konkrét lépéseket tervez a Kormány a köznevelés és a felsőoktatás területén a jövőben? | 39:K/13876 | written question | parental rights and education |
+| 13 Feb 2014 | Mi az oka a szűkös tankönyvrendelési határidők megállapításának és hogyan akadályozzák meg a tavalyi tankönyvterjesztési káosz megismétlődé… | 39:K/13779 | written question | parental rights and education |
+| 4 Dec 2013 | Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek használatában? | 39:I/13265 | interpellation | marriage and family |
+| 3 Dec 2013 | Tételesen felsorolva milyen konkrét lépéseket tett meg a Kormány a tankönyvek kiszállításával kapcsolatos problémák hatékony orvoslásával é… | 39:K/13249 | written question | parental rights and education |
+| 3 Dec 2013 | Milyen részletes adatokra alapozza Hoffmann Rózsa köznevelési államtitkár kijelentését II. | 39:K/13248 | written question | parental rights and education |
+| 11 Nov 2013 | Milyen részletes adatokra alapozza Hoffmann Rózsa köznevelési államtitkár kijelentését | 39:K/12997 | written question | parental rights and education |
+| 11 Nov 2013 | Kik a tankönyvterjesztési problémák és fennakadások felelősei | 39:K/12996 | written question | parental rights and education |
+| 30 Oct 2013 | Mit tervez a kormány a tankönyvkiadással? | 39:I/12885 | interpellation | parental rights and education |
+| 3 Oct 2013 | Hány diák nem kapta meg a tankönyvcsomagját? | 39:K/12593 | written question | parental rights and education |
+| 3 Oct 2013 | Miért folyatnak el ennyi közpénzt a közmédián keresztül, pl. a Marslakók produkcióra? | 39:K/12592 | written question | free speech and civil liberties |
 
 ## Notes
 

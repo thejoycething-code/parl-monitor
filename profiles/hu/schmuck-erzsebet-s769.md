@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 2 (term 40, 41)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 6 May 2014 to 1 May 2022 (Országgyűlés; term 40, 41; LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,10 +29,10 @@ Group spells, as the source dates them: LMP (6 May 2014 to 1 May 2022).
 
 - Recorded at votes in the store: LMP (first 6 May 2014, last 10 March 2022).
 
-## Votes on our ground (433)
+## Votes on our ground (435)
 
-Recorded positions (433): “igen” 173, “nem” 102, “bejelentett\_hianyzo” 49, “nem\_szavazott” 43, “tartozkodott” 38, “jelen\_nem\_szavazott” 28.
-By area (every vote): sex-based rights: “igen” 8, “bejelentett\_hianyzo” 5, “nem” 3, “nem\_szavazott” 3, “tartozkodott” 1; parental rights and education: “igen” 51, “nem” 22, “tartozkodott” 17, “bejelentett\_hianyzo” 9, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 41, “nem” 38, “tartozkodott” 12, “bejelentett\_hianyzo” 10, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 3; religious freedom: “nem” 19, “nem\_szavazott” 16, “igen” 11, “bejelentett\_hianyzo” 7, “tartozkodott” 6, “jelen\_nem\_szavazott” 5; marriage and family: “igen” 51, “bejelentett\_hianyzo” 18, “nem” 15, “jelen\_nem\_szavazott” 11, “nem\_szavazott” 10, “tartozkodott” 5; surrogacy and embryology: “nem” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 9, “igen” 7, “nem” 3, “nem\_szavazott” 1; watched only: “igen” 12, “jelen\_nem\_szavazott” 8, “nem” 6, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1.
+Recorded positions (435): “igen” 173, “nem” 102, “bejelentett\_hianyzo” 51, “nem\_szavazott” 43, “tartozkodott” 38, “jelen\_nem\_szavazott” 28.
+By area (every vote): sex-based rights: “igen” 8, “bejelentett\_hianyzo” 5, “nem” 3, “nem\_szavazott” 3, “tartozkodott” 1; parental rights and education: “igen” 51, “nem” 22, “tartozkodott” 17, “bejelentett\_hianyzo” 9, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 41, “nem” 38, “tartozkodott” 12, “bejelentett\_hianyzo” 10, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 3; religious freedom: “nem” 19, “nem\_szavazott” 16, “igen” 11, “bejelentett\_hianyzo” 8, “tartozkodott” 6, “jelen\_nem\_szavazott” 5; marriage and family: “igen” 51, “bejelentett\_hianyzo” 19, “nem” 15, “jelen\_nem\_szavazott” 11, “nem\_szavazott” 10, “tartozkodott” 5; surrogacy and embryology: “nem” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 9, “igen” 7, “nem” 3, “nem\_szavazott” 1; watched only: “igen” 12, “jelen\_nem\_szavazott” 8, “nem” 6, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 258 vote(s): with their party's majority 258, against it 0.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 9, against us 5 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -61,7 +61,42 @@ The latest 20:
 | 15 Jun 2021 | bejelentett\_hianyzo | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | bejelentett\_hianyzo | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-413 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+415 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Nov 2020 | A büntető törvénykönyvről szóló 2012. évi C. törvénynek a gyermekpornográfia áldozatai sértetti minőségének elismeréséhez szükséges módosít… | 41:T/13558 | author | prostitution and trafficking |
+| 11 Apr 2019 | A népesedésért és a családok védelméért | 41:H/5727 | author | marriage and family |
+| 23 Nov 2018 | Az Isztambuli Egyezmény elfogadásáról | 41:H/3669 | author | sex-based rights |
+| 12 Feb 2018 | A gyermekes családok hajléktalanságának a megelőzéséhez szükséges egyes törvénymódosításokról | 40:T/19750 | author | marriage and family |
+| 13 Nov 2017 | A természetes személyek adósságrendezéséről szóló 2015. évi CV. törvénynek az adósságcsapdába került családok hatékonyabb megsegítéséhez sz… | 40:T/18367 | author | marriage and family |
+| 7 Nov 2017 | Az Isztambuli Egyezmény elfogadásáról | 40:H/18293 | author | sex-based rights |
+| 21 Oct 2016 | A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a felsőfokú végzettséggel nem rendelkező bölcsődei, gyer… | 40:T/12623 | author | parental rights and education |
+| 18 Oct 2016 | A természetes személyek adósságrendezéséről szóló 2015. évi CV. törvénynek az adósságcsapdába került családok hatékonyabb megsegítéséhez sz… | 40:T/12588 | author | marriage and family |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+
+## Questions on our ground (16)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Feb 2021 | Ha már átvett a környezetügyért felelős tárcától fontos szakterületeket, akkor a korábbi gyakorlattal ellentétben miért nem ad semmi támoga… | 41:K/14885 | written question | free speech and civil liberties |
+| 4 Sep 2018 | Tervezi-e a Paksi Atomerőmű két új blokkjára készült környezeti hatástanulmány felülvizsgálatát, tekintettel a szélsőséges időjárási és hid… | 41:K/1302 | written question | marriage and family |
+| 16 May 2018 | Hogyan védi meg a kormány a magyar családokat a kilakoltatástól? | 41:I/28 | interpellation | marriage and family |
+| 6 Dec 2017 | Vitorlásközpontból Családbarát Ország? | 40:I/18788 | interpellation | marriage and family |
+| 2 Nov 2017 | Mit tesz a kormány az energiaszegénységben élő családokért? | 40:K/18126 | written question | marriage and family |
+| 2 Nov 2017 | Hajlandó-e a kormány kiterjeszteni a családi adókedvezményt a felsőoktatásban tanulókra is? | 40:K/18125 | written question | marriage and family |
+| 2 Nov 2017 | Mit tesz és mit mulaszt a Kormány azért, hogy a gyermekek, családok Magyarországon egészséges környezetben élhessenek? | 40:K/18124 | written question | marriage and family |
+| 21 Aug 2017 | A kormány hitelbe hajszolja a szegény családokat | 40:A/17079 | urgent question | marriage and family |
+| 24 May 2017 | Mikor várható az Isztambuli Egyezmény ratifikációja? | 40:I/15793 | interpellation | sex-based rights |
+| 2 May 2017 | Családbarát intézmény az MNB? | 40:A/15413 | urgent question | marriage and family |
+| 3 Feb 2017 | Mik a Családi Otthonteremtési Program eddigi részletes eredményei? | 40:K/13796 | written question | marriage and family |
+| 28 Oct 2016 | Mikor tesz eleget a magyar kormány nemzetközi kötelezettségének az egyházügyi törvény megváltoztatásával kapcsolatban? | 40:K/12703 | written question | religious freedom |
+| 30 Sep 2016 | Elhárítják-e az adminisztratív akadályokat a családi otthonteremtési kedvezmény igénylése kapcsán, hogy senkit se zárjanak ki a támogatásbó… | 40:K/12331 | written question | marriage and family |
+| 13 May 2016 | A kormány a családok privát ügyének tekinti az idősgondozást? | 40:K/10671 | written question | marriage and family |
+| 10 Jul 2015 | Mit tesz a kormány a prostitúció visszaszorítása, a gyermekprostitúció, valamint a nő-és gyermekkereskedelem megszüntetése érdekében? | 40:K/5619 | written question | prostitution and trafficking |
+| 20 Feb 2015 | Ölbe tett kézzel várja a kormány, hogy márciustól családok százait lakoltassák ki? | 40:K/3184 | written question | marriage and family |
 
 ## Notes
 

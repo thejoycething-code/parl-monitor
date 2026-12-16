@@ -7,23 +7,24 @@ Hungary. From the parliamentary monitor's store; positions are as the record giv
 
 ## Length of service
 
-- Not in the service source read (hu-wapi, 9 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
+- Not in the service source read (hu-wapi, 16 December 2026: every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py): nothing is said about this member's service.
 
 ## 5CA placement
 
 Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 
-## Votes on our ground (9)
+## Votes on our ground (10)
 
-Recorded positions (9): “nem” 6, “igen” 3.
-By area (every vote): free speech and civil liberties: “nem” 3, “igen” 2; marriage and family: “nem” 3, “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+Recorded positions (10): “nem” 6, “igen” 4.
+By area (every vote): free speech and civil liberties: “igen” 3, “nem” 3; marriage and family: “nem” 3, “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Dec 2026 | igen | Fidesz (at the vote) | [beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2025. évi tevékenysé…](https://www.parlament.hu/irom43/00030/00030.pdf) | free speech and civil liberties, tier 2 |
 | 7 Dec 2026 | nem | Fidesz (at the vote) | [önálló indítvány egyszerű többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV.…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
 | 7 Dec 2026 | nem | Fidesz (at the vote) | [önálló indítvány minősített többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXX…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
 | 7 Dec 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvénynek a közszolgá…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 6 (term 36, 37, 38, 39, 40, 41)
-- **Years of service:** 23.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 23.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 1 May 2022 (Országgyűlés; term 36, 37, 38, 39, 40, 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 1 May 2022).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 10 March 2022).
 
-## Votes on our ground (1221)
+## Votes on our ground (1236)
 
-Recorded positions (1221): “igen” 614, “nem” 500, “jelen\_nem\_szavazott” 76, “nem\_szavazott” 25, “tartozkodott” 4, “bejelentett\_hianyzo” 2.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 17, “nem” 10, “bejelentett\_hianyzo” 1; parental rights and education: “nem” 235, “igen” 180, “jelen\_nem\_szavazott” 46, “nem\_szavazott” 4; free speech and civil liberties: “igen” 147, “nem” 102, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 11, “bejelentett\_hianyzo” 1; religious freedom: “igen” 93, “nem” 45, “tartozkodott” 4, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; marriage and family: “igen” 161, “nem” 94, “jelen\_nem\_szavazott” 13, “nem\_szavazott” 4; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 18, “nem” 7, “nem\_szavazott” 1; watched only: “nem” 33, “igen” 28, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1114 vote(s): with their party's majority 1108, against it 6.
+Recorded positions (1236): “igen” 619, “nem” 510, “jelen\_nem\_szavazott” 76, “nem\_szavazott” 25, “tartozkodott” 4, “bejelentett\_hianyzo” 2.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 20, “nem” 20, “bejelentett\_hianyzo” 1; parental rights and education: “nem” 235, “igen” 180, “jelen\_nem\_szavazott” 46, “nem\_szavazott” 4; free speech and civil liberties: “igen” 147, “nem” 102, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 11, “bejelentett\_hianyzo” 1; religious freedom: “igen” 94, “nem” 45, “tartozkodott” 4, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; marriage and family: “igen” 162, “nem” 94, “jelen\_nem\_szavazott” 13, “nem\_szavazott” 4; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 18, “nem” 7, “nem\_szavazott” 1; watched only: “nem” 33, “igen” 28, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1129 vote(s): with their party's majority 1122, against it 7.
 With us or against us, on the 31 recorded vote(s) with a verdict: with us 27, against us 4 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,13 @@ The latest 20:
 | 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-1201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
 
 ## Notes
 

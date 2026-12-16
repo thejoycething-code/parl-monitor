@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 29 October 2019
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 1.5 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 1.5 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 29 October 2019 (Országgyűlés; term 41; DK)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,12 @@ The latest 20:
 | 17 Jun 2019 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nyaraljunk itthon, kivéve a rászoruló idősek, fogyatékosok és nagycsaládosok!? Avagy… | marriage and family, tier 2 |
 
 77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Mar 2019 | Az Európai Unió közösségéhez tartozó magyar családokért | 41:T/5354 | author | marriage and family |
 
 ## Notes
 

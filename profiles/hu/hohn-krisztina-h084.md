@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2018 (the first mandate in the record, from 11 June 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 3.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 3.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 11 June 2018 to 1 May 2022 (Országgyűlés; term 41; LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,11 +30,11 @@ Group spells, as the source dates them: LMP (11 June 2018 to 1 May 2022).
 
 - Recorded at votes in the store: LMP (first 11 June 2018, last 10 March 2022).
 
-## Votes on our ground (218)
+## Votes on our ground (220)
 
-Recorded positions (218): “nem” 54, “igen” 52, “bejelentett\_hianyzo” 45, “nem\_szavazott” 35, “tartozkodott” 25, “jelen\_nem\_szavazott” 7.
-By area (every vote): sex-based rights: “bejelentett\_hianyzo” 5, “igen” 1, “jelen\_nem\_szavazott” 1, “nem” 1; parental rights and education: “nem” 12, “bejelentett\_hianyzo” 8, “igen” 5, “tartozkodott” 5, “nem\_szavazott” 3; free speech and civil liberties: “igen” 17, “nem” 17, “tartozkodott” 13, “nem\_szavazott” 7, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “nem” 16, “nem\_szavazott” 15, “bejelentett\_hianyzo” 5, “tartozkodott” 4; marriage and family: “bejelentett\_hianyzo” 26, “igen” 21, “nem\_szavazott” 10, “nem” 8, “tartozkodott” 3; surrogacy and embryology: “bejelentett\_hianyzo” 1, “nem” 1; prostitution and trafficking: “bejelentett\_hianyzo” 8, “igen” 4, “nem” 3; watched only: “jelen\_nem\_szavazott” 5, “igen” 4, “bejelentett\_hianyzo” 3, “nem” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 104, against it 0.
+Recorded positions (220): “nem” 55, “igen” 53, “bejelentett\_hianyzo” 45, “nem\_szavazott” 35, “tartozkodott” 25, “jelen\_nem\_szavazott” 7.
+By area (every vote): sex-based rights: “bejelentett\_hianyzo” 5, “igen” 1, “jelen\_nem\_szavazott” 1, “nem” 1; parental rights and education: “nem” 12, “bejelentett\_hianyzo” 8, “igen” 5, “tartozkodott” 5, “nem\_szavazott” 3; free speech and civil liberties: “igen” 17, “nem” 17, “tartozkodott” 13, “nem\_szavazott” 7, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “nem” 16, “nem\_szavazott” 15, “bejelentett\_hianyzo” 5, “tartozkodott” 4, “igen” 1; marriage and family: “bejelentett\_hianyzo” 26, “igen” 21, “nem\_szavazott” 10, “nem” 9, “tartozkodott” 3; surrogacy and embryology: “bejelentett\_hianyzo” 1, “nem” 1; prostitution and trafficking: “bejelentett\_hianyzo” 8, “igen” 4, “nem” 3; watched only: “jelen\_nem\_szavazott” 5, “igen” 4, “bejelentett\_hianyzo” 3, “nem” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 106 vote(s): with their party's majority 106, against it 0.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,47 @@ The latest 20:
 | 15 Jun 2021 | bejelentett\_hianyzo | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | bejelentett\_hianyzo | LMP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-198 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (12)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Nov 2021 | Az Isztambuli Egyezményhez való halaszthatatlan csatlakozásról | 41:H/17651 | author | sex-based rights |
+| 17 Feb 2021 | A köznevelés működőképességének az új típusú koronavírus járvány második hulláma idején történő megőrzéséhez szükséges intézkedésekről | 41:H/15085 | author | parental rights and education |
+| 15 Dec 2020 | Az egyes igazságügyi tárgyú törvények módosításáról szóló 2020. évi ... törvény egyes rendelkezéseinek a nemi identitáson és a szexuális or… | 41:T/14343 | author | sex-based rights |
+| 3 Nov 2020 | A büntető törvénykönyvről szóló 2012. évi C. törvénynek a gyermekpornográfia áldozatai sértetti minőségének elismeréséhez szükséges módosít… | 41:T/13558 | author | prostitution and trafficking |
+| 30 Sep 2020 | A köznevelés működőképességének az új típusú koronavírus járvány második hulláma idején történő megőrzéséhez szükséges intézkedésekről | 41:H/13113 | author | parental rights and education |
+| 28 Sep 2020 | Az Európai Parlament és a Tanács (EU) 2019/1158 irányelvében megfogalmazott négy hetes apasági szabadság magyar jogrendbe történő átültetés… | 41:H/13097 | author | marriage and family |
+| 8 Jun 2020 | A kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvénynek az ikergyermeket nevelő szülők csecsemőgondozási díja és gye… | 41:T/10936 | author | marriage and family |
+| 4 Jun 2020 | A kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvénynek az ikergyermeket nevelő szülők csecsemőgondozási díja és gye… | 41:T/10869 | author | marriage and family |
+| 2 Mar 2020 | Az Isztambuli Egyezményhez való halaszthatatlan csatlakozásról | 41:H/9446 | author | sex-based rights |
+| 10 Feb 2020 | A NAT-2020 visszavonásáról és az új Nemzeti Alaptanterv kidolgozásáról | 41:H/9081 | author | parental rights and education |
+| 9 Dec 2019 | Az Isztambuli Egyezményhez való halaszthatatlan csatlakozásról | 41:H/8443 | author | sex-based rights |
+| 11 Apr 2019 | A népesedésért és a családok védelméért | 41:H/5727 | author | marriage and family |
+
+## Questions on our ground (18)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Jan 2022 | Miért késlekedik kormány átültetni a magyar jogrendbe azt az uniós irányelvet, ami kétszeresére növeli az apák által igénybe vehető szülési… | 41:K/17989 | written question | marriage and family |
+| 22 Jul 2021 | Hogyan tervezik fokozottan segíteni az egyszülős családokat? | 41:K/16807 | written question | marriage and family |
+| 21 Jul 2021 | Tervezi -e a kormány, hogy valamiféle célzott segítséget nyújt a bajba került családoknak? | 41:K/16799 | written question | marriage and family |
+| 10 Jun 2021 | Mi alapján gondolják, hogy a családok nem csődöltek be? | 41:K/16528 | written question | marriage and family |
+| 10 Jun 2021 | Mi alapján gondolják, hogy a családok nem csődöltek be? | 41:K/16526 | written question | marriage and family |
+| 4 May 2021 | Hogyan zajlik majd az ártalomcsökkentés a sérült gyermekjogok tekintetében? | 41:K/16146 | written question | parental rights and education |
+| 19 Mar 2021 | Hogyan segítik a meddőség elleni harcot? | 41:K/15525 | written question | surrogacy and embryology |
+| 8 Mar 2021 | Miért nem kapnak elsőkörben oltást a szociális alapellátásban és a gyermekvédelemben dolgozók? | 41:K/15339 | written question | parental rights and education |
+| 21 Jul 2020 | Hogyan készülnek a gyerekes családok tájékoztatására az őszi iskolakezdésre vonatkozóan? | 41:K/11398 | written question | marriage and family |
+| 20 May 2020 | Mikor emelik a gyermekgondozási díjat ikreket nevelő szülők esetében legalább a másfélszeresére? | 41:K/10645 | written question | marriage and family |
+| 20 Mar 2020 | Hogyan segítenek a nagycsaládosoknak a veszélyhelyzet idején | 41:K/9743 | written question | marriage and family |
+| 11 Mar 2020 | Hogyan történik majd az új NAT monitorozása? | 41:K/9595 | written question | parental rights and education |
+| 12 Feb 2020 | Mikor lesznek kész a módosított tankönyvek? | 41:K/9174 | written question | parental rights and education |
+| 28 Jan 2020 | Milyen érzékenyítő kampányokat folytatott, vagy kíván folytatni a kormány, mely megfelelően növeli a nyilvánosság tudatosságát és megértésé… | 41:K/8957 | written question | parental rights and education |
+| 28 Jan 2020 | Milyen intézkedéseket és jogszabály módosításokat tervez a kormány arra vonatkozóan, hogy már a börtönben csökkenjen azon elkövetők agressz… | 41:K/8956 | written question | prostitution and trafficking |
+| 2 Oct 2019 | Tervezi -e a kormány korlátozni a jövőben az egyedülállók örökbefogadási jogait? | 41:K/7590 | written question | marriage and family |
+| 30 Aug 2019 | Hogyan kívánja segíteni a Kormány a 3 vagy többgyermekes édesanyák elhelyezkedését a munkaerőpiacon? Például órakedvezmény vagy rugalmas mu… | 41:K/7254 | written question | marriage and family |
+| 8 Jul 2019 | Szándékában áll-e a kormánynak, hogy végre érzékelhető segítséget nyújtson az egyszülős családok számára? | 41:K/6786 | written question | marriage and family |
 
 ## Notes
 

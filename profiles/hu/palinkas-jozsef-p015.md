@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 6 May 2008
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 2 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 2 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 6 May 2008 (Országgyűlés; term 38; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 6 May 2008).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 5 May 2008).
 
-## Votes on our ground (35)
+## Votes on our ground (48)
 
-Recorded positions (35): “igen” 16, “nem” 15, “nem\_szavazott” 2, “tartozkodott” 2.
-By area (every vote): sex-based rights: “nem” 2; parental rights and education: “igen” 8, “nem” 5, “tartozkodott” 1; free speech and civil liberties: “igen” 2, “nem” 1, “nem\_szavazott” 1; marriage and family: “nem” 7, “igen” 5, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 31, against it 0.
+Recorded positions (48): “nem” 23, “igen” 21, “nem\_szavazott” 2, “tartozkodott” 2.
+By area (every vote): sex-based rights: “nem” 10, “igen” 5; parental rights and education: “igen” 8, “nem” 5, “tartozkodott” 1; free speech and civil liberties: “igen” 2, “nem” 1, “nem\_szavazott” 1; marriage and family: “nem” 7, “igen” 5, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 43, against it 1.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,14 @@ The latest 20:
 | 18 Jun 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
 | 18 Jun 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 Apr 2007 | Azért nem mond igazat, mert szégyelli, hogy a szegényebb családok gyerekei nem tudják vállalni a tandíjat? | 38:K/2766 | written question | marriage and family |
+| 13 Apr 2007 | Azért nem mond igazat, mert szégyelli, hogy a szegényebb családok gyerekei nem tudják vállalni a tandíjat? | 38:K/2765 | written question | marriage and family |
 
 ## Notes
 

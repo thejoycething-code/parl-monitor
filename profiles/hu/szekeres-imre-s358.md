@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 5 (term 35, 36, 37, 38, 39)
-- **Years of service:** 19.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 19.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 28 June 1994 to 5 May 2014 (Országgyűlés; term 35, 36, 37, 38, 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 5 May 2014).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem\_szavazott” 346, “nem” 235, “igen” 168, “jelen\_nem\_szavazott” 23, “tartozkodott” 16.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem\_szavazott” 3, “igen” 2, “nem” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 154, “nem” 116, “igen” 70, “tartozkodott” 10, “jelen\_nem\_szavazott” 7; free speech and civil liberties: “nem\_szavazott” 86, “nem” 40, “igen” 30, “jelen\_nem\_szavazott” 7, “tartozkodott” 2; religious freedom: “nem\_szavazott” 57, “nem” 14, “igen” 7, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; marriage and family: “nem” 59, “igen” 58, “nem\_szavazott” 34, “jelen\_nem\_szavazott” 9, “tartozkodott” 2; prostitution and trafficking: “igen” 4, “nem\_szavazott” 2; watched only: “nem\_szavazott” 21, “nem” 13, “igen” 3, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 403 vote(s): with their party's majority 399, against it 4.
+Recorded positions (801): “nem\_szavazott” 346, “nem” 247, “igen” 169, “jelen\_nem\_szavazott” 23, “tartozkodott” 16.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 14, “igen” 3, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 154, “nem” 116, “igen” 70, “tartozkodott” 10, “jelen\_nem\_szavazott” 7; free speech and civil liberties: “nem\_szavazott” 86, “nem” 40, “igen” 30, “jelen\_nem\_szavazott” 7, “tartozkodott” 2; religious freedom: “nem\_szavazott” 57, “nem” 14, “igen” 7, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; marriage and family: “nem” 59, “igen” 58, “nem\_szavazott” 34, “jelen\_nem\_szavazott” 9, “tartozkodott” 2; prostitution and trafficking: “igen” 4, “nem\_szavazott” 2; watched only: “nem\_szavazott” 21, “nem” 13, “igen” 3, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 416 vote(s): with their party's majority 412, against it 4.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,14 @@ The latest 20:
 | 9 Dec 2013 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Sep 2012 | Ön szerint igazságos, hogy a 100 leggazdagabb adózó összesen 132 millió forint családi adókedvezményt vett igénybe 2011-ben, míg az alacson… | 39:I/8410 | interpellation | marriage and family |
+| 21 Jun 2010 | Milyen feltételekkel kívánja az egykulcsos családi jövedelemadó bevezetésére irányuló kormányzati szándékot megvalósítani? | 39:K/465 | written question | marriage and family |
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2025
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 3 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 3 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 5 May 2025 (Országgyűlés; term 42; Momentum)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,32 @@ The latest 20:
 | 17 Dec 2024 | nem\_szavazott | Momentum (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Egyházi személyeknek miért nincs feljelentési kötelezettségük pedofil bűncselekmények… | religious freedom, prostitution and trafficking, tier 2 |
 
 113 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Feb 2025 | Az állami felelősségvállalás biztosításáról a gyermekvédelemben | 42:H/10753 | author | parental rights and education |
+| 25 Nov 2024 | A nők elleni erőszakkal, valamint a párkapcsolati és a családon belüli erőszakkal szemben történő fellépésről | 42:H/10068 | author | sex-based rights |
+| 27 Mar 2024 | Az Isztambuli Egyezmény ratifikációjáról | 42:H/7939 | author | sex-based rights |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 19 Mar 2024 | A gyermekek érdekeit szolgáló örökbefogadásról | 42:H/7811 | author | marriage and family |
+| 11 Mar 2024 | A valódi gyermekvédelemről | 42:H/7703 | author | parental rights and education |
+| 1 Dec 2023 | A méltóságteljes életvégi döntésekről | 42:H/6363 | author | assisted dying |
+
+## Questions on our ground (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 2 Apr 2025 | Ki a felelős azért, hogy egy pedofília miatt elítélt férfi magyar állampolgárságot kaphatott? | 42:K/11440 | written question | prostitution and trafficking |
+| 25 Feb 2025 | Cáfolja-e, hogy a rezi Laky Demeter Római Katolikus Általános Iskola egyik alkalmazottjával szemben szexuális erőszak megalapozott gyanúja… | 42:K/10976 | written question | prostitution and trafficking |
+| 23 Jan 2025 | Hány betöltetlen gyermekvédelmi álláshely van a kifogástalan életvitel ellenőrzés lassúsága miatt? | 42:K/10587 | written question | parental rights and education |
+| 3 Oct 2024 | Mit tesznek a katolikus egyházon belül elkövetett bűncselekmények felderítésének érdekében? | 42:K/9382 | written question | religious freedom |
+| 3 Oct 2024 | Kérdések a gyermekvédelemről | 42:K/9381 | written question | parental rights and education |
+| 3 Oct 2024 | Kérdések az egyházi fenntartású gyermekvédelmi intézményekről | 42:K/9379 | written question | parental rights and education, religious freedom |
+| 8 Apr 2024 | Mikor várható a szociális és gyermekvédelmi területen dolgozók bérrendezése? | 42:K/8067 | written question | parental rights and education |
+| 2 Dec 2022 | Mit tesz a kormány az allergiás gyermekek védelmében? | 42:K/2239 | written question | parental rights and education |
+| 21 Nov 2022 | Mit tesz a magyar nők egyenlőségéért, biztonságáért a Fidesz, és mikor ratifikálják az Isztambuli egyezményt? | 42:A/2091 | urgent question | sex-based rights |
 
 ## Notes
 

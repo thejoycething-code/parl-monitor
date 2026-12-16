@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 31 May 2013
 - **First elected:** 2010 (the first mandate in the record, from 13 September 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 2.7 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 2.7 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 13 September 2010 to 31 May 2013 (Országgyűlés; term 39; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,23 @@ The latest 20:
 | 6 May 2013 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Nemzeti Adatvédelmi és Információszabadság Hatóság beszámolója | free speech and civil liberties, tier 2 |
 
 538 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Feb 2013 | A civil szervezetek bírósági nyilvántartásáról és az ezzel összefüggő eljárási szabályokról szóló 2011. évi CLXXXI. törvény módosításáról | 39:T/9964 | author | free speech and civil liberties |
+
+## Questions on our ground (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 May 2013 | A Nemzeti Együttműködési Alap 2013. évi működési pályázatain milyen támogatásban részesültek a nemzetiségi civil szervezetek? | 39:K/11085 | written question | free speech and civil liberties |
+| 3 Apr 2013 | Segítette-e a családi adórendszer és a családtámogatások a népességcsökkenés mérséklését? Részesülnek-e a kedvezményekből a bérből és fizet… | 39:I/10613 | interpellation | marriage and family |
+| 19 Nov 2012 | Biztosított marad-e a civil szervezetek szociális szolgáltatásainak támogatása 2013-ban? | 39:A/9176 | urgent question | free speech and civil liberties |
+| 18 May 2012 | Egyszerűsödhet-e és költségkímélőbbé válhat-e a várandósgondozás Magyarországon? | 39:K/7218 | written question | abortion |
+| 11 Apr 2012 | Ha a bérek járulékfizetésénél számít az, hogy a kismama után az állam fizet járulékot a kismama hallgatói jogviszonya miatt (hiszen ezáltal… | 39:K/6745 | written question | marriage and family |
+| 21 Oct 2011 | Befejezi-e a Kormány határidőre az egyházi ingatlanrendezést? | 39:K/4742 | written question | religious freedom |
 
 ## Notes
 

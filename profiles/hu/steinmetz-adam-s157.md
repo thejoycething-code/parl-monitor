@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 1 May 2022 (Országgyűlés; term 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Jobbik (8 May 2018 to 1 May 2022).
 
 - Recorded at votes in the store: Jobbik (first 8 May 2018, last 10 March 2022).
 
-## Votes on our ground (219)
+## Votes on our ground (221)
 
-Recorded positions (219): “igen” 102, “nem” 48, “tartozkodott” 27, “nem\_szavazott” 24, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 8.
-By area (every vote): sex-based rights: “nem” 3, “igen” 2, “nem\_szavazott” 2, “tartozkodott” 1; parental rights and education: “igen” 20, “nem” 5, “tartozkodott” 4, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 25, “nem” 16, “tartozkodott” 9, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; religious freedom: “nem\_szavazott” 11, “igen” 10, “tartozkodott” 7, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 4, “nem” 4; marriage and family: “igen” 39, “nem” 18, “tartozkodott” 6, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 5, “nem\_szavazott” 4, “nem” 3, “tartozkodott” 3; watched only: “igen” 12, “nem” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 150 vote(s): with their party's majority 150, against it 0.
+Recorded positions (221): “igen” 103, “nem” 48, “tartozkodott” 28, “nem\_szavazott” 24, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 8.
+By area (every vote): sex-based rights: “nem” 3, “igen” 2, “nem\_szavazott” 2, “tartozkodott” 1; parental rights and education: “igen” 20, “nem” 5, “tartozkodott” 4, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 25, “nem” 16, “tartozkodott” 9, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; religious freedom: “igen” 11, “nem\_szavazott” 11, “tartozkodott” 7, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 4, “nem” 4; marriage and family: “igen” 39, “nem” 18, “tartozkodott” 7, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 5, “nem\_szavazott” 4, “nem” 3, “tartozkodott” 3; watched only: “igen” 12, “nem” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 151 vote(s): with their party's majority 151, against it 0.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,25 @@ The latest 20:
 | 15 Jun 2021 | nem | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-199 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Oct 2021 | A "falusi" családi otthonteremtési kedvezmény igénybevételével kapcsolatos preferált kistelepülések listájának Bize, Gyótapuszta, Boronka,… | 41:H/17256 | author | marriage and family |
+| 28 Sep 2020 | Az Európai Parlament és a Tanács (EU) 2019/1158 irányelvében megfogalmazott négy hetes apasági szabadság magyar jogrendbe történő átültetés… | 41:H/13097 | author | marriage and family |
+| 27 Mar 2019 | A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvény módosításáról | 41:T/5530 | author | free speech and civil liberties |
+
+## Questions on our ground (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Nov 2021 | Hajlandóak-e a kormányrendeletet módosítani annak érdekében, hogy a Bizén, Horvátkúton, Boronkán, Gyótapusztán, valamint Szőlőskislakon lak… | 41:K/17558 | written question | marriage and family |
+| 19 Oct 2021 | Melyik Balaton-parti ingatlant fogják még zsebre tenni, és elvenni a magyar családoktól? | 41:K/17329 | written question | marriage and family |
+| 12 Oct 2021 | Hány balatoni partszakaszt tesznek még zsebre, és vesznek el a magyar családoktól? | 41:I/17266 | interpellation | marriage and family |
+| 6 Jul 2021 | Miért és kinek adta el az állami tulajdonú balatonberényi üdülőt Magyarország "családbarát" kormánya? | 41:K/16703 | written question | marriage and family |
+| 16 Feb 2021 | A kórház önállóvá válását követően milyen téren lesz jobb az egészségügyi ellátás színvonala Marcaliban? | 41:I/15064 | interpellation | marriage and family |
 
 ## Notes
 

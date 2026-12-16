@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 5 (term 35, 36, 37, 38, 41)
-- **Years of service:** 19.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 19.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 1 May 2022 (Országgyűlés; term 41; MSZP); 28 June 1994 to 13 May 2010 (Országgyűlés; term 35, 36, 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,11 +30,11 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 13 May 2010); MSZP
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 10 March 2022).
 
-## Votes on our ground (324)
+## Votes on our ground (339)
 
-Recorded positions (324): “igen” 116, “nem” 97, “nem\_szavazott” 51, “bejelentett\_hianyzo” 28, “tartozkodott” 23, “jelen\_nem\_szavazott” 9.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem\_szavazott” 4, “igen” 3, “nem” 3; parental rights and education: “nem” 38, “igen” 25, “nem\_szavazott” 11, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; free speech and civil liberties: “igen” 21, “nem” 17, “tartozkodott” 12, “bejelentett\_hianyzo” 9, “nem\_szavazott” 5; religious freedom: “nem\_szavazott” 19, “bejelentett\_hianyzo” 10, “nem” 6, “tartozkodott” 4, “igen” 3; marriage and family: “igen” 54, “nem” 31, “nem\_szavazott” 14, “bejelentett\_hianyzo” 9, “tartozkodott” 6, “jelen\_nem\_szavazott” 2; surrogacy and embryology: “nem” 2; prostitution and trafficking: “nem\_szavazott” 9, “igen” 6, “nem” 2; watched only: “jelen\_nem\_szavazott” 5, “igen” 4, “nem” 2, “nem\_szavazott” 2, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 213 vote(s): with their party's majority 213, against it 0.
+Recorded positions (339): “igen” 118, “nem” 109, “nem\_szavazott” 51, “bejelentett\_hianyzo” 28, “tartozkodott” 24, “jelen\_nem\_szavazott” 9.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 15, “igen” 4, “nem\_szavazott” 4; parental rights and education: “nem” 38, “igen” 25, “nem\_szavazott” 11, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; free speech and civil liberties: “igen” 21, “nem” 17, “tartozkodott” 12, “bejelentett\_hianyzo” 9, “nem\_szavazott” 5; religious freedom: “nem\_szavazott” 19, “bejelentett\_hianyzo” 10, “nem” 6, “igen” 4, “tartozkodott” 4; marriage and family: “igen” 54, “nem” 31, “nem\_szavazott” 14, “bejelentett\_hianyzo” 9, “tartozkodott” 7, “jelen\_nem\_szavazott” 2; surrogacy and embryology: “nem” 2; prostitution and trafficking: “nem\_szavazott” 9, “igen” 6, “nem” 2; watched only: “jelen\_nem\_szavazott” 5, “igen” 4, “nem” 2, “nem\_szavazott” 2, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 227 vote(s): with their party's majority 227, against it 0.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 8, against us 4 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,26 @@ The latest 20:
 | 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-304 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+319 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 25 Mar 2020 | A koronavírus-járvány gazdasági hatásainak mérséklése, a magyar családok, vállalkozások és munkavállalók megsegítése érdekében egyes törvén… | 41:T/9838 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közöss… | 41:T/1513 | author | religious freedom |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskolakezdéshez nyújtott egy havi külön juttatás bevezetéséről | 41:T/1504 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása és a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges törvények módosításáról | 41:T/1499 | author | free speech and civil liberties |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében az Isztambuli Egyezmény elfogadásáról | 41:H/1503 | author | sex-based rights |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszüntetéséről | 41:H/1500 | author | free speech and civil liberties |
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Jun 2021 | Miért kellett átadni a fővárosi nevelőszülői hálózatot az egyháznak? Jobb lesz ettől a gyerekeknek? | 41:K/16463 | written question | religious freedom |
+| 18 Dec 2018 | Mit terveznek tenni az ausztriai családtámogatási rendszer változása, a családi pótlékok összegének csökkentése ellen? | 41:K/4030 | written question | marriage and family |
+| 18 May 2018 | Hogyan kíván a jövőben együttműködni a társadalmi és civil szervezetekkel, valamint a szakszervezetekkel? | 41:K/112 | written question | free speech and civil liberties |
 
 ## Notes
 

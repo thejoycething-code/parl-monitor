@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 31 January 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 8.7 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8.7 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 31 January 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,19 @@ The latest 20:
 | 27 Nov 2018 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
 
 931 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Feb 2015 | Az önkormányzati médiaszolgáltatások és sajtótermékek kiegyensúlyozottsága érdekében szükséges szabályok megállapítása érdekében a médiaszo… | 40:T/3176 | author | free speech and civil liberties |
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Feb 2012 | Meddig folytatódik még a "családi ezüst" kiárusítása a Honvédségnél? | 39:I/6022 | interpellation | marriage and family |
+| 16 Feb 2012 | Meddig folytatódik még a "családi ezüst" kiárusítása a Honvédségnél? | 39:K/5937 | written question | marriage and family |
 
 ## Notes
 

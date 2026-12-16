@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 22 April 2023
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 2 (term 41, 42)
-- **Years of service:** 5 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 5 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 22 April 2023 (Országgyűlés; term 41, 42; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,11 +30,11 @@ Group spells, as the source dates them: Fidesz (8 May 2018 to 22 April 2023).
 
 - Recorded at votes in the store: Fidesz (first 8 May 2018, last 11 April 2023).
 
-## Votes on our ground (256)
+## Votes on our ground (258)
 
-Recorded positions (256): “igen” 180, “nem” 63, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4.
-By area (every vote): sex-based rights: “igen” 7, “nem” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 27, “nem” 7, “bejelentett\_hianyzo” 1; free speech and civil liberties: “igen” 48, “nem” 13, “bejelentett\_hianyzo” 3; religious freedom: “igen” 33, “nem” 7, “nem\_szavazott” 4, “bejelentett\_hianyzo” 1; marriage and family: “igen” 57, “nem” 26, “bejelentett\_hianyzo” 3; surrogacy and embryology: “bejelentett\_hianyzo” 1, “igen” 1; prostitution and trafficking: “igen” 8, “nem” 7; watched only: “igen” 10, “nem” 9, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 243 vote(s): with their party's majority 243, against it 0.
+Recorded positions (258): “igen” 182, “nem” 63, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4.
+By area (every vote): sex-based rights: “igen” 7, “nem” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 27, “nem” 7, “bejelentett\_hianyzo” 1; free speech and civil liberties: “igen” 48, “nem” 13, “bejelentett\_hianyzo” 3; religious freedom: “igen” 34, “nem” 7, “nem\_szavazott” 4, “bejelentett\_hianyzo” 1; marriage and family: “igen” 58, “nem” 26, “bejelentett\_hianyzo” 3; surrogacy and embryology: “bejelentett\_hianyzo” 1, “igen” 1; prostitution and trafficking: “igen” 8, “nem” 7; watched only: “igen” 10, “nem” 9, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 245 vote(s): with their party's majority 245, against it 0.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,20 @@ The latest 20:
 | 25 Oct 2022 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nyerészkedik a Kormány a családokon, vállalkozásokon és önkormányzatokon a rezs… | marriage and family, tier 2 |
 | 4 Oct 2022 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hajlandó a kormány segíteni a fogyatékkal élőkkel foglalkozó civil szervezeteknek? | free speech and civil liberties, tier 2 |
 
-236 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+238 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Mar 2019 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 41:T/5244 | author | religious freedom |
+| 26 Feb 2019 | Az egyes házszabályi rendelkezésekről szóló 10/2014. (II. 24.) OGY határozatnak a lelkiismereti és vallásszabadság jogáról, valamint az egy… | 41:H/4819 | author | religious freedom |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Oct 2021 | Hová vezethet a baloldali gyűlöletkeltés? | 41:A/17315 | urgent question | free speech and civil liberties |
 
 ## Notes
 

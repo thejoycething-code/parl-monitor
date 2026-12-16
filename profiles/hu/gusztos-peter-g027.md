@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 2 (term 37, 38)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 15 May 2002 to 13 May 2010 (Országgyűlés; term 37, 38; SZDSZ)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,11 +27,11 @@ Group spells, as the source dates them: SZDSZ (15 May 2002 to 13 May 2010).
 
 - Recorded at votes in the store: SZDSZ (first 16 May 2006, last 22 February 2010).
 
-## Votes on our ground (105)
+## Votes on our ground (118)
 
-Recorded positions (105): “igen” 49, “nem” 46, “bejelentett\_hianyzo” 3, “tartozkodott” 3, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 2; parental rights and education: “nem” 24, “igen” 16, “tartozkodott” 3, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 5, “bejelentett\_hianyzo” 1, “nem” 1; religious freedom: “igen” 1, “nem” 1; marriage and family: “igen” 22, “nem” 21, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 95 vote(s): with their party's majority 93, against it 2.
+Recorded positions (118): “igen” 54, “nem” 53, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “tartozkodott” 3, “nem\_szavazott” 2.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 7, “nem” 7, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 24, “igen” 16, “tartozkodott” 3, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 5, “bejelentett\_hianyzo” 1, “nem” 1; religious freedom: “igen” 1, “nem” 1; marriage and family: “igen” 22, “nem” 21, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 105, against it 2.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,20 @@ The latest 20:
 | 29 Jun 2009 | nem | SZDSZ (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 | 29 Jun 2009 | igen | SZDSZ (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 24 Sep 2007 | Az azonos neműek házasságkötéséhez szükséges jogi feltételek megteremtéséről | 38:T/3832 | author | marriage and family |
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 8 May 2008 | Bővül-e az adófizetők döntési szabadsága az egyházak és a civil szervezetek finanszírozásában? | 38:I/5707 | interpellation | free speech and civil liberties, religious freedom |
+| 14 Nov 2007 | Hol van az egyenlő bánásmód a Minisztériumban? | 38:K/4381 | written question | sex-based rights |
 
 ## Notes
 

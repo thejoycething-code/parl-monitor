@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 1 May 2022 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 1 May 2022).
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 10 March 2022).
 
-## Votes on our ground (1116)
+## Votes on our ground (1118)
 
-Recorded positions (1116): “igen” 543, “nem” 290, “tartozkodott” 145, “jelen\_nem\_szavazott” 64, “nem\_szavazott” 42, “bejelentett\_hianyzo” 32.
-By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 10, “nem” 9, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2, “tartozkodott” 2; parental rights and education: “igen” 220, “nem” 109, “tartozkodott” 67, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 7, “nem\_szavazott” 7; free speech and civil liberties: “igen” 122, “nem” 81, “tartozkodott” 34, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 9, “bejelentett\_hianyzo” 6; religious freedom: “igen” 46, “nem” 40, “nem\_szavazott” 17, “tartozkodott” 16, “jelen\_nem\_szavazott” 15, “bejelentett\_hianyzo” 10; marriage and family: “igen” 120, “nem” 50, “tartozkodott” 25, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4; surrogacy and embryology: “nem” 3, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 15, “nem” 4, “bejelentett\_hianyzo” 2, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; watched only: “igen” 44, “nem” 11, “tartozkodott” 5, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 832 vote(s): with their party's majority 831, against it 1.
+Recorded positions (1118): “igen” 544, “nem” 290, “tartozkodott” 146, “jelen\_nem\_szavazott” 64, “nem\_szavazott” 42, “bejelentett\_hianyzo” 32.
+By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 10, “nem” 9, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2, “tartozkodott” 2; parental rights and education: “igen” 220, “nem” 109, “tartozkodott” 67, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 7, “nem\_szavazott” 7; free speech and civil liberties: “igen” 122, “nem” 81, “tartozkodott” 34, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 9, “bejelentett\_hianyzo” 6; religious freedom: “igen” 47, “nem” 40, “nem\_szavazott” 17, “tartozkodott” 16, “jelen\_nem\_szavazott” 15, “bejelentett\_hianyzo” 10; marriage and family: “igen” 120, “nem” 50, “tartozkodott” 26, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4; surrogacy and embryology: “nem” 3, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 15, “nem” 4, “bejelentett\_hianyzo” 2, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; watched only: “igen” 44, “nem” 11, “tartozkodott” 5, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 833 vote(s): with their party's majority 832, against it 1.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 19, against us 3 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,28 @@ The latest 20:
 | 15 Jun 2021 | nem | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-1096 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1098 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Feb 2015 | Az önkormányzati médiaszolgáltatások és sajtótermékek kiegyensúlyozottsága érdekében szükséges szabályok megállapítása érdekében a médiaszo… | 40:T/3176 | author | free speech and civil liberties |
+| 21 Mar 2013 | Az Új Széchényi Terv "piacorientált kutatás-fejlesztési tevékenység támogatása" az "üzleti infrastruktúra és a befektetési környezet fejles… | 39:H/10492 | author | abortion |
+
+## Questions on our ground (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Jan 2022 | Kíván-e a kormány azonnali hatállyal leállítani minden olyan megfigyelést, amelyet Völner Pál rendelt el, kivizsgálva azok jogszerűségét, é… | 41:K/18096 | written question | free speech and civil liberties |
+| 30 Jul 2020 | Egyetért-e a kormány a Második Reformkor Alapítvány javaslatával, mit kívánnak tenni az egyebek mellett a választás tisztaságát is befolyás… | 41:K/11487 | written question | free speech and civil liberties |
+| 27 Apr 2020 | Várható-e a közeljövőben, hogy a meddőség kezelése előtt emelkedett, hivatalosan nem létező akadályok leomlanak? | 41:K/10290 | written question | surrogacy and embryology |
+| 30 Jan 2018 | Mit tesz a gyermektartásdíj végrehajtása érdekében a Külügyminisztérium? | 40:K/19636 | written question | marriage and family |
+| 30 Jan 2018 | Mit tesz a gyermektartásdíj végrehajtása érdekében az Igazságügyi Minisztérium? | 40:K/19635 | written question | marriage and family |
+| 11 May 2015 | A Paralimpikonok pénzéből fizeti a hitelét a bizottság elnöke, Deutsch Tamás javaslatára. Van még lejjebb? | 40:A/4697 | urgent question | religious freedom |
+| 1 Dec 2014 | Elégedett-e Ön a Szociális és Gyermekvédelmi Főigazgatóság feladatellátásával? | 40:K/2257 | written question | parental rights and education |
+| 13 Nov 2013 | A pártállami materialista és ateista világnézet jegyében, a lelkiismereti és vallásszabadságot ért folyamatos és súlyos jogsértésekkel össz… | 39:K/13019 | written question | religious freedom |
+| 2 Jul 2012 | Mennyibe került az EuroGames, az úgynevezett homoszexuális olimpia az adófizetőknek? | 39:A/7876 | urgent question | sex-based rights |
 
 ## Notes
 

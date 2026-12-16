@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 1 May 2022 (Országgyűlés; term 39, 40, 41; Jobbik / Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 2 March 2020); f�
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 25 February 2020); független (first 9 March 2020, last 10 March 2022).
 
-## Votes on our ground (1116)
+## Votes on our ground (1118)
 
-Recorded positions (1116): “igen” 563, “nem” 330, “tartozkodott” 162, “nem\_szavazott” 33, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 11.
-By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 10, “nem” 10, “tartozkodott” 5, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 222, “nem” 114, “tartozkodott” 78, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 130, “nem” 95, “tartozkodott” 33, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3; religious freedom: “igen” 49, “nem” 46, “tartozkodott” 18, “nem\_szavazott” 16, “jelen\_nem\_szavazott” 14, “bejelentett\_hianyzo” 1; marriage and family: “igen” 123, “nem” 64, “tartozkodott” 28, “nem\_szavazott” 9, “bejelentett\_hianyzo” 1; surrogacy and embryology: “nem” 4; prostitution and trafficking: “igen” 12, “tartozkodott” 5, “nem” 3, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1; watched only: “igen” 49, “nem” 12, “tartozkodott” 6, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 825 vote(s): with their party's majority 824, against it 1.
+Recorded positions (1118): “igen” 564, “nem” 330, “tartozkodott” 163, “nem\_szavazott” 33, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 11.
+By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 10, “nem” 10, “tartozkodott” 5, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 222, “nem” 114, “tartozkodott” 78, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 130, “nem” 95, “tartozkodott” 33, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3; religious freedom: “igen” 50, “nem” 46, “tartozkodott” 18, “nem\_szavazott” 16, “jelen\_nem\_szavazott” 14, “bejelentett\_hianyzo” 1; marriage and family: “igen” 123, “nem” 64, “tartozkodott” 29, “nem\_szavazott” 9, “bejelentett\_hianyzo” 1; surrogacy and embryology: “nem” 4; prostitution and trafficking: “igen” 12, “tartozkodott” 5, “nem” 3, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1; watched only: “igen” 49, “nem” 12, “tartozkodott” 6, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 826 vote(s): with their party's majority 825, against it 1.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 21, against us 3 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,24 @@ The latest 20:
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-1096 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1098 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Feb 2015 | Az önkormányzati médiaszolgáltatások és sajtótermékek kiegyensúlyozottsága érdekében szükséges szabályok megállapítása érdekében a médiaszo… | 40:T/3176 | author | free speech and civil liberties |
+
+## Questions on our ground (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Aug 2018 | Miért diszkriminálja a kormány a fával fűtő családokat? | 41:K/981 | written question | marriage and family |
+| 10 Nov 2017 | Milyen további lépéseket kíván tenni a kormány a családok erősítése, a népességfogyás megállítása érdekében? | 40:K/18345 | written question | marriage and family |
+| 15 May 2017 | Hajlandóak végre érdemben a magzati élet védelme ügyében ránk váró feladatokról is beszélni? | 40:K/15653 | written question | abortion |
+| 20 Apr 2017 | Okoz-e nehézségeket a kormánynak, hogy fideszes EP-képviselők a gender ideológiát támogatják Brüsszelben? Miért kerülik a magzati élet véde… | 40:K/15279 | written question | abortion |
+| 10 Feb 2015 | Az MVH rugalmatlansága gazdálkodó családok évtizedes munkáját teheti tönkre? | 40:K/3024 | written question | marriage and family |
+| 9 Sep 2014 | Szociális és családtámogatások a sor végén! | 40:K/1213 | written question | marriage and family |
 
 ## Notes
 

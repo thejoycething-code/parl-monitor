@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 27 February 2009
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 2.8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 2.8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 27 February 2009 (Országgyűlés; term 38; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 27 February 2009)
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 23 February 2009).
 
-## Votes on our ground (45)
+## Votes on our ground (58)
 
-Recorded positions (45): “nem” 19, “igen” 18, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3.
-By area (every vote): sex-based rights: “nem” 2; parental rights and education: “igen” 7, “nem” 5, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “nem” 3, “igen” 2, “nem\_szavazott” 1; religious freedom: “nem” 1; marriage and family: “nem” 9, “igen” 8, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 37, against it 0.
+Recorded positions (58): “nem” 27, “igen” 22, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 4.
+By area (every vote): sex-based rights: “nem” 10, “igen” 4, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 7, “nem” 5, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “nem” 3, “igen” 2, “nem\_szavazott” 1; religious freedom: “nem” 1; marriage and family: “nem” 9, “igen” 8, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 10 Dec 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 3 Dec 2007 | nem | Fidesz (at the vote) | Részletes vitára bocsátás; on: A bejegyzett élettársi kapcsolatról · their vote meant: voting Nem refused to send the bill on registered cohabitation to detailed debate (read by the free session judge) | marriage and family, tier 1 |
 
-25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

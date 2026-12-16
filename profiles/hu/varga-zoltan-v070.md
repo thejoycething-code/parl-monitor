@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2020 (the first mandate in the record, from 17 February 2020; term 41)
 - **Terms served:** 2 (term 41, 42)
-- **Years of service:** 6.2 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 6.2 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 17 February 2020 to 8 May 2026 (Országgyűlés; term 41, 42; DK)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -58,11 +58,39 @@ The latest 20:
 
 262 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (16)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Jan 2026 | A rendkívüli hideg időjárás következményeinek enyhítéséről és a rászoruló családok és idősek védelméről | 42:H/13455 | author | marriage and family |
+| 30 Oct 2025 | Az Alkotmánybíróság 6/2025. (VI. 30.) AB határozatának végrehajtása érdekében a bejegyzett élettársi kapcsolatot érintő egyes törvények mód… | 42:T/12946 | author | marriage and family |
+| 9 Oct 2025 | Egyes törvényeknek a gyermekek fokozott védelme érdekében az egyházi titoktartás korlátozása és a feljelentési kötelezettség kiterjesztése… | 42:T/12760 | author | religious freedom |
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 15 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró eseti bizottság létre… | 42:H/12531 | author | parental rights and education, prostitution and trafficking |
+| 8 Aug 2025 | A személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosításáról a négy vagy több gyermeket nevelő anyák személyi jövedelemadó-mente… | 42:T/12408 | author | marriage and family |
+| 8 Aug 2025 | Az iskolakezdési támogatás kiterjesztéséről a magyarországi családok részére | 42:H/12407 | author | marriage and family |
+| 15 Jul 2025 | A gyermekek védelme érdekében a bírósági végrehajtásról szóló 1994. évi LIII. törvény, valamint a családok támogatásáról szóló 1998. évi LX… | 42:T/12325 | author | parental rights and education, marriage and family |
+| 28 Oct 2024 | A katolikus egyházon belüli, kiskorúakat érintő szexuális visszaélések átfogó vizsgálatára létrehozott vegyes bizottság felállításáról | 42:H/9664 | author | religious freedom, prostitution and trafficking |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 19 Mar 2024 | A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a gyermeki jogok fokozott védelme érdekében szükséges mó… | 42:T/7808 | author | parental rights and education |
+| 13 Mar 2024 | A gyermekekkel szemben elkövetett szexuális visszaéléseket feltáró független vizsgálóbizottság létrehozásáról | 42:H/7743 | author | prostitution and trafficking |
+| 6 Feb 2024 | A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdekében egyes büntetőjogi tárgyú törvények módosít… | 42:T/7057 | author | parental rights and education, prostitution and trafficking |
+| 14 Jul 2023 | Az Orbán kormány által tervezett megszorítások miatt a magyar családok megsegítése érdekében szükséges intézkedésekről | 42:H/4669 | author | marriage and family |
+| 26 Jul 2022 | A magyar családokat ellehetetlenítő rezsiemelés megszüntetése érdekében szükséges egyes intézkedésekről | 42:H/745 | author | marriage and family |
+| 28 Sep 2020 | Az Európai Parlament és a Tanács (EU) 2019/1158 irányelvében megfogalmazott négy hetes apasági szabadság magyar jogrendbe történő átültetés… | 41:H/13097 | author | marriage and family |
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Sep 2025 | Tényleg magzatkárosító méreg 10 ezer tonnáit fogják utaztatni Debrecen körül? | 42:K/12573 | written question | abortion |
+| 13 Jul 2023 | Milyen megszorításokra készül az Orbán-kormány a magyar családok ellen? | 42:K/4656 | written question | marriage and family |
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 177 of 234 recorded vote(s) (57 excused or on leave), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 11 of 66 recorded vote(s) (55 excused or on leave), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

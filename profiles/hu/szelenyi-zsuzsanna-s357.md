@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 2 (term 34, 40)
-- **Years of service:** 8.1 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8.1 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 10 June 2014 to 7 May 2018 (Országgyűlés; term 40; független); 2 May 1990 to 27 June 1994 (Országgyűlés; term 34; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -60,6 +60,34 @@ The latest 20:
 | 18 Sep 2017 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Nov 2017 | Az Isztambuli Egyezmény elfogadásáról | 40:H/18293 | author | sex-based rights |
+| 8 Feb 2017 | Az Isztambuli Egyezmény elfogadásáról | 40:H/13863 | author | sex-based rights |
+| 15 Nov 2016 | Az Isztambuli Egyezmény elfogadásáról | 40:H/12907 | author | sex-based rights |
+| 25 May 2016 | Az Isztambuli Egyezmény elfogadásáról | 40:H/10836 | author | sex-based rights |
+| 18 Apr 2016 | Az Isztambuli Egyezmény elfogadásáról | 40:H/10286 | author | sex-based rights |
+| 6 Oct 2015 | A gyermekvállalás és a munkavállalás kedvezőbb összehangolását segítő intézkedésekről | 40:H/6509 | author | marriage and family |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+
+## Questions on our ground (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Dec 2017 | Milyen eredményeket ért el a kormány a nők elleni - és kapcsolati erőszak megelőzésével kapcsolatban az elmúlt négy évben? | 40:I/18791 | interpellation | sex-based rights |
+| 23 Nov 2017 | Továbbra is akarja-e a kormány ratifikálni az Isztambuli Egyezményt? | 40:K/18611 | written question | sex-based rights |
+| 19 Sep 2017 | Miért nem kér a magyar kormány megfigyelői státuszt az eurózóna pénzügyminisztereinek tanácskozásaira? | 40:K/17421 | written question | free speech and civil liberties |
+| 10 May 2017 | Miért nem csatlakozik a Kormány az orosz dezinformációs tevékenységet kiemelten vizsgáló NATO StratCom COE munkájába? | 40:K/15593 | written question | free speech and civil liberties |
+| 12 Apr 2017 | Miként alakult az elmúlt 10 évben a gyermekükkel gyermekgondozási szabadságon otthon maradó férfiak száma? | 40:K/15051 | written question | marriage and family |
+| 12 Apr 2017 | Hogyan alakult 2012-ben, 2013-ban, 2014-ben, 2015-ben és 2016-ban azoknak a létszáma, akiknek lejárt a GYES-e, GYED-e, GYET-e, külön-külön,… | 40:K/15049 | written question | marriage and family |
+| 12 Apr 2017 | A tankötelezettség korhatárának leszállítása óta A 18 éves korosztály lány és fiú tagjai milyen arányban és létszámban tanulnak a különböző… | 40:K/15048 | written question | parental rights and education |
+| 5 Jan 2017 | Mikor kártalanítja a Kormány a bejegyzett élettársi kapcsolatban élőkre alkotmányellenesen kivetett örökösödési illeték miatt az érintettek… | 40:K/13519 | written question | marriage and family |
+| 25 Apr 2016 | Volt-e tudomása a Nemzeti Fejlesztési Minisztériumnak az állami tulajdonú BIF-részvények Schmidt Mária kormánybiztos családi vagyonkezelő c… | 40:K/10380 | written question | marriage and family |
+| 22 Feb 2016 | Mit tesz a magyar kormány a fiatal magyar nők ezreit érintő emberkereskedelem ellen, miért késik a hatékony fellépés? | 40:K/9248 | written question | prostitution and trafficking |
+| 4 Dec 2014 | Mikor hirdeti ki végre a Kormány az Isztambuli Egyezményt? | 40:K/2297 | written question | sex-based rights |
 
 ## Notes
 

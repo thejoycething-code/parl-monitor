@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 30 September 2024
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 2 (term 41, 42)
-- **Years of service:** 6.4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 6.4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 30 September 2024 (Országgyűlés; term 41, 42; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: Fidesz (8 May 2018 to 30 September 2024)
 
 - Recorded at votes in the store: Fidesz (first 8 May 2018, last 11 June 2024).
 
-## Votes on our ground (315)
+## Votes on our ground (317)
 
-Recorded positions (315): “igen” 231, “nem” 75, “bejelentett\_hianyzo” 6, “nem\_szavazott” 3.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 9, “nem” 3; parental rights and education: “igen” 34, “nem” 15, “bejelentett\_hianyzo” 4; free speech and civil liberties: “igen” 54, “nem” 14, “nem\_szavazott” 1; religious freedom: “igen” 39, “nem” 7, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; marriage and family: “igen” 79, “nem” 29, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 12, “nem” 8; watched only: “igen” 15, “nem” 10.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 306 vote(s): with their party's majority 306, against it 0.
+Recorded positions (317): “igen” 233, “nem” 75, “bejelentett\_hianyzo” 6, “nem\_szavazott” 3.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 9, “nem” 3; parental rights and education: “igen” 34, “nem” 15, “bejelentett\_hianyzo” 4; free speech and civil liberties: “igen” 54, “nem” 14, “nem\_szavazott” 1; religious freedom: “igen” 40, “nem” 7, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; marriage and family: “igen” 80, “nem” 29, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 12, “nem” 8; watched only: “igen” 15, “nem” 10.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 308 vote(s): with their party's majority 308, against it 0.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 30 Apr 2024 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Oktatási, családügyi, kulturális tárgyú és kapcsolódó törvények módosításáról | marriage and family, tier 2 |
 | 30 Apr 2024 | igen | Fidesz (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Oktatási, családügyi, kulturális tárgyú és kapcsolódó törvények módosításá… | marriage and family, tier 2 |
 
-295 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+297 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

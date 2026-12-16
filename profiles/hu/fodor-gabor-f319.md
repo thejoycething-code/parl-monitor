@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 6 (term 34, 35, 36, 37, 38, 40)
-- **Years of service:** 22.8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 22.8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; független); 28 June 1994 to 13 September 2009 (Országgyűlés; term 35, 36, 37, 38; SZDSZ); 2 May 1990 to 1 December 1993 (Országgyűlés; term 34; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (2 May 1990 to 1 December 1993); 
 
 - Recorded at votes in the store: SZDSZ (first 16 May 2006, last 29 June 2009); független (first 6 May 2014, last 21 March 2018).
 
-## Votes on our ground (302)
+## Votes on our ground (315)
 
-Recorded positions (302): “igen” 133, “nem” 103, “bejelentett\_hianyzo” 27, “tartozkodott” 18, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 7.
-By area (every vote): sex-based rights: “igen” 11, “nem” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 50, “nem” 49, “tartozkodott” 9, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; free speech and civil liberties: “igen” 26, “nem” 25, “nem\_szavazott” 3, “tartozkodott” 3; religious freedom: “igen” 11, “nem” 10, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “igen” 35, “bejelentett\_hianyzo” 16, “nem” 11, “jelen\_nem\_szavazott” 6, “tartozkodott” 5, “nem\_szavazott” 3; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 4, “nem” 1, “tartozkodott” 1; watched only: “nem” 6, “igen” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 72 vote(s): with their party's majority 67, against it 5.
+Recorded positions (315): “igen” 138, “nem” 111, “bejelentett\_hianyzo” 27, “tartozkodott” 18, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 7.
+By area (every vote): sex-based rights: “igen” 16, “nem” 10, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 50, “nem” 49, “tartozkodott” 9, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; free speech and civil liberties: “igen” 26, “nem” 25, “nem\_szavazott” 3, “tartozkodott” 3; religious freedom: “igen” 11, “nem” 10, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “igen” 35, “bejelentett\_hianyzo” 16, “nem” 11, “jelen\_nem\_szavazott” 6, “tartozkodott” 5, “nem\_szavazott” 3; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 4, “nem” 1, “tartozkodott” 1; watched only: “nem” 6, “igen” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 80, against it 5.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 5, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,29 @@ The latest 20:
 | 18 Sep 2017 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-282 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+295 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Apr 2017 | A külföldről támogatott szervezetek átláthatóságáról | 40:T/14982 | author | free speech and civil liberties |
+| 28 Feb 2017 | A lelkiismereti és vallásszabadságról, valamint az egyházakról | 40:T/14234 | author | religious freedom |
+| 29 Jun 2015 | Az azonos neműek házasságkötéséhez szükséges jogi feltételek megteremtéséről | 40:T/5424 | author | marriage and family |
+| 6 May 2015 | A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvény módosításáról | 40:T/4678 | author | free speech and civil liberties |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+| 24 Sep 2007 | Az azonos neműek házasságkötéséhez szükséges jogi feltételek megteremtéséről | 38:T/3832 | author | marriage and family |
+
+## Questions on our ground (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 8 May 2017 | Állami és egyházi iskolások | 40:K/15527 | written question | religious freedom |
+| 26 May 2016 | Megfigyelik-e a magyar civil szervezeteket? | 40:K/10845 | written question | free speech and civil liberties |
+| 26 May 2016 | Megfigyelik-e a magyar civil szervezeteket? | 40:K/10843 | written question | free speech and civil liberties |
+| 15 Feb 2016 | Ki készítette a Családok Otthonteremtési Kedvezményének bevezetéséhez kapcsolódó hatástanulmányt? | 40:K/9132 | written question | marriage and family |
+| 15 Feb 2016 | Ki végezte el a CSOK bevezetéshez szükséges háttérszámításokat? | 40:K/9131 | written question | marriage and family |
+| 28 Jan 2016 | Milyen hatása lesz a CSOK-nak? | 40:K/8667 | written question | marriage and family |
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 3 (term 36, 37, 38)
-- **Years of service:** 11.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 11.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 13 May 2010 (Országgyűlés; term 36, 37, 38; Fidesz / KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,11 +27,11 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 15 May 2006); KD
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 22 February 2010).
 
-## Votes on our ground (105)
+## Votes on our ground (118)
 
-Recorded positions (105): “nem” 47, “igen” 46, “nem\_szavazott” 11, “tartozkodott” 1.
-By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 2; parental rights and education: “igen” 27, “nem” 18; free speech and civil liberties: “nem” 4, “igen” 3; religious freedom: “nem” 2; marriage and family: “nem” 21, “igen” 14, “nem\_szavazott” 11, “tartozkodott” 1; prostitution and trafficking: “igen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 92, against it 1.
+Recorded positions (118): “nem” 53, “igen” 51, “nem\_szavazott” 11, “tartozkodott” 3.
+By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 8, “igen” 5, “tartozkodott” 2; parental rights and education: “igen” 27, “nem” 18; free speech and civil liberties: “nem” 4, “igen” 3; religious freedom: “nem” 2; marriage and family: “nem” 21, “igen” 14, “nem\_szavazott” 11, “tartozkodott” 1; prostitution and trafficking: “igen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 103, against it 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,13 @@ The latest 20:
 | 29 Jun 2009 | igen | KDNP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 | 29 Jun 2009 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Nov 2009 | Hol tart az 1/2000. számú szociális és családvédelmi minisztériumi rendelet módosítása | 38:K/11329 | written question | marriage and family |
 
 ## Notes
 

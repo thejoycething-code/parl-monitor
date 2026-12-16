@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 8 December 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 3.4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 3.4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 December 2014 to 7 May 2018 (Országgyűlés; term 40; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,22 @@ The latest 20:
 | 18 Sep 2017 | jelen\_nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 190 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Oct 2016 | A tankötelezettség korhatárának tizenhatról tizennyolcadik életévre való felemelése érdekében a nemzeti köznevelésről szóló 2011. évi CXC.… | 40:T/12681 | author | parental rights and education |
+| 7 Dec 2015 | Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges módosításáról | 40:T/8131 | author | free speech and civil liberties |
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Nov 2017 | A Belügyminisztérium lesz az egyik végrehajtója a civil szervezetek ellehetetlenítésének? | 40:K/18669 | written question | free speech and civil liberties |
+| 16 Nov 2017 | Hajlandóak-e végre valódi segítséget nyújtani az adósságcsapdába került családoknak? | 40:K/18482 | written question | marriage and family |
 
 ## Notes
 

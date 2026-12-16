@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 1 May 2022 (Országgyűlés; term 39, 40, 41; Jobbik / Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,10 +30,10 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 5 October 2018); 
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 2 October 2018); független (first 15 October 2018, last 10 March 2022).
 
-## Votes on our ground (1116)
+## Votes on our ground (1118)
 
-Recorded positions (1116): “igen” 542, “nem” 280, “tartozkodott” 125, “nem\_szavazott” 67, “jelen\_nem\_szavazott” 52, “bejelentett\_hianyzo” 50.
-By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 13, “nem” 7, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; parental rights and education: “igen” 215, “nem” 102, “tartozkodott” 51, “bejelentett\_hianyzo” 32, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 10; free speech and civil liberties: “igen” 114, “nem” 73, “nem\_szavazott” 31, “tartozkodott” 31, “jelen\_nem\_szavazott” 17; religious freedom: “igen” 60, “nem” 42, “nem\_szavazott” 14, “tartozkodott” 14, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 4; marriage and family: “igen” 121, “nem” 55, “tartozkodott” 23, “jelen\_nem\_szavazott” 12, “nem\_szavazott” 8, “bejelentett\_hianyzo” 6; surrogacy and embryology: “nem” 2, “igen” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 12, “nem” 8, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1, “tartozkodott” 1; watched only: “igen” 44, “nem” 9, “bejelentett\_hianyzo” 6, “tartozkodott” 4, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2.
+Recorded positions (1118): “igen” 543, “nem” 280, “tartozkodott” 126, “nem\_szavazott” 67, “jelen\_nem\_szavazott” 52, “bejelentett\_hianyzo” 50.
+By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 13, “nem” 7, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; parental rights and education: “igen” 215, “nem” 102, “tartozkodott” 51, “bejelentett\_hianyzo” 32, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 10; free speech and civil liberties: “igen” 114, “nem” 73, “nem\_szavazott” 31, “tartozkodott” 31, “jelen\_nem\_szavazott” 17; religious freedom: “igen” 61, “nem” 42, “nem\_szavazott” 14, “tartozkodott” 14, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 4; marriage and family: “igen” 121, “nem” 55, “tartozkodott” 24, “jelen\_nem\_szavazott” 12, “nem\_szavazott” 8, “bejelentett\_hianyzo” 6; surrogacy and embryology: “nem” 2, “igen” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 12, “nem” 8, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1, “tartozkodott” 1; watched only: “igen” 44, “nem” 9, “bejelentett\_hianyzo” 6, “tartozkodott” 4, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 681 vote(s): with their party's majority 679, against it 2.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 18, against us 4 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -62,7 +62,23 @@ The latest 20:
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-1096 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1098 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Feb 2015 | Az önkormányzati médiaszolgáltatások és sajtótermékek kiegyensúlyozottsága érdekében szükséges szabályok megállapítása érdekében a médiaszo… | 40:T/3176 | author | free speech and civil liberties |
+| 3 Oct 2013 | A civil szervezetek külföldi bevételeinek nyilvántartásáról és nyilvánosságra hozásáról | 39:H/12588 | author | free speech and civil liberties |
+| 21 Mar 2013 | Az Új Széchényi Terv "piacorientált kutatás-fejlesztési tevékenység támogatása" az "üzleti infrastruktúra és a befektetési környezet fejles… | 39:H/10492 | author | abortion |
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Feb 2015 | Milyen intézkedéseket kíván tenni a kormány a Norvég Civil Alap-ügyhöz hasonló külföldi befolyásszerzéssel járó esetek jövőbeni megelőzése… | 40:I/3150 | interpellation | free speech and civil liberties |
+| 16 May 2013 | Milyen külföldi támogatásban részesülő politikai tevékenységet végző szervezetekről van a Miniszterelnök úrnak tudomása? | 39:K/11180 | written question | free speech and civil liberties |
+| 12 Nov 2012 | Ön szerint szájzártörvények és cenzúra helyett nem kellene felnőttnek nézni az embereket? | 39:A/9077 | urgent question | free speech and civil liberties |
 
 ## Notes
 

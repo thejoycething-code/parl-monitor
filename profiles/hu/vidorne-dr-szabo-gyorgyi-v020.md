@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 2 (term 37, 38)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 15 May 2002 to 13 May 2010 (Országgyűlés; term 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,10 +27,10 @@ Group spells, as the source dates them: MSZP (15 May 2002 to 13 May 2010).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 22 February 2010).
 
-## Votes on our ground (105)
+## Votes on our ground (118)
 
-Recorded positions (105): “igen” 53, “nem” 44, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 1.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 1, “nem\_szavazott” 1; parental rights and education: “nem” 23, “igen” 17, “jelen\_nem\_szavazott” 5; free speech and civil liberties: “igen” 7; religious freedom: “igen” 2; marriage and family: “igen” 24, “nem” 21, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 2.
+Recorded positions (118): “igen” 53, “nem” 44, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 7.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem\_szavazott” 14, “igen” 1; parental rights and education: “nem” 23, “igen” 17, “jelen\_nem\_szavazott” 5; free speech and civil liberties: “igen” 7; religious freedom: “igen” 2; marriage and family: “igen” 24, “nem” 21, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 97 vote(s): with their party's majority 97, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -59,7 +59,24 @@ The latest 20:
 | 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 | 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Apr 2008 | A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | 38:T/5482 | author | marriage and family |
+| 25 Jun 2007 | A születendő gyermek nemének megválasztásával kapcsolatos egészségügyi beavatkozásokkal összefüggő intézkedési terv kialakítására | 38:H/3397 | author | abortion |
+
+## Questions on our ground (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Jun 2009 | Miért van szükség a családtámogatási rendszer átalakítására? Mit csináljanak a munkaerőpiacra visszakerülő anyák a gyerekekkel? Mit tesz a… | 38:A/9970 | urgent question | marriage and family |
+| 15 Nov 2007 | Kisgyermekes anyák védelmében | 38:I/4398 | interpellation | marriage and family |
+| 14 Sep 2006 | Hogyan érezhetik magukat a gyermekes családok a konvergencia program közepette? | 38:I/936 | interpellation | marriage and family |
+| 19 Jun 2006 | Folytatják-e a családok eladósodásának megelőzését szolgáló programokat? | 38:I/312 | interpellation | marriage and family |
+| 19 Jun 2006 | Hogyan érinti a rászoruló családokat a rendszeres szociális segély változása? | 38:I/311 | interpellation | marriage and family |
 
 ## Notes
 

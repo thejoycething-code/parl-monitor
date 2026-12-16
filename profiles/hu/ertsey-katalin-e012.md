@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; LMP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -58,6 +58,27 @@ The latest 20:
 | 2 Dec 2013 | bejelentett\_hianyzo | LMP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 29 Oct 2013 | A családbarát parlamenti működéshez szükséges intézkedésekről | 39:H/12869 | author | marriage and family |
+| 8 Apr 2013 | A nemzeti köznevelésről szóló 2011. évi CXC. törvénynek az óvodák működőképességének megőrzése és a gyermekek védelmében szükséges módosítá… | 39:T/10682 | author | parental rights and education |
+
+## Questions on our ground (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 2 Dec 2013 | Normatíva-megvonással akarják belekényszeríteni a családi napközibe járó gyerekeket Hoffmann Rózsa kötelező napközijébe? | 39:A/13227 | urgent question | marriage and family |
+| 20 Nov 2013 | Mi folyik a bölcsődék és családi napközik létesítésére szánt EU támogatások területén? | 39:I/13103 | interpellation | marriage and family |
+| 14 Oct 2013 | Tényleg megteszik, hogy a kötelező óvodát új, önerőből létrejött családi napköziben teljesítőknek nem adják oda az állami normatívát? | 39:A/12707 | urgent question | marriage and family |
+| 9 Oct 2013 | Hogy áll az Európa Tanács nőkkel szembeni és a kapcsolati erőszak elleni küzdelemről és megelőzésről szóló isztambuli egyezményéhez való cs… | 39:I/12656 | interpellation | sex-based rights |
+| 26 Jul 2013 | Miféle családbarát kormány az, amely éhbéren tartja a bölcsődei dolgozókat? | 39:K/11835 | written question | marriage and family |
+| 4 Mar 2013 | Mi lesz így a családi napközikkel, avagy hogyan fog hatni a kötelező óvoda a családi napközik működésére? | 39:K/10267 | written question | marriage and family |
+| 21 Dec 2012 | Hogyan segítik a családi napköziket? | 39:K/9547 | written question | marriage and family |
+| 10 Dec 2012 | Életveszélyes kivéreztetés az élelmiszer-ellenőrzésben. Mit tesz a kormány a családok asztalára Karácsonykor? | 39:A/9413 | urgent question | marriage and family |
+| 9 Nov 2011 | Mikor nevezik ki a kisgyermekes szülők munkaerőpiaci helyzetének javításáért felelős miniszteri biztost? Vagy valójában nem is cél a dolgoz… | 39:I/4898 | interpellation | marriage and family |
 
 ## Notes
 

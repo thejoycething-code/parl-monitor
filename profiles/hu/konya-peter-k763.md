@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,29 @@ The latest 20:
 | 18 Sep 2017 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+| 20 May 2014 | A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. törvény módosításáról | 40:T/123 | author | free speech and civil liberties |
+
+## Questions on our ground (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Feb 2017 | Milyen külföldi civil szervezeteknek és mekkora összegű támogatást nyújtott 2016-ban az Ön által irányított minisztérium? | 40:K/14051 | written question | free speech and civil liberties |
+| 15 Feb 2017 | Milyen külföldi civil szervezeteknek és mekkora összegű támogatást nyújtott 2016-ban az Ön által irányított minisztérium? | 40:K/14050 | written question | free speech and civil liberties |
+| 15 Feb 2017 | Milyen külföldi civil szervezeteknek és mekkora összegű támogatást nyújtott 2016-ban az Ön által irányított minisztérium? | 40:K/14049 | written question | free speech and civil liberties |
+| 15 Feb 2017 | 2016-ban milyen külföldi - határainkon túli - civil szervezeteknek, mekkora összegű támogatást és milyen költségvetési forrásból nyújtottak… | 40:K/14048 | written question | free speech and civil liberties |
+| 15 Feb 2017 | 2016-ban milyen külföldi - határainkon túli - civil szervezeteknek, mekkora összegű támogatást és milyen költségvetési forrásból nyújtottak… | 40:K/14047 | written question | free speech and civil liberties |
+| 15 Feb 2017 | Milyen külföldi civil szervezeteknek és mekkora összegű támogatást nyújtott 2016-ban az Ön által irányított minisztérium? | 40:K/14046 | written question | free speech and civil liberties |
+| 15 Feb 2017 | Milyen külföldi civil szervezeteknek és mekkora összegű támogatást nyújtott 2016-ban az Ön által irányított minisztérium? | 40:K/14045 | written question | free speech and civil liberties |
+| 15 Feb 2017 | Milyen külföldi civil szervezeteknek és mekkora összegű támogatást nyújtott 2016-ban az Ön által irányított minisztérium? | 40:K/14044 | written question | free speech and civil liberties |
+| 15 Feb 2017 | Milyen külföldi civil szervezeteknek és mekkora összegű támogatást nyújtott 2016-ban az Ön által irányított minisztérium? | 40:K/14043 | written question | free speech and civil liberties |
+| 15 Feb 2017 | Milyen külföldi civil szervezeteknek és mekkora összegű támogatást nyújtott 2016-ban az Ön által irányított minisztérium? | 40:K/14042 | written question | free speech and civil liberties |
+| 15 Feb 2017 | Milyen külföldi civil szervezeteknek és mekkora összegű támogatást nyújtott 2016-ban az Ön által irányított minisztérium? | 40:K/14041 | written question | free speech and civil liberties |
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 2 (term 38, 39)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 5 May 2014 (Országgyűlés; term 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,11 +27,11 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 5 May 2014).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem” 379, “igen” 344, “jelen\_nem\_szavazott” 39, “bejelentett\_hianyzo” 15, “nem\_szavazott” 6, “tartozkodott” 5.
-By area (every vote): abortion: “bejelentett\_hianyzo” 1, “igen” 1; assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 2; parental rights and education: “nem” 211, “igen” 120, “jelen\_nem\_szavazott” 21, “bejelentett\_hianyzo” 4, “nem\_szavazott” 1; free speech and civil liberties: “igen” 81, “nem” 68, “jelen\_nem\_szavazott” 14, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; religious freedom: “igen” 44, “nem” 29, “bejelentett\_hianyzo” 5, “tartozkodott” 4; marriage and family: “igen” 87, “nem” 63, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 17, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 723 vote(s): with their party's majority 716, against it 7.
+Recorded positions (801): “nem” 388, “igen” 348, “jelen\_nem\_szavazott” 39, “bejelentett\_hianyzo” 15, “nem\_szavazott” 6, “tartozkodott” 5.
+By area (every vote): abortion: “bejelentett\_hianyzo” 1, “igen” 1; assisted dying: “nem” 1; sex-based rights: “nem” 11, “igen” 10; parental rights and education: “nem” 211, “igen” 120, “jelen\_nem\_szavazott” 21, “bejelentett\_hianyzo” 4, “nem\_szavazott” 1; free speech and civil liberties: “igen” 81, “nem” 68, “jelen\_nem\_szavazott” 14, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; religious freedom: “igen” 44, “nem” 29, “bejelentett\_hianyzo” 5, “tartozkodott” 4; marriage and family: “igen” 87, “nem” 63, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 17, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 736 vote(s): with their party's majority 729, against it 7.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,18 @@ The latest 20:
 | 9 Dec 2013 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 20 Mar 2013 | Sikerült-e megállítani a népességcsökkenést? Milyen lépéseket tervez a Kormány, hogy a családi adórendszerrel az alacsonyabb jövedelműek is… | 39:I/10471 | interpellation | marriage and family |
+| 24 Feb 2010 | Dönthet-e elfogulatlanul többszáz milliós pályázati pénzekről egy civil szervezet alapítója, és volt elnökségi tagja saját civil szervezete… | 38:K/11926 | written question | free speech and civil liberties |
+| 14 Jan 2010 | Honlap több családi ház árából?! | 38:K/11649 | written question | marriage and family |
+| 11 Jan 2010 | Miért nem érdeke az államnak az, hogy a civil szervezetek által már költségesen kiképzett munkavállalóknak továbbra, egyéb feltételek meglé… | 38:K/11610 | written question | free speech and civil liberties |
+| 28 May 2009 | Durva támadás a sajtószabadság ellen | 38:K/9865 | written question | free speech and civil liberties |
+| 21 Jun 2006 | Ez lenne a sajtószabadság? | 38:K/355 | written question | free speech and civil liberties |
 
 ## Notes
 

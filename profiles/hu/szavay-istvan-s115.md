@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 31 January 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 8.7 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8.7 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 31 January 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,32 @@ The latest 20:
 | 27 Nov 2018 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
 
 931 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Feb 2018 | Az 1568. évi tordai vallásügyi törvény jelentőségéről és a Vallásszabadság Napjáról | 40:T/19859 | author | religious freedom |
+
+## Questions on our ground (15)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Oct 2017 | Miért szüntették meg a külképviseleteken történő házasságkötés lehetőségét? | 40:K/17714 | written question | marriage and family |
+| 2 Jun 2017 | Csak a Kormánynak kedves civil szervezetek juthatnak pénzükhöz az 1956-os emlékév pályázatai keretéből? | 40:K/15966 | written question | free speech and civil liberties |
+| 22 May 2017 | Konkrétan mely magyarországi civil szervezeteknek nyújtott eddig segítséget a Külgazdasági és Külügyminisztérium külföldi hálózatépítésben… | 40:K/15773 | written question | free speech and civil liberties |
+| 27 Jan 2017 | Németh Szilárd alpári kirohanása miatt követel a Kormány öt évre visszamenő vagyonnyilatkozatokat tisztességes magyar civil szervezetek vez… | 40:K/13725 | written question | free speech and civil liberties |
+| 22 Jul 2016 | Mikor kaphatnak végre a hazai nemzetiségeknek probléma nélkül nemzetiségi nyelvű, ingyenes anyakönyvi kivonatot? | 40:K/11580 | written question | marriage and family |
+| 20 Nov 2015 | Miért nehezítik a civil szervezetek működését újabb és újabb adminisztratív akadályok sokaságával és hivatali mulasztások sorával? | 40:K/7745 | written question | free speech and civil liberties |
+| 1 Apr 2015 | Kit terhel a felelősség azért, hogy hibás oktatási-nevelési pályázati űrlapokat postáztak a külhoni magyar családoknak? | 40:K/4207 | written question | marriage and family |
+| 6 Mar 2015 | Miért épp a külhoni magyar családok 5200 forintját vette el kétszer is a 11 milliárd forintból gazdálkodó Bethlen Gábor Alap? | 40:K/3727 | written question | marriage and family |
+| 6 Mar 2015 | Miért akadályozza a kormány a civil szervezetek és egyházak számára felajánlott adó 1%-ok célba érését? | 40:K/3725 | written question | free speech and civil liberties, religious freedom |
+| 23 Dec 2014 | Tovább folyik a civil szervezetek ellehetetlenítése - az Országos Bírói Hivatal sem képes időben elvégezni a feladatát | 40:K/2490 | written question | free speech and civil liberties |
+| 15 Dec 2014 | Miért csak a választások előtti évben volt sürgős a Nemzeti Együttműködési Alap civil szervezeteknek szóló pályázatainak kiírása? | 40:A/2409 | urgent question | free speech and civil liberties |
+| 26 Nov 2014 | Elveszítik-e a felajánlott 1 %-okat azok a civil szervezetek, amelyek törvény szerint módosított létesítő okiratain fél éve ücsörög a Fővár… | 40:K/2199 | written question | free speech and civil liberties |
+| 10 Nov 2014 | Miért csökkentik a 2015-ös költségvetésben a határon túli egyházi köznevelési intézmények fejlesztésének támogatására fordított összeget? | 40:K/1969 | written question | parental rights and education, religious freedom |
+| 3 Nov 2014 | Valóban eltörli a Kormány a személyi jövedelemadó 1%-ának civil szervezeteknek való felajánlásának lehetőségét? | 40:K/1868 | written question | free speech and civil liberties |
+| 4 May 2011 | Mit kíván tenni a Kormány annak érdekében, hogy az elcsatolt területeinken élő magyarok számára biztosított oktatási-nevelési támogatást cs… | 39:K/3073 | written question | marriage and family |
 
 ## Notes
 

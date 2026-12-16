@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 5 (term 38, 39, 40, 41, 42)
-- **Years of service:** 20 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 20 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 8 May 2026 (Országgyűlés; term 38, 39, 40, 41, 42; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,11 +30,11 @@ Group spells, as the source dates them: MSZP (16 May 2006 to 8 May 2026).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 10 March 2026).
 
-## Votes on our ground (1399)
+## Votes on our ground (1414)
 
-Recorded positions (1399): “nem\_szavazott” 559, “nem” 356, “igen” 293, “tartozkodott” 83, “jelen\_nem\_szavazott” 64, “bejelentett\_hianyzo” 44.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1, “tartozkodott” 1; sex-based rights: “nem” 11, “igen” 9, “nem\_szavazott” 9, “tartozkodott” 6, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “nem\_szavazott” 266, “igen” 103, “nem” 93, “tartozkodott” 18, “bejelentett\_hianyzo” 14, “jelen\_nem\_szavazott” 13; free speech and civil liberties: “nem\_szavazott” 105, “nem” 93, “igen” 48, “tartozkodott” 33, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 8; religious freedom: “nem\_szavazott” 87, “nem” 38, “bejelentett\_hianyzo” 11, “igen” 11, “tartozkodott” 8, “jelen\_nem\_szavazott” 6; marriage and family: “igen” 126, “nem” 108, “nem\_szavazott” 79, “tartozkodott” 19, “bejelentett\_hianyzo” 15, “jelen\_nem\_szavazott” 10; surrogacy and embryology: “nem” 2, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; prostitution and trafficking: “nem\_szavazott” 14, “igen” 11, “nem” 6, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; watched only: “nem” 26, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 22, “igen” 10, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 647 vote(s): with their party's majority 640, against it 7.
+Recorded positions (1414): “nem\_szavazott” 559, “nem” 368, “igen” 295, “tartozkodott” 84, “jelen\_nem\_szavazott” 64, “bejelentett\_hianyzo” 44.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1, “tartozkodott” 1; sex-based rights: “nem” 23, “igen” 10, “nem\_szavazott” 9, “tartozkodott” 6, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “nem\_szavazott” 266, “igen” 103, “nem” 93, “tartozkodott” 18, “bejelentett\_hianyzo” 14, “jelen\_nem\_szavazott” 13; free speech and civil liberties: “nem\_szavazott” 105, “nem” 93, “igen” 48, “tartozkodott” 33, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 8; religious freedom: “nem\_szavazott” 87, “nem” 38, “igen” 12, “bejelentett\_hianyzo” 11, “tartozkodott” 8, “jelen\_nem\_szavazott” 6; marriage and family: “igen” 126, “nem” 108, “nem\_szavazott” 79, “tartozkodott” 20, “bejelentett\_hianyzo” 15, “jelen\_nem\_szavazott” 10; surrogacy and embryology: “nem” 2, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; prostitution and trafficking: “nem\_szavazott” 14, “igen” 11, “nem” 6, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; watched only: “nem” 26, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 22, “igen” 10, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 661 vote(s): with their party's majority 654, against it 7.
 With us or against us, on the 27 recorded vote(s) with a verdict: with us 20, against us 7 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,13 +62,42 @@ The latest 20:
 | 18 Nov 2025 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | nem | MSZP (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-1379 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1394 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (15)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 12 May 2025 | A családi támogatások emeléséről és a családi pótlék kiterjesztéséről | 42:T/11896 | author | marriage and family |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 16 Jun 2023 | A családok fűtési és energiacélú kiadásainak mérséklése érdekében az általános forgalmi adóról szóló 2007. évi CXXVII. törvény módosításáról | 42:T/4358 | author | marriage and family |
+| 16 Jun 2023 | A családi támogatások értékállóságának biztosítása érdekében szükséges intézkedésekről | 42:H/4354 | author | marriage and family |
+| 7 Nov 2022 | A köznevelési, felsőoktatási és egészségügyi intézmények támogatásának lehetővé tétele érdekében a társasági adóról szóló 1996. évi LXXXI.… | 42:T/1915 | author | parental rights and education |
+| 25 Mar 2020 | A koronavírus-járvány gazdasági hatásainak mérséklése, a magyar családok, vállalkozások és munkavállalók megsegítése érdekében egyes törvén… | 41:T/9838 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közöss… | 41:T/1513 | author | religious freedom |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskolakezdéshez nyújtott egy havi külön juttatás bevezetéséről | 41:T/1504 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása és a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges törvények módosításáról | 41:T/1499 | author | free speech and civil liberties |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében az Isztambuli Egyezmény elfogadásáról | 41:H/1503 | author | sex-based rights |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszüntetéséről | 41:H/1500 | author | free speech and civil liberties |
+| 27 Oct 2016 | A tankötelezettség korhatárának tizenhatról tizennyolcadik életévre való felemelése érdekében a nemzeti köznevelésről szóló 2011. évi CXC.… | 40:T/12681 | author | parental rights and education |
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 May 2018 | Mit kívánnak tenni az erdélyi egyházi ingatlanok visszaszolgáltatásának leállítása, a korábban jogerősen visszaszolgáltatott ingatlanok tul… | 41:K/73 | written question | religious freedom |
+| 18 May 2018 | Mi a kormány álláspontja arról a több ízben akár kormány közeli médiumokban is felmerült ötletről, miszerint a magyar állam középtávon a ma… | 41:K/120 | written question | marriage and family |
+| 18 May 2018 | Milyen változtatásokat tervez a vallási közösségekre vonatkozó jogszabályok tekintetében? | 41:K/108 | written question | religious freedom |
+| 18 May 2018 | A Kormány egyházi kapcsolattartással összefüggő feladatainak összehangolása, irányítása és az ezzel összefüggő stratégiai kérdések végrehaj… | 41:K/105 | written question | religious freedom, marriage and family |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 18 of 234 recorded vote(s) (216 excused or on leave), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 18 of 66 recorded vote(s) (48 excused or on leave), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

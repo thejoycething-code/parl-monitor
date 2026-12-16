@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 29 August 2021
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 11.3 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 11.3 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 29 August 2021 (Országgyűlés; term 39, 40, 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 29 August 2021).
 
 - Recorded at votes in the store: Fidesz (first 14 May 2010, last 15 June 2021).
 
-## Votes on our ground (1099)
+## Votes on our ground (1101)
 
-Recorded positions (1099): “igen” 500, “nem” 441, “jelen\_nem\_szavazott” 85, “nem\_szavazott” 42, “tartozkodott” 17, “bejelentett\_hianyzo” 14.
-By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; sex-based rights: “igen” 16, “nem” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; parental rights and education: “nem” 202, “igen” 133, “jelen\_nem\_szavazott” 56, “nem\_szavazott” 12, “bejelentett\_hianyzo” 10, “tartozkodott” 7; free speech and civil liberties: “igen” 141, “nem” 98, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 6, “tartozkodott” 6, “bejelentett\_hianyzo” 1; religious freedom: “igen” 80, “nem” 42, “nem\_szavazott” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; marriage and family: “igen” 122, “nem” 72, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 13, “bejelentett\_hianyzo” 2; surrogacy and embryology: “igen” 3; prostitution and trafficking: “igen” 14, “nem” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; watched only: “nem” 38, “igen” 25, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 941 vote(s): with their party's majority 937, against it 4.
+Recorded positions (1101): “igen” 502, “nem” 441, “jelen\_nem\_szavazott” 85, “nem\_szavazott” 42, “tartozkodott” 17, “bejelentett\_hianyzo” 14.
+By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; sex-based rights: “igen” 16, “nem” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; parental rights and education: “nem” 202, “igen” 133, “jelen\_nem\_szavazott” 56, “nem\_szavazott” 12, “bejelentett\_hianyzo” 10, “tartozkodott” 7; free speech and civil liberties: “igen” 141, “nem” 98, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 6, “tartozkodott” 6, “bejelentett\_hianyzo” 1; religious freedom: “igen” 81, “nem” 42, “nem\_szavazott” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; marriage and family: “igen” 123, “nem” 72, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 13, “bejelentett\_hianyzo” 2; surrogacy and embryology: “igen” 3; prostitution and trafficking: “igen” 14, “nem” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; watched only: “nem” 38, “igen” 25, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 943 vote(s): with their party's majority 939, against it 4.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 24, against us 4 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,13 @@ The latest 20:
 | 18 May 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény és egyes… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény és egyes kapcsolódó törvények…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 18 May 2021 | igen | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény és egyes kap… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény és egyes kapcsolódó törvények…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-1079 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1081 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
 
 ## Notes
 

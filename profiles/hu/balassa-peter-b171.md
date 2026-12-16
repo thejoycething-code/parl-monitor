@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -60,11 +60,34 @@ The latest 20:
 
 158 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 10 Feb 2024 | A családi pótlék azonnali megduplázásáról, valamint Családi Kártyán történő folyósításáról | 42:H/7116 | author | marriage and family |
+| 31 Aug 2023 | A családi pótlék azonnali megduplázásáról, valamint Családi Kártyán történő folyósításáról | 42:H/5095 | author | marriage and family |
+
+## Questions on our ground (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 May 2025 | Mire elég a 13.700 Ft családi pótlék az egyedülálló szülők esetében? | 42:K/11952 | written question | marriage and family |
+| 28 Nov 2024 | A karácsony és a családi béke nem mérhető pénzben | 42:K/10142 | written question | marriage and family |
+| 6 Sep 2024 | Milyen lépéseket tesznek a születések számának növelése érdekében? Mikor törlik el a gyermekek ezreinek megszületését akadályozó teljesítmé… | 42:K/9123 | written question | surrogacy and embryology |
+| 15 Aug 2024 | Fogy a magyar! Milyen intézkedéseket hoz a Kormány a drasztikus népességfogyás és elvándorlás megállítása érdekében? | 42:K/8915 | written question | marriage and family |
+| 19 Jul 2024 | Még mindig nem terveznek átfogó vizsgálatot indítani a gyermekvédelem helyzetéről a sport terén? | 42:K/8736 | written question | parental rights and education |
+| 28 Feb 2024 | Terveznek-e átfogó vizsgálatot indítani a gyermekvédelem helyzetéről a sport terén? | 42:K/7474 | written question | parental rights and education |
+| 19 Feb 2024 | Valóban ez a gyermekvédelem? | 42:K/7207 | written question | parental rights and education |
+| 26 Jun 2023 | Hány magyar egyedülálló, ingázó szülőt érint a családi pótlék felfüggesztése? | 42:K/4416 | written question | marriage and family |
+| 5 May 2023 | Mikor lesz hazánkban is európai szintű családtámogatási rendszer? | 42:K/3889 | written question | marriage and family |
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 225 of 234 recorded vote(s) (3 absent, 6 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 62 of 66 recorded vote(s) (1 absent, 3 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

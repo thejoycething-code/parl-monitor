@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; Párbeszéd)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -63,11 +63,41 @@ The latest 20:
 
 158 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (12)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Oct 2025 | Az Alkotmánybíróság 6/2025. (VI. 30.) AB határozatának végrehajtása érdekében a bejegyzett élettársi kapcsolatot érintő egyes törvények mód… | 42:T/12946 | author | marriage and family |
+| 15 Oct 2025 | Magyarország 2026. évi központi költségvetéséről szóló 2025. évi LXIX. törvény módosításáról a gyermekvédelmi rendszer azonnali megerősítés… | 42:T/12815 | author | parental rights and education |
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 15 Sep 2025 | Juhász Péter Pál, a Budapesti Javítóintézet egykori igazgatója emberkereskedelemmel és kényszermunkával kapcsolatos tevékenységének esetleg… | 42:H/12533 | author | prostitution and trafficking |
+| 27 Aug 2025 | Magyarország 2025. évi központi költségvetéséről szóló 2024. évi XC. törvény módosításáról a gyermekvédelmi rendszer azonnali megerősítése… | 42:T/12460 | author | parental rights and education |
+| 25 Aug 2025 | A gyermekvédelmi rendszer valódi megerősítéséről | 42:H/12454 | author | parental rights and education |
+| 23 Jun 2025 | A 2011. évi CXXXII. törvény módosításáról a Nemzeti Közszolgálati Egyetem bővítése miatt otthonukat elvesztő családok lakhatásának mielőbbi… | 42:T/12223 | author | marriage and family |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 11 Mar 2024 | A Büntető Törvénykönyvről szóló 2012. évi C. törvénynek az életvégi döntések szabadságának megteremtéséhez szükséges módosításáról | 42:T/7688 | author | assisted dying |
+| 14 Feb 2024 | A gyermekvédelmi rendszer fejlesztéséről | 42:H/7176 | author | parental rights and education |
+| 4 Oct 2023 | A gyermeket nevelő családok terheinek mérsékléséről | 42:T/5461 | author | marriage and family |
+| 5 Apr 2023 | Egyes törvényeknek a nők, a gyermekek és a családok helyzetének javítását célzó módosításáról | 42:T/3523 | author | marriage and family |
+
+## Questions on our ground (8)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 May 2025 | Milyen kábítószer-prevenciós program kezdődött a köznevelési intézményekben? | 42:K/11937 | written question | parental rights and education |
+| 5 Feb 2025 | Milyen konkrét lépéseket tesznek a nők elleni erőszak valamennyi formájának visszaszorítása érdekében? | 42:K/10701 | written question | sex-based rights |
+| 19 Feb 2024 | Három kérdés a valódi gyermekvédelemért | 42:K/7222 | written question | parental rights and education |
+| 19 Feb 2024 | Három kérdés a valódi gyermekvédelemért | 42:K/7221 | written question | parental rights and education |
+| 18 Apr 2023 | Miért nem kapnak központi támogatást a nehéz helyzetbe került, szociális területen dolgozó civil szervezetek? | 42:K/3667 | written question | free speech and civil liberties |
+| 23 Nov 2022 | Tervezik teljeskörűen orvosolni az önkormányzati bérházakban élő, rezsicsökkentésből kimaradt családok problémáját? | 42:K/2132 | written question | marriage and family |
+| 16 Nov 2022 | Szelektív rezsiszabályok - az út szélén hagyott családok | 42:I/2045 | interpellation | marriage and family |
+| 4 May 2022 | Tervezi-e a kormány a megélhetési válságban kiterjeszteni a bajba jutottak támogatását, az adósságrendezési támogatások visszavezetését, az… | 42:I/30 | interpellation | marriage and family |
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 196 of 234 recorded vote(s) (36 excused or on leave, 2 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 47 of 66 recorded vote(s) (17 excused or on leave, 2 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

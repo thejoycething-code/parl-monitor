@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -60,6 +60,24 @@ The latest 20:
 | 2 Dec 2013 | igen | független (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Feb 2011 | A Magyar Köztársaság demográfiai katasztrófájának elhárításáról | 39:H/2300 | author | marriage and family |
+
+## Questions on our ground (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Nov 2013 | Ellentmondások az Alaptörvény és a Magzatvédelmi törvény között | 39:I/13084 | interpellation | abortion |
+| 19 Apr 2013 | Hogyan lehet számon kérni a közmédiát? | 39:K/10834 | written question | free speech and civil liberties |
+| 27 Mar 2013 | Marslakók a földön, a következmények nélküli közmédia? | 39:I/10560 | interpellation | free speech and civil liberties |
+| 4 Jun 2012 | Miért nem tesz semmit a Kormány a magyar-ukrán határon tapasztalható lehetetlen állapotok felszámolása és ezáltal a magyar-magyar kapcsolat… | 39:A/7424 | urgent question | marriage and family |
+| 13 Sep 2011 | Mikor akarnak segíteni a haldokló vidéken? | 39:I/4089 | interpellation | assisted dying |
+| 13 Dec 2010 | Hogyan garantálják a gyermekek biztonságát, ha közveszélyes pedofil bűnözőket engednek szabadlábra? | 39:A/1945 | urgent question | prostitution and trafficking |
+| 15 Jun 2010 | Miért az egykulcsos adó neoliberális modelljét vezeti be a kormány a korábban megígért és társadalmilag igazságos progresszív családi adózá… | 39:I/399 | interpellation | marriage and family |
 
 ## Notes
 

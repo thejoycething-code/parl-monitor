@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 21 June 2017
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 6 (term 35, 36, 37, 38, 39, 40)
-- **Years of service:** 21.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 21.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 June 2003 to 21 June 2017 (Országgyűlés; term 37, 38, 39, 40; Fidesz / KDNP); 28 June 1994 to 14 May 2002 (Országgyűlés; term 35, 36; KDNP / független / Fidesz / Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: KDNP (28 June 1994 to 21 July 1997); fü
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 15 June 2017).
 
-## Votes on our ground (981)
+## Votes on our ground (994)
 
-Recorded positions (981): “igen” 407, “nem” 338, “nem\_szavazott” 130, “bejelentett\_hianyzo” 67, “jelen\_nem\_szavazott” 36, “tartozkodott” 3.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 8, “nem” 6, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 142, “igen” 130, “nem\_szavazott” 119, “jelen\_nem\_szavazott” 21, “bejelentett\_hianyzo” 18; free speech and civil liberties: “igen” 107, “nem” 89, “bejelentett\_hianyzo” 14, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 57, “nem” 28, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 5, “tartozkodott” 3, “nem\_szavazott” 2; marriage and family: “igen” 98, “nem” 65, “bejelentett\_hianyzo” 20, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 3; prostitution and trafficking: “igen” 7, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; watched only: “nem” 23, “igen” 20, “bejelentett\_hianyzo” 6, “nem\_szavazott” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 744 vote(s): with their party's majority 736, against it 8.
+Recorded positions (994): “igen” 412, “nem” 344, “nem\_szavazott” 130, “bejelentett\_hianyzo” 67, “jelen\_nem\_szavazott” 36, “tartozkodott” 5.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 13, “nem” 12, “bejelentett\_hianyzo” 3, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 142, “igen” 130, “nem\_szavazott” 119, “jelen\_nem\_szavazott” 21, “bejelentett\_hianyzo” 18; free speech and civil liberties: “igen” 107, “nem” 89, “bejelentett\_hianyzo” 14, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 57, “nem” 28, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 5, “tartozkodott” 3, “nem\_szavazott” 2; marriage and family: “igen” 98, “nem” 65, “bejelentett\_hianyzo” 20, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 3; prostitution and trafficking: “igen” 7, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; watched only: “nem” 23, “igen” 20, “bejelentett\_hianyzo” 6, “nem\_szavazott” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 755 vote(s): with their party's majority 747, against it 8.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,15 @@ The latest 20:
 | 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A titkos információgyűjtés szabályainak az új büntetőeljárási törvénnyel összefüggő, továbbá a bírósági vég… | free speech and civil liberties, tier 2 |
 | 13 Jun 2017 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A titkos információgyűjtés szabályainak az új büntetőeljárási törvénnyel összefüggő, továbbá a bí… | free speech and civil liberties, tier 2 |
 
-961 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+974 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 20 Sep 2016 | Az államháztartásról szóló 1992. évi XXXVIII. törvény és egyes kapcsolódó törvények módosításáról szóló 2006. évi LXV. törvény, valamint a… | 40:T/12177 | author | free speech and civil liberties |
+| 7 May 2009 | A családok csődvédelméről szóló törvényjavaslat elkészítéséről | 38:H/9623 | author | marriage and family |
+| 24 Apr 2007 | Egyes törvényeknek a családi jövedelemadózással összefüggő módosításáról | 38:T/2878 | author | marriage and family |
 
 ## Notes
 

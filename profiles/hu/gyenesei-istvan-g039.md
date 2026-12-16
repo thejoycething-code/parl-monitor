@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 13 May 2010 (Országgyűlés; term 38; független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,10 +27,10 @@ Group spells, as the source dates them: független (16 May 2006 to 13 May 2010).
 
 - Recorded at votes in the store: független (first 16 May 2006, last 22 February 2010).
 
-## Votes on our ground (105)
+## Votes on our ground (118)
 
-Recorded positions (105): “igen” 59, “nem” 22, “tartozkodott” 14, “jelen\_nem\_szavazott” 8, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 1, “tartozkodott” 1; parental rights and education: “igen” 22, “nem” 10, “tartozkodott” 8, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1; free speech and civil liberties: “igen” 6, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 2; marriage and family: “igen” 26, “nem” 12, “tartozkodott” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 2.
+Recorded positions (118): “igen” 62, “tartozkodott” 24, “nem” 22, “jelen\_nem\_szavazott” 8, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “tartozkodott” 11, “igen” 4; parental rights and education: “igen” 22, “nem” 10, “tartozkodott” 8, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1; free speech and civil liberties: “igen” 6, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 2; marriage and family: “igen” 26, “nem” 12, “tartozkodott” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 2.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,7 @@ The latest 20:
 | 29 Jun 2009 | tartozkodott | független (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 | 29 Jun 2009 | nem | független (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

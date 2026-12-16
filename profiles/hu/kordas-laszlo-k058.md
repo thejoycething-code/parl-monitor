@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 30 January 2023
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 0.8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 0.8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 30 January 2023 (Országgyűlés; term 42; DK)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -57,6 +57,18 @@ The latest 20:
 | 19 Jul 2022 | bejelentett\_hianyzo | DK (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenegyedik módosítása · **watched** | watched |
 
 14 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 26 Jul 2022 | A magyar családokat ellehetetlenítő rezsiemelés megszüntetése érdekében szükséges egyes intézkedésekről | 42:H/745 | author | marriage and family |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Jun 2022 | Érdekli-e a családbarát kormányt 52 család sorsa? | 42:K/419 | written question | marriage and family |
 
 ## Notes
 

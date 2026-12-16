@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 28 October 2019
 - **First elected:** 2016 (the first mandate in the record, from 12 September 2016; term 40)
 - **Terms served:** 2 (term 40, 41)
-- **Years of service:** 3.1 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 3.1 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 12 September 2016 to 28 October 2019 (Országgyűlés; term 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -60,6 +60,12 @@ The latest 20:
 | 17 Jun 2019 | jelen\_nem\_szavazott | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nyaraljunk itthon, kivéve a rászoruló idősek, fogyatékosok és nagycsaládosok!? Avagy… | marriage and family, tier 2 |
 
 167 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Oct 2018 | A Családok Évében jár-e egy nagymama mellé egy nagypapa is a családba? | 41:I/2244 | interpellation | marriage and family |
 
 ## Notes
 

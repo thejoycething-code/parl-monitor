@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -57,6 +57,23 @@ The latest 20:
 | 2 Dec 2013 | igen | Jobbik (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Nov 2012 | "A muszlimok ártatlansága" című film készítésének elítéléséről | 39:H/9010 | author | religious freedom |
+
+## Questions on our ground (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Sep 2013 | A Kormány internet politikája: cenzúra, blokkolás és lehallgatás? | 39:I/12271 | interpellation | free speech and civil liberties |
+| 7 Jun 2013 | A Facebook után a Google-t is cenzúrázná vagy blokkolná a kormány? | 39:K/11460 | written question | free speech and civil liberties |
+| 20 Mar 2012 | Tovább használhatják-e 2012-től az elismert egyházak sorából kikerült szcientológusok a Magyarországi Szcientológia Egyház kifejezést? | 39:K/6427 | written question | religious freedom |
+| 20 Mar 2012 | Tovább használhatják-e 2012-től az elismert egyházak sorából kikerült szcientológusok a Magyarországi Szcientológia Egyház kifejezést? | 39:I/6428 | interpellation | religious freedom |
+| 14 Dec 2011 | Tovább használhatják-e 2012. január 1-től a szcientológusok a Magyarországi Szcientológia Egyház kifejezést? | 39:K/5269 | written question | religious freedom |
+| 15 Nov 2010 | Tesz-e konkrét lépéseket a Kormány a nemzetbiztonsági kockázatot rejtő Magyarországi Szcientológiai Egyház visszaszorítása érdekében? | 39:I/1686 | interpellation | religious freedom |
 
 ## Notes
 

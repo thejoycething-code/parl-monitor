@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2012 (the first mandate in the record, from 17 December 2012; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 1.4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 1.4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 17 December 2012 to 5 May 2014 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,13 @@ The latest 20:
 | 2 Dec 2013 | igen | Jobbik (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 153 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Oct 2013 | Mikor kapják meg tankönyvet azok a diákok, akiknek a mai napig nem érkezett meg? | 39:K/12586 | written question | parental rights and education |
+| 29 Apr 2013 | Miért nem a helyben lakó gazdálkodó családokat támogatja az állam? | 39:K/10948 | written question | marriage and family |
 
 ## Notes
 

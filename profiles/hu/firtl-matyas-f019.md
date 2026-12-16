@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2005 (the first mandate in the record, from 23 May 2005; term 37)
 - **Terms served:** 4 (term 37, 38, 39, 40)
-- **Years of service:** 13 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 13 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 23 May 2005 to 7 May 2018 (Országgyűlés; term 37, 38, 39, 40; Fidesz / KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (23 May 2005 to 15 May 2006); KDN
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 21 March 2018).
 
-## Votes on our ground (1002)
+## Votes on our ground (1015)
 
-Recorded positions (1002): “nem” 500, “igen” 460, “bejelentett\_hianyzo” 29, “nem\_szavazott” 6, “tartozkodott” 6, “jelen\_nem\_szavazott” 1.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 10, “nem” 6, “bejelentett\_hianyzo” 3, “nem\_szavazott” 1; parental rights and education: “nem” 269, “igen” 158, “bejelentett\_hianyzo” 5; free speech and civil liberties: “igen” 113, “nem” 98, “bejelentett\_hianyzo” 5; religious freedom: “igen” 51, “nem” 38, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4, “tartozkodott” 4; marriage and family: “igen” 118, “nem” 77, “bejelentett\_hianyzo” 4, “tartozkodott” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 11; watched only: “nem” 30, “igen” 21, “bejelentett\_hianyzo” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 960 vote(s): with their party's majority 955, against it 5.
+Recorded positions (1015): “nem” 506, “igen” 465, “bejelentett\_hianyzo” 29, “tartozkodott” 8, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 1.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 15, “nem” 12, “bejelentett\_hianyzo” 3, “tartozkodott” 2, “nem\_szavazott” 1; parental rights and education: “nem” 269, “igen” 158, “bejelentett\_hianyzo” 5; free speech and civil liberties: “igen” 113, “nem” 98, “bejelentett\_hianyzo” 5; religious freedom: “igen” 51, “nem” 38, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4, “tartozkodott” 4; marriage and family: “igen” 118, “nem” 77, “bejelentett\_hianyzo” 4, “tartozkodott” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 11; watched only: “nem” 30, “igen” 21, “bejelentett\_hianyzo” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 971 vote(s): with their party's majority 966, against it 5.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,23 @@ The latest 20:
 | 18 Sep 2017 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-982 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+995 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
+
+## Questions on our ground (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 20 Dec 2008 | Melyek azok a kórházak ma Magyarországon, amelyek végeznek művi terhesség-megszakítást? | 38:K/8250 | written question | abortion |
+| 20 Dec 2008 | Melyek azok a kórházak ma Magyarországon, amelyek végeznek művi terhesség-megszakítást, de szüléseket nem vezetnek le? | 38:K/8248 | written question | abortion |
+| 20 Dec 2008 | Hány forintba kerül egy művi terhesség-megszakítás az államnak? | 38:K/8247 | written question | abortion |
+| 20 Dec 2008 | Milyen kedvezményeket ad az Országos Egészségbiztosítási Pénztár a művi terhesség-megszakítások esetén? | 38:K/8246 | written question | abortion |
+| 20 Dec 2008 | Hány forintba kerülnek hazánknak éves szinten a terhesség-megszakítások? | 38:K/8244 | written question | abortion |
 
 ## Notes
 

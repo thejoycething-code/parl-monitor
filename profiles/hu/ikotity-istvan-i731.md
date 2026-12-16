@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,43 @@ The latest 20:
 | 18 Sep 2017 | jelen\_nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Feb 2018 | Az 1568. évi tordai vallásügyi törvény jelentőségéről és a Vallásszabadság Napjáról | 40:T/19859 | author | religious freedom |
+| 22 Nov 2017 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény intézményvezetői pályázatokkal összefüggő módosításáról | 40:T/18607 | author | parental rights and education |
+| 3 Oct 2016 | Nemzeti köznevelésről szóló 2011. évi CXC. törvénynek a pedagógusok illetményrendezése diszkriminációmentes lebonyolításához szükséges módo… | 40:T/12349 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+| 6 Oct 2014 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény intézményvezetői pályázatokkal összefüggő módosításáról | 40:T/1471 | author | parental rights and education |
+
+## Questions on our ground (47)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Feb 2018 | Meghosszabbítják-e a magánkiadók tankönyveinek engedélyeit, szerepelni fognak-e a tankönyvlistán 2018 után is? | 40:K/19905 | written question | parental rights and education |
+| 2 Nov 2017 | Mit tesz a kormány az energiaszegénységben élő családokért? | 40:K/18126 | written question | marriage and family |
+| 2 Nov 2017 | Hajlandó-e a kormány kiterjeszteni a családi adókedvezményt a felsőoktatásban tanulókra is? | 40:K/18125 | written question | marriage and family |
+| 2 Nov 2017 | Mit tesz és mit mulaszt a Kormány azért, hogy a gyermekek, családok Magyarországon egészséges környezetben élhessenek? | 40:K/18124 | written question | marriage and family |
+| 22 Sep 2017 | Ha valóban cél a fiatalok továbbtanulása előtt álló anyagi akadályok elhárítása, akkor miért nem törlik el a tandíjat, emelik az ösztöndíja… | 40:K/17482 | written question | marriage and family |
+| 18 Sep 2017 | Milyen munkát végeztek az üldözött keresztények megsegítéséért? | 40:K/17405 | written question | religious freedom |
+| 31 Aug 2017 | Mit kell tudni az állami és az egyházi fenntartású iskolák állami-költségvetési finanszírozásának különbségéről? | 40:K/17180 | written question | religious freedom |
+| 6 Mar 2017 | Korábban miért nem vették figyelembe a diákok "életkori sajátosságait, valamint az első évek tankönyveihez fűződő érzelmi kapcsolatát? | 40:K/14352 | written question | parental rights and education |
+| 16 Jan 2017 | Hogyan értelmezi az EMMI az anyakocás példát a nyolcadikos kísérleti földrajzkönyvben? | 40:K/13625 | written question | marriage and family |
+| 16 Jan 2017 | Személy szerint mely szakemberek és pontosan milyen tájékoztatást adtak a PISA-eredményekkel kapcsolatban a köznevelési kerekasztal résztve… | 40:K/13623 | written question | parental rights and education |
+| 11 Nov 2016 | Miért a haverokat támogatja a kormány a magyar családok, a munkahelyteremtés és a zöldgazdaság-fejlesztés helyett? | 40:K/12862 | written question | marriage and family |
+| 28 Oct 2016 | Mikor tesz eleget a magyar kormány nemzetközi kötelezettségének az egyházügyi törvény megváltoztatásával kapcsolatban? | 40:K/12703 | written question | religious freedom |
+| 21 Sep 2016 | Miért nem ingyen javítják ki a selejtes kísérleti tankönyvek hibáit? | 40:I/12192 | interpellation | parental rights and education |
+| 9 Sep 2016 | Kik, mikor és hogyan minősítették a Horváth Péter - Ispánovity Márta Történelem 8. az általános iskolások számára című kiadványt a tankönyv… | 40:K/12020 | written question | parental rights and education |
+| 18 Aug 2016 | Milyen tankönyvekből fognak tanítani a szakgimnáziumok első évfolyamán szeptembertől, ha a mai napig nem kerültek kihirdetésre a végleges s… | 40:K/11760 | written question | parental rights and education |
+| 18 Aug 2016 | Hogyan befolyásolja a szakgimnáziumi kerettantervek kihirdetésének elmaradása a szakgimnáziumok tankönyvrendelését a tanévkezdés előtt két… | 40:K/11759 | written question | parental rights and education |
+| 24 May 2016 | Hány esetben írta felül a KLIK az iskolák tankönyvrendelését? | 40:K/10810 | written question | parental rights and education |
+| 17 May 2016 | Mi a siker a köznevelési kerekasztal működésében? | 40:A/10694 | urgent question | parental rights and education |
+| 12 May 2016 | Miért korlátozzák tovább a korlátozott tankönyvválasztást? | 40:K/10661 | written question | parental rights and education |
+| 9 May 2016 | Mi a siker a köznevelési kerekasztal működésében? | 40:A/10608 | urgent question | parental rights and education |
+
+27 earlier item(s) are in the store.
 
 ## Notes
 

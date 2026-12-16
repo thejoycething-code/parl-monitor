@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 19 September 2022
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 0.4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 0.4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 19 September 2022 (Országgyűlés; term 42; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 

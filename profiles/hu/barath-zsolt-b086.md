@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -60,6 +60,27 @@ The latest 20:
 | 2 Dec 2013 | igen | Jobbik (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 26 Mar 2013 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | 39:T/10549 | author | parental rights and education |
+| 26 Mar 2013 | A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | 39:T/10548 | author | marriage and family |
+| 6 Dec 2012 | A családi adókedvezmény teljeskörű igénybevételének megteremtéséről | 39:T/9390 | author | marriage and family |
+| 14 Mar 2012 | A terhességi-gyermekágyi segélyben és gyermekgondozási díjban részesülők számára nyújtott jövedelempótlékok csökkentésének kompenzációjáról | 39:H/6386 | author | marriage and family |
+
+## Questions on our ground (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Dec 2013 | Milyen konkrét intézkedéseket tett és milyen eredményeket ért el a Kormány az elmúlt 3 és fél évben az erdélyi magyarság népességfogyásának… | 39:K/13444 | written question | marriage and family |
+| 29 Oct 2013 | Miért csak a romák figyelmét hívják fel az áldozattá válás lehetőségeinek megelőzésére? | 39:K/12882 | written question | marriage and family |
+| 5 Apr 2012 | Kíván-e változtatni a szakminisztérium a gyermekvédelmi szakellátásban működő befogadó otthonok, több helyen jogellenesen működő, tragikus… | 39:K/6673 | written question | parental rights and education |
+| 22 Dec 2011 | Milyen lépéseket tesz, illetve tervez a Kormány a katasztrofális magyar egészségügy újjáélesztése, az egészségtudatos életmód elterjesztése… | 39:K/5334 | written question | marriage and family |
+| 27 Apr 2011 | A kormány mit szeretne tenni a magyar gyermekvédelmi alapellátásra és szakellátásra vonatkozó jogszabályok által okozott ellentmondások meg… | 39:K/2987 | written question | parental rights and education |
+| 18 Oct 2010 | Kinek engedélyezett Magyarországon az anyakönyvi nyilvántartások kutatása, különös tekintettel a "Mormon Egyház" ez irányú tevékenysége tük… | 39:A/1384 | urgent question | religious freedom, marriage and family |
+| 11 Oct 2010 | Kinek engedélyezett Magyarországon az anyakönyvi nyilvántartások kutatása, különös tekintettel a "Mormon Egyház" ezirányú tevékenysége tükr… | 39:A/1330 | urgent question | religious freedom, marriage and family |
 
 ## Notes
 

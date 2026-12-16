@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; LMP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -65,11 +65,51 @@ The latest 20:
 
 158 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (8)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 Nov 2024 | A családi pótlék emeléséről | 42:T/9922 | author | marriage and family |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 11 Mar 2024 | Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény módosításáról, a gyermekvédelmi rendszer forrásainak megdupláz… | 42:T/7691 | author | parental rights and education |
+| 11 Mar 2024 | Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény módosításáról, a gyermekvédelmi és gyermekjóléti rendszer forr… | 42:T/7690 | author | parental rights and education |
+| 9 Feb 2024 | A gyermekek védelméről | 42:H/7113 | author | parental rights and education |
+| 7 Feb 2024 | A családi pótlék emeléséről | 42:T/7084 | author | marriage and family |
+| 3 May 2023 | A Polgári Törvénykönyvről szóló 2013. évi V. törvénynek a nemi identitás és szexuális irányultság szerinti kisebbségek személyiségi jogaina… | 42:T/3849 | author | sex-based rights |
+| 31 Mar 2023 | A gyermekek védelméről | 42:H/3436 | author | parental rights and education |
+
+## Questions on our ground (53)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Mar 2026 | A háborús fenyegetés okozza a teljes termékenységi arányszám csökkenését? Milyen más okok állnak a csökkenés hátterében? | 42:K/13753 | written question | surrogacy and embryology |
+| 30 Jan 2026 | Újabb rossz hírek a demográfiai változásokról - miért csökkent még tovább a teljes termékenységi arányszám? | 42:K/13534 | written question | marriage and family, surrogacy and embryology |
+| 2 Dec 2025 | Miért csökken újra a teljes termékenységi arányszám? Miért csökkent Magyarország népessége 9,5 millió fő alá? Sikeres a kormányzati családp… | 42:K/13208 | written question | marriage and family, surrogacy and embryology |
+| 14 Oct 2025 | Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érdekében? | 42:I/12786 | interpellation | parental rights and education |
+| 29 May 2025 | Újabb negatív rekord a demográfiai adatokban - miért van ez és mit tervez a Kormány? | 42:K/12034 | written question | marriage and family |
+| 22 Apr 2025 | Milyen béremelésre számíthatnak a nevelést-oktatást közvetlenül segítő kollégák a köznevelésben, ebben az ágazatban lesz-e jelentősebb fize… | 42:K/11670 | written question | parental rights and education |
+| 18 Feb 2025 | Milyen regresszióanalízis támasztja alá a kormány családpolitikával kapcsolatos kijelentéseit a 212 ezer gyermekkel kapcsolatban? | 42:K/10867 | written question | marriage and family |
+| 31 Jan 2025 | Tovább zuhan a születésszám és a teljes termékenységi arányszám - mit tervez a Kormány? | 42:K/10678 | written question | surrogacy and embryology |
+| 9 Jul 2024 | Mi az oka annak, hogy a gyermekvédelmi gyámok nem láthatnak el a jövőben, szakmán belül, másodállásban sem hivatásos gondnoki, sem pedig hi… | 42:K/8652 | written question | parental rights and education |
+| 11 Mar 2024 | Mennyit költött a magyar állam gyermekvédelmi, és mennyit gyermekjóléti kiadásokra 2023-ban (a főbb, 1 milliárd forintot elérő tételeket kü… | 42:K/7701 | written question | parental rights and education |
+| 11 Mar 2024 | Mennyit költött a magyar állam gyermekvédelmi, és mennyit gyermekjóléti kiadásokra 2023-ban (a főbb, 1 milliárd forintot elérő tételeket kü… | 42:K/7700 | written question | parental rights and education |
+| 29 Feb 2024 | Egyetért-e Lázár János homoszexuális emberekkel kapcsolatos ötletével? | 42:K/7513 | written question | sex-based rights |
+| 29 Feb 2024 | Egyetért-e Lázár János homoszexuális emberekkel kapcsolatos ötletével? | 42:K/7512 | written question | sex-based rights |
+| 29 Feb 2024 | Egyetért-e Lázár János homoszexuális emberekkel kapcsolatos ötletével? | 42:K/7511 | written question | sex-based rights |
+| 29 Feb 2024 | Egyetért-e Lázár János homoszexuális emberekkel kapcsolatos ötletével? | 42:K/7510 | written question | sex-based rights |
+| 29 Feb 2024 | Egyetért-e Lázár János homoszexuális emberekkel kapcsolatos ötletével? | 42:K/7509 | written question | sex-based rights |
+| 29 Feb 2024 | Egyetért-e Lázár János homoszexuális emberekkel kapcsolatos ötletével? | 42:K/7508 | written question | sex-based rights |
+| 29 Feb 2024 | Egyetért-e Lázár János homoszexuális emberekkel kapcsolatos ötletével? | 42:K/7507 | written question | sex-based rights |
+| 29 Feb 2024 | Egyetért-e Lázár János homoszexuális emberekkel kapcsolatos ötletével? | 42:K/7506 | written question | sex-based rights |
+| 29 Feb 2024 | Egyetért-e Lázár János homoszexuális emberekkel kapcsolatos ötletével? | 42:K/7504 | written question | sex-based rights |
+
+33 earlier item(s) are in the store.
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 233 of 234 recorded vote(s) (1 excused or on leave), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 65 of 66 recorded vote(s) (1 excused or on leave), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

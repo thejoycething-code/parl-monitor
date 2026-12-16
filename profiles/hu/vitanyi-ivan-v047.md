@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 6 (term 34, 35, 36, 37, 38, 39)
-- **Years of service:** 24 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 24 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 1990 to 5 May 2014 (Országgyűlés; term 34, 35, 36, 37, 38, 39; MSZP / MSZP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: MSZP (2 May 1990 to 23 October 2011); f�
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 17 October 2011); független (first 24 October 2011, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem\_szavazott” 264, “nem” 202, “bejelentett\_hianyzo” 132, “igen” 130, “jelen\_nem\_szavazott” 43, “tartozkodott” 17.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 4, “igen” 3, “nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 125, “bejelentett\_hianyzo” 112, “nem” 66, “igen” 36, “jelen\_nem\_szavazott” 17, “tartozkodott” 1; free speech and civil liberties: “nem\_szavazott” 62, “nem” 55, “igen” 28, “jelen\_nem\_szavazott” 10, “tartozkodott” 10; religious freedom: “bejelentett\_hianyzo” 20, “nem” 20, “nem\_szavazott” 18, “igen” 16, “jelen\_nem\_szavazott” 6, “tartozkodott” 2; marriage and family: “nem” 61, “igen” 50, “nem\_szavazott” 37, “jelen\_nem\_szavazott” 10, “tartozkodott” 4; prostitution and trafficking: “igen” 3, “nem” 2, “nem\_szavazott” 1; watched only: “nem\_szavazott” 30, “nem” 5, “jelen\_nem\_szavazott” 2, “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 188 vote(s): with their party's majority 181, against it 7.
+Recorded positions (801): “nem\_szavazott” 264, “nem” 214, “bejelentett\_hianyzo” 132, “igen” 131, “jelen\_nem\_szavazott” 43, “tartozkodott” 17.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 16, “igen” 4, “nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 125, “bejelentett\_hianyzo” 112, “nem” 66, “igen” 36, “jelen\_nem\_szavazott” 17, “tartozkodott” 1; free speech and civil liberties: “nem\_szavazott” 62, “nem” 55, “igen” 28, “jelen\_nem\_szavazott” 10, “tartozkodott” 10; religious freedom: “bejelentett\_hianyzo” 20, “nem” 20, “nem\_szavazott” 18, “igen” 16, “jelen\_nem\_szavazott” 6, “tartozkodott” 2; marriage and family: “nem” 61, “igen” 50, “nem\_szavazott” 37, “jelen\_nem\_szavazott” 10, “tartozkodott” 4; prostitution and trafficking: “igen” 3, “nem” 2, “nem\_szavazott” 1; watched only: “nem\_szavazott” 30, “nem” 5, “jelen\_nem\_szavazott” 2, “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 201 vote(s): with their party's majority 194, against it 7.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,19 @@ The latest 20:
 | 9 Dec 2013 | jelen\_nem\_szavazott | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | tartozkodott | független (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Sep 2012 | A gyülekezési jogról szóló 1989. évi III. törvény módosításáról | 39:T/8364 | author | free speech and civil liberties |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 8 Mar 2013 | Van-e elég alkalmas ember hit- és erkölcstan oktatására? | 39:K/10324 | written question | parental rights and education |
 
 ## Notes
 

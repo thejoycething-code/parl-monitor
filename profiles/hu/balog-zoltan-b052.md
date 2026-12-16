@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 17 October 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 4 (term 38, 39, 40, 41)
-- **Years of service:** 12.4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12.4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 17 October 2018 (Országgyűlés; term 38, 39, 40, 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 17 October 2018).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 16 October 2018).
 
-## Votes on our ground (1029)
+## Votes on our ground (1042)
 
-Recorded positions (1029): “nem” 293, “igen” 261, “nem\_szavazott” 258, “bejelentett\_hianyzo” 171, “jelen\_nem\_szavazott” 43, “tartozkodott” 3.
-By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; assisted dying: “nem” 1; sex-based rights: “bejelentett\_hianyzo” 9, “igen” 7, “nem” 3, “nem\_szavazott” 1; parental rights and education: “nem” 145, “nem\_szavazott” 122, “igen” 69, “bejelentett\_hianyzo” 63, “jelen\_nem\_szavazott” 32, “tartozkodott” 2; free speech and civil liberties: “igen” 75, “nem\_szavazott” 73, “nem” 52, “bejelentett\_hianyzo” 31, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 51, “nem” 35, “nem\_szavazott” 8, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 5, “tartozkodott” 1; marriage and family: “igen” 64, “nem” 53, “bejelentett\_hianyzo” 44, “nem\_szavazott” 40, “jelen\_nem\_szavazott” 5; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “bejelentett\_hianyzo” 7, “nem\_szavazott” 3, “igen” 1; watched only: “nem” 22, “igen” 17, “nem\_szavazott” 11, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 554 vote(s): with their party's majority 553, against it 1.
+Recorded positions (1042): “nem” 301, “igen” 265, “nem\_szavazott” 258, “bejelentett\_hianyzo” 171, “jelen\_nem\_szavazott” 44, “tartozkodott” 3.
+By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 11, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “nem” 145, “nem\_szavazott” 122, “igen” 69, “bejelentett\_hianyzo” 63, “jelen\_nem\_szavazott” 32, “tartozkodott” 2; free speech and civil liberties: “igen” 75, “nem\_szavazott” 73, “nem” 52, “bejelentett\_hianyzo” 31, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 51, “nem” 35, “nem\_szavazott” 8, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 5, “tartozkodott” 1; marriage and family: “igen” 64, “nem” 53, “bejelentett\_hianyzo” 44, “nem\_szavazott” 40, “jelen\_nem\_szavazott” 5; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “bejelentett\_hianyzo” 7, “nem\_szavazott” 3, “igen” 1; watched only: “nem” 22, “igen” 17, “nem\_szavazott” 11, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 566 vote(s): with their party's majority 565, against it 1.
 With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,30 @@ The latest 20:
 | 20 Jun 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének hetedik módosítása · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | watched |
 | 20 Jun 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének hetedik módosítása · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | watched |
 
-1009 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1022 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Oct 2016 | A keresztényüldözés és a közel-keleti és afrikai népirtás elítéléséről és az üldözöttek támogatásáról | 40:H/12700 | author | religious freedom |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
+
+## Questions on our ground (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 2 Mar 2010 | Hogyan került kiszámításra az egyházi közoktatási intézményfenntartókat megillető, a 2008. évi önkormányzati közoktatási támogatást kompenz… | 38:K/11947 | written question | religious freedom |
+| 23 Sep 2009 | Miért lehetetleníti el a szocialista kormány az egyházakkal való egyeztetést, s ily módon az együttműködést? | 38:I/10728 | interpellation | religious freedom |
+| 14 Nov 2007 | Miért lehetetleníti el a szocialista kormány az egyházi közgyűjtemények működését? | 38:I/4379 | interpellation | religious freedom |
+| 29 Oct 2007 | Miért használják a legtöbb, humánszolgáltatást ellátó szervezetek részére juttatott állami normatív hozzájárulásban részesülő egyház kategó… | 38:K/4215 | written question | religious freedom |
+| 12 Sep 2007 | Kövessék meg a civil szervezeteket! | 38:I/3706 | interpellation | free speech and civil liberties |
+| 5 Sep 2007 | Kövessék meg a civil szervezeteket! | 38:I/3619 | interpellation | free speech and civil liberties |
+| 10 Jul 2007 | Nem gondolják-e, hogy a szocialista kormánynak a civil szféra átfogó ellenőrzéséről szóló hírverése aláássa a civil szervezetek iránti biza… | 38:K/3463 | written question | free speech and civil liberties |
+| 10 Jul 2007 | Mekkora összeget tervez a szocialista kormány az egyházak által ellátott feladatok támogatására? | 38:K/3458 | written question | religious freedom |
+| 11 Jul 2006 | Milyen mértékben csökkenti a civil szervezetek támogatását a szocialista kormány? | 38:K/626 | written question | free speech and civil liberties |
+| 11 Jul 2006 | Egyházi finanszírozás | 38:K/625 | written question | religious freedom |
+| 11 Jul 2006 | Folytatódik-e az egyházi közgyűjteményeket sújtó drasztikus forrásmegvonás? | 38:K/624 | written question | religious freedom |
 
 ## Notes
 

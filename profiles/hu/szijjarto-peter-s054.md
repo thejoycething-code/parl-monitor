@@ -11,7 +11,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 15 July 2026
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 7 (term 37, 38, 39, 40, 41, 42, 43)
-- **Years of service:** 24.2 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 24.2 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 15 May 2002 to 15 July 2026 (Országgyűlés; term 37, 38, 39, 40, 41, 42, 43; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -32,11 +32,11 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 15 July 2026).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 14 July 2026).
 
-## Votes on our ground (1432)
+## Votes on our ground (1447)
 
-Recorded positions (1432): “igen” 442, “nem” 407, “bejelentett\_hianyzo” 379, “nem\_szavazott” 148, “jelen\_nem\_szavazott” 50, “tartozkodott” 6.
-By area (every vote): abortion: “bejelentett\_hianyzo” 3, “nem” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “bejelentett\_hianyzo” 18, “igen” 14, “nem” 5, “nem\_szavazott” 1; parental rights and education: “nem” 202, “igen” 127, “bejelentett\_hianyzo” 120, “jelen\_nem\_szavazott” 31, “nem\_szavazott” 30, “tartozkodott” 2; free speech and civil liberties: “igen” 93, “bejelentett\_hianyzo” 89, “nem” 89, “nem\_szavazott” 35, “jelen\_nem\_szavazott” 4; religious freedom: “igen” 75, “nem” 31, “nem\_szavazott” 26, “bejelentett\_hianyzo” 23, “tartozkodott” 4, “jelen\_nem\_szavazott” 2; marriage and family: “igen” 127, “bejelentett\_hianyzo” 97, “nem” 72, “nem\_szavazott” 54, “jelen\_nem\_szavazott” 10; surrogacy and embryology: “bejelentett\_hianyzo” 4, “nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 16, “igen” 11, “nem” 6, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; watched only: “igen” 31, “nem” 27, “bejelentett\_hianyzo” 19, “nem\_szavazott” 9, “jelen\_nem\_szavazott” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 849 vote(s): with their party's majority 841, against it 8.
+Recorded positions (1447): “igen” 446, “nem” 416, “bejelentett\_hianyzo” 381, “nem\_szavazott” 148, “jelen\_nem\_szavazott” 50, “tartozkodott” 6.
+By area (every vote): abortion: “bejelentett\_hianyzo” 3, “nem” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “bejelentett\_hianyzo” 18, “igen” 18, “nem” 14, “nem\_szavazott” 1; parental rights and education: “nem” 202, “igen” 127, “bejelentett\_hianyzo” 120, “jelen\_nem\_szavazott” 31, “nem\_szavazott” 30, “tartozkodott” 2; free speech and civil liberties: “igen” 93, “bejelentett\_hianyzo” 89, “nem” 89, “nem\_szavazott” 35, “jelen\_nem\_szavazott” 4; religious freedom: “igen” 75, “nem” 31, “nem\_szavazott” 26, “bejelentett\_hianyzo” 24, “tartozkodott” 4, “jelen\_nem\_szavazott” 2; marriage and family: “igen” 127, “bejelentett\_hianyzo” 98, “nem” 72, “nem\_szavazott” 54, “jelen\_nem\_szavazott” 10; surrogacy and embryology: “bejelentett\_hianyzo” 4, “nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 16, “igen” 11, “nem” 6, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; watched only: “igen” 31, “nem” 27, “bejelentett\_hianyzo” 19, “nem\_szavazott” 9, “jelen\_nem\_szavazott” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 862 vote(s): with their party's majority 854, against it 8.
 With us or against us, on the 38 recorded vote(s) with a verdict: with us 28, against us 10 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -64,13 +64,20 @@ The latest 20:
 | 23 Jun 2026 | igen | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok telep…](https://www.parlament.hu/irom43/00122/00122.pdf) · **watched** · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to T/122 (Hate-inciting political advertising; enacted as Act XX of 2026) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 23 Jun 2026 | nem | Fidesz (at the vote) | [túlterjeszkedő módosító javaslat elfogadva; on: A gyűlöletkeltésre alkalmas politikai reklámok visszaszorításáról, a gazdasági reklámok tel…](https://www.parlament.hu/irom43/00122/00122.pdf) · **watched** · their vote meant: to reject that amendment, leaving the bill on hate-inciting political advertising as it stood without it (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-1412 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1427 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 May 2025 | A közélet átláthatóságáról | 42:T/11923 | author | free speech and civil liberties |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 76 of 420 recorded vote(s) (233 absent, 107 excused or on leave, 4 present, not voting), 2025-12-08 to 2026-07-14.
+- **Plenary votes** (derived): cast a vote in 76 of 252 recorded vote(s) (69 absent, 103 excused or on leave, 4 present, not voting), 2025-12-17 to 2026-07-14.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

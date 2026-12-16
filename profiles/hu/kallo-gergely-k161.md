@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2020 (the first mandate in the record, from 9 March 2020; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 2.1 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 2.1 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 9 March 2020 to 1 May 2022 (Országgyűlés; term 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,12 @@ The latest 20:
 | 15 Jun 2021 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
 82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 24 Jul 2020 | Mit kívánnak tenni annak érdekében, hogy a 2021-ben már több mint 100 milliárdnyi közpénzből gazdálkodó közmédia leálljon a hazugságok gyár… | 41:K/11440 | written question | free speech and civil liberties |
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 1993 (the first mandate in the record, from 22 December 1993; term 34)
 - **Terms served:** 6 (term 34, 36, 37, 38, 39, 40)
-- **Years of service:** 20.4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 20.4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 7 May 2018 (Országgyűlés; term 36, 37, 38, 39, 40; Fidesz); 22 December 1993 to 27 June 1994 (Országgyűlés; term 34; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (22 December 1993 to 27 June 1994
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 21 March 2018).
 
-## Votes on our ground (1002)
+## Votes on our ground (1015)
 
-Recorded positions (1002): “nem” 499, “igen” 474, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 7, “tartozkodott” 7, “nem\_szavazott” 6.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 12, “nem” 8; parental rights and education: “nem” 265, “igen” 163, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; free speech and civil liberties: “igen” 108, “nem” 101, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 61, “nem” 39, “tartozkodott” 4, “bejelentett\_hianyzo” 2; marriage and family: “igen” 118, “nem” 73, “jelen\_nem\_szavazott” 5, “bejelentett\_hianyzo” 4, “tartozkodott” 2, “nem\_szavazott” 1; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 11; watched only: “nem” 31, “igen” 22, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 973 vote(s): with their party's majority 972, against it 1.
+Recorded positions (1015): “nem” 508, “igen” 478, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 7, “tartozkodott” 7, “nem\_szavazott” 6.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “nem” 17, “igen” 16; parental rights and education: “nem” 265, “igen” 163, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; free speech and civil liberties: “igen” 108, “nem” 101, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 61, “nem” 39, “tartozkodott” 4, “bejelentett\_hianyzo” 2; marriage and family: “igen” 118, “nem” 73, “jelen\_nem\_szavazott” 5, “bejelentett\_hianyzo” 4, “tartozkodott” 2, “nem\_szavazott” 1; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 11; watched only: “nem” 31, “igen” 22, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 986 vote(s): with their party's majority 985, against it 1.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 15, against us 2 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,21 @@ The latest 20:
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-982 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+995 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Nov 2017 | A tizenkettedik életévüket be nem töltött gyermekek sérelmére elkövetett szexuális erőszakkal szembeni fokozottabb büntetőjogi védelemről | 40:T/18275 | author | prostitution and trafficking |
+| 7 Apr 2017 | A külföldről támogatott szervezetek átláthatóságáról | 40:T/14967 | author | free speech and civil liberties |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 2 Sep 2008 | Az elmúlt két évben hányszor oszlatott fel a rendőrség rendezvényt a gyülekezési jogról szóló 1989. évi III. törvény 14. § (1) bekezdésére… | 38:K/6154 | written question | free speech and civil liberties |
 
 ## Notes
 

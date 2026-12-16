@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2018 (the first mandate in the record, from 11 June 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 3.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 3.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 11 June 2018 to 1 May 2022 (Országgyűlés; term 41; Párbeszéd)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: Párbeszéd (11 June 2018 to 1 May 2022)
 
 - Recorded at votes in the store: Párbeszéd (first 11 June 2018, last 10 March 2022).
 
-## Votes on our ground (218)
+## Votes on our ground (220)
 
-Recorded positions (218): “nem” 68, “igen” 67, “tartozkodott” 33, “nem\_szavazott” 23, “bejelentett\_hianyzo” 20, “jelen\_nem\_szavazott” 7.
-By area (every vote): sex-based rights: “bejelentett\_hianyzo” 3, “nem” 3, “igen” 1, “tartozkodott” 1; parental rights and education: “nem” 9, “bejelentett\_hianyzo” 8, “igen” 7, “tartozkodott” 7, “nem\_szavazott” 2; free speech and civil liberties: “nem” 21, “igen” 15, “tartozkodott” 13, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2; religious freedom: “nem” 12, “nem\_szavazott” 11, “bejelentett\_hianyzo” 6, “tartozkodott” 6, “jelen\_nem\_szavazott” 4, “igen” 1; marriage and family: “igen” 33, “nem” 14, “tartozkodott” 9, “nem\_szavazott” 7, “bejelentett\_hianyzo” 5; surrogacy and embryology: “bejelentett\_hianyzo” 1, “nem” 1; prostitution and trafficking: “bejelentett\_hianyzo” 8, “igen” 4, “nem” 3; watched only: “nem” 7, “igen” 6, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 122 vote(s): with their party's majority 122, against it 0.
+Recorded positions (220): “nem” 69, “igen” 68, “tartozkodott” 33, “nem\_szavazott” 23, “bejelentett\_hianyzo” 20, “jelen\_nem\_szavazott” 7.
+By area (every vote): sex-based rights: “bejelentett\_hianyzo” 3, “nem” 3, “igen” 1, “tartozkodott” 1; parental rights and education: “nem” 9, “bejelentett\_hianyzo” 8, “igen” 7, “tartozkodott” 7, “nem\_szavazott” 2; free speech and civil liberties: “nem” 21, “igen” 15, “tartozkodott” 13, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2; religious freedom: “nem” 12, “nem\_szavazott” 11, “bejelentett\_hianyzo” 6, “tartozkodott” 6, “jelen\_nem\_szavazott” 4, “igen” 2; marriage and family: “igen” 33, “nem” 15, “tartozkodott” 9, “nem\_szavazott” 7, “bejelentett\_hianyzo” 5; surrogacy and embryology: “bejelentett\_hianyzo” 1, “nem” 1; prostitution and trafficking: “bejelentett\_hianyzo” 8, “igen” 4, “nem” 3; watched only: “nem” 7, “igen” 6, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 124 vote(s): with their party's majority 124, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,26 @@ The latest 20:
 | 15 Jun 2021 | bejelentett\_hianyzo | Párbeszéd (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | bejelentett\_hianyzo | Párbeszéd (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-198 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Sep 2020 | A jótékonyság világnapja alkalmából a civil társadalom megerősítése céljából a civil szervezetek támogatásának módosításáról | 41:T/12790 | author | free speech and civil liberties |
+| 18 Apr 2019 | A gyermekes családok hajléktalanságának a megelőzéséhez szükséges egyes törvénymódosításokról | 41:T/5905 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közöss… | 41:T/1513 | author | religious freedom |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskolakezdéshez nyújtott egy havi külön juttatás bevezetéséről | 41:T/1504 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása és a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges törvények módosításáról | 41:T/1499 | author | free speech and civil liberties |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében az Isztambuli Egyezmény elfogadásáról | 41:H/1503 | author | sex-based rights |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszüntetéséről | 41:H/1500 | author | free speech and civil liberties |
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Jan 2022 | Ki engedélyezi a titkos információgyűjtést? | 41:K/17982 | written question | free speech and civil liberties |
+| 19 Jun 2019 | Mégis hogyan segíti a családokat a jövő évi költségvetés? | 41:I/6560 | interpellation | marriage and family |
 
 ## Notes
 

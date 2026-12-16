@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -57,6 +57,27 @@ The latest 20:
 | 2 Dec 2013 | igen | Jobbik (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (16)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Feb 2014 | Egyetért-e azzal az elvvel, hogy egy magyar nyugdíjas családi öröksége után közel félhavi nyugdíját fizesse be olyan adóként, melyért cseré… | 39:K/13669 | written question | marriage and family |
+| 3 Apr 2013 | Miért lehetetleníti el a családi gazdálkodókat a kormány? | 39:K/10609 | written question | marriage and family |
+| 6 Feb 2013 | Hogyan vehette át jogellenesen az Ajkai Szakképző Iskola fenntartását a Hit Gyülekezete, ha a tárca, a témában felelős miniszter, valamint… | 39:K/9904 | written question | parental rights and education |
+| 2 Oct 2012 | Hogyan engedhetik meg családi kisvállalkozások és munkahelyek megszűnését a "trafik-törvény" következményeként, miközben munkahelyvédelmi a… | 39:K/8622 | written question | marriage and family |
+| 3 Jul 2012 | Mi lesz azoknak a kisiskoláknak a sorsa, amelyek a köznevelési törvényben meghatározott gyermeklétszám-előírásnak nem felelnek meg? | 39:K/7914 | written question | parental rights and education |
+| 27 Jun 2012 | Jár-e juttatás azon személyeknek, akik magzatként élték át a hortobágyi kitelepítések borzalmait és a munkatáborban születtek? | 39:K/7822 | written question | abortion |
+| 24 Apr 2012 | Mit kíván tenni a kormány annak érdekében, hogy a várpalotaihoz hasonló abortuszbotrány a jövőben ne történhessen meg? | 39:K/6888 | written question | abortion |
+| 18 Apr 2012 | Hogyan kívánja csökkenteni a kormány a terhesség-megszakítások drasztikusan magas hazai mutatóit? | 39:K/6838 | written question | abortion |
+| 4 Apr 2012 | Miért lehet a Nemzeti Alaptanterv része Faludy György munkássága? | 39:K/6651 | written question | parental rights and education |
+| 28 Mar 2012 | Miért kell a KELLO? Avagy milyen szempontok indokolják, hogy éppen a Könyvtárellátó Kiemelten Közhasznú Nonprofit Korlátolt Felelősségű Tár… | 39:K/6546 | written question | parental rights and education |
+| 28 Mar 2012 | Hogyan kívánják megvalósítani a tankönyvkiadók pályáztatását? | 39:K/6545 | written question | parental rights and education |
+| 28 Mar 2012 | Mennyibe kerül várhatóan a tankönyvellátás rendszerének átalakítása? | 39:K/6544 | written question | parental rights and education |
+| 28 Mar 2012 | Miért nem kerülhetnek be a Nemzeti Alaptantervbe a legnagyobb magyar írók és költők? | 39:K/6538 | written question | parental rights and education |
+| 5 Mar 2012 | Mi lesz az egyházi finanszírozású iskolák sorsa? | 39:K/6212 | written question | religious freedom |
+| 28 Feb 2012 | Miért nem jutott egyetlen fillér sem a "legnagyobb magyar", Széchenyi István családi sírhelyének felújítására? | 39:K/6116 | written question | marriage and family |
+| 26 Oct 2011 | Mitől lesz "nemzeti" a Nemzeti köznevelésről szóló törvény? | 39:K/4789 | written question | parental rights and education |
 
 ## Notes
 

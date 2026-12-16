@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 14 May 2010 (Országgyűlés; term 39, 40, 41, 42, 43; Fidesz; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 5 (term 39, 40, 41, 42, 43)
-- **Years of service:** 16.6 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 16.6 (the days of every mandate added up, to 16 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: Fidesz (14 May 2010 to 21 July 2026).
@@ -29,19 +29,20 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 21 July 2026).
 
 ## Party history
 
-- Recorded at votes in the store: Fidesz (first 14 May 2010, last 7 December 2026).
+- Recorded at votes in the store: Fidesz (first 14 May 2010, last 14 December 2026).
 
-## Votes on our ground (1383)
+## Votes on our ground (1386)
 
-Recorded positions (1383): “igen” 604, “nem” 510, “bejelentett\_hianyzo” 148, “jelen\_nem\_szavazott” 67, “nem\_szavazott” 39, “tartozkodott” 15.
-By area (every vote): abortion: “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “nem” 1; assisted dying: “nem\_szavazott” 1; sex-based rights: “igen” 18, “bejelentett\_hianyzo” 8, “nem” 8, “jelen\_nem\_szavazott” 2; parental rights and education: “nem” 243, “igen” 163, “bejelentett\_hianyzo” 36, “jelen\_nem\_szavazott” 15, “nem\_szavazott” 9, “tartozkodott” 7; free speech and civil liberties: “igen” 155, “nem” 129, “bejelentett\_hianyzo” 32, “nem\_szavazott” 11, “jelen\_nem\_szavazott” 8, “tartozkodott” 2; religious freedom: “igen” 96, “nem” 36, “bejelentett\_hianyzo” 19, “tartozkodott” 4, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 2; marriage and family: “igen” 162, “nem” 71, “bejelentett\_hianyzo” 47, “jelen\_nem\_szavazott” 37, “nem\_szavazott” 5, “tartozkodott” 2; surrogacy and embryology: “bejelentett\_hianyzo” 3, “igen” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 19, “nem” 10, “bejelentett\_hianyzo” 8, “nem\_szavazott” 1; watched only: “nem” 39, “igen” 38, “nem\_szavazott” 9, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1114 vote(s): with their party's majority 1104, against it 10.
+Recorded positions (1386): “igen” 605, “nem” 510, “bejelentett\_hianyzo” 150, “jelen\_nem\_szavazott” 67, “nem\_szavazott” 39, “tartozkodott” 15.
+By area (every vote): abortion: “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “nem” 1; assisted dying: “nem\_szavazott” 1; sex-based rights: “igen” 18, “bejelentett\_hianyzo” 8, “nem” 8, “jelen\_nem\_szavazott” 2; parental rights and education: “nem” 243, “igen” 163, “bejelentett\_hianyzo” 36, “jelen\_nem\_szavazott” 15, “nem\_szavazott” 9, “tartozkodott” 7; free speech and civil liberties: “igen” 156, “nem” 129, “bejelentett\_hianyzo” 32, “nem\_szavazott” 11, “jelen\_nem\_szavazott” 8, “tartozkodott” 2; religious freedom: “igen” 96, “nem” 36, “bejelentett\_hianyzo” 20, “tartozkodott” 4, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 2; marriage and family: “igen” 162, “nem” 71, “bejelentett\_hianyzo” 48, “jelen\_nem\_szavazott” 37, “nem\_szavazott” 5, “tartozkodott” 2; surrogacy and embryology: “bejelentett\_hianyzo” 3, “igen” 1, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 19, “nem” 10, “bejelentett\_hianyzo” 8, “nem\_szavazott” 1; watched only: “nem” 39, “igen” 38, “nem\_szavazott” 9, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1115 vote(s): with their party's majority 1105, against it 10.
 With us or against us, on the 39 recorded vote(s) with a verdict: with us 30, against us 9 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Dec 2026 | igen | Fidesz (at the vote) | [beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2025. évi tevékenysé…](https://www.parlament.hu/irom43/00030/00030.pdf) | free speech and civil liberties, tier 2 |
 | 7 Dec 2026 | nem | Fidesz (at the vote) | [önálló indítvány egyszerű többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV.…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
 | 7 Dec 2026 | nem | Fidesz (at the vote) | [önálló indítvány minősített többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXX…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
 | 7 Dec 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvénynek a közszolgá…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
@@ -61,9 +62,19 @@ The latest 20:
 | 13 Oct 2026 | nem | Fidesz (at the vote) | [összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának meger…](https://www.parlament.hu/irom43/00680/00680.pdf) · their vote meant: no voted against adopting that qualified-majority part of the consolidated amendment, so those changes were not made (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 13 Oct 2026 | igen | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) · their vote meant: yes voted to maintain a rejected minority amendment to the bill strengthening children's rights and safety, keeping it for a House vote (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 13 Oct 2026 | igen | Fidesz (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) · their vote meant: yes voted to maintain a rejected minority amendment to the bill strengthening children's rights and safety, keeping it for a House vote (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 13 Oct 2026 | igen | Fidesz (at the vote) | [önálló indítvány elutasítva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00831/00831.pdf) | free speech and civil liberties, tier 2 |
 
-1363 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1366 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Feb 2018 | Az 1568. évi tordai vallásügyi törvény jelentőségéről és a Vallásszabadság Napjáról | 40:T/19859 | author | religious freedom |
+| 7 Apr 2017 | A külföldről támogatott szervezetek átláthatóságáról | 40:T/14967 | author | free speech and civil liberties |
+| 27 Oct 2016 | A keresztényüldözés és a közel-keleti és afrikai népirtás elítéléséről és az üldözöttek támogatásáról | 40:H/12700 | author | religious freedom |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
+| 11 Feb 2014 | Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyásszerzési törekvéseknek a feltárásá… | 39:H/13742 | author | free speech and civil liberties |
+| 17 Jun 2010 | Az egyenlő bánásmódról és az esélyegyenlőség előmozdításáról szóló 2003. évi CXXV. törvény, valamint egyes kapcsolódó törvények módosításár… | 39:T/416 | author | sex-based rights |
 
 ## Committees and groups (1)
 
@@ -73,9 +84,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 569 of 762 recorded vote(s) (65 absent, 72 excused or on leave, 56 present, not voting), 2025-12-08 to 2026-12-07.
+- **Plenary votes** (derived): cast a vote in 431 of 613 recorded vote(s) (65 absent, 68 excused or on leave, 49 present, not voting), 2025-12-17 to 2026-12-14.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

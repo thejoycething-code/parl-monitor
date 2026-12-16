@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 2 (term 39, 40)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 7 May 2018 (Országgyűlés; term 39, 40; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,14 @@ The latest 20:
 | 18 Sep 2017 | bejelentett\_hianyzo | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 877 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 4 Jul 2014 | A kijevi kormány tudtával és utasítására Kelet-Ukrajnában folyó népirtás, valamint az ehhez nyújtott külföldi támogatás elítéléséről | 40:H/544 | author | free speech and civil liberties |
+| 4 Dec 2013 | Az egyházi hitéleti alkalmak méltó megtartásának védelméről | 39:H/13271 | author | religious freedom |
+| 5 Nov 2012 | "A muszlimok ártatlansága" című film készítésének elítéléséről | 39:H/9010 | author | religious freedom |
 
 ## Notes
 

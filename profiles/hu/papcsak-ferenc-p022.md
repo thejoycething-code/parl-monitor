@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 August 2015
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 39, 40)
-- **Years of service:** 9.2 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 9.2 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 August 2015 (Országgyűlés; term 39, 40; Fidesz); 15 May 2002 to 15 May 2006 (Országgyűlés; term 37; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,12 @@ The latest 20:
 | 8 Jun 2015 | bejelentett\_hianyzo | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2014. évi tevékenysé… | free speech and civil liberties, tier 2 |
 
 732 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 Dec 2011 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról | 39:T/5315 | author | religious freedom |
 
 ## Notes
 

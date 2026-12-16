@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2019 (the first mandate in the record, from 18 February 2019; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 3.2 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 3.2 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 February 2019 to 1 May 2022 (Országgyűlés; term 41; Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -24,11 +24,11 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 
 - Recorded at votes in the store: Jobbik (first 18 February 2019, last 17 February 2020); független (first 20 February 2020, last 10 March 2022).
 
-## Votes on our ground (165)
+## Votes on our ground (167)
 
-Recorded positions (165): “igen” 79, “nem” 46, “tartozkodott” 26, “nem\_szavazott” 10, “bejelentett\_hianyzo” 4.
-By area (every vote): sex-based rights: “nem” 4, “nem\_szavazott” 3, “tartozkodott” 1; parental rights and education: “igen” 13, “nem” 8, “nem\_szavazott” 5, “tartozkodott” 2; free speech and civil liberties: “nem” 18, “igen” 13, “nem\_szavazott” 2, “tartozkodott” 1; religious freedom: “tartozkodott” 11, “igen” 10, “nem” 8; marriage and family: “igen” 36, “nem” 12, “tartozkodott” 9, “bejelentett\_hianyzo” 2, “nem\_szavazott” 1; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 6, “nem” 3, “nem\_szavazott” 3, “tartozkodott” 2, “bejelentett\_hianyzo” 1; watched only: “igen” 5, “bejelentett\_hianyzo” 1, “nem” 1, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 50, against it 0.
+Recorded positions (167): “igen” 80, “nem” 46, “tartozkodott” 27, “nem\_szavazott” 10, “bejelentett\_hianyzo” 4.
+By area (every vote): sex-based rights: “nem” 4, “nem\_szavazott” 3, “tartozkodott” 1; parental rights and education: “igen” 13, “nem” 8, “nem\_szavazott” 5, “tartozkodott” 2; free speech and civil liberties: “nem” 18, “igen” 13, “nem\_szavazott” 2, “tartozkodott” 1; religious freedom: “igen” 11, “tartozkodott” 11, “nem” 8; marriage and family: “igen” 36, “nem” 12, “tartozkodott” 10, “bejelentett\_hianyzo” 2, “nem\_szavazott” 1; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 6, “nem” 3, “nem\_szavazott” 3, “tartozkodott” 2, “bejelentett\_hianyzo” 1; watched only: “igen” 5, “bejelentett\_hianyzo” 1, “nem” 1, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 51, against it 0.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 9, against us 2 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,18 @@ The latest 20:
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-145 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+147 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Feb 2022 | Miért nem kapta meg a mai napig a beígért SZJA-visszatérítést számos arra jogosult édesanya és édesapa? | 41:K/18248 | written question | marriage and family |
+| 20 Aug 2021 | Mennyi adóforintjába került a magyar polgároknak "dodzsemes Szent István", "Gurulmadár" és "Pride-Csodaszarvas"? | 41:K/16944 | written question | parental rights and education |
+| 11 Nov 2020 | Számít-e még "az emberek döntése" - mikor lesz ingyenes internetes hozzáférése az iskolás gyermeket nevelő családoknak? | 41:K/13680 | written question | marriage and family |
+| 2 Dec 2019 | Hány olyan három- vagy többgyermekes család él ma Magyarországon, akik nem tudják igénybe venni a családi adókedvezmény teljes összegét? | 41:K/8334 | written question | marriage and family |
+| 25 Jul 2019 | A Mészáros és Tiborcz családokon kívül kinek éri meg az Erzsébet-tábor? | 41:K/6970 | written question | marriage and family |
+| 2 Jul 2019 | Mit kíván tenni a Kormány az Esze Tamás Gyermekotthonban és más gyermekvédelmi intézményekben tapasztalható akut létszámhiány és egyéb komo… | 41:K/6717 | written question | parental rights and education |
 
 ## Notes
 

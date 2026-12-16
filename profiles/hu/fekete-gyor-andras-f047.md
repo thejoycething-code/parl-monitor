@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 25 November 2024
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 2.6 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 2.6 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 25 November 2024 (Országgyűlés; term 42; Momentum)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -58,6 +58,22 @@ The latest 20:
 | 11 Jun 2024 | bejelentett\_hianyzo | Momentum (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenharmadik módosítása · **watched** | watched |
 
 82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Mar 2024 | Az Isztambuli Egyezmény ratifikációjáról | 42:H/7939 | author | sex-based rights |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 19 Mar 2024 | A gyermekek érdekeit szolgáló örökbefogadásról | 42:H/7811 | author | marriage and family |
+| 11 Mar 2024 | A valódi gyermekvédelemről | 42:H/7703 | author | parental rights and education |
+| 1 Dec 2023 | A méltóságteljes életvégi döntésekről | 42:H/6363 | author | assisted dying |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 Dec 2022 | A babaváró támogatással összefüggő kérdések | 42:K/2346 | written question | marriage and family |
 
 ## Notes
 

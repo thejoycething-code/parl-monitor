@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 29 July 2014
 - **First elected:** 1992 (the first mandate in the record, from 12 October 1992; term 34)
 - **Terms served:** 7 (term 34, 35, 36, 37, 38, 39, 40)
-- **Years of service:** 21.8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 21.8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 12 October 1992 to 29 July 2014 (Országgyűlés; term 34, 35, 36, 37, 38, 39, 40; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,11 +27,11 @@ Group spells, as the source dates them: MSZP (12 October 1992 to 29 July 2014).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 4 July 2014).
 
-## Votes on our ground (790)
+## Votes on our ground (803)
 
-Recorded positions (790): “nem\_szavazott” 296, “nem” 280, “igen” 174, “jelen\_nem\_szavazott” 19, “tartozkodott” 14, “bejelentett\_hianyzo” 7.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem\_szavazott” 5, “nem” 2, “igen” 1; parental rights and education: “nem” 165, “igen” 88, “nem\_szavazott” 84, “jelen\_nem\_szavazott” 11, “tartozkodott” 9, “bejelentett\_hianyzo” 1; free speech and civil liberties: “nem\_szavazott” 67, “nem” 59, “igen” 34, “jelen\_nem\_szavazott” 2, “tartozkodott” 2, “bejelentett\_hianyzo” 1; religious freedom: “nem\_szavazott” 58, “igen” 13, “nem” 8, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; marriage and family: “nem\_szavazott” 72, “nem” 47, “igen” 39, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 3, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; watched only: “nem\_szavazott” 17, “nem” 13, “jelen\_nem\_szavazott” 4, “igen” 3, “bejelentett\_hianyzo” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 453 vote(s): with their party's majority 448, against it 5.
+Recorded positions (803): “nem\_szavazott” 296, “nem” 292, “igen” 175, “jelen\_nem\_szavazott” 19, “tartozkodott” 14, “bejelentett\_hianyzo” 7.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 14, “nem\_szavazott” 5, “igen” 2; parental rights and education: “nem” 165, “igen” 88, “nem\_szavazott” 84, “jelen\_nem\_szavazott” 11, “tartozkodott” 9, “bejelentett\_hianyzo” 1; free speech and civil liberties: “nem\_szavazott” 67, “nem” 59, “igen” 34, “jelen\_nem\_szavazott” 2, “tartozkodott” 2, “bejelentett\_hianyzo” 1; religious freedom: “nem\_szavazott” 58, “igen” 13, “nem” 8, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; marriage and family: “nem\_szavazott” 72, “nem” 47, “igen” 39, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 3, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; watched only: “nem\_szavazott” 17, “nem” 13, “jelen\_nem\_szavazott” 4, “igen” 3, “bejelentett\_hianyzo” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 466 vote(s): with their party's majority 461, against it 5.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,13 @@ The latest 20:
 | 9 Dec 2013 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
 | 9 Dec 2013 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
 
-770 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+783 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Aug 2012 | Milyen szakmai megfontolások, milyen tapasztalatok alapján alakították ki a civil szervezetek támogatásához kötődő "gazdálkodási formakód"… | 39:K/8164 | written question | free speech and civil liberties |
 
 ## Notes
 

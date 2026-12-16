@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 3 (term 40, 41, 42)
-- **Years of service:** 11.6 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 11.6 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 26 September 2022 to 8 May 2026 (Országgyűlés; term 42; Jobbik); 6 May 2014 to 1 May 2022 (Országgyűlés; term 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -32,11 +32,11 @@ Group spells, as the source dates them: Jobbik (6 May 2014 to 1 May 2022); Jobbi
 
 - Recorded at votes in the store: Jobbik (first 6 May 2014, last 10 March 2026).
 
-## Votes on our ground (594)
+## Votes on our ground (596)
 
-Recorded positions (594): “igen” 265, “nem” 155, “tartozkodott” 95, “bejelentett\_hianyzo” 40, “nem\_szavazott” 22, “jelen\_nem\_szavazott” 17.
-By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 13, “tartozkodott” 8, “igen” 5, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 74, “nem” 34, “tartozkodott” 21, “bejelentett\_hianyzo” 16, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 56, “nem” 41, “tartozkodott” 16, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 1; religious freedom: “igen” 34, “tartozkodott” 12, “nem\_szavazott” 11, “nem” 10, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 4; marriage and family: “igen” 85, “nem” 50, “tartozkodott” 40, “nem\_szavazott” 6, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 4; surrogacy and embryology: “nem” 4, “nem\_szavazott” 1; prostitution and trafficking: “igen” 14, “nem” 8, “bejelentett\_hianyzo” 3, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; watched only: “igen” 27, “nem” 7, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 416 vote(s): with their party's majority 416, against it 0.
+Recorded positions (596): “igen” 266, “nem” 155, “tartozkodott” 96, “bejelentett\_hianyzo” 40, “nem\_szavazott” 22, “jelen\_nem\_szavazott” 17.
+By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 13, “tartozkodott” 8, “igen” 5, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 74, “nem” 34, “tartozkodott” 21, “bejelentett\_hianyzo” 16, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; free speech and civil liberties: “igen” 56, “nem” 41, “tartozkodott” 16, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 1; religious freedom: “igen” 35, “tartozkodott” 12, “nem\_szavazott” 11, “nem” 10, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 4; marriage and family: “igen” 85, “nem” 50, “tartozkodott” 41, “nem\_szavazott” 6, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 4; surrogacy and embryology: “nem” 4, “nem\_szavazott” 1; prostitution and trafficking: “igen” 14, “nem” 8, “bejelentett\_hianyzo” 3, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; watched only: “igen” 27, “nem” 7, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 417 vote(s): with their party's majority 417, against it 0.
 With us or against us, on the 25 recorded vote(s) with a verdict: with us 23, against us 2 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -64,13 +64,52 @@ The latest 20:
 | 18 Nov 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | nem | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-574 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+576 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (12)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 26 Sep 2025 | A gyermekek védelme érdekében szükséges egyes büntetőjogi szabályok szigorításáról, valamint a gyermekvédelmi rendszer megreformálásáról | 42:H/12656 | author | parental rights and education |
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 21 May 2024 | Az emberkereskedelem és kényszermunka büntetési tételének emeléséről | 42:T/8476 | author | prostitution and trafficking |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 23 Feb 2024 | A gyermekvédelmi eseti bizottságok felállításáról | 42:H/7389 | author | parental rights and education |
+| 19 Feb 2024 | A gyermekek védelme érdekében szükséges egyes büntetőjogi szabályok szigorításáról, valamint a gyermekvédelmi rendszer megreformálásáról | 42:H/7224 | author | parental rights and education |
+| 8 Jul 2020 | A gyermekek védelme érdekében a Büntető Törvénykönyvről szóló 2012. évi C. törvény módosítása | 41:T/11246 | author | parental rights and education |
+| 8 Jul 2020 | A pedofília miatt elítélt személyek nyilvántartási rendszerének bevezetéséről | 41:H/11245 | author | prostitution and trafficking |
+| 7 Feb 2020 | A NAT-2020 visszavonásáról | 41:H/9073 | author | parental rights and education |
+| 1 Oct 2018 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | 41:T/1764 | author | parental rights and education |
+| 17 Oct 2017 | A családtámogatások bővítésének szükségességéről | 40:H/17886 | author | marriage and family |
+| 19 Feb 2015 | Az önkormányzati médiaszolgáltatások és sajtótermékek kiegyensúlyozottsága érdekében szükséges szabályok megállapítása érdekében a médiaszo… | 40:T/3176 | author | free speech and civil liberties |
+
+## Questions on our ground (17)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Mar 2024 | Hajlandóak-e végre egy valódi visszatartó erővel rendelkező nyilvántartást létrehozni a pedofil és szexuális bűnelkövetőkről? | 42:K/7530 | written question | prostitution and trafficking |
+| 21 Feb 2024 | Valódi gyermekvédelmet! | 42:I/7292 | interpellation | parental rights and education |
+| 16 Mar 2023 | Mennyi elborzasztó tragédiának kell még bekövetkeznie ahhoz, hogy felismerjék, óriási gondok vannak a gyermekvédelem területén, s végre érd… | 42:K/3272 | written question | parental rights and education |
+| 14 Nov 2022 | Hogyan alakul a családok átmeneti otthonának országos hálózata? | 42:K/1999 | written question | marriage and family |
+| 27 Oct 2022 | A Tajgetoszról letaszítva. Avagy miért ilyen kegyetlen a kormány a szociális intézményeket fenntartó civil szervezetekkel? | 42:K/1752 | written question | free speech and civil liberties |
+| 16 Jun 2021 | Köznevelési húrfeszítés... | 41:K/16588 | written question | parental rights and education |
+| 7 May 2021 | Miért fontos a kormánynak a Mozaik Kiadó kiszorítása a tankönyvpiacról? | 41:K/16176 | written question | parental rights and education |
+| 6 May 2021 | A tankönyvfrász folytatódik... | 41:K/16168 | written question | parental rights and education |
+| 17 Mar 2021 | Miért nem támogatták a szexuális erőszaktevők és pedofilok szigorúbb megbüntetését célzó jobbikos javaslatokat? | 41:K/15464 | written question | prostitution and trafficking |
+| 30 Sep 2020 | Mit tett és mit kíván tenni a magyar kormány az orvosi műhiba következtében tragikusan elhunyt csurgói édesanya hozzátartozói fájdalmának e… | 41:K/13114 | written question | marriage and family |
+| 16 Sep 2020 | Támogatja-e a kormány a visszaeső szexuális erőszaktevők kémia kasztrációjának nemzetközi példák alapján jól bevált gyakorlatát? | 41:I/12887 | interpellation | prostitution and trafficking |
+| 27 Apr 2020 | Várható-e a közeljövőben, hogy a meddőség kezelése előtt emelkedett, hivatalosan nem létező akadályok leomlanak? | 41:K/10290 | written question | surrogacy and embryology |
+| 14 Feb 2020 | Oktatási évértékelő, avagy néhány szó és kérdés a NAT-tal kapcsolatosan... | 41:K/9217 | written question | parental rights and education |
+| 1 Sep 2019 | Pár kérdés a magántanulókról | 41:K/7266 | written question | parental rights and education |
+| 29 Apr 2019 | Értelmetlen uniformizálás - avagy néhány kérdés az államosított tankönyvpiac margójára | 41:K/5962 | written question | parental rights and education |
+| 3 Nov 2015 | Egyetértenek-e azzal, hogy a szólásszabadság biztosításának érdekében a munkáltatónak kötelessége tűrni a véleménynyilvánítást? | 40:K/7229 | written question | free speech and civil liberties |
+| 22 Sep 2015 | Kötelezhetők-e a barcsi gyerekek arra, hogy a helyi köznevelési intézményekben saját ásványvizük helyett a minőségi problémákkal terhelt cs… | 40:K/6285 | written question | parental rights and education |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 214 of 234 recorded vote(s) (6 absent, 14 excused or on leave), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 52 of 66 recorded vote(s) (14 excused or on leave), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

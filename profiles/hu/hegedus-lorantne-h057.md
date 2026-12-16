@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 21 March 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 8.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 21 March 2019 (Országgyűlés; term 39, 40, 41; Jobbik / Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,36 @@ The latest 20:
 | 27 Nov 2018 | bejelentett\_hianyzo | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
 
 932 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Mar 2019 | Magyarország demográfiai katasztrófájának elhárításáról | 41:H/5209 | author | marriage and family |
+| 17 Oct 2017 | A családtámogatások bővítésének szükségességéről | 40:H/17886 | author | marriage and family |
+| 18 Jan 2017 | A köznevelési intézményben dolgzó, pedagógus szakképzettséggel nem rendelkező személyek béremelésének szükségességéről | 40:H/13647 | author | parental rights and education |
+| 25 Mar 2016 | Az egyházi hitéleti alkalmak méltó megtartásának védelméről | 40:H/9795 | author | religious freedom |
+| 18 Mar 2016 | A családok otthonteremtési kedvezményéről szóló szabályozás módosításának szükségességéről | 40:H/9689 | author | marriage and family |
+| 12 Feb 2016 | A köznevelési intézmények működtetéséhez kapcsolódó támogatások növelése érdekében Magyarország 2016. évi központi költségvetéséről szóló 2… | 40:T/9102 | author | parental rights and education |
+| 19 Feb 2015 | Az önkormányzati médiaszolgáltatások és sajtótermékek kiegyensúlyozottsága érdekében szükséges szabályok megállapítása érdekében a médiaszo… | 40:T/3176 | author | free speech and civil liberties |
+| 4 Dec 2013 | Az egyházi hitéleti alkalmak méltó megtartásának védelméről | 39:H/13271 | author | religious freedom |
+| 14 Mar 2012 | A terhességi-gyermekágyi segélyben és gyermekgondozási díjban részesülők számára nyújtott jövedelempótlékok csökkentésének kompenzációjáról | 39:H/6386 | author | marriage and family |
+| 11 Feb 2011 | A magzati élet védelméről szóló 1992. évi LXXIX. törvény módosításáról | 39:T/2307 | author | abortion |
+| 10 Feb 2011 | A Magyar Köztársaság demográfiai katasztrófájának elhárításáról | 39:H/2300 | author | marriage and family |
+
+## Questions on our ground (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 31 Oct 2018 | Kívánja-e a kormány hangsúlyosan beemelni a családi életre nevelést a Nemzeti Alaptantervbe? | 41:K/3251 | written question | parental rights and education, marriage and family |
+| 4 Jun 2018 | Milyen lépéseket kíván tenni a kormány a népességfogyás megállítása érdekében? | 41:K/420 | written question | marriage and family |
+| 10 Nov 2017 | Milyen további lépéseket kíván tenni a kormány a családok erősítése, a népességfogyás megállítása érdekében? | 40:K/18345 | written question | marriage and family |
+| 15 May 2017 | Hajlandóak végre érdemben a magzati élet védelme ügyében ránk váró feladatokról is beszélni? | 40:K/15653 | written question | abortion |
+| 20 Apr 2017 | Okoz-e nehézségeket a kormánynak, hogy fideszes EP-képviselők a gender ideológiát támogatják Brüsszelben? Miért kerülik a magzati élet véde… | 40:K/15279 | written question | abortion |
+| 14 Feb 2017 | Iván, Újkér, Egyházasfalu, Pusztacsalád, Csáfordjánosfa, Csér Községi Önkormányzatok Képviselő-testülete kérdezett, Önök válaszolnak? | 40:K/13948 | written question | religious freedom |
+| 26 Aug 2016 | Mi a kormány álláspontja a társadalmi nemek eltörlését célul tűző ún. genderelméletről? | 40:K/11833 | written question | sex-based rights |
+| 13 Jan 2016 | Kik jogosultak pontosan a CSOK-ra? | 40:K/8483 | written question | marriage and family |
+| 1 Feb 2011 | Hogyan kívánja elősegíteni az állam a magzati élet védelmét szolgáló kiadványok közzétételét és a tömegkommunikáció fórumain való ismerteté… | 39:K/2221 | written question | abortion |
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 January 2015
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 5 (term 36, 37, 38, 39, 40)
-- **Years of service:** 16.6 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 16.6 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 8 January 2015 (Országgyűlés; term 36, 37, 38, 39, 40; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 8 January 2015).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 23 December 2014).
 
-## Votes on our ground (819)
+## Votes on our ground (832)
 
-Recorded positions (819): “nem” 393, “igen” 352, “bejelentett\_hianyzo” 38, “nem\_szavazott” 21, “jelen\_nem\_szavazott” 10, “tartozkodott” 5.
-By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 2; parental rights and education: “nem” 212, “igen” 117, “bejelentett\_hianyzo” 30, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 8; free speech and civil liberties: “igen” 84, “nem” 78, “nem\_szavazott” 10, “bejelentett\_hianyzo” 4; religious freedom: “igen” 47, “nem” 29, “tartozkodott” 4, “bejelentett\_hianyzo” 2; marriage and family: “igen” 92, “nem” 64, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 19, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 745 vote(s): with their party's majority 742, against it 3.
+Recorded positions (832): “nem” 401, “igen” 356, “bejelentett\_hianyzo” 38, “nem\_szavazott” 21, “jelen\_nem\_szavazott” 11, “tartozkodott” 5.
+By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 10, “nem” 10, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 212, “igen” 117, “bejelentett\_hianyzo” 30, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 8; free speech and civil liberties: “igen” 84, “nem” 78, “nem\_szavazott” 10, “bejelentett\_hianyzo” 4; religious freedom: “igen” 47, “nem” 29, “tartozkodott” 4, “bejelentett\_hianyzo” 2; marriage and family: “igen” 92, “nem” 64, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 19, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 757 vote(s): with their party's majority 754, against it 3.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 15 Dec 2014 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány elfogadva; on: A közszolgálati médiaszolgáltatásra és a médiapiacra vonatkozó egyes törvények módosításáról | free speech and civil liberties, tier 2 |
 | 15 Dec 2014 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A közszolgálati médiaszolgáltatásra és a médiapiacra vonatkozó egyes törvények módosításáról | free speech and civil liberties, tier 2 |
 
-799 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+812 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

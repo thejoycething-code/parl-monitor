@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,23 @@ The latest 20:
 | 2 Dec 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Nov 2013 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | 39:T/13134 | author | parental rights and education |
+| 28 Mar 2013 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | 39:T/10571 | author | parental rights and education |
+| 15 Jun 2012 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | 39:T/7667 | author | parental rights and education |
+| 15 Jun 2012 | A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | 39:T/7666 | author | parental rights and education |
+| 2 Dec 2011 | A családok védelméről | 39:T/5128 | author | marriage and family |
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 Oct 2013 | Milyen segítséget kínál a Kormány a családi támogatást nélkülöző gyermekvédelmi gondoskodásban élő fiatalok számára? | 39:I/12820 | interpellation | parental rights and education, marriage and family |
+| 11 Jun 2012 | A családi adókedvezmény bevezetésének hatása a magyar családok gazdálkodására | 39:I/7502 | interpellation | marriage and family |
 
 ## Notes
 

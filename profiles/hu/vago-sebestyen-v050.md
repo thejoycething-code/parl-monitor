@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 2 (term 39, 40)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 7 May 2018 (Országgyűlés; term 39, 40; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,30 @@ The latest 20:
 | 18 Sep 2017 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 877 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Oct 2017 | A családtámogatások bővítésének szükségességéről | 40:H/17886 | author | marriage and family |
+| 19 Feb 2015 | Az önkormányzati médiaszolgáltatások és sajtótermékek kiegyensúlyozottsága érdekében szükséges szabályok megállapítása érdekében a médiaszo… | 40:T/3176 | author | free speech and civil liberties |
+| 26 Mar 2013 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | 39:T/10549 | author | parental rights and education |
+| 26 Mar 2013 | A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | 39:T/10548 | author | marriage and family |
+| 6 Dec 2012 | A családi adókedvezmény teljeskörű igénybevételének megteremtéséről | 39:T/9390 | author | marriage and family |
+| 14 Mar 2012 | A terhességi-gyermekágyi segélyben és gyermekgondozási díjban részesülők számára nyújtott jövedelempótlékok csökkentésének kompenzációjáról | 39:H/6386 | author | marriage and family |
+
+## Questions on our ground (8)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Mar 2017 | Lassan elfelejthetjük a sajtószabadságot is? - avagy Orbán Viktor pénze a pénztárosnál van, akit Lőrincnek hívnak? | 40:I/14284 | interpellation | free speech and civil liberties |
+| 22 Nov 2016 | Hogyan segítené a kormány az örökbefogadni vágyó idősebb nevelőszülőket? | 40:K/13014 | written question | marriage and family |
+| 8 Nov 2016 | Jogokat a pedofiloknak vagy életet a gyermekeknek? | 40:K/12836 | written question | prostitution and trafficking |
+| 13 Jan 2016 | Kik jogosultak pontosan a CSOK-ra? | 40:K/8483 | written question | marriage and family |
+| 29 Oct 2014 | Milyen konkrét intézkedések megtételét tervezik rövid- és középtávon a gyermekvállalás és családalapítás fellendítése érdekében? | 40:K/1797 | written question | marriage and family |
+| 9 Sep 2014 | Szociális és családtámogatások a sor végén! | 40:K/1213 | written question | marriage and family |
+| 6 Feb 2014 | Az örökbefogadási tanácsadók lettek a gyermekvédelem napszámosai? | 39:K/13703 | written question | parental rights and education, marriage and family |
+| 3 Jul 2013 | Mi lesz a nem állami fenntartású köznevelési intézmények sorsa? | 39:K/11714 | written question | parental rights and education |
 
 ## Notes
 

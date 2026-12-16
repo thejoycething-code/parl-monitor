@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 2 (term 36, 39)
-- **Years of service:** 7.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 7.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Jobbik); 18 June 1998 to 14 May 2002 (Országgyűlés; term 36; FKGP / független / MIÉP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,16 @@ The latest 20:
 | 2 Dec 2013 | igen | Jobbik (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Feb 2014 | Az örökbefogadási tanácsadók lettek a gyermekvédelem napszámosai? | 39:K/13703 | written question | parental rights and education, marriage and family |
+| 27 Sep 2013 | Miért nincs arányosság a különböző súlyú közlekedési szabályszegések büntetési tétele között, avagy a bírság bevételi terv teljesítése font… | 39:K/12477 | written question | marriage and family |
+| 10 Apr 2013 | Felmondás Fidesz módra, avagy milyen családpolitika indokolja, hogy egy fiatal édesanyát kidobjanak az állásából? | 39:K/10718 | written question | marriage and family |
+| 22 Feb 2013 | Kívánják-e támogatni a gyakran csak házuk kiadásából megélni tudó családokat? | 39:K/10138 | written question | marriage and family |
+| 16 Mar 2011 | Lesz-e arra lehetőség a közeljövőben, hogy bármely civil szervezet, párt, vagy magánszemély kezdeményezésére, azok költségén - a tábla anya… | 39:K/2645 | written question | free speech and civil liberties |
 
 ## Notes
 

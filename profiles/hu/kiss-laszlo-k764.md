@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,35 @@ The latest 20:
 | 18 Sep 2017 | jelen\_nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Oct 2016 | A tankötelezettség korhatárának tizenhatról tizennyolcadik életévre való felemelése érdekében a nemzeti köznevelésről szóló 2011. évi CXC.… | 40:T/12681 | author | parental rights and education |
+| 7 Dec 2015 | Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges módosításáról | 40:T/8131 | author | free speech and civil liberties |
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+
+## Questions on our ground (15)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 29 Mar 2017 | Egyet ért azzal, hogy erős politikai narratívával átszőtt történelmi tankönyvekből tanítják gyermekeinket? | 40:I/14711 | interpellation | parental rights and education |
+| 19 Oct 2016 | Mikor állítják vissza a szabad tankönyvválasztást és mikor fejezik be a kísérletezést? | 40:I/12598 | interpellation | parental rights and education |
+| 25 Aug 2016 | Szabálytalanságok az állami tankönyvkiadásban? | 40:K/11822 | written question | parental rights and education |
+| 11 Aug 2016 | A tankönyvfelelősök megbecsüléséről. | 40:K/11703 | written question | parental rights and education |
+| 20 Apr 2016 | Mikor állítják vissza a szabad tankönyvválasztást? | 40:I/10331 | interpellation | parental rights and education |
+| 14 Apr 2016 | Tankönyvfejlesztés 2 milliárd forintért? | 40:K/10242 | written question | parental rights and education |
+| 14 Apr 2016 | Kezdődik ismét a tankönyvmizéria? | 40:K/10241 | written question | parental rights and education |
+| 10 Apr 2015 | Ön szerint pozitív változás, ha ismét a tanárok csomagolják a tankönyveket? | 40:K/4345 | written question | parental rights and education |
+| 27 Mar 2015 | Mikor fizeti ki az iskolai tankönyvfelelősök elmaradt bérezését? | 40:K/4085 | written question | parental rights and education |
+| 25 Mar 2015 | Milyen célokat szolgál a Sapientia Erdélyi Magyar Tudományegyetem és az Erdélyi Református Egyház tevékenységének 1.450,0 millió forint öss… | 40:K/4067 | written question | religious freedom |
+| 28 Jan 2015 | Mit tesznek a tankönyvellátás tagadhatatlan, nyilvánvaló hibáinak korrekciója érdekében? | 40:K/2892 | written question | parental rights and education |
+| 16 Jan 2015 | Mikor fizeti ki a kormány a határon túli magyar családoknak az oktatási-nevelési, valamint a tankönyv- és taneszköz támogatás hiányzó részé… | 40:K/2769 | written question | parental rights and education, marriage and family |
+| 12 Nov 2014 | Tankönyvek amelyek vannak, vagy nincsenek? | 40:K/1999 | written question | parental rights and education |
+| 10 Oct 2014 | Milyen tartós a tankönyv? | 40:K/1550 | written question | parental rights and education |
+| 15 Jul 2014 | Lesz e tankönyve az iskolásoknak? | 40:K/830 | written question | parental rights and education |
 
 ## Notes
 

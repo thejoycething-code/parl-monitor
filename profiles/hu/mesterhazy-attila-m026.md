@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2004 (the first mandate in the record, from 27 August 2004; term 37)
 - **Terms served:** 5 (term 37, 38, 39, 40, 41)
-- **Years of service:** 17.7 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 17.7 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 27 August 2004 to 1 May 2022 (Országgyűlés; term 37, 38, 39, 40, 41; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: MSZP (27 August 2004 to 1 May 2022).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 10 March 2022).
 
-## Votes on our ground (1221)
+## Votes on our ground (1236)
 
-Recorded positions (1221): “nem\_szavazott” 521, “nem” 250, “igen” 237, “jelen\_nem\_szavazott” 160, “tartozkodott” 38, “bejelentett\_hianyzo” 15.
-By area (every vote): abortion: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “nem\_szavazott” 13, “jelen\_nem\_szavazott” 5, “nem” 5, “igen” 4, “tartozkodott” 1; parental rights and education: “nem\_szavazott” 195, “nem” 114, “igen” 100, “jelen\_nem\_szavazott” 42, “tartozkodott” 11, “bejelentett\_hianyzo” 3; free speech and civil liberties: “nem\_szavazott” 112, “nem” 64, “igen” 52, “jelen\_nem\_szavazott” 25, “tartozkodott” 16, “bejelentett\_hianyzo” 4; religious freedom: “nem\_szavazott” 87, “nem” 27, “jelen\_nem\_szavazott” 17, “igen” 8, “bejelentett\_hianyzo” 4, “tartozkodott” 3; marriage and family: “nem\_szavazott” 91, “igen” 73, “jelen\_nem\_szavazott” 54, “nem” 45, “tartozkodott” 6, “bejelentett\_hianyzo” 3; surrogacy and embryology: “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “nem\_szavazott” 13, “igen” 10, “nem” 2, “jelen\_nem\_szavazott” 1; watched only: “nem\_szavazott” 32, “jelen\_nem\_szavazott” 22, “nem” 9, “igen” 4, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 476 vote(s): with their party's majority 474, against it 2.
+Recorded positions (1236): “nem\_szavazott” 523, “nem” 262, “igen” 238, “jelen\_nem\_szavazott” 160, “tartozkodott” 38, “bejelentett\_hianyzo” 15.
+By area (every vote): abortion: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “nem” 17, “nem\_szavazott” 13, “igen” 5, “jelen\_nem\_szavazott” 5, “tartozkodott” 1; parental rights and education: “nem\_szavazott” 195, “nem” 114, “igen” 100, “jelen\_nem\_szavazott” 42, “tartozkodott” 11, “bejelentett\_hianyzo” 3; free speech and civil liberties: “nem\_szavazott” 112, “nem” 64, “igen” 52, “jelen\_nem\_szavazott” 25, “tartozkodott” 16, “bejelentett\_hianyzo” 4; religious freedom: “nem\_szavazott” 88, “nem” 27, “jelen\_nem\_szavazott” 17, “igen” 8, “bejelentett\_hianyzo” 4, “tartozkodott” 3; marriage and family: “nem\_szavazott” 92, “igen” 73, “jelen\_nem\_szavazott” 54, “nem” 45, “tartozkodott” 6, “bejelentett\_hianyzo” 3; surrogacy and embryology: “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem” 1, “nem\_szavazott” 1; prostitution and trafficking: “nem\_szavazott” 13, “igen” 10, “nem” 2, “jelen\_nem\_szavazott” 1; watched only: “nem\_szavazott” 32, “jelen\_nem\_szavazott” 22, “nem” 9, “igen” 4, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 489 vote(s): with their party's majority 487, against it 2.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 10, against us 8 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,53 @@ The latest 20:
 | 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-1201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (14)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Jul 2020 | A pedofília, gyermekpornográfia és a kiskorúak kihasználásának üldözéséről, határozott büntetéséről, a közbizalom helyreállításáról, valami… | 41:H/11237 | author | prostitution and trafficking |
+| 25 Mar 2020 | A koronavírus-járvány gazdasági hatásainak mérséklése, a magyar családok, vállalkozások és munkavállalók megsegítése érdekében egyes törvén… | 41:T/9838 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közöss… | 41:T/1513 | author | religious freedom |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskolakezdéshez nyújtott egy havi külön juttatás bevezetéséről | 41:T/1504 | author | marriage and family |
+| 18 Sep 2018 | A demokrácia helyreállítása és a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges törvények módosításáról | 41:T/1499 | author | free speech and civil liberties |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében az Isztambuli Egyezmény elfogadásáról | 41:H/1503 | author | sex-based rights |
+| 18 Sep 2018 | A demokrácia helyreállítása érdekében a civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszüntetéséről | 41:H/1500 | author | free speech and civil liberties |
+| 3 Nov 2017 | A megszűnéssel fenyegetett magyarországi hospice-ellátás megmentése érdekében Magyarország 2018. évi központi költségvetéséről szóló 2017.… | 40:T/18148 | author | assisted dying |
+| 27 Oct 2016 | A tankötelezettség korhatárának tizenhatról tizennyolcadik életévre való felemelése érdekében a nemzeti köznevelésről szóló 2011. évi CXC.… | 40:T/12681 | author | parental rights and education |
+| 7 Dec 2015 | Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges módosításáról | 40:T/8131 | author | free speech and civil liberties |
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+| 7 Oct 2013 | Az élettársak és a bejegyzett élettársak családi kapcsolatának törvényi elismerése érdekében a Polgári Törvénykönyvről szóló 2013. évi V. t… | 39:T/12637 | author | marriage and family |
+| 6 May 2013 | A dohánykoncessziós pályázatok elbírálásával kapcsolatos visszaélések miatt hátrányba került családi vállalkozások megélhetését veszélyezte… | 39:T/11005 | author | marriage and family |
+
+## Questions on our ground (226)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Jul 2021 | Az elmúlt tíz évben mely köznevelési intézményben és hány alkalommal került sor a szülő hozzájárulása nélkül szexuális irányultságokat bemu… | 41:K/16806 | written question | sex-based rights, parental rights and education |
+| 20 Jul 2021 | Kíván-e eljárást indítani az elhíresült Pegasus kémszoftver ügy kapcsán annak kiderítésére, hogy jogszerűen használták-e Magyaroszágon ezt… | 41:K/16795 | written question | free speech and civil liberties |
+| 20 Jul 2021 | Ön valóban azt állítja, amit a Pesti Srácok ír, hogy a magyar kormány egyetlen szerve sem vásárolta meg a Pegasus kémszoftvert? Illetve, ho… | 41:K/16793 | written question | free speech and civil liberties |
+| 16 Jul 2021 | Az Orbán-kormány mostantól kémszoftverrel figyelheti meg az újságírókat, az ellenzéki képviselőket, civil szervezeteket és a gazdaság szere… | 41:K/16766 | written question | free speech and civil liberties |
+| 31 Mar 2021 | Hol a magyar családokért érzett felelősség Miniszterelnök Úr? | 41:K/15694 | written question | marriage and family |
+| 23 Sep 2020 | A magyar újságírókról gyűjtött információk mellett a külföldre látogató civil szervezetek, pártok, vagy egyházak képviselőiről is kell adat… | 41:K/12988 | written question | free speech and civil liberties, religious freedom |
+| 22 Sep 2020 | Mit üzen azoknak a magyar családoknak, akiknek a gyermeke szinte biztosan koronavírus-fertőzött, de az állami egészségügyi ellátás körében… | 41:K/12976 | written question | marriage and family |
+| 29 Aug 2019 | Részt vesz-e az irodalomtörténész a NAT általános, nem kerettantervi részeinek finomításában? | 41:K/7239 | written question | parental rights and education |
+| 25 Jul 2019 | Hajnal Gabriella miniszteri biztos irányítása alatt zajló NAT előkészítésben kapott-e bármilyen szerepet Takaró Mihály? Amennyiben igen, mi… | 41:K/6969 | written question | parental rights and education |
+| 4 Jul 2019 | Sikerült-e lezárni a civil szervezetek számára fenntartott 10%-os részesedés miatti vitát? | 41:K/6744 | written question | free speech and civil liberties |
+| 4 Jul 2019 | Igaz-e az a sajtóhír, amely szerint a május 13-i találkozón Orbán azt kérte Trumptól, gyakoroljon nyomást Norvégiára az úgynevezett Norvég… | 41:K/6742 | written question | free speech and civil liberties |
+| 4 Jul 2019 | Milyen határidőt szabott a kormány a NAT átdolgozására? | 41:K/6739 | written question | parental rights and education |
+| 4 Jul 2019 | A kormány álláspontja szerint miben nem elég keresztény, nem elég hazafias, vagy nem elég nemzeti a kidolgozott NAT? | 41:K/6734 | written question | parental rights and education |
+| 4 Jul 2019 | Igaz-e, hogy Takaró Mihály vezeti azt a munkacsoportot, amelynek feladata, hogy a tavaly szeptemberben elkészült, de rögtön átdolgozásra ít… | 41:K/6733 | written question | parental rights and education |
+| 6 May 2019 | Tudja-e a tárca államtitkára, hogy a rászorulók (az iskoláskorúak mintegy 50%-a) 2003 óta kapják térítésmentesen a tankönyveket, azaz ezt n… | 41:K/6039 | written question | parental rights and education |
+| 6 May 2019 | Mi a tárca álláspontja arról, hogy az EKE-OFI által uniós pénzből kifejlesztett kísérleti illetve újgenerációs tankönyvek megrendelése 2015… | 41:K/6038 | written question | parental rights and education |
+| 6 May 2019 | Miért állítja az államtitkár, hogy a 2019/2020. tanévi tankönyvjegyzék 50%-át a magánkiadók tankönyveinek száma teszi ki, holott ez csak 27… | 41:K/6036 | written question | parental rights and education |
+| 6 May 2019 | Miért állítja az államtitkár, hogy a 2019/2020. tanévi tankönyvjegyzékben 54 magánkiadó kiadványai is megtalálhatóak, holott ez a szám való… | 41:K/6035 | written question | parental rights and education |
+| 6 May 2019 | Hogyan lehet számon kérni új fejlesztések hiányát, ha 2014. január 1-jétől az Önök által életbe léptetett jogszabályok a magánkiadók számár… | 41:K/6034 | written question | parental rights and education |
+| 6 May 2019 | Hogyan állíthatja az államtitkár azt, hogy a tankönyvek árai átlagosan 70 százalékkal emelkedtek csak az MSZP kormányzása alatt, amikor a t… | 41:K/6033 | written question | parental rights and education |
+
+206 earlier item(s) are in the store.
 
 ## Notes
 

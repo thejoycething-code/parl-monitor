@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 3 (term 40, 41, 42)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 6 May 2014 to 8 May 2026 (Országgyűlés; term 40, 41, 42; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -32,11 +32,11 @@ Group spells, as the source dates them: Fidesz (6 May 2014 to 8 May 2026).
 
 - Recorded at votes in the store: Fidesz (first 6 May 2014, last 10 March 2026).
 
-## Votes on our ground (611)
+## Votes on our ground (613)
 
-Recorded positions (611): “igen” 423, “nem” 182, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 2.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 21, “nem” 9; parental rights and education: “igen” 93, “nem” 57; free speech and civil liberties: “igen” 88, “nem” 41, “bejelentett\_hianyzo” 1; religious freedom: “igen” 62, “nem” 16, “bejelentett\_hianyzo” 1; marriage and family: “igen” 146, “nem” 47, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 20, “nem” 8, “jelen\_nem\_szavazott” 1; watched only: “nem” 22, “igen” 21, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 605 vote(s): with their party's majority 605, against it 0.
+Recorded positions (613): “igen” 425, “nem” 182, “bejelentett\_hianyzo” 4, “jelen\_nem\_szavazott” 2.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 21, “nem” 9; parental rights and education: “igen” 93, “nem” 57; free speech and civil liberties: “igen” 88, “nem” 41, “bejelentett\_hianyzo” 1; religious freedom: “igen” 63, “nem” 16, “bejelentett\_hianyzo” 1; marriage and family: “igen” 147, “nem” 47, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 20, “nem” 8, “jelen\_nem\_szavazott” 1; watched only: “nem” 22, “igen” 21, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 607 vote(s): with their party's majority 607, against it 0.
 With us or against us, on the 32 recorded vote(s) with a verdict: with us 26, against us 6 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -64,13 +64,53 @@ The latest 20:
 | 18 Nov 2025 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-591 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+593 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (8)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 May 2025 | A közélet átláthatóságáról | 42:T/11923 | author | free speech and civil liberties |
+| 17 Mar 2025 | A gyülekezési jogról szóló 2018. évi LV. törvénynek a gyermekek védelmével összefüggő, valamint az ehhez kapcsolódó törvények módosításáról | 42:T/11201 | author | parental rights and education, free speech and civil liberties |
+| 23 Apr 2024 | A gyermekek védelme érdekében az internetes pornográf tartalmak elérhetőségének korlátozásáról, valamint egyes elektronikus kereskedelmi sz… | 42:T/8218 | author | parental rights and education, prostitution and trafficking |
+| 25 May 2021 | A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdekében egyes törvények módosításáról | 41:T/16365 | author | parental rights and education, prostitution and trafficking |
+| 26 Jun 2018 | A sportról szóló 2004. évi I. törvény és az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támogat… | 41:T/712 | author | free speech and civil liberties |
+| 12 Oct 2016 | Egyes gyermekvédelmi és egészségügyi tárgyú törvényeknek a gyermekek biztonságának és védelmének fokozása érdekében történő módosításáról | 40:T/12477 | author | parental rights and education |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
+| 25 Nov 2014 | A közszolgálati médiaszolgáltatásra és a médiapiacra vonatkozó egyes törvények módosításáról | 40:T/2189 | author | free speech and civil liberties |
+
+## Questions on our ground (22)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Oct 2025 | Mekkora segítséget jelent a háromgyermekes anyák SZJA-mentessége a magyar családoknak? | 42:I/12812 | interpellation | marriage and family |
+| 23 Apr 2025 | Elfogadhatónak tartja-e, ha egy képviselő a baromfiudvar lakóihoz hasonlítja a magyar családokat? | 42:I/11689 | interpellation | marriage and family |
+| 8 May 2024 | Hány magyar házaspár vette igénybe eddig a Kormány legújabb családpolitikai eszközét? | 42:I/8333 | interpellation | marriage and family |
+| 3 Apr 2024 | Továbbra is biztosítja-e a költségvetés a családtámogatási rendszer védelméhez szükséges forrásokat? | 42:I/8014 | interpellation | marriage and family |
+| 6 Dec 2023 | Miként segíti majd a CSOK Plusz a családalapítás előtt álló fiatalokat? | 42:I/6440 | interpellation | marriage and family |
+| 21 Apr 2021 | ,,Milyen új döntéseket hozott a Kormány a családok otthonteremtésének bővítésében?" | 41:I/16012 | interpellation | marriage and family |
+| 30 Mar 2021 | ,,Milyen eszközökkel segíti a Kormány a magyar családokat a koronavírus-járvány alatt?" | 41:I/15672 | interpellation | marriage and family |
+| 22 Feb 2021 | Kritizálni, majd felvenni a CSOK-ot - ez a baloldali logika? | 41:A/15149 | urgent question | marriage and family |
+| 22 May 2019 | Kell-e számítanunk további brüsszeli kritikákra a babaváró támogatással kapcsolatban? | 41:I/6203 | interpellation | marriage and family |
+| 25 Mar 2019 | Miért nem segíti a fiatal családokat a Demokratikus Koalíció terve? | 41:A/5474 | urgent question | marriage and family |
+| 18 Mar 2019 | Miért nem számíthatnak az ellenzékre a magyar családok? | 41:A/5353 | urgent question | marriage and family |
+| 11 Mar 2019 | Hogyan segítjük a gyermeket vállaló magyar családok otthonteremtését? | 41:A/5158 | urgent question | marriage and family |
+| 7 Dec 2018 | Miért nem támogatja Soros a családpolitikánkat? | 41:K/3946 | written question | marriage and family |
+| 10 Oct 2018 | Melyek a legújabb családtámogatási intézkedéseink? | 41:I/2268 | interpellation | marriage and family |
+| 1 Jun 2018 | Középpontban a családok! | 41:K/377 | written question | marriage and family |
+| 14 Feb 2018 | Milyen családtámogatási intézkedéseket vezetett be a Kormány az Országgyűlés segítségével az elmúlt 4 évben? | 40:I/19793 | interpellation | marriage and family |
+| 7 Sep 2016 | Soha nem látott segítség a gyermeket nevelő családoknak | 40:I/11976 | interpellation | marriage and family |
+| 7 Oct 2015 | Van mit tanulnia a magyaroktól az Európai Uniónak családpolitika terén is! | 40:I/6537 | interpellation | marriage and family |
+| 3 Sep 2015 | Hány gyermek kap ingyen étkezést és tankönyvet az idei évben? | 40:A/6064 | urgent question | parental rights and education |
+| 31 Aug 2015 | Családbarát kormányzás! | 40:I/5997 | interpellation | marriage and family |
+
+2 earlier item(s) are in the store.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 230 of 234 recorded vote(s) (3 excused or on leave, 1 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 62 of 66 recorded vote(s) (3 excused or on leave, 1 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

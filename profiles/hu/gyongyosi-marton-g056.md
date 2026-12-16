@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 25 June 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 9.1 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 9.1 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 25 June 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,31 @@ The latest 20:
 | 1 Apr 2019 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Az Európai Unió adatvédelmi reformjának végrehajtása érdekében szükséges törvénymódosításokról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
 957 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 2 Jun 2016 | A civil szervezetek külföldi bevételeinek nyilvántartásáról és nyilvánosságra hozataláról | 40:H/10983 | author | free speech and civil liberties |
+| 4 Jul 2014 | A kijevi kormány tudtával és utasítására Kelet-Ukrajnában folyó népirtás, valamint az ehhez nyújtott külföldi támogatás elítéléséről | 40:H/544 | author | free speech and civil liberties |
+| 3 Oct 2013 | A civil szervezetek külföldi bevételeinek nyilvántartásáról és nyilvánosságra hozásáról | 39:H/12588 | author | free speech and civil liberties |
+| 5 Nov 2012 | "A muszlimok ártatlansága" című film készítésének elítéléséről | 39:H/9010 | author | religious freedom |
+
+## Questions on our ground (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Apr 2019 | Kérdések a Hungary Helps Ügynökséggel kapcsolatosan | 41:K/5882 | written question | religious freedom |
+| 25 Mar 2019 | 41 300 fő volt a természetes fogyás 2018-ban. Milyen változásokat várnak az új családvédelmi akciótervtől? | 41:K/5483 | written question | marriage and family |
+| 25 Mar 2019 | Mennyire váltotta be a hozzá fűzött reményeket a CSOK? 3 | 41:K/5480 | written question | marriage and family |
+| 14 Mar 2019 | Vizsgálták-e, hogy miért sikertelen az eddigi kormányzati családpolitika? 2. | 41:K/5295 | written question | marriage and family |
+| 5 Mar 2019 | Mennyire váltotta be a hozzá fűzött reményeket a CSOK? 2. | 41:K/5050 | written question | marriage and family |
+| 26 Feb 2019 | Vizsgálták-e, hogy miért sikertelen az eddigi kormányzati családpolitika? | 41:K/4791 | written question | marriage and family |
+| 19 Feb 2019 | Tarolnak a régi barátok, családi vállalkozások a GINOP pályázatain? | 41:K/4662 | written question | marriage and family |
+| 15 Feb 2019 | Mennyire váltotta be a hozzá fűzött reményeket a CSOK? | 41:K/4564 | written question | marriage and family |
+| 14 Feb 2019 | Milyen eredményeket ért el eddig az Önök családpolitikája? | 41:K/4560 | written question | marriage and family |
+| 5 Dec 2016 | Fontosabb a családi és baráti vagyon gyarapodása, mint a nemzet biztonsága? | 40:A/13160 | urgent question | marriage and family |
+| 8 Dec 2014 | Dilettantizmus vagy szándékos dezinformáció: Miért torzít a KNBSZ? | 40:I/2310 | interpellation | free speech and civil liberties |
 
 ## Notes
 

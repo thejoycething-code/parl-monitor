@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2019 (the first mandate in the record, from 8 July 2019; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 2.8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 2.8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 July 2019 to 1 May 2022 (Országgyűlés; term 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: Jobbik (8 July 2019 to 1 May 2022).
 
 - Recorded at votes in the store: Jobbik (first 8 July 2019, last 10 March 2022).
 
-## Votes on our ground (126)
+## Votes on our ground (128)
 
-Recorded positions (126): “igen” 57, “nem” 27, “bejelentett\_hianyzo” 26, “tartozkodott” 12, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1.
-By area (every vote): sex-based rights: “nem” 3, “bejelentett\_hianyzo” 2, “igen” 2; parental rights and education: “igen” 12, “bejelentett\_hianyzo” 4, “nem” 4, “tartozkodott” 4, “nem\_szavazott” 1; free speech and civil liberties: “bejelentett\_hianyzo” 5, “nem” 4, “tartozkodott” 4, “igen” 2, “jelen\_nem\_szavazott” 2; religious freedom: “bejelentett\_hianyzo” 10, “igen” 8, “nem” 3, “tartozkodott” 2; marriage and family: “igen” 25, “nem” 11, “bejelentett\_hianyzo” 7, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 9, “nem” 3, “bejelentett\_hianyzo” 2, “tartozkodott” 1; watched only: “igen” 6, “nem” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 80, against it 0.
+Recorded positions (128): “igen” 58, “nem” 27, “bejelentett\_hianyzo” 26, “tartozkodott” 13, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1.
+By area (every vote): sex-based rights: “nem” 3, “bejelentett\_hianyzo” 2, “igen” 2; parental rights and education: “igen” 12, “bejelentett\_hianyzo” 4, “nem” 4, “tartozkodott” 4, “nem\_szavazott” 1; free speech and civil liberties: “bejelentett\_hianyzo” 5, “nem” 4, “tartozkodott” 4, “igen” 2, “jelen\_nem\_szavazott” 2; religious freedom: “bejelentett\_hianyzo” 10, “igen” 9, “nem” 3, “tartozkodott” 2; marriage and family: “igen” 25, “nem” 11, “bejelentett\_hianyzo” 7, “tartozkodott” 5, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 9, “nem” 3, “bejelentett\_hianyzo” 2, “tartozkodott” 1; watched only: “igen” 6, “nem” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 81, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,13 @@ The latest 20:
 | 15 Jun 2021 | nem | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-106 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+108 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Apr 2020 | Mi lesz a csonka családokkal? | 41:K/9983 | written question | marriage and family |
 
 ## Notes
 

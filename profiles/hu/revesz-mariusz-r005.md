@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 6 (term 36, 37, 38, 39, 40, 41)
-- **Years of service:** 23.5 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 23.5 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 15 September 2014 to 1 May 2022 (Országgyűlés; term 40, 41; Fidesz); 18 June 1998 to 5 May 2014 (Országgyűlés; term 36, 37, 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,11 +30,11 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 5 May 2014); Fid
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 10 March 2022).
 
-## Votes on our ground (1219)
+## Votes on our ground (1234)
 
-Recorded positions (1219): “igen” 651, “nem” 514, “jelen\_nem\_szavazott” 35, “nem\_szavazott” 13, “tartozkodott” 6.
-By area (every vote): abortion: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; assisted dying: “nem” 1; sex-based rights: “igen” 14, “nem” 10, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1; parental rights and education: “nem” 238, “igen” 202, “jelen\_nem\_szavazott” 22, “nem\_szavazott” 2; free speech and civil liberties: “igen” 157, “nem” 112, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; religious freedom: “igen” 95, “nem” 47, “tartozkodott” 4; marriage and family: “igen” 166, “nem” 93, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 5, “tartozkodott” 2; surrogacy and embryology: “igen” 3, “nem\_szavazott” 1; prostitution and trafficking: “igen” 20, “nem” 5, “nem\_szavazott” 1; watched only: “nem” 35, “igen” 29, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1165 vote(s): with their party's majority 1146, against it 19.
+Recorded positions (1234): “igen” 657, “nem” 522, “jelen\_nem\_szavazott” 35, “nem\_szavazott” 13, “tartozkodott” 7.
+By area (every vote): abortion: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; assisted dying: “nem” 1; sex-based rights: “igen” 18, “nem” 18, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “nem” 238, “igen” 202, “jelen\_nem\_szavazott” 22, “nem\_szavazott” 2; free speech and civil liberties: “igen” 157, “nem” 112, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; religious freedom: “igen” 96, “nem” 47, “tartozkodott” 4; marriage and family: “igen” 167, “nem” 93, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 5, “tartozkodott” 2; surrogacy and embryology: “igen” 3, “nem\_szavazott” 1; prostitution and trafficking: “igen” 20, “nem” 5, “nem\_szavazott” 1; watched only: “nem” 35, “igen” 29, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1179 vote(s): with their party's majority 1160, against it 19.
 With us or against us, on the 30 recorded vote(s) with a verdict: with us 26, against us 4 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,7 +62,24 @@ The latest 20:
 | 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-1199 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1214 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Oct 2016 | Egyes gyermekvédelmi és egészségügyi tárgyú törvényeknek a gyermekek biztonságának és védelmének fokozása érdekében történő módosításáról | 40:T/12477 | author | parental rights and education |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
+| 21 Dec 2011 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról | 39:T/5315 | author | religious freedom |
+
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 11 Nov 2015 | Igazságosnak tartja-e, hogy Gyurcsány Ferenc pártjának javaslata szerint a kvótarendszer miatt Magyarországra kerülő embereket felújított ö… | 40:I/7431 | interpellation | marriage and family |
+| 9 Sep 2013 | Hogyan segíti a kiskeresetű családok mindennapjait az adókedvezmény kiszélesítése? | 39:A/12129 | urgent question | marriage and family |
+| 22 Oct 2008 | Mikor veszik figyelembe végre a családvédelemmel foglalkozó szakemberek figyelmeztetését, hogy a gyermekek hetes ellátásának hiánya a gyerm… | 38:I/6630 | interpellation | marriage and family |
+| 21 Nov 2007 | Összeegyeztethető-e a sajtószabadsággal, hogy munkájukat végző újságírókat tartóztatnak le, annak ellenére, hogy ellenállást nem tanúsítana… | 38:I/4447 | interpellation | free speech and civil liberties |
 
 ## Notes
 

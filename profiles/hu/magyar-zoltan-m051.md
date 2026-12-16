@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 1 May 2022 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 1 May 2022).
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 10 March 2022).
 
-## Votes on our ground (1116)
+## Votes on our ground (1118)
 
-Recorded positions (1116): “igen” 540, “nem” 295, “tartozkodott” 129, “nem\_szavazott” 67, “bejelentett\_hianyzo” 60, “jelen\_nem\_szavazott” 25.
-By area (every vote): abortion: “bejelentett\_hianyzo” 1, “igen” 1; sex-based rights: “igen” 11, “nem” 9, “tartozkodott” 4, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “igen” 226, “nem” 110, “tartozkodott” 61, “nem\_szavazott” 10, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 6; free speech and civil liberties: “igen” 109, “nem” 79, “bejelentett\_hianyzo” 27, “nem\_szavazott” 25, “tartozkodott” 22, “jelen\_nem\_szavazott” 4; religious freedom: “igen” 54, “nem” 42, “nem\_szavazott” 18, “tartozkodott” 17, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 4; marriage and family: “igen” 116, “nem” 54, “tartozkodott” 21, “bejelentett\_hianyzo” 20, “nem\_szavazott” 10, “jelen\_nem\_szavazott” 4; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 15, “nem” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; watched only: “igen” 46, “nem” 12, “tartozkodott” 6, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 833 vote(s): with their party's majority 827, against it 6.
+Recorded positions (1118): “igen” 541, “nem” 295, “tartozkodott” 130, “nem\_szavazott” 67, “bejelentett\_hianyzo” 60, “jelen\_nem\_szavazott” 25.
+By area (every vote): abortion: “bejelentett\_hianyzo” 1, “igen” 1; sex-based rights: “igen” 11, “nem” 9, “tartozkodott” 4, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “igen” 226, “nem” 110, “tartozkodott” 61, “nem\_szavazott” 10, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 6; free speech and civil liberties: “igen” 109, “nem” 79, “bejelentett\_hianyzo” 27, “nem\_szavazott” 25, “tartozkodott” 22, “jelen\_nem\_szavazott” 4; religious freedom: “igen” 55, “nem” 42, “nem\_szavazott” 18, “tartozkodott” 17, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 4; marriage and family: “igen” 116, “nem” 54, “tartozkodott” 22, “bejelentett\_hianyzo” 20, “nem\_szavazott” 10, “jelen\_nem\_szavazott” 4; surrogacy and embryology: “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 15, “nem” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; watched only: “igen” 46, “nem” 12, “tartozkodott” 6, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 834 vote(s): with their party's majority 828, against it 6.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 22, against us 2 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,40 @@ The latest 20:
 | 15 Jun 2021 | nem | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-1096 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1098 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 19 Feb 2015 | Az önkormányzati médiaszolgáltatások és sajtótermékek kiegyensúlyozottsága érdekében szükséges szabályok megállapítása érdekében a médiaszo… | 40:T/3176 | author | free speech and civil liberties |
+
+## Questions on our ground (25)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 24 Nov 2021 | Nem lesz magyar sertéshús a családok asztalán? | 41:K/17680 | written question | marriage and family |
+| 4 May 2019 | Családtámogatáshoz elfogadnak tippet? | 41:K/6005 | written question | marriage and family |
+| 29 Jan 2018 | A felzárkóztatási program eredménye Pilismaróton: bizonytalanságban élő családok. | 40:K/19625 | written question | marriage and family |
+| 24 Oct 2017 | Csak a szokásos fideszes propaganda kommunikációs része az "ingyenes közműcsatlakozás", valamint a "Családok éve", vagy valódi intézkedések… | 40:K/17992 | written question | marriage and family |
+| 14 Sep 2017 | Csak a szokásos fideszes propaganda kommunikációs része az "ingyenes közműcsatlakozás", valamint a "Családok éve", vagy valódi intézkedések… | 40:K/17358 | written question | marriage and family |
+| 14 Jun 2017 | Az albán pékségek után most az albán fagyizók teszik tönkre a magyar családokat? | 40:K/16130 | written question | marriage and family |
+| 14 Jun 2017 | Aláírók hiányában kerültek nehéz helyzetbe gazdálkodó családok ezrei? | 40:K/16129 | written question | marriage and family |
+| 14 Feb 2017 | Hogy kívánja segíteni a Kormány a családi szikvízüzemeket? | 40:K/13955 | written question | marriage and family |
+| 14 Feb 2017 | Iván, Újkér, Egyházasfalu, Pusztacsalád, Csáfordjánosfa, Csér Községi Önkormányzatok Képviselő-testülete kérdezett, Önök válaszolnak? | 40:K/13948 | written question | religious freedom |
+| 23 Sep 2016 | Milyen választ ad a Kormány a 107 civil szervezet CETA-val kapcsolatos kérdéseire? | 40:K/12235 | written question | free speech and civil liberties |
+| 4 Apr 2016 | A korrupció ötven árnyalata - A sokat hangoztatott családi gazdaságok támogatása alatt kizárólag a felcsúti Mészáros, Tiborcz, Csányi és né… | 40:A/9926 | urgent question | marriage and family |
+| 13 Nov 2015 | Csányi cégei továbbra is tarolnak. Mikor fejezik be a hazudozást kormányoldalon a családi vállalkozások támogatását illetően? | 40:K/7490 | written question | marriage and family |
+| 22 Oct 2015 | A Fidesz hamis ígérete után tönkrement bérfőzdék és becsapott családok maradnak? Elbukott a pálinka-szabadságharc? | 40:K/6822 | written question | marriage and family |
+| 29 Apr 2015 | Példaértékű vetőmagprogram a Váci Egyházmegye támogatásával? | 40:K/4572 | written question | religious freedom |
+| 19 Mar 2015 | Mely civil szervezetek és mekkora összeget nyertek el a parlagfű-gyérítésre kiírt pályázatokon? | 40:K/3929 | written question | free speech and civil liberties |
+| 10 Feb 2015 | Az MVH rugalmatlansága gazdálkodó családok évtizedes munkáját teheti tönkre? | 40:K/3024 | written question | marriage and family |
+| 6 Aug 2014 | Miért játszik a Kormány a mezőgazdaságban tevékenykedő családi vállalkozások megélhetésével? | 40:K/1028 | written question | marriage and family |
+| 13 Sep 2013 | Elfogadhatónak tartja a Kormány, hogy a világrekordnak számító magas áfa miatt családok tízezrei nem jutnak megfelelő mennyiségű és minőség… | 39:K/12220 | written question | marriage and family |
+| 29 Apr 2013 | Miért nem a helyben lakó gazdálkodó családokat támogatja az állam? | 39:K/10948 | written question | marriage and family |
+| 24 Apr 2013 | A Fidesznek Kajászó, Lepsény, Segesd, Nagyatád, Csorna, Csákvár, a Borsodi Mezőség és még számtalan településen nyilvánvalóvá vált állami f… | 39:I/10869 | interpellation | marriage and family |
+
+5 earlier item(s) are in the store.
 
 ## Notes
 

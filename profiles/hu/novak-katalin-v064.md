@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 1 May 2022 (Országgyűlés; term 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,10 +28,10 @@ Group spells, as the source dates them: Fidesz (8 May 2018 to 1 May 2022).
 
 - Recorded at votes in the store: Fidesz (first 8 May 2018, last 10 March 2022).
 
-## Votes on our ground (219)
+## Votes on our ground (221)
 
-Recorded positions (219): “igen” 127, “nem” 46, “bejelentett\_hianyzo” 38, “nem\_szavazott” 8.
-By area (every vote): sex-based rights: “igen” 5, “nem” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 22, “nem” 7, “bejelentett\_hianyzo” 4; free speech and civil liberties: “igen” 37, “bejelentett\_hianyzo” 10, “nem” 9, “nem\_szavazott” 1; religious freedom: “igen” 27, “nem” 7, “nem\_szavazott” 5, “bejelentett\_hianyzo” 1; marriage and family: “igen” 32, “bejelentett\_hianyzo” 19, “nem” 16, “nem\_szavazott” 2; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 8, “nem” 7; watched only: “igen” 7, “nem” 6, “bejelentett\_hianyzo” 1.
+Recorded positions (221): “igen” 127, “nem” 46, “bejelentett\_hianyzo” 40, “nem\_szavazott” 8.
+By area (every vote): sex-based rights: “igen” 5, “nem” 2, “bejelentett\_hianyzo” 1; parental rights and education: “igen” 22, “nem” 7, “bejelentett\_hianyzo” 4; free speech and civil liberties: “igen” 37, “bejelentett\_hianyzo” 10, “nem” 9, “nem\_szavazott” 1; religious freedom: “igen” 27, “nem” 7, “nem\_szavazott” 5, “bejelentett\_hianyzo” 2; marriage and family: “igen” 32, “bejelentett\_hianyzo” 20, “nem” 16, “nem\_szavazott” 2; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 8, “nem” 7; watched only: “igen” 7, “nem” 6, “bejelentett\_hianyzo” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 173 vote(s): with their party's majority 173, against it 0.
 With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,7 +60,7 @@ The latest 20:
 | 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-199 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

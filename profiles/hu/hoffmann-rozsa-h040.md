@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 3 (term 38, 39, 40)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 7 May 2018 (Országgyűlés; term 38, 39, 40; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: KDNP (16 May 2006 to 7 May 2018).
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 21 March 2018).
 
-## Votes on our ground (1002)
+## Votes on our ground (1015)
 
-Recorded positions (1002): “nem” 451, “igen” 418, “nem\_szavazott” 53, “jelen\_nem\_szavazott” 41, “bejelentett\_hianyzo” 35, “tartozkodott” 4.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 9, “nem” 7, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 240, “igen” 137, “jelen\_nem\_szavazott” 28, “bejelentett\_hianyzo” 17, “nem\_szavazott” 9, “tartozkodott” 1; free speech and civil liberties: “igen” 105, “nem” 88, “nem\_szavazott” 12, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 4; religious freedom: “igen” 52, “nem” 32, “nem\_szavazott” 18, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; marriage and family: “igen” 110, “nem” 72, “bejelentett\_hianyzo” 7, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 6, “tartozkodott” 1; surrogacy and embryology: “bejelentett\_hianyzo” 1, “igen” 1; prostitution and trafficking: “igen” 7, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1; watched only: “nem” 30, “igen” 21, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 869 vote(s): with their party's majority 868, against it 1.
+Recorded positions (1015): “nem” 457, “igen” 423, “nem\_szavazott” 53, “jelen\_nem\_szavazott” 41, “bejelentett\_hianyzo” 35, “tartozkodott” 6.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 14, “nem” 13, “nem\_szavazott” 2, “tartozkodott” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 240, “igen” 137, “jelen\_nem\_szavazott” 28, “bejelentett\_hianyzo” 17, “nem\_szavazott” 9, “tartozkodott” 1; free speech and civil liberties: “igen” 105, “nem” 88, “nem\_szavazott” 12, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 4; religious freedom: “igen” 52, “nem” 32, “nem\_szavazott” 18, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; marriage and family: “igen” 110, “nem” 72, “bejelentett\_hianyzo” 7, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 6, “tartozkodott” 1; surrogacy and embryology: “bejelentett\_hianyzo” 1, “igen” 1; prostitution and trafficking: “igen” 7, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1; watched only: “nem” 30, “igen” 21, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 880 vote(s): with their party's majority 879, against it 1.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,24 @@ The latest 20:
 | 18 Sep 2017 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-982 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+995 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Oct 2016 | Egyes gyermekvédelmi és egészségügyi tárgyú törvényeknek a gyermekek biztonságának és védelmének fokozása érdekében történő módosításáról | 40:T/12477 | author | parental rights and education |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
+
+## Questions on our ground (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 25 Oct 2016 | Sikerül-e egyensúlyban tartani a nők foglalkoztatásának bővítését és a gyermekvállalás ösztönzését? | 40:I/12665 | interpellation | marriage and family |
+| 17 Nov 2014 | Látszanak-e már a GYED extra bevezetésének eredményei? | 40:A/2057 | urgent question | marriage and family |
+| 10 Sep 2014 | Tanévkezdés, tankönyvellátás | 40:I/1221 | interpellation | parental rights and education |
+| 20 Dec 2008 | Milyen módon kívánja előmozdítani az oktatás céljait magas színvonalú és elfogadható árú tankönyvekkel ellátni képes tankönyvpiac megteremt… | 38:K/8364 | written question | parental rights and education |
+| 20 Dec 2008 | Megtörtént-e az egyházak finanszírozásának rendezése? | 38:K/8163 | written question | religious freedom |
 
 ## Notes
 

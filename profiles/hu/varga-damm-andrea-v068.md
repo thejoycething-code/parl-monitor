@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 1 May 2022 (Országgyűlés; term 41; Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -31,10 +31,10 @@ Group spells, as the source dates them: Jobbik (8 May 2018 to 27 May 2020); füg
 
 - Recorded at votes in the store: Jobbik (first 8 May 2018, last 19 May 2020); független (first 2 June 2020, last 10 March 2022).
 
-## Votes on our ground (219)
+## Votes on our ground (221)
 
-Recorded positions (219): “igen” 82, “nem” 42, “bejelentett\_hianyzo” 29, “nem\_szavazott” 29, “tartozkodott” 29, “jelen\_nem\_szavazott” 8.
-By area (every vote): sex-based rights: “nem” 3, “igen” 2, “tartozkodott” 2, “nem\_szavazott” 1; parental rights and education: “igen” 14, “tartozkodott” 8, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3, “nem” 2, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 19, “nem” 18, “bejelentett\_hianyzo” 12, “tartozkodott” 5, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 12, “nem\_szavazott” 12, “tartozkodott” 7, “nem” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; marriage and family: “igen” 28, “nem” 11, “nem\_szavazott” 10, “bejelentett\_hianyzo” 9, “tartozkodott” 8, “jelen\_nem\_szavazott” 3; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 8, “tartozkodott” 5, “nem” 1, “nem\_szavazott” 1; watched only: “igen” 9, “bejelentett\_hianyzo” 2, “nem” 2, “nem\_szavazott” 1.
+Recorded positions (221): “igen” 82, “nem” 42, “bejelentett\_hianyzo” 31, “nem\_szavazott” 29, “tartozkodott” 29, “jelen\_nem\_szavazott” 8.
+By area (every vote): sex-based rights: “nem” 3, “igen” 2, “tartozkodott” 2, “nem\_szavazott” 1; parental rights and education: “igen” 14, “tartozkodott” 8, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3, “nem” 2, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 19, “nem” 18, “bejelentett\_hianyzo” 12, “tartozkodott” 5, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 12, “nem\_szavazott” 12, “tartozkodott” 7, “nem” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2; marriage and family: “igen” 28, “nem” 11, “bejelentett\_hianyzo” 10, “nem\_szavazott” 10, “tartozkodott” 8, “jelen\_nem\_szavazott” 3; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 8, “tartozkodott” 5, “nem” 1, “nem\_szavazott” 1; watched only: “igen” 9, “bejelentett\_hianyzo” 2, “nem” 2, “nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 66, against it 0.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -63,7 +63,20 @@ The latest 20:
 | 15 Jun 2021 | tartozkodott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | tartozkodott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-199 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 Dec 2019 | Az Isztambuli Egyezményhez való halaszthatatlan csatlakozásról | 41:H/8443 | author | sex-based rights |
+| 23 Nov 2018 | Az Isztambuli Egyezmény elfogadásáról | 41:H/3669 | author | sex-based rights |
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Apr 2020 | Várható-e a közeljövőben, hogy a meddőség kezelése előtt emelkedett, hivatalosan nem létező akadályok leomlanak? | 41:K/10290 | written question | surrogacy and embryology |
 
 ## Notes
 

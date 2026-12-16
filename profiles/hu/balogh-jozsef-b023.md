@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 4 (term 36, 37, 38, 39)
-- **Years of service:** 15.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 15.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 5 May 2014 (Országgyűlés; term 36, 37, 38, 39; FKGP / Fidesz / Fidesz / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -24,11 +24,11 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 30 April 2013); független (first 6 May 2013, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem” 398, “igen” 366, “nem\_szavazott” 15, “tartozkodott” 5, “jelen\_nem\_szavazott” 4.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 2; parental rights and education: “nem” 220, “igen” 133, “nem\_szavazott” 4; free speech and civil liberties: “igen” 82, “nem” 77, “nem\_szavazott” 6; religious freedom: “igen” 48, “nem” 29, “tartozkodott” 4, “nem\_szavazott” 1; marriage and family: “igen” 91, “nem” 63, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 18, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 654 vote(s): with their party's majority 651, against it 3.
+Recorded positions (801): “nem” 408, “igen” 369, “nem\_szavazott” 15, “tartozkodott” 5, “jelen\_nem\_szavazott” 4.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “nem” 12, “igen” 9; parental rights and education: “nem” 220, “igen” 133, “nem\_szavazott” 4; free speech and civil liberties: “igen” 82, “nem” 77, “nem\_szavazott” 6; religious freedom: “igen” 48, “nem” 29, “tartozkodott” 4, “nem\_szavazott” 1; marriage and family: “igen” 91, “nem” 63, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 18, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 667 vote(s): with their party's majority 663, against it 4.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,23 @@ The latest 20:
 | 9 Dec 2013 | igen | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | független (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Nov 2011 | Milyen élelmiszer-biztonsági feltételeknek kell eleget tenni egy családi lángossütő-vállalkozásnak? | 39:K/5041 | written question | marriage and family |
+| 19 Nov 2010 | Milyen pályázati lehetőségek, állami vagy EU-s támogatások állnak rendelkezésre családi gazdálkodók részére csepegtető öntözőrendszer kiépí… | 39:K/1742 | written question | marriage and family |
+| 8 Nov 2010 | Milyen kiegészítő támogatásokat kapnak az egyházi fenntartásba adott kistelepülési iskolák a Nemzeti Ügyek Kormányától? | 39:K/1613 | written question | religious freedom |
+| 12 Oct 2010 | Számíthat-e segítségre a Nemzeti Ügyek Kormányától a Dunavecsei Református Egyházközség temploma felújításához? | 39:K/1348 | written question | religious freedom |
+| 24 Aug 2010 | Kérdés az anyakönyvezésről | 39:K/1058 | written question | marriage and family |
+| 4 Aug 2010 | Milyen pályázati forrásokra támaszkodhat céljai eléréséhez a kérdésben említett családi vállalkozás? | 39:K/968 | written question | marriage and family |
+| 28 Aug 2009 | Hogyan segíti a kormányzat a tanyasi családokat a tanyáik villamosítása ügyében? | 38:K/10496 | written question | marriage and family |
+| 17 Aug 2009 | Hogyan kíván segíteni az elszabadult törlesztőrészletek miatt ellehetetlenült családokon? | 38:K/10364 | written question | marriage and family |
+| 29 Jul 2009 | Milyen érdemi lépéseket kíván tenni a Kormány a végrehajtás által fenyegetett családok védelme érdekében? | 38:K/10213 | written question | marriage and family |
+| 27 Jan 2009 | Mit kíván tenni a magyarországi tanyákon élő családok esélyegyenlőségének biztosítása érdekében? | 38:K/8657 | written question | marriage and family |
+| 19 Dec 2008 | Mit kíván tenni a magyarországi tanyákon élő családok életminőségének javítása, valamint esélyegyenlőségük megvalósítása érdekében? | 38:K/8036 | written question | marriage and family |
 
 ## Notes
 

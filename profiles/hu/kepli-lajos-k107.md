@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 25 June 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 9.1 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 9.1 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 25 June 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,12 @@ The latest 20:
 | 1 Apr 2019 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Az Európai Unió adatvédelmi reformjának végrehajtása érdekében szükséges törvénymódosításokról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
 957 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Jun 2016 | Tengerre magyar? Miért űzi el újabb és újabb sarcok bevezetésével a Kormány a Balatontól a belföldi nyaralásra vágyó magyar családokat? | 40:I/10957 | interpellation | marriage and family |
 
 ## Notes
 

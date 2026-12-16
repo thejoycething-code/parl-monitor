@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,27 @@ The latest 20:
 | 2 Dec 2013 | igen | Jobbik (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
 663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 Feb 2011 | A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | 39:T/2452 | author | marriage and family |
+| 30 Sep 2010 | A családok támogatásáról szóló 1998. évi LXXXIV. törvény módosításáról | 39:T/1238 | author | marriage and family |
+
+## Questions on our ground (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Mar 2014 | A 16 százalékos jövedelemadót fizető szolgálati járandóságosok hogyan rendelkezhetnek adójuk 1 százalékának civil szervezet támogatására tö… | 39:K/13835 | written question | free speech and civil liberties |
+| 3 Mar 2014 | A 16 százalékos jövedelemadót fizető szolgálati járadékosok hogyan rendelkezhetnek adójuk 1 százalékának civil szervezet támogatására törté… | 39:K/13832 | written question | free speech and civil liberties |
+| 13 Feb 2013 | Egyenlő-e az egyenlő bánásmód? | 39:I/9994 | interpellation | sex-based rights |
+| 23 Aug 2012 | Ingyenes-e az ingyenes tankönyvellátás, és a jogosultság csak a tankönyvekre vonatkozik, vagy a munkafüzetekre is? | 39:K/8163 | written question | parental rights and education |
+| 27 Mar 2012 | Mikor tesz végre a kormány érdemi, hatékony lépéseket a magyar agrárium, a családi gazdaságok, agrárszövetkezetek újraélesztésére, az egymi… | 39:K/6522 | written question | marriage and family |
+| 13 Mar 2012 | Mikor tesz végre a kormány érdemi, hatékony lépéseket a magyar agrárium, a családi gazdaságok, agrárszövetkezetek újraélesztésére, az egymi… | 39:I/6353 | interpellation | marriage and family |
+| 9 Feb 2011 | Hogyan kívánja a kormány megsegíteni a társadalom gazdasági, erkölcsi alapját jelentő, egzisztenciális összeomlás szélén álló családok, töb… | 39:I/2282 | interpellation | marriage and family |
+| 15 Oct 2010 | Kívánja-e a kormány a családi pótlékra jogosultság korhatárát egészséges gyermekeknél is 20 évről ismét 23-ra emelni? | 39:K/1370 | written question | marriage and family |
+| 17 Sep 2010 | Kívánja-e a kormány a családi pótlékra jogosultság korhatárát egészséges gyermekeknél is 20 évről ismét 23-ra emelni? | 39:I/1192 | interpellation | marriage and family |
 
 ## Notes
 

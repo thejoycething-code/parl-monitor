@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 10 July 2020
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 4 (term 36, 37, 39, 41)
-- **Years of service:** 11.8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 11.8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 10 July 2020 (Országgyűlés; term 41; Fidesz); 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Fidesz); 27 August 2004 to 15 May 2006 (Országgyűlés; term 37; Fidesz); 18 June 1998 to 14 May 2002 (Országgyűlés; term 36; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 14 May 2002); Fi
 
 - Recorded at votes in the store: Fidesz (first 14 May 2010, last 3 July 2020).
 
-## Votes on our ground (831)
+## Votes on our ground (833)
 
-Recorded positions (831): “igen” 404, “nem” 386, “jelen\_nem\_szavazott” 27, “nem\_szavazott” 8, “bejelentett\_hianyzo” 4, “tartozkodott” 2.
-By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 8, “nem” 1; parental rights and education: “nem” 202, “igen” 119, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 2, “tartozkodott” 1; free speech and civil liberties: “igen” 111, “nem” 87, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; religious freedom: “igen” 66, “nem” 32, “jelen\_nem\_szavazott” 6, “tartozkodott” 1; marriage and family: “igen” 94, “nem” 50, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 7, “nem” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; watched only: “nem” 23, “igen” 21, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 790 vote(s): with their party's majority 788, against it 2.
+Recorded positions (833): “igen” 406, “nem” 386, “jelen\_nem\_szavazott” 27, “nem\_szavazott” 8, “bejelentett\_hianyzo” 4, “tartozkodott” 2.
+By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 8, “nem” 1; parental rights and education: “nem” 202, “igen” 119, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 2, “tartozkodott” 1; free speech and civil liberties: “igen” 111, “nem” 87, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; religious freedom: “igen” 67, “nem” 32, “jelen\_nem\_szavazott” 6, “tartozkodott” 1; marriage and family: “igen” 95, “nem” 50, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 7, “nem” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; watched only: “nem” 23, “igen” 21, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 792 vote(s): with their party's majority 790, against it 2.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 19 May 2020 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az egyházak szociális és gyermekvédelmi ellátások terén betöltött szerepének megerősítéséről | parental rights and education, religious freedom, tier 2 |
 | 19 May 2020 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A büntetőeljárásról szóló törvény és más kapcsolódó törvények módosításáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A büntetőeljárásról szóló törvény és más kapcsolódó törvények módosításáról” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
-811 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+813 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

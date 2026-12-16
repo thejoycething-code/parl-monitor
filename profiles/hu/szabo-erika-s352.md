@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 5 (term 34, 36, 37, 38, 39)
-- **Years of service:** 20 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 20 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 5 May 2014 (Országgyűlés; term 36, 37, 38, 39; Fidesz); 2 May 1990 to 27 June 1994 (Országgyűlés; term 34; SZDSZ)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: SZDSZ (2 May 1990 to 27 June 1994); Fide
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem” 400, “igen” 365, “nem\_szavazott” 14, “tartozkodott” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 2; parental rights and education: “nem” 220, “igen” 126, “nem\_szavazott” 11; free speech and civil liberties: “igen” 87, “nem” 78; religious freedom: “igen” 46, “nem” 30, “tartozkodott” 4, “nem\_szavazott” 2; marriage and family: “igen” 95, “nem” 62, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 5, “nem\_szavazott” 1; watched only: “igen” 19, “nem” 19.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 765 vote(s): with their party's majority 765, against it 0.
+Recorded positions (801): “nem” 410, “igen” 368, “nem\_szavazott” 14, “tartozkodott” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “nem” 12, “igen” 9; parental rights and education: “nem” 220, “igen” 126, “nem\_szavazott” 11; free speech and civil liberties: “igen” 87, “nem” 78; religious freedom: “igen” 46, “nem” 30, “tartozkodott” 4, “nem\_szavazott” 2; marriage and family: “igen” 95, “nem” 62, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 5, “nem\_szavazott” 1; watched only: “igen” 19, “nem” 19.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 778 vote(s): with their party's majority 777, against it 1.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,17 @@ The latest 20:
 | 9 Dec 2013 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 1 Dec 2009 | Meddig terjed a sajtószabadság határa? | 38:K/11403 | written question | free speech and civil liberties |
+| 9 Nov 2009 | Meddig terjed a sajtószabadság határa? | 38:K/11161 | written question | free speech and civil liberties |
+| 26 Oct 2009 | Meddig terjed a sajtószabadság határa? | 38:I/11034 | interpellation | free speech and civil liberties |
+| 22 Jan 2009 | Boldogan éhező napokat kíván a tárca a családoknak? | 38:I/8607 | interpellation | marriage and family |
+| 19 Dec 2008 | Miért szüntették meg a gyermekek után járó adókedvezményt, amely munkavégzésen alapulva hagyott meghatározott havi összeget a családoknál? | 38:K/7294 | written question | marriage and family |
 
 ## Notes
 

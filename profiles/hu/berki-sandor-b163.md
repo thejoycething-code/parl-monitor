@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; Párbeszéd)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,11 +61,29 @@ The latest 20:
 
 158 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 14 Feb 2024 | A gyermekvédelmi rendszer fejlesztéséről | 42:H/7176 | author | parental rights and education |
+| 4 Oct 2023 | A gyermeket nevelő családok terheinek mérsékléséről | 42:T/5461 | author | marriage and family |
+
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 May 2025 | Miért nem lépnek fel megfelelően a szurkolói csoportok gyűlöletkeltése ellen? | 42:K/11866 | written question | free speech and civil liberties |
+| 22 Sep 2023 | Meddig várakoztatja még a kormány a sárlavina miatt otthonaikat elvesztett recski családokat? | 42:K/5302 | written question | marriage and family |
+| 7 Sep 2022 | Mit tesz az alapvető jogok biztosa az eladósodott magyar családok védelme érdekében? | 42:K/1046 | written question | marriage and family |
+| 31 May 2022 | Hajlandó-e egy évtized után felülvizsgálni a kormány a tankötelezettségi korhatárt? | 42:I/114 | interpellation | parental rights and education |
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 222 of 234 recorded vote(s) (12 excused or on leave), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 60 of 66 recorded vote(s) (6 excused or on leave), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 3 (term 36, 37, 38)
-- **Years of service:** 11.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 11.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 13 May 2010 (Országgyűlés; term 36, 37, 38; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,10 +27,10 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 13 May 2010).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 22 February 2010).
 
-## Votes on our ground (105)
+## Votes on our ground (118)
 
-Recorded positions (105): “igen” 45, “nem” 42, “nem\_szavazott” 16, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
-By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 2; parental rights and education: “igen” 19, “nem” 14, “nem\_szavazott” 12; free speech and civil liberties: “igen” 3, “nem” 3, “nem\_szavazott” 1; religious freedom: “nem” 2; marriage and family: “igen” 21, “nem” 21, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 2.
+Recorded positions (118): “igen” 45, “nem” 42, “nem\_szavazott” 29, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
+By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem\_szavazott” 13, “nem” 2; parental rights and education: “igen” 19, “nem” 14, “nem\_szavazott” 12; free speech and civil liberties: “igen” 3, “nem” 3, “nem\_szavazott” 1; religious freedom: “nem” 2; marriage and family: “igen” 21, “nem” 21, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 87 vote(s): with their party's majority 87, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -59,7 +59,18 @@ The latest 20:
 | 29 Jun 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 | 29 Jun 2009 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (6)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 26 Mar 2009 | Mikor adnak közre vágatlan képeket a mélyszegénységben élő családokról? | 38:K/9282 | written question | marriage and family |
+| 19 Dec 2008 | bokros Lajos nyomdokaiba lépve újra el akarják törölni a gyermekgondozási díjat? | 38:K/7206 | written question | marriage and family |
+| 19 Dec 2008 | Mit ér a családi pótlék emelése, ha elhalasztják? | 38:K/7201 | written question | marriage and family |
+| 19 Dec 2008 | Mit tesz a kormány a demográfiai mélyrepülés lassítása, illetve megállítása érdekében? | 38:K/7196 | written question | marriage and family |
+| 11 Apr 2007 | Vissza adja-e a szocialista-liberális kormány a sérült gyermekeket nevelő családok utazási költségtérítését? Avagy a fürdővízzel a gyermeke… | 38:K/2723 | written question | marriage and family |
+| 5 Mar 2007 | Miért vonja meg a szocialista-liberális kormány a közlekedési támogatást a sérült gyermekeket nevelő családoktól? Mindezt az Esélyegyenlősé… | 38:K/2325 | written question | marriage and family |
 
 ## Notes
 

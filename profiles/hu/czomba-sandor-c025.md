@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 3 (term 38, 39, 40)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 7 May 2018 (Országgyűlés; term 38, 39, 40; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 7 May 2018).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 21 March 2018).
 
-## Votes on our ground (1002)
+## Votes on our ground (1015)
 
-Recorded positions (1002): “nem” 451, “igen” 441, “nem\_szavazott” 63, “bejelentett\_hianyzo” 23, “jelen\_nem\_szavazott” 20, “tartozkodott” 4.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 7, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; parental rights and education: “nem” 247, “igen” 149, “nem\_szavazott” 20, “jelen\_nem\_szavazott” 11, “bejelentett\_hianyzo” 4, “tartozkodott” 1; free speech and civil liberties: “igen” 104, “nem” 79, “nem\_szavazott” 20, “bejelentett\_hianyzo” 12, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 63, “nem” 38, “tartozkodott” 3, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; marriage and family: “igen” 103, “nem” 71, “nem\_szavazott” 16, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 6, “tartozkodott” 1; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 11; watched only: “nem” 27, “igen” 23, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 892 vote(s): with their party's majority 890, against it 2.
+Recorded positions (1015): “nem” 458, “igen” 447, “nem\_szavazott” 63, “bejelentett\_hianyzo” 23, “jelen\_nem\_szavazott” 20, “tartozkodott” 4.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “nem” 1; sex-based rights: “igen” 17, “nem” 14, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; parental rights and education: “nem” 247, “igen” 149, “nem\_szavazott” 20, “jelen\_nem\_szavazott” 11, “bejelentett\_hianyzo” 4, “tartozkodott” 1; free speech and civil liberties: “igen” 104, “nem” 79, “nem\_szavazott” 20, “bejelentett\_hianyzo” 12, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 63, “nem” 38, “tartozkodott” 3, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; marriage and family: “igen” 103, “nem” 71, “nem\_szavazott” 16, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 6, “tartozkodott” 1; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 11; watched only: “nem” 27, “igen” 23, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 905 vote(s): with their party's majority 901, against it 4.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,13 @@ The latest 20:
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-982 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+995 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
 
 ## Notes
 

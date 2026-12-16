@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 2 (term 39, 42)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; Párbeszéd); 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; LMP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -66,11 +66,34 @@ The latest 20:
 
 841 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 13 Mar 2024 | A Büntető Törvénykönyvről szóló 2012. évi C. törvénynek az életvégi döntések szabadságának megteremtéséhez szükséges módosításáról | 42:T/7745 | author | assisted dying |
+| 11 Mar 2024 | A Büntető Törvénykönyvről szóló 2012. évi C. törvénynek az életvégi döntések szabadságának megteremtéséhez szükséges módosításáról | 42:T/7688 | author | assisted dying |
+| 5 Mar 2024 | A magyarországi LMBTQI-közösség jogegyenlőségének visszaállításáról, a társadalmi befogadás erősítéséről | 42:H/7573 | author | sex-based rights |
+| 14 Feb 2024 | A gyermekvédelmi rendszer fejlesztéséről | 42:H/7176 | author | parental rights and education |
+| 4 Oct 2023 | A gyermeket nevelő családok terheinek mérsékléséről | 42:T/5461 | author | marriage and family |
+| 5 Apr 2023 | Egyes törvényeknek a nők, a gyermekek és a családok helyzetének javítását célzó módosításáról | 42:T/3523 | author | marriage and family |
+| 9 Nov 2022 | A köznevelési intézményekben keletkező élelmiszer-hulladékok karitatív célú továbbadományozásának megkönnyítéséről | 42:H/1945 | author | parental rights and education |
+| 21 Sep 2022 | A civil szervezetek és szakszervezetek támogatásának módosításáról | 42:T/1225 | author | free speech and civil liberties |
+
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Jan 2024 | Mekkora összeget fordít a kormány évente palliatív ellátásra? | 42:K/6896 | written question | assisted dying |
+| 27 Nov 2013 | Miért árulta el az Orbán-kormány a családi gazdálkodókat? | 39:I/13170 | interpellation | marriage and family |
+| 2 Apr 2012 | A Fidesz-kormány is elárulja a családi gazdálkodókat? | 39:A/6600 | urgent question | marriage and family |
+| 5 Mar 2012 | Fideszes klientúraépítés az állami földekkel - ez a kormány kisemmizi a családi gazdálkodókat? | 39:A/6175 | urgent question | marriage and family |
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 39 of 234 recorded vote(s) (166 absent, 29 excused or on leave), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 39 of 66 recorded vote(s) (4 absent, 23 excused or on leave), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

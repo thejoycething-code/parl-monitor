@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 2 (term 38, 39)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 5 May 2014 (Országgyűlés; term 38, 39; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: KDNP (16 May 2006 to 5 May 2014).
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem” 397, “igen” 350, “bejelentett\_hianyzo” 19, “nem\_szavazott” 10, “jelen\_nem\_szavazott” 6, “tartozkodott” 6.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 6, “nem” 2; parental rights and education: “nem” 223, “igen” 109, “bejelentett\_hianyzo” 17, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “igen” 87, “nem” 76, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 48, “nem” 26, “tartozkodott” 5, “nem\_szavazott” 3; marriage and family: “igen” 94, “nem” 64, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 17, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 747 vote(s): with their party's majority 743, against it 4.
+Recorded positions (801): “nem” 403, “igen” 355, “bejelentett\_hianyzo” 19, “nem\_szavazott” 10, “tartozkodott” 8, “jelen\_nem\_szavazott” 6.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 8, “tartozkodott” 2; parental rights and education: “nem” 223, “igen” 109, “bejelentett\_hianyzo” 17, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “igen” 87, “nem” 76, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 48, “nem” 26, “tartozkodott” 5, “nem\_szavazott” 3; marriage and family: “igen” 94, “nem” 64, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 17, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 758 vote(s): with their party's majority 754, against it 4.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,17 @@ The latest 20:
 | 9 Dec 2013 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Apr 2013 | Rémhírterjesztés-e a nők 40 éves munkaviszony utáni nyugdíjba vonulási lehetőségének megszűntetése | 39:I/10710 | interpellation | free speech and civil liberties |
+| 20 Feb 2013 | Veszélyben az inkubátorprogram | 39:I/10119 | interpellation | abortion |
+| 19 Dec 2008 | Fontosak-e a családok a kormánynak? | 38:K/7228 | written question | marriage and family |
+| 19 Dec 2008 | A civil szervezetk támogatását, illetve a támogatás elutasítását milyen szempontok szerint gyakorolja a kormány? | 38:K/7219 | written question | free speech and civil liberties |
+| 16 May 2007 | Kilátástalan helyzetbe sodort családok | 38:I/3069 | interpellation | marriage and family |
 
 ## Notes
 

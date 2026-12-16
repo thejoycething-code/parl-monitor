@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 7 (term 36, 37, 38, 39, 40, 41, 42)
-- **Years of service:** 27.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 27.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 18 June 1998 to 8 May 2026 (Országgyűlés; term 36, 37, 38, 39, 40, 41, 42; Fidesz / KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 15 May 2006); KD
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 10 March 2026).
 
-## Votes on our ground (1399)
+## Votes on our ground (1414)
 
-Recorded positions (1399): “igen” 684, “nem” 532, “jelen\_nem\_szavazott” 71, “bejelentett\_hianyzo” 66, “nem\_szavazott” 41, “tartozkodott” 5.
-By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 20, “nem” 11, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “nem” 272, “igen” 188, “jelen\_nem\_szavazott” 27, “bejelentett\_hianyzo” 12, “nem\_szavazott” 8; free speech and civil liberties: “igen” 162, “nem” 107, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 9, “bejelentett\_hianyzo” 7; religious freedom: “igen” 108, “nem” 42, “tartozkodott” 5, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; marriage and family: “igen” 188, “nem” 79, “jelen\_nem\_szavazott” 40, “bejelentett\_hianyzo” 35, “nem\_szavazott” 15; surrogacy and embryology: “igen” 3, “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 24, “nem” 8, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; watched only: “igen” 39, “nem” 34, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1216 vote(s): with their party's majority 1208, against it 8.
+Recorded positions (1414): “igen” 691, “nem” 538, “jelen\_nem\_szavazott” 72, “bejelentett\_hianyzo” 66, “nem\_szavazott” 41, “tartozkodott” 6.
+By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 25, “nem” 17, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1, “tartozkodott” 1; parental rights and education: “nem” 272, “igen” 188, “jelen\_nem\_szavazott” 27, “bejelentett\_hianyzo” 12, “nem\_szavazott” 8; free speech and civil liberties: “igen” 162, “nem” 107, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 9, “bejelentett\_hianyzo” 7; religious freedom: “igen” 109, “nem” 42, “tartozkodott” 5, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; marriage and family: “igen” 189, “nem” 79, “jelen\_nem\_szavazott” 40, “bejelentett\_hianyzo” 35, “nem\_szavazott” 15; surrogacy and embryology: “igen” 3, “bejelentett\_hianyzo” 2; prostitution and trafficking: “igen” 24, “nem” 8, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; watched only: “igen” 39, “nem” 34, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1229 vote(s): with their party's majority 1221, against it 8.
 With us or against us, on the 40 recorded vote(s) with a verdict: with us 33, against us 7 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,13 +61,38 @@ The latest 20:
 | 18 Nov 2025 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-1379 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1394 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (8)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 May 2025 | A közélet átláthatóságáról | 42:T/11923 | author | free speech and civil liberties |
+| 27 Oct 2016 | A keresztényüldözés és a közel-keleti és afrikai népirtás elítéléséről és az üldözöttek támogatásáról | 40:H/12700 | author | religious freedom |
+| 12 Oct 2016 | Egyes gyermekvédelmi és egészségügyi tárgyú törvényeknek a gyermekek biztonságának és védelmének fokozása érdekében történő módosításáról | 40:T/12477 | author | parental rights and education |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
+| 2 Dec 2011 | A családok védelméről | 39:T/5128 | author | marriage and family |
+| 14 Jun 2011 | A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról | 39:T/3507 | author | religious freedom |
+| 10 Jun 2011 | A lelkiismeret és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról | 39:T/3503 | author | religious freedom |
+| 24 Apr 2007 | Egyes törvényeknek a családi jövedelemadózással összefüggő módosításáról | 38:T/2878 | author | marriage and family |
+
+## Questions on our ground (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 9 Jun 2021 | Milyen intézkedésekkel segíti a kormány a magyar családokat 2022-ben? | 41:I/16509 | interpellation | marriage and family |
+| 30 May 2018 | Milyen változásokat hoz a 2018-as év a családok életében? | 41:I/348 | interpellation | marriage and family |
+| 15 Feb 2017 | Milyen változásokat hoz az idei év a családok életében? | 40:I/14015 | interpellation | marriage and family |
+| 7 Oct 2009 | Újabb támadás a családok ellen? | 38:I/10855 | interpellation | marriage and family |
+| 6 Nov 2007 | Melyek azok a kórházak ma Magyarországon, amelyek végeznek művi terhesség-megszakítást? | 38:K/4268 | written question | abortion |
+| 2 Oct 2006 | A családi napközikben gondozottak létszámáról | 38:K/974 | written question | marriage and family |
+| 27 Jun 2006 | A családi napközikben gondozottak létszámáról | 38:K/415 | written question | marriage and family |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 230 of 234 recorded vote(s) (3 excused or on leave, 1 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 63 of 66 recorded vote(s) (3 excused or on leave), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

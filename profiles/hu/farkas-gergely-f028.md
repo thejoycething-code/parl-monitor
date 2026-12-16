@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 1 May 2022 (Országgyűlés; term 39, 40, 41; Jobbik / Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 27 May 2020); fü
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 19 May 2020); független (first 2 June 2020, last 10 March 2022).
 
-## Votes on our ground (1116)
+## Votes on our ground (1118)
 
-Recorded positions (1116): “igen” 533, “nem” 310, “tartozkodott” 158, “bejelentett\_hianyzo” 59, “jelen\_nem\_szavazott” 34, “nem\_szavazott” 22.
-By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 11, “nem” 8, “tartozkodott” 6, “nem\_szavazott” 1; parental rights and education: “igen” 205, “nem” 109, “tartozkodott” 65, “bejelentett\_hianyzo” 29, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 2; free speech and civil liberties: “igen” 126, “nem” 90, “tartozkodott” 32, “bejelentett\_hianyzo” 13, “jelen\_nem\_szavazott” 5; religious freedom: “igen” 49, “nem” 45, “tartozkodott” 19, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 8; marriage and family: “igen” 119, “nem” 62, “tartozkodott” 28, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 4; surrogacy and embryology: “nem” 4; prostitution and trafficking: “igen” 15, “nem” 4, “tartozkodott” 3, “jelen\_nem\_szavazott” 2; watched only: “igen” 45, “nem” 8, “tartozkodott” 8, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 782 vote(s): with their party's majority 780, against it 2.
+Recorded positions (1118): “igen” 534, “nem” 310, “tartozkodott” 159, “bejelentett\_hianyzo” 59, “jelen\_nem\_szavazott” 34, “nem\_szavazott” 22.
+By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 11, “nem” 8, “tartozkodott” 6, “nem\_szavazott” 1; parental rights and education: “igen” 205, “nem” 109, “tartozkodott” 65, “bejelentett\_hianyzo” 29, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 2; free speech and civil liberties: “igen” 126, “nem” 90, “tartozkodott” 32, “bejelentett\_hianyzo” 13, “jelen\_nem\_szavazott” 5; religious freedom: “igen” 50, “nem” 45, “tartozkodott” 19, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 8; marriage and family: “igen” 119, “nem” 62, “tartozkodott” 29, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 4; surrogacy and embryology: “nem” 4; prostitution and trafficking: “igen” 15, “nem” 4, “tartozkodott” 3, “jelen\_nem\_szavazott” 2; watched only: “igen” 45, “nem” 8, “tartozkodott” 8, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 783 vote(s): with their party's majority 781, against it 2.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 23, against us 3 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,44 @@ The latest 20:
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-1096 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1098 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 7 Feb 2020 | A NAT-2020 visszavonásáról | 41:H/9073 | author | parental rights and education |
+| 1 Oct 2018 | A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | 41:T/1764 | author | parental rights and education |
+| 18 Jan 2017 | A köznevelési intézményben dolgzó, pedagógus szakképzettséggel nem rendelkező személyek béremelésének szükségességéről | 40:H/13647 | author | parental rights and education |
+| 28 Apr 2015 | A szülő köznevelési intézmény életében történő részvételének hatékony biztosításáról | 40:T/4548 | author | parental rights and education |
+| 17 May 2013 | A tankönyvek árának csökkentéséről | 39:H/11203 | author | parental rights and education |
+
+## Questions on our ground (27)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Jan 2021 | 2008 óta változatlan a családi pótlék mértéke, mikor fogják végre emelni? | 41:K/14759 | written question | marriage and family |
+| 19 Aug 2020 | Mit javasol a kormány a különböző országokban élő családoknak a járványhelyzet idejére? | 41:K/12156 | written question | marriage and family |
+| 17 Jan 2020 | Mi lesz így a médiaismeret hallgatókkal és azt évek óta tanítókkal az új NAT bevezetése után? | 41:K/8860 | written question | parental rights and education |
+| 22 Feb 2019 | Miért nem foglalkozik a Kormány azon emberek lakhatásával, akiken a CSOK nem segít? | 41:K/4731 | written question | marriage and family |
+| 1 Feb 2019 | Mit tesz a Kormány a köznevelés kiscsoportos nyelvtanulási környezetének megteremtése érdekében? | 41:K/4377 | written question | parental rights and education |
+| 21 Sep 2018 | Családbarát kormány? - Miért különböztetik meg hátrányosan a diákhiteles fiatal édesapákat? | 41:K/1579 | written question | marriage and family |
+| 12 Sep 2017 | Miért nem hajlandóak felgyorsítani az anyakönyvi kivonattal kapcsolatos ügyintézést a külföldön élő magyarok számára? | 40:K/17326 | written question | marriage and family |
+| 24 Mar 2017 | Miért nem foglalták jogszabályba a tervezett, gyermekvállalással összefüggésben lévő diákhitel-elengedési javaslatot? | 40:K/14609 | written question | marriage and family |
+| 20 Mar 2017 | Hajlandóak a CSOK feltételeivel kapcsolatban kisebb módosításokat eszközölni annak érdekében, hogy minél többen igénybe vehessék azt? | 40:K/14504 | written question | marriage and family |
+| 15 Feb 2017 | Miért nem jár a családi pótlék a felsőoktatási intézményben tanuló gyermekek után is? | 40:I/14005 | interpellation | marriage and family |
+| 15 Feb 2017 | Miért teszi kötelezővé a kormány a nyelvvizsga meglétét a felvételihez azelőtt, hogy ennek megszerzését biztosítaná a köznevelésben? | 40:I/14003 | interpellation | parental rights and education |
+| 8 Dec 2016 | Mi a biztosíték arra, hogy az állam, mint a köznevelési intézmények működtetője, megőrzi az önkormányzatoktól átvett vagyontárgyak értékét… | 40:K/13229 | written question | parental rights and education |
+| 29 Nov 2016 | Milyen volt a vatikáni fogadtatása és milyen konkrét feladatai lesznek a létrejövő keresztényüldözés elleni helyettes államtitkárságnak? | 40:K/13096 | written question | religious freedom |
+| 5 Oct 2016 | Hogyan lehetséges az, hogy 4 év kellett a Kormánynak annak belátására, hogy a Nemzeti Alaptanterv a gyermekek túlterheltségéhez és kizsiger… | 40:I/12383 | interpellation | parental rights and education |
+| 18 May 2016 | Mikor látja be a Kormány, hogy a demográfiai csökkenést meghaladó hallgatói létszámcsökkenés az elhibázott felsőoktatási politikájának köve… | 40:I/10751 | interpellation | marriage and family |
+| 13 May 2016 | Miért nem teszik lehetővé, hogy a köznevelésben részt vevő diákok demokratikus alapon működő szervezeti formában elmondhassák véleményüket… | 40:K/10687 | written question | parental rights and education |
+| 19 Jan 2016 | Újabb szégyenletes helyzet a magyar köznevelésben. Már az Arany János Tehetséggondozó Program finanszírozására sincs pénz? | 40:K/8510 | written question | parental rights and education |
+| 28 Oct 2015 | Mi az oka annak, hogy az Ausztriában dolgozó magyaroknak, ha igénybe szeretnék venni a kinti családi pótlékot, a magyar hivatalnál hosszú h… | 40:K/7031 | written question | marriage and family |
+| 26 Jun 2015 | Az Országos Diákparlament által megfogalmazott ajánlások be nem tartásáról 1. - Miért nem kapták vissza az intézményi diákönkormányzatok a… | 40:K/5407 | written question | parental rights and education |
+| 6 May 2015 | Tervezik-e áttekinteni és ésszerűen csökkenteni a túlterjeszkedő Nemzeti alaptanterv, illetve a kerettantervek tananyagmennyiségét? | 40:I/4673 | interpellation | parental rights and education |
+
+7 earlier item(s) are in the store.
 
 ## Notes
 

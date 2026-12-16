@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,6 +61,21 @@ The latest 20:
 | 18 Sep 2017 | nem\_szavazott | LMP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 194 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+
+## Questions on our ground (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 16 Mar 2017 | Veszély-e a magyar kormány támogatása a határon túli civil szervezeteknek? | 40:K/14472 | written question | free speech and civil liberties |
+| 1 Jun 2016 | Mikor kerül végre magyar zöldség és gyümölcs a magyar családok asztalára? | 40:I/10963 | interpellation | marriage and family |
+| 1 Apr 2016 | Miért a családoknak kell helyt állniuk a kormányzati felelőtlenség és korrupció miatt? | 40:K/9871 | written question | marriage and family |
+| 19 Feb 2016 | Az utcát fűtik-e majd a CSOK-os lakások? | 40:K/9195 | written question | marriage and family |
 
 ## Notes
 

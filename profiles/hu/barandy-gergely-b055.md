@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 3 (term 38, 39, 40)
-- **Years of service:** 12 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 16 May 2006 to 7 May 2018 (Országgyűlés; term 38, 39, 40; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: MSZP (16 May 2006 to 7 May 2018).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 21 March 2018).
 
-## Votes on our ground (1002)
+## Votes on our ground (1015)
 
-Recorded positions (1002): “nem” 389, “igen” 320, “nem\_szavazott” 184, “jelen\_nem\_szavazott” 58, “tartozkodott” 50, “bejelentett\_hianyzo” 1.
-By area (every vote): abortion: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “igen” 8, “nem” 6, “tartozkodott” 3, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 203, “igen” 152, “nem\_szavazott” 37, “tartozkodott” 27, “jelen\_nem\_szavazott” 13; free speech and civil liberties: “nem” 73, “nem\_szavazott” 63, “igen” 57, “tartozkodott” 13, “jelen\_nem\_szavazott” 10; religious freedom: “nem\_szavazott” 39, “nem” 33, “igen” 19, “jelen\_nem\_szavazott” 11, “tartozkodott” 4; marriage and family: “igen” 90, “nem” 72, “nem\_szavazott” 26, “jelen\_nem\_szavazott” 9, “tartozkodott” 5, “bejelentett\_hianyzo” 1; surrogacy and embryology: “nem\_szavazott” 2; prostitution and trafficking: “igen” 9, “jelen\_nem\_szavazott” 1, “nem” 1; watched only: “nem\_szavazott” 18, “nem” 14, “jelen\_nem\_szavazott” 13, “igen” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 709 vote(s): with their party's majority 705, against it 4.
+Recorded positions (1015): “nem” 401, “igen” 321, “nem\_szavazott” 184, “jelen\_nem\_szavazott” 58, “tartozkodott” 50, “bejelentett\_hianyzo” 1.
+By area (every vote): abortion: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “nem” 18, “igen” 9, “tartozkodott” 3, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 203, “igen” 152, “nem\_szavazott” 37, “tartozkodott” 27, “jelen\_nem\_szavazott” 13; free speech and civil liberties: “nem” 73, “nem\_szavazott” 63, “igen” 57, “tartozkodott” 13, “jelen\_nem\_szavazott” 10; religious freedom: “nem\_szavazott” 39, “nem” 33, “igen” 19, “jelen\_nem\_szavazott” 11, “tartozkodott” 4; marriage and family: “igen” 90, “nem” 72, “nem\_szavazott” 26, “jelen\_nem\_szavazott” 9, “tartozkodott” 5, “bejelentett\_hianyzo” 1; surrogacy and embryology: “nem\_szavazott” 2; prostitution and trafficking: “igen” 9, “jelen\_nem\_szavazott” 1, “nem” 1; watched only: “nem\_szavazott” 18, “nem” 14, “jelen\_nem\_szavazott” 13, “igen” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 722 vote(s): with their party's majority 718, against it 4.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 8, against us 4 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,17 @@ The latest 20:
 | 18 Sep 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-982 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+995 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 5 Oct 2017 | A civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszüntetéséről | 40:H/17684 | author | free speech and civil liberties |
+| 7 Dec 2015 | Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges módosításáról | 40:T/8131 | author | free speech and civil liberties |
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+| 7 Oct 2013 | Az élettársak és a bejegyzett élettársak családi kapcsolatának törvényi elismerése érdekében a Polgári Törvénykönyvről szóló 2013. évi V. t… | 39:T/12637 | author | marriage and family |
 
 ## Notes
 

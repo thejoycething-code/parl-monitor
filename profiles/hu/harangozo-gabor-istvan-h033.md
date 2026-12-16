@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 2 (term 39, 40)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 7 May 2018 (Országgyűlés; term 39, 40; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -59,6 +59,31 @@ The latest 20:
 | 18 Sep 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
 877 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (5)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 27 Oct 2016 | A tankötelezettség korhatárának tizenhatról tizennyolcadik életévre való felemelése érdekében a nemzeti köznevelésről szóló 2011. évi CXC.… | 40:T/12681 | author | parental rights and education |
+| 7 Dec 2015 | Egyes törvényeknek a véleménynyilvánítás szabadságának érvényesülése érdekében szükséges módosításáról | 40:T/8131 | author | free speech and civil liberties |
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
+| 7 Oct 2013 | Az élettársak és a bejegyzett élettársak családi kapcsolatának törvényi elismerése érdekében a Polgári Törvénykönyvről szóló 2013. évi V. t… | 39:T/12637 | author | marriage and family |
+
+## Questions on our ground (10)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Feb 2015 | Meddig védi a Fidesz oligarcháit a hortobágyi családi gazdákkal szemben? | 40:A/3336 | urgent question | marriage and family |
+| 6 Nov 2014 | A Minisztérium mely közhasznú alapítvánnyal vagy civil szervezettel kötött stratégiai partnerségi együttműködést? | 40:K/1912 | written question | free speech and civil liberties |
+| 6 Nov 2014 | A Minisztérium mely közhasznú alapítvánnyal vagy civil szervezettel kötött stratégiai partnerségi együttműködést? | 40:K/1911 | written question | free speech and civil liberties |
+| 6 Nov 2014 | A Minisztérium mely közhasznú alapítvánnyal vagy civil szervezettel kötött stratégiai partnerségi együttműködést? | 40:K/1910 | written question | free speech and civil liberties |
+| 6 Nov 2014 | A Minisztérium mely közhasznú alapítvánnyal vagy civil szervezettel kötött stratégiai partnerségi együttműködést? | 40:K/1909 | written question | free speech and civil liberties |
+| 6 Nov 2014 | A Minisztérium mely közhasznú alapítvánnyal vagy civil szervezettel kötött stratégiai partnerségi együttműködést? | 40:K/1908 | written question | free speech and civil liberties |
+| 6 Nov 2014 | Minisztérium mely közhasznú alapítvánnyal vagy civil szervezettel kötött stratégiai partnerségi együttműködést? | 40:K/1907 | written question | free speech and civil liberties |
+| 6 Nov 2014 | A Minisztérium mely közhasznú alapítvánnyal vagy civil szervezettel kötött stratégiai partnerségi együttműködést? | 40:K/1906 | written question | free speech and civil liberties |
+| 6 Nov 2014 | A Minisztérium mely közhasznú alapítvánnyal vagy civil szervezettel kötött stratégiai partnerségi együttműködést? | 40:K/1905 | written question | free speech and civil liberties |
+| 6 Nov 2014 | A Minisztérium mely közhasznú alapítvánnyal vagy civil szervezettel kötött stratégiai partnerségi együttműködést? | 40:K/1904 | written question | free speech and civil liberties |
 
 ## Notes
 

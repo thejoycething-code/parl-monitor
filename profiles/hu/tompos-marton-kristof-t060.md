@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; Momentum)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -62,11 +62,32 @@ The latest 20:
 
 158 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (8)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Oct 2025 | Az Alkotmánybíróság 6/2025. (VI. 30.) AB határozatának végrehajtása érdekében a bejegyzett élettársi kapcsolatot érintő egyes törvények mód… | 42:T/12946 | author | marriage and family |
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 25 Nov 2024 | A nők elleni erőszakkal, valamint a párkapcsolati és a családon belüli erőszakkal szemben történő fellépésről | 42:H/10068 | author | sex-based rights |
+| 27 Mar 2024 | Az Isztambuli Egyezmény ratifikációjáról | 42:H/7939 | author | sex-based rights |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 19 Mar 2024 | A gyermekek érdekeit szolgáló örökbefogadásról | 42:H/7811 | author | marriage and family |
+| 11 Mar 2024 | A valódi gyermekvédelemről | 42:H/7703 | author | parental rights and education |
+| 1 Dec 2023 | A méltóságteljes életvégi döntésekről | 42:H/6363 | author | assisted dying |
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 18 Sep 2025 | Mi dolga van a magyar megfigyelőknek a Zapad-2025 hadgyakorlaton? | 42:K/12565 | written question | free speech and civil liberties |
+| 28 Apr 2025 | Miért Orbán veje fejleszti a rendőrségnek az arcfelismerő programot? | 42:A/11725 | urgent question | free speech and civil liberties |
+| 28 Feb 2024 | Nem gondolja-e a Miniszterelnök Úr azt, hogy a pedofilsegítőnek kegyelmet adó Novák Katalin méltatlanná vált az állami luxusellátásra és fi… | 42:K/7472 | written question | prostitution and trafficking |
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 216 of 234 recorded vote(s) (15 excused or on leave, 3 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 51 of 66 recorded vote(s) (13 excused or on leave, 2 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

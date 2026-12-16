@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 16 September 2007
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 5 (term 34, 35, 36, 37, 38)
-- **Years of service:** 17.4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 17.4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 1990 to 16 September 2007 (Országgyűlés; term 34, 35, 36, 37, 38; SZDSZ)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -25,11 +25,11 @@ Group spells, as the source dates them: SZDSZ (2 May 1990 to 16 September 2007).
 
 - Recorded at votes in the store: SZDSZ (first 16 May 2006, last 10 September 2007).
 
-## Votes on our ground (23)
+## Votes on our ground (36)
 
-Recorded positions (23): “igen” 13, “nem” 10.
-By area (every vote): sex-based rights: “igen” 2; parental rights and education: “nem” 8, “igen” 6; free speech and civil liberties: “igen” 2; marriage and family: “igen” 2, “nem” 2; prostitution and trafficking: “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 22, against it 1.
+Recorded positions (36): “igen” 18, “nem” 18.
+By area (every vote): sex-based rights: “nem” 8, “igen” 7; parental rights and education: “nem” 8, “igen” 6; free speech and civil liberties: “igen” 2; marriage and family: “igen” 2, “nem” 2; prostitution and trafficking: “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 35, against it 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 27 Nov 2006 | igen | SZDSZ (at the vote) | önálló indítvány elfogadva; on: Az Egyesült Nemzetek keretében, Palermóban, 2000. december 14-én létrejött, a nemzetközi szervezett bűnözés… · their vote meant: yes voted to pass, as a whole, the law bringing into force the UN protocol against trafficking in persons, especially women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 27 Nov 2006 | igen | SZDSZ (at the vote) | önálló indítvány elfogadva; on: Az egyenlő bánásmódról és az esélyegyenlőség előmozdításáról szóló 2003. évi CXXV. törvény módosításáról | sex-based rights, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+16 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

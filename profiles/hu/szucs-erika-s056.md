@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2004 (the first mandate in the record, from 27 August 2004; term 37)
 - **Terms served:** 3 (term 37, 38, 39)
-- **Years of service:** 9.7 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 9.7 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 27 August 2004 to 5 May 2014 (Országgyűlés; term 37, 38, 39; MSZP / MSZP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: MSZP (27 August 2004 to 23 October 2011)
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 17 October 2011); független (first 24 October 2011, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem” 327, “igen” 207, “nem\_szavazott” 181, “jelen\_nem\_szavazott” 37, “bejelentett\_hianyzo” 18, “tartozkodott” 18.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 6, “igen” 2; parental rights and education: “nem” 168, “igen” 93, “nem\_szavazott” 81, “jelen\_nem\_szavazott” 10, “tartozkodott” 5; free speech and civil liberties: “nem” 65, “nem\_szavazott” 46, “igen” 44, “tartozkodott” 7, “jelen\_nem\_szavazott” 3; religious freedom: “nem” 24, “bejelentett\_hianyzo” 18, “nem\_szavazott” 17, “igen” 15, “jelen\_nem\_szavazott” 6, “tartozkodott” 2; marriage and family: “nem” 69, “igen” 65, “nem\_szavazott” 20, “jelen\_nem\_szavazott” 4, “tartozkodott” 4; prostitution and trafficking: “igen” 3, “nem” 3; watched only: “nem\_szavazott” 15, “jelen\_nem\_szavazott” 14, “nem” 8, “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 210 vote(s): with their party's majority 210, against it 0.
+Recorded positions (801): “nem” 339, “igen” 208, “nem\_szavazott” 181, “jelen\_nem\_szavazott” 37, “bejelentett\_hianyzo” 18, “tartozkodott” 18.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 18, “igen” 3; parental rights and education: “nem” 168, “igen” 93, “nem\_szavazott” 81, “jelen\_nem\_szavazott” 10, “tartozkodott” 5; free speech and civil liberties: “nem” 65, “nem\_szavazott” 46, “igen” 44, “tartozkodott” 7, “jelen\_nem\_szavazott” 3; religious freedom: “nem” 24, “bejelentett\_hianyzo” 18, “nem\_szavazott” 17, “igen” 15, “jelen\_nem\_szavazott” 6, “tartozkodott” 2; marriage and family: “nem” 69, “igen” 65, “nem\_szavazott” 20, “jelen\_nem\_szavazott” 4, “tartozkodott” 4; prostitution and trafficking: “igen” 3, “nem” 3; watched only: “nem\_szavazott” 15, “jelen\_nem\_szavazott” 14, “nem” 8, “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 223 vote(s): with their party's majority 223, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,29 @@ The latest 20:
 | 9 Dec 2013 | nem\_szavazott | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | tartozkodott | független (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 14 Sep 2012 | A gyülekezési jogról szóló 1989. évi III. törvény módosításáról | 39:T/8364 | author | free speech and civil liberties |
+
+## Questions on our ground (11)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Oct 2011 | Mit gondol a jövő évi megszorításokról: a családoknak járó támogatások befagyasztásáról? | 39:K/4535 | written question | marriage and family |
+| 26 Sep 2011 | Jövőre sem emelik a családi támogatásokat? | 39:K/4322 | written question | marriage and family |
+| 10 Nov 2010 | A családi adókedvezményt is iskolalátogatáshoz kötik? | 39:I/1637 | interpellation | marriage and family |
+| 4 Oct 2010 | Kinek kedvez a családi adózás? | 39:A/1262 | urgent question | marriage and family |
+| 6 Jul 2010 | Mi lesz azon gyermekek családi pótlékával, akiktől azt szeptembertől elveszi a kormány? | 39:I/621 | interpellation | marriage and family |
+| 31 May 2010 | Megint befagyasztják a családi pótlékot négy évre? | 39:K/111 | written question | marriage and family |
+| 31 May 2010 | Családi adókedvezmény vagy családi adózás? | 39:K/110 | written question | marriage and family |
+| 31 May 2010 | Családi adózás söralátéten? | 39:K/108 | written question | marriage and family |
+| 31 May 2010 | Megint befagyasztják a családi pótlékot négy évre? | 39:I/144 | interpellation | marriage and family |
+| 31 May 2010 | Családi adókedvezmény vagy családi adózás? | 39:I/142 | interpellation | marriage and family |
+| 31 May 2010 | Családi adózás söralátéten? | 39:I/141 | interpellation | marriage and family |
 
 ## Notes
 

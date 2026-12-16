@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 2 (term 41, 42)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 8 May 2018 to 8 May 2026 (Országgyűlés; term 41, 42; LMP / LMP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -30,11 +30,11 @@ Group spells, as the source dates them: LMP (8 May 2018 to 15 February 2025); f�
 
 - Recorded at votes in the store: LMP (first 8 May 2018, last 20 December 2024); független (first 24 February 2025, last 10 March 2026).
 
-## Votes on our ground (397)
+## Votes on our ground (399)
 
-Recorded positions (397): “igen” 133, “nem” 124, “tartozkodott” 58, “nem\_szavazott” 39, “bejelentett\_hianyzo” 25, “jelen\_nem\_szavazott” 18.
-By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 6, “bejelentett\_hianyzo” 4, “tartozkodott” 4, “igen” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 28, “nem” 22, “bejelentett\_hianyzo” 10, “tartozkodott” 10, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “nem” 31, “igen” 22, “tartozkodott” 16, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; religious freedom: “nem” 21, “nem\_szavazott” 16, “tartozkodott” 10, “igen” 6, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 69, “nem” 34, “tartozkodott” 22, “bejelentett\_hianyzo” 12, “nem\_szavazott” 11, “jelen\_nem\_szavazott” 6; surrogacy and embryology: “nem” 3; prostitution and trafficking: “bejelentett\_hianyzo” 9, “igen” 7, “nem” 6, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; watched only: “igen” 10, “nem” 10, “jelen\_nem\_szavazott” 6, “bejelentett\_hianyzo” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 210 vote(s): with their party's majority 210, against it 0.
+Recorded positions (399): “igen” 134, “nem” 125, “tartozkodott” 58, “nem\_szavazott” 39, “bejelentett\_hianyzo” 25, “jelen\_nem\_szavazott” 18.
+By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 6, “bejelentett\_hianyzo” 4, “tartozkodott” 4, “igen” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 28, “nem” 22, “bejelentett\_hianyzo” 10, “tartozkodott” 10, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “nem” 31, “igen” 22, “tartozkodott” 16, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; religious freedom: “nem” 21, “nem\_szavazott” 16, “tartozkodott” 10, “igen” 7, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 69, “nem” 35, “tartozkodott” 22, “bejelentett\_hianyzo” 12, “nem\_szavazott” 11, “jelen\_nem\_szavazott” 6; surrogacy and embryology: “nem” 3; prostitution and trafficking: “bejelentett\_hianyzo” 9, “igen” 7, “nem” 6, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; watched only: “igen” 10, “nem” 10, “jelen\_nem\_szavazott” 6, “bejelentett\_hianyzo” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 212 vote(s): with their party's majority 212, against it 0.
 With us or against us, on the 18 recorded vote(s) with a verdict: with us 15, against us 3 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -62,13 +62,39 @@ The latest 20:
 | 18 Nov 2025 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | nem | független (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-377 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+379 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (7)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 9 Feb 2024 | A gyermekek védelméről | 42:H/7113 | author | parental rights and education |
+| 31 Mar 2023 | A gyermekek védelméről | 42:H/3436 | author | parental rights and education |
+| 3 Nov 2020 | A büntető törvénykönyvről szóló 2012. évi C. törvénynek a gyermekpornográfia áldozatai sértetti minőségének elismeréséhez szükséges módosít… | 41:T/13558 | author | prostitution and trafficking |
+| 2 Mar 2020 | Az Isztambuli Egyezményhez való halaszthatatlan csatlakozásról | 41:H/9446 | author | sex-based rights |
+| 9 Dec 2019 | Az Isztambuli Egyezményhez való halaszthatatlan csatlakozásról | 41:H/8443 | author | sex-based rights |
+| 11 Apr 2019 | A népesedésért és a családok védelméért | 41:H/5727 | author | marriage and family |
+
+## Questions on our ground (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 22 Mar 2026 | Mire költötték a pályázaton nyert pénzt az Egyházasharasztiban működő cégek, melyek telephelyén sokezer tonna külföldi hulladék hever évek… | 42:K/13819 | written question | religious freedom |
+| 14 Feb 2026 | Mire költötték a pályázaton nyert pénzt az Egyházasharasztiban működő cégek, melyek telephelyén sokezer tonna külföldi hulladék hever évek… | 42:K/13628 | written question | religious freedom |
+| 21 Jan 2026 | Mire költötték a pályázaton nyert pénzt az Egyházasharasztiban működő cégek, melyek telephelyén sokezer tonna külföldi hulladék hever éve ó… | 42:K/13473 | written question | religious freedom |
+| 17 Jul 2025 | Zajlik a hulladék feldolgozása az Egyházasharasztiban található telephelyen? | 42:K/12336 | written question | religious freedom |
+| 17 Jul 2025 | Százmilliókat kaptak a cégek, mégis hegyekben áll a szemét Egyházasharasztiban, miért nem történik semmi? | 42:K/12335 | written question | religious freedom |
+| 17 Jul 2025 | Mi lesz a sorsa az Egyházasharasztiban felhalmozott, óriási mennyiségű hulladéknak? Hol vannak a felelősök? | 42:K/12334 | written question | religious freedom |
+| 27 Jan 2021 | Mit tesz a kormány a kistelepülések népességfogyásának megállítása érdekében? | 41:K/14761 | written question | marriage and family |
+| 27 Oct 2020 | Hatékonyak a kormány intézkedési a magyarországi negatív demográfiai trendek megfordítása érdekében? | 41:K/13452 | written question | marriage and family |
+| 5 Aug 2019 | Hogyan néz szembe a kormány a vidéki nagyvárosok gyors népességfogyásával? | 41:K/7051 | written question | marriage and family |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 194 of 234 recorded vote(s) (27 absent, 3 excused or on leave, 10 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 62 of 66 recorded vote(s) (1 absent, 1 excused or on leave, 2 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 4 (term 37, 38, 39, 40)
-- **Years of service:** 16 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 16 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 15 May 2002 to 7 May 2018 (Országgyűlés; term 37, 38, 39, 40; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 7 May 2018).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 21 March 2018).
 
-## Votes on our ground (1002)
+## Votes on our ground (1015)
 
-Recorded positions (1002): “igen” 472, “nem” 461, “jelen\_nem\_szavazott” 54, “nem\_szavazott” 6, “tartozkodott” 5, “bejelentett\_hianyzo” 4.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 7, “jelen\_nem\_szavazott” 2; parental rights and education: “nem” 241, “igen” 172, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 108, “nem” 98, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 63, “nem” 38, “jelen\_nem\_szavazott” 3, “tartozkodott” 2; marriage and family: “igen” 106, “nem” 64, “jelen\_nem\_szavazott” 29, “nem\_szavazott” 2, “tartozkodott” 2; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 11; watched only: “nem” 31, “igen” 23.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 933 vote(s): with their party's majority 916, against it 17.
+Recorded positions (1015): “igen” 476, “nem” 469, “jelen\_nem\_szavazott” 55, “nem\_szavazott” 6, “tartozkodott” 5, “bejelentett\_hianyzo” 4.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 15, “nem” 15, “jelen\_nem\_szavazott” 3; parental rights and education: “nem” 241, “igen” 172, “jelen\_nem\_szavazott” 17, “bejelentett\_hianyzo” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 108, “nem” 98, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 63, “nem” 38, “jelen\_nem\_szavazott” 3, “tartozkodott” 2; marriage and family: “igen” 106, “nem” 64, “jelen\_nem\_szavazott” 29, “nem\_szavazott” 2, “tartozkodott” 2; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 11; watched only: “nem” 31, “igen” 23.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 945 vote(s): with their party's majority 928, against it 17.
 With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,13 @@ The latest 20:
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-982 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+995 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
 
 ## Notes
 

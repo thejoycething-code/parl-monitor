@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 2 (term 37, 38)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 15 May 2002 to 13 May 2010 (Országgyűlés; term 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,11 +27,11 @@ Group spells, as the source dates them: MSZP (15 May 2002 to 13 May 2010).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 22 February 2010).
 
-## Votes on our ground (105)
+## Votes on our ground (118)
 
-Recorded positions (105): “igen” 54, “nem” 47, “tartozkodott” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 2; parental rights and education: “nem” 27, “igen” 17, “tartozkodott” 1; free speech and civil liberties: “igen” 7; religious freedom: “igen” 2; marriage and family: “igen” 24, “nem” 20, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 101, against it 0.
+Recorded positions (118): “nem” 59, “igen” 55, “tartozkodott” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 12, “igen” 3; parental rights and education: “nem” 27, “igen” 17, “tartozkodott” 1; free speech and civil liberties: “igen” 7; religious freedom: “igen” 2; marriage and family: “igen” 24, “nem” 20, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 114 vote(s): with their party's majority 114, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,31 @@ The latest 20:
 | 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 | 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
 
-85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 25 Jun 2007 | A születendő gyermek nemének megválasztásával kapcsolatos egészségügyi beavatkozásokkal összefüggő intézkedési terv kialakítására | 38:H/3397 | author | abortion |
+
+## Questions on our ground (13)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 Jan 2010 | Hogyan alakult az ikergyermekekkel rendelkező családok támogatási rendszere? | 38:K/11638 | written question | marriage and family |
+| 6 May 2009 | Hogyan fejlődött az elmúlt 7 évben a családtámogatási rendszer, az 1998-2002 idején történt visszaesés után? | 38:K/9617 | written question | marriage and family |
+| 6 May 2009 | Családtámogatási rendszer alakulása | 38:I/9616 | interpellation | marriage and family |
+| 5 Feb 2008 | Megelőzhető-e a családok indokolatlan eladósodása? | 38:I/4869 | interpellation | marriage and family |
+| 30 Jan 2008 | Hol tart ma a kisgyermekes anyák védelme? | 38:K/4847 | written question | marriage and family |
+| 30 Jan 2008 | Elkerülhető-e a családok eladósodása? | 38:K/4842 | written question | marriage and family |
+| 15 Nov 2007 | Kisgyermekes anyák védelmében | 38:I/4398 | interpellation | marriage and family |
+| 14 Aug 2007 | Egyszerűbbé és gyorsabbá tehető-e az örökbefogadással kapcsolatos eljárás? | 38:K/3558 | written question | marriage and family |
+| 14 Aug 2007 | Hogyan lehet gyorsabbá és egyszerűbbé tenni az örökbefogadást? | 38:I/3557 | interpellation | marriage and family |
+| 13 Dec 2006 | Hogyan változik a családtámogatás? | 38:I/1684 | interpellation | marriage and family |
+| 17 Oct 2006 | Tudatos fogyasztóvá válás egyik eszköze az oktatás? | 38:K/1066 | written question | marriage and family |
+| 28 Aug 2006 | Családbarát munkahely | 38:K/898 | written question | marriage and family |
+| 28 Aug 2006 | Kábítószer-fogyasztás visszaszorítása civil szervezetekkel és az egyházzal? | 38:K/897 | written question | free speech and civil liberties, religious freedom |
 
 ## Notes
 

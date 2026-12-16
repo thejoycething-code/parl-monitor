@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 4 (term 39, 40, 41, 42)
-- **Years of service:** 16 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 16 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 8 May 2026 (Országgyűlés; term 39, 40, 41, 42; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -32,11 +32,11 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 8 May 2026).
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 10 March 2026).
 
-## Votes on our ground (1294)
+## Votes on our ground (1296)
 
-Recorded positions (1294): “igen” 574, “nem” 344, “tartozkodott” 185, “nem\_szavazott” 78, “bejelentett\_hianyzo” 57, “jelen\_nem\_szavazott” 56.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 11, “tartozkodott” 9, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; parental rights and education: “igen” 214, “nem” 115, “tartozkodott” 69, “bejelentett\_hianyzo” 29, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 12; free speech and civil liberties: “igen” 128, “nem” 97, “tartozkodott” 38, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 7; religious freedom: “igen” 58, “nem\_szavazott” 28, “nem” 27, “tartozkodott” 16, “bejelentett\_hianyzo” 15, “jelen\_nem\_szavazott” 15; marriage and family: “igen” 148, “nem” 82, “tartozkodott” 50, “nem\_szavazott” 15, “jelen\_nem\_szavazott” 12, “bejelentett\_hianyzo” 3; surrogacy and embryology: “nem” 5; prostitution and trafficking: “igen” 17, “nem” 10, “tartozkodott” 4, “jelen\_nem\_szavazott” 2; watched only: “igen” 47, “nem” 20, “tartozkodott” 7, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 917 vote(s): with their party's majority 917, against it 0.
+Recorded positions (1296): “igen” 575, “nem” 344, “tartozkodott” 186, “nem\_szavazott” 78, “bejelentett\_hianyzo” 57, “jelen\_nem\_szavazott” 56.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 11, “tartozkodott” 9, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; parental rights and education: “igen” 214, “nem” 115, “tartozkodott” 69, “bejelentett\_hianyzo” 29, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 12; free speech and civil liberties: “igen” 128, “nem” 97, “tartozkodott” 38, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 7; religious freedom: “igen” 59, “nem\_szavazott” 28, “nem” 27, “tartozkodott” 16, “bejelentett\_hianyzo” 15, “jelen\_nem\_szavazott” 15; marriage and family: “igen” 148, “nem” 82, “tartozkodott” 51, “nem\_szavazott” 15, “jelen\_nem\_szavazott” 12, “bejelentett\_hianyzo” 3; surrogacy and embryology: “nem” 5; prostitution and trafficking: “igen” 17, “nem” 10, “tartozkodott” 4, “jelen\_nem\_szavazott” 2; watched only: “igen” 47, “nem” 20, “tartozkodott” 7, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 3, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 918 vote(s): with their party's majority 918, against it 0.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 23, against us 3 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -64,13 +64,67 @@ The latest 20:
 | 18 Nov 2025 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | nem | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-1274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1276 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (25)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 15 Oct 2025 | A családi adókedvezmény inflációkövetővé tételéről | 42:H/12819 | author | marriage and family |
+| 7 Feb 2025 | A babaváró hitellel kapcsolatos vis maior esetek kezeléséről | 42:H/10741 | author | marriage and family |
+| 2 Oct 2024 | A babaváró hitelre vonatkozó felső korhatár eltörléséről | 42:H/9357 | author | marriage and family |
+| 9 Aug 2024 | A családi adókedvezmény és a családi pótlék duplázásáról, valamint inflációkövetővé tételéről | 42:H/8866 | author | marriage and family |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 10 Feb 2024 | A családi pótlék azonnali megduplázásáról, valamint Családi Kártyán történő folyósításáról | 42:H/7116 | author | marriage and family |
+| 30 Oct 2023 | A családi kedvezmény duplázása érdekében a személyi jövedelemadóról szóló 1995. évi CXVII. törvény módosítása | 42:T/5846 | author | marriage and family |
+| 7 Sep 2023 | A gyermeket nevelő családok részére bérbeadott ingatlanokra vonatkozó adókedvezményről | 42:H/5156 | author | marriage and family |
+| 31 Aug 2023 | A családi pótlék azonnali megduplázásáról, valamint Családi Kártyán történő folyósításáról | 42:H/5095 | author | marriage and family |
+| 21 Aug 2023 | A magyar családok támogatása érdekében a zöldségek és gyümölcsök áfamentességének megteremtéséről | 42:H/4987 | author | marriage and family |
+| 7 Nov 2022 | A családi pótlék Családi kártyán történő folyósításáról | 42:H/1911 | author | marriage and family |
+| 13 Oct 2022 | A magyar családok segítése érdekében a Széchenyi Pihenőkártya felhasználási szabályainak módosításáról | 42:H/1536 | author | marriage and family |
+| 7 Sep 2022 | A családi otthonteremtési kedvezmény visszafizetési szabályainak enyhítéséről | 42:H/1048 | author | marriage and family |
+| 28 Jul 2022 | A magyar családok megélhetésének segítése érdekében egyes termékek és szolgáltatások áfamentességének megteremtéséről | 42:H/779 | author | marriage and family |
+| 20 Feb 2021 | A babaváró támogatás kiterjesztéséről | 41:H/15113 | author | marriage and family |
+| 15 May 2019 | A Családvédelmi Akcióterv kibővítéséről | 41:H/6138 | author | marriage and family |
+| 27 Mar 2019 | A családi adókedvezmény évenkénti növeléséről | 41:H/5516 | author | marriage and family |
+| 27 Mar 2019 | A családi adókedvezmény évenkénti növeléséről | 41:H/5515 | author | marriage and family |
+| 20 Mar 2019 | A családi otthonteremtési kedvezmény rendszerének átalakításáról | 41:H/5401 | author | marriage and family |
+| 20 Mar 2019 | A családi otthonteremtés valódi támogatásáról | 41:H/5400 | author | marriage and family |
+
+5 earlier item(s) are in the store.
+
+## Questions on our ground (31)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Oct 2024 | Hajlandó-e a kormány inflációkövetővé tenni a családi adókedvezményt? | 42:K/9372 | written question | marriage and family |
+| 21 Mar 2024 | Mikor tervezi a kormány megállítani a családi adókedvezmény értékvesztését? | 42:K/7858 | written question | marriage and family |
+| 20 Feb 2024 | Mikor hajlandó a kormány emelni a családi adókedvezmény összegét? | 42:K/7245 | written question | marriage and family |
+| 15 Nov 2023 | Mikor kapják vissza a családok az infláció által elvitt pénzüket? | 42:I/6092 | interpellation | marriage and family |
+| 30 Aug 2023 | Hogyan kíván a kormány elmozdulni a demográfiai egyensúly felé? | 42:K/5079 | written question | marriage and family |
+| 21 Aug 2023 | Nyitott-e a kormány a családi pótlék megduplázására Családi Kártyán? | 42:K/4988 | written question | marriage and family |
+| 28 Jun 2023 | Miért nem támogatja jobban a családok otthonteremtését a kormány? | 42:I/4441 | interpellation | marriage and family |
+| 24 Nov 2022 | Mikor tervezi a kormány végre emelni a családi pótlék összegét? | 42:K/2137 | written question | marriage and family |
+| 2 Nov 2022 | Hogyan hárítaná el a kormány a demográfiai katasztrófát? | 42:K/1833 | written question | marriage and family |
+| 18 Oct 2022 | Mikor duplázzuk meg végre a családi pótlékot családi kártyán? | 42:I/1607 | interpellation | marriage and family |
+| 11 Jul 2022 | Miért hagyja a kormány, hogy a gyenge forint elpárologtassa a magyar családok jövedelmét? | 42:A/576 | urgent question | marriage and family |
+| 23 Nov 2020 | Miért rombolja a családokat a "családbarát" kormány? | 41:A/13884 | urgent question | marriage and family |
+| 19 Oct 2020 | Hol a trükk a CSOK mögött? | 41:A/13322 | urgent question | marriage and family |
+| 15 Jun 2020 | Miért párolog el a családok jövője? | 41:A/11010 | urgent question | marriage and family |
+| 2 Dec 2019 | Hány olyan három- vagy többgyermekes család él ma Magyarországon, akik nem tudják igénybe venni a családi adókedvezmény teljes összegét? | 41:K/8334 | written question | marriage and family |
+| 12 Mar 2019 | Ami a családtámogatási rendszerből kimaradt... | 41:I/5204 | interpellation | marriage and family |
+| 13 Feb 2019 | Meddig tart még a demográfiai tél? | 41:I/4528 | interpellation | marriage and family |
+| 12 Sep 2016 | Ki védi meg a kilakoltatás előtt álló családokat? | 40:A/12036 | urgent question | marriage and family |
+| 13 Jan 2016 | Kik jogosultak pontosan a CSOK-ra? | 40:K/8483 | written question | marriage and family |
+| 27 Apr 2015 | Hogyan lett 20-ból 27? Mi jelentene valódi tehercsökkentést a magyar családok számára? | 40:A/4516 | urgent question | marriage and family |
+
+11 earlier item(s) are in the store.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 227 of 234 recorded vote(s) (3 absent, 1 excused or on leave, 3 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 64 of 66 recorded vote(s) (1 absent, 1 excused or on leave), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

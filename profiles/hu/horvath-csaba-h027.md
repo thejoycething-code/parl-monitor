@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 October 2010
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 38, 39)
-- **Years of service:** 8.4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8.4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 15 May 2002 to 7 October 2010 (Országgyűlés; term 37, 38, 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,11 +26,11 @@ Group spells, as the source dates them: MSZP (15 May 2002 to 7 October 2010).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 4 October 2010).
 
-## Votes on our ground (132)
+## Votes on our ground (145)
 
-Recorded positions (132): “nem” 63, “igen” 60, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 4.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 5, “igen” 2; parental rights and education: “nem” 37, “igen” 21, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 7, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 2; marriage and family: “igen” 32, “nem” 29, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 121, against it 2.
+Recorded positions (145): “nem” 74, “igen” 62, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 4.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 16, “igen” 4; parental rights and education: “nem” 37, “igen” 21, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 7, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 2; marriage and family: “igen” 32, “nem” 29, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 133, against it 3.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -58,7 +58,13 @@ The latest 20:
 | 14 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
 | 14 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
 
-112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 21 Jun 2010 | Milyen feltételekkel kívánja az egykulcsos családi jövedelemadó bevezetésére irányuló kormányzati szándékot megvalósítani? | 39:K/465 | written question | marriage and family |
 
 ## Notes
 

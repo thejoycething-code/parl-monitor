@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 31 May 2025
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 6 (term 37, 38, 39, 40, 41, 42)
-- **Years of service:** 23 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 23 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 15 May 2002 to 31 May 2025 (Országgyűlés; term 37, 38, 39, 40, 41, 42; MDF / független / Fidesz / Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -31,11 +31,11 @@ Group spells, as the source dates them: MDF (15 May 2002 to 22 June 2004); függ
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 20 May 2025).
 
-## Votes on our ground (1365)
+## Votes on our ground (1380)
 
-Recorded positions (1365): “igen” 704, “nem” 564, “bejelentett\_hianyzo” 49, “nem\_szavazott” 24, “jelen\_nem\_szavazott” 19, “tartozkodott” 5.
-By area (every vote): abortion: “bejelentett\_hianyzo” 1, “igen” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 25, “nem” 11, “nem\_szavazott” 1; parental rights and education: “nem” 271, “igen” 191, “bejelentett\_hianyzo” 18, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 160, “nem” 117, “bejelentett\_hianyzo” 10, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 92, “nem” 45, “nem\_szavazott” 9, “tartozkodott” 4, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3; marriage and family: “igen” 210, “nem” 104, “bejelentett\_hianyzo” 15, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 4; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 23, “nem” 8, “bejelentett\_hianyzo” 4; watched only: “igen” 41, “nem” 38, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1268 vote(s): with their party's majority 1264, against it 4.
+Recorded positions (1380): “igen” 709, “nem” 570, “bejelentett\_hianyzo” 51, “nem\_szavazott” 24, “jelen\_nem\_szavazott” 19, “tartozkodott” 7.
+By area (every vote): abortion: “bejelentett\_hianyzo” 1, “igen” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 30, “nem” 17, “tartozkodott” 2, “nem\_szavazott” 1; parental rights and education: “nem” 271, “igen” 191, “bejelentett\_hianyzo” 18, “jelen\_nem\_szavazott” 10, “nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 160, “nem” 117, “bejelentett\_hianyzo” 10, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 92, “nem” 45, “nem\_szavazott” 9, “bejelentett\_hianyzo” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 3; marriage and family: “igen” 210, “nem” 104, “bejelentett\_hianyzo” 16, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 4; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 23, “nem” 8, “bejelentett\_hianyzo” 4; watched only: “igen” 41, “nem” 38, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1279 vote(s): with their party's majority 1274, against it 5.
 With us or against us, on the 40 recorded vote(s) with a verdict: with us 33, against us 7 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -63,7 +63,15 @@ The latest 20:
 | 29 Apr 2025 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikor emelik végre a minden gyermeknek járó családi pótlék összegét? · their vote meant: voting Yes accepted the reply to the interpellation asking when the family allowance due for every child will be raised (read by the free session judge) | marriage and family, tier 1 |
 | 14 Apr 2025 | igen | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenötödik módosítása · **watched** · their vote meant: to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole (by rule, from the vote's wording and the bill) | watched |
 
-1345 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1360 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 12 Mar 2019 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 41:T/5244 | author | religious freedom |
+| 26 Feb 2019 | Az egyes házszabályi rendelkezésekről szóló 10/2014. (II. 24.) OGY határozatnak a lelkiismereti és vallásszabadság jogáról, valamint az egy… | 41:H/4819 | author | religious freedom |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
 
 ## Notes
 

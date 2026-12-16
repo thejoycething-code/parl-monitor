@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 4 (term 35, 37, 38, 39)
-- **Years of service:** 13.7 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 13.7 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 27 August 2004 to 5 May 2014 (Országgyűlés; term 37, 38, 39; MSZP); 28 June 1994 to 17 June 1998 (Országgyűlés; term 35; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,11 +27,11 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 17 June 1998); MSZ
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (788)
+## Votes on our ground (801)
 
-Recorded positions (788): “nem\_szavazott” 276, “nem” 220, “igen” 150, “bejelentett\_hianyzo” 112, “tartozkodott” 21, “jelen\_nem\_szavazott” 9.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 6, “igen” 2; parental rights and education: “bejelentett\_hianyzo” 112, “nem” 99, “nem\_szavazott” 88, “igen” 50, “tartozkodott” 5, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “nem\_szavazott” 94, “nem” 34, “igen” 25, “tartozkodott” 10, “jelen\_nem\_szavazott” 2; religious freedom: “nem\_szavazott” 61, “nem” 11, “igen” 6, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “nem” 69, “igen” 61, “nem\_szavazott” 27, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 6; watched only: “nem” 15, “nem\_szavazott” 15, “igen” 7, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 366 vote(s): with their party's majority 363, against it 3.
+Recorded positions (801): “nem\_szavazott” 276, “nem” 232, “igen” 151, “bejelentett\_hianyzo” 112, “tartozkodott” 21, “jelen\_nem\_szavazott” 9.
+By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 18, “igen” 3; parental rights and education: “bejelentett\_hianyzo” 112, “nem” 99, “nem\_szavazott” 88, “igen” 50, “tartozkodott” 5, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “nem\_szavazott” 94, “nem” 34, “igen” 25, “tartozkodott” 10, “jelen\_nem\_szavazott” 2; religious freedom: “nem\_szavazott” 61, “nem” 11, “igen” 6, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; marriage and family: “nem” 69, “igen” 61, “nem\_szavazott” 27, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 6; watched only: “nem” 15, “nem\_szavazott” 15, “igen” 7, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 379 vote(s): with their party's majority 376, against it 3.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -59,7 +59,15 @@ The latest 20:
 | 9 Dec 2013 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
 | 2 Dec 2013 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 17 Apr 2013 | A "Kubatov-listázásos" rezsicsökkentgetés helyett, nem lenne-e hasznosabb a magyar embereknek és családoknak, egy igazságosabb és hatékonya… | 39:I/10795 | interpellation | marriage and family |
+| 27 Dec 2011 | Dezinformációs parlamenti diktatúra | 39:A/5523 | urgent question | free speech and civil liberties |
+| 4 Apr 2011 | Az elmúlt napokban több beteg is megkeresett azzal a panasszal, hogy a "közgyógy lista" szüntelen változásával (?) gyakran fordul elő az a… | 39:K/2795 | written question | marriage and family |
 
 ## Notes
 

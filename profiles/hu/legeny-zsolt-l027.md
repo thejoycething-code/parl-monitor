@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 2 (term 38, 40)
-- **Years of service:** 8 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; MSZP); 16 May 2006 to 13 May 2010 (Országgyűlés; term 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,11 +28,11 @@ Group spells, as the source dates them: MSZP (16 May 2006 to 13 May 2010); MSZP 
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 21 March 2018).
 
-## Votes on our ground (319)
+## Votes on our ground (332)
 
-Recorded positions (319): “igen” 139, “nem” 125, “jelen\_nem\_szavazott” 22, “tartozkodott” 18, “nem\_szavazott” 14, “bejelentett\_hianyzo” 1.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 6, “nem\_szavazott” 4, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 61, “nem” 49, “tartozkodott” 8, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “nem” 26, “igen” 22, “tartozkodott” 5, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; religious freedom: “nem” 15, “igen” 10, “tartozkodott” 1; marriage and family: “igen” 41, “nem” 34, “jelen\_nem\_szavazott” 7, “tartozkodott” 3, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; surrogacy and embryology: “nem\_szavazott” 2; prostitution and trafficking: “igen” 5, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; watched only: “jelen\_nem\_szavazott” 10, “igen” 3, “nem\_szavazott” 2, “nem” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 263 vote(s): with their party's majority 263, against it 0.
+Recorded positions (332): “igen” 140, “nem” 137, “jelen\_nem\_szavazott” 22, “tartozkodott” 18, “nem\_szavazott” 14, “bejelentett\_hianyzo” 1.
+By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 12, “igen” 7, “nem\_szavazott” 4, “tartozkodott” 3, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 61, “nem” 49, “tartozkodott” 8, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “nem” 26, “igen” 22, “tartozkodott” 5, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; religious freedom: “nem” 15, “igen” 10, “tartozkodott” 1; marriage and family: “igen” 41, “nem” 34, “jelen\_nem\_szavazott” 7, “tartozkodott” 3, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; surrogacy and embryology: “nem\_szavazott” 2; prostitution and trafficking: “igen” 5, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; watched only: “jelen\_nem\_szavazott” 10, “igen” 3, “nem\_szavazott” 2, “nem” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 276 vote(s): with their party's majority 276, against it 0.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 6, against us 4 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,14 @@ The latest 20:
 | 18 Sep 2017 | nem | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
 | 18 Sep 2017 | jelen\_nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-299 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+312 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 Nov 2015 | A gyermekéhezés felszámolásának megalapozása érdekében a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módo… | 40:T/7228 | author | parental rights and education |
+| 15 Dec 2014 | Az Isztambuli Egyezmény elfogadásáról | 40:H/2390 | author | sex-based rights |
 
 ## Notes
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 6 (term 36, 37, 39, 40, 41, 42)
-- **Years of service:** 23.9 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 23.9 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 14 May 2010 to 8 May 2026 (Országgyűlés; term 39, 40, 41, 42; Fidesz); 18 June 1998 to 15 May 2006 (Országgyűlés; term 36, 37; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -29,11 +29,11 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 15 May 2006); Fi
 
 - Recorded at votes in the store: Fidesz (first 14 May 2010, last 10 March 2026).
 
-## Votes on our ground (1294)
+## Votes on our ground (1296)
 
-Recorded positions (1294): “igen” 740, “nem” 527, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 9, “tartozkodott” 5, “nem\_szavazott” 3.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “igen” 1; sex-based rights: “igen” 27, “nem” 8, “bejelentett\_hianyzo” 1; parental rights and education: “nem” 258, “igen” 199, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1; free speech and civil liberties: “igen” 172, “nem” 111, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 1; religious freedom: “igen” 110, “nem” 43, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 213, “nem” 87, “bejelentett\_hianyzo” 6, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; surrogacy and embryology: “igen” 4, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 25, “nem” 8; watched only: “igen” 41, “nem” 41.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1267 vote(s): with their party's majority 1260, against it 7.
+Recorded positions (1296): “igen” 742, “nem” 527, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 9, “tartozkodott” 5, “nem\_szavazott” 3.
+By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “igen” 1; sex-based rights: “igen” 27, “nem” 8, “bejelentett\_hianyzo” 1; parental rights and education: “nem” 258, “igen” 199, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1; free speech and civil liberties: “igen” 172, “nem” 111, “jelen\_nem\_szavazott” 4, “bejelentett\_hianyzo” 1; religious freedom: “igen” 111, “nem” 43, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 214, “nem” 87, “bejelentett\_hianyzo” 6, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; surrogacy and embryology: “igen” 4, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 25, “nem” 8; watched only: “igen” 41, “nem” 41.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1269 vote(s): with their party's majority 1262, against it 7.
 With us or against us, on the 36 recorded vote(s) with a verdict: with us 28, against us 8 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,13 +61,20 @@ The latest 20:
 | 18 Nov 2025 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-1274 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1276 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 13 May 2025 | A közélet átláthatóságáról | 42:T/11923 | author | free speech and civil liberties |
+| 10 Nov 2015 | A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI… | 40:T/7409 | author | religious freedom |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 228 of 234 recorded vote(s) (3 excused or on leave, 3 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 62 of 66 recorded vote(s) (3 excused or on leave, 1 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

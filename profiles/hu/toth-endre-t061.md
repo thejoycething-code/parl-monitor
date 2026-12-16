@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 14 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; Momentum)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -61,11 +61,42 @@ The latest 20:
 
 158 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
+## Bills and items on our ground they authored or introduced (9)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Oct 2025 | Az Alkotmánybíróság 6/2025. (VI. 30.) AB határozatának végrehajtása érdekében a bejegyzett élettársi kapcsolatot érintő egyes törvények mód… | 42:T/12946 | author | marriage and family |
+| 23 Sep 2025 | A gyermekvédelmi intézményekben, különösen a Szőlő utcai javítóintézetben elkövetett szexuális visszaéléseket feltáró vizsgálóbizottság lét… | 42:H/12625 | author | parental rights and education, prostitution and trafficking |
+| 25 Nov 2024 | A nők elleni erőszakkal, valamint a párkapcsolati és a családon belüli erőszakkal szemben történő fellépésről | 42:H/10068 | author | sex-based rights |
+| 27 Mar 2024 | A köznevelési intézmények önkormányzati fenntartásba vételének lehetőségéről | 42:H/7942 | author | parental rights and education |
+| 27 Mar 2024 | Az Isztambuli Egyezmény ratifikációjáról | 42:H/7939 | author | sex-based rights |
+| 22 Mar 2024 | A gyermekek védelme érdekében szükséges azonnali intézkedésekről | 42:H/7867 | author | parental rights and education |
+| 19 Mar 2024 | A gyermekek érdekeit szolgáló örökbefogadásról | 42:H/7811 | author | marriage and family |
+| 11 Mar 2024 | A valódi gyermekvédelemről | 42:H/7703 | author | parental rights and education |
+| 1 Dec 2023 | A méltóságteljes életvégi döntésekről | 42:H/6363 | author | assisted dying |
+
+## Questions on our ground (12)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 4 Feb 2026 | Indít-e belső vizsgálatot a fenntartó a fertődi iskolában történt szexuális zaklatás fedezése miatt? | 42:K/13570 | written question | prostitution and trafficking |
+| 4 Feb 2026 | Mik a pártatlanság garanciái a Tatabányai SZC Széchenyi István Gazdasági és Informatikai Technikumban történt szexuális zaklatási ügyben za… | 42:K/13569 | written question | prostitution and trafficking |
+| 27 Jan 2026 | A családi bölcsődék lakóingatlanban történő létesítésének, engedélyezésének és ellenőrzésének hiányosságairól | 42:K/13512 | written question | marriage and family |
+| 5 Dec 2025 | Miért titkolják a gyermekvédelmi intézmények adatait? | 42:K/13253 | written question | parental rights and education |
+| 20 Nov 2025 | Milyen nyomozati cselekmények történtek a Komárom-Esztergom vármegyei iskolában egy éve kirobbant szexuális visszaélési botrány kapcsán? | 42:K/13137 | written question | prostitution and trafficking |
+| 1 Aug 2025 | Támogatja a Miniszter Úr egy olyan igazgató kinevezését, aki igyekezett eltussolni egy diákok elleni szexuális visszaéléses ügyet a Soproni… | 42:K/12387 | written question | prostitution and trafficking |
+| 1 Aug 2025 | Nyomozás helyzete a Soproni Tankerületben történt szexuális visszaélések kapcsán | 42:K/12386 | written question | prostitution and trafficking |
+| 23 Jun 2025 | Nyomozás helyzete a Tatabányai SZC Széchenyi István Gazdasági és Informatikai Technikumban történt szexuális zaklatási ügyekben | 42:K/12214 | written question | prostitution and trafficking |
+| 19 May 2025 | A szexuális zaklatást támogató oktató maradhat, a botrányt leleplező pedagógust pedig kirúgják? | 42:K/11971 | written question | prostitution and trafficking |
+| 19 Dec 2024 | Miért olyan fontos a Belügyminisztériumnak, hogy a szülők és tanárok saját forrásból se használhassanak pedagógiai tudatosságot támogató ta… | 42:K/10396 | written question | parental rights and education |
+| 29 Nov 2024 | Lesz-e következménye a komáromi iskolában történt szexuális visszaélés hosszú éveken át tartó eltussolásának? | 42:K/10172 | written question | prostitution and trafficking |
+| 17 Nov 2023 | Mit tesz a kormány az üldözött keresztény közösségek megsegítése érdekében? | 42:A/6178 | urgent question | religious freedom |
+
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 211 of 234 recorded vote(s) (1 absent, 15 excused or on leave, 7 present, not voting), 2025-12-08 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 50 of 66 recorded vote(s) (1 absent, 13 excused or on leave, 2 present, not voting), 2025-12-17 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-07. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
