@@ -57,10 +57,30 @@ def read_doc(raw):
         raise ValueError(str(exc))
 
 
+def poppler_text(raw):
+    """The PDF's text through poppler's pdftotext, which keeps the word
+    spaces pypdf loses on some transcripts; None where it is not installed."""
+    import shutil
+    import subprocess
+    exe = shutil.which("pdftotext") or (
+        "/opt/homebrew/bin/pdftotext" if os.path.exists("/opt/homebrew/bin/pdftotext") else None)
+    if not exe or raw[:5] != b"%PDF-":
+        return None
+    try:
+        out = subprocess.run([exe, "-q", "-enc", "UTF-8", "-", "-"], input=raw,
+                             capture_output=True, timeout=120, check=True)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return out.stdout.decode("utf-8", "replace")
+
+
 def fetch_text(client, doc, slug):
     raw = client.get_bytes(doc.url, FEED, slug)
     text = read_doc(raw)
     if la.squashed(text):
+        alt = poppler_text(raw)
+        if alt and not la.squashed(alt):
+            return alt
         raise ValueError("text lost its word spaces")
     return text
 
