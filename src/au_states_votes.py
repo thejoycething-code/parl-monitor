@@ -1076,9 +1076,13 @@ def parse_nt_minutes(text):
                 second = "aye" if two.group(3).lower() == "ayes" else "no"
                 d["ayes" if first == "aye" else "noes"] = int(two.group(2))
                 d["ayes" if second == "aye" else "noes"] = int(two.group(4))
-                cols, side = (two.start(3) - 2, first, second), first
+                cols, side = ((two.end(2) + two.start(3)) // 2, first, second), first
                 continue
-            if cols and ln.strip() and not NT_RESULT.match(ln) and not NT_SIDE.match(ln):
+            if cols and NT_DIVIDED.search(ln):
+                break
+            if cols == "ended" and not NT_RESULT.match(ln):
+                continue               # pairs and notes after the lists, before the result
+            if cols and cols != "ended" and ln.strip() and not NT_RESULT.match(ln) and not NT_SIDE.match(ln):
                 split, left, right = cols
                 got = []
                 for part, who in ((ln[:split], left), (ln[split:], right)):
@@ -1097,7 +1101,7 @@ def parse_nt_minutes(text):
                 if len(ln.strip()) <= 3:
                     continue           # a page's stray mark ('T\\') between the lists
                 if d["votes"]:
-                    break
+                    cols = "ended"
                 continue
             m = NT_SIDE.match(ln)
             if m:
