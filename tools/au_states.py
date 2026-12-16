@@ -233,6 +233,7 @@ ACT_VOTES_PER_RUN = 4            # PDFs of about 1 MB
 # when one of them sat. A day that answers 404 for QLD_GIVE_UP_DAYS is
 # marked as not sitting.
 QLD_HANSARD = "https://documents.parliament.qld.gov.au/events/han/{year}/{ymd}_WEEKLY.pdf"
+QLD_WAYBACK = "https://web.archive.org/web/2026id_/{url}"   # its newest capture
 QLD_VOTES_PER_RUN = 6            # PDFs of 1 to 1.7 MB
 QLD_WINDOW_DAYS = 120
 QLD_GIVE_UP_DAYS = 14
@@ -2061,9 +2062,21 @@ def pull_qld_votes(conn, client, today, tax, budget):
                     _mark_day(conn, "qld", date, chamber, None, today, 0)
                     conn.commit()
                 return False
-            _gap(conn, today, "Queensland Record of Proceedings {0}: {1}".format(date, _cause(e)))
-            gaps += 1
-            return False
+            raw = None
+            if HISTORY_SINCE and date < _window_start(today, QLD_WINDOW_DAYS):
+                # The document host down (504 all of 16 December 2026): the
+                # Wayback Machine's copy of the same file, in a history read.
+                try:
+                    raw = client.get_bytes(QLD_WAYBACK.format(url=url), FEED, "qld-hansard-wb-" + date,
+                                           archive=False)
+                    if not raw.startswith(b"%PDF"):
+                        raw = None
+                except FetchError:
+                    raw = None
+            if raw is None:
+                _gap(conn, today, "Queensland Record of Proceedings {0}: {1}".format(date, _cause(e)))
+                gaps += 1
+                return False
         try:
             divs = [d for _date, d in votes.parse_qld(pdf_text(raw).split("\n=====PAGE\n"))]
         except Exception as e:  # an unreadable PDF
