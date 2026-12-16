@@ -695,8 +695,7 @@
    ],
    "no_vote": [],
    "unread": [],
-   "unnamed_tiles": 0,
-   "unconfirmed": true
+   "unnamed_tiles": 0
   },
   "sen/2025-11-12/88/006": {
    "video_time": "1:45:34",
@@ -1803,10 +1802,10 @@
    "unread": [],
    "unnamed_tiles": 0
   },
-  "sen/2025-11-12/88/014": {
-   "video_time": "1:54:44",
-   "board_yes": 24,
-   "board_no": 3,
+  "sen/2025-11-12/88/016": {
+   "video_time": "1:55:33",
+   "board_yes": 25,
+   "board_no": 2,
    "board_no_vote": 0,
    "positions": [
     {
@@ -1876,7 +1875,7 @@
     },
     {
      "name": "María Mercedes Ortiz Diloné",
-     "position": "NO",
+     "position": "SI",
      "confidence": "high"
     },
     {
@@ -1896,7 +1895,7 @@
     },
     {
      "name": "Franklin Martín Romero Morillo",
-     "position": "SI",
+     "position": "NO",
      "confidence": "medium"
     },
     {
@@ -1916,7 +1915,7 @@
     },
     {
      "name": "Santiago José Zorrilla",
-     "position": "NO",
+     "position": "SI",
      "confidence": "medium"
     },
     {
@@ -2240,6 +2239,153 @@
    "no_vote": [],
    "unread": [],
    "unnamed_tiles": 0
+  },
+  "sen/2025-11-12/88/014": {
+   "video_time": "1:54:44",
+   "board_yes": 24,
+   "board_no": 3,
+   "board_no_vote": 0,
+   "positions": [
+    {
+     "name": "Ricardo De Los Santos Polanco",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Pedro Manuel Catrain Bonilla",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Lía Ynocencia Díaz Santana de Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Aracelis Villanueva Figueroa",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Bernardo Alemán Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Ginnette Altagracia Bournigal Socías de Jiménez",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Cristóbal Venerado Antonio Castillo Liriano",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Jonhson Encarnación Díaz",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Julito Fulcar Encarnación",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Carlos Manuel Gómez Ureña",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Andrés Guillermo Lama Pérez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Gustavo Lara Salazar",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Milciades Aneudy Ortiz Sajiun",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "María Mercedes Ortiz Diloné",
+     "position": "NO",
+     "confidence": "high"
+    },
+    {
+     "name": "Dagoberto Rodríguez Adames",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Odalis Rafael Rodríguez Rodríguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Manuel María Rodríguez Ortega",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Franklin Martín Romero Morillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Pedro Antonio Tineo Núñez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Secundino Velázquez Pimentel",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Alexis Victoria Yeb",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Santiago José Zorrilla",
+     "position": "NO",
+     "confidence": "medium"
+    },
+    {
+     "name": "Casimiro Antonio Marte Familia",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Félix Ramón Bautista Rosario",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Eduard Alexis Espiritusanto Castillo",
+     "position": "SI",
+     "confidence": "medium"
+    },
+    {
+     "name": "Omar Leonel Fernández Domínguez",
+     "position": "SI",
+     "confidence": "high"
+    },
+    {
+     "name": "Antonio Manuel Taveras Guzmán",
+     "position": "SI",
+     "confidence": "high"
+    }
+   ],
+   "no_vote": [],
+   "unread": [],
+   "unnamed_tiles": 0,
+   "unconfirmed": true
   }
  }
 }
