@@ -40,7 +40,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import db, filter as filt, intel, members  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
-from backfill_wrans_twfy import BASE, PEOPLE_URL, people_map, text_of  # noqa: E402
+from backfill_wrans_twfy import BASE, PEOPLE_URL, fill_from_wikidata, people_map, text_of  # noqa: E402
 
 FOLDERS = (("Commons", "debates", "debates"), ("Westminster Hall", "westminhall", "westminster"),
            ("Lords", "lordspages", "daylord"))
@@ -101,12 +101,14 @@ def main(argv=None):
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     try:
-        ids = people_map(client.get_json(PEOPLE_URL, "twfy", "people", archive=False, timeout=180))
+        people = client.get_json(PEOPLE_URL, "twfy", "people", archive=False, timeout=180)
+        ids = people_map(people)
     except FetchError as exc:
         print("  [gap] parlparse people.json: {0}".format(exc.cause))
         return 1
     held = held_member_days(conn, args.start, args.end)
     gaps, days, speeches, ours, already, resolved = [], 0, 0, 0, 0, {}
+    gaps += fill_from_wikidata(client, people, ids, args.start, args.end)
     for house, folder, prefix in FOLDERS:
         try:
             index = client.get_text(BASE.format(folder), "twfy", "index-" + folder, archive=False, timeout=120)
