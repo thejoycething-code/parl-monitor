@@ -98,8 +98,8 @@
 
 *One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted.*
 
-- **Senate**, [2026-12-10](https://sencanada.ca/en/content/sen/chamber/451/debates/113db_2026-12-10-e): Rules, Procedures and the Rights of Parliament - Fourth Report of Committee Presented. 1 speech(es) by Hon. Peter Harder. *Areas: Assisted dying.*
-- **Senate**, [2026-12-14](https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e): Tributes - The Late Right Honourable Paul Martin, P.C., C.C., K.C.. 1 speech(es) by Hon. Lucie Moncion. *Areas: Marriage family.*
+- **Senate**, [2026-12-10](https://sencanada.ca/en/content/sen/chamber/451/debates/113db_2026-12-10-e): Rules, Procedures and the Rights of Parliament - Fourth Report of Committee Presented. 1 speech(es) by Hon. Peter Harder (PSG 1). *Areas: Assisted dying.*
+- **Senate**, [2026-12-14](https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e): Tributes - The Late Right Honourable Paul Martin, P.C., C.C., K.C.. 1 speech(es) by Hon. Lucie Moncion (ISG 1). *Areas: Marriage family.*
 
 ### Committees: witnesses on our ground (none this week; last 30 days: 197 testimony)
 
@@ -149,7 +149,7 @@
 *config/ca_stance.yaml holds what a Yea, a Nay or a sponsorship meant, written and signed by a person; tools/ca_5ca.py applies only the signed ones. This section says where a reading is missing or unsigned, never which way a vote cut.*
 
 - **Readings:** 97 signed, 0 drafted and awaiting sign-off, 0 not yet read, 205 that never place anyone.
-- **Recorded divisions on our ground with no reading:** 4 in this session, 15 in all. Each places nobody until a reading is written and signed.
+- **Recorded divisions on our ground with no reading:** 4 in this session, 14 in all. Each places nobody until a reading is written and signed.
   - [House recorded division No. 233](https://www.ourcommons.ca/Members/en/votes/45/1/233), 2026-12-02: 2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious proper… (Freedom of religion).
   - [House recorded division No. 193](https://www.ourcommons.ca/Members/en/votes/45/1/193), 2026-11-17: 2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Crimi… (Assisted dying).
   - [House recorded division No. 191](https://www.ourcommons.ca/Members/en/votes/45/1/191), 2026-11-16: Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the… (Assisted dying).
@@ -181,7 +181,7 @@
 - Left out of the tables: 1 item the judge scored 0.
 - Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-12-15, 523 in the window, 14 on our ground.
-- **Collected:** 4199 House and 566 Senate divisions (164 on our ground, members' votes with their caucus at the vote), 2920 bills (211 this session), 1836 House and 1199 Senate sittings read, 4683 committee meetings read, House and Senate (10382 witness testimonies on our ground; 787 committee reports), 6567 petitions (1702 judged), 1535 Gazette issues, 1025 Supreme Court judgments and 196 leave decisions. Last pull: 2026-12-08.
+- **Collected:** 4199 House and 566 Senate divisions (163 on our ground, members' votes with their caucus at the vote), 2920 bills (211 this session), 1836 House and 1199 Senate sittings read, 4683 committee meetings read, House and Senate (10382 witness testimonies on our ground; 879 committee reports), 6567 petitions (1705 judged), 1535 Gazette issues, 1025 Supreme Court judgments and 196 leave decisions. Last pull: 2026-12-15.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).
