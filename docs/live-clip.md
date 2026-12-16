@@ -368,6 +368,22 @@ question, debate, Commons, Dáil, Leaders' Questions...). The clip lane
   files:write scope), with the page for the rest. If the upload fails the
   answer links the page instead.
 
+**No one named: James Bot's judgment (16 December 2026).** Chris, after "@James
+Bot please clip the strongest exchange from Monday's Joint Committee session on
+the Draft Conversion Practices Bill ... <link>" got "I couldn't tell whose speech
+you mean": "so he can use judgment on requests like the one I have in the
+future". A tag that names no one but carries a UK committee's Parliament TV link
+(or names the committee) reads that session's published transcript, takes every
+question with the answers it drew (src/committee_clips.all_exchanges) and picks
+the sharpest (`judge`): the most of the topic's words, then a question that
+presses ("Do you accept ..."), then an answer that says yes or no, then the
+fuller answer. The reply names the questioner and the witness and says a name
+changes it. Before the transcript is published (a few days) he says so and asks
+for a name or times. A second panel in the same recording is now counted from
+its own "Witness(es)" line in Parliament TV's log, at the pace of the words
+before it (`place(..., said=)`): counted from the opening, the minister's answer
+that day was placed about six minutes early, outside the stretch heard.
+
 Two fixes the first tests found (3 December 2026): an archive recording
 ignores the manifest's start/end and returns the whole sitting, so
 `fetch_span` cuts it by offset (yt-dlp --download-sections) when the window is

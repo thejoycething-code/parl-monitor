@@ -64,6 +64,83 @@ class Transcript(unittest.TestCase):
         self.assertTrue(lo < at < hi and hi - lo < 20 * 60)
 
 
+JUDGED = """<html><body><p>Members present: Lord Alli (The Chair); Baroness Prentis; Lord Isaac.</p>
+<p><b>Chair:</b> Welcome. Please introduce yourselves. %s</p><p><b>Dr Stephenson:</b> I chair the Commission. %s</p>
+<p><b>Lord Isaac:</b> Tell us about the definition of conversion practices.</p>
+<p><b>Dr Stephenson:</b> The definition of conversion practices is broad. %s</p>
+<p><b>Chair:</b> Thank you. Our next panel.</p><p><b>Bridget Phillipson:</b> I am Bridget Phillipson. %s</p>
+<p><b>Baroness Prentis:</b> Do you accept that some parents will be prosecuted for conversion practices?</p>
+<p><b>Bridget Phillipson:</b> My hope is that very few will be. But, yes, parents who commit an offence face the risk of
+prosecution for conversion practices. %s</p></body></html>""" % ((LONG,) * 5)
+TWO_PANELS = """<li class="logouter"><h4><span class="time-code" data-time="2026-12-14T16:18:21Z"> 16:18:21</span></h4>
+<h4>Subject: Draft Conversion Practices Bill</h4></li>
+<li class="logouter"><h4><span class="time-code" data-time="2026-12-14T16:18:22Z"> 16:18:22</span></h4>
+<h4>Witness(es): Dr Mary-Ann Stephenson, Chair, EHRC</h4></li>
+<li class="logouter"><h4><span class="time-code" data-time="2026-12-14T17:19:26Z"> 17:19:26</span></h4>
+<h4>Witness(es): Rt Hon Bridget Phillipson MP, Minister for Women and Equalities</h4></li>"""
+
+
+class Judged(unittest.TestCase):
+    """No one named (Chris, 16 December 2026): the sharpest exchange of the session."""
+
+    def test_the_pressed_question_with_a_yes_is_the_sharpest(self):
+        got = cc.transcript(JUDGED)
+        turns = cc.all_exchanges(got)
+        self.assertEqual([t["who"] for t in turns], ["Chair", "Lord Isaac", "Chair", "Baroness Prentis"])
+        best = cc.judge(turns, cc.judged_topics("the strongest exchange on conversion practices at the Joint Committee"))
+        self.assertEqual((best["who"], best["answering"]), ("Baroness Prentis", "Bridget Phillipson"))
+
+    def test_the_request_s_own_words_are_not_topics(self):
+        self.assertEqual(cc.judged_topics("please clip the strongest exchange from the Joint Committee session on "
+                                          "parents, with captions and our logo"), ["parents"])
+
+    def test_a_second_panel_is_counted_from_its_own_log_line(self):
+        got = cc.transcript(JUDGED)
+        best = cc.all_exchanges(got)[-1]
+        log = cc.log_times(TWO_PANELS)
+        lo, hi = cc.place(best, log, 0, said=got["said"])
+        panel = log[2][0]
+        self.assertTrue(panel - cc.MOST_ROOM - 1 < lo < panel + 120 < hi)
+        lo0, _hi0 = cc.place(best, log, 0)                  # without the turns: counted from the opening, as before
+        self.assertLess(lo0, panel - 3000)
+
+
+class JudgedDescribe(unittest.TestCase):
+    def client(self):
+        class Client:
+            def get_json(self, url, *_a, **_k):
+                if "/Document/" in url:
+                    return {"data": base64.b64encode(JUDGED.encode()).decode()}
+                return {"items": [{"id": 18498, "activityStartDate": "2026-12-14T17:15:00", "document": {"documentId": 1},
+                                   "committees": [{"name": "Draft Conversion Practices Bill (Joint Committee)"}]},
+                                  {"id": 1, "activityStartDate": "2026-12-14T10:00:00", "document": {"documentId": 1},
+                                   "committees": [{"name": "Treasury Committee"}]}]}
+
+            def get_text(self, url, *_a, **_k):
+                return TWO_PANELS
+        return Client()
+
+    def test_a_link_and_no_name_is_judged(self):
+        start = datetime.datetime(2026, 12, 14, 16, 18, 0, tzinfo=datetime.timezone.utc)
+        old = lc.tools
+        lc.tools = lambda: ("yt", "ff")
+        try:
+            got = lc.describe("<@U1> please clip the strongest exchange from Monday's Joint Committee session, with captions: "
+                              "https://parliamentlive.tv/Event/Index/b0d93b02-e244-4625-957f-0f7b88cb1c07", None,
+                              client=self.client(), today=datetime.date(2026, 12, 16), manifest=lambda *_a: ("m", start))
+        finally:
+            lc.tools = old
+        self.assertEqual(got["name"], "Bridget Phillipson")
+        self.assertIn("b0d93b02", got["link"])
+        self.assertTrue(got["found"].startswith("Baroness Prentis's question and Bridget Phillipson's answer, Draft Conversion"))
+        self.assertIn("name a speaker", got["note"])
+
+    def test_no_name_and_no_committee_still_asks_for_one(self):
+        with self.assertRaises(ValueError) as caught:
+            lc.describe("<@U1> clip the best bit of yesterday", None, client=self.client(), today=datetime.date(2026, 12, 16))
+        self.assertIn("couldn't tell whose speech", str(caught.exception))
+
+
 class Westminster(unittest.TestCase):
     def client(self):
         outer = self
