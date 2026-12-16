@@ -142,7 +142,8 @@ def dd_turns(text):
         n = ac._NUM_ONLY.match(ln)
         # items run in order: a page number alone over a running head in
         # capitals ('CÁMARA DE DIPUTADOS DE LA NACIÓN') is not one
-        if n and item < int(n.group(1)) <= item + 5 and k + 1 < len(body) \
+        if n and k + 1 < len(body) and item < int(n.group(1)) \
+                and (int(n.group(1)) <= item + 5 or ac.fold(body[k + 1]).startswith("apendice")) \
                 and _CAPS.match(body[k + 1].strip() or "x") \
                 and not re.match(r"(?i)\s*(c[áa]mara de diputados|reuni[óo]n)", body[k + 1]):
             heads, j = [], k + 1
