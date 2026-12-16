@@ -2,6 +2,7 @@
 
     python3 tools/sd_committees.py                  # the weekly
     python3 tools/sd_committees.py --committee 985   # just one
+    python3 tools/sd_committees.py --backfill 2016-05 2026-11   # month by month
 
 RE-SOURCED 2026-08-28. business.senedd.wales -- which held the committee
 list, the meeting index and the transcripts -- went behind an Azure WAF that
@@ -38,6 +39,7 @@ from __future__ import annotations
 
 import datetime
 import json
+import time
 import os
 import sys
 
@@ -85,6 +87,63 @@ def harvest_meeting(conn, tax, wl, name, meeting_id, dated, contributions, now):
     return stored
 
 
+def month_windows(first, last):
+    """[(YYYY-MM-01, YYYY-MM-last)] from month `first` to `last` (YYYY-MM), newest first."""
+    y, m = int(last[:4]), int(last[5:7])
+    out = []
+    while "{0:04d}-{1:02d}".format(y, m) >= first:
+        nxt = datetime.date(y + (m == 12), m % 12 + 1, 1)
+        out.append(("{0:04d}-{1:02d}-01".format(y, m), (nxt - datetime.timedelta(days=1)).isoformat()))
+        y, m = (y - 1, 12) if m == 1 else (y, m - 1)
+    return out
+
+
+def backfill(client, conn, tax, wl, now, first, last, seconds):
+    """Committee transcripts month by month (16 December 2026).
+
+    The store held committee contributions for 2026 only: the weekly reads
+    the newest four index pages, and the unfiltered index stops at 100
+    transcripts. Each month is its own date window; a month's pages are read
+    until the index has no more. Returns (meetings, stored, gaps, last month
+    finished)."""
+    deadline = time.time() + seconds
+    meetings = stored = gaps = 0
+    done = None
+    for start, end in month_windows(first, last):
+        for page in range(1, 60):
+            try:
+                found = senedd.fetch_record_index(client, page, start=start, end=end)
+            except FetchError as exc:
+                db.record_gap(conn, "sd-committees", "record index {0} page {1}: {2}".format(
+                    start[:7], page, exc.cause))
+                gaps += 1
+                break
+            if not found:
+                break
+            for meeting_id, committee, dated in found:
+                meetings += 1
+                try:
+                    _items, contributions = senedd.fetch_record_meeting(client, meeting_id)
+                except FetchError as exc:
+                    db.record_gap(conn, "sd-committees", "meeting {0}: {1}".format(meeting_id, exc.cause))
+                    gaps += 1
+                    continue
+                stored += harvest_meeting(conn, tax, wl, committee, meeting_id, dated, contributions, now)
+            conn.commit()
+            if len(found) < 8:
+                break
+        print("  {0}: {1} meeting(s) so far, {2} on our ground, {3} gap(s)".format(
+            start[:7], meetings, stored, gaps), flush=True)
+        done = start[:7]
+        if time.time() > deadline:
+            y, m = int(done[:4]), int(done[5:7])
+            before = "{0:04d}-{1:02d}".format(y - (m == 1), 12 if m == 1 else m - 1)
+            print("  [gap] time budget spent at {0}: re-run with --backfill {1} {2}".format(done, first, before))
+            gaps += 1
+            break
+    return meetings, stored, gaps, done
+
+
 def walk_record(client, conn, tax, wl, now, log, wanted=None):
     """Recent committee transcripts, newest first, from the Record.
 
@@ -128,6 +187,20 @@ def walk_record(client, conn, tax, wl, now, log, wanted=None):
 
 
 def main():
+    if "--backfill" in sys.argv:
+        i = sys.argv.index("--backfill")
+        first, last = sys.argv[i + 1], sys.argv[i + 2]
+        client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
+        conn = db.init_db(db.connect(os.path.join(ROOT, "data", "parl-monitor.db")))
+        tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
+        wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+        meetings, stored, gaps, done = backfill(
+            client, conn, tax, wl, datetime.date.today().isoformat(), first, last,
+            int(os.environ.get("SD_COMMITTEES_SECONDS", "18000")))
+        print("backfill: {0} meeting(s) read, {1} contribution(s) on our ground stored (sdcc keys), "
+              "back to {2}; {3} gap(s)".format(meetings, stored, done, gaps))
+        conn.close()
+        return 0
     only = None
     if "--committee" in sys.argv:
         only = sys.argv[sys.argv.index("--committee") + 1]
