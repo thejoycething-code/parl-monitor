@@ -6835,21 +6835,25 @@
       "sha256": "9de57f70677a40bf03a4ca22f7abed4e92946b95d569ae6ad5033f4872ad5943"
     },
     "2026-12-16": {
-      "bytes": 230652713,
+      "bytes": 231683981,
       "feeds": [
         "ar-jgm-informes",
+        "au-rollcalls",
         "esr-chamber",
         "esr-questions",
         "eu-texts",
         "members",
         "mx-senate",
-        "pl-chamber"
+        "pl-chamber",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 2454,
-      "parts": 7,
+      "files": 2501,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-16T01:31:45Z",
-      "sha256": "13e3fea7bba8b4de752feac6887252764746a043c66a6b64006c402c8eba7611"
+      "published_utc": "2026-12-16T01:36:06Z",
+      "sha256": "0a3725ea24c2b97cfab1f9def6e04d4a7cadf2b7baa12f9423cac66abc9f7b5b"
     },
     "captions": {
       "bytes": 2035476,
