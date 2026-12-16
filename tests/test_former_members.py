@@ -114,5 +114,47 @@ class FormerMembersTests(unittest.TestCase):
         self.assertEqual(fm.party_of("Bustamante Ponce Fernando Xavier", "2010-08-03", ec), "Alianza PAIS")
 
 
+class SurnameOnlyTests(unittest.TestCase):
+    """Uruguay's Diarios of 2008 print most speakers by surname alone (16 December 2026)."""
+
+    def party(self, name, date="2008-12-01", day=()):
+        return fm.surname_only(name, date, "uy", day=day)
+
+    def test_the_one_member_of_the_legislature(self):
+        for name, party in (("Castro", "Frente Amplio"), ("Lorenzo", "Partido Nacional"), ("Roballo", "Frente Amplio"),
+                            ("Iturralde Viñas", "Partido Nacional"), ("Machado", "Partido Colorado"),
+                            ("Doti Genta", "Partido Nacional"), ("Posada", "Partido Independiente"),
+                            ("Gallo Imperiale", "Frente Amplio")):              # not Luis Gallo Cantera
+            self.assertEqual(self.party(name), party, name)
+
+    def test_a_name_two_could_bear_stays_blank(self):
+        self.assertIsNone(self.party("Bianchi"))        # Daniel (Colorado) and Eleonora (Frente Amplio) both sat
+        self.assertIsNone(self.party("Pintos"))         # Alicia Pintos sat that week: not Daniel García Pintos
+        self.assertIsNone(self.party("Gallo"))          # two of one party are still two
+        self.assertIsNone(self.party("Pérez Brito"))    # four named Pérez on the list
+
+    def test_the_days_vote_by_name_gives_every_surname(self):
+        day = [("Darío Pérez Brito", "Frente Amplio"), ("Esteban Pérez", "Frente Amplio"), ("Daniel Bianchi", "Partido Colorado")]
+        self.assertEqual(self.party("Pérez Brito", day=day), "Frente Amplio")
+        self.assertIsNone(self.party("Bianchi", day=day))       # one surname is asked of the whole legislature
+
+    def test_only_while_the_record_printed_surnames(self):
+        self.assertIsNone(self.party("Hugo Cámara Abella", "2023-07-11"))
+        self.assertIsNone(self.party("Castro", "2016-05-01"))
+
+    def test_stored_speeches_are_filled(self):
+        import sqlite3
+        from src import db
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        for n, (name, party) in enumerate((("Castro", None), ("Bianchi", None), ("Pérez Brito", None), ("Machado", "As printed"))):
+            conn.execute("INSERT INTO uy_speeches (speech_id, date, speaker, party, role) VALUES (?,'2008-11-04',?,?,'member')",
+                         (str(n), name, party))
+        conn.execute("INSERT INTO uy_named_divisions (division_key, chamber, diario, date) VALUES ('k','representantes',3546,'2008-11-04')")
+        conn.execute("INSERT INTO uy_named_votes (division_key, seq, name, party) VALUES ('k',1,'Darío Pérez Brito','Frente Amplio')")
+        self.assertEqual(fm.fill(conn, "uy"), 2)
+        self.assertEqual([r[0] for r in conn.execute("SELECT party FROM uy_speeches ORDER BY speech_id")],
+                         ["Frente Amplio", None, "Frente Amplio", "As printed"])
+
+
 if __name__ == "__main__":
     unittest.main()
