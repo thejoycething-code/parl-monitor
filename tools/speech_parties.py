@@ -6,7 +6,8 @@ request; each collector does the same for its own country when it runs, and a
 finished backfill runs none, so jobs/history-backfill.sh calls this before it
 saves. Only blanks are filled, but for
 Bolivia's two sittings printed under the wrong year (15 December 2026) and the
-French speeches of earlier legislatures stored with today's group."""
+French speeches of earlier legislatures stored with today's group; Austria's
+speakers stored as 'Name (S)' get the name, the club and the role."""
 import argparse
 import os
 import sys
@@ -20,6 +21,7 @@ from src import db, former_members  # noqa: E402
 
 def run(conn):
     """{country: speeches filled}"""
+    import at_chamber
     import bo_chamber
     import cl_chamber
     import co_chamber
@@ -34,6 +36,7 @@ def run(conn):
     out["pe"] = pe_chamber.link_stored(conn, pe_chamber.rosters(conn))
     out["pe groups"] = pe_chamber.fill_groups(conn)          # the group of the day, before the list they won on
     out["pe elected"] = former_members.fill(conn, "pe")
+    out["at"] = at_chamber.relabel(conn)
     out["fr groups"] = fr_chamber.fill_groups(conn)
     out["bo dates"], out["cl members"] = redated, joined
     conn.commit()
