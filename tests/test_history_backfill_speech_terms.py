@@ -56,6 +56,20 @@ class AustriaTests(unittest.TestCase):
                          "/dokument/XXV/NRSITZ/57/fnameorig_1.html#RU_131132")
         self.assertEqual(at_chamber._keep_ru("/x/rede.html#top"), "/x/rede.html")
 
+    def test_the_xxviii_protocols_split_by_margin_number(self):
+        # 16 December 2026: 'fnameorig_1721503.html#6' names <p class="randnummer" id="6">.
+        html = ('<p class="randnummer" id="6" title="Susanne F\u00fcrst (FP\u00d6)">6</p>'
+                '<p>11.28 <b>Abgeordnete Dr. Susanne F\u00fcrst</b> (FP\u00d6): Vielen Dank, Herr Pr\u00e4sident! '
+                'Erste Rede.</p><p class="randnummer" id="7" title="X">7</p><p>11.41 <b>Abgeordneter X</b> '
+                '(NEOS): Zweite Rede.</p>')
+        parts = at_chamber.protocol_parts(html)
+        self.assertEqual(sorted(parts), ["6", "7"])
+        text = at_chamber.speech_text(parts["6"])
+        self.assertIn("Erste Rede", text)
+        self.assertNotIn("Zweite", text)
+        self.assertEqual(at_chamber._keep_ru("/dokument/XXVIII/NRSITZ/21/fnameorig_1721503.html#6"),
+                         "/dokument/XXVIII/NRSITZ/21/fnameorig_1721503.html#6")
+
 class ItalyTests(unittest.TestCase):
     def test_sitting_numbers_and_reads_by_legislature(self):
         self.assertEqual(it_chamber.sitting_number("http://dati.camera.it/ocd/seduta.rdf/s17_250",

@@ -118,7 +118,10 @@ READER = "ru-2"
 
 def _keep_ru(url):
     base, _, frag = url.partition("#")
-    return base + ("#" + frag if frag.startswith("RU_") or frag.isdigit() else "")
+    # A margin number names a speech only inside a whole protocol (fnameorig_);
+    # a single speech's page ('A_-_15_18_26_01017672.html#90') is read whole.
+    keep = frag.startswith("RU_") or (frag.isdigit() and "/fnameorig_" in base)
+    return base + ("#" + frag if keep else "")
 
 
 def protocol_parts(html):
