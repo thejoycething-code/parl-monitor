@@ -6835,7 +6835,7 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 281053799,
+      "bytes": 281081320,
       "feeds": [
         "ar-jgm-informes",
         "au-rollcalls",
@@ -6850,11 +6850,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 4806,
-      "parts": 12,
+      "files": 4808,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-12-16T02:36:56Z",
-      "sha256": "2d67c7ac502b62241065e57d995b3f8ded4391e156135ba49aa36cc20f330685"
+      "published_utc": "2026-12-16T02:45:28Z",
+      "sha256": "8183e100ff0b89863f4311971c6b4596d72cd2fdc7ed984be9a9d429e2b067a8"
     },
     "captions": {
       "bytes": 2035476,
