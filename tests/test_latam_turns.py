@@ -153,6 +153,17 @@ class Finding(unittest.TestCase):
         self.assertTrue(re.search(yt.SITTING["br"], "Plenário aprova acordos internacionais - 14/12/2026", re.I))
 
 
+class FloorGivenTwice(unittest.TestCase):               # Brazil's Câmara, 3 December 2026: the chair's words were the clip
+    def test_the_second_handover_is_where_they_start(self):
+        w = said("concedo a palavra à eminente deputada Soraia Santos. Antes da deputada Soraia Santos proferir seu parecer solicito às "
+                 "lideranças que convoquem os líderes ao plenário. Teremos uma pauta extensa no dia de hoje. Deputada Soraia com a palavra. "
+                 ">> Gente, se me permite, eu vou fazer um resumo " + "dessa matéria importante do esporte " * 40 + "o nosso voto é sim. Não ficou "
+                 "perfeito. >> Passa-se à discussão. Para discutir a favor do projeto, deputado Ildo Rocha.")
+        (a, b, _heard), = lt.turns(w, "Soraia Santos")[0]
+        self.assertEqual("Gente,", next(x for t, x in w if t >= a and x != ">>"))
+        self.assertIn("perfeito.", [x for t, x in w if b - 1.5 <= t < b])
+
+
 class Departments(unittest.TestCase):
     """Honduras, 14 October 2026: the chair says the deputy's department, then the name."""
 
