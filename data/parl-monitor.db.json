@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9216598016,
+  "bytes": 9222324224,
   "form": "shards",
   "gz_bytes": 182915225,
-  "gz_total_bytes": 1858166401,
-  "manifest_sha256": "72939dc350651f21c3f190e0f6480b8353ae4ff8c5ca712d6ce91b278650169a",
+  "gz_total_bytes": 1858393350,
+  "manifest_sha256": "40947a4557428e88a72e02bea6a3d8195982296a8b933c0d95ffa80f3edc055c",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-16T10:53:43Z",
-  "sha256": "9bd3383be702a94b1ec50d4233f3ebc6d67619501aefa6b0bfac59be56018f97",
+  "published_utc": "2026-12-16T10:56:59Z",
+  "sha256": "0b2ccea32044d39bde2c8926d49993985fc12a23cbe79a16da414a0d70c470fe",
   "shards": {
     "ar": {
       "asset": "store-ar-c5676f4b7aa28fce.db.gz",
@@ -250,11 +250,11 @@
       "sha256": "4d8a767aea686335cc39628bd2fee1cbbc2b56ff73678b65ab3b759553869bbf"
     },
     "pe": {
-      "asset": "store-pe-e3b807a6d0efea73.db.gz",
-      "bytes": 378703872,
-      "gz_bytes": 41699549,
-      "gz_sha256": "e3b807a6d0efea73e1590ebef7349eaec1971f779e7366cc7c19d2a55f1220e9",
-      "sha256": "3f19cce9b9657c96a2638221581e11a7e8ed83dd150afd9e8be6df9cac45fb10"
+      "asset": "store-pe-0943b74a15d33217.db.gz",
+      "bytes": 381267968,
+      "gz_bytes": 41925044,
+      "gz_sha256": "0943b74a15d33217692091758897c703da95d3a00982523eef37745539b816d5",
+      "sha256": "bc00bc89d185701efe1dfe84efb4a37ceabc9e1fa6c2c6320c7ebcfda0268cd9"
     },
     "pl": {
       "asset": "store-pl-aa8e9c566ff605ff.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "d93daccd42c52d77a2fe7692d15d7b388000460e16ab1eb3794f33489d4f3b61"
     },
     "runs": {
-      "asset": "store-runs-3a955c1daa29bfc1.db.gz",
+      "asset": "store-runs-67bf4f9221ba465f.db.gz",
       "bytes": 221184,
-      "gz_bytes": 69138,
-      "gz_sha256": "3a955c1daa29bfc180d9d90155e34bb9277ae38008aef34bd7c60555e7f776d1",
-      "sha256": "a022af8d8868dc3e6790d93a1c7d26053e097906cb928ff34e955a9d9a6ec427"
+      "gz_bytes": 69137,
+      "gz_sha256": "67bf4f9221ba465fc21f86e0f8b810b2e7f668cefb3c9d42fc4d2c8d03c9943b",
+      "sha256": "0d65b82825907056503a12310dd2c625c055a9bf8888784dd32b7d0feeecc59e"
     },
     "sk": {
       "asset": "store-sk-8aa894b3a0e9fda8.db.gz",
@@ -334,11 +334,11 @@
       "sha256": "f623cbc8c8626a37c326fe2edcc99f1465cb8e6f9b6480bd8a3638cd2cb47827"
     },
     "uy": {
-      "asset": "store-uy-0a139b251ead8c7d.db.gz",
-      "bytes": 17223680,
-      "gz_bytes": 4840264,
-      "gz_sha256": "0a139b251ead8c7d347c03feed18fd1ea4ac85285d3ba4aba121ebfbe3f50fe4",
-      "sha256": "e145c8969d1ea010805d42792ba4878cfa41e77961fa0e5dbc8ffbdc2a7e7b32"
+      "asset": "store-uy-e96ebb08c43441ab.db.gz",
+      "bytes": 17256448,
+      "gz_bytes": 4841719,
+      "gz_sha256": "e96ebb08c43441ab0766cabc551052c82803dd484da8e5230a97f623ff8d8228",
+      "sha256": "3ddc1994f6c1a51f3a31a1c1a4273f4452589cd61d6a0bfefe55a2306948dc92"
     },
     "ve": {
       "asset": "store-ve-58ee9436dbe2c75f.db.gz",
@@ -348,7 +348,7 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "c0d81b8c846b0113d1c594896b4d6e19ba7ecee16a019943ed0beba23cf63623",
+  "store_sha": "fcc3099c05eef1f010d72eb1266d6f7a6019683f99c425ad3badecfa1baa72f6",
   "tables": {
     "_delta_applied": 1522,
     "ad_spend": 1569,
@@ -898,10 +898,10 @@
     "pe_speeches": 7740,
     "pe_vote_files": 1037,
     "pe_vote_ocr": 30,
-    "pe_votes": 1270591,
+    "pe_votes": 1280791,
     "pe_votes_corrections": 20,
     "pe_votes_set_aside": 3281,
-    "pe_votes_sheets": 59,
+    "pe_votes_sheets": 138,
     "pe_votes_split": 297,
     "petition_alerts": 5,
     "petition_snapshots": 1418,
@@ -1068,6 +1068,9 @@
     "uy_diario_votes": 10434,
     "uy_laws": 169,
     "uy_members": 355,
+    "uy_named_divisions": 0,
+    "uy_named_reads": 0,
+    "uy_named_votes": 0,
     "uy_questions": 2816,
     "uy_record_reads": 441,
     "uy_sittings": 682,
