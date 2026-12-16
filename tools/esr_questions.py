@@ -610,7 +610,8 @@ def ar_dates(page):
 def ar_boca_pdf(page):
     """The PDF of the whole number a BOCA page belongs to."""
     m = re.search(r'href="(https://bases\.cortesaragon\.es/bases/original\.nsf/[^"]+\.pdf[^"]*)"', page or "", re.I)
-    return htmlmod.unescape(m.group(1)).replace(" ", "%20") if m else None       # 'BOCA 65.pdf'
+    # 'BOCA 65.pdf', 'BOCA n\u00famero 70.pdf'
+    return urllib.parse.quote(htmlmod.unescape(m.group(1)), safe=":/?=&()$%") if m else None
 
 
 def ar_pdf_date(raw):
@@ -1822,25 +1823,73 @@ def archived_bulletins(ctx, region, prefix, pattern, read, parse, first="", slug
 GA_ADMITTED = re.compile(r"^\W{0,3}[ıi•-]?\s*(\d{1,6}) \((1[12])/([A-Z]{2,5})-(\d{6})\)\s*$")
 GA_ANSWERED = re.compile(r"^\W{0,3}[ıi•-]?\s*\d{1,6} ?- ?(\d{1,6}) \((1[12])/PRE-(\d{6})\)\s*$")
 GA_STAMP = re.compile(r"REXISTRO ELECTR.NICO na data (\d\d)/(\d\d)/(\d{4}) \d")
-GA_TRIES = 6               # bulletins read for one undated question before it is left
+GA_WORDS = 3               # long words a subject needs to be told apart
+GA_FIT, GA_CLEAR = 0.7, 0.15     # the share of them a text must hold, and by how much more than of any other item's
+GA_RUN = 4                 # items a count must cover to mean anything
+GA_TRIES = 8               # bulletins read for one undated question before it is left
+
+
+def ga_title_words(lines):
+    """The long words of an item's subject: from its 'Sobre ...' line to the next blank one."""
+    out = []
+    for x in lines:
+        if GA_ADMITTED.match(x) or (out and not x.strip()):
+            break
+        if out or GA_ABOUT.match(x.strip()):
+            out.append(x)
+    return set(re.findall(r"[a-z]{6,}", esr_diario.fold(re.sub(r"(?<=\w)-$", "", " ".join(out))).lower()))
+
+
+def ga_by_count(items, stamps):
+    """The items and stamps matched one to one, when the items of one run of kinds (most texts are printed kind by
+    kind, and some kinds carry no stamp) are as many as the stamps and the days then run in the register's order."""
+    kinds = list(dict.fromkeys(key[2] for key, _ in items))
+    for a in range(len(kinds)):
+        for b in range(a + 1, len(kinds) + 1):
+            keys = [key for key, _ in items if key[2] in kinds[a:b]]
+            if len(keys) < GA_RUN or len(keys) != len(stamps):
+                continue
+            days = [day for _, day in sorted(zip((int(k[0]) for k in keys), (d for _, d in stamps)))]
+            if sum(x <= y for x, y in zip(days, days[1:])) >= 0.95 * (len(days) - 1):
+                return [(key, day) for key, (_, day) in zip(keys, stamps)]
+    return []
+
+
+def ga_by_title(lines, items, stamps):
+    """Each text with the item whose subject's words it holds, and no other's so well."""
+    words = [(key, w) for key, w in items if len(w) >= GA_WORDS]
+    out, start = [], max((k for k, x in enumerate(lines[:stamps[0][0]]) if GA_ADMITTED.match(x)), default=0)
+    while start < stamps[0][0] and lines[start].strip():       # past the last item's own subject
+        start += 1
+    for k, day in stamps:
+        body = set(re.findall(r"[a-z]{6,}", esr_diario.fold(" ".join(lines[start:k])).lower()))
+        start = k + 1
+        fits = sorted(((len(w & body) / len(w), key) for key, w in words), reverse=True)
+        if fits and fits[0][0] >= GA_FIT and (len(fits) == 1 or fits[1][0] <= fits[0][0] - GA_CLEAR):
+            out.append((fits[0][1], day))
+    return out
 
 
 def ga_days(text):
     """{(legislature, register number): (day, question number or None)} for what one bulletin admits. Its summary
-    lists the items, and each text that follows ends with the register's own stamp, in the same order: they are
-    matched one to one, and only when there are as many stamps as items. One out of step with both neighbours is left."""
-    items, stamps = [], []
-    for line in text.split("\n"):
+    lists the items, and each text that follows ends with the register's own stamp, in the same order: matched by
+    count where the counts agree, else by the words of the subject. The register runs in order, so a day out of
+    step with those before and after it is left out."""
+    lines, items, seen, stamps, found = text.split("\n"), [], set(), [], {}
+    for k, line in enumerate(lines):
         m = GA_ADMITTED.match(line)
-        if m and m.groups() not in items:
-            items.append(m.groups())
+        if m and m.groups() not in seen:
+            seen.add(m.groups())
+            items.append((m.groups(), ga_title_words(lines[k + 1:k + 25])))
         s = GA_STAMP.search(line)
         if s:
-            stamps.append("{0}-{1}-{2}".format(s.group(3), s.group(2), s.group(1)))
-    if len(items) < 2 or len(items) != len(stamps):
+            stamps.append((k, "{0}-{1}-{2}".format(s.group(3), s.group(2), s.group(1))))
+    if not items or not stamps:
         return {}
-    pairs = sorted((int(leg), int(reg), day, int(n) if kind == "PRE" else None)
-                   for (reg, leg, kind, n), day in zip(items, stamps))
+    for key, day in ga_by_count(items, stamps) or ga_by_title(lines, items, stamps):
+        found.setdefault(key, set()).add(day)
+    pairs = sorted((int(leg), int(reg), max(d), int(n) if kind == "PRE" else None)
+                   for (reg, leg, kind, n), d in found.items() if len(d) == 1)
     return {(leg, reg): (day, n) for k, (leg, reg, day, n) in enumerate(pairs)
             if (k == 0 or pairs[k - 1][2] <= day) and (k == len(pairs) - 1 or day <= pairs[k + 1][2])}
 
@@ -1928,6 +1977,8 @@ def galicia_dates(ctx):
             days.update(got)
             marks[leg] += [(k, int(key[2:6])) for _, k in got.values() if k]
         day = ga_day(days, leg, reg)
+        if ctx.listed % 20 == 0:
+            ctx.log("  esr-questions: ga dates: {0} of {1} so far, {2} bulletins read".format(ctx.kept, ctx.listed, len(read)))
         if day:
             ctx.kept += 1
             if not ctx.dry_run:
@@ -2149,7 +2200,7 @@ def redate(ctx):
                     sessions[leg] = as_session(ctx, leg)
                     sessions[leg][0]()
                 date = parse_as_item(sessions[leg][1](url, slug))[2]
-        except FetchError as e:
+        except Exception as e:              # noqa: BLE001 - one odd address is that question's gap, not the run's end
             ctx.gap("{0}: {1}".format(qid, str(e)[:120]))
             continue
         if not date:

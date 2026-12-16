@@ -74,6 +74,7 @@ class Parsers(unittest.TestCase):
         self.assertTrue(q.ar_boca_pdf('<a href="https://bases.cortesaragon.es/bases/original.nsf/(BOCAID)/6F/$File/ATTS63G6.pdf?OpenElement">'))
         self.assertTrue(q.ar_boca_pdf('<a href="https://bases.cortesaragon.es/bases/original.nsf/(BOCAID)/1/$File/BOCA 65.pdf?OpenElement">')
                         .endswith("/BOCA%2065.pdf?OpenElement"))
+        q.ar_boca_pdf('<a href="https://bases.cortesaragon.es/bases/original.nsf/(BOCAID)/1/$File/BOCA número 7.pdf?OpenElement">').encode("ascii")
 
     def test_extremadura(self):
         rows = q.parse_ex_list(text("ex-q-list.html", "cp1252"), "written")
@@ -233,6 +234,15 @@ class Reader(unittest.TestCase):
                          [None, "2025-07-28", "2025-07-28", None, "2025-07-30", None])
         self.assertEqual(q.ga_days(text + "\nREXISTRO ELECTRÓNICO na data 30/07/2025 14:00:00"), {})     # one stamp too many
 
+    def test_galician_texts_are_matched_by_their_words_when_the_counts_differ(self):
+        stamp = "REXISTRO ELECTRÓNICO na data {0} 9:00:00"
+        text = "\n".join(["ı 4100 (12/PRE-000012)", "Grupo X", "Sobre as emerxencias sanitarias no hospital comarcal de Monforte", "",
+                          "ı 4200 (12/PRE-000013)", "Grupo X", "Sobre o acoso escolar nos centros educativos de Ourense", "",
+                          "un texto alleo a todo", stamp.format("01/07/2025"),
+                          "as emerxencias sanitarias do hospital comarcal de Monforte pechan", stamp.format("10/07/2025"),
+                          "acoso escolar nos centros educativos de Ourense", stamp.format("11/07/2025")])
+        self.assertEqual(q.ga_days(text), {(12, 4100): ("2025-07-10", 12), (12, 4200): ("2025-07-11", 13)})
+
     def test_galician_dates_are_written_only_when_pinned(self):
         web = "https://web.archive.org/web/20250901000000{0}/https://x/B{1}.pdf"
         for qid, date, b in (("ga:12/PRE-000010", "2025-07-01", "120100"), ("ga:12/PRE-000030", "2025-08-30", "120104"),
@@ -241,8 +251,8 @@ class Reader(unittest.TestCase):
                               (qid, date, web.format("", b)))
         stamp = "REXISTRO ELECTRÓNICO na data {0} 9:00:00"
         texts = {"120200": "- 900 - 150 (12/PRE-000020)\n- 901 - 250 (12/PRE-000025)",
-                 "120102": "\n".join(["ı 100 (12/PRE-000012)", "ı 200 (12/PNL-000009)", "ı 300 (12/PRE-000028)",
-                                      stamp.format("10/07/2025"), stamp.format("10/07/2025"), stamp.format("14/07/2025")])}
+                 "120102": "\n".join(["ı 90 (12/PRE-000011)", "ı 100 (12/PRE-000012)", "ı 200 (12/PNL-000009)", "ı 300 (12/PRE-000028)",
+                                      stamp.format("10/07/2025"), stamp.format("10/07/2025"), stamp.format("10/07/2025"), stamp.format("14/07/2025")])}
         cdx = "20250901000000 https://x/B120102.pdf 5\n"
 
         class Client:
