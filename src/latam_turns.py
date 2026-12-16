@@ -306,6 +306,8 @@ def thanked(words, start, hi):
             j += 1
         if _f(words, j) not in MEMBER or "por" in (_f(words, j + 1), _f(words, j + 2)):
             continue                             # "gracias, senador, por la interrupción": a member's own thanks
+        if _f(words, j + 1) in ("presidente", "presidenta"):
+            continue                             # "Gracias, diputada presidenta.": a member opening, after a long handover
         if {_f(words, n) for n in range(j + 1, j + 13) if n < len(words) and words[n][0] < hi} & MORE:
             continue
         return words[k - 1][0] if _f(words, k - 1) in ("muchas", "muchisimas", "muito") else t

@@ -19,7 +19,7 @@ import re
 
 from src import es_video as ev
 
-TITLES = ("representative", "senator", "rep", "sen")
+TITLES = ("representative", "senator", "rep", "sen", "delegate")     # Maryland's and Virginia's Houses: delegates
 NOT_CALLED = {"by", "of", "to", "from", "thank", "thanks", "the", "signed", "good", "and", "with", "my", "as", "for",
               "that", "chair", "speaker", "president", "was", "wasn't", "wasnt", "is", "isn't", "isnt"}     # "sponsored by", "the motion of", "Madam Chair, Representative Sullivan votes no"
 OPENERS = {"thank", "thanks", "madam", "mr", "mister", "what", "good", "members", "you"}
@@ -161,6 +161,21 @@ def _score(heard, sur):
     return best
 
 
+def _split(heard, roster):
+    """The member whose one surname was written as two words: "Representative Polk -Miller" and "Pope Miller" are Oklahoma's
+    Ellen Pogemiller, not Nicole Miller (Common Education, 11 February 2026). None when the first word is a given name or
+    an initial of a member with the last one ("Nicole Miller", "J. Fitzpatrick")."""
+    lead, last = _letters("".join(heard[:-1])), _letters(heard[-1]) if heard else ""
+    if len(LETTERS.get(lead, lead)) < 2 or not last:
+        return None
+    like = lambda a, b: difflib.SequenceMatcher(None, a, b).ratio()
+    for r in roster:
+        if like(last, surname(r)) >= SURE and any(like(lead, _letters(g)) >= 0.6 for g in r.split()[:-1]):
+            return None
+    near = sorted(((like(lead + last, surname(r)), r) for r in roster if len(surname(r)) > len(last) + 1), reverse=True)
+    return near[0][1] if near and near[0][0] >= 0.78 and not any(s == lead + last for s in map(surname, roster)) else None
+
+
 def turns(words, name, roster):
     """([(from, to, heard)], full name, [others of that surname]) of the member's turns. `roster` is the
     session's full names; a name that fits several of them by surname alone raises ValueError."""
@@ -183,6 +198,9 @@ def turns(words, name, roster):
             continue
         mine = _near(heard, who)
         best = max([_near(heard, r) for r in rivals] or [0])
+        split = _split(heard, roster)
+        if split:
+            mine, best = (max(mine, FAIR), 0) if split == who else (0, best)
         if mine < ENOUGH or best > mine or (best == mine and mine >= FAIR):
             continue
         letter = next((LETTERS.get(h, h) for h in heard[:-1] if len(LETTERS.get(h, h)) == 1), "")

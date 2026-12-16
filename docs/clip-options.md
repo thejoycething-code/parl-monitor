@@ -1263,8 +1263,19 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
   members are addressed, as its titles don't say. Clips cut: Kansas, Kentucky, Michigan, New Hampshire (both houses), Minnesota,
   Wyoming, Georgia's House, Virginia, Nevada and Mississippi's Senate. Not yet: Georgia's Senate, Hawaii and South Dakota
   (no captions, so heard on the Mini). The last line of a roll call is not a turn either (`in_roll`), in any state. YouTube
-  asked the Mini to prove it isn't a bot after that evening's tests: that isn't worked around, so space requests out. Not there: Alabama (its titles carry no day), Maryland and
-  Vermont (floors only on these channels), Oklahoma, Virginia's House, Minnesota's House, New York's Senate.
+  asked the Mini to prove it isn't a bot after that evening's tests: that isn't worked around, so space requests out (it had lifted two hours later). Not there: Alabama (its titles carry
+  no day), Vermont (floors only on these channels), Minnesota's House, New York's Senate (its own site refuses us, 403).
+- **Their own lists, beside a floor on YouTube** (later on 15 December 2026). **Oklahoma's House**: a Harmony site
+  (Sliq 00283) with every committee room, heard on the Mini. **Maryland** (both houses, 2019 on): mgaleg.maryland.gov
+  lists every meeting of the year by committee and subcommittee, and each page holds the meeting's own MP4; the server gives
+  about half a megabyte a second, so a long hearing takes over an hour to hear. **Virginia's House**: video.house.virginia.gov
+  lists committees and subcommittees by day since 2021, its recordings on YouTube. The floors of all four stay on YouTube.
+  Oklahoma's Senate names no archive we could find. Illinois has none.
+  Maryland's and Virginia's Houses call their members "Delegate" (src/us_mt_turns.py `TITLES`). Clips checked: Virginia's
+  House (Karrie Delaney, General Laws, 10 February 2026), Maryland's Senate (Sara Love, Judicial
+  Proceedings, 12 March 2026) and House (Kym Taylor, Judiciary, the same day), and the Texas House (David Spiller,
+  Insurance, 5 October 2026), each named on screen or by their name plate. Oklahoma's stream reaches the Mini at about
+  its own speed, so an hour's meeting takes about an hour to fetch.
 - Floors of these five stay in their own lanes; those answer nothing when a committee is named, and this one does.
 - South Carolina's committees are in the Legislature's own feeds, but the files sit behind the same Cloudflare check.
 - A clip whose opening couldn't be matched to the official record (a French speech against Canada's English evidence) now
@@ -1281,3 +1292,16 @@ turn is held to three minutes and the reply says to check the end. webtv.bundest
 Several committees sit on one day: the one named is looked for in each video's title and the chair's opening. A call is
 the member's only if the group named with it is theirs, and not when the surname is another member's to the letter. The
 first live try took the AfD's Ronald Gläser (culture) for Die Linke's Vinzenz Glaser (transport).
+
+## Seven more state assemblies in Brazil and Mexico, by name (15 December 2026)
+
+Each names its channel on its own website and streams its sittings there; one sitting each was read for the chair's handover.
+- **Brazil**: Paraíba, Rondônia and Pernambuco ("Com a palavra o deputado X"), captioned; Goiás, uncaptioned, heard on request
+  (a sitting whose title carries no date isn't found).
+- **Mexico**: Yucatán, Guerrero and Baja California ("Se concede el uso de la voz al diputado X"), captioned. Baja California
+  writes its days "Nov 26 2026".
+- Looked at and not built: Rio de Janeiro and Sergipe (the channel is the TV station's, with no sittings), Liguria (the Region's
+  own events), Trento (conferences), Sonora (nothing since August 2026), Sardinia and Puglia (no streams kept). Puebla, Santa
+  Catarina and Maranhão didn't answer or refused. Bremen is on Vimeo only; Navarra sits behind a bot check.
+  Friuli Venezia Giulia's archive offers one-minute digests of the Aula. Not yet read: Salzburg (a YouTube playlist of
+  its Landtag's) and Vorarlberg (a Video-Archiv page that loads its list by script).

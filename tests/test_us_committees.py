@@ -453,6 +453,94 @@ class OnYouTube(unittest.TestCase):
         self.assertIsNone(fc.es_yt_floor({"text": "clip Dan Osman in the Kansas House Judiciary committee on 17 March 2026"}, None))
 
 
+class OwnArchives(unittest.TestCase):
+    """Oklahoma's House, Maryland and Virginia's House: floors on YouTube, committees in a list of their own."""
+    OK = [(5, "House of Representatives Second Regular Session of the 60th Legislature Day 18", "House"),
+          (1, "Government Oversight", "Room 206"), (2, "Rules REVISED: HJR1040 - Removed | HJR1084 - Added", "Room 206"),
+          (3, "Appropriations and Budget 2nd Revision: HB1782 (Moore) laid over. Added to 3/4 A and B Full agenda", "Room 450"),
+          (4, "Administrative Rules REVISED: Link added", "Room 450")]
+
+    def oklahoma(self, url, *_a):
+        if "YMD/20260303" in url:
+            return json.dumps({"ContentEntityDatas": [{"Id": i, "Title": t, "Location": r, "ActualStart": "2026-03-03T1%d" % i}
+                                                      for i, t, r in self.OK]})
+        return json.dumps([{"Url": "https://ok.example/%s.m3u8" % url[-1], "AudioOnly": False, "Duration": 60}])
+
+    def test_oklahomas_house(self):
+        day = datetime.date(2026, 3, 3)
+        self.assertEqual([t for t, _f in uc.listing("us-ok-house", day, self.oklahoma)],
+                         ["Government Oversight", "Rules", "Appropriations and Budget", "Administrative Rules"])
+        where, _code, parts = uc.sitting("us-ok-house", day, "clip X in the Oklahoma House Rules committee", self.oklahoma)
+        self.assertEqual((where, parts[0][0]), ("Oklahoma Rules committee", "https://ok.example/2.m3u8"))
+
+    def maryland(self, url, *_a):
+        if "GetMediaResult" in url:
+            hear = lambda *v: [{"DisplayText": "", "Value": x} for x in v]
+            return json.dumps({"Senate": [{"Title": "Budget and Taxation Committee", "Id": "b&t", "SubCommittees": None, "Hearings": None}],
+                               "House": [{"Title": "Judiciary Committee", "Id": "jud", "Hearings": hear(
+                                   "JUD_3_12_2026_meeting_2", "JUD_3_12_2026_meeting_1", "JUD_3_1_2026_meeting_1"),
+                                   "SubCommittees": [{"Title": "Civil Subcommittee", "Id": "clp", "Hearings": hear("CLP_3_12_2026_meeting_1")}]}],
+                               "Other": [{"Title": "Cecil", "Id": "cec", "Hearings": hear("CEC_3_12_2026_meeting_1")}]})
+        part = url.split("meeting_")[1][0]
+        return '<iframe class="embed-responsive-item" src="/MediaContent/aa-%s.mp4" allowfullscreen>' % part
+
+    def test_marylands_meetings_are_its_own_films_in_order(self):
+        day = datetime.date(2026, 3, 12)
+        self.assertEqual([t for t, _f in uc.listing("us-md-house", day, self.maryland)],
+                         ["Judiciary Committee", "Judiciary Committee", "Civil Subcommittee"])
+        where, _code, parts = uc.sitting("us-md-house", day, "clip X in the Maryland House Judiciary committee", self.maryland)
+        self.assertEqual([u for u, _s, _t in parts], ["https://mgaleg.maryland.gov/MediaContent/aa-%d.mp4" % n for n in (1, 2)])
+        self.assertEqual(uc.listing("us-md-sen", day, self.maryland), [])
+
+    def test_virginias_house_is_found_by_halving(self):
+        from unittest import mock
+        days = [datetime.date(2026, 3, 20) - datetime.timedelta(days=n // 3) for n in range(80)]       # newest first
+        asked = []
+
+        def get(url, *_a):
+            n = int(url.rsplit("=", 1)[1])
+            asked.append(n)
+            rows = list(enumerate(days))[(n - 1) * 8:n * 8]
+            return "".join('<article><a aria-label="%s" href="/videos/%s"></a>%s %s</article>' % (
+                "General Laws &amp; Rules" if i % 3 else d.strftime("%B %-d, %Y - Regular Session"), "v%010d" % i,
+                d.strftime("%B %-d, %Y"), "Committees" if i % 3 else "Floor Sessions") for i, d in rows) + '<a href="/videos?page=10&amp;x">'
+        day = datetime.date(2026, 3, 10)
+        rows = uc.listing("us-va-house", day, get)
+        self.assertEqual([t for t, _f in rows], ["General Laws & Rules"] * 2)
+        self.assertLess(len(asked), 8)
+        self.assertEqual(uc.listing("us-va-house", datetime.date(2026, 4, 1), get), [])
+        self.assertEqual(uc.listing("us-va-house", datetime.date(2026, 1, 1), get), [])
+        with mock.patch.object(uc, "_watch", lambda cc, v: (v, None)):
+            self.assertEqual([f()[0] for _t, f in rows], ["v%010d" % 32, "v%010d" % 31])
+
+    def test_one_surname_heard_as_two_words(self):             # Oklahoma, Common Education, 11 February 2026
+        roster = ["Ellen Pogemiller", "Nicole Miller", "Jane Seekins-Crow", "Steve Fitzpatrick"]
+        for heard in ("Polk -Miller.", "Pope Miller."):
+            w = words("Any further question? Representative %s Thank you. So, students can opt out, " % heard + "but not districts " * 12 +
+                      ". Representative Fitzpatrick. Thank you, Mr. Chair. I move the bill.")
+            self.assertEqual(mt.turns(w, "Nicole Miller", roster)[0], [])
+            self.assertEqual(len(mt.turns(w, "Ellen Pogemiller", roster)[0]), 1)
+        for heard, who in (("Nicole Miller", "Nicole Miller"), ("Miller", "Nicole Miller"), ("Seekins Crow", "Jane Seekins-Crow"),
+                           ("S. Fitzpatrick", "Steve Fitzpatrick")):
+            w = words("Any further question? Representative %s. Thank you, Mr. Chair. " % heard + "It matters to us " * 12)
+            self.assertEqual(len(mt.turns(w, who, roster)[0]), 1, heard)
+
+    def test_virginias_chair_says_delegate(self):              # General Laws, 10 February 2026
+        w = words("It was reported and referred to appropriations. >> All right, >> Delegate Delaney. >> Uh thank you, Mr. Chair. "
+                  "This provides that the director of the department shall report. " + "It matters to every locality here. " * 12 +
+                  "Delegate Simon. Thank you, Mr. Chair. I move the bill.")
+        got = mt.turns(w, "Karrie Delaney", ["Karrie Delaney", "Marcus Simon"])[0]
+        self.assertEqual(len(got), 1)
+        self.assertTrue(uc.opens(w, got[0][0]))
+
+    def test_their_floors_stay_where_they_were(self):
+        for cc in ("us-ok-house", "us-md-house", "us-md-sen", "us-va-house"):
+            self.assertTrue(uc.covers(cc))
+            self.assertNotIn(cc, uv.SLIQ)
+        self.assertEqual(uc.state("us-md-house"), "Maryland")
+        self.assertIsNone(fc.es_yt_floor({"text": "clip Jane Doe in the Maryland House Judiciary committee on 12 March 2026"}, None))
+
+
 class NotAName(unittest.TestCase):
     TALK = "this bill would change the rule for every county and it needs another look before we vote on it " * 4
 

@@ -267,6 +267,13 @@ REGIONAL_CHANNELS = {
     "it-ve": ("UCFHslvPxEQPsnBgbKvn4_kA", "Consiglio regionale del Veneto", "it"),       # e.g. "Consiglio Regionale 03/11/26"; captioned, "diamo la parola a Ceronico" (8 December 2026)
     "it-lz": ("UC-QbSH0Jlh-M7BudHt9Q2nw", "Consiglio regionale del Lazio", "it"),       # e.g. "CONSIGLIO REGIONALE - SEDUTA DEL 24 NOVEMBRE 2026"; no captions, heard on request (8 December 2026)
     "it-ml": ("UCb33n3wzcLMwihlXe0LugzQ", "Consiglio regionale del Molise", "it"),       # e.g. "SEDUTA N° 27 DEL 30.11.2026 DEL CONSIGLIO REGIONALE"; no captions, heard on request (8 December 2026)
+    "br-go": ("UC62tBsh6awMUD5cyBrjvr8Q", "Assembleia Legislativa de Goiás", "pt"),       # e.g. "Sessão ordinária - 15/12/2026"; no captions, heard on request (15 December 2026)
+    "br-pb": ("UCAS064DsBXJTdK8kt0CuAKA", "Assembleia Legislativa da Paraíba", "pt"),       # e.g. "09/12/2026 – SESSÃO ORDINÁRIA"; 30 handovers heard (15 December 2026)
+    "br-ro": ("UCpKkTsjXZsqvbB18sKyutfQ", "Assembleia Legislativa de Rondônia", "pt"),       # e.g. "SESSÃO ORDINÁRIA | Deliberações de matérias e projetos 1/12/2026"; 4 handovers heard (15 December 2026)
+    "br-pe": ("UCkyG4rLP-0_83lgIS38LXiQ", "Assembleia Legislativa de Pernambuco", "pt"),       # e.g. "REUNIÃO PLENÁRIA | 09/12/2026"; 23 handovers heard (15 December 2026)
+    "mx-yuc": ("UCgDj28qosiWZUiQZFPJ31HQ", "Congreso del Estado de Yucatán", "es"),       # e.g. "10/12/2026 Sesión del Pleno"; 13 handovers heard (15 December 2026)
+    "mx-gro": ("UCtHos1M2Vv6jToM4m1Uu_SQ", "Congreso del Estado de Guerrero", "es"),       # e.g. "Sesión 09 diciembre 2026."; 14 handovers heard (15 December 2026)
+    "mx-bc": ("UCIS57Yr5az3TVOZkLH0n_cw", "Congreso del Estado de Baja California", "es"),       # e.g. "Sesión Ordinaria Nov 26 2026"; 32 handovers heard (15 December 2026)
 }
 CHANNELS.update(REGIONAL_CHANNELS)
 # The European Parliament's own channel streams its main plenary and committee debates whole, one debate a
@@ -313,8 +320,10 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # channels whose sittings carry no captions (6 December 2026: none on the Fédération Wallonie-Bruxelles', Nuevo
 # León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
 # the Mini first (src/heard.py), and the request answered when it has been
+# their chairs are read by src/latam_turns.py, as the national ones' are (the states added on 15 December 2026)
+READ_AS_LATAM = {"br", "br-senado", "br-go", "br-pb", "br-ro", "br-pe", "mx-yuc", "mx-gro", "mx-bc"}
 HEAR_ON_REQUEST = {"au-vic", "be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru",
-                   "de-he", "it-lz", "it-ml"}
+                   "de-he", "it-lz", "it-ml", "br-go"}
 # channels that post a sitting as one video per agenda item, uncaptioned (8 December 2026: the Hessischer
 # Landtag, "Änderung der Hessischen Bauordnung - 12.11.2026 - 81. Plenarsitzung"): a request queues every item
 # of the day at once, so one wait hears the whole sitting
@@ -473,6 +482,13 @@ SITTING.update({
     "mx-gua": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
     "mx-mic": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
     "mx-ver": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "br-go": r"^sess[aã]o (ordin|extraordin)",
+    "br-pb": r"sess[aã]o (ordin|extraordin)",
+    "br-ro": r"sess[aã]o (ordin|extraordin)",
+    "br-pe": r"reuni[aã]o plen[aá]ria",
+    "mx-yuc": r"^(?!.*comisi[oó]n).*sesi[oó]n (del pleno|ordinaria|extraordinaria)",
+    "mx-gro": r"^(?:\w+ )?sesi[oó]n \d",
+    "mx-bc": r"^(?!.*comisi[oó]n).*sesi[oó]n (ordinaria|extraordinaria|de (clausura|instalaci[oó]n))",
     "mx-chh": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
 })
 SHARED = {cc: (r"\bsenate\b" if cc.endswith("-sen") else r"\b(house|assembly)\b")
@@ -624,6 +640,10 @@ def date_forms(day, cc=""):
             forms |= {"%02d %s %d" % (day.day, m, day.year), "%d %s %d" % (day.day, m, day.year),
                       "%02d de %s %d" % (day.day, m, day.year), "%d de %s de %d" % (day.day, m, day.year)}
         return forms | date_forms(day)
+    if cc == "mx-gro":               # "Sesión 09 diciembre 2026."
+        return {"%02d %s %d" % (day.day, mes, day.year)} | date_forms(day)
+    if cc == "mx-bc":                # "Sesión Ordinaria Nov 26 2026", "Sesión Ordinaria 2da Parte Nov 06 26"
+        return {"%s %02d %d" % (mes[:3], day.day, y) for y in (day.year, day.year % 100)} | date_forms(day)
     if cc in ("pe", "uy", "ar-m-dip"):  # "04 DE DICIEMBRE", "Miércoles de Sesión - 25 de Noviembre": no year
         return date_forms(day) | {"%02d de %s" % (day.day, mes), "%d de %s" % (day.day, mes)}
     return {"%d %s %d" % (day.day, mes, day.year),           # Chile's "Miércoles 4 noviembre 2026"
@@ -792,6 +812,12 @@ def mark_prosze(words, i):
     return (6, 6) if any(_w(words, k) in PL_TITLES for k in range(i - 3, i + 4) if k != i) else None
 
 
+def _to_change(words, i, reach):
+    """`reach`, or fewer words where the captions change speaker first: "Com a palavra, o meu amigo deputado Diogo Moraes.
+    >> Deputada Simone Santana, primeiro, lhe parabenizar" gives Moraes the floor, not Santana (Pernambuco, 9 December 2026)."""
+    return next((k - 1 for k in range(1, reach + 1) if i + k < len(words) and words[i + k][1] == ">>"), reach)
+
+
 def mark_palavra(words, i):
     """A Brazilian chair: "Concedo a palavra ao senador Paulo Paim" (the name after) or "Senador Izalci Lucas.
     Com a palavra, Vossa Excelência." (before); "o uso da palavra" is no handover."""
@@ -800,7 +826,7 @@ def mark_palavra(words, i):
     nxt = _w(words, i + 1)
     if nxt in ("vossa", "v", "v.", "voce"):
         return (8, 0)
-    return (0, 12) if nxt in ("ao", "a", "o", "pela", "para", "à") else (8, 10)
+    return (0, _to_change(words, i, 12)) if nxt in ("ao", "a", "o", "pela", "para", "à") else (8, _to_change(words, i, 10))
 
 
 def mark_assembly_member(words, i):
@@ -940,7 +966,7 @@ def mark_voz(words, i):
         return None
     if _w(words, i) == "tribuna" and _w(words, i - 2) != "de":    # "tiene el uso de la tribuna el diputado ..."
         return None
-    return (0, 10) if _w(words, i + 1) in ("a", "al", "la", "el", "del") else None
+    return (0, _to_change(words, i, 10)) if _w(words, i + 1) in ("a", "al", "la", "el", "del") else None
 
 
 def mark_au_senator(words, i):
@@ -966,7 +992,7 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "de-he": mark_wort, "mx-sin": mark_voz, "mx-tam": mark_voz, "br": mark_palavra, "fr-senat": mark_parole,
            "nl": mark_woord, "au-sen": mark_au_senator,
            "be-fwb": mark_parole, "it-tc": mark_parola, "br-to": mark_palavra, "mx-nle": mark_voz,
-           "br-ba": mark_palavra, "br-rs": mark_palavra, "br-df": mark_palavra, "br-pr": mark_palavra, "br-mg": mark_palavra, "br-am": mark_palavra, "br-sp": mark_palavra, "br-pi": mark_palavra,
+           "br-ba": mark_palavra, "br-rs": mark_palavra, "br-df": mark_palavra, "br-pr": mark_palavra, "br-mg": mark_palavra, "br-am": mark_palavra, "br-sp": mark_palavra, "br-pi": mark_palavra, "br-go": mark_palavra, "br-pb": mark_palavra, "br-ro": mark_palavra, "br-pe": mark_palavra, "mx-yuc": mark_voz, "mx-gro": mark_voz, "mx-bc": mark_voz,
            "be-bru": mark_parole_woord}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
@@ -1361,7 +1387,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
         secs = facts_fn(alone[0], lang)[1] or 600.0
         return [{"video": alone[0], "title": alone[1], "at": 0.0, "end": secs, "whole_video": True}]
     out = []
-    latam = cc in LATAM_CHANNELS or cc in ("br", "br-senado")
+    latam = cc in LATAM_CHANNELS or cc in READ_AS_LATAM
     kept = []                         # read again the Latin American way when a local chair's own finds nobody
     silent = []                       # a Latin American sitting with no captions: heard only if the others lack them
     with tempfile.TemporaryDirectory() as folder:

@@ -4764,6 +4764,118 @@ br-es:
   retention_days: 30
   language: pt
 
+br-go:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Goiás (its own YouTube channel, UC62tBsh6awMUD5cyBrjvr8Q)"
+  fetch: youtube
+  channel: UC62tBsh6awMUD5cyBrjvr8Q
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Uncaptioned: heard on request.
+  credit: "Assembleia Legislativa de Goiás"
+  post_credit: "Video: Assembleia Legislativa de Goiás (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-pb:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa da Paraíba (its own YouTube channel, UCAS064DsBXJTdK8kt0CuAKA)"
+  fetch: youtube
+  channel: UCAS064DsBXJTdK8kt0CuAKA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa da Paraíba"
+  post_credit: "Video: Assembleia Legislativa da Paraíba (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-ro:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Rondônia (its own YouTube channel, UCpKkTsjXZsqvbB18sKyutfQ)"
+  fetch: youtube
+  channel: UCpKkTsjXZsqvbB18sKyutfQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Rondônia"
+  post_credit: "Video: Assembleia Legislativa de Rondônia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-pe:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Pernambuco (its own YouTube channel, UCkyG4rLP-0_83lgIS38LXiQ)"
+  fetch: youtube
+  channel: UCkyG4rLP-0_83lgIS38LXiQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Pernambuco"
+  post_credit: "Video: Assembleia Legislativa de Pernambuco (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+mx-yuc:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Yucatán (its own YouTube channel, UCgDj28qosiWZUiQZFPJ31HQ)"
+  fetch: youtube
+  channel: UCgDj28qosiWZUiQZFPJ31HQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Yucatán"
+  post_credit: "Video: Congreso del Estado de Yucatán (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-gro:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Guerrero (its own YouTube channel, UCtHos1M2Vv6jToM4m1Uu_SQ)"
+  fetch: youtube
+  channel: UCtHos1M2Vv6jToM4m1Uu_SQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Guerrero"
+  post_credit: "Video: Congreso del Estado de Guerrero (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-bc:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Baja California (its own YouTube channel, UCIS57Yr5az3TVOZkLH0n_cw)"
+  fetch: youtube
+  channel: UCIS57Yr5az3TVOZkLH0n_cw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Baja California"
+  post_credit: "Video: Congreso del Estado de Baja California (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 br-mt:
   status: manual
   agreement: null

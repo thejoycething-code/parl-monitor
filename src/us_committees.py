@@ -20,6 +20,7 @@ against the state's roster (uss_people), so a misheard name is said as such.
 
 from __future__ import annotations
 
+import datetime
 import html
 import json
 import re
@@ -64,6 +65,13 @@ TUBE = {"us-mi-house": "Michigan House", "us-ks-house": "Kansas House", "us-ks-s
         "us-nh-sen": "New Hampshire Senate", "us-mn-sen": "Minnesota Senate", "us-va-sen": "Virginia Senate",
         "us-wy-house": "Wyoming House", "us-wy-sen": "Wyoming Senate"}
 ELSEWHERE.update(TUBE)
+# Legislatures whose floor is read on YouTube and whose committees have a list, or a film, of their own (15 December 2026)
+OK_API = "https://sg001-harmony.sliq.net/00283/Harmony/en/api"
+MD_SITE = "https://mgaleg.maryland.gov"
+MD = {"us-md-house": "House", "us-md-sen": "Senate"}
+VA_SITE = "https://video.house.virginia.gov"
+ELSEWHERE.update({"us-ok-house": "Oklahoma House", "us-md-house": "Maryland House", "us-md-sen": "Maryland Senate",
+                  "us-va-house": "Virginia House"})
 TUBE_DEPTH = (600, 2000)        # the newest videos first, then further back
 TUBE_FLOOR = re.compile(r"\b(?:house|senate|assembly|legislative|floor|joint) session\b|\b(?:house|senate|assembly) chamber\b|^SD (?:Senate|House of Representatives)\b|\bfloor\b|live ?stream", re.I)
 HI_CODES = {"AGR": "Agriculture and Food Systems", "CPC": "Consumer Protection and Commerce", "EDN": "Education",
@@ -389,6 +397,81 @@ def tube_title(cc, title):
     return t.strip(" -,.:")
 
 
+def _ok(_cc, day, get):
+    """The Oklahoma House's own Harmony site: its committees with their rooms, and its floor, which is in "House"."""
+    rows = [(e.get("ActualStart") or e.get("ScheduledStart") or "", e["Id"], (e.get("Title") or "").strip())
+            for e in json.loads(get("%s/Data/GetContentEntityByYMD/%s/-1" % (OK_API, day.strftime("%Y%m%d")))).get("ContentEntityDatas") or []
+            if (e.get("Location") or "").strip() != "House"]
+    # "Rules REVISED: HJR1040 - Removed | HJR1084 - Added", "Appropriations and Budget 2nd Revision: HB1782 (Moore) laid over"
+    name = lambda t: re.sub(r"\s+(?:\d\w\w\s+)?(?:REVISED|Revision)\b.*$", "", t, flags=re.I)
+    return [(name(t), lambda i=i: uv.hls(json.loads(get("%s/PowerBrowserData/GetStreamData?id=%d" % (OK_API, i)))))
+            for _s, i, t in sorted(rows) if t and not re.match(r"House of Representatives\b", t)]
+
+
+def _md(cc, day, get):
+    """Maryland's own archive (2019 on): every meeting of the year by committee, and a page each with its film."""
+    code = "_%d_%d_%d_meeting_" % (day.month, day.day, day.year)
+    doc = json.loads(get("%s/mgawebsite/api/Searches/GetMediaResult?year=%d" % (MD_SITE, day.year)))
+    joint = [c for c in doc.get("Other") or [] if re.search(r"\bjoint\b", c.get("Title") or "", re.I)]
+    out = []
+    for c in (doc.get(MD[cc]) or []) + joint:
+        for room in [c] + (c.get("SubCommittees") or []):
+            rows = [h["Value"] for h in room.get("Hearings") or [] if code in h["Value"]]
+
+            def find(value, cmte=room["Id"]):
+                page = get("%s/mgawebsite/Committees/Media/false?%s" % (MD_SITE, urllib.parse.urlencode(
+                    {"cmte": cmte, "clip": value, "ys": "%drs" % day.year})))
+                film = re.search(r'src="(/MediaContent/[\w-]+\.mp4)"', page or "")
+                return (MD_SITE + film.group(1), None) if film else None
+            out += [(room["Title"].strip(), lambda v=v, f=find: f(v)) for v in
+                    sorted(rows, key=lambda v: int(v.rsplit("_", 1)[1]))]
+    return out
+
+
+def _vah(cc, day, get):
+    """The House of Delegates' own video site, newest first, twenty to a page: the day's pages are found by halving.
+    Its recordings are on YouTube, heard or read there as the Senate's are."""
+    def page(n):
+        body = get("%s/videos?session=%02d1&page=%d" % (VA_SITE, day.year % 100, n)) or ""
+        rows = []
+        for a in body.split("<article")[1:]:
+            m = re.search(r'aria-label="([^"]*)" href="/videos/([\w-]{11})"', a)
+            d = re.search(r"\b((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*) (\d{1,2}), (\d{4})\b", re.sub(r'aria-label="[^"]*"', "", a))
+            if m and d:
+                rows.append((datetime.datetime.strptime("%s %s %s" % (d.group(1)[:3], d.group(2), d.group(3)), "%b %d %Y").date(),
+                             re.sub(r"\s+", " ", html.unescape(m.group(1))).strip(), m.group(2), "Floor Sessions" in a))
+        return rows, max([int(n) for n in re.findall(r"[?&;]page=(\d+)", body)] or [1])
+    first, last = page(1)
+    seen = {1: first}
+    lo, hi = 1, last                        # the first page that reaches back to the day
+    while lo < hi:
+        mid = (lo + hi) // 2
+        seen[mid] = seen.get(mid) or page(mid)[0]
+        lo, hi = (lo, mid) if seen[mid] and seen[mid][-1][0] <= day else (mid + 1, hi)
+    rows = []
+    for n in range(lo, last + 1):
+        got = seen.get(n) or page(n)[0]
+        rows += [r for r in got if r[0] == day]
+        if not got or got[-1][0] < day:
+            break
+    return [(t, lambda v=v: _watch(cc, v)) for _d, t, v, floor in rows[::-1] if not floor]
+
+
+def _watch(cc, video, lang="en"):
+    """A YouTube recording, its own captions read where it has them and else heard on the Mini."""
+    from src import es_youtube as yt
+    url = "https://www.youtube.com/watch?v=" + video
+    HEAR[url] = {"youtube": video}
+    try:
+        with tempfile.TemporaryDirectory() as folder:
+            words = _clean(yt.captions(video, lang, folder))
+    except OSError:
+        words = []
+    if words:
+        CAPTIONED[url] = _ca_words(words, 0.0) if cc.startswith("us-nv-") else words    # "Assemblywoman Cohen"
+    return url, None
+
+
 def _tube(cc, day):
     """That day's committee meetings on the legislature's own channel, read from YouTube's captions where it has them
     and heard on the Mini where it doesn't."""
@@ -403,19 +486,8 @@ def _tube(cc, day):
         if got:
             break
 
-    def find(video):
-        url = "https://www.youtube.com/watch?v=" + video
-        HEAR[url] = {"youtube": video}
-        try:
-            with tempfile.TemporaryDirectory() as folder:
-                words = _clean(yt.captions(video, lang, folder))
-        except OSError:
-            words = []
-        if words:
-            CAPTIONED[url] = _ca_words(words, 0.0) if cc.startswith("us-nv-") else words    # "Assemblywoman Cohen"
-        return url, None
     part = lambda t: int((re.search(r"\bp(?:art|t\.?) (\d+)", t, re.I) or [0, 1])[1])
-    return [(tube_title(cc, t), lambda v=v: find(v)) for v, t in sorted(got, key=lambda g: part(g[1])) if not TUBE_FLOOR.search(t)]
+    return [(tube_title(cc, t), lambda v=v: _watch(cc, v, lang)) for v, t in sorted(got, key=lambda g: part(g[1])) if not TUBE_FLOOR.search(t)]
 
 
 def _txh(day, get):
@@ -491,6 +563,9 @@ def _id(cc, day, get):
 def listing(cc, day, get, text=""):
     if cc in TUBE:
         return _tube(cc, day)
+    own = _ok if cc == "us-ok-house" else _md if cc in MD else _vah if cc == "us-va-house" else None
+    if own:
+        return own(cc, day, lambda u: (lambda b: b.decode("utf-8", "replace") if isinstance(b, bytes) else b)(get(u)))
     if cc.startswith("us-fl-"):
         return _fl(cc, day, lambda u: (lambda b: b.decode("utf-8", "replace") if isinstance(b, bytes) else b)(get(u)), text)
     if cc in uv.BY_HOUR:
