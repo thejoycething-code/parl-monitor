@@ -200,8 +200,13 @@ def parse_work(text, acr, parl, sess, page_url=None):
 # bold inside an MsoToc1 paragraph ("Recommendation 2:") with the text in the
 # next, and the 40th's plain numbered paragraphs ('<p class="R1">1. ...').
 _SP = r"(?:\s|&nbsp;|&#160;)+"
-REC_LOOSE = re.compile(r'<p class="?Rhead"?>\s*(Recommendations?' + _SP + r'\d+)\s*</p>\s*'
+REC_LOOSE = re.compile(r'<p class="?Rhead[^">]*"?>\s*(Recommendations?' + _SP + r'\d+)[^<]*</p>\s*'
                        r'((?:<p class="?R\d\w*"?[^>]*>.*?</p>\s*)+)', re.S | re.I)
+# A heading may carry more classes ("Rhead ucase") or words after the number
+# ("Recommendation 1 on the principle of consent:"); the 40th sometimes lists
+# them unnumbered, as <li> under <ul class="R1b"> grouped by subject.
+REC_LIST = re.compile(r'<ul class="?R\d\w*"?[^>]*>(.*?)</ul>', re.S | re.I)
+REC_ITEM = re.compile(r"<li[^>]*>(.*?)</li>", re.S | re.I)
 REC_TOC = re.compile(r'<p class="?MsoToc1"?>\s*<strong>\s*(Recommendation' + _SP + r'\d+)\s*:?\s*'
                      r'</strong>\s*</p>\s*<p class="?MsoToc1"?>(.*?)</p>', re.S | re.I)
 REC_NUMBERED = re.compile(r'<p class="?R1"?>\s*(\d+)\.(?:\s|&nbsp;|&#160;)+(.*?)</p>', re.S | re.I)
@@ -222,6 +227,11 @@ def parse_recommendations(text):
             return out
     for number, body in REC_NUMBERED.findall(text or ""):
         out.append("Recommendation {0}: {1}".format(number, sd._clean(body)))
+    if out:
+        return out
+    for block in REC_LIST.findall(text or ""):
+        for body in REC_ITEM.findall(block):
+            out.append("Recommendation {0}: {1}".format(len(out) + 1, sd._clean(body)))
     return out
 
 
