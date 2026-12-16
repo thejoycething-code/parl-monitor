@@ -1325,6 +1325,8 @@ EXEMPT = {
     # 13 December 2026 (thread "Fill all remaining UK gaps"): written once per
     # meeting, question or amendment; a quiet week (recess) adds nothing, so a
     # date check would cry wolf. la_members above is the London heartbeat.
+    "la_speeches": "London Assembly Members' words on our ground from meeting transcripts, published with a "
+                   "later meeting's papers; recess weeks add none (la_members is the heartbeat)",
     "la_items": "London Assembly written answers, one row per question when a Mayor's Question Time report is "
                 "published; recess weeks add none (la_members is the heartbeat)",
     "la_divisions": "London Assembly plenary votes, one row per vote read from published minutes; weeks "

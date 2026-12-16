@@ -25,7 +25,7 @@ python3 tools/raw_state.py --pull || exit 1
 years="${LA_YEARS:-$(seq 2010 $(( $(date +%Y) - 1 )) | tr '\n' ' ')}"
 rc=0
 for y in $years; do
-  python3 tools/la_pull.py --year "$y"
+  python3 tools/la_pull.py --year "$y" ${LA_TRANSCRIPTS_ONLY:+--transcripts-only}
   case $? in
     0) ;;
     3) echo "  [gap] la $y recorded gaps (gaps table); publishing what it stored. Not a failure." ;;
