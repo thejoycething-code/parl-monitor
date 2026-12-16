@@ -331,6 +331,12 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/backfill_debates_twfy.py --days 21
+      - name: Select committee questioning (the last three weeks)
+        # 16 December 2026: transcripts from the Committees API, matched to
+        # each committee's own membership (tools/uk_oral_evidence.py).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/uk_oral_evidence.py --days 21 --gaps-ok
       - name: Publish the raw archive
         # Before the store: a store that cites payloads the archive lacks
         # is the worse of the two failures. Merges, never clobbers.

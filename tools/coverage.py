@@ -1856,6 +1856,8 @@ ON_DEMAND = {
                      "no cadence is expected.",
     "UK debates TWFY backfill": "run by hand on the Mac Mini (jobs/uk-debates-twfy-backfill.sh, "
                                 "Westminster speeches from the full Hansard scrape; 15 Dec 2026)",
+    "UK oral evidence backfill": "run by hand on the Mac Mini (jobs/uk-oral-evidence-backfill.sh, "
+                                 "select committee transcripts from the Committees API; 16 Dec 2026)",
     "NI committee evidence backfill": "run by hand on the Mac Mini (jobs/ni-committee-evidence-backfill.sh, "
                                       "NI committee Minutes of Evidence from the AIMS portal; 16 Dec 2026)",
     "Senedd committees backfill": "run by hand on the Mac Mini (jobs/sd-committees-backfill.sh, "
