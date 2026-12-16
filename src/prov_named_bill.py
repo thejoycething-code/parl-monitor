@@ -37,7 +37,9 @@ _OTHER_QUESTION = re.compile(
     r"\bmoved\b|\badjourn|\bResolution Number|\bNotice of Motion|\bGovernment Order\b|\ballocation\b|\bclosure\b|"
     r"\bprevious question\b|\bamendment (?:to|was|moved)|\bon the amendment|\bbe amended\b|\baccordingly read\b|"
     r"\bOrdered (?:referred|for)\b|\bdischarged\b|\bwas passed\b|\bdeclared carried\b|\breport\b.{0,40}\badopt|\bBill\s+(?:Pr)?\d", re.I)
-_MB_BILL = re.compile(r"\bBill\s*\(\s*No\.\s*(\d(?:\s?\d){0,2})\s*\)", re.I)
+# or, the word left out, "THAT (No. 211) – The Personal Information ... Act"
+# (12 September 2013, 9 November 2017, 23 May 2019).
+_MB_BILL = re.compile(r"\b(?:Bill|THAT)\s*\(\s*No\.\s*(\d(?:\s?\d){0,2})\s*\)", re.I)
 
 
 # An amendment at report stage names its bill with no "No.": "Mr. SWAN then

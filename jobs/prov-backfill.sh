@@ -101,6 +101,10 @@
 #                                tools/prov_reattribute.py). Fetches no Hansard.
 #                                Then those provinces' 5CA sheets.
 #
+#                       pe-hansard-bills  Prince Edward Island's bills, with
+#                                the readings heard, from the Hansards in our
+#                                raw archive (16 December 2026). Fetches nothing.
+#
 #                       reviewed-votes  Stored votes settled by a newly reviewed
 #                                division fact, where the site cannot be asked
 #                                again (13 December 2026, Yukon,
@@ -121,8 +125,8 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Provinces backfill}"
 export PYTHONUNBUFFERED=1
 case "${ONE_OFF:-}" in
-  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived|yt-parties|yt-hansard-votes|reattribute|reviewed-votes|bill-facts) ;;
-  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register, yt-archived, yt-parties, yt-hansard-votes, reattribute, reviewed-votes or bill-facts, not '${ONE_OFF}'"; exit 2 ;;
+  ""|nb-56-4|nb-library|on-closure|on-untrusted|untrusted|on-v128|qc-register|yt-archived|yt-parties|yt-hansard-votes|pe-hansard-bills|reattribute|reviewed-votes|bill-facts) ;;
+  *) echo "ONE_OFF must be nb-56-4, nb-library, on-closure, on-untrusted, untrusted, on-v128, qc-register, yt-archived, yt-parties, yt-hansard-votes, pe-hansard-bills, reattribute, reviewed-votes or bill-facts, not '${ONE_OFF}'"; exit 2 ;;
 esac
 [ -n "${PROVINCES:-}" ] || [ -n "${ONE_OFF:-}" ] || { echo "PROVINCES is required (e.g. PROVINCES=\"nb on\")"; exit 2; }
 MINUTES="${MINUTES:-280}"
@@ -212,6 +216,11 @@ elif [ "${ONE_OFF:-}" = "yt-hansard-votes" ]; then
   # 15 December 2026), from the Hansards in our own raw archive. No request to any site.
   step python3 tools/yt_hansard_votes.py
   set -- yt
+elif [ "${ONE_OFF:-}" = "pe-hansard-bills" ]; then
+  # Prince Edward Island's bills as the Clerk reads them in the Hansards in our own raw archive
+  # (tools/pe_hansard_bills.py, 16 December 2026). No request to any site.
+  step python3 tools/pe_hansard_bills.py
+  set -- pe
 elif [ "${ONE_OFF:-}" = "reattribute" ]; then
   # Who spoke, asked again for the speeches that name nobody (tools/prov_reattribute.py).
   [ -n "${PROVINCES:-}" ] || { echo "ONE_OFF=reattribute needs PROVINCES"; exit 2; }
