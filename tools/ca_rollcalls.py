@@ -138,6 +138,21 @@ def position(p):
     return _text(p, "VoteValueName")
 
 
+def settle_paired(participants, yeas, nays):
+    """A member flagged Paired whom the House also names on a side is put on
+    it only when its own printed count needs every such member there. Division
+    609 of 44-1 (Bill S-210, 13 December 2023) prints 133 Nays, 132 without
+    Steven Guilbeault, flagged both Paired and Nay. Otherwise paired is
+    paired, whatever the display says."""
+    for side, printed in (("Yea", yeas), ("Nay", nays)):
+        both = [p for p in participants if p["position"] == "Paired" and p.get("shown") == side]
+        have = sum(p["position"] == side for p in participants)
+        if both and printed == have + len(both):
+            for p in both:
+                p["position"] = side
+    return participants
+
+
 def parse_participants(xml_text):
     out = []
     for p in ET.fromstring(xml_text).findall("VoteParticipant"):
@@ -147,7 +162,7 @@ def parse_participants(xml_text):
         name = " ".join(x for x in (_text(p, "PersonOfficialFirstName"),
                                     _text(p, "PersonOfficialLastName")) if x)
         out.append({"person_id": pid, "name": name or None,
-                    "party": _text(p, "CaucusShortName"),
+                    "party": _text(p, "CaucusShortName"), "shown": _text(p, "VoteValueName"),
                     "constituency": _text(p, "ConstituencyName"),
                     "province": _text(p, "ConstituencyProvinceTerritoryName"),
                     "position": position(p)})
@@ -239,11 +254,14 @@ def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None,
             ours += 1
     conn.commit()
     want = conn.execute(
-        "SELECT division_key, number, areas FROM ca_divisions "
-        "WHERE parliament=? AND session=? AND positions_fetched=0 "
-        "ORDER BY number", (parl, sess)).fetchall()
+        "SELECT division_key, number, areas, yeas, nays FROM ca_divisions d "
+        "WHERE parliament=? AND session=? AND (positions_fetched=0 OR (chamber='commons' AND paired>0 "
+        # read before settle_paired: a paired member short on a side
+        "AND (SELECT COUNT(*) FROM ca_votes v WHERE v.division_key=d.division_key AND v.position='Paired')>paired-1 "
+        "AND (SELECT COUNT(*) FROM ca_votes v WHERE v.division_key=d.division_key AND v.position IN ('Yea','Nay'))"
+        "<yeas+nays)) ORDER BY number", (parl, sess)).fetchall()
     fetched = gaps = 0
-    for key, number, areas in want:
+    for key, number, areas, yeas, nays in want:
         if not all_positions and not on_our_ground(json.loads(areas or "[]")):
             continue
         if limit is not None and fetched >= limit:
@@ -256,7 +274,7 @@ def pull_divisions(conn, client, today, session=CURRENT_SESSION, tax=None,
         try:
             text = client.get_text(DIVISION.format(parl, sess, number), FEED,
                                    "division-{0}".format(key), archive=False)
-            participants = parse_participants(text)
+            participants = settle_paired(parse_participants(text), yeas, nays)
         except (FetchError, ET.ParseError) as exc:
             _gap(conn, today, "{0}: {1}".format(key, exc))
             log("  [gap] {0}: {1}".format(key, str(exc)[:70]))
