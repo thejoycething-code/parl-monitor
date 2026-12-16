@@ -1,0 +1,540 @@
+{
+"v": 2,
+"meta": {
+"title": "8. Landtagssitzung am 18.11.2026"
+},
+"videos": [
+{
+"playlist_index": 0,
+"streaming_url": "https://sto-ngi-sbg-2.yourvideo.tv/landtagvorarlberg/fc3902c6671df65700/playlist.m3u8",
+"offset_start": 856
+}
+],
+"items": [
+{
+"playlist_index": 0,
+"option": "full",
+"text": "Gesamtes Video",
+"start_sec": 0,
+"stop_sec": 49512
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "Sitzungseröffnung",
+"start_sec": 16,
+"stop_sec": 84
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landtagspräsident Harald Sonderegger — VP",
+"start_sec": 19,
+"stop_sec": 1466
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "Mitteilungen",
+"start_sec": 87,
+"stop_sec": 375
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "TOP 1. Wahl einer Direktorin des Landes-Rechnungshofs Vorarlberg",
+"start_sec": 381,
+"stop_sec": 939
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "TOP 2. Wahl eines Landesvolksanwalts für Vorarlberg",
+"start_sec": 942,
+"stop_sec": 1431
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "TOP 3. „Aktuelle Stunde“ – VP „Alter darf kein Freibrief sein: Strafmündigkeit senken, Bevölkerung schützen!“",
+"start_sec": 1433,
+"stop_sec": 5194
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobfrau Veronika Marte — VP",
+"start_sec": 1470,
+"stop_sec": 1774
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Eva Hammerer — Die Grünen",
+"start_sec": 1791,
+"stop_sec": 2221
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Fabienne Lackner — NEOS",
+"start_sec": 2230,
+"stop_sec": 2718
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobmann Mario Leiter — SPÖ",
+"start_sec": 2724,
+"stop_sec": 3103
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Joachim Fritz — FPÖ",
+"start_sec": 3106,
+"stop_sec": 3525
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landeshauptmann Markus Wallner — VP",
+"start_sec": 3535,
+"stop_sec": 3984
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Fabienne Lackner — NEOS",
+"start_sec": 3996,
+"stop_sec": 4068
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landesrat Markus Klien — FPÖ",
+"start_sec": 4074,
+"stop_sec": 4411
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Guido Flatz — VP",
+"start_sec": 4421,
+"stop_sec": 4652
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobmann Mario Leiter — SPÖ",
+"start_sec": 4665,
+"stop_sec": 4800
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landesrätin Barbara Schöbi-Fink — VP",
+"start_sec": 4816,
+"stop_sec": 5092
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Eva Hammerer — Die Grünen",
+"start_sec": 5102,
+"stop_sec": 5185
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "TOP 4. Bericht des Rechtsausschusses zur Vorlage der Landesregierung „Gesetz über eine Änderung des Elektrizitätswirtschaftsgesetzes“ (Beilage 130/2026)",
+"start_sec": 5202,
+"stop_sec": 5657
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Michael Koschat — FPÖ",
+"start_sec": 5221,
+"stop_sec": 5286
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Joachim Weixlbaumer — FPÖ",
+"start_sec": 5302,
+"stop_sec": 5607
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abstimmung",
+"start_sec": 5621,
+"stop_sec": 5656
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "TOP 5. Bericht des Rechtsausschusses zur Vorlage der Landesregierung „Gesetz über eine Änderung des Gesetzes über landesspezifische Regelungen zum Datenschutz“ (Beilage 136/2026)",
+"start_sec": 5659,
+"stop_sec": 5988
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Heidi Schuster-Burda — VP",
+"start_sec": 5678,
+"stop_sec": 5738
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Clemens Ender — VP",
+"start_sec": 5749,
+"stop_sec": 5806
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landtagsvizepräsident Hubert Kinz — FPÖ",
+"start_sec": 5813,
+"stop_sec": 5954
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abstimmung",
+"start_sec": 5966,
+"stop_sec": 5987
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "TOP 6. Besprechung von bis zu vier als dringlich namhaft gemachten Anfragen (§ 54 Abs. 4 i.V.m. § 35 Abs. 1 lit. c der Geschäftsordnung)",
+"start_sec": 5993,
+"stop_sec": 6022
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "Anfrage der Abg. KO Gamon, Fuchs und Lackner (NEOS) an Landeshauptmann Wallner „Gemeindefusionen: Welche Wege eröffnet das Land?“ (29.01.302)",
+"start_sec": 6023,
+"stop_sec": 9430
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobfrau Claudia Gamon — NEOS",
+"start_sec": 6048,
+"stop_sec": 6723
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Guido Flatz — VP",
+"start_sec": 6734,
+"stop_sec": 7193
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobmann Manfred Vogt — FPÖ",
+"start_sec": 7211,
+"stop_sec": 7566
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Reinhold Einwallner — SPÖ",
+"start_sec": 7577,
+"stop_sec": 8127
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Bernhard Weber — Die Grünen",
+"start_sec": 8138,
+"stop_sec": 8559
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landeshauptmann Markus Wallner — VP",
+"start_sec": 8564,
+"stop_sec": 8973
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobfrau Claudia Gamon — NEOS",
+"start_sec": 8982,
+"stop_sec": 9230
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landesrat Marco Tittler — VP",
+"start_sec": 9245,
+"stop_sec": 9419
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "Anfrage der Abg. KO Leiter, Auer und Einwallner (SPÖ) an Landestatthalter Bitschi „3 Baustellen mit fragwürdiger Weitsicht – Wie geht es weiter bei VMOBIL?“ (29.01.306)",
+"start_sec": 9435,
+"stop_sec": 12803
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobmann Mario Leiter — SPÖ",
+"start_sec": 9462,
+"stop_sec": 9936
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobmann Manfred Vogt — FPÖ",
+"start_sec": 9944,
+"stop_sec": 10484
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobmann Daniel Zadra — Die Grünen",
+"start_sec": 10496,
+"stop_sec": 10856
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Clemens Ender — VP",
+"start_sec": 10876,
+"stop_sec": 11302
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobfrau Claudia Gamon — NEOS",
+"start_sec": 11310,
+"stop_sec": 11828
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landesstatthalter Christof Bitschi — FPÖ",
+"start_sec": 11833,
+"stop_sec": 12320
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Eva Hammerer — Die Grünen",
+"start_sec": 12330,
+"stop_sec": 12361
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobmann Mario Leiter — SPÖ",
+"start_sec": 12377,
+"stop_sec": 12517
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobmann Daniel Zadra — Die Grünen",
+"start_sec": 12523,
+"stop_sec": 12585
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landesstatthalter Christof Bitschi — FPÖ",
+"start_sec": 12591,
+"stop_sec": 12626
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Manuela Auer — SPÖ",
+"start_sec": 12633,
+"stop_sec": 12794
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "Sitzungsunterbrechung bis 14.15 Uhr",
+"start_sec": 12826,
+"stop_sec": 18727
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "TOP 7. Bericht des Kontrollausschusses zum Bericht des Landes-Rechnungshofs Vorarlberg „Initiative Marke Vorarlberg“ (Beilage 120/2026)",
+"start_sec": 18898,
+"stop_sec": 24503
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Christine Bösch-Vetter — Die Grünen",
+"start_sec": 18922,
+"stop_sec": 19294
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Eva Hammerer — Die Grünen",
+"start_sec": 19301,
+"stop_sec": 19713
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Bernhard Weber — Die Grünen",
+"start_sec": 19721,
+"stop_sec": 20161
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobfrau Claudia Gamon — NEOS",
+"start_sec": 20173,
+"stop_sec": 21019
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Reinhold Einwallner — SPÖ",
+"start_sec": 21029,
+"stop_sec": 21731
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Klubobmann Manfred Vogt — FPÖ",
+"start_sec": 21741,
+"stop_sec": 21864
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Gerda Schnetzer-Sutterlüty — VP",
+"start_sec": 21877,
+"stop_sec": 22721
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Eva Hammerer — Die Grünen",
+"start_sec": 22734,
+"stop_sec": 22966
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Manuela Auer — SPÖ",
+"start_sec": 22976,
+"stop_sec": 23273
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Landesrat Marco Tittler — VP",
+"start_sec": 23287,
+"stop_sec": 24476
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abstimmung",
+"start_sec": 24485,
+"stop_sec": 24502
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "TOP 8. Bericht des Rechtsausschusses zum Selbstständigen Antrag der Abg. Fritz und KO Vogt (FPÖ), Flatz und KO Marte (VP) „Konsequentes Vorgehen gegen junge Intensivtäter: Früh eingreifen, klare Grenzen setzen“ (Beilage 132/2026)",
+"start_sec": 24505,
+"stop_sec": 26091
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Nicole Feurstein-Hosp — FPÖ",
+"start_sec": 24533,
+"stop_sec": 24722
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Joachim Fritz — FPÖ",
+"start_sec": 24731,
+"stop_sec": 24940
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Eva Hammerer — Die Grünen",
+"start_sec": 24951,
+"stop_sec": 25132
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Hanno Lecher — VP",
+"start_sec": 25155,
+"stop_sec": 25664
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Nicole Feurstein-Hosp — FPÖ",
+"start_sec": 25680,
+"stop_sec": 26030
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abstimmung",
+"start_sec": 26043,
+"stop_sec": 26089
+},
+{
+"playlist_index": 0,
+"option": "topic",
+"text": "TOP 9. Bericht des Sozialpolitischen Ausschusses zum Selbstständigen Antrag der Abg. Hammerer und Bösch-Vetter (Die Grünen) „Wohnortnahe Geburtsmöglichkeiten sicherstellen, Hebammenbetreuung ausbauen!“ (Beilage 111/2026)",
+"start_sec": 26092,
+"stop_sec": 28153
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordneter Bernhard Weber — Die Grünen",
+"start_sec": 26122,
+"stop_sec": 26207
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Eva Hammerer — Die Grünen",
+"start_sec": 26216,
+"stop_sec": 26704
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Julia Berchtold — VP",
+"start_sec": 26720,
+"stop_sec": 26807
+},
+{
+"playlist_index": 0,
+"option": "speaker",
+"text": "Abgeordnete Katharina Fuchs — NEOS",
+"start_sec": 26811,
+"stop_sec": 27091
+}
+]
+}

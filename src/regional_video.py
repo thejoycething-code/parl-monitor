@@ -60,7 +60,17 @@ SN_OVERVIEW = SN_BASE + "/de/mediathek-und-publikationen/videos/plenarvideos/vid
 SN_SITTING = SN_BASE + "/de/aktuelles/sitzungskalender/sitzung/{sid}"
 SN_SPEECH = SN_BASE + "/de/mediathek-und-publikationen/videos/plenarvideos/videoeinzelbeitrag/{vid}"
 
-CREDITS = {"de-sn": "Sächsischer Landtag", "pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
+# Vorarlberg, Tirol and Puglia (16 December 2026): see vb_find, ti_find and pu_find
+VB_API = "https://archiv.yourvideo.tv/functions/get_info.php"
+VB_USER = "bzhQOThGc2ZLMXdLNkRCWFllcXpGUT09"         # the Landtag's own, on its public Video-Archiv page
+VB_JSON = "https://archiv.yourvideo.tv/json/{key}.json"
+VB_PAGE = "https://links.vorarlberg.at/landtag_videoarchiv/?v={key}"
+TI_BASE = "https://www.tirol.gv.at"
+TI_LIST = TI_BASE + "/landtag/live/archiv/seite/{page}/"
+PU_BASE = "https://seduteonline.consiglio.puglia.it"
+PU_HLS = "https://stream.magnetofono.it/trascrivi/_definst_/PUGLIA/{flv}.mp4/playlist.m3u8"
+
+CREDITS = {"at-vb": "Landtag Vorarlberg", "at-ti": "Tiroler Landtag", "it-pu": "Consiglio regionale della Puglia", "de-sn": "Sächsischer Landtag", "pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
            "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira", "de-bw": "Landtag von Baden-Württemberg",
            "de-st": "Landtag von Sachsen-Anhalt"}
 
@@ -556,3 +566,159 @@ def sn_find(asked, day, get=_fetch, pages=15):
         if got and got[2] > got[1]:
             speeches.append(dict(s, url=got[0], from_s=got[1], to_s=got[2], link=SN_SPEECH.format(vid=s["vid"])))
     return speeches, url
+
+
+# -- Vorarlberg ---------------------------------------------------------------------------------------------
+# The Landtag's Video-Archiv (2009 on) runs on Kavedo: one list of every sitting ("8. Landtagssitzung am
+# 18.11.2026"), and per sitting a JSON of its agenda and speakers ("Klubobfrau Claudia Gamon — NEOS", start_sec,
+# stop_sec), counted from `offset_start` into the HLS (checked on screen: her name stands at 11,310 + 856 s).
+
+_AT_ROLE = re.compile(r"^(?:(?:Abg(?:e|eordneter?)?|KO(?:-?Stv)?|Klubob(?:mann|frau)(?:-Stellvertreter(?:in)?)?|LR(?:in)?|LH(?:in)?|LHStv(?:in)?|LT?V?P(?:in)?|"
+                      r"BR(?:in)?|Landes(?:hauptmann|hauptfrau|rat|rätin|statthalter(?:in)?)(?:-?[Ss]tellvertreter(?:in)?)?|"
+                      r"Landtags(?:vize)?präsident(?:in)?|Dr|Mag|DI|Ing|MMag)\.?\s+)+")
+
+
+def _bare(name):
+    return _AT_ROLE.sub("", name.strip())
+
+
+def with_sound(master, url):
+    """The best variant of a master playlist that carries its own sound (Vorarlberg's first, AV1, carries none)."""
+    best = (0, None)
+    for attrs, path in re.findall(r"#EXT-X-STREAM-INF:([^\n]*)\n\s*([^\s#]+)", master or ""):
+        width = re.search(r"RESOLUTION=(\d+)x", attrs)
+        if "mp4a" in attrs and int(width.group(1) if width else 1) > best[0]:
+            best = (int(width.group(1) if width else 1), path)
+    return urllib.parse.urljoin(url, best[1]) if best[1] else url
+
+
+def vb_sittings(listing, day):
+    """The day's recordings' keys; [] when none. ValueError while the Landtag is still sitting."""
+    stamp = "%d.%d.%d" % (day.day, day.month, day.year)
+    rows = [v for v in json.loads(listing or "[]")
+            if re.sub(r"\b0(\d)", r"\1", v.get("video_title") or "").endswith("am " + stamp)]
+    if rows and all(v.get("video_is_live") for v in rows):
+        raise ValueError("The Landtag is still sitting: ask again when its recording is up.")
+    return [v.get("ck_hash") or v["hash"] for v in rows if not v.get("video_is_live")]
+
+
+def vb_speeches(doc):
+    """[{name, party, url, from_s, to_s}] of one sitting; votes and the list's sound-only entries left out."""
+    doc = json.loads(doc) if isinstance(doc, str) else doc
+    videos = {v["playlist_index"]: v for v in doc.get("videos") or []}
+    rows = []
+    for it in doc.get("items") or []:
+        video = videos.get(it.get("playlist_index"))
+        if it.get("option") != "speaker" or not video or " — " not in (it.get("text") or ""):
+            continue
+        name, party = it["text"].split(" — ", 1)
+        at = float(video.get("offset_start") or 0)
+        rows.append({"name": _bare(name), "party": party.strip(), "url": video["streaming_url"],
+                     "from_s": at + it["start_sec"], "to_s": at + it["stop_sec"]})
+    return [r for r in rows if r["to_s"] > r["from_s"]]
+
+
+def vb_find(asked, day, get=_fetch):
+    """(the asked member's speeches on `day`, the sitting's page) or None when the Landtag sat on no such day."""
+    keys = vb_sittings(get(VB_API, {"getAllVideosOfUser": "true", "id_user": VB_USER}), day)
+    if not keys:
+        return None
+    got = []
+    for key in keys:
+        got += [dict(s, link=VB_PAGE.format(key=key)) for s in vb_speeches(get(VB_JSON.format(key=key)))]
+    got = pick(got, asked)
+    sound = {u: with_sound(get(u), u) for u in {s["url"] for s in got}}
+    return [dict(s, url=sound[s["url"]]) for s in got], VB_PAGE.format(key=keys[0])
+
+
+# -- Tirol --------------------------------------------------------------------------------------------------
+# The Landtag's archive (2012 on) lists each half-day ("05.11.2026 - Vormittag"); its page carries the video's
+# address and, under each agenda item, every speaker with a start ("KO Gebi Mair", data-timestamp). A speech ends
+# where the next entry starts. The list gives no parties.
+
+def ti_days(listing):
+    """[(date, page path)] of one page of the archive."""
+    return [(datetime.date.fromisoformat(d), path) for d, path in re.findall(
+        r'<time datetime="(\d{4}-\d\d-\d\d)">(?:(?!<time).)*?href="(/landtag/live/archiv/video/[^"]+)"', listing or "", re.S)]
+
+
+def ti_speeches(page):
+    src = re.search(r'video_source\s*=\s*"([^"]+)/[^"/]+\.mpd"', page or "")
+    marks = [(float(t), " ".join(html.unescape(n).split()))
+             for t, n in re.findall(r'data-timestamp="(\d+)"[^>]*>([^<]*)<', page or "")]
+    if not src:
+        return []
+    rows = []
+    for n, (at, name) in enumerate(marks):
+        if not _AT_ROLE.match(name):
+            continue                                        # "TOP 34", "Aktuelle Stunde", "Berichterstatter/in"
+        rows.append({"name": _bare(name), "party": "", "url": urllib.parse.urljoin(TI_BASE, src.group(1)) + "/playlist.m3u8",
+                     "from_s": at, "to_s": next((t for t, _n in marks[n + 1:] if t > at), None)})
+    return rows
+
+
+def ti_find(asked, day, get=_fetch, pages=12):
+    """(the asked member's speeches on `day`, the day's page) or None when the Landtag sat on no such day."""
+    paths = []
+    for n in range(1, pages + 1):
+        rows = ti_days(get(TI_LIST.format(page=n)))
+        paths += [p for d, p in rows if d == day and p not in paths]
+        if not rows or min(d for d, _p in rows) < day:
+            break
+    if not paths:
+        return None
+    got = []
+    for path in paths:
+        got += [dict(s, link=TI_BASE + path) for s in ti_speeches(get(TI_BASE + path))]
+    return pick(got, asked), TI_BASE + paths[0]
+
+
+# -- Puglia -------------------------------------------------------------------------------------------------
+# The Consiglio's SeduteOnline (Cedat 85): each sitting whole, with its stenographic text under the video, every
+# phrase carrying its second (class "sec4224") and every turn its speaker's surname ("DE SANTIS.", "LEO, assessore
+# al bilancio e al personale."). A turn runs to the next speaker's; the chair's few words inside one ("Prego.")
+# don't end it.
+
+PU_ASIDE = 15.0             # seconds: the chair's words within a speech
+
+
+def pu_turns(page):
+    """[[surname as printed, from, to]] of a sitting, in order."""
+    rows = []
+    for part in re.split(r'<span class="speakerTitle">Speaker :</span>', page or "")[1:]:
+        head = " ".join(html.unescape(part.split("</span>", 1)[0]).split()).rstrip(".")
+        secs = [int(x) for x in re.findall(r'class="segment sec(\d+)"', part)]
+        if secs:
+            rows.append([head.split(",")[0].strip(), float(secs[0]), float(secs[-1])])
+    for n, r in enumerate(rows):
+        r[2] = rows[n + 1][1] if n + 1 < len(rows) else r[2] + 5.0
+    out = []
+    for r in rows:
+        if len(out) > 1 and out[-2][0] == r[0] and out[-1][0] == "PRESIDENTE" and out[-1][2] - out[-1][1] <= PU_ASIDE:
+            out.pop()
+            out[-1][2] = r[2]
+        else:
+            out.append(list(r))
+    return out
+
+
+def pu_find(asked, day, get=_fetch):
+    """(the asked member's turns on `day`, the sitting's page) or None when no sitting of that day is listed."""
+    flvs = []
+    for url in (PU_BASE + "/index.php",
+                PU_BASE + "/result.php?" + urllib.parse.urlencode({"startDate": day.strftime("%d/%m/%Y"), "endDate": day.strftime("%d/%m/%Y")})):
+        flvs = sorted(set(re.findall(r"play\.php\?flv=(PUGLIA_\w+_%s)\b" % day.strftime("%Y%m%d"), get(url))))
+        if flvs:
+            break
+    if not flvs:
+        return None
+    want, got = fold(asked), []
+    for flv in flvs:
+        link = PU_BASE + "/play.php?flv=" + flv
+        for head, a, b in pu_turns(get(link)):
+            name = fold(head)
+            # the record prints surnames: "DE LEONARDIS" is Giovanni De Leonardis, when the request ends so
+            if name and name != ["presidente"] and (want[-len(name):] == name or name[-len(want):] == want):
+                got.append({"name": asked if len(want) > len(name) else head.title(), "party": "",
+                            "url": PU_HLS.format(flv=flv), "from_s": a, "to_s": b, "link": link})
+    return got, PU_BASE + "/play.php?flv=" + flvs[0]

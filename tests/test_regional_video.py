@@ -74,6 +74,26 @@ def fake_get(url, data=None, multipart=False):
         return read("bw-663030.html")
     if url == rv.BW_BASE + "/de/mediathek/videos/16-sitzung-vom-5-november-2026-663032":
         return read("bw-663032.html")
+    if url == rv.VB_API and data and data.get("getAllVideosOfUser"):
+        return read("vb-list.json")
+    if url == rv.VB_JSON.format(key="ck-2b2264a41b15394a85cfcc1bf"):
+        return read("vb-2026-11-18.json")
+    if url.endswith("/landtagvorarlberg/fc3902c6671df65700/playlist.m3u8"):
+        return ("#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=2961200,RESOLUTION=1920x1080,CODECS=\"av01.0.31M.08\"\n1080p/index.m3u8\n\n"
+                "#EXT-X-STREAM-INF:BANDWIDTH=2950200,RESOLUTION=1920x1080,CODECS=\"hvc1.1.4.L123.B01,mp4a.40.2\"\n1080p-hevc/index.m3u8\n\n"
+                "#EXT-X-STREAM-INF:BANDWIDTH=1047200,RESOLUTION=640x360,CODECS=\"avc1.4d401f,mp4a.40.2\"\n360p/index.m3u8\n")
+    if url == rv.TI_LIST.format(page=1):
+        return read("ti-list.html")
+    if url == rv.TI_BASE + "/landtag/live/archiv/video/05112026-vormittag/":
+        return read("ti-05112026-vormittag.html")
+    if url.startswith(rv.TI_BASE):
+        return "<html></html>"
+    if url == rv.PU_BASE + "/index.php":
+        return read("pu-index.html")
+    if url == rv.PU_BASE + "/play.php?flv=PUGLIA_121625_143005_001_20261124":
+        return read("pu-20261124.html")
+    if url.startswith(rv.PU_BASE):
+        return "<html></html>"
     raise OSError("404 " + url)
 
 
@@ -161,6 +181,37 @@ class ByName(unittest.TestCase):
         req = self.clip("clip Boris Weirauch in Baden-Württemberg on 5 November 2026")
         self.assertIn("1:37:01 to 1:47:46 (5 speeches: the longest)", req["found"])    # over both parts
         self.assertTrue(req["source"]["mp4"].endswith("Aufzeichnung_016_1.mp4"))
+
+    def test_vorarlberg(self):                      # on screen at 11,310 + 856 s: "Klubobfrau Claudia Gamon — NEOS"
+        req = self.clip("clip Claudia Gamon in the Landtag Vorarlberg on 18 November 2026")
+        self.assertEqual(("at-vb", "Claudia Gamon", "NEOS"), (req["country"], req["name"], req["member"]["party"]))
+        self.assertEqual(6048.0 + 856, req["from_s"])
+        self.assertTrue(req["source"]["mp4"].endswith("/1080p-hevc/index.m3u8"))         # the AV1 one has no sound
+        with self.assertRaisesRegex(ValueError, "no plenary sitting"):
+            self.clip("clip Claudia Gamon in Vorarlberg on 17 November 2026")
+
+    def test_vorarlberg_waits_for_the_recording(self):
+        with self.assertRaisesRegex(ValueError, "still sitting"):
+            rv.vb_find("Claudia Gamon", datetime.date(2026, 12, 16), get=fake_get)
+
+    def test_tirol(self):
+        req = self.clip("clip Evelyn Achhorner in the Tiroler Landtag on 5 November 2026")
+        self.assertEqual(("at-ti", "Evelyn Achhorner", 561.0, 1050.0), (req["country"], req["name"], req["from_s"], req["to_s"]))
+        self.assertTrue(req["source"]["mp4"].startswith("https://www.tirol.gv.at/vod/Landtag/"))
+        self.assertTrue(req["source"]["mp4"].endswith("/dash/playlist.m3u8"))
+        self.assertEqual("de", (fc.sources().get("at-ti") or {}).get("language"))
+        self.assertNotEqual("at-ti", fc.named_country("clip Arno Kompatscher in South Tyrol on 5 November 2026"))
+
+    def test_puglia(self):
+        req = self.clip("clip Giovanni De Leonardis in Puglia on 24 November 2026")
+        self.assertEqual(("it-pu", 2751.0, 2825.0), (req["country"], req["from_s"], req["to_s"]))
+        with self.assertRaisesRegex(ValueError, "no speech"):
+            self.clip("clip Mario Rossi in Puglia on 24 November 2026")
+
+    def test_puglia_the_chairs_aside_does_not_end_a_turn(self):
+        turn = '<span class="speakerTitle">Speaker :</span> %s.</span> <span class="segment sec%d">a</span> <span class="segment sec%d">b</span>'
+        page = "".join(turn % t for t in (("ROMITO", 10, 60), ("PRESIDENTE", 61, 63), ("ROMITO", 66, 200), ("PRESIDENTE", 201, 240)))
+        self.assertEqual([["ROMITO", 10.0, 201.0], ["PRESIDENTE", 201.0, 245.0]], rv.pu_turns(page))
 
     def test_emilia_romagna(self):
         req = self.clip("clip Simona Larghetti in the Emilia-Romagna assembly on 2 December 2026")
