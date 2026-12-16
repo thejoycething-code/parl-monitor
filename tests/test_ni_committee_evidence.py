@@ -19,7 +19,7 @@ LIST = """<select name="ctl00$MainContentPlaceHolder$SessionDropDownList" id="x"
 
 REPORT = """<h2>Committee for Health, meeting on Thursday, 22 October 2026</h2>
 <div class='Report'><a name='1'></a><p>Abortion Services: Department of Health</p></div>
-<div class='Contribution'><a name='2'></a><p><b><a href="http://aims.niassembly.gov.uk/mlas/details.aspx?&aff=21126&per=8652&sel=1" onmouseover="popup('x');">The Chairperson (Ms D Armstrong):</a></b> I welcome <i>officials</i>.</p></div>
+<div class='Contribution'><a name='2'></a><p><b><a href="http://aims.niassembly.gov.uk/mlas/details.aspx?&aff=21126&per=8652&sel=1" onmouseover="popup('<img src=&quot; http://x/8652_s.jpg &quot; />');">The Chairperson (Ms D Armstrong):</a></b> I welcome <i>officials</i>.</p></div>
 <div class='Contribution'><a name='3'></a><p><b>Mr Keith Carlisle (Department of Health):</b> Thank you.</p></div>"""
 
 

@@ -114,7 +114,11 @@ def parse_report(page):
         if not per:
             continue
         b = re.search(r"<b>(.*?)</b>", body, re.S)
-        speaker = _html.unescape(re.sub(r"<[^>]+>", "", b.group(1))).strip().rstrip(":") if b else ""
+        # The name is the link text; the link's popup attribute itself holds
+        # markup ('<img ... />'), so stripping tags alone left "');">" behind.
+        inner = b.group(1) if b else ""
+        a = re.search(r">([^<>]*)</a>\s*$", inner)
+        speaker = _html.unescape(a.group(1) if a else re.sub(r"<[^>]+>", "", inner)).strip().rstrip(":")
         if b:
             text = _html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body.replace(b.group(0), "", 1)))).strip()
         out.append((anchor, per.group(1), speaker, heading, text))
@@ -335,6 +339,10 @@ def main(argv=None):
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     today = datetime.date.today().isoformat()
     deadline = time.time() + args.budget_seconds
+    # Rows stored before 16 December 2026 09:15 kept the popup's tail in the name.
+    conn.execute("UPDATE ni_speeches SET speaker = substr(speaker, instr(speaker, '\">') + 2) "
+                 "WHERE speech_key LIKE 'nic%' AND instr(speaker, '\">') > 0")
+    conn.commit()
     if args.archive:
         return run_archive(conn, client, tax, wl, today, deadline, args)
     try:
