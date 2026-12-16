@@ -248,6 +248,11 @@ jobs:
         # read; responses linked in place when they appear.
         if: always() && steps.fetch.outcome == 'success'
         run: python3 tools/ca_committee_reports.py --session 45-1 --budget-seconds 600 | tee /tmp/ca-committee-reports.log
+      - name: The party each speaker held that day (no fetch)
+        # 16 December 2026 (tools/ca_speech_party.py), after every step that
+        # stores speeches.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/ca_speech_party.py
       - name: Supreme Court judgments and leave to appeal (feeds)
         # 3 October 2026 (tools/ca_courts.py). Context only: never places
         # anyone. Lexum's bot check (Norma) blocked the laptop's VPN after

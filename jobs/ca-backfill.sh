@@ -22,6 +22,8 @@
 #     CA_REFRESH_MEMBERS=true   repair names/parties/ridings from the rosters
 #     CA_SENATE_JOURNALS="40-3 41-1 41-2"  Senate recorded votes before 2016 from the
 #                               Journals of the Senate (tools/ca_senate_journals.py)
+#     CA_SPEECH_PARTY=true      the party each speaker held that day (tools/ca_speech_party.py;
+#                               offline, and run at the end of every backfill anyway)
 #     CA_RETAG=true             retag stored rows under the current taxonomy, then
 #                               re-gate the cached amendment text (offline)
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c, 14 November
@@ -35,9 +37,9 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Canada backfill}"
 export PYTHONUNBUFFERED=1
 on() { [ "${1:-}" = "true" ] || [ "${1:-}" = "1" ]; }
 if ! on "${CA_BACKFILL:-}" && [ -z "${CA_ROLLCALL_SESSIONS:-}${CA_OLDER_SESSIONS:-}${CA_GAZETTE_SINCE:-}${CA_FEDERAL_BACKFILL:-}${CA_SENATE_JOURNALS:-}${CA_BILL_SESSIONS:-}" ] \
-   && ! on "${CA_REFRESH_MEMBERS:-}" && ! on "${CA_RETAG:-}"; then
+   && ! on "${CA_REFRESH_MEMBERS:-}" && ! on "${CA_RETAG:-}" && ! on "${CA_SPEECH_PARTY:-}"; then
   echo "nothing asked for: set CA_BACKFILL, CA_BILL_SESSIONS, CA_OLDER_SESSIONS, CA_ROLLCALL_SESSIONS, CA_GAZETTE_SINCE,"
-  echo "CA_FEDERAL_BACKFILL, CA_SENATE_JOURNALS, CA_REFRESH_MEMBERS or CA_RETAG (see the head of this script)"
+  echo "CA_FEDERAL_BACKFILL, CA_SENATE_JOURNALS, CA_REFRESH_MEMBERS, CA_SPEECH_PARTY or CA_RETAG (see the head of this script)"
   exit 2
 fi
 python3 tools/raw_state.py --pull || exit 1
@@ -120,6 +122,9 @@ if on "${CA_RETAG:-}"; then
     rc=1
   fi
 fi
+
+# The speeches stored above, or new votes, may settle a speaker's party of the day. No request.
+python3 tools/ca_speech_party.py || rc=1
 
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
