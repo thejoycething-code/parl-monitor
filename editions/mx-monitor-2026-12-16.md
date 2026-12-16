@@ -43,7 +43,7 @@ _Cámara de Diputados. Edition 11, covering 16 December 2026 to 16 December 2026
 - Watchlist: 12 item(s), none moved.
 - Store last read 16 December 2026.
 - Left out by the noise filters: nothing.
-- Week ahead (the Gaceta Parlamentaria's orden del día and committee convocatorias (Cámara de Diputados)): read 16 December 2026, 1071 point(s), 90 on our ground or watched; the agenda reaches 15 December 2026. 12 Gaceta issue(s) read from 2026-12-17 back 16 days.
+- Week ahead (the Gaceta Parlamentaria's orden del día and committee convocatorias (Cámara de Diputados)): read 16 December 2026, 1071 point(s), 90 on our ground or watched; the agenda reaches 15 December 2026. 13 Gaceta issue(s) read from 2026-12-17 back 16 days.
 
 ### Coverage notes
 

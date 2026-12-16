@@ -1,6 +1,6 @@
 # Mexico: member profiles
 
-Store read 16 December 2026. 4694 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
+Store read 16 December 2026. 4698 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -1225,6 +1225,7 @@ Store read 16 December 2026. 4694 member(s) listed (sitting, or with a record), 
 | [Eguía Pérez Luis Felipe](eguia-perez-luis-felipe-61-n-eguia-perez-luis-felipe.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
 | Eli César Eduardo Cervantes Rojas | Morena | Senado |  |  |  |  |  |  |
 | Eli César Eduardo Cervantes Rojas | Morena | Senado |  |  |  |  |  |  |
+| Elia Hernández Núñez | PAN | Senado |  |  |  |  |  |  |
 | [Elizalde Gastelo Ana Yolanda](elizalde-gastelo-ana-yolanda-65-744.md) |  | Cámara de Diputados |  |  | 9 |  |  |  |
 | [Elizarraraz Sandoval Adriana](elizarraraz-sandoval-adriana-63-n-elizarraraz-sandoval-adriana.md) | PAN | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Elizondo García Pablo](elizondo-garcia-pablo-63-n-elizondo-garcia-pablo.md) | PRI | Cámara de Diputados |  |  | 31 |  |  | 3 area(s) (3 auto) |
@@ -2106,6 +2107,7 @@ Store read 16 December 2026. 4694 member(s) listed (sitting, or with a record), 
 | [Huicochea Alanís Arturo](huicochea-alanis-arturo-63-n-huicochea-alanis-arturo.md) | PRI | Cámara de Diputados |  |  | 14 |  |  | 1 area(s) (1 auto) |
 | [Huidobro González Zuleyma](huidobro-gonzalez-zuleyma-62-n-huidobro-gonzalez-zuleyma.md) | MC | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | Humberto Domingo Mayans Canabal | PRI | Senado |  |  |  |  |  |  |
+| Humberto Domingo Mayans Canabal | PRI | Senado |  |  |  |  |  |  |
 | [Hurtado Arana Karen](hurtado-arana-karen-63-n-hurtado-arana-karen.md) | MORENA | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Hurtado Gallegos José Antonio](hurtado-gallegos-jose-antonio-62-n-hurtado-gallegos-jose-antonio.md) | MC | Cámara de Diputados |  |  | 17 |  |  | 4 area(s) (4 auto) |
 | [Hurtado Leija Gregorio](hurtado-leija-gregorio-61-n-hurtado-leija-gregorio.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
@@ -2692,6 +2694,7 @@ Store read 16 December 2026. 4694 member(s) listed (sitting, or with a record), 
 | María Salomé Elyd Sáenz | PAN | Senado |  |  |  |  |  |  |
 | María Soledad Luévano Cantú | Morena | Senado |  |  |  |  |  |  |
 | María Soledad Luévano Cantú | Morena | Senado |  |  |  |  |  |  |
+| María Verónica Martínez Espinoza | PRI | Senado |  |  |  |  |  |  |
 | María Verónica Martínez Espinoza | PRI | Senado |  |  |  |  |  |  |
 | Mariana Gómez del Campo Gurza | PAN | Senado |  |  |  |  |  |  |
 | Mariana Gómez del Campo Gurza | PAN | Senado |  |  |  |  |  |  |
@@ -3646,6 +3649,7 @@ Store read 16 December 2026. 4694 member(s) listed (sitting, or with a record), 
 | Raúl Aarón Pozos Lanz | PRI | Senado |  |  |  |  |  |  |
 | Raúl Bolaños Cacho Cué | PVEM | Senado |  |  |  |  |  |  |
 | Raúl Bolaños Cacho Cué | PVEM | Senado |  |  |  |  |  |  |
+| Raúl Cervantes Andrade | PRI | Senado |  |  |  |  |  |  |
 | Raúl Cervantes Andrade | PRI | Senado |  |  |  |  |  |  |
 | Raúl de Jesús Elenes Angulo | Morena | Senado |  |  |  |  |  |  |
 | Raúl de Jesús Elenes Angulo | Morena | Senado |  |  |  |  |  |  |
