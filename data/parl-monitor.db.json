@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9193656320,
+  "bytes": 9193902080,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1854826473,
-  "manifest_sha256": "51ddf0aa47b20ec0febfb89135228d886791d6a6adc647470d317ab4dd537b99",
+  "gz_total_bytes": 1854856347,
+  "manifest_sha256": "2ffb8ebaf34d68791aaef27f0173e1f1dd1110e7457cc3b90db77673b0a38855",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-16T09:00:17Z",
-  "sha256": "b7dfad7d878130cb9585a2bfecc63743a5415642ec7d09d39b595fc52309bd48",
+  "published_utc": "2026-12-16T09:13:46Z",
+  "sha256": "7fa8ab17a6e871d7c3ed81b94ab0e853377f5d1688c8d5dfd5926823d3afc771",
   "shards": {
     "ar": {
       "asset": "store-ar-c5676f4b7aa28fce.db.gz",
@@ -194,11 +194,11 @@
       "sha256": "0583f648371e926213a4bfe5d25c710477baea6e28370f5f75c6bbce46674d66"
     },
     "hu": {
-      "asset": "store-hu-04c276887530983d.db.gz",
-      "bytes": 1140654080,
-      "gz_bytes": 180402150,
-      "gz_sha256": "04c276887530983df7dbfd92e45a497d2417f86571aa4bf7b9209bb39438249a",
-      "sha256": "ff5c83d3b46d31098be28ebdca306bb64dddf666ac2762ba829f23b68745605a"
+      "asset": "store-hu-436be988d46a4dad.db.gz",
+      "bytes": 1140879360,
+      "gz_bytes": 180431800,
+      "gz_sha256": "436be988d46a4dad06c87c0dba45c2717acc2614492e12e9e5c91c2da1baf177",
+      "sha256": "753c9cdfd8008923e58a3cb1de3d162525a0105cc9fbc6ce19366d9f4f6ffa23"
     },
     "ie": {
       "asset": "store-ie-843423d78e3a2070.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "00930c348bed06a48b2369db9b784e06f7511237073062bd759b4e8989b9d993"
     },
     "runs": {
-      "asset": "store-runs-f4f145deda7c25da.db.gz",
+      "asset": "store-runs-bfa1fed4baafc833.db.gz",
       "bytes": 217088,
-      "gz_bytes": 67569,
-      "gz_sha256": "f4f145deda7c25daf291ab8a9327e72c91ad4a785db4b3063aebdbf9095fc309",
-      "sha256": "27a41dbeaac5874d496550d548ed1107b0976d186c944030bb82cd0669d907a9"
+      "gz_bytes": 67604,
+      "gz_sha256": "bfa1fed4baafc833111f37a2a088b8d3a5532dbf220f272eb9553970f489b8d3",
+      "sha256": "0f9edce67388550f00059d02cb8d060b9551f12c4cb9754c9562512f803d1a33"
     },
     "sk": {
       "asset": "store-sk-6b0d291d7f196b85.db.gz",
@@ -306,11 +306,11 @@
       "sha256": "cad8dea0014ae4163da23720a430a47ead6ffa6fdc0f6a9d0fb812840ab06a80"
     },
     "uk": {
-      "asset": "store-uk-6a3b8d81876cfb04.db.gz",
-      "bytes": 244051968,
-      "gz_bytes": 57664720,
-      "gz_sha256": "6a3b8d81876cfb04a66da6315ba40fa27f32f18e8edee4a3c832b518a86ca93f",
-      "sha256": "2c18f46a62358a568a93e861daaf1c91c9c8bfa70ceaf8963af36e701afa0886"
+      "asset": "store-uk-bd859b414f67d2f0.db.gz",
+      "bytes": 244060160,
+      "gz_bytes": 57664909,
+      "gz_sha256": "bd859b414f67d2f0988c5d94fbff2d3167e185b1c52f67febd55d344391220f7",
+      "sha256": "8d8518ee4b427414a0ba8c4d0a18d3124b3c7719d78ab74dc5a7022eba54b1c3"
     },
     "un": {
       "asset": "store-un-5c496d3256da69fc.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "366a604abcd709484e98a586fdea93a560c5e9cb48f5c2b15d155adb4ded70da",
+  "store_sha": "d99699a950fd491f0bb30cc140c9e0df77f06cdd340da9f49f1b2e7426265dcc",
   "tables": {
-    "_delta_applied": 1480,
+    "_delta_applied": 1481,
     "ad_spend": 1569,
     "amendment_text": 124328,
     "amendment_text_tries": 10005,
@@ -744,7 +744,7 @@
     "hu_past_paper_months": 245,
     "hu_past_papers": 78590,
     "hu_record_reads": 87484,
-    "hu_rulings": 6698,
+    "hu_rulings": 7249,
     "hu_sittings": 246,
     "hu_sources": 3,
     "hu_speeches": 13104,
@@ -1016,6 +1016,7 @@
     "uk_civic_runs": 29,
     "uk_committee_pubs_history": 142,
     "uk_court_rulings": 13273,
+    "uk_oral_evidence_reads": 0,
     "uk_petition_counts": 2634,
     "uk_petitions": 1193,
     "uk_sis": 80,
