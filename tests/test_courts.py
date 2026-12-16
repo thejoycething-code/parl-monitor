@@ -327,6 +327,24 @@ class PortugalTests(unittest.TestCase):
         self.assertEqual((listed, new, nread, gaps), (30, 0, 0, 1))
 
 
+    def test_history_registers_a_year_from_its_index_pages_and_reads_plenario_only(self):
+        conn = store()
+        tax = courts.load_taxonomy("pt")
+        page = read("pt_landing.html").replace("2026", "2010")
+        routes = [("20100001-0100", page), ("20100101-0200", "<html></html>"),
+                  ("tc/acordaos/2010", read("pt_acordao_2023_5.html"))]
+        new, nread, ours, gaps = self.mod.backfill(conn, FakeClient(routes), TODAY, tax, [2010], 0,
+                                                   log=lambda *a: None)
+        self.assertEqual((new, nread, gaps), (30, 0, 0))
+        conn.execute("UPDATE pt_rulings SET formation='Plenário' WHERE ruling_key='2010/835'")
+        client = FakeClient(routes)
+        new, nread, ours, gaps = self.mod.backfill(conn, client, TODAY, tax, [2010], 50,
+                                                   log=lambda *a: None)
+        self.assertEqual((new, nread, ours, gaps), (0, 1, 1, 0))
+        self.assertTrue(client.asked[-1].endswith("20100835.html"))
+        self.assertEqual(client.throttles, {self.mod.HOST: self.mod.THROTTLE_S})
+
+
 class EditionTests(unittest.TestCase):
     def _row(self, conn, cc, key, date, first_seen, areas="[2]", kind="ruling"):
         conn.execute("INSERT INTO {0}_rulings (ruling_key, court, kind, date, title, areas, tier, "

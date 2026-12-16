@@ -246,6 +246,69 @@ def pull(conn, client, today, tax, max_read=MAX_READ, log=print):
     return len(listed), new, read, ours, gaps
 
 
+def backfill(conn, client, today, tax, years, max_read, budget=None, log=print, clock=None):
+    """History (16 December 2026): the store held no acórdão before 2026. For
+    each year, register every acórdão from its hundred-index pages
+    (20100001-0100.html on, until a page lists none), then read the PLENÁRIO
+    ones (abstract and preventive review: the euthanasia, abortion and
+    gender-identity rulings; about 7% of the year, 35 to 60), newest first.
+    The Secções' concrete-review rulings stay registered, unread: at the
+    host's 30 s pace they would take days. Returns (registered, read, ours, gaps)."""
+    import time as _time
+    clock = clock or _time.time
+    start = clock()
+    spent = lambda: budget is not None and clock() - start > budget  # noqa: E731
+    client.set_host_throttle(HOST, THROTTLE_S)
+    new = read = ours = gaps = 0
+    for year in years:
+        # A year already holding 400 acórdãos (a year has 550 to 900) was
+        # indexed by an earlier run: its index pages are not asked for again.
+        if conn.execute("SELECT COUNT(*) FROM pt_rulings WHERE ruling_key LIKE ?",
+                        ("{0}/%".format(year),)).fetchone()[0] >= 400:
+            continue
+        lo = 0
+        while True:
+            if spent():
+                break
+            idx = "{0}{1}{2:04d}-{3:04d}.html".format(BASE, year, lo + 1, lo + 100)
+            try:
+                got = parse_list(client.get_text(idx, FEED, "index-{0}-{1}".format(year, lo + 1)))
+            except FetchError as exc:
+                gaps += 1
+                db.record_gap(conn, FEED, "history index {0} unreadable: {1}".format(
+                    idx, str(exc)[:100]), today)
+                break
+            if not got:
+                break
+            new += sum(register(conn, e, tax, today) for e in got)
+            conn.commit()
+            lo += 100
+        if gaps or spent():
+            break
+    first, last = "{0}-01-01".format(min(years)), "{0}-12-31".format(max(years))
+    rows = conn.execute(
+        "SELECT ruling_key, formation, date, title, case_no, url FROM pt_rulings "
+        "WHERE summary IS NULL AND lower(formation) LIKE 'plen%' AND date BETWEEN ? AND ? "
+        "ORDER BY date DESC, ruling_key DESC", (first, last)).fetchall()
+    for row in rows[:max_read]:
+        if gaps or spent():
+            break
+        try:
+            hit = read_one(conn, client, row, tax, today)
+        except FetchError as exc:
+            gaps += 1
+            db.record_gap(conn, FEED, "acórdão {0} unreadable ({1}); the history run stopped "
+                                      "there".format(row[0], str(exc)[:80]), today)
+            break
+        read += 1
+        conn.commit()
+        if hit:
+            ours += 1
+            log("  [court] {0} {1}".format(row[0], row[3]))
+    conn.commit()
+    return new, read, ours, gaps
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
@@ -253,6 +316,10 @@ def main(argv=None):
     ap.add_argument("--max-read", type=int, default=MAX_READ)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--reclassify", action="store_true")
+    ap.add_argument("--history", metavar="FIRST-LAST",
+                    help="register every acórdão of these years and read the Plenário's "
+                         "(e.g. 2010-2025)")
+    ap.add_argument("--budget-seconds", type=int, default=None)
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
     tax = courts.load_taxonomy(CC)
@@ -262,6 +329,16 @@ def main(argv=None):
         return 0
     # No retries against a rate limiter: one refusal ends the run.
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=1.0, max_retries=0), FEED)
+    if args.history:
+        a, _, b = args.history.partition("-")
+        years = list(range(int(b or a), int(a) - 1, -1))
+        new, read, ours, gaps = backfill(conn, client, today, tax, years,
+                                         args.max_read if args.max_read != MAX_READ else 2000,
+                                         budget=args.budget_seconds)
+        print("pt-courts history {0}: {1} acórdão(s) registered, {2} Plenário read ({3} on our "
+              "ground), {4} gap(s).".format(args.history, new, read, ours, gaps))
+        conn.close()
+        return 3 if gaps else 0
     listed, new, read, ours, gaps = pull(conn, client, today, tax, args.max_read)
     pending = conn.execute(
         "SELECT COUNT(*) FROM pt_rulings WHERE summary IS NULL AND (lower(formation) LIKE "
