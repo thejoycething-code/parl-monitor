@@ -105,7 +105,7 @@ PROSE = re.compile(r"(?:a la diputada|al diputado|interviene la diputada|intervi
                    r"modificación).{0,4000}?)(?=[Ee]n votación nominal|$)")
 NOMINAL = re.compile(r"[Ee]n votación nominal,? por (.{3,220}?),? se aprueba[n]?,? ([^.]{0,400})")
 UNANIMOUS = re.compile(r"unanimidad (?:y mayoría calificada )?de (\S+(?: \S+){0,5}?) votos")
-COUNT = re.compile(r"(\d+|[a-zé]+(?: [a-zé]+){0,5}?) (?:votos? )?"
+COUNT = re.compile(r"(\d+|[a-záéíóúñ]+(?: [a-záéíóúñ]+){0,5}?) (?:votos? )?"   # "veintidós" (16 Dec 2026)
                    r"(?:a favor|en pro|en contra|(?:en |de )?abs?t?enci\w*)")
 NEAR = 3                                # SITL's tally and the acta's may differ by a late vote or two
 # The LXIV's actas say "... en lo general y en lo particular los artículos no
@@ -166,6 +166,12 @@ def old_votes(t):
         keep.append(m)
     return keep
 OLD_OPENS = re.compile(r"no reservad|no impugnad")
+# The purpose first: "Se concedió el uso de la palabra para presentar sus
+# propuestas de modificación a los artículos reservados 2o. y 6o. transitorios
+# al diputado X, del Partido Y." (the LXI, 20 October 2011).
+OLD_PURPOSE = re.compile(r"uso de la palabra (para (?:presentar|realizar|proponer|formular|referirse)[^•]{0,300}?) "
+                         r"(?:al|a la) diputad[oa] ([A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?), " + PARTY +
+                         r"(.{0,1500}?)(?=Se conced|Intervin|[Ee]n votación nominal|Se aprueb|Se aprob|$)")
 # The LXI also lists them: "Presentan propuestas de modificación los
 # diputados: X, del Partido Y, al artículo 5o., que ... se desechan; Z, ..."
 # (an item names the article it is about, so a list of general-debate
@@ -175,7 +181,7 @@ OLD_LIST = re.compile(r"(?:(?<=: )|(?<=; )|(?<= y ))([A-ZÁÉÍÓÚÑ][^•;,.:]
                       r"(?:[^;]|;(?! [A-ZÁÉÍÓÚÑ][^;,.:]{3,60}?, (?:de |del )(?:Morena|Partido|Movimiento))){0,1500}?)"
                       r"(?=; [A-ZÁÉÍÓÚÑ]|\. En votación|\. Se aprob|$)")
 OLD_RESERVA = re.compile(r"(?:\bal|\ba la|[Ii]ntervin\w+ (?:el|la)) diputad[oa] ([A-ZÁÉÍÓÚÑ][^•;,.:]{3,60}?), " + PARTY +
-                         r"(,? (?:para (?:presentar|realizar|proponer|formular)|en relación)(?:.{0,1500}?))"
+                         r"(,? (?:para (?:presentar|realizar|proponer|formular|referirse)|en relación)(?:.{0,1500}?))"
                          r"(?=Se conced|Intervin|Rectific|[Ee]n votación nominal|Se aprueb|Se aprob|$)")
 MONTH_NAMES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
                "octubre", "noviembre", "diciembre"]
@@ -250,6 +256,8 @@ def number(words):
     cuarenta y dos", "una"). None when the words are not all a number."""
     if words.isdigit():
         return int(words)
+    # "cincuentainueve" (an acta of 29 October 2015) is "cincuenta y nueve".
+    words = re.sub(r"\b(treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa)i(?=[a-z])", r"\1 y ", words)
     total = 0
     for w in words.split():
         if w == "y":
@@ -389,6 +397,10 @@ def parse_old(t):
                              "text": r.group(3).strip()[:600]} for r in rx.finditer(seg)]
                 if reservas:
                     break
+            if not reservas:
+                reservas = [{"presenter": r.group(2).strip(), "party": r.group(3).strip(),
+                             "fate": fate_of(r.group(4)), "text": (r.group(1) + r.group(4)).strip()[:600]}
+                            for r in OLD_PURPOSE.finditer(seg)]
             prev = nxt.end()
             block = {"reserved": before, "votes": [v for v in (opening, closing) if v], "reservas": reservas}
             if closing and block not in out:
