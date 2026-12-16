@@ -121,6 +121,12 @@ def parse_slip_page(page, term):
         if rno in out:
             continue
         attrs = m.group(4)
+        href = _attr(attrs, "href") or ""
+        # A term with no page of its own (OT2020, 16 December 2026) is
+        # answered with the CURRENT term's page: its PDFs sit under another
+        # term's folder ('/opinions/26pdf/'), and are not this term's.
+        if "pdf/" in href and "/opinions/{0}pdf/".format(term) not in href:
+            continue
         out[rno] = {"term": term, "rno": rno, "decided": us_date(m.group(2)),
                     "docket": _clean(m.group(3)),
                     "url": urllib.parse.urljoin(BASE, _attr(attrs, "href") or ""),

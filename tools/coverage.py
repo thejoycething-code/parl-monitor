@@ -1862,6 +1862,9 @@ ON_DEMAND = {
     "Swiss BGE backfill": "run by hand on the Mac Mini (jobs/ch-bge-backfill.sh, "
                           "15 December 2026): the Federal Court's leading decisions 2010 "
                           "to May 2025; no cadence is expected.",
+    "US courts backfill": "run by hand on the Mac Mini (jobs/us-courts-backfill.sh, "
+                          "16 December 2026): Supreme Court opinions OT2017-OT2023; "
+                          "no cadence is expected.",
     "EU CJEU backfill": "run by hand on the Mac Mini (jobs/eu-cjeu-backfill.sh, "
                         "16 December 2026): Court of Justice judgments 2010 on from "
                         "the Publications Office's open data; no cadence is expected.",

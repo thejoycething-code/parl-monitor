@@ -61,6 +61,10 @@ class OpinionTests(unittest.TestCase):
     def test_both_tables_are_read(self):
         self.assertEqual(sorted(self.rows), [37, 48, 62, 63, 67])
 
+    def test_a_page_of_another_term_gives_this_term_nothing(self):
+        # OT2020 has no page; the site answers with the current term's.
+        self.assertEqual(uc.parse_slip_page(text("slipopinion-24.html"), "20"), [])
+
     def test_a_row_carries_the_courts_own_holding(self):
         r = self.rows[48]
         self.assertEqual(r["case_name"], "United States v. Skrmetti")
