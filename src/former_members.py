@@ -56,11 +56,29 @@ def party_of(name, date, members):
 
 
 SCANNED = {"ec"}                # whose record is a scan, names and all
+GIVEN_FIRST = {"2009-07-31/2013-05-13", "2013-05-14/2017-05-13"}
 
 
 @functools.lru_cache(maxsize=None)
 def _like(a, b):
     return 1.0 if a == b else difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
+
+
+def surname_first(name, date, cc, path=PATH):
+    """The party of a two-word name whose first word is the father's surname:
+    'Cordero Fernando' is Fernando Cordero Cueva, not Fernando Aguirre Cordero,
+    both of whom fit. For the terms the file lists given names first."""
+    said = [key(w) for w in (name or "").split()]
+    if len(said) != 2:
+        return None
+    parties = set()
+    for term, by_party in (_file(path).get(cc) or {}).items():
+        if term in GIVEN_FIRST and term.split("/")[0] <= (date or "") <= term.split("/")[1]:
+            for party, names in by_party.items():
+                for words in ([key(w) for w in n.split() if key(w)] for n in names):
+                    if len(words) >= 3 and words[-2] == said[0] and said[1] in words[:-2]:
+                        parties.add(party)
+    return parties.pop() if len(parties) == 1 else None
 
 
 def misread(name, date, members):
@@ -120,7 +138,7 @@ def fill(conn, cc, path=PATH):
             "SELECT speech_id, speaker, date, person_id FROM {0}_speeches WHERE party IS NULL AND role='member'".format(cc)).fetchall():
         if cc == "cl" and "?" in (person or ""):       # joined to a vote's 'Harboe B., Felipe'; the diary prints 'Harboe'
             speaker = re.sub(r"\b\w\.", " ", person.split("?", 1)[1])
-        party = party_of(speaker, date, members) or (misread(speaker, date, members) if cc in SCANNED else
+        party = party_of(speaker, date, members) or (surname_first(speaker, date, cc, path) or misread(speaker, date, members) if cc in SCANNED else
                                                       split(speaker, date, cc, path) if cc in SPLIT else None)
         if party:
             n += conn.execute("UPDATE {0}_speeches SET party=? WHERE speech_id=?".format(cc), (party, speech_id)).rowcount
