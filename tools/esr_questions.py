@@ -1944,8 +1944,12 @@ def galicia_dates(ctx):
         if raw is None:
             ctx.gap("ga dates: B{0}: fetch failed".format(key))
             return ""
+        if cut_pdf.is_cut(raw):                              # the archive cuts many at 5 MB, and cut they read as blank
+            raw = cut_pdf.mend(raw)[0] or raw
         out = subprocess.run(["pdftotext", "-", "-"], input=raw, capture_output=True, timeout=300)
-        return out.stdout.decode("utf-8", "replace")
+        text = out.stdout.decode("utf-8", "replace")
+        ctx.log("  esr-questions: ga dates: B{0} read, {1} characters; {2} dated so far".format(key, len(text), ctx.kept))
+        return text
 
     for qid, date, url in rows:
         leg, n = int(qid[3:5]), int(qid[-6:])
