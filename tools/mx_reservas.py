@@ -141,6 +141,36 @@ OLD_VOTE_PRE = re.compile(r"[Ee]n votación nominal,? por ([^.;]{1,160}?votos" +
                           r"(?:aprueban?|aprob(?:ó|aron)),? (" + _CH + r"{0,400})")
 
 
+# A nominal vote on one reserva: "... la propuesta de adición al artículo
+# setenta y uno presentada por el diputado X, del Partido Y. En votación
+# nominal se desecha por ciento sesenta y cinco votos a favor; doscientos trece
+# en contra" (the LXI-LXIII, 16 December 2026). Its presenter is the last one
+# named before it.
+RVOTE = re.compile(r"[Ee]n votación nominal,? (no se admite|se desech\w+|se acept\w+|se admit\w+|se rechaz\w+)"
+                   r"(?: a discusión)?,? por ([^.;]{1,160}?votos" + _CH + r"{0,120})")
+RNAME = re.compile(r"([A-ZÁÉÍÓÚÑ][a-záéíóúñ]+(?: (?:de la |del |de |y )?[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+){1,5}),? " + PARTY)
+
+
+def reserva_votes(t):
+    """[block] with one vote and its one reserva, per nominal vote on a reserva."""
+    out, prev = [], 0
+    for m in RVOTE.finditer(t):
+        before = t[max(prev, m.start() - 1500):m.start()]
+        prev = m.end()
+        names = list(RNAME.finditer(before))
+        tally = tally_of(m.group(2), "reserva")
+        if not names or not tally:
+            continue
+        n = names[-1]
+        verb = m.group(1).lower()
+        fate = ("desechada" if "desech" in verb or "rechaz" in verb or verb.startswith("no ")
+                else "aceptada" if "acept" in verb else "admitida")
+        out.append({"reserved": "", "votes": [tally],
+                    "reservas": [{"presenter": n.group(1).strip(), "party": n.group(2).strip(), "fate": fate,
+                                  "text": (before[n.start():] + " " + m.group(0)).strip()[-600:]}]})
+    return out
+
+
 class _Vote:
     """An OLD_VOTE_PRE match read like an OLD_VOTE one: group(1) what, group(2) count."""
     def __init__(self, m):
@@ -217,6 +247,18 @@ def is_reserved(title):
     never the vote on "los artículos no reservados"."""
     t = (title or "").upper()
     return "EN LO PARTICULAR" in t and "RESERVAD" in t and "NO RESERVAD" not in t
+
+
+def is_reserva_vote(title):
+    """A nominal vote on one reserva itself: "(en lo particular, el artículo
+    35, fracción VI, si se acepta la modificación propuesta)" (the LXI-LXIII,
+    16 December 2026: 2011-10-25 held 45 such votes)."""
+    t = (title or "").upper()
+    return "SI SE ACEPTA" in t or "SI SE ADMITE" in t or "SI SE APRUEBA LA PROPUESTA" in t
+
+
+def is_asked(title):
+    return is_reserved(title) or is_reserva_vote(title)
 
 
 def leg_of(iso):
@@ -344,7 +386,7 @@ def parse_acta(page, date=None):
     out = []
     starts = [m.start() for m in NO_RESERVADO.finditer(t)]
     if not starts:
-        return parse_old(t)
+        return parse_old(t) + [b for b in reserva_votes(t)]
     for i, a in enumerate(starts):
         blk = t[a:starts[i + 1] if i + 1 < len(starts) else len(t)]
         end = blk.find("El siguiente punto del orden del día")
@@ -366,7 +408,7 @@ def parse_acta(page, date=None):
         block = {"reserved": before[r:][:1500] if r >= 0 else "", "votes": votes, "reservas": reservas}
         if block not in out:            # an issue can print the same acta twice
             out.append(block)
-    return out
+    return out + [b for b in reserva_votes(t) if b not in out]
 
 
 def parse_old(t):
@@ -427,10 +469,11 @@ def candidates(conn):
     newest first."""
     return [dict(zip(("division_key", "date", "favor", "contra"), r[:4])) for r in conn.execute(
         "SELECT d.division_key, d.date, d.favor, d.contra, d.title FROM mx_divisions d WHERE d.chamber='diputados' "
-        "AND d.legislature IN ({0}) AND d.title LIKE '%reservad%' AND d.favor IS NOT NULL AND COALESCE((SELECT MAX(r.first_seen) FROM mx_reservas r "
+        "AND d.legislature IN ({0}) AND (d.title LIKE '%reservad%' OR d.title LIKE '%si se acept%' OR "
+        "d.title LIKE '%si se admit%' OR d.title LIKE '%si se aprueba la propuesta%') AND d.favor IS NOT NULL AND COALESCE((SELECT MAX(r.first_seen) FROM mx_reservas r "
         "WHERE r.division_key = d.division_key), '') < ? ORDER BY d.date DESC, d.division_key DESC".format(
         ",".join(str(n) for n in LEGISLATURES)),
-        (REREAD_BEFORE,)) if is_reserved(r[4])]
+        (REREAD_BEFORE,)) if is_asked(r[4])]
 
 
 def store(conn, key, block, url, tax, today):
@@ -476,7 +519,7 @@ def run(conn, client, today, tax, budget=None, log=print):
         # the match ambiguous and left the reservas a gap (11 December 2026).
         divs = [dict(zip(("division_key", "favor", "contra"), r[:3])) for r in conn.execute(
             "SELECT division_key, favor, contra, title FROM mx_divisions WHERE chamber='diputados' AND "
-            "legislature=? AND date=?", (leg_of(date), date)) if is_reserved(r[3])]
+            "legislature=? AND date=?", (leg_of(date), date)) if is_asked(r[3])]
         blocks, days = [], []           # (issue day, block): every acta of `date`, wherever printed
         d = datetime.date.fromisoformat(date)
         for k in range(1, LOOKAHEAD + 1):
@@ -504,7 +547,11 @@ def run(conn, client, today, tax, budget=None, log=print):
         for c in by_date[date]:
             read += 1
             hits = [(day, b) for day, b in blocks if match(b, divs) == c["division_key"]]
-            if len({tuple((v["favor"], v["contra"]) for v in b["votes"]) for _, b in hits}) == 1:
+            # Two reserva votes with one tally but different presenters are
+            # not one acta printed twice: left a gap (16 December 2026).
+            if len({tuple((v["favor"], v["contra"]) for v in b["votes"]) for _, b in hits}) == 1 and not (
+                    any(v["what"] == "reserva" for _, b in hits for v in b["votes"])
+                    and len({tuple(r["presenter"] for r in b["reservas"]) for _, b in hits}) > 1):
                 hits = [max(hits, key=lambda h: len(h[1]["reservas"]))]    # one dictamen, printed twice
             if len(hits) != 1:
                 db.record_gap(conn, FEED, "{0} ({1}): no acta block of {2} matches its tally {3}-{4}".format(
