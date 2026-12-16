@@ -178,8 +178,13 @@ class DiscoveryTests(unittest.TestCase):
             def get_text(self, url, feed, slug, archive=True, **kw):
                 return "<html>nothing here</html>"
 
-        with self.assertRaises(ValueError):
-            ptr.fetch_dataset(Client(), "initiatives", "XVII")
+        # the page is asked for again after 20 s and 60 s; not in a test (80 s saved)
+        waits, ptr.PAGE_WAITS_S = ptr.PAGE_WAITS_S, (0, 0)
+        try:
+            with self.assertRaises(ValueError):
+                ptr.fetch_dataset(Client(), "initiatives", "XVII")
+        finally:
+            ptr.PAGE_WAITS_S = waits
 
 
 class StoreTests(unittest.TestCase):

@@ -109,6 +109,52 @@ _LEFT = r"(?<![^\W_])"
 _RIGHT = r"(?![^\W_])"
 
 
+class _Term:
+    """A compiled term that checks its longest literal piece with `in` before
+    running the regex.
+
+    The word-boundary lookbehind every term starts with stops Python's regex
+    engine from skipping ahead to a literal, so each search walked the whole
+    text: 1.3 million searches took 10 s of one 12 s test (16 December 2026).
+    The piece is text the regex itself demands verbatim, so a text without
+    it can never match: the answers are the same, only sooner. Anything else
+    asked of the pattern (finditer, sub, .pattern) goes to the regex."""
+
+    __slots__ = ("regex", "needle")
+
+    def __init__(self, regex, core):
+        self.regex = regex
+        self.needle = max(core.split("*"), key=len)
+
+    def search(self, text, *args):
+        if self.needle not in text:
+            return None
+        return self.regex.search(text, *args)
+
+    def __getattr__(self, name):
+        if name in _Term.__slots__ or name.startswith("__"):   # copies and pickles are ours
+            raise AttributeError(name)
+        return getattr(self.regex, name)
+
+    def __reduce__(self):
+        return _Term._rebuild, (self.regex, self.needle)
+
+    @staticmethod
+    def _rebuild(regex, needle):
+        term = _Term(regex, "")
+        term.needle = needle
+        return term
+
+    def __eq__(self, other):
+        return isinstance(other, _Term) and other.regex == self.regex
+
+    def __hash__(self):
+        return hash(self.regex)
+
+    def __repr__(self):
+        return repr(self.regex)
+
+
 def _compile_term(term):
     """Compile a term into (regex, case_sensitive).
 
@@ -121,10 +167,10 @@ def _compile_term(term):
     if _is_acronym(raw):
         core = _fold(raw)  # preserve case
         left, right = _LEFT, ("" if stem else _RIGHT)
-        return re.compile(left + _escape_inner_stars(core) + right), True
+        return _Term(re.compile(left + _escape_inner_stars(core) + right), core), True
     core = _norm(raw)
     left, right = _LEFT, ("" if stem else _RIGHT)
-    return re.compile(left + _escape_inner_stars(core) + right), False
+    return _Term(re.compile(left + _escape_inner_stars(core) + right), core), False
 
 
 def _escape_inner_stars(core):

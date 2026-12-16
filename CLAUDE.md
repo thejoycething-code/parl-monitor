@@ -36,6 +36,7 @@ A weekly parliamentary monitoring pipeline: ingest UK Parliament open data (plus
   Mini rules below still hold (one writer, backfills on the Mini, never the M3 MacBook).
 - After a PR merges, remove its worktree and delete its local branch, and delete any other local branch with no commits outside `main`; do it without asking and say so in one line. (Chris, 22 November 2026.)
 - Small single-purpose commits with plain descriptive messages. Write tests alongside each ingester using the fixtures. Run the full test suite before reporting any build step complete.
+- The full suite: `python3 -m pytest -q -n auto -p no:cacheprovider tests` (pytest-xdist; about 4 minutes on 4 cores, 16 December 2026). The frozen raw fixtures it reads are committed in `tests/fixtures/raw/` and copied into `data/raw/` when missing (tests/conftest.py), so a fresh clone needs no raw pull. Known cloud-only failures: test_au_states ACT hansard (pdftotext version), two test_av_sync (ffmpeg version), test_run_cache test tree (macOS clonefile), test_trackerledger (needs the store).
 
 ## Build order and checkpoints
 
