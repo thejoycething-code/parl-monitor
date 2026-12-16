@@ -72,6 +72,22 @@ class ParseTests(unittest.TestCase):
         self.assertIn("197478", dsa["members"]["favor"])       # Berg (ECR), by PersId
 
 
+class InheritTests(unittest.TestCase):
+    def test_an_annex_label_inherits_its_adopted_texts_areas_by_its_title_part(self):
+        conn = store()
+        conn.execute("INSERT INTO eu_texts (identifier, date, title, areas, matched_terms, tier, "
+                     "first_seen, last_seen, body_read) VALUES ('TA-9-2021-0315', '2021-06-24', "
+                     "'25th anniversary of the International Conference on Population and "
+                     "Development (ICPD25) (Nairobi Summit)', '[1, 2]', '[\"SRHR\"]', 1, "
+                     "'2026-12-15', '2026-12-15', '2026-12-15')")
+        label = ("25th anniversary of the International Conference on Population and Development "
+                 "(ICPD25) (Nairobi Summit) - B9-0360/2021 - \u00a7 5")
+        got = eu_rcv.classify(conn, TAX, WL, label, "2021-06-24")
+        self.assertEqual(got, ([1, 2], ["SRHR"], 1, "TA-9-2021-0315"))
+        self.assertIsNone(eu_rcv.classify(conn, TAX, WL, "Something else - B9-0001/2021 - Am 1",
+                                          "2021-06-24"))
+
+
 class PullTests(unittest.TestCase):
     def test_only_our_ground_is_stored_with_every_position(self):
         conn = store()

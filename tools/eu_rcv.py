@@ -226,6 +226,14 @@ def classify(conn, tax, wl, label, date):
         return areas, res.matched_terms or [], res.tier, None
     text = eur.inherit_from_text(conn, label, date)
     if text is None:
+        # An annex label carries the text's title AND its reference, rapporteur
+        # and paragraph ('ICPD25 ... - B9-0360/2021 - § 5'), so it never equals
+        # the adopted text's title: the title part alone is asked (16 December
+        # 2026: 2019-23 roll calls inherited from no text).
+        m = TITLED.match(label or "")
+        if m:
+            text = eur.inherit_from_text(conn, m.group(1), date)
+    if text is None:
         return None
     return json.loads(text[2] or "[]"), json.loads(text[3] or "[]"), text[4], text[0]
 
