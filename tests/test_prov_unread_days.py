@@ -9,7 +9,7 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from src import prov_names as pn, prov_store as ps  # noqa: E402
-from src.ingest import prov_ab as ab, prov_mb as mb, prov_ns as ns, prov_yt as yt  # noqa: E402
+from src.ingest import prov_ab as ab, prov_bc as bc, prov_mb as mb, prov_ns as ns, prov_yt as yt  # noqa: E402
 
 
 class ListingTests(unittest.TestCase):
@@ -35,6 +35,17 @@ class ListingTests(unittest.TestCase):
                 'house_21_nov04">2021-Nov-4</a></td></tr>')
         got = ns.list_records(html, "https://nslegislature.ca/x")
         self.assertEqual([(r["date"], r["sitting"], r["part"]) for r in got], [("2021-11-04", "21-16", None)])
+
+
+    def test_british_columbia_publish_time_that_has_passed(self):
+        def node(name, published, when):
+            return {"fileName": name, "published": published, "publishTime": when, "filePath": "/Debates/43rd1st"}
+        listing = {"allHansardFileAttributes": {"nodes": [
+            node("20250310am-Hansard-n20.html", False, "2025-06-19T10:00:00"),
+            node("20250311pm-Hansard-n23.html", True, None),
+            node("20250312pm-Hansard-n24.html", False, None),
+            node("20990312pm-Hansard-n25.html", False, "2099-03-13T10:00:00")]}}
+        self.assertEqual([r[2] for r in bc.list_records(listing, "43rd1st")], ["20", "23"])
 
 
 class ReviewedTests(unittest.TestCase):

@@ -95,6 +95,7 @@ its votes left unresolved are read again in the same run.
 
 from __future__ import annotations
 
+import datetime
 import json
 import re
 
@@ -407,7 +408,7 @@ def list_pdfs(listing):
     out = {}
     for n in ((listing or {}).get("allHansardFileAttributes") or {}).get("nodes") or []:
         m = re.match(r"^(\d{4})(\d{2})(\d{2})(am|pm)-Hansard-", n.get("fileName") or "")
-        if not m or not n.get("published", True):
+        if not m or not _is_out(n):
             continue
         for a in (n.get("debateAttributes") or {}).get("nodes") or []:
             if a.get("pdfLink") and (a.get("debateType") or {}).get("name") in ("House", None):
@@ -1019,6 +1020,18 @@ def fetch_bills(ctx, s, wl):
 _RECORD = re.compile(r"^(\d{4})(\d{2})(\d{2})(am|pm)-Hansard-(?:v\d+)?n(\d+)\.html?$")
 
 
+def _is_out(node, now=None):
+    """Whether a listed transcript is published. Five Hansards of March and
+    April 2025 (issues 20, 21, 22, 24 and 32) are still flagged 'published':
+    false eighteen months after the publishTime beside the flag, and are
+    served like any other: they were never read (16 December 2026). A passed
+    publishTime is publication; a future one, or none, is not."""
+    if node.get("published", True):
+        return True
+    when = str(node.get("publishTime") or "")[:19]
+    return bool(when) and when < (now or datetime.datetime.now().isoformat()[:19])
+
+
 def list_records(listing, code):
     """[(date, part, issue, url)] House transcripts from the debates JSON.
     File names: '20260219am-Hansard-n119.html' from the 41st Parliament on,
@@ -1027,7 +1040,7 @@ def list_records(listing, code):
     for n in _nodes(listing):
         name = n.get("fileName") or ""
         m = _RECORD.match(name)
-        if not m or not n.get("published", True):
+        if not m or not _is_out(n):
             continue
         path = n.get("filePath") or "/Debates/" + code
         out.append(("{0}-{1}-{2}".format(*m.groups()[:3]), m.group(4), m.group(5),
@@ -1046,7 +1059,7 @@ def unread_transcripts(listing):
     out = []
     for n in _nodes(listing):
         name = n.get("fileName") or ""
-        if re.match(r"^\d{8}(am|pm)-Hansard-", name) and n.get("published", True) and not _RECORD.match(name):
+        if re.match(r"^\d{8}(am|pm)-Hansard-", name) and _is_out(n) and not _RECORD.match(name):
             out.append(name)
     return sorted(out)
 
