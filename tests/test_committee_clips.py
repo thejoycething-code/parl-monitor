@@ -130,10 +130,25 @@ class JudgedDescribe(unittest.TestCase):
                               client=self.client(), today=datetime.date(2026, 12, 16), manifest=lambda *_a: ("m", start))
         finally:
             lc.tools = old
-        self.assertEqual(got["name"], "Bridget Phillipson")
+        self.assertEqual(got["name"], "")                   # no plate over the questioner; the reply names both
+        self.assertIn("Bridget Phillipson's answer", got["found"])
         self.assertIn("b0d93b02", got["link"])
         self.assertTrue(got["found"].startswith("Baroness Prentis's question and Bridget Phillipson's answer, Draft Conversion"))
         self.assertIn("name a speaker", got["note"])
+
+    def test_a_name_and_a_committee_with_no_subject_takes_their_sharpest(self):
+        start = datetime.datetime(2026, 12, 14, 16, 18, 0, tzinfo=datetime.timezone.utc)
+        day = datetime.date(2026, 12, 14)
+        old = lc.tools
+        lc.tools = lambda: ("yt", "ff")
+        try:
+            got = lc._describe_uk_committee({"id": 1, "name": "Bridget Phillipson"}, {"conversion", "practices"}, day, day,
+                                            ["captions", "joint"], self.client(), manifest=lambda *_a: ("m", start),
+                                            linked=("b0d93b02", cc.log_times(TWO_PANELS)))
+        finally:
+            lc.tools = old
+        self.assertNotIn("nothing matched", got["note"])            # "captions" is about the clip, not a subject
+        self.assertIn("risk of", got["speech_text"])                # the direct answer, not the opening thanks
 
     def test_no_name_and_no_committee_still_asks_for_one(self):
         with self.assertRaises(ValueError) as caught:

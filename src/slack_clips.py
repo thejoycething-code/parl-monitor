@@ -55,6 +55,8 @@ HELP = ("Say whose speech, and if you like the day, the subject and the shapes: 
         "`Danny Kruger's speech on assisted dying yesterday`, `Mary Lou McDonald at Leaders' Questions on "
         "Tuesday, 9:16`, `the whole of Jas Athwal's speech on 2 December, all shapes`. I cut about a minute "
         "of the best part unless you ask for the whole speech; 4:5 unless you ask for 16:9, square or 9:16. "
+        "With a Parliament TV link and no name I listen to the sitting and choose: `the strongest exchange on "
+        "parents' rights` and the link. "
         "For an exact stretch, send the Parliament TV or Oireachtas TV link and the start and end times.")
 
 _URL = re.compile(r"<(https?://[^>|\s]+)(?:\|[^>]*)?>|(https?://\S+)")
@@ -230,6 +232,8 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
                      % (cd.length(secs), cd.length(whole)))
     if clip.get("note"):
         lines.append("(%s%s.)" % (clip["note"][0].upper(), clip["note"][1:]))
+    if clip.get("framing"):                                 # the face check (src/speakercrop.py): never silently
+        lines.append(clip["framing"] + ".")
     others = [cd.SHAPE_NAMES[k] for k in cd.ALL_SHAPES if k not in shapes]
     if clip.get("local_only"):
         # cut from a file someone sent (src/file_clips.py): nothing goes on the page
@@ -298,7 +302,8 @@ def follow_up(text, prev):
     if cd.is_request(text) and not (again or longer or shorter or times or clean or branded):   # "clip Danny Kruger's speech": new
         return None, None
     if not (shaped or longer or shorter or times or again or clean or branded):
-        return None, FOLLOW_HELP
+        # "Bridget Phillipson at the Joint Committee on Monday" in a clip thread asks for another clip
+        return None, (None if cd.SPOKEN.search(text) else FOLLOW_HELP)
     req = {k: v for k, v in prev.items() if k not in ("id", "from")}
     said = []
     if clean:
@@ -321,6 +326,9 @@ def follow_up(text, prev):
         start = _hms(times[0]) if irish else times[0]
         end = (_hms(times[1]) if irish else times[1]) if len(times) >= 2 else _shift(start, PART_S)
         req.update(start_in=start, end_in=end)
+        if req.pop("judged", None):                         # the person's choice now, not James Bot's
+            req.pop("note", None)
+            req.pop("found", None)
         for k in ("speech_text", "whole"):                  # exact times: cut just that stretch
             req.pop(k, None)
         said.append("%s to %s" % (start, end))

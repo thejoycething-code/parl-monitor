@@ -262,14 +262,15 @@ def _closing(card, k, frame):
                     "[c%s][ar%s][ec%s][az%s]concat=n=2:v=1:a=1[v%s][o%s]" % (k, k, k, k, k, k)]
 
 
-def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None, wide=()):
+def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None, framing=None):
     """Cut one clip in every format in ONE ffmpeg pass, from the sitting the
     Mini has already recorded (Chris, 29 November 2026: "All social cuts with
     logos must be available minutes after a speech has been made"). The
     captions are timed on the live transcript's own words, so nothing is
     transcribed twice. Only when the recording has a hole is the span fetched
     again from Parliament (`fetch(start, end, path)`).
-    -> {raw, landscape, vertical, square, portrait, srt, seconds}, or None."""
+    -> {raw, landscape, vertical, square, portrait, srt, seconds, framing}, or None. `framing` there is the
+    face check's note, "" when every speaker is centred; the argument is the check's own, for cutting again."""
     from src import socialcut as sc, speechcut
     from src import country_clips as cclips
     cid = clip["id"]
@@ -355,12 +356,16 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
                "pad=1920:1080:(ow-iw)/2:(oh-ih)/2" % (unbox + "," if unbox else ""))
     base = "[0:v]" + picture + ",fps=25,format=yuv420p"
     # every cropped shape keeps the speaker in its centre, shot by shot (Chris, 5 December 2026: "We should
-    # always ensure the speaker is centre"; src/speakercrop.py); `wide`: shapes whose crop failed the check
-    # after the render, now the whole picture over a blurred copy of itself
+    # always ensure the speaker is centre"; src/speakercrop.py); a shot with no clear speaker, or
+    # whose crop fails the check after the render, shows the whole picture over a blurred copy of itself
     from src import speakercrop
     filled = [k for k in keys if k not in ("raw", "landscape")] if not keep_picture else []
-    track = (speakercrop.find(ff, ["-ss", "%.3f" % offset, "-t", "%.3f" % dur] + source, picture, log=log)
-             if filled else [(0.0, 0.5)])
+    look = lambda closer=False: speakercrop.look(                                          # noqa: E731
+        ff, ["-ss", "%.3f" % offset, "-t", "%.3f" % dur] + source, picture, log=log, closer=closer)
+    framing = framing or {"shots": look() if filled else [], "bad": {}, "closer": False}
+    shots, bad = framing["shots"], framing["bad"]
+    track = speakercrop.segments(shots or [])
+    whole = {k: speakercrop.windows(shots, bad.get(k, ())) for k in filled}
     # `keep_mark: [x, y, w, h]` (config/clip-sources.yaml, on the 1920x1080 picture): a mark the source's
     # terms say must stay on screen, which the narrow shapes' centre crop would cut off (Mexico's Canal del
     # Congreso: "respetando el logotipo del Canal"). It is copied, unaltered, into the top right of each
@@ -392,8 +397,8 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             if panel and k == "landscape":
                 pos = lw.PANEL_LANDSCAPE_CAPTION                # above their strap, picture as broadcast
             shape = lw.panel_filter(k, track) if panel and k != "landscape" else lw.frame_filter(k, track)
-            if k in wide and not panel:
-                shape = speakercrop.wide_fill(frame[0], frame[1], "w" + k)
+            if k in filled and not panel:
+                shape = speakercrop.with_whole(shape, frame[0], frame[1], whole[k], "o" + k)
             if keep_picture:            # the whole broadcast picture, over a blurred copy of itself, never on
                 # black (7 December 2026, the mock-up review: "black bars" on the Câmara's 4:5)
                 shape = (lw.letterbox(frame[0], frame[1]) if k == "landscape"
@@ -426,8 +431,10 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             # correctly"), unless the chamber's terms keep a mark on screen or his rule says as broadcast
             # (`crop: false`: Australia, the Câmara's watermark, the Sénat's logo): then letterboxed
             fit = lw.frame_filter(k, track) if keep_picture is False and k != "landscape" else lw.letterbox(w, h)
-            if k != "landscape" and (keep_picture or k in wide):     # whole picture over its own blur, not black
+            if k != "landscape" and keep_picture:                    # whole picture over its own blur, not black
                 fit = speakercrop.wide_fill(w, h, "w" + k)
+            elif k in filled and keep_picture is False:
+                fit = speakercrop.with_whole(fit, w, h, whole[k], "o" + k)
             if not cfg.get("trim_captions"):
                 graph.append("[s%s]%s[v%s]" % (k, fit, k))
                 continue
@@ -479,14 +486,33 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             avsync.even_starts(ff, outs[k], log=log)
         except Exception as e:                              # noqa: BLE001 - the clip as cut, said in the log
             log("  %s: A/V check on %s failed (%s)" % (cid, k, e))
-    # the check: a face near the centre of every cropped shape, else that shape again, wider
-    if filled and not wide and not panel:
-        off = [k for k in filled if not speakercrop.check_centred(ff, outs[k], log=log)]
-        if off:
-            log("  %s: no face near the centre of %s; rendering %s again as the whole picture over a blur"
-                % (cid, ", ".join(off), "it" if len(off) == 1 else "them"))
-            return render(folder, clip, member, cfg, ff, transcript, chunks, fetch=fetch, log=log,
-                          source=source_arg, wide=tuple(off))
+    # the face check (src/speakercrop.py): the speaker centred at the start, middle and end of every shot, in
+    # every cropped shape; else a closer look and a new crop, then the whole picture for the shots that still fail
+    said = ""
+    if filled:
+        ran = shots is not None
+        if shots and not framing.get("final"):
+            off = {}
+            for k in filled:
+                got = speakercrop.check(ff, outs[k], shots, (lw.HOUSE[k][1] or 1920) / 1920.0, log=log)
+                ran = ran and got is not None
+                if got:
+                    off[k] = got
+            again = None
+            if off and not framing["closer"]:
+                closer = look(closer=True)
+                again = {"shots": closer, "bad": {}, "closer": True} if closer else None
+            if off and not panel and not again:
+                again = {"shots": shots, "bad": off, "closer": True, "final": True}
+            if again:
+                log("  %s: the speaker is off centre in %s; cutting it again%s" % (
+                    cid, ", ".join(off), " with the whole picture there" if again.get("final") else ", looking closer"))
+                return render(folder, clip, member, cfg, ff, transcript, chunks, fetch=fetch, log=log,
+                              source=source_arg, framing=again)
+            bad = off
+        said = speakercrop.note(shots if ran else None, set().union(*bad.values()) if bad else (), fixed=not panel)
+        if said:
+            log("  %s: %s" % (cid, said))
     if not items:
         items["landscape"] = cclips.caption_item(name, party, dur, heard, passage, speechcut.CAPTION_MAX_CHARS,
                                                  speechcut.CAPTION_MAX_WORDS)
@@ -494,6 +520,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
         fh.write(speechcut.srt(items["landscape"]))
     outs["srt"] = stem + ".srt"
     outs["seconds"] = round(dur, 1)
+    outs["framing"] = said
     return outs
 
 
@@ -685,7 +712,7 @@ def watch(args):
             used = set(state.get("frames_used") or [])     # no frame twice in one thread while others fit
             head = "" if plain else lw.frame(member, clip["passage"], side, quote, used)
             state["frames_used"] = sorted(used)
-            clip.update(files=files, link=link, seconds=files["seconds"], quote=quote, suggest=advice,
+            clip.update(files=files, link=link, seconds=files["seconds"], framing=files.get("framing") or "", quote=quote, suggest=advice,
                         frame=head,
                         x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side,
                                          head=head),
@@ -994,7 +1021,7 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     if req.get("no_site"):                                  # a supercut's part: the files, nothing published
         link = otv.post_link(ie_house, start) if ie_house else dp.offset_link(
             guid, datetime.datetime.fromtimestamp(start, tz=datetime.timezone.utc), event_start)
-        clip.update(files=files, seconds=files["seconds"], link=link, request=rid)
+        clip.update(files=files, seconds=files["seconds"], framing=files.get("framing") or "", link=link, request=rid)
         return clip
     site = {}
     for key in lw.FORMAT_KEYS + ("srt",):
@@ -1010,7 +1037,7 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     side = "open" if plain else side
     quote = lw.best_quote(clip["passage"], pats, side=side)
     head = "" if plain else lw.frame(member, clip["passage"], side, quote)
-    clip.update(files=files, site=site or None, link=link, seconds=files["seconds"], quote=quote,
+    clip.update(files=files, site=site or None, link=link, seconds=files["seconds"], framing=files.get("framing") or "", quote=quote,
                 frame=head,
                 x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side, head=head),
                 post_text=lw.post_text(member, house, title, clip["passage"], link, side=side, credit=credit_line),
@@ -1133,12 +1160,19 @@ def cut_file(req, ff, log=print):
     if not files:
         raise ValueError("The cut failed.")
     quote = lw.best_quote(clip["passage"], patterns_for([]), side="open")
-    clip.update(files=files, seconds=files["seconds"], link=req.get("link") or "", quote=quote,
+    clip.update(files=files, seconds=files["seconds"], framing=files.get("framing") or "", link=req.get("link") or "", quote=quote,
                 x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], req.get("link") or "",
                                  side="open", head=""),
                 request=rid, local_only=True, trim_only=cfg.get("edits") == "trim-only", brand=cfg.get("brand"),
                 playback=cfg.get("edits") == "playback")
     return clip
+
+
+def framing_of(named):
+    """The joined cut's face-check note, from its parts' [(name, clip)]."""
+    said = [(name, (c.get("framing") or "").replace("Framing unchecked: ", "")) for name, c in named]
+    said = ["%s: %s" % (name, text) for name, text in said if text]
+    return "Framing unchecked in " + "; in ".join(said) if said else ""
 
 
 def cut_files_back_to_back(req, paths, ff, log=print):
@@ -1165,6 +1199,7 @@ def cut_files_back_to_back(req, paths, ff, log=print):
         files[k] = out
     files["seconds"] = round(sum(c["seconds"] for c in clips), 1)
     return dict(first, files=files, seconds=files["seconds"], parts=len(clips),
+                framing=framing_of([("video %d" % (i + 1), c) for i, c in enumerate(clips)]),
                 note="%d videos played back to back" % len(clips),
                 passage=" ... ".join(c.get("passage") or "" for c in clips))
 
@@ -1599,8 +1634,9 @@ def slack_tags(slack, get=None, log=print):
 
 
 def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find=None, attach=None, log=print,
-                   threads_path=None, tags=None):
+                   threads_path=None, tags=None, judge=None, place=None):
     """Read the new tags (or take `tags`) and answer each in turn."""
+    from src import heard
     from src import slack_clips as sc
     from src import supercut as su
     if tags is None:
@@ -1673,7 +1709,17 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             # no link and times: a request in words (src/clip_describe.py)
             send(tag["channel"], where, "Looking for it now.")
             try:
-                req = find(tag["text"])
+                try:
+                    req = (place or placed)(find(tag["text"]), tag, log=log)
+                except (NoSpeaker, NotFound):
+                    # a link and no speaker to look up: he listens to the sitting and chooses (src/clip_judge.py)
+                    req = None if su.is_supercut(tag["text"]) else (judge or describe_judged)(tag, log=log)
+                    if req is None:
+                        raise
+            except heard.Queued as exc:
+                send(tag["channel"], where, str(exc))
+                done.append((tag["ts"], "queued"))
+                continue
             except Exception as exc:                        # noqa: BLE001
                 log("  slack request %s: %s" % (tag["ts"], exc))
                 send(tag["channel"], where, "%s\n%s" % (str(exc)[:400] if isinstance(exc, ValueError)
@@ -1701,6 +1747,8 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             clip = cut(req, cfg, yt, ff, conn)
             report(req, "ready", day)
             clip = dict(clip, speech_seconds=req.get("speech_seconds"), note=req.get("note") or "")
+            if req.get("judged") or not (clip.get("member") or {}).get("name"):
+                clip.pop("x_text", None)                    # it would put the words in "A member"'s mouth, or the wrong one's
             shapes = req.get("shapes")
             if req.get("kind") == "supercut":
                 ie = "oireachtas" in (req.get("link") or "")
@@ -1709,6 +1757,8 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
                                  clean=req.get("clean"), credit=settings("ie").get("post_credit") if ie else "",
                                  note=("%d speaker(s) couldn't be cut and are left out" % clip["missing"])
                                  if clip.get("missing") else "")
+                if clip.get("framing"):
+                    text += "\n" + clip["framing"] + "."
                 if not attach(tag["channel"], where, text, sc.files_for(clip, shapes)):
                     send(tag["channel"], where, text + "\n(The files couldn't be attached: ask Christopher.)")
                 done.append((tag["ts"], "ready"))
@@ -1779,7 +1829,7 @@ def describe(text, conn, client=None, today=None, events=None, manifest=None, lo
         found = None if ie_link else _describe_uk_unnamed(text, first, last, uk_link, client or _client(),
                                                           manifest=manifest)
         if found is None:
-            raise ValueError("I couldn't tell whose speech you mean: give their name as it is in Parliament or "
+            raise NoSpeaker("I couldn't tell whose speech you mean: give their name as it is in Parliament or "
                              "the Oireachtas (\"Danny Kruger\", \"Mary Lou McDonald\").")
         base = {"kind": "archive", "name": found.pop("name"), "topics": found.pop("topics"), "whole": cd.whole(text),
                 "shapes": cd.shapes(text), "clean": cd.clean(text)}
@@ -1795,7 +1845,22 @@ def describe(text, conn, client=None, today=None, events=None, manifest=None, lo
     words = None if uk_link or re.search(r"\bgrand committee\b", text or "", re.I) else comm.asked(text)
     in_committee = words is not None or otv.is_committee(ie_link)
     topics = base["topics"] = [t for t in topics if not in_committee or cd.fold(t) not in (words or set()) | comm.PLAIN]
-    if parl == "uk":
+    linked = None
+    if uk_link:                                             # the link says which day, and which committee
+        try:
+            marks = comm.log_times(_page(client)(comm.LOGS.format(uk_link)))
+        except Exception as exc:                            # noqa: BLE001 - as before, by the message's own words
+            log("  no Parliament TV log for %s: %s" % (uk_link, exc))
+            marks = []
+        if marks:
+            first = last = datetime.datetime.fromtimestamp(marks[0][0], london()).date()
+            linked = (uk_link, marks) if any(re.match(r"witness", what, re.I) for _t, what in marks) else None
+    if linked:
+        found = _describe_uk_committee(member, set(), first, last, topics, client, manifest=manifest, linked=linked)
+        if found is None:
+            raise NotFound("That session's transcript isn't out yet, or doesn't have %s speaking: send the start and end "
+                           "times." % member["name"])
+    elif parl == "uk":
         bill = re.search(r"\b(bill|legislation) committee\b", text or "", re.I)
         try:
             found = (_describe_uk_committee(member, words, first, last, topics, client, manifest=manifest)
@@ -1832,6 +1897,91 @@ def describe(text, conn, client=None, today=None, events=None, manifest=None, lo
 
 class NotFound(ValueError):
     """The record doesn't show them speaking there."""
+
+
+class NoSpeaker(ValueError):
+    """The message names no member."""
+
+
+def sitting_words(guid, tag, subject="", manifest=None, live=None, words=None, ask=None):
+    """A Parliament TV recording's heard words [(seconds in, word)]; raises heard.Queued while they are being made."""
+    from src import clip_judge as cj, debatepack as dp, heard
+    got = (words or heard.words)(cj.key_of(guid))
+    if got is not None:
+        return got
+    yt, _ff = tools()
+    man, start = (manifest or dp.manifest_for)(guid, yt)
+    if not start:
+        raise ValueError("Parliament TV gave no start time for that recording.")
+    # a sitting still going would be heard only in part, and kept as if it were the whole
+    if (live or dp.window_is_honoured)(man, start, start + datetime.timedelta(seconds=30)):
+        raise ValueError("That recording is still live or only just over: ask me again once Parliament TV has the "
+                         "full sitting, or send the start and end times.")
+    label = "%s of %s" % ("“%s”" % subject if subject else "the sitting",
+                          start.astimezone(london()).strftime("%-d %B"))
+    (ask or heard.ask)(cj.key_of(guid), {"url": man, "lang": "en"}, label, tag=tag)
+
+
+def placed(req, tag, log=print, words=None, **kw):
+    """A request found in a transcript, put where its words are HEARD in the recording. The record gives no times, and
+    counting words from the log put the second panel of 14 December's joint committee five minutes or more early
+    (16 December 2026), outside the stretch fetched. A committee exchange is always placed this
+    way, so its sitting is heard first; a speech on the floor has Hansard's clock, and is only checked when the
+    sitting has been heard already."""
+    from src import clip_judge as cj, heard
+    guid = lw.parse_link(req.get("link") or "")[0]
+    if not guid or not req.get("speech_text"):
+        return req
+    if req.get("estimated"):
+        got = sitting_words(guid, tag, words=words, **kw)
+    else:
+        got = (words or heard.words)(cj.key_of(guid))
+    at = cj.locate(req["speech_text"], got or [])
+    if at:
+        from src import clip_describe as cd
+        return dict(req, start_in=cd.clock(max(0, at[0] - cd.WINDOW_MARGIN_S)), end_in=cd.clock(at[1] + cd.WINDOW_MARGIN_S))
+    if req.get("estimated"):
+        log("  clip judge: the transcript's exchange isn't heard in %s; choosing from what is" % guid)
+        raise NotFound("I found it in the transcript but couldn't hear it in the recording: send the link with the "
+                       "start and end times.")
+    return req
+
+
+def _named_session(text, client, today=None):
+    """The recording of the UK committee a message names, on the one day it gives ("the Health Committee on Monday")
+    -> its guid, or None."""
+    from src import clip_describe as cd, committee_clips as comm, debatepack as dp
+    words = comm.asked(text)
+    first, last = cd.when(text, today or datetime.datetime.now(london()).date())
+    if not words or first != last or re.search(r"\b(d[aá]il|seanad|oireachtas|tds?)\b", cd.fold(text)):
+        return None
+    return comm.find_recording(" ".join(sorted(words)), first.isoformat(), None, _page(client), dp.search_events_html)[0]
+
+
+def describe_judged(tag, client=None, manifest=None, live=None, words=None, ask=None, answer=None, log=print, today=None):
+    """A tag with a Parliament TV link, or a committee and its day, but no speaker we can place -> the request for the stretch James Bot
+    chooses himself (src/clip_judge.py); None when it has no such link. Raises heard.Queued while the sitting
+    is being heard on the Mini: the hearer hands the tag back when the words are there."""
+    from src import clip_judge as cj, committee_clips as comm
+    text = tag.get("text") or ""
+    link = next((u for u in ((m.group(1) or m.group(2) or "").rstrip(".,;)") for m in
+                             re.finditer(r"<(https?://[^>|\s]+)(?:\|[^>]*)?>|(https?://\S+)", text))
+                 if lw.parse_link(u)[0]), None)
+    client = client or _client()
+    guid = lw.parse_link(link)[0] if link else _named_session(text, client, today=today)
+    if not guid:
+        return None
+    link = "https://parliamentlive.tv/Event/Index/%s" % guid
+    marks = []
+    try:
+        marks = comm.log_times(_page(client)(comm.LOGS.format(guid)))
+    except Exception as exc:                                # noqa: BLE001 - the log only helps
+        log("  clip judge: no log for %s: %s" % (guid, exc))
+    subject = next((what.split(":", 1)[1].strip() for _t, what in marks if re.match(r"subject\S*:", what, re.I)), "")
+    heard_words = sitting_words(guid, tag, subject, manifest=manifest, live=live, words=words, ask=ask)
+    lines = [what for _t, what in marks][:60]
+    picks = cj.choose(text, heard_words, lines, log=log, **({"answer": answer} if answer else {}))
+    return cj.request(link, text, picks, "“%s”" % subject if subject else "in that sitting")
 
 
 def _pick(turns, topics):
@@ -1919,15 +2069,18 @@ def _page(client):
     return lambda u: client.get_text(u, "clips", "committee", archive=False)
 
 
-def _describe_uk_committee(member, words, first, last, topics, client, manifest=None):
+def _describe_uk_committee(member, words, first, last, topics, client, manifest=None, linked=None):
     """A question or an answer in a select or Lords committee's evidence session (src/committee_clips.py), or None
-    when the message names no committee and no transcript of those days has them."""
+    when the message names no committee and no transcript of those days has them. `linked`: (guid, log) of the
+    recording the message links to, whose session alone is read."""
     from src import committee_clips as comm
     from src import debatepack as dp
     from src import clip_describe as cd
     get_json = lambda u: client.get_json(u, "clips", "committee", archive=False)
     sessions = [x for x in comm.uk_sessions(first, last, get_json)
                 if not words or max([comm.same(words, n) for n in x["committees"]] or [0]) >= 0.6]
+    if linked:
+        sessions = comm.recorded(sessions, linked[1])
     turns = []
     for x in sorted(sessions, key=lambda x: x["start"], reverse=True)[:UK_SESSIONS_READ]:
         got = comm.transcript(comm.document(get_json("%s/%s/Document/Html" % (comm.UK_API, x["id"]))))
@@ -1941,10 +2094,22 @@ def _describe_uk_committee(member, words, first, last, topics, client, manifest=
             raise NotFound("I read that committee's transcript %s and couldn't find %s speaking in it. Send the Parliament "
                            "TV link with the times." % (_days(first, last), member["name"]))
         return None
-    chosen = _pick(turns, topics)
+    if words or linked:                                     # one committee: the words about the clip aren't a subject
+        skip = comm.JUDGE_WORDS | comm.PLAIN | set(words or ())
+        topics = [w for w in topics if cd.fold(w) not in skip]
+    if (words or linked) and not topics:
+        # no subject: their sharpest turn of the latest session, said so (Chris, 16 December 2026: "use judgment")
+        latest = max(t["session"]["start"] for t in turns)
+        turns = [dict(t, question=str(t["before"] or "")) for t in turns if t["session"]["start"] == latest]
+        chosen = comm.judge(turns, [])
+        if len(turns) > 1:
+            chosen["note"] = "you didn't name a subject, so I picked their sharpest exchange; name one to change it"
+    else:
+        chosen = _pick(turns, topics)
     at = datetime.datetime.fromisoformat(chosen["session"]["start"])
     name = chosen["session"]["committees"][0]
-    guid, marks = comm.find_recording(name, chosen["day"], at.hour * 60 + at.minute, _page(client), dp.search_events_html)
+    guid, marks = linked or comm.find_recording(name, chosen["day"], at.hour * 60 + at.minute, _page(client),
+                                                dp.search_events_html)
     if not guid:
         raise ValueError("I found it in the %s's transcript (%s) but not its Parliament TV recording: send the link with "
                          "the times." % (name, chosen["day"]))
@@ -1956,7 +2121,7 @@ def _describe_uk_committee(member, words, first, last, topics, client, manifest=
     day = datetime.date.fromisoformat(chosen["day"])
     return {"link": "https://parliamentlive.tv/Event/Index/%s" % guid,
             "start_in": cd.clock(max(0, a - event_start.timestamp())), "end_in": cd.clock(b - event_start.timestamp()),
-            "speech_text": chosen["text"],
+            "speech_text": chosen["text"], "estimated": True,
             "found": "%s%s, %s (%s)" % (member["name"], "'s question and the answers" if chosen["asks"] else "'s answer",
                                         name, day.strftime("%A %-d %B")),
             "note": chosen.get("note") or ""}
@@ -1979,10 +2144,7 @@ def _describe_uk_unnamed(text, first, last, guid, client, manifest=None):
         first = last = datetime.datetime.fromtimestamp(log[0][0], london()).date()
     sessions = comm.uk_sessions(first, last, get_json)
     if log:                                                 # the sessions this recording holds, by its log's words
-        heard = set(re.findall(r"[a-z]{4,}", cd.fold(" ".join(what for _t, what in log))))
-        named_by = lambda n: set(re.findall(r"[a-z]{4,}", cd.fold(n))) - comm.PLAIN
-        share = lambda x: max([len(named_by(n) & heard) / float(len(named_by(n)) or 1) for n in x["committees"]] or [0])
-        sessions = [x for x in sessions if share(x) >= 0.6]
+        sessions = comm.recorded(sessions, log)
     elif words:
         sessions = [x for x in sessions if max([comm.same(words, n) for n in x["committees"]] or [0]) >= 0.6]
     if not sessions:
@@ -2015,7 +2177,8 @@ def _describe_uk_unnamed(text, first, last, guid, client, manifest=None):
     a, b = comm.place(chosen, log, event_start.timestamp(), said=chosen.get("said"))
     day = datetime.date.fromisoformat(chosen["day"])
     asker, answerer = chosen["who"], chosen["answering"]
-    return {"name": answerer, "topics": topics, "link": "https://parliamentlive.tv/Event/Index/%s" % guid,
+    # no name plate: the clip opens on the question, and the answerer's plate sat over the questioner (16 December 2026)
+    return {"name": "", "judged": True, "topics": topics, "estimated": True, "link": "https://parliamentlive.tv/Event/Index/%s" % guid,
             "start_in": cd.clock(max(0, a - event_start.timestamp())), "end_in": cd.clock(b - event_start.timestamp()),
             "speech_text": chosen["text"],
             "found": "%s's question and %s's answer, %s (%s)" % (asker, answerer, name, day.strftime("%A %-d %B")),
@@ -2410,7 +2573,7 @@ def supercut_request(req, cfg, yt, ff, conn, log=print, cut=None):
         at = datetime.datetime.fromtimestamp(clip["start"], tz=london()).strftime("%H:%M:%S") \
             if clip.get("start") else ""
         done.append(dict(part, files=clip.get("files") or {}, seconds=clip.get("seconds") or 0,
-                         source_link=clip.get("link") or "", source_at=at))
+                         framing=clip.get("framing") or "", source_link=clip.get("link") or "", source_at=at))
     if not done:
         raise ValueError("None of the speeches could be cut.")
     folder = os.path.join(LIVE, "supercuts", rid)
@@ -2424,6 +2587,7 @@ def supercut_request(req, cfg, yt, ff, conn, log=print, cut=None):
         run(join_command(ff, paths, out, k), timeout=900)
         files[k] = out
     return {"files": files, "seconds": round(sum(p["seconds"] for p in done), 1), "parts": done,
+            "framing": framing_of([(p.get("name") or "part %d" % (i + 1), p) for i, p in enumerate(done)]),
             "missing": len(req["parts"]) - len(done)}
 
 
@@ -2493,6 +2657,8 @@ def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, find=None, l
                 continue
             clip = cut(req, cfg, yt, ff, conn)
             files = clip.get("files") or {}
+            if clip.get("framing"):                         # kept on the request as its reason, for the desk
+                node("mark", rid, "cutting", clip["framing"][:300])
             if r.get("kind") == "clip":
                 want = [v for v in (r.get("versions") or list(ENGINE_VERSIONS)) if v in ENGINE_VERSIONS]
                 have = [(v, files.get(ENGINE_VERSIONS[v])) for v in want if files.get(ENGINE_VERSIONS[v])]
@@ -2553,7 +2719,7 @@ def engine_approved(r, req, cfg, yt, ff, conn, node, cut, find=None, fetched=Non
     team = r.get("team") or "uk"
     for v, path in shapes:
         node("upload", rid, team, v, path)
-    draft = cs.draft_text(dict(clip, found=found, warning=warning), r)
+    draft = cs.draft_text(dict(clip, found=found, warning="; ".join(x for x in (warning, clip.get("framing")) if x)), r)
     tmp = os.path.join(LIVE, "engine-draft-%s.json" % re.sub(r"[^a-z0-9-]", "-", rid.lower())[-60:])
     os.makedirs(LIVE, exist_ok=True)
     with open(tmp, "w") as fh:

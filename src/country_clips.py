@@ -972,11 +972,12 @@ def cut_pack(pack_dir, sources=None, only=None, video=None, model=WHISPER_MODEL,
         def vertical(vf, part=part, vpart=vpart):
             run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", vf,
                  "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "copy", vpart])
-        auto = None if trim else speakercrop.crop_x_for(ff, part, e.get("crop"), sc.CROP_W, log=log)
-        vertical(vertical_filter(entry, e.get("crop"), auto))
-        if not trim:
-            speakercrop.recheck(ff, vpart, lambda: vertical(speakercrop.wide_fill(sc.FRAME_W, sc.FRAME_H)
-                                                            + ",format=yuv420p"), log=log)
+        framing = ""
+        if trim:
+            vertical(vertical_filter(entry, e.get("crop")))
+        else:
+            _geo, framing = speakercrop.framed(ff, part, vpart, lambda g: vertical(g + ",format=yuv420p"), sc.CROP_W,
+                                               (sc.FRAME_W, sc.FRAME_H), e.get("crop"), log=log)
         dur = sc._dur(ff, part)
         heard = alignclip.transcribe(part, part[:-4] + ".wav", ff, model_size=model,
                                      words_json=part[:-4] + ".words.json", log=lambda *_a: None, language=lang)
@@ -1011,7 +1012,7 @@ def cut_pack(pack_dir, sources=None, only=None, video=None, model=WHISPER_MODEL,
         heard_text = " ".join(w for w, _a, _b in heard)
         report.append((e, "CUT", "%.1fs, match %.2f, from %s at %.1f s (%s); heard: %s" % (
             dur, ratio, "the downloaded file" if video else span["media"], span["start"] + start,
-            span["note"], heard_text[:600]), outs))
+            span["note"], heard_text[:600]) + ("\n\n**%s.**" % framing if framing else ""), outs))
         log("  {0:<28} {1:5.1f}s  match {2:.2f}".format(e["name"], dur, ratio))
     if len(items) > 1 and trim:
         log("  no reel: the agreement allows trimming only, not joining clips")

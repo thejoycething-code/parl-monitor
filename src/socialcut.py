@@ -620,9 +620,7 @@ def build(pack_dir, ff, yt, render_only=False, log=print, whisper_model="small.e
         def vertical(geometry):
             _run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", geometry + ",format=yuv420p",
                   "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-c:a", "copy", vpart])
-        x = speakercrop.crop_x_for(ff, part, e.get("crop"), CROP_W, log=log)
-        vertical("crop=%d:%d:%s:0,scale=%d:%d:flags=lanczos" % (CROP_W, CROP_H, x, FRAME_W, FRAME_H))
-        speakercrop.recheck(ff, vpart, lambda: vertical(speakercrop.wide_fill(FRAME_W, FRAME_H)), log=log)
+        _geo, framing = speakercrop.framed(ff, part, vpart, vertical, CROP_W, (FRAME_W, FRAME_H), e.get("crop"), log=log)
         dur = _dur(ff, vpart)
         # Caption times come from the PART's OWN transcript, not from the window's
         # rebased by the cut start. Two transcriptions of the same audio place words
@@ -638,8 +636,8 @@ def build(pack_dir, ff, yt, render_only=False, log=print, whisper_model="small.e
         times = card_times(heard, cards, e["passage"])
         items.append({"name": e["name"], "party": e["party"], "duration": dur, "cards": [(c, t[0], t[1]) for c, t in zip(cards, times)],
                       "part": part, "vpart": vpart})
-        report.append((e, s, start, end, dur, x, ratio, " ".join(w for w, _a, _b in heard)))
-        log("  %-28s %5.1fs  crop x=%d  match %.2f" % (e["name"], dur, x, ratio))
+        report.append((e, s, start, end, dur, framing, ratio, " ".join(w for w, _a, _b in heard)))
+        log("  %-28s %5.1fs  match %.2f" % (e["name"], dur, ratio))
     # masters
     for key, out in (("part", "social-cut-1080.mp4"), ("vpart", "social-cut-vertical-1080.mp4")):
         _run(join_command(ff, [os.path.abspath(it[key]) for it in items], os.path.join(final, out)))
@@ -1029,9 +1027,9 @@ def write_report(pack_dir, report, total, skipped=()):
              "Files: `clips/final/social-cut-vertical-1080-captioned.mp4` (post this), `clips/final/social-cut-vertical-1080.mp4` (clean vertical), `clips/final/social-cut-1080.mp4` (landscape master), `clips/final/social-cut-contact-sheet.jpg` (check the crops), `social-cut.ass` (caption track).", "",
              "Total %.1fs." % total, ""]
     off = 0.0
-    for i, (e, s, start, end, dur, x, ratio, heard) in enumerate(report, 1):
-        lines += ["## %d. %s — at %s in the cut, %.1fs, crop x=%d, match %.2f" % (i, e["name"], _ts(off)[2:], dur, x, ratio), "",
-                  "> %s" % e["passage"], "", "Heard: *%s*" % heard, ""]
+    for i, (e, s, start, end, dur, framing, ratio, heard) in enumerate(report, 1):
+        lines += ["## %d. %s — at %s in the cut, %.1fs, match %.2f" % (i, e["name"], _ts(off)[2:], dur, ratio), "",
+                  "> %s" % e["passage"], "", "Heard: *%s*" % heard, ""] + (["**%s.**" % framing, ""] if framing else [])
         off += dur
     if skipped:
         lines += ["## Not cut", "", "*These passages could not be placed in the footage. Check the words in sequence.md against what was said, then re-run.*", ""]

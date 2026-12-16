@@ -242,6 +242,14 @@ def place(turn, log, start, said=None):
     return opened + into - room, opened + into + length + room + 0.05 * into
 
 
+def recorded(sessions, log):
+    """The sessions a recording holds: those whose committee its log's words name."""
+    heard = set(re.findall(r"[a-z]{4,}", cd.fold(" ".join(what for _t, what in log))))
+    named_by = lambda n: set(re.findall(r"[a-z]{4,}", cd.fold(n))) - PLAIN
+    share = lambda x: max([len(named_by(n) & heard) / float(len(named_by(n)) or 1) for n in x["committees"]] or [0])
+    return [x for x in sessions if share(x) >= 0.6]
+
+
 # -- no one named: the sharpest exchange (Chris, 16 December 2026) ------------------------------------------------
 #
 # Chris, 16 December 2026, after a tag asking James Bot for "the strongest exchange" of a committee session got "I
