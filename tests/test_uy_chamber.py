@@ -135,6 +135,15 @@ class RunTests(unittest.TestCase):
         self.assertEqual(sorted(copies), [4180, 4184, 4198])
         self.assertIn("d4184-1.pdf", copies[4184])                       # the plain name comes first
 
+    def test_the_diarios_of_2008_have_no_index(self):
+        old = uc.pdf_texts
+        uc.pdf_texts = lambda raw: ("", "")
+        try:
+            asked, _run = self.run_window("2008-11-01", "2008-11-05")
+            self.assertEqual([u[-8:-4] for u in asked], ["3547", "3546"])
+        finally:
+            uc.pdf_texts = old
+
     def test_a_run(self):
         old = uc.pdf_texts
         uc.pdf_texts = lambda raw: ("1.- Muerte digna. (Regulación)\nSEÑOR PREVE COCCO (Federico).- La eutanasia es un "

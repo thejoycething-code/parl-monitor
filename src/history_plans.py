@@ -1024,7 +1024,8 @@ QUESTIONS = [
                                "--until", b, "--budget-seconds", B), r)
                        for n, a, b, r in (("L", "2025-02-15", "2026-12-12", 95),
                                           ("XLIX", "2020-02-15", "2025-02-14", 283),
-                                          ("XLVIII", "2015-02-15", "2020-02-14", 290))),
+                                          ("XLVIII", "2015-02-15", "2020-02-14", 290),
+                                          ("XLVI", "2008-10-01", "2008-12-31", 10))),
          hosts=("www.diputados.gub.uy", "web.archive.org")),
     Plan("co", "speeches", "ready", "Gaceta del Congreso plenary actas", "2024-09",
          "co_chamber: both chambers' actas, about 300 issues in co_gacetas on 13 December 2026; "
