@@ -3,7 +3,7 @@
 (16 December 2026, thread "Fill all remaining UK gaps").
 
     python3 tools/ni_committee_evidence.py                    # every session the list offers
-    python3 tools/ni_committee_evidence.py --sessions 29      # the current session only (the weekly)
+    python3 tools/ni_committee_evidence.py --sessions latest  # the current session only (the weekly)
     python3 tools/ni_committee_evidence.py --dry-run --limit 5
 
 The open data's Hansard is plenary only (tools/ni_committees.py), so NI
@@ -116,7 +116,9 @@ def agendas(client, sessions, log):
     """{agenda id: (iso date, committee label)} for the sessions asked for; and gaps."""
     gaps, out = [], {}
     first = client.get_text(LIST_URL, FEED, "list", archive=False)
-    all_sessions, _ = _options(first, "SessionDropDownList")
+    all_sessions, current = _options(first, "SessionDropDownList")
+    if sessions == {"latest"}:
+        sessions = {current}
     for sess, label in all_sessions:
         if sessions and sess not in sessions:
             continue
@@ -153,7 +155,7 @@ def agendas(client, sessions, log):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--sessions", default="", help="comma list of the form's session values (e.g. 29)")
+    ap.add_argument("--sessions", default="", help="comma list of the form's session values (e.g. 29), or 'latest'")
     ap.add_argument("--budget-seconds", type=float, default=18000)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--dry-run", action="store_true")
