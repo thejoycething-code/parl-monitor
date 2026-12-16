@@ -450,6 +450,8 @@ class SamePeopleTests(unittest.TestCase):
         ros = cam.Roster([(aljure, "ALJURE MARTINEZ WILLIAM FERNEY"), (auure, "AUURE MARTINEZ WILLIAM FERNEY")],
                          {}, same=same)
         self.assertEqual(ros.resolve("AUJURE MARTINEZ WILLIAM FERNEY"), aljure)
+        # After the move the misspelling holds no votes, and is still the member's.
+        self.assertEqual(cam.same_people(conn), {auure: aljure})
 
 
 class GacetaHookTests(unittest.TestCase):
