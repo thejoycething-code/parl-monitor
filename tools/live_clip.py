@@ -1599,8 +1599,9 @@ def slack_tags(slack, get=None, log=print):
 
 
 def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find=None, attach=None, log=print,
-                   threads_path=None, tags=None):
+                   threads_path=None, tags=None, judge=None, place=None):
     """Read the new tags (or take `tags`) and answer each in turn."""
+    from src import heard
     from src import slack_clips as sc
     from src import supercut as su
     if tags is None:
@@ -1673,7 +1674,17 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             # no link and times: a request in words (src/clip_describe.py)
             send(tag["channel"], where, "Looking for it now.")
             try:
-                req = find(tag["text"])
+                try:
+                    req = (place or placed)(find(tag["text"]), tag, log=log)
+                except (NoSpeaker, NotFound):
+                    # a link and no speaker to look up: he listens to the sitting and chooses (src/clip_judge.py)
+                    req = None if su.is_supercut(tag["text"]) else (judge or describe_judged)(tag, log=log)
+                    if req is None:
+                        raise
+            except heard.Queued as exc:
+                send(tag["channel"], where, str(exc))
+                done.append((tag["ts"], "queued"))
+                continue
             except Exception as exc:                        # noqa: BLE001
                 log("  slack request %s: %s" % (tag["ts"], exc))
                 send(tag["channel"], where, "%s\n%s" % (str(exc)[:400] if isinstance(exc, ValueError)
@@ -1701,6 +1712,8 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             clip = cut(req, cfg, yt, ff, conn)
             report(req, "ready", day)
             clip = dict(clip, speech_seconds=req.get("speech_seconds"), note=req.get("note") or "")
+            if req.get("judged"):
+                clip.pop("x_text", None)                    # it would say who is speaking; the record hasn't
             shapes = req.get("shapes")
             if req.get("kind") == "supercut":
                 ie = "oireachtas" in (req.get("link") or "")
@@ -1779,7 +1792,7 @@ def describe(text, conn, client=None, today=None, events=None, manifest=None, lo
         found = None if ie_link else _describe_uk_unnamed(text, first, last, uk_link, client or _client(),
                                                           manifest=manifest)
         if found is None:
-            raise ValueError("I couldn't tell whose speech you mean: give their name as it is in Parliament or "
+            raise NoSpeaker("I couldn't tell whose speech you mean: give their name as it is in Parliament or "
                              "the Oireachtas (\"Danny Kruger\", \"Mary Lou McDonald\").")
         base = {"kind": "archive", "name": found.pop("name"), "topics": found.pop("topics"), "whole": cd.whole(text),
                 "shapes": cd.shapes(text), "clean": cd.clean(text)}
@@ -1832,6 +1845,78 @@ def describe(text, conn, client=None, today=None, events=None, manifest=None, lo
 
 class NotFound(ValueError):
     """The record doesn't show them speaking there."""
+
+
+class NoSpeaker(ValueError):
+    """The message names no member."""
+
+
+def sitting_words(guid, tag, subject="", manifest=None, live=None, words=None, ask=None):
+    """A Parliament TV recording's heard words [(seconds in, word)]; raises heard.Queued while they are being made."""
+    from src import clip_judge as cj, debatepack as dp, heard
+    got = (words or heard.words)(cj.key_of(guid))
+    if got is not None:
+        return got
+    yt, _ff = tools()
+    man, start = (manifest or dp.manifest_for)(guid, yt)
+    if not start:
+        raise ValueError("Parliament TV gave no start time for that recording.")
+    # a sitting still going would be heard only in part, and kept as if it were the whole
+    if (live or dp.window_is_honoured)(man, start, start + datetime.timedelta(seconds=30)):
+        raise ValueError("That recording is still live or only just over: ask me again once Parliament TV has the "
+                         "full sitting, or send the start and end times.")
+    label = "%s of %s" % ("“%s”" % subject if subject else "the sitting",
+                          start.astimezone(london()).strftime("%-d %B"))
+    (ask or heard.ask)(cj.key_of(guid), {"url": man, "lang": "en"}, label, tag=tag)
+
+
+def placed(req, tag, log=print, words=None, **kw):
+    """A request found in a transcript, put where its words are HEARD in the recording. The record gives no times, and
+    counting words from the log put the second panel of 14 December's joint committee five minutes or more early
+    (16 December 2026), outside the stretch fetched. An exchange James Bot picked is always placed this way, so
+    its sitting is heard first; one asked for by name only when the sitting has been heard already."""
+    from src import clip_judge as cj, heard
+    guid = lw.parse_link(req.get("link") or "")[0]
+    if not guid or not req.get("speech_text"):
+        return req
+    if req.get("unnamed"):
+        got = sitting_words(guid, tag, words=words, **kw)
+    else:
+        got = (words or heard.words)(cj.key_of(guid))
+    at = cj.locate(req["speech_text"], got or [])
+    if at:
+        from src import clip_describe as cd
+        return dict(req, start_in=cd.clock(max(0, at[0] - cd.WINDOW_MARGIN_S)), end_in=cd.clock(at[1] + cd.WINDOW_MARGIN_S))
+    if req.get("unnamed"):
+        log("  clip judge: the transcript's exchange isn't heard in %s; choosing from what is" % guid)
+        raise NotFound("I picked an exchange from the transcript but couldn't find it in the recording: send the link "
+                       "with the start and end times.")
+    return req
+
+
+def describe_judged(tag, client=None, manifest=None, live=None, words=None, ask=None, answer=None, log=print):
+    """A tag with a Parliament TV link but no speaker we can place -> the request for the stretch James Bot
+    chooses himself (src/clip_judge.py); None when it has no such link. Raises heard.Queued while the sitting
+    is being heard on the Mini: the hearer hands the tag back when the words are there."""
+    from src import clip_judge as cj, committee_clips as comm
+    text = tag.get("text") or ""
+    link = next((u for u in ((m.group(1) or m.group(2) or "").rstrip(".,;)") for m in
+                             re.finditer(r"<(https?://[^>|\s]+)(?:\|[^>]*)?>|(https?://\S+)", text))
+                 if lw.parse_link(u)[0]), None)
+    if not link:
+        return None
+    guid = lw.parse_link(link)[0]
+    link = "https://parliamentlive.tv/Event/Index/%s" % guid
+    marks = []
+    try:
+        marks = comm.log_times(_page(client or _client())(comm.LOGS.format(guid)))
+    except Exception as exc:                                # noqa: BLE001 - the log only helps
+        log("  clip judge: no log for %s: %s" % (guid, exc))
+    subject = next((what.split(":", 1)[1].strip() for _t, what in marks if re.match(r"subject\S*:", what, re.I)), "")
+    heard_words = sitting_words(guid, tag, subject, manifest=manifest, live=live, words=words, ask=ask)
+    lines = [what for _t, what in marks][:60]
+    picks = cj.choose(text, heard_words, lines, log=log, **({"answer": answer} if answer else {}))
+    return cj.request(link, text, picks, "“%s”" % subject if subject else "in that sitting")
 
 
 def _pick(turns, topics):
@@ -2015,7 +2100,7 @@ def _describe_uk_unnamed(text, first, last, guid, client, manifest=None):
     a, b = comm.place(chosen, log, event_start.timestamp(), said=chosen.get("said"))
     day = datetime.date.fromisoformat(chosen["day"])
     asker, answerer = chosen["who"], chosen["answering"]
-    return {"name": answerer, "topics": topics, "link": "https://parliamentlive.tv/Event/Index/%s" % guid,
+    return {"name": answerer, "topics": topics, "unnamed": True, "link": "https://parliamentlive.tv/Event/Index/%s" % guid,
             "start_in": cd.clock(max(0, a - event_start.timestamp())), "end_in": cd.clock(b - event_start.timestamp()),
             "speech_text": chosen["text"],
             "found": "%s's question and %s's answer, %s (%s)" % (asker, answerer, name, day.strftime("%A %-d %B")),

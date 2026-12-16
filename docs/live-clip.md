@@ -426,6 +426,21 @@ answered in one plain line; the detail stays in the clip log.
    read as a new one. Anything else gets a one-line list of what can be
    changed. All rules, no model.
 
+   *One case uses a model* (Chris, 16 December 2026: "adapt so he can use
+   judgment on requests like the one I have in the future"): a **Parliament
+   TV link with no speaker, when no transcript is out yet** (above), or a
+   speaker the record doesn't show yet. (An exchange picked from a transcript
+   is found by its words in the heard sitting too, because the transcript has
+   no times.) The sitting is heard whole on the Mini (src/heard.py, about
+   10 to 25 minutes the first time, kept 30 days), then Claude Code on the
+   Mini's plan allowance (no API key, no tools) chooses from its numbered
+   sentences (src/clip_judge.py). The code refuses any stretch that isn't in
+   the recording or isn't 20 to 150 seconds. The reply says it was his choice,
+   why, and who he thinks is speaking, and gives up to two others with
+   their times: reply with those times to cut one. No name plate and no X
+   text, because the record hasn't said who is speaking. A sitting still live
+   is refused until the full recording is up. Westminster only for now.
+
 6. **Supercuts of a debate on our issues** (Chris, 3 December 2026: "Also
    make it so it can do supercuts of debates on our issues"): "a supercut of
    the Complications from Abortions bill debate on 20 November", "highlights

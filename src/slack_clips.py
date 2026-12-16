@@ -55,6 +55,8 @@ HELP = ("Say whose speech, and if you like the day, the subject and the shapes: 
         "`Danny Kruger's speech on assisted dying yesterday`, `Mary Lou McDonald at Leaders' Questions on "
         "Tuesday, 9:16`, `the whole of Jas Athwal's speech on 2 December, all shapes`. I cut about a minute "
         "of the best part unless you ask for the whole speech; 4:5 unless you ask for 16:9, square or 9:16. "
+        "With a Parliament TV link and no name I listen to the sitting and choose: `the strongest exchange on "
+        "parents' rights` and the link. "
         "For an exact stretch, send the Parliament TV or Oireachtas TV link and the start and end times.")
 
 _URL = re.compile(r"<(https?://[^>|\s]+)(?:\|[^>]*)?>|(https?://\S+)")
@@ -321,6 +323,9 @@ def follow_up(text, prev):
         start = _hms(times[0]) if irish else times[0]
         end = (_hms(times[1]) if irish else times[1]) if len(times) >= 2 else _shift(start, PART_S)
         req.update(start_in=start, end_in=end)
+        if req.pop("judged", None):                         # the person's choice now, not James Bot's
+            req.pop("note", None)
+            req.pop("found", None)
         for k in ("speech_text", "whole"):                  # exact times: cut just that stretch
             req.pop(k, None)
         said.append("%s to %s" % (start, end))
