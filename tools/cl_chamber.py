@@ -244,6 +244,17 @@ class Roll:
         return self.cache[(chamber, month)]
 
 
+# Two sitting senators named Larraín, 2011 to 2014: the diary prints one 'Carlos
+# Larraín' and the other, Hernán (S-34), by the surname alone (16 December 2026).
+BARE = {("senado", "larrain"): ("S-34", "2011-08-01", "2014-05-31")}
+
+
+def bare(house, label, date, people):
+    """The member a surname printed alone is always given for, else None."""
+    key, start, end = BARE.get((house, fold(label).strip()), (None, "9", ""))
+    return next((p for p in people if p[0] == key), None) if start <= (date or "") <= end else None
+
+
 def one_person(hits):
     """The hits without a shortened name whose full one is there too: the Senate's
     votes have both 'García R., José' and 'José García Ruminot' (15 December 2026)."""
@@ -388,7 +399,8 @@ def join_stored(conn, roll):
             "SELECT speech_id, speaker, chamber, date FROM cl_speeches WHERE role='member' AND person_id IS NULL").fetchall():
         said, people = (speaker or "").split(), roll.near(houses.get(chamber), date)
         for i in range(len(said)):
-            hit = resolve(" ".join(said[i:]), " ".join(said[:i]), people)
+            hit = resolve(" ".join(said[i:]), " ".join(said[:i]), people) or bare(
+                houses.get(chamber), speaker, date, people)
             if hit:
                 n += conn.execute("UPDATE cl_speeches SET person_id=?, party=?, speaker=? WHERE speech_id=?", (
                     hit[0], roll.party(hit[0], date, hit[3]), speaker if "," in hit[1] else proper(hit[1]), speech_id)).rowcount

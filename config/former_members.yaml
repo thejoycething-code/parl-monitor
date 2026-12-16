@@ -10,7 +10,8 @@
 #       agrees on the 164 members of that term found in both; those of 2025-2030 likewise, from its 'Lista
 #       candidatas y candidatos habilitados' of 6 June 2025 (90 found in both, 90 agree)
 #   cl  the articles on ten senators the Senate's own votes name without a party; the
-#       month a senator changed party, where the day is not given, is left out
+#       month a senator changed party, where the day is not given, is left out; and for eleven
+#       senators of 2010-2014, LIII periodo legislativo del Congreso Nacional de Chile
 #   do  Cámara de Diputados de la República Dominicana (2020-2024)
 #   ec  Anexo:Asambleístas del primer, segundo, Tercer, cuarto, cuarto renovado and
 #       quinto período legislativo. Those elected for Alianza PAIS in 2017 who left
@@ -540,6 +541,24 @@ cl:
   "2002-03-11/2026-03-10":
     "Partido Renovación Nacional":
       - "José García Ruminot"
+  "2010-03-11/2014-03-10":
+    "Partido Demócrata Cristiano":
+      - "Soledad Alvear Valenzuela"
+      - "Eduardo Frei Ruiz-Tagle"
+      - "Mariano Ruiz-Esquide Jara"
+      - "Hosain Sabag Castillo"
+    "Partido Socialista de Chile":
+      - "Camilo Escalona Medina"
+      - "Pedro Muñoz Aburto"
+    "Partido Radical Socialdemócrata":
+      - "José Antonio Gómez Urrutia"
+    "Partido Renovación Nacional":
+      - "Carlos Larraín Peña"
+    "Partido Unión Demócrata Independiente":
+      - "Jovino Novoa Vásquez"
+      - "Gonzalo Uriarte Herrera"
+    "Independiente":
+      - "Carlos Cantero Ojeda"
   "2018-03-11/2023-04-18":
     "Partido Socialista de Chile":
       - "Álvaro Elizalde Soto"
