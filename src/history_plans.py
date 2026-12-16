@@ -1260,8 +1260,12 @@ SPEECHES += [
          + tuple(Period("term-{0}-r2".format(t), s0, e0,
                         ("tools/at_chamber.py", "--only", "speeches", "--term", t, "--since", s0,
                          "--until", e0, "--budget-seconds", B), 3000)
-                 for t, s0, e0 in (("XXVII", "2019-10-23", "2024-10-23"), ("XXVI", "2017-11-09", "2019-10-22"),
+                 for t, s0, e0 in (("XXVIII", "2024-10-24", WEEKLIES_FROM),
+                                   ("XXVII", "2019-10-23", "2024-10-23"), ("XXVI", "2017-11-09", "2019-10-22"),
                                    ("XXV", "2013-10-29", "2017-11-08"), ("XXIV", "2008-10-28", "2013-10-28"))),
+         # 16 December 2026: the sitting GP had no "-r2" period, so its first year
+         # kept the old one-speech-per-sitting reading: 1 to 6 speeches a month on
+         # our ground from September 2024 to November 2025, against 20 to 35 before.
          hosts=("www.parlament.gv.at",)),
     Plan("it", "speeches", "ready", "Camera stenografici, a legislature at a time", "2008",
          "it_chamber --term N walks the legislature's sittings (MAX_WALK a run) from its first "
