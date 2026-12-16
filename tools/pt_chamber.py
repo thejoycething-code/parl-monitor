@@ -188,6 +188,9 @@ _LABEL = re.compile(r"(?:(?<=\s)|^)(?:O|A)\s+Sr\.(?:ª)?\s+([A-ZÁÉÍÓÚÂÊÔ
 _REACTION = re.compile(r"\((?:Aplausos|Risos|Protestos|Vozes|Pausa|Murmúrios|Apartes|Burburinho|"
                        r"Manifestações|Palmas|Sinais|Neste momento|O orador|A oradora)[^()]{0,200}\)")
 _GROUP = re.compile(r"^[A-Z][A-Za-z]{0,4}(?:-[A-Z]{1,3})?$")
+# A group the Diário prints by its name, or misprints: 'A Sr.ª Heloísa Apolónia (Os
+# Verdes)' was read as an office held by somebody called Os Verdes (16 December 2026).
+_NAMED = {"os verdes": "PEV", "cdp-pp": "CDS-PP"}
 _CHAIR = re.compile(r"(?i)^(?:presidente|vice-presidente|secretári[oa])\b")
 _ITEM = re.compile(r"(?i)\b(?:Projetos? de Lei|Propostas? de Lei|Projetos? de Resolução|"
                    r"Petição|Petições|ponto)\b")
@@ -218,7 +221,7 @@ def dar_turns(text):
         end = marks[i + 1].start() if i + 1 < len(marks) else len(text)
         label, bracket = " ".join(m.group(1).split()), (m.group(2) or "").strip()
         words = " ".join(_REACTION.sub(" ", text[m.end():end]).split())
-        party = bracket if bracket and _GROUP.match(bracket) else None
+        party = _NAMED.get(bracket.lower()) or (bracket if bracket and _GROUP.match(bracket) else None)
         if party or not bracket:
             # A member ('Almiro Moreira (PSD)'), or an office named again
             # without its holder ('Ministro de Estado e das Finanças').
@@ -232,6 +235,18 @@ def dar_turns(text):
         out.append({"label": label, "office": office, "name": name, "party": party,
                     "chair": bool(_CHAIR.match(label)), "text": words})
     return out
+
+
+def relabel(conn):
+    """Stored speeches where a group's name was taken for a speaker's: put right."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='pt_speeches'").fetchone():
+        return 0
+    n = 0
+    for name, code in _NAMED.items():
+        n += conn.execute("UPDATE pt_speeches SET speaker=role, role='member', party=? WHERE lower(speaker)=? "
+                          "AND COALESCE(party,'')='' AND COALESCE(role,'') NOT IN ('','member')", (code, name)).rowcount
+        n += conn.execute("UPDATE pt_speeches SET party=? WHERE lower(party)=?", (code, name)).rowcount
+    return n
 
 
 def agenda_item(words):
