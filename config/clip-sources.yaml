@@ -1035,6 +1035,91 @@ ch-ge:
     2026). Fair dealing, as for the other regional parliaments (Chris, 6
     December 2026): requested clips only, credited.
 
+ch-sg:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Kantonsrat St. Gallen
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Kantonsrat St. Gallen"
+  post_credit: "Video: Kantonsrat St. Gallen"
+  retention_days: 30
+  language: de
+  source: "Audiovisual archive (sg.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-tg:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Grosser Rat Thurgau
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grosser Rat Thurgau"
+  post_credit: "Video: Grosser Rat Thurgau"
+  retention_days: 30
+  language: de
+  source: "Audiovisual archive (tg.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-vs:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Grand Conseil du canton du Valais
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grand Conseil du canton du Valais"
+  post_credit: "Video: Grand Conseil du canton du Valais"
+  retention_days: 30
+  language: fr
+  source: "Audiovisual archive (vs.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-ju:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Parlement de la République et Canton du Jura
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Parlement de la République et Canton du Jura"
+  post_credit: "Video: Parlement de la République et Canton du Jura"
+  retention_days: 30
+  language: fr
+  source: "Audiovisual archive (ju.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-gl:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Landrat des Kantons Glarus
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Landrat des Kantons Glarus"
+  post_credit: "Video: Landrat des Kantons Glarus"
+  retention_days: 30
+  language: de
+  source: "Audiovisual archive (gl.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
 de-sn:
   name: Sächsischer Landtag
   # 8 December 2026: by name and day from the Landtag's Plenarvideos (src/regional_video.py sn_find,

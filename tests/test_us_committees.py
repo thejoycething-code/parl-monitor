@@ -525,6 +525,14 @@ class OwnArchives(unittest.TestCase):
             w = words("Any further question? Representative %s. Thank you, Mr. Chair. " % heard + "It matters to us " * 12)
             self.assertEqual(len(mt.turns(w, who, roster)[0]), 1, heard)
 
+    def test_an_aye_before_the_result_is_no_turn(self):      # Hawaii House Education, 12 February 2026
+        w = words("Representative Moroka. Hi. Representative Souza. I. Thank you chair. Recommendations adopted. Thank you members. "
+                  "Going on to the next bill " + "which is the one " * 20)
+        for at, _end, _h in mt.turns(w, "Kanani Souza", ["Kanani Souza"])[0]:
+            self.assertTrue(uc.in_roll(w, at))
+        w = words("Representative Souza. Thank you chair. I have a question on the motion " + "for the department " * 20)
+        self.assertFalse(uc.in_roll(w, mt.turns(w, "Kanani Souza", ["Kanani Souza"])[0][0][0]))
+
     def test_a_senator_called_is_not_a_representative(self):   # Georgia Senate Judicial, 25 February 2026
         w = words("You do have some questions from the committee. Senator Steel. Thank you, Chairman. I know where " + "this is going " * 20)
         (at, _end, _h), = mt.turns(w, "Angie O'Steen", ["Angie O'Steen"])[0]
