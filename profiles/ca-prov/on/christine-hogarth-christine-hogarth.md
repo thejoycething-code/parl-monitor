@@ -16,13 +16,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: PC, Etobicoke - Lakesho re; 30 July 2018 to 30 July 2018 (hansard-cover)
 - 43th Legislature: PC, Etobicoke - Lakeshore; 8 August 2022 to 12 December 2024 (hansard-cover)
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (4): “Yea” 4. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 3 November 2022 | Yea | PC (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Time Allocation (Carried on the following division, 78-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
+| 31 October 2022 | Yea | PC (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 First Reading (result not recorded, 71-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-10-31/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 March 2022 | Yea | PC (at the vote) | [Bill 67 Racial Equity in the Education System Act, 2022 Second Reading (Carried on the following division, 72-1)](https://www.ola.org/en/legislative-business/house-documents/parliament-42/session-2/2022-03-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 7 December 2021 | Yea | PC (at the vote) | [Bill 37 Providing More Care, Protecting Seniors, and Building More Beds Act, 2 Closure (Carried on the following division, 46-24)](https://www.ola.org/en/legislative-business/house-documents/parliament-42/session-2/2021-12-07/votes-proceedings) | sex based rights, migration |
 

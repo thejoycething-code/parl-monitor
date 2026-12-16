@@ -9,15 +9,17 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Frédéric Beauchemin](frederic-beauchemin-19307.md) | PLQ | Brome-Missisquoi | sitting | 1 | 45 | 3 |
 | [Frantz Benjamin](frantz-benjamin-17909.md) | PLQ | Viau | sitting | 6 | 43 | 8 |
 | [Maïté Blanchette Vézina](maite-blanchette-vezina-19275.md) | PCQ | La Peltrie | sitting | 2 | 37 | 3 |
+| [Nada Boumeftah](nada-boumeftah-20515.md) | PLQ | Maurice-Richard | sitting | 0 | 0 | 1 |
 | [Pascal Bérubé](pascal-berube-991.md) | PQ | Matane-Matapédia-Mitis | sitting | 6 | 111 | 70 |
 | [Madwa-Nika Cadet](madwa-nika-cadet-19261.md) | PLQ | Bourassa-Sauvé | sitting | 2 | 42 | 13 |
 | [Linda Caron](linda-caron-19313.md) | PLQ | La Pinière | sitting | 1 | 47 | 9 |
 | [Enrico Ciccone](enrico-ciccone-17943.md) | PLQ | Marquette | sitting | 7 | 82 | 5 |
 | [Monsef Derraji](monsef-derraji-17923.md) | PLQ | Nelligan | sitting | 7 | 87 | 35 |
 | [Virginie Dufour](virginie-dufour-19287.md) | PLQ | Mille-Îles | sitting | 2 | 46 | 3 |
-| [Éric Duhaime](eric-duhaime-20345.md) | PCQ | Bellechasse | sitting | 0 | 0 | 1 |
+| [Éric Duhaime](eric-duhaime-20345.md) | PCQ | Bellechasse | sitting | 0 | 0 | 2 |
 | [Andrés Fontecilla](andres-fontecilla-17953.md) | QS | Laurier-Dorion | sitting | 5 | 90 | 25 |
 | [André Fortin](andre-fortin-15383.md) | PLQ | Pontiac | sitting | 9 | 111 | 54 |
+| [Cédric Gagnon-Ducharme](cedric-gagnon-ducharme-20361.md) | PQ | Borduas | sitting | 0 | 0 | 1 |
 | [Brigitte B. Garceau](brigitte-b-garceau-19271.md) | PLQ | Robert-Baldwin | sitting | 1 | 50 | 21 |
 | [Catherine Gentilcore](catherine-gentilcore-20131.md) | PQ | Terrebonne | sitting | 0 | 15 | 3 |
 | [Ruba Ghazal](ruba-ghazal-17933.md) | QS | Mercier | sitting | 5 | 77 | 36 |
@@ -25,6 +27,7 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Etienne Grandmont](etienne-grandmont-19267.md) | QS | Taschereau | sitting | 2 | 48 | 6 |
 | [Gregory Kelley](gregory-kelley-17951.md) | PLQ | Jacques-Cartier | sitting | 7 | 70 | 8 |
 | [Marie-Karlynn Laflamme](marie-karlynn-laflamme-20193.md) | PQ | Chicoutimi | sitting | 1 | 5 | 0 |
+| [Guy Jr Lapointe](guy-jr-lapointe-20329.md) | PQ | Verchères | sitting | 0 | 0 | 2 |
 | [Alexandre Leduc](alexandre-leduc-17935.md) | QS | Hochelaga-Maisonneuve | sitting | 5 | 91 | 33 |
 | [Jennifer Maccarone](jennifer-maccarone-17911.md) | PLQ | Westmount-Saint-Louis | sitting | 7 | 90 | 49 |
 | [Nicolas Marceau](nicolas-marceau-7289.md) | PQ | Marie-Victorin | sitting | 3 | 26 | 8 |
@@ -38,11 +41,11 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Marie-Claude Sarrazin](marie-claude-sarrazin-20419.md) | PQ | Groulx | sitting | 0 | 0 | 2 |
 | [Michelle Setlakwe](michelle-setlakwe-19285.md) | PLQ | Mont-Royal-Outremont | sitting | 1 | 49 | 22 |
 | [Caroline Simard](caroline-simard-15367.md) | PCQ | Charlevoix-Côte-de-Beaupré | sitting | 4 | 14 | 1 |
-| [Paul St-Pierre Plamondon](paul-st-pierre-plamondon-19289.md) | PQ | Camille-Laurin | sitting | 1 | 26 | 11 |
+| [Paul St-Pierre Plamondon](paul-st-pierre-plamondon-19289.md) | PQ | Camille-Laurin | sitting | 1 | 26 | 12 |
 | [Marc Tanguay](marc-tanguay-11789.md) | PLQ | LaFontaine | sitting | 8 | 111 | 92 |
 | [Alain Therrien](alain-therrien-12189.md) | PQ | Sanguinet | sitting | 3 | 23 | 4 |
 | [Stéphanie Vachon](stephanie-vachon-20519.md) | QS | Sherbrooke | sitting | 0 | 0 | 1 |
-| [Sol Zanetti](sol-zanetti-17955.md) | QS | Jean-Lesage | sitting | 5 | 75 | 25 |
+| [Sol Zanetti](sol-zanetti-17955.md) | QS | Jean-Lesage | sitting | 5 | 75 | 26 |
 | [Alice Abou-Khalil](alice-abou-khalil-19315.md) | CAQ | Fabre | former | 2 | 37 | 3 |
 | [Simon Allaire](simon-allaire-17941.md) | CAQ | Maskinongé | former | 8 | 91 | 1 |
 | [Dominique Anglade](dominique-anglade-16499.md) | PLQ | Saint-Henri-Sainte-Anne | former | 8 | 52 | 7 |
@@ -93,7 +96,7 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Robert Bussière](robert-bussiere-17921.md) | CAQ | Gatineau | former | 8 | 89 | 1 |
 | [Stéphane Bédard](stephane-bedard-1457.md) | PQ | Chicoutimi | former | 1 | 11 | 35 |
 | [Gilles Bélanger](gilles-belanger-17925.md) | CAQ | Orford | former | 6 | 79 | 3 |
-| [Sonia Bélanger](sonia-belanger-19281.md) | CAQ | Prévost | former | 2 | 46 | 10 |
+| [Sonia Bélanger](sonia-belanger-19281.md) | CAQ | Prévost | former | 2 | 46 | 15 |
 | [Éric Caire](eric-caire-485.md) | CAQ | La Peltrie | former | 8 | 99 | 73 |
 | [Richard Campeau](richard-campeau-17843.md) | CAQ | Bourget | former | 6 | 42 | 2 |
 | [Serge Cardin](serge-cardin-12237.md) | PQ | Sherbrooke | former | 1 | 3 | 1 |
@@ -109,7 +112,7 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Jean Charest](jean-charest-525.md) | PLQ | Sherbrooke | former | 1 | 4 | 2 |
 | [Benoit Charette](benoit-charette-195.md) | CAQ | Deux-Montagnes | former | 8 | 98 | 4 |
 | [Lucie Charlebois](lucie-charlebois-1017.md) | PLQ | Soulanges | former | 4 | 28 | 19 |
-| [Youri Chassin](youri-chassin-17881.md) | CAQ | Saint-Jérôme | former | 8 | 80 | 8 |
+| [Youri Chassin](youri-chassin-17881.md) | CAQ | Saint-Jérôme | former | 8 | 80 | 9 |
 | [MarieChantal Chassé](mariechantal-chasse-17865.md) | CAQ | Châteauguay | former | 6 | 41 | 0 |
 | [Germain Chevarie](germain-chevarie-1003.md) | PLQ | Îles-De-La-Madeleine | former | 4 | 24 | 4 |
 | [Jean-Marie Claveau](jean-marie-claveau-12195.md) | PQ | Dubuc | former | 1 | 3 | 0 |
@@ -152,14 +155,14 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Pierre Fitzgibbon](pierre-fitzgibbon-17897.md) | CAQ | Terrebonne | former | 7 | 55 | 0 |
 | [Luc Fortin](luc-fortin-15427.md) | PLQ | Sherbrooke | former | 3 | 17 | 1 |
 | [Émilie Foster](emilie-foster-17861.md) | CAQ | Charlevoix-Côte-De-Beaupré | former | 6 | 42 | 5 |
-| [Catherine Fournier](catherine-fournier-16775.md) | PQ | Marie-Victorin | former | 4 | 31 | 25 |
+| [Catherine Fournier](catherine-fournier-16775.md) | PQ | Marie-Victorin | former | 4 | 31 | 26 |
 | [Jean-Marc Fournier](jean-marc-fournier-3233.md) | PLQ | Saint-Laurent | former | 3 | 26 | 32 |
 | [Christine Fréchette](christine-frechette-19269.md) | CAQ | Sanguinet | former | 2 | 39 | 1 |
 | [Diane Gadoury-Hamelin](diane-gadoury-hamelin-12199.md) | PQ | Masson | former | 0 | 2 | 1 |
 | [Yannick Gagnon](yannick-gagnon-19317.md) | CAQ | Jonquière | former | 3 | 44 | 0 |
 | [Monique Gagnon-Tremblay](monique-gagnon-tremblay-725.md) | PLQ | Saint-François | former | 1 | 4 | 0 |
-| [Maryse Gaudreault](maryse-gaudreault-959.md) | PLQ | Hull | former | 1 | 6 | 7 |
-| [Sylvain Gaudreault](sylvain-gaudreault-1001.md) | PQ | Jonquière | former | 6 | 68 | 12 |
+| [Maryse Gaudreault](maryse-gaudreault-959.md) | PLQ | Hull | former | 1 | 6 | 16 |
+| [Sylvain Gaudreault](sylvain-gaudreault-1001.md) | PQ | Jonquière | former | 6 | 68 | 16 |
 | [Henri-François Gautrin](henri-francois-gautrin-1051.md) | PLQ | Verdun | former | 2 | 7 | 7 |
 | [René Gauvreau](rene-gauvreau-1227.md) | PQ | Groulx | former | 0 | 2 | 2 |
 | [François Gendron](francois-gendron-1423.md) | PQ | Abitibi-Ouest | former | 1 | 2 | 2 |
@@ -268,7 +271,7 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Pierre Paradis](pierre-paradis-1113.md) | PLQ | Brome-Missisquoi | former | 3 | 16 | 7 |
 | [Irvin Pelletier](irvin-pelletier-821.md) | PQ | Rimouski | former | 0 | 4 | 0 |
 | [Émilien Pelletier](emilien-pelletier-441.md) | PQ | Saint-Hyacinthe | former | 1 | 6 | 0 |
-| [Marc Picard](marc-picard-655.md) | CAQ | Chutes-De-La-Chaudière | former | 3 | 21 | 4 |
+| [Marc Picard](marc-picard-655.md) | CAQ | Chutes-De-La-Chaudière | former | 3 | 21 | 5 |
 | [Marilyne Picard](marilyne-picard-17891.md) | CAQ | Soulanges | former | 8 | 84 | 3 |
 | [Michel Pigeon](michel-pigeon-427.md) | PLQ | Charlesbourg | former | 1 | 4 | 1 |
 | [Claude Pinard](claude-pinard-1115.md) | PQ | Saint-Maurice | former | 0 | 2 | 0 |
@@ -281,7 +284,7 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Caroline Proulx](caroline-proulx-17837.md) | CAQ | Berthier | former | 8 | 82 | 5 |
 | [Marie-Eve Proulx](marie-eve-proulx-17915.md) | CAQ | Côte-Du-Sud | former | 6 | 39 | 3 |
 | [Suzanne Proulx](suzanne-proulx-12235.md) | PQ | Sainte-Rose | former | 1 | 2 | 3 |
-| [Sébastien Proulx](sebastien-proulx-5899.md) | PLQ | Jean-Talon | former | 3 | 23 | 53 |
+| [Sébastien Proulx](sebastien-proulx-5899.md) | PLQ | Jean-Talon | former | 3 | 23 | 58 |
 | [Luc Provençal](luc-provencal-17829.md) | CAQ | Beauce-Nord | former | 8 | 89 | 4 |
 | [Pierre Karl Péladeau](pierre-karl-peladeau-15419.md) | PQ | Saint-Jérôme | former | 2 | 7 | 1 |
 | [Daniel Ratthé](daniel-ratthe-157.md) | CAQ | Blainville | former | 1 | 5 | 1 |
@@ -302,7 +305,7 @@ Assemblée nationale du Québec. One profile per member with a record on our gro
 | [Jean Rousselle](jean-rousselle-12167.md) | PLQ | Vimont | former | 8 | 64 | 10 |
 | [Nathalie Roy](nathalie-roy-12187.md) | CAQ | Montarville | former | 8 | 66 | 45 |
 | [Suzanne Roy](suzanne-roy-19265.md) | CAQ | Verchères | former | 3 | 43 | 5 |
-| [Sylvain Roy](sylvain-roy-12163.md) | PQ | Bonaventure | former | 6 | 58 | 4 |
+| [Sylvain Roy](sylvain-roy-12163.md) | PQ | Bonaventure | former | 6 | 58 | 5 |
 | [Sylvie Roy](sylvie-roy-1201.md) | CAQ | Arthabaska | former | 1 | 13 | 12 |
 | [Stéphane Sainte-Croix](stephane-sainte-croix-19319.md) | CAQ | Gaspé | former | 2 | 46 | 1 |
 | [Claire Samson](claire-samson-15409.md) | CAQ | Iberville | former | 5 | 41 | 2 |

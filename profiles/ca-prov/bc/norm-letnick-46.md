@@ -13,13 +13,13 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 39th Legislature: British Columbia Liberal Party, seat not recorded; 25 August 2009 to 14 March 2013 (party-hansard)
-- 39th Legislature: British Columbia Liberal Party, Kelowna-Lake Country; 25 August 2009 to now (api)
-- 40th Legislature: British Columbia Liberal Party, Kelowna-Lake Country; 23 June 2013 to now (api)
+- 39th Legislature: British Columbia Liberal Party, Kelowna-Lake Country; 25 August 2009 to 16 April 2013 (api)
+- 40th Legislature: British Columbia Liberal Party, Kelowna-Lake Country; 23 June 2013 to 16 April 2017 (api)
 - 40th Legislature: British Columbia Liberal Party, seat not recorded; 26 June 2013 to 16 March 2017 (party-hansard)
 - 41th Legislature: British Columbia Liberal Party, seat not recorded; 22 June 2017 to 14 August 2020 (party-hansard)
-- 41th Legislature: British Columbia Liberal Party, Kelowna-Lake Country; 22 June 2017 to now (api)
+- 41th Legislature: British Columbia Liberal Party, Kelowna-Lake Country; 22 June 2017 to 21 September 2020 (api)
 - 42th Legislature: British Columbia Liberal Party, seat not recorded; 7 December 2020 to 6 April 2023 (party-hansard)
-- 42th Legislature: British Columbia United, Kelowna-Lake Country; 7 December 2020 to now (api)
+- 42th Legislature: British Columbia United, Kelowna-Lake Country; 7 December 2020 to 21 September 2024 (api)
 - 42th Legislature: British Columbia United, seat not recorded; 17 April 2023 to 16 May 2024 (party-hansard)
 
 ## Votes on our ground (1)

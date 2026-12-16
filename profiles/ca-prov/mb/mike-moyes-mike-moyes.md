@@ -34,10 +34,11 @@ Recorded positions (6): “Yea” 5, “Nay” 1. Only divisions whose printed t
 | 30 May 2024 | Yea | NDP (at the vote) | [Bill 208 The Two-Spirit and Transgender Day of Visibility Act (Commemoration of Third Reading (It was agreed to, on the following division, 40-4)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_065.pdf) | gender medicine children, sex based rights, free speech, privacy and civil liberties |
 | 27 May 2024 | Nay | NDP (at the vote) | [Bill 37 The Budget Implementation and Tax Statutes Amendment Act, 2024 Second Reading (It was negatived, on the following division, 19-27)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_062.pdf) | surrogacy embryology |
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (2)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 15 April 2025 | [Bill 225-The Public Schools Amendment Act (Universal Screening for Learning Disabilities) - Debate](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_42a/h42a.html) | 1 | parental rights education | And so I appreciate the, you know, the sentiment that this bill has been brought forward. I appreciate all of the work that has went into it. I would hope that |
 | 10 March 2025 | [Kirk Cadman and Transplant Manitoba](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_23/h23.html) | 1 | organ donation and transplant ethics | Let us honour Kirk's heroic legacy by sharing the importance of organ donation. By encouraging others to register their intent to donate, and supporting the wor |

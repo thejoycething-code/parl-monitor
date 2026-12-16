@@ -16,9 +16,15 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2016 to 31 December 2016 (summary-2016)
 - Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2017 to 31 December 2017 (summary-2017)
 - Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2018 to 31 December 2018 (summary-2018)
+- Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2019 to 31 December 2019 (summary-2019)
+- Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2020 to 31 December 2020 (summary-2020)
+- Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2021 to 31 December 2021 (summary-2021)
+- Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2022 to 31 December 2022 (summary-2022)
+- Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2023 to 31 December 2023 (summary-2023)
+- Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2024 to 31 December 2024 (summary-2024-bridged)
 - Legislature not recorded: party not recorded, Harbour Grace - Port de Grave; 1 January 2025 to 31 December 2025 (summary-2025)
 - 51th Legislature: Liberal, Harbour Grace - Port de Grave (roster)
-- 51th Legislature: Liberal, seat not recorded; 14 October 2025 to 9 December 2026 (party-standings)
+- 51th Legislature: Liberal, seat not recorded; 14 October 2025 to 16 December 2026 (party-standings)
 
 ## Debates on our ground they spoke in (1)
 

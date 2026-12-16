@@ -19,7 +19,7 @@ Legislative Assembly of Nunavut. One profile per member with a record on our gro
 | [Ron Elliott](ron-elliott-ron-elliott.md) |  | Quttiktuq | former | 0 | 0 | 2 |
 | [Pamela Gross](pamela-gross-pamela-gross.md) |  | Cambridge Bay | former | 0 | 0 | 3 |
 | [Joelie Kaernerk](joelie-kaernerk-joelie-kaernerk.md) |  | Amittuq | former | 0 | 0 | 2 |
-| [Lorne Kusugak](lorne-kusugak-lorne-kusugak.md) |  | Rankin Inlet South | former | 0 | 0 | 3 |
+| [Lorne Kusugak](lorne-kusugak-lorne-kusugak.md) |  | Rankin Inlet South - Whale Cove | former | 0 | 0 | 3 |
 | [Adam Lightstone](adam-lightstone-adam-lightstone.md) |  | Iqaluit-Manirajak | former | 0 | 0 | 10 |
 | [Patterk Netser](patterk-netser-patterk-netser.md) |  | Aivilik | former | 0 | 0 | 9 |
 | [Karen Nutarak](karen-nutarak-karen-nutarak.md) |  | Tununiq | former | 0 | 0 | 1 |

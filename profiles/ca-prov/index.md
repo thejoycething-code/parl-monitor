@@ -5,15 +5,15 @@ The provincial and territorial legislatures the monitor collects, one profile pe
 | Legislature | Profiles |
 |---|---|
 | [Alberta](ab/index.md) | 266 |
-| [British Columbia](bc/index.md) | 207 |
+| [British Columbia](bc/index.md) | 208 |
 | [Manitoba](mb/index.md) | 128 |
-| [New Brunswick](nb/index.md) | 97 |
-| [Newfoundland and Labrador](nl/index.md) | 65 |
-| [Northwest Territories](nt/index.md) | 43 |
+| [New Brunswick](nb/index.md) | 100 |
+| [Newfoundland and Labrador](nl/index.md) | 64 |
+| [Northwest Territories](nt/index.md) | 46 |
 | [Nova Scotia](ns/index.md) | 97 |
 | [Nunavut](nu/index.md) | 26 |
 | [Ontario](on/index.md) | 271 |
-| [Prince Edward Island](pe/index.md) | 5 |
-| [Quebec](qc/index.md) | 343 |
+| [Prince Edward Island](pe/index.md) | 34 |
+| [Quebec](qc/index.md) | 346 |
 | [Saskatchewan](sk/index.md) | 118 |
-| [Yukon](yt/index.md) | 43 |
+| [Yukon](yt/index.md) | 44 |

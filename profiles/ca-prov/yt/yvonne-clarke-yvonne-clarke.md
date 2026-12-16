@@ -14,7 +14,9 @@ Yukon, Yukon Legislative Assembly. From the parliamentary monitor's store; posit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 35th Legislature: Yukon Party, Porter Creek Centre (past-members)
+- 35th Legislature: Yukon Party, Porter Creek Centre; 13 May 2021 to 1 May 2025 (party-hansard)
 - 36th Legislature: Yukon Party, Whistle Bend North (roster)
+- 36th Legislature: Yukon Party, Whistle Bend North; 10 December 2025 to 25 November 2026 (party-hansard)
 
 ## 5CA placement
 
@@ -27,7 +29,7 @@ Recorded positions (1): “Yea” 1. Only divisions whose printed totals match t
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 November 2022 | Yea | not dated at the vote | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
+| 2 November 2022 | Yea | Yukon Party (at the vote) | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
 
 ## Debates on our ground they spoke in (12)
 

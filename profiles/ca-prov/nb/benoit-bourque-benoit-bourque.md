@@ -17,7 +17,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 58th Legislature: party not recorded, Kent South; 24 October 2014 to 5 June 2015 (journal-58-1)
 - 58th Legislature: party not recorded, Kent South; 1 December 2015 to 2 November 2016 (journal-58-2)
 - 58th Legislature: party not recorded, Kent South; 2 November 2016 to 24 October 2017 (journal-58-3)
-- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 1 February 2018 (party-hansard)
+- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 9 February 2018 (party-hansard)
 - 58th Legislature: party not recorded, Kent South; 24 October 2017 to 16 March 2018 (journal-58-4)
 - 59th Legislature: party not recorded, Kent South; 23 October 2018 to 3 November 2018 (journal-59-1)
 - 59th Legislature: Liberal Party of New Brunswick, seat not recorded; 2 November 2018 to 18 June 2020 (party-hansard)
@@ -28,13 +28,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Kent South; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Kent South; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Liberal Party, Beausoleil-Grand-Bouctouche-Kent (roster)
-- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
+- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 30 October 2026 (party-hansard)
 
 ## 5CA placement
 
 - Abortion (New Brunswick): **--**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)

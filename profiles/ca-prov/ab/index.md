@@ -73,11 +73,11 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [Marlin Schmidt](marlin-schmidt-0872.md) | NDP | Edmonton-Gold Bar | sitting | 8 | 48 | 14 |
 | [Joseph Schow](joseph-schow-0941.md) | UC | Cardston-Siksika | sitting | 7 | 40 | 34 |
 | [David Shepherd](david-shepherd-0874.md) | NDP | Edmonton-City Centre | sitting | 8 | 53 | 40 |
-| [Lori Sigurdson](lori-sigurdson-0875.md) | NDP | Edmonton-Riverview | sitting | 5 | 30 | 0 |
-| [R.J. Sigurdson](r-j-sigurdson-0945.md) | UC | Highwood | sitting | 6 | 41 | 0 |
+| [Lori Sigurdson](lori-sigurdson-0875.md) | NDP | Edmonton-Riverview | sitting | 5 | 30 | 14 |
+| [R.J. Sigurdson](r-j-sigurdson-0945.md) | UC | Highwood | sitting | 6 | 41 | 10 |
 | [Scott Sinclair](scott-sinclair-0980.md) | UC | Lesser Slave Lake | sitting | 7 | 26 | 2 |
 | [Peter Singh](peter-singh-0946.md) | UC | Calgary-East | sitting | 7 | 40 | 10 |
-| [Danielle Smith](danielle-smith-0814.md) | UC | Brooks-Medicine Hat | sitting | 5 | 16 | 25 |
+| [Danielle Smith](danielle-smith-0814.md) | UC | Brooks-Medicine Hat | sitting | 5 | 16 | 26 |
 | [Jason Stephan](jason-stephan-0947.md) | UC | Red Deer-South | sitting | 7 | 39 | 4 |
 | [Heather Sweet](heather-sweet-0877.md) | NDP | Edmonton-Manning | sitting | 5 | 23 | 8 |
 | [Lizette Tejada](lizette-tejada-0970.md) | NDP | Calgary-Klein | sitting | 5 | 24 | 11 |
@@ -86,8 +86,8 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [Ron Wiebe](ron-wiebe-0981.md) | UC | Grande Prairie-Wapiti | sitting | 7 | 29 | 3 |
 | [Dan Williams](dan-williams-0952.md) | UC | Peace River | sitting | 6 | 37 | 50 |
 | [Rick Wilson](rick-wilson-0953.md) | UC | Maskwacis-Wetaskiwin | sitting | 7 | 40 | 0 |
-| [Justin Wright](justin-wright-0982.md) | UC | Cypress-Medicine Hat | sitting | 7 | 34 | 0 |
-| [Peggy Wright](peggy-wright-0971.md) | NDP | Edmonton-Beverly-Clareview | sitting | 5 | 29 | 0 |
+| [Justin Wright](justin-wright-0982.md) | UC | Cypress-Medicine Hat | sitting | 7 | 34 | 4 |
+| [Peggy Wright](peggy-wright-0971.md) | NDP | Edmonton-Beverly-Clareview | sitting | 5 | 29 | 4 |
 | [Tany Yao](tany-yao-0899.md) | UC | Fort McMurray-Wood Buffalo | sitting | 7 | 42 | 2 |
 | [Muhammad Yaseen](muhammad-yaseen-0954.md) | UC | Calgary-North | sitting | 7 | 37 | 6 |
 | [Leela Sharon Aheer](leela-sharon-aheer-0883.md) | Leela Sharon | Chestermere-Strathmore | former | 2 | 9 | 17 |
@@ -146,9 +146,9 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [Heather Forsyth](heather-forsyth-0635.md) | Heather | Calgary-Fish Creek | former | 1 | 2 | 12 |
 | [Rod Fox](rod-fox-0819.md) | Rod | Lacombe-Ponoka | former | 0 | 2 | 4 |
 | [Rick Fraser](rick-fraser-0797.md) | Rick | Calgary-South East | former | 2 | 14 | 4 |
-| [Michaela Frey](michaela-frey-0918.md) | Michaela | Brooks-Medicine Hat | former | 2 | 7 | 3 |
+| [Michaela Frey](michaela-frey-0918.md) | Michaela | Brooks-Medicine Hat | former | 2 | 7 | 8 |
 | [Yvonne Fritz](yvonne-fritz-0637.md) | Yvonne | Calgary-Cross | former | 0 | 4 | 0 |
-| [Shane Getson](shane-getson-0917.md) | UC | Lac Ste. Anne-Parkland | former | 7 | 35 | 8 |
+| [Shane Getson](shane-getson-0917.md) | Shane | Lac Ste. Anne-Parkland | former | 7 | 35 | 8 |
 | [Prab Gill](prab-gill-0905.md) | Prab | Calgary-Greenway | former | 2 | 3 | 5 |
 | [Laila Goodridge](laila-goodridge-0907.md) | Laila | Fort McMurray-Lac La Biche | former | 1 | 3 | 3 |
 | [Richard Gotfried](richard-gotfried-0900.md) | Richard | Calgary-Fish Creek | former | 3 | 6 | 3 |
@@ -186,7 +186,7 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [Frederick Lindsay](frederick-lindsay-0736.md) | Frederick | Stony Plain | former | 0 | 0 | 1 |
 | [Jessica Littlewood](jessica-littlewood-0855.md) | Jessica | Fort Saskatchewan-Vegreville | former | 2 | 17 | 7 |
 | [Rodrigo Loyola](rodrigo-loyola-0856.md) | Rodrigo | Edmonton-Ellerslie | former | 7 | 44 | 11 |
-| [Jason Luan](jason-luan-0806.md) | Jason | Calgary-Hawkwood | former | 1 | 6 | 1 |
+| [Jason Luan](jason-luan-0806.md) | Jason | Calgary-Foothills | former | 1 | 6 | 1 |
 | [Robyn Luff](robyn-luff-0857.md) | Robyn | Calgary-East | former | 3 | 21 | 3 |
 | [Thomas Lukaszuk](thomas-lukaszuk-0720.md) | Thomas | Edmonton-Castle Downs | former | 2 | 3 | 11 |
 | [Hugh F. MacDonald](hugh-f-macdonald-0701.md) | Hugh F. | Edmonton-Gold Bar | former | 0 | 0 | 2 |

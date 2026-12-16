@@ -23,9 +23,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Gender medicine children (Manitoba): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “Nay” 8, “Yea” 4. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (13): “Nay” 9, “Yea” 4. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -40,15 +40,17 @@ Recorded positions (12): “Nay” 8, “Yea” 4. Only divisions whose printed 
 | 6 December 2018 | Nay | PC (at the vote) | [Bill 200 The Safe Access to Abortion Services Act Second Reading (It was negatived, on the following division, 11-32)](https://www.gov.mb.ca/legislature/business/41st/4th/votes_012.pdf) | abortion |
 | 1 June 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
 | 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
+| 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 13 October 2026 | [Res. 16-Standing Against Anti-Sikh Hate - Debate](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_71a/h71a.html) | 1 | freedom of religion | I did want to say, quickly, that this isn't just a New Democrat political stripe endeavour. Back in 2019, we, the Progressive Conservatives, led Manitoba's forc |
+| 8 April 2025 | [Bill 17-The Public Schools Amendment Act (Nutrition Equality for Lasting Learning Outcomes) - Debate](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_38b/h38b.html) | 1 | parental rights education | And that's all I'm hoping for, Honourable Speaker, is that we can just get along, because at the end of the day we're all here to make sure that our students, t |
 | 18 March 2024 | [Matter of Privilege](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_31/h31.html) | 1 | free speech, privacy and civil liberties | However, I emphasize at this part that we must wield that freedom of speech carefully, as Speakers such as Parent, Fraser and Driedger have all noted. And in 19 |
 | 24 May 2018 | [Bill 226-The Vital Statistics Amendment Act](https://www.gov.mb.ca/legislature/hansard/41st_3rd/vol_53a/h53a.html) | 1 | sex based rights | is a protected ground under the Manitoba Human Rights Code. This has been interpreted legally to include gender expression, and birth certificates for people bo |
 | 4 June 2014 | [Members' Statements](https://www.gov.mb.ca/legislature/hansard/40th_3rd/vol_66/h66.html) | 1 | free speech, privacy and civil liberties | Mr. Speaker, today marks the 25th anniversary of the Tiananmen Square massacre, also known as June 4th Incident and the '89 Democracy Movement. Following the de |

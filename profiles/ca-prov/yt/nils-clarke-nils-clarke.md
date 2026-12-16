@@ -15,6 +15,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 34th Legislature: Liberal Party, Riverdale North (past-members)
 - 35th Legislature: Liberal Party, Riverdale North (past-members)
+- 35th Legislature: Yukon Liberal Party, Riverdale North; 13 May 2021 to 1 May 2025 (party-hansard)
 
 ## 5CA placement
 
@@ -27,7 +28,7 @@ Recorded positions (1): “Yea” 1. Only divisions whose printed totals match t
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 November 2022 | Yea | not dated at the vote | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
+| 2 November 2022 | Yea | Yukon Liberal Party (at the vote) | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
 
 ## Debates on our ground they spoke in (5)
 

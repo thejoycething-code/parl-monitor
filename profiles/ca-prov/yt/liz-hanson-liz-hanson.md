@@ -13,8 +13,12 @@ Yukon, Yukon Legislative Assembly. From the parliamentary monitor's store; posit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 32th Legislature: New Democratic Party, Whitehorse Centre (past-members)
+- 32th Legislature: New Democratic Party, seat not recorded; 13 December 2010 to 10 October 2011 (party-reviewed)
 - 33th Legislature: New Democratic Party, Whitehorse Centre (past-members)
+- 33th Legislature: New Democratic Party, seat not recorded; 11 October 2011 to 4 November 2013 (party-reviewed)
+- 33th Legislature: New Democratic Party, Whitehorse Centre; 4 November 2013 to 26 May 2016 (party-hansard)
 - 34th Legislature: New Democratic Party, Whitehorse Centre (past-members)
+- 34th Legislature: New Democratic Party, Whitehorse Centre; 12 January 2017 to 11 March 2021 (party-hansard)
 
 ## Debates on our ground they spoke in (11)
 

@@ -20,7 +20,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Abortion (Quebec): **-**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Quebec): **-**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - Assisted dying (Quebec): **--**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
 - Conversion practices (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
@@ -132,8 +132,8 @@ Recorded positions (98): “Yea” 84, “Nay” 14. Only divisions whose printe
 | 20 May 2015 | Nay | CAQ (at the vote) | [Bill 20 An Act to enact the Act to promote access to family medicine and speci Adoption du principe (La motion est adoptée, 63-52)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_104753&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | surrogacy embryology |
 | 1 April 2015 | Yea | CAQ (at the vote) | [Bill 20 An Act to enact the Act to promote access to family medicine and speci Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_103149&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion, surrogacy embryology |
 | 5 June 2014 | Yea | CAQ (at the vote) | [Bill 52 An Act respecting end-of-life care Adoption (La motion est adoptée, 94-22)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_82201&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | assisted dying |
-| 19 May 2010 | Yea | not dated at the vote | [Motion (La motion est adoptée, 109-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_34751&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
-| 27 April 2010 | Yea | not dated at the vote | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
+| 19 May 2010 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 109-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_34751&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
+| 27 April 2010 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
 
 ## Debates on our ground they spoke in (4)
 

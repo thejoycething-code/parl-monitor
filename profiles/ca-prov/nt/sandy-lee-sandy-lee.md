@@ -12,7 +12,7 @@ Northwest Territories, Legislative Assembly of the Northwest Territories. From t
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 16th Legislature: party not recorded, Range Lake (hansard-cover)
+- 16th Legislature: party not recorded, Range Lake; ? to 10 March 2011 (hansard-cover)
 
 ## Debates on our ground they spoke in (1)
 

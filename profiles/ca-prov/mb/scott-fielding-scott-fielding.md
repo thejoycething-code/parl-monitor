@@ -20,15 +20,16 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Abortion (Manitoba): **+**: a vote, 5 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (5)
+## Votes on our ground (6)
 
-Recorded positions (5): “Nay” 3, “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (6): “Nay” 4, “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 10 May 2022 | Nay | PC (at the vote) | [Motion (It was negatived, on the following division, 20-28)](https://www.gov.mb.ca/legislature/business/42nd/4th/votes_046.pdf) | abortion |
 | 14 October 2021 | Nay | PC (at the vote) | [Bill 207 The Abortion Protest Buffer Zone Act Second Reading (It was negatived, on the following division, 20-30)](https://www.gov.mb.ca/legislature/business/42nd/3rd/votes_082.pdf) | abortion |
 | 1 June 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
+| 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 

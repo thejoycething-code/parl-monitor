@@ -17,7 +17,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 58th Legislature: party not recorded, Restigouche-Chaleur; 24 October 2014 to 5 June 2015 (journal-58-1)
 - 58th Legislature: party not recorded, Restigouche-Chaleur; 1 December 2015 to 2 November 2016 (journal-58-2)
 - 58th Legislature: party not recorded, Restigouche-Chaleur; 2 November 2016 to 24 October 2017 (journal-58-3)
-- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 1 February 2018 (party-hansard)
+- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 9 February 2018 (party-hansard)
 - 58th Legislature: party not recorded, Restigouche-Chaleur; 24 October 2017 to 16 March 2018 (journal-58-4)
 - 59th Legislature: party not recorded, Restigouche-Chaleur; 23 October 2018 to 3 November 2018 (journal-59-1)
 - 59th Legislature: Liberal Party of New Brunswick, seat not recorded; 2 November 2018 to 18 June 2020 (party-hansard)
@@ -42,12 +42,13 @@ Recorded positions (3): “Yea” 2, “Nay” 1. Only divisions whose printed t
 | 31 May 2022 | Nay | Liberal Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Yea | Liberal Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (3)
+## Debates on our ground they spoke in (4)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 14 May 2021 | [Debate on Proposed Amendment](https://www.legnb.ca/content/house_business/60/1/hansard/27%202021-05-14bil.pdf) | 1 | organ donation and transplant ethics | However, I am still going to talk about the process. Yesterday in the House, when we were studying the organ donation bill, the government talked to us about th |
+| 9 November 2016 | Débat sur le discours du trône | 1 | assisted dying | En collaboration avec ses partenaires en matière de soins de la santé, notre gouvernement veillera à ce que la mise en œuvre dans notre province de la mesure lé |
 | 14 May 2015 | Debate on Motion | 1 | abortion | Nous avons vu les parlementaires du côté de l’opposition faire aussi de la petite politique, lorsqu’ils ont ridiculisé notre position en ce qui concerne la haus |
-| 9 April 2015 | Debate on Motion | 1 | abortion | Une autre motion de l’opposition équivalait à s’ aussi la motion sur l’avortement dans laquelle, encore une fois, l renier notre plateforme électorale. Comme vo |
+| 9 April 2015 | Debate on Motion | 1 | abortion | Une autre motion de l’opposition équivalait à s’ingérer dans les affaires d’autres provinces. Il y a aussi la motion sur l’avortement dans laquelle, encore une |

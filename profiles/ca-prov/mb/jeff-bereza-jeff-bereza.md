@@ -32,3 +32,11 @@ Recorded positions (5): “Nay” 3, “Yea” 2. Only divisions whose printed t
 | 3 June 2024 | Nay | PC (at the vote) | [Bill 8 The Safe Access to Abortion Services Act Third Reading (It was agreed to, on the following division, 29-19)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_066.pdf) | abortion |
 | 30 May 2024 | Yea | PC (at the vote) | [Bill 208 The Two-Spirit and Transgender Day of Visibility Act (Commemoration of Third Reading (It was agreed to, on the following division, 40-4)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_065.pdf) | gender medicine children, sex based rights, free speech, privacy and civil liberties |
 | 27 May 2024 | Yea | PC (at the vote) | [Bill 37 The Budget Implementation and Tax Statutes Amendment Act, 2024 Second Reading (It was negatived, on the following division, 19-27)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_062.pdf) | surrogacy embryology |
+
+## Debates on our ground they spoke in (1)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 1 December 2025 | [Bill 2-The Non-Consensual Distribution of Intimate Images Amendment Act](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_09/h09.html) | 1 | free speech, privacy and civil liberties | This bill recognizes that intimate images, whether real, fake, altered or threatened, can profoundly impact someone's dignity, safety and mental health. Bill 2 |

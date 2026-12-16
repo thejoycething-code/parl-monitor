@@ -3,7 +3,7 @@
 Nunavut, Legislative Assembly of Nunavut. From the parliamentary monitor's store; positions are as the record gives them. Index: [Nunavut members](index.md).
 
 - **Party:** not recorded; latest seen in the member list
-- **Constituency:** Rankin Inlet South
+- **Constituency:** Rankin Inlet South - Whale Cove
 - **Status:** former member
 - **Role:** Member of the Legislative Assembly (MLA)
 - **Source id:** `lorne-kusugak`
@@ -12,7 +12,7 @@ Nunavut, Legislative Assembly of Nunavut. From the parliamentary monitor's store
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 3th Legislature: party not recorded, Rankin Inlet South - Whale Cove (hansard-cover)
+- 3th Legislature: party not recorded, Rankin Inlet South - Whale Cove; ? to 1 June 2011 (hansard-cover)
 - 5th Legislature: party not recorded, Rankin Inlet South (hansard-cover)
 - 6th Legislature: party not recorded, Rankin Inlet South; ? to 31 May 2024 (hansard-cover)
 

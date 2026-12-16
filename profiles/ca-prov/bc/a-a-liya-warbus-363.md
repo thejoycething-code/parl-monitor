@@ -20,7 +20,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - Gender medicine children (British Columbia): **+**: a vote, 10 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (British Columbia): **+**: a vote, 10 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 10 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-bc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (3)
@@ -32,3 +32,12 @@ Recorded positions (3): “Yea” 3. Only divisions whose printed totals match t
 | 12 March 2026 | Yea | Conservative Party of British Columbia (at the vote) | [Motion (Motion approved on the following division, 83-3)](https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260312pm-Hansard-n141.html#141B:1610) | abortion, gender medicine children, sex based rights, free speech, privacy and civil liberties, freedom of religion |
 | 26 February 2026 | Yea | Conservative Party of British Columbia (at the vote) | [First Reading (Motion negatived on the following division, 37-50)](https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260226am-Hansard-n126.html#126B:1035) | free speech, privacy and civil liberties |
 | 19 February 2026 | Yea | Conservative Party of British Columbia (at the vote) | [First Reading (Motion negatived on the following division, 38-49)](https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260219am-Hansard-n119.html#119B:1030) | gender medicine children, parental rights education |
+
+## Debates on our ground they spoke in (2)
+
+Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
+
+| Date | Debate | Their speeches | Areas | Excerpt |
+|---|---|---|---|---|
+| 12 March 2026 | [Motion 13 - Support for Human Rights Code and Enforcement](https://lims.leg.bc.ca/hdms/file/Debates/43rd2nd/20260312pm-Hansard-n141.html) | 1 | free speech, privacy and civil liberties | I do have to say that I’m proud to be in a province and in a country where we have debate about our differences, where that’s allowed to happen, where we have t |
+| 30 April 2025 | [Organ Donation](https://lims.leg.bc.ca/hdms/file/Debates/43rd1st/20250430pm-Hansard-n51.html) | 1 | organ donation and transplant ethics | Organ donation truly can have a life-altering effect on families across British Columbia and the country. Statistically you are more likely to need a transplant |

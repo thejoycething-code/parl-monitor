@@ -13,9 +13,9 @@ Nova Scotia, Nova Scotia House of Assembly. From the parliamentary monitor's sto
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- Legislature not recorded: Progressive Conservative, seat not recorded; 1 January 2021 to 31 December 2025 (party-profile)
-- Legislature not recorded: Independent, seat not recorded; 1 January 2025 to 31 December 2026 (party-profile)
-- Legislature not recorded: Liberal, seat not recorded; 1 January 2026 to now (party-profile)
+- Legislature not recorded: Progressive Conservative, seat not recorded; 1 January 2021 to 27 October 2025 (party-profile)
+- Legislature not recorded: Independent, seat not recorded; 27 October 2025 to 11 May 2026 (party-profile)
+- Legislature not recorded: Liberal, seat not recorded; 11 May 2026 to now (party-profile)
 - 64th Legislature: Progressive Conservative, Lunenburg West; 24 September 2021 to 27 October 2024 (roster-64-1)
 - 65th Legislature: Liberal, Lunenburg West; 10 December 2024 to now (roster-65-1)
 

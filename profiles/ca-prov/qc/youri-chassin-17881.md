@@ -18,7 +18,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Abortion (Quebec): **-**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Quebec): **-**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - Assisted dying (Quebec): **--**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
 - Conversion practices (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
@@ -115,13 +115,14 @@ Recorded positions (80): “Yea” 72, “Nay” 7, “Abstain” 1. Only divisi
 | 11 April 2019 | Nay | CAQ (at the vote) | [Bill 21 An Act respecting the laicity of the State Motion (La motion est rejetée, 36-62)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_144235&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
 | 28 March 2019 | Yea | CAQ (at the vote) | [Bill 21 An Act respecting the laicity of the State Adoption (La motion est adoptée, 103-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_143877&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
 
-## Debates on our ground they spoke in (8)
+## Debates on our ground they spoke in (9)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 4 June 2026 | [Projet de loi n° 3 - Adoption du principe](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-3/journal-debats/20260604/436481.html) | 1 | free speech, privacy and civil liberties | Est-ce que c'est troublant? Moi, je pense que oui. Est-ce que c'est d'autant plus troublant... Puis je ne veux pas excuser personne, laver de tout soupçon tout |
+| 31 March 2026 | [Projet de loi n° 9 - Prise en considération du rapport de la commission qui en a fait l'étude détail](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20260331/431421.html) | 1 | freedom of religion | ...pour faire comme ma collègue de Westmount - Saint-Louis, parce que je suis un peu loin de vous, peut-être, et de la table, mais, en disant «rejeté», évidemment |
 | 17 March 2026 | [M. Andrés Fontecilla (suite)](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20260317/430039.html) | 1 | abortion | À la limite, je vous dirais que, dans ce qu'on a discuté largement, dans les derniers mois dans la société civile, par rapport à l'article 29, c'est ça aussi qu |
 | 4 December 2025 | [Projet de loi n° 7 - Adoption du principe](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20251204/422425.html) | 1 | organ donation and transplant ethics | Je le mentionne quand même, puis là, ça, c'est vraiment très particulier, mais... parce que j'étais sur un mandat d'initiative sur la présomption de consentemen |
 | 29 November 2024 | [Mise aux voix](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-1/journal-debats/20241129/395151.html) | 1 | organ donation and transplant ethics | «Que l'Assemblée nationale reconnaisse que la littératie chez les adultes, l'enjeu des enfants d'âge scolaire [qui ne mangent] pas à leur faim et les dons d'org |

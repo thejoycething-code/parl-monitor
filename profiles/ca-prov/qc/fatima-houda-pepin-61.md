@@ -33,7 +33,7 @@ Recorded positions (3): “Yea” 2, “Nay” 1. Only divisions whose printed t
 |---|---|---|---|---|
 | 12 February 2014 | Yea | IND (at the vote) | [Bill 491 An Act respecting the religious neutrality of the State and the fight Motion (La motion est adoptée, 115-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_80713&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | assisted dying, freedom of religion, marriage family |
 | 29 October 2013 | Nay | PLQ (at the vote) | [Bill 52 An Act respecting end-of-life care Adoption du principe (La motion est adoptée, 84-26)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_76257&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | assisted dying |
-| 27 April 2010 | Yea | not dated at the vote | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
+| 27 April 2010 | Yea | PLQ (at the vote) | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
 
 ## Debates on our ground they spoke in (7)
 

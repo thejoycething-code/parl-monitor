@@ -13,10 +13,10 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 41th Legislature: Independent, seat not recorded; 22 June 2017 to 2 November 2017 (party-hansard)
-- 41th Legislature: British Columbia Green Party, Saanich North and the Islands; 22 June 2017 to now (api)
+- 41th Legislature: British Columbia Green Party, Saanich North and the Islands; 22 June 2017 to 21 September 2020 (api)
 - 41th Legislature: British Columbia Green Party, seat not recorded; 6 November 2017 to 14 August 2020 (party-hansard)
 - 42th Legislature: British Columbia Green Party, seat not recorded; 7 December 2020 to 16 May 2024 (party-hansard)
-- 42th Legislature: British Columbia Green Party, Saanich North and the Islands; 7 December 2020 to now (api)
+- 42th Legislature: British Columbia Green Party, Saanich North and the Islands; 7 December 2020 to 21 September 2024 (api)
 
 ## Votes on our ground (3)
 

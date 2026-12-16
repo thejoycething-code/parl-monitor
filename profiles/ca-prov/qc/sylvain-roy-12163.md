@@ -92,12 +92,13 @@ Recorded positions (58): “Yea” 52, “Nay” 5, “Abstain” 1. Only divisi
 | 14 November 2013 | Nay | PQ (at the vote) | [Prise en considération du rapport (La motion est adoptée, 53-24)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_77159&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
 | 29 October 2013 | Yea | PQ (at the vote) | [Bill 52 An Act respecting end-of-life care Adoption du principe (La motion est adoptée, 84-26)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_76257&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | assisted dying |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 17 February 2021 | [Motions sans préavis](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/42-1/journal-debats/20210217/290341.html) | 1 | free speech, privacy and civil liberties | «Qu'elle reconnaisse, à la suite des récents événements de censure survenus dans les établissements d'enseignement supérieur, l'urgence de mettre en place une c |
 | 21 October 2020 | [Liberté académique dans les établissements d'enseignement supérieur](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/42-1/journal-debats/20201021/279763.html) | 3 | free speech, privacy and civil liberties | M. le Président, les Québécois ont été choqués par les événements qui ont eu lieu à l'Université d'Ottawa récemment. On ne peut pas s'en surprendre, nous avons |
 | 28 March 2019 | [Motion formulant un grief](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/42-1/journal-debats/20190328/238713.html) | 1 | organ donation and transplant ethics | Écoutez, j'aimerais débuter mon intervention sur... - hé! Seigneur! - sur Uber, O.K., bon, par un paradoxe de Jacques Ellul, qui est un philosophe français qui |
 | 11 November 2015 | [Projet de loi n° 59](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/41-1/journal-debats/20151111/158493.html) | 1 | free speech, privacy and civil liberties | En ce jour du Souvenir, notre devoir de mémoire est de saluer le courage de ceux et celles qui ont donné leur vie pour la démocratie, la justice et la liberté. |

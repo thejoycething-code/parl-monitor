@@ -18,8 +18,8 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Abortion (Quebec): **-**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
-- Assisted dying (Quebec): **-**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Quebec): **-**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
+- Assisted dying (Quebec): **-**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (37)

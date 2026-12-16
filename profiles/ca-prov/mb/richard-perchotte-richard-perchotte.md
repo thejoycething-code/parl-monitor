@@ -33,11 +33,12 @@ Recorded positions (5): “Nay” 3, “Yea” 2. Only divisions whose printed t
 | 30 May 2024 | Yea | PC (at the vote) | [Bill 208 The Two-Spirit and Transgender Day of Visibility Act (Commemoration of Third Reading (It was agreed to, on the following division, 40-4)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_065.pdf) | gender medicine children, sex based rights, free speech, privacy and civil liberties |
 | 27 May 2024 | Yea | PC (at the vote) | [Bill 37 The Budget Implementation and Tax Statutes Amendment Act, 2024 Second Reading (It was negatived, on the following division, 19-27)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_062.pdf) | surrogacy embryology |
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (3)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
-| 21 March 2025 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_31/h31.html) | 1 | assisted dying | (4) Legal and medical experts are deeply concerned that permitting Canadians suffering from depression and other mental illnesses to access euthanasia would und |
-| 9 October 2024 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_73/h73.html) | 1 | assisted dying | (4) Legal and medical experts are deeply concerned that permitting Canadians suffering from depression and other mental illnesses to access euthanasia would und |
+| 10 April 2025 | [Green Valley School Expansion](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_40b/h40b.html) | 1 | parental rights education | (5) As a result of overcrowding, parents are choosing to home-school children due to safety concerns and the challenges associated with overcrowding. |
+| 21 March 2025 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_31/h31.html) | 1 | assisted dying | (1) Persons struggling with mental health as their sole condition may access medical assistance in dying unless Parliament intervenes. |
+| 9 October 2024 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_73/h73.html) | 1 | assisted dying | (1) Persons struggling with mental health as their sole condition may access medical assistance in dying unless Parliament intervenes. |

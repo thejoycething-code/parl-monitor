@@ -13,7 +13,7 @@ Saskatchewan, Legislative Assembly of Saskatchewan. From the parliamentary monit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 29th Legislature: SP, The Battlefords; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: SP, The Battlefords; 25 November 2024 to 7 December 2026 (hansard-cover)
+- 30th Legislature: SP, The Battlefords; 25 November 2024 to 10 December 2026 (hansard-cover)
 
 ## 5CA placement
 

@@ -19,12 +19,12 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Abortion (Quebec): **-**: a vote, 8 months ago; strong (recorded vote, human-confirmed reading).
+- Abortion (Quebec): **-**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
 - Assisted dying (Quebec): **--**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - Gender medicine children (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
 - Conversion practices (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
 - Sex based rights (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
-- Freedom of religion (Quebec): **+**: a vote, 13 months ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Quebec): **+**: a vote, 14 months ago; strong (recorded vote, human-confirmed reading).
 - Marriage family (Quebec): **-**: a vote, 5 years ago; strong (recorded vote, human-confirmed reading).
 - Surrogacy embryology (Quebec): **-**: a vote, 5 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).

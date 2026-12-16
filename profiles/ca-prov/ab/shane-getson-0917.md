@@ -2,7 +2,7 @@
 
 Alberta, Legislative Assembly of Alberta. From the parliamentary monitor's store; positions are as the record gives them. Index: [Alberta members](index.md).
 
-- **Party:** UC; latest seen in the member list
+- **Party:** Shane; latest seen in the member list
 - **Constituency:** Lac Ste. Anne-Parkland
 - **Status:** former member
 - **Role:** Member of the Legislative Assembly (MLA)

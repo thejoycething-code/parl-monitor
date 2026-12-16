@@ -13,8 +13,8 @@ Nova Scotia, Nova Scotia House of Assembly. From the parliamentary monitor's sto
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- Legislature not recorded: Liberal, seat not recorded; 1 January 2013 to 31 December 2024 (party-profile)
-- Legislature not recorded: Progressive Conservative, seat not recorded; 1 January 2024 to now (party-profile)
+- Legislature not recorded: Liberal, seat not recorded; 1 January 2013 to 22 February 2024 (party-profile)
+- Legislature not recorded: Progressive Conservative, seat not recorded; 22 February 2024 to now (party-profile)
 - 62th Legislature: Liberal, Halifax Atlantic; 24 October 2013 to 25 September 2014 (roster-62-1)
 - 62th Legislature: Liberal, Halifax Atlantic; 25 September 2014 to 13 October 2016 (roster-62-2)
 - 62th Legislature: Liberal, Halifax Atlantic; 13 October 2016 to 30 April 2017 (roster-62-3)

@@ -13,7 +13,7 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 42th Legislature: British Columbia Liberal Party, seat not recorded; 7 December 2020 to 6 April 2023 (party-hansard)
-- 42th Legislature: British Columbia United, West Vancouver-Capilano; 7 December 2020 to now (api)
+- 42th Legislature: British Columbia United, West Vancouver-Capilano; 7 December 2020 to 21 September 2024 (api)
 - 42th Legislature: British Columbia United, seat not recorded; 17 April 2023 to 16 May 2024 (party-hansard)
 
 ## Votes on our ground (1)

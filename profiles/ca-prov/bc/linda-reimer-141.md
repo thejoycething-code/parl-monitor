@@ -12,7 +12,7 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 40th Legislature: British Columbia Liberal Party, Port Moody-Coquitlam; 23 June 2013 to now (api)
+- 40th Legislature: British Columbia Liberal Party, Port Moody-Coquitlam; 23 June 2013 to 16 April 2017 (api)
 - 40th Legislature: British Columbia Liberal Party, seat not recorded; 26 June 2013 to 16 March 2017 (party-hansard)
 
 ## Debates on our ground they spoke in (4)

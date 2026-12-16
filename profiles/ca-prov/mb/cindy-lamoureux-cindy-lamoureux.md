@@ -23,9 +23,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Sex based rights (Manitoba): **--**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (10)
+## Votes on our ground (11)
 
-Recorded positions (10): “Yea” 7, “Nay” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (11): “Yea” 8, “Nay” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -38,9 +38,10 @@ Recorded positions (10): “Yea” 7, “Nay” 3. Only divisions whose printed 
 | 6 December 2018 | Yea | Lib. (at the vote) | [Bill 200 The Safe Access to Abortion Services Act Second Reading (It was negatived, on the following division, 11-32)](https://www.gov.mb.ca/legislature/business/41st/4th/votes_012.pdf) | abortion |
 | 1 June 2017 | Nay | Lib. (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
 | 30 May 2017 | Yea | Lib. (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
+| 30 May 2017 | Yea | Lib. (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Nay | Lib. (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -49,6 +50,7 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 1 December 2026 | [Educational Initiatives Addressing Religious Discrimination](https://www.gov.mb.ca/legislature/hansard/43rd_4th/vol_10b/h10b.html) | 1 | free speech, privacy and civil liberties | (2) Government educational initiatives addressing a single community's experience, for example, the Anti-Islamophobia Action Plan, risk being perceived as eleva |
 | 3 June 2024 | [Bill 8-The Safe Access to Abortion Services Act](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_66/h66.html) | 1 | abortion | I did just want to be able to rise and speak just very briefly. This legislation has been brought forward over the last few years. Several times, we have had th |
 | 7 December 2023 | [International Human Rights Day](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_14b/h14b.html) | 1 | free speech, privacy and civil liberties | Honourable Speaker, days like Human Rights Day remind us of many individuals in our everyday lives whose rights and existence seem continually up to debate in o |
+| 29 November 2023 | [Acknowledging Health-Care Professionals](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_08/h08.html) | 1 | assisted dying | This means respect. It means having enough nurses, housekeepers, health-care aides and physicians. And it means much better end-of-life care. People should not |
 | 22 November 2023 | [Call for Ceasefire in Gaza](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_03/h03.html) | 1 | free speech, privacy and civil liberties | The events of the escalated armed conflict are affecting millions of people. The suffering has reverberated beyond the Middle East. In Canada and around the wor |
 | 10 May 2022 | [Opposition Day Motion](https://www.gov.mb.ca/legislature/hansard/42nd_4th/vol_46b/h46b.html) | 1 | abortion | We need to be more welcoming of this. We need to be supportive. We need to have resources in place to ensure when someone, whether they are choosing to get an a |
 | 26 May 2021 | [Plan for the Reopening of Schools Request for Early Parental Notification](https://www.gov.mb.ca/legislature/hansard/42nd_3rd/vol_69/h69.html) | 1 | parental rights education | This past year, schools, parents and students have demonstrated their ability to be extremely adaptable, but this does not give the government the right to thro |

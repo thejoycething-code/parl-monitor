@@ -13,8 +13,8 @@ Nova Scotia, Nova Scotia House of Assembly. From the parliamentary monitor's sto
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- Legislature not recorded: Progressive Conservative, seat not recorded; 1 January 2017 to 31 December 2021 (party-profile)
-- Legislature not recorded: Independent, seat not recorded; 1 January 2021 to now (party-profile)
+- Legislature not recorded: Progressive Conservative, seat not recorded; 1 January 2017 to 24 June 2021 (party-profile)
+- Legislature not recorded: Independent, seat not recorded; 24 June 2021 to now (party-profile)
 - 63th Legislature: Independent, Cumberland North; 16 June 2017 to 6 September 2018 (roster-63-1)
 - 63th Legislature: Independent, Cumberland North; 6 September 2018 to 18 December 2020 (roster-63-2)
 - 63th Legislature: Independent, Cumberland North; 9 March 2021 to 17 July 2021 (roster-63-3)
@@ -30,7 +30,7 @@ Recorded positions (2): “Nay” 2. Only divisions whose printed totals match t
 | 8 March 2018 | Nay | Progressive Conservative (at the vote) | [Bill 72 Education Reform (2018) Act∗ Third Reading (The motion is carried, 25-21)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar08) | parental rights education |
 | 2 March 2018 | Nay | Progressive Conservative (at the vote) | [Bill 72 Education Reform (2018) Act∗ Second Reading (The motion is carried, 24-22)](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | parental rights education |
 
-## Debates on our ground they spoke in (9)
+## Debates on our ground they spoke in (10)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -45,3 +45,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 26 September 2018 | [Motions Other Than Government Motions](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-2/house_18sep26) | 1 | assisted dying | The questions she has about her husband's final day disturbed Kim D'Arcy's sleep and had a negative impact on her well-being. She was very brave to go to the pu |
 | 22 March 2018 | [LAUREIJS, CHRISTELINDA: WINNER, NOURISH N.S. FOOD AND FILM CONTEST - CONGRATS.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar22) | 1 | parental rights education | Mr. Speaker, today I would like to recognize Christelinda Laureijs, an Amherst home-school student. |
 | 21 March 2018 | [Bill No. 88 - Mental Health App Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar21) | 1 | abortion, marriage family | When you look at mental health, there's a whole spectrum. I talked a lot today about suicide, which is the far end and which is the worst. It's what we are all |
+| 2 March 2018 | [Bill No. 72 - Education Reform Act.](https://nslegislature.ca/legislative-business/hansard-debates/assembly-63-session-1/house_18mar02) | 1 | marriage family | There are many causes of the problems we are seeing in our education system, and a lot of them come back to what's going on in the home - poverty and family bre |

@@ -13,7 +13,7 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 42th Legislature: British Columbia New Democratic Party, seat not recorded; 7 December 2020 to 16 May 2024 (party-hansard)
-- 42th Legislature: British Columbia New Democratic Party, Richmond South Centre; 7 December 2020 to now (api)
+- 42th Legislature: British Columbia New Democratic Party, Richmond South Centre; 7 December 2020 to 21 September 2024 (api)
 
 ## Votes on our ground (1)
 

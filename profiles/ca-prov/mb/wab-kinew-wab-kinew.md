@@ -23,9 +23,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Sex based rights (Manitoba): **--**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (9)
+## Votes on our ground (10)
 
-Recorded positions (9): “Yea” 7, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (10): “Yea” 8, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -37,17 +37,19 @@ Recorded positions (9): “Yea” 7, “Nay” 2. Only divisions whose printed t
 | 14 October 2021 | Yea | NDP (at the vote) | [Bill 207 The Abortion Protest Buffer Zone Act Second Reading (It was negatived, on the following division, 20-30)](https://www.gov.mb.ca/legislature/business/42nd/3rd/votes_082.pdf) | abortion |
 | 6 December 2018 | Yea | NDP (at the vote) | [Bill 200 The Safe Access to Abortion Services Act Second Reading (It was negatived, on the following division, 11-32)](https://www.gov.mb.ca/legislature/business/41st/4th/votes_012.pdf) | abortion |
 | 30 May 2017 | Yea | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
+| 30 May 2017 | Yea | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Nay | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 
-## Debates on our ground they spoke in (43)
+## Debates on our ground they spoke in (44)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 7 May 2026 | [Education Property Tax Impact on Charleswood and Tuxedo Residents](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_51b/h51b.html) | 1 | abortion | Now, on the other side of the House, they're nominating candidates like Michael Zwaagstra, who we heard yesterday said Roe v. Wade should be overturned; he's ag |
-| 5 May 2026 | [Basic Personal Tax Rate-Exemption Increase Request for Government to Support Resolution](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_49b/h49b.html) | 1 | abortion | Well, it seems like the Leader of the PCs is not the only one who supports Donald Trump. Their new Steinbach candidate wants to roll back Roe v. Wade. I'd like |
+| 5 May 2026 | [Basic Personal Tax Rate-Exemption Increase Request for Government to Support Resolution](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_49b/h49b.html) | 2 | abortion | Well, it seems like the Leader of the PCs is not the only one who supports Donald Trump. Their new Steinbach candidate wants to roll back Roe v. Wade. I'd like |
 | 9 March 2026 | [Safe Consumption Site Youth Access Concerns](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_24/h24.html) | 2 | abortion, parental rights education | I'd like to know whether the front bench of the PCs supports that anti-abortion rhetoric, or are they going to continue the divisive politics like we've seen he |
+| 9 March 2026 | [Safe Consumption Site Location Community Safety Concerns](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_24/h24.html) | 1 | abortion | Honourable Speaker, I was remiss. Actually, this Life Culture was not a publication; it's a Facebook page. So I want to table the two documents that I was refer |
 | 4 November 2025 | [Sentencing for Possession of Child Pornography Call for Feds to Use Notwithstanding Clause](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_81b/h81b.html) | 4 | free speech, privacy and civil liberties | Honourable Speaker, the member opposite's soft on crime. I came in here and I spoke clearly yesterday; he goes out in the hallway and says, oh, take it easy; we |
 | 3 November 2025 | [Sentencing for Possession of Child Pornography Call for Feds to Use Notwithstanding Clause](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_80/h80.html) | 2 | free speech, privacy and civil liberties | The member opposite wants to talk about the notwithstanding clause in-being invoked. I'll do you one better: I'll invoke the code of the streets. Release these |
 | 3 November 2025 | [Sentencing for Possession of Child Pornography Call to Use Notwithstanding Clause](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_80/h80.html) | 3 | free speech, privacy and civil liberties | The members opposite should support Bill 50. It 'strengthsens' the use of section 33 here within Canada. Now we know that it's very clear-[interjection]-that pe |

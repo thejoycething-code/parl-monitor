@@ -2,9 +2,9 @@
 
 New Brunswick, Legislative Assembly of New Brunswick. From the parliamentary monitor's store; positions are as the record gives them. Index: [New Brunswick members](index.md).
 
-- **Party:** not recorded; latest seen in the member list
-- **Electoral district:** not recorded
-- **Status:** former member
+- **Party:** Liberal Party; latest seen in the member list
+- **Electoral district:** Moncton Centre
+- **Status:** sitting, on the legislature's current list
 - **Role:** Member of the Legislative Assembly (MLA)
 - **Source id:** `robert-mckee`
 
@@ -20,12 +20,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: Liberal Party of New Brunswick, seat not recorded; 24 November 2020 to 6 June 2024 (party-hansard)
 - 60th Legislature: party not recorded, Moncton Centre; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Moncton Centre; 17 October 2023 to 7 June 2024 (journal-60-3)
+- 61th Legislature: Liberal Party, Moncton Centre (roster)
+- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 30 October 2026 (party-hansard)
 
 ## 5CA placement
 
 - Abortion (New Brunswick): **--**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)

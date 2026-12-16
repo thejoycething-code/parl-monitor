@@ -12,12 +12,12 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 40th Legislature: British Columbia New Democratic Party, Coquitlam-Maillardville; 23 June 2013 to now (api)
+- 40th Legislature: British Columbia New Democratic Party, Coquitlam-Maillardville; 23 June 2013 to 16 April 2017 (api)
 - 40th Legislature: British Columbia New Democratic Party, seat not recorded; 26 June 2013 to 16 March 2017 (party-hansard)
 - 41th Legislature: British Columbia New Democratic Party, seat not recorded; 22 June 2017 to 14 August 2020 (party-hansard)
-- 41th Legislature: British Columbia New Democratic Party, Coquitlam-Maillardville; 22 June 2017 to now (api)
+- 41th Legislature: British Columbia New Democratic Party, Coquitlam-Maillardville; 22 June 2017 to 21 September 2020 (api)
 - 42th Legislature: British Columbia New Democratic Party, seat not recorded; 7 December 2020 to 5 March 2024 (party-hansard)
-- 42th Legislature: Independent, Coquitlam-Maillardville; 7 December 2020 to now (api)
+- 42th Legislature: Independent, Coquitlam-Maillardville; 7 December 2020 to 21 September 2024 (api)
 - 42th Legislature: Independent, seat not recorded; 6 March 2024 to 16 May 2024 (party-hansard)
 
 ## Votes on our ground (3)

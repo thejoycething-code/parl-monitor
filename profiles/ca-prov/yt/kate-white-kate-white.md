@@ -14,9 +14,14 @@ Yukon, Yukon Legislative Assembly. From the parliamentary monitor's store; posit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 33th Legislature: New Democratic Party, Takhini-Kopper King (past-members)
+- 33th Legislature: New Democratic Party, seat not recorded; 11 October 2011 to 4 November 2013 (party-reviewed)
+- 33th Legislature: New Democratic Party, Takhini-Kopper King; 4 November 2013 to 26 May 2016 (party-hansard)
 - 34th Legislature: New Democratic Party, Takhini-Kopper King (past-members)
+- 34th Legislature: New Democratic Party, Takhini-Kopper King; 12 January 2017 to 11 March 2021 (party-hansard)
 - 35th Legislature: New Democratic Party, Takhini-Kopper King (past-members)
+- 35th Legislature: New Democratic Party, Takhini-Kopper King; 13 May 2021 to 1 May 2025 (party-hansard)
 - 36th Legislature: New Democratic Party, Takhini (roster)
+- 36th Legislature: New Democratic Party, Takhini; 10 December 2025 to 25 November 2026 (party-hansard)
 
 ## 5CA placement
 
@@ -29,7 +34,7 @@ Recorded positions (1): “Yea” 1. Only divisions whose printed totals match t
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 November 2022 | Yea | not dated at the vote | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
+| 2 November 2022 | Yea | New Democratic Party (at the vote) | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
 
 ## Debates on our ground they spoke in (78)
 

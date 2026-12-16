@@ -24,9 +24,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Sex based rights (Manitoba): **--**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “Yea” 9, “Nay” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (13): “Yea” 10, “Nay” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@ Recorded positions (12): “Yea” 9, “Nay” 3. Only divisions whose printed 
 | 14 October 2021 | Yea | NDP (at the vote) | [Bill 207 The Abortion Protest Buffer Zone Act Second Reading (It was negatived, on the following division, 20-30)](https://www.gov.mb.ca/legislature/business/42nd/3rd/votes_082.pdf) | abortion |
 | 6 December 2018 | Yea | NDP (at the vote) | [Bill 200 The Safe Access to Abortion Services Act Second Reading (It was negatived, on the following division, 11-32)](https://www.gov.mb.ca/legislature/business/41st/4th/votes_012.pdf) | abortion |
 | 1 June 2017 | Nay | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
+| 30 May 2017 | Yea | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 30 May 2017 | Yea | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Nay | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 

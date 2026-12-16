@@ -13,8 +13,8 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 39th Legislature: British Columbia Liberal Party, seat not recorded; 25 August 2009 to 14 March 2013 (party-hansard)
-- 39th Legislature: British Columbia Liberal Party, Kamloops-North Thompson; 25 August 2009 to now (api)
-- 40th Legislature: British Columbia Liberal Party, Kamloops-North Thompson; 23 June 2013 to now (api)
+- 39th Legislature: British Columbia Liberal Party, Kamloops-North Thompson; 25 August 2009 to 16 April 2013 (api)
+- 40th Legislature: British Columbia Liberal Party, Kamloops-North Thompson; 23 June 2013 to 16 April 2017 (api)
 - 40th Legislature: British Columbia Liberal Party, seat not recorded; 26 June 2013 to 16 March 2017 (party-hansard)
 
 ## Debates on our ground they spoke in (11)

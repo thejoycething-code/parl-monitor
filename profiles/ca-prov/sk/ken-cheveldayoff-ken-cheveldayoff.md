@@ -16,7 +16,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 27th Legislature: SP, Saskatoon Silver Springs; 5 December 2011 to 26 November 2015 (hansard-cover)
 - 28th Legislature: SP, Saskatoon Willowgrove; 17 May 2016 to 3 July 2020 (hansard-cover)
 - 29th Legislature: SP, Saskatoon Willowgrove; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: SP, Saskatoon Willowgrove; 25 November 2024 to 7 December 2026 (hansard-cover)
+- 30th Legislature: SP, Saskatoon Willowgrove; 25 November 2024 to 10 December 2026 (hansard-cover)
 
 ## 5CA placement
 

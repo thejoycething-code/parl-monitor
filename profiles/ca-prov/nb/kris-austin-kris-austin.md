@@ -22,13 +22,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Fredericton-Grand Lake; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Fredericton-Grand Lake; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Progressive Conservative Party, Fredericton-Grand Lake (roster)
-- 61th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
+- 61th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 27 November 2024 to 30 October 2026 (party-hansard)
 
 ## 5CA placement
 
 - Abortion (New Brunswick): **+**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **+**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **+**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **+**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **+**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (4)
@@ -42,7 +42,7 @@ Recorded positions (4): “Nay” 4. Only divisions whose printed totals match t
 | 3 June 2022 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Bill 114 Child and Youth Well-Being Act Second Reading (it was resolved in the negative, 16-25)](https://www.legnb.ca/content/house_business/60/1/journals/82220603e.pdf) | sex based rights, parental rights education, surrogacy embryology |
 | 17 December 2020 | Nay | People’s Alliance of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (8)
+## Debates on our ground they spoke in (9)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -55,4 +55,5 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 12 May 2021 | [Government Motions re Business of House](https://www.legnb.ca/content/house_business/60/1/hansard/25%202021-05-12bil.pdf) | 1 | parental rights education | I hear a lot of concern from some of those retired teachers in terms of how new teachers are able to manage classrooms today in terms of discipline and other me |
 | 19 March 2021 | [Government Motions re Business of the House](https://www.legnb.ca/content/house_business/60/1/hansard/19%202021-03-19bil.pdf) | 1 | assisted dying | We are going to invest $900 000 in operational funding for a New Brunswick Palliative Care Strategy to support palliative and end-of-life care with the focus on |
 | 17 December 2020 | [Debate on the Proposed Amendment](https://www.legnb.ca/content/house_business/60/1/hansard/13%202020-12-17bil.pdf) | 1 | abortion | Mr. Speaker, I am goin that I have looked at the amendment put forward by the government and I, frankly, do not see how it is unreasonable. It is simply asking |
+| 11 June 2019 | [Debate on Proposed Amendment](https://www.legnb.ca/content/house_business/59/2/hansard/37%202019-06-11b.pdf) | 1 | parental rights education | I want to be clear that I do believe that immunizations certainly have a valid place in society. They have changed the course of the spread of disease. The scie |
 | 31 May 2019 | [Petition 12](https://www.legnb.ca/content/house_business/59/2/hansard/32%202019-05-31b.pdf) | 1 | parental rights education | Thank you, minister. There is no question that these types of bills and legislation are critical. There is always a fine line with government to make sure that |

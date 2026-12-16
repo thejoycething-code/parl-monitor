@@ -13,7 +13,7 @@ Saskatchewan, Legislative Assembly of Saskatchewan. From the parliamentary monit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 29th Legislature: NDP, Regina University; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: NDP, Regina South Albert; 25 November 2024 to 7 December 2026 (hansard-cover)
+- 30th Legislature: NDP, Regina South Albert; 25 November 2024 to 10 December 2026 (hansard-cover)
 
 ## 5CA placement
 
@@ -38,12 +38,13 @@ Recorded positions (11): “Nay” 9, “Yea” 2. Only divisions whose printed 
 | 19 October 2023 | Nay | NDP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Second Reading (it was agreed to, 37-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
 | 12 October 2023 | Nay | NDP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 First Reading (it was agreed to, 37-12)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231012Minutes.pdf) | parental rights education |
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 9 December 2026 | [PRESENTING PETITIONS](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/30L3S/20261209DebatesHTML.htm) | 1 | surrogacy embryology | Today the people who signed this petition are from Flaxcombe, and they want this Assembly to know the following: that fertility treatments are prohibitively exp |
 | 16 November 2026 | [PRESENTING PETITIONS](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/30L3S/20261116DebatesHTML.htm) | 1 | surrogacy embryology | Now for members in this Chamber who may not know, this is an issue near and dear to my heart and came to me when a close friend of mine went through this. And t |
 | 10 November 2026 | [Bill No. 73 - The Medical Assistance in Dying Additional Safeguards Act](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/30L3S/20261110DebatesHTML.htm) | 1 | assisted dying | We hope this is a bill that will be well informed, that will be debated respectfully with the care that it needs for the individuals who may be impacted, throug |
 | 5 November 2025 | [Bill No. 31 - The Defamation Act](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/30L2S/20251105DebatesHTML.htm) | 1 | free speech, privacy and civil liberties | And we’ll also be looking for more information in regards to what spurred the creation of this piece of legislation. Of course the critic on our side will be co |

@@ -20,8 +20,8 @@ Each Legislature the store holds them in, as its source gives the party and seat
 ## 5CA placement
 
 - Abortion (New Brunswick): **+**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **+**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **+**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **+**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **+**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)

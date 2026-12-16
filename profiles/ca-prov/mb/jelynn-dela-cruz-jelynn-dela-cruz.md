@@ -34,7 +34,7 @@ Recorded positions (6): “Yea” 5, “Nay” 1. Only divisions whose printed t
 | 30 May 2024 | Yea | NDP (at the vote) | [Bill 208 The Two-Spirit and Transgender Day of Visibility Act (Commemoration of Third Reading (It was agreed to, on the following division, 40-4)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_065.pdf) | gender medicine children, sex based rights, free speech, privacy and civil liberties |
 | 27 May 2024 | Nay | NDP (at the vote) | [Bill 37 The Budget Implementation and Tax Statutes Amendment Act, 2024 Second Reading (It was negatived, on the following division, 19-27)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_062.pdf) | surrogacy embryology |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (3)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -43,4 +43,3 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 10 March 2026 | [Menstrual Products Mandatory Availability in Workplaces](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_25b/h25b.html) | 1 | abortion | Honourable Speaker, from safer access to abortion services to lowering the breast cancer screening age, our government is taking real action to improve women's |
 | 29 October 2024 | [Bill 218-The Celebration of Philippine Independence Day Act (Commemoration of Days, Weeks and Months](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_79a/h79a.html) | 1 | free speech, privacy and civil liberties | Recognizing this day will not only honour Filipinos who advocated for independence in the motherland and their descendants here in Canada but also celebrate the |
 | 12 March 2024 | [Debate on Government Motion](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_28b/h28b.html) | 1 | free speech, privacy and civil liberties | Meanwhile, I also hear constituents who practise a job, who tell me about the same experiences that they have with Islamophobia. |
-| 11 March 2024 | [World Down Syndrome Day](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_27/h27.html) | 1 | abortion | Honourable Speaker, this month we honour World Down Syndrome Day, happening on March 21. This year's theme is End The Stereotypes. Friends living with Down synd |

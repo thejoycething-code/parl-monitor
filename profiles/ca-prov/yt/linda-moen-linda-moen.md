@@ -14,6 +14,7 @@ Yukon, Yukon Legislative Assembly. From the parliamentary monitor's store; posit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 36th Legislature: New Democratic Party, Mountainview (roster)
+- 36th Legislature: New Democratic Party, Mountainview; 10 December 2025 to 25 November 2026 (party-hansard)
 
 ## Debates on our ground they spoke in (2)
 

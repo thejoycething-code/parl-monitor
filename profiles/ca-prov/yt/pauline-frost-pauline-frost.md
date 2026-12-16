@@ -13,6 +13,7 @@ Yukon, Yukon Legislative Assembly. From the parliamentary monitor's store; posit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 34th Legislature: Liberal Party, Vuntut Gwitchin (past-members)
+- 34th Legislature: Yukon Liberal Party, Vuntut Gwitchin; 12 January 2017 to 11 March 2021 (party-hansard)
 
 ## Debates on our ground they spoke in (7)
 

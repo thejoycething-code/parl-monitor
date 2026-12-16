@@ -21,8 +21,8 @@ Recorded positions (2): “Yea” 2. Only divisions whose printed totals match t
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 19 May 2010 | Yea | not dated at the vote | [Motion (La motion est adoptée, 109-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_34751&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
-| 27 April 2010 | Yea | not dated at the vote | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
+| 19 May 2010 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 109-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_34751&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
+| 27 April 2010 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
 
 ## Debates on our ground they spoke in (2)
 

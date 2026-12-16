@@ -25,8 +25,8 @@ Each Legislature the store holds them in, as its source gives the party and seat
 ## 5CA placement
 
 - Abortion (New Brunswick): **+**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)
@@ -41,7 +41,7 @@ Recorded positions (5): “Yea” 3, “Nay” 2. Only divisions whose printed t
 | 31 May 2022 | Yea | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (4)
+## Debates on our ground they spoke in (5)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -50,4 +50,5 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 13 June 2023 | [Debate on Second Reading of Bill 46](https://www.legnb.ca/content/house_business/60/2/hansard/45%202023-06-13bil.pdf) | 1 | sex based rights, parental rights education | In the last few days, we have seen one of the groups that l province, the people of this province, and the public health of this province. We have seen that gro |
 | 23 March 2021 | [Health Care](https://www.legnb.ca/content/house_business/60/1/hansard/20%202021-03-23bil.pdf) | 1 | free speech, privacy and civil liberties | We have t what brings us together. I would argue that the next battle is not going to be about which new department should be added to the government. There wil |
 | 26 November 2019 | [Legislation](https://www.legnb.ca/content/house_business/59/3/hansard/05%202019-11-26bil.pdf) | 1 | free speech, privacy and civil liberties | I appreciate the question from the Leader of the Opposition. The decision to use the notwithstanding clause, of course, is never taken lightly. In this particul |
+| 11 June 2019 | [Debate on Proposed Amendment](https://www.legnb.ca/content/house_business/59/2/hansard/37%202019-06-11b.pdf) | 1 | parental rights education | But when it comes to public institutions and public schools, we have a broader responsibility. If you do not want to vaccinate your children, under this legisla |
 | 31 October 2018 | [Statements by Members](https://www.legnb.ca/content/house_business/59/1/hansard/06%202018-10-31b.pdf) | 1 | abortion | One of my constituents, Vince Taggart, a good friend of mine, is attending Grade 5 at Priestman Street Elementary School. He participates on his school’s cross- |

@@ -12,7 +12,9 @@ Yukon, Yukon Legislative Assembly. From the parliamentary monitor's store; posit
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
+- 31th Legislature: party not recorded, Kluane; 4 November 2002 to now (members-reviewed)
 - 32th Legislature: Liberal Party, Kluane (past-members)
+- 32th Legislature: Yukon Liberal Party, seat not recorded; 1 April 2010 to 10 October 2011 (party-reviewed)
 
 ## Debates on our ground they spoke in (1)
 

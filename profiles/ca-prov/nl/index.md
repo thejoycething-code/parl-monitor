@@ -11,6 +11,7 @@ House of Assembly of Newfoundland and Labrador. One profile per member with a re
 | [Lisa Dempster](lisa-dempster-lisa-dempster.md) | Liberal | Cartwright - L'Anse au Clair | sitting | 0 | 0 | 5 |
 | [James Dinn](james-dinn-james-dinn.md) | New Democrat | St. John's Centre | sitting | 0 | 0 | 6 |
 | [Paul Dinn](paul-dinn-paul-dinn.md) | Progressive Conservative | Topsail - Paradise | sitting | 0 | 0 | 1 |
+| [Jeff Dwyer](jeff-dwyer-jeff-dwyer.md) | Progressive Conservative | Placentia West - Bellevue | sitting | 0 | 0 | 1 |
 | [Lela Evans](lela-evans-lela-evans.md) | Progressive Conservative | Torngat Mountains | sitting | 0 | 0 | 4 |
 | [Pleaman Forsey](pleaman-forsey-pleaman-forsey.md) | Progressive Conservative | Exploits | sitting | 0 | 0 | 2 |
 | [Sherry Gambin-Walsh](sherry-gambin-walsh-sherry-gambin-walsh.md) | Liberal | Placentia - St. Mary's | sitting | 0 | 0 | 3 |
@@ -27,7 +28,7 @@ House of Assembly of Newfoundland and Labrador. One profile per member with a re
 | [Paul Pike](paul-pike-paul-pike.md) | Liberal | Burin - Grand Bank | sitting | 0 | 0 | 3 |
 | [Keith Russell](keith-russell-keith-russell.md) | Independent/Non-Affiliated | Lake Melville | sitting | 0 | 0 | 1 |
 | [Sarah Stoodley](sarah-stoodley-sarah-stoodley.md) | Liberal | Mount Scio | sitting | 0 | 0 | 1 |
-| [Chris Tibbs](chris-tibbs-chris-tibbs.md) | Progressive Conservative | Grand Falls-Windsor - Buchans | sitting | 0 | 0 | 1 |
+| [Chris Tibbs](chris-tibbs-chris-tibbs.md) | Progressive Conservative | Grand Falls-Windsor - Buchans | sitting | 0 | 0 | 4 |
 | [Tony Wakeham](tony-wakeham-tony-wakeham.md) | Progressive Conservative | Stephenville - Port au Port | sitting | 0 | 0 | 1 |
 | [Keith White](keith-white-keith-white.md) | Liberal | St. John's West | sitting | 0 | 0 | 1 |
 | [Jim Baker](jim-baker-jim-baker.md) |  |  | former | 0 | 0 | 1 |
@@ -43,7 +44,6 @@ House of Assembly of Newfoundland and Labrador. One profile per member with a re
 | [Paul Davis](paul-davis-paul-davis.md) |  |  | former | 0 | 0 | 3 |
 | [Jerry Dean](jerry-dean-jerry-dean.md) |  |  | former | 0 | 0 | 2 |
 | [Marshall Dean](marshall-dean-marshall-dean.md) |  |  | former | 0 | 0 | 2 |
-| [Jeffrey Dwyer](jeffrey-dwyer-jeffrey-dwyer.md) |  |  | former | 0 | 0 | 1 |
 | [John Finn](john-finn-john-finn.md) |  |  | former | 0 | 0 | 2 |
 | [Stelman Flynn](stelman-flynn-stelman-flynn.md) |  |  | former | 0 | 0 | 1 |
 | [Vaughn Granter](vaughn-granter-vaughn-granter.md) |  |  | former | 0 | 0 | 1 |
@@ -56,7 +56,7 @@ House of Assembly of Newfoundland and Labrador. One profile per member with a re
 | [Dale Kirby](dale-kirby-dale-kirby.md) |  |  | former | 0 | 0 | 3 |
 | [Jim Lester](jim-lester-jim-lester.md) |  |  | former | 0 | 0 | 2 |
 | [Glen Little](glen-little-glen-little.md) |  |  | former | 0 | 0 | 1 |
-| [Tom Marshall](tom-marshall-tom-marshall.md) |  |  | former | 0 | 0 | 4 |
+| [Thomas Marshall](thomas-marshall-thomas-marshall.md) |  |  | former | 0 | 0 | 4 |
 | [Lorraine Michael](lorraine-michael-lorraine-michael.md) |  |  | former | 0 | 0 | 15 |
 | [Christopher Mitchelmore](christopher-mitchelmore-christopher-mitchelmore.md) |  |  | former | 0 | 0 | 32 |
 | [George Murphy](george-murphy-george-murphy.md) |  |  | former | 0 | 0 | 2 |
@@ -67,5 +67,4 @@ House of Assembly of Newfoundland and Labrador. One profile per member with a re
 | [Calvin Peach](calvin-peach-calvin-peach.md) |  |  | former | 0 | 0 | 2 |
 | [Tracey Perry](tracey-perry-tracey-perry.md) |  |  | former | 0 | 0 | 4 |
 | [Gerry Rogers](gerry-rogers-gerry-rogers.md) |  |  | former | 0 | 0 | 33 |
-| [Christopher Tibbs](christopher-tibbs-christopher-tibbs.md) |  |  | former | 0 | 0 | 3 |
 | [Danny Williams](danny-williams-danny-williams.md) |  |  | former | 0 | 0 | 1 |

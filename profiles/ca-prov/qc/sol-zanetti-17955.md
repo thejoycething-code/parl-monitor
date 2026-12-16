@@ -23,7 +23,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Gender medicine children (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
 - Conversion practices (Quebec): **-**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
-- Freedom of religion (Quebec): **-**: a vote, 13 months ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Quebec): **-**: a vote, 14 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (75)
@@ -108,12 +108,13 @@ Recorded positions (75): “Yea” 60, “Nay” 12, “Abstain” 3. Only divis
 | 11 April 2019 | Yea | QS (at the vote) | [Bill 21 An Act respecting the laicity of the State Motion (La motion est rejetée, 36-62)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_144235&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
 | 28 March 2019 | Yea | QS (at the vote) | [Bill 21 An Act respecting the laicity of the State Adoption (La motion est adoptée, 103-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_143877&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
 
-## Debates on our ground they spoke in (25)
+## Debates on our ground they spoke in (26)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 9 December 2026 | [Sol Zanetti](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/44-1/journal-debats/20261209/450873.html) | 1 | freedom of religion | Le profilage racial, ça fait décliner le sentiment d'appartenance à la nation québécoise, ça fait sentir étranger à jamais en son propre pays. C'est un exil ide |
 | 12 May 2026 | [Retirer projet de loi n° 9, Loi sur le renforcement de la laïcité au Québec](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-3/journal-debats/20260512/434585.html) | 1 | freedom of religion | «Considérant que la laïcité de l'État, selon la Loi sur la laïcité de l'État, repose sur la neutralité religieuse de l'État, l'égalité des personnes ainsi que l |
 | 24 March 2026 | [Impact du projet de loi sur le renforcement de la laïcité au Québec](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20260324/430741.html) | 1 | freedom of religion | Merci, Mme la Présidente. Quand tu es un jeune parent, puis que l'éducatrice de ton enfant porte un voile, puis que c'est une personne bienveillante, attentionn |
 | 24 February 2026 | [Motions sans préavis](https://www.assnat.qc.ca/fr/travaux-parlementaires/assemblee-nationale/43-2/journal-debats/20260224/428417.html) | 1 | free speech, privacy and civil liberties | «Qu'elle rappelle que la liberté d'expression des parlementaires, y compris lorsqu'ils expriment des préoccupations sur le climat politique, est essentielle à l |

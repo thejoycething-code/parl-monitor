@@ -30,7 +30,7 @@ Nova Scotia House of Assembly. One profile per member with a record on our groun
 | [Dave Ritcey](dave-ritcey-dave-ritcey.md) | Progressive Conservative | Turo-Bible Hill-Millbrook-Salmon River | sitting | 0 | 0 | 1 |
 | [Ryan Robicheau](ryan-robicheau-ryan-robicheau.md) | Progressive Conservative | Clare | sitting | 0 | 0 | 3 |
 | [Melissa Sheehy-Richard](melissa-sheehy-richard-melissa-sheehy-richard.md) | Progressive Conservative | Hants West | sitting | 0 | 0 | 1 |
-| [Elizabeth Smith-McCrossin](elizabeth-smith-mccrossin-elizabeth-smith-mccrossin.md) | Independent | Cumberland North | sitting | 0 | 2 | 9 |
+| [Elizabeth Smith-McCrossin](elizabeth-smith-mccrossin-elizabeth-smith-mccrossin.md) | Independent | Cumberland North | sitting | 0 | 2 | 10 |
 | [Michelle Thompson](michelle-thompson-michelle-thompson.md) | Progressive Conservative | Antigonish | sitting | 0 | 0 | 11 |
 | [Fred Tilley](fred-tilley-fred-tilley.md) | Progressive Conservative | Northside-Westmount | sitting | 0 | 0 | 1 |
 | [John White](john-white-john-white.md) | Progressive Conservative | Glace Bay-Dominion | sitting | 0 | 0 | 1 |
@@ -50,7 +50,7 @@ Nova Scotia House of Assembly. One profile per member with a record on our groun
 | [Randy Delorey](randy-delorey-randy-delorey.md) |  | Antigonish | former | 0 | 2 | 5 |
 | [Darrell Dexter](darrell-dexter-darrell-dexter.md) |  | Cole Harbour | former | 0 | 0 | 5 |
 | [Lena Metlege Diab](lena-metlege-diab-lena-m-diab.md) |  | Halifax Armdale | former | 0 | 3 | 3 |
-| [Rafah DiCostanzo](rafah-dicostanzo-rafah-dicostanzo.md) |  | Clayton Park West | former | 0 | 2 | 8 |
+| [Rafah DiCostanzo](rafah-dicostanzo-rafah-dicostanzo.md) |  | Clayton Park West | former | 0 | 2 | 9 |
 | [Pat Dunn](pat-dunn-patrick-dunn.md) |  | Pictou Centre | former | 0 | 3 | 2 |
 | [Pam Eyking](pam-eyking-pam-eyking.md) |  | Victoria-The Lakes | former | 0 | 1 | 0 |
 | [Terry Farrell](terry-farrell-terry-farrell.md) |  | Cumberland North | former | 0 | 1 | 0 |

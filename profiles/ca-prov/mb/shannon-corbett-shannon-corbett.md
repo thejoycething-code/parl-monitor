@@ -27,10 +27,11 @@ Recorded positions (1): “Yea” 1. Only divisions whose printed totals match t
 |---|---|---|---|---|
 | 2 June 2025 | Yea | NDP (at the vote) | [Bill 43 The Human Rights Code Amendment Act Third Reading (It was agreed to, on the following division, 33-16)](https://www.gov.mb.ca/legislature/business/43rd/2nd/votes_063.pdf) | sex based rights |
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (2)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 17 March 2026 | [Bill 232-The Autism Strategy Act - Debate](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_29a/h29a.html) | 1 | parental rights education | The St. Amant School outreach team, for example, provides expert, intensive, multidisciplinary team mentorship to six to seven schools per year in Manitoba that |
 | 22 April 2025 | [Res. 10-New Schools](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_45a/h45a.html) | 1 | sex based rights, parental rights education | While we are looking out for our children, I would like to take a trip down memory lane. The member from Fort Whyte put out an alarming ad that was more than ju |

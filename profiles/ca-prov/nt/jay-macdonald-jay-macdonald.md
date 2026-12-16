@@ -1,4 +1,4 @@
-# Jay Macdonald
+# Jay MacDonald
 
 Northwest Territories, Legislative Assembly of the Northwest Territories. From the parliamentary monitor's store; positions are as the record gives them. Index: [Northwest Territories members](index.md).
 

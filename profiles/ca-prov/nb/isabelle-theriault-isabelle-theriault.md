@@ -21,13 +21,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Caraquet; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Caraquet; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Liberal Party, Caraquet (roster)
-- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
+- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 30 October 2026 (party-hansard)
 
 ## 5CA placement
 
 - Abortion (New Brunswick): **--**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (4)
@@ -41,7 +41,7 @@ Recorded positions (4): “Yea” 3, “Nay” 1. Only divisions whose printed t
 | 31 May 2022 | Nay | Liberal Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Yea | Liberal Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (19)
+## Debates on our ground they spoke in (20)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -63,6 +63,7 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 7 December 2021 | [Statements of Condolence and Congratulation](https://www.legnb.ca/content/house_business/60/1/hansard/55%202021-12-07bil.pdf) | 1 | organ donation and transplant ethics | Mr. D’Amours waiting for an organ transplant will surely not have missed one cynical irony. The current government committed to passing Avery’s Law by the end o |
 | 5 November 2021 | [Statements by Ministers](https://www.legnb.ca/content/house_business/60/1/hansard/43%202021-11-05bil.pdf) | 1 | abortion | As for me, my young son has been in the anteroom for four days because your government is not able to resolve this strike. My son is not in school right now; he |
 | 2 June 2021 | [Tourisme](https://www.legnb.ca/content/house_business/60/1/hansard/33%202021-06-02bil.pdf) | 1 | abortion | Given that this government boasts about getting women elected, perhaps they should be allowed to speak. So, here is my question for the minister an member for S |
+| 17 December 2020 | [Langues officielles](https://www.legnb.ca/content/house_business/60/1/hansard/13%202020-12-17bil.pdf) | 1 | abortion | Will the Minister of Transportation and Infrastructure support Clinic 554 and the expansion of abortion services? Moreover, will she encourage her colleagues to |
 | 17 December 2020 | [Statements by Ministers](https://www.legnb.ca/content/house_business/60/1/hansard/13%202020-12-17bil.pdf) | 1 | abortion | Since the minister is talking about sexual violence, I just want to make a connection, because Clinic 554 takes in victims of sexual violence and helps them hea |
 | 17 December 2020 | [Debate on the Motion](https://www.legnb.ca/content/house_business/60/1/hansard/13%202020-12-17bil.pdf) | 2 | abortion | We have also expanded access to Mifegymiso. Medicare now covers access to this abortion pill, which allows for termination of pregnancy up to day 49. We were th |
 | 18 November 2020 | [Notices of Motions](https://www.legnb.ca/content/house_business/60/1/hansard/03%202020-11-18bil.pdf) | 1 | abortion | WHEREAS insufficient access to abortion services represents a danger to the health and safety of those requiring them; |

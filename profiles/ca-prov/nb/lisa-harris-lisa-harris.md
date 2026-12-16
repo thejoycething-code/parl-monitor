@@ -17,7 +17,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 58th Legislature: party not recorded, Miramichi Bay-Neguac; 24 October 2014 to 5 June 2015 (journal-58-1)
 - 58th Legislature: party not recorded, Miramichi Bay-Neguac; 1 December 2015 to 2 November 2016 (journal-58-2)
 - 58th Legislature: party not recorded, Miramichi Bay-Neguac; 2 November 2016 to 24 October 2017 (journal-58-3)
-- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 1 February 2018 (party-hansard)
+- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 9 February 2018 (party-hansard)
 - 58th Legislature: party not recorded, Miramichi Bay-Neguac; 24 October 2017 to 16 March 2018 (journal-58-4)
 - 59th Legislature: party not recorded, Miramichi Bay-Neguac; 23 October 2018 to 3 November 2018 (journal-59-1)
 - 59th Legislature: Liberal Party of New Brunswick, seat not recorded; 2 November 2018 to 18 June 2020 (party-hansard)
@@ -39,7 +39,7 @@ Recorded positions (1): “Yea” 1. Only divisions whose printed totals match t
 |---|---|---|---|---|
 | 17 December 2020 | Yea | Liberal Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (5)
+## Debates on our ground they spoke in (6)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -50,3 +50,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 6 June 2019 | [Debate on Motion](https://www.legnb.ca/content/house_business/59/2/hansard/35%202019-06-06b.pdf) | 1 | organ donation and transplant ethics | Also, Mr. Speaker, a friend of mine has put in to be a live organ donor for a person she cares about very |
 | 14 May 2019 | [Statements of Condolence and Congratulation](https://www.legnb.ca/content/house_business/59/2/hansard/25%202019-05-14b.pdf) | 1 | gender medicine children | Tavistock, who passed away at University Hospital, London, on Sunday, May 5, 2019. She was born in Miramichi on October 21, 1961, the daughter of Vaughan and El |
 | 14 May 2019 | [Social Programs](https://www.legnb.ca/content/house_business/59/2/hansard/25%202019-05-14b.pdf) | 1 | abortion | A story in the Times & Transcript today talked about a few parents who think it was wrong to get rid of the benefit. “Every little bit helps”, said Kim Daborn, |
+| 9 May 2019 | Statements by Members | 1 | organ donation and transplant ethics | I want to thank Avery for being an organ donor and for seeing the world in such a beautiful way. I also want to recognize his parents, Michelle and Tyson Astle, |

@@ -13,6 +13,8 @@ Yukon, Yukon Legislative Assembly. From the parliamentary monitor's store; posit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 33th Legislature: Yukon Party, Porter Creek North (past-members)
+- 33th Legislature: Yukon Party, seat not recorded; 11 October 2011 to 4 November 2013 (party-reviewed)
+- 33th Legislature: Yukon Party, Porter Creek North; 4 November 2013 to 26 May 2016 (party-hansard)
 
 ## Debates on our ground they spoke in (9)
 

@@ -25,15 +25,16 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Freedom of religion (Ontario): **+**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-on-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (14)
+## Votes on our ground (15)
 
-Recorded positions (14): “Yea” 8, “Nay” 6. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (15): “Yea” 9, “Nay” 6. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 3 November 2022 | Yea | PC (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Third Reading (Carried on the following division, 74-34)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 November 2022 | Yea | PC (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Second Reading (Carried on the following division, 76-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 November 2022 | Yea | PC (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Time Allocation (Carried on the following division, 78-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
+| 31 October 2022 | Yea | PC (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 First Reading (result not recorded, 71-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-10-31/votes-proceedings) | free speech, privacy and civil liberties |
 | 1 June 2017 | Nay | PC (at the vote) | [Bill 89 Supporting Children, Youth and Families Act, 2017 Third Reading (Carried on the following division, 63-23)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-06-01/votes-proceedings) | sex based rights, parental rights education, migration |
 | 29 May 2017 | Nay | PC (at the vote) | [Bill 114 Anti-Racism Act, 2017 Time Allocation (Carried on the following division, 51-38)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-05-29/votes-proceedings) | free speech, privacy and civil liberties |
 | 18 May 2017 | Yea | PC (at the vote) | [Bill 129 Regulated Health Professions Amendment Act (Freedom of Conscience in H Second Reading (Lost on the following division, 23-39)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-05-18/votes-proceedings) | assisted dying |

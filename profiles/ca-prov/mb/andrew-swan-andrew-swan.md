@@ -16,13 +16,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 40th Legislature: NDP, Minto; 20 October 2011 to 15 March 2016 (hansard-cover)
 - 41th Legislature: NDP, Minto; 16 May 2016 to 3 June 2019 (hansard-cover)
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “Nay” 2, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (4): “Nay” 2, “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 1 June 2017 | Nay | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
+| 30 May 2017 | Yea | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 30 May 2017 | Yea | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Nay | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 

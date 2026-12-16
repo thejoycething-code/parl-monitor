@@ -17,7 +17,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 58th Legislature: party not recorded, Victoria-La-Vallée; 24 October 2014 to 5 June 2015 (journal-58-1)
 - 58th Legislature: party not recorded, Victoria-La Vallée; 1 December 2015 to 2 November 2016 (journal-58-2)
 - 58th Legislature: party not recorded, Victoria-La Vallée; 2 November 2016 to 24 October 2017 (journal-58-3)
-- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 1 February 2018 (party-hansard)
+- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 9 February 2018 (party-hansard)
 - 58th Legislature: party not recorded, Victoria-La Vallée; 24 October 2017 to 16 March 2018 (journal-58-4)
 - 59th Legislature: party not recorded, Victoria-La Vallée; 23 October 2018 to 3 November 2018 (journal-59-1)
 - 59th Legislature: Liberal Party of New Brunswick, seat not recorded; 2 November 2018 to 18 June 2020 (party-hansard)
@@ -28,13 +28,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Victoria-La Vallée; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Victoria-La Vallée; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Liberal Party, Grand Falls-Vallée-des-Rivières-Saint-Quentin (roster)
-- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
+- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 30 October 2026 (party-hansard)
 
 ## 5CA placement
 
 - Abortion (New Brunswick): **--**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (4)
@@ -48,7 +48,7 @@ Recorded positions (4): “Yea” 4. Only divisions whose printed totals match t
 | 3 June 2022 | Yea | Liberal Party of New Brunswick (at the vote) | [Bill 114 Child and Youth Well-Being Act Second Reading (it was resolved in the negative, 16-25)](https://www.legnb.ca/content/house_business/60/1/journals/82220603e.pdf) | sex based rights, parental rights education, surrogacy embryology |
 | 17 December 2020 | Yea | Liberal Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -64,3 +64,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 13 May 2021 | [Rents](https://www.legnb.ca/content/house_business/60/1/hansard/26%202021-05-13bil.pdf) | 1 | organ donation and transplant ethics | He said that this is very important to him, and it is important. He has lived through it. He knows many people. He has lost friends. He has lost friends who wer |
 | 11 December 2019 | [Introduction of Guests](https://www.legnb.ca/content/house_business/59/3/hansard/10%202019-12-11b.pdf) | 1 | free speech, privacy and civil liberties, freedom of religion | The Canadian Charter of Rights and Freedoms of 1982 is part of Canada’s Constitution. The Charter protects every Canadian’s right to be treated equally under th |
 | 27 November 2019 | [Government Motions re Business of House](https://www.legnb.ca/content/house_business/59/3/hansard/06%202019-11-27b.pdf) | 1 | free speech, privacy and civil liberties | Mr. Speaker, I spoke earlier about the importance of setting a good example for our youth. Well, let’s talk about our very own Minister of Education who feels i |
+| 11 June 2019 | [Government Motions re Business of House](https://www.legnb.ca/content/house_business/59/2/hansard/37%202019-06-11b.pdf) | 1 | free speech, privacy and civil liberties | However, there are concerns that are raised by this legislation. A few of them are related to its constitutionality. Some are related to the right to freedom of |

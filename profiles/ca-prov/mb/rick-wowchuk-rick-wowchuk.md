@@ -22,9 +22,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Sex based rights (Manitoba): **+**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “Nay” 8, “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (12): “Nay” 9, “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -38,6 +38,7 @@ Recorded positions (11): “Nay” 8, “Yea” 3. Only divisions whose printed 
 | 6 December 2018 | Nay | PC (at the vote) | [Bill 200 The Safe Access to Abortion Services Act Second Reading (It was negatived, on the following division, 11-32)](https://www.gov.mb.ca/legislature/business/41st/4th/votes_012.pdf) | abortion |
 | 1 June 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
 | 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
+| 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 
 ## Debates on our ground they spoke in (3)
@@ -46,6 +47,6 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
-| 6 May 2024 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_51/h51.html) | 1 | assisted dying | Legal and medical experts are deeply concerned that permitting Canadians suffering from depression and other mental illnesses to access euthanasia would undermi |
+| 6 May 2024 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_51/h51.html) | 1 | assisted dying | Persons struggling with mental health as their sole condition may access medical assistance in dying unless Parliament intervenes. |
 | 17 April 2024 | [Bill 30-The Unexplained Wealth Act (Criminal Property Forfeiture Act and Corporations Act Amended)](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_45/h45.html) | 1 | free speech, privacy and civil liberties | There's-another critic may say political targeting. Opponents may raise concerns about the act being used for political targeting. They may argue authorities co |
 | 19 November 2020 | [Bill 202-The Health Services Insurance Amendment Act (Personal Care Home Staffing Guidelines)](https://www.gov.mb.ca/legislature/hansard/42nd_3rd/vol_18a/h18a.html) | 1 | assisted dying | With the recent public health orders, in-patient visitations to hospitals or health-care centres have been suspended, with exceptions made on an on-case-by-case |

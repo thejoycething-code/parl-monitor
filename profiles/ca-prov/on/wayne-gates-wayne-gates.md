@@ -17,17 +17,18 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: NDP, Niagara Falls; 11 July 2018 to 28 April 2022 (hansard-cover)
 - 42th Legislature: NDP, NiagaraFalls; 13 July 2020 to 21 April 2021 (hansard-cover)
 - 43th Legislature: NDP, Niagara Falls; 8 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: NDP, Niagara Falls; 14 April 2025 to 8 December 2026 (hansard-cover)
+- 44th Legislature: NDP, Niagara Falls; 14 April 2025 to 10 December 2026 (hansard-cover)
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “Nay” 8, “Yea” 7. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (16): “Nay” 9, “Yea” 7. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Third Reading (Carried on the following division, 74-34)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Second Reading (Carried on the following division, 76-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Time Allocation (Carried on the following division, 78-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
+| 31 October 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 First Reading (result not recorded, 71-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-10-31/votes-proceedings) | free speech, privacy and civil liberties |
 | 7 December 2021 | Nay | NDP (at the vote) | [Bill 37 Providing More Care, Protecting Seniors, and Building More Beds Act, 2 Closure (Carried on the following division, 46-24)](https://www.ola.org/en/legislative-business/house-documents/parliament-42/session-2/2021-12-07/votes-proceedings) | sex based rights, migration |
 | 30 May 2017 | Nay | NDP (at the vote) | [Bill 89 Supporting Children, Youth and Families Act, 2017 Time Allocation (Carried on the following division, 52-40)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-05-30/votes-proceedings) | sex based rights, parental rights education, migration |
 | 29 May 2017 | Nay | NDP (at the vote) | [Bill 114 Anti-Racism Act, 2017 Time Allocation (Carried on the following division, 51-38)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-05-29/votes-proceedings) | free speech, privacy and civil liberties |

@@ -21,13 +21,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Edmundston-Madawaska Centre; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Edmundston-Madawaska Centre; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Liberal Party, Edmundston-Vallée-des-Rivières (roster)
-- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
+- 61th Legislature: Liberal Party of New Brunswick, seat not recorded; 27 November 2024 to 30 October 2026 (party-hansard)
 
 ## 5CA placement
 
 - Abortion (New Brunswick): **--**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)
@@ -48,7 +48,7 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
-| 11 May 2023 | [Organ Donation](https://www.legnb.ca/content/house_business/60/2/hansard/35%202023-05-11bil.pdf) | 2 | organ donation and transplant ethics | Right now, there are not enough donations to meet the need. Is the Minister of Health prepared to support the bill on deemed consent for organ donation that, on |
+| 11 May 2023 | [Organ Donation](https://www.legnb.ca/content/house_business/60/2/hansard/35%202023-05-11bil.pdf) | 3 | organ donation and transplant ethics | Right now, there are not enough donations to meet the need. Is the Minister of Health prepared to support the bill on deemed consent for organ donation that, on |
 | 11 May 2023 | [Government Motions re Business of House](https://www.legnb.ca/content/house_business/60/2/hansard/35%202023-05-11bil.pdf) | 1 | organ donation and transplant ethics | Some of them have since passed away, life being what it is, but some of them were lucky enough to have their lives extended by about thirty years. As for those |
 | 10 May 2023 | [Point of Order](https://www.legnb.ca/content/house_business/60/2/hansard/34%202023-05-10bil.pdf) | 1 | organ donation and transplant ethics | We are therefore tabling this bill because we want to put a system in place and make sure we can speed up the process. There are people in New Brunswick and Can |
 | 10 May 2023 | [Debate on Second Reading of Bill 39](https://www.legnb.ca/content/house_business/60/2/hansard/34%202023-05-10bil.pdf) | 1 | organ donation and transplant ethics | Now the government is introducing a bill like this one. By the way, Mr. Speaker, I would like to take a moment to pass on a little message about the bills. You |

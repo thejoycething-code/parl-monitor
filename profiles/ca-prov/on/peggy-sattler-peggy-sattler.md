@@ -19,7 +19,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: NDP, LondonWest; 3 December 2019 to 3 December 2019 (hansard-cover)
 - 43th Legislature: NDP, London West; 8 August 2022 to 12 December 2024 (hansard-cover)
 - 43th Legislature: NDP, London W est; 16 October 2023 to 16 October 2023 (hansard-cover)
-- 44th Legislature: NDP, London West; 14 April 2025 to 8 December 2026 (hansard-cover)
+- 44th Legislature: NDP, London West; 14 April 2025 to 10 December 2026 (hansard-cover)
 
 ## 5CA placement
 
@@ -29,15 +29,16 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Freedom of religion (Ontario): **--**: a vote, 10 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-on-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (14)
+## Votes on our ground (15)
 
-Recorded positions (14): “Yea” 8, “Nay” 6. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (15): “Yea” 8, “Nay” 7. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Third Reading (Carried on the following division, 74-34)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Second Reading (Carried on the following division, 76-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Time Allocation (Carried on the following division, 78-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
+| 31 October 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 First Reading (result not recorded, 71-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-10-31/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 March 2022 | Yea | NDP (at the vote) | [Bill 67 Racial Equity in the Education System Act, 2022 Second Reading (Carried on the following division, 72-1)](https://www.ola.org/en/legislative-business/house-documents/parliament-42/session-2/2022-03-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 25 October 2017 | Yea | NDP (at the vote) | [Bill 163 Protecting a Woman's Right to Access Abortion Services Act, 2017 Third Reading (Carried on the following division, 86-1)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-10-25/votes-proceedings) | abortion |
 | 17 October 2017 | Yea | NDP (at the vote) | [Bill 163 Protecting a Woman's Right to Access Abortion Services Act, 2017 Second Reading (Carried on the following division, 85-1)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-10-17/votes-proceedings) | abortion |
@@ -50,12 +51,13 @@ Recorded positions (14): “Yea” 8, “Nay” 6. Only divisions whose printed 
 | 29 November 2016 | Yea | NDP (at the vote) | [Bill 28 All Families Are Equal Act (Parentage and Related Registrations Statut Third Reading (Carried on the following division, 79-0)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2016-11-29/votes-proceedings) | parental rights education, surrogacy embryology |
 | 28 October 2015 | Yea | NDP (at the vote) | [Bill 52 Protection of Public Participation Act, 2015 Third Reading (Carried on the following division, 87-7)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-1/2015-10-28/votes-proceedings) | free speech, privacy and civil liberties |
 
-## Debates on our ground they spoke in (64)
+## Debates on our ground they spoke in (65)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 9 December 2026 | [Protect Ontario Families and Communities Act, 2026](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-12-09/hansard) | 1 | free speech, privacy and civil liberties | There will be a vote, we expect, on this bill tomorrow, and we do expect that this bill will pass. Although I stated earlier our support for the new protections |
 | 25 May 2026 | [2SLGBTQIA+ community supports](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2026-05-25/hansard) | 1 | free speech, privacy and civil liberties | It calls on us to increase funding for inclusive, transitional and supportive housing; to mandate the inclusion of 2SLGBTQIA+ content in all Ontario public scho |
 | 5 June 2025 | [Anniversary of attack in London](https://www.ola.org/en/legislative-business/house-documents/parliament-44/session-1/2025-06-05/hansard) | 1 | free speech, privacy and civil liberties | I seek unanimous consent for a moment of silence to remember London’s Afzaal family, who lost their lives on June 6, 2021, in an act of Islamophobic terror, and |
 | 6 June 2024 | [Islamophobia](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2024-06-06/hansard) | 1 | free speech, privacy and civil liberties | My question is to the Premier. Speaker, today marks three years since the hate-motivated terror attack that took the lives of four members of London’s Afzaal fa |

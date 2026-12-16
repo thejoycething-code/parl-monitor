@@ -23,4 +23,4 @@ Recorded positions (1): “Yea” 1. Only divisions whose printed totals match t
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 April 2010 | Yea | not dated at the vote | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
+| 27 April 2010 | Yea | PLQ (at the vote) | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |

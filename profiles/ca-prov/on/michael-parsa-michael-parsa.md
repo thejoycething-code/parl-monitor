@@ -15,7 +15,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 42th Legislature: PC, Aurora - Oak Ridges - Richmond Hill; 11 July 2018 to 28 April 2022 (hansard-cover)
 - 42th Legislature: PC, Aurora - Oak Ridges - Richm ond Hill; 2 October 2018 to 18 December 2018 (hansard-cover)
 - 43th Legislature: PC, Aurora - Oak Ridges - Richmond Hill; 8 August 2022 to 12 December 2024 (hansard-cover)
-- 44th Legislature: PC, Aurora - Oak Ridges - Richmond Hill; 14 April 2025 to 8 December 2026 (hansard-cover)
+- 44th Legislature: PC, Aurora - Oak Ridges - Richmond Hill; 14 April 2025 to 10 December 2026 (hansard-cover)
 
 ## Votes on our ground (6)
 

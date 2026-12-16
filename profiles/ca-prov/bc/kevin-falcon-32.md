@@ -13,8 +13,8 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 39th Legislature: British Columbia Liberal Party, seat not recorded; 25 August 2009 to 14 March 2013 (party-hansard)
-- 39th Legislature: British Columbia Liberal Party, Surrey-Cloverdale; 25 August 2009 to now (api)
-- 42th Legislature: British Columbia United, Vancouver-Quilchena; 7 December 2020 to now (api)
+- 39th Legislature: British Columbia Liberal Party, Surrey-Cloverdale; 25 August 2009 to 16 April 2013 (api)
+- 42th Legislature: British Columbia United, Vancouver-Quilchena; 7 December 2020 to 21 September 2024 (api)
 - 42th Legislature: British Columbia Liberal Party, seat not recorded; 17 May 2022 to 6 April 2023 (party-hansard)
 - 42th Legislature: British Columbia United, seat not recorded; 17 April 2023 to 16 May 2024 (party-hansard)
 

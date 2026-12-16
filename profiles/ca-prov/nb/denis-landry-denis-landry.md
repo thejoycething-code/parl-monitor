@@ -13,7 +13,9 @@ New Brunswick, Legislative Assembly of New Brunswick. From the parliamentary mon
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 56th Legislature: party not recorded, Centre-Péninsule-Saint-Sauveur; 17 November 2009 to 16 April 2010 (library-56-4)
+- 56th Legislature: Liberal Party of New Brunswick, seat not recorded; 26 November 2009 to 14 April 2010 (party-hansard)
 - 57th Legislature: party not recorded, Centre-Péninsule-Saint-Sauveur; 27 October 2010 to 10 June 2011 (journal-57-1-bridge)
+- 57th Legislature: Liberal Party of New Brunswick, seat not recorded; 16 December 2010 to 25 April 2014 (party-hansard)
 - 57th Legislature: party not recorded, Centre-Péninsule-Saint-Sauveur; 23 November 2011 to 27 November 2012 (journal-57-2)
 - 57th Legislature: party not recorded, Centre-Péninsule-Saint-Sauveur; 27 November 2012 to 5 November 2013 (journal-57-3)
 - 57th Legislature: party not recorded, Centre-Péninsule-Saint-Sauveur; 5 November 2013 to 29 July 2014 (journal-57-4)
@@ -22,7 +24,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 58th Legislature: party not recorded, Bathurst East-Nepisiguit-Saint-Isidore; 24 October 2014 to 5 June 2015 (journal-58-1)
 - 58th Legislature: party not recorded, Bathurst East-Nepisiguit-Saint-Isidore; 1 December 2015 to 2 November 2016 (journal-58-2)
 - 58th Legislature: party not recorded, Bathurst East-Nepisiguit-Saint Isidore; 2 November 2016 to 24 October 2017 (journal-58-3)
-- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 1 February 2018 (party-hansard)
+- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 9 February 2018 (party-hansard)
 - 58th Legislature: party not recorded, Bathurst East-Nepisiguit-Saint Isidore; 24 October 2017 to 16 March 2018 (journal-58-4)
 - 59th Legislature: party not recorded, Bathurst East-Nepisiguit-Saint Isidore; 23 October 2018 to 3 November 2018 (journal-59-1)
 - 59th Legislature: Liberal Party of New Brunswick, seat not recorded; 2 November 2018 to 18 June 2020 (party-hansard)
@@ -47,10 +49,11 @@ Recorded positions (3): “Yea” 2, “Nay” 1. Only divisions whose printed t
 | 31 May 2022 | Nay | Liberal Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Yea | Liberal Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (2)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 24 November 2022 | [Statement](https://www.legnb.ca/content/house_business/60/2/hansard/15%202022-11-24bil.pdf) | 1 | assisted dying | Those are legacies, Mr. Speaker, of which I can say that I am proud, because they help people across the province. Some members may disagree, but what I am most |
+| 16 November 2016 | Debate on Second Reading of Bill 14 | 1 | assisted dying | Les modifications feraient en sorte que la Loi sur les coroners précise que les décès à la suite de l’aide médicale à mourir ne seront pas signalés au coroner, |

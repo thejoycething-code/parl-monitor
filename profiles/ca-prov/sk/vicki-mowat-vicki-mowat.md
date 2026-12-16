@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 28th Legislature: NDP, Saskatoon Fairview; 25 October 2017 to 3 July 2020 (hansard-cover)
 - 29th Legislature: NDP, Saskatoon Fairview; 30 November 2020 to 16 May 2024 (hansard-cover)
-- 30th Legislature: NDP, Saskatoon Fairview; 25 November 2024 to 7 December 2026 (hansard-cover)
+- 30th Legislature: NDP, Saskatoon Fairview; 25 November 2024 to 10 December 2026 (hansard-cover)
 
 ## 5CA placement
 

@@ -1,12 +1,12 @@
-# Jeffrey Dwyer
+# Jeff Dwyer
 
 Newfoundland and Labrador, House of Assembly of Newfoundland and Labrador. From the parliamentary monitor's store; positions are as the record gives them. Index: [Newfoundland and Labrador members](index.md).
 
-- **Party:** not recorded; latest seen in the member list
-- **District:** not recorded
-- **Status:** former member
+- **Party:** Progressive Conservative; latest seen in the member list
+- **District:** Placentia West - Bellevue
+- **Status:** sitting, on the legislature's current list
 - **Role:** Member of the House of Assembly (MHA)
-- **Source id:** `jeffrey-dwyer`
+- **Source id:** `jeff-dwyer`
 
 ## Terms
 
@@ -18,6 +18,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Legislature not recorded: party not recorded, Placentia West - Bellevue; 1 January 2022 to 31 December 2022 (summary-2022)
 - Legislature not recorded: party not recorded, Placentia West - Bellevue; 1 January 2023 to 31 December 2023 (summary-2023)
 - Legislature not recorded: party not recorded, Placentia West - Bellevue; 1 January 2024 to 31 December 2024 (summary-2024-bridged)
+- Legislature not recorded: party not recorded, Placentia West - Bellevue; 1 January 2025 to 31 December 2025 (summary-2025)
+- 51th Legislature: Progressive Conservative, Placentia West - Bellevue (roster)
+- 51th Legislature: Progressive Conservative, seat not recorded; 14 October 2025 to 16 December 2026 (party-standings)
 
 ## Debates on our ground they spoke in (1)
 

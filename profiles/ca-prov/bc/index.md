@@ -57,7 +57,7 @@ Legislative Assembly of British Columbia. One profile per member with a record o
 | [Jody Toor](jody-toor-381.md) | Conservative Party of British Columbia | Langley-Willowbrook | sitting | 3 | 4 | 1 |
 | [Jeremy Valeriote](jeremy-valeriote-355.md) | British Columbia Green Party | West Vancouver-Sea to Sky | sitting | 5 | 5 | 4 |
 | [Misty Van Popta](misty-van-popta-380.md) | Conservative Party of British Columbia | Langley-Walnut Grove | sitting | 2 | 2 | 0 |
-| [Á'a:líya Warbus](a-a-liya-warbus-363.md) | Conservative Party of British Columbia | Chilliwack-Cultus Lake | sitting | 3 | 3 | 0 |
+| [Á'a:líya Warbus](a-a-liya-warbus-363.md) | Conservative Party of British Columbia | Chilliwack-Cultus Lake | sitting | 3 | 3 | 2 |
 | [Teresa Wat](teresa-wat-85.md) | Conservative Party of British Columbia | Richmond-Bridgeport | sitting | 3 | 6 | 11 |
 | [Jennifer Whiteside](jennifer-whiteside-86.md) | British Columbia New Democratic Party | New Westminster-Coquitlam | sitting | 5 | 6 | 2 |
 | [David Williams](david-williams-397.md) | Conservative Party of British Columbia | Salmon Arm-Shuswap | sitting | 3 | 4 | 1 |
@@ -85,7 +85,7 @@ Legislative Assembly of British Columbia. One profile per member with a record o
 | [Dallas Brodie](dallas-brodie-407.md) | Independent | Vancouver-Quilchena | former | 6 | 5 | 3 |
 | [Stephanie Cadieux](stephanie-cadieux-88.md) | British Columbia United | Surrey South | former | 0 | 2 | 1 |
 | [Hon Chan](hon-chan-394.md) | Independent | Richmond Centre | former | 3 | 4 | 1 |
-| [Susie Chant](susie-chant-14.md) | British Columbia New Democratic Party | North Vancouver-Seymour | former | 5 | 6 | 9 |
+| [Susie Chant](susie-chant-14.md) | British Columbia New Democratic Party | North Vancouver-Seymour | former | 5 | 6 | 10 |
 | [Brent Chapman](brent-chapman-401.md) | Conservative Party of British Columbia | Surrey South | former | 3 | 2 | 0 |
 | [Katrina Chen](katrina-chen-15.md) | British Columbia New Democratic Party | Burnaby-Lougheed | former | 0 | 3 | 0 |
 | [Paul Choi](paul-choi-361.md) | British Columbia New Democratic Party | Burnaby South-Metrotown | former | 5 | 5 | 0 |
@@ -119,6 +119,7 @@ Legislative Assembly of British Columbia. One profile per member with a record o
 | [Simon Gibson](simon-gibson-99.md) | British Columbia Liberal Party | Abbotsford-Mission | former | 0 | 2 | 3 |
 | [Rick Glumac](rick-glumac-36.md) | British Columbia New Democratic Party | Port Moody-Burquitlam | former | 5 | 8 | 3 |
 | [Kelly Greene](kelly-greene-37.md) | British Columbia New Democratic Party | Richmond-Steveston | former | 5 | 6 | 0 |
+| [Wm. Scott Hamilton](wm-scott-hamilton-128.md) | British Columbia Liberal Party | Delta North | former | 0 | 0 | 1 |
 | [Sue Hammell](sue-hammell-129.md) | British Columbia New Democratic Party | Surrey-Green Timbers | former | 0 | 0 | 3 |
 | [Dave S. Hayer](dave-s-hayer-198.md) | British Columbia Liberal Party | Surrey-Tynehead | former | 0 | 0 | 1 |
 | [Linda Hepner](linda-hepner-404.md) | Conservative Party of British Columbia | Surrey-Serpentine River | former | 3 | 4 | 0 |

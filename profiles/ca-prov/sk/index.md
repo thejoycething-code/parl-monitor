@@ -7,12 +7,12 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 | [Chris Beaudry](chris-beaudry-chris-beaudry.md) | SP | Kelvington-Wadena | sitting | 0 | 0 | 3 |
 | [Carla Beck](carla-beck-carla-beck.md) | NDP | Regina Lakeview | sitting | 1 | 11 | 11 |
 | [Brent Blakley](brent-blakley-brent-blakley.md) | NDP | Regina Wascana Plains | sitting | 0 | 0 | 2 |
-| [Bhajan Brar](bhajan-brar-bhajan-brar.md) | NDP | Regina Pasqua | sitting | 0 | 0 | 2 |
+| [Bhajan Brar](bhajan-brar-bhajan-brar.md) | NDP | Regina Pasqua | sitting | 0 | 0 | 3 |
 | [Kim Breckner](kim-breckner-kim-breckner.md) | NDP | Saskatoon Riversdale | sitting | 0 | 0 | 2 |
 | [Terri Bromm](terri-bromm-terri-bromm.md) | SP | Carrot River Valley | sitting | 0 | 0 | 2 |
 | [Noor Burki](noor-burki-noor-burki.md) | NDP | Regina Coronation Park | sitting | 1 | 11 | 3 |
 | [Lori Carr](lori-carr-lori-carr.md) | SP | Estevan-Big Muddy | sitting | 1 | 11 | 4 |
-| [David Chan](david-chan-david-chan.md) | SP | Yorkton | sitting | 0 | 0 | 1 |
+| [David Chan](david-chan-david-chan.md) | SP | Yorkton | sitting | 0 | 0 | 2 |
 | [Ken Cheveldayoff](ken-cheveldayoff-ken-cheveldayoff.md) | SP | Saskatoon Willowgrove | sitting | 1 | 10 | 4 |
 | [April ChiefCalf](april-chiefcalf-april-chiefcalf.md) | NDP | Saskatoon Westview | sitting | 0 | 0 | 4 |
 | [Jared Clarke](jared-clarke-jared-clarke.md) | NDP | Regina Walsh Acres | sitting | 1 | 11 | 5 |
@@ -46,13 +46,13 @@ Legislative Assembly of Saskatchewan. One profile per member with a record on ou
 | [Nicole Sarauer](nicole-sarauer-nicole-sarauer.md) | NDP | Regina Douglas Park | sitting | 1 | 11 | 17 |
 | [Brittney Senger](brittney-senger-brittney-senger.md) | NDP | Saskatoon Southeast | sitting | 0 | 0 | 3 |
 | [Doug Steele](doug-steele-doug-steele.md) | SP | Cypress Hills | sitting | 1 | 1 | 0 |
-| [Nathaniel Teed](nathaniel-teed-nathaniel-teed.md) | NDP | Saskatoon Meewasin | sitting | 1 | 11 | 31 |
+| [Nathaniel Teed](nathaniel-teed-nathaniel-teed.md) | NDP | Saskatoon Meewasin | sitting | 1 | 11 | 32 |
 | [James Thorsteinson](james-thorsteinson-james-thorsteinson.md) | SP | Cut Knife-Turtleford | sitting | 0 | 0 | 1 |
 | [Darcy Warrington](darcy-warrington-darcy-warrington.md) | NDP | Saskatoon Stonebridge | sitting | 0 | 0 | 1 |
 | [Kevin Weedmark](kevin-weedmark-kevin-weedmark.md) | SP | Moosomin-Montmartre | sitting | 0 | 0 | 1 |
 | [Michael Weger](michael-weger-michael-weger.md) | SP | Weyburn-Bengough | sitting | 0 | 0 | 3 |
 | [Trent Wotherspoon](trent-wotherspoon-trent-wotherspoon.md) | NDP | Regina Mount Royal | sitting | 1 | 10 | 12 |
-| [Aleana Young](aleana-young-aleana-young.md) | NDP | Regina South Albert | sitting | 1 | 11 | 10 |
+| [Aleana Young](aleana-young-aleana-young.md) | NDP | Regina South Albert | sitting | 1 | 11 | 11 |
 | [Colleen Young](colleen-young-colleen-young.md) | SP | Lloydminster | sitting | 1 | 11 | 4 |
 | [Denis Allchurch](denis-allchurch-denis-allchurch.md) |  |  | former | 0 | 0 | 1 |
 | [Pat Atkinson](pat-atkinson-pat-atkinson.md) |  |  | former | 0 | 0 | 2 |

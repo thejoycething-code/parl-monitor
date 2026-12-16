@@ -23,9 +23,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Sex based rights (Manitoba): **--**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “Yea” 9, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (12): “Yea” 10, “Nay” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -39,9 +39,10 @@ Recorded positions (11): “Yea” 9, “Nay” 2. Only divisions whose printed 
 | 6 December 2018 | Yea | NDP (at the vote) | [Bill 200 The Safe Access to Abortion Services Act Second Reading (It was negatived, on the following division, 11-32)](https://www.gov.mb.ca/legislature/business/41st/4th/votes_012.pdf) | abortion |
 | 1 June 2017 | Nay | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
 | 30 May 2017 | Yea | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
+| 30 May 2017 | Yea | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Nay | NDP (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 
-## Debates on our ground they spoke in (142)
+## Debates on our ground they spoke in (143)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -55,15 +56,16 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 5 March 2026 | [International Women's Day](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_23b/h23b.html) | 1 | abortion | Today we mark International Women's Day 2026. This year's theme: Rights. Justice. Action. For All Women and Girls, is both a declaration and a demand from women |
 | 2 June 2025 | [Bill 43-The Human Rights Code Amendment Act](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_63/h63.html) | 1 | sex based rights | A recorded vote, Honourable Speaker. |
 | 15 May 2025 | [International Day Against Homophobia, Transphobia and Biphobia](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_55b/h55b.html) | 1 | sex based rights | As allies, we have a responsibility to call out acts of homophobia, transphobia and biphobia every time they occur. These can be obvious attacks on the 2SLGBTQI |
-| 13 May 2025 | [Res. 14-Protecting Women's Health in Manitoba - Debate](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_53a/h53a.html) | 1 | abortion | It's important to put on the record and remind Manitobans that it took six years for us in this Manitoba Legislative Assembly to pass a safe access to abortion |
+| 13 May 2025 | [Res. 14-Protecting Women's Health in Manitoba - Debate](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_53a/h53a.html) | 1 | abortion | Nobody has the right to infringe on Manitobans' or any Canadian's right to be able to access abortion or any reproductive health care. And it's important to not |
 | 9 April 2025 | [International Day of Pink](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_39/h39.html) | 1 | sex based rights | Bill 48, The Human Rights Code Amendment Act, expands the list of protected characteristics in the Manitoba Human Rights Code to include gender expression, prot |
 | 6 March 2025 | [International Women's Day](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_22b/h22b.html) | 1 | abortion | Every day, we see more regressive and oppressive laws coming out of the US, some of them calling for the literal death of women who access abortion or, as of a |
 | 5 March 2025 | [Manitoba is Stronger Standing Together Against Donald Trump's Tariff Tax and Threats](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_21/h21.html) | 3 | abortion, parental rights education | And, you know, they've never been there for Manitobans. They've never stood up for Manitobans. You know, we were thinking that we weren't going to hear them act |
 | 22 November 2024 | [Increased Incidents of Intolerance and Bigotry](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_04/h04.html) | 1 | abortion, free speech, privacy and civil liberties, migration | On November 6, a man carried a sign on the campus of Guelph university reading: abortion is murder. This wasn't just an exercise in free speech, it represented |
 | 3 June 2024 | [Bill 8-The Safe Access to Abortion Services Act](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_66/h66.html) | 3 | abortion, free speech, privacy and civil liberties | I move, seconded by the Minister for Infrastructure and Transportation, that Bill 8, The Safe Access to Abortion Services Act, be concurred in and now read for |
-| 30 May 2024 | [Room 255](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_65b/h65b.html) | 1 | parental rights education | We had the first‑ever trans person elected. That's something that we can be so proud of. And our colleague was elected during a campaign that sought to harm in |
+| 30 May 2024 | [Room 255](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_65b/h65b.html) | 2 | parental rights education, free speech, privacy and civil liberties | We had the first‑ever trans person elected. That's something that we can be so proud of. And our colleague was elected during a campaign that sought to harm in |
 | 16 May 2024 | [International Day Against Homophobia, Transphobia and Biphobia](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_58b/h58b.html) | 1 | parental rights education | Manitobans showed up with signs at school board meetings and drag queen storytimes. They attended Brandon school board meetings in the hundreds. Thousands of pe |
 | 6 May 2024 | [GOVERNMENT BUSINESS](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_51/h51.html) | 1 | abortion | I would like to announce that the Standing Committee on Justice will meet on Wednesday, May 8, 2024, at 6 p.m. to consider: Bill 6, The Manitoba Assistance Amen |
+| 25 April 2024 | [Sexual Assault Awareness Month](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_50b/h50b.html) | 1 | parental rights education, free speech, privacy and civil liberties | Recently, I met with the Canadian Centre for Child Protection, who shared with me rampant reports of online exploitation and sextortion. Sextortion has risen ex |
 | 18 April 2024 | [GOVERNMENT BUSINESS](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_46b/h46b.html) | 1 | abortion | I am announcing that the following bills will be those classified as specified bills for this First Session of the 43rd Legislature: Bill 5, The Adult Literacy |
 | 20 March 2024 | [GOVERNMENT BUSINESS](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_33/h33.html) | 1 | abortion | Honourable Speaker, can you please call second reading of Bill 8, The Safe Access to Abortion Services Act; followed by the second reading of Bill 9, The Employ |
 | 20 March 2024 | [Bill 8-The Safe Access to Abortion Services Act](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_33/h33.html) | 2 | abortion, free speech, privacy and civil liberties, freedom of religion | I move, seconded by the Minister of Health, that Bill 8, The Safe Access to Abortion Services Act, be now read a second time and be referred to a committee of t |

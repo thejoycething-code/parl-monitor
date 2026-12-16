@@ -13,6 +13,7 @@ New Brunswick, Legislative Assembly of New Brunswick. From the parliamentary mon
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 57th Legislature: party not recorded, Dieppe Centre-Lewisville; 27 October 2010 to 10 June 2011 (journal-57-1-bridge)
+- 57th Legislature: Liberal Party of New Brunswick, seat not recorded; 16 December 2010 to 25 April 2014 (party-hansard)
 - 57th Legislature: party not recorded, Dieppe Centre-Lewisville; 23 November 2011 to 27 November 2012 (journal-57-2)
 - 57th Legislature: party not recorded, Dieppe Centre-Lewisville; 27 November 2012 to 5 November 2013 (journal-57-3)
 - 57th Legislature: party not recorded, Dieppe Centre-Lewisville; 5 November 2013 to 29 July 2014 (journal-57-4)
@@ -21,7 +22,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 58th Legislature: party not recorded, Dieppe; 24 October 2014 to 5 June 2015 (journal-58-1)
 - 58th Legislature: party not recorded, Dieppe; 1 December 2015 to 2 November 2016 (journal-58-2)
 - 58th Legislature: party not recorded, Dieppe; 2 November 2016 to 24 October 2017 (journal-58-3)
-- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 1 February 2018 (party-hansard)
+- 58th Legislature: Liberal Party of New Brunswick, seat not recorded; 4 November 2016 to 9 February 2018 (party-hansard)
 - 58th Legislature: party not recorded, Dieppe; 24 October 2017 to 16 March 2018 (journal-58-4)
 - 59th Legislature: party not recorded, Dieppe; 23 October 2018 to 3 November 2018 (journal-59-1)
 - 59th Legislature: Liberal Party of New Brunswick, seat not recorded; 2 November 2018 to 18 June 2020 (party-hansard)

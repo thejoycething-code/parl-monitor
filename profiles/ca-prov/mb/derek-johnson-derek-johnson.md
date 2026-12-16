@@ -22,9 +22,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Sex based rights (Manitoba): **+**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (11)
+## Votes on our ground (12)
 
-Recorded positions (11): “Nay” 8, “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (12): “Nay” 9, “Yea” 3. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -38,16 +38,18 @@ Recorded positions (11): “Nay” 8, “Yea” 3. Only divisions whose printed 
 | 6 December 2018 | Nay | PC (at the vote) | [Bill 200 The Safe Access to Abortion Services Act Second Reading (It was negatived, on the following division, 11-32)](https://www.gov.mb.ca/legislature/business/41st/4th/votes_012.pdf) | abortion |
 | 1 June 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
 | 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
+| 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 
-## Debates on our ground they spoke in (6)
+## Debates on our ground they spoke in (7)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
 | 5 March 2026 | [Condemning Political Violence](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_23b/h23b.html) | 1 | free speech, privacy and civil liberties | (1) Democracy is sustained through free speech, respectful debate and the peaceful exchange of ideas, never through violence or intimidation. |
-| 8 April 2025 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_38b/h38b.html) | 1 | assisted dying | (4) Legal and medical experts are deeply concerned that permitting Canadians suffering from depression and other mental illnesses to access euthanasia would und |
+| 2 December 2025 | [Bill 2-The Non-Consensual Distribution of Intimate Images Amendment Act](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_10b/h10b.html) | 1 | free speech, privacy and civil liberties | Victims wake up one day and discover that images of them, images they never took, never approved, never even imagined, are circulating online. We have seen case |
+| 8 April 2025 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_38b/h38b.html) | 1 | assisted dying | (1) Persons struggling with mental health as their sole condition may access medical assistance in dying unless Parliament intervenes. |
 | 8 October 2024 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_72b/h72b.html) | 2 | assisted dying | (1) Persons struggling with mental health as their sole condition may access medical assistance in dying unless Parliament intervenes. |
 | 25 April 2024 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_50b/h50b.html) | 1 | assisted dying | Honourable Speaker, could you please canvass the House to see if there's leave to allow the member for Interlake-Gimli to present the petition for the member fo |
 | 8 November 2017 | [Opposition Day Motion](https://www.gov.mb.ca/legislature/hansard/41st_2nd/vol_81/h81.html) | 1 | assisted dying | Bill 34 will protect individuals exercising their right to refuse to provide or help to provide medical assistance in dying by providing that a professional 're |

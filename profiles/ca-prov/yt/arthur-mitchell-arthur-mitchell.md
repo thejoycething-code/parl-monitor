@@ -12,7 +12,9 @@ Yukon, Yukon Legislative Assembly. From the parliamentary monitor's store; posit
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
+- 31th Legislature: Liberal Party, Copperbelt; 21 November 2005 to now (members-reviewed)
 - 32th Legislature: Liberal Party, Copperbelt (past-members)
+- 32th Legislature: Yukon Liberal Party, seat not recorded; 1 April 2010 to 10 October 2011 (party-reviewed)
 
 ## Debates on our ground they spoke in (1)
 

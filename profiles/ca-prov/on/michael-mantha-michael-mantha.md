@@ -27,15 +27,16 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Freedom of religion (Ontario): **--**: a vote, 15 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-on-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (18)
+## Votes on our ground (19)
 
-Recorded positions (18): “Yea” 11, “Nay” 7. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (19): “Yea” 11, “Nay” 8. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Third Reading (Carried on the following division, 74-34)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Second Reading (Carried on the following division, 76-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 November 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 Time Allocation (Carried on the following division, 78-33)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-11-03/votes-proceedings) | free speech, privacy and civil liberties |
+| 31 October 2022 | Nay | NDP (at the vote) | [Bill 28 Keeping Students in Class Act, 2022 First Reading (result not recorded, 71-32)](https://www.ola.org/en/legislative-business/house-documents/parliament-43/session-1/2022-10-31/votes-proceedings) | free speech, privacy and civil liberties |
 | 3 March 2022 | Yea | NDP (at the vote) | [Bill 67 Racial Equity in the Education System Act, 2022 Second Reading (Carried on the following division, 72-1)](https://www.ola.org/en/legislative-business/house-documents/parliament-42/session-2/2022-03-03/votes-proceedings) | free speech, privacy and civil liberties |
 | 25 October 2017 | Yea | NDP (at the vote) | [Bill 163 Protecting a Woman's Right to Access Abortion Services Act, 2017 Third Reading (Carried on the following division, 86-1)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-10-25/votes-proceedings) | abortion |
 | 17 October 2017 | Yea | NDP (at the vote) | [Bill 163 Protecting a Woman's Right to Access Abortion Services Act, 2017 Second Reading (Carried on the following division, 85-1)](https://www.ola.org/en/legislative-business/house-documents/parliament-41/session-2/2017-10-17/votes-proceedings) | abortion |

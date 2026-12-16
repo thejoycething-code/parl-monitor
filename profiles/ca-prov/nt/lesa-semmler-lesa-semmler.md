@@ -4,7 +4,7 @@ Northwest Territories, Legislative Assembly of the Northwest Territories. From t
 
 - **Party:** not recorded; latest seen in the member list
 - **Electoral district:** Inuvik Twin Lakes
-- **Status:** former member
+- **Status:** sitting, on the legislature's current list
 - **Role:** Member of the Legislative Assembly (MLA)
 - **Source id:** `lesa-semmler`
 

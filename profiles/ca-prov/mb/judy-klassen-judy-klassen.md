@@ -14,13 +14,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 41th Legislature: Lib., Kewatinook; 16 May 2016 to 3 June 2019 (hansard-cover)
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “Nay” 1, “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (3): “Yea” 2, “Nay” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 1 June 2017 | Nay | Lib. (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
+| 30 May 2017 | Yea | Lib. (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 30 May 2017 | Yea | Lib. (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 
 ## Debates on our ground they spoke in (3)

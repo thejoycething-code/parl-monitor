@@ -17,7 +17,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 58th Legislature: party not recorded, Fredericton South; 24 October 2014 to 5 June 2015 (journal-58-1)
 - 58th Legislature: party not recorded, Fredericton South; 1 December 2015 to 2 November 2016 (journal-58-2)
 - 58th Legislature: party not recorded, Fredericton South; 2 November 2016 to 24 October 2017 (journal-58-3)
-- 58th Legislature: Green Party of New Brunswick, seat not recorded; 4 November 2016 to 1 February 2018 (party-hansard)
+- 58th Legislature: Green Party of New Brunswick, seat not recorded; 4 November 2016 to 9 February 2018 (party-hansard)
 - 58th Legislature: party not recorded, Fredericton South; 24 October 2017 to 16 March 2018 (journal-58-4)
 - 59th Legislature: party not recorded, Fredericton South; 23 October 2018 to 3 November 2018 (journal-59-1)
 - 59th Legislature: Green Party of New Brunswick, seat not recorded; 2 November 2018 to 18 June 2020 (party-hansard)
@@ -28,13 +28,13 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 60th Legislature: party not recorded, Fredericton South; 25 October 2022 to 17 October 2023 (journal-60-2)
 - 60th Legislature: party not recorded, Fredericton South; 17 October 2023 to 7 June 2024 (journal-60-3)
 - 61th Legislature: Green Party, Fredericton Lincoln (roster)
-- 61th Legislature: Green Party of New Brunswick, seat not recorded; 27 November 2024 to 22 October 2026 (party-hansard)
+- 61th Legislature: Green Party of New Brunswick, seat not recorded; 27 November 2024 to 30 October 2026 (party-hansard)
 
 ## 5CA placement
 
 - Abortion (New Brunswick): **--**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)
@@ -49,7 +49,7 @@ Recorded positions (5): “Yea” 4, “Nay” 1. Only divisions whose printed t
 | 31 May 2022 | Nay | Green Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Yea | Green Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (22)
+## Debates on our ground they spoke in (26)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -69,6 +69,10 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 17 December 2020 | [Debate on the Proposed Amendment](https://www.legnb.ca/content/house_business/60/1/hansard/13%202020-12-17bil.pdf) | 1 | abortion | Politics are so interesting, are they not? My goodness. Up to this point in New Brunswick, the Conservatives and Liberals had a consensus on access to abortion, |
 | 26 May 2020 | [Petition 23](https://www.legnb.ca/content/house_business/59/3/hansard/23%202020-05-26b.pdf) | 1 | abortion | I stand today to table the names of New Brunswickers calling on the government to repeal the regulation that prevents abortion services from being funded by Med |
 | 10 December 2019 | [Petition 8](https://www.legnb.ca/content/house_business/59/3/hansard/09%202019-12-10b.pdf) | 1 | abortion | Thank you, Mr. Speaker. I stand today to table the names of New Brunswickers calling on the government to repeal its regulation that prevents abortion services |
+| 20 March 2019 | [Statements by Members](https://www.legnb.ca/content/house_business/59/2/hansard/14%202019-03-20b.pdf) | 1 | free speech, privacy and civil liberties | It was just 18 weeks ago that I rose in this House to stand in solidarity with New Brunswick’s Jewish community in the wake of the mass murder that was committe |
+| 13 December 2018 | [Petition 3](https://www.legnb.ca/content/house_business/59/2/hansard/11%202018-12-13b.pdf) | 1 | conversion practices | WHEREAS the practice of conversion therapy attempts to change one’s sexual orientation; |
+| 7 November 2017 | Déclarations de députés | 1 | free speech, privacy and civil liberties | Colleges and universities are supposed to be paragons of free speech, institutions where our youth learn to think critically and where faculty members have the |
+| 26 April 2017 | Condolences and Messages of Sympathy | 1 | assisted dying | She was such a tenacious champion for women’s rights in this province. She loomed large in the women’s movement for many, many years, particularly regarding rep |
 | 19 May 2016 | Déclarations de députés | 1 | sex based rights | We need to take similar action in New Brunswick to ensure that transgender New Brunswickers are protected from discrimination. This is perfect timing in New Bru |
 | 17 May 2016 | Présentation d’invités | 1 | abortion | I would like to recognize the presence in gallery this afternoon of a number of constituents of mine, many of whom are representatives of Reproductive Justice N |
 | 17 May 2016 | Petition 36 | 1 | abortion | Whereas Clinic 554 is a Fredericton-based family practice that offers an accredited integrated abortion health care service; |

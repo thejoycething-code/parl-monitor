@@ -12,8 +12,8 @@ Northwest Territories, Legislative Assembly of the Northwest Territories. From t
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 16th Legislature: party not recorded, Yellowknife Centre (hansard-cover)
-- 17th Legislature: party not recorded, Yellowknife Centre (hansard-cover)
+- 16th Legislature: party not recorded, Yellowknife Centre; ? to 25 August 2011 (hansard-cover)
+- 17th Legislature: party not recorded, Yellowknife Centre; ? to 8 October 2015 (hansard-cover)
 - 20th Legislature: party not recorded, Yellowknife Centre; ? to 6 November 2026 (hansard-cover)
 
 ## 5CA placement
@@ -23,13 +23,14 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Surrogacy embryology (Northwest Territories): **-**: AUTOMATIC verdict from our settled positions, 2026-11-06; weak (automatic verdict, not signed off).
 - From the provincial sheets (data/5ca/prov-5ca-nt-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “Yea” 1. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (2): “Yea” 2. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 6 November 2026 | Yea | not dated at the vote | [motion (carried, 9-0)](https://www.ntlegislativeassembly.ca/sites/default/files/hansard/2026-11/HN261106_0.pdf) | abortion, gender medicine children, surrogacy embryology |
+| 6 June 2013 | Yea | not dated at the vote | [motion (carried, 8-0)](https://www.ntlegislativeassembly.ca/sites/default/files/legacy/hn130606.pdf) | organ donation and transplant ethics |
 
 ## Debates on our ground they spoke in (9)
 

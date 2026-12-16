@@ -13,7 +13,7 @@ Saskatchewan, Legislative Assembly of Saskatchewan. From the parliamentary monit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 29th Legislature: NDP, Saskatoon Meewasin; 26 October 2022 to 16 May 2024 (hansard-cover)
-- 30th Legislature: NDP, Saskatoon Meewasin; 25 November 2024 to 7 December 2026 (hansard-cover)
+- 30th Legislature: NDP, Saskatoon Meewasin; 25 November 2024 to 10 December 2026 (hansard-cover)
 
 ## 5CA placement
 
@@ -38,12 +38,13 @@ Recorded positions (11): “Nay” 9, “Yea” 2. Only divisions whose printed 
 | 19 October 2023 | Nay | NDP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 Second Reading (it was agreed to, 37-11)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231019Minutes.pdf) | parental rights education |
 | 12 October 2023 | Nay | NDP (at the vote) | [Bill 137 The Education (Parents’ Bill of Rights) Amendment Act, 2023 First Reading (it was agreed to, 37-12)](https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/29L3S/231012Minutes.pdf) | parental rights education |
 
-## Debates on our ground they spoke in (31)
+## Debates on our ground they spoke in (32)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 8 December 2026 | [Bill No. 73](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/30L3S/20261208DebatesHTML.htm) | 1 | assisted dying | Thank you very much, Mr. Speaker. Again, honoured to be on my feet here to enter into adjourned debate on Bill No. 73, The Medical Assistance in Dying Additiona |
 | 7 December 2026 | [Bill No. 75](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/30L3S/20261207DebatesHTML.htm) | 1 | assisted dying | And I want to echo the comments by the member from Saskatoon Eastview about the thoughtful remarks that my colleague from Regina University has put on the recor |
 | 9 April 2025 | [PRESENTING PETITIONS](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/30L1S/20250409DebatesHTML.htm) | 1 | sex based rights | Mr. Speaker, the undersigned residents of the province of Saskatchewan wish to bring to our attention that Bill 137 directs educators to non-consensually out tw |
 | 9 April 2025 | [Solidarity with Queer Community on International Day of Pink](https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/30L1S/20250409DebatesHTML.htm) | 1 | conversion practices | Other key anniversaries celebrated this year include 35 years since Indigenous leaders adopted the term “two-spirit” and 10 years since NDP MPP [Member of Provi |

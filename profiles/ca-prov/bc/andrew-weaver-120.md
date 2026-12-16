@@ -12,10 +12,10 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 40th Legislature: Independent, Oak Bay-Gordon Head; 23 June 2013 to now (api)
+- 40th Legislature: Independent, Oak Bay-Gordon Head; 23 June 2013 to 16 April 2017 (api)
 - 40th Legislature: Independent, seat not recorded; 26 June 2013 to 16 March 2017 (party-hansard)
 - 41th Legislature: Independent, seat not recorded; 22 June 2017 to 2 November 2017 (party-hansard)
-- 41th Legislature: Independent, Oak Bay-Gordon Head; 22 June 2017 to now (api)
+- 41th Legislature: Independent, Oak Bay-Gordon Head; 22 June 2017 to 21 September 2020 (api)
 - 41th Legislature: British Columbia Green Party, seat not recorded; 6 November 2017 to 28 November 2019 (party-hansard)
 - 41th Legislature: Independent, seat not recorded; 11 February 2020 to 14 August 2020 (party-hansard)
 

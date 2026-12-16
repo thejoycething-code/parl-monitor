@@ -13,7 +13,7 @@ British Columbia, Legislative Assembly of British Columbia. From the parliamenta
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 42th Legislature: British Columbia Liberal Party, seat not recorded; 7 December 2020 to 6 April 2023 (party-hansard)
-- 42th Legislature: Conservative Party of British Columbia, Abbotsford South; 7 December 2020 to now (api)
+- 42th Legislature: Conservative Party of British Columbia, Abbotsford South; 7 December 2020 to 21 September 2024 (api)
 - 42th Legislature: British Columbia United, seat not recorded; 17 April 2023 to 11 May 2023 (party-hansard)
 - 42th Legislature: Conservative Party of British Columbia, seat not recorded; 3 October 2023 to 16 May 2024 (party-hansard)
 - 43th Legislature: Conservative Party of British Columbia, seat not recorded; 18 February 2025 to 28 May 2026 (party-hansard)
@@ -24,7 +24,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - Gender medicine children (British Columbia): **+**: a vote, 10 months ago; strong (recorded vote, human-confirmed reading).
 - Parental rights education (British Columbia): **+**: a vote, 10 months ago; strong (recorded vote, human-confirmed reading).
-- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 9 months ago; strong (recorded vote, human-confirmed reading).
+- Free speech, privacy and civil liberties (British Columbia): **+**: a vote, 10 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-bc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)

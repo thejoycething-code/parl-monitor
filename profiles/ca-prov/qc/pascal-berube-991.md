@@ -28,7 +28,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Conversion practices (Quebec): **-**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
 - Sex based rights (Quebec): **-**: AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off).
 - Free speech, privacy and civil liberties (Quebec): **+**: a vote, 11 years ago; strong (recorded vote, human-confirmed reading).
-- Freedom of religion (Quebec): **+**: a vote, 13 months ago; strong (recorded vote, human-confirmed reading).
+- Freedom of religion (Quebec): **+**: a vote, 14 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-qc-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (111)
@@ -144,10 +144,10 @@ Recorded positions (111): “Yea” 97, “Nay” 9, “Abstain” 5. Only divis
 | 1 April 2015 | Yea | PQ (at the vote) | [Bill 20 An Act to enact the Act to promote access to family medicine and speci Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_103149&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion, surrogacy embryology |
 | 5 June 2014 | Yea | PQ (at the vote) | [Bill 52 An Act respecting end-of-life care Adoption (La motion est adoptée, 94-22)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_82201&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | assisted dying |
 | 12 February 2014 | Yea | PQ (at the vote) | [Bill 491 An Act respecting the religious neutrality of the State and the fight Motion (La motion est adoptée, 115-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_80713&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | assisted dying, freedom of religion, marriage family |
-| 15 February 2011 | Nay | not dated at the vote | [Bill 94 An Act to establish guidelines governing accommodation requests within Adoption du principe (La motion est adoptée, 56-49)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_44039&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
-| 9 February 2011 | Yea | not dated at the vote | [Bill 94 An Act to establish guidelines governing accommodation requests within Motion (La motion est adoptée, 113-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_43891&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
-| 19 May 2010 | Yea | not dated at the vote | [Motion (La motion est adoptée, 109-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_34751&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
-| 27 April 2010 | Yea | not dated at the vote | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
+| 15 February 2011 | Nay | PQ (at the vote) | [Bill 94 An Act to establish guidelines governing accommodation requests within Adoption du principe (La motion est adoptée, 56-49)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_44039&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
+| 9 February 2011 | Yea | PQ (at the vote) | [Bill 94 An Act to establish guidelines governing accommodation requests within Motion (La motion est adoptée, 113-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_43891&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | freedom of religion |
+| 19 May 2010 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 109-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_34751&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
+| 27 April 2010 | Yea | PQ (at the vote) | [Motion (La motion est adoptée, 112-0)](https://www.assnat.qc.ca/Media/Process.aspx?MediaId=ANQ.Vigie.Bll.DocumentGenerique_33739&process=Default&token=ZyMoxNwUn8ikQ+TRKYwPCjWrKwg+vIv9rjij7p3xLGTZDmLVSmJLoqe/vG7/YWzz) | abortion |
 
 ## Debates on our ground they spoke in (70)
 

@@ -22,9 +22,9 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Gender medicine children (Manitoba): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “Nay” 8, “Yea” 4. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
+Recorded positions (13): “Nay” 9, “Yea” 4. Only divisions whose printed totals match the names read (or, marked \*, fall one member short) are shown.
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -39,16 +39,18 @@ Recorded positions (12): “Nay” 8, “Yea” 4. Only divisions whose printed 
 | 6 December 2018 | Nay | PC (at the vote) | [Bill 200 The Safe Access to Abortion Services Act Second Reading (It was negatived, on the following division, 11-32)](https://www.gov.mb.ca/legislature/business/41st/4th/votes_012.pdf) | abortion |
 | 1 June 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Third Reading (It was agreed to, on the following division, 36-14)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_062.pdf) | assisted dying |
 | 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
+| 30 May 2017 | Nay | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Report Stage (It was negatived, on the following division, 14-39)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_060.pdf) | assisted dying |
 | 24 April 2017 | Yea | PC (at the vote) | [Bill 16 The Fatality Inquiries Amendment Act Second Reading (It was agreed to, on the following division, 37-15)](https://www.gov.mb.ca/legislature/business/41st/2nd/votes_043.pdf) | assisted dying |
 
-## Debates on our ground they spoke in (6)
+## Debates on our ground they spoke in (7)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
-| 29 October 2025 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_78/h78.html) | 1 | assisted dying | (4) Legal and medical experts are deeply concerned that permitting Canadians suffering from depression and other mental illnesses to access euthanasia would und |
+| 29 October 2025 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_78/h78.html) | 1 | assisted dying | (1) Persons struggling with mental health as their sole condition may access medical assistance in dying unless Parliament intervenes. |
 | 23 April 2025 | [Matter of Privilege](https://www.gov.mb.ca/legislature/hansard/43rd_2nd/vol_46/h46.html) | 1 | free speech, privacy and civil liberties | As to prima facie breach of privilege, I draw your attention to the collected works of Bosc and Gagnon, who wrote, and I quote: By far, the most important right |
+| 15 April 2024 | [Bill 30-The Unexplained Wealth Act (Criminal Property Forfeiture Act and Corporations Act Amended)](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_43/h43.html) | 1 | free speech, privacy and civil liberties | Political targeting. You know, opponents may raise concerns about the act being used for political targeting. They may argue that authorities could exploit the |
 | 19 March 2024 | [Matter of Privilege](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_32b/h32b.html) | 1 | free speech, privacy and civil liberties | This release of information prior to the bill being introduced undermines the freedom of speech of all members and prevents the kind of informed, reasoned, coll |
 | 14 October 2021 | [Bill 207-The Abortion Protest Buffer Zone Act - Questions](https://www.gov.mb.ca/legislature/hansard/42nd_3rd/vol_82a/h82a.html) | 1 | abortion | In the recent federal election, all party leaders stated that the issue of abortion was settled in Canada. |
 | 6 December 2018 | [Bill 200-The Safe Access to Abortion Services Act - Questions](https://www.gov.mb.ca/legislature/hansard/41st_4th/vol_12a/h12a.html) | 1 | abortion, free speech, privacy and civil liberties | The member for St. Johns said this about protests and freedom of speech, and I quote: I've been protesting for 20 years. I've had my children protesting. So I u |

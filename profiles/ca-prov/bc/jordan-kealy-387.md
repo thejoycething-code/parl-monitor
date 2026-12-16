@@ -14,7 +14,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 - 43th Legislature: Conservative Party of British Columbia, seat not recorded; 18 February 2025 to 6 March 2025 (party-hansard)
 - 43th Legislature: Independent, Peace River North; 18 February 2025 to 22 September 2026 (api)
-- 43th Legislature: Independent, seat not recorded; 11 March 2025 to 28 May 2026 (party-hansard)
+- 43th Legislature: Independent, seat not recorded; 10 March 2025 to 28 May 2026 (party-hansard)
 
 ## 5CA placement
 

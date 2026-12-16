@@ -13,6 +13,7 @@ New Brunswick, Legislative Assembly of New Brunswick. From the parliamentary mon
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 56th Legislature: party not recorded, Fredericton-Fort Nashwaak; 17 November 2009 to 16 April 2010 (library-56-4)
+- 56th Legislature: Liberal Party of New Brunswick, seat not recorded; 26 November 2009 to 14 April 2010 (party-hansard)
 
 ## Debates on our ground they spoke in (5)
 

@@ -38,5 +38,5 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
-| 17 March 2026 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_29b/h29b.html) | 1 | assisted dying | (4) Legal and medical experts are deeply concerned that permitting Canadians suffering from depression and other mental illness to access euthanasia would under |
+| 17 March 2026 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_29b/h29b.html) | 1 | assisted dying | (1) Persons struggling with mental health as their sole condition may access medical assistance in dying unless Parliament intervenes. |
 | 4 March 2026 | [Bill 3-The Manitoba Public Insurance Corporation Amendment Act - Debate](https://www.gov.mb.ca/legislature/hansard/43rd_3rd/vol_22/h22.html) | 1 | surrogacy embryology | In Manitoba, that role is performed by the Public Utilities Board. The PUB acts as a surrogate for competition. Where market forces would normally provide disci |

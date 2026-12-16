@@ -17,7 +17,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 58th Legislature: party not recorded, New Maryland-Sunbury; 24 October 2014 to 5 June 2015 (journal-58-1)
 - 58th Legislature: party not recorded, New Maryland-Sunbury; 1 December 2015 to 2 November 2016 (journal-58-2)
 - 58th Legislature: party not recorded, New Maryland-Sunbury; 2 November 2016 to 24 October 2017 (journal-58-3)
-- 58th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 4 November 2016 to 1 February 2018 (party-hansard)
+- 58th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 4 November 2016 to 9 February 2018 (party-hansard)
 - 58th Legislature: party not recorded, New Maryland-Sunbury; 24 October 2017 to 16 March 2018 (journal-58-4)
 - 59th Legislature: party not recorded, New Maryland-Sunbury; 23 October 2018 to 3 November 2018 (journal-59-1)
 - 59th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 2 November 2018 to 18 June 2020 (party-hansard)
@@ -31,8 +31,8 @@ Each Legislature the store holds them in, as its source gives the party and seat
 ## 5CA placement
 
 - Abortion (New Brunswick): **+**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **-**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **-**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)
@@ -55,4 +55,4 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 |---|---|---|---|---|
 | 10 May 2023 | [Shale Gas](https://www.legnb.ca/content/house_business/60/2/hansard/34%202023-05-10bil.pdf) | 1 | sex based rights, parental rights education | Can the member opposite reassure us that he will work to protect the students who are in the schools and who need modern and healthy middle school sex education |
 | 3 June 2021 | [Notice of Opposition Members’ Business](https://www.legnb.ca/content/house_business/60/1/hansard/34%202021-06-03bil.pdf) | 1 | organ donation and transplant ethics | Coincidentally - full disclosure I am taking an online biology class at college. Now, one would ask, Why would you want to dissect worms and frogs? It is more th |
-| 7 April 2016 | Debate on Proposed Amendment | 1 | abortion | For a minister of the Crown to stand on this floor and say that the previous government dropped the ball, or that it had four years . . . That stuff has to stan |
+| 7 April 2016 | Debate on Proposed Amendment | 1 | abortion | For a minister of the Crown to stand on this floor and say that the previous government dropped the ball, or that it had four years . . . That stuff has to end. |

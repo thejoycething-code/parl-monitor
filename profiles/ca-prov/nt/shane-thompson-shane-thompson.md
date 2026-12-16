@@ -12,8 +12,9 @@ Northwest Territories, Legislative Assembly of the Northwest Territories. From t
 
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
-- 18th Legislature: party not recorded, Nahendeh (hansard-cover)
+- 18th Legislature: party not recorded, Nahendeh; ? to 23 August 2019 (hansard-cover)
 - 19th Legislature: party not recorded, Nahendah; ? to 6 October 2023 (hansard-cover)
+- 19th Legislature: party not recorded, Nahendeh; 9 October 2019 to 3 June 2022 (hansard-cover)
 - 20th Legislature: party not recorded, Nahendeh; ? to 6 November 2026 (hansard-cover)
 - 20th Legislature: party not recorded, Nahendah; 27 November 2023 to 7 December 2023 (hansard-cover)
 

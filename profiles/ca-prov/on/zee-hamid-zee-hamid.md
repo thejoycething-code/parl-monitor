@@ -13,7 +13,7 @@ Ontario, Legislative Assembly of Ontario. From the parliamentary monitor's store
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 43th Legislature: PC, Milton; 27 May 2024 to 12 December 2024 (hansard-cover)
-- 44th Legislature: PC, Milton; 14 April 2025 to 8 December 2026 (hansard-cover)
+- 44th Legislature: PC, Milton; 14 April 2025 to 10 December 2026 (hansard-cover)
 
 ## Debates on our ground they spoke in (1)
 

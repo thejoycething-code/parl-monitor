@@ -20,7 +20,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - Legislature not recorded: party not recorded, Exploits; 1 January 2024 to 31 December 2024 (summary-2024-bridged)
 - Legislature not recorded: party not recorded, Exploits; 1 January 2025 to 31 December 2025 (summary-2025)
 - 51th Legislature: Progressive Conservative, Exploits (roster)
-- 51th Legislature: Progressive Conservative, seat not recorded; 14 October 2025 to 9 December 2026 (party-standings)
+- 51th Legislature: Progressive Conservative, seat not recorded; 14 October 2025 to 16 December 2026 (party-standings)
 
 ## Debates on our ground they spoke in (2)
 

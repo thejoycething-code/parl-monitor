@@ -14,7 +14,9 @@ Yukon, Yukon Legislative Assembly. From the parliamentary monitor's store; posit
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 34th Legislature: Liberal Party, Mountainview (past-members)
+- 34th Legislature: Yukon Liberal Party, Mountainview; 12 January 2017 to 11 March 2021 (party-hansard)
 - 35th Legislature: Liberal Party, Mountainview (past-members)
+- 35th Legislature: Yukon Liberal Party, Mountainview; 13 May 2021 to 1 May 2025 (party-hansard)
 
 ## 5CA placement
 
@@ -27,9 +29,9 @@ Recorded positions (1): “Yea” 1. Only divisions whose printed totals match t
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 2 November 2022 | Yea | not dated at the vote | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
+| 2 November 2022 | Yea | Yukon Liberal Party (at the vote) | [motion (agreed to, 17-0)](https://yukonassembly.ca/sites/default/files/2023-03/journals-35-1-2022-10-06-2022-11-24.pdf#No.89) | abortion |
 
-## Debates on our ground they spoke in (29)
+## Debates on our ground they spoke in (40)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -64,3 +66,14 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 26 October 2020 | [Committee Of The Whole](https://yukonassembly.ca/sites/default/files/hansard/34-3-052.pdf) | 2 | conversion practices | I would like to welcome back our officials today for a contin uation of Committee of the Whole on Bill No. 9, the Sexual Orientation and Gender Identity Protect |
 | 1 October 2020 | [Government Bills](https://yukonassembly.ca/sites/default/files/hansard/34-3-040.pdf) | 2 | gender medicine children, conversion practices, sex based rights | We are committed to implementing a legislated ban in order to prevent this harmful practice from ever happening in the territory . This is not only about protec |
 | 1 October 2020 | [Committee Of The Whole](https://yukonassembly.ca/sites/default/files/hansard/34-3-040.pdf) | 1 | gender medicine children, conversion practices, sex based rights | As a reminder, conversion therapies are interventions aimed at changing an individual’s sexual orientation, gender identity, or gender expression. Conversion th |
+| 9 March 2020 | [Bill No. 203: First Appropriation Act 2020-21 - Second Reading - adjourned debate](https://yukonassembly.ca/sites/default/files/hansard/34-3-032.pdf) | 1 | conversion practices | The survey results highlighted key priorities, including the importance of education and training for educators, health care professionals, and public service e |
+| 20 November 2019 | [In recognition of Transgender Awareness Week and Transgender Day of Remembrance](https://yukonassembly.ca/sites/default/files/hansard/34-3-026_0.pdf) | 1 | sex based rights, parental rights education | The Government of Yukon is developing an LGBTQ2S+ inclusion action plan in order to make sure that, in our role both as a service provider and employer, we are |
+| 7 October 2019 | [Throne](https://yukonassembly.ca/sites/default/files/hansard/34-3-002_3.pdf) | 1 | conversion practices | The survey was used to prioritize what programs and services were needed most, and we certainly saw some clear themes. Yukoners told us that there is a need for |
+| 9 April 2019 | [Question re: Conversion therapy](https://yukonassembly.ca/sites/default/files/hansard/34-2-139.pdf) | 3 | conversion practices | I thank the member opposite for the question. I want to start by saying that I absolutely applaud the high school students who are taking action and talking abo |
+| 29 October 2018 | [Government Bills](https://yukonassembly.ca/sites/default/files/hansard/34-2-106.pdf) | 1 | sex based rights | The majority of the amendments are designed to remove gender-binary and heteronormative refe rences to married and common-law partners. They will be replaced wi |
+| 23 October 2018 | [Committee Of The Whole](https://yukonassembly.ca/sites/default/files/hansard/34-2-103.pdf) | 1 | sex based rights, marriage family | Later, once women obtained rights equal to men’s, society moved slowly to recognize gay rights and same-sex marriage. It took the Canadian Charter of Rights and |
+| 15 October 2018 | [Government Bills](https://yukonassembly.ca/sites/default/files/hansard/34-2-098.pdf) | 1 | sex based rights | Last year, we started in earnest the process of making our legislation more inclusive for all genders and sexual orientations. We tabled the new Gender Diversit |
+| 12 April 2018 | [Committee Of The Whole](https://yukonassembly.ca/sites/default/files/hansard/34-2-084.pdf) | 1 | sex based rights | The purpose of these amendments is to remove binary sex and gender language that could potentially create barriers for trans, two-spirit and non -binary Yukoner |
+| 29 March 2018 | [Bill No. 206: First Appropriation Act 2018-19 - continued](https://yukonassembly.ca/sites/default/files/hansard/34-2-077.pdf) | 1 | abortion | Yes, absolutely, we are involved in advocacy roles. In terms of the particular issue that you brought forward around the abortion pill, we really rely again on |
+| 26 March 2018 | [Government Bills](https://yukonassembly.ca/sites/default/files/hansard/34-2-074.pdf) | 1 | gender medicine children, sex based rights | By reflecting this full and modern understanding of gender-based violence and violence against women, we expect the crime prevention and victim services trust f |
+| 16 May 2017 | [Introduction Of Visitors](https://yukonassembly.ca/sites/default/files/hansard/34-2-015.pdf) | 1 | sex based rights | By including gender identity and gender expression as prohibited grounds for discrimination in the Human Rights Act, we are ensuring all trans, two-spirit and n |

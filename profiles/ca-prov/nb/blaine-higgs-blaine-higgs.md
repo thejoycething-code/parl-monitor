@@ -13,6 +13,7 @@ New Brunswick, Legislative Assembly of New Brunswick. From the parliamentary mon
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 57th Legislature: party not recorded, Quispamsis; 27 October 2010 to 10 June 2011 (journal-57-1-bridge)
+- 57th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 16 December 2010 to 25 April 2014 (party-hansard)
 - 57th Legislature: party not recorded, Quispamsis; 23 November 2011 to 27 November 2012 (journal-57-2)
 - 57th Legislature: party not recorded, Quispamsis; 27 November 2012 to 5 November 2013 (journal-57-3)
 - 57th Legislature: party not recorded, Quispamsis; 5 November 2013 to 29 July 2014 (journal-57-4)
@@ -21,7 +22,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 - 58th Legislature: party not recorded, Quispamsis; 24 October 2014 to 5 June 2015 (journal-58-1)
 - 58th Legislature: party not recorded, Quispamsis; 1 December 2015 to 2 November 2016 (journal-58-2)
 - 58th Legislature: party not recorded, Quispamsis; 2 November 2016 to 24 October 2017 (journal-58-3)
-- 58th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 4 November 2016 to 1 February 2018 (party-hansard)
+- 58th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 4 November 2016 to 9 February 2018 (party-hansard)
 - 58th Legislature: party not recorded, Quispamsis; 24 October 2017 to 16 March 2018 (journal-58-4)
 - 59th Legislature: party not recorded, Quispamsis; 23 October 2018 to 3 November 2018 (journal-59-1)
 - 59th Legislature: Progressive Conservative Party of New Brunswick, seat not recorded; 2 November 2018 to 18 June 2020 (party-hansard)
@@ -35,8 +36,8 @@ Each Legislature the store holds them in, as its source gives the party and seat
 ## 5CA placement
 
 - Abortion (New Brunswick): **+**: a vote, 6 years ago; strong (recorded vote, human-confirmed reading).
-- Sex based rights (New Brunswick): **+**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
-- Parental rights education (New Brunswick): **+**: a vote, 3 years ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (New Brunswick): **+**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
+- Parental rights education (New Brunswick): **+**: a vote, 4 years ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-nb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (5)
@@ -51,7 +52,7 @@ Recorded positions (5): “Nay” 4, “Yea” 1. Only divisions whose printed t
 | 31 May 2022 | Yea | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (it was resolved in the affirmative, 25-18)](https://www.legnb.ca/content/house_business/60/1/journals/79210531e.pdf) | organ donation and transplant ethics |
 | 17 December 2020 | Nay | Progressive Conservative Party of New Brunswick (at the vote) | [Motion (the sub-amendment was defeated, 20-27)](https://www.legnb.ca/content/house_business/60/1/journals/13201217e.pdf) | abortion |
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (13)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
@@ -65,5 +66,8 @@ Each day's debate on our ground where the Hansard names them as a speaker, with 
 | 16 May 2023 | [Schools](https://www.legnb.ca/content/house_business/60/2/hansard/37%202023-05-16bil.pdf) | 2 | parental rights education, sex based rights | Mr. Speaker, there is a provision for students who are under 16 years of age to change their preferred first name and pronoun without any communication whatsoev |
 | 17 November 2020 | [Economic and Social Recovery and Resilience](https://www.legnb.ca/content/house_business/60/1/hansard/02%202020-11-17bil.pdf) | 1 | surrogacy embryology | One of my favourites is Dot Larsen, an 82-year-old St. Stephen Elementary School cros still on the job every day, rain or shine. Dot is a surrogate grandmother |
 | 19 December 2019 | [Health Care](https://www.legnb.ca/content/house_business/59/3/hansard/15%202019-12-19b.pdf) | 1 | abortion | But I also shared with the Prime Minister some statistics that I found quite interesting in relation to how the m the abortion pill, we have actually seen the n |
+| 28 March 2017 | Petition 26 | 1 | abortion | We, the CWL members of St. Joseph’s parish council in Saint John NB, are opposed to Medicare dollars being used to support funding for clinic abortions for Clin |
+| 14 March 2017 | Introduction of Guests | 1 | parental rights education | I, too, want to welcome the home educators here today. I am certainly familiar with the group and with many of the families that participate. I am very familiar |
+| 15 December 2016 | Debate on Motion | 1 | free speech, privacy and civil liberties | When did all that happen? It did not happen overnight. It happened through years and years and years of continually asking more from teachers and continually as |
 | 19 December 2014 | Abortion | 3 | abortion | I must say that I was bit surprised by your request to revisit the motion that was defeated yesterday. Having said that, I would like to revisit some of the dec |
 | 18 December 2014 | Debate on Proposed Amendment | 1 | abortion | We have all gone through that. One must always decide on the collective good and how it outweighs personal views. That, too, is democracy. I must say, however, |

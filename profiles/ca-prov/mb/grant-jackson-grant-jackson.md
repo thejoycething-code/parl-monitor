@@ -33,12 +33,13 @@ Recorded positions (5): “Nay” 3, “Yea” 2. Only divisions whose printed t
 | 30 May 2024 | Yea | PC (at the vote) | [Bill 208 The Two-Spirit and Transgender Day of Visibility Act (Commemoration of Third Reading (It was agreed to, on the following division, 40-4)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_065.pdf) | gender medicine children, sex based rights, free speech, privacy and civil liberties |
 | 27 May 2024 | Yea | PC (at the vote) | [Bill 37 The Budget Implementation and Tax Statutes Amendment Act, 2024 Second Reading (It was negatived, on the following division, 19-27)](https://www.gov.mb.ca/legislature/business/43rd/1st/votes_062.pdf) | surrogacy embryology |
 
-## Debates on our ground they spoke in (3)
+## Debates on our ground they spoke in (4)
 
 Each day's debate on our ground where the Hansard names them as a speaker, with how many of the speeches stored were theirs. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Their speeches | Areas | Excerpt |
 |---|---|---|---|---|
+| 3 October 2024 | [Bill 21-The Public Schools Amendment Act - Questions](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_70b/h70b.html) | 2 | parental rights education | I would ask the minister a couple other questions, the first of which is: What impact, if any, will this bill have on home-schooling options in the province? |
 | 25 April 2024 | [Medical Assistance in Dying](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_50b/h50b.html) | 3 | assisted dying | I'm just seeking leave. Honourable Speaker, would you seek leave of the House and the good nature of our colleagues across the way to allow the member for Spruc |
 | 22 April 2024 | [Minister of Labour and PNP Program Newcomers Right to Protest](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_47/h47.html) | 2 | free speech, privacy and civil liberties, migration | The constitutional rights and civil liberties of Manitobans are non‑negotiable. They have protected rights to freedom of speech and freedom of assembly. |
 | 20 March 2024 | [Bill 8-The Safe Access to Abortion Services Act - Questions](https://www.gov.mb.ca/legislature/hansard/43rd_1st/vol_33/h33.html) | 3 | abortion | I thank the minister for the question. I agree with her comments, certainly, that, you know, protesting at these types of facilities is not appropriate. In fact |
