@@ -214,9 +214,93 @@ def find_recording(name, day, at, get, search_html, subject=""):
     return guid, log if log is not None else log_times(get(LOGS.format(guid)))
 
 
-def place(turn, log, start):
-    """(from, to) epoch seconds in which the exchange is heard: counted in words from the session's opening in the log."""
-    opened = next((t for t, what in log if re.match(r"(subject|witness)", what, re.I)), None) or (log[0][0] if log else start)
-    into, length = turn["before"] / PACE, len(turn["text"].split()) / 2.5
+def place(turn, log, start, said=None):
+    """(from, to) epoch seconds in which the exchange is heard: counted in words from the session's opening in the log.
+    With the transcript's turns (`said`), each later "Witness(es)" line of the log is matched to the first words of
+    the witness it names, and the exchange is counted from the last such line before it, at the pace the words
+    between the lines were spoken (16 December 2026: a minister's panel an hour into a joint committee, counted from the
+    opening at PACE, was placed six minutes early)."""
+    marks = [(t, what) for t, what in log if re.match(r"(subject|witness)", what, re.I)]
+    opened = (marks[0][0] if marks else None) or (log[0][0] if log else start)
+    anchors = [(opened, 0)]
+    for t, what in marks[1:] if said else []:
+        if not re.match(r"witness", what, re.I):
+            continue
+        heard = cd.fold(what)
+        at = next((n for who, _x, n in said if _surname(who) and re.search(r"\b%s\b" % re.escape(_surname(who)), heard)
+                   and n > anchors[-1][1]), None)
+        if at is not None and t > anchors[-1][0]:
+            anchors.append((t, at))
+    t0, w0 = [a for a in anchors if a[1] <= turn["before"]][-1]
+    pace = PACE
+    if len(anchors) > 1 and w0:                             # the pace of the words before this panel
+        before = [a for a in anchors if a[1] <= w0]
+        pace = min(max((w0 - before[0][1]) / max(t0 - before[0][0], 1.0), 1.5), 3.5)
+    into = (turn["before"] - w0) / pace + (t0 - opened)
+    length = len(turn["text"].split()) / 2.5
     room = min(ROOM + 0.12 * into, MOST_ROOM)
     return opened + into - room, opened + into + length + room + 0.05 * into
+
+
+# -- no one named: the sharpest exchange (Chris, 16 December 2026) ------------------------------------------------
+#
+# Chris, 16 December 2026, after a tag asking James Bot for "the strongest exchange" of a committee session got "I
+# couldn't tell whose speech you mean": "so he can use judgment on requests like the one I have in the future". With no
+# name, every question in the session's transcript and the answers it drew are read, and the sharpest is taken: the
+# most of the asked topic's words, then a question that presses ("Do you accept that ..."), then an answer that says
+# yes or no, then the fuller answer. The reply says who was picked, so a name can change it.
+
+PRESS = re.compile(r"\b(do you accept|do you agree|do you admit|will you|would you accept|can you confirm|can you guarantee|"
+                   r"will the government|is it not|isn't it|aren't you|yes or no|why not|how can|are you saying|"
+                   r"concede|acknowledge|rule out|guarantee)\b", re.I)
+DIRECT = re.compile(r"(?:^|[.,;:!?]\s+|\bbut,?\s+)(yes|no)\b", re.I)
+JUDGE_WORDS = {"strongest", "strong", "best", "sharpest", "sharp", "toughest", "key", "main", "exchange", "exchanges",
+               "moment", "moments", "session", "sessions", "evidence", "hearing", "committee", "committees", "joint",
+               "select", "draft", "bill", "live", "demo", "captions", "caption", "subtitles", "logo", "branding", "clean",
+               "please", "sitting", "recording", "link"}
+FULLER = 300                   # words of answer past which a longer one is no better
+
+
+def _surname(label):
+    """A transcript label's surname, folded ("Bridget Phillipson" -> "phillipson"; "Chair" -> "")."""
+    words = [w for w in cd.fold(re.sub(r"\(.*?\)", " ", label)).split() if w not in {"mp", "kc", "obe", "cbe", "mbe", "qc"}]
+    return "" if not words or re.match(r"(the )?chair", cd.fold(label)) else words[-1]
+
+
+def all_exchanges(got):
+    """Every sitting member's question with the answers it draws, until a member speaks again ->
+    [{"text", "own" (the answers), "question", "who" (the questioner), "answering" (the first to answer), "before", "asks"}]."""
+    said, present = got["said"], cd.fold(got["present"])
+    sits = lambda who: bool(re.match(r"(the )?chair(man|woman)?$", who, re.I)) or cd.fold(who) in present
+    out, k = [], 0
+    while k < len(said):
+        who, text, before = said[k]
+        k += 1
+        if not sits(who):
+            continue
+        whole, answers, answering = text, [], ""
+        while k < len(said) and not sits(said[k][0]) and len(whole.split()) < MOST_WORDS:
+            answering = answering or said[k][0]
+            answers.append(said[k][1])
+            whole += " " + said[k][1]
+            k += 1
+        own = " ".join(answers)
+        if len(own.split()) >= 15:
+            out.append({"text": " ".join(whole.split()[:MOST_WORDS]), "own": own, "question": text, "who": who,
+                        "answering": answering, "before": before, "asks": True})
+    return out
+
+
+def judge(turns, topics):
+    """The sharpest of all_exchanges' turns (see above)."""
+    def key(t):
+        opening = " ".join(t["own"].split()[:80])
+        return (cd.score_text(t["text"], topics), bool(PRESS.search(t["question"])), bool(DIRECT.search(opening)),
+                min(len(t["own"].split()), FULLER))
+    return max(turns, key=key)
+
+
+def judged_topics(text, words=()):
+    """The topic words of a request that names no one, less the words about the clip itself and the committee."""
+    skip = JUDGE_WORDS | PLAIN | set(words or ())
+    return [w for w in cd.topic_words(text) if cd.fold(w) not in skip]

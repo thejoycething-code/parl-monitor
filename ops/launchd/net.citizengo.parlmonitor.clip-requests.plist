@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Clips staff ask for on the Key debate today page (jobs/clip-requests.sh): every day
-     07:30 London, taking requests until 23:30. Up to 16 hours.
+     07:30 London, taking requests until 23:30. Limit 25 hours (16 Dec 2026): a restart after midnight
+     (say, to load a merged change) used to hit a 16-hour limit mid-afternoon and drop tags until the next day; serve
+     still stops itself at 23:30.
      Install: cp to ~/Library/LaunchAgents, then
      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.clip-requests.plist -->
 <plist version="1.0">
@@ -17,7 +19,7 @@
   <key>EnvironmentVariables</key>
   <dict>
     <key>JOB_TIMEOUT</key>
-    <string>57600</string>
+    <string>90000</string>
   </dict>
   <key>StartCalendarInterval</key>
   <dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>30</integer></dict>

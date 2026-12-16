@@ -1774,8 +1774,17 @@ def describe(text, conn, client=None, today=None, events=None, manifest=None, lo
     if named:
         parl, house, member = named[0]
     else:
-        raise ValueError("I couldn't tell whose speech you mean: give their name as it is in Parliament or "
-                         "the Oireachtas (\"Danny Kruger\", \"Mary Lou McDonald\").")
+        # no one named: a UK committee session, by its Parliament TV link or its name, is judged for its sharpest
+        # exchange (src/committee_clips.judge; Chris, 16 December 2026)
+        found = None if ie_link else _describe_uk_unnamed(text, first, last, uk_link, client or _client(),
+                                                          manifest=manifest)
+        if found is None:
+            raise ValueError("I couldn't tell whose speech you mean: give their name as it is in Parliament or "
+                             "the Oireachtas (\"Danny Kruger\", \"Mary Lou McDonald\").")
+        base = {"kind": "archive", "name": found.pop("name"), "topics": found.pop("topics"), "whole": cd.whole(text),
+                "shapes": cd.shapes(text), "clean": cd.clean(text)}
+        base.update(found)
+        return base
     topics = cd.topic_words(text, member)
     client = client or _client()
     base = {"kind": "archive", "name": member["name"], "topics": topics, "whole": cd.whole(text),
@@ -1923,7 +1932,7 @@ def _describe_uk_committee(member, words, first, last, topics, client, manifest=
     for x in sorted(sessions, key=lambda x: x["start"], reverse=True)[:UK_SESSIONS_READ]:
         got = comm.transcript(comm.document(get_json("%s/%s/Document/Html" % (comm.UK_API, x["id"]))))
         for t in comm.exchanges(got, member):
-            turns.append(dict(t, day=x["day"], title=" and ".join(x["committees"]), session=x))
+            turns.append(dict(t, day=x["day"], title=" and ".join(x["committees"]), session=x, said=got["said"]))
     if not turns:
         if words and not sessions:
             raise NotFound("I couldn't find a transcript of that committee %s. A committee's transcript takes a few days: "
@@ -1943,7 +1952,7 @@ def _describe_uk_committee(member, words, first, last, topics, client, manifest=
     _m, event_start = (manifest or dp.manifest_for)(guid, yt)
     if not event_start:
         raise ValueError("Parliament TV gave no start time for that recording.")
-    a, b = comm.place(chosen, marks, event_start.timestamp())
+    a, b = comm.place(chosen, marks, event_start.timestamp(), said=chosen.get("said"))
     day = datetime.date.fromisoformat(chosen["day"])
     return {"link": "https://parliamentlive.tv/Event/Index/%s" % guid,
             "start_in": cd.clock(max(0, a - event_start.timestamp())), "end_in": cd.clock(b - event_start.timestamp()),
@@ -1951,6 +1960,66 @@ def _describe_uk_committee(member, words, first, last, topics, client, manifest=
             "found": "%s%s, %s (%s)" % (member["name"], "'s question and the answers" if chosen["asks"] else "'s answer",
                                         name, day.strftime("%A %-d %B")),
             "note": chosen.get("note") or ""}
+
+
+def _describe_uk_unnamed(text, first, last, guid, client, manifest=None):
+    """A request naming no one -> the sharpest exchange (src/committee_clips.judge) of the UK committee session its
+    Parliament TV link shows or its words name, or None when it points at neither."""
+    from src import committee_clips as comm
+    from src import debatepack as dp
+    from src import clip_describe as cd
+    words = comm.asked(text)
+    if words is None and not guid:
+        return None
+    get_json = lambda u: client.get_json(u, "clips", "committee", archive=False)
+    log = comm.log_times(_page(client)(comm.LOGS.format(guid))) if guid else []
+    if guid:
+        if not log:
+            return None
+        first = last = datetime.datetime.fromtimestamp(log[0][0], london()).date()
+    sessions = comm.uk_sessions(first, last, get_json)
+    if log:                                                 # the sessions this recording holds, by its log's words
+        heard = set(re.findall(r"[a-z]{4,}", cd.fold(" ".join(what for _t, what in log))))
+        named_by = lambda n: set(re.findall(r"[a-z]{4,}", cd.fold(n))) - comm.PLAIN
+        share = lambda x: max([len(named_by(n) & heard) / float(len(named_by(n)) or 1) for n in x["committees"]] or [0])
+        sessions = [x for x in sessions if share(x) >= 0.6]
+    elif words:
+        sessions = [x for x in sessions if max([comm.same(words, n) for n in x["committees"]] or [0]) >= 0.6]
+    if not sessions:
+        if guid or words:
+            raise NotFound("You didn't name anyone, so I looked for that session's transcript to pick the sharpest exchange, "
+                           "but it isn't published yet (a committee's transcript takes a few days). Name the speaker, or "
+                           "send the link with the start and end times.")
+        return None
+    turns = []
+    for x in sorted(sessions, key=lambda x: x["start"], reverse=True)[:UK_SESSIONS_READ]:
+        got = comm.transcript(comm.document(get_json("%s/%s/Document/Html" % (comm.UK_API, x["id"]))))
+        for t in comm.all_exchanges(got):
+            turns.append(dict(t, day=x["day"], session=x, said=got["said"]))
+    if not turns:
+        raise NotFound("I read that session's transcript but found no question and answer in it to pick from. Name the "
+                       "speaker, or send the link with the start and end times.")
+    topics = comm.judged_topics(text, words)
+    chosen = comm.judge(turns, topics)
+    name = chosen["session"]["committees"][0]
+    if not guid:
+        at = datetime.datetime.fromisoformat(chosen["session"]["start"])
+        guid, log = comm.find_recording(name, chosen["day"], at.hour * 60 + at.minute, _page(client), dp.search_events_html)
+        if not guid:
+            raise ValueError("I found it in the %s's transcript (%s) but not its Parliament TV recording: send the link "
+                             "with the times." % (name, chosen["day"]))
+    yt, _ff = tools()
+    _m, event_start = (manifest or dp.manifest_for)(guid, yt)
+    if not event_start:
+        raise ValueError("Parliament TV gave no start time for that recording.")
+    a, b = comm.place(chosen, log, event_start.timestamp(), said=chosen.get("said"))
+    day = datetime.date.fromisoformat(chosen["day"])
+    asker, answerer = chosen["who"], chosen["answering"]
+    return {"name": answerer, "topics": topics, "link": "https://parliamentlive.tv/Event/Index/%s" % guid,
+            "start_in": cd.clock(max(0, a - event_start.timestamp())), "end_in": cd.clock(b - event_start.timestamp()),
+            "speech_text": chosen["text"],
+            "found": "%s's question and %s's answer, %s (%s)" % (asker, answerer, name, day.strftime("%A %-d %B")),
+            "note": "you didn't name anyone, so I picked the sharpest exchange I could find; name a speaker to change it"}
 
 
 UK_SESSIONS_READ = 25         # evidence sessions read when the message doesn't name the committee
