@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-16T19:00:09+00:00",
+ "source": "division_brief",
+ "text": ":ballot_box_with_ballot: *Commons division: National register of asylum accommodation: Ten minute rule motion*\nAyes 93, Noes 14 — passed by 79.\nBy party: Conservative 84–0; Labour 0–8; Reform UK 6–0; Green Party 0–3; Independent 0–3.\nBrief with the full lists by party: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/division-c2531.md\nRecord: https://votes.parliament.uk/Votes/Commons/Division/2531\n_No meaning is attached. Read the question, then run prep_division.py to sign the verdict._",
+ "job": "division-watch"
+}
