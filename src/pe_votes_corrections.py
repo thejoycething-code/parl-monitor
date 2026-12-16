@@ -41,6 +41,10 @@ sideways: eight members without a mark and one row blacked out are left out.
 18 December 2013, 8 and 15 March 2018 (four votes) and 15 November 2020 (two)
 were read by eye throughout. One member has no mark on each of the 2020 ones and
 is left out; the totals of 2013 leave out whoever presides.
+14 to 16 May, 5 and 18 September 2020 (eleven votes), 23 April, 14 May, 1 and 10
+June 2021, 6 June 2018 and 23 August 2011 lacked one to four marks each, or the
+marks ran into the names; members the May sheets leave without a mark are left out.
+17 December 2018 22:11 and 22 and 29 December 2020 (three) were finished the same way.
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -109,7 +113,35 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/07273-10982-01360": ({"SI": 70, "NO": 23, "ABST": 11, "SR": 7, "AUS": 10, "LO": 6,
                                    "LE": 3, "LP": 0, "SUS": 0}, "16:36", 130),
     "congreso/07273-10986-01365": ({"SI": 79, "NO": 18, "ABST": 7, "SR": 2, "AUS": 11, "LO": 8, "LE": 5,
-                                   "LP": 0, "SUS": 0}, "19:08", 130)}
+                                   "LP": 0, "SUS": 0}, "19:08", 130),
+    "congreso/sicr-2020-05-15-0000-p4": ({"SI": 129, "NO": 0, "ABST": 0, "AUS": 0, "LE": 1}, None, 130),
+    "congreso/sicr-2020-05-15-0000-p5": ({"SI": 128, "NO": 0, "ABST": 0, "AUS": 0, "LE": 2}, None, 130),
+    "congreso/sicr-2020-05-15-0000-p6": ({"SI": 128, "NO": 0, "ABST": 0, "AUS": 0, "LE": 2}, None, 130),
+    "congreso/sicr-2020-05-15-0000-p8": ({"SI": 128, "NO": 0, "ABST": 0, "AUS": 0, "LE": 2}, None, 130),
+    "congreso/sicr-2020-05-16-0000-p5": ({"SI": 16, "NO": 49, "ABST": 59, "AUS": 0, "LO": 1, "LE": 2}, None, 127),
+    "congreso/sicr-2020-05-16-0000-p8": ({"SI": 22, "NO": 83, "ABST": 20, "AUS": 0, "LO": 1, "LE": 2}, None, 128),
+    "congreso/sicr-2020-05-16-0000-p9": ({"SI": 0, "NO": 111, "ABST": 15, "AUS": 0, "LO": 1, "LE": 2}, None, 129),
+    "congreso/sicr-2020-05-14-0000-p6": ({"SI": 129, "NO": 0, "ABST": 0, "AUS": 0, "LE": 1}, None, 130),
+    "congreso/sicr-2020-05-14-0000-p7": ({"SI": 115, "NO": 4, "ABST": 10, "AUS": 0, "LE": 1}, None, 130),
+    "congreso/sicr-2020-09-18-2025-p2": ({"SI": 89, "NO": 35, "ABST": 2, "AUS": 1, "LO": 1, "LE": 1}, "20:25", 130),
+    "congreso/sicr-2020-09-05-1121-p2": ({"SI": 115, "NO": 2, "ABST": 2, "AUS": 6, "LO": 2, "LE": 2}, "11:21", 130),
+    "congreso/sicr-2021-04-23-1609-p21": ({"SI": 84, "NO": 3, "ABST": 11, "SR": 7, "AUS": 17, "LO": 3, "LE": 3,
+                                          "LP": 1, "SUS": 1}, "16:09", 130),
+    "congreso/sicr-2021-05-14-0000-p48": ({"SI": 40, "NO": 50, "ABST": 21, "SR": 3, "AUS": 12, "LO": 1,
+                                          "LE": 2, "LP": 1, "SUS": 0}, "20:46", 130),
+    "congreso/sicr-2011-08-23-1949-p7": ({"SI": 111, "NO": 0, "ABST": 0, "SR": 2, "AUS": 5, "LO": 5, "LE": 5,
+                                         "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 1, "F": 0}, "19:49", 130),
+    "congreso/07317-11263-01557": ({"SI": 56, "NO": 0, "ABST": 4, "SR": 52, "AUS": 8, "LO": 9, "LE": 1,
+                                   "LP": 0, "SUS": 0}, "22:36", 130),
+    "congreso/sicr-2021-06-10-1049-p5": ({"SI": 101, "NO": 0, "ABST": 4, "SR": 5, "AUS": 18, "LO": 1, "LE": 1,
+                                         "LP": 0, "SUS": 0}, "10:49", 130),
+    "congreso/sicr-2021-06-01-1830-p26": ({"SI": 90, "NO": 15, "ABST": 1, "SR": 5, "AUS": 15, "LO": 2, "LE": 1,
+                                          "LP": 1, "SUS": 0}, "18:30", 130),
+    "congreso/sicr-2020-12-29-2102-p12": ({"SI": 92, "NO": 4, "ABST": 16, "AUS": 13, "LO": 2, "LE": 1, "LP": 1}, "21:02", 130),
+    "congreso/sicr-2020-12-29-2131-p13": ({"SI": 88, "NO": 5, "ABST": 14, "AUS": 18, "LO": 2, "LE": 1, "LP": 1}, "21:31", 130),
+    "congreso/sicr-2020-12-22-1140-p2": ({"SI": 116, "NO": 0, "ABST": 0, "AUS": 9, "LO": 2, "LE": 1, "LP": 1}, "11:40", 130),
+    "congreso/sicr-2018-12-17-2211-p39": ({"SI": 72, "NO": 0, "ABST": 1, "SR": 3, "AUS": 30, "LO": 11, "LE": 7,
+                                          "LP": 4, "SUS": 2}, "22:11", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
