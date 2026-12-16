@@ -38,7 +38,8 @@ THE CHAIR. A contribution whose kind is "Vstup predsedajúceho" or blank
 (the presiding officer's interventions print with no kind) is the chair and
 is never stored; a vice-president who speaks in the debate is stored.
 
-PARTY. The record prints no party; the speaker's club comes from sk_members
+PARTY. The record prints no party; the speaker's club is that of their nearest
+vote in the term (DayClubs), else it comes from sk_members
 (the Slovak weekly's roster, its latest club) where the name matches one
 member, and person_id is the PoslanecID.
 
@@ -54,6 +55,7 @@ and the next walks back past it.
 
 from __future__ import annotations
 
+import bisect
 import datetime
 import html as htmlmod
 import os
@@ -155,6 +157,66 @@ def roster(conn):
     return out
 
 
+TERM_STARTS = ("2006-07-04", "2010-07-08", "2012-04-04", "2016-03-23", "2020-03-20", "2023-10-25")
+# One spelling a club, whatever dash or capital the year's pages used.
+CLUB_NAMES = {"SMER \u2013 SD": "SMER - SD", "MOST-HÍD": "MOST - HÍD", "OĽaNO": "OĽANO",
+              # as the archived transcripts' datasets abbreviate them
+              "OLANO": "OĽANO", "K-LSNS": "ĽS Naše Slovensko", "SAS": "SaS", "SMER-SD": "SMER - SD",
+              "SR-BK": "SME RODINA", "ZL": "ZA ĽUDÍ", "MOST-HID": "MOST - HÍD", "SDKU-DS": "SDKÚ \u2013 DS",
+              "LS-HZDS": "ĽS \u2013 HZDS", "-": None}
+NO_CLUB = "nezaradený"
+
+
+class DayClubs:
+    """The club a member sat in on a day: that of their vote nearest to it in the
+    same term (sk_votes.club is the club AT THE VOTE). The roster holds only the
+    latest, so a member who ended outside a club had none on any speech, and
+    one who moved carried the last one throughout (16 December 2026)."""
+
+    def __init__(self, conn):
+        self.conn, self.days = conn, {}             # {term: [(day, that day's last voting_id)]}
+        try:
+            rows = conn.execute("SELECT substr(date, 1, 10), MAX(voting_id) FROM sk_divisions "
+                                "WHERE date IS NOT NULL GROUP BY 1 ORDER BY 1").fetchall()
+        except Exception:                           # noqa: BLE001 - a store without the Slovak votes
+            rows = []
+        for day, voting_id in rows:
+            self.days.setdefault(bisect.bisect_right(TERM_STARTS, day), []).append((day, voting_id))
+
+    def of(self, mp_id, date):
+        if not str(mp_id or "").isdigit() or not date:
+            return None
+        day = datetime.date.fromisoformat(date[:10])
+        near = sorted(self.days.get(bisect.bisect_right(TERM_STARTS, date[:10]), []),
+                      key=lambda v: abs((datetime.date.fromisoformat(v[0]) - day).days))
+        for _day, voting_id in near:                # nearly always the first: the absent are listed too
+            row = self.conn.execute("SELECT club FROM sk_votes WHERE voting_id = ? AND mp_id = ?",
+                                    (voting_id, int(mp_id))).fetchone()
+            if row:
+                return CLUB_NAMES.get(row[0], row[0]) or NO_CLUB
+        return None
+
+
+def fill_clubs(conn):
+    """Stored members' speeches, from every Slovak source: joined to the roster by
+    name where nobody was, then given the club of the day where a vote shows it.
+    A party already stored stays when the member sat in no club that day."""
+    from src.noise import fold
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='sk_speeches'").fetchone():
+        return 0
+    members, days, n = roster(conn), DayClubs(conn), 0
+    for sid, date, who, person, party in conn.execute(
+            "SELECT speech_id, date, speaker, person_id, party FROM sk_speeches WHERE role='member'").fetchall():
+        known = None if person else members.get(" ".join(fold(who or "").lower().split()))
+        mp_id = person or (known[0] if known else None)
+        club, held = days.of(mp_id, date), CLUB_NAMES.get(party, party)
+        club = held if club in (None, NO_CLUB) and held else club
+        if (mp_id, club) != (person, party):
+            n += conn.execute("UPDATE sk_speeches SET person_id=?, party=? WHERE speech_id=?",
+                              (mp_id, club, sid)).rowcount
+    return n
+
+
 def titles(conn):
     """{print number: title} from sk_bills (term 9)."""
     try:
@@ -196,7 +258,7 @@ def settled(state, date, cut):
 
 def speeches(run):
     run.client.enable_gzip(HOST)
-    members, prints = roster(run.conn), titles(run.conn)
+    members, prints, clubs = roster(run.conn), titles(run.conn), DayClubs(run.conn)
     from src.noise import fold
     try:
         page = run.client.get_text(SEARCH, FEED, "rozprava-{0}-p1".format(run.today))
@@ -244,7 +306,7 @@ def speeches(run):
                         "doc_id": "{0}/{1}".format(TERM, row["date"]),
                         "date": row["date"], "chamber": None, "debate_id": debate_id,
                         "debate": debate, "speaker": row["speaker"],
-                        "party": member[1] if member else None,
+                        "party": (clubs.of(member[0], row["date"]) or member[1]) if member else None,
                         "role": role_of(row["office"]),
                         "person_id": member[0] if member else None, "text": row["text"],
                         "url": "https://tv.nrsr.sk/archiv/schodza/{0}/{1}?id={2}".format(

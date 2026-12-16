@@ -29,6 +29,7 @@ def run(conn):
     import pa_chamber
     import pe_chamber
     import pt_chamber
+    import sk_chamber
     redated = bo_chamber.redate(conn)         # before the parties, which go by the date
     joined = cl_chamber.join_stored(conn, cl_chamber.Roll(conn))
     out = {cc: former_members.fill(conn, cc) for cc in former_members.countries() if cc != "pe"}
@@ -39,6 +40,7 @@ def run(conn):
     out["pe elected"] = former_members.fill(conn, "pe")
     out["at"] = at_chamber.relabel(conn)
     out["pt"] = pt_chamber.relabel(conn)
+    out["sk clubs"] = sk_chamber.fill_clubs(conn)
     out["fr groups"] = fr_chamber.fill_groups(conn)
     out["bo dates"], out["cl members"] = redated, joined
     conn.commit()
