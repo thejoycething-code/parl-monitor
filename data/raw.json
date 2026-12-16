@@ -6835,7 +6835,7 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 563676654,
+      "bytes": 563723814,
       "feeds": [
         "ar-agenda",
         "ar-jgm-informes",
@@ -6865,6 +6865,7 @@
         "fr-rollcalls",
         "hansard",
         "hn-rollcalls",
+        "holyrood",
         "hr-rollcalls",
         "hu-courts",
         "hu-gazette",
@@ -6919,11 +6920,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 16151,
-      "parts": 8,
+      "files": 16157,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-16T10:44:46Z",
-      "sha256": "2868362154314cef7b982607911e68909b2c54bfc70e25af07c3b2f5d13f4987"
+      "published_utc": "2026-12-16T10:47:40Z",
+      "sha256": "7de1983198abf28d30a7cf9caab6eb1e33adfe50e517a8ab68633ae6c81f253f"
     },
     "captions": {
       "bytes": 2035476,
