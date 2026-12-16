@@ -127,8 +127,44 @@ def store_question(conn, mid, dated, q, url, tax, wl, now):
     return bool(areas)
 
 
-def pull_year(conn, client, year, tax, wl, now):
-    stats = dict(meetings=0, votes=0, named=0, questions=0, ours=0, unread=0)
+def store_transcript(conn, client, mid, dated, docs, doc, tax, wl, now):
+    """Members' turns on our ground in one transcript. Returns (turns, ours) or raises."""
+    did = re.search(r"/(s\d+)/", la._path(doc))
+    did = did.group(1) if did else "m{0}".format(mid)
+    try:
+        text = fetch_text(client, doc, "transcript-{0}".format(did))
+    except ValueError:
+        alt = la.word_sibling(docs, doc)
+        if alt is None:
+            raise
+        text = fetch_text(client, alt, "transcript-{0}w".format(did))
+    when, turns = la.parse_transcript(text)
+    heading = doc.label.strip()
+    for ln in text.replace("\r", "\n").split("\n")[:12]:
+        if "Transcript of" in ln:
+            heading = " ".join(ln.split("Transcript of", 1)[1].split()).strip(" -–:") or heading
+            break
+    ours = 0
+    for n, (name, words) in enumerate(turns, 1):
+        matches = filt.match_passages(tax, wl, words, title="")
+        if not matches:
+            continue
+        areas, terms, excerpt = filt.aggregate_passages(matches)
+        if not areas:
+            continue
+        ours += 1
+        conn.execute(
+            "INSERT INTO la_speeches (id, meeting_id, dated, member_name, heading, areas, matched_terms, "
+            "excerpt, url, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET "
+            "areas=excluded.areas, matched_terms=excluded.matched_terms, excerpt=excluded.excerpt, "
+            "heading=excluded.heading, dated=excluded.dated, last_seen=excluded.last_seen",
+            ("la-speech:{0}-{1}".format(did, n), mid, when or dated, name, heading,
+             json.dumps(sorted(areas)), json.dumps(terms), excerpt, doc.url, now, now))
+    return len(turns), ours
+
+
+def pull_year(conn, client, year, tax, wl, now, transcripts_only=False):
+    stats = dict(meetings=0, votes=0, named=0, questions=0, ours=0, unread=0, turns=0, spoken=0)
     for cid in la.COMMITTEES:
         try:
             meetings = la.parse_meetings(
@@ -149,6 +185,19 @@ def pull_year(conn, client, year, tax, wl, now):
                 gap(conn, "meeting {0} ({1}): {2}".format(mid, dated, exc.cause))
                 conn.commit()
                 stats["unread"] += 1
+                continue
+            for doc in la.transcript_docs(docs):
+                try:
+                    turns, ours = store_transcript(conn, client, mid, dated, docs, doc, tax, wl, now)
+                except (FetchError, ValueError) as exc:
+                    gap(conn, "transcript {0} ({1}) {2}: {3}".format(
+                        mid, dated, doc.label[:60], getattr(exc, "cause", None) or exc))
+                    stats["unread"] += 1
+                    turns = ours = 0
+                stats["turns"] += turns
+                stats["spoken"] += ours
+                conn.commit()
+            if transcripts_only:
                 continue
             if cid == la.PLENARY:
                 word, pdf = la.minutes_docs(docs, mid)
@@ -229,6 +278,8 @@ def main(argv=None):
     ap.add_argument("--year", type=int, action="append")
     ap.add_argument("--members-only", action="store_true")
     ap.add_argument("--reclassify", action="store_true")
+    ap.add_argument("--transcripts-only", action="store_true",
+                    help="read only the meetings' transcripts (the speeches backfill, 16 December 2026)")
     ap.add_argument("--gaps-ok", action="store_true",
                     help="exit 0 with unread documents (recorded as gaps): the Sunday pull's step")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
@@ -252,11 +303,12 @@ def main(argv=None):
         return 3 if unread else 0
     this = int(now[:4])
     for year in args.year or [this - 1, this]:
-        s = pull_year(conn, client, year, tax, wl, now)
+        s = pull_year(conn, client, year, tax, wl, now, args.transcripts_only)
         unread += s["unread"]
         print("  {0}: {1} meetings, {2} votes ({3} named), {4} questions ({5} on our ground), "
-              "{6} unread".format(year, s["meetings"], s["votes"], s["named"], s["questions"],
-                                  s["ours"], s["unread"]))
+              "{6} Members' turns in transcripts ({7} on our ground), {8} unread".format(
+                  year, s["meetings"], s["votes"], s["named"], s["questions"], s["ours"],
+                  s["turns"], s["spoken"], s["unread"]))
     conn.commit()
     return 3 if unread and not args.gaps_ok else 0
 

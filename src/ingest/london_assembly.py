@@ -132,6 +132,54 @@ def word_sibling(docs, doc):
     return None
 
 
+_TRANSCRIPT = re.compile(r"transcript", re.I)
+
+
+def transcript_docs(docs):
+    """Transcripts of the meeting's debates and Mayor's answers (16 December 2026),
+    one per document, PDF first: "Appendix 1 - Transcript", "Draft Transcript - 7
+    Dec 2023". They are published with a later meeting's papers."""
+    out, stems = [], {}
+    for d in docs:
+        p = _path(d)
+        name = p.rsplit("/", 1)[-1]
+        if not _TRANSCRIPT.search(name) or not p.lower().endswith((".pdf", ".doc", ".docx")):
+            continue
+        stem = p.rsplit(".", 1)[0]
+        if stem in stems:
+            if p.lower().endswith(".pdf"):
+                out[stems[stem]] = d
+            continue
+        stems[stem] = len(out)
+        out.append(d)
+    return out
+
+
+# A speaker label opens a line: "Andrew Boff AM (Chair):", "Caroline Russell AM:",
+# "Sadiq Khan (Mayor of London):". Only Assembly Members ("AM") are kept.
+_SPEAKER = re.compile(r"(?m)^[ \t]*([A-Z][A-Za-z'’\-\. ]{1,60}?)( AM)?( \([^()\n]{1,80}\))?:[ \t]")
+_TDATE = re.compile(r"(\d{1,2})(?:st|nd|rd|th)? (January|February|March|April|May|June|July|August|"
+                    r"September|October|November|December),? (\d{4})")
+
+
+def parse_transcript(text):
+    """(iso date or None, [(member name, words)]) of a transcript. Words run on
+    across wrapped lines until the next speaker label; non-Members (the Mayor,
+    guests) close the previous turn and are not kept."""
+    text = (text or "").replace("\r", "\n")
+    dm = _TDATE.search(" ".join(text[:500].split()))
+    dated = _iso(dm.group(1), dm.group(2)[:3], dm.group(3)) if dm else None
+    out, marks = [], list(_SPEAKER.finditer(text))
+    for i, m in enumerate(marks):
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(text)
+        if not m.group(2):
+            continue
+        words = " ".join(text[m.end():end].split())
+        if words:
+            out.append((norm_name(m.group(1)), words))
+    return dated, out
+
+
 # --- members ---------------------------------------------------------------------
 
 @dataclass

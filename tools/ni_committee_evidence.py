@@ -163,8 +163,6 @@ def main(argv=None):
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))
-    conn.execute("CREATE TABLE IF NOT EXISTS ni_committee_reads (agenda_id TEXT PRIMARY KEY, dated TEXT, "
-                 "committee TEXT, contributions INTEGER, ours INTEGER, read_on TEXT)")
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
