@@ -1138,6 +1138,23 @@ ch-gl:
     2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
     requested clips only, credited.
 
+ch-zg:
+  # 16 December 2026: the canton's own player (src/zg_video.py): whole half-days with German subtitles.
+  name: Kantonsrat des Kantons Zug
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Kantonsrat des Kantons Zug"
+  post_credit: "Video: Kantonsrat des Kantons Zug"
+  retention_days: 30
+  language: de
+  source: "Livestream Kantonsratssitzung (zg.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
 ch-vd:
   # 16 December 2026: Sonomix's archive (src/sonomix.py): whole sittings, heard on the Mini on first request.
   name: Grand Conseil du canton de Vaud
