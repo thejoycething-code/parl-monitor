@@ -1322,11 +1322,15 @@ Each names its channel on its own website and streams its sittings there; one si
   heard on the Mini on first request and read for "la parole est à ...". Whisper spells names by ear ("Mathilde Maranda" for
   Marendaz), so a near surname counts when the first name or a title stands before it; the reply says how it was heard. A turn
   also ends at the archive's next chapter.
+- **Zug** (src/zg_video.py): the livestream page lists each half-day's player, whose public data gives MP4s and German subtitles,
+  so nothing is heard on the Mini; the chair names each speaker with a title. A sitting without subtitles is heard first. The
+  picture is a wide shot with no name.
 - On screen: the right name in Vorarlberg, Tirol, St. Gallen and Valais; no name is shown in Puglia, Geneva, Thurgau, Jura or
   Glarus, where the times are the archive's own.
 - Looked at and not built: Salzburg (the playlist is members' portraits of 2022; its plenary archive stops in 2022), Kärnten (the
   player's feed refuses a request without a Referer, which we don't fake), Steiermark (403), Burgenland (live only), Navarra
-  and Basel-Landschaft's own site (403), Piemonte and Ticino (no answer), Zug, Graubünden and Solothurn (not read yet).
+  and Basel-Landschaft's own site (403), Piemonte and Ticino (no answer), Solothurn (live only), Graubünden (sessions
+  recorded since August 2026 on ris.gr.ch, marked by item only; would need hearing a whole session).
 - The Câmara (Brazil) was read since 15 December in a way that took the chair's first handover and lost the second: "a palavra à
   deputada Soraia Santos. Antes da deputada Soraia Santos proferir seu parecer, solicito ... Deputada Soraia com a palavra".
   The clip was the chair's 24 seconds. A second handover to the same member within a minute is now where they start.
