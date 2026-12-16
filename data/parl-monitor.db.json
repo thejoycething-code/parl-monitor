@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9211863040,
+  "bytes": 9213288448,
   "form": "shards",
   "gz_bytes": 182915225,
-  "gz_total_bytes": 1857304776,
-  "manifest_sha256": "a055bb18c1287dcac49f3472f50e80fd65f665f3ffd66a53183d3b0c7e43f3c3",
+  "gz_total_bytes": 1857738632,
+  "manifest_sha256": "d87de17b9db76d5ee80aebe8c49b6412c2f87996c896edcf1f1ca774d2f30fca",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-16T10:25:25Z",
-  "sha256": "ea2f105c2e78f134f35dfb305f0843a04a9d80ebda480ffdcc0de14edf464983",
+  "published_utc": "2026-12-16T10:30:08Z",
+  "sha256": "876f0fab5b3755ba9bf471d146f3e065c28f3386d26652465e6ba742101e3390",
   "shards": {
     "ar": {
       "asset": "store-ar-c5676f4b7aa28fce.db.gz",
@@ -54,11 +54,11 @@
       "sha256": "c74c2bbc6bc7837de4f84b56d867d92e5f3b35926b784bbceac3a03e9367b2d1"
     },
     "be": {
-      "asset": "store-be-009134fefff0bedd.db.gz",
+      "asset": "store-be-cde96cbbe11f85f7.db.gz",
       "bytes": 113565696,
-      "gz_bytes": 25741766,
-      "gz_sha256": "009134fefff0beddbb3d303bc8d3b5a45236520de1284e34ef7fbab53513a9fb",
-      "sha256": "878c373487d036ee6b0ddc1d23d6aca707915f37730bc1abf69d778b2dce6582"
+      "gz_bytes": 25742402,
+      "gz_sha256": "cde96cbbe11f85f7d78edc40407c126ddbc8d75d67e6664cb458db6046831b6c",
+      "sha256": "ea1338b5d0b222f18378411b9381e8e54c780b03104bb2fb1098ba34a1a86ebe"
     },
     "ber": {
       "asset": "store-ber-3fcc9afbced8a7fc.db.gz",
@@ -103,11 +103,11 @@
       "sha256": "d6e635cd9cdf6581bc1a887c9404377da2cbe6214818d3ec49e2d733249c5100"
     },
     "cl": {
-      "asset": "store-cl-99984034b54eca6f.db.gz",
+      "asset": "store-cl-d02bd8f5e04290cc.db.gz",
       "bytes": 147582976,
-      "gz_bytes": 35171144,
-      "gz_sha256": "99984034b54eca6fce97e5372f9ef8ff8fd9c05dc3a32baf91b16d523d8ee367",
-      "sha256": "450407922c69824ac4eed90571aa6590c35a6c3026c53aa34e87bd09f4e2605b"
+      "gz_bytes": 35171053,
+      "gz_sha256": "d02bd8f5e04290ccf4122ff163e64a1c575bc3b32a1f6b423ca7699a29269a5b",
+      "sha256": "8a4f5534dc6d7bf7cf84a823f34f571eedcf319ed7e293c19fca18f094c24b90"
     },
     "co": {
       "asset": "store-co-67c5a3f77302a077.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "15c46fa89153575e6608ca1dc8bfee781cfe8a571e584dcb5859d2131bcd5299"
     },
     "core": {
-      "asset": "store-core-e780436e86ec6401.db.gz",
+      "asset": "store-core-b700cf053a956cdc.db.gz",
       "bytes": 395952128,
-      "gz_bytes": 70489387,
-      "gz_sha256": "e780436e86ec64019a40ce0439edf5249fc873ddff557cb8320ec9e9d5ae7453",
-      "sha256": "043f4fed55ac5b7bfa48eeea29e6a41647fa76972ecad09b081803795559798e"
+      "gz_bytes": 70489348,
+      "gz_sha256": "b700cf053a956cdc1fccd95b5bbded3592e02e1d26fb589f922a11145502e30c",
+      "sha256": "94e80a9eb1a161e617ac2b1e348f918be38a9d2a225e21a43be465bcba4576a2"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -257,11 +257,11 @@
       "sha256": "3f19cce9b9657c96a2638221581e11a7e8ed83dd150afd9e8be6df9cac45fb10"
     },
     "pl": {
-      "asset": "store-pl-a41af191fbcc5691.db.gz",
-      "bytes": 697880576,
-      "gz_bytes": 137297529,
-      "gz_sha256": "a41af191fbcc569102d8d3c79a4fd15797121d63300353270a49b9d59c052de5",
-      "sha256": "812e2fa8b2c72514773e5770be17ad0909aa13f36227d77918262d4b2dfb4f77"
+      "asset": "store-pl-aa8e9c566ff605ff.db.gz",
+      "bytes": 697872384,
+      "gz_bytes": 137295368,
+      "gz_sha256": "aa8e9c566ff605ff4e3337acdafbf77d0e03f46810c44805211468299525bb74",
+      "sha256": "9196a583054324f1dea608c02f6fd66f50ff85c7aec90a6386b979976863b3a0"
     },
     "plr": {
       "asset": "store-plr-05375bb2a442be0f.db.gz",
@@ -285,18 +285,18 @@
       "sha256": "d93daccd42c52d77a2fe7692d15d7b388000460e16ab1eb3794f33489d4f3b61"
     },
     "runs": {
-      "asset": "store-runs-7f3dda3e00990b3f.db.gz",
+      "asset": "store-runs-71bdf7c78a07b4f3.db.gz",
       "bytes": 221184,
-      "gz_bytes": 68776,
-      "gz_sha256": "7f3dda3e00990b3f6f646d2fcd030bb54c48219318ee8cd6ecc5957f4211b6f1",
-      "sha256": "fb170b4aa4e3563f287985b3426f6fd16151dd97ae6a1b49bfa81ec201106f07"
+      "gz_bytes": 68851,
+      "gz_sha256": "71bdf7c78a07b4f30eaa7905551db3c0a9114eb567b3e46f8f026975e225079e",
+      "sha256": "b733b168de91f5f8013251159054a51daa01e096764ffb13f2b0b54066805806"
     },
     "sk": {
-      "asset": "store-sk-6b0d291d7f196b85.db.gz",
-      "bytes": 181764096,
-      "gz_bytes": 42818545,
-      "gz_sha256": "6b0d291d7f196b8541dc7694b1322d81f8437d2805bdba3f88b0fe09ffa431b0",
-      "sha256": "2a997bda9c4e93edddd1ae5aeccf4735e6a0fc9715b6e2f6d46187d315c1cb3b"
+      "asset": "store-sk-8aa894b3a0e9fda8.db.gz",
+      "bytes": 181805056,
+      "gz_bytes": 42823865,
+      "gz_sha256": "8aa894b3a0e9fda8ca4f18aad938860399298fad118d7e89c4e05731ca7fab9a",
+      "sha256": "7e44918356549515173aef8bdddf6e199ec72778597ec4d9cf6b3cafaa296bd5"
     },
     "sv": {
       "asset": "store-sv-f9b7baabc322ce15.db.gz",
@@ -334,11 +334,11 @@
       "sha256": "f623cbc8c8626a37c326fe2edcc99f1465cb8e6f9b6480bd8a3638cd2cb47827"
     },
     "uy": {
-      "asset": "store-uy-9e85b5a8bb80bfb8.db.gz",
-      "bytes": 15867904,
-      "gz_bytes": 4410148,
-      "gz_sha256": "9e85b5a8bb80bfb81df1104c39f2ca64872295256e4b16dcb14a1ff9116e3758",
-      "sha256": "d5b6c955c7d67d9089d61b61bdc1697d89321cb04c8c2315558b55070db75fcb"
+      "asset": "store-uy-0a139b251ead8c7d.db.gz",
+      "bytes": 17223680,
+      "gz_bytes": 4840264,
+      "gz_sha256": "0a139b251ead8c7d347c03feed18fd1ea4ac85285d3ba4aba121ebfbe3f50fe4",
+      "sha256": "e145c8969d1ea010805d42792ba4878cfa41e77961fa0e5dbc8ffbdc2a7e7b32"
     },
     "ve": {
       "asset": "store-ve-58ee9436dbe2c75f.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "b257afe844d483fb5bf78946680de3d7329ae4e4248bc671557c07ddd562970b",
+  "store_sha": "b3cfc7755c691905df2c4c1da2bd80aed1c7f4a2476c419898e6cdb365d7fa4b",
   "tables": {
-    "_delta_applied": 1512,
+    "_delta_applied": 1514,
     "ad_spend": 1569,
     "amendment_text": 124328,
     "amendment_text_tries": 10005,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 70144,
+    "gaps": 70145,
     "gov_departments": 27,
     "gov_doc_runs": 868,
     "gov_doc_text_reads": 5176,
@@ -709,7 +709,7 @@
     "gt_votes": 691126,
     "gt_votes_n": 691126,
     "hansard_sections": 2679,
-    "history_backfill_progress": 837,
+    "history_backfill_progress": 838,
     "hn_agenda_items": 1723,
     "hn_bills": 1425,
     "hn_divisions": 1206,
@@ -1069,9 +1069,9 @@
     "uy_laws": 169,
     "uy_members": 355,
     "uy_questions": 2816,
-    "uy_record_reads": 420,
+    "uy_record_reads": 441,
     "uy_sittings": 682,
-    "uy_speeches": 1196,
+    "uy_speeches": 1372,
     "ve_news": 108,
     "ve_rulings": 2905,
     "vote_meanings": 7264,
