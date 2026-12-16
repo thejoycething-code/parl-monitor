@@ -983,7 +983,7 @@ def parse_qld(page_texts):
 #     Question agreed to.
 
 NT_DIVIDED = re.compile(r"(?:Assembly|Committee) divided\s*:?", re.I)
-NT_TWO_SIDES = re.compile(r"^\s*(Ayes|Noes)\s+(\d+)\s{2,}(Ayes|Noes)\s+(\d+)\s*$", re.I)
+NT_TWO_SIDES = re.compile(r"^\s*(Ayes|Noes),?\s+(\d+)\s{2,}(Ayes|Noes),?\s+(\d+)\s*$", re.I)
 NT_SIDE = re.compile(r"^\s*(Ayes|Noes|Pairs?)\s*(\d+)?\s*$", re.I)
 NT_RESULT = re.compile(r"^\s*((?:Question|Motion|Amendment)s?\s+(?:agreed to|passed|negatived|"
                        r"not agreed to|defeated|lost)[^\n]*)", re.I)
@@ -1094,6 +1094,8 @@ def parse_nt_minutes(text):
                 if got:
                     d["votes"] += got
                     continue
+                if len(ln.strip()) <= 3:
+                    continue           # a page's stray mark ('T\\') between the lists
                 if d["votes"]:
                     break
                 continue
