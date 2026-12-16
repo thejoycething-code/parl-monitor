@@ -6835,11 +6835,12 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 1341160156,
+      "bytes": 2930591437,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
         "ar-jgm-informes",
+        "ar-wayback-diarios",
         "at-agenda",
         "at-chamber",
         "at-ris",
@@ -6939,11 +6940,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 24457,
-      "parts": 2,
+      "files": 24744,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-16T13:46:17Z",
-      "sha256": "feeb9d95ced805dcf61c3bddb6735be41fe3ab3167e029b6f8addfaa20ddfb95"
+      "published_utc": "2026-12-16T14:04:46Z",
+      "sha256": "290180368a916f0aa15f0b3f97e93aed31cb1c5b4db2d931fae4f512c6f915be"
     },
     "captions": {
       "bytes": 2035476,
