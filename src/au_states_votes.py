@@ -861,6 +861,49 @@ def qld_heading(before):
     return None
 
 
+QLD_FLAT_SIDE = re.compile(r"\b(AYES|NOES),\s*(\d+)\s*[—–-]")
+
+
+def _qld_flat_names(block):
+    """One side of the older layout (2012 to 2014): every member by surname,
+    no party groups, then 'Tellers: X, Y.' (the tellers count in the total)."""
+    names = []
+    for part in re.split(r"Tellers?\s*:", block):
+        part = re.split(r"(?<![A-Z])\.\s*(?:\n|$)", part.strip())[0]
+        for raw in part.split(","):
+            got = qld_name(raw)
+            if got:
+                names.append(got)
+    return names
+
+
+def _qld_flat_division(rest):
+    """A division in the older Record layout, 'AYES, 59— Bennett, ...
+    Tellers: Johnson, Menkens. NOES, 7— Byrne, ... Tellers: Miller, Scott
+    Resolved in the affirmative.' (16 December 2026: the 2010 to 2013
+    Records gave no divisions); None when it is not one."""
+    ayes_m = QLD_FLAT_SIDE.search(rest)
+    if not ayes_m or ayes_m.group(1) != "AYES" or ayes_m.start() > 4000:
+        return None
+    res = QLD_RESULT.search(rest, ayes_m.end())
+    if not res:
+        return None
+    body = rest[:res.start()]
+    noes_m = QLD_FLAT_SIDE.search(body, ayes_m.end())
+    if not noes_m or noes_m.group(1) != "NOES":
+        return None
+    pair_m = QLD_PAIR.search(body, noes_m.end())
+    votes = [(n, "aye", False) for n in _qld_flat_names(body[ayes_m.end():noes_m.start()])]
+    votes += [(n, "no", False) for n in _qld_flat_names(body[noes_m.end():pair_m.start() if pair_m else len(body)])]
+    pairs = []
+    if pair_m:
+        pairs = [x for x in (qld_name(y) for y in re.split(r",|;", pair_m.group(1).strip().rstrip("."))) if x]
+        votes += [(n, "pair", False) for n in pairs]
+    return {"result": "Resolved in the {0}".format(res.group(1).lower()),
+            "ayes": int(ayes_m.group(2)), "noes": int(noes_m.group(2)), "pairs": len(pairs) // 2,
+            "votes": votes}
+
+
 def parse_qld(page_texts):
     """[(iso date, division)] from a weekly Record of Proceedings (the
     page texts of src/prov_fetch.pdf_text split on its page marker). The
@@ -888,6 +931,11 @@ def parse_qld(page_texts):
         rest = text[m.end(1):m.end(1) + 9000]
         ayes_m = re.search(r"\bAYES,\s*(\d+)\s*:", rest)
         if not ayes_m or ayes_m.start() > 4000:
+            flat = _qld_flat_division(rest)
+            if flat:
+                flat.update(heading=qld_heading(text[max(0, start - 80000):start]),
+                            question=re.sub(r"\s+", " ", question).strip()[:400])
+                out.append((date, flat))
             continue
         res = QLD_RESULT.search(rest, ayes_m.end())
         if not res:

@@ -251,3 +251,23 @@ class SaCouncilNames(unittest.TestCase):
             {"fileName": "101- 10.12.19.pdf", "id": "d", "fileExtension": ".pdf"}]}
         self.assertEqual(S.sa_files(listing, "2010-01-01"),
                          [("2019-12-10", "d", "101- 10.12.19.pdf"), ("2012-07-03", "b", "12 - 03_07_2012.pdf")])
+
+
+class QldOlderLayout(unittest.TestCase):
+    """The 2010 to 2013 Records of Proceedings (1 November 2012, p 2430)."""
+
+    def test_flat_sides_with_tellers(self):
+        from src import au_states_votes as V
+        text = ("TRANSPORT LEGISLATION AMENDMENT BILL\n"
+                "Division: Question put—That the bill be now read a second time. \n"
+                "AYES, 59— Bennett, Bleijie, Boothman, Cris afulli, C Davis,\n"
+                "Watts, Woodforth, Young. Tellers: Johnson, Menkens. \n"
+                "NOES, 7— Byrne, Mulherin, Palaszczuk, Pitt, Trad. Tellers: Miller, Scott\n"
+                "Resolved in the affirmative. \n")
+        (date, d), = V.parse_qld([text])
+        self.assertEqual((d["ayes"], d["noes"]), (59, 7))
+        noes = [n for n, v, _t in d["votes"] if v == "no"]
+        self.assertEqual(noes, ["Byrne", "Mulherin", "Palaszczuk", "Pitt", "Trad", "Miller", "Scott"])
+        self.assertIn("Crisafulli", [n for n, v, _t in d["votes"] if v == "aye"])
+        self.assertEqual(d["question"], "That the bill be now read a second time.")
+        self.assertEqual(d["result"], "Resolved in the affirmative")
