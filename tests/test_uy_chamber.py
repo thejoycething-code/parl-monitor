@@ -125,6 +125,16 @@ class RunTests(unittest.TestCase):
         self.assertEqual(uc.fetch(run, 4220, "http://x/d4220.pdf"), (b"%PDF", copy))
         self.assertEqual(sum("/cdx/" in u for u in asked), 1)            # its list is asked for once
 
+    def test_the_archive_holds_some_diarios_under_another_name(self):
+        base = "http://www.diputados.gub.uy/wp-content/uploads/"
+        copies = uc.archived("20250910204231 {0}2018/10/Diario-4180_S034DEFINITIVO.pdf\n"
+                             "20250910202432 {0}2019/01/Diario4198_SO52DEFINITIVO-DIGITAL.pdf\n"
+                             "20250910204302 {0}2018/10/Diario-4184_SE38DEFINITIVO.pdf\n"
+                             "20220805153246 {0}2018/11/d4184-1.pdf\n"
+                             "20220805153246 {0}2016/04/ResPdcia4185.pdf\n".format(base))
+        self.assertEqual(sorted(copies), [4180, 4184, 4198])
+        self.assertIn("d4184-1.pdf", copies[4184])                       # the plain name comes first
+
     def test_a_run(self):
         old = uc.pdf_texts
         uc.pdf_texts = lambda raw: ("1.- Muerte digna. (Regulación)\nSEÑOR PREVE COCCO (Federico).- La eutanasia es un "

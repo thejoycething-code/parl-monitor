@@ -1017,7 +1017,7 @@ QUESTIONS = [
     Plan("uy", "speeches", "ready", "Diario de Sesiones PDFs", "2015",
          "uy_chamber: the Cámara's transcripts, 95 of the L legislature and 283 of the XLIX when "
          "listed on 13 December 2026; older files are 404s, read from the Internet Archive where it "
-         "has them (67 of 2015 to 2019). tools/uy_rollcalls.py reads the index "
+         "has them (67 of 2015 to 2019, and 14 more under the name 'Diario-4180_S034DEFINITIVO'). tools/uy_rollcalls.py reads the index "
          "first.",
          periods=tuple(Period("leg-" + n, a, b,
                               ("tools/uy_chamber.py", "--only", "speeches", "--since", a,

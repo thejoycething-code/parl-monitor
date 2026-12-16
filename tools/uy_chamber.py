@@ -64,7 +64,7 @@ THROTTLE_S = 2.0
 ARCHIVE = "web.archive.org"
 ARCHIVE_S = 4.0
 CDX = ("https://web.archive.org/cdx/search/cdx?url=diputados.gub.uy/wp-content/uploads/&matchType=prefix"
-       "&filter=original:.*/d%5B0-9%5D%7B4%7D%5B%5E/%5D*%5C.pdf&filter=statuscode:200&collapse=urlkey&fl=timestamp,original")
+       "&filter=original:.*/(d%7CDiario-%3F)%5B0-9%5D%7B4%7D%5B%5E/%5D*%5C.pdf&filter=statuscode:200&collapse=urlkey&fl=timestamp,original")
 COPY = "https://web.archive.org/web/{0}id_/{1}"
 MAX_PDFS = 4               # Diarios a weekly run reads, at most
 WEEKLY_DAYS = 400          # the index runs months behind the sittings
@@ -247,13 +247,19 @@ def speaker(t):
 
 def archived(listing):
     """{Diario number: address of the archive's copy} from its list of captures;
-    the file under its plain name before a second upload ('d4221-1.pdf')."""
+    the file under its plain name before a second upload ('d4221-1.pdf'), and a
+    'd' file before the Diarios the site also held as 'Diario-4180_S034DEFINITIVO.pdf'
+    (2015 to January 2019, some of them in no other copy)."""
     out = {}
     for line in listing.splitlines():
-        m = re.match(r"(\d{14}) (https?://\S+/d(\d{4})(\D[^/]*)?\.pdf)$", line.strip())
-        if m and (int(m.group(3)) not in out or not m.group(4)):
-            out[int(m.group(3))] = COPY.format(m.group(1), m.group(2))
-    return out
+        m = re.match(r"(\d{14}) (https?://\S+/(d|Diario-?)(\d{4})(\D[^/]*)?\.pdf)$", line.strip())
+        if not m:
+            continue
+        rank = 0 if m.group(3) == "d" and not m.group(5) else 1 if m.group(3) == "d" else 2
+        number = int(m.group(4))
+        if number not in out or rank < out[number][0]:
+            out[number] = (rank, COPY.format(m.group(1), m.group(2)))
+    return {number: copy for number, (_, copy) in out.items()}
 
 
 def fetch(run, diario, url):
