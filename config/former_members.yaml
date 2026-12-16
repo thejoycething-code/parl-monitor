@@ -28,6 +28,9 @@
 #       substitutes only the Congreso's own voting board names (tools/hn_votes.py; 15 December 2026);
 #       Anexo:Diputados del Congreso Nacional de Honduras 2014-2018; and for
 #       2018-2022 El Heraldo's list of the 128 elected (4 December 2017)
+#   pe  Anexos: Congresistas por departamento (16 December 2026). Only the members whose group the
+#       Diario never prints and no other speech of theirs gives, most of whom had left it: under
+#       their list's full name, where a printed group is an abbreviation ('PP')
 #   uy  Anexo:XLIX Legislatura, both chambers (2020-2025); XLVIII, the deputies
 #       And the substitutes of 2020-2025, under the party of the deputy each was called in for
 #       ('convocándose al suplente siguiente, señor ...'): read in 216 Diarios of 2020 to 2024 on
@@ -3415,6 +3418,51 @@ hn:
       - "Toribio Aguilera"
       - "Mario Ernesto Rivera Vásquez"
       - "German Leitzelar"
+pe:
+  "2001-07-27/2006-07-26":
+    "Perú Posible":
+      - "Jacques Rodrich Ackerman"
+      - "Edgar Villanueva Núñez"
+      - "Luis Guerrero Figueroa"
+      - "Luis Solari de la Fuente"
+      - "Ana Elena Townsend Diez Canseco"
+    "Solución Popular":
+      - "Alfredo González Salazar"
+    "Frente Independiente Moralizador":
+      - "Alcides Chamorro Balvín"
+      - "Heriberto Benítez Rivas"
+    "Unidad Nacional":
+      - "Rafael Valencia Dongo Cárdenas"
+    "Cambio 90-Nueva Mayoría":
+      - "Martha Lupe Moyano Delgado"
+      - "Martha Chávez Cossío de Ocampo"
+  "2006-07-27/2011-07-26":
+    "Unión por el Perú":
+      - "Carlos Alberto Torres Caro"
+      - "Rosa María Venegas Mello"
+      - "Washington Zeballos Gámez"
+  "2011-07-27/2016-07-26":
+    "Gana Perú":
+      - "Jaime Ricardo Delgado Zegarra"
+  "2016-07-27/2019-09-30":
+    "Peruanos por el Kambio":
+      - "Vicente Antonio Zeballos Salinas"
+      - "Roberto Gamaniel Vieira Portugal"
+    "Fuerza Popular":
+      - "Yeni Vilcatoma de la Cruz"
+    "Alianza para el Progreso del Perú":
+      - "Julio Pablo Rosas Huaranga"
+  "2020-03-16/2021-07-26":
+    "Partido Morado":
+      - "Francisco Rafael Sagasti Hochhausler"
+  "2021-07-27/2026-07-26":
+    "Partido Morado":
+      - "George Edward Málaga Trillo"
+      - "Flor Aideé Pablo Medina"
+    "Acción Popular":
+      - "Pedro Edwin Martínez Talavera"
+    "Renovación Popular":
+      - "Esdras Ricardo Medina Minaya"
 uy:
   "2015-02-15/2020-02-14":
     "Frente Amplio":

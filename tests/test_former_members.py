@@ -62,6 +62,13 @@ class FormerMembersTests(unittest.TestCase):
                                   ("Cordero Fernando", "2020-01-05", None), ("Cordero", "2010-01-05", None)):
             self.assertEqual(fm.surname_first(name, date, "ec"), party, name)
 
+    def test_perus_members_without_a_group(self):
+        pe = fm.load("pe")
+        for name, date, party in (("CHÁVEZ COSSÍO DE OCAMPO", "2006-06-27", "Cambio 90-Nueva Mayoría"), ("Carlos Alberto Torres Caro", "2006-11-22", "Unión por el Perú"),
+                                  ("Rafael Valencia-Dongo Cárdenas", "2004-09-30", "Unidad Nacional"), ("George Edward Malaga Trillo", "2026-06-12", "Partido Morado"),
+                                  ("Carlos Alberto Torres Caro", "2016-11-22", None)):
+            self.assertEqual(fm.party_of(name, date, pe), party, name)
+
     def test_ecuadors_substitutes(self):
         ec = fm.load("ec")
         for name, date, party in (("Miranda Idrovo Jorge Ernesto", "2024-05-16", "Revolución Ciudadana"), ("Cárdenas Espinoza Juan Carlos", "2017-06-08", "Alianza PAIS"),
