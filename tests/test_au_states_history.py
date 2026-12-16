@@ -271,3 +271,33 @@ class QldOlderLayout(unittest.TestCase):
         self.assertIn("Crisafulli", [n for n, v, _t in d["votes"] if v == "aye"])
         self.assertEqual(d["question"], "That the bill be now read a second time.")
         self.assertEqual(d["result"], "Resolved in the affirmative")
+
+
+class QldWaybackFallback(unittest.TestCase):
+    """16 December 2026: the document host answered 504 all day."""
+
+    def setUp(self):
+        self._was = S.HISTORY_SINCE
+
+    def tearDown(self):
+        S.HISTORY_SINCE = self._was
+
+    def test_a_down_host_asks_the_archive_in_a_history_read(self):
+        S.HISTORY_SINCE = "2012-10-29"
+        asked = []
+
+        class Down:
+            def get_bytes(self, url, feed, slug, *a, **kw):
+                asked.append(url)
+                if url.startswith("https://web.archive.org/"):
+                    return b"<html>not a pdf</html>"
+                raise FetchError(url, S.FEED, slug, 3, urllib.error.HTTPError(url, 504, "Gateway", {}, None))
+
+        conn = store()
+        from src import au_states_store
+        au_states_store.ensure_schema(conn)
+        S.pull_qld_votes(conn, Down(), "2012-11-03", S.load_taxonomy(None), drain.Budget(60))
+        self.assertTrue(any(u.startswith("https://web.archive.org/web/2026id_/https://documents."
+                                         "parliament.qld.gov.au/") for u in asked) is False)
+        S.pull_qld_votes(conn, Down(), "2013-06-01", S.load_taxonomy(None), drain.Budget(60))
+        self.assertTrue(any(u == S.QLD_WAYBACK.format(url=S.qld_hansard_url("2012-10-30")) for u in asked))
