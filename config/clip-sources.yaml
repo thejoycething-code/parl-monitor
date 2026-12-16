@@ -999,6 +999,24 @@ at-ti:
     2026). Fair dealing, as for the other regional parliaments (Chris, 6
     December 2026): requested clips only, credited.
 
+it-tn:
+  name: Consiglio della Provincia autonoma di Trento
+  # 16 December 2026: by name and day from its own video archive (src/regional_video.py tn_find,
+  # src/file_clips.regional_floor), which names and times every speaker.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Consiglio della Provincia autonoma di Trento"
+  post_credit: "Video: Consiglio della Provincia autonoma di Trento"
+  retention_days: 30
+  language: it
+  source: "Filmati delle sedute (www25.consiglio.provincia.tn.it)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for the other regional parliaments (Chris, 6
+    December 2026): requested clips only, credited.
+
 it-pu:
   name: Consiglio regionale della Puglia
   # 16 December 2026: by name and day from its own video archive (src/regional_video.py pu_find,

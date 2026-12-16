@@ -4,6 +4,7 @@ read 7 December 2026 (Baden-Württemberg's and Sachsen-Anhalt's 8 December 2026,
 
 import datetime
 import os
+import re
 import unittest
 
 from src import file_clips as fc
@@ -94,6 +95,15 @@ def fake_get(url, data=None, multipart=False):
         return read("pu-20261124.html")
     if url.startswith(rv.PU_BASE):
         return "<html></html>"
+    if url.startswith(rv.TN_PAGE.split("{")[0]):            # one page a day and a half apart, but for the real one
+        n = int(re.search(r"id=(\d+)", url).group(1))
+        if n == 1067:
+            return read("tn-1067.html")
+        if not 1 <= n <= 1069 or n == 534:
+            return "<html></html>"
+        day = datetime.date(2026, 12, 11) + datetime.timedelta(days=2 * (n - 1067))
+        return ("<script type='application/ld+json'>{\"@type\": \"VideoObject\", \"uploadDate\": \"%sT00:00:00+01:00\", "
+                "\"contentUrl\": \"https://x.test/a.m3u8\"}</script>" % day)
     if url == rv.GE_YEAR.format(year=2026):
         return read("ge-2026.html")
     if url == rv.GE_BASE + "/grandconseil/sessions/video/030406/28/":
@@ -227,6 +237,13 @@ class ByName(unittest.TestCase):
         self.assertEqual(235.0, req["to_s"] - req["from_s"])
         self.assertEqual("https://www.grandconseil-ge.ch/video/030406_28.m4v", req["source"]["mp4"])
         self.assertNotEqual("ch-ge", fc.named_country("clip the UK at the Human Rights Council in Geneva on 5 March"))
+
+    def test_trento_is_found_by_halving(self):
+        req = self.clip("clip Mariachiara Franzoia in the Consiglio provinciale di Trento on 11 December 2026")
+        self.assertEqual(("it-tn", "Mariachiara Franzoia", 500.0, 2225.0), (req["country"], req["name"], req["from_s"], req["to_s"]))
+        self.assertEqual("Partito Democratico del Trentino", req["member"]["party"])
+        self.assertIsNone(rv.tn_find("Mariachiara Franzoia", datetime.date(2026, 12, 12), get=fake_get))
+        self.assertIsNone(rv.tn_find("Mariachiara Franzoia", datetime.date(2026, 12, 30), get=fake_get))
 
     def test_emilia_romagna(self):
         req = self.clip("clip Simona Larghetti in the Emilia-Romagna assembly on 2 December 2026")

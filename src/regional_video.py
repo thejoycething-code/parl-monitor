@@ -73,7 +73,9 @@ PU_HLS = "https://stream.magnetofono.it/trascrivi/_definst_/PUGLIA/{flv}.mp4/pla
 GE_BASE = "https://ge.ch"                                # Genève (16 December 2026): see ge_find
 GE_YEAR = GE_BASE + "/grandconseil/sessions/videos/{year}/"
 GE_VIDEO = "https://www.grandconseil-ge.ch/video/{key}.m4v"
-CREDITS = {"ch-ge": "Grand Conseil de la République et canton de Genève", "at-vb": "Landtag Vorarlberg", "at-ti": "Tiroler Landtag", "it-pu": "Consiglio regionale della Puglia", "de-sn": "Sächsischer Landtag", "pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
+TN_PAGE = "https://www25.consiglio.provincia.tn.it/attivita/filmati/pagine/scheda-filmato?id={id}&app=vod"   # Trento: see tn_find
+TN_KNOWN = 1069                                          # 15 December 2026's sitting, where the search starts
+CREDITS = {"it-tn": "Consiglio della Provincia autonoma di Trento", "ch-ge": "Grand Conseil de la République et canton de Genève", "at-vb": "Landtag Vorarlberg", "at-ti": "Tiroler Landtag", "it-pu": "Consiglio regionale della Puglia", "de-sn": "Sächsischer Landtag", "pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
            "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira", "de-bw": "Landtag von Baden-Württemberg",
            "de-st": "Landtag von Sachsen-Anhalt"}
 
@@ -772,3 +774,59 @@ def ge_find(asked, day, get=_fetch, probe=None):
         if any(matches(asked, n) for n in re.findall(r'"name":"((?:[^"\\]|\\.)*)"', page) for n in [json.loads('"%s"' % n)]):
             got += [dict(s, link=GE_BASE + path) for s in ge_speeches(page, path, probe)]
     return pick(got, asked), GE_BASE + paths[0]
+
+
+# -- Trento -------------------------------------------------------------------------------------------------
+# The Consiglio della Provincia autonoma's "Filmati delle sedute" has a page per sitting, numbered in date order
+# (scheda-filmato?id=1067 is 11 December 2026), whose own structured data (schema.org VideoObject) gives the film
+# and a Clip per speech: "Intervento DALDOSS CARLO (La Civica)", from and to in seconds.
+
+def tn_film(page):
+    """(day, hls, [{name, party, from_s, to_s}]) of a sitting's page, or None."""
+    for block in re.findall(r"(?s)<script type='application/ld\+json'>(.*?)</script>", page or ""):
+        try:
+            film = json.loads(block)
+        except ValueError:
+            continue
+        if film.get("@type") != "VideoObject" or not film.get("contentUrl"):
+            continue
+        day = datetime.date.fromisoformat((film.get("uploadDate") or "")[:10])
+        got = []
+        for part in film.get("hasPart") or []:
+            m = re.match(r"Intervento (.+?)(?: \((.*)\))?$", html.unescape(part.get("name") or ""))
+            if m and part.get("endOffset", 0) > part.get("startOffset", 0):
+                got.append({"name": _tn_name(m.group(1)), "party": (m.group(2) or "").strip(), "url": film["contentUrl"],
+                            "from_s": float(part["startOffset"]), "to_s": float(part["endOffset"]), "link": part.get("url") or ""})
+        return day, film["contentUrl"], got
+    return None
+
+
+def _tn_name(text):
+    """"DE BERTOLINI ANDREA" -> "Andrea De Bertolini"."""
+    words = text.title().split()
+    return " ".join(words[-1:] + words[:-1])
+
+
+def tn_find(asked, day, get=_fetch):
+    """(the asked member's speeches on `day`, the sitting's page) or None when the Consiglio sat on no such day: the
+    pages are in date order, so the day's is found by halving."""
+    seen = {}
+
+    def film(n):
+        if n not in seen:
+            seen[n] = tn_film(get(TN_PAGE.format(id=n)))
+        return seen[n]
+    low, high = 0, TN_KNOWN
+    while (film(high) or (datetime.date.max,))[0] < day and high < TN_KNOWN + 2000:
+        low, high = high, high + 40                      # past the newest, a page holds no film
+    while high - low > 1:
+        mid = (low + high) // 2
+        at = next((film(k) for k in range(mid, high) if film(k)), None)
+        if at is None or at[0] >= day:
+            high = mid
+        else:
+            low = mid
+    for n in (high, high + 1, high + 2):
+        if film(n) and film(n)[0] == day:
+            return pick(film(n)[2], asked), TN_PAGE.format(id=n)
+    return None
