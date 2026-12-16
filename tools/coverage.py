@@ -1594,6 +1594,9 @@ ON_DEMAND = {
     "Argentina Wayback votes backfill": "Mac Mini only, by hand (jobs/ar-wayback-votes-backfill.sh, "
                                         "6 December 2026): Diputados roll calls 2019-20 from the Wayback "
                                         "Machine's copies of the Chamber's vote pages",
+    "ACT Wayback backfill": "Mac Mini only, by hand (jobs/au-act-wayback-backfill.sh, "
+                            "16 December 2026): ACT Assembly divisions 2010 on from the Wayback "
+                            "Machine's copies of the Assembly's daily Hansard PDFs",
     "Tasmania Wayback backfill": "Mac Mini only, by hand (jobs/au-tas-wayback-backfill.sh, "
                                  "2 December 2026): Tasmanian divisions from the Wayback Machine's copies "
                                  "of the Parliament's Votes and Proceedings and Hansard",
