@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9276157952,
+  "bytes": 9278328832,
   "form": "shards",
   "gz_bytes": 182915225,
-  "gz_total_bytes": 1867778145,
-  "manifest_sha256": "9ff98f1526d2c4d93b872dcac477ade36be5e506d25f242d9d426792b8cd9f5c",
+  "gz_total_bytes": 1868026908,
+  "manifest_sha256": "2bb164da022247a83023ac58d460fd1805211fdc6638dfcdba98571b210bfc84",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-16T13:26:11Z",
-  "sha256": "06c3103c3222d7331c7782bb45199347598b3d3727c2005759f3e009ebe889c8",
+  "published_utc": "2026-12-16T13:28:42Z",
+  "sha256": "ae2ad1d5974bb8026012caca7cb73fe5676969e95363998a60122d8dc2e3a10b",
   "shards": {
     "ar": {
       "asset": "store-ar-6aad2e5ddee78e32.db.gz",
@@ -40,18 +40,18 @@
       "sha256": "3813ec6741301887261dcca6de8e0b1dea7acb6421e234b92fb393d1bc9b3767"
     },
     "au": {
-      "asset": "store-au-7a27380802a24c80.db.gz",
+      "asset": "store-au-8ef859d2f53a1ed3.db.gz",
       "bytes": 93294592,
       "gz_bytes": 17326019,
-      "gz_sha256": "7a27380802a24c8079e095a54ce4f60ba25e17d8830099dfd17364ae83ddf543",
-      "sha256": "0d29f4fe8c32f238ff7a952992f9c74baa0dae861c28c54b56e11f2d51b5636c"
+      "gz_sha256": "8ef859d2f53a1ed3dca16b3b3308e43e95e2838eba5f5b26728cbc9084cda0f7",
+      "sha256": "93a4e7f281d35071276a22e3a5ecd638ac68a643a7a361f659d2622ef7287cfa"
     },
     "aus": {
-      "asset": "store-aus-6edff9ecea3e9a09.db.gz",
-      "bytes": 62316544,
-      "gz_bytes": 8725348,
-      "gz_sha256": "6edff9ecea3e9a094ffe61f3fc58402a94111a6c4c3f5188c9a5ff0a518e20e6",
-      "sha256": "6b3f1a8e4a5cbdabbc604d3b46bc368d22f2b9f927e9c9ba0fe0374122e920ab"
+      "asset": "store-aus-1d67858baa3c7354.db.gz",
+      "bytes": 64184320,
+      "gz_bytes": 8973670,
+      "gz_sha256": "1d67858baa3c7354a04b79263a35e91fe1bf17513911d37204fd1368936d5b44",
+      "sha256": "64a93174abd2f56d283bb4fd41b2d7c915873ea068cc90bf508546f3be34248a"
     },
     "be": {
       "asset": "store-be-cde96cbbe11f85f7.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "3b610aab51913a6f3a75dfa3f91e3674e63d40b3507c8cb5278a956200235ea3"
     },
     "core": {
-      "asset": "store-core-9edd247c0370a89a.db.gz",
-      "bytes": 398524416,
-      "gz_bytes": 71229862,
-      "gz_sha256": "9edd247c0370a89a29684a6390aadb4d5c5522db395ad122481bc04f48b1bb87",
-      "sha256": "8600fd2847934cb9416bece84f683da1983b4bceddb9f47a8d35a5e063245ec9"
+      "asset": "store-core-399a418afc791965.db.gz",
+      "bytes": 398540800,
+      "gz_bytes": 71230257,
+      "gz_sha256": "399a418afc7919655963d5eaacceaecb6115f2602622ea6686409ff91c766756",
+      "sha256": "c15547b4d4627657fd679060be5da79b37315b4bd3778376485faf63d43b4ca7"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "d93daccd42c52d77a2fe7692d15d7b388000460e16ab1eb3794f33489d4f3b61"
     },
     "runs": {
-      "asset": "store-runs-4924a358a7f97483.db.gz",
+      "asset": "store-runs-53c39135a77ea09d.db.gz",
       "bytes": 229376,
-      "gz_bytes": 70732,
-      "gz_sha256": "4924a358a7f97483ffe41fd7af64733efd03ad0a4a8ad73afb7196f512cc74f4",
-      "sha256": "51ad4e5306ce927dc6ac3efa35978f9743d67208c2777e4f4155d69b599c60e0"
+      "gz_bytes": 70778,
+      "gz_sha256": "53c39135a77ea09dd8d3f8058510a23ead890911877b3a56d52ba387481de8cc",
+      "sha256": "4f852207c0b08bfc82696f5d7a2f35c3f0e7dc1455f079a379ab78d8ba3c1733"
     },
     "sk": {
       "asset": "store-sk-8aa894b3a0e9fda8.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "6e71bee6aafdb4a334de66b960e7fc5a98415d8179376fb748c4e7324375b6cd",
+  "store_sha": "126d3ec64216a4426391c1b8ad05936afbfdfdeb56fdd04ac2e11fa221b45d4e",
   "tables": {
-    "_delta_applied": 1559,
+    "_delta_applied": 1560,
     "ad_spend": 1569,
     "amendment_text": 124350,
     "amendment_text_tries": 9983,
@@ -412,12 +412,12 @@
     "aus_acts": 345,
     "aus_bill_events": 11469,
     "aus_bills": 1628,
-    "aus_divisions": 12297,
+    "aus_divisions": 12539,
     "aus_hansard_days": 7718,
-    "aus_members": 2371,
+    "aus_members": 2415,
     "aus_nt_records": 8259,
     "aus_reads": 1136,
-    "aus_votes": 600538,
+    "aus_votes": 619757,
     "be_divisions": 10064,
     "be_dossiers": 15095,
     "be_member_terms": 920,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 70896,
+    "gaps": 70966,
     "gov_departments": 27,
     "gov_doc_runs": 869,
     "gov_doc_text_reads": 5206,

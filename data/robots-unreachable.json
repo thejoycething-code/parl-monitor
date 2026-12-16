@@ -29,6 +29,11 @@
   "last": "2026-12-14",
   "reason": "502"
  },
+ "https://documents.parliament.qld.gov.au": {
+  "first": "2026-12-16",
+  "last": "2026-12-16",
+  "reason": "504"
+ },
  "https://edziennik.gdansk.uw.gov.pl": {
   "first": "2026-12-13",
   "last": "2026-12-13",
@@ -46,7 +51,7 @@
  },
  "https://legislacion.congresoedomex.gob.mx": {
   "first": "2026-11-21",
-  "last": "2026-12-16",
+  "last": "2026-12-15",
   "reason": "<urlopen error timed out>"
  },
  "https://nautilus.parlement-wallon.be": {
@@ -118,5 +123,10 @@
   "first": "2026-11-21",
   "last": "2026-12-12",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
+ },
+ "https://www.ntassembly.ca": {
+  "first": "2026-12-09",
+  "last": "2026-12-09",
+  "reason": "<urlopen error [Errno 54] Connection reset by peer>"
  }
 }
