@@ -405,7 +405,12 @@ def pull(conn, client, today, session=CURRENT_SESSION, house=HOUSE_COMMITTEES,
             gap = (read_house_report if chamber == "commons" else read_senate_report)(client, r)
             if gap:
                 gaps.append(gap)
-                failing += 1
+                # A list of recommendations that parses to nothing was still
+                # served: a layout we don't read, not a failing site, so it
+                # doesn't stop the pass (16 December 2026: 21 reports of
+                # 41-1/41-2 were never reached behind five such pages).
+                if "parsed to nothing" not in gap:
+                    failing += 1
                 continue
             failing = 0
             ours = store_report(conn, r, tax, wl, today)
