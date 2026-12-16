@@ -229,3 +229,25 @@ class OldWord(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SaCouncilNames(unittest.TestCase):
+    """The Council library's numbered file names (16 December 2026)."""
+
+    def test_dates(self):
+        cases = {"178 - 27.11.2025.pdf": "2025-11-27", "101- 10.12.19.pdf": "2019-12-10",
+                 "102 -10.02.22.pdf": "2022-02-10", "12 - 03_07_2012.pdf": "2012-07-03",
+                 "104 - 01 -03-2016.pdf": "2016-03-01", "45 - 15_09 _2016.pdf": "2016-09-15",
+                 "80 Thursday 1 December 2011.pdf": "2011-12-01",
+                 "000 Votes and Proceedings - Consolidated - 52nd Parliament, 1st Session - 2010-11.pdf": None}
+        for name, want in cases.items():
+            self.assertEqual(S.sa_file_date(name), want, name)
+
+    def test_order_of_the_day_is_not_the_minutes(self):
+        listing = {"files": [
+            {"fileName": "12 - 03_07_2012 OD.pdf", "id": "a", "fileExtension": ".pdf"},
+            {"fileName": "12 - 03_07_2012.pdf", "id": "b", "fileExtension": ".pdf"},
+            {"fileName": "45 - 15_09_2016 - OD.pdf", "id": "c", "fileExtension": ".pdf"},
+            {"fileName": "101- 10.12.19.pdf", "id": "d", "fileExtension": ".pdf"}]}
+        self.assertEqual(S.sa_files(listing, "2010-01-01"),
+                         [("2019-12-10", "d", "101- 10.12.19.pdf"), ("2012-07-03", "b", "12 - 03_07_2012.pdf")])
