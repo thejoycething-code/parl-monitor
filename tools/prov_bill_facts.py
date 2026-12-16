@@ -46,7 +46,7 @@ sys.path.insert(0, ROOT)
 
 from src import db, drain, prov_bill_dates, prov_classify as pc, prov_named_bill, prov_names as pn, prov_store as ps  # noqa: E402
 from src.http import HttpClient  # noqa: E402
-from src.ingest import prov_bc, prov_mb, prov_nl, prov_ns, prov_pe_bills, prov_qc, prov_sk, prov_ter_bills  # noqa: E402
+from src.ingest import prov_bc, prov_mb, prov_nl, prov_ns, prov_pe_bills, prov_qc, prov_sk, prov_ter_bills, prov_yt  # noqa: E402
 from src.prov_fetch import Context, Unreadable, pdf_rows, pdf_text  # noqa: E402
 
 SINCE = (26, 3)                 # Saskatchewan's first session in the store (2009-2010)
@@ -415,6 +415,8 @@ def main(argv=None):
         if not args.dry_run:
             if pn.load_same_person(prov):
                 ps.merge_reviewed(conn, prov)
+            if prov == "yt":
+                prov_yt.add_reviewed_members(conn)
             pn.link_sponsors(conn, prov)
             prov_named_bill.relink(conn, prov)
             prov_named_bill.add_named(conn, prov)

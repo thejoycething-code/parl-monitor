@@ -428,6 +428,17 @@ def load_vp_not_served(prov, path=None):
     return out
 
 
+def load_unlisted_records(prov, path=None):
+    """`unlisted_records:` (16 December 2026) -- a sitting day's own record which
+    the legislature serves but its listing leaves out or links wrongly (the
+    Manitoba calendar of 6 November 2017 links the day's Order Paper). Read
+    as if listed. Needs date, session ("41-2"), record (the URL),
+    verified_against (the date and number the record itself prints) and why;
+    `debates` (sk) is that day's Hansard PDF, for the cover roster."""
+    return [dict(a, date=str(a["date"]), session=str(a["session"])) for a in _reviewed(
+        prov, "unlisted_records", ("date", "session", "record", "verified_against", "why"), path)]
+
+
 def load_complete_records(prov, path=None):
     """`complete_records:` (13 October 2026) -- a sitting record our
     completeness check calls truncated which the legislature has confirmed
