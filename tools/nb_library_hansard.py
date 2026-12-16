@@ -28,6 +28,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -99,6 +100,57 @@ def read_parties(ctx, days, log=print):
     return read
 
 
+def read_votes(ctx, days, log=print):
+    """The recorded votes of each day legnb.ca serves no Journal for (no
+    prov_sittings row at all), from the Library's Hansard, under the keys the
+    Journal would give them. Returns (days, votes) stored. 16 December 2026:
+    26 March 2015, three votes, one of them the third reading of Bill 9."""
+    conn = ctx.conn
+    tax, wl, resolver, n_days, n = pc.load_taxonomy(), pc.load_watchlist(PROV), None, 0, 0
+    have = {d for (d,) in conn.execute("SELECT date FROM prov_sittings WHERE prov=?", (PROV,))}
+    for day in days:
+        date, leg, sess = day["date"], day["legislature"], day["session"]
+        if date in have:
+            continue
+        try:
+            with open(day["path"], "rb") as f:
+                text = pdf_text(f.read())
+        except (OSError, Unreadable) as exc:
+            ctx.gap("nb library {0}: {1}; its votes were not read".format(date, exc))
+            continue
+        votes = lib.parse_votes(text)
+        printed, bad = len(re.findall(r"recorded\s+as\s+follows", text)), 0
+        if printed != len(votes):
+            bad += 1
+            ctx.gap("nb library {0}: {1} recorded vote(s) printed, {2} read".format(date, printed, len(votes)))
+        resolver = resolver or nb.make_resolver(conn)
+        for d in votes:
+            rows, ok, note = nb.resolve_division(d, resolver, date, leg)
+            key = ps.division_key(PROV, leg, sess, date, d["seq"])
+            if not ok:
+                bad += 1
+                ctx.gap("{0}: tally check failed ({1}); positions not trusted".format(key, note))
+            bkey = ps.bill_key(PROV, leg, sess, d["bill_number"]) if d["bill_number"] else None
+            areas, terms, tier = ps.bill_areas(conn, bkey)
+            res = pc.classify(tax, wl, PROV, texts=[d["question"]], bill_key=bkey,
+                              inherit=pc.Result(areas, terms, tier) if areas else None)
+            ps.store_division(conn, {
+                "division_key": key, "prov": PROV, "legislature": leg, "session": sess, "date": date,
+                "seq": d["seq"], "kind": "recorded", "question": d["question"], "vote_on": d["vote_on"],
+                "bill_key": bkey, "stage": d["stage"], "result": d["result"], "yeas": d["yeas"], "nays": d["nays"],
+                "abstentions": None, "source_url": None, "areas": res.areas, "matched_terms": res.terms,
+                "tier": res.tier, "excerpt": res.excerpt, "positions_ok": 1 if ok else 0,
+                "tally_note": note or "from the Legislative Library's Hansard; legnb.ca serves no Journal for the day",
+                "votes": rows})
+            n += 1
+        ps.store_sitting(conn, PROV, ps.sitting_key(PROV, leg, sess, date), date, None, divisions=len(votes),
+                         status="gap" if bad else "ok")
+        conn.commit()
+        n_days += 1
+        log("  nb {0}: no Journal served; {1} recorded vote(s) read from the Library's Hansard".format(date, len(votes)))
+    return n_days, n
+
+
 def run(conn, folder, limit=None, budget_seconds=drain.DEFAULT_S, dry_run=False, refresh=False,
         since=None, until=None, log=print):
     ctx = Context(conn, None, PROV, feed=sp.feed(PROV), since=since, until=until, limit=limit,
@@ -117,6 +169,7 @@ def run(conn, folder, limit=None, budget_seconds=drain.DEFAULT_S, dry_run=False,
     stats = sp.collect_days(ctx, good, lib.read_day, lambda day: lib.InitialM(nbh.resolver(ctx)), tax, wl,
                             language="en", fr_tax=fr_tax)
     if not dry_run:
+        read_votes(ctx, good, log)
         read_parties(ctx, good, log)
         db.record_gaps(conn, ctx.feed, ctx.gaps)
         conn.commit()
