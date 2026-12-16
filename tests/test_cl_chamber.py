@@ -33,6 +33,17 @@ DIARY = """<akomaNtoso xmlns="http://www.akomantoso.org/2.0" xmlns:bcn="http://d
 </debateBody></debate></akomaNtoso>""".encode("utf-8")
 
 
+class TwoLarrainsTests(unittest.TestCase):
+    PEOPLE = [("S-?larrain p., carlos", "Larraín P., Carlos", None, None), ("S-34", "Hernán Larraín Fernández", None, None)]
+
+    def test_the_surname_alone(self):
+        for house, label, date, key in (("senado", "Larraín", "2012-12-11", "S-34"), ("senado", "Carlos Larraín", "2012-12-11", None),
+                                        ("senado", "Larraín", "2018-09-04", None), ("camara", "Larraín", "2012-12-11", None)):
+            got = cc.bare(house, label, date, self.PEOPLE)
+            self.assertEqual(got and got[0], key, (house, label, date))
+        self.assertIsNone(cc.bare("senado", "Larraín", "2012-12-11", self.PEOPLE[:1]))      # not voting about then
+
+
 class TextTests(unittest.TestCase):
     def test_contributions(self):
         said = cc.contributions(DIARY)

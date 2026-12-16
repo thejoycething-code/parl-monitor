@@ -20,16 +20,18 @@ from src import db, former_members  # noqa: E402
 def run(conn):
     """{country: speeches filled}"""
     import bo_chamber
+    import cl_chamber
     import co_chamber
     import pa_chamber
     import pe_chamber
     redated = bo_chamber.redate(conn)         # before the parties, which go by the date
+    joined = cl_chamber.join_stored(conn, cl_chamber.Roll(conn))
     out = {cc: former_members.fill(conn, cc) for cc in former_members.countries()}
     out["co"] = co_chamber.fill_parties(conn, co_chamber.former_members())
     out["pa"] = pa_chamber.fill_parties(conn, pa_chamber.former_deputies())
     out["pe"] = pe_chamber.link_stored(conn, pe_chamber.rosters(conn))
     out["pe groups"] = pe_chamber.fill_groups(conn)
-    out["bo dates"] = redated
+    out["bo dates"], out["cl members"] = redated, joined
     conn.commit()
     return out
 
