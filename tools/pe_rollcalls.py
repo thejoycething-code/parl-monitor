@@ -556,16 +556,7 @@ def _bill_areas(conn, keys):
     return sorted(areas)
 
 
-SPLIT_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_split (
-    division_key TEXT NOT NULL,     -- a row that held two or three members
-    name_raw     TEXT NOT NULL,     -- as it was stored
-    member_key   TEXT,
-    bancada      TEXT,
-    position     TEXT,
-    made_into    TEXT NOT NULL,     -- the member whose position it was: the last named
-    done         TEXT NOT NULL,
-    PRIMARY KEY (division_key, name_raw)
-) WITHOUT ROWID"""
+# pe_votes_split is declared in src/pe_store.py (no tool creates its own table).
 
 
 def split_rows(conn, key, positions, today):
@@ -581,7 +572,6 @@ def split_rows(conn, key, positions, today):
         if len(last) != 1 or conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? AND name_raw=?",
                                           (key, last[0])).fetchone():
             continue
-        conn.execute(SPLIT_SCHEMA)
         conn.execute("INSERT OR IGNORE INTO pe_votes_split VALUES (?,?,?,?,?,?,?)",
                      (key,) + tuple(old) + (last[0], today))
         conn.execute("UPDATE pe_votes SET name_raw=?, member_key=NULL WHERE division_key=? AND name_raw=?",

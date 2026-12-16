@@ -3109,6 +3109,7 @@ TABLES = (
     "pe_regional_norms",
     "pe_questions",                 # tools/pe_questions.py (20 October 2026)
     "pe_roster_docs",               # tools/pe_congress_roster.py (10 December 2026)
+    "pe_votes_split",               # 2026 rows that ran members together, as stored (16 December 2026)
     "pe_divisions_set_aside",  # the same for whole vote records (13 December 2026)
     "pe_votes_set_aside",  # duplicate rows, kept (src/votes_set_aside.py, 11 December 2026)
     # The Latam edition's ministers, Peru and Uruguay (tools/pull_latam_ministers.py,
