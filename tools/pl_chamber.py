@@ -16,7 +16,7 @@ received, the title ("Interpelacja w sprawie ..."), the deputies who signed
 it (`from`, API member ids) and the minister asked (`to`), and the replies
 received. Read newest first (`sort_by=-receiptDate`, honoured on questions),
 a page at a time, until a page reaches back past --since. Classified on the
-title alone; the deputies' clubs come from pl_members (the Polish weekly's
+title alone; a speaker's club is that of their nearest vote (DayClubs), and the askers' come from pl_members (the Polish weekly's
 own roster) when it holds them. A reply's arrival is recorded as the date
 answered; its text is never read.
 
@@ -100,6 +100,7 @@ costs more than a few pages.
 
 from __future__ import annotations
 
+import datetime
 import os
 import sys
 
@@ -147,6 +148,48 @@ def members(conn, term=TERM):
             "SELECT mp_id, name, club FROM pl_members WHERE term=?", (term,))}
     except Exception:                               # noqa: BLE001
         return {}
+
+
+class DayClubs:
+    """The club a deputy sat in on a day: that of the vote nearest to it in the term
+    (pl_votes.club is the club AT THE VOTE). pl_members holds only the last one, so
+    whoever ended unaffiliated was 'niez.' on every speech (16 December 2026)."""
+    PROBES = 12                     # a deputy with no vote on so many sitting days either side had no seat
+
+    def __init__(self, conn):
+        self.conn, self.days = conn, {}             # {term: [(day, a vote of that day)]}
+        try:
+            for term, day, key in conn.execute(
+                    "SELECT term, substr(voted_at, 1, 10), MIN(division_key) FROM pl_divisions "
+                    "WHERE voted_at IS NOT NULL AND kind = 'ELECTRONIC' GROUP BY 1, 2").fetchall():
+                self.days.setdefault(str(term), []).append((datetime.date.fromisoformat(day), key))
+        except Exception:                           # noqa: BLE001 - a store without the Polish votes
+            self.days = {}
+
+    def of(self, mp_key, date):
+        term = str(mp_key or "").split("/")[0]
+        if not date or not self.days.get(term):
+            return None
+        day = datetime.date.fromisoformat(date[:10])
+        for _day, key in sorted(self.days[term], key=lambda v: (abs((v[0] - day).days), v[1]))[:self.PROBES]:
+            row = self.conn.execute("SELECT club FROM pl_votes WHERE division_key = ? AND mp_key = ?",
+                                    (key, mp_key)).fetchone()
+            if row and row[0]:
+                return row[0]
+        return None
+
+
+def fill_clubs(conn):
+    """Stored deputies' speeches given the club of the day, where a vote shows it."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='pl_speeches'").fetchone():
+        return 0
+    days, n = DayClubs(conn), 0
+    for sid, date, key, party in conn.execute(
+            "SELECT speech_id, date, person_id, party FROM pl_speeches WHERE person_id IS NOT NULL").fetchall():
+        club = days.of(key, date)
+        if club and club != party:
+            n += conn.execute("UPDATE pl_speeches SET party=? WHERE speech_id=?", (club, sid)).rowcount
+    return n
 
 
 def parse(rec, kind, roster, term=TERM):
@@ -506,6 +549,7 @@ def speeches(run):
     # An earlier term (--term, the history backfill, 23 October 2026).
     term = term_of(run)
     roster = members(run.conn, term)
+    clubs = DayClubs(run.conn)
     try:
         days = sitting_days(run)
     except (FetchError, ValueError) as exc:
@@ -617,7 +661,8 @@ def speeches(run):
                 run.speech({"speech_id": file_id, "doc_id": doc_id, "date": date,
                             "chamber": None, "debate_id": cs.short_id(num, debate),
                             "debate": debate, "speaker": st.get("name") or got["label"],
-                            "party": member[1] if member else None, "role": role_of(st),
+                            "party": (clubs.of("{0}/{1}".format(term, mid), date) or member[1])
+                            if member else None, "role": role_of(st),
                             "person_id": "{0}/{1}".format(term, mid) if member else None,
                             "text": got["text"], "url": url,
                             "title_areas": titles[debate].areas}, m)
