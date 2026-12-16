@@ -6,6 +6,7 @@
     python3 tools/pt_courts.py --dry-run
     python3 tools/pt_courts.py --reclassify
     python3 tools/pt_courts.py --db /tmp/pt.db
+    python3 tools/pt_courts.py --year 2015 --budget-seconds 3600   # a past year
 
 X8, approved 10 October 2026; docs/portugal-scope.md, phase 4. The Court
 matters in Portugal more than in most countries on our list: the President
@@ -38,6 +39,14 @@ asked, which norms of which decree or law) and its DISPOSITIVO (from the
 precedent, and the dissenting votes argue the right to life whatever the
 case was about. Pages are not archived (the URL is the provenance, and
 these are large); the store keeps the text classified.
+
+PAST YEARS (16 December 2026): the table began in 2026. --year Y registers
+that year's acórdãos from its hundred-index pages (YYYY0001-0100.html on,
+until a page lists none: about nine pages, 850 acórdãos) and reads only its
+PLENÁRIO rulings (about 60 a year: preventive and abstract review, where the
+euthanasia rulings sit), oldest first so a run cut by --budget-seconds
+resumes. The weekly read leaves rulings dated before last year to it, so a
+registered past year never queues ahead of this year's Secções.
 
 ONE WRITER AT A TIME on data/parl-monitor.db. Exit 3: stored what it could
 and recorded gaps (a 429 is one).
@@ -164,13 +173,73 @@ def register(conn, entry, tax, today):
     return True
 
 
-def to_read(conn, limit):
-    """Registered, readable, not yet read: Plenário first, newest first."""
+def to_read(conn, limit, since=None):
+    """Registered, readable, not yet read: Plenário first, newest first.
+    `since` leaves older rulings to the --year backfill."""
     got = conn.execute(
         "SELECT ruling_key, formation, date, title, case_no, url FROM pt_rulings "
         "WHERE summary IS NULL AND (lower(formation) LIKE 'plen%' OR lower(formation) LIKE '%sec%') "
-        "ORDER BY (lower(formation) LIKE 'plen%') DESC, date DESC, ruling_key DESC").fetchall()
+        "AND (? IS NULL OR date IS NULL OR date >= ?) "
+        "ORDER BY (lower(formation) LIKE 'plen%') DESC, date DESC, ruling_key DESC",
+        (since, since)).fetchall()
     return got[:limit]
+
+
+def year_plenary(conn, year):
+    """A past year's unread Plenário rulings, oldest first."""
+    return conn.execute(
+        "SELECT ruling_key, formation, date, title, case_no, url FROM pt_rulings "
+        "WHERE summary IS NULL AND lower(formation) LIKE 'plen%' AND ruling_key LIKE ? "
+        "ORDER BY CAST(substr(ruling_key, 6) AS INTEGER)", ("{0}/%".format(year),)).fetchall()
+
+
+def pull_year(conn, client, today, tax, year, deadline, log=print):
+    """Register `year` from its index pages, then read its Plenário rulings
+    until `deadline` (time.monotonic). Returns (listed, new, read, ours, gaps, left)."""
+    import time
+    client.set_host_throttle(HOST, THROTTLE_S)
+    listed, gaps, lo = [], 0, 0
+    done = conn.execute("SELECT COUNT(*) FROM pt_rulings WHERE ruling_key LIKE ?",
+                        ("{0}/%".format(year),)).fetchone()[0]
+    # A year a run already listed (hundreds held) is not listed again: a
+    # resumed run goes straight to reading.
+    if done < 100:
+        while lo < 5000:
+            idx = "{0}{1}{2:04d}-{3:04d}.html".format(BASE, year, lo + 1, lo + 100)
+            try:
+                got = parse_list(client.get_text(idx, FEED, "index-{0}-{1}".format(year, lo + 1)))
+            except FetchError as exc:
+                if "404" in str(exc):
+                    break
+                gaps += 1
+                db.record_gap(conn, FEED, "acórdãos index {0} unreadable: {1}".format(
+                    idx, str(exc)[:100]), today)
+                break
+            if not got:
+                break
+            listed += got
+            lo += 100
+    new = sum(register(conn, e, tax, today) for e in listed)
+    conn.commit()
+    log("  pt-courts {0}: {1} listed, {2} new".format(year, len(listed), new))
+    read = ours = 0
+    rows = year_plenary(conn, year)
+    for row in rows:
+        if gaps or time.monotonic() > deadline:
+            break
+        try:
+            hit = read_one(conn, client, row, tax, today)
+        except FetchError as exc:
+            gaps += 1
+            db.record_gap(conn, FEED, "acórdão {0} unreadable ({1}); the run stopped there and "
+                                      "the next one resumes".format(row[0], str(exc)[:80]), today)
+            break
+        read += 1
+        conn.commit()
+        if hit:
+            ours += 1
+            log("  [court] {0} {1}".format(row[0], row[3]))
+    return len(listed), new, read, ours, gaps, len(rows) - read
 
 
 def read_one(conn, client, row, tax, today):
@@ -227,7 +296,8 @@ def pull(conn, client, today, tax, max_read=MAX_READ, log=print):
     new = sum(register(conn, e, tax, today) for e in listed)
     conn.commit()
     read = ours = 0
-    for row in to_read(conn, max_read):
+    since = "{0}-01-01".format(int(today[:4]) - 1)
+    for row in to_read(conn, max_read, since):
         if gaps:
             break
         try:
@@ -253,6 +323,8 @@ def main(argv=None):
     ap.add_argument("--max-read", type=int, default=MAX_READ)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--reclassify", action="store_true")
+    ap.add_argument("--year", type=int, help="a past year: register it and read its Plenário rulings")
+    ap.add_argument("--budget-seconds", type=int, default=3600)
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
     tax = courts.load_taxonomy(CC)
@@ -262,6 +334,16 @@ def main(argv=None):
         return 0
     # No retries against a rate limiter: one refusal ends the run.
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=1.0, max_retries=0), FEED)
+    if args.year:
+        import time
+        listed, new, read, ours, gaps, left = pull_year(
+            conn, client, today, tax, args.year, time.monotonic() + args.budget_seconds)
+        print("pt-courts {0}: {1} acórdão(s) listed, {2} new, {3} Plenário read ({4} on our "
+              "ground), {5} left for the next run{6}.".format(
+                  args.year, listed, new, read, ours, left,
+                  " (dry run, nothing stored)" if args.dry_run else ""))
+        conn.close()
+        return 3 if gaps or left else 0
     listed, new, read, ours, gaps = pull(conn, client, today, tax, args.max_read)
     pending = conn.execute(
         "SELECT COUNT(*) FROM pt_rulings WHERE summary IS NULL AND (lower(formation) LIKE "
