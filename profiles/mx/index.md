@@ -1,6 +1,6 @@
 # Mexico: member profiles
 
-Store read 15 December 2026. 4686 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
+Store read 16 December 2026. 4694 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -736,6 +736,7 @@ Store read 15 December 2026. 4686 member(s) listed (sitting, or with a record), 
 | Carlos Humberto Suárez Flores | PVEM | Senado |  |  |  |  |  |  |
 | Carlos Lomelí Bolaños | Morena | Senado |  |  |  |  |  |  |
 | Carlos Manuel Merino Campos | PT | Senado |  |  |  |  |  |  |
+| Carlos Mendoza Davis | PAN | Senado |  |  |  |  |  |  |
 | Carmen Dorantes Martínez | PRI | Senado |  |  |  |  |  |  |
 | Carmen Julieta Macías Rábago | MC | Senado |  |  |  |  |  |  |
 | [Carmona Cabrera Bélgica Nabil](carmona-cabrera-belgica-nabil-61-n-carmona-cabrera-belgica-nabil.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 2 area(s) (2 auto) |
@@ -907,6 +908,7 @@ Store read 15 December 2026. 4686 member(s) listed (sitting, or with a record), 
 | [Cisneros Luján Angélica Ivonne](cisneros-lujan-angelica-ivonne-65-418.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Clara Molina Mónica](clara-molina-monica-62-n-clara-molina-monica.md) | PRI | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Clariond Reyes Retana Benjamín](clariond-reyes-retana-benjamin-61-n-clariond-reyes-retana-benjamin.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
+| Claudia Artemiza Pavlovich Arellano | PRI | Senado |  |  |  |  |  |  |
 | Claudia Edith Anaya Mota | PRI | Senado |  |  |  |  |  |  |
 | Claudia Edith Anaya Mota | PRI | Senado |  |  |  |  |  |  |
 | Claudia Edith Anaya Mota | PRI | Senado |  |  |  |  |  |  |
@@ -2155,6 +2157,7 @@ Store read 15 December 2026. 4686 member(s) listed (sitting, or with a record), 
 | Itzel Yunuen Iturbe Hernández | Morena | Senado |  |  |  |  |  |  |
 | Ivideliza Reyes Hernández | PAN | Senado |  |  |  |  |  |  |
 | Ivonne Liliana Álvarez García | PRI | Senado |  |  |  |  |  |  |
+| Ivonne Liliana Álvarez García | PRI | Senado |  |  |  |  |  |  |
 | Ixchel Victoria Pat Caamal | Morena | Senado |  |  |  |  |  |  |
 | [Ixtlahuac Orihuela Juan Antonio](ixtlahuac-orihuela-juan-antonio-63-n-ixtlahuac-orihuela-juan-antonio.md) | PRI | Cámara de Diputados |  |  | 31 |  |  | 5 area(s) (5 auto) |
 | [Izaguirre Francos María del Carmen](izaguirre-francos-maria-del-carmen-61-n-izaguirre-francos-maria-del-carmen.md) | PRI | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
@@ -2237,8 +2240,10 @@ Store read 15 December 2026. 4686 member(s) listed (sitting, or with a record), 
 | Jorge Carlos Ramírez Marín | PRI | Senado |  |  |  |  |  |  |
 | Jorge Carlos Ramírez Marín | PVEM | Senado |  |  |  |  |  |  |
 | Jorge Carlos Ramírez Marín | PVEM | Senado |  |  |  |  |  |  |
+| Jorge Emilio González Martínez | PVEM | Senado |  |  |  |  |  |  |
 | Jorge Luis Lavalle Maury | PAN | Senado |  |  |  |  |  |  |
 | Jorge Luis Lavalle Maury | PAN | Senado |  |  |  |  |  |  |
+| Jorge Luis Preciado Rodríguez | PAN | Senado |  |  |  |  |  |  |
 | Jorge Luis Preciado Rodríguez | PAN | Senado |  |  |  |  |  |  |
 | Jorge Toledo Luis | PRI | Senado |  |  |  |  |  |  |
 | [Jorrín Lozano Víctor Manuel](jorrin-lozano-victor-manuel-62-n-jorrin-lozano-victor-manuel.md) | MC | Cámara de Diputados |  |  | 16 |  |  | 1 area(s) (1 auto) |
@@ -2252,6 +2257,7 @@ Store read 15 December 2026. 4686 member(s) listed (sitting, or with a record), 
 | José Antonio Cruz Álvarez Lima | Morena | Senado |  |  |  |  |  |  |
 | José Antonio Cruz Álvarez Lima | Morena | Senado |  |  |  |  |  |  |
 | José Antonio Cruz Álvarez Lima | Morena | Senado |  |  |  |  |  |  |
+| José Ascención Orihuela Bárcenas | PRI | Senado |  |  |  |  |  |  |
 | José Ascención Orihuela Bárcenas | PRI | Senado |  |  |  |  |  |  |
 | José Clemente Castañeda Hoeflich | MC | Senado |  |  |  |  |  |  |
 | José Clemente Castañeda Hoeflich | MC | Senado |  |  |  |  |  |  |
@@ -3714,6 +3720,7 @@ Store read 15 December 2026. 4686 member(s) listed (sitting, or with a record), 
 | Ricardo Ahued Bardahuil | Morena | Senado |  |  |  |  |  |  |
 | Ricardo Anaya Cortés | PAN | Senado |  |  |  |  |  |  |
 | Ricardo Barroso Agramont | PRI | Senado |  |  |  |  |  |  |
+| Ricardo Barroso Agramont | PRI | Senado |  |  |  |  |  |  |
 | Ricardo Lugo Moreno | Morena | Senado |  |  |  |  |  |  |
 | Ricardo Monreal Ávila | Morena | Senado |  |  |  |  |  |  |
 | Ricardo Monreal Ávila | Morena | Senado |  |  |  |  |  |  |
@@ -4197,6 +4204,7 @@ Store read 15 December 2026. 4686 member(s) listed (sitting, or with a record), 
 | [Solís Barrera María Marivel](solis-barrera-maria-marivel-64-491.md) | MORENA | Cámara de Diputados | Hidalgo, Circ. 5 |  | 39 |  |  | 3 area(s) (3 auto) |
 | [Solís Nogueira Eduardo](solis-nogueira-eduardo-62-n-solis-nogueira-eduardo.md) | PRI | Cámara de Diputados |  |  | 5 |  |  |  |
 | [Solórzano Gallego Marcia](solorzano-gallego-marcia-65-225.md) | PAN | Cámara de Diputados | Querétaro, Dtto. 2 |  | 67 |  |  | 2 area(s) (2 auto) |
+| Sonia Mendoza Díaz | PAN | Senado |  |  |  |  |  |  |
 | Sonia Mendoza Díaz | PAN | Senado |  |  |  |  |  |  |
 | Sonia Rocha Acosta | PAN | Senado |  |  |  |  |  |  |
 | Sonia Rocha Acosta | PAN | Senado |  |  |  |  |  |  |
