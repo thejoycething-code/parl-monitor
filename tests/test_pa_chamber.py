@@ -137,6 +137,8 @@ class RunTests(unittest.TestCase):
         self.assertEqual(pc.former_party("Ariel Ortega de León", "2025-09-17", subs), "MOLIRENA")
         self.assertIsNone(pc.former_party("Ariel Ortega de León", "2021-09-17", subs))
         self.assertIsNone(pc.former_party("Luis Ortega", "2025-09-17", subs))
+        self.assertEqual(pc.former_party("Miguel Campos Lima", "2025-03-11", subs), "Libre Postulación")     # the roster's Miguel Ángel Campos
+        self.assertEqual(pc.former_party("Jorge Iván Arrocha", "2015-01-22", pc.former_deputies()), "Partido Panameñista")
 
     def test_a_slip_in_this_terms_name_is_put_right(self):
         people = [(1, "A", pc.words("ISAAC MOSQUERA RIVAS")), (2, "B", pc.words("BENICIO ROBINSON")),
