@@ -24,6 +24,17 @@ class TwfyDebateTests(unittest.TestCase):
                          {"2016-06-06": "debates2016-06-06b.xml", "2016-06-07": "debates2016-06-07a.xml"})
         self.assertEqual(list(bd.latest_files(INDEX, "westminster", "2016-06-01", "2016-06-30")), ["2016-06-07"])
 
+    def test_sitting_files_standing(self):
+        index = ('<a href="standing2010-06-29_IDENTITY_01-0_2010-06-29a.xml">x</a>'
+                 '<a href="standing2010-06-29_IDENTITY_01-0_2010-06-29b.xml">x</a>'
+                 '<a href="standing2010-06-29_IDENTITY_03-0_2010-07-01a.xml">x</a>'
+                 '<a href="standing5767_VISITOR_06-0_2026-12-08a.xml">x</a>')
+        self.assertEqual(bd.sitting_files(index, "standing", "2010-01-01", "2010-12-31"),
+                         [("2010-06-29", "standing2010-06-29_IDENTITY_01-0_2010-06-29b.xml"),
+                          ("2010-07-01", "standing2010-06-29_IDENTITY_03-0_2010-07-01a.xml")])
+        self.assertEqual(bd.sitting_files(INDEX, "debates", "2016-06-01", "2016-06-30"),
+                         [("2016-06-06", "debates2016-06-06b.xml"), ("2016-06-07", "debates2016-06-07a.xml")])
+
     def test_parse_day(self):
         got = bd.parse_day(DAY)
         self.assertEqual(len(got), 2)
