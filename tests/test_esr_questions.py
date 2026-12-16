@@ -162,6 +162,13 @@ class CastillaLaManchaAsturias(unittest.TestCase):
                 '<p class="TRAMITACION">Respuesta:</p><p class="TRAMITACION"><a>BOCCLM n&ordm; 72 (16/09/2024)</a></p>')
         self.assertEqual(q.parse_cm_item(page), (None, "Grupo Parlamentario Vox", "2024-07-01", "2024-09-16"))
 
+    def test_castilla_la_mancha_dates_without_the_old_class(self):
+        page = ('<td class="field">Tramitaci&oacute;n:</td><td class="value"><p style="text-align: left;">Formulaci&oacute;n:</p>'
+                '<p style="text-align: left;"><a href="181.pdf">BOCCLM n&ordm; 181 (31/08/2026) p&aacute;g. 8193</a></p>'
+                '<p style="text-align: left;">Traslado de respuesta 25/09/2026</p></td></tr></table><p>Visto (01/01/2020)</p>')
+        self.assertEqual(q.parse_cm_item(page)[2:], ("2026-08-31", "2026-09-25"))
+        self.assertEqual(q.parse_cm_item("<p>(01/01/2020)</p>")[2:], (None, None))
+
     def test_asturias_urgent_kinds(self):
         page = ('<dt><a href="/appAst/SConsDetallIniciat?C=12/0187/0100/1&amp;M=0">12/0187/0100/1</a></dt><dd>x</dd>'
                 '<dt><a href="/appAst/SConsDetallIniciat?C=12/0252/0001/2&amp;M=0">12/0252/0001/2</a></dt><dd>y</dd>')

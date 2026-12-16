@@ -890,6 +890,9 @@ def parse_cm_item(page):
     if asker and not party and asker.lower().startswith("grupo parlamentario"):
         party, asker = asker, None            # a group's question: no one deputy asks it
     tram = " ".join(field("TRAMITACION"))
+    if not re.search(r"\d{2}/\d{2}/\d{4}", tram):           # since spring 2026 its paragraphs carry no class
+        tram = _text(re.sub(r"(?s)^.*?Tramitaci(?:\u00f3|&oacute;)n:|</table>.*$", "", page or "")) if re.search(
+            r"Tramitaci(?:\u00f3|&oacute;)n:", page or "") else ""
     dates = re.findall(r"\((\d{2}/\d{2}/\d{4})\)", tram)
     ans = re.search(r"[Rr]espuesta:?\s+(?:BOCCLM[^(]*\()?(\d{2}/\d{2}/\d{4})", tram)
     return asker, party, _dmy(dates[0]) if dates else None, _dmy(ans.group(1)) if ans else None
