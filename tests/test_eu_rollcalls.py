@@ -89,6 +89,17 @@ class RollCallTests(unittest.TestCase):
                  conn.execute("SELECT * FROM eu_votes")}
         self.assertEqual(votes, {"1": "favor", "2": "favor", "3": "against"})
 
+    def test_a_spent_clock_stops_between_sittings(self):
+        from src import drain
+        conn = store()
+        client = FakeClient()
+        eur.pull.finished = True
+        spent = drain.Budget(0)
+        seen, matched, gaps = eur.pull(conn, client, "2026-09-01", log=lambda *a: None,
+                                       budget=spent)
+        self.assertEqual((seen, matched, client.event_calls), (0, 0, 0))
+        self.assertFalse(eur.pull.finished)
+
     def test_no_verdict_column_exists_to_be_wrongly_filled(self):
         conn = store()
         cols = [c[1] for c in conn.execute("PRAGMA table_info(eu_divisions)")]
