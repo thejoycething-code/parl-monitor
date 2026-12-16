@@ -152,7 +152,8 @@ class Serve(unittest.TestCase):
 
             done = lc.slack_requests(slack, {}, None, None, None, get=lambda *a: msgs,
                                      send=lambda ch, ts, text: sent.append((ts, text)), cut=cut, find=find,
-                                     attach=lambda *a: False, log=lambda *a: None)
+                                     attach=lambda *a: False, log=lambda *a: None,
+                                     people=lambda link, conn: [{"id": 1, "name": "Danny Kruger"}])
             self.assertEqual(done, [("101.0", "ready"), ("102.0", "help"), ("103.0", "failed")])
             self.assertEqual(cut_reqs[0]["id"], "slack-1010")
             self.assertEqual(cut_reqs[0]["name"], "Danny Kruger")
@@ -219,6 +220,75 @@ class Serve(unittest.TestCase):
             self.assertEqual(done, [("105.0", "ready")])
             self.assertEqual((asked, cuts), (["105.0"], ["pl-sejm"]))       # fetched once, cut as a new request
             self.assertFalse([t for t in sent if t.startswith("In this thread I can")])
+
+
+class AnsweredOnce(unittest.TestCase):
+    """Slack hands a mention over again when its message is edited (16 December 2026: two answers to one tag)."""
+
+    def drop(self, box, name, text):
+        with open(os.path.join(box, name), "w") as fh:
+            json.dump({"channel": "C7", "ts": "216.39", "thread_ts": "200.0", "user": "U1", "text": text}, fh)
+
+    def test_an_edited_tag_is_taken_once_even_after_a_restart_and_a_heard_one_comes_back(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            box = os.path.join(tmp, "inbox")
+            os.makedirs(box)
+            slack = {"channels": [], "inbox": box, "polls": False}
+            logged = []
+
+            def take():
+                lc = live_clip()                            # a fresh process each time
+                lc.LIVE = os.path.join(tmp, "live")
+                return [t["text"] for t in lc.slack_tags(slack, log=logged.append)]
+
+            self.drop(box, "216-39.json", "first")
+            self.assertEqual(take(), ["first"])
+            self.drop(box, "216-39.json", "Live demo here: first")
+            self.assertEqual(take(), [])
+            self.assertIn("edited", logged[-1])
+            self.assertEqual(os.listdir(box), [])
+            self.drop(box, "heard-21639.json", "first")      # src/heard.py hands it back, its sitting heard
+            self.assertEqual(take(), ["first"])
+
+    def test_the_hearers_file_name_is_the_one_let_through(self):
+        from src import heard
+        with tempfile.TemporaryDirectory() as tmp:
+            saved, heard.inbox = heard.inbox, lambda: tmp
+            try:
+                heard._drop({"channel": "C7", "ts": "216.39", "text": "x"})
+            finally:
+                heard.inbox = saved
+            self.assertTrue(sc.inbox(tmp)[0]["back"])
+
+
+class SpeakerNames(unittest.TestCase):
+    PEOPLE = [{"id": 1, "name": "Bridget Phillipson"}, {"id": 2, "name": "Danny Kruger"},
+              {"id": 3, "name": "Alex Barros-Curtis"}]
+
+    def test_live_demo_is_not_a_speaker(self):
+        req, _ = sc.parse("Live demo here: <@U0CLE85KQEQ> <%s|parliamentlive.tv/...> 1:55:02 to 1:56:07\n\nYou can also be "
+                          "less descriptive and give a name, topic, date etc." % UK)
+        self.assertEqual(sc.speaker_named(req["name"], self.PEOPLE), "")
+
+    def test_a_member_is_named_whatever_else_is_capitalised(self):
+        for said, name in (("Live Danny Kruger", "Danny Kruger"), ("Phillipson", "Bridget Phillipson"),
+                           ("Alex Barros Curtis", "Alex Barros-Curtis"), ("Kay Withers", ""), ("", "")):
+            self.assertEqual(sc.speaker_named(said, self.PEOPLE), name)
+
+    def test_the_request_carries_only_a_members_name_and_the_answer_the_speakers(self):
+        lc = live_clip()
+        with tempfile.TemporaryDirectory() as tmp:
+            lc.LIVE, lc.publish, cuts, sent = tmp, lambda *a: False, [], []
+            tag = {"channel": "C7", "ts": "216.39", "thread_ts": "200.0",
+                   "text": "Live demo here: <@U0CLE85KQEQ> <%s> 1:55:02 to 1:56:07" % UK}
+            lc.slack_requests({}, {}, None, None, None, tags=[tag], people=lambda *a: self.PEOPLE,
+                              send=lambda ch, ts, text: sent.append(text), attach=lambda *a: False, log=lambda *a: None,
+                              cut=lambda req, *a: cuts.append(req) or {
+                                  "member": None, "seconds": 65, "link": UK, "x_text": "Her line",
+                                  "speaker": {"name": "Bridget Phillipson", "party": "Labour", "house": "Commons"}})
+            self.assertEqual((cuts[0]["name"], cuts[0]["said_name"]), ("", "Live"))
+            self.assertIn("Your clip is ready: Labour MP Bridget Phillipson (1:05", sent[-1])
+            self.assertIn("Her line", sent[-1])
 
 
 if __name__ == "__main__":

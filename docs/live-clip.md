@@ -305,7 +305,14 @@ new message (not a thread reply) that tags James Bot with the speech:
 
 Parliament TV times are times into the recording, as the page's form takes
 them (`2:10` is two minutes ten); Oireachtas TV times are Irish clock times,
-as its day page lists them. A name is optional and only labels the clip.
+as its day page lists them. A name is optional, and is used only when it is a
+member's in the store or a speaker's in the committee's transcript (16 December
+2026: "Live demo here" had made "Live" the speaker). Without one, the words
+heard are matched to the committee's published transcript (src/clip_speaker.py):
+whoever speaks most of the clip is named in the answer and quoted for X, by
+their yes or no where they give one; the name plate is added only when they
+speak all of it. On the floor, the Chair's "I call ..." just before the clip
+names the speaker. Otherwise no name is given.
 James Bot answers in the thread that it is cutting, then with the clip's
 length, the page to download every shape from, the source link and the text
 for X. A message it can't read gets an answer saying what to send.
@@ -321,7 +328,9 @@ not answer it itself. `serve` (the clip-requests lane, 07:30 to 23:30) reads
 and removes those files once a minute and cuts each one exactly as a request
 from the page (src/slack_clips.py `inbox`), answering in the tag's thread as
 James Bot through the CoS's sender (slack_bot.py). Tags made overnight wait in
-the folder and are cut at 07:30. To use James Bot in a new channel, invite him
+the folder and are cut at 07:30. Slack sends a tag again when its message is
+edited, so each tag is taken once (data/live/slack-seen.json, kept across
+restarts): to change a clip, reply in its thread or tag him again. To use James Bot in a new channel, invite him
 to it (`/invite @James Bot`).
 
 The older way, polling channels with the Monitor's own Slack app, stays in the
