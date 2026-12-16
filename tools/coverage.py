@@ -1859,6 +1859,8 @@ ON_DEMAND = {
     "Swiss BGer backfill": "run by hand on the Mac Mini (jobs/ch-bger-backfill.sh, "
                            "16 December 2026): the Federal Court's judgments May 2025 to "
                            "June 2026 from entscheidsuche.ch; no cadence is expected.",
+    "Portugal courts backfill": "run by hand on the Mac Mini (jobs/pt-courts-backfill.sh, "
+                                "past years of the Tribunal Constitucional, 16 December 2026)",
     "UK courts backfill": "run by hand on the Mac Mini (jobs/uk-courts-backfill.sh, "
                           "14 December 2026): Scottish and NI court rulings back to 2010; "
                           "no cadence is expected.",
