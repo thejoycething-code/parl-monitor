@@ -194,11 +194,34 @@ def parse_work(text, acr, parl, sess, page_url=None):
     return out
 
 
+# Older layouts of the same page (16 December 2026: 124 reports of the 40th
+# to 44th Parliaments parsed to nothing): the class written unquoted
+# (class=Rhead, class=r1b), the heading "Recommendations 1", the heading in
+# bold inside an MsoToc1 paragraph ("Recommendation 2:") with the text in the
+# next, and the 40th's plain numbered paragraphs ('<p class="R1">1. ...').
+_SP = r"(?:\s|&nbsp;|&#160;)+"
+REC_LOOSE = re.compile(r'<p class="?Rhead"?>\s*(Recommendations?' + _SP + r'\d+)\s*</p>\s*'
+                       r'((?:<p class="?R\d\w*"?[^>]*>.*?</p>\s*)+)', re.S | re.I)
+REC_TOC = re.compile(r'<p class="?MsoToc1"?>\s*<strong>\s*(Recommendation' + _SP + r'\d+)\s*:?\s*'
+                     r'</strong>\s*</p>\s*<p class="?MsoToc1"?>(.*?)</p>', re.S | re.I)
+REC_NUMBERED = re.compile(r'<p class="?R1"?>\s*(\d+)\.(?:\s|&nbsp;|&#160;)+(.*?)</p>', re.S | re.I)
+
+
 def parse_recommendations(text):
     """['Recommendation 1: That the Government of Canada ...', ...]."""
     out = []
     for head, body in REC.findall(text or ""):
         out.append("{0}: {1}".format(sd._clean(head), sd._clean(body)))
+    if out:
+        return out
+    for pattern in (REC_LOOSE, REC_TOC):
+        for head, body in pattern.findall(text or ""):
+            number = re.search(r"\d+", head).group(0)
+            out.append("Recommendation {0}: {1}".format(number, sd._clean(body)))
+        if out:
+            return out
+    for number, body in REC_NUMBERED.findall(text or ""):
+        out.append("Recommendation {0}: {1}".format(number, sd._clean(body)))
     return out
 
 
