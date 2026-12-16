@@ -38,5 +38,24 @@ class TranscriptTests(unittest.TestCase):
         self.assertTrue(got[0].url.endswith(".pdf"))
 
 
+OLD = """London Assembly (Plenary) Meeting – 6 November 2013
+Transcript of Agenda Item 4: Question and Answer Session
+Darren Johnson (Chair):  Thank you. We move on.
+Boris Johnson (Mayor of London):  Good morning.
+Jenny Jones:  On abortion clinics,
+a second line.
+Boris Johnson:  A reply.
+The Chairman:  Order.
+"""
+
+
+class OlderTranscriptTests(unittest.TestCase):
+    def test_members_without_am(self):
+        dated, turns = la.parse_transcript(OLD)
+        self.assertEqual(dated, "2013-11-06")
+        self.assertEqual(turns, [("Darren Johnson", "Thank you. We move on."),
+                                 ("Jenny Jones", "On abortion clinics, a second line.")])
+
+
 if __name__ == "__main__":
     unittest.main()
