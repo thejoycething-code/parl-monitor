@@ -50,6 +50,7 @@ marks ran into the names; members the May sheets leave without a mark are left o
 Twenty-two more, read by eye on 16 December 2026: 16 June, 5, 6, 13 and 20 October and 30 November 2011, 31 January 2012 (the second vice-president's resignation), 1 February, 11 April, 2 May and 14 June 2019.
 Eleven more, read by eye on 16 December 2026: 20 April, 7 June, 7 July, 11 August, 14 September and 3 November 2011 (the moratorium on genetically modified organisms), 23 August and 11 October 2012 and 18 October 2018.
 Five more, read by eye on 16 December 2026: 4, 11 and 25 August 2011 (confidence in the Lerner cabinet, stored under 23 August), 23 August 2012 and 2 May 2013 (healthy food for children).
+One more, read by eye on 16 December 2026: 15 June 2017 (inviting the economy minister, Alfredo Thorne, over the leaked audios).
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -301,7 +302,9 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/sicr-2013-05-02-1747-p3": ({"SI": 43, "NO": 50, "ABST": 6, "SR": 0, "AUS": 16, "LO": 10,
                                          "LE": 4, "SUS": 0}, "17:47", 130),
     "congreso/sicr-2011-08-23-1628-p3": ({"SI": 87, "NO": 0, "ABST": 32, "SR": 0, "AUS": 5, "LO": 2, "LE": 2,
-                                         "SUS": 1}, "16:28", 130)}
+                                         "SUS": 1}, "16:28", 130),
+    "congreso/07152-10182-00853": ({"SI": 77, "NO": 22, "ABST": 2, "SR": 1, "AUS": 8, "LO": 9, "LE": 11,
+                                   "SUS": 0}, "11:38", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
