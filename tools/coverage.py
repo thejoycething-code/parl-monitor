@@ -69,6 +69,11 @@ PIPELINES = {
     # because it runs on sitting weekdays only: Friday evening to Monday
     # morning is the longest legitimate gap.
     "Day sweep": (1, 3, "the day's speeches on our issues, and the radar"),
+    # The regional daily sweeps (16 December 2026, jobs/sweep-*.sh): every
+    # day; grace 2, so one missed night is not yet an alarm.
+    "Daily sweep Europe": (1, 2, "European parliaments' new votes, speeches and agendas, daily"),
+    "Daily sweep Americas": (1, 2, "the Americas' new votes, speeches and agendas, daily"),
+    "Daily sweep Asia-Pacific": (1, 2, "Australia's new votes, speeches and agendas, daily"),
     # Scheduled 26 September 2026, Tuesdays. Grace 4 as for the other weeklies.
     # 16 October 2026 (branch ca-gaps): also the week ahead (country_agenda,
     # cc='ca'), member profiles (profiles/ca/) and the vote briefs after the

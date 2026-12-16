@@ -217,7 +217,12 @@ class ScopeTests(unittest.TestCase):
     # Pipelines with no GitHub workflow at all, Mac Mini only: name -> job.
     # Brazil's state agendas (22 November 2026): most of those hosts do not
     # answer GitHub's runners either, so a backup would read nothing.
-    MINI_ONLY = {"Brazil state agendas": "br-agenda-weekly"}
+    MINI_ONLY = {"Brazil state agendas": "br-agenda-weekly",
+                 # The regional daily sweeps (16 December 2026): Mini only, no
+                 # GitHub backup (they would cost Actions minutes every day).
+                 "Daily sweep Europe": "sweep-europe",
+                 "Daily sweep Americas": "sweep-americas",
+                 "Daily sweep Asia-Pacific": "sweep-asia-pacific"}
 
     def test_every_watched_pipeline_is_alerted_on(self):
         """coverage.py noticing is no use if nobody is told. Since 22 October
