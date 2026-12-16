@@ -42,7 +42,8 @@
   {
    "t": 331.3,
    "board": "GGGGG.G...G..G..GGGG..GGGGGG..G.",
-   "tiles": "GGGGG.G...G..G..GGGG..GGGGGG..G.."
+   "tiles": "GGGGG.G...G..G..GGGG..GGGGGG..G..",
+   "bill": "O13 Y O14 ]"
   },
   {
    "t": 726.3,
@@ -50,7 +51,8 @@
    "tiles": "GGGGGGG.GGGGGG..GGGGG.GGGGGGGGGY.",
    "acta": "123",
    "vote": "001",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1690 y."
   },
   {
    "t": 1130.6,
@@ -58,7 +60,8 @@
    "tiles": "GRGGRGG.GGGGGG..GGGGRRGGGGRGGGRG.",
    "acta": "123",
    "vote": "003",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1614 2"
   },
   {
    "t": 2332.8,
@@ -66,7 +69,8 @@
    "tiles": "GGGGRGGGGGGGGG.GGGGGGRGRGGGGGRRG.",
    "acta": "123",
    "vote": "004",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1625-2026-PLO-SE"
   },
   {
    "t": 3814.7,
@@ -74,12 +78,14 @@
    "tiles": "GGGGGGGGGRGGGGGGGRGGRY.GGGGRGGRG.",
    "acta": "123",
    "vote": "005",
-   "fit": 2
+   "fit": 2,
+   "bill": "01257"
   },
   {
    "t": 6055.9,
    "board": "GGGGGGGGG.G.GGGGGRRGGG.GGGGGGGRG",
-   "tiles": "GGGGGGGGG.G.GGGGGRRGGG.GGGGGGGRG."
+   "tiles": "GGGGGGGGG.G.GGGGGRRGGG.GGGGGGGRG.",
+   "bill": "O1J650-2025-SLO-SE y."
   },
   {
    "t": 6142.6,
@@ -87,7 +93,8 @@
    "tiles": "RGGGGGGRGGG.GGGGGGGGGG.GGGGGGGGG.",
    "acta": "123",
    "vote": "007",
-   "fit": 2
+   "fit": 2,
+   "bill": "O974 3"
   },
   {
    "t": 7292.4,
@@ -95,7 +102,8 @@
    "tiles": "GGGGGGGRGRG..GGGGGGGGG.GGGGG.GGG.",
    "acta": "123",
    "vote": "008",
-   "fit": 2
+   "fit": 2,
+   "bill": "0123 2"
   },
   {
    "t": 30878.8,
@@ -103,7 +111,8 @@
    "tiles": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RR.",
    "acta": "123",
    "vote": "009",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1I257-2025-SLO-SE y."
   },
   {
    "t": 30927.8,
@@ -111,12 +120,14 @@
    "tiles": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RR.",
    "acta": "123",
    "vote": "010",
-   "fit": 2
+   "fit": 2,
+   "bill": "O01257-2025-SLO-SE y."
   },
   {
    "t": 30966.3,
    "board": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RG",
-   "tiles": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RG."
+   "tiles": "GGGG..GGGGGG.GGGGGGG.GGGGGGGG.RG.",
+   "bill": ". y."
   }
  ]
 }

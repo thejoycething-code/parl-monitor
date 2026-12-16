@@ -699,6 +699,18 @@ route (thread "Find another route to Dominican Senate votes"):
   2023 are exactly the acta's absentees. The Senate redrew its board on 19
   August 2026; the reader knows both designs, and re-reads the sittings an
   older reader saw no board in.
+- **The initiative number on the board** (16 December 2026; Chris approved
+  reading up to 80 sittings again). From 2024 the board's header names the
+  initiative being voted ("Iniciativa: 00835-2025-PLO-SE"); on the 2022 and
+  2023 sittings looked at it prints only the session and the clock. It is read
+  by tesseract at three moments of each board and kept as `bill` in the read.
+  A vote whose motion names other initiatives is barred from the board, a
+  number only one open vote names places it (when the totals are exact or
+  near), and a doubtful match is confirmed when the number rules its
+  neighbours out. A number no motion of the day names says nothing: on 18 July
+  2025 the first boards read 00621 for the Penal Code, 00437 in the minutes. A
+  vote whose match the numbers undo is held back as "sin confirmar"
+  (`ruled_out`), never removed. New sittings are read this way as they come.
 - **Acta parser 3** (11 December 2026): the vote headings are punctuated every
   way ('electrónica.004', '018 Sometida'), and a vote could take the next
   one's counts. Over 93 actas with holes in their numbering it finds 47 more

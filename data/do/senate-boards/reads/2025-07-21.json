@@ -46,7 +46,8 @@
    "tiles": "G.G.G.GGGGGG.GGGG.GGG.GGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "001",
-   "fit": 2
+   "fit": 2,
+   "bill": "0063 y"
   },
   {
    "t": 1212.9,
@@ -54,7 +55,8 @@
    "tiles": "GGR.G.GRGGRGGGGGR.GGG.GGG.GG.GG.R.................................",
    "acta": "63",
    "vote": "002",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y’"
   },
   {
    "t": 1311.7,
@@ -62,7 +64,8 @@
    "tiles": "GGG.G.GGGGGGGGGGY.GGG.GGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "003",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 1369.7,
@@ -70,7 +73,8 @@
    "tiles": "GGG.G.GRGGGRGGGGR.GGG.GGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "004",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 1433.2,
@@ -78,7 +82,8 @@
    "tiles": "GGG.G.GYGGGYGGGGY.GGG.GGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "005",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 1673.6,
@@ -86,7 +91,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGG.GGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "006",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE d"
   },
   {
    "t": 2022.3,
@@ -94,7 +100,8 @@
    "tiles": "GGG.R.GRGRGGGRGGR.GGRGGRG.GR.RG.R.................................",
    "acta": "63",
    "vote": "007",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 2114.1,
@@ -102,7 +109,8 @@
    "tiles": "GRR.R.GRGGGR.RRGR.GRGGGGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "008",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 2222.1,
@@ -110,7 +118,8 @@
    "tiles": "GGG.G.GYGGGG.GGGG.GGGGGGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "009",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y’"
   },
   {
    "t": 2308.1,
@@ -118,7 +127,8 @@
    "tiles": "GGG.G.RGGGGG.GGGG.GGGRGGG.GR.GG.G.................................",
    "acta": "63",
    "vote": "010",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 2365.1,
@@ -126,7 +136,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGGGGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "011",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 2472.2,
@@ -134,7 +145,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGGRGG.GG.GR.G.................................",
    "acta": "63",
    "vote": "012",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 2551.7,
@@ -142,7 +154,8 @@
    "tiles": "GGG.G.GGGRGG.GGGG.GGGGGGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "013",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE d"
   },
   {
    "t": 2774.4,
@@ -150,7 +163,8 @@
    "tiles": "GGG.R.GGGGGG.GGGG.GGGGGGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "014",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 2853.9,
@@ -158,7 +172,8 @@
    "tiles": "GGG.G.GGGGGG.GRGG.GGGGGGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "015",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 2924.4,
@@ -166,7 +181,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGGGGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "016",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 2983.4,
@@ -174,7 +190,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGGGGG.GG.GG.G.................................",
    "acta": "63",
    "vote": "017",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 3134.6,
@@ -182,7 +199,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGGGGG.GG.GGRG.................................",
    "acta": "63",
    "vote": "019",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 3348.3,
@@ -190,7 +208,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGRGGG.GG.GGRG.................................",
    "acta": "63",
    "vote": "020",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 3433.2,
@@ -198,12 +217,14 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGGGGG.GG.GGRG.................................",
    "acta": "63",
    "vote": "021",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 3491.2,
    "board": "GGGGY.GYGGYY.GYGY.GYGYYGYG.GG.YG",
-   "tiles": "GGG.Y.GYGGYY.GYGY.GYGYGYG.GG.YGYG................................."
+   "tiles": "GGG.Y.GYGGYY.GYGY.GYGYGYG.GG.YGYG.................................",
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 3538.7,
@@ -211,7 +232,8 @@
    "tiles": "GGG.G.RGRRRR.RGGG.GGGRGRR.GG.GGRG.................................",
    "acta": "63",
    "vote": "023",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 3599.2,
@@ -219,7 +241,8 @@
    "tiles": "GGG.G.GGGGGG.GGGR.GGRGRGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "024",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 3657.7,
@@ -227,7 +250,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "025",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 3761.3,
@@ -235,7 +259,8 @@
    "tiles": "GGG.R.RRGGGG.RRGG.GGGGGGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "026",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 3955.8,
@@ -243,7 +268,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "027",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0437-2025-PLO-SE y"
   },
   {
    "t": 4013.3,
@@ -251,7 +277,8 @@
    "tiles": "GGG.R.GGGGGG.GGGG.GGGG.GG.GGGGGRG.................................",
    "acta": "63",
    "vote": "028",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 4060.3,
@@ -259,7 +286,8 @@
    "tiles": "GGG.R.GGGGGG.GGGG.GGGG.GG.GGGRGRG.................................",
    "acta": "63",
    "vote": "029",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 4167.9,
@@ -267,7 +295,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGG.GG.GRGGGGG.................................",
    "acta": "63",
    "vote": "030",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 4241.4,
@@ -275,7 +304,8 @@
    "tiles": "GGG.G.GGGGGG.GRGG.GGGR.GG.GGGGGGG.................................",
    "acta": "63",
    "vote": "031",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 4302.9,
@@ -284,7 +314,8 @@
    "acta": "63",
    "vote": "032",
    "fit": 3,
-   "acta_yes": 26
+   "acta_yes": 26,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 4415.3,
@@ -292,7 +323,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGGG.GG.GGGGGGG.................................",
    "acta": "63",
    "vote": "033",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 4503.0,
@@ -300,7 +332,8 @@
    "tiles": "GGG.R.GGGGGG.GGGG.GGGG.GR.GRGGGGG.................................",
    "acta": "63",
    "vote": "034",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 4740.6,
@@ -308,7 +341,8 @@
    "tiles": "GGG.G.GGGGGGGGGGR.GGGG.GR.G.GGGRG.................................",
    "acta": "63",
    "vote": "035",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 4812.6,
@@ -316,7 +350,8 @@
    "tiles": "GGG.G.GGGGGGGGRGG.GGGGGGG.G.GGGGG.................................",
    "acta": "63",
    "vote": "036",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 4857.6,
@@ -324,7 +359,8 @@
    "tiles": "GGG.G.GGGGGGRGGGG.GGRGGGG.G.GRGGG.................................",
    "acta": "63",
    "vote": "037",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y’"
   },
   {
    "t": 4944.3,
@@ -332,7 +368,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGGGG.G.GGRGG.................................",
    "acta": "63",
    "vote": "038",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0437-2025-PLO-SE y."
   },
   {
    "t": 5448.1,
@@ -340,7 +377,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGG.G.G.GGGRG.................................",
    "acta": "63",
    "vote": "040",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 5519.1,
@@ -348,7 +386,8 @@
    "tiles": "RGG.G.RGGGGGGGGGG.GGGGG.G.G.GGGGG.................................",
    "acta": "63",
    "vote": "041",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 5603.9,
@@ -356,7 +395,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGG.G.G.GGGGG.................................",
    "acta": "63",
    "vote": "042",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 5723.1,
@@ -364,7 +404,8 @@
    "tiles": "RGG.G.GGGGGGGGGGG.GGGGG.G.G.GRGGG.................................",
    "acta": "63",
    "vote": "043",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE"
   },
   {
    "t": 5840.2,
@@ -372,7 +413,8 @@
    "tiles": "GGG.R.RGGGGGGGGGG.GGGGG.G.G.G.GGG.................................",
    "acta": "63",
    "vote": "045",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 5973.2,
@@ -381,7 +423,8 @@
    "acta": "63",
    "vote": "046",
    "fit": 3,
-   "acta_yes": 24
+   "acta_yes": 24,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 6030.7,
@@ -389,7 +432,8 @@
    "tiles": "GGG.R.GGGGGGGGGRG.GGGRG.G.GGGRGRG.................................",
    "acta": "63",
    "vote": "047",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE d"
   },
   {
    "t": 6216.4,
@@ -397,7 +441,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGG.G.GGGGGRG.................................",
    "acta": "63",
    "vote": "048",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 6308.7,
@@ -405,7 +450,8 @@
    "tiles": "GGG.G.RGGGGGGGGGG.GRGGGGG.RGGGGGG.................................",
    "acta": "63",
    "vote": "049",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 6348.7,
@@ -413,7 +459,8 @@
    "tiles": "GGG.R.GGRGGGGGGGG.GGGGGGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "050",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE d"
   },
   {
    "t": 6405.2,
@@ -421,7 +468,8 @@
    "tiles": "GGG.G.GGRGGGGGGGG.GGGRGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "051",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 6460.2,
@@ -429,7 +477,8 @@
    "tiles": "GGG.G.GGRGRGGGRGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "052",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 6512.7,
@@ -437,7 +486,8 @@
    "tiles": "GGG.G.GGRGGGGGGGG.GGGRGGG.GGGRGGG.................................",
    "acta": "63",
    "vote": "053",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y’"
   },
   {
    "t": 6571.2,
@@ -445,7 +495,8 @@
    "tiles": "GGG.G.GRRGGGGGGGR.GGGGGGG.GGGRGGG.................................",
    "acta": "63",
    "vote": "054",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 6637.7,
@@ -453,7 +504,8 @@
    "tiles": "GGG.G.GGRGGGGGGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "055",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 6741.6,
@@ -461,7 +513,8 @@
    "tiles": "GGG.G.GGGGGGGGRGG.GGGGGGG.GRGRGGG.................................",
    "acta": "63",
    "vote": "056",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 6791.1,
@@ -469,7 +522,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "057",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 6836.1,
@@ -477,7 +531,8 @@
    "tiles": "GGG.G.GGGGGGGGRGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "058",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y."
   },
   {
    "t": 6895.6,
@@ -485,7 +540,8 @@
    "tiles": "GGG.G.GGGGGGGGRGG.GGGGGGG.GGGRGGG.................................",
    "acta": "63",
    "vote": "059",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y’"
   },
   {
    "t": 7116.4,
@@ -493,7 +549,8 @@
    "tiles": "GGG.G.RGGRGGGGGGG.GGGGGGG.GGGRGGG.................................",
    "acta": "63",
    "vote": "060",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 7188.4,
@@ -501,7 +558,8 @@
    "tiles": "GGG.G.GGGGGGGGRGG.GGGRGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "061",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 7272.6,
@@ -509,7 +567,8 @@
    "tiles": "GGG.G.GGGGRGGGGGG.GGGGGGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "062",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 7389.2,
@@ -517,7 +576,8 @@
    "tiles": "GGG.G.RGGGGGG.GGG.GGGGGRG.GGGGGGG.................................",
    "acta": "63",
    "vote": "063",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE d"
   },
   {
    "t": 7491.5,
@@ -525,7 +585,8 @@
    "tiles": "GGG.G.RGGGGRGGRGG.GGGRGGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "064",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0437-2025-PLO-SE y’"
   },
   {
    "t": 7982.5,
@@ -533,7 +594,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGGGG.GGRGGGG.................................",
    "acta": "63",
    "vote": "065",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 8945.8,
@@ -541,7 +603,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "066",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 8981.3,
@@ -549,7 +612,8 @@
    "tiles": "YYY.G.GRGGGGGGGG..GGGGGGG.RGGGGGY.................................",
    "acta": "63",
    "vote": "067",
-   "fit": 1
+   "fit": 1,
+   "bill": "O00437-2025-PLO-SE y’"
   },
   {
    "t": 9798.5,
@@ -557,7 +621,8 @@
    "tiles": "GGG.G.RGGGGGRGGRG.GGGRGGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "068",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 9863.5,
@@ -566,7 +631,8 @@
    "acta": "63",
    "vote": "069",
    "fit": 3,
-   "acta_yes": 27
+   "acta_yes": 27,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 9971.5,
@@ -574,7 +640,8 @@
    "tiles": "GGG.G.GGGGGRRGGGG.GGGGGGG.RGGGGGG.................................",
    "acta": "63",
    "vote": "070",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 10047.0,
@@ -582,7 +649,8 @@
    "tiles": "GGR.G.GRGGGR.GGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "071",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 10279.5,
@@ -590,12 +658,14 @@
    "tiles": "GGR.G.GGGGGG.GGRG.GGGGGGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "072",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 10433.6,
    "board": "GYYGY.YYGYYY.YYYY.YYGYYYYG.Y.GGY",
-   "tiles": "GYY.Y.YYGYYY.YYYY.YYGYYYG.Y.GGYYG................................."
+   "tiles": "GYY.Y.YYGYYY.YYYY.YYGYYYG.Y.GGYYG.................................",
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 11411.2,
@@ -603,7 +673,8 @@
    "tiles": "GRG.G.GGGGGG.GYGG.GGG.GGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "074",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 11519.9,
@@ -612,7 +683,8 @@
    "acta": "63",
    "vote": "075",
    "fit": 3,
-   "acta_yes": 26
+   "acta_yes": 26,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 11612.9,
@@ -620,7 +692,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "076",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 11688.9,
@@ -628,7 +701,8 @@
    "tiles": "GGG.G.GGRGGG.GGGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "077",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 11847.0,
@@ -636,12 +710,14 @@
    "tiles": "GGR.G.GGRGGR.RGRG.GGG.GGG.RGGGGGG.................................",
    "acta": "63",
    "vote": "078",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 11925.0,
    "board": "GGGGR.GGGGGG.GGGR.GGG.RRGG.RGGGG",
-   "tiles": "GGG.R.GGGGGG.GGGR.GGG.RGG.RGGGGRG................................."
+   "tiles": "GGG.R.GGGGGG.GGGR.GGG.RGG.RGGGGRG.................................",
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 11985.5,
@@ -649,7 +725,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGG.GGG.RGRGGGY.................................",
    "acta": "63",
    "vote": "080",
-   "fit": 1
+   "fit": 1,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 12081.4,
@@ -657,7 +734,8 @@
    "tiles": "GGG.G.GGGGGR.GGGG.GGG.RGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "081",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0437-2025-PLO-SE"
   },
   {
    "t": 12168.8,
@@ -665,7 +743,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGG.YGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "082",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 12285.3,
@@ -673,7 +752,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "083",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE"
   },
   {
    "t": 12347.3,
@@ -681,7 +761,8 @@
    "tiles": "GRG.G.GGGGGG.GGRG.GGG.GGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "084",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 12414.8,
@@ -689,7 +770,8 @@
    "tiles": "GGG.G.GGYGGG.GGGG.GGG.GGG.GGGGYGG.................................",
    "acta": "63",
    "vote": "085",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 12572.3,
@@ -697,7 +779,8 @@
    "tiles": "GGG.G.GGGG.G.GGGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "086",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE d"
   },
   {
    "t": 12622.8,
@@ -705,7 +788,8 @@
    "tiles": "GGG.G.GGGGGG.GYGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "087",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE"
   },
   {
    "t": 12821.4,
@@ -713,7 +797,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "088",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 12880.9,
@@ -721,7 +806,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "089",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 12947.9,
@@ -729,7 +815,8 @@
    "tiles": "GGG.G.GGGGGY.GYGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "090",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE"
   },
   {
    "t": 12996.9,
@@ -737,7 +824,8 @@
    "tiles": "GGG.G.GGGGGG.GYGG.GGG.GGG.GGGYGGG.................................",
    "acta": "63",
    "vote": "091",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE"
   },
   {
    "t": 13051.9,
@@ -745,7 +833,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGG.RGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "092",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 13109.9,
@@ -753,7 +842,8 @@
    "tiles": "GGG.G.RGRGGG.GGRG.GGG.GGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "093",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 13180.9,
@@ -761,7 +851,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "094",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 13413.4,
@@ -769,7 +860,8 @@
    "tiles": "GGY.G.GGGGGG.GGGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "096",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE"
   },
   {
    "t": 13448.4,
@@ -777,7 +869,8 @@
    "tiles": "GGG.G.GGGGGG.GGGG.GGG.GGG.GGRRGRG.................................",
    "acta": "63",
    "vote": "097",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 13491.4,
@@ -785,7 +878,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGG.GGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "098",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE y"
   },
   {
    "t": 13536.4,
@@ -793,7 +887,8 @@
    "tiles": "GGG.G.GGGGGGGGRGG.GGG.GGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "099",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 13572.9,
@@ -802,7 +897,8 @@
    "acta": "63",
    "vote": "100",
    "fit": 3,
-   "acta_yes": 26
+   "acta_yes": 26,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 13984.1,
@@ -810,12 +906,14 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGG.GGG.GRRRRGG.................................",
    "acta": "63",
    "vote": "101",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 15171.2,
    "board": "GRGGG.RGRRRRRGGGR.GGGGRGRG.RRRRR",
-   "tiles": "GRG.G.RGRRRRRGGGR.GGGGGRG.RRRRRRG................................."
+   "tiles": "GRG.G.RGRRRRRGGGR.GGGGGRG.RRRRRRG.................................",
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 15373.8,
@@ -823,7 +921,8 @@
    "tiles": "GRG.G.RRGRRRRGGGR.GGGGRRG.RRRRRRG.................................",
    "acta": "63",
    "vote": "103",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 15881.5,
@@ -832,7 +931,8 @@
    "acta": "63",
    "vote": "104",
    "fit": 3,
-   "acta_yes": 23
+   "acta_yes": 23,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 16306.7,
@@ -840,7 +940,8 @@
    "tiles": "GGG.G.GGGGGRGRGRR.RGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "105",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 16496.4,
@@ -848,7 +949,8 @@
    "tiles": "GGG.G.RGGGGGGRGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "106",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0437-2025-PLO-SE y"
   },
   {
    "t": 16671.4,
@@ -856,7 +958,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGGGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "107",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE d"
   },
   {
    "t": 17133.7,
@@ -864,7 +967,8 @@
    "tiles": "GRG.G.GGGRGRGGGGR.GGGRGGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "108",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE d"
   },
   {
    "t": 17467.7,
@@ -872,7 +976,8 @@
    "tiles": "GGG.G.GRGGGGRGGRG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "109",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 17835.8,
@@ -880,7 +985,8 @@
    "tiles": "RGG.R.RRRGRRGRRRR.GGGRGGR.RRRRRGR.................................",
    "acta": "63",
    "vote": "110",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 19467.3,
@@ -888,7 +994,8 @@
    "tiles": "GRR.G.RRGRRGRRRGR.GRRGGYR.GGRRRRG.................................",
    "acta": "63",
    "vote": "111",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 19612.0,
@@ -896,7 +1003,8 @@
    "tiles": "GGG.G.RRGRRRGGGGR.GGGGGGG.GGGGGRG.................................",
    "acta": "63",
    "vote": "112",
-   "fit": 2
+   "fit": 2,
+   "bill": ". d"
   },
   {
    "t": 20035.1,
@@ -904,7 +1012,8 @@
    "tiles": "GGR.G.RRGGRRGGGGG.GGGRGGG.RGRRRRG.................................",
    "acta": "63",
    "vote": "113",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00437-2025-PLO-SE d"
   },
   {
    "t": 20405.7,
@@ -912,17 +1021,20 @@
    "tiles": "GGG.R.GGGRGRGGGGR.GGGGGGG.GG.GGRG.................................",
    "acta": "63",
    "vote": "114",
-   "fit": 1
+   "fit": 1,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 20681.5,
    "board": "GRRGG.GGGGGGGGGGR.GGRGGGGG.GR.GG",
-   "tiles": "GRR.G.GGGGGGGGGGR.GGRGGGG.GR.GGGG................................."
+   "tiles": "GRR.G.GGGGGGGGGGR.GGRGGGG.GR.GGGG.................................",
+   "bill": "O00437-2025-PLO-SE y’"
   },
   {
    "t": 20757.5,
    "board": "RRGGG.GGGGGGGGGGR.GGGGGGGG.GG.RG",
-   "tiles": "RRG.G.GGGGGGGGGGR.GGGGGGG.GG.RGGG................................."
+   "tiles": "RRG.G.GGGGGGGGGGR.GGGGGGG.GG.RGGG.................................",
+   "bill": "00437-2025-PLO-SE y’"
   },
   {
    "t": 20832.5,
@@ -930,7 +1042,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGGGG.GG.GGGG.................................",
    "acta": "63",
    "vote": "117",
-   "fit": 2
+   "fit": 2,
+   "bill": "00437-2025-PLO-SE y"
   },
   {
    "t": 20892.0,
@@ -938,7 +1051,8 @@
    "tiles": "GGR.G.GGGRRGGRGGG.GGRRRGG.GRRRRRG.................................",
    "acta": "63",
    "vote": "118",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0894-2025-PLO-SE y’"
   },
   {
    "t": 21052.0,
@@ -946,7 +1060,8 @@
    "tiles": "GGG.R.GGGRGGRRGRG.GGGRRGG.GRRRRGG.................................",
    "acta": "63",
    "vote": "119",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0894-2025-PLO-SE y"
   },
   {
    "t": 21123.0,
@@ -954,12 +1069,14 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGGGG.GRRRYGG.................................",
    "acta": "63",
    "vote": "120",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0894-2025-PLO-SE d"
   },
   {
    "t": 21183.0,
    "board": "GGYYY.YGYYYGYYYYG.GYYYYYYY.YYYYY",
-   "tiles": "GGY.Y.YGYYYGYYYYG.GYYYYYY.YYYYYYY................................."
+   "tiles": "GGY.Y.YGYYYGYYYYG.GYYYYYY.YYYYYYY.................................",
+   "bill": "O0832-2024-PLO-SE d"
   },
   {
    "t": 21480.5,
@@ -967,12 +1084,14 @@
    "tiles": "GGG.R.GGRGGGGGRGG.GGGGGGG.GRRRRRG.................................",
    "acta": "63",
    "vote": "123",
-   "fit": 1
+   "fit": 1,
+   "bill": "O0832-2024-PLO-SE y’"
   },
   {
    "t": 21562.7,
    "board": "GGYGR.GGGGGGGGRGG.GGGGRGGG.GRRRR",
-   "tiles": "GGY.R.GGGGGGGGRGG.GGGGGGG.GRRRRRG................................."
+   "tiles": "GGY.R.GGGGGGGGRGG.GGGGGGG.GRRRRRG.................................",
+   "bill": "O0832-2024-PLO-SE y"
   },
   {
    "t": 21619.7,
@@ -980,7 +1099,8 @@
    "tiles": "GGR.G.RGGRGGGGGGR.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "124",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0370-2024-SLO-SE y"
   },
   {
    "t": 21677.2,
@@ -988,7 +1108,8 @@
    "tiles": "GGG.G.GRGGGGGGGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "125",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0370-2024-SLO-SE d"
   },
   {
    "t": 21722.7,
@@ -996,7 +1117,8 @@
    "tiles": "YGG.G.GRGGGGGGGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "126",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0521-2025-PLO-SE y"
   },
   {
    "t": 21783.2,
@@ -1004,7 +1126,8 @@
    "tiles": "GGG.G.GGGGGGGGGGG.GGGGGGG.GGGGGGG.................................",
    "acta": "63",
    "vote": "127",
-   "fit": 2
+   "fit": 2,
+   "bill": "O00521-2025-PLO-SE d"
   },
   {
    "t": 21824.2,
@@ -1013,7 +1136,8 @@
    "acta": "63",
    "vote": "128",
    "fit": 3,
-   "acta_yes": 25
+   "acta_yes": 25,
+   "bill": "O0774-2025-PLO-SE d"
   },
   {
    "t": 21876.7,
@@ -1021,7 +1145,8 @@
    "tiles": "GGG.G.YRGGGGGYGGG.GGGGGGG.YGGGGGG.................................",
    "acta": "63",
    "vote": "129",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0774-2025-PLO-SE y’"
   }
  ]
 }

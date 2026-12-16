@@ -90,6 +90,9 @@ VIDEO_DIR = os.environ.get("DO_BOARDS_VIDEO_DIR") or (
     else os.path.expanduser("~/runner/do-senate-boards-video"))
 GAPS_EXIT = 3
 NEAR = 3                                      # a board's fit: one step short of its vote, placed by its neighbours
+# a board's header lines (session, initiative, clock), white on blue, for OCR
+HEADER = ("crop=iw*0.41:ih*0.168:iw*0.30:0,format=gbrp,extractplanes=r,negate,"
+          "scale=iw*5:ih*5:flags=lanczos,eq=contrast=1.4")
 BOT_CHECK = "not a bot"                       # YouTube: "Sign in to confirm you're not a bot"
 
 W, H = 480, 270                               # frames are read at this size
@@ -442,6 +445,35 @@ def channel_videos(lister=None):
     return out
 
 
+def bill_text(text):
+    """The "Iniciativa:" line of a board's header as OCR gives it, or ""."""
+    m = re.search(r"niciativas?\s*[:;.]?\s*(.*)", text or "")
+    return " ".join(m.group(1).split()) if m else ""
+
+
+def bill_lines(path, times, run_=None):
+    """What each board's header names as its initiative ("00835-2025-PLO-SE",
+    "0836 Y 0835", "VARIAS"; "" on the 2022 to 2023 design, which prints
+    none), read by tesseract at three moments of the board: the most frequent.
+    [] when tesseract isn't installed."""
+    tess = next((p for p in (shutil.which("tesseract"), "/opt/homebrew/bin/tesseract") if p and os.path.exists(p)),
+                None)
+    if not tess and run_ is None:
+        return []
+    run_ = run_ or (lambda cmd, data=None: subprocess.run(
+        cmd, input=data, stdin=subprocess.DEVNULL if data is None else None, capture_output=True).stdout)
+    out = []
+    for t in times:
+        seen = []
+        for back in (0, 1, 2.5):
+            png = run_([_ffmpeg(), "-v", "error", "-ss", "%.2f" % max(t - back, 0), "-i", path, "-frames:v", "1",
+                        "-vf", HEADER, "-f", "image2pipe", "-c:v", "png", "-"])
+            seen.append(bill_text(run_([tess, "-", "-", "--psm", "6", "-l", "eng"], png).decode("utf-8", "replace")))
+        seen = [x for x in seen if x]
+        out.append(max(seen, key=lambda x: sum(bill_numbers(x) == bill_numbers(y) for y in seen)) if seen else "")
+    return out
+
+
 def download(vid, dest_dir=None):
     from src import es_youtube as yt
     dest_dir = dest_dir or VIDEO_DIR
@@ -456,6 +488,52 @@ def download(vid, dest_dir=None):
 
 
 # ---------------------------------------------------------------- matching
+
+def _digits(s):
+    """One spelling for every way OCR gives a number: 01089, O1IO89."""
+    return re.sub(r"[IiLl|\]!1]+", "1", re.sub(r"[Oo]", "0", s)).lstrip("0")
+
+
+def bill_numbers(line):
+    """The initiative numbers a board's header names, as a set."""
+    body = re.sub(r"[\s\-.]*20[\dOo]{2}(?=\D|$)", " ", line or "")
+    return {_digits(x) for x in re.findall(r"(?<![A-Za-z0-9])[0-9OoIlL|\]]{3,7}(?![A-Za-z0-9])", body)
+            if re.search(r"\d", x)}
+
+
+def vote_bills(conn, date):
+    """{(acta, vote n): the initiative numbers its motion names}."""
+    from src import do_senate_actas as sa
+    out = {}
+    for acta, parsed in conn.execute("SELECT acta, parsed FROM do_senate_actas WHERE date=? AND parsed IS NOT NULL",
+                                     (date,)).fetchall():
+        for v in sa.resolve(json.loads(parsed)):
+            out.setdefault((acta, v["n"]), set()).update(
+                _digits(x) for x in re.findall(r"(\d{3,5})\s?-\s*20\d\d", v.get("motion") or ""))
+    return out
+
+
+def told(read, votes, bills):
+    """{(board index, vote index): True | False} where a board's header says
+    which initiative it is: True when the vote's motion names every number the
+    board does, False when it names others and none of the board's. A board
+    naming the sitting's own number (the minutes, the order of the day), none
+    or "VARIAS", and a motion naming none, say nothing. Nor does a number no
+    motion of the day names: on 18 July 2025 eight boards in order read 00621
+    for the Penal Code, which the minutes call 00437."""
+    out, known = {}, set().union(*bills.values()) if bills else set()
+    for i, b in enumerate(read["boards"]):
+        said = bill_numbers(b.get("bill"))
+        for j, v in enumerate(votes):
+            has = bills.get((v[0], v[1].rstrip("?"))) or set()
+            if not said or not said <= known or not has or said == {_digits(str(v[0]))}:
+                continue
+            if said <= has:
+                out[(i, j)] = True
+            elif not said & has:
+                out[(i, j)] = False
+    return out
+
 
 def day_votes(conn, date):
     """[(acta, vote n, yes, present)] for the day's stored actas, in order,
@@ -498,7 +576,7 @@ def fits(board, vote):
     return 1                                  # the yes count only: a gap, never stored
 
 
-def match(boards, votes):
+def match(boards, votes, said=None):
     """Order-preserving best pairing of boards to votes, as a sequence
     alignment: a fitting pair scores, a board and a vote passed over together
     score a little (so where two votes in a row carry the same yes count, the
@@ -507,7 +585,8 @@ def match(boards, votes):
     {board index: (vote index, fit)} for fits of 1 or 2; a pairing that is not
     the only best one is given a fit of 1, so it is never stored."""
     nb, nv = len(boards), len(votes)
-    fit = [[fits(boards[i][1], votes[j]) for j in range(nv)] for i in range(nb)]
+    said = said or {}
+    fit = [[0 if said.get((i, j)) is False else fits(boards[i][1], votes[j]) for j in range(nv)] for i in range(nb)]
     score = [[(f * 10 + 1 if f else 0.1) for f in row] for row in fit]
     after = [[0.0] * (nv + 1) for _ in range(nb + 1)]    # best score from here to the end
     for i in range(nb - 1, -1, -1):
@@ -573,14 +652,63 @@ def filling(boards):
     return out
 
 
-def pair(boards, votes):
+def pair(boards, votes, said=None):
     """{board index: (vote index, fit)}: match(), then beside(), with the
-    boards still filling set aside unless one is surely its vote as it is."""
-    first = match(boards, votes)
+    boards still filling set aside unless one is surely its vote as it is.
+    `said` (told()) bars the pairs the board's own header rules out, and
+    by_bill() then places the boards it names. One number out of step is the
+    slip, not the match, when the totals are exact and the boards on both
+    sides are the votes on both sides (five boards of 2024 to
+    2026, such as 02829 shown for 02819, or 02266 where the minutes print 0266)."""
+    said = said or {}
+    if said:
+        plain = pair(boards, votes)
+        said = {(i, j): yes for (i, j), yes in said.items()
+                if yes or not all(plain.get(i + k) == (j + k, 2) and (not k or said.get((i + k, j + k)) is not False)
+                                  for k in (-1, 0, 1))}
+    first = match(boards, votes, said)
     skip = {i for i in filling(boards) if first.get(i, (0, 0))[1] != 2}
     keep = [i for i in range(len(boards)) if i not in skip]
     kept = [boards[i] for i in keep]
-    return {keep[i]: v for i, v in beside(kept, votes, match(kept, votes) if skip else first).items()}
+    says = {(k, j): said[(i, j)] for k, i in enumerate(keep) for j in range(len(votes)) if (i, j) in said}
+    out = beside(kept, votes, match(kept, votes, says) if skip else first, says)
+    if says:
+        for _ in range(3):                    # a board placed by its number may settle the ones beside it
+            was = dict(out)
+            # a match nothing confirms gives way to a board that names its vote
+            firm = {i: (j, f) for i, (j, f) in out.items()
+                    if says.get((i, j)) or (f == 2 and not doubtful_match(kept, votes, i, j))}
+            named = by_bill(kept, votes, firm, says)
+            for i, (j, f) in sorted(out.items()):
+                if i not in named and all((a < i) == (b < j) and b != j for a, (b, _) in named.items()):
+                    named[i] = (j, f)
+            out = beside(kept, votes, named, says)
+            if out == was:
+                break
+    return {keep[i]: v for i, v in out.items()}
+
+
+def by_bill(boards, votes, pairs, said):
+    """`pairs` with the boards their header's initiative number settles: in
+    the stretch between two placed boards, every vote still open that the
+    number allows takes the one board that names it. As many boards as votes
+    under one number go in order. The totals must still be the vote's, exactly
+    or near()."""
+    out = dict(pairs)
+    placed = [(-1, -1)] + sorted((i, j) for i, (j, f) in pairs.items() if f in (2, NEAR)) + [(len(boards), len(votes))]
+    for (i0, j0), (i1, j1) in zip(placed, placed[1:]):
+        free = [i for i in range(i0 + 1, i1) if any(said.get((i, j)) for j in range(len(votes)))]
+        open_ = {i: tuple(j for j in range(j0 + 1, j1) if said.get((i, j))) for i in free}
+        for js in set(open_.values()):
+            mine = [i for i in free if open_[i] == js]
+            # no other board there may name one of these votes
+            if not js or len(mine) != len(js) or any(set(js) & set(open_[i]) for i in free if i not in mine):
+                continue
+            fit = [fits(boards[i][1], votes[j]) for i, j in zip(mine, js)]
+            if all(f == 2 or near(boards[i][1], votes[j]) for f, i, j in zip(fit, mine, js)):
+                for f, i, j in zip(fit, mine, js):
+                    out[i] = (j, 2 if f == 2 else NEAR)
+    return out
 
 
 def numbered(votes):
@@ -602,7 +730,7 @@ def numbered(votes):
     return out
 
 
-def beside(boards, votes, pairs):
+def beside(boards, votes, pairs, said=None):
     """`pairs` with the boards their neighbours settle. Between two sure pairs
     (or the day's start or end) every vote number is accounted for. Every vote
     must take a board in order, an exact or a near() one, and there must be
@@ -626,7 +754,8 @@ def beside(boards, votes, pairs):
         n = len(chain)
         if m < n:
             continue
-        ok = [[v is None or fits(boards[i0 + 1 + i][1], votes[v]) == 2 or near(boards[i0 + 1 + i][1], votes[v])
+        ok = [[v is None or ((said or {}).get((i0 + 1 + i, v)) is not False and
+                             (fits(boards[i0 + 1 + i][1], votes[v]) == 2 or near(boards[i0 + 1 + i][1], votes[v])))
                for v in chain] for i in range(m)]
         # the earliest and the latest board each vote can take: where the two
         # agree there is no other way
@@ -895,6 +1024,9 @@ def board_file(read, tilemap, drop=()):
                 {"near": True, "acta_yes": b["acta_yes"], "undecided": undecided})
         if b.get("unconfirmed"):
             boards[division_key(read["date"], b["acta"], b["vote"])]["unconfirmed"] = True
+    for x in read.get("ruled_out") or ():
+        b = dict(read["boards"][x["board"]], acta=x["acta"], vote=x["vote"], fit=2, unconfirmed=True)
+        boards.update(board_file(dict(read, boards=[b], ruled_out=None), tilemap, drop)["boards"])
     return {"source": "https://www.youtube.com/watch?v=" + ",".join(read["videos"]), "date": read["date"],
             "read_on": read["read_on"], "generated_by": "tools/do_senate_boards.py",
             "method": "The Senate's electronic vote board read from the broadcast (tools/do_senate_boards.py); "
@@ -906,7 +1038,7 @@ def gap(conn, today, detail):
     conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)", (today, FEED, detail))
 
 
-def doubtful_match(boards, votes, i, j):
+def doubtful_match(boards, votes, i, j, said=None):
     """True when board `i`, matched to vote `j`, could as well be the vote
     before or after it and nothing on the page says otherwise: a near board
     that fits a neighbour too, or an exact one whose totals a neighbour
@@ -914,8 +1046,12 @@ def doubtful_match(boards, votes, i, j):
     board was never shown and another's was shown twice, every board between
     is one vote out. With that done on purpose to the stored sittings (15
     December 2026), the near ones held the wrong votes 70% of the time and
-    these exact ones 8%, against 1 to 3% for the rest."""
+    these exact ones 8%, against 1 to 3% for the rest. Where the board's own
+    header names this vote's initiative, a neighbour it rules out (told()) is
+    no rival."""
     b, near_by = boards[i][1], [k for k in (j - 1, j + 1) if 0 <= k < len(votes)]
+    if said and said.get((i, j)):
+        near_by = [k for k in near_by if said.get((i, k)) is not False]
     exact = [k for k in near_by if fits(b, votes[k]) == 2]
     if fits(b, votes[j]) != 2:
         return bool(exact) or any(near(b, votes[k]) for k in near_by)
@@ -926,11 +1062,21 @@ def rematch(conn, reads):
     """Match every read's boards to the votes the store holds NOW: an acta read
     again by a newer parser gains votes and corrects totals (11 December 2026,
     two boards had been matched to the vote before their own). Nothing is
-    fetched."""
+    fetched. A vote whose match the boards' own initiative numbers undo goes
+    into the read's `ruled_out`, so that what was stored from it is held back
+    rather than left standing."""
     for d, r in reads.items():
         votes = day_votes(conn, d)[0]
         boards = [(b["t"], b.get("board") or b["tiles"]) for b in r["boards"]]
-        pairs = pair(boards, votes)
+        r.pop("ruled_out", None)
+        said = told(r, votes, vote_bills(conn, d)) if any(b.get("bill") for b in r["boards"]) else {}
+        pairs = pair(boards, votes, said)
+        if said:
+            good = {j for j, f in pairs.values() if f in (2, NEAR)}
+            lost = {(votes[j][0], votes[j][1]): i for i, (j, f) in pair(boards, votes).items()
+                    if f in (2, NEAR) and j not in good}
+            if lost:
+                r["ruled_out"] = [{"acta": a, "vote": n, "board": i} for (a, n), i in sorted(lost.items())]
         for i, b in enumerate(r["boards"]):
             for k in ("acta", "vote", "fit", "acta_yes", "unconfirmed"):
                 b.pop(k, None)
@@ -939,7 +1085,7 @@ def rematch(conn, reads):
                 b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})
                 if f == NEAR:
                     b["acta_yes"] = votes[j][2]
-                if f in (2, NEAR) and doubtful_match(boards, votes, i, j):
+                if f in (2, NEAR) and doubtful_match(boards, votes, i, j, said):
                     b["unconfirmed"] = True
 
 
@@ -1030,15 +1176,18 @@ def apply(conn, today, reads=None, maps=None, log=print, write=True):
 def read_day(conn, today, date, videos, read_video_=read_video, download_=download, log=print, portraits=None):
     """Read one sitting day's videos and match its boards. Returns the read."""
     votes, _ = day_votes(conn, date)
-    boards = []
+    boards, lines = [], []
     for _, vid in videos:
         path = download_(vid)
         try:
-            boards += read_video_(path)
+            found = read_video_(path)
+            boards += found
+            lines += (bill_lines(path, [b[0] for b in found]) if read_video_ is read_video else []) or [""] * len(found)
         finally:
             if os.path.exists(path):
                 os.remove(path)
-    pairs = pair(boards, votes)
+    said = told({"boards": [{"bill": x} for x in lines]}, votes, vote_bills(conn, date)) if any(lines) else {}
+    pairs = pair(boards, votes, said)
     prints = [b[2] for b in boards if len(b) > 2]
     seats = None
     if prints and portraits is not None:
@@ -1057,6 +1206,8 @@ def read_day(conn, today, date, videos, read_video_=read_video, download_=downlo
         t, tl = board[0], board[1]
         # `tiles` is in portrait order, so a senator keeps one place whatever seat the board shows them in
         b = {"t": round(t, 1), "board": tl, "tiles": by_portrait(tl, seats, len(portraits)) if seats else tl}
+        if lines[i]:
+            b["bill"] = lines[i]
         if i in pairs:
             j, f = pairs[i]
             b.update({"acta": votes[j][0], "vote": votes[j][1], "fit": f})

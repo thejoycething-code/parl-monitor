@@ -42,7 +42,8 @@
   {
    "t": 1221.5,
    "board": "GGGG.GRRGG...G.GGGGR.R.GRR..RRR.",
-   "tiles": "GGGG.GRRGG...G.GGGGR.RGRR..RRR..."
+   "tiles": "GGGG.GRRGG...G.GGGGR.RGRR..RRR...",
+   "bill": "O1222-2025-SLO-SE y."
   },
   {
    "t": 1269.0,
@@ -50,7 +51,8 @@
    "tiles": "GGGG.GGGGG...G.GGGGR.RGRGR.RRR...",
    "acta": "97",
    "vote": "002",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1222-2025-SLO-SE y."
   },
   {
    "t": 2950.4,
@@ -58,7 +60,8 @@
    "tiles": "GGGG.GGGGGR.GG.GGGGG.GGGGGGGGG...",
    "acta": "97",
    "vote": "003",
-   "fit": 2
+   "fit": 2,
+   "bill": "O097 y."
   },
   {
    "t": 3639.9,
@@ -66,7 +69,8 @@
    "tiles": "GGGG..GGGGG.GG.GGGGG.GR.GRG.GG...",
    "acta": "97",
    "vote": "004",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1222-2025-SLO-SE y."
   },
   {
    "t": 4320.7,
@@ -74,7 +78,8 @@
    "tiles": "GGGG.GGRGGG.RG.GGGGG.GR.RGG.RGR..",
    "acta": "97",
    "vote": "005",
-   "fit": 2
+   "fit": 2,
+   "bill": "O0411-2025-PLO-SE y."
   },
   {
    "t": 4400.7,
@@ -82,7 +87,8 @@
    "tiles": "RRGG.RGGGGG.GG.GGGGG.RR.GGG.RRR..",
    "acta": "97",
    "vote": "006",
-   "fit": 2
+   "fit": 2,
+   "bill": ". y."
   },
   {
    "t": 4465.2,
@@ -90,7 +96,8 @@
    "tiles": "GGGG.GGGGGG.GG.GGGGG.RG.GGG.GGG..",
    "acta": "97",
    "vote": "007",
-   "fit": 2
+   "fit": 2,
+   "bill": "00629-2025-PLO-SE y."
   },
   {
    "t": 4521.2,
@@ -98,7 +105,8 @@
    "tiles": "GGGG.GGGGGG.GG.GGGGG.RG.GGG.GGG..",
    "acta": "97",
    "vote": "008",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1IO16-2025-SLO-SE y."
   },
   {
    "t": 4563.2,
@@ -106,17 +114,20 @@
    "tiles": "GRGG.GGGGGG.RG.GGGGG.RG.GGG.GG?..",
    "acta": "97",
    "vote": "009",
-   "fit": 1
+   "fit": 1,
+   "bill": "O1O56-2025-SLO-SE y."
   },
   {
    "t": 4599.7,
    "board": "GYGG.GGGGGG.GG.GGGGG.Y.G.GGG.GYY",
-   "tiles": "GYGG.GGGGGG.GG.GGGGG.YG.GGG.GYY.."
+   "tiles": "GYGG.GGGGGG.GG.GGGGG.YG.GGG.GYY..",
+   "bill": "O1I31I5-2020-PLO-SE y."
   },
   {
    "t": 4642.2,
    "board": "GGGG.GGGYGG.GG.GGGGG.Y.G.GGG.GYY",
-   "tiles": "GGGG.GGGYGG.GG.GGGGG.YG.GGG.GYY.."
+   "tiles": "GGGG.GGGYGG.GG.GGGGG.YG.GGG.GYY..",
+   "bill": "O1I31I5-2020-PLO-SE y."
   },
   {
    "t": 5011.8,
@@ -124,7 +135,8 @@
    "tiles": "GGGY.GGGGGG.GYYGGGGG.YG.GGG.GGG..",
    "acta": "97",
    "vote": "011",
-   "fit": 1
+   "fit": 1,
+   "bill": "O1222-2025-SLO-SE y."
   },
   {
    "t": 5147.7,
@@ -132,7 +144,8 @@
    "tiles": "GGGR.RGGGGG.GRRGGGGG.GG.GGG.GGG..",
    "acta": "98",
    "vote": "001",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1222-2025-SLO-SE y."
   },
   {
    "t": 5194.7,
@@ -140,7 +153,8 @@
    "tiles": "GGGR.RGGGGG.GGGGGGGG.GG.GGG.GGG..",
    "acta": "98",
    "vote": "003",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1I222-2025-SLO-SE y."
   },
   {
    "t": 5255.7,
@@ -148,7 +162,8 @@
    "tiles": "GGGG..GGGGG.GGGGGGGG.GG.GGG.GGG..",
    "acta": "98",
    "vote": "004",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1222-2025-SLO-SE y."
   }
  ]
 }
