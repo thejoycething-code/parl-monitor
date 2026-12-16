@@ -29,6 +29,7 @@ class ListingTests(unittest.TestCase):
         self.assertEqual(got[("2010-05-04", 1)][0][0], 2400000)       # largest capture first
         self.assertIn(("2018-07-04", 10), got)
         self.assertNotIn(("2018-07-04", 1), got)                      # same sitting as diario_..10
+        self.assertEqual(len(got[("2018-07-04", 10)]), 2)              # its copy joins the captures
         self.assertIn(("2019-02-20", 1), got)                         # Jan/Feb: next year
         self.assertFalse(any(k[0].startswith("2005") for k in got))   # period 123: before 2010
         self.assertEqual(len(got), 3)                                 # '139-1.pdf' names no date
@@ -53,6 +54,10 @@ sencia de 131 señores diputados, queda abierta
 la sesión.
 2
 MODIFICACIONES AL CÓDIGO CIVIL
+ANTECEDENTES
+1
+PROYECTO DE LEY
+El Senado y Cámara de Diputados,...
 Sr. Negri. – Señor presidente: quisiera saber
 qué se vota.
 Sr. Rossi (A. L.). – Señor presidente: ha-

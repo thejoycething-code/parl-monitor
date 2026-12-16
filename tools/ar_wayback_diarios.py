@@ -111,10 +111,20 @@ def parse_cdx(text):
     # One sitting printed under both names ('128-05-04.pdf' and
     # 'diario_201005047.pdf'): on a date with any 'diario_' file, the short
     # names are the same sittings again, dropped.
-    full = {k[0] for k, v in out.items() if any(_DIARIO.search(u) for _, _, u in v)}
-    out = {k: v for k, v in out.items()
-           if k[0] not in full or any(_DIARIO.search(u) for _, _, u in v)}
-    return {k: sorted(v, reverse=True) for k, v in out.items()}
+    # When the date has one 'diario_' sitting, the short-name copies join
+    # its captures (some 'diario_' copies are cut at 1 MiB, the short-name
+    # file whole); with two sittings that day they are dropped.
+    full = {}
+    for k, v in out.items():
+        if any(_DIARIO.search(u) for _, _, u in v):
+            full.setdefault(k[0], []).append(k)
+    merged = {}
+    for k, v in out.items():
+        if k[0] not in full or k in full[k[0]]:
+            merged.setdefault(k, set()).update(v)
+        elif len(full[k[0]]) == 1:
+            merged.setdefault(full[k[0]][0], set()).update(v)
+    return {k: sorted(v, reverse=True) for k, v in merged.items()}
 
 
 _OPENING = re.compile(r"(?i)^\s*[-–—]\s*En\s+(?:la\s+Ciudad|Buenos\s+Aires)")
@@ -148,9 +158,14 @@ def dd_turns(text):
                 and not re.match(r"(?i)\s*(c[áa]mara de diputados|reuni[óo]n)", body[k + 1]):
             heads, j = [], k + 1
             while j < len(body) and body[j].strip() and _CAPS.match(body[j].strip()) \
-                    and not ac._LABEL.match(body[j]) and len(heads) < 4:
+                    and not ac._LABEL.match(body[j]) and len(heads) < 4 \
+                    and ac.fold(body[j]).strip() != "antecedentes":
                 heads.append(body[j].strip())
                 j += 1
+            if heads and re.match(r"(?i)proyecto\s+de\s+(ley|resoluci|declaraci|comunicaci)", ac.fold(heads[0])):
+                # the bills printed under ANTECEDENTES, numbered from 1 again
+                # (2018-06-13): not items
+                heads = []
             if heads:
                 item = int(n.group(1))
                 debate = _PAGE.sub(" ", " ".join(heads)).strip().rstrip(".")
@@ -192,13 +207,23 @@ def resolve(label, roster):
     return hits[0] if len(hits) == 1 else None
 
 
-def deputies(conn):
+def deputies(conn, date=None):
+    """(key, name, bloc) of the deputies, those sitting on `date` when terms
+    are known (a surname shared over the years, 2014: Ferreyra, Castro)."""
     try:
-        return [(r[0], r[1], r[2]) for r in conn.execute(
-            "SELECT MAX(member_key), name, MAX(bloc) FROM ar_members WHERE chamber='diputados' "
-            "GROUP BY name")]
+        rows = conn.execute(
+            "SELECT member_key, name, bloc, term_start, term_end FROM ar_members "
+            "WHERE chamber='diputados'").fetchall()
     except Exception:  # noqa: BLE001 - no roster yet
         return []
+    if date:
+        sitting = [r for r in rows if r[3] and r[3] <= date and (not r[4] or date <= r[4])]
+        if sitting:
+            rows = sitting
+    out = {}
+    for key, name, bloc, _, _ in rows:
+        out[name] = (max(key, out[name][0]) if name in out else key, name, bloc)
+    return list(out.values())
 
 
 def opens(data):
@@ -297,7 +322,7 @@ def run(conn, client, today, budget, max_docs, log=print):
         return None
     have = done(conn)
     todo = sorted((k for k in listed if "diputados/{0}/{1}".format(*k) not in have), reverse=True)
-    roster, taxes = deputies(conn), cs.load_taxonomies(CC)
+    taxes = cs.load_taxonomies(CC)
     stats = {"listed": len(listed), "todo": len(todo), "read": 0, "turns": 0, "matched": 0, "gaps": 0}
     for key in todo[:max_docs]:
         if budget.exhausted():
@@ -314,7 +339,7 @@ def run(conn, client, today, budget, max_docs, log=print):
             stats["gaps"] += 1
             continue
         turns = dd_turns(text)
-        members, matched = store(conn, taxes, key, capture, turns, roster, today)
+        members, matched = store(conn, taxes, key, capture, turns, deputies(conn, key[0]), today)
         log("  Diario {0} n {1}: {2} contribution(s), {3} on our ground".format(key[0], key[1], members, matched))
         stats["read"] += 1
         stats["turns"] += members
