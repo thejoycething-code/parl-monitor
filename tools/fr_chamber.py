@@ -68,6 +68,7 @@ does not archive its weeks.
 
 from __future__ import annotations
 
+import bisect
 import csv
 import datetime
 import io
@@ -299,6 +300,73 @@ def first_after(run, session):
     return lo
 
 
+# The first day of each legislature since the 13th.
+LEGISLATURES = ("2007-06-20", "2012-06-20", "2017-06-21", "2022-06-22", "2024-07-08")
+# Who speaks for the government; a deputy named to it has given up the seat.
+GOVERNMENT = re.compile(r"(?i)ministre|secr[ée]taire d.[ÉEé]tat|garde des sceaux|haut.commissaire")
+
+
+class DayGroups:
+    """The group a deputy sat in on a day: the one their recorded vote nearest
+    to it, in the same legislature, was cast in (fr_votes keeps the group of
+    each scrutin). The roster above holds only each sitting deputy's latest, so
+    every deputy who had left was without one, and a speech of 2013 by one who
+    stayed carried the group of today (16 December 2026)."""
+
+    def __init__(self, conn):
+        self.conn, self.votes = conn, {}
+        try:
+            self.abbr = {r[0]: r[1:] for r in conn.execute(
+                "SELECT organe_ref, abbr, date_start, date_end FROM fr_groups WHERE abbr IS NOT NULL")}
+            conn.execute("SELECT 1 FROM fr_votes LIMIT 1")
+        except Exception:                           # noqa: BLE001 - a store without the French votes
+            self.abbr = {}
+
+    def of(self, actor, date):
+        if not actor or not date or not self.abbr:
+            return None
+        if actor not in self.votes:
+            self.votes[actor] = sorted(
+                (d, g) for d, g in self.conn.execute(
+                    "SELECT DISTINCT d.date, v.group_ref FROM fr_votes v JOIN fr_divisions d "
+                    "ON d.division_key = v.division_key WHERE v.acteur_ref = ?", (actor,))
+                if d and g in self.abbr)
+        term = bisect.bisect_right(LEGISLATURES, date)
+        day = datetime.date.fromisoformat(date[:10])
+
+        def rank(vote):
+            _abbr, start, end = self.abbr[vote[1]]
+            held = (not start or start <= date) and (not end or date <= end)
+            return (not held, abs((datetime.date.fromisoformat(vote[0][:10]) - day).days))
+        cast = [v for v in self.votes[actor] if bisect.bisect_right(LEGISLATURES, v[0]) == term]
+        return self.abbr[min(cast, key=rank)[1]][0] if cast else None
+
+
+def group_of(roster, days, actor, name, quality, date):
+    """The group to store: the day's, else the roster's (right only for the
+    sitting legislature), else the one printed after the name."""
+    if not GOVERNMENT.search(quality or ""):
+        day = days.of(actor, date)
+        if day:
+            return day
+    return (roster.get(actor) if date >= LEGISLATURES[-1] else None) or split_name(name)[1]
+
+
+def fill_groups(conn):
+    """Stored speeches given the group of the day, where a vote shows it: the
+    blanks, and those that carried the group of today. Ministers are left."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='fr_speeches'").fetchone():
+        return 0
+    days, n = DayGroups(conn), 0
+    for sid, date, actor, party, role in conn.execute(
+            "SELECT speech_id, date, person_id, party, role FROM fr_speeches "
+            "WHERE person_id IS NOT NULL").fetchall():
+        group = None if GOVERNMENT.search(role or "") else days.of(actor, date)
+        if group and group != party:
+            n += conn.execute("UPDATE fr_speeches SET party=? WHERE speech_id=?", (group, sid)).rowcount
+    return n
+
+
 CRI14 = "https://www.assemblee-nationale.fr/14/cri/{0}/"
 # The 14th's sessions, as /14/debats/index.asp lists them (10 December 2026).
 SESSIONS_14 = ("2011-2012-extra", "2011-2012-extra2", "2012-2013", "2012-2013-extra",
@@ -313,7 +381,7 @@ def speeches_14(run):
     falls between --since and --until. Stored as the later legislatures'
     speeches are; doc ids 'CRI14-<session>-<page>'."""
     from src import fr_cri14
-    roster = groups(run.conn)
+    roster, days = groups(run.conn), DayGroups(run.conn)
     until = getattr(run, "until", None) or run.today
     for session in SESSIONS_14:
         y0 = int(session[:4])
@@ -366,7 +434,7 @@ def speeches_14(run):
                 run.speech({"speech_id": sid, "doc_id": doc_id, "date": date,
                             "debate_id": cs.short_id(debate or doc_id), "debate": debate,
                             "speaker": split_name(name)[0],
-                            "party": roster.get(actor) or split_name(name)[1],
+                            "party": group_of(roster, days, actor, name, quality, date),
                             "role": quality or "member", "person_id": actor or None,
                             "text": text, "url": url,
                             "title_areas": titles[debate].areas}, m)
@@ -380,7 +448,7 @@ def speeches_14(run):
 def speeches(run):
     if leg_of(run) == 14:
         return speeches_14(run)
-    roster = groups(run.conn)
+    roster, days = groups(run.conn), DayGroups(run.conn)
     leg = leg_of(run)
     for session in sessions_for(run.since, getattr(run, "until", None) or run.today):
         prefix = "CRSANR5L{0}{1}N".format(leg, session)
@@ -423,7 +491,7 @@ def speeches(run):
                 run.speech({"speech_id": sid, "doc_id": doc_id, "date": date,
                             "debate_id": cs.short_id(debate or doc_id), "debate": debate,
                             "speaker": split_name(name)[0],
-                            "party": roster.get(actor) or split_name(name)[1],
+                            "party": group_of(roster, days, actor, name, quality, date),
                             "role": quality or "member", "person_id": actor or None,
                             "text": text, "url": OPENDATA.format(doc_id),
                             "title_areas": titles[debate].areas}, m)
