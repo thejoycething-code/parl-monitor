@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Who spoke, on speeches already stored: the party (Bolivia, Colombia, the
 Dominican Republic, Ecuador, Guatemala, Honduras, Panama, Uruguay) and Peru's
-member, from the lists in config/ and the store's own rosters. Offline, no
+member and France's group of the day, from the lists in config/ and the store's own rosters. Offline, no
 request; each collector does the same for its own country when it runs, and a
 finished backfill runs none, so jobs/history-backfill.sh calls this before it
 saves. Only blanks are filled, but for
-Bolivia's two sittings printed under the wrong year (15 December 2026)."""
+Bolivia's two sittings printed under the wrong year (15 December 2026) and the
+French speeches of earlier legislatures stored with today's group."""
 import argparse
 import os
 import sys
@@ -22,6 +23,7 @@ def run(conn):
     import bo_chamber
     import cl_chamber
     import co_chamber
+    import fr_chamber
     import pa_chamber
     import pe_chamber
     redated = bo_chamber.redate(conn)         # before the parties, which go by the date
@@ -32,6 +34,7 @@ def run(conn):
     out["pe"] = pe_chamber.link_stored(conn, pe_chamber.rosters(conn))
     out["pe groups"] = pe_chamber.fill_groups(conn)          # the group of the day, before the list they won on
     out["pe elected"] = former_members.fill(conn, "pe")
+    out["fr groups"] = fr_chamber.fill_groups(conn)
     out["bo dates"], out["cl members"] = redated, joined
     conn.commit()
     return out
