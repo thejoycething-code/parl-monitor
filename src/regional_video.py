@@ -70,7 +70,10 @@ TI_LIST = TI_BASE + "/landtag/live/archiv/seite/{page}/"
 PU_BASE = "https://seduteonline.consiglio.puglia.it"
 PU_HLS = "https://stream.magnetofono.it/trascrivi/_definst_/PUGLIA/{flv}.mp4/playlist.m3u8"
 
-CREDITS = {"at-vb": "Landtag Vorarlberg", "at-ti": "Tiroler Landtag", "it-pu": "Consiglio regionale della Puglia", "de-sn": "Sächsischer Landtag", "pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
+GE_BASE = "https://ge.ch"                                # Genève (16 December 2026): see ge_find
+GE_YEAR = GE_BASE + "/grandconseil/sessions/videos/{year}/"
+GE_VIDEO = "https://www.grandconseil-ge.ch/video/{key}.m4v"
+CREDITS = {"ch-ge": "Grand Conseil de la République et canton de Genève", "at-vb": "Landtag Vorarlberg", "at-ti": "Tiroler Landtag", "it-pu": "Consiglio regionale della Puglia", "de-sn": "Sächsischer Landtag", "pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
            "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira", "de-bw": "Landtag von Baden-Württemberg",
            "de-st": "Landtag von Sachsen-Anhalt"}
 
@@ -722,3 +725,50 @@ def pu_find(asked, day, get=_fetch):
                 got.append({"name": asked if len(want) > len(name) else head.title(), "party": "",
                             "url": PU_HLS.format(flv=flv), "from_s": a, "to_s": b, "link": link})
     return got, PU_BASE + "/play.php?flv=" + flvs[0]
+
+
+# -- Genève -------------------------------------------------------------------------------------------------
+# The Grand Conseil lists every sitting since 2014 by year ("Jeudi 29 octobre à 17h", /sessions/video/030406/28/);
+# each one's page carries a table of contents (var TOC) with every speaker's name, party, start and end on the
+# clock, and the clock time the film ends (VIDEO_END): its own player counts back from there by the film's length.
+
+_MOIS = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre")
+
+
+def ge_sittings(listing, day):
+    """The day's sittings' page paths, in order."""
+    return [path for d, mois, path in re.findall(
+        r'memoSeanceListing">\s*\w+\s+(\d+)(?:er)?\s+(\S+)\s(?:(?!memoSeanceListing).)*?href="(/grandconseil/sessions/video/\d+/\d+/)"',
+        html.unescape(listing or ""), re.S) if int(d) == day.day and mois.lower() == _MOIS[day.month - 1]]
+
+
+def ge_speeches(page, path, probe):
+    """[{name, party, url, from_s, to_s}] of one sitting; the chair's own words left out."""
+    toc = re.search(r"var TOC = (\[.*?\]);\s*var VIDEO_END = (\d+)", page or "", re.S)
+    key = re.search(r"/video/(\d+)/(\d+)/", path)
+    if not toc:
+        return []
+    url = GE_VIDEO.format(key="%s_%s" % key.groups())
+    rows = [s for part in json.loads(toc.group(1)) for s in part.get("speakers") or [] if s.get("idSpeaker", -1) != -1]
+    length = probe(url) if rows else None
+    if not length:
+        return []
+    start = int(toc.group(2)) - int(length)
+    return [{"name": re.sub(r"^(?:M\.|Mme|Mmes|MM\.)\s+", "", s["name"]), "party": s.get("parti") or "", "url": url,
+             "from_s": float(s["start"] - start), "to_s": float(s["end"] - start)}
+            for s in rows if s["end"] > s["start"] >= start]
+
+
+def ge_find(asked, day, get=_fetch, probe=None):
+    """(the asked member's speeches on `day`, the first sitting's page) or None when the Grand Conseil sat on no such day."""
+    if probe is None:
+        from src.file_clips import _probe_seconds as probe
+    paths = ge_sittings(get(GE_YEAR.format(year=day.year)), day)
+    if not paths:
+        return None
+    got = []
+    for path in paths:
+        page = get(GE_BASE + path)
+        if any(matches(asked, n) for n in re.findall(r'"name":"((?:[^"\\]|\\.)*)"', page) for n in [json.loads('"%s"' % n)]):
+            got += [dict(s, link=GE_BASE + path) for s in ge_speeches(page, path, probe)]
+    return pick(got, asked), GE_BASE + paths[0]

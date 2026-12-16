@@ -267,6 +267,14 @@ def opens(words, at):
     return bool({"thank", "thanks", "chair", "good", "mr", "mister", "madam"} & set(said))
 
 
+def other_house(words, at, chamber):
+    """Whether the chair called a member of the other chamber: "Senator Steel" (Steele) in the Georgia Senate's
+    Judicial committee (25 February 2026) is not Representative O'Steen, however near the names sound."""
+    said = [re.sub(r"\W", "", w).lower() for t, w in words if at - 8 <= t < at - 0.001][-6:]
+    title = next((w for w in reversed(said) if w in ("senator", "sen", "representative", "rep", "delegate")), "")
+    return bool(title and chamber) and (title in ("senator", "sen")) != (chamber == "senate")
+
+
 def _ca_words(words, lag):
     """The captioner's words on the sound's clock, "Assembly Member Dixon" told as the title the call-reader knows."""
     out = []

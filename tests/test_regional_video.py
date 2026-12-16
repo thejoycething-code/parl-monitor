@@ -94,6 +94,12 @@ def fake_get(url, data=None, multipart=False):
         return read("pu-20261124.html")
     if url.startswith(rv.PU_BASE):
         return "<html></html>"
+    if url == rv.GE_YEAR.format(year=2026):
+        return read("ge-2026.html")
+    if url == rv.GE_BASE + "/grandconseil/sessions/video/030406/28/":
+        return read("ge-030406-28.html")
+    if url.startswith(rv.GE_BASE):
+        return ""
     raise OSError("404 " + url)
 
 
@@ -185,7 +191,7 @@ class ByName(unittest.TestCase):
     def test_vorarlberg(self):                      # on screen at 11,310 + 856 s: "Klubobfrau Claudia Gamon — NEOS"
         req = self.clip("clip Claudia Gamon in the Landtag Vorarlberg on 18 November 2026")
         self.assertEqual(("at-vb", "Claudia Gamon", "NEOS"), (req["country"], req["name"], req["member"]["party"]))
-        self.assertEqual(6048.0 + 856, req["from_s"])
+        self.assertEqual(20173.0 + 856, req["from_s"])                # the longest of five
         self.assertTrue(req["source"]["mp4"].endswith("/1080p-hevc/index.m3u8"))         # the AV1 one has no sound
         with self.assertRaisesRegex(ValueError, "no plenary sitting"):
             self.clip("clip Claudia Gamon in Vorarlberg on 17 November 2026")
@@ -212,6 +218,15 @@ class ByName(unittest.TestCase):
         turn = '<span class="speakerTitle">Speaker :</span> %s.</span> <span class="segment sec%d">a</span> <span class="segment sec%d">b</span>'
         page = "".join(turn % t for t in (("ROMITO", 10, 60), ("PRESIDENTE", 61, 63), ("ROMITO", 66, 200), ("PRESIDENTE", 201, 240)))
         self.assertEqual([["ROMITO", 10.0, 201.0], ["PRESIDENTE", 201.0, 245.0]], rv.pu_turns(page))
+
+    def test_geneve(self):                          # the table of contents' clock, less the film's start
+        req = fc.regional_floor({"text": "clip Léna Strasser in the Grand Conseil de Genève on 29 October 2026"}, None, today=TODAY,
+                                src={}, get=fake_get, probe=lambda u: 8368.2)
+        self.assertEqual(("ch-ge", "Léna Strasser", "S"), (req["country"], req["name"], req["member"]["party"]))
+        self.assertEqual(3264.0 + 427, req["from_s"])
+        self.assertEqual(235.0, req["to_s"] - req["from_s"])
+        self.assertEqual("https://www.grandconseil-ge.ch/video/030406_28.m4v", req["source"]["mp4"])
+        self.assertNotEqual("ch-ge", fc.named_country("clip the UK at the Human Rights Council in Geneva on 5 March"))
 
     def test_emilia_romagna(self):
         req = self.clip("clip Simona Larghetti in the Emilia-Romagna assembly on 2 December 2026")

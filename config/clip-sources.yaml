@@ -1017,6 +1017,24 @@ it-pu:
     2026). Fair dealing, as for the other regional parliaments (Chris, 6
     December 2026): requested clips only, credited.
 
+ch-ge:
+  name: Grand Conseil de la République et canton de Genève
+  # 16 December 2026: by name and day from its own video archive (src/regional_video.py ge_find,
+  # src/file_clips.regional_floor), which names and times every speaker.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grand Conseil de la République et canton de Genève"
+  post_credit: "Video: Grand Conseil de la République et canton de Genève"
+  retention_days: 30
+  language: fr
+  source: "Vidéos des séances (ge.ch/grandconseil/sessions/videos)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for the other regional parliaments (Chris, 6
+    December 2026): requested clips only, credited.
+
 de-sn:
   name: Sächsischer Landtag
   # 8 December 2026: by name and day from the Landtag's Plenarvideos (src/regional_video.py sn_find,
