@@ -128,6 +128,11 @@ collect python3 tools/ca_senate_committees.py --session 45-1 --budget-seconds "$
 # their recommendations and any government response
 # (tools/ca_committee_reports.py, 12 October 2026). At most 10 minutes.
 collect python3 tools/ca_committee_reports.py --session 45-1 --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS" 1200)"
+# The party each speaker held that day (tools/ca_speech_party.py, 16 December
+# 2026), from their recorded votes and printed labels: the House prints it only
+# the first time a member speaks, the Senate never. After every step that
+# stores speeches. No request.
+collect python3 tools/ca_speech_party.py
 collect python3 tools/ca_courts.py
 collect python3 tools/ca_petitions.py --limit 300
 collect python3 tools/ca_gazette.py
