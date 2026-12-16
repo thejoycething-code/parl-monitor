@@ -938,12 +938,14 @@ _FETCH_TOLD = []
 
 
 def fetch_note(host, requests=0, nbytes=0, net=0.0, wait=0.0, retries=0, errors=0,
-               not_modified=0):
-    """Add to `host`'s totals for this process."""
+               not_modified=0, repeats=0, repeat_bytes=0, offers=0):
+    """Add to `host`'s totals for this process. repeats: bodies byte-identical
+    to the URL's last (src/http_validators.py); offers: replies carrying an
+    ETag or Last-Modified."""
     if not host:
         return
     with _FETCH_GUARD:
-        row = _FETCH.setdefault(host, [0, 0, 0.0, 0.0, 0, 0, 0])
+        row = _FETCH.setdefault(host, [0, 0, 0.0, 0.0, 0, 0, 0, 0, 0, 0])
         row[0] += requests
         row[1] += nbytes
         row[2] += net
@@ -951,6 +953,9 @@ def fetch_note(host, requests=0, nbytes=0, net=0.0, wait=0.0, retries=0, errors=
         row[4] += retries
         row[5] += errors
         row[6] += not_modified
+        row[7] += repeats
+        row[8] += repeat_bytes
+        row[9] += offers
     if not _FETCH_TOLD:
         _FETCH_TOLD.append(True)
         import atexit
@@ -962,7 +967,8 @@ def fetch_totals():
     with _FETCH_GUARD:
         return {h: {"requests": r[0], "bytes": r[1], "net_s": round(r[2], 2),
                     "wait_s": round(r[3], 2), "retries": r[4], "errors": r[5],
-                    "not_modified": r[6]} for h, r in _FETCH.items()}
+                    "not_modified": r[6], "repeats": r[7], "repeat_bytes": r[8],
+                    "offers": r[9]} for h, r in _FETCH.items()}
 
 
 def fetch_lines(totals=None, limit=FETCH_STATS_LINES):
@@ -982,6 +988,8 @@ def fetch_lines(totals=None, limit=FETCH_STATS_LINES):
         extra = []
         if t["not_modified"]:
             extra.append("{0} unchanged (304)".format(t["not_modified"]))
+        if t.get("repeats"):
+            extra.append("{0} same as last time".format(t["repeats"]))
         if t["retries"]:
             extra.append("{0} retr{1}".format(t["retries"], "y" if t["retries"] == 1 else "ies"))
         if t["errors"]:
@@ -1667,6 +1675,21 @@ class HttpClient:
 
         # Per-host concurrency cap (handoff section 3). Sequential Phase 1
         # callers never contend; the cap is enforced here for when they don't.
+        # Conditional requests (src/http_validators.py, 16 December 2026):
+        # only for hosts in config/conditional-hosts.txt, never over a
+        # caller's own conditional or ranged headers.
+        validators = cond_body = None
+        try:
+            from src import http_validators
+            validators = http_validators.get()
+            own = {k.lower() for k in (extra_headers or {})}
+            if validators is not None and not own & {"if-none-match", "if-modified-since", "range"}:
+                cond, cond_body = validators.request_headers(url, host)
+                if cond:
+                    extra_headers = dict(extra_headers or {}, **cond)
+        except Exception:                                    # noqa: BLE001
+            validators = cond_body = None
+        self._cond_local().body = cond_body
         with state.semaphore:
             try:
                 # A closed host is refused before the throttle: a request
@@ -1690,9 +1713,28 @@ class HttpClient:
                 print("  [archive] {0}/{1}: host refused; served from today's archive".format(feed, slug))
                 return cached
 
+            finally:
+                self._cond_local().body = None
+        if validators is not None:
+            try:
+                served_304 = self.__dict__.get("_last_304")
+                headers = self.__dict__.get("last_headers") or {}
+                hk = {k.lower() for k in headers}
+                same = validators.record(url, host, headers, raw)
+                fetch_note(host, offers=1 if hk & {"etag", "last-modified"} else 0,
+                           repeats=1 if same and not served_304 else 0,
+                           repeat_bytes=len(raw) if same and not served_304 and raw else 0)
+            except Exception:                                # noqa: BLE001
+                pass
         if archive:
             self._archive(raw, feed, slug)
         return raw
+
+    def _cond_local(self):
+        local = self.__dict__.get("_cond_tls")
+        if local is None:
+            local = self.__dict__.setdefault("_cond_tls", threading.local())
+        return local
 
     def _from_todays_archive(self, feed, slug):
         date = self.archive_date or time.strftime("%Y-%m-%d")
@@ -1833,8 +1875,19 @@ class HttpClient:
         return body
 
     def _request_open_read(self, request, url, timeout):
+        self._last_304 = False
         try:
             response = self._open(request, timeout)
+        except urllib.error.HTTPError as exc:
+            kept = getattr(self._cond_local(), "body", None)
+            if exc.code == 304 and kept is not None:
+                # Unchanged since the body we kept (src/http_validators.py):
+                # served from it, archived and parsed as a 200 would be.
+                self.last_headers = dict(exc.headers.items()) if exc.headers else {}
+                self._last_304 = True
+                fetch_note(urlsplit(url).netloc, not_modified=1)
+                return kept
+            raise
         except (ssl.SSLError, urllib.error.URLError) as exc:
             # urllib wraps the SSLError in a URLError, so the handshake
             # failure arrives as a URLError whose reason is the SSL one.

@@ -47,8 +47,10 @@ def summarise(records, by="job"):
         for host, t in (rec.get("hosts") or {}).items():
             key = (rec.get("job") or rec.get("argv") or "?") if by == "job" else host
             row = out.setdefault(key, {"requests": 0, "bytes": 0, "net_s": 0.0, "wait_s": 0.0,
-                                       "retries": 0, "errors": 0, "not_modified": 0, "runs": 0})
-            for k in ("requests", "bytes", "net_s", "wait_s", "retries", "errors", "not_modified"):
+                                       "retries": 0, "errors": 0, "not_modified": 0, "runs": 0,
+                                       "repeats": 0, "repeat_bytes": 0, "offers": 0})
+            for k in ("requests", "bytes", "net_s", "wait_s", "retries", "errors", "not_modified",
+                      "repeats", "repeat_bytes", "offers"):
                 row[k] += t.get(k) or 0
             if key not in seen:
                 row["runs"] += 1
@@ -70,6 +72,25 @@ def lines(summary, top=30):
     return out
 
 
+# A host is worth conditional requests (config/conditional-hosts.txt) when
+# it offers validators on most replies and at least this share of its
+# requests came back byte-identical, over at least MIN_REQUESTS requests.
+MIN_REPEAT_SHARE = 0.3
+MIN_REQUESTS = 50
+
+
+def conditional_candidates(by_host):
+    """[(host, repeat share, MB repeated, minutes on the wire)], best first."""
+    out = []
+    for host, r in by_host.items():
+        if r["requests"] < MIN_REQUESTS or not r["requests"]:
+            continue
+        share = r["repeats"] / r["requests"]
+        if share >= MIN_REPEAT_SHARE and r["offers"] >= r["requests"] / 2:
+            out.append((host, share, r["repeat_bytes"] / 1e6, r["net_s"] / 60))
+    return sorted(out, key=lambda x: -(x[2] + x[3]))
+
+
 def trim(path, days, now=None):
     now = now or datetime.datetime.utcnow()
     since = (now - datetime.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -89,12 +110,20 @@ def main(argv=None):
     ap.add_argument("--by", choices=("job", "host"), default="job")
     ap.add_argument("--top", type=int, default=30)
     ap.add_argument("--trim", type=float, metavar="DAYS")
+    ap.add_argument("--conditional", action="store_true",
+                    help="hosts worth conditional requests (config/conditional-hosts.txt)")
     args = ap.parse_args(argv)
     if args.trim:
         print("kept {0} record(s)".format(trim(args.file, args.trim)))
         return 0
     since = (datetime.datetime.utcnow() - datetime.timedelta(days=args.days)).strftime(
         "%Y-%m-%dT%H:%M:%SZ")
+    if args.conditional:
+        for host, share, mb, wire in conditional_candidates(
+                summarise(read(args.file, since), by="host")):
+            print("{0:<40} {1:>4.0%} same as last time, {2:.1f} MB repeated, {3:.1f} min "
+                  "on the wire".format(host, share, mb, wire))
+        return 0
     for line in lines(summarise(read(args.file, since), by=args.by), top=args.top):
         print(line)
     return 0

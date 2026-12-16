@@ -99,5 +99,57 @@ class ReportTests(Clean):
         self.assertEqual(kept, 2)
 
 
+class ConditionalTests(Clean):
+    """src/http_validators.py: repeats measured everywhere, conditional
+    requests only for the hosts listed."""
+
+    def client(self, outcomes, hosts):
+        from src import http_validators
+        path = os.path.join(self.tmp, "v.db")
+        http_validators._open[path] = http_validators.Validators(path, hosts=hosts)
+        self.addCleanup(http_validators._open.pop, path, None)
+        os.environ[http_validators.ENV] = path
+        self.addCleanup(os.environ.pop, http_validators.ENV, None)
+        opener = ScriptedOpener(outcomes)
+        client, _ = make_client(self.tmp, opener)
+        return client, opener
+
+    def reply(self, body, etag='"v1"'):
+        r = FakeResponse(body)
+        r.headers = {"ETag": etag} if etag else {}
+        return r
+
+    def test_repeats_are_counted_without_conditional_requests(self):
+        client, opener = self.client([self.reply("same"), self.reply("same")], hosts=())
+        client.get_text("https://a.example/p", "f", "p")
+        client.get_text("https://a.example/p", "f", "p")
+        t = http.fetch_totals()["a.example"]
+        self.assertEqual((t["repeats"], t["offers"], t["requests"]), (1, 2, 2))
+        self.assertNotIn("If-none-match", opener.requests[1].headers)
+
+    def test_a_listed_host_gets_a_conditional_request_and_a_304_serves_the_kept_body(self):
+        not_mod = urllib.error.HTTPError("https://b.example/p", 304, "Not Modified",
+                                         {"ETag": '"v1"'}, None)
+        client, opener = self.client([self.reply("page one"), not_mod, self.reply("page two", '"v2"')],
+                                     hosts=("b.example",))
+        self.assertEqual(client.get_text("https://b.example/p", "f", "p"), "page one")
+        self.assertEqual(client.get_text("https://b.example/p", "f", "p"), "page one")
+        self.assertEqual(opener.requests[1].headers.get("If-none-match"), '"v1"')
+        self.assertEqual(client.get_text("https://b.example/p", "f", "p"), "page two")
+        t = http.fetch_totals()["b.example"]
+        self.assertEqual(t["not_modified"], 1)
+        self.assertEqual(t["repeats"], 0)          # a 304 is not a re-download
+
+    def test_candidates_need_repeats_and_validators(self):
+        by_host = {"yes.example": {"requests": 100, "repeats": 60, "repeat_bytes": 5e6,
+                                   "offers": 100, "net_s": 120},
+                   "no-validators.example": {"requests": 100, "repeats": 90, "repeat_bytes": 9e6,
+                                             "offers": 0, "net_s": 300},
+                   "fresh.example": {"requests": 100, "repeats": 5, "repeat_bytes": 1e5,
+                                     "offers": 100, "net_s": 60}}
+        self.assertEqual([c[0] for c in fetch_stats.conditional_candidates(by_host)],
+                         ["yes.example"])
+
+
 if __name__ == "__main__":
     unittest.main()
