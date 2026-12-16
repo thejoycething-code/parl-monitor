@@ -1261,8 +1261,8 @@ Wisconsin and Rhode Island. Montana's were already there. A hearing is transcrib
   own turn ("Thank you, Mr. Chair"): the first tries took a vote being called (Hawaii) and a joke about waking a senator
   (Georgia) for speeches. A surname is read in the committee's own chamber first, and Mississippi's chamber from how the
   members are addressed, as its titles don't say. Clips cut: Kansas, Kentucky, Michigan, New Hampshire (both houses), Minnesota,
-  Wyoming, Georgia's House, Virginia, Nevada and Mississippi's Senate. Not yet: Georgia's Senate, Hawaii and South Dakota
-  (no captions, so heard on the Mini). The last line of a roll call is not a turn either (`in_roll`), in any state. YouTube
+  Wyoming, Georgia (both houses), Hawaii's House, Virginia, Nevada and Mississippi's Senate. South Dakota has no captions, so
+  it is heard on the Mini. A title the chair gives settles the chamber: "Senator Steel" is not Representative O'Steen (`other_house`). The last line of a roll call is not a turn either (`in_roll`), in any state. YouTube
   asked the Mini to prove it isn't a bot after that evening's tests: that isn't worked around, so space requests out (it had lifted two hours later). Not there: Alabama (its titles carry
   no day), Vermont (floors only on these channels), Minnesota's House, New York's Senate (its own site refuses us, 403).
 - **Their own lists, beside a floor on YouTube** (later on 15 December 2026). **Oklahoma's House**: a Harmony site
@@ -1303,5 +1303,26 @@ Each names its channel on its own website and streams its sittings there; one si
 - Looked at and not built: Rio de Janeiro and Sergipe (the channel is the TV station's, with no sittings), Liguria (the Region's
   own events), Trento (conferences), Sonora (nothing since August 2026), Sardinia and Puglia (no streams kept). Puebla, Santa
   Catarina and Maranhão didn't answer or refused. Bremen is on Vimeo only; Navarra sits behind a bot check.
-  Friuli Venezia Giulia's archive offers one-minute digests of the Aula. Not yet read: Salzburg (a YouTube playlist of
-  its Landtag's) and Vorarlberg (a Video-Archiv page that loads its list by script).
+  Friuli Venezia Giulia's archive offers one-minute digests of the Aula. Salzburg, Vorarlberg and Puglia: see the next section.
+
+## Austria's Länder, Puglia and the Swiss cantons, by name (16 December 2026)
+
+- **Vorarlberg** (`vb_find`): the Landtag's archive page is a player on ck-cdn.at whose JSON names each sitting's items, speakers
+  and times; a film of several files needs each file's `offset_start` added. The first stream variant (AV1) has no sound.
+- **Tirol** (`ti_find`): www.tirol.gv.at/landtag/live/archiv, a page per half-day with a chapter per speaker.
+- **Puglia** (`pu_find`): SeduteOnline's transcript, a second on every segment. Surnames only, and only the sittings on its
+  front page (about the last six): its search gave nothing for older days.
+- **Geneva** (`ge_find`): every sitting since 2014 has a table of contents by the clock, speaker by speaker, and `VIDEO_END`, the
+  clock when the film ends; the film's length gives its start.
+- **St. Gallen, Thurgau, Valais, Jura and Glarus** (src/recapp.py): the same Recapp archive as Zürich's, Bern's and
+  Basel-Stadt's. Basel-Landschaft, Aargau and Appenzell Innerrhoden are on it with sound only; Luzern and Schwyz ask for a login.
+- **Vaud, Fribourg and Neuchâtel** (src/sonomix.py): whole sittings on www.sonomix.ch with chapters by agenda item only, so
+  heard on the Mini on first request and read for "la parole est à ...".
+- On screen: the right name in Vorarlberg, Tirol, St. Gallen and Valais; no name is shown in Puglia, Geneva, Thurgau, Jura or
+  Glarus, where the times are the archive's own.
+- Looked at and not built: Salzburg (the playlist is members' portraits of 2022; its plenary archive stops in 2022), Kärnten (the
+  player's feed refuses a request without a Referer, which we don't fake), Steiermark (403), Burgenland (live only), Navarra
+  and Basel-Landschaft's own site (403), Piemonte and Ticino (no answer), Zug, Graubünden and Solothurn (not read yet).
+- The Câmara (Brazil) was read since 15 December in a way that took the chair's first handover and lost the second: "a palavra à
+  deputada Soraia Santos. Antes da deputada Soraia Santos proferir seu parecer, solicito ... Deputada Soraia com a palavra".
+  The clip was the chair's 24 seconds. A second handover to the same member within a minute is now where they start.
