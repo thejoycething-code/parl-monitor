@@ -129,6 +129,52 @@ def split(name, date, cc, path=PATH):
     return fits.pop()[1] if len(fits) == 1 else None
 
 
+SURNAMES = {"uy": "2010-02-14"}  # whose record printed most speakers by surname alone, until then
+
+
+def _words(name):
+    return [w for w in (key(part) for part in (name or "").split()) if w]
+
+
+def surname_only(name, date, cc, path=PATH, day=()):
+    """The party of the one member of the legislature whose surnames the printed
+    name is: 'Castro' is Nora Castro, 'Iturralde Viñas' Pablo Iturralde, 'Gallo
+    Imperiale' Luis José Gallo and not Luis Gallo Cantera. The first surname must
+    be the member's first: 'Pintos' is not Daniel García Pintos. Two members who
+    fit leave it blank, whatever their parties, unless one alone has every word:
+    `day` is [(full name, party)] of those who answered a vote by name that day."""
+    said = _words(name)
+    if not said or (date or "") > SURNAMES.get(cc, ""):
+        return None
+    terms = _file(path).get(cc) or {}
+    given = {_words(n)[0] for parties in terms.values() for names in parties.values() for n in names}
+    members = [(n, party) for term, parties in terms.items() if term.split("/")[0] <= (date or "") <= term.split("/")[1]
+               for party, names in parties.items() for n in names]
+
+    def fits(full):
+        words = _words(full)
+        first = next((i for i, w in enumerate(words) if i and w not in given and not all(len(x) == 1 for x in w)), len(words) - 1)
+        had = words[first:]
+        return len(had) if all(a == b for a, b in zip(said, had)) else 0
+    for pool, least in ((day, len(said)), (members, 1)):
+        hits = [(n, party) for n, party in pool if fits(n) >= least]
+        if pool is day and len(said) < 2:               # one surname is asked of the whole legislature
+            continue
+        if len(hits) == 1:
+            return hits[0][1]
+        if hits:
+            return None
+    return None
+
+
+def named_that_day(conn, cc, date):
+    """[(full name, party)] of the members a vote by name lists that day."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name=?", (cc + "_named_votes",)).fetchone():
+        return []
+    return conn.execute("SELECT DISTINCT v.name, v.party FROM {0}_named_votes v JOIN {0}_named_divisions d USING (division_key) "
+                        "WHERE d.date=? AND v.name IS NOT NULL AND v.party IS NOT NULL".format(cc), (date,)).fetchall()
+
+
 def fill(conn, cc, path=PATH):
     """How many stored member speeches gained their speaker's party."""
     members, n = load(cc, path), 0
@@ -139,7 +185,9 @@ def fill(conn, cc, path=PATH):
         if cc == "cl" and "?" in (person or ""):       # joined to a vote's 'Harboe B., Felipe'; the diary prints 'Harboe'
             speaker = re.sub(r"\b\w\.", " ", person.split("?", 1)[1])
         party = party_of(speaker, date, members) or (surname_first(speaker, date, cc, path) or misread(speaker, date, members) if cc in SCANNED else
-                                                      split(speaker, date, cc, path) if cc in SPLIT else None)
+                                                      split(speaker, date, cc, path) if cc in SPLIT else
+                                                      surname_only(speaker, date, cc, path, named_that_day(conn, cc, date))
+                                                      if cc in SURNAMES else None)
         if party:
             n += conn.execute("UPDATE {0}_speeches SET party=? WHERE speech_id=?".format(cc), (party, speech_id)).rowcount
     return n
