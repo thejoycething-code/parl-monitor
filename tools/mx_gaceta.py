@@ -554,7 +554,10 @@ def read_backlog(run, client, budget, floor=OLDER_FROM, shard=None):
                     run.gap("Gaceta issue of {0} unreadable: {1}".format(iso, str(exc)[:100]))
                 continue
             if not proposiciones_anexo(page, iso):
-                run.read(doc_id, "questions", iso, "no Anexo III", 0, 0, len(page))
+                # An LXI issue with no anexo titled proposiciones stays owed
+                # ('partial') until that legislature's layout is known.
+                run.read(doc_id, "questions", iso, "no Anexo III", 0, 0, len(page),
+                         "partial" if iso < LXII_FROM else "read")
                 continue
             read_proposiciones(run, client, {iso: (url, page)})
     finally:
@@ -743,6 +746,9 @@ def main(argv=None):
                     help="the older issues' proposiciones only (the history backfill): no "
                          "agenda, no recent walk, no seat changes, no profiles")
     ap.add_argument("--shard", help="K/N with --backlog-only: the days whose ordinal is K mod N")
+    ap.add_argument("--floor", default=OLDER_FROM,
+                    help="with --backlog-only: ask back to this day (default {0}; 2009-09-01 reads the LXI, whose "
+                         "anexos stay owed until their layout is read)".format(OLDER_FROM))
     args = ap.parse_args(argv)
     shard = None
     if args.shard:
@@ -762,12 +768,12 @@ def main(argv=None):
     run = cs.Run(CC, conn, client, today, today, drain.Budget(args.budget_seconds),
                  cs.load_taxonomies(CC), dry_run=args.dry_run)
     if args.backlog_only:
-        asked = read_backlog(run, client, drain.Budget(args.backlog_seconds), shard=shard)
+        asked = read_backlog(run, client, drain.Budget(args.backlog_seconds), floor=args.floor, shard=shard)
         if not args.dry_run:
             conn.commit()
         print("mx-gaceta: backlog only{0}: {1} older day(s) asked back to {2}, {3} proposición(es) "
               "on our ground, {4} gap(s)".format(" (shard {0}/{1})".format(*shard) if shard else "",
-                                                 asked, OLDER_FROM, run.questions, run.gaps))
+                                                 asked, args.floor, run.questions, run.gaps))
         conn.close()
         return 3 if run.gaps else 0
     # 1. The agenda (and the walk every other reader uses).
