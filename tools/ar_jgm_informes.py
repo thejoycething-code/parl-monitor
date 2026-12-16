@@ -76,9 +76,9 @@ import ar_hcdn_actas as hca  # noqa: E402  (link, date and refusal helpers)
 CC = "ar"
 FEED = "ar-jgm-informes"
 KIND = "jgm-informe"
-READER = "jgm-3"                     # bump when the parser changes: informes are read again
+READER = "jgm-4"                     # bump when the parser changes: informes are read again
 # earlier readers whose reads still stand, but for the informes listed (read again)
-STILL_GOOD = {"jgm-2": set(range(109, 125)) | {84}}   # 84: the sheet gives the wrong year
+STILL_GOOD = {"jgm-2": set(range(109, 125)) | {84} | set(range(82, 88)), "jgm-3": set(range(82, 88))}   # 84: the sheet gives the wrong year
 KIND_REPLACED = "jgm-informe-replaced"
 INDEX = "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html"
 HOSTS = ("www.hcdn.gob.ar", "www2.hcdn.gob.ar", "www3.hcdn.gob.ar", "www4.hcdn.gob.ar")
@@ -224,30 +224,57 @@ def questions_in(text):
 
 
 def questions_numbered(text):
+    """The longest numbered run: an informe whose index lists the topics
+    '1. POLITICA LABORAL ...' before the body numbers them again from 1
+    (N° 82-87) is read from the body's own '1.'."""
+    t = text or ""
+    starts = [m.start() for m in _NUMBERED.finditer(t) if m.group(1) == "1"][:25]
+    best = _numbered_from(t, 0)
+    for at in starts:
+        got = _numbered_from(t, at)
+        if len(got) > len(best):
+            best = got
+    return best
+
+
+SKIP = 12          # numbers a grouped answer may skip (N° 84: 86 then 97)
+
+
+def _numbered_from(text, start):
     """questions_in for the older layout: '<n>. question' then 'RESPUESTA:'.
     A number counts only as the next question (n = last + 1, or a short skip)
     with a RESPUESTA before the next one, so lists inside answers are not
     taken for questions."""
     t = text or ""
-    cands = [m for m in _NUMBERED.finditer(t)]
+    cands = [m for m in _NUMBERED.finditer(t) if m.start() >= start]
     out, last, i = [], 0, 0
     while i < len(cands):
         m = cands[i]
         n = int(m.group(1))
-        if not (last < n <= last + 3):
+        if not (last < n <= last + SKIP):
             i += 1
             continue
         j = i + 1
-        while j < len(cands) and not (n < int(cands[j].group(1)) <= n + 3):
+        while j < len(cands) and not (n < int(cands[j].group(1)) <= n + SKIP):
             j += 1
         end = cands[j].start() if j < len(cands) else len(t)
         body = t[m.end():end]
         r = _RESPUESTA.search(body) or re.search(r"(?m)^[ \t]*RESPUESTA", body)
-        if r is None:
+        if r is None and n > last + 3:
             i += 1
             continue
-        q = _clean(body[:r.start()])
-        a = _clean(body[r.end():])
+        if r is None and len(body.strip()) < 150:
+            i += 1
+            continue
+        if r is None:
+            # unanswered (N° 82: 'answered with question 5'): taken only in
+            # strict sequence, n = last + 1 and the next one n + 1
+            if not (n == last + 1 and j < len(cands) and int(cands[j].group(1)) == n + 1
+                    and last > 0 or n == 1 and j < len(cands) and int(cands[j].group(1)) == 2):
+                i += 1
+                continue
+        q = _clean(body[:r.start()] if r else body)
+        a = _clean(body[r.end():]) if r else None
         if q:
             out.append({"n": n, "bloc": None, "question": q, "answer": a or None})
             last = n
@@ -327,6 +354,40 @@ def questions_nmark(text):
     return out
 
 
+def questions_anchored(text):
+    """questions_numbered for an informe not printed in number order (N° 84:
+    questions 59-77 answered 2,000 pages later): each RESPUESTA is the
+    answer to the numbered question just before it. Between two RESPUESTAs
+    the question is the numbered line closest above the last one taken
+    (the answer before it may hold its own '1.' lists), else the highest."""
+    t = text or ""
+    resp = list(_RESPUESTA.finditer(t))
+    cands = list(_NUMBERED.finditer(t))
+    out, prev_end, last, ci = [], 0, 0, 0
+    for k, r in enumerate(resp):
+        inside = []
+        while ci < len(cands) and cands[ci].start() < r.start():
+            if cands[ci].start() >= prev_end:
+                inside.append(cands[ci])
+            ci += 1
+        nxt = resp[k + 1].start() if k + 1 < len(resp) else len(t)
+        if inside:
+            up = [m for m in inside if int(m.group(1)) > last]
+            m = min(up, key=lambda x: int(x.group(1))) if up else max(inside, key=lambda x: int(x.group(1)))
+            q = _clean(t[m.end():r.start()])
+            # the answer runs to the next question's number, not the next RESPUESTA
+            stop = nxt
+            later = [c for c in cands[ci:] if c.start() < nxt]
+            if later:
+                stop = later[-1].start() if len(later) == 1 else later[0].start()
+            a = _clean(t[r.end():stop])
+            if q:
+                out.append({"n": int(m.group(1)), "bloc": None, "question": q, "answer": a or None})
+                last = int(m.group(1))
+        prev_end = r.end()
+    return out
+
+
 def parse_questions(text):
     """The informe's questions in whichever layout it uses."""
     marked = questions_nmark(text)
@@ -338,6 +399,9 @@ def parse_questions(text):
     if len(items) >= 20:
         return items
     old = questions_numbered(text)
+    anchored = questions_anchored(text)
+    if len(anchored) > 1.3 * len(old):
+        old = anchored
     if len(old) <= len(items):
         return items
     ranges = bloc_ranges(text)
