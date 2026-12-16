@@ -80,6 +80,52 @@ TITLE = re.compile(r"^\d{1,2}:\d{2}:\d{2} - (?P<who>.+?) \((?P<party>[^)]*)\) - 
 LINKED = re.compile(r">([^<]+)<")
 
 
+# Before the provisional pages a speaker is listed as 'Rudolf Silvan (S)', a federal
+# councillor as 'Marco Schreuder (G/W)' (the club's letter, then the Land's). Read as a
+# name with no party, 3,200 speeches of ordinary members were stored as the
+# government's (16 December 2026).
+CODE = re.compile(r"\s*\((?P<club>[VSFGNBTPJA])(?:/(?P<land>St|[BKNOSTVW]))?\)\s*$")
+CLUBS = {"V": "ÖVP", "S": "SPÖ", "F": "FPÖ", "G": "Grüne", "N": "NEOS", "B": "BZÖ", "T": "Team Stronach",
+         "P": "Liste Pilz", "J": "JETZT", "A": None}                       # A: of no club
+LANDS = {"B": "Bgld.", "K": "Ktn.", "N": "NÖ", "O": "OÖ", "S": "Sbg.", "St": "Stmk.", "T": "T", "V": "Vbg.",
+         "W": "W"}
+NO_CLUB = "ohne Klub"
+# The office before the name, of those who are not members of the house.
+OFFICES = (("Federal Government", re.compile(r"^(?:BK|VK|BM|StS)\s")),
+           ("Governor", re.compile(r"^LH\s")),
+           ("Ombudsman Board", re.compile(r"^VA\s")),
+           ("Court of Audit", re.compile(r"^PRRH\s")),
+           ("MEP", re.compile(r"^(?:MEP\s|Roberta Metsola\b)")))
+
+
+def coded(who):
+    """(name, party, role) of a speaker listed with a club's letter; None without one."""
+    m = CODE.search(who or "")
+    if not m:
+        return None
+    name, party = who[:m.start()], CLUBS[m.group("club")]
+    role = next((role for role, office in OFFICES if office.match(name)), "member")
+    if role == "Federal Government":
+        return name, None, role                    # as a minister on the newer pages
+    if party and m.group("land"):
+        party += "/" + LANDS[m.group("land")]
+    return name, party or (NO_CLUB if role == "member" else None), role
+
+
+def relabel(conn):
+    """Stored speeches whose speaker still carries the letter: name, party, role."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='at_speeches'").fetchone():
+        return 0
+    n = 0
+    for sid, who, party, role in conn.execute(
+            "SELECT speech_id, speaker, party, role FROM at_speeches WHERE speaker LIKE '%)'").fetchall():
+        got = coded(who)
+        if got and not party:
+            n += conn.execute("UPDATE at_speeches SET speaker=?, party=?, role=? WHERE speech_id=?",
+                              got + (sid,)).rowcount
+    return n
+
+
 def contributions(page):
     """[(debate_id, debate, speaker, party, kind, url)] from a history page."""
     content = (page.get("content") or [{}])[0]
@@ -159,6 +205,14 @@ def speech_text(html):
     return INTERJECTION.sub(" ", one).strip()
 
 
+def labels(who, kind, party):
+    """(name, party, role) to store for a listed speaker."""
+    got = None if party else coded(who)
+    if got and "regierungsbank" not in (kind or "").lower():
+        return got
+    return got[0] if got else who, party, role_of(kind, party)
+
+
 def role_of(kind, party):
     """'Stellungnahme Regierungsbank' is a minister or state secretary speaking
     from the government bench; everyone else on the list is a member."""
@@ -228,11 +282,11 @@ def speeches(run):
             hit = 0
             if m:
                 hit = matched = matched + 1
+                name, club, role = labels(who, kind, party)
                 run.speech({"speech_id": "{0}#{1}".format(doc_id, os.path.basename(file_id)),
                             "doc_id": doc_id, "date": date, "chamber": chamber,
                             "debate_id": cs.short_id(debate or debate_id), "debate": debate,
-                            "speaker": who,
-                            "party": party, "role": role_of(kind, party), "person_id": None,
+                            "speaker": name, "party": club, "role": role, "person_id": None,
                             "text": text, "url": url, "title_areas": titles[debate].areas}, m)
             if not run.dry_run:
                 cs.mark_read(run.conn, CC, file_id, "speech-file", date, None, 1,

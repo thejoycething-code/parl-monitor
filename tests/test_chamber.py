@@ -322,6 +322,31 @@ class AustriaTests(unittest.TestCase):
         minister = [g for g in got if "Regierungsbank" in g[4]][0]
         self.assertEqual(self.at.role_of(minister[4], minister[3]), "Federal Government")
 
+    def test_a_club_letter_after_the_name_is_the_party(self):
+        for who, want in (("Rudolf Silvan (S)", ("Rudolf Silvan", "SPÖ", "member")),
+                          ("Marco Schreuder (G/W)", ("Marco Schreuder", "Grüne/W", "member")),
+                          ("Elisabeth Grossmann (S/St)", ("Elisabeth Grossmann", "SPÖ/Stmk.", "member")),
+                          ("Dipl.-Ing. (FH) Martha Bißmann (A)", ("Dipl.-Ing. (FH) Martha Bißmann", "ohne Klub", "member")),
+                          ("BM Dr. Karin Kneissl (A)", ("BM Dr. Karin Kneissl", None, "Federal Government")),
+                          ("MEP Thomas Waitz (G)", ("MEP Thomas Waitz", "Grüne", "MEP")),
+                          ("VA Mag. Bernhard Achitz (A)", ("VA Mag. Bernhard Achitz", None, "Ombudsman Board"))):
+            self.assertEqual(self.at.labels(who, "", None), want)
+        self.assertEqual(self.at.labels("Ricarda Berger", "Contra", "FPÖ"), ("Ricarda Berger", "FPÖ", "member"))
+        self.assertEqual(self.at.labels("Mag. X (V)", "Stellungnahme Regierungsbank", None),
+                         ("Mag. X", None, "Federal Government"))
+
+    def test_stored_speakers_are_relabelled_once(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE at_speeches (speech_id, speaker, party, role)")
+        conn.executemany("INSERT INTO at_speeches VALUES (?,?,?,?)", [
+            ("a", "Rudolf Silvan (S)", None, "Federal Government"), ("b", "BM X (V)", None, "Federal Government"),
+            ("c", "Ricarda Berger", "FPÖ", "member")])
+        self.assertEqual(self.at.relabel(conn), 2)
+        self.assertEqual(conn.execute("SELECT * FROM at_speeches ORDER BY 1").fetchall(), [
+            ("a", "Rudolf Silvan", "SPÖ", "member"), ("b", "BM X", None, "Federal Government"),
+            ("c", "Ricarda Berger", "FPÖ", "member")])
+        self.assertEqual(self.at.relabel(conn), 0)
+
     def test_speech_text_is_the_speech_alone(self):
         text = self.at.speech_text(self.html)
         self.assertIn("Abtreibung", text)
