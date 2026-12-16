@@ -580,3 +580,24 @@ class LxiIndexTests(unittest.TestCase):
         self.assertEqual(g.absolute("/Gaceta/62/x.html", "2012-10-02"), "/Gaceta/62/x.html")
         self.assertEqual([a[:2] for a in g.more_anexos(page, "2009-11-10", "III")],
                          [("IV", "/Gaceta/61/2009/nov/20091110-IV.html")])
+
+
+class LxiAnexoTests(unittest.TestCase):
+    def test_propo_anchors_self_closing(self):
+        # 16 December 2026 (raw-2026-12-16, 20101207-VII): "#Propo<n>" and <a name="Propo1"/>.
+        page = ('<div class="Indice"><a class="Indice" href="#Propo1">Con punto de acuerdo, por el que se exhorta '
+                'a la SHCP, a cargo del diputado Rafael Rodríguez González, del Grupo Parlamentario del PRI</a>'
+                '<a class="Indice" href="#ProposicionUOR1">Con punto de acuerdo de urgente resolución, a cargo de '
+                'la diputada Gabriela Cuevas Barron, del Grupo Parlamentario del PAN</a></div>'
+                '<a name="Propo1"/><p>Texto uno de la proposición.</p>'
+                '<a name="ProposicionUOR1"></a><p>Texto dos.</p>')
+        got = g.proposiciones(page, "2010-12-07", "u")
+        self.assertEqual([(p["n"], p["asker"], p["text"]) for p in got],
+                         [("Propo1", "Rafael Rodríguez González", "Texto uno de la proposición."),
+                          ("ProposicionUOR1", "Gabriela Cuevas Barron", "Texto dos.")])
+        self.assertEqual(got[0]["url"], "u#Propo1")
+
+    def test_lxi_mixed_titles(self):
+        self.assertTrue(g.older_title("Iniciativas y proposiciones", "2010-09-14"))
+        self.assertFalse(g.older_title("Dictámenes negativos de proposiciones", "2011-03-09"))
+        self.assertFalse(g.older_title("Iniciativas y proposiciones", "2013-04-02"))
