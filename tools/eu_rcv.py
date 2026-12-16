@@ -1,4 +1,4 @@
-"""EU roll calls of the 9th term, from the plenary minutes' roll-call annexes.
+"""EU roll calls of the 9th term (and the 10th to December 2024), from the plenary minutes' roll-call annexes.
 
     python3 tools/eu_rcv.py --year 2022
     python3 tools/eu_rcv.py --since 2019-07-02 --until 2019-12-31
@@ -75,6 +75,18 @@ RECORD = HOST + ("api/v2/plenary-session-documents/PV-{term}-{date}-RCV"
                  "?format=application%2Fld%2Bjson")
 TERM = 9
 TERM_START, TERM_END = "2019-07-02", "2024-07-15"
+# THE 10TH TERM'S FIRST MONTHS TOO (16 December 2026). The API's vote-results
+# list only a handful of votes a sitting from July to mid-December 2024 (5 on
+# 17 July, 7 on 19 September), so eu_divisions held nothing from May to
+# November 2024. The 10th term's annexes (PV-10-<date>-RCV) have the same
+# XML. A sitting that already holds the API's divisions is still skipped.
+TERM10_START, TERM10_END = "2024-07-16", "2024-12-31"
+LAST_END = TERM10_END
+
+
+def term_of(date):
+    """The term whose annex numbering a sitting date uses."""
+    return 10 if date >= TERM10_START else TERM
 DOCUMENT = HOST + "api/v2/documents/{0}?format=application%2Fld%2Bjson"
 MEP_IDS = os.path.join(ROOT, "config", "eu-mep-ids.json")
 # A label that opens with its document's reference has no title.
@@ -232,7 +244,7 @@ def classify(conn, tax, wl, label, date):
 
 def store(conn, date, vote, cls, today):
     areas, terms, tier, inherited = cls
-    vid = "RCV-{0}-{1}-{2}".format(TERM, date, vote["identifier"])
+    vid = "RCV-{0}-{1}-{2}".format(term_of(date), date, vote["identifier"])
     c = vote["counts"]
     conn.execute(
         "INSERT INTO eu_divisions (vote_id, sitting_id, date, label, favor, against, "
@@ -272,7 +284,7 @@ def pull(conn, client, sittings, today, tax=None, wl=None, budget=None, log=prin
             continue
         failure = None
         try:
-            record = client.get_json(RECORD.format(term=TERM, date=date), FEED,
+            record = client.get_json(RECORD.format(term=term_of(date), date=date), FEED,
                                      "rcv-record-" + date)
             url = best_xml(record)
             if not url:
@@ -341,7 +353,7 @@ def main(argv=None):
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--year", type=int)
     ap.add_argument("--since", default=TERM_START)
-    ap.add_argument("--until", default=TERM_END)
+    ap.add_argument("--until", default=LAST_END)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
@@ -349,11 +361,15 @@ def main(argv=None):
     since, until = args.since, args.until
     if args.year:
         since = max(TERM_START, "{0}-01-01".format(args.year))
-        until = min(TERM_END, "{0}-12-31".format(args.year))
+        until = min(LAST_END, "{0}-12-31".format(args.year))
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     client = HttpClient(raw_dir=args.raw_dir)
-    roster = eur.refresh_roster(conn, client, today, term=TERM)
+    roster = 0
+    if since <= TERM_END:
+        roster += eur.refresh_roster(conn, client, today, term=TERM)
+    if until >= TERM10_START:
+        roster += eur.refresh_roster(conn, client, today, term=10)
     try:
         sittings = sittings_between(client, since, until, today)
     except (FetchError, ValueError) as exc:
@@ -362,7 +378,7 @@ def main(argv=None):
         return 3
     read, seen, stored, positions, gaps, finished = pull(
         conn, client, sittings, today, budget=drain.Budget(args.budget_seconds))
-    print("eu-rcv: {0} 9th-term MEPs on the roster; {1} of {2} sitting(s) read {3} to {4}; "
+    print("eu-rcv: {0} MEPs on the term roster(s); {1} of {2} sitting(s) read {3} to {4}; "
           "{5} roll call(s), {6} on our ground, {7} position(s); {8} gap(s).".format(
               roster, read, len(sittings), since, until, seen, stored, positions, gaps))
     conn.close()
