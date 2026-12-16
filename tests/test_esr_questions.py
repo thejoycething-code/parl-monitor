@@ -5,6 +5,7 @@ import os
 import sqlite3
 import sys
 import unittest
+from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -207,6 +208,35 @@ class Reader(unittest.TestCase):
     def ctx(self, client, max_items=5):
         return q.Ctx(self.conn, client, esr_chamber.taxonomies(), "2026-12-11", drain.Budget(600), pages=2,
                      max_items=max_items, log=lambda *a: None)
+
+    def test_dates_fills_only_the_date_of_a_question_without_one(self):
+        boca = ('<a href="https://bases.cortesaragon.es/bases/original.nsf/(BOCAID)/E50D87AB8B2C1A12C1258823002E40DA'
+                '/$File/BOCA_207.pdf?OpenElement">PDF</a> A LA MESA')
+        pages = {"https://x/as": "Trámites 1 entrada iniciativa 19.01.2022 Registro de Entrada: 1",
+                 "https://x/cm": '<p class="TRAMITACION">Formulación: BOCCLM nº 163 (23/04/2026) pág. 7844</p>',
+                 "https://x/ar": '###linkBOCAAdmision### begin --><a href="/bases/boca2.nsf/1">', q.AR_HOST + "/bases/boca2.nsf/1": boca}
+        pdfs = []
+
+        class Client:
+            last_set_cookies = None
+
+            def get_text(self, url, *a, **kw):
+                return pages.get(url, "")
+
+            def get_bytes(self, url, *a, **kw):
+                pdfs.append(url)
+                return b"pdf"
+        for qid, url, date in (("as:11/0187/1", "https://x/as", None), ("cm:11/PE-1", "https://x/cm", None),
+                               ("ar:10-295/22", "https://x/ar", None), ("ar:10-296/22", "https://x/ar", None),
+                               ("cm:11/PE-2", "https://x/cm", "2026-01-01"), ("ga:12/PRE-1", "https://x/ga", None)):
+            self.conn.execute("INSERT INTO esr_questions (question_id, date, title, asker, url) VALUES (?,?,'t','a',?)", (qid, date, url))
+        with mock.patch.object(q, "ar_pdf_date", lambda raw: "2022-04-12"):
+            q.redate(self.ctx(Client()))
+        self.assertEqual(dict(self.conn.execute("SELECT question_id, date FROM esr_questions")),
+                         {"as:11/0187/1": "2022-01-19", "cm:11/PE-1": "2026-04-23", "ar:10-295/22": "2022-04-12",
+                          "ar:10-296/22": "2022-04-12", "cm:11/PE-2": "2026-01-01", "ga:12/PRE-1": None})
+        self.assertEqual(len(pdfs), 1)
+        self.assertEqual({tuple(r) for r in self.conn.execute("SELECT title, asker FROM esr_questions")}, {("t", "a")})
 
     def test_item_page_asked_only_for_questions_on_our_ground_and_once(self):
         listing = (

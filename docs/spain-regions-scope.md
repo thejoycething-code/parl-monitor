@@ -656,3 +656,9 @@ Aragon answers again (15 December 2026, later): FNMT publishes a copy of its new
 trusted, now in `config/tls`. Verification stays on. `--only ar-11` reads the X from January 2022 and the XI, from the view
 `LegislaturaW`, which lists every legislature's initiatives. `--only an-12-rest` reads the rest of Andalusia's written
 questions of December 2023 (the one long page breaks off at 1,574 of 7,296), five at a time.
+
+**Questions without a date (16 December 2026).** 463 were stored without one. Asturias words an urgent question's first step
+'entrada iniciativa', which the reader missed; Castilla-La Mancha adds the date to a question's page when its bulletin prints it;
+many of Aragon's pages print no signing date, so the date there is now that of the number of the BOCA that published the question.
+`--only dates` asks those three again for each question without a date and changes nothing else. Galicia's, Madrid's and Navarre's
+are questions known from their answers alone: the bulletin's date there is the answer's, not the question's.

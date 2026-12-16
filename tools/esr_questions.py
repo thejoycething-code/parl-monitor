@@ -209,6 +209,7 @@ class Ctx:
         self.ct_from = None       # [(type, first page)]: part of Catalonia's lists only
         self.since = None         # an earlier legislature: nothing tabled before this day
         self.old = 0              # questions on our ground left out for that
+        self.bocas = {}           # Aragon: {bulletin number's id: its date}
 
     def gap(self, detail):
         self.gaps += 1
@@ -605,6 +606,32 @@ def ar_dates(page):
     return min(dates) if dates else None
 
 
+def ar_boca_pdf(page):
+    """The PDF of the whole number a BOCA page belongs to."""
+    m = re.search(r'href="(https://bases\.cortesaragon\.es/bases/original\.nsf/[^"]+/BOCA_\d+[^"]*\.pdf[^"]*)"', page or "", re.I)
+    return htmlmod.unescape(m.group(1)) if m else None
+
+
+def ar_pdf_date(raw):
+    """The date on a BOCA number's first page: its publication."""
+    out = subprocess.run(["pdftotext", "-l", "1", "-", "-"], input=raw, capture_output=True, timeout=120)
+    return esr_diario.first_date(out.stdout.decode("utf-8", "replace"))
+
+
+def ar_boca_date(ctx, url, slug):
+    """The day a question was signed, as its BOCA page prints it; many print none, and then the day that number of
+    the bulletin, which is where the question was first published, came out."""
+    page = ctx.client.get_text(url, FEED, slug)
+    date, pdf = ar_dates(page), ar_boca_pdf(page)
+    if date or not pdf:
+        return date
+    name = re.search(r"/([0-9A-F]{32})/", pdf)
+    key = name.group(1).lower() if name else slug
+    if key not in ctx.bocas:
+        ctx.bocas[key] = ar_pdf_date(ctx.client.get_bytes(pdf, FEED, "ar-boca-" + key))
+    return ctx.bocas[key]
+
+
 def ar_detail(ctx):
     def detail(rec):
         asker, party, kind, boca = parse_ar_item(ctx.client.get_text(rec["url"], FEED, rec["question_id"]
@@ -614,8 +641,7 @@ def ar_detail(ctx):
             rec["kind"] = {"escrita": "written", "oral": "oral"}.get(kind, kind)
         if boca:
             try:
-                rec["date"] = ar_dates(ctx.client.get_text(boca, FEED, rec["question_id"].replace(":", "-")
-                                                           .replace("/", "-") + "-boca"))
+                rec["date"] = ar_boca_date(ctx, boca, rec["question_id"].replace(":", "-").replace("/", "-") + "-boca")
             except FetchError as e:
                 ctx.log("  esr-questions: {0}: its BOCA page did not answer ({1}); no date".format(
                     rec["question_id"], str(e)[:80]))
@@ -929,7 +955,7 @@ def parse_as_item(page):
                   r"(?:Procedimiento|Situaci|Trámites|Tr.mites)", t)
     if m:
         party, asker = m.group(1).strip(), "{0} {1}".format(m.group(3).strip(), m.group(2).strip())
-    d = re.search(r"entrada de la iniciativa\s+(\d{2})\.(\d{2})\.(\d{4})", t)
+    d = re.search(r"entrada (?:de la )?iniciativa\s+(\d{2})\.(\d{2})\.(\d{4})", t)
     return asker, party, "{0}-{1}-{2}".format(d.group(3), d.group(2), d.group(1)) if d else None
 
 
@@ -941,11 +967,10 @@ def as_error(page):
     return bool(re.search(r"JGPA\s*-\s*Error", page or ""))
 
 
-def asturias(ctx, leg=AS_LEG):
-    """agoranet's search, newest first, 20 a page, inside its anonymous session (a JSESSIONID cookie).
-    The session ends after about a quarter of an hour (11 December 2026: page 163 of 461 was its error
-    page, read as the end of the list): an error page opens a new one, repeats the search and asks again."""
-    cookie, own, old = {}, "" if leg == AS_LEG else str(leg) + "-", ctx.old
+def as_session(ctx, leg=AS_LEG):
+    """(open_session, ask): agoranet answers inside an anonymous session (a JSESSIONID cookie) that ends after about
+    a quarter of an hour; `ask` opens a new one when it meets the site's error page."""
+    cookie, own = {}, "" if leg == AS_LEG else str(leg) + "-"
 
     def get(url, slug):
         return ctx.client.get_text(url, FEED, slug, fallback_encoding="latin-1", headers=dict(cookie) or None)
@@ -969,6 +994,16 @@ def asturias(ctx, leg=AS_LEG):
         if as_error(page):
             raise FetchError(url, FEED, slug, AS_RENEWALS, "agoranet's error page, in a new session too")
         return page
+
+    return open_session, ask
+
+
+def asturias(ctx, leg=AS_LEG):
+    """agoranet's search, newest first, 20 a page, inside its anonymous session (a JSESSIONID cookie).
+    The session ends after about a quarter of an hour (11 December 2026: page 163 of 461 was its error
+    page, read as the end of the list): an error page opens a new one, repeats the search and asks again."""
+    own, old = "" if leg == AS_LEG else str(leg) + "-", ctx.old
+    open_session, ask = as_session(ctx, leg)
 
     def detail(rec):
         page = ask(rec["url"], rec["question_id"].replace(":", "-").replace("/", "-"))
@@ -1931,6 +1966,43 @@ SINCE = "2022-01-01"
 GA_11_FIRST = "110240"
 
 
+def redate(ctx):
+    """The date of each question stored without one, from its own page, for the parliaments whose pages answer us:
+    nothing else of the row is touched. Galicia's, Madrid's and Navarre's are known from their answers alone."""
+    rows = ctx.conn.execute("SELECT question_id, url FROM esr_questions WHERE (date IS NULL OR date='') AND url IS NOT NULL "
+                            "AND substr(question_id,1,3) IN ('ar:','as:','cm:') ORDER BY question_id").fetchall()
+    sessions = {}
+    for qid, url in rows:
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        ctx.listed += 1
+        slug, date = qid.replace(":", "-").replace("/", "-"), None
+        try:
+            if qid.startswith("ar:"):
+                rec = {"question_id": qid, "url": url}
+                ar_detail(ctx)(rec)
+                date = rec.get("date")
+            elif qid.startswith("cm:"):
+                date = parse_cm_item(ctx.client.get_text(url, FEED, slug))[2]
+            else:
+                leg = int(re.match(r"as:(\d+)", qid).group(1))
+                if leg not in sessions:
+                    sessions[leg] = as_session(ctx, leg)
+                    sessions[leg][0]()
+                date = parse_as_item(sessions[leg][1](url, slug))[2]
+        except FetchError as e:
+            ctx.gap("{0}: {1}".format(qid, str(e)[:120]))
+            continue
+        if not date:
+            ctx.log("  esr-questions: {0}: its page gives no date".format(qid))
+            continue
+        ctx.kept += 1
+        if not ctx.dry_run:
+            ctx.conn.execute("UPDATE esr_questions SET date=? WHERE question_id=? AND (date IS NULL OR date='')", (date, qid))
+            ctx.conn.commit()
+
+
 def past(fn, **kw):
     def read(ctx):
         ctx.since = SINCE
@@ -1941,7 +2013,7 @@ def past(fn, **kw):
     return read
 
 
-PAST = {"an-12": past(andalucia_months), "an-12-rest": past(andalucia_rest), "ar-11": past(aragon_past), "ri-10": past(la_rioja, leg=10),
+PAST = {"dates": redate, "an-12": past(andalucia_months), "an-12-rest": past(andalucia_rest), "ar-11": past(aragon_past), "ri-10": past(la_rioja, leg=10),
         "cn-10": past(canarias, this_year=2023, leg=10, first_year=2022), "cn-10-oral": past(canarias_oral, leg=10),
         "ex-11": past(extremadura, leg=11), "ex-10": past(extremadura, leg=10), "cl-11": past(castilla_leon, leg=11),
         "cm-10": past(castilla_la_mancha, leg="10+.O+X", years=(2023, 2022)), "as-11": past(asturias, leg=11),
