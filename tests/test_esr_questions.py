@@ -209,6 +209,45 @@ class Reader(unittest.TestCase):
         return q.Ctx(self.conn, client, esr_chamber.taxonomies(), "2026-12-11", drain.Budget(600), pages=2,
                      max_items=max_items, log=lambda *a: None)
 
+    def test_galician_days_come_from_the_register_stamps(self):
+        admitted = [("29604", "PRE-010960"), ("29855", "PNC-003001"), ("29900", "PRE-010999"), ("30100", "PRE-011020")]
+        days = ["28/07/2025", "28/07/2025", "28/07/2025", "30/07/2025"]
+        text = "\n".join(["ı {0} (12/{1})".format(*x) for x in admitted] + ["- {0} (12/{1})".format(*x) for x in admitted]
+                         + ["REXISTRO ELECTRÓNICO na data {0} 13:31:58".format(x) for x in days])
+        got = q.ga_days(text)
+        self.assertEqual(got[(12, 29604)], ("2025-07-28", 10960))
+        self.assertEqual(got[(12, 29855)], ("2025-07-28", None))
+        self.assertEqual([q.ga_day(got, 12, n) for n in (29600, 29700, 29855, 30000, 30100, 30200)],
+                         [None, "2025-07-28", "2025-07-28", None, "2025-07-30", None])
+        self.assertEqual(q.ga_days(text + "\nREXISTRO ELECTRÓNICO na data 30/07/2025 14:00:00"), {})     # one stamp too many
+
+    def test_galician_dates_are_written_only_when_pinned(self):
+        web = "https://web.archive.org/web/20250901000000{0}/https://x/B{1}.pdf"
+        for qid, date, b in (("ga:12/PRE-000010", "2025-07-01", "120100"), ("ga:12/PRE-000030", "2025-08-30", "120104"),
+                             ("ga:12/PRE-000020", None, "120200"), ("ga:12/PRE-000025", None, "120200")):
+            self.conn.execute("INSERT INTO esr_questions (question_id, date, title, url) VALUES (?,?,'t',?)",
+                              (qid, date, web.format("", b)))
+        stamp = "REXISTRO ELECTRÓNICO na data {0} 9:00:00"
+        texts = {"120200": "- 900 - 150 (12/PRE-000020)\n- 901 - 250 (12/PRE-000025)",
+                 "120102": "\n".join(["ı 100 (12/PRE-000012)", "ı 200 (12/PNL-000009)", "ı 300 (12/PRE-000028)",
+                                      stamp.format("10/07/2025"), stamp.format("10/07/2025"), stamp.format("14/07/2025")])}
+        cdx = "20250901000000 https://x/B120102.pdf 5\n"
+
+        class Client:
+            def get_text(self, url, *a, **kw):
+                return cdx
+
+            def get_bytes(self, url, *a, **kw):
+                return url[-10:-4].encode()
+
+        def run(cmd, input=None, **kw):
+            return mock.Mock(stdout=texts.get(input.decode(), "").encode())
+        with mock.patch.object(q.subprocess, "run", run):
+            q.galicia_dates(self.ctx(Client()))
+        self.assertEqual(dict(self.conn.execute("SELECT question_id, date FROM esr_questions")),
+                         {"ga:12/PRE-000010": "2025-07-01", "ga:12/PRE-000030": "2025-08-30",
+                          "ga:12/PRE-000020": "2025-07-10", "ga:12/PRE-000025": None})
+
     def test_dates_fills_only_the_date_of_a_question_without_one(self):
         boca = ('<a href="https://bases.cortesaragon.es/bases/original.nsf/(BOCAID)/E50D87AB8B2C1A12C1258823002E40DA'
                 '/$File/BOCA_207.pdf?OpenElement">PDF</a> A LA MESA')

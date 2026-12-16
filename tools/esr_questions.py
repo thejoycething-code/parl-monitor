@@ -37,6 +37,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import bisect
 import datetime
 import hashlib
 import html as htmlmod
@@ -1818,6 +1819,124 @@ def archived_bulletins(ctx, region, prefix, pattern, read, parse, first="", slug
             ctx.conn.commit()
 
 
+GA_ADMITTED = re.compile(r"^\W{0,3}[ıi•-]?\s*(\d{1,6}) \((1[12])/([A-Z]{2,5})-(\d{6})\)\s*$")
+GA_ANSWERED = re.compile(r"^\W{0,3}[ıi•-]?\s*\d{1,6} ?- ?(\d{1,6}) \((1[12])/PRE-(\d{6})\)\s*$")
+GA_STAMP = re.compile(r"REXISTRO ELECTR.NICO na data (\d\d)/(\d\d)/(\d{4}) \d")
+GA_TRIES = 6               # bulletins read for one undated question before it is left
+
+
+def ga_days(text):
+    """{(legislature, register number): (day, question number or None)} for what one bulletin admits. Its summary
+    lists the items, and each text that follows ends with the register's own stamp, in the same order: they are
+    matched one to one, and only when there are as many stamps as items. One out of step with both neighbours is left."""
+    items, stamps = [], []
+    for line in text.split("\n"):
+        m = GA_ADMITTED.match(line)
+        if m and m.groups() not in items:
+            items.append(m.groups())
+        s = GA_STAMP.search(line)
+        if s:
+            stamps.append("{0}-{1}-{2}".format(s.group(3), s.group(2), s.group(1)))
+    if len(items) < 2 or len(items) != len(stamps):
+        return {}
+    pairs = sorted((int(leg), int(reg), day, int(n) if kind == "PRE" else None)
+                   for (reg, leg, kind, n), day in zip(items, stamps))
+    return {(leg, reg): (day, n) for k, (leg, reg, day, n) in enumerate(pairs)
+            if (k == 0 or pairs[k - 1][2] <= day) and (k == len(pairs) - 1 or day <= pairs[k + 1][2])}
+
+
+def ga_day(days, leg, reg):
+    """The day of register number reg: known when the nearest ones before and after it share one; else None."""
+    known = sorted((k, v[0]) for (l, k), v in days.items() if l == leg)
+    i = bisect.bisect(known, (reg, ""))
+    if i < len(known) and known[i][0] == reg:
+        return known[i][1]
+    if 0 < i < len(known) and known[i - 1][1] == known[i][1]:
+        return known[i][1]
+    return None
+
+
+def ga_guess(marks, n):
+    """The bulletin number question n was probably printed in, between those of the questions around it."""
+    marks = sorted(marks)
+    i = bisect.bisect(marks, (n, 0))
+    lo, hi = marks[max(0, i - 1)], marks[min(i, len(marks) - 1)]
+    if hi[0] == lo[0]:
+        return lo[1]
+    return round(lo[1] + (hi[1] - lo[1]) * (n - lo[0]) / (hi[0] - lo[0]))
+
+
+def galicia_dates(ctx):
+    """The day each written question known from its answer alone was registered. The bulletin that admitted it is
+    not in the archive, but the ones around it are, and the register runs in one sequence (ga_days, ga_day).
+    Nothing but the date is written, and a question that is not pinned to one day keeps none."""
+    copies = {}
+    for leg in (11, 12):
+        q = urllib.parse.urlencode([("url", GA_BULLETINS[:-1] + str(leg)[1]), ("matchType", "prefix"),
+                                    ("filter", "statuscode:200"), ("fl", "timestamp,original,length")])
+        for wait in NC_WAITS + (None,):
+            try:
+                copies.update(bulletin_copies(ctx.client.get_text(
+                    esr_chamber.CDX + "?" + q, FEED, "ga-dates-cdx-{0}".format(leg), timeout=180), r"/B(1[12]\d{4}(?:_\d+)?)\.pdf$"))
+                break
+            except FetchError as e:
+                if wait is None or ctx.budget.exhausted():
+                    ctx.gap("ga dates: Wayback index: {0}".format(str(e)[:120]))
+                    break
+                ctx.sleep(wait)
+    rows = ctx.conn.execute("SELECT question_id, date, url FROM esr_questions WHERE question_id LIKE 'ga:%/PRE-%'").fetchall()
+    marks, undated, days, read, answers = {11: [], 12: []}, [], {}, set(), {}
+
+    def words(url, key):
+        raw = fetch_copy(ctx, url, "ga-q:" + key)
+        if raw is None:
+            ctx.gap("ga dates: B{0}: fetch failed".format(key))
+            return ""
+        out = subprocess.run(["pdftotext", "-", "-"], input=raw, capture_output=True, timeout=300)
+        return out.stdout.decode("utf-8", "replace")
+
+    for qid, date, url in rows:
+        leg, n = int(qid[3:5]), int(qid[-6:])
+        b = re.search(r"/B1[12](\d{4})(?:_\d+)?\.pdf", url or "")
+        if date and b:
+            marks[leg].append((n, int(b.group(1))))
+        elif not date:
+            undated.append((leg, n, qid, url or ""))
+    for leg, n, qid, url in sorted(undated, reverse=True):
+        ctx.listed += 1
+        if url not in answers and not ctx.budget.exhausted():       # its answer's bulletin gives its register number
+            text = words(re.sub(r"/web/(\d{14})/", r"/web/\1id_/", url), url.rsplit("/", 1)[-1][1:-4])
+            answers[url] = {(int(m.group(2)), int(m.group(3))): int(m.group(1))
+                            for m in map(GA_ANSWERED.match, text.split("\n")) if m}
+        reg = answers.get(url, {}).get((leg, n))
+        if reg is None:
+            ctx.log("  esr-questions: {0}: no register number".format(qid))
+            continue
+        for _ in range(GA_TRIES):
+            if ga_day(days, leg, reg) or not marks[leg]:
+                break
+            if ctx.budget.exhausted():
+                ctx.left += 1
+                break
+            want = ga_guess(marks[leg], n)
+            near = [k for k in copies if k.startswith(str(leg)) and k not in read and abs(int(k[2:6]) - want) <= 8]
+            if not near:
+                break
+            key = min(near, key=lambda k: (abs(int(k[2:6]) - want), k))
+            read.add(key)
+            got = ga_days(words(copies[key][0], key))
+            days.update(got)
+            marks[leg] += [(k, int(key[2:6])) for _, k in got.values() if k]
+        day = ga_day(days, leg, reg)
+        if day:
+            ctx.kept += 1
+            if not ctx.dry_run:
+                ctx.conn.execute("UPDATE esr_questions SET date=? WHERE question_id=? AND (date IS NULL OR date='')", (day, qid))
+                ctx.conn.commit()
+    ctx.log("  esr-questions: ga dates: {0} of {1} found, {2} bulletins read, {3} days known".format(
+        ctx.kept, ctx.listed, len(read), len(days)))
+
+
 # --- Madrid, from the archived bulletins ----------------------------------------------------------------
 
 MD_BULLETINS = "asambleamadrid.es/static/doc/publicaciones/BOAM_13_"
@@ -2013,7 +2132,7 @@ def past(fn, **kw):
     return read
 
 
-PAST = {"dates": redate, "an-12": past(andalucia_months), "an-12-rest": past(andalucia_rest), "ar-11": past(aragon_past), "ri-10": past(la_rioja, leg=10),
+PAST = {"dates": redate, "ga-dates": galicia_dates, "an-12": past(andalucia_months), "an-12-rest": past(andalucia_rest), "ar-11": past(aragon_past), "ri-10": past(la_rioja, leg=10),
         "cn-10": past(canarias, this_year=2023, leg=10, first_year=2022), "cn-10-oral": past(canarias_oral, leg=10),
         "ex-11": past(extremadura, leg=11), "ex-10": past(extremadura, leg=10), "cl-11": past(castilla_leon, leg=11),
         "cm-10": past(castilla_la_mancha, leg="10+.O+X", years=(2023, 2022)), "as-11": past(asturias, leg=11),

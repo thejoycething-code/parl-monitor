@@ -662,3 +662,8 @@ questions of December 2023 (the one long page breaks off at 1,574 of 7,296), fiv
 many of Aragon's pages print no signing date, so the date there is now that of the number of the BOCA that published the question.
 `--only dates` asks those three again for each question without a date and changes nothing else. Galicia's, Madrid's and Navarre's
 are questions known from their answers alone: the bulletin's date there is the answer's, not the question's.
+For Galicia `--only ga-dates` finds the day: every item a bulletin admits is listed with its register number, and its text ends with
+the register's stamp, in the same order. A question's own register number is in its answer's bulletin, so when the items registered
+just before and after it were stamped on one day, that day is its date; otherwise it keeps none. On one bulletin of August 2025,
+81 of 89 items had their title's words in the text matched to them. These are register days; the other Galician dates are the
+bulletin's, some two weeks later.
