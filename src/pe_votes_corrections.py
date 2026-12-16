@@ -48,6 +48,7 @@ marks ran into the names; members the May sheets leave without a mark are left o
 2 August (three, the suspension of Martha Chávez), 10 November (five) and 15 December 2011 (nine), 19 December 2013 (eight, the food security law among them) and 4 February 2021 were read row by row the same way.
 22 September (four, the mining tax and the social inclusion ministry), 1 December (four, the Ministry of Justice and Human Rights), 14 December 2011, 4 January 2012 (four) and 8 May 2019 were read row by row the same way.
 Twenty-two more, read by eye on 16 December 2026: 16 June, 5, 6, 13 and 20 October and 30 November 2011, 31 January 2012 (the second vice-president's resignation), 1 February, 11 April, 2 May and 14 June 2019.
+Eleven more, read by eye on 16 December 2026: 20 April, 7 June, 7 July, 11 August, 14 September and 3 November 2011 (the moratorium on genetically modified organisms), 23 August and 11 October 2012 and 18 October 2018.
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -267,7 +268,29 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/sicr-2011-06-16-1301-p14": ({"SI": 84, "NO": 3, "ABST": 2, "SR": 11, "AUS": 10, "LO": 6, "LE": 3,
                                           "SUS": 0}, "13:01", 120),
     "congreso/sicr-2012-01-31-2051-p5": ({"SI": 103, "NO": 0, "ABST": 0, "SR": 1, "AUS": 7, "LO": 10, "LE": 5,
-                                         "SUS": 3}, "20:51", 130)}
+                                         "SUS": 3}, "20:51", 130),
+    "congreso/sicr-2011-11-09-1452-p3": ({"SI": 64, "NO": 8, "ABST": 0, "SR": 2, "AUS": 45, "LO": 8, "LE": 1,
+                                         "SUS": 1}, "14:52", 130),
+    "congreso/sicr-2011-11-03-1525-p6": ({"SI": 78, "NO": 0, "ABST": 1, "SR": 6, "AUS": 33, "LO": 9, "LE": 1,
+                                         "SUS": 1}, "15:25", 130),
+    "congreso/sicr-2011-09-14-1939-p5": ({"SI": 103, "NO": 0, "ABST": 0, "SR": 4, "AUS": 10, "LO": 7, "LE": 4,
+                                         "SUS": 1}, "19:39", 130),
+    "congreso/sicr-2011-08-11-1359-p9": ({"SI": 102, "NO": 0, "ABST": 0, "SR": 0, "AUS": 24, "LO": 1, "LE": 1,
+                                         "SUS": 1}, "13:59", 130),
+    "congreso/sicr-2018-10-18-1138-p3": ({"SI": 82, "NO": 11, "ABST": 1, "SR": 3, "AUS": 17, "LO": 6, "LE": 5,
+                                         "LP": 2, "SUS": 2}, "11:38", 129),
+    "congreso/sicr-2012-10-11-1809-p7": ({"SI": 23, "NO": 68, "ABST": 0, "SR": 2, "AUS": 14, "LO": 11,
+                                         "LE": 7, "SUS": 4}, "18:09", 130),
+    "congreso/sicr-2012-10-11-1950-p16": ({"SI": 58, "NO": 22, "ABST": 2, "SR": 2, "AUS": 18, "LO": 16,
+                                          "LE": 7, "SUS": 4}, "19:50", 130),
+    "congreso/sicr-2012-08-23-2228-p23": ({"SI": 41, "NO": 39, "ABST": 4, "SR": 3, "AUS": 16, "LO": 15,
+                                          "LE": 11, "SUS": 0}, "22:28", 130),
+    "congreso/sicr-2011-07-07-1624-p7": ({"SI": 44, "NO": 17, "ABST": 8, "SR": 1, "AUS": 29, "LO": 17,
+                                         "LE": 3, "SUS": 0}, "16:24", 120),
+    "congreso/sicr-2011-04-20-1145-p4": ({"SI": 84, "NO": 0, "ABST": 0, "SR": 5, "AUS": 15, "LO": 9, "LE": 6,
+                                         "SUS": 0}, "11:45", 120),
+    "congreso/sicr-2011-06-07-1105-p4": ({"SI": 63, "NO": 0, "ABST": 0, "SR": 0, "AUS": 45, "LO": 8, "LE": 3,
+                                         "SUS": 0}, "11:05", 120)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
