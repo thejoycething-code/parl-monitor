@@ -37,6 +37,8 @@ has no mark at all and is left out. The fourth, read by eye throughout, is the
 vote of 7 December 2022 that removed President Castillo, on a page scanned
 sideways: eight members without a mark and one row blacked out are left out.
 12 October 2023 and 7 March 2024 lacked one and two marks.
+15 and 29 April 2025 (five votes) lacked the last two to four, under the seal.
+29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
 import csv
@@ -82,7 +84,17 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/26127-38251-06624": ({"SI": 84, "NO": 0, "ABST": 1, "SR": 4, "AUS": 29, "LO": 6, "LE": 4, "LP": 1,
                                     "SUS": 0}, "15:20", 129),       # one seat was vacant
     "congreso/27182-40765-07025": ({"SI": 30, "NO": 29, "ABST": 1, "SR": 43, "AUS": 23, "LO": 0, "LE": 2, "LP": 1,
-                                    "SUS": 1}, "21:54", 130)}
+                                    "SUS": 1}, "21:54", 130),
+    "congreso/31349-47719-08629": ({"SI": 95, "NO": 0, "ABST": 0, "SR": 9, "AUS": 20, "LO": 1, "LE": 4,
+                                    "LP": 1, "SUS": 0}, "18:46", 130),
+    "congreso/31355-47797-08685": ({"SI": 91, "NO": 0, "ABST": 0, "SR": 1, "AUS": 27, "LO": 1, "LE": 6,
+                                    "LP": 4, "SUS": 0}, "16:57", 130),
+    "congreso/31355-47803-08691": ({"SI": 82, "NO": 1, "ABST": 0, "SR": 10, "AUS": 23, "LO": 4, "LE": 6,
+                                    "LP": 4, "SUS": 0}, "18:03", 130),
+    "congreso/31355-47805-08692": ({"SI": 81, "NO": 5, "ABST": 7, "SR": 2, "AUS": 20, "LO": 4, "LE": 7,
+                                    "LP": 4, "SUS": 0}, "18:30", 130),
+    "congreso/31355-47810-08696": ({"SI": 68, "NO": 0, "ABST": 22, "SR": 3, "AUS": 21, "LO": 4, "LE": 8,
+                                    "LP": 4, "SUS": 0}, "19:41", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
