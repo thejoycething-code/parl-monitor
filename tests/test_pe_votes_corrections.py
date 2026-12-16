@@ -64,9 +64,9 @@ class CorrectionTests(unittest.TestCase):
         for key in fixes.sheets():
             self.conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, yes, counts_match) "
                               "VALUES (?,'congreso','2011-12-01',9,0)", (key,))
-        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15", dry_run=True), (60, []))
+        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15", dry_run=True), (86, []))
         self.assertEqual(self.votes(), self.before)
-        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15"), (60, []))
+        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15"), (86, []))
         self.assertEqual(tuple(self.conn.execute(
             "SELECT yes, no, time, counts_match FROM pe_divisions WHERE division_key LIKE '%-0000-p13'").fetchone()),
             (81, 4, "16:23", 1))
@@ -76,12 +76,12 @@ class CorrectionTests(unittest.TestCase):
         self.assertEqual(tuple(self.conn.execute(
             "SELECT yes, no, abstain, no_answer, absent, on_leave FROM pe_divisions WHERE division_key LIKE '%-1355-p9'").fetchone()),
             (34, 71, 1, 1, 8, 14))
-        self.assertEqual(len(self.votes()), len(self.before) + 520 + 17 * 130 + 389 + 121 + 259 + 650 + 908 + 2204 + 520)
+        self.assertEqual(len(self.votes()), len(self.before) + 520 + 17 * 130 + 389 + 121 + 259 + 650 + 908 + 2204 + 520 + 3372)
         self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15")[0], 0)
-        self.assertEqual(fixes.restore_sheets(self.conn), 60)
+        self.assertEqual(fixes.restore_sheets(self.conn), 86)
         self.assertEqual(self.votes(), self.before)
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM pe_divisions WHERE yes=9 AND counts_match=0 "
-                                           "AND time IS NULL").fetchone()[0], 60)
+                                           "AND time IS NULL").fetchone()[0], 86)
 
     def test_a_sheet_that_misses_a_printed_total_is_not_stored(self):
         for key, rows in fixes.sheets().items():
