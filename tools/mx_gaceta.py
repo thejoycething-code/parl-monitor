@@ -468,7 +468,7 @@ def read_proposiciones(run, client, issues, wl=None):
             run.gap("proposiciones of {0}: {1} read 0 (LXI layout not recognised)".format(iso, href[-30:]))
             continue
         status = "partial" if run.stopped or missed else "read"
-        run.read(doc_id, "questions", iso, "Anexo III, all pages", n, matched, chars, status)
+        run.read(doc_id, "questions", iso, ALL_PAGES, n, matched, chars, status)
         run.log("  mx-gaceta: proposiciones of {0}: {1} read in {2} page(s), {3} on our ground"
                 .format(iso, n, len(pages), matched))
 
@@ -549,10 +549,19 @@ def fix_dates(conn):
 REREAD = {"prop/2023-09-19"}
 
 
+# Before 2018-09 the anexos also index "#ProposicionUOR<n>" (urgente u obvia
+# resolución) and "#Propo<n>" items, which the reader missed until 16 December
+# 2026: such days read with the old version are asked once more.
+OLD_ALL_PAGES = "Anexo III, all pages"
+ALL_PAGES = "Anexo III, all pages (all anchors)"
+
+
 def done_day(conn, doc_id):
     """True when a day's proposiciones need no more reading (both the backlog
     and read_proposiciones ask this, so a REREAD day gets through both)."""
     version, status = cs.read_state(conn, CC, doc_id)
+    if status == "read" and version == OLD_ALL_PAGES and doc_id[5:15] < HISTORY_FROM:
+        return False                    # read before the UOR / Propo anchors were (16 December 2026)
     return status == "read" and not (doc_id in REREAD and version == "Anexo III")
 
 
