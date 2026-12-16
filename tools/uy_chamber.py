@@ -71,6 +71,16 @@ WEEKLY_DAYS = 400          # the index runs months behind the sittings
 ROLL_FROM = "2025-02-15"   # the L legislature, whose roll uy_members holds
 
 
+# The end of 2008, whose index the Cámara no longer gives: ten Diarios it had put
+# up in 2014, kept by the Internet Archive. Nº 3546 is the sitting on the sexual and
+# reproductive health bill, vetoed ten days later (16 December 2026).
+EARLY = tuple((n, date, "http://www.diputados.gub.uy/wp-content/uploads/2014/12/Diario-{0}.pdf".format(n))
+              for n, date in ((3545, "2008-10-22"), (3546, "2008-11-04"), (3547, "2008-11-05"),
+                              (3548, "2008-11-11"), (3549, "2008-11-12"), (3550, "2008-11-18"),
+                              (3551, "2008-11-26"), (3552, "2008-12-01"), (3553, "2008-12-02"),
+                              (3554, "2008-12-03")))
+
+
 def configure(client):
     if hasattr(client, "set_host_throttle"):
         client.set_host_throttle(HOST, THROTTLE_S)
@@ -299,6 +309,7 @@ def speeches(run):
         "SELECT diario, date, url FROM uy_sittings WHERE chamber='representantes' AND url IS NOT NULL "
         "AND date >= ? AND (? IS NULL OR date <= ?) ORDER BY date DESC, diario DESC",
         (since, run.until, run.until)).fetchall()
+    todo += [d for d in reversed(EARLY) if since <= d[1] and (run.until or "9999") >= d[1]]
     run.log("  [diario] {0} sitting(s) listed since {1}".format(len(todo), since))
     if not todo and not weekly:
         run.gap("no Diario is listed between {0} and {1}; tools/uy_rollcalls.py reads the "
