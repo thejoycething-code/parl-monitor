@@ -236,6 +236,11 @@ QLD_HANSARD = "https://documents.parliament.qld.gov.au/events/han/{year}/{ymd}_W
 QLD_VOTES_PER_RUN = 6            # PDFs of 1 to 1.7 MB
 QLD_WINDOW_DAYS = 120
 QLD_GIVE_UP_DAYS = 14
+# The Records before 11 February 2014 print each side's surnames flat
+# ('AYES, 59— Bennett, ...'); days of them read before that layout's
+# parser (16 December 2026) are read again in a history read.
+QLD_OLD_LAYOUT_UNTIL = "2014-02-11"
+QLD_OLD_LAYOUT_PARSER = "2026-12-16"
 VOTES_WINDOW_DAYS = 400          # how far back a first read goes
 TAS_WINDOW_DAYS = 180
 TAS_GIVE_UP_DAYS = 21            # a House with no Hansard this long after a sitting day did not sit
@@ -2031,6 +2036,14 @@ def pull_qld_votes(conn, client, today, tax, budget):
     from src.prov_fetch import pdf_text
     chamber = "Legislative Assembly"
     done = _days_read(conn, "qld")
+    if HISTORY_SINCE:
+        # Days of the older layout read before its parser (16 December 2026)
+        # stored no division: read again once.
+        for (d,) in conn.execute("SELECT date FROM aus_hansard_days WHERE state='qld' AND chamber=? "
+                                 "AND toc_id IS NOT NULL AND COALESCE(topics, 0)=0 AND date < ? "
+                                 "AND COALESCE(read_on, '') < ?",
+                                 (chamber, QLD_OLD_LAYOUT_UNTIL, QLD_OLD_LAYOUT_PARSER)).fetchall():
+            done.pop((d, chamber), None)
     give_up = _window_start(today, QLD_GIVE_UP_DAYS)
     read = ndiv = ours = gaps = 0
 
