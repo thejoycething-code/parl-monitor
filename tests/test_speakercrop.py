@@ -37,6 +37,12 @@ class ChoosingTheSpeaker(unittest.TestCase):
         two = [[dict(f[0], x=0.3), dict(f[1], x=0.7)] for f in frames]       # no one in the middle: the lips decide
         self.assertAlmostEqual(sp.speaker_x(two, 0.45), 0.7, places=2)
 
+    def test_the_crop_switches_on_the_cuts_own_frame(self):
+        size = sp.THUMB_W * sp.THUMB_H
+        raw = bytes([10]) * size * 246 + bytes([200]) * size * 60        # the cut is frame 246 (9.84 s), sampled as 10.0
+        self.assertEqual(sp.exact_cuts(raw, [0.0, 10.0]), [0.0, 9.82])
+        self.assertEqual(sp.exact_cuts(bytes([10]) * size * 300, [10.0]), [10.0])     # no cut seen: as sampled
+
     def test_an_opening_with_no_face_shows_the_whole_room(self):
         face = [{"x": 0.5, "w": 0.1, "mouth": 0.1}]
         self.assertEqual(sp.opening([[]] * 22 + [face] * 20, [0, 22]), 5.5)

@@ -111,6 +111,32 @@ def cut_points(paths, threshold=CUT_DIFF):
     return starts
 
 
+OUT_FPS = 25             # the rendered clip's frames
+
+
+def exact_cuts(raw, times, fps=OUT_FPS, reach=0.4):
+    """Each of `times` (a cut, known to the nearest sample) moved to the frame that opens the new shot: the largest
+    change within `reach` seconds, in `raw`, a 64x36 grey thumbnail of every frame. Four samples a second left the
+    crop up to a quarter of a second behind the cut, a flash of the new shot in the old one's framing (16 December 2026)."""
+    size, out = THUMB_W * THUMB_H, []
+    n = len(raw) // size
+    for t in times:
+        lo, hi = max(1, int((t - reach) * fps)), min(n, int((t + reach) * fps) + 1)
+        steps = [(sum(abs(x - y) for x, y in zip(raw[(i - 1) * size:i * size], raw[i * size:(i + 1) * size])) / float(size), i)
+                 for i in range(lo, hi)]
+        best = max(steps, default=(0.0, 0))
+        # half a frame early, so the switch is never a frame late by rounding
+        out.append(round((best[1] - 0.5) / fps, 3) if t > 0 and best[0] > CUT_DIFF / 2 else t)
+    return out
+
+
+def every_frame(ff, inputs, prefilter=""):
+    """The thumbnails exact_cuts reads, one for each frame of the clip."""
+    chain = (prefilter + "," if prefilter else "") + "fps=%d,scale=%d:%d:flags=area,format=gray" % (OUT_FPS, THUMB_W, THUMB_H)
+    return subprocess.run([ff, "-loglevel", "error"] + inputs + ["-vf", chain, "-an", "-f", "rawvideo", "-"], check=True,
+                          capture_output=True, timeout=900, stdin=subprocess.DEVNULL).stdout
+
+
 # ---------------------------------------------------------------- choosing the speaker
 
 def tracks(frames):
@@ -250,8 +276,12 @@ def find(ff, inputs, prefilter="", crop_share=0.45, log=print, keep=None, opens=
         frames = [faces.get(os.path.basename(p), []) for p in paths]
         starts = cut_points(paths)
         segments = plan(frames, starts, crop_share)
+        first = opening(frames, starts) if opens is not None else 0.0
+        if first or len(segments) > 1:
+            times = exact_cuts(every_frame(ff, inputs, prefilter), [first] + [t for t, _x in segments])
+            first, segments = times[0], [(t, x) for t, (_t, x) in zip(times[1:], segments)]
         if opens is not None:
-            opens.append(opening(frames, starts))
+            opens.append(first)
         log("  speaker crop: %d shot%s, centres %s" % (len(segments), "" if len(segments) == 1 else "s",
                                                        ", ".join("%.2f" % x for _t, x in segments[:8])))
         return segments
