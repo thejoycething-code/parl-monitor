@@ -47,6 +47,7 @@ marks ran into the names; members the May sheets leave without a mark are left o
 17 December 2018 22:11 and 22 and 29 December 2020 (three) were finished the same way.
 2 August (three, the suspension of Martha Chávez), 10 November (five) and 15 December 2011 (nine), 19 December 2013 (eight, the food security law among them) and 4 February 2021 were read row by row the same way.
 22 September (four, the mining tax and the social inclusion ministry), 1 December (four, the Ministry of Justice and Human Rights), 14 December 2011, 4 January 2012 (four) and 8 May 2019 were read row by row the same way.
+Twenty-two more, read by eye on 16 December 2026: 16 June, 5, 6, 13 and 20 October and 30 November 2011, 31 January 2012 (the second vice-president's resignation), 1 February, 11 April, 2 May and 14 June 2019.
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -222,7 +223,51 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/sicr-2012-01-04-1923-p13": ({"SI": 101, "NO": 1, "ABST": 0, "SR": 1, "AUS": 9, "LO": 12, "LE": 2,
                                           "SUS": 3}, "19:23", 130),
     "congreso/sicr-2012-01-04-1957-p15": ({"SI": 52, "NO": 48, "ABST": 2, "SR": 2, "AUS": 7, "LO": 13, "LE": 2,
-                                          "SUS": 3}, "19:57", 130)}
+                                          "SUS": 3}, "19:57", 130),
+    "congreso/15474-20267-02188": ({"SI": 85, "NO": 8, "ABST": 0, "SR": 4, "AUS": 13, "LO": 8, "LE": 9,
+                                   "LP": 0, "SUS": 3}, "16:58", 130),
+    "congreso/15467-20221-02159": ({"SI": 77, "NO": 0, "ABST": 0, "SR": 2, "AUS": 24, "LO": 9, "LE": 13,
+                                   "LP": 2, "SUS": 3}, "19:16", 130),
+    "congreso/12439-17036-02048": ({"SI": 78, "NO": 0, "ABST": 0, "SR": 11, "AUS": 18, "LO": 9, "LE": 9,
+                                   "LP": 4, "SUS": 1}, "16:48", 130),
+    "congreso/15467-20210-02153": ({"SI": 74, "NO": 2, "ABST": 0, "SR": 8, "AUS": 23, "LO": 8, "LE": 11,
+                                   "LP": 1, "SUS": 3}, "12:58", 130),
+    "congreso/15498-20428-02297": ({"SI": 69, "NO": 0, "ABST": 0, "SR": 11, "AUS": 24, "LO": 11,
+                                   "LE": 6, "LP": 6, "SUS": 3}, "15:25", 130),
+    "congreso/sicr-2011-10-05-0000-p14": ({"SI": 97, "NO": 1, "ABST": 1, "SR": 8, "AUS": 6, "LO": 7, "LE": 8,
+                                          "SUS": 1}, "21:26", 130),
+    "congreso/sicr-2011-10-05-0000-p9": ({"SI": 1, "NO": 103, "ABST": 3, "SR": 1, "AUS": 9, "LO": 5, "LE": 6,
+                                         "SUS": 1}, "19:48", 130),
+    "congreso/sicr-2011-10-05-1952-p10": ({"SI": 102, "NO": 0, "ABST": 3, "SR": 3, "AUS": 9, "LO": 5, "LE": 6,
+                                          "SUS": 1}, "19:52", 130),
+    "congreso/sicr-2011-10-13-1649-p11": ({"SI": 54, "NO": 36, "ABST": 1, "SR": 2, "AUS": 10, "LO": 21,
+                                          "LE": 4, "SUS": 1}, "16:49", 130),
+    "congreso/sicr-2011-10-13-1824-p19": ({"SI": 72, "NO": 0, "ABST": 9, "SR": 8, "AUS": 13, "LO": 21, "LE": 5,
+                                          "SUS": 1}, "18:24", 130),
+    "congreso/sicr-2011-10-13-1903-p22": ({"SI": 61, "NO": 0, "ABST": 14, "SR": 5, "AUS": 22, "LO": 21,
+                                          "LE": 5, "SUS": 1}, "19:03", 130),
+    "congreso/sicr-2011-10-20-0923-p3": ({"SI": 66, "NO": 0, "ABST": 0, "SR": 3, "AUS": 49, "LO": 7, "LE": 3,
+                                         "SUS": 1}, "09:23", 130),
+    "congreso/sicr-2011-10-20-1733-p20": ({"SI": 92, "NO": 0, "ABST": 0, "SR": 1, "AUS": 15, "LO": 16, "LE": 4,
+                                          "SUS": 1}, "17:33", 130),
+    "congreso/sicr-2011-11-30-1820-p5": ({"SI": 71, "NO": 29, "ABST": 8, "SR": 1, "AUS": 7, "LO": 7, "LE": 5,
+                                         "SUS": 1}, "18:20", 130),
+    "congreso/sicr-2011-11-30-0000-p6": ({"SI": 61, "NO": 31, "ABST": 8, "SR": 9, "AUS": 7, "LO": 7, "LE": 5,
+                                         "SUS": 1}, "18:23", 130),
+    "congreso/sicr-2011-10-06-1214-p4": ({"SI": 99, "NO": 0, "ABST": 5, "SR": 2, "AUS": 9, "LO": 5, "LE": 8,
+                                         "SUS": 1}, "12:14", 130),
+    "congreso/sicr-2011-10-06-0000-p5": ({"SI": 95, "NO": 7, "ABST": 0, "SR": 4, "AUS": 9, "LO": 5, "LE": 8,
+                                         "SUS": 1}, "12:18", 130),
+    "congreso/15474-20262-02185": ({"SI": 57, "NO": 22, "ABST": 13, "SR": 2, "AUS": 18, "LO": 7,
+                                   "LE": 8, "SUS": 3}, "16:13", 130),
+    "congreso/sicr-2011-06-16-1318-p19": ({"SI": 82, "NO": 0, "ABST": 0, "SR": 18, "AUS": 10, "LO": 6, "LE": 3,
+                                          "SUS": 0}, "13:18", 120),
+    "congreso/sicr-2011-06-16-2007-p52": ({"SI": 63, "NO": 0, "ABST": 0, "SR": 11, "AUS": 34, "LO": 7, "LE": 4,
+                                          "SUS": 0}, "20:07", 120),
+    "congreso/sicr-2011-06-16-1301-p14": ({"SI": 84, "NO": 3, "ABST": 2, "SR": 11, "AUS": 10, "LO": 6, "LE": 3,
+                                          "SUS": 0}, "13:01", 120),
+    "congreso/sicr-2012-01-31-2051-p5": ({"SI": 103, "NO": 0, "ABST": 0, "SR": 1, "AUS": 7, "LO": 10, "LE": 5,
+                                         "SUS": 3}, "20:51", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
