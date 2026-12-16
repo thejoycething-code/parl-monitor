@@ -176,6 +176,42 @@ class AddedEighthDecember(unittest.TestCase):
         self.assertNotEqual("mx-gro", fc.named_country("clip Xavier Guerrero on 9 December, Mexico's Chamber of Deputies"))
         self.assertIn("br-go", yt.HEAR_ON_REQUEST)
 
+    STATES_16_DECEMBER = (
+            ('br-ma', 'the Assembleia Legislativa do Maranhão', 'Sessão Plenária - 15/12/2026', (12, 15), 'Sessão Solene 10/12/2026'),
+            ('br-al', 'the Assembleia Legislativa de Alagoas', 'SESSÃO ORDINÁRIA 15/12/2026', (12, 15), 'SESSÃO ESPECIAL 07/12/2026'),
+            ('br-ac', 'the Assembleia Legislativa do Acre', '15.12.2026 - SESSÃO ORDINÁRIA', (12, 15), '15.12.2026 - SESSÃO SOLENE'),
+            ('br-ap', 'the Assembleia Legislativa do Amapá', '53ª SESSÃO ORDINÁRIA - 4ª SESSÃO LEGISLATIVA DA IX LEGISLATURA', None, 'Agora na ALAP'),
+            ('br-rn', 'the Assembleia Legislativa do Rio Grande do Norte', 'TV AL RN - SESSÃO ORDINÁRIA - 08 12 26', (12, 8), 'AL NOTÍCIAS Nº 346- Última Sessão do ano marca despedida'),
+            ('br-sc', 'the Assembleia Legislativa de Santa Catarina', 'Sessão Ordinária - Parte 1 -  15/12/26', (12, 15), 'Sessão Especial - Comitê Integra - 09/12/26'),
+            ('br-se', 'the Assembleia Legislativa de Sergipe', 'Sessão Plenária (15/12/2026)', (12, 15), 'Sessão Especial | Título de Cidadania Sergipana (11/12/2026)'),
+            ('mx-agu', 'the Congreso del Estado de Aguascalientes', 'DÉCIMA SEGUNDA SESIÓN ORDINARIA  10 DE DICIEMBRE  DEL 2026', (12, 10), 'Sesión Solemne ordinaria del 10 de diciembre de 2026'),
+            ('mx-bcs', 'the Congreso del Estado de Baja California Sur', 'Sesión Pública Extraordinaria del lunes 14 de diciembre de 2026', (12, 14), 'Sesión Solemne ordinaria del 10 de diciembre de 2026'),
+            ('mx-cam', 'the Congreso del Estado de Campeche', 'Vigésima segunda sesión ordinaria del primer período ordinario del tercer año de ejercicio legislativo', None, 'Sesión Solemne ordinaria del 10 de diciembre de 2026'),
+            ('mx-chp', 'the Congreso del Estado de Chiapas', 'Transmisión en Vivo:  SESIÓN ORDINARIA.  09 de Diciembre de 2026', (12, 9), 'Sesión Solemne ordinaria del 10 de diciembre de 2026'),
+            ('mx-coa', 'the Congreso del Estado de Coahuila de Zaragoza', '15/Diciembre/2026 Décima Sexta Sesión del Segundo Período Ordinario', (12, 15), '24/Noviembre/2026 Sesión Solemne Tercer Informe de Gobierno'),
+            ('mx-col', 'the Congreso del Estado de Colima', 'Sesión Permanente1 Primer Periodo Ordinario de Sesiones del Tercer Año de Ejercicio Constitucional.', None, 'Sesión Solemne ordinaria del 10 de diciembre de 2026'),
+            ('mx-mex', 'the Congreso del Estado de México', '9/12/2026: Sesión Deliberante', (12, 9), '#Resumen | Sesión deliberante | 9 de diciembre 2026'),
+            ('mx-pue', 'the Congreso del Estado de Puebla', 'Sesión Pública Ordinaria 11 de Diciembre 2026', (12, 11), 'Sesión Solemne ordinaria del 10 de diciembre de 2026'),
+            ('mx-roo', 'the Congreso del Estado de Quintana Roo', 'Sesión número 31 del Primer Periodo de Sesiones Ordinarias del Tercer Año de ... (15/Diciembre/2026)', (12, 15), 'Lengua Maya  de la Sesión numero 31 Ordinaria del Tercer Año de ...   (15/Diciembre /2026)'),
+            ('mx-slp', 'the Congreso del Estado de San Luis Potosí', '20261208 Sesión Ordinaria 093', (12, 8), '20261214 Comisión de Justicia'),
+            ('mx-son', 'the Congreso del Estado de Sonora', '10 de Diciembre 2026 - Sesión Ordinaria', (12, 10), 'Sesión Solemne ordinaria del 10 de diciembre de 2026'),
+            ('mx-tla', 'the Congreso del Estado de Tlaxcala', 'Trigésima Sesión Ordinaria, LXV Legislatura, 10 de diciembre de 2026', (12, 10), 'Sesión Solemne ordinaria del 10 de diciembre de 2026'),
+    )
+
+    def test_brazil_and_mexico_16_december(self):
+        import re
+        for cc, house, title, day, other in self.STATES_16_DECEMBER:
+            self.assertEqual(cc, fc.named_country("clip Ana Lima in %s on 10 December" % house))
+            self.assertTrue(re.search(yt.SITTING[cc], " ".join(title.split()), re.I), cc)
+            self.assertFalse(re.search(yt.SITTING[cc], " ".join(other.split()), re.I), cc)
+            self.assertIn(cc, yt.READ_AS_LATAM)
+            self.assertEqual(day is None, cc in yt.UNDATED, cc)
+            if day:
+                self.assertTrue(yt.on_day([("a", title)], datetime.date(2026, *day), cc), cc)
+                self.assertFalse(yt.on_day([("a", title)], datetime.date(2026, 11, 30), cc), cc)
+        self.assertEqual("mx-bc", fc.named_country("clip Ana Lima in the Baja California congress on 10 December"))
+        self.assertEqual("br-rs", fc.named_country("clip Ana Lima in the Rio Grande do Sul assembly on 10 December"))
+
     def test_a_thanks_to_the_chair_does_not_end_a_turn(self):    # Guerrero, 9 December 2026
         from src import latam_turns as lt
         ws = said("concede el uso de la palabra al diputado Vladimir Barrera Fuerte, quien expondrá los dictámenes de " +

@@ -27,6 +27,39 @@ def marker(_cc):
     return yt.mark_parole
 
 
+CHAPTERS = {}                       # a film's chapter starts, in seconds, as its page gives them
+TITLES = {"monsieur", "madame", "m", "mme", "depute", "deputee", "collegue", "conseiller", "conseillere", "president", "presidente"}
+
+
+def turns(words, name, url=""):
+    """[(from, to, heard)]: the member's turns from the chair's "la parole à notre collègue Mathilde Marendaz" to the next
+    handover or the archive's next chapter. Whisper spells a name by ear ("Maranda"), so a word near the surname counts
+    when the first name or a title stands just before it."""
+    from src import es_youtube as yt
+    from src import latam_turns as lt
+    names = lt.tokens(name)
+    if not names:
+        return []
+    said, heard = list(words), {}
+    for i, (t, w) in enumerate(words):
+        word = lt.tokens(str(w))
+        if not word or word[-1] == names[-1] or lt.near(names[-1], word[-1]) < lt.NEAR:
+            continue
+        before = [x for _t, b in words[max(0, i - 3):i] for x in lt.tokens(str(b))]
+        if any(lt.near(names[0], b) >= lt.NEAR for b in before) or len(names) == 1 and TITLES & set(before):
+            said[i], heard[t] = (t, names[-1]), re.sub(r"\W+$", "", str(w))
+    out = []
+    for lo, hi in yt.turns_en(said, names[-1], marker=yt.mark_parole):
+        # a first name heard at the handover must be theirs: "Monsieur le député David Vogel" is no other Vogel
+        near = [x for t, b in said if lo - 12 <= t <= lo for x in lt.tokens(str(b))]
+        k = max((i for i, x in enumerate(near) if x == names[-1]), default=0)
+        if len(names) > 1 and k and near[k - 1] not in TITLES and lt.near(names[0], near[k - 1]) < lt.NEAR:
+            continue
+        hi = min([c for c in CHAPTERS.get(url, ()) if c > lo + 20] + [hi])
+        out.append((lo, hi, next((h for t, h in heard.items() if lo - 12 <= t <= lo), "")))
+    return out
+
+
 def pages(cc, day, listing):
     """The day's sittings' page paths, earliest first."""
     return sorted(set(re.findall(r'href="(/fr/seance/%s/%s_%s_\d\d-\d\d\.html)"' % (CHAINS[cc][1], CHAINS[cc][1], day.isoformat()),
@@ -40,6 +73,7 @@ def sitting(cc, day, get=_get):
         page = get(BASE + path) or ""
         film = re.search(r'<source src="(https://play\.vod2\.infomaniak\.com/[^"]+)"', page)
         if film:
+            CHAPTERS[html.unescape(film.group(1))] = sorted(int(x) for x in re.findall(r'data-time="?(\d+)', page))
             out.append((html.unescape(film.group(1)), None, path.rsplit("_", 1)[1][:5].replace("-", "h")))
     return out
 
