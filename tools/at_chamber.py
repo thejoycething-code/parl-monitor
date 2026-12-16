@@ -108,19 +108,25 @@ def contributions(page):
 # sitting read the whole protocol as one "speech" and the rest were skipped as read:
 # about 25 rows a year for 2008-2017. Each speech is now its own stretch of the
 # protocol, from its RU_ anchor to the next.
-RU_ANCHOR = re.compile(r'<a\s+name="(RU_\d+)"', re.I)
+RU_ANCHOR = re.compile(r'<a\s+name="(RU_\d+)"|<p\s+class="randnummer"\s+id="(\d+)"', re.I)
 HIDDEN = re.compile(r"(?is)<span[^>]*display:\s*none[^>]*>.*?</span>")
-READER = "ru-1"
+# ru-2 (16 December 2026): the XXVIII protocols (from October 2024) link each
+# speech by its margin number ('fnameorig_1721503.html#6', <p class="randnummer"
+# id="6">); the anchor was cut, so 2025 kept one "speech" a sitting.
+READER = "ru-2"
 
 
 def _keep_ru(url):
     base, _, frag = url.partition("#")
-    return base + ("#" + frag if frag.startswith("RU_") else "")
+    # A margin number names a speech only inside a whole protocol (fnameorig_);
+    # a single speech's page ('A_-_15_18_26_01017672.html#90') is read whole.
+    keep = frag.startswith("RU_") or (frag.isdigit() and "/fnameorig_" in base)
+    return base + ("#" + frag if keep else "")
 
 
 def protocol_parts(html):
     """{anchor: the protocol's html from that RU_ anchor to the next}."""
-    marks = [(m.start(), m.group(1)) for m in RU_ANCHOR.finditer(html or "")]
+    marks = [(m.start(), m.group(1) or m.group(2)) for m in RU_ANCHOR.finditer(html or "")]
     return {name: html[pos:(marks[i + 1][0] if i + 1 < len(marks) else len(html))]
             for i, (pos, name) in enumerate(marks)}
 
