@@ -176,10 +176,10 @@ def main(argv=None):
         return 0 if args.gaps_ok else 1
     held = {r[0] for r in conn.execute("SELECT agenda_id FROM ni_committee_reads")}
     todo = sorted((a for a in listed if a not in held), key=lambda a: listed[a][0], reverse=True)
-    if args.limit:
-        todo = todo[:args.limit]
     print("{0} report(s) listed, {1} already read, {2} to read".format(len(listed), len(listed) - len(todo), len(todo)),
           flush=True)
+    if args.limit:
+        todo = todo[:args.limit]
     reports = contributions = ours = 0
     for aid in todo:
         if time.time() > deadline:
