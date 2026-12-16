@@ -71,14 +71,14 @@ WEEKLY_DAYS = 400          # the index runs months behind the sittings
 ROLL_FROM = "2025-02-15"   # the L legislature, whose roll uy_members holds
 
 
-# The end of 2008, whose index the Cámara no longer gives: ten Diarios it had put
-# up in 2014, kept by the Internet Archive. Nº 3546 is the sitting on the sexual and
-# reproductive health bill, vetoed ten days later (16 December 2026).
-EARLY = tuple((n, date, "http://www.diputados.gub.uy/wp-content/uploads/2014/12/Diario-{0}.pdf".format(n))
-              for n, date in ((3545, "2008-10-22"), (3546, "2008-11-04"), (3547, "2008-11-05"),
-                              (3548, "2008-11-11"), (3549, "2008-11-12"), (3550, "2008-11-18"),
-                              (3551, "2008-11-26"), (3552, "2008-12-01"), (3553, "2008-12-02"),
-                              (3554, "2008-12-03")))
+# The end of 2008, whose index the Cámara no longer gives: ten Diarios it put up in
+# 2014 and took down again, so no address of the site's: the Internet Archive's copy
+# is read, over https. Nº 3546 is the sitting on the sexual and reproductive health
+# bill, vetoed ten days later (16 December 2026).
+EARLY = tuple((n, date, None) for n, date in (
+    (3545, "2008-10-22"), (3546, "2008-11-04"), (3547, "2008-11-05"), (3548, "2008-11-11"),
+    (3549, "2008-11-12"), (3550, "2008-11-18"), (3551, "2008-11-26"), (3552, "2008-12-01"),
+    (3553, "2008-12-02"), (3554, "2008-12-03")))
 
 
 def configure(client):
@@ -275,8 +275,11 @@ def archived(listing):
 def fetch(run, diario, url):
     """(the PDF, the address it was read from). A file the site no longer has, or
     cannot give now (502 all round on 15 December 2026), is asked of the Internet
-    Archive; with no copy there, the site's own answer stands."""
+    Archive; with no copy there, the site's own answer stands. No address (EARLY):
+    the Archive alone."""
     try:
+        if not url:
+            raise FetchError("Diario {0}".format(diario), FEED, "d{0}".format(diario), 0, "taken down, and no copy")
         return run.client.get_bytes(url, FEED, "d{0}".format(diario), timeout=TIMEOUT, archive=False), url
     except FetchError as exc:
         if getattr(run, "copies", None) is None:
