@@ -53,7 +53,7 @@ CDX = "https://web.archive.org/cdx/search/cdx"
 RAW = "https://web.archive.org/web/{ts}id_/{url}"
 HOST_PATH = "www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/"
 FIRST_PERIOD, LAST_PERIOD = 128, 144          # 2010 .. 2026
-DIARIO_READER = "dd-1"
+DIARIO_READER = "dd-2"
 THROTTLE_S = 5.0
 MAX_CAPTURES = 4
 GAPS_EXIT = 3
@@ -108,7 +108,87 @@ def parse_cdx(text):
         key = sitting_of(url)
         if key:
             out.setdefault(key, set()).add((length, ts, url))
+    # One sitting printed under both names ('128-05-04.pdf' and
+    # 'diario_201005047.pdf'): on a date with any 'diario_' file, the short
+    # names are the same sittings again, dropped.
+    full = {k[0] for k, v in out.items() if any(_DIARIO.search(u) for _, _, u in v)}
+    out = {k: v for k, v in out.items()
+           if k[0] not in full or any(_DIARIO.search(u) for _, _, u in v)}
     return {k: sorted(v, reverse=True) for k, v in out.items()}
+
+
+_OPENING = re.compile(r"(?i)^\s*[-–—]\s*En\s+(?:la\s+Ciudad|Buenos\s+Aires)")
+_PAGE = re.compile(r"\s*\(P[áa]g\.\s*\d+\.?\)\s*")
+_CAPS = re.compile(r"^[^a-záéíóúñ]*[A-ZÁÉÍÓÚÑ]{3}[^a-záéíóúñ]*$")
+_HYPHEN = re.compile(r"(\w)-\s*\n\s*([a-záéíóúñ])")
+
+
+def dd_turns(text):
+    """[{'label', 'debate', 'text'}] from a Diario de Sesiones. The record
+    starts at '–En la Ciudad Autónoma de Buenos Aires, ...' (after the
+    SUMARIO, printed 'SUM ARIO' in 2018; the newest records have none); an
+    item is its number alone on a line and its title in capitals below
+    (the body's heading, which can differ from the SUMARIO's: 'MODIFICACIONES
+    AL CÓDIGO CIVIL', 2010); words broken at line ends are joined."""
+    t = _HYPHEN.sub(r"\1\2", text or "")
+    lines = [ln for ln in t.split("\n") if not ac._RUNNING.match(ln)]
+    start = next((i for i, ln in enumerate(lines) if _OPENING.match(ln)), None)
+    if start is None:
+        start = next((i for i, ln in enumerate(lines) if ac._LABEL.match(ln)), len(lines))
+    body = lines[start:]
+    debate, cur, out, k, item = None, None, [], 0, 0
+    while k < len(body):
+        ln = body[k]
+        n = ac._NUM_ONLY.match(ln)
+        # items run in order: a page number alone over a running head in
+        # capitals ('CÁMARA DE DIPUTADOS DE LA NACIÓN') is not one
+        if n and item < int(n.group(1)) <= item + 5 and k + 1 < len(body) \
+                and _CAPS.match(body[k + 1].strip() or "x") \
+                and not re.match(r"(?i)\s*(c[áa]mara de diputados|reuni[óo]n)", body[k + 1]):
+            heads, j = [], k + 1
+            while j < len(body) and body[j].strip() and _CAPS.match(body[j].strip()) \
+                    and not ac._LABEL.match(body[j]) and len(heads) < 4:
+                heads.append(body[j].strip())
+                j += 1
+            if heads:
+                item = int(n.group(1))
+                debate = _PAGE.sub(" ", " ".join(heads)).strip().rstrip(".")
+                if ac.fold(debate).startswith("apendice"):
+                    break
+                cur, k = None, j
+                continue
+        lab = ac._LABEL.match(ln)
+        if lab:
+            cur = {"label": " ".join(lab.group(1).split()), "debate": debate,
+                   "words": [ln[lab.end():].strip()]}
+            out.append(cur)
+        elif cur is not None and ln.strip():
+            cur["words"].append(ln.strip())
+        k += 1
+    for x in out:
+        x["text"] = " ".join(" ".join(x.pop("words")).split())
+    return out
+
+
+_INITIALS = re.compile(r"\s*\(([A-ZÁÉÍÓÚÑ]\.\s*(?:[A-ZÁÉÍÓÚÑ]\.\s*)*)\)\s*$")
+
+
+def resolve(label, roster):
+    """ac.resolve, and a label with initials ('Sr. Rossi (A. L.)'): the
+    one deputy of that surname whose given names start so."""
+    who = re.sub(r"^Sra?\.\s+", "", label or "").strip()
+    m = _INITIALS.search(who)
+    if not m:
+        return ac.resolve(label, roster)
+    sur = ac.fold(who[:m.start()])
+    inits = [c for c in ac.fold(m.group(1)) if c.isalpha()]
+    hits = []
+    for key, name, bloc in roster:
+        s, _, g = (name or "").partition(",")
+        given = [w[0] for w in ac.fold(g).split() if w]
+        if ac.fold(s) == sur and given[:len(inits)] == inits:
+            hits.append((key, name, bloc))
+    return hits[0] if len(hits) == 1 else None
 
 
 def deputies(conn):
@@ -164,7 +244,7 @@ def store(conn, taxes, key, capture, turns, roster, today):
         if not m:
             continue
         matched += 1
-        who = ac.resolve(t["label"], roster)
+        who = resolve(t["label"], roster)
         sid = "{0}#{1}".format(doc_id, n)
         keep.append(sid)
         cs.store_speech(conn, CC, {
@@ -232,7 +312,7 @@ def run(conn, client, today, budget, max_docs, log=print):
             gap(conn, today, "Diario {0} n {1}: no text ({2})".format(key[0], key[1], type(e).__name__), log)
             stats["gaps"] += 1
             continue
-        turns = ac.vt_turns(text)
+        turns = dd_turns(text)
         members, matched = store(conn, taxes, key, capture, turns, roster, today)
         log("  Diario {0} n {1}: {2} contribution(s), {3} on our ground".format(key[0], key[1], members, matched))
         stats["read"] += 1

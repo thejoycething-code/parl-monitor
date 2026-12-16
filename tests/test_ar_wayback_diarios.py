@@ -28,15 +28,52 @@ class ListingTests(unittest.TestCase):
         self.assertIn(("2010-05-04", 1), got)
         self.assertEqual(got[("2010-05-04", 1)][0][0], 2400000)       # largest capture first
         self.assertIn(("2018-07-04", 10), got)
-        self.assertIn(("2018-07-04", 1), got)
+        self.assertNotIn(("2018-07-04", 1), got)                      # same sitting as diario_..10
         self.assertIn(("2019-02-20", 1), got)                         # Jan/Feb: next year
         self.assertFalse(any(k[0].startswith("2005") for k in got))   # period 123: before 2010
-        self.assertEqual(len(got), 4)                                 # '139-1.pdf' names no date
+        self.assertEqual(len(got), 3)                                 # '139-1.pdf' names no date
 
     def test_period_year(self):
         self.assertEqual(wd.period_year(128, 5), 2010)
         self.assertEqual(wd.period_year(144, 12), 2026)
         self.assertEqual(wd.period_year(136, 2), 2019)
+
+
+TEXT_2014 = """SUM ARIO
+1. Izamiento de la bandera nacional. (Pág. 4.)
+2. Consideración de los dictámenes. (Pág. 5.)
+13. Apéndice
+–En la Ciudad Autónoma de Buenos
+Aires, al primer día del mes de octubre de
+2014, a la hora 12 y 12:
+1
+IZAMIENTO DE LA BANDERA NACIONAL
+Sr. Presidente (Domínguez). – Con la pre-
+sencia de 131 señores diputados, queda abierta
+la sesión.
+2
+MODIFICACIONES AL CÓDIGO CIVIL
+Sr. Negri. – Señor presidente: quisiera saber
+qué se vota.
+Sr. Rossi (A. L.). – Señor presidente: ha-
+bilitar el matrimonio.
+13
+APÉNDICE
+Sr. Nadie. – no se lee.
+"""
+
+
+class TurnsTests(unittest.TestCase):
+    def test_body_headings_and_labels(self):
+        turns = wd.dd_turns(TEXT_2014)
+        self.assertEqual([t["label"] for t in turns], ["Sr. Presidente (Domínguez)", "Sr. Negri", "Sr. Rossi (A. L.)"])
+        self.assertEqual(turns[1]["debate"], "MODIFICACIONES AL CÓDIGO CIVIL")
+        self.assertEqual(turns[2]["text"], "Señor presidente: habilitar el matrimonio.")
+        self.assertIn("presencia", turns[0]["text"])
+
+    def test_initials(self):
+        roster = [("d1", "ROSSI, AGUSTIN OSCAR", "X"), ("d2", "ROSSI, ALEJANDRO LUIS", "Y")]
+        self.assertEqual(wd.resolve("Sr. Rossi (A. L.)", roster)[0], "d2")
 
 
 class StoreTests(unittest.TestCase):
