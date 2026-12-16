@@ -152,6 +152,30 @@ class RegionRunTests(unittest.TestCase):
         self.assertIn("stopped at the daily sweep's 1s limit", out.getvalue())
 
 
+class StopTests(unittest.TestCase):
+    def test_stopping_the_sweep_stops_its_members(self):
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, tmp, True)
+        os.makedirs(os.path.join(tmp, "jobs"))
+        mark = os.path.join(tmp, "alive")
+        with open(os.path.join(tmp, "jobs", "slow-weekly.sh"), "w") as fh:
+            fh.write('for i in $(seq 1 60); do echo x >> "{0}"; sleep 0.5; done\n'.format(mark))
+        code = ("import sys, os; sys.path.insert(0, {0!r}); import sweep_region as s, signal; "
+                "s.ROOT = {1!r}; [signal.signal(x, s._on_signal) for x in (signal.SIGTERM,)]; "
+                "s.sweep(['slow-weekly'], root={1!r})").format(os.path.join(ROOT, "tools"), tmp)
+        proc = subprocess.Popen([sys.executable, "-c", code], cwd=ROOT)
+        import time
+        for _ in range(50):
+            if os.path.exists(mark):
+                break
+            time.sleep(0.2)
+        proc.terminate()
+        proc.wait(timeout=60)
+        size = os.path.getsize(mark)
+        time.sleep(1.5)
+        self.assertEqual(os.path.getsize(mark), size)     # the member stopped too
+
+
 class JobTests(unittest.TestCase):
     def test_each_region_has_a_job_a_slot_and_publishes_once_raw_then_store(self):
         for region in sweep_plan.REGIONS:
