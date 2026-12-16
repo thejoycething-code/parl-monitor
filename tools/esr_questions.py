@@ -601,7 +601,7 @@ def parse_ar_item(page):
 
 def ar_dates(page):
     """The question's date on its BOCA page: the earliest 'Zaragoza, d de mes de aaaa' (signed)."""
-    dates = [esr_diario.first_date(m.group(1)) for m in re.finditer(r"Zaragoza,\s*(\d{1,2} de \w+ de \d{4})",
+    dates = [esr_diario.first_date(m.group(1)) for m in re.finditer(r"Zaragoza,?\s*(?:a\s+)?(\d{1,2} de \w+ de \d{4})",
                                                                      _text(page))]
     dates = [d for d in dates if d]
     return min(dates) if dates else None
@@ -609,7 +609,7 @@ def ar_dates(page):
 
 def ar_boca_pdf(page):
     """The PDF of the whole number a BOCA page belongs to."""
-    m = re.search(r'href="(https://bases\.cortesaragon\.es/bases/original\.nsf/[^"]+/BOCA_\d+[^"]*\.pdf[^"]*)"', page or "", re.I)
+    m = re.search(r'href="(https://bases\.cortesaragon\.es/bases/original\.nsf/[^"]+\.pdf[^"]*)"', page or "", re.I)
     return htmlmod.unescape(m.group(1)) if m else None
 
 
