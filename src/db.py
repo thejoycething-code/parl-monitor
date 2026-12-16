@@ -3347,6 +3347,7 @@ TABLES = (
     "ni_speeches",
     "ni_speech_reads",
     "ni_committee_reads",
+    "uk_oral_evidence_reads",
     # Spain's written questions and debate interventions of earlier
     # legislatures, and what was read (tools/es_history.py, the history backfill).
     "es_hist_questions",
@@ -4020,7 +4021,11 @@ CREATE TABLE IF NOT EXISTS ni_speech_reads (
 -- 16 December 2026): one row per report, so a re-run reads only new ones.
 CREATE TABLE IF NOT EXISTS ni_committee_reads (
   agenda_id TEXT PRIMARY KEY, dated TEXT, committee TEXT, contributions INTEGER, ours INTEGER,
-  read_on TEXT);""")
+  read_on TEXT);
+-- Westminster select committee transcripts read from the Committees API
+-- (tools/uk_oral_evidence.py, 16 December 2026): one row per transcript.
+CREATE TABLE IF NOT EXISTS uk_oral_evidence_reads (
+  oral_evidence_id TEXT PRIMARY KEY, dated TEXT, turns INTEGER, ours INTEGER, read_on TEXT);""")
     # Spain's written questions and debate interventions of earlier
     # legislatures, on our ground (tools/es_history.py, 23 October 2026).
     conn.executescript("""CREATE TABLE IF NOT EXISTS es_hist_questions (
