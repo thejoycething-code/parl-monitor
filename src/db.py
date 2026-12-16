@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import os
 import sqlite3
+import threading
 
 # Brief follow-through and member posts (22 November 2026, Chris: "Build 1",
 # "Build 2", "Do A and B"). Declared here, the single source; the tools that
@@ -3711,8 +3712,47 @@ def _migrate_campaign_names(conn):
         conn.execute('DROP TABLE "{0}"'.format(old))
 
 
+_SCHEMA_TEMPLATES = {}
+_SCHEMA_TEMPLATE_LOCK = threading.Lock()
+
+
+def _schema_template_wanted(conn):
+    """True when init_db may copy a ready-made schema into conn: the switch
+    PM_SCHEMA_TEMPLATE=1 is on (tests/conftest.py sets it), the connection
+    holds nothing at all and has no transaction open."""
+    if os.environ.get("PM_SCHEMA_TEMPLATE") != "1" or conn.in_transaction:
+        return False
+    if conn.execute("SELECT 1 FROM sqlite_master LIMIT 1").fetchone():
+        return False
+    return [r[1] for r in conn.execute("PRAGMA database_list")] == ["main"]
+
+
 def init_db(conn):
-    """Create all tables if absent, and apply column migrations. Idempotent."""
+    """Create all tables if absent, and apply column migrations. Idempotent.
+
+    THE SCHEMA TEMPLATE (16 December 2026, Chris: "many efficiency savings"
+    in the test suite): building the ~1,500 tables, indexes, views and
+    triggers takes 0.4 s, and the suite does it for most of its 14,000
+    tests. With PM_SCHEMA_TEMPLATE=1 an EMPTY connection gets a copy of a
+    store built once per process (sqlite3 backup, ~5 ms) instead; the copy
+    is the same schema, byte for byte (tests/test_schema_template.py). A
+    store that holds anything takes the full path below as always."""
+    if _schema_template_wanted(conn):
+        from src import vote_intern
+        # what decides the schema: the text, and which vote tables are interned
+        key = (SCHEMA, tuple(sorted((n, id(s)) for n, s in vote_intern.SPECS.items())))
+        with _SCHEMA_TEMPLATE_LOCK:
+            tpl = _SCHEMA_TEMPLATES.get(key)
+            if tpl is None:
+                tpl = sqlite3.connect(":memory:", check_same_thread=False)
+                _init_db(tpl)
+                _SCHEMA_TEMPLATES[key] = tpl
+            tpl.backup(conn)
+        return conn
+    return _init_db(conn)
+
+
+def _init_db(conn):
     from src import vote_intern   # eu_votes and sp_votes are stored as numbers
     vote_intern.ensure_for(conn, SCHEMA)
     conn.executescript(SCHEMA)
