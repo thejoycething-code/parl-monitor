@@ -360,6 +360,20 @@ class HouseReportTests(unittest.TestCase):
         page = '<p class="Rhead">Recommendation&nbsp;1</p>\n<p class="R1">That X.</p>'
         self.assertEqual(rep.parse_recommendations(page), ["Recommendation 1: That X."])
 
+    def test_older_layouts_parse(self):
+        unquoted = ('<p class=Rhead>Recommendations 1</p>\n<p class=R1>That X.</p>\n'
+                    '<p class=rhead>Recommendation 2</p>\n<p class=r1b>That Y.</p>')
+        self.assertEqual(rep.parse_recommendations(unquoted),
+                         ["Recommendation 1: That X.", "Recommendation 2: That Y."])
+        toc = ('<p class="MsoToc1"><strong>Recommendation 1:</strong></p>\n<p class="MsoToc1">Do X.</p>'
+               '<p class="MsoToc1"><strong>Recommendation\n 2:</strong></p>\n<p class="MsoToc1">Do Y.</p>')
+        self.assertEqual(rep.parse_recommendations(toc),
+                         ["Recommendation 1: Do X.", "Recommendation 2: Do Y."])
+        numbered = ('<H2 class=Rhead>RECOMMENDATIONS</H2>\n<p class="R1">1.    The Committee X.</p>\n'
+                    '<p class="R1">2.&nbsp;The Committee Y.</p>')
+        self.assertEqual(rep.parse_recommendations(numbered),
+                         ["Recommendation 1: The Committee X.", "Recommendation 2: The Committee Y."])
+
     def test_pull_reads_recommendations_and_a_one_page_report(self):
         conn = rstore()
         s = rrun(conn)
