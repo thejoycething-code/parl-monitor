@@ -211,6 +211,14 @@ class Reader(unittest.TestCase):
         return q.Ctx(self.conn, client, esr_chamber.taxonomies(), "2026-12-11", drain.Budget(600), pages=2,
                      max_items=max_items, log=lambda *a: None)
 
+    def test_navarra_answer_gives_the_day_it_was_asked(self):
+        text = ("la pregunta formulada por la Ilma. Sra. D.ª\nNuria Medina Santos sobre datos de aten-\nción a\npersonas LGTBI+ del servicio "
+                "Kattalingune, publicada en el Boletín Oficial del Parlamento de Navarra núm. 9 de 20 de enero de 2023.\n"
+                "la pregunta formulada por el Ilmo. Sr. D. X sobre carreteras, publicada en el Boletín Oficial del Parlamento de "
+                "Navarra núm. 10 de 24 de enero de 2023.")
+        self.assertEqual(q.nc_asked(text, "sobre datos de atención a personas LGTBI+ del servicio Kattalingune"), "2023-01-20")
+        self.assertIsNone(q.nc_asked(text, "sobre las listas de espera del servicio Kattalingune"))
+
     def test_galician_days_come_from_the_register_stamps(self):
         admitted = [("29604", "PRE-010960"), ("29855", "PNC-003001"), ("29900", "PRE-010999"), ("30100", "PRE-011020")]
         days = ["28/07/2025", "28/07/2025", "28/07/2025", "30/07/2025"]

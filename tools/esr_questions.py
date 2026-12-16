@@ -2085,6 +2085,45 @@ SINCE = "2022-01-01"
 GA_11_FIRST = "110240"
 
 
+NC_ASKED = re.compile(r"formulada por (.{10,600}?), ?publicada en el Bolet.n Oficial del Parlamento de Navarra n.m\. ?\d+,? de "
+                      r"(\d{1,2} de [a-z]+ de \d{4})")
+
+
+def nc_asked(text, title):
+    """The date of the bulletin that printed a question first, from its answer ('... formulada por la Ilma. Sra. X sobre
+    ..., publicada en el Bolet\u00edn Oficial del Parlamento de Navarra n\u00fam. 9 de 20 de enero de 2023')."""
+    def bare(s):
+        return re.sub(r"\W+", "", esr_diario.fold(s or "").lower())
+    want = bare(title)[:60]
+    text = re.sub(r"(?<=[a-z\u00e0-\u00ff]) ?- (?=[a-z\u00e0-\u00ff])", "", " ".join(text.split()))
+    dates = {esr_diario.first_date(m.group(2)) for m in NC_ASKED.finditer(text) if len(want) > 15 and want in bare(m.group(1))}
+    return dates.pop() if len(dates) == 1 else None
+
+
+def navarra_dates(ctx):
+    """The date of each Navarrese question known from its answer alone, as the answer prints it."""
+    texts = {}
+    for qid, title, url in ctx.conn.execute("SELECT question_id, title, url FROM esr_questions WHERE question_id LIKE 'nc:%' "
+                                            "AND (date IS NULL OR date='') AND url LIKE '%/B202%.pdf'").fetchall():
+        ctx.listed += 1
+        if url not in texts:
+            raw = fetch_copy(ctx, re.sub(r"/web/(\d{14})/", r"/web/\1id_/", url), "nc-b-q:" + url.rsplit("/", 1)[-1][1:-4])
+            if raw is not None and cut_pdf.is_cut(raw):
+                raw = cut_pdf.mend(raw)[0] or raw
+            if raw is None:
+                ctx.gap("{0}: its bulletin's fetch failed".format(qid))
+            out = subprocess.run(["pdftotext", "-", "-"], input=raw or b"", capture_output=True, timeout=300)
+            texts[url] = out.stdout.decode("utf-8", "replace")
+        date = nc_asked(texts[url], title)
+        if not date:
+            ctx.log("  esr-questions: {0}: its answer gives no date".format(qid))
+            continue
+        ctx.kept += 1
+        if not ctx.dry_run:
+            ctx.conn.execute("UPDATE esr_questions SET date=? WHERE question_id=? AND (date IS NULL OR date='')", (date, qid))
+            ctx.conn.commit()
+
+
 def redate(ctx):
     """The date of each question stored without one, from its own page, for the parliaments whose pages answer us:
     nothing else of the row is touched. Galicia's, Madrid's and Navarre's are known from their answers alone."""
@@ -2132,7 +2171,7 @@ def past(fn, **kw):
     return read
 
 
-PAST = {"dates": redate, "ga-dates": galicia_dates, "an-12": past(andalucia_months), "an-12-rest": past(andalucia_rest), "ar-11": past(aragon_past), "ri-10": past(la_rioja, leg=10),
+PAST = {"dates": redate, "ga-dates": galicia_dates, "nc-dates": navarra_dates, "an-12": past(andalucia_months), "an-12-rest": past(andalucia_rest), "ar-11": past(aragon_past), "ri-10": past(la_rioja, leg=10),
         "cn-10": past(canarias, this_year=2023, leg=10, first_year=2022), "cn-10-oral": past(canarias_oral, leg=10),
         "ex-11": past(extremadura, leg=11), "ex-10": past(extremadura, leg=10), "cl-11": past(castilla_leon, leg=11),
         "cm-10": past(castilla_la_mancha, leg="10+.O+X", years=(2023, 2022)), "as-11": past(asturias, leg=11),
