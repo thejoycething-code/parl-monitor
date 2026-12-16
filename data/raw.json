@@ -6835,17 +6835,18 @@
       "sha256": "8b6e8e9cedc30326f5f03ac2d0a02dd6dee5b13306223bf4d9e6269231023782"
     },
     "2026-12-16": {
-      "bytes": 17662264,
+      "bytes": 222826803,
       "feeds": [
+        "ar-jgm-informes",
         "esr-chamber",
         "eu-texts",
         "pl-chamber"
       ],
-      "files": 1142,
-      "parts": 3,
+      "files": 1165,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-16T00:54:43Z",
-      "sha256": "f862dd8314fda6b1f594d9fba6e667434a8ad617e8a88ce7ace340bee6e7bc8a"
+      "published_utc": "2026-12-16T00:57:34Z",
+      "sha256": "9e6cd7b0edf8ac75eda300bb7613c21e6f78b9e7b5445365fdb24eb0ee63dc73"
     },
     "captions": {
       "bytes": 2035476,

@@ -1,22 +1,22 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9113145344,
+  "bytes": 9120772096,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1833725332,
-  "manifest_sha256": "cee4d00946d6fe4d275226d8425adba08fe698337a9eb90f8bef76e43e292b33",
+  "gz_total_bytes": 1835923334,
+  "manifest_sha256": "814fc809a994ec1088bdb2694fa48b5d1b5e263fe87e73d91406c2003d7f88b7",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-16T00:56:55Z",
-  "sha256": "862ccd966613da59c46beda1dc6f0fc450c28135fcc0653ef4260ce72ea5243c",
+  "published_utc": "2026-12-16T01:01:20Z",
+  "sha256": "8fa1dc823aa1b12e13ed68bffc0b498a0197732ee1d3b81a6e80aa5fb6bd47e4",
   "shards": {
     "ar": {
-      "asset": "store-ar-a8af23d4f92a300e.db.gz",
-      "bytes": 121819136,
-      "gz_bytes": 21458608,
-      "gz_sha256": "a8af23d4f92a300eb1ce51aac9a40c2226511d79bdea72779630979944b5e5c1",
-      "sha256": "fd79a3190f9f024fda11f939f3c0d729b0ce43a28b2f6e690f04192c6a6b74eb"
+      "asset": "store-ar-146574fb9686cc18.db.gz",
+      "bytes": 129474560,
+      "gz_bytes": 23656695,
+      "gz_sha256": "146574fb9686cc18859fc49bfc272cc2d353a80beda6ef7b81311651454960a0",
+      "sha256": "ab9ce1377bbf20e5fbb9a939c9d56e7813eb67f0a705ce4ddbf8fcc9395fbfb6"
     },
     "arp": {
       "asset": "store-arp-9089c073bdac99f2.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "1e376a66b0220ae6aed3cde8554faf16157adc7c4fdf3824a6a1d776aa955d61"
     },
     "core": {
-      "asset": "store-core-c79a65d967051dac.db.gz",
+      "asset": "store-core-23fd79d56f27914e.db.gz",
       "bytes": 392507392,
-      "gz_bytes": 69410212,
-      "gz_sha256": "c79a65d967051dac0d92c8cebfcaeee1681ff6633166eb8a4ff0ce4740b025bf",
-      "sha256": "1c1f68302f433cbf085469a96aa0cda5ef914743e4db9809c8a8addac13c8d65"
+      "gz_bytes": 69410117,
+      "gz_sha256": "23fd79d56f27914eb360fb770e9be31a7e90acb5ab43e449adfcfefc48cf6f9d",
+      "sha256": "50e448aa1a402d49cdf8ea33ce1747cf6a281039e07551047c1236549e80fafe"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "00930c348bed06a48b2369db9b784e06f7511237073062bd759b4e8989b9d993"
     },
     "runs": {
-      "asset": "store-runs-e26a61f63931bf6e.db.gz",
+      "asset": "store-runs-67e157f3ae5cfadf.db.gz",
       "bytes": 208896,
-      "gz_bytes": 65673,
-      "gz_sha256": "e26a61f63931bf6e1102acdca06d53a98e20d90e560c407c20fd338d6779bc5b",
-      "sha256": "907c085e5349149d15d03446d094ba53ccb430dddca5e7ebb9e851b2a64b3e44"
+      "gz_bytes": 65683,
+      "gz_sha256": "67e157f3ae5cfadfd1fa80321d98337f249d85602351e9298d2e0e16c21bdef2",
+      "sha256": "adce8fb6d90f3c48732c7f33a13e2043ae94faeae8bf2e78b4029cf33cbfda4b"
     },
     "sk": {
       "asset": "store-sk-a591437dc1444181.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "3d926b959752dd5a1031c224e3a1eb843a40d4b71ff1b4e742021272f3c1ad49",
+  "store_sha": "0acf5be5407128df0d1036a2d88119013fcc0f1b483141187963b7d58e403fcc",
   "tables": {
-    "_delta_applied": 1437,
+    "_delta_applied": 1438,
     "ad_spend": 1569,
     "amendment_text": 124286,
     "amendment_text_tries": 10001,
@@ -360,7 +360,7 @@
     "ar_divisions": 3915,
     "ar_members": 2293,
     "ar_news": 829,
-    "ar_questions": 4469,
+    "ar_questions": 4558,
     "ar_reads": 3086,
     "ar_record_reads": 594,
     "ar_rulings": 120,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 69800,
+    "gaps": 69801,
     "gov_departments": 27,
     "gov_doc_runs": 865,
     "gov_doc_text_reads": 5175,
@@ -917,7 +917,7 @@
     "plr_acts": 3544,
     "plr_reads": 28,
     "pq_answerer": 607,
-    "pq_answers": 38972,
+    "pq_answers": 39061,
     "pq_awaiting": 81,
     "pq_link": 9022,
     "prov_annex_votes": 355,
