@@ -72,6 +72,8 @@ class Parsers(unittest.TestCase):
         self.assertEqual(q.ar_dates(text("ar-q-boca.html")), "2026-03-17")
         self.assertEqual(q.ar_dates("PREGUNTA ... En Zaragoza, a 6 de abril de 2022 El Portavoz"), "2022-04-06")
         self.assertTrue(q.ar_boca_pdf('<a href="https://bases.cortesaragon.es/bases/original.nsf/(BOCAID)/6F/$File/ATTS63G6.pdf?OpenElement">'))
+        self.assertTrue(q.ar_boca_pdf('<a href="https://bases.cortesaragon.es/bases/original.nsf/(BOCAID)/1/$File/BOCA 65.pdf?OpenElement">')
+                        .endswith("/BOCA%2065.pdf?OpenElement"))
 
     def test_extremadura(self):
         rows = q.parse_ex_list(text("ex-q-list.html", "cp1252"), "written")

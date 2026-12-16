@@ -610,7 +610,7 @@ def ar_dates(page):
 def ar_boca_pdf(page):
     """The PDF of the whole number a BOCA page belongs to."""
     m = re.search(r'href="(https://bases\.cortesaragon\.es/bases/original\.nsf/[^"]+\.pdf[^"]*)"', page or "", re.I)
-    return htmlmod.unescape(m.group(1)) if m else None
+    return htmlmod.unescape(m.group(1)).replace(" ", "%20") if m else None       # 'BOCA 65.pdf'
 
 
 def ar_pdf_date(raw):
