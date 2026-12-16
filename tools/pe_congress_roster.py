@@ -462,6 +462,48 @@ def who_is_missing(names, free, members):
     return {name: key for name, key in best.items() if taken[key] == 1}
 
 
+LEFT = 0.6      # ... and of its letters, at most, wrong
+NEARER = 2      # letters a spoilt name must be nearer its member than to anyone else, when the sheet has no other gap
+
+
+def whoever_is_left(names, missing, members):
+    """{name: member_key} for a sheet with exactly as many unlinked names as the
+    day has members not linked on it (16 December 2026): each of them is one of
+    those. A name is linked only to the one it is nearest to of the whole
+    Congress, by NEARER letters, and only if it is that member's nearest name
+    too; a name that says nothing stays unlinked."""
+    if not names or len(names) != len(missing):
+        return {}
+    full = {m[0]: (_read(m[1] + " " + m[2]), _read(m[1])) for m in members}
+    best = {}
+    for name in names:
+        t = _read(name)
+        if len(t) < 8:
+            continue
+        near = sorted((min([_distance(t, whole)] + ([] if "," in name else [_distance(t, alone)])), key)
+                      for key, (whole, alone) in full.items())
+        if near[0][1] in missing and near[0][0] < len(t) * LEFT and (
+                len(near) == 1 or near[1][0] >= near[0][0] + NEARER):
+            best[name] = near[0][1]
+    taken = collections.Counter(best.values())
+    return {name: key for name, key in best.items() if taken[key] == 1}
+
+
+def by_given_names(names, missing, members):
+    """{name: member_key} where the stamp took the surname but left two given
+    names whole ('TAGA PARARES, GUILLERMO ALEJANDRC'): linked when one member
+    alone of that Congress has them, and is not on the sheet (16 December 2026)."""
+    two = [(m[0], _read(" ".join(m[2].split()[:2]))) for m in members if len(m[2].split()) > 1]
+    best = {}
+    for name in names:
+        t = _read(re.sub(r"\s+(?:SI|NO|LP|LE|LO|AUS|ABST)\W*$", "", name, flags=re.I))
+        own = {key for key, g in two if len(g) >= 10 and len(t) >= len(g) and _distance(t[-len(g):], g) <= 1}
+        if len(own) == 1 and own <= missing:
+            best[name] = own.pop()
+    taken = collections.Counter(best.values())
+    return {name: key for name, key in best.items() if taken[key] == 1}
+
+
 def relink_by_sheet(conn, period):
     """who_is_missing over the period's votes that still hold an unlinked name;
     returns how many were linked."""
@@ -481,7 +523,14 @@ def relink_by_sheet(conn, period):
                 "AND d.date=? AND v.member_key IS NOT NULL GROUP BY v.member_key HAVING COUNT(*) > 1", (date,))}
         here = {k for k, in conn.execute("SELECT member_key FROM pe_votes WHERE division_key=? AND member_key IS NOT NULL",
                                          (key,))}
-        for name, mkey in who_is_missing(names, days[date] - here, members).items():
+        missing = days[date] - here
+        found = who_is_missing(names, missing, members)
+        # The whole Congress here: a member misread on every sheet of the day is in no day's list.
+        found.update(by_given_names([n for n in names if n not in found],
+                                    {m[0] for m in members} - here - set(found.values()), members))
+        rest = [n for n in names if n not in found]
+        found.update(whoever_is_left(rest, missing - set(found.values()), members))
+        for name, mkey in found.items():
             conn.execute("UPDATE pe_votes SET member_key=? WHERE division_key=? AND name_raw=? AND member_key IS NULL",
                          (mkey, key, name))
             linked += 1

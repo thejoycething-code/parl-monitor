@@ -442,15 +442,21 @@ def parse_record_index(payload):
     return out
 
 
-def fetch_record_index(client, page=1, timeout=120):
-    """One page of the Record's committee-transcript index, newest first."""
+def fetch_record_index(client, page=1, timeout=120, start=None, end=None):
+    """One page of the Record's committee-transcript index, newest first.
+
+    Unfiltered, the index stops after 100 transcripts (MaxDisplay), about
+    two months. start/end (ISO dates, 16 December 2026) narrow it to a
+    window, which is how the backfill reaches 2016: the Record takes ISO
+    dates here, and silently ignores a dd/mm/yyyy it cannot read."""
     query = _urlencode({
         "Query": "", "MemberID": -1, "Type": RECORD_TYPE_TRANSCRIPT,
-        "Start": "01/01/0001", "End": "01/01/0001",
+        "Start": start or "01/01/0001", "End": end or "01/01/0001",
         "MeetingType": RECORD_ALL_COMMITTEES, "MotionType": -1,
         "OrderPaperFilter": "False", "Page": page, "Unselected": "All"})
     raw = client.get_text("{0}?{1}".format(RECORD_INDEX, query), "senedd",
-                          "record-index-{0}".format(page), timeout=timeout,
+                          "record-index-{0}{1}".format(page, "-" + start if start else ""),
+                          timeout=timeout,
                           archive=False)
     try:
         return parse_record_index(_json.loads(raw))

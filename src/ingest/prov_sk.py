@@ -1331,6 +1331,12 @@ def collect(ctx, session=None, roster=True, bills=True):
             ctx.gap("sk archive {0}..{1}: still a next page after {2} listing pages; the rest of "
                     "that window was not listed".format(lo, hi, LISTING_PAGE_CAP))
         pages += n
+    listed = {r["minutes_pdf"] for r in records}
+    for r in pn.load_unlisted_records(PROV):
+        if r["record"] not in listed:
+            leg, sess = (int(x) for x in r["session"].split("-"))
+            records.append({"date": r["date"], "legislature": leg, "session": sess, "label": "Minutes",
+                            "minutes_pdf": r["record"], "minutes_html": None, "debates": r.get("debates")})
     records = [r for r in records if since <= r["date"] <= until]
     if want:
         records = [r for r in records if (r["legislature"], r["session"]) == want]

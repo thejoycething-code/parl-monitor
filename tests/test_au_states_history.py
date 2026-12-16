@@ -229,3 +229,75 @@ class OldWord(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SaCouncilNames(unittest.TestCase):
+    """The Council library's numbered file names (16 December 2026)."""
+
+    def test_dates(self):
+        cases = {"178 - 27.11.2025.pdf": "2025-11-27", "101- 10.12.19.pdf": "2019-12-10",
+                 "102 -10.02.22.pdf": "2022-02-10", "12 - 03_07_2012.pdf": "2012-07-03",
+                 "104 - 01 -03-2016.pdf": "2016-03-01", "45 - 15_09 _2016.pdf": "2016-09-15",
+                 "80 Thursday 1 December 2011.pdf": "2011-12-01",
+                 "000 Votes and Proceedings - Consolidated - 52nd Parliament, 1st Session - 2010-11.pdf": None}
+        for name, want in cases.items():
+            self.assertEqual(S.sa_file_date(name), want, name)
+
+    def test_order_of_the_day_is_not_the_minutes(self):
+        listing = {"files": [
+            {"fileName": "12 - 03_07_2012 OD.pdf", "id": "a", "fileExtension": ".pdf"},
+            {"fileName": "12 - 03_07_2012.pdf", "id": "b", "fileExtension": ".pdf"},
+            {"fileName": "45 - 15_09_2016 - OD.pdf", "id": "c", "fileExtension": ".pdf"},
+            {"fileName": "101- 10.12.19.pdf", "id": "d", "fileExtension": ".pdf"}]}
+        self.assertEqual(S.sa_files(listing, "2010-01-01"),
+                         [("2019-12-10", "d", "101- 10.12.19.pdf"), ("2012-07-03", "b", "12 - 03_07_2012.pdf")])
+
+
+class QldOlderLayout(unittest.TestCase):
+    """The 2010 to 2013 Records of Proceedings (1 November 2012, p 2430)."""
+
+    def test_flat_sides_with_tellers(self):
+        from src import au_states_votes as V
+        text = ("TRANSPORT LEGISLATION AMENDMENT BILL\n"
+                "Division: Question put—That the bill be now read a second time. \n"
+                "AYES, 59— Bennett, Bleijie, Boothman, Cris afulli, C Davis,\n"
+                "Watts, Woodforth, Young. Tellers: Johnson, Menkens. \n"
+                "NOES, 7— Byrne, Mulherin, Palaszczuk, Pitt, Trad. Tellers: Miller, Scott\n"
+                "Resolved in the affirmative. \n")
+        (date, d), = V.parse_qld([text])
+        self.assertEqual((d["ayes"], d["noes"]), (59, 7))
+        noes = [n for n, v, _t in d["votes"] if v == "no"]
+        self.assertEqual(noes, ["Byrne", "Mulherin", "Palaszczuk", "Pitt", "Trad", "Miller", "Scott"])
+        self.assertIn("Crisafulli", [n for n, v, _t in d["votes"] if v == "aye"])
+        self.assertEqual(d["question"], "That the bill be now read a second time.")
+        self.assertEqual(d["result"], "Resolved in the affirmative")
+
+
+class QldWaybackFallback(unittest.TestCase):
+    """16 December 2026: the document host answered 504 all day."""
+
+    def setUp(self):
+        self._was = S.HISTORY_SINCE
+
+    def tearDown(self):
+        S.HISTORY_SINCE = self._was
+
+    def test_a_down_host_asks_the_archive_in_a_history_read(self):
+        S.HISTORY_SINCE = "2012-10-29"
+        asked = []
+
+        class Down:
+            def get_bytes(self, url, feed, slug, *a, **kw):
+                asked.append(url)
+                if url.startswith("https://web.archive.org/"):
+                    return b"<html>not a pdf</html>"
+                raise FetchError(url, S.FEED, slug, 3, urllib.error.HTTPError(url, 504, "Gateway", {}, None))
+
+        conn = store()
+        from src import au_states_store
+        au_states_store.ensure_schema(conn)
+        S.pull_qld_votes(conn, Down(), "2012-11-03", S.load_taxonomy(None), drain.Budget(60))
+        self.assertTrue(any(u.startswith("https://web.archive.org/web/2026id_/https://documents."
+                                         "parliament.qld.gov.au/") for u in asked) is False)
+        S.pull_qld_votes(conn, Down(), "2013-06-01", S.load_taxonomy(None), drain.Budget(60))
+        self.assertTrue(any(u == S.QLD_WAYBACK.format(url=S.qld_hansard_url("2012-10-30")) for u in asked))

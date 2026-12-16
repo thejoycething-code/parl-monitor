@@ -14,8 +14,8 @@ member-days on our ground in mySociety's full scrape of Hansard were missing
 
 This reads the whole of each sitting day from parlparse's scrape
 (www.theyworkforyou.com/pwdata/scrapedxml/: debates/ for the Commons chamber,
-westminhall/ for Westminster Hall, lordspages/ for the Lords; the newest
-version of each day), and gates every speech the ledger's way
+westminhall/ for Westminster Hall, lordspages/ for the Lords, standing/ for
+Public Bill Committees; the newest version of each day or sitting), and gates every speech the ledger's way
 (filter.match_passages on its text; a heading is not enough, because the
 scrape's headings run on past their debate). A speech by a member who already
 has a speech on our ground that day is left out: the two sources share no id,
@@ -40,10 +40,10 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import db, filter as filt, intel, members  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
-from backfill_wrans_twfy import BASE, PEOPLE_URL, people_map, text_of  # noqa: E402
+from backfill_wrans_twfy import BASE, PEOPLE_URL, fill_from_wikidata, people_map, text_of  # noqa: E402
 
 FOLDERS = (("Commons", "debates", "debates"), ("Westminster Hall", "westminhall", "westminster"),
-           ("Lords", "lordspages", "daylord"))
+           ("Lords", "lordspages", "daylord"), ("Public Bill Committee", "standing", "standing"))
 _BLOCK = re.compile(r"<(major-heading|minor-heading|speech)\b([^>]*)>(.*?)</\1>", re.S)
 _ATTR = re.compile(r'([\w-]+)="([^"]*)"')
 
@@ -55,6 +55,23 @@ def latest_files(index_html, prefix, start, end):
         if start <= day <= end and (day not in out or ver > out[day][1]):
             out[day] = (name, ver)
     return {d: v[0] for d, v in sorted(out.items())}
+
+
+def sitting_files(index_html, prefix, start, end):
+    """[(date, filename)] to read, oldest first.
+
+    Chamber folders hold one file per day (latest_files). standing/ (Public
+    Bill Committees, 16 December 2026) holds one file per committee sitting,
+    several a day, named standing<id>_<BILL>_<sitting>-<part>_<date><version>.xml:
+    the newest version of each sitting part is read."""
+    if prefix != "standing":
+        return list(latest_files(index_html, prefix, start, end).items())
+    out = {}
+    for name, stem, day, ver in re.findall(r'href="((standing[^"/]*?_)(\d{4}-\d\d-\d\d)([a-z]?)\.xml)"',
+                                           index_html):
+        if start <= day <= end and ((stem, day) not in out or ver > out[(stem, day)][1]):
+            out[(stem, day)] = (name, ver)
+    return sorted((day, v[0]) for (_stem, day), v in out.items())
 
 
 def parse_day(xml_text):
@@ -88,6 +105,9 @@ def main(argv=None):
     ap.add_argument("end", nargs="?")
     ap.add_argument("--days", type=int, default=0,
                     help="the last N days instead of START END (the Sunday pull: 21)")
+    ap.add_argument("--folders", default="",
+                    help="comma list of parlparse folders to read (debates, westminhall, lordspages, "
+                         "standing); default all")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
@@ -101,21 +121,26 @@ def main(argv=None):
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     try:
-        ids = people_map(client.get_json(PEOPLE_URL, "twfy", "people", archive=False, timeout=180))
+        people = client.get_json(PEOPLE_URL, "twfy", "people", archive=False, timeout=180)
+        ids = people_map(people)
     except FetchError as exc:
         print("  [gap] parlparse people.json: {0}".format(exc.cause))
         return 1
     held = held_member_days(conn, args.start, args.end)
     gaps, days, speeches, ours, already, resolved = [], 0, 0, 0, 0, {}
+    gaps += fill_from_wikidata(client, people, ids, args.start, args.end)
+    only = {f for f in args.folders.split(",") if f}
     for house, folder, prefix in FOLDERS:
+        if only and folder not in only:
+            continue
         try:
             index = client.get_text(BASE.format(folder), "twfy", "index-" + folder, archive=False, timeout=120)
         except FetchError as exc:
             gaps.append("{0} index: {1}".format(house, exc.cause))
             continue
-        files = latest_files(index, prefix, args.start, args.end)
-        print("{0}: {1} sitting day(s) {2}..{3}".format(house, len(files), args.start, args.end), flush=True)
-        for day, name in files.items():
+        files = sitting_files(index, prefix, args.start, args.end)
+        print("{0}: {1} sitting file(s) {2}..{3}".format(house, len(files), args.start, args.end), flush=True)
+        for day, name in files:
             try:
                 xml_text = client.get_text(BASE.format(folder) + name, "twfy", name[:-4], archive=False,
                                            timeout=120, fallback_encoding="iso-8859-1")

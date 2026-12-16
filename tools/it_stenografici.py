@@ -206,6 +206,15 @@ def store_sitting(conn, leg, sitting, parts, members, tax, wl, today, positions=
              "not stored".format(leg, sitting, date, printed, len(votes)))
         n["gaps"] += 1
         return n
+    if votes and not st.in_term(leg, date):
+        _gap(conn, today, "sitting {0}/{1}: the record served is dated {2}, outside the {0}th "
+             "legislature (another legislature's record at this address); its {3} vote(s) not "
+             "stored".format(leg, sitting, date, len(votes)))
+        n["gaps"] += 1
+        conn.execute("INSERT OR REPLACE INTO it_steno_sittings (legislature, sitting, date, votes, "
+                     "untrusted, status, url, read_at) VALUES (?,?,?,?,?,?,?,?)",
+                     (leg, sitting, None, 0, 0, WRONG, url, today))
+        return n
     for note in notes:
         _gap(conn, today, "sitting {0}/{1}: {2}".format(leg, sitting, note))
         n["gaps"] += 1
@@ -290,7 +299,7 @@ def reclassify(conn, leg, tax, wl):
     have come from a later-read sitting than its votes."""
     for key, title, keys, areas in conn.execute(
             "SELECT division_key, title, bill_keys, areas FROM it_divisions WHERE chamber='camera' "
-            "AND legislature=?", (leg,)).fetchall():
+            "AND legislature=? AND COALESCE(positions_source,'') != ?", (leg, WRONG)).fetchall():
         _own, combined = rc.classify_division(conn, tax, wl, title, json.loads(keys or "[]"))
         new = rc.it_store.dumps(combined)
         if new != (areas or "[]"):
@@ -319,9 +328,38 @@ def newest(conn, leg, held):
     return [s for s in range(top + 1, top + 1 + AHEAD) if s not in held]
 
 
+WRONG = "wrong legislature"
+
+
+def mark_wrong(conn, leg):
+    """Sittings already read from another legislature's record (18/9, read
+    15 December 2026 from the 19th's sitting 9): their votes are marked and
+    taken off our ground, so no score reads them. Nothing is deleted; names
+    were matched to the wrong legislature's deputies, so the rows are not
+    trusted. Returns the sittings marked."""
+    marked = []
+    for sitting, date in conn.execute(
+            "SELECT sitting, date FROM it_steno_sittings WHERE legislature=? AND status='read' "
+            "AND date IS NOT NULL", (leg,)).fetchall():
+        if st.in_term(leg, date):
+            continue
+        conn.execute("UPDATE it_divisions SET positions_source=?, areas='[]', own_areas='[]', tier=NULL "
+                     "WHERE chamber='camera' AND legislature=? AND sitting=? "
+                     "AND positions_source LIKE 'stenografico%'", (WRONG, leg, sitting))
+        conn.execute("UPDATE it_steno_sittings SET status=? WHERE legislature=? AND sitting=?",
+                     (WRONG, leg, sitting))
+        marked.append(sitting)
+    conn.commit()
+    return marked
+
+
 def run(conn, client, leg, tax, wl, today, budget=None, sittings=None, positions="ground"):
     """(totals, finished)."""
     total = {"sittings": 0, "votes": 0, "untrusted": 0, "positions": 0, "ground": 0, "gaps": 0}
+    for sitting in mark_wrong(conn, leg):
+        _gap(conn, today, "sitting {0}/{1}: read earlier from another legislature's record; its votes "
+             "marked '{2}' and taken off our ground (kept, not trusted)".format(leg, sitting, WRONG))
+        total["gaps"] += 1
     members = Members(conn, leg, today)
     # Numbers past the last sitting, asked before 13 December 2026, are no gap.
     conn.execute("DELETE FROM it_steno_sittings WHERE legislature=? AND sitting>? AND status='missing'",

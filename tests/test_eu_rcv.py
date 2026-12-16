@@ -72,6 +72,22 @@ class ParseTests(unittest.TestCase):
         self.assertIn("197478", dsa["members"]["favor"])       # Berg (ECR), by PersId
 
 
+class InheritTests(unittest.TestCase):
+    def test_an_annex_label_inherits_its_adopted_texts_areas_by_its_title_part(self):
+        conn = store()
+        conn.execute("INSERT INTO eu_texts (identifier, date, title, areas, matched_terms, tier, "
+                     "first_seen, last_seen, body_read) VALUES ('TA-9-2021-0315', '2021-06-24', "
+                     "'25th anniversary of the International Conference on Population and "
+                     "Development (ICPD25) (Nairobi Summit)', '[1, 2]', '[\"SRHR\"]', 1, "
+                     "'2026-12-15', '2026-12-15', '2026-12-15')")
+        label = ("25th anniversary of the International Conference on Population and Development "
+                 "(ICPD25) (Nairobi Summit) - B9-0360/2021 - \u00a7 5")
+        got = eu_rcv.classify(conn, TAX, WL, label, "2021-06-24")
+        self.assertEqual(got, ([1, 2], ["SRHR"], 1, "TA-9-2021-0315"))
+        self.assertIsNone(eu_rcv.classify(conn, TAX, WL, "Something else - B9-0001/2021 - Am 1",
+                                          "2021-06-24"))
+
+
 class PullTests(unittest.TestCase):
     def test_only_our_ground_is_stored_with_every_position(self):
         conn = store()
@@ -97,6 +113,24 @@ class PullTests(unittest.TestCase):
             log=lambda *a: None)
         self.assertEqual((read, gaps, done), (0, 0, True))
         self.assertFalse(any("2024-01-16" in u for u in client.asked))
+
+
+class TenthTermTests(unittest.TestCase):
+    """16 December 2026: the API listed only a handful of votes a sitting from
+    July to mid-December 2024, so the 10th term's annexes are read too."""
+
+    def test_a_10th_term_sitting_asks_its_own_annex_and_keys_its_votes_so(self):
+        conn = store()
+        client = Client()
+        eu_rcv.pull(conn, client, ["2024-09-19"], "2026-12-16", tax=TAX, wl=WL,
+                    log=lambda *a: None)
+        self.assertTrue(any("PV-10-2024-09-19-RCV" in u for u in client.asked), client.asked)
+        ids = [r[0] for r in conn.execute("SELECT vote_id FROM eu_divisions")]
+        self.assertTrue(ids and all(i.startswith("RCV-10-2024-09-19-") for i in ids), ids)
+
+    def test_the_term_turns_on_the_10th_terms_first_sitting(self):
+        self.assertEqual(eu_rcv.term_of("2024-04-25"), 9)
+        self.assertEqual(eu_rcv.term_of("2024-07-16"), 10)
 
 
 class OldAnnexTests(unittest.TestCase):

@@ -648,7 +648,9 @@ def parse_tas_votes(text):
 # --- The ACT: the daily Hansard PDF -------------------------------------------
 
 ACT_SKIP = re.compile(r"^PROOF\b|Legislative Assembly for the ACT|^P?\d{1,5}$")
-ACT_RESULT = re.compile(r"^Question resolved in the (affirmative|negative)", re.I)
+ACT_RESULT = re.compile(r"^(?:Question resolved in the (affirmative|negative)"
+                        r"|(?:Original question|Question|Amendments?|Motion)\b[^.]{0,60}?"
+                        r"(?:resolved in the (?:affirmative|negative)|agreed to|negatived)\.?\s*$)", re.I)
 
 
 def _act_names(frags):
@@ -661,7 +663,9 @@ def _act_names(frags):
             names[-1] = (names[-1][0], names[-1][1] + sep + text.strip(), x1)
         else:
             names.append((x0, text.strip(), x1))
-    return [(x0, re.sub(r"\s*-\s*", "-", t).strip()) for x0, t, _x1 in names if t.strip()]
+    # A title drawn as its own fragment ("Ms " then "Stephen") keeps its space.
+    return [(x0, re.sub(r"^(Mrs|Mr|Ms|Miss|Dr)(?=[A-Z])", r"\1 ", re.sub(r"\s*-\s*", "-", t).strip()))
+            for x0, t, _x1 in names if t.strip()]
 
 
 def act_vote_pages(page_texts):
@@ -695,8 +699,9 @@ def parse_act(rows, pages=None):
         threshold = None
         while j < len(lines) and j < i + 4:
             t, frags = lines[j]
-            a = re.search(r"Ayes[,:]\s*(\d+)", t)
-            n = re.search(r"Noes[,:]\s*(\d+)", t)
+            # "Ayes, 6  Noes, 15" (2024 on); "Ayes 16   Noes 9" (the older layout)
+            a = re.search(r"Ayes[,:]?\s*(\d+)", t)
+            n = re.search(r"Noes[,:]?\s*(\d+)", t)
             if a:
                 d["ayes"] = int(a.group(1))
             if n:
@@ -856,6 +861,49 @@ def qld_heading(before):
     return None
 
 
+QLD_FLAT_SIDE = re.compile(r"\b(AYES|NOES),\s*(\d+)\s*[—–-]")
+
+
+def _qld_flat_names(block):
+    """One side of the older layout (2012 to 2014): every member by surname,
+    no party groups, then 'Tellers: X, Y.' (the tellers count in the total)."""
+    names = []
+    for part in re.split(r"Tellers?\s*:", block):
+        part = re.split(r"(?<![A-Z])\.\s*(?:\n|$)", part.strip())[0]
+        for raw in part.split(","):
+            got = qld_name(raw)
+            if got:
+                names.append(got)
+    return names
+
+
+def _qld_flat_division(rest):
+    """A division in the older Record layout, 'AYES, 59— Bennett, ...
+    Tellers: Johnson, Menkens. NOES, 7— Byrne, ... Tellers: Miller, Scott
+    Resolved in the affirmative.' (16 December 2026: the 2010 to 2013
+    Records gave no divisions); None when it is not one."""
+    ayes_m = QLD_FLAT_SIDE.search(rest)
+    if not ayes_m or ayes_m.group(1) != "AYES" or ayes_m.start() > 4000:
+        return None
+    res = QLD_RESULT.search(rest, ayes_m.end())
+    if not res:
+        return None
+    body = rest[:res.start()]
+    noes_m = QLD_FLAT_SIDE.search(body, ayes_m.end())
+    if not noes_m or noes_m.group(1) != "NOES":
+        return None
+    pair_m = QLD_PAIR.search(body, noes_m.end())
+    votes = [(n, "aye", False) for n in _qld_flat_names(body[ayes_m.end():noes_m.start()])]
+    votes += [(n, "no", False) for n in _qld_flat_names(body[noes_m.end():pair_m.start() if pair_m else len(body)])]
+    pairs = []
+    if pair_m:
+        pairs = [x for x in (qld_name(y) for y in re.split(r",|;", pair_m.group(1).strip().rstrip("."))) if x]
+        votes += [(n, "pair", False) for n in pairs]
+    return {"result": "Resolved in the {0}".format(res.group(1).lower()),
+            "ayes": int(ayes_m.group(2)), "noes": int(noes_m.group(2)), "pairs": len(pairs) // 2,
+            "votes": votes}
+
+
 def parse_qld(page_texts):
     """[(iso date, division)] from a weekly Record of Proceedings (the
     page texts of src/prov_fetch.pdf_text split on its page marker). The
@@ -883,6 +931,11 @@ def parse_qld(page_texts):
         rest = text[m.end(1):m.end(1) + 9000]
         ayes_m = re.search(r"\bAYES,\s*(\d+)\s*:", rest)
         if not ayes_m or ayes_m.start() > 4000:
+            flat = _qld_flat_division(rest)
+            if flat:
+                flat.update(heading=qld_heading(text[max(0, start - 80000):start]),
+                            question=re.sub(r"\s+", " ", question).strip()[:400])
+                out.append((date, flat))
             continue
         res = QLD_RESULT.search(rest, ayes_m.end())
         if not res:
@@ -930,6 +983,7 @@ def parse_qld(page_texts):
 #     Question agreed to.
 
 NT_DIVIDED = re.compile(r"(?:Assembly|Committee) divided\s*:?", re.I)
+NT_TWO_SIDES = re.compile(r"^\s*(Ayes|Noes),?\s+(\d+)\s{2,}(Ayes|Noes),?\s+(\d+)\s*$", re.I)
 NT_SIDE = re.compile(r"^\s*(Ayes|Noes|Pairs?)\s*(\d+)?\s*$", re.I)
 NT_RESULT = re.compile(r"^\s*((?:Question|Motion|Amendment)s?\s+(?:agreed to|passed|negatived|"
                        r"not agreed to|defeated|lost)[^\n]*)", re.I)
@@ -1012,8 +1066,43 @@ def parse_nt_minutes(text):
             continue
         d = {"heading": _nt_heading(lines, i), "question": _nt_question(lines, i), "result": None,
              "ayes": None, "noes": None, "pairs": 0, "votes": []}
-        side, carry = None, None
+        side, carry, cols = None, None, None
         for ln in lines[i + 1:i + 80]:
+            two = NT_TWO_SIDES.match(ln)
+            if two:
+                # The 13th Assembly's layout (2018): 'Noes 16      Ayes 4', the
+                # two lists side by side under their heads.
+                first = "aye" if two.group(1).lower() == "ayes" else "no"
+                second = "aye" if two.group(3).lower() == "ayes" else "no"
+                d["ayes" if first == "aye" else "noes"] = int(two.group(2))
+                d["ayes" if second == "aye" else "noes"] = int(two.group(4))
+                cols, side = ((two.end(2) + two.start(3)) // 2, first, second), first
+                continue
+            if cols and NT_DIVIDED.search(ln):
+                break
+            if cols == "ended" and not NT_RESULT.match(ln):
+                continue               # pairs and notes after the lists, before the result
+            if cols and cols != "ended" and ln.strip() and not NT_RESULT.match(ln) and not NT_SIDE.match(ln):
+                split, left, right = cols
+                got = []
+                for part, who in ((ln[:split], left), (ln[split:], right)):
+                    for c in (x for x in re.split(r"\s{2,}", part.strip()) if x):
+                        n = nt_name(c)
+                        if n:
+                            got.append((n[0], who, n[1]))
+                        else:
+                            got = None
+                            break
+                    if got is None:
+                        break
+                if got:
+                    d["votes"] += got
+                    continue
+                if len(ln.strip()) <= 3:
+                    continue           # a page's stray mark ('T\\') between the lists
+                if d["votes"]:
+                    cols = "ended"
+                continue
             m = NT_SIDE.match(ln)
             if m:
                 word = m.group(1).lower()

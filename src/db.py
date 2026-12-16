@@ -1505,6 +1505,18 @@ CREATE TABLE IF NOT EXISTS la_votes (
   captured_at TEXT NOT NULL,
   PRIMARY KEY (division_id, member_name)
 ) WITHOUT ROWID;
+-- Members' words on our ground from the published transcripts of Plenary and
+-- Mayor's Question Time (16 December 2026, tools/la_pull.py): one row per
+-- turn that passage-matches the taxonomy.
+CREATE TABLE IF NOT EXISTS la_speeches (
+  id TEXT PRIMARY KEY,            -- 'la-speech:s108086-12' (document id, turn)
+  meeting_id INTEGER,             -- the meeting whose papers carried the transcript
+  dated TEXT,                     -- the meeting the transcript records
+  member_name TEXT NOT NULL,      -- normalised, as la_members
+  heading TEXT,
+  areas TEXT, matched_terms TEXT, excerpt TEXT, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
 -- Senedd roster from mySociety parlparse (the honest party source: the
 -- Senedd's own party pages sit behind a WAF that rejects our User-Agent, and
 -- parlparse is maintained, public and needs no games -- 96 members stamped
@@ -2670,6 +2682,7 @@ TABLES = (
     "la_items",
     "la_divisions",
     "la_votes",
+    "la_speeches",
     "uk_court_rulings",
     "member_aliases",
     "source_runs",
@@ -3333,6 +3346,8 @@ TABLES = (
     # (tools/ni_speeches.py, the history backfill).
     "ni_speeches",
     "ni_speech_reads",
+    "ni_committee_reads",
+    "uk_oral_evidence_reads",
     # Spain's written questions and debate interventions of earlier
     # legislatures, and what was read (tools/es_history.py, the history backfill).
     "es_hist_questions",
@@ -4001,7 +4016,16 @@ def init_db(conn):
   dated TEXT, person_id TEXT, speaker TEXT, heading TEXT,
   areas TEXT, matched_terms TEXT, excerpt TEXT, first_seen TEXT, last_seen TEXT);
 CREATE TABLE IF NOT EXISTS ni_speech_reads (
-  dated TEXT PRIMARY KEY, speeches INTEGER, ours INTEGER, read_on TEXT);""")
+  dated TEXT PRIMARY KEY, speeches INTEGER, ours INTEGER, read_on TEXT);
+-- Committee Official Reports read from the AIMS portal (tools/ni_committee_evidence.py,
+-- 16 December 2026): one row per report, so a re-run reads only new ones.
+CREATE TABLE IF NOT EXISTS ni_committee_reads (
+  agenda_id TEXT PRIMARY KEY, dated TEXT, committee TEXT, contributions INTEGER, ours INTEGER,
+  read_on TEXT);
+-- Westminster select committee transcripts read from the Committees API
+-- (tools/uk_oral_evidence.py, 16 December 2026): one row per transcript.
+CREATE TABLE IF NOT EXISTS uk_oral_evidence_reads (
+  oral_evidence_id TEXT PRIMARY KEY, dated TEXT, turns INTEGER, ours INTEGER, read_on TEXT);""")
     # Spain's written questions and debate interventions of earlier
     # legislatures, on our ground (tools/es_history.py, 23 October 2026).
     conn.executescript("""CREATE TABLE IF NOT EXISTS es_hist_questions (

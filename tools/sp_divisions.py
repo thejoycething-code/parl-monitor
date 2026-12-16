@@ -72,13 +72,14 @@ def member_index(conn):
     """'surname , forename' -> [(person_id, constituency)] from sp_members,
     with each member also under surname + first forename and under surname
     alone (fallbacks for the OR's other forms of a name)."""
-    index, short, surname = {}, {}, {}
+    index, short, surname, first = {}, {}, {}, {}
     for r in conn.execute("SELECT person_id, name, constituency FROM sp_members"):
         key = _norm_name(r[1])
         index.setdefault(key, []).append((str(r[0]), r[2] or ""))
         short.setdefault(_short(key), []).append((str(r[0]), r[2] or ""))
         surname.setdefault(key.partition(" , ")[0], []).append((str(r[0]), r[2] or ""))
-    return {"full": index, "short": short, "surname": surname}
+        first.setdefault(_short(key).partition(" , ")[2], []).append((str(r[0]), r[2] or ""))
+    return {"full": index, "short": short, "surname": surname, "first": first}
 
 
 def resolve_msp(index, n):
@@ -99,7 +100,45 @@ def resolve_msp(index, n):
     # is sp_members' 'Smith, Liz').
     same = [pid for pid, c in index["surname"].get(key.partition(" , ")[0]) or []
             if c and _norm_name(c) == seat]
+    if len(same) == 1:
+        return same[0]
+    if same:
+        return None
+    # A member printed under a former surname ('Don, Natalie' is sp_members'
+    # 'Don-Innes, Natalie'; 'Denham, Ash' is 'Regan, Ash'): the forename
+    # with the printed seat, when exactly one member of that forename sat
+    # for it.
+    same = [pid for pid, c in index.get("first", {}).get(
+                _short(key).partition(" , ")[2]) or []
+            if c and seat and _norm_name(c) == seat]
     return same[0] if len(same) == 1 else None
+
+
+def supersede_stale(conn, year, seen_keys):
+    """OR divisions of `year` no longer in the Report, each with a twin this
+    run did read (same day, counts and amendment): the Report was re-edited
+    and its contributions renumbered, so the old key is a second copy of
+    the same division (16 December 2026: 118 of March 2026, 97 on our
+    ground, none with a vote). Marked 'superseded' and taken off our
+    ground; never deleted. Returns how many were marked."""
+    marked = 0
+    for key, dated, vf, va, amd in conn.execute(
+            "SELECT key, dated, vote_for, vote_against, COALESCE(amendment_no, '') FROM sp_divisions "
+            "WHERE source='official-report' AND substr(dated, 1, 4)=? "
+            "AND COALESCE(roll_status, '') != 'superseded'", (str(year),)).fetchall():
+        if key in seen_keys:
+            continue
+        if conn.execute("SELECT 1 FROM sp_votes WHERE division_key=? LIMIT 1", (key,)).fetchone():
+            continue                # holds votes: left as it is
+        twins = [k for (k,) in conn.execute(
+            "SELECT key FROM sp_divisions WHERE source='official-report' AND key != ? AND dated=? "
+            "AND vote_for=? AND vote_against=? AND COALESCE(amendment_no, '')=?",
+            (key, dated, vf, va, amd)) if k in seen_keys]
+        if not twins:
+            continue
+        conn.execute("UPDATE sp_divisions SET roll_status='superseded', areas='[]' WHERE key=?", (key,))
+        marked += 1
+    return marked
 
 
 def main():
@@ -172,6 +211,7 @@ def main():
     or_stored = or_ours = sp_stored = 0
     roll_counts = {}
     or_voted = 0
+    superseded = 0
     index = member_index(conn)
     # votesmotion divisions by (date, for, against): an OR result with no
     # motion reference in its own line (the 2010-era layout) can still be a
@@ -192,6 +232,7 @@ def main():
             print("  [gap] OR divisions {0}: {1}".format(year, exc.cause))
             gaps += 1
             continue
+        seen_keys = {d.key for d in ordivs}
         for d in ordivs:
             if d.motion_ref:
                 continue        # duplicate of a votesmotion division
@@ -258,6 +299,8 @@ def main():
                     (datetime.date.today().isoformat(), "sp-or-rolls",
                      "{0} ({1}): printed roll does not fit the count; no names "
                      "stored".format(d.key, d.dated)))
+        if ordivs:
+            superseded += supersede_stale(conn, year, seen_keys)
         # SPEECHES from the same payload: one 65MB fetch serves both. Stored
         # only when a passage matches -- the ledger is engagement evidence
         # (~0.5% of contributions), never direction.
@@ -285,6 +328,9 @@ def main():
     print("{0} OR division(s) stored; {1} on our ground by bill heading; "
           "rolls {2}; {3} named vote(s) from the printed rolls.".format(
               or_stored, or_ours, roll_counts, or_voted))
+    if superseded:
+        print("{0} OR division(s) of an earlier edit of the Report, held again under a new id, "
+              "marked superseded and taken off our ground (kept).".format(superseded))
     print("{0} speech event(s) in the sp_events ledger (passage-matched; "
           "activity evidence, never direction).".format(sp_stored))
 

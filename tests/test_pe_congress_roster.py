@@ -273,6 +273,20 @@ class MissingFromTheSheetTests(unittest.TestCase):
         self.assertEqual(self.told(["CORDERO JON TAY"], ["m/cordero-l", "m/cordero-m"]), {})
         self.assertEqual(self.told(["COAGERO JON TAY"], ["m/cordero-m", "m/ayquipa"]), {"COAGERO JON TAY": "m/cordero-m"})
 
+    def test_a_sheet_with_one_gap_left(self):
+        bad = "A ashes, JULIA BENIGNA"
+        told = lambda names, missing: roster.whoever_is_left(names, set(missing), self.MEMBERS)
+        self.assertEqual(told([bad], ["m/ayquipa"]), {bad: "m/ayquipa"})
+        self.assertEqual(told([bad], ["m/ayquipa", "m/ascona"]), {})        # two gaps, one name
+        self.assertEqual(told([bad], ["m/ascona"]), {})                     # it is nearer to someone on the sheet
+        self.assertEqual(told(["zzzz qqqqq kkkkkk"], ["m/ascona"]), {})     # it says nothing
+
+    def test_two_given_names_only_one_member_has(self):
+        told = lambda names, missing: roster.by_given_names(names, set(missing), self.MEMBERS)
+        self.assertEqual(told(["pS%eo SNE. WALTER YONNI SI"], ["m/ascona"]), {"pS%eo SNE. WALTER YONNI SI": "m/ascona"})
+        self.assertEqual(told(["x, WALTER YONNI"], ["m/ayquipa"]), {})      # already on the sheet
+        self.assertEqual(told(["x, MARIA"], ["m/cordero-m"]), {})           # one given name is not enough
+
     def test_relink_by_sheet(self):
         conn = db.init_db(db.connect(":memory:"))
         pe_store.ensure_schema(conn)

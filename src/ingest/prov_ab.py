@@ -77,8 +77,13 @@ def _date(text, fmts):
 
 # -- listing ----------------------------------------------------------------
 
+# A day with a note under its date ("Speech from the Throne", "Supplementary
+# Supply Estimates") carries it inside the date's own div; the old pattern wanted
+# the div to close at once, so 13 such sittings (2015-2022) were never read
+# (16 December 2026).
 _VP_ITEM = re.compile(
-    r'<span class="rwd-hide">([^<]+)</span></div>\s*<div class="div2"><a[^>]*href="([^"]+_vp\.pdf)"')
+    r'<span class="rwd-hide">([^<]+)</span>(?:(?!</div>).)*</div>\s*'
+    r'<div class="div2"><a[^>]*href="([^"]+_vp\.pdf)"', re.S)
 
 
 def list_records(html):

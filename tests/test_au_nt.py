@@ -162,3 +162,50 @@ class FirstResultsFixTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OlderAssemblies(unittest.TestCase):
+    """16 December 2026: the Minutes before the 15th Assembly."""
+
+    def test_side_by_side_lists(self):
+        from src import au_states_votes as V
+        text = ("      Question put.\n      The Assembly divided:\n"
+                "              Noes 16              Ayes 4\n"
+                "              Ms Ah Kit            Mrs Finocchiaro\n"
+                "              Mr Costa             Mr Higgins\n"
+                "              Ms Fyles             Mrs Lambley\n"
+                "              Mr Gunner            Mr Mills\n"
+                "              Mr Kirby\n\n      Question negatived.\n")
+        (d,) = V.parse_nt_minutes(text)
+        self.assertEqual((d["ayes"], d["noes"]), (4, 16))
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "aye"],
+                         ["Mrs Finocchiaro", "Mr Higgins", "Mrs Lambley", "Mr Mills"])
+        self.assertIn("Mr Kirby", [n for n, v, _t in d["votes"] if v == "no"])
+        self.assertEqual(d["result"], "Question negatived")
+
+    def test_the_eleventh_assemblys_caps_heads_and_pairs(self):
+        from src import au_states_votes as V
+        text = ("      The Assembly divided (the Acting Speaker, Ms L. Walker, in the Chair) -\n\n"
+                "                    AYES, 10                                    NOES, 11\n\n"
+                "                Dr Burns                                    Ms Anderson\n"
+                "                Ms Walker                                   Mr Westra van Holthe\n"
+                "                                                            Mr Wood\n"
+                "      Pairs: Mr Hampton with Mrs Lambley.\n"
+                "             Mrs Aagaard with Mr Mills.\n"
+                "      Motion negatived accordingly.\n")
+        (d,) = V.parse_nt_minutes(text)
+        self.assertEqual((d["ayes"], d["noes"]), (10, 11))
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"],
+                         ["Ms Anderson", "Mr Westra van Holthe", "Mr Wood"])
+        self.assertEqual(d["result"], "Motion negatived accordingly")
+
+    def test_search_results_give_minutes_handles(self):
+        import au_states as S
+        got = S.nt_minutes_handles([
+            {"handle": "https://hdl.handle.net/10070/359647",
+             "title": "Minutes of Proceedings for Meeting 73 on Wednesday 28 November 2018"},
+            {"handle": "https://hdl.handle.net/10070/423460",
+             "title": "Minutes of Proceedings Day 2 - Tuesday 9 August 2011"},
+            {"handle": "https://hdl.handle.net/10070/780430",
+             "title": "Social Policy Scrutiny Committee, Annual Report 2018-20"}])
+        self.assertEqual(got, {359647, 423460})

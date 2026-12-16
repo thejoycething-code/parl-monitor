@@ -22,7 +22,8 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK debates TWFY backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-python3 tools/backfill_debates_twfy.py "${UK_DEBATES_FROM:-2010-01-01}" "${UK_DEBATES_TO:-$(date +%F)}" || rc=1
+python3 tools/backfill_debates_twfy.py "${UK_DEBATES_FROM:-2010-01-01}" "${UK_DEBATES_TO:-$(date +%F)}" \
+    ${UK_DEBATES_FOLDERS:+--folders "$UK_DEBATES_FOLDERS"} || rc=1
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc

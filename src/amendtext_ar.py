@@ -102,13 +102,31 @@ def part_of(title):
     return "articulo", int(got.group(3)), None
 
 
+REVISION = re.compile(r"(?i)siguiente\s+proyecto\s+de\s+ley\s+que\s+pas[oó]\s+en\s+revisi[oó]n")
+NEW_BILL = re.compile(r"PROYECTO\s*DE\s*LEY")
+SIGN_OFF = re.compile(r"(?i)\bSaludo\s+a\s+(?:la\s+se[ñn]ora\s+presidente|el\s+se[ñn]or\s+presidente|usted)")
+
+
 def bill_text(text):
     """The dictamen's bill: from its "PROYECTO DE LEY" to a minority
-    dictamen, the grounds or an annex; None when it is not there."""
+    dictamen, the grounds or an annex; None when it is not there.
+
+    A dictamen on a bill come from the Deputies (OD-78/2024, 16 December
+    2026) prints the Chamber's note "el siguiente proyecto de ley que pasó
+    en revisión" with the text voted, then senators' own bills: that text is
+    read, to the note's sign-off or the next bill. An OCR'd text layer may
+    run the words together ("PROYECTODELEY")."""
     t = RUNNING.sub(" ", " ".join((text or "").split()))
-    start = t.find("PROYECTO DE LEY")
-    if start < 0:
+    rev = REVISION.search(t)
+    if rev:
+        start = rev.start()
+        ends = [m.start() for m in (END.search(t, rev.end()), NEW_BILL.search(t, rev.end()),
+                                    SIGN_OFF.search(t, rev.end())) if m]
+        return t[start:min(ends) if ends else len(t)]
+    m = NEW_BILL.search(t)
+    if m is None:
         return None
+    start = m.start()
     end = END.search(t, start + 15)
     return t[start:end.start() if end else len(t)]
 
@@ -116,7 +134,8 @@ def bill_text(text):
 _HEAD = {
     "titulo": re.compile(r"\bT[ÍI]TULO\s+([IVXLC]+|\d+)\b"),
     "capitulo": re.compile(r"\bCAP[ÍI]TULO\s+([IVXLC]+|\d+)\b"),
-    "articulo": re.compile(r"(?i)\bART[ÍI]CULO\s+(\d+)\s*[°º]?\s*(?:bis\s*)?[-–.:]"),
+    # OCR reads the degree sign as %, *, ? or o ("Artículo 1%-", OD-78/2024)
+    "articulo": re.compile(r"(?i)\bART[ÍI]CULO\s+(\d+)\s*[°º%*?o]?\s*(?:bis\s*)?[-–.:]"),
 }
 
 
@@ -155,7 +174,7 @@ def find_part(bill, kind, number, within=None):
 
 class ArgentinaReader(amendtext.Reader):
     cc, table, key_col = "ar", "ar_divisions", "division_key"
-    version = "ar-2"
+    version = "ar-3"
 
     def __init__(self, client):
         self.client = client

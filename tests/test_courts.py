@@ -326,6 +326,23 @@ class PortugalTests(unittest.TestCase):
         listed, new, nread, ours, gaps = got
         self.assertEqual((listed, new, nread, gaps), (30, 0, 0, 1))
 
+    def test_past_year_lists_its_index_pages_and_reads_plenary_only(self):
+        import time
+        conn = store()
+        tax = courts.load_taxonomy("pt")
+        page = read("pt_landing.html").replace("2026", "2015")
+        client = FakeClient([("20150001-0100", page), ("2015", read("pt_acordao_2023_5.html"))])
+        got = self.mod.pull_year(conn, client, TODAY, tax, 2015, time.monotonic() + 60,
+                                 log=lambda *a: None)
+        listed, new, nread, ours, gaps, left = got
+        self.assertEqual((listed, new, gaps, left), (30, 30, 0, 0))
+        plen = conn.execute("SELECT COUNT(*) FROM pt_rulings WHERE lower(formation) LIKE 'plen%'"
+                            ).fetchone()[0]
+        self.assertEqual(nread, plen)
+        self.assertTrue(any("20150101-0200" in u for u in client.asked))   # walked to the empty page
+        # The weekly read leaves a past year's Secções to the backfill.
+        self.assertEqual(self.mod.to_read(conn, 50, "2025-01-01"), [])
+
 
 class EditionTests(unittest.TestCase):
     def _row(self, conn, cc, key, date, first_seen, areas="[2]", kind="ruling"):

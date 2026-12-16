@@ -84,6 +84,7 @@ step python3 tools/stats_watch.py
 step python3 tools/la_pull.py --gaps-ok # London Assembly: Members, Plenary votes, questions to the Mayor (13 Dec 2026)
 step python3 tools/uk_courts.py --gaps-ok # Scottish and NI court rulings (14 Dec 2026)
 step python3 tools/backfill_debates_twfy.py --days 21 # Westminster speeches the term search misses, from the Hansard scrape (15 Dec 2026)
+step python3 tools/uk_oral_evidence.py --days 21 --gaps-ok # select committee questioning, from the Committees API transcripts (16 Dec 2026)
 
 # The archive before the store: a store citing payloads the archive lacks is
 # the worse of the two failures. Both merge, never clobber.

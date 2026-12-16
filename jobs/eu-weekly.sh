@@ -38,7 +38,8 @@ rc=0
   # roll calls; exit 3 is gaps recorded (amendments with no English version yet).
   python3 tools/amendment_text.py --cc eu --budget-seconds 600 || [ $? -eq 3 ]
   python3 tools/eu_courts.py
-  python3 tools/eu_pqs.py
+  # Exit 3 is a gap recorded (the listing failed; 16 December 2026).
+  python3 tools/eu_pqs.py || [ $? -eq 3 ]
   # The Commission's answers to the questions on our ground (19 October 2026,
   # tools/pq_answers.py, src/pq_answers_eu.py); exit 3 is gaps recorded.
   python3 tools/pq_answers.py --cc eu --budget-seconds 300 || [ $? -eq 3 ]

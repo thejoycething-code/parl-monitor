@@ -139,6 +139,56 @@ def people_map(payload):
     return out
 
 
+WIKIDATA_URL = ("https://www.wikidata.org/w/api.php?action=wbgetentities&props=claims&format=json"
+                "&ids={0}")
+
+
+def missing_wikidata(payload, ids, start, end):
+    """Wikidata ids of people who sat between start and end but carry no datadotparl id.
+
+    16 December 2026: parlparse leaves the Parliament id off many MPs who left
+    in 2010 (Tom Harris, Anthony Steen, Denis MacShane), so their speeches and
+    questions came out as gaps. Wikidata's P10428 holds the same id."""
+    out, persons = {}, {q["id"]: q for q in payload.get("persons") or []}
+    for m in payload.get("memberships") or []:
+        pid = m.get("person_id")
+        if not pid or pid in ids or (m.get("start_date") or "") > end or (m.get("end_date") or "9999") < start:
+            continue
+        for ident in persons.get(pid, {}).get("identifiers") or []:
+            if ident.get("scheme") == "wikidata":
+                out[pid] = ident["identifier"]
+    return out
+
+
+def fill_from_wikidata(client, payload, ids, start, end):
+    """Add Parliament ids from Wikidata (P10428) for people parlparse leaves without one.
+
+    Returns the gaps (a failed batch is a gap, never a guess)."""
+    wanted = missing_wikidata(payload, ids, start, end)
+    by_q, gaps = {}, []
+    qids = sorted(set(wanted.values()))
+    for i in range(0, len(qids), 50):
+        batch = qids[i:i + 50]
+        try:
+            data = client.get_json(WIKIDATA_URL.format("|".join(batch)), "twfy", "wikidata-{0}".format(i // 50),
+                                   archive=False, timeout=60)
+        except FetchError as exc:
+            gaps.append("wikidata batch {0}: {1}".format(i // 50, exc.cause))
+            continue
+        for q, entity in (data.get("entities") or {}).items():
+            vals = {c["mainsnak"].get("datavalue", {}).get("value")
+                    for c in (entity.get("claims") or {}).get("P10428") or []}
+            vals.discard(None)
+            if len(vals) == 1:
+                by_q[q] = int(vals.pop())
+    added = {pid: by_q[q] for pid, q in wanted.items() if q in by_q}
+    ids.update(added)
+    for m in payload.get("memberships") or []:
+        if m.get("person_id") in added and m.get("id"):
+            ids[m["id"]] = added[m["person_id"]]
+    return gaps
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("start")
@@ -159,12 +209,13 @@ def main(argv=None):
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     try:
-        ids = people_map(client.get_json(PEOPLE_URL, "twfy", "people", archive=False,
-                                         timeout=180))
+        people = client.get_json(PEOPLE_URL, "twfy", "people", archive=False, timeout=180)
+        ids = people_map(people)
     except FetchError as exc:
         print("  [gap] parlparse people.json: {0}".format(exc.cause))
         return 1
     gaps, days, questions, ours, unmapped = [], 0, 0, 0, set()
+    gaps += fill_from_wikidata(client, people, ids, args.start, end)
     held = held_questions(conn) if args.after_api else set()
     dupes = 0
     resolved = {}

@@ -1325,6 +1325,8 @@ EXEMPT = {
     # 13 December 2026 (thread "Fill all remaining UK gaps"): written once per
     # meeting, question or amendment; a quiet week (recess) adds nothing, so a
     # date check would cry wolf. la_members above is the London heartbeat.
+    "la_speeches": "London Assembly Members' words on our ground from meeting transcripts, published with a "
+                   "later meeting's papers; recess weeks add none (la_members is the heartbeat)",
     "la_items": "London Assembly written answers, one row per question when a Mayor's Question Time report is "
                 "published; recess weeks add none (la_members is the heartbeat)",
     "la_divisions": "London Assembly plenary votes, one row per vote read from published minutes; weeks "
@@ -1550,6 +1552,9 @@ ON_DEMAND = {
                          "the Croatian Sabor's new sittings for the clip lane; never publishes the store",
     "Clip requests": "Mac Mini only (jobs/clip-requests.sh, daily 07:30 to 23:30, 29 November 2026): cuts "
                      "the clips staff ask for on the Key debate today page; never publishes the store",
+    "Argentina Diputados diarios backfill": "Mac Mini only, by hand (jobs/ar-wayback-diarios.sh, "
+                                            "16 December 2026): Diputados speeches from Wayback "
+                                            "copies of the Diario de Sesiones, 2010 on",
     "Argentina JGM informes backfill": "Mac Mini only, by hand (jobs/ar-jgm-backfill.sh, "
                                        "15 December 2026): the Jefe de Gabinete's informes 77 "
                                        "(2010) on from the Jefatura's own list",
@@ -1594,6 +1599,9 @@ ON_DEMAND = {
     "Argentina Wayback votes backfill": "Mac Mini only, by hand (jobs/ar-wayback-votes-backfill.sh, "
                                         "6 December 2026): Diputados roll calls 2019-20 from the Wayback "
                                         "Machine's copies of the Chamber's vote pages",
+    "ACT Wayback backfill": "Mac Mini only, by hand (jobs/au-act-wayback-backfill.sh, "
+                            "16 December 2026): ACT Assembly divisions 2010 on from the Wayback "
+                            "Machine's copies of the Assembly's daily Hansard PDFs",
     "Tasmania Wayback backfill": "Mac Mini only, by hand (jobs/au-tas-wayback-backfill.sh, "
                                  "2 December 2026): Tasmanian divisions from the Wayback Machine's copies "
                                  "of the Parliament's Votes and Proceedings and Hansard",
@@ -1848,6 +1856,12 @@ ON_DEMAND = {
                      "no cadence is expected.",
     "UK debates TWFY backfill": "run by hand on the Mac Mini (jobs/uk-debates-twfy-backfill.sh, "
                                 "Westminster speeches from the full Hansard scrape; 15 Dec 2026)",
+    "UK oral evidence backfill": "run by hand on the Mac Mini (jobs/uk-oral-evidence-backfill.sh, "
+                                 "select committee transcripts from the Committees API; 16 Dec 2026)",
+    "NI committee evidence backfill": "run by hand on the Mac Mini (jobs/ni-committee-evidence-backfill.sh, "
+                                      "NI committee Minutes of Evidence from the AIMS portal; 16 Dec 2026)",
+    "Senedd committees backfill": "run by hand on the Mac Mini (jobs/sd-committees-backfill.sh, "
+                                  "Senedd committee transcripts 2016 on; 16 Dec 2026)",
     "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
                                  "the Court's case pages 2009 on; 15 Dec 2026)",
     "Country courts backfill": "run by hand on the Mac Mini (jobs/country-courts-backfill.sh, "
@@ -1856,9 +1870,20 @@ ON_DEMAND = {
     "Swiss BGE backfill": "run by hand on the Mac Mini (jobs/ch-bge-backfill.sh, "
                           "15 December 2026): the Federal Court's leading decisions 2010 "
                           "to May 2025; no cadence is expected.",
+    "US courts backfill": "run by hand on the Mac Mini (jobs/us-courts-backfill.sh, "
+                          "16 December 2026): Supreme Court opinions OT2017-OT2023; "
+                          "no cadence is expected.",
+    "EU HUDOC backfill": "run by hand on the Mac Mini (jobs/eu-hudoc-backfill.sh, "
+                         "16 December 2026): Strasbourg judgments 2010 on from HUDOC's RSS "
+                         "feed; no cadence is expected.",
+    "EU CJEU backfill": "run by hand on the Mac Mini (jobs/eu-cjeu-backfill.sh, "
+                        "16 December 2026): Court of Justice judgments 2010 on from "
+                        "the Publications Office's open data; no cadence is expected.",
     "Swiss BGer backfill": "run by hand on the Mac Mini (jobs/ch-bger-backfill.sh, "
                            "16 December 2026): the Federal Court's judgments May 2025 to "
                            "June 2026 from entscheidsuche.ch; no cadence is expected.",
+    "Portugal courts backfill": "run by hand on the Mac Mini (jobs/pt-courts-backfill.sh, "
+                                "past years of the Tribunal Constitucional, 16 December 2026)",
     "UK courts backfill": "run by hand on the Mac Mini (jobs/uk-courts-backfill.sh, "
                           "14 December 2026): Scottish and NI court rulings back to 2010; "
                           "no cadence is expected.",

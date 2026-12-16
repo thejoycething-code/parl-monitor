@@ -186,6 +186,47 @@ class ParseTests(unittest.TestCase):
         self.assertEqual([(m.group(1)[:12], m.group(2)[:7]) for m in mr.old_votes(page)][-1],
                          ("en lo genera", "351 vot"))
 
+    def test_old_acta_purpose_before_the_name(self):
+        # 16 December 2026: "para presentar sus propuestas ... al diputado X" and
+        # "a la diputada X, del Partido Y, para referirse al artículo".
+        page = ("Cámara de Diputados del Congreso de la Unión, celebrada el jueves veinte de octubre de dos mil "
+                "once. Se aprobaron en lo general y en lo particular los artículos no reservados por 380 votos, "
+                "3 en contra. Se concedió el uso de la palabra para presentar sus propuestas de modificación a los "
+                "artículos reservados 2o. y 6o. transitorios al diputado Mario Alberto di Costanzo Armenta, del "
+                "Partido del Trabajo. En votación económica se desecharon. En votación nominal se aprobaron en lo "
+                "particular los artículos reservados 2o. y 6o. transitorios por 311 votos a favor; 56 en contra.")
+        b = mr.parse_acta(page, "2011-10-20")[0]
+        self.assertEqual([(v["favor"], v["contra"]) for v in b["votes"]], [(380, 3), (311, 56)])
+        self.assertEqual([(r["presenter"], r["party"], r["fate"]) for r in b["reservas"]],
+                         [("Mario Alberto di Costanzo Armenta", "Partido del Trabajo", "desechada")])
+
+    def test_spelled_tallies_with_accents_and_joined_tens(self):
+        self.assertEqual((mr.tally_of("trescientos cinco votos a favor, veintidós en contra y diecisiete "
+                                      "abstenciones", "x")["contra"]), 22)
+        self.assertEqual(mr.tally_of("trescientos sesenta votos a favor y cincuentainueve en contra", "x")["contra"],
+                         59)
+
+    def test_nominal_vote_on_one_reserva(self):
+        # 16 December 2026: the LXI voted some reservas nominally; SITL titles
+        # them "(... si se acepta la modificación propuesta ...)".
+        self.assertTrue(mr.is_reserva_vote("(en lo particular, el artículo 35, fracción VI, si se acepta la "
+                                           "modificación propuesta)"))
+        self.assertFalse(mr.is_reserva_vote("en lo particular los artículos reservados"))
+        page = ("Cámara de Diputados del Congreso de la Unión, celebrada el martes veinticinco de octubre de dos "
+                "mil once. Se da lectura a la propuesta de modificación al artículo treinta y cinco presentada por "
+                "la diputada Adriana Hinojosa Céspedes, del Partido Acción Nacional. En votación nominal se desecha "
+                "por ciento cincuenta votos a favor; ciento setenta y seis en contra, y una abstención. Se da "
+                "lectura a la propuesta de adición al artículo setenta y uno por el diputado Arturo Santana Alfaro "
+                "del Partido de la Revolución Democrática. En votación nominal se desecha por ciento sesenta y "
+                "cinco votos a favor; doscientos trece en contra.")
+        blocks = mr.parse_acta(page, "2011-10-25")
+        self.assertEqual([((b["votes"][0]["favor"], b["votes"][0]["contra"]), b["reservas"][0]["presenter"],
+                           b["reservas"][0]["fate"]) for b in blocks],
+                         [((150, 176), "Adriana Hinojosa Céspedes", "desechada"),
+                          ((165, 213), "Arturo Santana Alfaro", "desechada")])
+        divs = [{"division_key": "dip-61-1", "favor": 165, "contra": 211}]
+        self.assertEqual(mr.match(blocks[1], divs), "dip-61-1")
+
     def test_is_reserved_in_every_wording(self):
         # 15 December 2026: back to the LXI; mixed case, unaccented, one article.
         yes = ["X (EN LO PARTICULAR LOS ARTÍCULOS RESERVADOS, EN TÉRMINOS DEL DICTAMEN)",

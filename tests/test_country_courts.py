@@ -341,6 +341,9 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual(r["url"], "https://alkotmanybirosag.hu/ugyadatlap/?id=B139EF59DD213D0BC1257ADA00524EC0")
         self.assertEqual(rows[2]["formation"], "végzés")
         self.assertIsNone(hu.parse_case_db("<html>no list</html>"))
+        self.assertEqual(hu.case_key("600/B/2010. számú AB ügy"), "600/B/2010")   # the pre-2012 numbering
+        self.assertEqual(hu.case_key("IV/01451/2014. számú AB ügy"), "IV/1451/2014")
+        self.assertIsNone(hu.case_key("nincs"))
         # A deep --since reads the database a year at a time, skips cases already held,
         # and still reads the posts; an unreadable year is a gap, not a stop.
         client = FakeClient([("hatarozat_evszam=2012", xml), ("legfrissebb", text("hu_latest.html"))])

@@ -1555,8 +1555,11 @@ def reclassify(conn, tax=None, log=print, watch_path=None):
         conn.execute("UPDATE it_bills SET areas=?, matched_terms=?, tier=? WHERE bill_key=?",
                      (new, it_store.dumps((res.matched_terms or []) + (res.watchlist_hits or [])),
                       res.tier, key))
+    # Votes read from another legislature's record (tools/it_stenografici.py
+    # mark_wrong) stay off our ground.
     for key, title, bkeys, areas in conn.execute(
-            "SELECT division_key, title, bill_keys, areas FROM it_divisions").fetchall():
+            "SELECT division_key, title, bill_keys, areas FROM it_divisions "
+            "WHERE COALESCE(positions_source,'') != 'wrong legislature'").fetchall():
         own, combined = classify_division(conn, tax, wl, title, json.loads(bkeys or "[]"))
         new = it_store.dumps(combined)
         changed_d += new != (areas or "[]")

@@ -634,6 +634,8 @@ def same_people(conn):
     one person spelled two ways (module head)."""
     votes = dict(conn.execute("SELECT member_key, COUNT(*) FROM co_votes WHERE member_key LIKE 'camara/%' "
                               "GROUP BY member_key"))
+    learned = {r[0] for r in conn.execute("SELECT member_key FROM co_members WHERE chamber='camara' "
+                                          "AND source='gaceta-ocr'")}
     keys = sorted(r[0] for r in conn.execute("SELECT member_key FROM co_members WHERE chamber='camara'"))
     same = {}
     for i, a in enumerate(keys):
@@ -644,12 +646,16 @@ def same_people(conn):
                     wa == len(b.split()) and difflib.SequenceMatcher(
                         None, ta.replace(" ", ""), tb.replace(" ", ""), autojunk=False).ratio() >= SAME_PERSON):
                 continue
-            if not votes.get(a) or not votes.get(b):
+            # A spelling whose votes were moved already has none left; it is
+            # still the member's (its printed form must keep reading as them).
+            # Only a spelling learned from the registers may have none.
+            if not (votes.get(a) or votes.get(b)) or any(
+                    not votes.get(k) and k not in learned for k in (a, b)):
                 continue
             if conn.execute("SELECT 1 FROM co_votes x JOIN co_votes y ON x.division_key=y.division_key "
                             "WHERE x.member_key=? AND y.member_key=? LIMIT 1", (a, b)).fetchone():
                 continue
-            keep, drop = sorted((a, b), key=lambda k: (-votes[k], k))
+            keep, drop = sorted((a, b), key=lambda k: (-votes.get(k, 0), k))
             same[drop] = keep
     for k in list(same):                     # a chain of three spellings ends at one key
         seen = {k}

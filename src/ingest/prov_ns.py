@@ -205,7 +205,8 @@ def list_sessions(ctx):
 
 _ROW = re.compile(r"<tr[^>]*>(.*?)</tr>", re.S | re.I)
 _CELL = re.compile(r"<td[^>]*>(.*?)</td>", re.S | re.I)
-_SITTING_LINK = re.compile(r'<a href="([^"]*/house_[0-9a-z]+)"[^>]*>([^<]+)</a>', re.I)
+# '_' too: 4 November 2021 is linked as house_21_nov04, and was never read.
+_SITTING_LINK = re.compile(r'<a href="([^"]*/house_[0-9a-z_]+)"[^>]*>([^<]+)</a>', re.I)
 
 
 def list_records(html, base_url):

@@ -233,9 +233,15 @@ ACT_VOTES_PER_RUN = 4            # PDFs of about 1 MB
 # when one of them sat. A day that answers 404 for QLD_GIVE_UP_DAYS is
 # marked as not sitting.
 QLD_HANSARD = "https://documents.parliament.qld.gov.au/events/han/{year}/{ymd}_WEEKLY.pdf"
+QLD_WAYBACK = "https://web.archive.org/web/2026id_/{url}"   # its newest capture
 QLD_VOTES_PER_RUN = 6            # PDFs of 1 to 1.7 MB
 QLD_WINDOW_DAYS = 120
 QLD_GIVE_UP_DAYS = 14
+# The Records before 11 February 2014 print each side's surnames flat
+# ('AYES, 59— Bennett, ...'); days of them read before that layout's
+# parser (16 December 2026) are read again in a history read.
+QLD_OLD_LAYOUT_UNTIL = "2014-02-11"
+QLD_OLD_LAYOUT_PARSER = "2026-12-16"
 VOTES_WINDOW_DAYS = 400          # how far back a first read goes
 TAS_WINDOW_DAYS = 180
 TAS_GIVE_UP_DAYS = 21            # a House with no Hansard this long after a sitting day did not sit
@@ -1738,7 +1744,7 @@ def sa_history_listings(client, ctrl, root, since):
                 files += extra
             out.append({"files": files})
         # A Parliament older than the window: its successor began before `since`.
-        dates = [votes.iso_dmy_words(f.get("fileName")) for x in out[-len(sessions):]
+        dates = [sa_file_date(f.get("fileName")) for x in out[-len(sessions):]
                  for f in x["files"]]
         dates = [d for d in dates if d]
         if dates and min(dates) < since:
@@ -1746,11 +1752,44 @@ def sa_history_listings(client, ctrl, root, since):
     return out, truncated
 
 
+SA_NUMBERED_DATE = re.compile(r"(\d{1,2})\s*[._-]\s*(\d{1,2})\s*[._-]\s*(\d{4}|\d{2})(?!\d)")
+
+
+def sa_file_date(name):
+    """The sitting day of a library file name: 'Thursday 6 May 2010' (House),
+    or the Council's numbered names '178 - 27.11.2025', '101- 10.12.19',
+    '12 - 03_07_2012', '104 - 01 -03-2016', '45 - 15_09 _2016' (16 December
+    2026: the two-digit years and underscores had been read as no date, so
+    the Council's 2010 to 2022 Minutes were never listed)."""
+    name = name or ""
+    got = votes.iso_dmy_words(name)
+    if got:
+        return got
+    rest = re.sub(r"^\s*\d+\s*-?\s*", "", name)
+    m = SA_NUMBERED_DATE.search(rest)
+    if not m:
+        return None
+    day, month, year = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    year += 2000 if year < 100 else 0
+    try:
+        return datetime.date(year, month, day).isoformat()
+    except ValueError:
+        return None
+
+
+def sa_is_minutes(name):
+    """A Council file marked OD (its Order of the Day, the day's agenda) is
+    not the Minutes: never read as the day's record."""
+    return not re.search(r"(?:^|[\s_-])OD(?:\.pdf)?$", re.sub(r"\.pdf$", "", name or "", flags=re.I).strip())
+
+
 def sa_files(listing, since):
     """[(date, file id, file name)] of a session folder's PDFs on or after `since`."""
     out = []
     for f in (listing or {}).get("files") or []:
-        date = votes.iso_dmy_words(f.get("fileName"))
+        if not sa_is_minutes(f.get("fileName")):
+            continue
+        date = sa_file_date(f.get("fileName"))
         if date and date >= since and (f.get("fileExtension") or "").lower() == ".pdf" and f.get("id"):
             out.append((date, f["id"], f.get("fileName")))
     return sorted(out, reverse=True)
@@ -1998,6 +2037,14 @@ def pull_qld_votes(conn, client, today, tax, budget):
     from src.prov_fetch import pdf_text
     chamber = "Legislative Assembly"
     done = _days_read(conn, "qld")
+    if HISTORY_SINCE:
+        # Days of the older layout read before its parser (16 December 2026)
+        # stored no division: read again once.
+        for (d,) in conn.execute("SELECT date FROM aus_hansard_days WHERE state='qld' AND chamber=? "
+                                 "AND toc_id IS NOT NULL AND COALESCE(topics, 0)=0 AND date < ? "
+                                 "AND COALESCE(read_on, '') < ?",
+                                 (chamber, QLD_OLD_LAYOUT_UNTIL, QLD_OLD_LAYOUT_PARSER)).fetchall():
+            done.pop((d, chamber), None)
     give_up = _window_start(today, QLD_GIVE_UP_DAYS)
     read = ndiv = ours = gaps = 0
 
@@ -2015,9 +2062,21 @@ def pull_qld_votes(conn, client, today, tax, budget):
                     _mark_day(conn, "qld", date, chamber, None, today, 0)
                     conn.commit()
                 return False
-            _gap(conn, today, "Queensland Record of Proceedings {0}: {1}".format(date, _cause(e)))
-            gaps += 1
-            return False
+            raw = None
+            if HISTORY_SINCE and date < _window_start(today, QLD_WINDOW_DAYS):
+                # The document host down (504 all of 16 December 2026): the
+                # Wayback Machine's copy of the same file, in a history read.
+                try:
+                    raw = client.get_bytes(QLD_WAYBACK.format(url=url), FEED, "qld-hansard-wb-" + date,
+                                           archive=False)
+                    if not raw.startswith(b"%PDF"):
+                        raw = None
+                except FetchError:
+                    raw = None
+            if raw is None:
+                _gap(conn, today, "Queensland Record of Proceedings {0}: {1}".format(date, _cause(e)))
+                gaps += 1
+                return False
         try:
             divs = [d for _date, d in votes.parse_qld(pdf_text(raw).split("\n=====PAGE\n"))]
         except Exception as e:  # an unreadable PDF
@@ -2113,6 +2172,40 @@ def _pdftotext_layout(raw):
     return out.stdout.decode("utf-8", "replace")
 
 
+NT_TS_SEARCH = NT_TS + "/api/search"
+
+
+def nt_minutes_handles(results):
+    """Handles of the Minutes of Proceedings among a Territory Stories search's
+    results (titles 'Minutes of Proceedings for Meeting 73 on ...', 'Minutes
+    of Proceedings Day 2 - Tuesday 9 August 2011', drafts)."""
+    out = set()
+    for r in results or []:
+        title = (r.get("title") or "").strip()
+        m = re.search(r"/10070/(\d+)$", r.get("handle") or "")
+        if m and re.match(r"^(?:Draft )?Minutes of Proceedings\b", title, re.I):
+            out.add(int(m.group(1)))
+    return out
+
+
+def nt_search_minutes(conn, client, today, since):
+    """The history read (16 December 2026): the Minutes before the 15th
+    Assembly sit far below NT_TS_FLOOR among other records, so they are found
+    by the library's own search, a year at a time (it answers up to 1,000
+    results, the Minutes of a year among them)."""
+    found = set()
+    for year in range(int(since[:4]), int(today[:4]) + 1):
+        body = json.dumps({"search": {"query": '"Minutes of Proceedings" {0}'.format(year)}})
+        try:
+            data = client.post_json(NT_TS_SEARCH, body, FEED, "nt-ts-search-{0}".format(year))
+        except (FetchError, ValueError) as e:
+            _gap(conn, today, "NT Territory Stories search {0}: {1}".format(
+                year, _cause(e) if isinstance(e, FetchError) else e))
+            continue
+        found |= nt_minutes_handles((data or {}).get("results"))
+    return found
+
+
 def pull_nt_votes(conn, client, today, tax, budget):
     """The Legislative Assembly's divisions from the Minutes of Proceedings
     on Territory Stories: new handles from the sitemap (newest first, those
@@ -2151,6 +2244,10 @@ def pull_nt_votes(conn, client, today, tax, budget):
         except FetchError as e:
             _gap(conn, today, "NT Territory Stories sitemap shard {0}: {1}".format(k, _cause(e)))
             gaps += 1
+    if HISTORY_SINCE:
+        for h in nt_search_minutes(conn, client, today, HISTORY_SINCE):
+            if h not in seen:
+                cand.setdefault(h, 0)
     asked = 0
     for h in sorted(cand, reverse=True):
         if asked >= NT_TS_RECORDS_PER_RUN or budget.exhausted():

@@ -69,6 +69,9 @@ fi
 if [ "${MX_HISTORY_WHAT:-votes}" = "proposiciones" ]; then
   args=(--backlog-only --backlog-seconds "$BUDGET")
   [ -n "${MX_HISTORY_SHARD:-}" ] && args+=(--shard "$MX_HISTORY_SHARD")
+  # legislatures naming 61 (16 December 2026): back to the LXI's first day,
+  # whose anexos are archived raw and stay owed until their layout is read.
+  case " ${MX_HISTORY_LEGS:-} " in *" 61 "*) args+=(--floor 2009-09-01) ;; esac
   rc=0
   python3 tools/mx_gaceta.py "${args[@]}" || rc=$?
   if [ "$rc" -eq 3 ]; then

@@ -37,6 +37,16 @@ has no mark at all and is left out. The fourth, read by eye throughout, is the
 vote of 7 December 2022 that removed President Castillo, on a page scanned
 sideways: eight members without a mark and one row blacked out are left out.
 12 October 2023 and 7 March 2024 lacked one and two marks.
+15 and 29 April 2025 (five votes) lacked the last two to four, under the seal.
+18 December 2013, 8 and 15 March 2018 (four votes) and 15 November 2020 (two)
+were read by eye throughout. One member has no mark on each of the 2020 ones and
+is left out; the totals of 2013 leave out whoever presides.
+14 to 16 May, 5 and 18 September 2020 (eleven votes), 23 April, 14 May, 1 and 10
+June 2021, 6 June 2018 and 23 August 2011 lacked one to four marks each, or the
+marks ran into the names; members the May sheets leave without a mark are left out.
+17 December 2018 22:11 and 22 and 29 December 2020 (three) were finished the same way.
+2 August (three, the suspension of Martha Chávez), 10 November (five) and 15 December 2011 (nine), 19 December 2013 (eight, the food security law among them) and 4 February 2021 were read row by row the same way.
+29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
 import csv
@@ -82,7 +92,108 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/26127-38251-06624": ({"SI": 84, "NO": 0, "ABST": 1, "SR": 4, "AUS": 29, "LO": 6, "LE": 4, "LP": 1,
                                     "SUS": 0}, "15:20", 129),       # one seat was vacant
     "congreso/27182-40765-07025": ({"SI": 30, "NO": 29, "ABST": 1, "SR": 43, "AUS": 23, "LO": 0, "LE": 2, "LP": 1,
-                                    "SUS": 1}, "21:54", 130)}
+                                    "SUS": 1}, "21:54", 130),
+    "congreso/31349-47719-08629": ({"SI": 95, "NO": 0, "ABST": 0, "SR": 9, "AUS": 20, "LO": 1, "LE": 4,
+                                    "LP": 1, "SUS": 0}, "18:46", 130),
+    "congreso/31355-47797-08685": ({"SI": 91, "NO": 0, "ABST": 0, "SR": 1, "AUS": 27, "LO": 1, "LE": 6,
+                                    "LP": 4, "SUS": 0}, "16:57", 130),
+    "congreso/31355-47803-08691": ({"SI": 82, "NO": 1, "ABST": 0, "SR": 10, "AUS": 23, "LO": 4, "LE": 6,
+                                    "LP": 4, "SUS": 0}, "18:03", 130),
+    "congreso/31355-47805-08692": ({"SI": 81, "NO": 5, "ABST": 7, "SR": 2, "AUS": 20, "LO": 4, "LE": 7,
+                                    "LP": 4, "SUS": 0}, "18:30", 130),
+    "congreso/31355-47810-08696": ({"SI": 68, "NO": 0, "ABST": 22, "SR": 3, "AUS": 21, "LO": 4, "LE": 8,
+                                    "LP": 4, "SUS": 0}, "19:41", 130),
+    "congreso/sicr-2013-12-18-1321-p8": ({"SI": 81, "NO": 0, "ABST": 0, "SR": 3, "AUS": 28, "LO": 5, "LE": 2,
+                                         "REP": 8, "COM": 0, "JP": 0, "BAN": 0, "SUS": 2, "F": 0}, "13:21", 130),
+    "congreso/sicr-2020-11-15-1659-p3": ({"SI": 19, "NO": 99, "ABST": 1, "AUS": 7, "LE": 2}, "16:59", 129),
+    "congreso/sicr-2020-11-15-1738-p4": ({"SI": 99, "NO": 5, "ABST": 13, "AUS": 9, "LE": 2}, "17:38", 129),
+    "congreso/07276-11007-01377": ({"SI": 98, "NO": 0, "ABST": 0, "SR": 2, "AUS": 19, "LO": 8, "LE": 3,
+                                   "LP": 0, "SUS": 0}, "13:16", 130),
+    "congreso/07276-11011-01380": ({"SI": 94, "NO": 0, "ABST": 0, "SR": 5, "AUS": 12, "LO": 10, "LE": 9,
+                                   "LP": 0, "SUS": 0}, "18:09", 130),
+    "congreso/07273-10982-01360": ({"SI": 70, "NO": 23, "ABST": 11, "SR": 7, "AUS": 10, "LO": 6,
+                                   "LE": 3, "LP": 0, "SUS": 0}, "16:36", 130),
+    "congreso/07273-10986-01365": ({"SI": 79, "NO": 18, "ABST": 7, "SR": 2, "AUS": 11, "LO": 8, "LE": 5,
+                                   "LP": 0, "SUS": 0}, "19:08", 130),
+    "congreso/sicr-2020-05-15-0000-p4": ({"SI": 129, "NO": 0, "ABST": 0, "AUS": 0, "LE": 1}, None, 130),
+    "congreso/sicr-2020-05-15-0000-p5": ({"SI": 128, "NO": 0, "ABST": 0, "AUS": 0, "LE": 2}, None, 130),
+    "congreso/sicr-2020-05-15-0000-p6": ({"SI": 128, "NO": 0, "ABST": 0, "AUS": 0, "LE": 2}, None, 130),
+    "congreso/sicr-2020-05-15-0000-p8": ({"SI": 128, "NO": 0, "ABST": 0, "AUS": 0, "LE": 2}, None, 130),
+    "congreso/sicr-2020-05-16-0000-p5": ({"SI": 16, "NO": 49, "ABST": 59, "AUS": 0, "LO": 1, "LE": 2}, None, 127),
+    "congreso/sicr-2020-05-16-0000-p8": ({"SI": 22, "NO": 83, "ABST": 20, "AUS": 0, "LO": 1, "LE": 2}, None, 128),
+    "congreso/sicr-2020-05-16-0000-p9": ({"SI": 0, "NO": 111, "ABST": 15, "AUS": 0, "LO": 1, "LE": 2}, None, 129),
+    "congreso/sicr-2020-05-14-0000-p6": ({"SI": 129, "NO": 0, "ABST": 0, "AUS": 0, "LE": 1}, None, 130),
+    "congreso/sicr-2020-05-14-0000-p7": ({"SI": 115, "NO": 4, "ABST": 10, "AUS": 0, "LE": 1}, None, 130),
+    "congreso/sicr-2020-09-18-2025-p2": ({"SI": 89, "NO": 35, "ABST": 2, "AUS": 1, "LO": 1, "LE": 1}, "20:25", 130),
+    "congreso/sicr-2020-09-05-1121-p2": ({"SI": 115, "NO": 2, "ABST": 2, "AUS": 6, "LO": 2, "LE": 2}, "11:21", 130),
+    "congreso/sicr-2021-04-23-1609-p21": ({"SI": 84, "NO": 3, "ABST": 11, "SR": 7, "AUS": 17, "LO": 3, "LE": 3,
+                                          "LP": 1, "SUS": 1}, "16:09", 130),
+    "congreso/sicr-2021-05-14-0000-p48": ({"SI": 40, "NO": 50, "ABST": 21, "SR": 3, "AUS": 12, "LO": 1,
+                                          "LE": 2, "LP": 1, "SUS": 0}, "20:46", 130),
+    "congreso/sicr-2011-08-23-1949-p7": ({"SI": 111, "NO": 0, "ABST": 0, "SR": 2, "AUS": 5, "LO": 5, "LE": 5,
+                                         "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 1, "F": 0}, "19:49", 130),
+    "congreso/07317-11263-01557": ({"SI": 56, "NO": 0, "ABST": 4, "SR": 52, "AUS": 8, "LO": 9, "LE": 1,
+                                   "LP": 0, "SUS": 0}, "22:36", 130),
+    "congreso/sicr-2021-06-10-1049-p5": ({"SI": 101, "NO": 0, "ABST": 4, "SR": 5, "AUS": 18, "LO": 1, "LE": 1,
+                                         "LP": 0, "SUS": 0}, "10:49", 130),
+    "congreso/sicr-2021-06-01-1830-p26": ({"SI": 90, "NO": 15, "ABST": 1, "SR": 5, "AUS": 15, "LO": 2, "LE": 1,
+                                          "LP": 1, "SUS": 0}, "18:30", 130),
+    "congreso/sicr-2020-12-29-2102-p12": ({"SI": 92, "NO": 4, "ABST": 16, "AUS": 13, "LO": 2, "LE": 1, "LP": 1}, "21:02", 130),
+    "congreso/sicr-2020-12-29-2131-p13": ({"SI": 88, "NO": 5, "ABST": 14, "AUS": 18, "LO": 2, "LE": 1, "LP": 1}, "21:31", 130),
+    "congreso/sicr-2020-12-22-1140-p2": ({"SI": 116, "NO": 0, "ABST": 0, "AUS": 9, "LO": 2, "LE": 1, "LP": 1}, "11:40", 130),
+    "congreso/sicr-2018-12-17-2211-p39": ({"SI": 72, "NO": 0, "ABST": 1, "SR": 3, "AUS": 30, "LO": 11, "LE": 7,
+                                          "LP": 4, "SUS": 2}, "22:11", 130),
+    "congreso/sicr-2021-02-04-1500-p3": ({"SI": 117, "NO": 0, "ABST": 2, "AUS": 6, "LO": 1, "LE": 3}, "15:00", 130),
+    "congreso/sicr-2011-11-10-1813-p20": ({"SI": 48, "NO": 30, "ABST": 0, "SR": 1, "AUS": 26, "LO": 23,
+                                          "LE": 0, "SUS": 1}, "18:13", 130),
+    "congreso/sicr-2011-11-10-1044-p5": ({"SI": 76, "NO": 0, "ABST": 0, "SR": 6, "AUS": 23, "LO": 23, "LE": 0,
+                                         "SUS": 1}, "10:44", 130),
+    "congreso/sicr-2011-11-10-0000-p8": ({"SI": 77, "NO": 0, "ABST": 1, "SR": 10, "AUS": 16, "LO": 24,
+                                         "LE": 0, "SUS": 1}, "13:26", 130),
+    "congreso/sicr-2011-11-10-1644-p12": ({"SI": 76, "NO": 0, "ABST": 0, "SR": 4, "AUS": 23, "LO": 25, "LE": 0,
+                                          "SUS": 1}, "16:44", 130),
+    "congreso/sicr-2011-11-10-1759-p18": ({"SI": 3, "NO": 72, "ABST": 1, "SR": 3, "AUS": 26, "LO": 23, "LE": 0,
+                                          "SUS": 1}, "17:59", 130),
+    "congreso/sicr-2011-12-15-1334-p5": ({"SI": 73, "NO": 0, "ABST": 6, "SR": 2, "AUS": 31, "LO": 7, "LE": 7,
+                                         "SUS": 3}, "13:34", 130),
+    "congreso/sicr-2011-12-15-1714-p12": ({"SI": 106, "NO": 0, "ABST": 0, "SR": 1, "AUS": 7, "LO": 6, "LE": 6,
+                                          "SUS": 3}, "17:14", 130),
+    "congreso/sicr-2011-12-15-1718-p13": ({"SI": 107, "NO": 0, "ABST": 0, "SR": 0, "AUS": 7, "LO": 6, "LE": 6,
+                                          "SUS": 3}, "17:18", 130),
+    "congreso/sicr-2011-12-15-0000-p19": ({"SI": 72, "NO": 25, "ABST": 5, "SR": 4, "AUS": 7, "LO": 7, "LE": 6,
+                                          "SUS": 3}, "18:34", 130),
+    "congreso/sicr-2011-12-15-0000-p21": ({"SI": 69, "NO": 0, "ABST": 17, "SR": 6, "AUS": 16, "LO": 9, "LE": 9,
+                                          "SUS": 3}, "20:50", 130),
+    "congreso/sicr-2011-12-15-2104-p25": ({"SI": 74, "NO": 1, "ABST": 5, "SR": 5, "AUS": 23, "LO": 10, "LE": 8,
+                                          "SUS": 3}, "21:04", 130),
+    "congreso/sicr-2011-12-13-2113-p27": ({"SI": 91, "NO": 0, "ABST": 2, "SR": 2, "AUS": 14, "LO": 10, "LE": 7,
+                                          "SUS": 3}, "21:13", 130),
+    "congreso/sicr-2013-12-19-1217-p7": ({"SI": 48, "NO": 29, "ABST": 5, "SR": 3, "AUS": 27, "LO": 5, "LE": 2,
+                                         "REP": 8, "SUS": 1}, "12:17", 129),
+    "congreso/sicr-2013-12-19-1422-p10": ({"SI": 58, "NO": 5, "ABST": 20, "SR": 0, "AUS": 27, "LO": 6, "LE": 2,
+                                          "REP": 9, "SUS": 1}, "14:22", 129),
+    "congreso/sicr-2013-12-19-1428-p11": ({"SI": 56, "NO": 22, "ABST": 3, "SR": 2, "AUS": 27, "LO": 6, "LE": 2,
+                                          "REP": 9, "SUS": 1}, "14:28", 129),
+    "congreso/sicr-2011-12-15-0000-p35": ({"SI": 75, "NO": 1, "ABST": 3, "SR": 4, "AUS": 22, "LO": 13, "LE": 8,
+                                          "SUS": 3}, "21:49", 130),
+    "congreso/sicr-2011-12-15-2152-p36": ({"SI": 77, "NO": 0, "ABST": 1, "SR": 5, "AUS": 22, "LO": 13, "LE": 8,
+                                          "SUS": 3}, "21:52", 130),
+    "congreso/sicr-2013-12-19-1726-p13": ({"SI": 70, "NO": 1, "ABST": 4, "SR": 3, "AUS": 29, "LO": 8, "LE": 3,
+                                          "REP": 9, "SUS": 1}, "17:26", 129),
+    "congreso/sicr-2013-12-19-1741-p15": ({"SI": 36, "NO": 33, "ABST": 6, "SR": 3, "AUS": 31, "LO": 8, "LE": 3,
+                                          "REP": 7, "SUS": 1}, "17:41", 129),
+    "congreso/sicr-2013-12-19-2116-p21": ({"SI": 60, "NO": 11, "ABST": 6, "SR": 2, "AUS": 22, "LO": 8, "LE": 6,
+                                          "REP": 12, "SUS": 1}, "21:16", 129),
+    "congreso/sicr-2013-12-19-2235-p30": ({"SI": 60, "NO": 1, "ABST": 8, "SR": 1, "AUS": 30, "LO": 8, "LE": 6,
+                                          "REP": 13, "SUS": 1}, "22:35", 129),
+    "congreso/sicr-2013-12-19-2238-p31": ({"SI": 63, "NO": 6, "ABST": 1, "SR": 0, "AUS": 30, "LO": 8, "LE": 6,
+                                          "REP": 13, "SUS": 1}, "22:38", 129),
+    "congreso/sicr-2011-08-02-0000-p3": ({"SI": 36, "NO": 66, "ABST": 0, "SR": 2, "AUS": 19, "LO": 3, "LE": 3,
+                                         "SUS": 0}, "19:52", 130),
+    "congreso/sicr-2011-08-02-2135-p5": ({"SI": 36, "NO": 82, "ABST": 0, "SR": 0, "AUS": 7, "LO": 2, "LE": 2,
+                                         "SUS": 0}, "21:35", 130),
+    "congreso/sicr-2011-08-02-2138-p6": ({"SI": 72, "NO": 35, "ABST": 10, "SR": 1, "AUS": 7, "LO": 2, "LE": 2,
+                                         "SUS": 0}, "21:38", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
@@ -179,7 +290,10 @@ def _sheet(key, rows):
         totals, time = PRINTED[key]
         printed, members = dict(zip(CODES, totals)), sum(totals) + 1
     else:
-        n["SR"] = n.get("SR", 0) + n.pop("PRES", 0)
+        chair = n.pop("PRES", 0)
+        more = PRINTED_MORE.get(key)
+        if not (more and chair == 1 and {"SR", "AUS"} <= set(more[0]) and sum(more[0].values()) == more[2] - 1):
+            n["SR"] = n.get("SR", 0) + chair        # else the sheet's totals leave out whoever presides
         if key in PRINTED_2025:
             totals, time = PRINTED_2025[key]
             printed, members = dict(zip(CODES_2025, totals)), sum(totals)

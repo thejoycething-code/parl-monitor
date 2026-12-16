@@ -133,7 +133,11 @@ def main():
         print("  {0} {1} - {2}".format(r[0], (r[2] or "?")[:28],
                                        (r[1] or "")[:70]))
     conn.close()
-    return 0
+    # Exit 3 on a gap (16 December 2026): the history periods 2024 and 2025
+    # ran 5 and 23 seconds on 24 October, their listing failed, and exit 0
+    # marked them done with nothing stored (eu_pqs held no 2024 or 2025
+    # question). A gap now leaves the period partial, so the drain retries.
+    return 3 if gaps else 0
 
 
 if __name__ == "__main__":

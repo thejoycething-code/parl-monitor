@@ -229,7 +229,7 @@ class CleanUpTest(unittest.TestCase):
         self.assertEqual(jgm.latest_date_in_year(text, 2019, "2019-06-01"), "2019-05-01")
 
     def test_current(self):
-        self.assertTrue(jgm.current("130", {"reader": "jgm-2", "questions": 2613}))
+        self.assertTrue(jgm.current("130", {"reader": jgm.READER, "questions": 2613}))
         self.assertFalse(jgm.current("110", {"reader": "jgm-2"}))
         self.assertFalse(jgm.current("130", {"reader": "jgm-1"}))
 
@@ -260,4 +260,37 @@ class NMarkLayoutTest(unittest.TestCase):
 
     def test_short_read_is_redone(self):
         self.assertFalse(jgm.current("93", {"reader": "jgm-2", "questions": 4}))
-        self.assertTrue(jgm.current("130", {"reader": "jgm-2", "questions": 2613}))
+        self.assertTrue(jgm.current("130", {"reader": jgm.READER, "questions": 2613}))
+
+
+class IndexFirstLayoutTest(unittest.TestCase):
+    """N° 82-87 (2013-14): a topic index numbered 1..n, then the body from 1;
+    some answers printed far from their question (N° 84)."""
+
+    def test_index_then_body(self):
+        idx = "".join("{0}. TEMA {0}\n".format(n) for n in range(1, 30))
+        body = "".join("\n{0}. TEMA {0}\n¿Pregunta larga numero {0} sobre el asunto?\nRESPUESTA:\n"
+                       "Se informa {0}.\n".format(n) for n in range(1, 30))
+        items = jgm.parse_questions(idx + "\n\n" + body)
+        self.assertEqual(len(items), 29)
+        self.assertTrue(all(i["answer"] for i in items))
+
+    def test_anchored_out_of_order(self):
+        parts = []
+        for n in list(range(1, 15)) + list(range(30, 40)) + list(range(15, 30)):
+            parts.append("\n{0}) ¿Pregunta {0}?\nRESPUESTA:\nSe informa {0}.\n".format(n))
+        got = jgm.questions_anchored("".join(parts))
+        self.assertEqual(sorted(i["n"] for i in got), list(range(1, 40)))
+        self.assertEqual(got[0]["answer"], "Se informa 1.")
+
+    def test_redo_82_87(self):
+        self.assertFalse(jgm.current("87", {"reader": "jgm-3", "questions": 78}))
+        self.assertTrue(jgm.current("110", {"reader": jgm.READER, "questions": 377}))
+
+
+class PdfDateTest(unittest.TestCase):
+    def test_made_wins_in_its_year(self):
+        self.assertEqual(jgm.informe_date("sin fecha", "X", 2023, None, "2023-03-28"), "2023-03-28")
+
+    def test_remade_file_ignored(self):
+        self.assertEqual(jgm.informe_date("sin fecha", "X", 2014, None, "2016-10-31"), "2014-01-01")

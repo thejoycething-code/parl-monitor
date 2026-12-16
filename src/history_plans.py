@@ -463,7 +463,16 @@ VOTES = [
                                    ("sa", "dynamic-content-api.parliament.sa.gov.au", 2600),
                                    ("tas", "search.parliament.tas.gov.au", 2400),
                                    ("act", "www.hansard.act.gov.au", 900),
-                                   ("qld", "documents.parliament.qld.gov.au", 2500))),
+                                   ("qld", "documents.parliament.qld.gov.au", 2500))) + (
+             # 16 December 2026: the Northern Territory before the 15th Assembly.
+             # The Minutes of 2010 to 2024 are on Territory Stories far below
+             # the weekly's handle floor; the history read finds them by the
+             # library's search, a year at a time (about 50 sitting days a
+             # year, 12 days a run by default: --nt-days lifts it).
+             Period("nt-since-2010", "2010-01-01", "",
+                    ("tools/au_states.py", "--sources", "nt-votes", "--since", "2010-01-01",
+                     "--nt-records", "1500", "--nt-days", "200", "--budget-seconds", B), 3000,
+                    hosts=("territorystories.nt.gov.au",)),),
          hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au", "territorystories.nt.gov.au",
                 "ntdl-territorystories.s3.amazonaws.com", "www.parliament.vic.gov.au",
                 "dynamic-content-api.parliament.sa.gov.au", "search.parliament.tas.gov.au",
@@ -488,8 +497,8 @@ VOTES = [
          # The sitting year too (14 December 2026): the weekly looks back 60
          # days only, so with no period for it 2026's January to April were
          # never read (a dry run found 36 roll calls on our ground there).
-         + years("eu_rollcalls.py", lambda y, s0, e0: ["--year", str(y)], first=2019,
-                 per=600),
+         + years("eu_rollcalls.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
+                 first=2019, per=600),
          hosts=("data.europarl.europa.eu",)),
     Plan("es", "votes", "ready", "Congreso open data: votaciones day pages and vote files by legislature",
          "2012-01-11",
@@ -971,10 +980,12 @@ QUESTIONS = [
          "eu_pqs --year Y lists the year and reads each question's record (the title lives "
          "there), as the weekly does, keeping every row with its areas; --cap 3000 a run, so a "
          "year takes some four runs. Before the 9th term the API's holdings are unknown: the "
-         "plan starts in 2019, as the votes' does.",
+         "plan starts in 2019, as the votes' does. The current year is a period too (16 "
+         "December 2026): the weekly drains newest first at 300 a run, and January to March "
+         "2026 had not been reached.",
          periods=years("eu_pqs.py", lambda y, s0, e0: ["--year", str(y), "--cap", "3000",
                                                        "--budget-seconds", B],
-                       first=2019, last=int(TODAY[:4]) - 1, per=12000),
+                       first=2019, last=int(TODAY[:4]), per=12000),
          hosts=("data.europarl.europa.eu",)),
     Plan("es", "questions", "ready",
          "Congreso website initiative search (tipo 184, written questions), a legislature at a time",
@@ -1215,7 +1226,11 @@ SPEECHES += [
                           "--until", "2026-08-31", "--budget-seconds", B), 400),
                   Period("period-2020-2024-r2", "2020-08-16", "2024-08-15",
                          ("tools/do_chamber.py", "--only", "speeches", "--since", "2020-08-16",
-                          "--until", "2024-08-15", "--budget-seconds", B), 600)),
+                          "--until", "2024-08-15", "--budget-seconds", B), 600),
+                  # The old site's Actas, the Internet Archive's copies (16 December 2026).
+                  Period("copies", "2012-02-27", "2016-12-31",
+                         ("tools/do_wayback.py", "--only", "speeches", "--since", "2012-02-27",
+                          "--until", "2016-12-31", "--budget-seconds", B), 40, hosts=("web.archive.org",))),
          hosts=("www.diputadosrd.gob.do", "s-sil.camaradediputados.gob.do")),
     Plan("pe", "speeches", "ready", "Diario de los Debates, a sitting's HTML transcript or PDF", "1992",
          "pe_chamber: 3,268 sittings from December 1992 to July 2026, then the Senate's and the "
@@ -1260,8 +1275,12 @@ SPEECHES += [
          + tuple(Period("term-{0}-r2".format(t), s0, e0,
                         ("tools/at_chamber.py", "--only", "speeches", "--term", t, "--since", s0,
                          "--until", e0, "--budget-seconds", B), 3000)
-                 for t, s0, e0 in (("XXVII", "2019-10-23", "2024-10-23"), ("XXVI", "2017-11-09", "2019-10-22"),
+                 for t, s0, e0 in (("XXVIII", "2024-10-24", WEEKLIES_FROM),
+                                   ("XXVII", "2019-10-23", "2024-10-23"), ("XXVI", "2017-11-09", "2019-10-22"),
                                    ("XXV", "2013-10-29", "2017-11-08"), ("XXIV", "2008-10-28", "2013-10-28"))),
+         # 16 December 2026: the sitting GP had no "-r2" period, so its first year
+         # kept the old one-speech-per-sitting reading: 1 to 6 speeches a month on
+         # our ground from September 2024 to November 2025, against 20 to 35 before.
          hosts=("www.parlament.gv.at",)),
     Plan("it", "speeches", "ready", "Camera stenografici, a legislature at a time", "2008",
          "it_chamber --term N walks the legislature's sittings (MAX_WALK a run) from its first "

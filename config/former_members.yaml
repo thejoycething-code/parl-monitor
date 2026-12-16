@@ -10,17 +10,27 @@
 #       agrees on the 164 members of that term found in both; those of 2025-2030 likewise, from its 'Lista
 #       candidatas y candidatos habilitados' of 6 June 2025 (90 found in both, 90 agree)
 #   cl  the articles on ten senators the Senate's own votes name without a party; the
-#       month a senator changed party, where the day is not given, is left out
+#       month a senator changed party, where the day is not given, is left out; and for eleven
+#       senators of 2010-2014, LIII periodo legislativo del Congreso Nacional de Chile
 #   do  Cámara de Diputados de la República Dominicana (2020-2024)
 #   ec  Anexo:Asambleístas del primer, segundo, Tercer, cuarto, cuarto renovado and
 #       quinto período legislativo. Those elected for Alianza PAIS in 2017 who left
 #       with Rafael Correa are Revolución Ciudadana from 17 January 2018. A member the record
 #       prints under a fuller name ('Moncayo Paco Rosendo') stands under both.
+#       And the substitutes of 2012 on, under the party of the member whose seat number their own votes
+#       carry on the days that member did not vote (the Asamblea's votes; 16 December 2026): one member
+#       for three days in four at least, who never changed party; 23 of the 24 already known agree, the
+#       other being a joint Pachakutik and MPD list, so those two are left out for 2013-2017, as is
+#       Alianza PAIS after the split of January 2018. Seven members stand under the day they changed.
+#       'Cárdenas Espinoza Juan Carlos' is Juan Jorge: nobody else of those surnames voted in that term.
 #   gt  X Legislatura de Guatemala
 #   hn  List of members of the National Congress of Honduras, 2010-14 (en), with the deputies and
 #       substitutes only the Congreso's own voting board names (tools/hn_votes.py; 15 December 2026);
 #       Anexo:Diputados del Congreso Nacional de Honduras 2014-2018; and for
 #       2018-2022 El Heraldo's list of the 128 elected (4 December 2017)
+#   pe  Anexos: Congresistas por departamento (16 December 2026). Only the members whose group the
+#       Diario never prints and no other speech of theirs gives, most of whom had left it: under
+#       their list's full name, where a printed group is an abbreviation ('PP')
 #   uy  Anexo:XLIX Legislatura, both chambers (2020-2025); XLVIII, the deputies
 #       And the substitutes of 2020-2025, under the party of the deputy each was called in for
 #       ('convocándose al suplente siguiente, señor ...'): read in 216 Diarios of 2020 to 2024 on
@@ -540,6 +550,24 @@ cl:
   "2002-03-11/2026-03-10":
     "Partido Renovación Nacional":
       - "José García Ruminot"
+  "2010-03-11/2014-03-10":
+    "Partido Demócrata Cristiano":
+      - "Soledad Alvear Valenzuela"
+      - "Eduardo Frei Ruiz-Tagle"
+      - "Mariano Ruiz-Esquide Jara"
+      - "Hosain Sabag Castillo"
+    "Partido Socialista de Chile":
+      - "Camilo Escalona Medina"
+      - "Pedro Muñoz Aburto"
+    "Partido Radical Socialdemócrata":
+      - "José Antonio Gómez Urrutia"
+    "Partido Renovación Nacional":
+      - "Carlos Larraín Peña"
+    "Partido Unión Demócrata Independiente":
+      - "Jovino Novoa Vásquez"
+      - "Gonzalo Uriarte Herrera"
+    "Independiente":
+      - "Carlos Cantero Ojeda"
   "2018-03-11/2023-04-18":
     "Partido Socialista de Chile":
       - "Álvaro Elizalde Soto"
@@ -796,6 +824,47 @@ do:
 ec:
   "2021-05-14/2023-05-17":
     "Revolución Ciudadana":
+      - "Acosta Coloma Carlos Luis Francisco"
+      - "Aguinda Salazar Wilson Fermín"
+      - "Alay Sánchez Xiomara Lucía"
+      - "Alemán Mármol Mónica Rocío"
+      - "Alfonso Villón Daysee Janet"
+      - "Andagana Pacari Carmen Selena"
+      - "Arce Ruales Franklin Miguel"
+      - "Barros Delgado Felicia Emilia"
+      - "Bermudez Barahona Kelber Salvador"
+      - "Burgos Piza Tomás Israel"
+      - "Bustamante González María Trinidad"
+      - "Buñay Quichimbo Cristina Alexandra"
+      - "Chuquisala Pinza Diana Verónica"
+      - "Estarellas Solis Francisco Jose"
+      - "Flores Maggi Mateo Sebastián"
+      - "Girón Ramirez Andrea Katherine"
+      - "González Bernal Andrea Verónica"
+      - "Guerrero Calderón Margarita Del Cisne"
+      - "Herrera Montero Maria Cecilia"
+      - "Hidalgo Franco Francisco Alejandro"
+      - "Hinojosa Ruiz Emerson Stalin"
+      - "Kaviedes Ferrín José Víctor Eduardo"
+      - "Macías Castro Paola Karina"
+      - "Mendoza Andrade Guido Andrés"
+      - "Miranda Idrovo Jorge Ernesto"
+      - "Naranjo Alvarado Priscila Amapola"
+      - "Obando Chulde Yolanda Vanessa"
+      - "Paredes Burgos Mirian Viviana"
+      - "Paredes Piña Antonio Geovanny"
+      - "Paredes Villegas Víctor Geovanny"
+      - "Quevedo Pinta Jorge Ariel"
+      - "Robles Largo Magdalena De Jesús"
+      - "Rodríguez Suquilanda Evelin Elizabeth"
+      - "Romero Rodríguez Eleana Marianéz"
+      - "Rueda Aldaz Ana Gioconda"
+      - "Ruiz Guamán Alba Denis"
+      - "Ruiz Pozo Jorge Estuardo"
+      - "Torres Díaz Juan Carlos"
+      - "Trujillo Paez Wilman Paul"
+      - "Vera Aguiño Emily Johanny"
+      - "Vélez Vélez Jorge Erwin"
       - "Agualsaca Guamán José Clemente"
       - "Cabezas Castillo Janeth Paola"
       - "Corral Álava Raisa Irina"
@@ -852,6 +921,17 @@ ec:
       - "Palacios Zambrano Mónica Estefanía"
       - "Zambrano Valle Eduardo Mauricio"
     "Izquierda Democrática":
+      - "Ati Álvarez Mónica Elvira"
+      - "Carrillo López Verónica Emilia"
+      - "Espinosa Salazar Paul Andrés"
+      - "Espinoza Calderón Mayra Alejandra"
+      - "Morales Pazmiño Edisson Alejandro"
+      - "Pacheco Viteri Sherlin Coralia"
+      - "Pilozo Macías Johanna Monserrate"
+      - "Romero Caicedo Sebastián Marcos"
+      - "Sozoranga Quezada Darío Hernán"
+      - "Velásquez Zambrano María Teresa"
+      - "Villacreses Quevedo Joseph Giovanny"
       - "Andrade Muñoz Wilma Piedad"
       - "Jiménez Torres Bella Daniela"
       - "Onofa Cárdenas Daniel Sigrifredo"
@@ -871,6 +951,16 @@ ec:
       - "Ortiz Olaya Amada María"
       - "Frías Borja Edwin Ramiro"
     "CREO":
+      - "Arreaga Flores Diana Marisol"
+      - "Burgos Carrera Arianna Stephany"
+      - "Chachalo Alvear Abelardo Rodrigo"
+      - "Cruz Zambrano Carla Magaly"
+      - "Flores Aguirre Cristhian Estiven"
+      - "García Yagual Gloria Francisca"
+      - "Intriago Alvarado María Isabel"
+      - "Molina Pacheco Jorge Stiven"
+      - "Samaniego Cabrera Angel Benigno"
+      - "Álvarez López María Belén"
       - "Arias Arias Nathalie Andrea"
       - "Cordero Cuesta Ana Belén"
       - "Monge Ortega César Santiago"
@@ -888,6 +978,14 @@ ec:
       - "Maldonado Ontaneda Byron Vinicio"
       - "Flores Arroyo Juan Fernando"
     "Partido Social Cristiano":
+      - "Alarcon Campuzano Maria De Lourdes"
+      - "Almeida Morán Jenny Beatriz"
+      - "Alvarado López Edson Cristóbal"
+      - "Gaibor Monar Silvana Estefanìa"
+      - "Haon Zambrano Alisson Marcela"
+      - "Llamuca Cepeda Eriberto Rafael"
+      - "Pavón Suntaxi Miguel Ángel"
+      - "Pérez Serrano Marìa Bernarda"
       - "Kronfle Kozhaya Henry Fabián"
       - "Viteri Jiménez Nathalie María"
       - "Almeida Morán Luis Fernando"
@@ -908,6 +1006,24 @@ ec:
       - "Remache Moreno Simón Bolívar"
       - "Zambrano Azua Gruber Cesario"
     "Pachakutik":
+      - "Acaro Guamán Dennis Patricio"
+      - "Carlosama Chachalo Rosa Maria"
+      - "Carreño Chamba María Judith"
+      - "Castillo Cárdenas Kimberly Mishelle"
+      - "Chiguano Pastuña Luis Efrain"
+      - "Freire Villegas César Milton"
+      - "Granda Galan Gladys Johana"
+      - "Hidalgo Muñoz Max Alexander"
+      - "Ludeña Camacho Vicente Eduardo"
+      - "Medina Riofrio Irene Narcisa"
+      - "Noquez Carlosama Inti Rumiñahui"
+      - "Ortiz Gómez Elsa Marcia"
+      - "Raza Sunta Jorge Sebastián"
+      - "Rivadeneira González Erika Julyana"
+      - "Robles Bermello Lucía Sonia"
+      - "Saeteros Zamora María Lucila"
+      - "Tapia Mogrovejo Jhonny Marcelo"
+      - "Íñiguez Aguilar Marco Antonio"
       - "Quishpe Lozano Salvador"
       - "Sánchez Gallegos Bertha Patricia"
       - "Vanegas Cortázar Ricardo Xavier"
@@ -937,6 +1053,8 @@ ec:
       - "Enrriquez Jaya Isabel María"
       - "Maita Zapata Ángel Salvador"
     "Partido Socialista":
+      - "Jiménez Parra Daysi Guicela"
+      - "Robles López Carlos Ernesto"
       - "Villavicencio Valencia Fernando Alcibiades"
       - "Esparza Aguirre Diego Fernando"
     "MC25":
@@ -948,6 +1066,10 @@ ec:
     "MDS":
       - "Saquicela Espinoza Javier Virgilio"
     "Avanza":
+      - "Herrera Cedeño Georgina Verónica"
+      - "Mafla Gaona Ana Alexandra"
+      - "Troya Terranova Katherine Tatiana"
+      - "Valencia Valenzuela Freddy Netzer"
       - "Velasco Erazo Pedro Ramiro"
       - "Mendoza Hurtado Eduardo Israel"
     "MINGA":
@@ -968,9 +1090,14 @@ ec:
     "Acuerdo Ciudadano":
       - "Guamán Rivera Augusto Alejandro"
     "Tiempo de Cambio":
+      - "Palacios Zurita Wladimir Alexander"
+      - "Álvarez Vaca Ana María"
       - "Torres Cobo Luis Esteban"
   "2018-01-17/2021-05-13":
     "Izquierda Democrática":
+      - "Estrada Bonilla Carlos Román"
+      - "Ibarra González Sebastián"
+      - "Pesantez Salto Diana Elizabeth"
       - "Andrade Muñoz Wilma Piedad"
       - "Candell Soto Jaime Enrique Jimmy"
       - "Azuero Rodas Eliseo Alexis"
@@ -1020,9 +1147,11 @@ ec:
       - "Ortega Álvarez Carlos"
       - "Peña Pacheco Ximena Del Rocío"
     "MNJP":
+      - "Romero Haro Cristian Rodolfo"
       - "Burbano Montenegro Félix Fernando"
       - "Verdozoto Reinoso Rosa Isabel"
     "SUMA":
+      - "Salgado Rivadeneira Diego"
       - "Celi Santos Guillermo Alejandro"
       - "López Gómez de la Torre María Cristina"
       - "Larreátegui Fabara María Gabriela"
@@ -1032,6 +1161,7 @@ ec:
     "Fuerza Ecuador":
       - "Cuesta Concari María Mercedes"
     "Revolución Ciudadana":
+      - "Cárdenas Espinoza Juan Carlos"
       - "Durán Aguilar Liliana Elizabeth"
       - "Espinosa Andrade Augusto Xavier"
       - "Rivadeneira Burbano Gabriela Alejandra"
@@ -1065,6 +1195,21 @@ ec:
       - "Melo Garzón Esteban Andrés"
       - "Zambrano Valle Eduardo Mauricio"
     "Partido Social Cristiano":
+      - "Almeida Alarcón Karem Michelle"
+      - "García Espinel Kerly Beatriz"
+      - "Intriago Zambrano Fausto Patricio"
+      - "Jaramillo Zurita Paola Michael"
+      - "Lozano Garcia Bella Guillermina"
+      - "López Jiménez Mayling"
+      - "Manobanda Alvarez Jorge Enrique"
+      - "Muentes Alvarado Pablo Andres"
+      - "Narváez Mendieta Dalton Rafael"
+      - "Nuñez Manssur Luis Antonio"
+      - "Ordoñez Zambrano Sandra Del Rocío"
+      - "Oviedo Numerable Maura Del Carmen"
+      - "Rodríguez Cuesta Jorge Ignacio"
+      - "Saavedra Martínez Violeta Leonor"
+      - "Ugarte Henríquez José Fernando"
       - "Kronfle Kozhaya Henry Fabián"
       - "Marín Lavayen Dennis Gustavo"
       - "Reyes Hidalgo Cristina Eugenia"
@@ -1088,6 +1233,20 @@ ec:
       - "Terán Salcedo Ramón Fortunato"
       - "Torres Torres Luis Fernando"
     "CREO":
+      - "Arias Mancheno Angela Graciela"
+      - "Cabrera Mendoza Ketty Paquita"
+      - "Cedeño Loor Lenin Paúl"
+      - "Coronel Páez Oswaldo Marcelo"
+      - "Cuadro Gastezzi Deysi Maria"
+      - "Gallardo Cheme Carlos David"
+      - "Garzón Tabango Christian Alfredo"
+      - "Ochoa Maldonado Katty Magaly"
+      - "Ordoñez Quezada Andreina Silvana"
+      - "Salas Salas María Cecilia"
+      - "Sarzosa Benavides Juan Carlos"
+      - "Suárez Proaño Luis Fernando"
+      - "Vaca Quiñonez Sonia María"
+      - "Zárate Castro Jorge Eduardo"
       - "Montaño Valencia Mae"
       - "Gómez Alcívar Roberto Andrés"
       - "Minchala Murillo Rómulo Marcelo"
@@ -1115,6 +1274,8 @@ ec:
       - "Flores Vásquez Fernando Patricio"
       - "Suquilanda Valdivieso Byron Vinicio"
     "Unidad Primero":
+      - "Cedeño Zambrano Felisita Moncerrate"
+      - "Moreno Intriago Maria Luisa"
       - "Bergmann Reyna Carlos Alberto"
       - "Macías Ortega Wendy Elena Marisol"
       - "Zambrano Vera Mariano"
@@ -1123,8 +1284,13 @@ ec:
     "Ahora":
       - "Villamar Jácome Pedro Fabricio"
     "SIARI":
+      - "Arregui Sánchez Norma Ofelia"
       - "Pachala Poma Luis Alberto"
     "Pachakutik":
+      - "Bustamante Briceño Yony Esperanza"
+      - "Castro Mayancela Manuel María"
+      - "Suquilanda Lima Carmen Margarita"
+      - "Zapata Gómez Dalila Monserrath"
       - "Duchi Guamán María Encarnación"
       - "Corozo Ayoví Jorge Wilber"
       - "Olivo Pallo Jaime Fernando"
@@ -1132,12 +1298,15 @@ ec:
       - "Peñafiel Izquierdo Eddy Colon"
       - "Peña Ontaneda Elio Germán"
     "Movimiento Social Conservador del Carchi":
+      - "Paspuel García Rebeca Silvana"
       - "Cadena Huertas Francisco Javier"
     "Integración Democrática del Carchi":
+      - "Játiva Martínez Blanca Ruth"
       - "Yandún Pozo Cástulo René"
     "Cambio":
       - "Cruz Proaño Ludovico Israel"
     "Amauta Yuyay":
+      - "Agualsaca Zuña María Clementina"
       - "Curichumbi Yupanqui Pedro"
     "Movimiento Autonómico Regional":
       - "Sánchez Reyes Montgomery"
@@ -1146,25 +1315,56 @@ ec:
       - "Estupiñan Ortiz Boris Efrén"
       - "Gende Calazacon Ángel Mesías"
     "Partido Socialista":
+      - "Moncayo Espinosa José Francisco"
       - "Salgado Andrade Silvia Betzabeth"
     "Acción Regional por la Equidad":
       - "Arias Fernández Verónica Elizabeth"
     "Partido Sociedad Patriótica":
+      - "Bohórquez Pantoja Valeria Del Carmen"
       - "Solórzano Sarria César Fausto"
       - "Alarcón Guillin Fredy Oscar"
     "Unidos por Pastaza":
       - "Tello Benalcázar Raúl Estupiñan"
     "Frente de Lucha Ciudadana":
+      - "Reyes Lainez Ángela María"
       - "Cambala Montece Carlos Alberto"
     "Tiempo de Cambio":
+      - "Bonilla López Segundo Felipe"
       - "Torres Cobo Luis Esteban"
   "2017-05-14/2018-01-16":
     "Izquierda Democrática":
+      - "Estrada Bonilla Carlos Román"
+      - "Ibarra González Sebastián"
+      - "Pesantez Salto Diana Elizabeth"
       - "Andrade Muñoz Wilma Piedad"
       - "Candell Soto Jaime Enrique Jimmy"
       - "Azuero Rodas Eliseo Alexis"
       - "Guevara Lozada Flerida Yovana"
     "Alianza PAIS":
+      - "Alonso Fernández Félix Fredy"
+      - "Aspiazu Infante Carmen Marjorie"
+      - "Bastidas Guerra Brenda Daniela"
+      - "Cevallos Guevara Leslie Marcela"
+      - "Cárdenas Espinoza Juan Carlos"
+      - "Fuentes Naranjo Paulina Del Carmen"
+      - "García Martínez Ingrid Vanessa"
+      - "Grefa Avilez Flavio Patricio"
+      - "Hidalgo Jaramillo Edith Marlene"
+      - "Juca Salazar Mercedes Del Rocío"
+      - "Marquez Lopez Jose Lenin"
+      - "Moreno Chiriboga Amparo Diana"
+      - "Ordoñez Jaramillo Diana Marina"
+      - "Oviedo Enderica Daniela Nathaly"
+      - "Palacios Alejandro César Gustavo"
+      - "Parra Villacis Jonathan Emanuel"
+      - "Quindigalle Lictapuzon Guillermo Orlando"
+      - "Quishpi Vélez Luis Manuel"
+      - "Rodríguez Cedeño Rosa Elena"
+      - "Rodríguez Zambrano Diane Marie"
+      - "Ruiz Cedeño Ana Belén"
+      - "Salinas Ochoa Camilo Aurelio"
+      - "Suarez Huayamave Carlos Alberto"
+      - "Vegay Jipa Luz Aida"
       - "Bonilla Salcedo Viviana Patricia"
       - "Collaguazo Pilco Rodrigo"
       - "Durán Aguilar Liliana Elizabeth"
@@ -1241,9 +1441,11 @@ ec:
       - "Peña Pacheco Ximena Del Rocío"
       - "Zambrano Valle Eduardo Mauricio"
     "MNJP":
+      - "Romero Haro Cristian Rodolfo"
       - "Burbano Montenegro Félix Fernando"
       - "Verdozoto Reinoso Rosa Isabel"
     "SUMA":
+      - "Salgado Rivadeneira Diego"
       - "Celi Santos Guillermo Alejandro"
       - "López Gómez de la Torre María Cristina"
       - "Larreátegui Fabara María Gabriela"
@@ -1253,6 +1455,21 @@ ec:
     "Fuerza Ecuador":
       - "Cuesta Concari María Mercedes"
     "Partido Social Cristiano":
+      - "Almeida Alarcón Karem Michelle"
+      - "García Espinel Kerly Beatriz"
+      - "Intriago Zambrano Fausto Patricio"
+      - "Jaramillo Zurita Paola Michael"
+      - "Lozano Garcia Bella Guillermina"
+      - "López Jiménez Mayling"
+      - "Manobanda Alvarez Jorge Enrique"
+      - "Muentes Alvarado Pablo Andres"
+      - "Narváez Mendieta Dalton Rafael"
+      - "Nuñez Manssur Luis Antonio"
+      - "Ordoñez Zambrano Sandra Del Rocío"
+      - "Oviedo Numerable Maura Del Carmen"
+      - "Rodríguez Cuesta Jorge Ignacio"
+      - "Saavedra Martínez Violeta Leonor"
+      - "Ugarte Henríquez José Fernando"
       - "Kronfle Kozhaya Henry Fabián"
       - "Marín Lavayen Dennis Gustavo"
       - "Reyes Hidalgo Cristina Eugenia"
@@ -1276,6 +1493,20 @@ ec:
       - "Terán Salcedo Ramón Fortunato"
       - "Torres Torres Luis Fernando"
     "CREO":
+      - "Arias Mancheno Angela Graciela"
+      - "Cabrera Mendoza Ketty Paquita"
+      - "Cedeño Loor Lenin Paúl"
+      - "Coronel Páez Oswaldo Marcelo"
+      - "Cuadro Gastezzi Deysi Maria"
+      - "Gallardo Cheme Carlos David"
+      - "Garzón Tabango Christian Alfredo"
+      - "Ochoa Maldonado Katty Magaly"
+      - "Ordoñez Quezada Andreina Silvana"
+      - "Salas Salas María Cecilia"
+      - "Sarzosa Benavides Juan Carlos"
+      - "Suárez Proaño Luis Fernando"
+      - "Vaca Quiñonez Sonia María"
+      - "Zárate Castro Jorge Eduardo"
       - "Montaño Valencia Mae"
       - "Gómez Alcívar Roberto Andrés"
       - "Minchala Murillo Rómulo Marcelo"
@@ -1303,6 +1534,8 @@ ec:
       - "Flores Vásquez Fernando Patricio"
       - "Suquilanda Valdivieso Byron Vinicio"
     "Unidad Primero":
+      - "Cedeño Zambrano Felisita Moncerrate"
+      - "Moreno Intriago Maria Luisa"
       - "Bergmann Reyna Carlos Alberto"
       - "Macías Ortega Wendy Elena Marisol"
       - "Zambrano Vera Mariano"
@@ -1311,8 +1544,13 @@ ec:
     "Ahora":
       - "Villamar Jácome Pedro Fabricio"
     "SIARI":
+      - "Arregui Sánchez Norma Ofelia"
       - "Pachala Poma Luis Alberto"
     "Pachakutik":
+      - "Bustamante Briceño Yony Esperanza"
+      - "Castro Mayancela Manuel María"
+      - "Suquilanda Lima Carmen Margarita"
+      - "Zapata Gómez Dalila Monserrath"
       - "Duchi Guamán María Encarnación"
       - "Corozo Ayoví Jorge Wilber"
       - "Olivo Pallo Jaime Fernando"
@@ -1320,12 +1558,15 @@ ec:
       - "Peñafiel Izquierdo Eddy Colon"
       - "Peña Ontaneda Elio Germán"
     "Movimiento Social Conservador del Carchi":
+      - "Paspuel García Rebeca Silvana"
       - "Cadena Huertas Francisco Javier"
     "Integración Democrática del Carchi":
+      - "Játiva Martínez Blanca Ruth"
       - "Yandún Pozo Cástulo René"
     "Cambio":
       - "Cruz Proaño Ludovico Israel"
     "Amauta Yuyay":
+      - "Agualsaca Zuña María Clementina"
       - "Curichumbi Yupanqui Pedro"
     "Movimiento Autonómico Regional":
       - "Sánchez Reyes Montgomery"
@@ -1334,20 +1575,96 @@ ec:
       - "Estupiñan Ortiz Boris Efrén"
       - "Gende Calazacon Ángel Mesías"
     "Partido Socialista":
+      - "Moncayo Espinosa José Francisco"
       - "Salgado Andrade Silvia Betzabeth"
     "Acción Regional por la Equidad":
       - "Arias Fernández Verónica Elizabeth"
     "Partido Sociedad Patriótica":
+      - "Bohórquez Pantoja Valeria Del Carmen"
       - "Solórzano Sarria César Fausto"
       - "Alarcón Guillin Fredy Oscar"
     "Unidos por Pastaza":
       - "Tello Benalcázar Raúl Estupiñan"
     "Frente de Lucha Ciudadana":
+      - "Reyes Lainez Ángela María"
       - "Cambala Montece Carlos Alberto"
     "Tiempo de Cambio":
+      - "Bonilla López Segundo Felipe"
       - "Torres Cobo Luis Esteban"
   "2013-05-14/2017-05-13":
     "Alianza PAIS":
+      - "Alejandro Medina Cristina Soraya"
+      - "Alman Corozo Maria Del Carmen"
+      - "Anrrango Zambrano Gerardo Elias"
+      - "Astudillo Banegas Hernan Vinicio"
+      - "Barahona Revelo Anita Patricia"
+      - "Barriga Rocio"
+      - "Bombon Lopez Blanca Cecilia"
+      - "Cabrera Fajardo Segundo Cesar"
+      - "Cajas Arcos Paola De Los Angeles"
+      - "Cajas Lara Susana Valeria"
+      - "Calazacon Aguavil Maria Albertina"
+      - "Camacho Coloma Carlos Manuel"
+      - "Campoverde Calva Segundo Modesto"
+      - "Carrillo Crespo Hugo Fernando"
+      - "Casanova Cepeda Xavier Ivan"
+      - "Chamorro Hidalgo Yolanda Josefina"
+      - "Coello Jaramillo Diana Angelina"
+      - "Collaguazo Pilco Rodrigo"
+      - "Delgado Gutierrez Alexandra Isabel"
+      - "Estarellas Solis Francisco Jose"
+      - "Fares Guaillas Maria Sebastiana"
+      - "Galvan Gracia Maria Esperanza"
+      - "Garcia Pluas Beatriz Candelaria"
+      - "Granda Nixon Arlig"
+      - "Guaman Mayancela Maria Mercedes"
+      - "Guevara Alvarado Margarita Beatriz"
+      - "Gutierrez Moscoso Maria Eugenia"
+      - "Hermosa Acosta Monica Anabel"
+      - "Intriago Macias Carmen Elena"
+      - "Jaigua Alvarado Celia Maria"
+      - "Joniaux Blum Enrique Alejandro"
+      - "Landazuri Olmedo Ludis Claudina"
+      - "Loor Cevallos Jorge Sebastian"
+      - "Lopez Siguenza Rosita Paulina"
+      - "Macias Garcia Pedro Roberto Geovanny"
+      - "Marin Avila Mayte Soraya"
+      - "Marquez Lopez Jose Lenin"
+      - "Mejia Pluas Nilda Cecibel"
+      - "Montiel Arreaga Rosaisela De Las Mercedes"
+      - "Morales Pozo Lenin Alberto"
+      - "Moreno Chiriboga Amparo Diana"
+      - "Obando Morales Santa Felicita"
+      - "Ochoa Morante Manuel Alfredo"
+      - "Olaya Lider"
+      - "Ordoñez Almeida Fausto Efrain"
+      - "Ortiz Lara Leonardo"
+      - "Palacios Alejandro César Gustavo"
+      - "Paredes Benavides Lidia Victoria"
+      - "Pillajo Tuqueres Jenny Elizabeth"
+      - "Piñan Cajas Maria Alegria"
+      - "Ponce Rubio Elvia Azucena"
+      - "Pozo Castillo Rita Del Carmen"
+      - "Quimbiulco Bedon Lorena Gabriela"
+      - "Quinchiguango Gisela"
+      - "Quindigalle Lictapuzon Guillermo Orlando"
+      - "Quiroz Vallejo Hector Hugo"
+      - "Reyes Machuca Efren Rodrigo"
+      - "Rivas Alava Eliana Lisset"
+      - "Rodas Marca Carlos Eduardo"
+      - "Salazar Martinez Karina Maritza"
+      - "Salazar Paucar Margod Elisaved"
+      - "Sanchez Larrea Noryan Karina"
+      - "Sanchez Peralta Eduardo Jose"
+      - "Solorzano Aviles Francisco Marcelo"
+      - "Solorzano Manuel Antonio"
+      - "Subia Barreiro Bolivar Stalin"
+      - "Toalombo Chimborazo Jose Segundo"
+      - "Torres Pineda Clinton Eliud"
+      - "Tupiza Obando Carlos Rogelio"
+      - "Velastegui Ramos Leonardo Dario"
+      - "Villamar Casal Jose Leonidas"
+      - "Villon Pozo Luis Mariano"
       - "Gabriela Rivadeneira Burbano"
       - "Fernando Cordero Cueva"
       - "Alexandra Ocles Padilla"
@@ -1465,6 +1782,13 @@ ec:
       - "Dora Aguirre Hidalgo"
       - "Esteban Melo Garzón"
     "CREO":
+      - "Corral Davalos Patricio"
+      - "Lopez Andrade Jose Patricio"
+      - "Ludeña Sotomayor Cecilia Del Cisne"
+      - "Medina Tambaco Emily Jesus"
+      - "Plaza Cristina"
+      - "Puyol Cortez Jorge Luis"
+      - "Sivinta Taipe Walther Oswaldo"
       - "Mae Montaño Valencia"
       - "Patricio Donoso Chiriboga"
       - "Andrés Páez Benalcázar"
@@ -1477,6 +1801,15 @@ ec:
       - "Raúl Auquilla Ortega"
       - "Miguel Ángel Moreta Panchez"
     "Partido Social Cristiano":
+      - "Alava Vargas Olga Mercedes"
+      - "Cuellar Araujo Daniel Ernesto"
+      - "Lopez Cobo Maria Jose"
+      - "Martillo Guerrero Pedro Andres"
+      - "Muentes Alvarado Pablo Andres"
+      - "Poveda Saltos Yenny Maria"
+      - "Serrano Viteri Mercedes Maritza"
+      - "Torres Cobo Luis Esteban"
+      - "Yela Burgos Dayse Ines"
       - "Cynthia Viteri Jiménez"
       - "Alfredo Serrano Valladares"
       - "Henry Cucalón Camacho"
@@ -1488,6 +1821,11 @@ ec:
       - "Ramón Terán Salcedo"
       - "Luis Fernando Torres Torres"
     "Partido Sociedad Patriótica":
+      - "Aguinda Tapuy Diana Yolanda"
+      - "Alban Gallo Marina Elizabeth"
+      - "Castro Ajila Gladys Lucia"
+      - "Mera Rodriguez Maria Paulina"
+      - "Tamayo Peralvo Plinio Efrain"
       - "Gilmar Gutiérrez Borbúa"
       - "Luis Tapia Lombeyda"
       - "Paco Fierro Oviedo"
@@ -1502,16 +1840,28 @@ ec:
     "Partido Roldosista Ecuatoriano":
       - "Abdalá Bucaram Pulley"
     "Fuerza Ecuador":
+      - "Aguirre Rodriguez Francisco Xavier"
+      - "Macias Huerta Andrea"
       - "Grace Moreira Macías"
     "SUMA":
       - "Ramiro Aguilar Torres"
       - "José Francisco Guzmán Segovia"
     "Unidad Primero":
+      - "Mera Rivadeneira Maria Cecilia"
+      - "Moreno Intriago Maria Luisa"
+      - "Velez Marlene Margarita"
       - "Daniel Mendoza Arévalo"
       - "Ricardo Zambrano Arteaga"
       - "Carlos Bergmann Reyna"
       - "José Veliz Briones"
     "Avanza":
+      - "Aguas San Miguel Milton Camilo"
+      - "Andrade Solorzano Luis Alberto"
+      - "Arteaga Arteaga Zobeida Melina"
+      - "Gordillo Galarza Herminia Ines"
+      - "Hurtado Bravo Washington Omar"
+      - "Loyola Vasquez Ruth Elizabeth"
+      - "Soto Montalvo Alicia Magdalena"
       - "Gozoso Andrade Varela"
       - "Bayron Pacheco Ordóñez"
       - "Fanny Uribe López"
@@ -1522,8 +1872,11 @@ ec:
       - "Fabián Solano Moreno"
       - "Reyta Dahik Astudillo"
     "Integración Democrática del Carchi":
+      - "Landazuri Cordova Sandra Susana"
       - "René Yandún Pozo"
     "Movimiento Autonómico Regional":
+      - "Iñiguez Apolo Lenin Mauricio"
+      - "Vaca Cojitambo Elena Ana Del Rocio"
       - "Montgomery Sánchez Ordóñez"
       - "Rocío Valarezo Ordóñez"
     "Acción Regional por la Equidad":
@@ -1539,6 +1892,48 @@ ec:
       - "Rita Matías Apolinario"
   "2009-07-31/2013-05-13":
     "Alianza PAIS":
+      - "Almeida Manosalvas Maria Del Pilar"
+      - "Alvarez Monsalve Sandra Cecilia"
+      - "Alvear Brito Cesar Augusto"
+      - "Andrade Garcia Colon Enrique"
+      - "Arevalo Muñoz Cleopatra Esher"
+      - "Barriga Rocio"
+      - "Bolaños Guerra Ana Magda"
+      - "Bravo Ramirez Maria Lorena"
+      - "Briones Kusactay Odalia Leticia"
+      - "Brito Zuñiga Antonio Benigno"
+      - "Calispa Gonzalez Henry Miguel"
+      - "Carrasco Veintemilla Fabiola Isabel"
+      - "Castro Ponte Maria Del Rocio"
+      - "Cevallos Tejada Francisco Ramiro"
+      - "Conteron Albaran Georgina Sulay"
+      - "Falconi Garces Diego"
+      - "Garcia Aguila Marcos Marcelo"
+      - "Heredia Real Cristian Rolando"
+      - "Iza Robalino Jose Vicente"
+      - "Juez Juez Noelia Patricia"
+      - "Maldonado Castillo Elvis Alberto"
+      - "Ortega Mosquera Sonia Carmita"
+      - "Pabon Carrasco Consuelo Beatriz"
+      - "Paredes Avila Luis Eduardo"
+      - "Parrales Lucsiola Janet"
+      - "Parrales Torres Angel Eduardo"
+      - "Pulla Procel Enriqueta Maria"
+      - "Quiñonez Figueroa Washington Enrique"
+      - "Quiñonez Ocampo Julio César"
+      - "Reinoso Juan Carlos"
+      - "Robalino Vicente Alonso"
+      - "Rodriguez Quinde Yoly Patricia"
+      - "Salazar Paucar Margod Elisaved"
+      - "Sanchez Peralta Eduardo Jose"
+      - "Santos Pilay Damasio Martin"
+      - "Santos Valencia Rosa Esther"
+      - "Silva Maldonado Sofia Irene"
+      - "Ulquiango Tumbaco Juan Ulpiano"
+      - "Vallejo Alarcon Olga De Las Mercedes"
+      - "Villamar Falcon Giovanni Enrique"
+      - "Vintimilla Rodriguez Geovanny Enrique"
+      - "Viteri Mendoza Soraya Katherine"
       - "Fernando Cordero Cueva"
       - "Fernando Bustamante Ponce"
       - "Mercedes Diminich Sousa"
@@ -1604,6 +1999,19 @@ ec:
       - "Dora Aguirre Hidalgo"
       - "Washington Cruz Plaza"
     "Partido Sociedad Patriótica":
+      - "Bustamante Angel Roberto"
+      - "Coronel Vega Elfy Amada"
+      - "Gutierrez Gonzalez Alberto Antonio"
+      - "Layedra Pinos Ivan Marcelo"
+      - "Manzano Sanchez Carlos Julio"
+      - "Martinez Perea Gladys Yolanda"
+      - "Mendez Sanmartin Silvia Susana"
+      - "Moreno Samaniego Dolores Ildaura"
+      - "Proaño Martinez Cristian Mauricio"
+      - "Quintana Gavilanes Elvia Esther"
+      - "Richard Tirone Guillén Zambrano"
+      - "Vargas Sanchez Natalia Elizabeth"
+      - "Vayas Santamaria Mery Alicia"
       - "Gilmar Gutiérrez Borbúa"
       - "Julio Logroño Vivar"
       - "Gioconda Saltos Espinoza"
@@ -1625,6 +2033,13 @@ ec:
       - "Guido Vargas Ocaña"
       - "Juan Carlos López Velasco"
     "Partido Social Cristiano":
+      - "Chala Ruth"
+      - "Gonzalez Fatima Del Rocio"
+      - "Jalil Ripalda Guido Alex"
+      - "Martillo Guerrero Pedro Andres"
+      - "Mejia Alejandro Sonia Adela"
+      - "Portugal Suarez Jose Manuel"
+      - "Puyol Moscoso Viviana Lissette"
       - "Nicolás Lapentti Carrión"
       - "Scheznarda Fernández Doumet"
       - "Jorge Fadul Franco"
@@ -1638,6 +2053,13 @@ ec:
       - "Consuelo Flores Carrera"
       - "Leonardo Viteri Velasco"
     "PRIAN":
+      - "Bautista Quijije Alfredo"
+      - "Cueva Marcia"
+      - "Moreno Mackliff Cecilia"
+      - "Ostaiza Cedeño Juana Beatriz"
+      - "Ruiz Lacostte Ivette Veronica"
+      - "Travez Vizcaino Segunda Liliana"
+      - "Vergara Jose"
       - "Vicente Taiano Álvarez"
       - "Lenin Chica Arteaga"
       - "Luis Noboa Ycaza"
@@ -1647,10 +2069,18 @@ ec:
       - "Luis Morales Solís"
       - "Fernando Flores Vásquez"
     "Partido Roldosista Ecuatoriano":
+      - "Cevallos Capurro Denny Marely"
+      - "Mackay Leon Byron Oldemar"
+      - "Rodriguez Guillen Roberto Manabi"
       - "Abdalá Bucaram Pulley"
       - "Gabriela Pazmiño Pino"
       - "Saruka Rodríguez Félix"
     "Movimiento Popular Democrático":
+      - "Gonzalez Verdugo Carlos Homero"
+      - "Jacome Segovia Edgar Paul"
+      - "Jaramillo Jaramillo Cecilia Magdalena"
+      - "Proaño Vivar Cesareo Rider"
+      - "Zamora Mery"
       - "Jorge Escala Zambrano"
       - "María Molina Crespo"
       - "Francisco Ulloa Enríquez"
@@ -1664,36 +2094,101 @@ ec:
     "Movimiento Social Conservador":
       - "Edwin Vaca Ortega"
     "Izquierda Democrática":
+      - "Tenorio Valencia Yorinson Francisco"
       - "Leandro Cadena Villareal"
       - "Andrés Páez Benalcázar"
     "Amauta Yuyai":
+      - "Ponce Armijos Rosa Yolanda"
       - "Marco Murillo Ilbay"
       - "Marco Ramiro Murillo Ilbay"
     "Pachakutik":
+      - "Guayllas Gualan Rosa Delfina"
+      - "Hidrovo Tatiana"
+      - "Vega Vinces Julio Cesar"
       - "Lourdes Tibán Guala"
       - "Diana Atamaint Wamputsar"
       - "Magali Orellana Marquínez"
       - "Cléver Jiménez Cabrera"
     "Movimiento Autonómico Regional":
+      - "Burgos Villamar Dalton Alexis"
       - "Rocío Valarezo Ordóñez"
     "Movimiento Municipalista":
+      - "Bazurto Vinueza Martha Maribel"
+      - "Cerda Andy Rosa Leticia"
+      - "Chico Tamara"
+      - "Loyola Reinoso Maria Jacqueline"
       - "Alfredo Ortiz Cobos"
       - "Galo Vaca Jácome"
       - "Paco Moncayo Gallegos"
       - "Paco Rosendo Moncayo Gallegos"
       - "Jimmy Pinoargote Parra"
     "Conciencia Ciudadana":
+      - "Cruz Vaca Jeannine Del Cisne"
       - "Rafael Dávila Egüez"
     "Acción Regional por la Equidad":
       - "Nívea Vélez Palacio"
     "Manabí Primero":
+      - "Lopez Zambrano Alcides Javier"
       - "Ramón Vicente Cedeño Barberán"
     "Unidos por Pastaza":
+      - "Hernandez Guerrero Digna Larisa"
       - "Henry Cuji Coello"
     "Concertación":
       - "César Montúfar Mancheno"
   "2023-11-17/2025-05-13":
     "Revolución Ciudadana":
+      - "Abarca Cabrera Sonia Lizbeth"
+      - "Acuña Figueroa Joao Aarón"
+      - "Aguinda Cerda Saúl Rubén"
+      - "Alava Navarrete Damarys Juverlys"
+      - "Alay Sánchez Xiomara Lucía"
+      - "Albancando Lima Rosa Cecilia"
+      - "Andagana Pacari Carmen Selena"
+      - "Anrango Farinango Sairi David"
+      - "Arroyo Cabeza Jordan Josue"
+      - "Burgos Piza Tomás Israel"
+      - "Cabrera Calderon Olga Patricia"
+      - "Chicaiza Caillagua Cristian Fernando"
+      - "Chávez Valencia José Ricardo"
+      - "Clavijo López Edison Augusto"
+      - "Delgado Hurtado Hoover"
+      - "Diaz Asque Joseph Santiago"
+      - "Durán Aguilar Liliana Elizabeth"
+      - "Gomez Tipan Jonathan Rolando"
+      - "Gonzalez Ramirez Bryan Steveen"
+      - "Guasgua Montenegro Pablo Gabriel"
+      - "Gómez Ronquillo Walter Javier"
+      - "Hidalgo Franco Francisco Alejandro"
+      - "Hinojosa Choez Johnny Javier"
+      - "Jara Espinoza Gustavo Roberto"
+      - "Jurado Bambino José Fadul"
+      - "Jácome Benites Milena Cristina"
+      - "Lara Heras Silvana Katherine"
+      - "Macas Pacheco Jose Luis"
+      - "Medina Mera Victor Clemente"
+      - "Mendez Rivas Ramon Habacuk"
+      - "Miranda Idrovo Jorge Ernesto"
+      - "Montenegro Valencia Valeria Lizbeth"
+      - "Montoya Bajaña Karen Elizabeth"
+      - "Orellana Shonda Jheison Enrique"
+      - "Panezo Cedeño Florys Marena"
+      - "Pazmiño Chavez Ernesto Damian"
+      - "Plaza Rosales Shirley Del Rocío"
+      - "Potosi Tabango Karla Magaly"
+      - "Quijosaca Tipán Pedro José"
+      - "Quimis Vite Yngrid Patricia"
+      - "Quiroz Llumi José Leonardo"
+      - "Ramos Cáceres Daniel Gustavo"
+      - "Regalado Matute Karol Valentina"
+      - "Reina Chamorro Luis Eucevio"
+      - "Saant Juank Nanki Lauro"
+      - "Salazar Alvarado Rosa Lastenia"
+      - "Suarez Molina Justin Robinson"
+      - "Tirira Tirira Fernanda Alexandra"
+      - "Valdivieso Ortega Juan Emanuele"
+      - "Velasco Salazar Evelin Guadalupe"
+      - "Zambrano Arias Dayana Elizabeth"
+      - "Zambrano Chávez Evelyn Melissa"
       - "Correa Delgado Pierina Sara Mercedes"
       - "Tuala Muntza Segundo Eustaquio"
       - "Cabezas Castillo Janeth Paola"
@@ -1741,6 +2236,21 @@ ec:
       - "Palacios Zambrano Mónica Estefanía"
       - "Zambrano Valle Eduardo Mauricio"
     "Movimiento Construye":
+      - "Castillo Tumbaco Diana Estefania"
+      - "Elizalde Peralvo Alvaro Rodrigo"
+      - "Farías Vélez María Elizabeth"
+      - "Fonseca Ramos Jennypher Stefania"
+      - "Grefa Andy Alex Fabricio"
+      - "Idrovo Idrovo Carla Alexandra"
+      - "Loja Zhiminaicela Jhon Oswaldo"
+      - "Lopez Ruiz Betty Olilia"
+      - "Luces Martillo Enrique Leoncio"
+      - "Morejón Pérez Celso Salvador"
+      - "Piñeiros Bedón Doménica Cristina"
+      - "Procel Alarcon Carlos Andres"
+      - "Puertas Rosales Rosa Estela"
+      - "Serrano Cevallos María Casilda"
+      - "Triviño Aguayo Iris Estefanía"
       - "Carrillo Rosero Hernán Patricio"
       - "Moreno Félix Jaime"
       - "Salazar Cedeño Ingrid Catalina"
@@ -1756,6 +2266,17 @@ ec:
       - "Rueda Camacho Sandra Elizabeth"
       - "Gende Cordova Amy Yajanua"
     "Acción Democrática Nacional":
+      - "Andrade Santamaria Carmita Del Rocio"
+      - "Gonzales Buenaño Andrea Yolanda"
+      - "Heredia Vásquez Paula Vanessa"
+      - "Lemus Cañar Joselyn Elizabeth"
+      - "Montoya Tello Manuel Olmedo"
+      - "Morales Piedra Douglas Alexander"
+      - "Moreno Andrade Santiago Patricio"
+      - "Orellana Sánchez Carlos Alejandro"
+      - "Rojas Gonzaga Elsy Jenniffer"
+      - "Vaca Gutiérrez Cristóbal Rafael"
+      - "Zambrano Fernández Tamara Elizabeth"
       - "Morillo Solórzano Lourdes Nataly"
       - "Centeno Arteaga Valentina"
       - "Jaramillo Zurita Lucía Lizbeth"
@@ -1782,12 +2303,34 @@ ec:
       - "Bayas Uriarte Jadira del Rosario"
       - "Lavayen Tamayo Johnny Alfredo"
     "Avanza":
+      - "Alta Lima Lourdes Marisol"
+      - "Mafla Gaona Ana Alexandra"
+      - "Marcillo Ramos Johanna Paola"
       - "García Mejía Adriana Denisse"
       - "Velasco Erazo Pedro Ramiro"
       - "Posso Naranjo Lucía Anabelle"
     "Pueblo, Igualdad y Democracia":
+      - "Guarderas Celi Maria Antonieta"
       - "Moreno Encalada Arturo Germán"
     "Partido Social Cristiano":
+      - "Aviles Cercado Mirna Yalena"
+      - "Bajaña Noblecilla Diego Elias"
+      - "Basantes Humanante Ema Sabine"
+      - "Briones Vargas Andres Gustavo"
+      - "Burgos Triviño Karen Daniela"
+      - "Castro Garcia Maria Del Carmen"
+      - "García García Cinthia Gabriela"
+      - "Gilbert Febres Cordero Roberto Antonio"
+      - "Gonzalez Clequer Fernanda Estefania"
+      - "Guerra Zuñiga Rominna Mariella"
+      - "Marquez Celi Alfredo Nicanor"
+      - "Montaño Romero Jossue David"
+      - "Palacios Feijoo Ruddy Estefania"
+      - "Plua Santillan Rosa Victoria"
+      - "Santibañez Molina Isela Mariana"
+      - "Señalin Quichimbo Cristhian Gabriel"
+      - "Vallejo Avellan Maurchell Alberto"
+      - "Zambrano Zambrano George Michael"
       - "Kronfle Kozhaya Henry Fabián"
       - "Alarcón Campuzano María de Lourdes"
       - "Acaiturri-Villa Varas Jorge"
@@ -1807,46 +2350,124 @@ ec:
       - "Terán Barragán Johnny Enrique"
       - "Cruz Zambrano Carla Magaly"
     "SUMA":
+      - "Chavez Catuta Cristina Alejandra"
+      - "Heredia Jaramillo Mayte Alejandra"
+      - "Jumbo Quichimbo Gabriela Nicole"
+      - "Mantilla Cisneros Cesar Augusto"
       - "Subía Dávalos Karina del Carmen"
       - "Umajinga Guamán César"
       - "Dávila Egüez Rafael Antonio"
       - "Wisum Saant Payar Celestino"
       - "Cerda Tapuy Roberto Carlos"
     "Partido Sociedad Patriótica":
+      - "Benalcázar Rodríguez Pasionaria Del Rocio"
+      - "Bohorquez Romero Eugenia Del Rocío"
       - "Gutiérrez Borbúa Lucio Edwin"
     "Caminantes":
+      - "Bravo Alcivar Jorge Geovanny"
+      - "Cedeño Bazurto Yicely Nathaly"
+      - "Garzon León Natalia Carolina"
+      - "Sabando Parraga Diego Javier"
       - "Intriago Alcívar Jaminton Enrique"
     "Movimiento RETO":
       - "Berrezueta Carrión Leonardo Renato"
     "Pachakutik":
+      - "Caiza Asqui Angel Arturo"
+      - "Mariño Aman Wagner Eduardo"
+      - "Realpe Del Salto Dennys Alejandro"
       - "Yumbay Yallico Mariana"
       - "Tiupul Urquizo Carmen Yolanda"
       - "Abad Morocho Luzmila Mercedes"
       - "Baltazar Yucailla Rosa Cecilia"
     "MSCC":
+      - "Escobar Jácome Gimmy Gerardo"
       - "Moreta Terán Esperanza del Rocío"
     "Unidad Popular":
+      - "Garzon Rivera Mary Selenita"
+      - "Palacios Barriga Enma Rosana"
       - "Ugsha Toaquiza César Arturo"
     "PLAN":
+      - "Cabrera Chacón Sara Noemí"
       - "Vega Quezada Cristhian Antonio"
     "SUR":
+      - "Macas Poma Gina Elizabeth"
       - "Ordóñez Bravo Steven Leonardo"
     "AFE":
       - "Rodríguez Riofrío Carlos Alberto"
     "Unidos por Pastaza":
+      - "Miguez Gallardo Sandra Brigitte"
       - "Guevara Blaschke Jaime Patricio"
     "Semilla":
+      - "Ortiz Pasuy Damaris Priscila"
       - "Fernández Rosales Fausto Armando"
     "Creyendo en Nuestra Gente":
+      - "Ortega Alejandro Genesis Gabriela"
+      - "Sabando Elizalde Luis Joel"
+      - "Yugcha Corrales Damaris Nataly"
       - "Cisneros Granizo Patricio Benjamín"
     "Únete":
+      - "Borbor Rosales Grace Marie"
+      - "Ochoa Suárez Karla Piedad"
       - "Vera Palacios Otto Santiago"
     "Positivo":
+      - "Nogales Nogales Patricia Maricela"
       - "Benítez Calva Edgar Geovanny"
     "Sembramos Más":
+      - "Falconí Quiñonez Cristina Jesenia"
       - "Chávez Angamarca Amado Humberto"
+    "Independiente":
+      - "Pasquel Andrade María Teresa del Carmen"
   "2025-05-14/2029-05-13":
     "Acción Democrática Nacional":
+      - "Andrade Robles Boris Stalin"
+      - "Barahona Astudillo Maria Belen"
+      - "Bodero Bajaña Omar Josue"
+      - "Cabrera Lopez Blas Fernando"
+      - "Castillo Morales Carlos Arturo"
+      - "Cepeda Solis Paco Mateo"
+      - "Dávila Arteaga Carlos Andrés"
+      - "Falconí Lindao Carlos Faustino"
+      - "García Vallejo Jorge Andrés"
+      - "Giler Cedeño Francisco Zahid"
+      - "Gomez Arcos Rene Alfonso"
+      - "Gonzabay Perez Michelle Andrea"
+      - "Gualsaqui Farinango Inés Yolanda"
+      - "Guerrero Mena Juan Fernando"
+      - "Guevara Muñoz Carla Patricia"
+      - "Hidalgo Neira Rocio Mariela"
+      - "Jara Malla Anny Yomar"
+      - "Jativa Carrillo Edgar Joel"
+      - "Latacunga Pilatasig Melida Janeth"
+      - "Londoño Moreira Laura Cecilia"
+      - "Lopez Alvarado Leonardo Ronnie"
+      - "Lozano Chavez Wilson Adalberto"
+      - "Maldonado Grijalva David Andres"
+      - "Maldonado Grijalva Santiago Xavier"
+      - "Matovelle Vera Diego Fernando"
+      - "Moreno Herrera Leibniz Brandon"
+      - "Moreno Lascano Jose Alberto"
+      - "Moreno Wilches Maria De Lourdes"
+      - "Muñoz Cadena James Smith"
+      - "Nicolalde Vega Jéssica Juliana"
+      - "Oyarvide Soriano Andrea Nicole"
+      - "Pico Meza Evelyn Katherine"
+      - "Pino Florencia Bruno"
+      - "Recalde Vela Nathaly Silvana"
+      - "Reyes Ramirez Pamela Dayanara"
+      - "Rios Gonzalez Rebeca Del Carmen"
+      - "Romero Ordoñez Felix Dario"
+      - "Rosero Rosero Diego Bayardo"
+      - "Salazar Hernández Xavier Arturo"
+      - "Unda Vanegas Patricia Del Carmen"
+      - "Vallejo Muñoz Maria Fernanda"
+      - "Vargas Cabrera Yomira Anais"
+      - "Vega Correa Samir Fernando"
+      - "Velez Romero Yosselin Guadalupe"
+      - "Veloz Vivar Maria Paula"
+      - "Vera Zambrano Jose Fabian"
+      - "Villarreal Triviño Andres Enrique"
+      - "Zambrano Moreira Erick Damian"
+      - "Zapata Alban Luciana Salome"
       - "Azín Arce Annabella Emma"
       - "Olsen Peet Niels Anthonez"
       - "Burgos Carrera Arianna Stephany"
@@ -1928,6 +2549,59 @@ ec:
     "Movimiento RETO":
       - "Chávez Núñez del Arco Raúl Arturo"
     "Revolución Ciudadana":
+      - "Aguilar Muenala Gabriela Lizbeth"
+      - "Andrade Olvera Gitta Antonella"
+      - "Anrango Farinango Sairi David"
+      - "Barberan Torres Ruben Alberto"
+      - "Bayas Rea Henry Ariel"
+      - "Benites Donoso Andres Javier"
+      - "Bravo Mancilla Linda Grace"
+      - "Bravo Ruiz Ingrid Janeth"
+      - "Cabrera Chiriguayo Angelica Tatiana"
+      - "Camino Sanchez Clara Graciela"
+      - "Castillo Tamayo Leivis Jhanela"
+      - "Castro Pinargote Luis Miguel"
+      - "Cedeño Rodriguez Ronald Renato"
+      - "Chavez Iñiguez Miguel Angel"
+      - "Chicaiza Caillagua Cristian Fernando"
+      - "Chimarro Quishpe Segundo Gonzalo"
+      - "Cobo Ortiz Ligia Maria"
+      - "Cueva Gonzalez Joseph Wilton"
+      - "Cárdenas González Orfa Viviana"
+      - "Daquilema Marcatoma David Alberto"
+      - "Delgado Orlando César Antonio"
+      - "Diaz Iturre Gissela Esmeralda"
+      - "Gonzalez Uriarte Jeampier Mayoli"
+      - "Hinojosa Choez Johnny Javier"
+      - "Imbaquingo Tanicuchi Genesis Rosalia"
+      - "Iñiguez Macias Jean Bernardo"
+      - "Macias Moreira Karen Valeria"
+      - "Miranda Idrovo Jorge Ernesto"
+      - "Montaluisa Alquinga Ariana Belen"
+      - "Mullo Mullo Luis Alejandro"
+      - "Naranjo Silva Grace Adela"
+      - "Pacheco Vasquez Galo Patricio"
+      - "Palacios Muñoz Maria Noelia"
+      - "Parreño Silva Paquita Raquel"
+      - "Pogo Correa Yadira Alexandra"
+      - "Pucha Cofrep Katherine Amaya"
+      - "Quezada Kuja Rubi Daniela"
+      - "Reina Chamorro Luis Eucevio"
+      - "Rivas Nuñez Victor David"
+      - "Robles Largo Magdalena De Jesús"
+      - "Robles Villarreal Tanya Aracely"
+      - "Saguay Cordova Erika Daniela"
+      - "Salazar Alvarado Rosa Lastenia"
+      - "Sánchez Parraga Geovanny Fabian"
+      - "Tirira Tirira Fernanda Alexandra"
+      - "Torres Benalcazar Silvia Alexandra"
+      - "Torres Cabrera Ana Gabriela"
+      - "Verdesoto Paladines Ariel Steven"
+      - "Villaquiran Sotomayor Ana Maria"
+      - "Viteri Tassi Akangau"
+      - "Yaguache Torres Franklin Enrique"
+      - "Zúñiga Loja Juan Diego"
+      - "Álava Zambrano Danna Nicolle"
       - "Cabezas Castillo Janeth Paola"
       - "Lasso Mendoza Julio Vicente Patricio Xavier"
       - "Schettini Castillo Nelly Priscila"
@@ -1995,27 +2669,66 @@ ec:
       - "Díaz Asque Joseph Santiago"
       - "Muñoz Aroca Annie Christina"
     "Partido Social Cristiano":
+      - "Alarcon Campuzano Maria De Lourdes"
+      - "Sevilla Ching María José"
       - "Serrano Valladares Saadin Alfredo"
       - "Terán Barragán Johnny Enrique"
       - "Teran Laman Ana Belen"
     "Sí Podemos":
       - "Estrada Medranda Jaime David"
     "Pachakutik":
+      - "Barragan Najera Jossue Ignacio"
+      - "Flores Bolagay Marco Vinicio"
+      - "Valladares Viera Naomi Alejandra"
       - "Farinango Quilumbaquín Dina Maribel"
       - "Yumbay Yallico Mariana"
       - "Toapanta Jami Alex Fabricio"
     "SUR":
+      - "Tapia Freire Manuel De Jesus"
       - "Ordóñez Bravo Steven Leonardo"
       - "Imaicela Camacho Glenda Vanessa"
     "Partido Sociedad Patriótica":
+      - "Alvarez Uyaguari Lourdes Veronica"
       - "Jarrín Rivadeneira Edwin Estuardo"
     "Semilla":
+      - "Andino Cajas César Augusto"
       - "Acuña Vaca María Cristina"
     "Únete":
       - "Vera Palacios Otto Santiago"
       - "Pulley Iturralde Carlos Alfredo"
     "AC":
+      - "Obando Espinoza Elizabeth Wendy"
       - "Gonzaga Salazar Juan Marco"
+  "2023-11-17/2024-08-15":
+    "Acción Democrática Nacional":
+      - "Parra Villacís Jonathan Emanuel"
+  "2024-08-16/2025-05-13":
+    "Independiente":
+      - "Parra Villacís Jonathan Emanuel"
+  "2023-11-17/2024-09-09":
+    "Partido Social Cristiano":
+      - "Rogel Villacís José Lenín"
+  "2024-09-10/2025-05-13":
+    "Independiente":
+      - "Rogel Villacís José Lenín"
+  "2024-04-14/2025-05-13":
+    "Independiente":
+      - "Vargas Ocaña Guido Gilberto"
+  "2023-11-17/2024-04-13":
+    "Partido Social Cristiano":
+      - "Vargas Ocaña Guido Gilberto"
+  "2023-11-17/2025-04-14":
+    "Revolución Ciudadana":
+      - "Salazar Hidalgo Mónica de Jesús"
+  "2023-11-17/2025-01-21":
+    "Movimiento Construye":
+      - "Galarza Añazco Ana Mercedes"
+  "2025-01-22/2025-05-13":
+    "Independiente":
+      - "Galarza Añazco Ana Mercedes"
+  "2024-05-09/2025-05-13":
+    "Independiente":
+      - "Jiménez Vásquez María Fernanda"
 gt:
   "2024-01-14/2028-01-13":
     "VAMOS":
@@ -2705,6 +3418,51 @@ hn:
       - "Toribio Aguilera"
       - "Mario Ernesto Rivera Vásquez"
       - "German Leitzelar"
+pe:
+  "2001-07-27/2006-07-26":
+    "Perú Posible":
+      - "Jacques Rodrich Ackerman"
+      - "Edgar Villanueva Núñez"
+      - "Luis Guerrero Figueroa"
+      - "Luis Solari de la Fuente"
+      - "Ana Elena Townsend Diez Canseco"
+    "Solución Popular":
+      - "Alfredo González Salazar"
+    "Frente Independiente Moralizador":
+      - "Alcides Chamorro Balvín"
+      - "Heriberto Benítez Rivas"
+    "Unidad Nacional":
+      - "Rafael Valencia Dongo Cárdenas"
+    "Cambio 90-Nueva Mayoría":
+      - "Martha Lupe Moyano Delgado"
+      - "Martha Chávez Cossío de Ocampo"
+  "2006-07-27/2011-07-26":
+    "Unión por el Perú":
+      - "Carlos Alberto Torres Caro"
+      - "Rosa María Venegas Mello"
+      - "Washington Zeballos Gámez"
+  "2011-07-27/2016-07-26":
+    "Gana Perú":
+      - "Jaime Ricardo Delgado Zegarra"
+  "2016-07-27/2019-09-30":
+    "Peruanos por el Kambio":
+      - "Vicente Antonio Zeballos Salinas"
+      - "Roberto Gamaniel Vieira Portugal"
+    "Fuerza Popular":
+      - "Yeni Vilcatoma de la Cruz"
+    "Alianza para el Progreso del Perú":
+      - "Julio Pablo Rosas Huaranga"
+  "2020-03-16/2021-07-26":
+    "Partido Morado":
+      - "Francisco Rafael Sagasti Hochhausler"
+  "2021-07-27/2026-07-26":
+    "Partido Morado":
+      - "George Edward Málaga Trillo"
+      - "Flor Aideé Pablo Medina"
+    "Acción Popular":
+      - "Pedro Edwin Martínez Talavera"
+    "Renovación Popular":
+      - "Esdras Ricardo Medina Minaya"
 uy:
   "2015-02-15/2020-02-14":
     "Frente Amplio":

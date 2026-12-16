@@ -267,7 +267,7 @@ def heal_labels(conn, labels, label, known_events):
 
 
 def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None,
-         skip=None, only=None, max_events=None, sittings=None):
+         skip=None, only=None, max_events=None, sittings=None, budget=None):
     """(votes seen, matched, gaps).
 
     For the same-day vote brief (22 October 2026, src/vote_brief_sources.EU),
@@ -303,7 +303,16 @@ def pull(conn, client, today, log=print, days=None, refetch=False, on_day=None,
         # at the day that has just finished voting instead of re-walking a
         # 60-day window every Saturday.
         sittings = [(sid, d) for sid, d in sittings if d == on_day]
-    for sid, date in sittings:
+    for n, (sid, date) in enumerate(sittings):
+        # --year with a clock (16 December 2026): a year's roll calls take
+        # longer than one history run, and a run stopped from outside saved
+        # nothing, so 2024's September to November were never reached. Stop
+        # between sittings instead; held roll calls are skipped next run.
+        if budget is not None and budget.exhausted():
+            log("  " + budget.disclose("sittings ({0} still due, rest next run)".format(
+                len(sittings) - n), n))
+            pull.finished = False
+            break
         try:
             reply = client.get_json(RESULTS.format(sid), "eu-rollcalls", sid,
                                     archive=False)
@@ -454,8 +463,14 @@ def main():
         days = len(sittings)
     else:
         roster = refresh_roster(conn, client, today)
+    budget = None
+    if "--budget-seconds" in sys.argv:
+        from src import drain
+        budget = drain.Budget(float(sys.argv[sys.argv.index("--budget-seconds") + 1]))
+    pull.finished = True
     seen, matched, gaps = pull(conn, client, today, days=days,
-                               refetch="--refetch" in sys.argv, sittings=sittings)
+                               refetch="--refetch" in sys.argv, sittings=sittings,
+                               budget=budget)
     print("eu-rollcalls: {0} MEPs on the roster; {1} plenary votes in {2} "
           "days, {3} on our ground, {4} gap(s).".format(
               roster, seen, days, matched, gaps))
@@ -468,7 +483,7 @@ def main():
                       r["date"], r["label"][:70], r["favor"], r["against"],
                       r["abstention"], n))
     conn.close()
-    return 0
+    return 0 if pull.finished else 3
 
 
 if __name__ == "__main__":

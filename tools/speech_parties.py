@@ -20,16 +20,19 @@ from src import db, former_members  # noqa: E402
 def run(conn):
     """{country: speeches filled}"""
     import bo_chamber
+    import cl_chamber
     import co_chamber
     import pa_chamber
     import pe_chamber
     redated = bo_chamber.redate(conn)         # before the parties, which go by the date
-    out = {cc: former_members.fill(conn, cc) for cc in former_members.countries()}
+    joined = cl_chamber.join_stored(conn, cl_chamber.Roll(conn))
+    out = {cc: former_members.fill(conn, cc) for cc in former_members.countries() if cc != "pe"}
     out["co"] = co_chamber.fill_parties(conn, co_chamber.former_members())
     out["pa"] = pa_chamber.fill_parties(conn, pa_chamber.former_deputies())
     out["pe"] = pe_chamber.link_stored(conn, pe_chamber.rosters(conn))
-    out["pe groups"] = pe_chamber.fill_groups(conn)
-    out["bo dates"] = redated
+    out["pe groups"] = pe_chamber.fill_groups(conn)          # the group of the day, before the list they won on
+    out["pe elected"] = former_members.fill(conn, "pe")
+    out["bo dates"], out["cl members"] = redated, joined
     conn.commit()
     return out
 
