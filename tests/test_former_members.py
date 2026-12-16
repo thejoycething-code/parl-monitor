@@ -52,10 +52,22 @@ class FormerMembersTests(unittest.TestCase):
         ec = fm.load("ec")
         for name, date, party in (("Maita Zapata Áivcni", "2022-06-01", "Pachakutik"), ("Gudiño Mena Zobe,ida", "2014-05-06", "Alianza PAIS"),
                                   ("Samaniego Maigua Fré^nklin", "2018-05-31", "Revolución Ciudadana"),
-                                  ("Cárdenas Espinoza Juan Carlos", "2017-06-08", None),      # not Jorge Juan Cárdenas Espinosa
-                                  ("Carrión", "2017-09-07", None), ("Lopez Ruiz Betty Olilia", "2025-01-07", None)):
+                                  ("Cárdenas Espinoza Pablo Carlos", "2017-06-08", None),     # not Juan Jorge Cárdenas Espinoza
+                                  ("Carrión", "2017-09-07", None), ("Lopez Reyes Betty Olilia", "2025-01-07", None)):
             self.assertEqual(fm.misread(name, date, ec), party, name)
         self.assertEqual(fm.party_of("Moncayo Paco Rosendo", "2010-09-09", ec), "Movimiento Municipalista")
+
+    def test_the_fathers_surname_comes_first(self):
+        for name, date, party in (("Cordero Fernando", "2010-01-05", "Alianza PAIS"), ("Aguirre Fernando", "2010-01-05", "Partido Sociedad Patriótica"),
+                                  ("Cordero Fernando", "2020-01-05", None), ("Cordero", "2010-01-05", None)):
+            self.assertEqual(fm.surname_first(name, date, "ec"), party, name)
+
+    def test_ecuadors_substitutes(self):
+        ec = fm.load("ec")
+        for name, date, party in (("Miranda Idrovo Jorge Ernesto", "2024-05-16", "Revolución Ciudadana"), ("Cárdenas Espinoza Juan Carlos", "2017-06-08", "Alianza PAIS"),
+                                  ("Cárdenas Espinoza Juan Carlos", "2018-03-12", "Revolución Ciudadana"),
+                                  ("Parra Villacis Jonathan Emanuel", "2024-07-23", "Acción Democrática Nacional"), ("Parra Villacis Jonathan Emanuel", "2025-04-30", "Independiente")):
+            self.assertEqual(fm.party_of(name, date, ec), party, name)
 
     def test_fill_leaves_a_printed_party_alone(self):
         conn = db.init_db(db.connect(":memory:"))
