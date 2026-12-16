@@ -1300,7 +1300,7 @@ Each names its channel on its own website and streams its sittings there; one si
   (a sitting whose title carries no date isn't found).
 - **Mexico**: Yucatán, Guerrero and Baja California ("Se concede el uso de la voz al diputado X"), captioned. Baja California
   writes its days "Nov 26 2026".
-- Looked at and not built: Rio de Janeiro and Sergipe (the channel is the TV station's, with no sittings), Liguria (the Region's
+- Looked at and not built that day (several were built the next: see the section after next): Rio de Janeiro and Sergipe (the channel is the TV station's, with no sittings), Liguria (the Region's
   own events), Trento (conferences), Sonora (nothing since August 2026), Sardinia and Puglia (no streams kept). Puebla, Santa
   Catarina and Maranhão didn't answer or refused. Bremen is on Vimeo only; Navarra sits behind a bot check.
   Friuli Venezia Giulia's archive offers one-minute digests of the Aula. Salzburg, Vorarlberg and Puglia: see the next section.
@@ -1312,12 +1312,16 @@ Each names its channel on its own website and streams its sittings there; one si
 - **Tirol** (`ti_find`): www.tirol.gv.at/landtag/live/archiv, a page per half-day with a chapter per speaker.
 - **Puglia** (`pu_find`): SeduteOnline's transcript, a second on every segment. Surnames only, and only the sittings on its
   front page (about the last six): its search gave nothing for older days.
+- **Trento** (`tn_find`): a page per sitting, numbered in date order, whose schema.org data gives the film and a Clip per speech
+  ("Intervento DALDOSS CARLO (La Civica)", from and to). The day's page is found by halving. No name on screen.
 - **Geneva** (`ge_find`): every sitting since 2014 has a table of contents by the clock, speaker by speaker, and `VIDEO_END`, the
   clock when the film ends; the film's length gives its start.
 - **St. Gallen, Thurgau, Valais, Jura and Glarus** (src/recapp.py): the same Recapp archive as Zürich's, Bern's and
   Basel-Stadt's. Basel-Landschaft, Aargau and Appenzell Innerrhoden are on it with sound only; Luzern and Schwyz ask for a login.
 - **Vaud, Fribourg and Neuchâtel** (src/sonomix.py): whole sittings on www.sonomix.ch with chapters by agenda item only, so
-  heard on the Mini on first request and read for "la parole est à ...".
+  heard on the Mini on first request and read for "la parole est à ...". Whisper spells names by ear ("Mathilde Maranda" for
+  Marendaz), so a near surname counts when the first name or a title stands before it; the reply says how it was heard. A turn
+  also ends at the archive's next chapter.
 - On screen: the right name in Vorarlberg, Tirol, St. Gallen and Valais; no name is shown in Puglia, Geneva, Thurgau, Jura or
   Glarus, where the times are the archive's own.
 - Looked at and not built: Salzburg (the playlist is members' portraits of 2022; its plenary archive stops in 2022), Kärnten (the
@@ -1326,3 +1330,14 @@ Each names its channel on its own website and streams its sittings there; one si
 - The Câmara (Brazil) was read since 15 December in a way that took the chair's first handover and lost the second: "a palavra à
   deputada Soraia Santos. Antes da deputada Soraia Santos proferir seu parecer, solicito ... Deputada Soraia com a palavra".
   The clip was the chair's 24 seconds. A second handover to the same member within a minute is now where they start.
+
+## Nineteen more state assemblies in Brazil and Mexico, by name (16 December 2026)
+
+One sitting each was read for the chair's handover, and the sittings picked out of the channel by title.
+- **Brazil**: Maranhão, Acre, Amapá, Rio Grande do Norte, Santa Catarina and Sergipe, captioned; Alagoas, whose captions are
+  missing from the newest sitting, heard on request.
+- **Mexico**: Aguascalientes, Baja California Sur, Campeche, Chiapas, Coahuila, Colima, Estado de México, Puebla, Quintana Roo,
+  San Luis Potosí, Sonora and Tlaxcala, captioned.
+- Amapá, Campeche and Colima put no date in a title: the video's own date is used.
+- Looked at and not built: Roraima, Durango, Morelos, Nayarit and Tabasco (the chair's handovers can't be read from the captions),
+  Zacatecas (two handovers in a four-hour sitting, every title "Sesión Ordinaria"), Rio de Janeiro (digests only).
