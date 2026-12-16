@@ -31,7 +31,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 10 Dec 2026 | SI | FP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf) | prostitution and trafficking |
+| 10 Dec 2026 | SI | FP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf) | prostitution and trafficking |
 | 16 Oct 2025 | NO | FP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A LA MESA DIRECTIVA DEL CONGRESO DE LA REPUBLICA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F959FA145412595605258D250064D8D1/$FILE/Asis_y_vot_del_16-10-2025.pdf) · their vote meant: against that change to the order of business (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 6 Oct 2022 | SI | FP (at the vote) | [RECONSIDERACIÓN DE LA VOTACIÓN DE LA ADMISIÓN A DEBATE DE LA MOCIÓN 4171, QUE PROPONE CENSURAR A LA SEGUNDA VICEPRESIDENTA, CONGRESISTA DIG…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/DDF44B09D743B9A0052588DA005AAF1A/$FILE/Asis_vot_OFICIAL_06-10-22.pdf) | free speech and civil liberties, tier 1 |
 | 16 Mar 2022 | SI | FP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 1992, QUE PROPONE DECLARAR DE IMPORTANCIA E INTERÉS NACIONAL LA CONMEMORACIÓN DEL "DÍA DEL NIÑO POR NACER",…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F2F7A5E692A6C48E05258808001ABFD1/$FILE/asistencia-y-votaciones-OFICIALES-del-16-03-2022.pdf) | abortion, tier 1 |
@@ -44,7 +44,7 @@ Every vote:
 
 - **Plenary votes** (derived): cast a vote in 61 of 74 recorded vote(s) (12 absent, 1 present, not voting), 2026-08-05 to 2026-12-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

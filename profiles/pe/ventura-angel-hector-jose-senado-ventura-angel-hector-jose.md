@@ -43,9 +43,9 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 43 of 62 recorded vote(s) (13 absent, 2 excused or on leave, 4 present, not voting), 2026-06-11 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 53 of 74 recorded vote(s) (15 absent, 2 excused or on leave, 4 present, not voting), 2026-06-11 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -33,13 +33,13 @@ Other
 
 ### 🔒 Background / Context
 
-What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: APROBADO (last recorded event: 2026-08-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: Expediente de propuesta legislativa remitida al senado de la república (last recorded event: 2026-08-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA EL CÓDIGO PENAL PARA INCORPORAR LA EXPLOTACIÓN PARA LA COMISIÓN DE ACTIVIDADES DELICTIVAS COMO FINALIDAD DE LA TRATA DE PERSONAS Y ESTABLECER LA NO PUNIBILIDAD DE SUS VÍCTIMAS. (00094-2026-2031-CD)
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
-- Stage: APROBADO (2026-08-27)
+- Stage: Expediente de propuesta legislativa remitida al senado de la república (2026-08-27)
 - Next date: none published
 - 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -177,3 +177,4 @@ Changelog:
 - 2026-11-28 tools/country_briefs.py refreshed by the builder
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
 - 2026-12-12 tools/country_briefs.py refreshed by the builder
+- 2026-12-16 tools/country_briefs.py refreshed by the builder

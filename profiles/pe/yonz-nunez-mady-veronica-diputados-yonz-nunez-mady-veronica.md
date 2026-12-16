@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026); RP (first 17 November 2026, last 11 December 2026).
+- Recorded at votes in the store: RP (first 5 August 2026, last 29 October 2026); RP (first 10 November 2026, last 11 December 2026).
 
 ## Votes on our ground (1)
 
@@ -31,12 +31,14 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 10 Dec 2026 | SI | RP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf) | prostitution and trafficking |
+| 10 Dec 2026 | SI | RP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf) | prostitution and trafficking |
 
-## Bills and items on our ground they authored or introduced (9)
+## Bills and items on our ground they authored or introduced (11)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | PROPOSICIÓN LEGISLATIVA QUE MODIFICA LOS ARTÍCULOS 20-A Y 23 DE LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA… | 01157-2026-2031-CD | author | sex-based rights |
+| 14 Dec 2026 | PROPOSICIÓN LEGISLATIVA QUE INCORPORA EL CAPÍTULO IX DE LA LEY 28189, LEY GENERAL DE DONACIÓN Y TRASPLANTE DE ÓRGANOS Y/O TEJIDOS HUMANOS,… | 01151-2026-2031-CD | author | organ donation |
 | 10 Dec 2026 | PROPOSICIÓN LEGISLATIVA QUE ESTABLECE LA EVALUACIÓN PSICOLÓGICA PREVENTIVA ANUAL DE LOS DOCENTES PARA EL FORTALECIMIENTO DEL BIENESTAR SOCI… | 01102-2026-2031-CD | author | parental rights and education |
 | 2 Dec 2026 | PROPOSICIÓN LEGISLATIVA DE REFORMA CONSTITUCIONAL QUE MODIFICA EL INCISO 3 DEL ARTÍCULO 2 DE LA CONSTITUCIÓN POLÍTICA DEL PERÚ, PARA ESTABL… | 01032-2026-2031-CD | author | religious freedom |
 | 30 Nov 2026 | PROPOSICIÓN LEGISLATIVA QUE PROMUEVE LAS ADOPCIONES ESPECIALES, FORTALECE EL DERECHO A VIVIR EN FAMILIA Y ESTABLECE MEDIDAS INTEGRALES DE P… | 01000-2026-2031-CD | author | marriage and family |
@@ -49,9 +51,9 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 63 of 65 recorded vote(s) (2 absent), 2026-08-05 to 2026-12-11.
+- **Plenary votes** (derived): cast a vote in 63 of 74 recorded vote(s) (11 absent), 2026-08-05 to 2026-12-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

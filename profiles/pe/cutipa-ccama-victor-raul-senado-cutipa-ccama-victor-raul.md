@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 16 September 2021, last 28 March 2022); PB (first 6 October 2022, last 3 August 2023); NA (first 14 August 2023, last 30 November 2023); NA (first 16 November 2023, last 22 November 2023); NA (first 16 November 2023, last 16 November 2023); NA (first 16 November 2023, last 16 November 2023); NA (first 16 November 2023, last 16 November 2023); JPP-WP (first 15 August 2024, last 15 August 2024); JPP-WP (first 15 August 2024, last 30 October 2024); JPP-WP (first 30 October 2024, last 11 June 2026); JPP-VP (first 11 December 2024, last 11 December 2024); JPP-WP (first 10 October 2025, last 16 October 2025); JPP-WP (first 11 June 2026, last 11 June 2026); JPP-WP (first 11 June 2026, last 11 June 2026); JP (first 12 August 2026, last 2 December 2026); JP (first 27 November 2026, last 27 November 2026).
+- Recorded at votes in the store: PL (first 16 September 2021, last 28 March 2022); PB (first 6 October 2022, last 3 August 2023); NA (first 14 August 2023, last 30 November 2023); NA (first 16 November 2023, last 22 November 2023); NA (first 16 November 2023, last 16 November 2023); NA (first 16 November 2023, last 16 November 2023); NA (first 16 November 2023, last 16 November 2023); JPP-WP (first 15 August 2024, last 15 August 2024); JPP-WP (first 15 August 2024, last 30 October 2024); JPP-WP (first 30 October 2024, last 11 June 2026); JPP-VP (first 11 December 2024, last 11 December 2024); JPP-WP (first 10 October 2025, last 16 October 2025); JPP-WP (first 11 June 2026, last 11 June 2026); JPP-WP (first 11 June 2026, last 11 June 2026); JP (first 12 August 2026, last 2 December 2026).
 
 ## Votes on our ground (9)
 
@@ -43,9 +43,9 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 63 of 69 recorded vote(s) (5 absent, 1 present, not voting), 2026-06-11 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 64 of 69 recorded vote(s) (4 absent, 1 present, not voting), 2026-06-11 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

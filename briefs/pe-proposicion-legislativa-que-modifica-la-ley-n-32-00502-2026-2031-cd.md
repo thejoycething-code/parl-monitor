@@ -35,13 +35,13 @@ Life
 
 What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 32671, LEY QUE DECLARA MES DE LA VIDA Y LA FAMILIA EL MES DE JUNIO DE CADA AÑO, PARA ESTABLECER EL DÍA DE LA FAMILIA. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: EN COMISIÓN (last recorded event: 2026-10-02). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 83 with us, 18 against, 674 undecided or with no record (Congreso de la República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 32671, LEY QUE DECLARA MES DE LA VIDA Y LA FAMILIA EL MES DE JUNIO DE CADA AÑO, PARA ESTABLECER EL DÍA DE LA FAMILIA (00502-2026-2031-CD)
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
 - Stage: EN COMISIÓN (2026-10-02)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: ? 538. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+- 5CA summary: 83 with us, 18 against, 674 undecided or with no record (Congreso de la República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Congreso de la República (congresistas).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 775; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Congreso de la República (congresistas).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Congreso de la República: ? 538. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+1. **Vote arithmetic:** 83 with us, 18 against, 674 undecided or with no record (Congreso de la República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -150,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Congreso de la República): ++ x0  + x83  0 x674  - x18  -- x0. Targets (Y): 775. The sheet is beside this file: pe-proposicion-legislativa-que-modifica-la-ley-n-32-00502-2026-2031-cd-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -167,6 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-10-14; delivery 2026-11-04 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: bill direction `00502-2026-2031-CD` = with is a DRAFT (Amends Ley 32671, which made June the Month of Life and the Family, to fix a Day of the Family. Nothing in the title is a safe term: 'familia' alone would ma...). Confirm with `python3 tools/country_5ca.py --cc pe --confirm-direction 00502-2026-2031-CD --by NAME`; the ask, the storytelling line and the campaign name wait for it.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: congreso abortion, from CONFIRMED readings only. NO SIGNED READINGS for area 1: 13 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 1 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Peru).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
@@ -177,3 +179,4 @@ Changelog:
 - 2026-10-21 tools/country_briefs.py refreshed by the builder
 - 2026-11-28 tools/country_briefs.py refreshed by the builder
 - 2026-12-12 tools/country_briefs.py refreshed by the builder
+- 2026-12-16 tools/country_briefs.py refreshed by the builder

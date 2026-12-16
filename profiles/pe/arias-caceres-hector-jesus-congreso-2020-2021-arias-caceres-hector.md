@@ -16,13 +16,13 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UPP (first 6 May 2021, last 2 June 2021); UPP (first 7 May 2021, last 7 May 2021); UPP (first 13 May 2021, last 13 May 2021); UR (first 13 May 2021, last 13 May 2021); UPP (first 21 May 2021, last 21 May 2021); NC (first 9 June 2021, last 16 July 2021); NC (first 1 July 2021, last 1 July 2021).
+- Recorded at votes in the store: UPP (first 6 May 2021, last 2 June 2021); UPP (first 7 May 2021, last 31 May 2021); PP (first 13 May 2021, last 13 May 2021); PR (first 13 May 2021, last 13 May 2021); U (first 13 May 2021, last 13 May 2021); UP (first 13 May 2021, last 31 May 2021); UPP (first 13 May 2021, last 13 May 2021); UPP (first 13 May 2021, last 14 May 2021); UR (first 13 May 2021, last 14 May 2021); URR (first 13 May 2021, last 13 May 2021); DD (first 14 May 2021, last 14 May 2021); PP (first 14 May 2021, last 14 May 2021); UR (first 14 May 2021, last 14 May 2021); VER (first 14 May 2021, last 14 May 2021); YPP (first 14 May 2021, last 31 May 2021); UPP (first 20 May 2021, last 21 May 2021); PP (first 31 May 2021, last 31 May 2021); NC (first 9 June 2021, last 16 July 2021); NC (first 1 July 2021, last 1 July 2021).
 
-## Votes on our ground (3)
+## Votes on our ground (6)
 
-Recorded positions (3): “SI” 3.
-By area (every vote): parental rights and education: “SI” 2; religious freedom: “SI” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (6): “SI” 5, “NO” 1.
+By area (every vote): parental rights and education: “SI” 2; free speech and civil liberties: “NO” 1, “SI” 1; religious freedom: “SI” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 Every vote:
 
@@ -30,7 +30,10 @@ Every vote:
 |---|---|---|---|---|
 | 16 Jul 2021 | SI | NC (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL NUEVO TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 7001, 5719, 6090, 6740, 8041 Y 6680, QUE PROPONE LA LEY…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/E48E068D4242DF3805258728007B6722/$FILE/Asis-vot-OFICIAL-16-07-21.pdf) | parental rights and education, tier 2 |
 | 16 Jul 2021 | SI | NC (at the vote) | [NUEVO TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 7001, 5719, 6090, 6740, 8041 Y 6680, QUE PROPONE LA LEY QUE DECLARA DE INTERÉS NACIONAL LA INT…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/E48E068D4242DF3805258728007B6722/$FILE/Asis-vot-OFICIAL-16-07-21.pdf) | parental rights and education, tier 2 |
-| 18 Jun 2021 | SI | NC (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 7532, QUÉ PROPONE LA LEY QUE DECLARA DE INTERÉS NACIONAL LA INVESTIGACIÓN, ] RECUPERACIÓN, CONSERVAC…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/19A3D8C6D7D7309305258719005C3CCA/$FILE/Asis-vot-OFICIAL-18-06-21.pdf) | religious freedom, tier 2 |
+| 18 Jun 2021 | SI | NC (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 7532, QUE PROPONE LA LEY QUE - DECLARA DE INTERÉS NACIONAL LA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/19A3D8C6D7D7309305258719005C3CCA/$FILE/Asis-vot-OFICIAL-18-06-21.pdf) | religious freedom, tier 2 |
+| 18 Jun 2021 | SI | NC (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 7532, QUE PROPONE LA LEY QUE DECLARA DE INTERÉS NACIONAL LA INVESTIGACIÓN, - RECUPERACIÓN, CONSERVAC…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/19A3D8C6D7D7309305258719005C3CCA/$FILE/Asis-vot-OFICIAL-18-06-21.pdf) | religious freedom, tier 2 |
+| 13 May 2021 | SI | URR (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 14405, MEDIANTE LA CUAL SE PROPONE CENSURAR AL PRESIDENTE DEL CONGRESO DE LA REPÚBLICA FRANCISCO RAFAEL SAGA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7D15E0A09508AF09052586E30079DFE7/$FILE/Asis-vot-OFICIAL-13-05-21.pdf) | free speech and civil liberties, tier 1 |
+| 13 May 2021 | NO | UPP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 14407, MEDIANTE LA CUAL SE PROPONE CENSURAR A LA MESA DIRECTIVA DEL CONGRESO DE LA REPÚBLICA INTEGRADA POR M…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7D15E0A09508AF09052586E30079DFE7/$FILE/Asis-vot-OFICIAL-13-05-21.pdf) | free speech and civil liberties, tier 1 |
 
 ## Notes
 

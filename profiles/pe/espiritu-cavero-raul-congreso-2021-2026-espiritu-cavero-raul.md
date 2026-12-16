@@ -16,13 +16,13 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 5 March 2026, last 24 June 2026); PL (first 12 March 2026, last 24 June 2026); PL (first 12 March 2026, last 3 June 2026); PL (first 12 March 2026, last 23 June 2026); PL (first 12 March 2026, last 23 June 2026); PL (first 30 April 2026, last 30 April 2026); PL (first 14 May 2026, last 14 May 2026).
+- Recorded at votes in the store: PL (first 5 March 2026, last 24 June 2026); PL (first 5 March 2026, last 23 June 2026); PL (first 12 March 2026, last 24 June 2026); PL (first 12 March 2026, last 11 June 2026); PL (first 12 March 2026, last 23 June 2026); PL (first 30 April 2026, last 30 April 2026); PL (first 14 May 2026, last 11 June 2026).
 
-## Votes on our ground (4)
+## Votes on our ground (6)
 
-Recorded positions (4): “AUS” 2, “NO” 1, “SI” 1.
-By area (every vote): assisted dying: “AUS” 1; free speech and civil liberties: “NO” 1, “SI” 1; religious freedom: “AUS” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (6): “AUS” 3, “NO” 2, “SI” 1.
+By area (every vote): abortion: “NO” 1; assisted dying: “AUS” 1; free speech and civil liberties: “NO” 1, “SI” 1; religious freedom: “AUS” 2, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 
 Every vote:
 
@@ -30,14 +30,16 @@ Every vote:
 |---|---|---|---|---|
 | 24 Jun 2026 | NO | PL (at the vote) | [RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9645, QUE PROPONE MODIFI…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/61338164AA7F9CDD05258E20007AEE8D/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_24_6_2026.pdf) | free speech and civil liberties, tier 2 |
 | 24 Jun 2026 | SI | PL (at the vote) | [CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9645, QUE PROPONE MODIFICAR LA LEY 31557, LEY QUE REGULA LA E…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/61338164AA7F9CDD05258E20007AEE8D/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_24_6_2026.pdf) | free speech and civil liberties, tier 2 |
+| 14 May 2026 | AUS | PL (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1253, QUE PROPONE DECLARAR DE INTERÉS NACIONAL LA RESTAURACIÓ…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/24392E680A000A2205258DF7005E485A/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_14_5_2026.pdf) | religious freedom, tier 2 |
 | 14 May 2026 | AUS | PL (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1253, QUE PROPONE DECLARAR DE INTERÉS NACIONAL LA RESTAURACIÓN, PROTECCIÓN, CONSERVACIÓN, PUESTA EN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/24392E680A000A2205258DF7005E485A/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_14_5_2026.pdf) | religious freedom, tier 2 |
+| 7 May 2026 | NO | PL (at the vote) | [CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE LEY 5923, QUE PROPONE MODIFICAR LA LEY 29635, LEY DE LIBERTAD…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/84F00A9F32F95B3405258DF0006A9552/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_7_5_2026.pdf) | abortion, religious freedom, tier 1 |
 | 1 Apr 2026 | AUS | PL (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 5752 Y 6583, QUE PROPONE MODIFICAR LA LEY 30947, LEY DE SALUD MENTAL, A FIN DE FORTALECER LA PRE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/2A99904C9CB937E005258DCC005F3F96/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_1_4_2026.pdf) | assisted dying, tier 2 |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 236 of 271 recorded vote(s) (33 absent, 2 present, not voting), 2026-03-05 to 2026-06-24.
+- **Plenary votes** (derived): cast a vote in 370 of 425 recorded vote(s) (48 absent, 1 excused or on leave, 6 present, not voting), 2026-03-05 to 2026-06-24.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

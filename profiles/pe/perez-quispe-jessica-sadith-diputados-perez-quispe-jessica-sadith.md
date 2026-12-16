@@ -19,7 +19,18 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: JP (first 5 August 2026, last 29 October 2026); JP (first 10 November 2026, last 26 November 2026).
+- Recorded at votes in the store: JP (first 5 August 2026, last 29 October 2026); JP (first 10 November 2026, last 11 December 2026).
+
+## Votes on our ground (1)
+
+Recorded positions (1): “LSGH” 1.
+By area (every vote): prostitution and trafficking: “LSGH” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 10 Dec 2026 | LSGH | JP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf) | prostitution and trafficking |
 
 ## Bills and items on our ground they authored or introduced (4)
 
@@ -32,9 +43,9 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 38 of 38 recorded vote(s), 2026-08-05 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 74 of 74 recorded vote(s), 2026-08-05 to 2026-12-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

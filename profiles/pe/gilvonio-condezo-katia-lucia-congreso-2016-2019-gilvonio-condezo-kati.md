@@ -1,0 +1,47 @@
+# Gilvonio Condezo, Katia Lucía
+
+Peru, congreso. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `congreso/2016-2019/gilvonio-condezo-katia-lucia`
+
+## Length of service
+
+- Not in the service source read (pe-roster, 12 December 2026: the current period on the member roster only; earlier periods are not read): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: NP (first 8 December 2018, last 30 September 2019); NP (first 14 March 2019, last 5 June 2019); NP (first 30 September 2019, last 30 September 2019).
+
+## Votes on our ground (13)
+
+Recorded positions (13): “SI” 7, “AUS” 4, “NO” 2.
+By area (every vote): sex-based rights: “SI” 2, “AUS” 1; parental rights and education: “NO” 2; free speech and civil liberties: “SI” 2; prostitution and trafficking: “AUS” 4, “SI” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 30 Sep 2019 | SI | NP (at the vote) | [MOCIÓN 10648 (ADMISIÓN); CENSURA A LA MESA DIRECTIVA DEL CONGRESO DE LA REPÚBLICA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/13A3C7B4E0EB6AFA05258486006D2A8A/$FILE/Asis-vot-OFICIAL-30-09-2019.pdf) | free speech and civil liberties, tier 1 |
+| 16 May 2019 | AUS | NP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL RESPECTO A LAS SANCIONES DEL DELITO DE EXPLOTACIÓN SEXU…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/21B43CE0C8825B16052584020050183B/$FILE/Asis-vot-OFICIAL-16-05-2019.pdf) | prostitution and trafficking, tier 1 |
+| 16 May 2019 | AUS | NP (at the vote) | [PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL RESPECTO A LAS SANCIONES DEL DELITO DE EXPLOTACIÓN SEXUAL EN SUS DIVERSAS MODALIDADES Y DELITO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/21B43CE0C8825B16052584020050183B/$FILE/Asis-vot-OFICIAL-16-05-2019.pdf) | prostitution and trafficking, tier 1 |
+| 16 May 2019 | AUS | NP (at the vote) | [RECONSIDERACIÓN DE LOS CONGRESISTAS OLIVA CORRALES Y PARIONA TARQUI, RESPECTO DE LA VOTACIÓN REALIZADA EN LA SESION DEL PLENO DEL 7 DE MARZ…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/21B43CE0C8825B16052584020050183B/$FILE/Asis-vot-OFICIAL-16-05-2019.pdf) | prostitution and trafficking, tier 1 |
+| 2 May 2019 | NO | NP (at the vote) | [ADMISIÓN DE LA MOCIÓN 8806, MEDIANTE LA CUAL PROPONEN QUE EL CONGRESO DE LA REPÚBLICA INTERPELE A LA SEÑORA MINISTRA DE EDUCACIÓN, FLOR AID…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/C427398071E4DD1A052583F40050384F/$FILE/Asis-vot-OFICIAL-02-05-19.pdf) | parental rights and education, tier 2 |
+| 16 Apr 2019 | NO | NP (at the vote) | [MOCIÓN 8751 Y 8789; OTORGAR FACULTADES DE COMISIÓN INVESTIGADORA A LA COMISIÓN DE EDUCACIÓN, JUVENTUD Y DEPORTE POR EL PLAZO DE 120 DIAS HA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/C485F25B700A10A4052583DF00808A18/$FILE/Asis-vot-OFICIAL-16.04.19.pdf) | parental rights and education, tier 2 |
+| 8 Mar 2019 | AUS | NP (at the vote) | [DICTAMEN, POR UNANIMIDAD, DE LA COMISIÓN DE LEVANTAMIENTO DE INMUNIDAD PARLAMENTARIA, MEDIANTE EL CUAL SE ACUERDA DECLARAR PROCEDENTE LA SO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/A68260165E8AB353052583BB006C355E/$FILE/Asis-vot-OFICIAL-08.03.19.pdf) | sex-based rights, prostitution and trafficking, tier 2 |
+| 7 Mar 2019 | SI | NP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 2888 Y 3606; LEY QUE FORTALECE LA INTEROPERABILIDAD EN EL SISTEMA NACIONAL ESPECIALIZADO D…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | sex-based rights, tier 2 |
+| 7 Mar 2019 | SI | NP (at the vote) | [PROYS. 2888 Y 3606; LEY QUE FORTALECE LA INTEROPERABILIDAD EN EL SISTEMA NACIONAL ESPECIALIZADO DE JUSTICIA PARA LA PROTECCION Y SANCIÓN DE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | sex-based rights, tier 2 |
+| 7 Mar 2019 | SI | NP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL PARA SANCIONAR EL DELITO DE EXPLOTACIÓN SEXUAL EN SUS D…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | prostitution and trafficking, tier 1 |
+| 7 Mar 2019 | SI | NP (at the vote) | [PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL PARA SANCIONAR EL DELITO DE EXPLOTACIÓN SEXUAL EN SUS DIVERSAS MODALIDADES Y DELITOS CONEXOS,…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | prostitution and trafficking, tier 1 |
+| 7 Mar 2019 | SI | NP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1931; LEY QUE FORTALECE LA IMPLEMENTACIÓN DE ESPACIOS DE ACOGIDA TEMPORAL PARA VÍCTIMAS DE TRA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | prostitution and trafficking, tier 1 |
+| 30 Jan 2019 | SI | NP (at the vote) | [PROY. 2807; RESOLUCIÓN LEGISLATIVA QUE APRUEBA EL CONVENIO SOBRE LA CIBERDELINCUENCIA, ADOPTADO EN BUDAPEST EL 23 DE NOVIEMBRE DE 2001](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F0BEEA6C397ECC2D052583A0006D17D8/$FILE/Asis-vot-OFICIAL-30.01.19-Final.pdf) | free speech and civil liberties, tier 2 |
+
+## Notes
+
+- Party: The bancada the vote PDF names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

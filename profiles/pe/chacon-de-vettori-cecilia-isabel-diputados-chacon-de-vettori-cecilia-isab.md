@@ -19,23 +19,23 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GPFP (first 7 May 2014, last 18 May 2016); GPEP (first 27 August 2015, last 27 August 2015); FP (first 5 August 2026, last 29 October 2026); FP (first 10 November 2026, last 10 December 2026); FP (first 26 November 2026, last 9 December 2026).
+- Recorded at votes in the store: GPFP (first 7 May 2014, last 18 May 2016); GPEP (first 27 August 2015, last 27 August 2015); FP (first 5 August 2026, last 29 October 2026); FP (first 10 November 2026, last 11 December 2026).
 
 ## Votes on our ground (12)
 
-Recorded positions (12): “AUS” 5, “REP” 3, “LO” 2, “SI” 2.
-By area (every vote): abortion: “REP” 1; sex-based rights: “AUS” 4; parental rights and education: “REP” 2; prostitution and trafficking: “LO” 2, “SI” 2, “AUS” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (12): “AUS” 5, “REP” 3, “LO” 2, “LSGH” 1, “SI” 1.
+By area (every vote): abortion: “REP” 1; sex-based rights: “AUS” 4; parental rights and education: “REP” 2; prostitution and trafficking: “LO” 2, “AUS” 1, “LSGH” 1, “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 10 Dec 2026 | SI | FP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf) | prostitution and trafficking |
+| 10 Dec 2026 | LSGH | FP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf) | prostitution and trafficking |
 | 21 Oct 2015 | AUS | GPFP (at the vote) | [E / 10p) MEUnES 2; ( - a OQ y clinre : = Ó, 7 // e ia MANOS i 20 Rolatona SS gl Pad PROYS. 1212, 1896, 2226, 2434, 2683 Y 3227; LEY PARA PR…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7A8024817C72448E05257EF5007AC654/$FILE/AS_VOT-21-oct-2015-Oficial.pdf) | sex-based rights, tier 2 |
 | 21 Oct 2015 | AUS | GPFP (at the vote) | [ES No, eS Ye ClarMayS NOS NA EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 1212, 1896, 2226, 2434, 2683 Y 3227; LEY PARA PREVENIR, SANCI…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7A8024817C72448E05257EF5007AC654/$FILE/AS_VOT-21-oct-2015-Oficial.pdf) | sex-based rights, tier 2 |
 | 3 Sep 2015 | AUS | GPFP (at the vote) | [Oz ] ' ES p caj Mayo E ” S EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS 71212, 1896 Y OTROS; LEY PARA PREVENIR, SANCIONAR Y NS 00 ERRADI…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4E5A8CA99845F33505257EC70079673E/$FILE/03-set-2015-original.pdf) | sex-based rights, tier 2 |
-| 3 Sep 2015 | AUS | GPFP (at the vote) | [No. SS o, o PELES E PROYS. 1212, 1896 Y OTROS; LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES + : 4000 Y LOS INTE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4E5A8CA99845F33505257EC70079673E/$FILE/03-set-2015-original.pdf) | sex-based rights, tier 2 |
+| 3 Sep 2015 | AUS | GPFP (at the vote) | [Do, NES ay M yo q > PROYS. 1212, 1896 Y OTROS; LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONTRA LAS MUJERES » % ba Y LOS INTEGR…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4E5A8CA99845F33505257EC70079673E/$FILE/03-set-2015-original.pdf) | sex-based rights, tier 2 |
 | 9 Apr 2015 | REP | GPFP (at the vote) | [ad Y o, MS O. O elatorbE Sonera paro -: Mayo EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 3313; LEY QUE RESTRINGE BL EJERCICIO DE LA PATRIA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4BC25B146180F53E05257E2F0076AAFD/$FILE/09-Abr-15-As-Vot-Of.pdf) | parental rights and education, tier 1 |
 | 9 Apr 2015 | REP | GPFP (at the vote) | [o y S = A ES << A AY 22 Mayo S PROY. 3313; LEY QUE RESTRINGE EL EJERCICIO DE LA PATRÍA POTESTAD POR LA COMISIÓN DE DELITOS GRAVES](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4BC25B146180F53E05257E2F0076AAFD/$FILE/09-Abr-15-As-Vot-Of.pdf) | parental rights and education, tier 1 |
 | 12 Mar 2015 | AUS | GPFP (at the vote) | [QURUL VACÍA POR DELITOS DE TRÁFICO ILÍCITO DE DROGAS, TERRORISMO, TRATA DE PERSONAS Y LAVADO DE ACTIVOS PROVENIENTES DE ESTOS ILICITOS](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/9C2783343D81728905257E0B00783EC7/$FILE/12-marz-2015-oficial.pdf) | prostitution and trafficking, tier 1 |
@@ -46,9 +46,9 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 60 of 69 recorded vote(s) (9 absent), 2026-08-05 to 2026-12-10.
+- **Plenary votes** (derived): cast a vote in 65 of 74 recorded vote(s) (9 absent), 2026-08-05 to 2026-12-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

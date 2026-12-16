@@ -1,0 +1,37 @@
+# Eguren Neuenschwander, Juan Carlos
+
+Peru, congreso. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Peru members](index.md).
+
+- **Party:** not given by the source
+- **Source id:** `congreso/2006-2011/eguren-neuenschwander-juan-carlos`
+
+## Length of service
+
+- Not in the service source read (pe-roster, 12 December 2026: the current period on the member roster only; earlier periods are not read): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UN (first 2 December 2010, last 7 July 2011); UN (first 9 December 2010, last 16 June 2011); UN (first 9 December 2010, last 9 December 2010); UN (first 31 March 2011, last 31 March 2011); UN (first 9 June 2011, last 9 June 2011); UH (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 7 July 2011, last 7 July 2011).
+
+## Votes on our ground (3)
+
+Recorded positions (3): “LO” 2, “SI” 1.
+By area (every vote): abortion: “LO” 2; free speech and civil liberties: “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 7 Jun 2011 | SI | UN (at the vote) | [EXONERACIÓN DE 2DA VOTACION DEL PROY 4079, LEY DE PROTECCIÓN DE DATOS PERSONALES](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/EACF972F13C69E06052584B0005F3DE2/$FILE/Asis-vot-07-06-2011-CF.pdf) | free speech and civil liberties, tier 2 |
+| 15 Dec 2010 | LO | UN (at the vote) | [EXONERACION DE LA 2DA VOTACION DEL PROY 4543, LEY QUE DECLARA AL INSTITUTO MATERNO PERINATAL, EX MATERNIDAD DE LIMA, COMO ALMA MATER DE LAS…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/6D14DE4705F7CF2A052584B0005D8B58/$FILE/Asis-vot-15-12-2010-CF.pdf) | abortion, tier 2 |
+| 15 Dec 2010 | LO | UN (at the vote) | [PROY 4543, LEY QUE DECLARA AL INSTITUTO MATERNO PERINATAL, EX MATERNIDAD DE LIMA, COMO ALMA MATER DE LAS OBSTETRICES Y OBSTETRAS DEL PERÚ](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/6D14DE4705F7CF2A052584B0005D8B58/$FILE/Asis-vot-15-12-2010-CF.pdf) | abortion, tier 2 |
+
+## Notes
+
+- Party: The bancada the vote PDF names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

@@ -31,7 +31,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 10 Dec 2026 | SI | RP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf) | prostitution and trafficking |
+| 10 Dec 2026 | SI | RP (at the vote) | [PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL D…](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-vbR.pdf) | prostitution and trafficking |
 | 16 Oct 2025 | NO | RP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A LA MESA DIRECTIVA DEL CONGRESO DE LA REPUBLICA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F959FA145412595605258D250064D8D1/$FILE/Asis_y_vot_del_16-10-2025.pdf) · their vote meant: against that change to the order of business (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 11 Oct 2023 | ABST | RP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 8334, QUE PROPONE CENSURAR A LA TERCERA VICEPRESIDENTA DE LA MESA DIRECTIVA DEL CONGRESO DE LA REPUBLICA, SE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/6AACE8526CF81BDD05258A4C006EA3D4/$FILE/Asis_vot_OFICIAL_11-10-23.pdf) | free speech and civil liberties, tier 1 |
 | 3 Aug 2023 | LO | RP (at the vote) | [PROYECTO DE RESOLUCIÓN LEGISLATIVA 5649, QUE AUTORIZA A LA SEÑORA PRESIDENTA DE LA REPÚBLICA PARA SALIR DEL TERRITORIO NACIONAL DEL 7 AL 9…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/C6D0E8FA5C7E16BC05258A01006FFE0D/$FILE/Asis_vot_OFICIAL_03-08-23.pdf) | sex-based rights, tier 2 |
@@ -46,7 +46,7 @@ Every vote:
 
 - **Plenary votes** (derived): cast a vote in 66 of 85 recorded vote(s) (10 absent, 8 excused or on leave, 1 present, not voting), 2026-06-11 to 2026-12-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

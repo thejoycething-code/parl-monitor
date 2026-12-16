@@ -16,13 +16,13 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 5 March 2026, last 21 May 2026); LN (first 3 June 2026, last 24 June 2026); LH (first 23 June 2026, last 23 June 2026).
+- Recorded at votes in the store: DA (first 17 February 2026, last 17 February 2026); FP (first 17 February 2026, last 17 February 2026); PP (first 17 February 2026, last 17 February 2026); PP (first 17 February 2026, last 17 February 2026); PP (first 17 February 2026, last 17 February 2026); PP (first 17 February 2026, last 17 February 2026); PP (first 5 March 2026, last 21 May 2026); PP (first 12 March 2026, last 12 March 2026); LH (first 3 June 2026, last 24 June 2026); LN (first 3 June 2026, last 24 June 2026); LN (first 12 June 2026, last 12 June 2026).
 
-## Votes on our ground (4)
+## Votes on our ground (9)
 
-Recorded positions (4): “AUS” 3, “SI” 1.
-By area (every vote): assisted dying: “SI” 1; free speech and civil liberties: “AUS” 2; religious freedom: “AUS” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (9): “AUS” 4, “SI” 4, “NO” 1.
+By area (every vote): abortion: “SI” 1; assisted dying: “SI” 1; free speech and civil liberties: “AUS” 2, “SI” 2, “NO” 1; religious freedom: “AUS” 2, “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 4, against it 1.
 
 Every vote:
 
@@ -30,14 +30,19 @@ Every vote:
 |---|---|---|---|---|
 | 24 Jun 2026 | AUS | LN (at the vote) | [RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9645, QUE PROPONE MODIFI…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/61338164AA7F9CDD05258E20007AEE8D/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_24_6_2026.pdf) | free speech and civil liberties, tier 2 |
 | 24 Jun 2026 | AUS | LN (at the vote) | [CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9645, QUE PROPONE MODIFICAR LA LEY 31557, LEY QUE REGULA LA E…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/61338164AA7F9CDD05258E20007AEE8D/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_24_6_2026.pdf) | free speech and civil liberties, tier 2 |
+| 14 May 2026 | AUS | PP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1253, QUE PROPONE DECLARAR DE INTERÉS NACIONAL LA RESTAURACIÓ…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/24392E680A000A2205258DF7005E485A/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_14_5_2026.pdf) | religious freedom, tier 2 |
 | 14 May 2026 | AUS | PP (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1253, QUE PROPONE DECLARAR DE INTERÉS NACIONAL LA RESTAURACIÓN, PROTECCIÓN, CONSERVACIÓN, PUESTA EN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/24392E680A000A2205258DF7005E485A/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_14_5_2026.pdf) | religious freedom, tier 2 |
+| 7 May 2026 | SI | PP (at the vote) | [CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE LEY 5923, QUE PROPONE MODIFICAR LA LEY 29635, LEY DE LIBERTAD…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/84F00A9F32F95B3405258DF0006A9552/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_7_5_2026.pdf) | abortion, religious freedom, tier 1 |
 | 1 Apr 2026 | SI | PP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 5752 Y 6583, QUE PROPONE MODIFICAR LA LEY 30947, LEY DE SALUD MENTAL, A FIN DE FORTALECER LA PRE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/2A99904C9CB937E005258DCC005F3F96/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_1_4_2026.pdf) | assisted dying, tier 2 |
+| 17 Feb 2026 | SI | FP (at the vote) | [Moción 21251, mediante la cual proponen que el Congreso de la República censura al congresista José Enrique Jer Oré, en su condición de pre…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/081459D0697084D505258DA1007005B2/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_17_2_2026.pdf) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 1 |
+| 17 Feb 2026 | SI | PP (at the vote) | [Cuestión previa para finalizar el debate de las mociones de censura acumuladas y pasar a la votación](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/081459D0697084D505258DA1007005B2/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_17_2_2026.pdf) | free speech and civil liberties, tier 1 |
+| 17 Feb 2026 | NO | PP (at the vote) | [Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de que correspondía la vacancia y no la censura del presidente…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/081459D0697084D505258DA1007005B2/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_17_2_2026.pdf) | free speech and civil liberties, tier 1 |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 208 of 270 recorded vote(s) (46 absent, 16 present, not voting), 2026-03-05 to 2026-06-24.
+- **Plenary votes** (derived): cast a vote in 337 of 433 recorded vote(s) (72 absent, 24 present, not voting), 2026-02-17 to 2026-06-24.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
