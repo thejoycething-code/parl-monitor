@@ -463,7 +463,16 @@ VOTES = [
                                    ("sa", "dynamic-content-api.parliament.sa.gov.au", 2600),
                                    ("tas", "search.parliament.tas.gov.au", 2400),
                                    ("act", "www.hansard.act.gov.au", 900),
-                                   ("qld", "documents.parliament.qld.gov.au", 2500))),
+                                   ("qld", "documents.parliament.qld.gov.au", 2500))) + (
+             # 16 December 2026: the Northern Territory before the 15th Assembly.
+             # The Minutes of 2010 to 2024 are on Territory Stories far below
+             # the weekly's handle floor; the history read finds them by the
+             # library's search, a year at a time (about 50 sitting days a
+             # year, 12 days a run by default: --nt-days lifts it).
+             Period("nt-since-2010", "2010-01-01", "",
+                    ("tools/au_states.py", "--sources", "nt-votes", "--since", "2010-01-01",
+                     "--nt-records", "1500", "--nt-days", "200", "--budget-seconds", B), 3000,
+                    hosts=("territorystories.nt.gov.au",)),),
          hosts=("data.openaustralia.org.au", "api.parliament.nsw.gov.au", "territorystories.nt.gov.au",
                 "ntdl-territorystories.s3.amazonaws.com", "www.parliament.vic.gov.au",
                 "dynamic-content-api.parliament.sa.gov.au", "search.parliament.tas.gov.au",

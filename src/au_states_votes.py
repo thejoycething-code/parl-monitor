@@ -983,6 +983,7 @@ def parse_qld(page_texts):
 #     Question agreed to.
 
 NT_DIVIDED = re.compile(r"(?:Assembly|Committee) divided\s*:?", re.I)
+NT_TWO_SIDES = re.compile(r"^\s*(Ayes|Noes),?\s+(\d+)\s{2,}(Ayes|Noes),?\s+(\d+)\s*$", re.I)
 NT_SIDE = re.compile(r"^\s*(Ayes|Noes|Pairs?)\s*(\d+)?\s*$", re.I)
 NT_RESULT = re.compile(r"^\s*((?:Question|Motion|Amendment)s?\s+(?:agreed to|passed|negatived|"
                        r"not agreed to|defeated|lost)[^\n]*)", re.I)
@@ -1065,8 +1066,43 @@ def parse_nt_minutes(text):
             continue
         d = {"heading": _nt_heading(lines, i), "question": _nt_question(lines, i), "result": None,
              "ayes": None, "noes": None, "pairs": 0, "votes": []}
-        side, carry = None, None
+        side, carry, cols = None, None, None
         for ln in lines[i + 1:i + 80]:
+            two = NT_TWO_SIDES.match(ln)
+            if two:
+                # The 13th Assembly's layout (2018): 'Noes 16      Ayes 4', the
+                # two lists side by side under their heads.
+                first = "aye" if two.group(1).lower() == "ayes" else "no"
+                second = "aye" if two.group(3).lower() == "ayes" else "no"
+                d["ayes" if first == "aye" else "noes"] = int(two.group(2))
+                d["ayes" if second == "aye" else "noes"] = int(two.group(4))
+                cols, side = ((two.end(2) + two.start(3)) // 2, first, second), first
+                continue
+            if cols and NT_DIVIDED.search(ln):
+                break
+            if cols == "ended" and not NT_RESULT.match(ln):
+                continue               # pairs and notes after the lists, before the result
+            if cols and cols != "ended" and ln.strip() and not NT_RESULT.match(ln) and not NT_SIDE.match(ln):
+                split, left, right = cols
+                got = []
+                for part, who in ((ln[:split], left), (ln[split:], right)):
+                    for c in (x for x in re.split(r"\s{2,}", part.strip()) if x):
+                        n = nt_name(c)
+                        if n:
+                            got.append((n[0], who, n[1]))
+                        else:
+                            got = None
+                            break
+                    if got is None:
+                        break
+                if got:
+                    d["votes"] += got
+                    continue
+                if len(ln.strip()) <= 3:
+                    continue           # a page's stray mark ('T\\') between the lists
+                if d["votes"]:
+                    cols = "ended"
+                continue
             m = NT_SIDE.match(ln)
             if m:
                 word = m.group(1).lower()
