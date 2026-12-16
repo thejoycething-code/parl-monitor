@@ -106,8 +106,13 @@ def _sor(doc, n):
 
 
 def case_key(case):
-    """'IV/01451/2014. számú AB ügy' -> 'IV/1451/2014'."""
+    """'IV/01451/2014. számú AB ügy' -> 'IV/1451/2014'. Cases filed before
+    2012 are numbered the old way, '600/B/2010' (number, the kind's letter,
+    year), and keep that form."""
     m = re.match(r"\s*([IVX]+)\s*/\s*0*(\d+)\s*/\s*(\d{4})", case or "")
+    if m:
+        return "{0}/{1}/{2}".format(*m.groups())
+    m = re.match(r"\s*0*(\d+)\s*/\s*([A-Z]{1,2})\s*/\s*(\d{4})", case or "")
     return "{0}/{1}/{2}".format(*m.groups()) if m else None
 
 
