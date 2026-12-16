@@ -23,6 +23,22 @@ class Rapporteurs(unittest.TestCase):
         self.assertEqual([r[0] for r in conn.execute("SELECT party FROM be_speeches ORDER BY speech_id")],
                          ["CD&V", "X", "CD&V", "cd&v", None, None])
 
+    def test_one_countrys_fault_costs_the_others_nothing(self):
+        import speech_parties
+        from src import db
+        conn = db.init_db(db.connect(":memory:"))
+        kept = be.fill_rapporteurs
+
+        def broken(_conn):
+            raise sqlite3.OperationalError("no such column")
+        be.fill_rapporteurs = broken
+        try:
+            got = speech_parties.run(conn)
+        finally:
+            be.fill_rapporteurs = kept
+        self.assertNotIn("be", got)
+        self.assertIn("fr groups", got)
+
 
 if __name__ == "__main__":
     unittest.main()

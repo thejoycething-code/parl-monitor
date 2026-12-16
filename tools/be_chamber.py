@@ -74,6 +74,7 @@ from __future__ import annotations
 
 import gzip
 import html as htmlmod
+import datetime
 import os
 import re
 import sys
@@ -271,13 +272,19 @@ def fill_rapporteurs(conn):
     the same member's nearest speech of the same legislature that prints one."""
     if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='be_speeches'").fetchone():
         return 0
-    return conn.execute(
-        "UPDATE be_speeches SET party = (SELECT o.party FROM be_speeches o WHERE o.speaker = be_speeches.speaker "
-        "AND COALESCE(o.party,'') <> '' AND substr(o.doc_id,1,3) = substr(be_speeches.doc_id,1,3) "
-        "ORDER BY ABS(julianday(o.date) - julianday(be_speeches.date)) LIMIT 1) "
-        "WHERE COALESCE(party,'') = '' AND role LIKE 'rapporteu%' AND EXISTS (SELECT 1 FROM be_speeches o "
-        "WHERE o.speaker = be_speeches.speaker AND COALESCE(o.party,'') <> '' "
-        "AND substr(o.doc_id,1,3) = substr(be_speeches.doc_id,1,3))").rowcount
+    printed, n = {}, 0
+    for who, doc_id, date, party in conn.execute(
+            "SELECT speaker, doc_id, date, party FROM be_speeches WHERE COALESCE(party,'') <> ''"):
+        printed.setdefault((who, doc_id.split("/")[0]), []).append((datetime.date.fromisoformat(date), party))
+    for sid, who, doc_id, date in conn.execute(
+            "SELECT speech_id, speaker, doc_id, date FROM be_speeches WHERE COALESCE(party,'') = '' "
+            "AND role LIKE 'rapporteu%'").fetchall():
+        said = printed.get((who, doc_id.split("/")[0]))
+        if said:
+            day = datetime.date.fromisoformat(date)
+            n += conn.execute("UPDATE be_speeches SET party=? WHERE speech_id=?",
+                              (min(said, key=lambda v: abs((v[0] - day).days))[1], sid)).rowcount
+    return n
 
 
 def configure(client):
