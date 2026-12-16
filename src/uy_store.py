@@ -7,6 +7,11 @@ the US and Spain precedent (src/us_store.py, src/es_store.py): its own
 module, idempotent statements, created by db.init_db so every store carries
 it and db.TABLES stays true.
 
+VOTES BY NAME (16 December 2026). The Cámara may resolve to call a vote by
+name, and the Diario then prints every answer: abortion in 2008, euthanasia in
+2022. uy_named_divisions and uy_named_votes hold those few rolls
+(src/uy_named.py, tools/uy_diario.py). What follows is true of all the rest.
+
 WHY THERE IS NO uy_votes TABLE. parlamento.gub.uy, which holds the bills
 (asuntos), the Senate and every per-legislator page, refuses us with a 403
 on every path, robots.txt included, from the laptop and from GitHub's
@@ -14,7 +19,7 @@ runners alike. And Uruguay does not record votes by name in the first
 place: both chambers vote by show of hands or an anonymous electronic
 register, and the Diario de Sesiones prints the totals ("Sesenta y cuatro
 votos afirmativos y veintinueve votos negativos en noventa y tres
-presentes"), never the names, even for the euthanasia law. Phase 1 stores
+presentes"), not the names, as for the euthanasia law of 2025. Phase 1 stores
 what CAN be read: see the scope document.
 
 SEPARATION GUARANTEE. Nothing outside tools/uy_*.py writes these tables,
@@ -138,6 +143,48 @@ SCHEMA = (
         PRIMARY KEY (chamber, diario, seq)
     ) WITHOUT ROWID""",
     "CREATE INDEX IF NOT EXISTS uy_diario_votes_date ON uy_diario_votes (date)",
+    # Votes called by name (16 December 2026; src/uy_named.py). The roll's own
+    # count is checked against the totals printed under it.
+    """CREATE TABLE IF NOT EXISTS uy_named_divisions (
+        division_key  TEXT PRIMARY KEY,   -- 'uy-rep-3546-1': the Diario, the roll's order in it
+        chamber       TEXT NOT NULL,
+        diario        INTEGER NOT NULL,
+        date          TEXT NOT NULL,
+        section_no    INTEGER,
+        section_title TEXT,               -- verbatim
+        carpeta       TEXT,
+        question      TEXT,               -- what was put, the Diario's words, clipped
+        yes           INTEGER,            -- as printed: 'cuarenta y nueve lo han hecho por la afirmativa'
+        no            INTEGER,
+        status        TEXT,               -- 'agrees' / 'one short' / 'does not add up' (then no names are held)
+        unknown       TEXT,               -- one short: the side of the vote whose answer is not plain
+        url           TEXT,
+        areas         TEXT,               -- JSON list, the section's (taxonomy-es for uy)
+        matched_terms TEXT,
+        tier          INTEGER,
+        first_seen    TEXT,
+        last_seen     TEXT
+    )""",
+    "CREATE INDEX IF NOT EXISTS uy_named_divisions_date ON uy_named_divisions (date)",
+    """CREATE TABLE IF NOT EXISTS uy_named_votes (
+        division_key  TEXT NOT NULL,
+        seq           INTEGER NOT NULL,   -- the order called
+        label         TEXT,               -- as the roll prints it: 'CARDOSO (don Germán)'
+        name          TEXT,               -- the full name, from those present; NULL when two could be it
+        party         TEXT,               -- the party they sat for in that term
+        position      TEXT,               -- 'Afirmativa' / 'Negativa'; NULL when no side is said
+        words         TEXT,               -- the answer, verbatim, with the reasons given
+        PRIMARY KEY (division_key, seq)
+    ) WITHOUT ROWID""",
+    "CREATE INDEX IF NOT EXISTS uy_named_votes_name ON uy_named_votes (name)",
+    """CREATE TABLE IF NOT EXISTS uy_named_reads (
+        chamber       TEXT NOT NULL,
+        diario        INTEGER NOT NULL,
+        reader        TEXT,               -- src/uy_named.py READER
+        rolls         INTEGER,
+        read_at       TEXT,
+        PRIMARY KEY (chamber, diario)
+    )""",
     # Decrees (20 October 2026; src/secondary_leg_sources/uy.py): every decree
     # number ASKED of IMPO's decrees base, read or not, so the weekly walk
     # knows where it stands (IMPO answers a number it does not hold, or does
@@ -162,7 +209,7 @@ SCHEMA = (
 )
 
 TABLES = ("uy_members", "uy_questions", "uy_sittings", "uy_laws", "uy_diario_reads",
-          "uy_diario_votes", "uy_decrees")
+          "uy_diario_votes", "uy_named_divisions", "uy_named_votes", "uy_named_reads", "uy_decrees")
 
 
 def ensure_schema(conn):

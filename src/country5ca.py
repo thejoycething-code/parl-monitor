@@ -674,7 +674,8 @@ SPECS = {
 # WORDS ONLY (25 November 2026: Chris, "do all three", the stance gap for the
 # countries with no sheet). Uruguay, Bolivia, Panama and Honduras publish no
 # member's vote: the store holds vote totals only (uy_diario_votes,
-# pa_tallies) or none. Their sheets place members from the stance pass's
+# pa_tallies) or none. (Since December 2026 it also holds the few rolls called
+# by name, uy_named_votes and bo_votes; no sheet reads them yet.) Their sheets place members from the stance pass's
 # AUTOMATIC readings of their own words alone (src/stance_pass.py: Uruguay's
 # and Bolivia's questions, Panama's bills by their proponent, Honduras's
 # agenda items by their author), never signed off, labelled [SPEECH

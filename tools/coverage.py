@@ -1333,6 +1333,8 @@ EXEMPT = {
                     "without a plenary add none (la_members is the heartbeat)",
     "bo_divisions": "rolls called aloud in the Bolivian Diputados, read with the monthly Redactor (tools/bo_chamber.py); "
                     "months pass with none, so an old last_seen is not a fault",
+    "uy_named_divisions": "the few votes the Uruguayan Cámara called by name, read with its Diario (tools/uy_diario.py); "
+                          "years pass with none, so an old last_seen is not a fault",
     "hn_divisions": "the Honduran Congreso's voting board of 2012 and 2013, read once from archived copies "
                     "(tools/hn_votes.py); nothing later was ever published",
     "la_votes": "members' names on London Assembly votes, written with their la_divisions row",

@@ -3217,6 +3217,9 @@ TABLES = (
     "uy_laws",
     "uy_diario_reads",
     "uy_diario_votes",
+    "uy_named_divisions",           # votes the Cámara called by name (src/uy_named.py, 16 December 2026)
+    "uy_named_votes",
+    "uy_named_reads",
     "uy_decrees",
     # The Latam edition's election results (tools/pull_latam_elections.py,
     # 29 October 2026), created by src/latam_elections.ensure_schema.

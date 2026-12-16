@@ -661,9 +661,15 @@ VOTES = [
          # 14 December 2026: the sitting legislature's own past had no period, and the
          # weekly reads only new pages: the store holds no vote of Feb to Jun 2025.
          hosts=("www.asamblea.gob.sv",)),
-    Plan("uy", "votes", "na", "Diario de Sesiones totals", "2014",
-         "No nominal roll calls are published; uy_diario.py --all stores totals (latam-courts-"
-         "backfill UY5)."),
+    Plan("uy", "votes", "ready", "Diario de Sesiones: the votes called by name", "2008",
+         "uy_diario --named: Uruguay votes by show of hands, so these are few (abortion 2008, euthanasia 2022). Reads "
+         "again the sittings since 2020 with a vote on our ground, and the ten Diarios of 2008 the Internet "
+         "Archive kept. The totals of every vote are the weekly's (uy_diario.py).",
+         periods=tuple(Period(n, a, b, ("tools/uy_diario.py", "--named", "--since", a, "--until", b,
+                                        "--budget-seconds", B), r)
+                       for n, a, b, r in (("named-XLIX-L", "2020-02-15", "2026-12-12", 55),
+                                          ("named-2008", "2008-10-01", "2008-12-31", 10))),
+         hosts=("www.diputados.gub.uy", "web.archive.org")),
     Plan("pe", "votes", "na", "", "2026",
          "Vote PDFs are published for the 2026 chambers only; the old Diario's host is "
          "Disallow: /."),

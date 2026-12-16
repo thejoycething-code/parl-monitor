@@ -4,15 +4,23 @@
     python3 tools/uy_diario.py                  # the weekly read: up to 4 new Diarios
     python3 tools/uy_diario.py --max 100        # the L legislature's backlog (Mini)
     python3 tools/uy_diario.py --since 2020-02-15 --max 1000   # older ones (jobs/uy-diario-backfill.sh)
+    python3 tools/uy_diario.py --named --since 2020-02-15      # votes by name in the sittings on our ground
     python3 tools/uy_diario.py --file d4578.pdf --diario 4578   # one PDF, offline
     python3 tools/uy_diario.py --reclassify
     python3 tools/uy_diario.py --db /tmp/uy.db
 
 Chris, 10 October 2026: "Uruguay: build vote totals from the Diario PDFs
-now (UY5)". docs/uruguay-scope.md, finding 2: Uruguay records no names.
-Both chambers vote by show of hands or an anonymous electronic register,
+now (UY5)". docs/uruguay-scope.md, finding 2: Uruguay records no names
+as a rule. Both chambers vote by show of hands or an anonymous electronic register,
 and the Diario prints only the count. So a row here is ONE VOTE'S TOTAL,
-never a member's position, and nothing here can feed a 5CA.
+never a member's position.
+
+VOTES BY NAME (16 December 2026). Now and then the Cámara resolves to call a
+vote by name, and the Diario prints each answer: abortion in 2008, euthanasia
+in 2022. Those rolls go to uy_named_divisions and uy_named_votes
+(src/uy_named.py), from every Diario read; --named reads again the sittings
+with a vote on our ground that were read before that, and the ten Diarios of
+2008 the Internet Archive kept (uy_chamber.EARLY).
 
 THE SOURCE. The Cámara's own JSON index of Diarios (DAdiarioSesiones.json on
 documentos.diputados.gub.uy, read weekly by tools/uy_rollcalls.py into
@@ -63,8 +71,9 @@ import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
+sys.path.insert(1, os.path.join(ROOT, "tools"))
 
-from src import courts, db  # noqa: E402
+from src import courts, db, uy_named  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -293,6 +302,97 @@ def store(conn, diario, date, pages, text, votes, tax, today):
     return sum(1 for a, _, _ in sect.values() if courts.on_ground(a))
 
 
+def whole_title(title, body):
+    """The section's title with the lines it runs on to ('Defensa del derecho a la
+    salud sexual' / 'y reproductiva. (Normas).'); sections() keeps the first."""
+    for line in (body or "").splitlines()[:3]:
+        if not title or title[-1:] in ".)" or not line.strip() or line.lstrip()[:1] in "—–(" and "(" not in line[:2]:
+            break
+        title = uy_named.unhyphen(title + "\n" + line)
+    return title
+
+
+def store_named(conn, diario, date, text, tax, today, url=None):
+    """The Diario's votes by name. Returns [(division_key, roll)]."""
+    rolls = uy_named.parse(text, words_to_int, uy_named.term_list(conn, date or ""))
+    marks = [m.start() for m in uy_named.START.finditer(text)]
+    places = [(n, title, body, m.start()) for n, title, body in sections(text) for m in uy_named.START.finditer(body)]
+    carpetas = sumario_carpetas(text) if rolls else {}
+    out = []
+    for i, roll in enumerate(rolls, 1):
+        key = "uy-rep-{0}-{1}".format(diario, i)
+        at = marks.index(roll["start"]) - len(marks)        # counted from the end: sections() starts at the first heading
+        number, title, body, pos = places[at] if -at <= len(places) else (None, None, "", 0)
+        title, put = whole_title(title, body), uy_named.unhyphen(body[:pos])
+        areas, terms, tier = courts.classify(tax, title or "")
+        seen = conn.execute("SELECT first_seen FROM uy_named_divisions WHERE division_key=?", (key,)).fetchone()
+        if seen and roll["status"] == "does not add up":    # a worse reading never replaces names held
+            continue
+        conn.execute("DELETE FROM uy_named_votes WHERE division_key=?", (key,))
+        conn.execute(
+            "INSERT OR REPLACE INTO uy_named_divisions (division_key, chamber, diario, date, section_no, section_title, "
+            "carpeta, question, yes, no, status, unknown, url, areas, matched_terms, tier, first_seen, last_seen) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            (key, CHAMBER, diario, date, number, title, carpetas.get(number),
+             question_before(put, len(put)), roll["yes"], roll["no"],
+             roll["status"], roll["unknown"], url, json.dumps(areas), json.dumps(terms, ensure_ascii=False), tier,
+             seen[0] if seen else today, today))
+        conn.executemany(
+            "INSERT INTO uy_named_votes (division_key, seq, label, name, party, position, words) VALUES (?,?,?,?,?,?,?)",
+            [(key, n, v["label"], v["name"], v["party"], v["position"], v["words"])
+             for n, v in enumerate(roll["names"], 1)])
+        if roll["status"] == "does not add up":
+            db.record_gap(conn, FEED, "Diario {0}: a vote by name counts {1}, and prints {2} to {3}; no names kept".format(
+                diario, roll["counted"], roll["yes"], roll["no"]), today)
+        out.append((key, roll))
+    conn.execute("INSERT OR REPLACE INTO uy_named_reads (chamber, diario, reader, rolls, read_at) VALUES (?,?,?,?,?)",
+                 (CHAMBER, diario, uy_named.READER, len(rolls), today))
+    conn.commit()
+    return out
+
+
+def told(rolls):
+    return "".join("; BY NAME {0}: {1} to {2}, {3} names, {4}".format(
+        key, r["yes"], r["no"], len(r["names"]), r["status"]) for key, r in rolls)
+
+
+def named_pending(conn, since, until):
+    """[(diario, date, url)] with a vote on our ground, not yet read for names, newest first."""
+    import uy_chamber
+    asked = {d for (d,) in conn.execute("SELECT diario FROM uy_named_reads WHERE chamber=? AND reader=?",
+                                        (CHAMBER, uy_named.READER))}
+    rows = conn.execute(
+        "SELECT DISTINCT s.diario, s.date, s.url FROM uy_sittings s JOIN uy_diario_votes v ON v.chamber = s.chamber "
+        "AND v.diario = s.diario WHERE s.chamber = ? AND s.url IS NOT NULL AND COALESCE(v.areas,'[]') <> '[]'",
+        (CHAMBER,)).fetchall() + list(uy_chamber.EARLY)
+    return sorted((tuple(r) for r in rows if r[0] not in asked and since <= r[1] <= until),
+                  key=lambda r: (r[1], r[0]), reverse=True)
+
+
+def pull_named(conn, client, today, tax, since, until, log=print, budget_s=None, clock=time.monotonic):
+    """Returns (diarios read, votes by name, gaps)."""
+    import types
+    import uy_chamber
+    read = found = gaps = 0
+    t0, run = clock(), types.SimpleNamespace(client=client, gap=lambda why: db.record_gap(conn, FEED, why, today))
+    for diario, date, url in named_pending(conn, since, until):
+        if budget_s and clock() - t0 > budget_s:
+            log("  time budget ({0:.0f} s) reached; the rest on a later run".format(budget_s))
+            break
+        try:
+            raw, url = uy_chamber.fetch(run, diario, url)       # the site's file, or the Internet Archive's copy
+            pages, text = pdf_text(raw)
+        except Exception as exc:                # noqa: BLE001 - a file that will not come, or will not open
+            gaps += 1
+            db.record_gap(conn, FEED, "Diario {0} unreadable for its votes by name: {1}".format(
+                diario, str(exc)[:100]), today)
+            continue
+        rolls = store_named(conn, diario, date, text, tax, today, url)
+        read, found = read + 1, found + len(rolls)
+        log("  Diario {0} ({1}): {2} page(s), {3} vote(s) by name{4}".format(diario, date, pages, len(rolls), told(rolls)))
+    return read, found, gaps
+
+
 def pending(conn, limit, every_legislature=False, since=None):
     sql = ("SELECT s.diario, s.date, s.url FROM uy_sittings s LEFT JOIN uy_diario_reads r "
            "ON r.chamber = s.chamber AND r.diario = s.diario WHERE s.chamber = ? AND "
@@ -331,22 +431,24 @@ def pull(conn, client, today, tax, limit=MAX_READ, every_legislature=False, log=
             continue
         got = parse_diario(text) if text.strip() else []
         n = store(conn, diario, date, pages, text, got, tax, today)
+        rolls = store_named(conn, diario, date, text, tax, today, url)
         read += 1
         votes += len(got)
         ours += n
-        log("  Diario {0} ({1}): {2} page(s), {3} vote(s), {4} section(s) on our ground{5}".format(
-            diario, date, pages, len(got), n, "; NO TEXT LAYER" if not text.strip() else ""))
+        log("  Diario {0} ({1}): {2} page(s), {3} vote(s), {4} section(s) on our ground{5}{6}".format(
+            diario, date, pages, len(got), n, "; NO TEXT LAYER" if not text.strip() else "", told(rolls)))
     conn.commit()
     return read, votes, ours, gaps
 
 
 def reclassify(conn, tax):
     n = 0
-    for (title,) in conn.execute("SELECT DISTINCT section_title FROM uy_diario_votes").fetchall():
+    for (title,) in conn.execute("SELECT section_title FROM uy_diario_votes "
+                                 "UNION SELECT section_title FROM uy_named_divisions").fetchall():
         areas, terms, tier = courts.classify(tax, title)
-        conn.execute("UPDATE uy_diario_votes SET areas=?, matched_terms=?, tier=? "
-                     "WHERE section_title=?",
-                     (json.dumps(areas), json.dumps(terms, ensure_ascii=False), tier, title))
+        for table in ("uy_diario_votes", "uy_named_divisions"):
+            conn.execute("UPDATE {0} SET areas=?, matched_terms=?, tier=? WHERE section_title=?".format(table),
+                         (json.dumps(areas), json.dumps(terms, ensure_ascii=False), tier, title))
         n += 1
     conn.commit()
     return n
@@ -359,6 +461,8 @@ def main(argv=None):
     ap.add_argument("--max", type=int, default=MAX_READ, help="Diarios to read this run")
     ap.add_argument("--all", action="store_true", help="older legislatures too")
     ap.add_argument("--since", help="every Diario of this date (YYYY-MM-DD) or later, any legislature")
+    ap.add_argument("--until", default="9999", help="with --named: no Diario after this date")
+    ap.add_argument("--named", action="store_true", help="read again, for votes by name, sittings with a vote on our ground")
     ap.add_argument("--budget-seconds", type=float, default=None)
     ap.add_argument("--file", help="read one local PDF (with --diario and --date)")
     ap.add_argument("--diario", type=int)
@@ -376,10 +480,20 @@ def main(argv=None):
             pages, text = pdf_text(fh.read())
         got = parse_diario(text)
         n = store(conn, args.diario, args.date, pages, text, got, tax, today)
-        print("uy-diario: Diario {0}: {1} vote(s), {2} section(s) on our ground".format(
-            args.diario, len(got), n))
+        rolls = store_named(conn, args.diario, args.date, text, tax, today)
+        print("uy-diario: Diario {0}: {1} vote(s), {2} section(s) on our ground{3}".format(
+            args.diario, len(got), n, told(rolls)))
         return 0
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=2.0), FEED)
+    if args.named:
+        since = args.since or "2008-01-01"
+        if hasattr(client, "set_host_throttle"):
+            client.set_host_throttle("web.archive.org", 4.0)
+        read, votes, gaps = pull_named(conn, client, today, tax, since, args.until, budget_s=args.budget_seconds)
+        print("uy-diario: {0} Diario(s) read for votes by name, {1} found; {2} still to read.".format(
+            read, votes, len(named_pending(conn, since, args.until))))
+        conn.close()
+        return 3 if gaps else 0
     read, votes, ours, gaps = pull(conn, client, today, tax, args.max, args.all,
                                    budget_s=args.budget_seconds, since=args.since)
     left = len(pending(conn, 100000, args.all, args.since))
