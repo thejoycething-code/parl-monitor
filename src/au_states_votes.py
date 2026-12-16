@@ -648,7 +648,9 @@ def parse_tas_votes(text):
 # --- The ACT: the daily Hansard PDF -------------------------------------------
 
 ACT_SKIP = re.compile(r"^PROOF\b|Legislative Assembly for the ACT|^P?\d{1,5}$")
-ACT_RESULT = re.compile(r"^Question resolved in the (affirmative|negative)", re.I)
+ACT_RESULT = re.compile(r"^(?:Question resolved in the (affirmative|negative)"
+                        r"|(?:Original question|Question|Amendments?|Motion)\b[^.]{0,60}?"
+                        r"(?:resolved in the (?:affirmative|negative)|agreed to|negatived)\.?\s*$)", re.I)
 
 
 def _act_names(frags):
@@ -661,7 +663,9 @@ def _act_names(frags):
             names[-1] = (names[-1][0], names[-1][1] + sep + text.strip(), x1)
         else:
             names.append((x0, text.strip(), x1))
-    return [(x0, re.sub(r"\s*-\s*", "-", t).strip()) for x0, t, _x1 in names if t.strip()]
+    # A title drawn as its own fragment ("Ms " then "Stephen") keeps its space.
+    return [(x0, re.sub(r"^(Mrs|Mr|Ms|Miss|Dr)(?=[A-Z])", r"\1 ", re.sub(r"\s*-\s*", "-", t).strip()))
+            for x0, t, _x1 in names if t.strip()]
 
 
 def act_vote_pages(page_texts):
@@ -695,8 +699,9 @@ def parse_act(rows, pages=None):
         threshold = None
         while j < len(lines) and j < i + 4:
             t, frags = lines[j]
-            a = re.search(r"Ayes[,:]\s*(\d+)", t)
-            n = re.search(r"Noes[,:]\s*(\d+)", t)
+            # "Ayes, 6  Noes, 15" (2024 on); "Ayes 16   Noes 9" (the older layout)
+            a = re.search(r"Ayes[,:]?\s*(\d+)", t)
+            n = re.search(r"Noes[,:]?\s*(\d+)", t)
             if a:
                 d["ayes"] = int(a.group(1))
             if n:
