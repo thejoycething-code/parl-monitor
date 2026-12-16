@@ -45,7 +45,8 @@
    "tiles": "GGG.G.GGGGG..GGGGGGGG...G..GG.GG.",
    "acta": "113",
    "vote": "001",
-   "fit": 2
+   "fit": 2,
+   "bill": "O107 2"
   },
   {
    "t": 498.2,
@@ -53,7 +54,8 @@
    "tiles": "GGG.R.GGGGG..G.GGGGGG...G..GG.GG.",
    "acta": "113",
    "vote": "002",
-   "fit": 2
+   "fit": 2,
+   "bill": "0162]"
   },
   {
    "t": 1055.1,
@@ -61,7 +63,8 @@
    "tiles": "GGG.GGGGGGGG.GRGGGGGG..GGR.GG.GG.",
    "acta": "113",
    "vote": "003",
-   "fit": 2
+   "fit": 2,
+   "bill": "01623 y."
   },
   {
    "t": 1868.4,
@@ -69,7 +72,8 @@
    "tiles": "GGG.GGGGGGGGGGGGGGGGGG.GG..GG.GG.",
    "acta": "113",
    "vote": "004",
-   "fit": 2
+   "fit": 2,
+   "bill": "01452 y."
   },
   {
    "t": 2506.8,
@@ -77,12 +81,14 @@
    "tiles": "GGG.GGGGRGGGGGGGGGGGGR.GG..GG.GG.",
    "acta": "113",
    "vote": "005",
-   "fit": 2
+   "fit": 2,
+   "bill": "01586 y."
   },
   {
    "t": 5203.3,
    "board": "GGG.GGGGGGGGGGGGGGGGGGY.GG..GG.G",
-   "tiles": "GGG.GGGGGGGGGGGGGGGGGG.GG..GG.GY."
+   "tiles": "GGG.GGGGGGGGGGGGGGGGGG.GG..GG.GY.",
+   "bill": "O113 y."
   },
   {
    "t": 8297.2,
@@ -90,7 +96,8 @@
    "tiles": "GGG..G...GGG.G.GGGGGGG.GG..GG.G..",
    "acta": "113",
    "vote": "007",
-   "fit": 1
+   "fit": 1,
+   "bill": "01452 2"
   },
   {
    "t": 11068.4,
@@ -98,12 +105,14 @@
    "tiles": "GGG......GGGGGGGGGGGGG.GGG.G.....",
    "acta": "113",
    "vote": "008",
-   "fit": 1
+   "fit": 1,
+   "bill": "O1396-2026-PLO-SE 2"
   },
   {
    "t": 11099.9,
    "board": "GGG......GGGGGGGGGGGGG..GGG.G...",
-   "tiles": "GGG......GGGGGGGGGGGGG.GGG.G....."
+   "tiles": "GGG......GGGGGGGGGGGGG.GGG.G.....",
+   "bill": "UNICA DISCUSION 2"
   },
   {
    "t": 11151.4,
@@ -111,7 +120,8 @@
    "tiles": "GGG......GGGGGGGGGGGGG.GGG.G.....",
    "acta": "113",
    "vote": "010",
-   "fit": 1
+   "fit": 1,
+   "bill": "O1I239-2025-SLO-SE 2"
   },
   {
    "t": 11204.4,
@@ -119,17 +129,20 @@
    "tiles": "GGG......GGGGGRGGGGGGG.GGG.G.....",
    "acta": "113",
    "vote": "011",
-   "fit": 1
+   "fit": 1,
+   "bill": "01621-2026-PLO-SE 2"
   },
   {
    "t": 11241.9,
    "board": "GGG......GGGGGGGGGGGGG..GGG.G...",
-   "tiles": "GGG......GGGGGGGGGGGGG.GGG.G....."
+   "tiles": "GGG......GGGGGGGGGGGGG.GGG.G.....",
+   "bill": "01623 2"
   },
   {
    "t": 11289.9,
    "board": "GGG......GGGGGGGGGGGGG..GGG.G...",
-   "tiles": "GGG......GGGGGGGGGGGGG.GGG.G....."
+   "tiles": "GGG......GGGGGGGGGGGGG.GGG.G.....",
+   "bill": "01586 2"
   }
  ]
 }

@@ -678,5 +678,90 @@ class ApplyTest(StoreBase):
         self.assertEqual(st["days_written"], 2)
 
 
+class BillNumbers(unittest.TestCase):
+    """The initiative number printed on a board's header, 2024 on (the real
+    boards and votes of 25 July 2024 and 15 September 2025)."""
+
+    @staticmethod
+    def board(g, r=0, y=0, bill="", t=0):
+        tl = "G" * g + "R" * r + "Y" * y + "." * (32 - g - r - y)
+        return {"t": t, "board": tl, "tiles": tl, "bill": bill}
+
+    def pairs(self, boards, votes, bills):
+        read = {"boards": boards}
+        said = B.told(read, votes, bills)
+        return B.pair([(b["t"], b["board"]) for b in boards], votes, said), said
+
+    def test_numbers_however_the_ocr_spells_them(self):
+        self.assertEqual(B.bill_numbers("O1IO89-2025-SLO-SE y."), {B._digits("01089")})
+        self.assertEqual(B.bill_numbers("0412,0439 Y 0514 y."), {"4" + B._digits("12"), "439", "5" + B._digits("14")})
+        self.assertEqual(B.bill_numbers("O0866-2025-PLO-SE y"), {"866"})
+        for nothing in ("VARIAS y.", "ORDEN DEL DIA", "LAS DUNAS", "", None):
+            self.assertEqual(B.bill_numbers(nothing), set())
+        self.assertEqual(B.bill_text("Sesion No. 0076 y\nIniciativa: 0866 y.\n0:02"), "0866 y.")
+        self.assertEqual(B.bill_text("Sesion No. 0117\n0:10"), "")
+
+    def test_an_exact_board_naming_another_bill_is_not_that_vote(self):
+        votes = [("76", "014", 23, 25), ("76", "015", 24, 26), ("76", "016", 24, 25), ("76", "017", 26, 26)]
+        bills = {("76", "014"): {"609"}, ("76", "015"): {"412", "439", "514"}, ("76", "016"): {"835", "836", "866"},
+                 ("76", "017"): {"836"}}
+        boards = [self.board(23, 2, 0, "00609", 10), self.board(24, 0, 1, "0412,0439 Y 0514", 90),
+                  self.board(23, 0, 3, "VARIAS", 180), self.board(26, 0, 0, "00836", 240)]
+        bills = {k: {B._digits(x) for x in v} for k, v in bills.items()}
+        self.assertEqual(B.pair([(b["t"], b["board"]) for b in boards], votes)[1], (2, 2))     # by the totals alone
+        got, _ = self.pairs(boards, votes, bills)
+        self.assertEqual(got, {0: (0, 2), 1: (1, B.NEAR), 2: (2, B.NEAR), 3: (3, 2)})
+
+    def test_a_number_places_a_board_and_moves_a_match_nothing_confirms(self):
+        votes = [("230", "017", 22, 22), ("230", "018", 20, 22), ("230", "019", 15, 22), ("230", "020", 19, 22),
+                 ("230", "021", 19, 22), ("230", "022", 20, 22)]
+        bills = {("230", "017"): {"2705"}, ("230", "018"): {"2699"}, ("230", "019"): {"2931"},
+                 ("230", "020"): {"2542", "2928"}, ("230", "021"): {"2542"}, ("230", "022"): {"2947"}}
+        bills = {k: {B._digits(x) for x in v} for k, v in bills.items()}
+        boards = [self.board(22, 0, 0, "LAS DUNAS", 0), self.board(19, 3, 0, "VARIAS", 90),
+                  self.board(22, 0, 0, "02699-2024-PLO-SE", 150), self.board(14, 0, 8, "02931-2024-PLO-SE", 200),
+                  self.board(19, 0, 3, "02542-2023-SLO-SE", 260), self.board(20, 0, 2, "02947-2024-PLO-SE", 320)]
+        got, _ = self.pairs(boards, votes, bills)
+        self.assertEqual(got.get(3), (2, B.NEAR))
+        self.assertNotIn(1, got)                       # shown before 019's board: it can't be 020
+        self.assertNotIn(got.get(2, (None, 0))[1], (2, B.NEAR))     # 22 Sí where the acta has 20
+
+    def test_a_number_no_motion_names_says_nothing(self):
+        votes = [("62", "001", 23, 25), ("62", "002", 27, 27)]
+        bills = {("62", "001"): {"437"}, ("62", "002"): {"437"}}
+        boards = [self.board(23, 2, 0, "00621-2025-PLO-SE", 0), self.board(27, 0, 0, "00621-2025-PLO-SE", 90)]
+        got, said = self.pairs(boards, votes, bills)
+        self.assertEqual((got, said), ({0: (0, 2), 1: (1, 2)}, {}))
+
+    def test_one_number_out_of_step_between_two_in_step_is_the_slip(self):
+        # 23 April 2024: 02829 on the board of 02819
+        votes = [("216", "005", 19, 23), ("216", "006", 24, 24), ("216", "007", 23, 24), ("216", "008", 22, 24)]
+        bills = {("216", "005"): {"2829", "2808"}, ("216", "006"): {"2819"}, ("216", "007"): {"2808"},
+                 ("216", "008"): {"2836"}}
+        bills = {k: {B._digits(x) for x in v} for k, v in bills.items()}
+        boards = [self.board(19, 4, 0, "VARIAS", 0), self.board(24, 0, 0, "02829-2024-PLO-SE", 60),
+                  self.board(23, 0, 1, "02808-2024-PLO-SE", 100), self.board(22, 0, 2, "02836-2024-PLO-SE", 150)]
+        self.assertEqual(self.pairs(boards, votes, bills)[0], {k: (k, 2) for k in range(4)})
+
+    def test_the_number_confirms_only_against_a_neighbour_it_rules_out(self):
+        votes = [("1", "001", 20, 22), ("1", "002", 20, 22)]
+        boards = [self.board(20, 2, 0, "00500", 0), self.board(20, 0, 2, "00600", 90)]
+        flat = [(b["t"], b["board"]) for b in boards]
+        self.assertTrue(B.doubtful_match(flat, votes, 0, 0))
+        other = B.told({"boards": boards}, votes, {("1", "001"): {"500"}, ("1", "002"): {"600"}})
+        self.assertFalse(B.doubtful_match(flat, votes, 0, 0, other))
+        same = B.told({"boards": boards}, votes, {("1", "001"): {"500"}, ("1", "002"): {"500", "600"}})
+        self.assertTrue(B.doubtful_match(flat, votes, 0, 0, same))
+
+    def test_a_vote_its_board_no_longer_fits_is_held_back_not_dropped(self):
+        b = self.board(19, 3, 0, "VARIAS")
+        read = {"date": "2024-07-25", "videos": ["x"], "read_on": "2026-12-15", "boards": [b],
+                "ruled_out": [{"acta": "230", "vote": "020", "board": 0}]}
+        got = B.board_file(read, {"0": {"name": "Uno"}})["boards"]
+        self.assertEqual(list(got), ["sen/2024-07-25/230/020"])
+        self.assertTrue(got["sen/2024-07-25/230/020"]["unconfirmed"])
+        self.assertEqual(got["sen/2024-07-25/230/020"]["positions"][0]["position"], "SI")
+
+
 if __name__ == "__main__":
     unittest.main()

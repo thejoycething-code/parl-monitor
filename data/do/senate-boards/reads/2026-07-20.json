@@ -46,7 +46,8 @@
    "tiles": "G.GG..YYG.GGGGGGGGGG..GGYGGG.YGG.................................",
    "acta": "125",
    "vote": "001",
-   "fit": 2
+   "fit": 2,
+   "bill": "OILS Y O1l6 y."
   },
   {
    "t": 1360.7,
@@ -54,7 +55,8 @@
    "tiles": "G.GG..GGG.GGGGGGGGGGG.GG.GGG.RGG.................................",
    "acta": "125",
    "vote": "002",
-   "fit": 1
+   "fit": 1,
+   "bill": "0138] y."
   },
   {
    "t": 4185.5,
@@ -62,7 +64,8 @@
    "tiles": "G.GG..GRG.GGGGGGGGGGG.GG.GGG.RG..................................",
    "acta": "125",
    "vote": "004",
-   "fit": 2
+   "fit": 2,
+   "bill": "0125 y."
   },
   {
    "t": 4778.7,
@@ -70,7 +73,8 @@
    "tiles": "G..G..GGG.YGGGGGGGGGG.GG..GG.GG..................................",
    "acta": "125",
    "vote": "005",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1381-2026-PLO-SE y."
   },
   {
    "t": 4833.2,
@@ -78,7 +82,8 @@
    "tiles": "G..G..GGG.GGGGRGGGGGG.GG..GG.GG..................................",
    "acta": "125",
    "vote": "006",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1381-2026-PLO-SE 2"
   },
   {
    "t": 4932.8,
@@ -86,7 +91,8 @@
    "tiles": "G..G..GGG.GGGGGGGGGGG.GG..GR.RR..................................",
    "acta": "125",
    "vote": "007",
-   "fit": 2
+   "fit": 2,
+   "bill": "0O1625-2026-PLO-SE 2"
   },
   {
    "t": 5214.9,
@@ -94,7 +100,8 @@
    "tiles": "G..G..GGG.GGGGGGGGGGG.GG..GG.G.G.................................",
    "acta": "125",
    "vote": "008",
-   "fit": 2
+   "fit": 2,
+   "bill": "01353-2026-PLO-SE 2"
   },
   {
    "t": 5548.8,
@@ -102,7 +109,8 @@
    "tiles": "G..G..GGG.GGGGGGGGGGG.GG..GG.G.G.................................",
    "acta": "125",
    "vote": "009",
-   "fit": 2
+   "fit": 2,
+   "bill": "OI505-2026-PLO-SE y."
   },
   {
    "t": 5891.3,
@@ -110,7 +118,8 @@
    "tiles": "G..G..GGG.GGGGGGGGGGG.GG..YG.G.Y.................................",
    "acta": "125",
    "vote": "010",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1I576-2026-PLO-SE y."
   },
   {
    "t": 5932.3,
@@ -118,7 +127,8 @@
    "tiles": "G..G..GGG.GGGGRGGGGGG.GG..GG.R.R.................................",
    "acta": "125",
    "vote": "011",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1I533-2026-PLO-SE 2"
   },
   {
    "t": 5985.8,
@@ -126,7 +136,8 @@
    "tiles": "G..G..GGG.GGGGYGGGGGG.GG..GG.G.G.................................",
    "acta": "125",
    "vote": "012",
-   "fit": 2
+   "fit": 2,
+   "bill": "O1I533-2026-PLO-SE 2"
   }
  ]
 }
