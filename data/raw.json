@@ -6835,7 +6835,7 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 2930591437,
+      "bytes": 2930842491,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6925,6 +6925,7 @@
         "prov-ns",
         "prov-pe",
         "prov-qc",
+        "pt-courts",
         "pt-govdocs",
         "sd-questions",
         "sd-speeches",
@@ -6940,11 +6941,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 24744,
-      "parts": 4,
+      "files": 24769,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-16T14:04:46Z",
-      "sha256": "290180368a916f0aa15f0b3f97e93aed31cb1c5b4db2d931fae4f512c6f915be"
+      "published_utc": "2026-12-16T14:59:17Z",
+      "sha256": "269d8411848b03e3164a9b353a44757cb5027feeac6a5a95d9e13a4f8bdb7c46"
     },
     "captions": {
       "bytes": 2035476,
