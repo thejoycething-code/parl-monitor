@@ -6835,11 +6835,12 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 376073737,
+      "bytes": 382568930,
       "feeds": [
         "ar-agenda",
         "ar-jgm-informes",
         "at-agenda",
+        "at-chamber",
         "at-ris",
         "at-rollcalls",
         "au-agenda",
@@ -6903,11 +6904,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 11897,
-      "parts": 28,
+      "files": 13776,
+      "parts": 29,
       "published_by": "local",
-      "published_utc": "2026-12-16T08:52:26Z",
-      "sha256": "cf37490a70c2616bb68331556c10f2bb78240ddd68133123e6c0248a29c68dbf"
+      "published_utc": "2026-12-16T09:29:27Z",
+      "sha256": "29df55983fe47096f32840366c22e2c3987e1956e49adab755d850f4d532c37d"
     },
     "captions": {
       "bytes": 2035476,
