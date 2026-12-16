@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-16T08:13:56+00:00",
+ "source": "day_sweep",
+ "text": "*Debate radar — 2026-12-14, 2026-12-16*\n\n*Representation of the People Bill* (Lords) — 3 members, 3 contributions, watch\nhttps://hansard.parliament.uk/Lords/2026-12-14/debates/BE1CD488-4533-41F8-8A03-A33CAAB04EF3/\n\n7 ledger row(s) written.\n\nTo build a pack:\n```python3 tools/debate_pack.py --date 2026-12-16 --find \"<term>\"```",
+ "job": "day-sweep"
+}

@@ -6835,7 +6835,7 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 371482272,
+      "bytes": 371554763,
       "feeds": [
         "ar-jgm-informes",
         "at-ris",
@@ -6845,6 +6845,7 @@
         "esr-questions",
         "eu-rcv",
         "eu-texts",
+        "hansard",
         "hu-courts",
         "hu-gazette",
         "hu-govdocs",
@@ -6865,11 +6866,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 11591,
-      "parts": 24,
+      "files": 11649,
+      "parts": 25,
       "published_by": "local",
-      "published_utc": "2026-12-16T08:07:17Z",
-      "sha256": "361075a05be50c598ffdf329bd99dbed2a577d3b6835ffde0de748e672fc6913"
+      "published_utc": "2026-12-16T08:14:05Z",
+      "sha256": "df52d23cb7d7c05e9c3f9a3058c56bab3a601a8467779c045e946dc40be3844f"
     },
     "captions": {
       "bytes": 2035476,
