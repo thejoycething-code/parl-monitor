@@ -146,7 +146,7 @@ class TheCheck(unittest.TestCase):
         self.assertEqual(sp.note([shot(0, 4)]), "")
         self.assertIn("couldn't run", sp.note(None))
         said = sp.note([shot(0, 5.48, None, sure=False, room=True), shot(5.48, 9.82), shot(9.82, 70.0, sure=False)], {1})
-        self.assertTrue(said.startswith("Framing unchecked: 0:00 to 0:06 (no clear speaker in shot"))
+        self.assertTrue(said.startswith("Framing unchecked: 0:00 to 0:05 (no clear speaker in shot"))
         self.assertIn("0:05 to 0:10 (the speaker's face wouldn't stay", said)
         self.assertIn("0:09 to 1:10 (several faces", said)
 

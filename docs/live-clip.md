@@ -440,6 +440,19 @@ answered in one plain line; the detail stays in the clip log.
    their times: reply with those times to cut one. No name plate and no X
    text, because the record hasn't said who is speaking. A sitting still live
    is refused until the full recording is up. Westminster only for now.
+   A committee and a day ("the Joint Committee on Monday") do instead of the
+   link. A named speaker with a link is looked for in Hansard, then in the
+   committee's transcript, then in the heard sitting.
+
+   *The face check* (Chris, 16 December 2026: "Ensure faces are centred too",
+   "Work that face check into all video editing across all projects";
+   src/speakercrop.py). Every cropped shape from every cutter is checked after
+   the cut: the speaker's face near the centre at the start, middle and end of
+   each shot. A shot that fails is looked at closer and cut again; one that
+   still fails, or a shot of the room with no clear speaker, shows the whole
+   picture over a blur. The reply, page data, pack report or engine request
+   then says "Framing unchecked" with the times. `python3 tools/face_check.py
+   CUT.mp4` checks any other finished video on the Mac. No AI.
 
 6. **Supercuts of a debate on our issues** (Chris, 3 December 2026: "Also
    make it so it can do supercuts of debates on our issues"): "a supercut of

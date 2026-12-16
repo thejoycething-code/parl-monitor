@@ -375,7 +375,7 @@ def _spans(shots):
         else:
             joined.append([s["start"], s["end"]])
     clock = lambda t: "%d:%02d" % divmod(int(t), 60)                                        # noqa: E731
-    said = ["%s to %s" % (clock(a), clock(b + 0.99)) for a, b in joined]
+    said = ["%s to %s" % (clock(a), clock(max(b + 0.5, a + 1))) for a, b in joined]
     if len(said) > 4:
         said = said[:3] + ["%d more places" % (len(said) - 3)]
     return said[0] if len(said) == 1 else ", ".join(said[:-1]) + " and " + said[-1]
