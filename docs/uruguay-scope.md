@@ -550,3 +550,17 @@ Phase list: **done**. A same-day alert for new items on our ground, a step of th
 - **The Senate** is not read (403).
 
 **Parties of the substitutes (15 December 2026).** Speakers of 2015 to 2025 get their party from `config/former_members.yaml`. The substitutes are on no list, but the Diario prints whom each stands in for ("Del señor representante Marne Osorio Lima, ... convocándose al suplente siguiente, señor Raúl Sander Machado"), and both were elected on one list. The notice is often in an earlier Diario than the speech, so they have to be gathered over the whole term, not read within one issue.
+
+## Votes by name (16 December 2026)
+
+Finding 2 ("Uruguay records no names") holds for nearly every vote, not for
+all. The Cámara may resolve to vote `nominal`, and the Diario then prints each
+answer: Diario 3546 (4 November 2008, decriminalising abortion, 49 to 48, then
+article 8 at 49 to 48) and Diario 4422 (5 October 2022, euthanasia, 57 to 39).
+`src/uy_named.py` reads them into `uy_named_divisions` and `uy_named_votes`
+beside the totals, each deputy under their full name (the list of those
+present opens the Diario) and the party they sat for. The names must add up to
+the printed totals: one short is kept and marked, anything worse keeps no name.
+Every Diario the weekly reads is now read for them too; `uy_diario.py --named`
+(history backfill, uy votes) goes back over the sittings on our ground.
+No 5CA sheet reads these votes yet.
