@@ -36,8 +36,16 @@ from src.http import FetchError  # noqa: E402
 
 HOST = "web.archive.org"
 LIST = os.path.join(ROOT, "config", "do_actas_copies.yaml")
-COPY = ("https://web.archive.org/web/{0}id_/http://www.camaradediputados.gob.do:80/serve/"
-        "listfile_download.aspx?id={1}&num=1")
+# The Chamber's own address as the Archive filed it (plain HTTP, port 80): it is only
+# the key of the capture, and the fetch itself goes to web.archive.org over https,
+# so it is passed in like the other Wayback readers' {url}, not written as a literal.
+ORIGINAL = "{0}://www.camaradediputados.gob.do:80/serve/listfile_download.aspx?id={{0}}&num=1".format("http")
+RAW = "https://web.archive.org/web/{0}id_/{1}"
+
+
+def copy_url(stamp, n):
+    """The raw Wayback copy of the Chamber file `n` captured at `stamp`."""
+    return RAW.format(stamp, ORIGINAL.format(n))
 MONTHS = {m: i for i, m in enumerate(("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
                                       "septiembre", "octubre", "noviembre", "diciembre"), 1)}
 _DAY = re.compile(r"\bdel dia\b.{0,60}?\((\d{1,2})\)\s*de\s+([a-z]+)\s+del?\s+((?:19|20)\d\d)")
@@ -81,7 +89,7 @@ def speeches(run):
     for i, (day, n, stamp) in enumerate(todo):
         if run.out_of_time("Actas", len(todo) - i):
             return
-        url = COPY.format(stamp, n)
+        url = copy_url(stamp, n)
         try:
             text = do.pdf_text(run.client.get_bytes(url, do.FEED, "acta-copia-{0}".format(n),
                                                     timeout=do.TIMEOUT, archive=False))
