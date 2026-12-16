@@ -232,6 +232,8 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
                      % (cd.length(secs), cd.length(whole)))
     if clip.get("note"):
         lines.append("(%s%s.)" % (clip["note"][0].upper(), clip["note"][1:]))
+    if clip.get("framing"):                                 # the face check (src/speakercrop.py): never silently
+        lines.append(clip["framing"] + ".")
     others = [cd.SHAPE_NAMES[k] for k in cd.ALL_SHAPES if k not in shapes]
     if clip.get("local_only"):
         # cut from a file someone sent (src/file_clips.py): nothing goes on the page

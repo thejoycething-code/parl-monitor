@@ -262,14 +262,15 @@ def _closing(card, k, frame):
                     "[c%s][ar%s][ec%s][az%s]concat=n=2:v=1:a=1[v%s][o%s]" % (k, k, k, k, k, k)]
 
 
-def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None, wide=()):
+def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=print, source=None, framing=None):
     """Cut one clip in every format in ONE ffmpeg pass, from the sitting the
     Mini has already recorded (Chris, 29 November 2026: "All social cuts with
     logos must be available minutes after a speech has been made"). The
     captions are timed on the live transcript's own words, so nothing is
     transcribed twice. Only when the recording has a hole is the span fetched
     again from Parliament (`fetch(start, end, path)`).
-    -> {raw, landscape, vertical, square, portrait, srt, seconds}, or None."""
+    -> {raw, landscape, vertical, square, portrait, srt, seconds, framing}, or None. `framing` there is the
+    face check's note, "" when every speaker is centred; the argument is the check's own, for cutting again."""
     from src import socialcut as sc, speechcut
     from src import country_clips as cclips
     cid = clip["id"]
@@ -355,13 +356,16 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
                "pad=1920:1080:(ow-iw)/2:(oh-ih)/2" % (unbox + "," if unbox else ""))
     base = "[0:v]" + picture + ",fps=25,format=yuv420p"
     # every cropped shape keeps the speaker in its centre, shot by shot (Chris, 5 December 2026: "We should
-    # always ensure the speaker is centre"; src/speakercrop.py); `wide`: shapes whose crop failed the check
-    # after the render, now the whole picture over a blurred copy of itself
+    # always ensure the speaker is centre"; src/speakercrop.py); a shot with no clear speaker, or
+    # whose crop fails the check after the render, shows the whole picture over a blurred copy of itself
     from src import speakercrop
     filled = [k for k in keys if k not in ("raw", "landscape")] if not keep_picture else []
-    opens = []
-    track = (speakercrop.find(ff, ["-ss", "%.3f" % offset, "-t", "%.3f" % dur] + source, picture, log=log, opens=opens)
-             if filled else [(0.0, 0.5)])
+    look = lambda closer=False: speakercrop.look(                                          # noqa: E731
+        ff, ["-ss", "%.3f" % offset, "-t", "%.3f" % dur] + source, picture, log=log, closer=closer)
+    framing = framing or {"shots": look() if filled else [], "bad": {}, "closer": False}
+    shots, bad = framing["shots"], framing["bad"]
+    track = speakercrop.segments(shots or [])
+    whole = {k: speakercrop.windows(shots, bad.get(k, ())) for k in filled}
     # `keep_mark: [x, y, w, h]` (config/clip-sources.yaml, on the 1920x1080 picture): a mark the source's
     # terms say must stay on screen, which the narrow shapes' centre crop would cut off (Mexico's Canal del
     # Congreso: "respetando el logotipo del Canal"). It is copied, unaltered, into the top right of each
@@ -394,9 +398,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
                 pos = lw.PANEL_LANDSCAPE_CAPTION                # above their strap, picture as broadcast
             shape = lw.panel_filter(k, track) if panel and k != "landscape" else lw.frame_filter(k, track)
             if k in filled and not panel:
-                shape = speakercrop.open_wide(shape, frame[0], frame[1], sum(opens), "o" + k)
-            if k in wide and not panel:
-                shape = speakercrop.wide_fill(frame[0], frame[1], "w" + k)
+                shape = speakercrop.with_whole(shape, frame[0], frame[1], whole[k], "o" + k)
             if keep_picture:            # the whole broadcast picture, over a blurred copy of itself, never on
                 # black (7 December 2026, the mock-up review: "black bars" on the Câmara's 4:5)
                 shape = (lw.letterbox(frame[0], frame[1]) if k == "landscape"
@@ -429,8 +431,10 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             # correctly"), unless the chamber's terms keep a mark on screen or his rule says as broadcast
             # (`crop: false`: Australia, the Câmara's watermark, the Sénat's logo): then letterboxed
             fit = lw.frame_filter(k, track) if keep_picture is False and k != "landscape" else lw.letterbox(w, h)
-            if k != "landscape" and (keep_picture or k in wide):     # whole picture over its own blur, not black
+            if k != "landscape" and keep_picture:                    # whole picture over its own blur, not black
                 fit = speakercrop.wide_fill(w, h, "w" + k)
+            elif k in filled and keep_picture is False:
+                fit = speakercrop.with_whole(fit, w, h, whole[k], "o" + k)
             if not cfg.get("trim_captions"):
                 graph.append("[s%s]%s[v%s]" % (k, fit, k))
                 continue
@@ -482,14 +486,33 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
             avsync.even_starts(ff, outs[k], log=log)
         except Exception as e:                              # noqa: BLE001 - the clip as cut, said in the log
             log("  %s: A/V check on %s failed (%s)" % (cid, k, e))
-    # the check: a face near the centre of every cropped shape, else that shape again, wider
-    if filled and not wide and not panel:
-        off = [k for k in filled if not speakercrop.check_centred(ff, outs[k], log=log)]
-        if off:
-            log("  %s: no face near the centre of %s; rendering %s again as the whole picture over a blur"
-                % (cid, ", ".join(off), "it" if len(off) == 1 else "them"))
-            return render(folder, clip, member, cfg, ff, transcript, chunks, fetch=fetch, log=log,
-                          source=source_arg, wide=tuple(off))
+    # the face check (src/speakercrop.py): the speaker centred at the start, middle and end of every shot, in
+    # every cropped shape; else a closer look and a new crop, then the whole picture for the shots that still fail
+    said = ""
+    if filled:
+        ran = shots is not None
+        if shots and not framing.get("final"):
+            off = {}
+            for k in filled:
+                got = speakercrop.check(ff, outs[k], shots, (lw.HOUSE[k][1] or 1920) / 1920.0, log=log)
+                ran = ran and got is not None
+                if got:
+                    off[k] = got
+            again = None
+            if off and not framing["closer"]:
+                closer = look(closer=True)
+                again = {"shots": closer, "bad": {}, "closer": True} if closer else None
+            if off and not panel and not again:
+                again = {"shots": shots, "bad": off, "closer": True, "final": True}
+            if again:
+                log("  %s: the speaker is off centre in %s; cutting it again%s" % (
+                    cid, ", ".join(off), " with the whole picture there" if again.get("final") else ", looking closer"))
+                return render(folder, clip, member, cfg, ff, transcript, chunks, fetch=fetch, log=log,
+                              source=source_arg, framing=again)
+            bad = off
+        said = speakercrop.note(shots if ran else None, set().union(*bad.values()) if bad else (), fixed=not panel)
+        if said:
+            log("  %s: %s" % (cid, said))
     if not items:
         items["landscape"] = cclips.caption_item(name, party, dur, heard, passage, speechcut.CAPTION_MAX_CHARS,
                                                  speechcut.CAPTION_MAX_WORDS)
@@ -497,6 +520,7 @@ def render(folder, clip, member, cfg, ff, transcript, chunks, fetch=None, log=pr
         fh.write(speechcut.srt(items["landscape"]))
     outs["srt"] = stem + ".srt"
     outs["seconds"] = round(dur, 1)
+    outs["framing"] = said
     return outs
 
 
@@ -688,7 +712,7 @@ def watch(args):
             used = set(state.get("frames_used") or [])     # no frame twice in one thread while others fit
             head = "" if plain else lw.frame(member, clip["passage"], side, quote, used)
             state["frames_used"] = sorted(used)
-            clip.update(files=files, link=link, seconds=files["seconds"], quote=quote, suggest=advice,
+            clip.update(files=files, link=link, seconds=files["seconds"], framing=files.get("framing") or "", quote=quote, suggest=advice,
                         frame=head,
                         x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side,
                                          head=head),
@@ -997,7 +1021,7 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     if req.get("no_site"):                                  # a supercut's part: the files, nothing published
         link = otv.post_link(ie_house, start) if ie_house else dp.offset_link(
             guid, datetime.datetime.fromtimestamp(start, tz=datetime.timezone.utc), event_start)
-        clip.update(files=files, seconds=files["seconds"], link=link, request=rid)
+        clip.update(files=files, seconds=files["seconds"], framing=files.get("framing") or "", link=link, request=rid)
         return clip
     site = {}
     for key in lw.FORMAT_KEYS + ("srt",):
@@ -1013,7 +1037,7 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     side = "open" if plain else side
     quote = lw.best_quote(clip["passage"], pats, side=side)
     head = "" if plain else lw.frame(member, clip["passage"], side, quote)
-    clip.update(files=files, site=site or None, link=link, seconds=files["seconds"], quote=quote,
+    clip.update(files=files, site=site or None, link=link, seconds=files["seconds"], framing=files.get("framing") or "", quote=quote,
                 frame=head,
                 x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side, head=head),
                 post_text=lw.post_text(member, house, title, clip["passage"], link, side=side, credit=credit_line),
@@ -1136,12 +1160,19 @@ def cut_file(req, ff, log=print):
     if not files:
         raise ValueError("The cut failed.")
     quote = lw.best_quote(clip["passage"], patterns_for([]), side="open")
-    clip.update(files=files, seconds=files["seconds"], link=req.get("link") or "", quote=quote,
+    clip.update(files=files, seconds=files["seconds"], framing=files.get("framing") or "", link=req.get("link") or "", quote=quote,
                 x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], req.get("link") or "",
                                  side="open", head=""),
                 request=rid, local_only=True, trim_only=cfg.get("edits") == "trim-only", brand=cfg.get("brand"),
                 playback=cfg.get("edits") == "playback")
     return clip
+
+
+def framing_of(named):
+    """The joined cut's face-check note, from its parts' [(name, clip)]."""
+    said = [(name, (c.get("framing") or "").replace("Framing unchecked: ", "")) for name, c in named]
+    said = ["%s: %s" % (name, text) for name, text in said if text]
+    return "Framing unchecked in " + "; in ".join(said) if said else ""
 
 
 def cut_files_back_to_back(req, paths, ff, log=print):
@@ -1168,6 +1199,7 @@ def cut_files_back_to_back(req, paths, ff, log=print):
         files[k] = out
     files["seconds"] = round(sum(c["seconds"] for c in clips), 1)
     return dict(first, files=files, seconds=files["seconds"], parts=len(clips),
+                framing=framing_of([("video %d" % (i + 1), c) for i, c in enumerate(clips)]),
                 note="%d videos played back to back" % len(clips),
                 passage=" ... ".join(c.get("passage") or "" for c in clips))
 
@@ -1725,6 +1757,8 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
                                  clean=req.get("clean"), credit=settings("ie").get("post_credit") if ie else "",
                                  note=("%d speaker(s) couldn't be cut and are left out" % clip["missing"])
                                  if clip.get("missing") else "")
+                if clip.get("framing"):
+                    text += "\n" + clip["framing"] + "."
                 if not attach(tag["channel"], where, text, sc.files_for(clip, shapes)):
                     send(tag["channel"], where, text + "\n(The files couldn't be attached: ask Christopher.)")
                 done.append((tag["ts"], "ready"))
@@ -2528,7 +2562,7 @@ def supercut_request(req, cfg, yt, ff, conn, log=print, cut=None):
         at = datetime.datetime.fromtimestamp(clip["start"], tz=london()).strftime("%H:%M:%S") \
             if clip.get("start") else ""
         done.append(dict(part, files=clip.get("files") or {}, seconds=clip.get("seconds") or 0,
-                         source_link=clip.get("link") or "", source_at=at))
+                         framing=clip.get("framing") or "", source_link=clip.get("link") or "", source_at=at))
     if not done:
         raise ValueError("None of the speeches could be cut.")
     folder = os.path.join(LIVE, "supercuts", rid)
@@ -2542,6 +2576,7 @@ def supercut_request(req, cfg, yt, ff, conn, log=print, cut=None):
         run(join_command(ff, paths, out, k), timeout=900)
         files[k] = out
     return {"files": files, "seconds": round(sum(p["seconds"] for p in done), 1), "parts": done,
+            "framing": framing_of([(p.get("name") or "part %d" % (i + 1), p) for i, p in enumerate(done)]),
             "missing": len(req["parts"]) - len(done)}
 
 
@@ -2611,6 +2646,8 @@ def engine_requests(engine, cfg, yt, ff, conn, node=None, cut=None, find=None, l
                 continue
             clip = cut(req, cfg, yt, ff, conn)
             files = clip.get("files") or {}
+            if clip.get("framing"):                         # kept on the request as its reason, for the desk
+                node("mark", rid, "cutting", clip["framing"][:300])
             if r.get("kind") == "clip":
                 want = [v for v in (r.get("versions") or list(ENGINE_VERSIONS)) if v in ENGINE_VERSIONS]
                 have = [(v, files.get(ENGINE_VERSIONS[v])) for v in want if files.get(ENGINE_VERSIONS[v])]
@@ -2671,7 +2708,7 @@ def engine_approved(r, req, cfg, yt, ff, conn, node, cut, find=None, fetched=Non
     team = r.get("team") or "uk"
     for v, path in shapes:
         node("upload", rid, team, v, path)
-    draft = cs.draft_text(dict(clip, found=found, warning=warning), r)
+    draft = cs.draft_text(dict(clip, found=found, warning="; ".join(x for x in (warning, clip.get("framing")) if x)), r)
     tmp = os.path.join(LIVE, "engine-draft-%s.json" % re.sub(r"[^a-z0-9-]", "-", rid.lower())[-60:])
     os.makedirs(LIVE, exist_ok=True)
     with open(tmp, "w") as fh:

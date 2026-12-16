@@ -10,11 +10,16 @@ seen and its size. Each shot gets one crop centre, the speaker's median position
 it never drifts or jitters. A shot too short to judge keeps its neighbour's centre. When no one face stands
 out, the crop centres the faces it can hold, else the largest face; with no face at all, the centre.
 
-After the render, check_centred() samples each cropped file and confirms a face sits near its horizontal
-centre; a shape that fails is rendered again as the whole picture over a blurred copy of itself (wide_fill),
-which still fills the frame and cuts no one off, and the fallback is logged.
+After the render every cropped file is checked (Chris, 16 December 2026: "Work that face check into all video
+editing across all projects"): in each shot, frames at its start, middle and end must show the speaker's own
+face near the centre. A shot that fails is looked at again more finely and re-cropped; one that still fails, and
+a wide shot with no clear speaker, shows the whole picture over a blurred copy of itself (wide_fill), and the
+clip's reply or report says "Framing unchecked" with the times: never silently. Cuts already start and end on
+the words asked for, so a faceless shot is not trimmed off: that would lose what is said over it.
 
-Off the Mac (no swiftc), or when anything here fails, the crop is the centre, as before.
+Off the Mac (no swiftc), or when anything here fails, the crop is the centre, and the note says the check
+couldn't run. Every cutter comes through here: tools/live_clip.py (live, James Bot, files, supercuts, the content
+engine), src/socialcut.py, src/speechcut.py, src/country_clips.py; tools/face_check.py checks any finished video.
 """
 
 from __future__ import annotations
@@ -41,7 +46,12 @@ MIN_SEEN = 0.3           # a face seen in under this share of a shot's frames is
 CLOSE_W = 0.1            # a shot whose widest face is this share of the width is a close one ...
 MIDDLE, ASIDE = 0.15, 0.25   # ... where the operator has put the speaker within MIDDLE of the centre, others past ASIDE
 CENTRED = 0.2            # check: a face within this share of the frame's width from its centre
-CENTRED_SHARE = 0.6      # ... in at least this share of the sampled frames that show a face
+ROOM_W = 0.05            # no clear speaker and no face this wide: a shot of the room, not of a speaker
+TINY_W = 0.02            # a face under this share of the width is never the subject of the shot
+CHECK_FPS = 5
+CHECK_REACH = 0.6        # seconds either side of a checked moment in which the face may be found (heads go down)
+CHECK_MIN_S = 0.5        # shots shorter than this are not checked
+PIECE_S = 2.0            # the second look: long shots judged in pieces this long (a pan, or a soft cut missed)
 
 
 # ---------------------------------------------------------------- finding faces
@@ -80,14 +90,14 @@ THUMB_W, THUMB_H = 64, 36
 THUMBS = "thumbs.gray"
 
 
-def sample(ff, inputs, folder, prefilter="", fps=SAMPLE_FPS):
+def sample(ff, inputs, folder, prefilter="", fps=SAMPLE_FPS, size=(SAMPLE_W, SAMPLE_H)):
     """Frames of the picture as it reaches the crop: `inputs` are ffmpeg's input arguments (with -ss/-t),
     `prefilter` the chain that makes the 1920x1080 frame. Writes the frames (JPEG, for the face finder) and,
     alongside, a 64x36 grey thumbnail of each (raw bytes, for finding the cuts with no imaging library).
     Returns the frame files in order."""
     chain = (prefilter + "," if prefilter else "") + "fps=%g" % fps
     graph = ("[0:v]%s,split[sp_a][sp_b];[sp_a]scale=%d:%d[sp_jpg];[sp_b]scale=%d:%d:flags=area,format=gray[sp_th]"
-             % (chain, SAMPLE_W, SAMPLE_H, THUMB_W, THUMB_H))
+             % (chain, size[0], size[1], THUMB_W, THUMB_H))
     subprocess.run([ff, "-y", "-loglevel", "error"] + inputs
                    + ["-filter_complex", graph, "-map", "[sp_jpg]", "-an", "-q:v", "4",
                       os.path.join(folder, "%05d.jpg"), "-map", "[sp_th]", "-an", "-f", "rawvideo",
@@ -169,79 +179,90 @@ def score(track, frames_n, widest):
     return seen * moving * size, seen
 
 
-def speaker_x(frames, crop_share):
-    """The crop centre (share of the width) for one shot's frames, or None when the shot shows no face."""
+def speaker(frames, crop_share):
+    """Who to centre in one shot's frames -> {"x": centre (share of the width) or None, "w": their face's width,
+    "sure": one face is clearly the speaker, "room": a shot of the room with no clear speaker}."""
     ts = tracks(frames)
     if not ts:
-        return None
-    widest = max(statistics.mean(t["w"]) for t in ts) or 1.0
+        return {"x": None, "w": 0.0, "sure": False, "room": True}
+    width, centre = (lambda t: statistics.mean(t["w"])), (lambda t: statistics.median(t["x"]))
+    widest = max(width(t) for t in ts) or 1.0
     scored = sorted(((score(t, len(frames), widest), t) for t in ts), key=lambda st: -st[0][0])
-    steady = [(s, t) for s, t in scored if s[1] >= MIN_SEEN] or scored
+    often = [(s, t) for s, t in scored if s[1] >= MIN_SEEN]
+    steady = often or scored
+
+    def found(t):
+        small = width(t) < TINY_W
+        return {"x": centre(t), "w": width(t), "sure": bool(often) and not small, "room": not often or small}
     # A close shot is framed on whoever is speaking. A neighbour at its edge can out-score them: a hand over the
     # mouth reads as lips moving (Baroness Prentis's question, the conversion practices committee, 16 December 2026).
     if widest >= CLOSE_W and len(steady) > 1:
-        off = lambda st: abs(statistics.median(st[1]["x"]) - 0.5)
-        middle = [st for st in steady if off(st) <= MIDDLE and statistics.mean(st[1]["w"]) >= 0.7 * widest]
-        if len(middle) == 1 and all(off(st) > ASIDE or statistics.mean(st[1]["w"]) < 0.7 * widest
-                                    for st in steady if st is not middle[0]):
-            return statistics.median(middle[0][1]["x"])
+        near = [t for _s, t in steady if width(t) >= 0.7 * widest]
+        middle = [t for t in near if abs(centre(t) - 0.5) <= MIDDLE]
+        if len(middle) == 1 and all(abs(centre(t) - 0.5) > ASIDE for t in near if t is not middle[0]):
+            return found(middle[0])
     (best, _seen), t = steady[0]
-    runner = steady[1][0][0] if len(steady) > 1 else 0.0
-    if best > 0 and best >= CLEAR_LEAD * runner:
-        return statistics.median(t["x"])
+    if len(steady) == 1 or (best > 0 and best >= CLEAR_LEAD * steady[1][0][0]):
+        return found(t)
     # no one face stands out: the faces the crop can hold, centred; else the largest face
-    xs = [statistics.median(t["x"]) for _s, t in steady]
-    if max(xs) - min(xs) <= crop_share * 0.9:
-        return (max(xs) + min(xs)) / 2.0
-    return statistics.median(max(steady, key=lambda st: statistics.mean(st[1]["w"]))[1]["x"])
+    xs = [centre(t) for _s, t in steady]
+    x = ((max(xs) + min(xs)) / 2.0 if max(xs) - min(xs) <= crop_share * 0.9
+         else centre(max((t for _s, t in steady), key=width)))
+    return {"x": x, "w": widest, "sure": False, "room": not often or widest < ROOM_W}
 
 
-def opening(faces_by_frame, starts, fps=SAMPLE_FPS):
-    """Seconds of the clip's opening shots in which no face is found (a wide shot of the whole room), 0.0 when it
-    opens on a face or never shows one. There is no one to centre, and a crop showed the backs of chairs (16
-    December 2026), so the narrow shapes show the whole picture over a blurred copy of itself until the first face."""
+def speaker_x(frames, crop_share):
+    """The crop centre (share of the width) for one shot's frames, or None when the shot shows no face."""
+    return speaker(frames, crop_share)["x"]
+
+
+def shots_of(faces_by_frame, starts, crop_share, fps=SAMPLE_FPS, pieces=None):
+    """One entry a shot, in order: {"start", "end" (seconds), "x", "w", "sure", "room"}. A shot too short to judge
+    takes its neighbour's centre. `pieces`: judge long shots in stretches of this many seconds, joined again
+    where the speaker hasn't moved."""
     n = len(faces_by_frame)
+    out = []
     for a, b in zip(starts, list(starts[1:]) + [n]):
-        if sum(1 for f in faces_by_frame[a:b] if f) >= MIN_SEEN * max(1, b - a):
-            return round(a / float(fps), 2) if a / float(fps) >= MIN_SHOT_S else 0.0
-    return 0.0
+        if b <= a:
+            continue
+        step = int(pieces * fps) if pieces else 0
+        edges = list(range(a, b - step + 1, step)) if step and b - a >= 2 * step else [a]
+        own = []
+        for i, j in zip(edges, edges[1:] + [b]):
+            got = speaker(faces_by_frame[i:j], crop_share)
+            if (j - i) / float(fps) < MIN_SHOT_S and not (j - i >= 2 and got["sure"]):
+                got = {"x": None, "w": 0.0, "sure": False, "room": False, "short": True}
+            got.update(start=round(i / float(fps), 2), end=round(j / float(fps), 2))
+            last = own[-1] if own else None
+            if last and last["room"] == got["room"] and last["sure"] == got["sure"] and (
+                    got["room"] or abs(last["x"] - got["x"]) < 0.08):
+                last["end"] = got["end"]
+            else:
+                own.append(got)
+        out += own
+    return out
 
 
-def open_wide(shape, width, height, seconds, tag):
-    """The crop chain `shape`, with the whole picture (wide_fill) in its place for the first `seconds`."""
-    if not seconds:
-        return shape
-    return ("split[%s_w][%s_c];[%s_w]%s[%s_wide];[%s_c]%s[%s_crop];[%s_crop][%s_wide]overlay=enable='lt(t,%.2f)',setsar=1"
-            % (tag, tag, tag, wide_fill(width, height, tag + "o"), tag, tag, shape, tag, tag, tag, seconds))
+def segments(shots):
+    """[(start second, centre share)], the crop for `shots`: merged where the centre doesn't move; a shot with no
+    answer takes the one before it (or after it, at the start); none at all: the centre."""
+    known = [s["x"] for s in shots if s["x"] is not None and not s["room"]] or [
+        s["x"] for s in shots if s["x"] is not None]
+    if not known:
+        return [(0.0, 0.5)]
+    last, out = known[0], []
+    for s in shots:
+        x = last if s["x"] is None or s["room"] else s["x"]
+        last = x
+        if not out or abs(out[-1][1] - x) >= 0.05:
+            out.append((s["start"], round(x, 4)))
+    out[0] = (0.0, out[0][1])
+    return out
 
 
 def plan(faces_by_frame, starts, crop_share, fps=SAMPLE_FPS):
-    """[(start second, centre share)] a shot, merged where the centre doesn't move and short shots folded
-    into their neighbour."""
-    n = len(faces_by_frame)
-    bounds = list(starts) + [n]
-    shots = []
-    for a, b in zip(bounds, bounds[1:]):
-        if b <= a:
-            continue
-        x = speaker_x(faces_by_frame[a:b], crop_share) if (b - a) / float(fps) >= MIN_SHOT_S else None
-        shots.append([a / float(fps), x])
-    # a shot with no answer takes the one before it (or after it, at the start); all None: centre
-    known = [x for _t, x in shots if x is not None]
-    if not known:
-        return [(0.0, 0.5)]
-    last = known[0]
-    for s in shots:
-        if s[1] is None:
-            s[1] = last
-        last = s[1]
-    out = []
-    for t, x in shots:
-        if out and abs(out[-1][1] - x) < 0.05:
-            continue
-        out.append((round(t, 2), round(x, 4)))
-    out[0] = (0.0, out[0][1])
-    return out
+    """The crop for a clip's faces: segments() of its shots."""
+    return segments(shots_of(faces_by_frame, starts, crop_share, fps))
 
 
 # ---------------------------------------------------------------- the crop
@@ -261,68 +282,121 @@ def x_expr(segments, crop_w, frame_w=1920):
     return "'%s'" % expr
 
 
-def find(ff, inputs, prefilter="", crop_share=0.45, log=print, keep=None, opens=None):
-    """The crop plan for a clip: [(start second, centre share)], [(0, 0.5)] when faces can't be found. `opens`: a
-    list that is given the seconds before the first face (see opening)."""
+def look(ff, inputs, prefilter="", crop_share=0.45, log=print, closer=False, size=(SAMPLE_W, SAMPLE_H)):
+    """The clip's shots and who to centre in each (shots_of), each starting on the cut's own frame; None when the
+    faces can't be looked for. `closer`: the second look, for a crop that failed its check: softer cuts count, and
+    long shots are judged in pieces."""
     exe = helper(log)
     if not exe:
-        return [(0.0, 0.5)]
-    folder = keep or tempfile.mkdtemp(prefix="speakercrop-")
+        return None
+    folder = tempfile.mkdtemp(prefix="speakercrop-")
     try:
-        paths = sample(ff, inputs, folder, prefilter)
+        paths = sample(ff, inputs, folder, prefilter, size=size)
         if not paths:
-            return [(0.0, 0.5)]
+            return None
         faces = detect(folder, exe)
         frames = [faces.get(os.path.basename(p), []) for p in paths]
-        starts = cut_points(paths)
-        segments = plan(frames, starts, crop_share)
-        first = opening(frames, starts) if opens is not None else 0.0
-        if first or len(segments) > 1:
-            times = exact_cuts(every_frame(ff, inputs, prefilter), [first] + [t for t, _x in segments])
-            first, segments = times[0], [(t, x) for t, (_t, x) in zip(times[1:], segments)]
-        if opens is not None:
-            opens.append(first)
-        log("  speaker crop: %d shot%s, centres %s" % (len(segments), "" if len(segments) == 1 else "s",
-                                                       ", ".join("%.2f" % x for _t, x in segments[:8])))
-        return segments
+        shots = shots_of(frames, cut_points(paths, CUT_DIFF / 2 if closer else CUT_DIFF), crop_share,
+                         pieces=PIECE_S if closer else None)
+        if len(shots) > 1:
+            for s, t in zip(shots, exact_cuts(every_frame(ff, inputs, prefilter), [s["start"] for s in shots])):
+                s["start"] = t
+            for s, after in zip(shots, shots[1:]):
+                s["end"] = after["start"]
+        log("  speaker crop: %d shot%s, centres %s" % (len(shots), "" if len(shots) == 1 else "s", ", ".join(
+            "room" if s["room"] else "-" if s["x"] is None else "%.2f%s" % (s["x"], "" if s["sure"] else "?")
+            for s in shots[:8])))
+        return shots
     except Exception as e:                                      # noqa: BLE001 - a centre crop, not no clip
         log("  speaker crop: %s; centre crop" % e)
-        return [(0.0, 0.5)]
+        return None
     finally:
-        if not keep:
-            shutil.rmtree(folder, ignore_errors=True)
+        shutil.rmtree(folder, ignore_errors=True)
 
 
 # ---------------------------------------------------------------- the check after the render
 
-def centred_share(frames, band=CENTRED):
-    """Of the frames that show a face, the share with a face centred within `band` of the width; None when
-    no frame shows a face."""
-    with_face = [fs for fs in frames if fs]
-    if not with_face:
-        return None
-    return sum(1 for fs in with_face if any(abs(f["x"] - 0.5) <= band for f in fs)) / float(len(with_face))
+def moments(shot):
+    """The start, middle and end of a shot, in seconds, clear of the cuts."""
+    a = shot["start"] + 0.2
+    b = max(a, shot["end"] - 0.3)
+    return (a, (a + b) / 2.0, b)
 
 
-def check_centred(ff, path, log=print, fps=1):
-    """True when a rendered shape keeps a face near its centre (or shows no face to judge by, or faces can't
-    be found here); False when faces are seen but none centred."""
+def shot_centred(shot, frames, crop_share, fps=CHECK_FPS):
+    """Does the cropped picture keep this shot's speaker near its centre? `frames`: the faces in each frame of the
+    rendered file, `fps` a second. At the start, middle and end, a face the speaker's size must be near the
+    centre; a moment when their face isn't found (head down) is passed over, unless that is all three."""
+    want = shot["w"] / crop_share
+    seen = 0
+    for t in moments(shot):
+        lo, hi = max(t - CHECK_REACH, shot["start"] + 0.1), min(t + CHECK_REACH, shot["end"] - 0.1)
+        theirs = [f for i in range(max(0, int(round(lo * fps))), min(len(frames), int(round(hi * fps)) + 1))
+                  for f in frames[i] if 0.5 * want <= f.get("w", 0) <= 1.8 * want]
+        if not theirs:
+            continue
+        seen += 1
+        if not any(abs(f["x"] - 0.5) <= CENTRED for f in theirs):
+            return False
+    return seen > 0
+
+
+def check(ff, path, shots, crop_share, skip=(), log=print):
+    """The shots (their places in `shots`) whose speaker isn't centred in the cropped file `path`; None when the
+    file couldn't be checked. Only shots with a clear speaker are judged; `skip`: those shown whole."""
+    todo = [i for i, s in enumerate(shots) if s["sure"] and not s["room"] and i not in skip
+            and s["end"] - s["start"] >= CHECK_MIN_S]
+    if not todo:
+        return set()
     exe = helper(log)
     if not exe:
-        return True
+        return None
     folder = tempfile.mkdtemp(prefix="speakercheck-")
     try:
-        subprocess.run([ff, "-y", "-loglevel", "error", "-i", path, "-vf", "fps=%g,scale=360:-2" % fps, "-an",
+        subprocess.run([ff, "-y", "-loglevel", "error", "-i", path, "-vf", "fps=%g,scale=480:-2" % CHECK_FPS, "-an",
                         "-q:v", "4", os.path.join(folder, "%05d.jpg")], check=True, capture_output=True,
                        timeout=600, stdin=subprocess.DEVNULL)
         faces = detect(folder, exe)
-        share = centred_share([faces[k] for k in sorted(faces)])
-        return share is None or share >= CENTRED_SHARE
+        frames = [faces[k] for k in sorted(faces)]
+        return {i for i in todo if not shot_centred(shots[i], frames, crop_share)}
     except Exception as e:                                      # noqa: BLE001
         log("  speaker check: %s; not checked" % e)
-        return True
+        return None
     finally:
         shutil.rmtree(folder, ignore_errors=True)
+
+
+def _spans(shots):
+    """"0:00 to 0:05 and 0:12 to 0:20" for these shots, touching ones joined."""
+    joined = []
+    for s in shots:
+        if joined and s["start"] - joined[-1][1] < 0.1:
+            joined[-1][1] = s["end"]
+        else:
+            joined.append([s["start"], s["end"]])
+    clock = lambda t: "%d:%02d" % divmod(int(t), 60)                                        # noqa: E731
+    said = ["%s to %s" % (clock(a), clock(b + 0.99)) for a, b in joined]
+    if len(said) > 4:
+        said = said[:3] + ["%d more places" % (len(said) - 3)]
+    return said[0] if len(said) == 1 else ", ".join(said[:-1]) + " and " + said[-1]
+
+
+def note(shots, failed=(), fixed=True):
+    """What the clip's reply or report must say, "" when every speaker is centred. `failed`: the shots whose crop
+    couldn't be put right; `fixed`: those show the whole picture instead."""
+    if shots is None:
+        return "Framing unchecked: the face check couldn't run on this clip"
+    seen = [(i, s) for i, s in enumerate(shots) if s["end"] - s["start"] >= CHECK_MIN_S]
+    whole = ", so it shows the whole picture" if fixed else ""
+    parts = []
+    for group, why in (([s for i, s in seen if s["room"]], "no clear speaker in shot" + whole),
+                       ([s for i, s in seen if i in failed and not s["room"]],
+                        "the speaker's face wouldn't stay in the centre" + whole),
+                       ([s for i, s in seen if not s["room"] and not s["sure"] and not s.get("short")
+                         and i not in failed], "several faces, and I couldn't tell who was speaking")):
+        if group:
+            parts.append("%s (%s)" % (_spans(group), why))
+    return "Framing unchecked: " + "; ".join(parts) if parts else ""
 
 
 def wide_fill(width, height, tag="w"):
@@ -334,26 +408,79 @@ def wide_fill(width, height, tag="w"):
             % (tag, tag, tag, width, height, width, height, tag, tag, width, tag, tag, tag))
 
 
-# ---------------------------------------------------------------- the content engine's single-shape cuts
+def windows(shots, failed=()):
+    """[(from, to)] seconds to show whole: shots of the room, and those whose crop failed its check."""
+    out = []
+    for i, s in enumerate(shots or []):
+        if s["room"] or i in failed:
+            if out and s["start"] - out[-1][1] < 0.1:
+                out[-1] = (out[-1][0], s["end"])
+            else:
+                out.append((s["start"], s["end"]))
+    return out
+
+
+def with_whole(shape, width, height, spans, tag):
+    """The crop chain `shape`, with the whole picture (wide_fill) in its place during `spans`."""
+    if not spans:
+        return shape
+    when = "+".join("between(t,%.2f,%.2f)" % (a, b - 0.01) for a, b in spans)
+    return ("split[%s_w][%s_c];[%s_w]%s[%s_wide];[%s_c]%s[%s_crop];[%s_crop][%s_wide]overlay=enable='%s',setsar=1"
+            % (tag, tag, tag, wide_fill(width, height, tag + "o"), tag, tag, shape, tag, tag, tag, when))
+
+
+# ---------------------------------------------------------------- single-shape cuts (socialcut, speechcut, country_clips)
 
 AUTO = ("", "none", "centre", "center", "auto")
 
 
-def crop_x_for(ff, path, spec=None, crop_w=608, frame_w=1920, log=print):
-    """crop's x for a cut of `path` (a 1920x1080 part): the speaker's centre shot by shot, unless an editor
-    named a position (`spec` "left", "right" or a pixel x, socialcut.crop_x), which stands."""
+def framed(ff, part, out, render, crop_w, size, spec=None, frame_w=1920, log=print):
+    """Cut `part` (a 1920x1080 file) to one cropped shape, checked: `render(geometry)` writes `out` through that
+    ffmpeg chain. The speaker's centre shot by shot, unless an editor named a position (`spec` "left", "right" or
+    a pixel x, socialcut.crop_x), which stands and is only checked. -> (the geometry used, the note, "" if fine)."""
+    width, height = size
+    share = crop_w / float(frame_w)
+
+    def geometry(shots, failed=()):
+        chain = "crop=%d:1080:%s:0,scale=%d:%d:flags=lanczos,setsar=1" % (
+            crop_w, x_expr(segments(shots or []), crop_w, frame_w), width, height)
+        return with_whole(chain, width, height, windows(shots, failed), "fr")
+    shots = look(ff, ["-i", part], crop_share=share, log=log)
     if str(spec or "").strip().lower() not in AUTO:
         from src import socialcut as sc
-        return "%d" % sc.crop_x(spec, frame_w=frame_w, crop_w=crop_w)
-    return x_expr(find(ff, ["-i", path], crop_share=crop_w / float(frame_w), log=log), crop_w, frame_w)
+        geo = "crop=%d:1080:%d:0,scale=%d:%d:flags=lanczos,setsar=1" % (
+            crop_w, sc.crop_x(spec, frame_w=frame_w, crop_w=crop_w), width, height)
+        render(geo)
+        bad = check(ff, out, shots, share, log=log) if shots else None
+        return geo, note(shots if bad is not None else None, bad or (), fixed=False)
+    geo = geometry(shots)
+    render(geo)
+    bad = check(ff, out, shots, share, log=log) if shots else None
+    if bad:
+        log("  speaker check: the speaker is off centre in %s; looking closer and cutting it again"
+            % os.path.basename(out))
+        closer = look(ff, ["-i", part], crop_share=share, log=log, closer=True)
+        if closer:
+            shots, geo = closer, geometry(closer)
+            render(geo)
+            bad = check(ff, out, shots, share, log=log)
+        if bad:
+            geo = geometry(shots, bad)
+            render(geo)
+    said = note(shots if bad is not None else None, bad or ())
+    if said:
+        log("  " + said)
+    return geo, said
 
 
-def recheck(ff, out, wider, log=print):
-    """After a cropped cut: when no face sits near its centre, `wider()` cuts it again with wide_fill, and it
-    is logged. True when it did."""
-    if check_centred(ff, out, log=log):
-        return False
-    log("  speaker check: no face near the centre of %s; cutting it again as the whole picture over a blur"
-        % os.path.basename(out))
-    wider()
-    return True
+# ---------------------------------------------------------------- any finished video
+
+def verify(ff, path, width, height, log=print):
+    """The note for a video already cut, however it was cut ("" when every speaker is centred): its own shots,
+    and where the speaker sits in each (tools/face_check.py, tools/broadcast_reframe.py)."""
+    scale = 640.0 / max(width, height)
+    shots = look(ff, ["-i", path], crop_share=1.0, log=log,
+                 size=(int(width * scale) // 2 * 2, int(height * scale) // 2 * 2))
+    if not shots:
+        return note(None)
+    return note(shots, {i for i, s in enumerate(shots) if s["sure"] and abs(s["x"] - 0.5) > CENTRED}, fixed=False)

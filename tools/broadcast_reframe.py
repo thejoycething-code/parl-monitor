@@ -46,6 +46,7 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = os.path.join(ROOT, "docs", "fonts")
+sys.path.insert(0, ROOT)
 
 
 def ffmpeg():
@@ -226,6 +227,9 @@ def main(argv):
         for i, o in enumerate(R["outputs"]):
             out = render(ff, R, base, tmp, m, o, i)
             print("wrote", out)
+            from src import speakercrop                     # the face check every cutter makes
+            said = speakercrop.verify(ff, out, *R.get("size", [1080, 1350]), log=lambda *_a: None)
+            print("  " + (said or "every speaker centred"))
             if "--stills" in argv:
                 sheet = os.path.splitext(out)[0] + "-sheet.jpg"
                 run([ff, "-loglevel", "error", "-y", "-i", out, "-vf", "fps=1/4,scale=216:-2,tile=8x8",
