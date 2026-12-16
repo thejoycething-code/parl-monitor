@@ -305,6 +305,7 @@ class OrName:
     name: str                # 'Allan, Alasdair' as printed
     seat: str                # 'Na h-Eileanan an Iar'
     party: str               # 'SNP'
+    proxy: bool = False      # printed with '[Proxy vote cast by ...]'
 
 
 SHORT_MAX = 5           # unnamed Yes/No votes a 'short' roll may leave
@@ -327,12 +328,22 @@ def _or_lines(fragment):
     return out
 
 
+# A member voting by proxy is printed under their own name with the proxy
+# holder after it: 'Mackay, Gillian (Central Scotland) (Green) [Proxy vote
+# cast by Ross Greer]' (brackets sometimes missing). The vote is the
+# member's own; dropping these lines left most 2025 rolls 'short' (16 Dec
+# 2026: 569 of 575 OR divisions, 2-4 proxies each).
+_OR_PROXY = re.compile(r"\s*\[?\s*Proxy vote cast by [^\]]*\]?\s*$", re.I)
+
+
 def _or_name(line):
-    m = _OR_NAME.match(line)
+    bare = _OR_PROXY.sub("", line or "")
+    m = _OR_NAME.match(bare)
     if not m:
         return None
     return OrName(name=clean(m.group("name")), seat=clean(m.group("seat")),
-                  party=clean(m.group("party")) or None)
+                  party=clean(m.group("party")) or None,
+                  proxy=bare != (line or ""))
 
 
 def parse_or_roll(html_text):
@@ -375,7 +386,20 @@ def match_or_roll(groups, vote_for, vote_against, abstentions):
     """Groups + printed counts -> ({'Yes': [...], ...}, status).
 
     Headed groups map by heading; bare groups map in order onto the non-zero
-    counts. 'exact' only when every list's length equals its count."""
+    counts. 'exact' only when every list's length equals its count.
+
+    A few rolls list more names than the count once proxy votes are read
+    (2025: 6 of 575); there the proxies are left out and the roll is read as
+    it was before proxies were recognised, never longer than its count."""
+    names, status = _match_or_roll(groups, vote_for, vote_against, abstentions)
+    if status == "mismatch" and groups and any(
+            n.proxy for _h, ns in groups for n in ns):
+        own = [(h, [n for n in ns if not n.proxy]) for h, ns in groups]
+        names, status = _match_or_roll(own, vote_for, vote_against, abstentions)
+    return names, status
+
+
+def _match_or_roll(groups, vote_for, vote_against, abstentions):
     counts = {"Yes": vote_for, "No": vote_against, "Abstain": abstentions}
     if not groups:
         return None, "none"

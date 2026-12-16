@@ -72,13 +72,14 @@ def member_index(conn):
     """'surname , forename' -> [(person_id, constituency)] from sp_members,
     with each member also under surname + first forename and under surname
     alone (fallbacks for the OR's other forms of a name)."""
-    index, short, surname = {}, {}, {}
+    index, short, surname, first = {}, {}, {}, {}
     for r in conn.execute("SELECT person_id, name, constituency FROM sp_members"):
         key = _norm_name(r[1])
         index.setdefault(key, []).append((str(r[0]), r[2] or ""))
         short.setdefault(_short(key), []).append((str(r[0]), r[2] or ""))
         surname.setdefault(key.partition(" , ")[0], []).append((str(r[0]), r[2] or ""))
-    return {"full": index, "short": short, "surname": surname}
+        first.setdefault(_short(key).partition(" , ")[2], []).append((str(r[0]), r[2] or ""))
+    return {"full": index, "short": short, "surname": surname, "first": first}
 
 
 def resolve_msp(index, n):
@@ -99,6 +100,17 @@ def resolve_msp(index, n):
     # is sp_members' 'Smith, Liz').
     same = [pid for pid, c in index["surname"].get(key.partition(" , ")[0]) or []
             if c and _norm_name(c) == seat]
+    if len(same) == 1:
+        return same[0]
+    if same:
+        return None
+    # A member printed under a former surname ('Don, Natalie' is sp_members'
+    # 'Don-Innes, Natalie'; 'Denham, Ash' is 'Regan, Ash'): the forename
+    # with the printed seat, when exactly one member of that forename sat
+    # for it.
+    same = [pid for pid, c in index.get("first", {}).get(
+                _short(key).partition(" , ")[2]) or []
+            if c and seat and _norm_name(c) == seat]
     return same[0] if len(same) == 1 else None
 
 

@@ -390,6 +390,14 @@ class ORRollTests(unittest.TestCase):
                                            _or_row(3, 3, res2)])
         self.assertEqual([d.names_status for d in out], ["exact", "none"])
 
+    def test_proxy_vote_is_the_members_own(self):
+        for line in ("Mackay, Gillian (Central Scotland) (Green) [Proxy vote cast by Ross Greer]",
+                     "Mackay, Gillian (Central Scotland) (Green) Proxy vote cast by Ross Greer",
+                     "Mackay, Gillian (Central Scotland) (Green) [Proxy vote cast by Ross Greer ]"):
+            n = holyrood._or_name(line)
+            self.assertEqual((n.name, n.seat, n.party),
+                             ("Mackay, Gillian", "Central Scotland", "Green"))
+
     def test_speech_lines_are_not_names(self):
         self.assertIsNone(holyrood._or_name("Thank you, Ms Mochan. That will be recorded."))
 
@@ -502,7 +510,9 @@ class ORNameResolveTests(unittest.TestCase):
             ("2641", "Allan, Dr Alasdair", "Na h-Eileanan an Iar"),
             ("4014", "Smith, Liz", "Mid Scotland and Fife"),
             ("1769", "Smith, Elaine", "Coatbridge and Chryston"),
-            ("2030", "O'Donnell, Hugh", None)])
+            ("2030", "O'Donnell, Hugh", None),
+            ("3743", "Don, Nigel", "Angus North and Mearns"),
+            ("16181", "Don-Innes, Natalie", "Renfrewshire North and West")])
         self.index = sp_divisions.member_index(conn)
 
     def resolve(self, name, seat):
@@ -517,3 +527,7 @@ class ORNameResolveTests(unittest.TestCase):
 
     def test_unknown_is_none(self):
         self.assertIsNone(self.resolve("Smith, Bob", "Glasgow"))
+
+    def test_former_surname_by_forename_and_seat(self):
+        self.assertEqual(self.resolve("Don, Natalie", "Renfrewshire North and West"), "16181")
+        self.assertIsNone(self.resolve("Don, Natalie", "Glasgow"))
