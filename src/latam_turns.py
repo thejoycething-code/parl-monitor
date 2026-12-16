@@ -292,7 +292,7 @@ def turns(words, name, roster=()):
         if hi - lo < AGAIN and n + 1 < len(marks) and _called_again(marks[n + 1][2], name):
             again = True                         # "a palavra à deputada Soraia Santos. Antes da deputada ... proferir seu
             continue                             # parecer, solicito ... Deputada Soraia com a palavra" (3 December 2026)
-        hi = thanked(words, stop, hi)
+        hi = min(thanked(words, stop, hi), ruled(words, stop, hi))
         if hi - lo >= 4:
             out.append((lo, min(hi, lo + LONGEST), " ".join(heard)))
     return out, sorted(alike)
@@ -303,6 +303,30 @@ CLOSES = {("no", "habiendo"), ("agotada", "la"), ("se", "somete"), ("concluido",
           ("passa-se", "a"), ("passase", "a"), ("declaro", "encerrada")}
 MORE = {"minuto", "minutos", "segundos", "concluya", "concluir", "termine", "terminar", "redondee", "redondear", "continue",
         "continua", "adelante", "prosiga", "siga", "tiempo", "interrupcion"}
+
+
+RULES = (("esta", "presidencia"), ("en", "virtud", "de", "la", "solicitud"), ("se", "instruye", "a", "la", "diputada"),
+         ("se", "instruye", "al", "diputado"))
+
+
+def ruled(words, start, hi):
+    """Where the chair rules on what the member moved, or `hi`: "Solicito la dispensa de la segunda lectura. Muy bien, en virtud de
+    la solicitud ... esta presidencia pondrá a consideración" (Baja California Sur, 14 December 2026, a 15-minute clip of a
+    ten-second motion). Not "solicito a esta presidencia": that's the member."""
+    since = words[min(start, len(words) - 1)][0] + 8
+    for k in range(start, len(words) - 4):
+        t = words[k][0]
+        if t >= hi:
+            break
+        if t < since or not any(all(_f(words, k + n) == w for n, w in enumerate(rule)) for rule in RULES):
+            continue
+        if _f(words, k) == "esta" and _f(words, k - 1) in ("a", "ante", "con", "de", "por", "para", "que"):
+            continue
+        back = k
+        while back > max(start, k - 45) and not _ends(words, back - 1):
+            back -= 1                            # the chair's sentence starts here
+        return max(words[back][0], since - 4)
+    return hi
 
 
 def thanked(words, start, hi):

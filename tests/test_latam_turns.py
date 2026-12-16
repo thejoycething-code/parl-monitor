@@ -153,6 +153,27 @@ class Finding(unittest.TestCase):
         self.assertTrue(re.search(yt.SITTING["br"], "Plenário aprova acordos internacionais - 14/12/2026", re.I))
 
 
+class TheChairRules(unittest.TestCase):
+    """Baja California Sur, 14 December 2026: a ten-second motion ran on for 15 minutes."""
+
+    def test_a_motion_ends_where_the_chair_takes_it_up(self):
+        ws = [(4064 + i * 0.35, w) for i, w in enumerate((
+            "Se le concede el uso de la voz a la compañera Guadalupe Vázquez Jacinto. Solicito, presidente, de acuerdo al artículo "
+            "126, 127 y 128 de la ley orgánica, la dispensa de la segunda lectura para someterlo directamente a votación y, en su "
+            "caso, aprobación. Muy bien, en virtud de la solicitud de dispensa de la segunda lectura del presente dictamen, esta "
+            "presidencia pondrá a consideración de la asamblea si es de aprobarse. " + "el presupuesto de salud " * 400).split())]
+        (lo, hi, _heard), = lt.turns(ws, "Guadalupe Vázquez Jacinto")[0]
+        muy = next(t for t, w in ws if w == "Muy")
+        self.assertAlmostEqual(muy, hi, delta=0.5)
+
+    def test_a_member_asking_the_chair_goes_on(self):
+        ws = [(i * 0.35, w) for i, w in enumerate((
+            "Se le concede el uso de la voz a la compañera Guadalupe Vázquez Jacinto. " + "Gracias a todos. " * 12 +
+            "Solicito a esta presidencia que se guarde un minuto de silencio. " + "el presupuesto de salud " * 100).split())]
+        (lo, hi, _heard), = lt.turns(ws, "Guadalupe Vázquez Jacinto")[0]
+        self.assertGreater(hi - lo, 120)
+
+
 class FloorGivenTwice(unittest.TestCase):               # Brazil's Câmara, 3 December 2026: the chair's words were the clip
     def test_the_second_handover_is_where_they_start(self):
         w = said("concedo a palavra à eminente deputada Soraia Santos. Antes da deputada Soraia Santos proferir seu parecer solicito às "

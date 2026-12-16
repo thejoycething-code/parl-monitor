@@ -1338,6 +1338,8 @@ One sitting each was read for the chair's handover, and the sittings picked out 
   missing from the newest sitting, heard on request.
 - **Mexico**: Aguascalientes, Baja California Sur, Campeche, Chiapas, Coahuila, Colima, Estado de México, Puebla, Quintana Roo,
   San Luis Potosí, Sonora and Tlaxcala, captioned.
+- A motion the chair rules on at once ("solicito la dispensa ... Muy bien, en virtud de la solicitud ... esta presidencia pondrá a
+  consideración") ends there (`ruled`): in Baja California Sur it had run on for 15 minutes.
 - Amapá, Campeche and Colima put no date in a title: the video's own date is used.
 - Looked at and not built: Roraima, Durango, Morelos, Nayarit and Tabasco (the chair's handovers can't be read from the captions),
   Zacatecas (two handovers in a four-hour sitting, every title "Sesión Ordinaria"), Rio de Janeiro (digests only).
