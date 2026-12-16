@@ -35,6 +35,36 @@ import sweep_plan  # noqa: E402
 DEFAULT_PARALLEL = 3
 MEMBER_TIMEOUT = 3600
 _print = threading.Lock()
+# Members run in sessions of their own (so a member past its limit is stopped
+# with all its children); a stop of the sweep itself (the job's time limit,
+# a hand kill) must stop them too, or they go on writing to the store after
+# the sweep is gone (16 December 2026, the first trial run).
+_running = set()
+_running_guard = threading.Lock()
+
+
+def stop_members(sig=signal.SIGTERM):
+    with _running_guard:
+        procs = list(_running)
+    for proc in procs:
+        try:
+            os.killpg(proc.pid, sig)
+        except OSError:
+            pass
+    return len(procs)
+
+
+def _on_signal(signum, _frame):
+    stop_members()
+    deadline = time.time() + 30
+    with _running_guard:
+        procs = list(_running)
+    for proc in procs:
+        try:
+            proc.wait(timeout=max(0.1, deadline - time.time()))
+        except subprocess.TimeoutExpired:
+            stop_members(signal.SIGKILL)
+    sys.exit(128 + signum)
 
 
 def member_env(env=None):
@@ -51,6 +81,8 @@ def run_member(job, env, timeout=MEMBER_TIMEOUT, out=None, root=ROOT):
     with tempfile.TemporaryFile(mode="w+", encoding="utf-8", errors="replace") as log:
         proc = subprocess.Popen(["bash", os.path.join("jobs", job + ".sh")], cwd=root, env=env,
                                 stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
+        with _running_guard:
+            _running.add(proc)
         try:
             rc = proc.wait(timeout=timeout)
         except subprocess.TimeoutExpired:
@@ -65,6 +97,9 @@ def run_member(job, env, timeout=MEMBER_TIMEOUT, out=None, root=ROOT):
                 proc.wait()
             rc = 124
             log.write("  [gap] {0}: stopped at the daily sweep's {1}s limit\n".format(job, timeout))
+        finally:
+            with _running_guard:
+                _running.discard(proc)
         log.flush()
         log.seek(0)
         with _print:
@@ -105,6 +140,8 @@ def main(argv=None):
         jobs = sweep_plan.plan(args.region, wd)
     print("daily sweep {0}: {1} job(s), {2} at a time: {3}".format(
         args.region, len(jobs), args.parallel, " ".join(jobs) or "none"), flush=True)
+    for sig in (signal.SIGTERM, signal.SIGINT, signal.SIGHUP):
+        signal.signal(sig, _on_signal)
     codes = sweep(jobs, parallel=args.parallel, timeout=args.timeout)
     bad = [j for j, rc in codes.items() if rc not in (0, 3)]
     gaps = [j for j, rc in codes.items() if rc == 3]
