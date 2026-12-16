@@ -201,6 +201,25 @@ class Store(unittest.TestCase):
         got = self.store(n=622)
         self.assertEqual((got["votes"], got["gaps"]), (0, 1))
 
+    def test_another_legislatures_record_stores_nothing(self):
+        # The Camera serves the 19th's sitting 9 at the 18th's address.
+        got = self.store(18, 621, "leg17-621")
+        self.assertEqual((got["votes"], got["gaps"]), (0, 1))
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM it_divisions").fetchone()[0], 0)
+        self.assertEqual(self.conn.execute("SELECT status FROM it_steno_sittings").fetchone()[0], tool.WRONG)
+
+    def test_votes_read_earlier_from_another_legislature_are_marked(self):
+        self.store()
+        votes = self.conn.execute("SELECT COUNT(*) FROM it_votes").fetchone()[0]
+        self.conn.execute("UPDATE it_steno_sittings SET date='2022-11-10'")
+        self.assertEqual(tool.mark_wrong(self.conn, 17), [621])
+        self.assertEqual({tuple(r) for r in self.conn.execute(
+            "SELECT positions_source, areas FROM it_divisions")}, {(tool.WRONG, "[]")})
+        self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM it_votes").fetchone()[0], votes)
+        tool.reclassify(self.conn, 17, TAX, WL)
+        self.assertEqual({r[0] for r in self.conn.execute("SELECT areas FROM it_divisions")}, {"[]"})
+        self.assertEqual(tool.mark_wrong(self.conn, 17), [])
+
 
 class Walk(unittest.TestCase):
     def test_resumes_and_stops_at_a_refusal(self):

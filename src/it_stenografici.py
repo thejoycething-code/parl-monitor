@@ -58,6 +58,17 @@ def urls(leg, sitting):
 # record at that address (742 on answer 404).
 LAST = {16: 739, 17: 905, 18: 741, 19: 9999}
 END = {16: "2013-03-14", 17: "2018-03-22", 18: "2022-10-12", 19: None}
+START = {16: "2008-04-29", 17: "2013-03-15", 18: "2018-03-23", 19: "2022-10-13"}
+
+
+def in_term(leg, date):
+    """Whether a record's printed date falls inside its legislature. The
+    Camera serves the 19th's sitting 9 (10 November 2022) at the 18th's
+    address for sitting 9 (found 16 December 2026), so the address alone
+    does not say which legislature a record is."""
+    if not date:
+        return False
+    return START[leg] <= date and (END[leg] is None or date <= END[leg])
 
 LETTERS = {"F": "aye", "C": "no", "A": "abstain", "M": "mission", "V": "secret",
            "T": "present", "P": "present"}
