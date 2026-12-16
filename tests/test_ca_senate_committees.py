@@ -371,6 +371,13 @@ class HouseReportTests(unittest.TestCase):
                          ["Recommendation 1: Do X.", "Recommendation 2: Do Y."])
         numbered = ('<H2 class=Rhead>RECOMMENDATIONS</H2>\n<p class="R1">1.    The Committee X.</p>\n'
                     '<p class="R1">2.&nbsp;The Committee Y.</p>')
+        extra = ('<p class="Rhead ucase">Recommendation&nbsp;1</p>\n<p class="R1">That X.</p>\n'
+                 '<p class=Rhead>Recommendation&nbsp;2 on consent:</p>\n<p class=R1>That Y.</p>')
+        self.assertEqual(rep.parse_recommendations(extra),
+                         ["Recommendation 1: That X.", "Recommendation 2: That Y."])
+        listed = '<h3>A. TB</h3>\n<ul class="R1b">\n<li>That X.</li>\n<li>That Y.</li></ul>'
+        self.assertEqual(rep.parse_recommendations(listed),
+                         ["Recommendation 1: That X.", "Recommendation 2: That Y."])
         self.assertEqual(rep.parse_recommendations(numbered),
                          ["Recommendation 1: The Committee X.", "Recommendation 2: The Committee Y."])
 
