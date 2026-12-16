@@ -65,6 +65,27 @@ class OpinionTests(unittest.TestCase):
         # OT2020 has no page; the site answers with the current term's.
         self.assertEqual(uc.parse_slip_page(text("slipopinion-24.html"), "20"), [])
 
+    def test_a_term_with_no_page_is_read_from_the_web_archive(self):
+        page24 = text("slipopinion-24.html")
+
+        class Client:
+            asked = []
+
+            def get_text(self, url, feed, slug, **kw):
+                self.asked.append(url)
+                return page24
+
+        conn = store()
+        client = Client()
+        read, _ours, gaps = uc.pull_opinions(conn, client, "2026-12-16", ["24"], TAX, WL,
+                                             log=lambda *a: None)
+        self.assertEqual((read, gaps, len(client.asked)), (5, 0, 1))
+        # Term 20 asks the site, gets another term's page, then the archive.
+        read, _ours, gaps = uc.pull_opinions(conn, client, "2026-12-16", ["20"], TAX, WL,
+                                             log=lambda *a: None)
+        self.assertEqual((read, gaps), (0, 1))
+        self.assertTrue(client.asked[-1].startswith("https://web.archive.org/web/20211231000000id_/"))
+
     def test_a_row_carries_the_courts_own_holding(self):
         r = self.rows[48]
         self.assertEqual(r["case_name"], "United States v. Skrmetti")

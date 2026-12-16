@@ -62,6 +62,10 @@ HEARTBEAT = "US Supreme Court"
 BASE = "https://www.supremecourt.gov"
 SLIP = BASE + "/opinions/slipopinion/{term}"
 ORDERS = BASE + "/orders/ordersofthecourt/{term}"
+# A past term with no page of its own (before OT2017 the site redirects to the
+# bound U.S. Reports; OT2020 answers with the current term's page): the web
+# archive's copy of the term's page from the December after it ended.
+WAYBACK_SLIP = "https://web.archive.org/web/{year}1231000000id_/" + SLIP
 DOCKET = BASE + "/docket/docketfiles/html/public/{docket}.html"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 THROTTLE_S = 1.0          # robots.txt: Crawl-delay: 1
@@ -354,7 +358,22 @@ def pull_opinions(conn, client, today, terms, tax, wl, log=print):
             db.record_gap(conn, FEED, "slip opinions OT20{0}: {1}".format(term, exc), today)
             gaps += 1
             continue
-        for row in parse_slip_page(page, term):
+        rows = parse_slip_page(page, term)
+        if not rows and term.isdigit() and term < current_term(today):
+            try:
+                rows = parse_slip_page(_get_text(
+                    client, WAYBACK_SLIP.format(year=2000 + int(term) + 1, term=term),
+                    "slipopinion-wayback-" + term), term)
+            except Refused as exc:
+                db.record_gap(conn, FEED, "slip opinions OT20{0}: no page, and the web archive's "
+                                          "copy failed: {1}".format(term, exc), today)
+                gaps += 1
+                continue
+            if not rows:
+                db.record_gap(conn, FEED, "slip opinions OT20{0}: no page here or in the web "
+                                          "archive".format(term), today)
+                gaps += 1
+        for row in rows:
             res = classify_case(tax, wl, row)
             store_case(conn, "opinion/{0}/{1}".format(term, row["rno"]), "opinion", row, res, today)
             read += 1
