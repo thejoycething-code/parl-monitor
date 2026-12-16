@@ -963,6 +963,24 @@ def bill_stages(b):
     return [{"stage": label, "date": dates[field]} for field, label in READINGS if dates[field]]
 
 
+_FIRST_PAGE = re.compile(r"printed version remains the official version\.?(.{5,400}?)\bBILL\s+(?:(?:M|Pr)\s*)?\d", re.S)
+_PRESENTER = re.compile(r"^(?:THE\s+)?(?:HONOURABLE|HON\.|MR\.|MRS\.|MS\.|MISS|DR\.|MEMBER)\s+([^\d|]{4,60})$", re.I)
+
+
+def first_page_sponsor(html):
+    """'MICHAEL DE JONG' from the first page of a bill, which prints who
+    presents it ("HONOURABLE MICHAEL DE JONG / ATTORNEY GENERAL / BILL 1",
+    "MR. JORDAN STURDY / BILL M 202"), or None. LIMS names the sponsor in its
+    list of bills only from the 43rd Parliament on."""
+    text = re.sub(r"(?is)<(style|script)\b.*?</\1>", " ", html or "")
+    m = _FIRST_PAGE.search(re.sub(r"(?i)</?(?:p|div|br|td|tr|table|h\d)\b[^>]*>", "|", text))
+    if not m:
+        return None
+    lines = [" ".join(html_text(x).split()) for x in m.group(1).split("|")]
+    named = [x for x in (_PRESENTER.match(line) for line in lines if line) if x]
+    return named[0].group(1).strip(" ,") if len(named) == 1 else None
+
+
 def fetch_bills(ctx, s, wl):
     leg, sess, code = s["parliamentByParliamentId"]["number"], s["number"], session_code(s)
     url = BILLS.format(s["id"])

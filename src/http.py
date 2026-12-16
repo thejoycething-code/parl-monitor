@@ -1128,6 +1128,10 @@ class HttpClient:
             raw = self._fetch(url, feed, slug, timeout, archive=archive, extra_headers=headers)
         else:   # the old call, unchanged: subclasses and test doubles override _fetch
             raw = self._fetch(url, feed, slug, timeout, archive=archive)
+        if raw[:2] in (b"\xff\xfe", b"\xfe\xff"):
+            # a byte order mark says UTF-16 (some British Columbia bill texts): as UTF-8 every letter had a
+            # NUL after it, and no word in the page could be found
+            return raw.decode("utf-16", errors="replace")
         if fallback_encoding:
             try:
                 return raw.decode("utf-8")

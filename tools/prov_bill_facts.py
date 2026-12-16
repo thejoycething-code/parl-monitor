@@ -267,7 +267,54 @@ def run_bc(ctx):
                 filled += fill(ctx.conn, key, {"stages": stages, "latest_stage": stages[-1]["stage"]})
     ctx.conn.commit()
     ctx.log("  bc: {0} bill(s) lacked stages, {1} filled".format(len(rows), filled))
-    return filled
+    return filled + bc_sponsors(ctx)
+
+
+def bc_sponsors(ctx):
+    """The sponsor each British Columbia bill prints on its own first page
+    (prov_bc.first_page_sponsor), for the bills LIMS lists without one. The
+    name and key are the member's of that Parliament when exactly one has the
+    name. A page in UTF-16 was read as noise before 16 December 2026: its
+    text is classified again."""
+    rows = ctx.conn.execute("SELECT bill_key, legislature, title_en, text_url FROM prov_bills WHERE prov='bc' AND "
+                            "COALESCE(sponsor, '')='' AND text_url IS NOT NULL ORDER BY bill_key").fetchall()
+    people = {}
+    for name, leg, key in ctx.conn.execute(
+            "SELECT DISTINCT m.name, t.legislature, m.member_key FROM prov_members m JOIN prov_member_terms t "
+            "ON t.prov=m.prov AND t.member_key=m.member_key WHERE m.prov='bc'"):
+        people.setdefault((pn.squash(name), leg), set()).add((name, key))
+    wl, named, keyed, unread, again = pc.load_watchlist("bc"), 0, 0, 0, 0
+    for n, (key, leg, title, url) in enumerate(rows):
+        if ctx.stop():
+            ctx.log("  bc: time up; {0} bill(s) wait for the next run".format(len(rows) - n))
+            break
+        raw = ctx.bytes(url, "billtext-" + key.replace("/", "-"))
+        if not raw:
+            continue
+        wide = raw[:2] in (b"\xff\xfe", b"\xfe\xff")
+        page = raw.decode("utf-16" if wide else "utf-8", errors="replace")
+        who = prov_bc.first_page_sponsor(page)
+        unread += not who
+        bare = re.sub(r"\b[A-Z]\.\s*", "", who or "")           # "DAVID R. P. EBY"
+        member = people.get((pn.squash(who or ""), leg)) or people.get((pn.squash(bare), leg), set())
+        rec = {"sponsor": who.title() if who else None}
+        if len(member) == 1:
+            rec = dict(zip(("sponsor", "sponsor_key"), next(iter(member))))
+            keyed += 1
+        if ctx.dry_run:
+            continue
+        named += fill(ctx.conn, key, rec)
+        if wide:
+            res = pc.classify(ctx.tax, wl, "bc", title=title, texts=[prov_bc.html_text(page)], bill_key=key)
+            ctx.conn.execute("UPDATE prov_bills SET areas=?, matched_terms=?, tier=?, excerpt=? WHERE bill_key=?",
+                             (json.dumps(res.areas or []), json.dumps(res.terms or []), res.tier, res.excerpt, key))
+            again += 1
+        if n % 50 == 49:
+            ctx.conn.commit()
+    ctx.conn.commit()
+    ctx.log("  bc: {0} bill(s) lacked a sponsor; {1} named from their first page, {2} of them a member of that Parliament; "
+            "{3} print none we can read; {4} text(s) in UTF-16 classified again".format(len(rows), named, keyed, unread, again))
+    return named
 
 
 def run_qc(ctx):
