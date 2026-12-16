@@ -431,3 +431,50 @@ def read_day(day):
     with open(day["path"], "rb") as f:
         raw = f.read()
     return parse_pdf(raw), []
+
+
+# -- recorded votes ----------------------------------------------------------
+#
+# Where legnb.ca serves no Journal for a day (58-1 skips 25 and 26 March and 7
+# April 2015), the Library's Hansard prints the recorded votes in full:
+#
+#   (Mr. Speaker ... put the question on the motion for third reading of Bill
+#   9, An Act to Amend the Oil and Natural Gas Act, and the motion was carried
+#   on a vote of 26 Yeas to 21 Nays, recorded as follows:
+#   Yeas—Hon. Mr. Boudreau, ... Mr. LePage Mr. Coon.
+#   Nays—Mr. Holder, ... Mr. Urquhart.)
+#
+# Held against the Journals on the 62 days with both (16 December 2026), its
+# counts agree on every vote; the Journal prints one list for the 15 bills of
+# 29 June 2016 where Hansard repeats it, so a day with a Journal is never read
+# from here.
+
+_VOTE = re.compile(r"put\s+the\s+question\s+on\s+(?P<q>[^()]{3,600}?),?\s+and\s+(?:the|it)\s+(?:[a-z]+\s+)?was\s+"
+                   r"(?P<r>[a-z]+)\s+on\s+a\s+vote\s+of\s+(?P<y>\d+)\s+Yeas?,?\s+(?:and|to)\s+(?P<n>\d+)\s+Nays?,?\s+"
+                   r"recorded\s+as\s+follows\s*:\s*Yeas\s*[—–-]\s*(?P<yl>[^()]*?)"
+                   r"(?:Nays\s*[—–-]\s*(?P<nl>[^()]*?))?\)", re.S)
+_VOTE_HEAD = re.compile(r"^\s*(?:=====PAGE.*|\d+\s+\d{4}\s+\w+\s+\d+\s+\w+|\w+\s+\d+\s+\w+\s+\d{4}\s+\d+)\s*$", re.M)
+_NEXT_NAME = re.compile(r",\s*|(?<!Hon\.)\s+(?=(?:Hon\.\s+)?(?:Mr|Mrs|Ms|Dr)\.\s)")
+
+
+def _vote_labels(text):
+    flat = re.sub(r"\s+", " ", text or "").strip().rstrip(".")
+    return [x.strip() for x in _NEXT_NAME.split(flat) if x.strip()]
+
+
+def parse_votes(text):
+    """The recorded votes a day's Hansard prints, as prov_nb's divisions."""
+    out = []
+    for m in _VOTE.finditer(_VOTE_HEAD.sub("", text or "")):
+        q = re.sub(r"\s+", " ", m.group("q")).strip()
+        bill = re.search(r"\bBill\s+(\d+)\b", q)
+        motion = None if bill else re.search(r"\bMotion\s+(\d+)\b", q)
+        stage = re.search(r"\b(first|second|third)\s+reading\b", q, re.I)
+        out.append({"seq": len(out) + 1, "yeas": int(m.group("y")), "nays": int(m.group("n")),
+                    "yea_labels": _vote_labels(m.group("yl")), "nay_labels": _vote_labels(m.group("nl")),
+                    "question": q, "result": m.group("r"),
+                    "vote_on": "amendment" if re.search(r"\bamendment\b", q, re.I) and not stage else "motion",
+                    "stage": stage.group(1).title() + " Reading" if bill and stage else "Motion",
+                    "bill_number": bill.group(1) if bill else None,
+                    "motion": motion.group(1) if motion else None, "problem": None})
+    return out

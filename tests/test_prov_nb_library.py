@@ -6,6 +6,7 @@ Sitting 26), as emailed on 16 November 2026."""
 
 import os
 import shutil
+import sqlite3
 import sys
 import tempfile
 import unittest
@@ -13,7 +14,7 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db  # noqa: E402
+from src import db, prov_store as ps  # noqa: E402
 from src.ingest import prov_nb_library as lib  # noqa: E402
 
 FIX = os.path.join(ROOT, "tests", "fixtures", "prov", "nb_library_2014-02-05c.pdf")
@@ -244,6 +245,48 @@ class Parties(unittest.TestCase):
         read, party = self.votes(58)
         self.assertEqual((read, party), (1, "Progressive Conservative Party of New Brunswick"))
 
+
+
+class RecordedVotes(unittest.TestCase):
+    TEXT = """(Mr. Speaker, having called for the ringing of the division bells, put the question on Motion 26,
+and the motion was carried on a vote of 3 Yeas and 2 Nays, recorded as follows:
+
+Yeas—Hon. Mr. Boudreau, Hon. Ms.
+Rogers, Mr. LePage.
+
+=====PAGE 50=====
+50 2015 March 26 mars
+
+Nays—Mr. Jody Carr, Mrs. Dubé.)
+
+Recorded Vote—Motion for Third Reading of Bill 9 Carried
+
+(Mr. Speaker put the question on the motion for third reading of Bill 9, An Act to Amend the Oil
+and Natural Gas Act, and the motion was carried on a vote of 3 Yeas to 1 Nays, recorded as
+follows:
+
+Yeas—Hon. Mr. Boudreau, Mr. LePage Mr. Coon.
+
+Nays—Mr. Holder.)
+"""
+
+    def test_votes_names_bill_and_stage(self):
+        a, b = lib.parse_votes(self.TEXT)
+        self.assertEqual((a["motion"], a["stage"], a["bill_number"], a["result"]), ("26", "Motion", None, "carried"))
+        self.assertEqual(a["yea_labels"], ["Hon. Mr. Boudreau", "Hon. Ms. Rogers", "Mr. LePage"])
+        self.assertEqual(a["nay_labels"], ["Mr. Jody Carr", "Mrs. Dubé"])
+        self.assertEqual((b["bill_number"], b["stage"], b["vote_on"], b["seq"]), ("9", "Third Reading", "motion", 2))
+        self.assertEqual(b["yea_labels"], ["Hon. Mr. Boudreau", "Mr. LePage", "Mr. Coon"])   # a comma the page lost
+        self.assertEqual((b["yeas"], b["nays"]), (3, 1))
+
+    def test_a_day_with_a_journal_is_left_alone(self):
+        from tools import nb_library_hansard as tool
+        conn = sqlite3.connect(":memory:")
+        ps.ensure_schema(conn)
+        ps.store_sitting(conn, "nb", "nb-58-1-2015-03-24", "2015-03-24", "https://x/j.pdf")
+        ctx = type("Ctx", (), {"conn": conn, "gap": lambda self, t: self.fail(t)})()
+        day = {"date": "2015-03-24", "legislature": 58, "session": 1, "path": "/nowhere.pdf"}
+        self.assertEqual(tool.read_votes(ctx, [day]), (0, 0))
 
 
 class OldMemberList(unittest.TestCase):
