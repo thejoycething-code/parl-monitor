@@ -6835,7 +6835,7 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 285133135,
+      "bytes": 345556058,
       "feeds": [
         "ar-jgm-informes",
         "au-rollcalls",
@@ -6851,15 +6851,17 @@
         "mx-senate",
         "pe-congress-roster",
         "pl-chamber",
+        "sd-questions",
+        "sd-speeches",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 5178,
-      "parts": 15,
+      "files": 6021,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-12-16T03:55:15Z",
-      "sha256": "ca63176d13d504a186e3a73e64127eb7a055ff3762d4f48c4520446050e85914"
+      "published_utc": "2026-12-16T04:05:42Z",
+      "sha256": "3e1d312ff8b3229349b120f312e1371051323922ca70ef867c66c46f33c0cc18"
     },
     "captions": {
       "bytes": 2035476,
