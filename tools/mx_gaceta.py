@@ -185,23 +185,45 @@ PROPOSICIONES_TITLE = re.compile(r"proposici|punto de acuerdo|puntos de acuerdo"
 INICIATIVAS_TITLE = re.compile(r"^\s*iniciativas\b", re.I)
 
 
+# The LXI's anexos (16 December 2026, raw-2026-12-16) index them "#Propo<n>"
+# with self-closing anchors <a name="Propo1"/>; some issues also carry
+# "#ProposicionUOR<n>" (urgente u obvia resolución) and "#ProposicionOG<n>".
+PROP_INDEX = re.compile(r'class="Indice" href="#(Propo(?:sicion)?(?:UOR|OG|Ac)?)(\d+)">(.*?)</a>', re.S)
+PROP_ANCHOR = re.compile(r'<a name="([A-Za-z]+?)(\d*)"\s*(?:/>|>\s*</a>)')
+
+
+def _prop_blocks(page):
+    out = {}
+    marks = list(PROP_ANCHOR.finditer(page or ""))
+    for i, m in enumerate(marks):
+        if m.group(2):
+            end = marks[i + 1].start() if i + 1 < len(marks) else len(page)
+            out[(m.group(1), int(m.group(2)))] = page[m.end():end]
+    return out
+
+
 def proposiciones(page, date, url):
     """[{n, title, text, asker, party, url}] of one Anexo III page (or a III-k
-    page): the index lines are the titles, the blocks the texts."""
-    index = {int(n): mxa.text_of(t) for n, t in re.findall(
-        r'class="Indice" href="#Proposicion(\d+)">(.*?)</a>', page or "", re.S)}
-    blocks = mxa._blocks(page, ("Proposicion",))
+    page): the index lines are the titles, the blocks the texts. n is the
+    number of a "#Proposicion<n>" (the ids stored before 16 December 2026),
+    else the anchor ("Propo3", "ProposicionUOR2")."""
+    index, seen = [], set()
+    for name, n, t in PROP_INDEX.findall(page or ""):
+        if (name, int(n)) not in seen:
+            seen.add((name, int(n)))
+            index.append((name, int(n), mxa.text_of(t)))
+    blocks = _prop_blocks(page)
     out = []
-    for n, title in sorted(index.items()):
+    for name, n, title in index:
         m = PRESENTER.search(title)
         asker = party = None
         if m:
             asker = re.sub(r"^(?:las? |los? )?(?:diputad[oa]s?|dip\.)\s+", "", m.group(1).strip(),
                            flags=re.I)
             party = (m.group(2) or "").strip().rstrip(".") or None
-        text = mxa.text_of(blocks.get(("Proposicion", n), ""))
-        out.append({"n": n, "title": title, "text": text, "asker": asker, "party": party,
-                    "url": "{0}#Proposicion{1}".format(url, n), "date": date})
+        text = mxa.text_of(blocks.get((name, n), ""))
+        out.append({"n": n if name == "Proposicion" else "{0}{1}".format(name, n), "title": title, "text": text,
+                    "asker": asker, "party": party, "url": "{0}#{1}{2}".format(url, name, n), "date": date})
     return out
 
 
@@ -335,7 +357,7 @@ def proposiciones_anexo(page, iso=None):
     top = [(c, h, t) for c, h, t in mxa.anexos(page) if "-" not in c]
     if iso and iso < HISTORY_FROM:
         # The LXI's issues can list the next day's anexos first: the issue's own only.
-        named = [a for a in top if OLDER_TITLE.search(a[2] or "") and own_day(a[1], iso)]
+        named = [a for a in top if older_title(a[2], iso) and own_day(a[1], iso)]
         return named[0] if named else None
     third = [a for a in top if a[0] == "III"]
     if third and (PROPOSICIONES_TITLE.search(third[0][2] or "") or not INICIATIVAS_TITLE.search(
@@ -478,6 +500,18 @@ def absolute(href, iso):
     return mxa.day_url(iso)[len(BASE):].rsplit("/", 1)[0] + "/" + href
 
 
+def older_title(title, iso):
+    """An anexo holding proposiciones, before HISTORY_FROM: titled
+    "Proposiciones ...", or in the LXI also a mixed one ("Iniciativas y
+    proposiciones", "Comunicaciones, proposiciones de acuerdo y oficios";
+    16 December 2026), never "Dictámenes negativos de proposiciones"."""
+    t = title or ""
+    if OLDER_TITLE.search(t):
+        return True
+    return bool(iso and iso < LXII_FROM and re.search(r"proposici", t, re.I)
+                and not re.search(r"dict[áa]men", t, re.I))
+
+
 def own_day(href, iso):
     """False for a relative (LXI) anexo link of another day's issue."""
     return href.startswith("/") or "://" in href or anexo_date("/" + href, iso) == iso
@@ -489,7 +523,7 @@ def more_anexos(page, iso, code):
     if not iso or iso >= HISTORY_FROM:
         return []
     return [(c, absolute(h, iso), t) for c, h, t in mxa.anexos(page) if "-" not in c and c != code
-            and OLDER_TITLE.search(t or "") and h.endswith(".html") and own_day(h, iso)]
+            and older_title(t, iso) and h.endswith(".html") and own_day(h, iso)]
 
 
 def fix_dates(conn):
