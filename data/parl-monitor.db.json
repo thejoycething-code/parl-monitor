@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9120772096,
+  "bytes": 9120817152,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1835923379,
-  "manifest_sha256": "3e4ba09bb8856d373235ac7d5bd44582954da17d1af0a14bca8fbc15c7e874ed",
+  "gz_total_bytes": 1835932823,
+  "manifest_sha256": "2595baf9a2bc0a682ee157a979d3c6290b5cb0298d6bdf89520f7b34fb0f24e1",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-16T01:03:45Z",
-  "sha256": "1c27fb13c021e2d89a85432ac8907869eb5aa36c1ad7030eadb84ae233660b2f",
+  "published_utc": "2026-12-16T01:06:49Z",
+  "sha256": "c7f3c411c47ca442708c85e7d820b6cd2bb76b38e6f62a37fcf578c85885ba90",
   "shards": {
     "ar": {
       "asset": "store-ar-146574fb9686cc18.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "1e376a66b0220ae6aed3cde8554faf16157adc7c4fdf3824a6a1d776aa955d61"
     },
     "core": {
-      "asset": "store-core-23fd79d56f27914e.db.gz",
-      "bytes": 392507392,
-      "gz_bytes": 69410117,
-      "gz_sha256": "23fd79d56f27914eb360fb770e9be31a7e90acb5ab43e449adfcfefc48cf6f9d",
-      "sha256": "50e448aa1a402d49cdf8ea33ce1747cf6a281039e07551047c1236549e80fafe"
+      "asset": "store-core-b6b410df0757e073.db.gz",
+      "bytes": 392536064,
+      "gz_bytes": 69415793,
+      "gz_sha256": "b6b410df0757e0734146fec1cc1e9b54e16cd1590c44fa990a51b1682f841ff1",
+      "sha256": "1b61ac32d7bd2b6a1c4a3adb4b57e952b8b171c34d8187a2defb44f092283895"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -250,11 +250,11 @@
       "sha256": "41738db773f57e7acb0b3388c2a327e6e4e32745c85acb706ff8e6ff88564bd6"
     },
     "pe": {
-      "asset": "store-pe-5a846c5ff3f604fa.db.gz",
-      "bytes": 377143296,
-      "gz_bytes": 41543097,
-      "gz_sha256": "5a846c5ff3f604fadf4dc48b00c5c6937ed0f24e3bb0a3d8ead5f4c0b635a5e7",
-      "sha256": "828c1ddd827eb71fe8b4176a3baa48a89553fd9cc52b5e668ee5dab40babddf5"
+      "asset": "store-pe-fcf8ba350f8e49bb.db.gz",
+      "bytes": 377196544,
+      "gz_bytes": 41546806,
+      "gz_sha256": "fcf8ba350f8e49bb3184e2d70993d078de7a4300f4b45b615ef750c1e59ea388",
+      "sha256": "6a049bd57242c36eafa4fd23063de47ec927c641b2908eb1ce9264ccee1e1eac"
     },
     "pl": {
       "asset": "store-pl-1d99ecdb44d39ef6.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "00930c348bed06a48b2369db9b784e06f7511237073062bd759b4e8989b9d993"
     },
     "runs": {
-      "asset": "store-runs-06d4769ac3c18fa7.db.gz",
+      "asset": "store-runs-cdbdd3c22a389ae2.db.gz",
       "bytes": 208896,
-      "gz_bytes": 65740,
-      "gz_sha256": "06d4769ac3c18fa719ea55e56e6f55098383dfe7c51b161e1a7a5da1c91624bf",
-      "sha256": "dd540be82387fa78da48b2c9301fd6c6c3167116546155b03031fbd323a9bd05"
+      "gz_bytes": 65799,
+      "gz_sha256": "cdbdd3c22a389ae2c6b8fc80476ef8595bbdaf09dbf06b5c78c8df8cc0fb6e21",
+      "sha256": "fe00cd645aefa5fc029db9c77bc30a893a5a42e7bf853a7291c32c3469f7a03d"
     },
     "sk": {
       "asset": "store-sk-a591437dc1444181.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "6e5d6871e5d3f4a2684301f0928274ec75348c8742a84733515c4e9daa8b30d8",
+  "store_sha": "b006f9f7a2395ba44b70027d2526e897de553a6e51dfa32221382f69df80eb8b",
   "tables": {
-    "_delta_applied": 1439,
+    "_delta_applied": 1440,
     "ad_spend": 1569,
     "amendment_text": 124286,
     "amendment_text_tries": 10001,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 69801,
+    "gaps": 69824,
     "gov_departments": 27,
     "gov_doc_runs": 865,
     "gov_doc_text_reads": 5175,
@@ -896,7 +896,7 @@
     "pe_speeches": 7706,
     "pe_vote_files": 1031,
     "pe_vote_ocr": 27,
-    "pe_votes": 1265103,
+    "pe_votes": 1265233,
     "pe_votes_corrections": 20,
     "pe_votes_set_aside": 3281,
     "pe_votes_sheets": 27,
