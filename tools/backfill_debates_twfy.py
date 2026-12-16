@@ -105,6 +105,9 @@ def main(argv=None):
     ap.add_argument("end", nargs="?")
     ap.add_argument("--days", type=int, default=0,
                     help="the last N days instead of START END (the Sunday pull: 21)")
+    ap.add_argument("--folders", default="",
+                    help="comma list of parlparse folders to read (debates, westminhall, lordspages, "
+                         "standing); default all")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
@@ -126,7 +129,10 @@ def main(argv=None):
     held = held_member_days(conn, args.start, args.end)
     gaps, days, speeches, ours, already, resolved = [], 0, 0, 0, 0, {}
     gaps += fill_from_wikidata(client, people, ids, args.start, args.end)
+    only = {f for f in args.folders.split(",") if f}
     for house, folder, prefix in FOLDERS:
+        if only and folder not in only:
+            continue
         try:
             index = client.get_text(BASE.format(folder), "twfy", "index-" + folder, archive=False, timeout=120)
         except FetchError as exc:
