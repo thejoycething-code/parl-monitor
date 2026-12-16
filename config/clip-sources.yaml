@@ -963,6 +963,232 @@ de-bw:
     Baden-Württemberg". So played as broadcast: no captions, name plate or logo.
   terms_url: "https://www.landtag-bw.de/de/mediathek/nutzungsbedingungen-fuer-die-mediathek"
 
+at-vb:
+  name: Landtag Vorarlberg
+  # 16 December 2026: by name and day from its own video archive (src/regional_video.py vb_find,
+  # src/file_clips.regional_floor), which names and times every speaker.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Landtag Vorarlberg"
+  post_credit: "Video: Landtag Vorarlberg"
+  retention_days: 30
+  language: de
+  source: "Video-Archiv des Vorarlberger Landtags (links.vorarlberg.at/landtag_videoarchiv)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for the other regional parliaments (Chris, 6
+    December 2026): requested clips only, credited.
+
+at-ti:
+  name: Tiroler Landtag
+  # 16 December 2026: by name and day from its own video archive (src/regional_video.py ti_find,
+  # src/file_clips.regional_floor), which names and times every speaker.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Tiroler Landtag"
+  post_credit: "Video: Tiroler Landtag"
+  retention_days: 30
+  language: de
+  source: "Landtag live, Archiv (www.tirol.gv.at/landtag/live/archiv)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for the other regional parliaments (Chris, 6
+    December 2026): requested clips only, credited.
+
+it-tn:
+  name: Consiglio della Provincia autonoma di Trento
+  # 16 December 2026: by name and day from its own video archive (src/regional_video.py tn_find,
+  # src/file_clips.regional_floor), which names and times every speaker.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Consiglio della Provincia autonoma di Trento"
+  post_credit: "Video: Consiglio della Provincia autonoma di Trento"
+  retention_days: 30
+  language: it
+  source: "Filmati delle sedute (www25.consiglio.provincia.tn.it)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for the other regional parliaments (Chris, 6
+    December 2026): requested clips only, credited.
+
+it-pu:
+  name: Consiglio regionale della Puglia
+  # 16 December 2026: by name and day from its own video archive (src/regional_video.py pu_find,
+  # src/file_clips.regional_floor), which names and times every speaker.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Consiglio regionale della Puglia"
+  post_credit: "Video: Consiglio regionale della Puglia"
+  retention_days: 30
+  language: it
+  source: "SeduteOnline (seduteonline.consiglio.puglia.it)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for the other regional parliaments (Chris, 6
+    December 2026): requested clips only, credited.
+
+ch-ge:
+  name: Grand Conseil de la République et canton de Genève
+  # 16 December 2026: by name and day from its own video archive (src/regional_video.py ge_find,
+  # src/file_clips.regional_floor), which names and times every speaker.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grand Conseil de la République et canton de Genève"
+  post_credit: "Video: Grand Conseil de la République et canton de Genève"
+  retention_days: 30
+  language: fr
+  source: "Vidéos des séances (ge.ch/grandconseil/sessions/videos)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for the other regional parliaments (Chris, 6
+    December 2026): requested clips only, credited.
+
+ch-sg:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Kantonsrat St. Gallen
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Kantonsrat St. Gallen"
+  post_credit: "Video: Kantonsrat St. Gallen"
+  retention_days: 30
+  language: de
+  source: "Audiovisual archive (sg.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-tg:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Grosser Rat Thurgau
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grosser Rat Thurgau"
+  post_credit: "Video: Grosser Rat Thurgau"
+  retention_days: 30
+  language: de
+  source: "Audiovisual archive (tg.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-vs:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Grand Conseil du canton du Valais
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grand Conseil du canton du Valais"
+  post_credit: "Video: Grand Conseil du canton du Valais"
+  retention_days: 30
+  language: fr
+  source: "Audiovisual archive (vs.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-ju:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Parlement de la République et Canton du Jura
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Parlement de la République et Canton du Jura"
+  post_credit: "Video: Parlement de la République et Canton du Jura"
+  retention_days: 30
+  language: fr
+  source: "Audiovisual archive (ju.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-gl:
+  # 16 December 2026: Recapp's archive, as for Zürich (src/recapp.py): every speaker turn named and timed by hand.
+  name: Landrat des Kantons Glarus
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Landrat des Kantons Glarus"
+  post_credit: "Video: Landrat des Kantons Glarus"
+  retention_days: 30
+  language: de
+  source: "Audiovisual archive (gl.recapp.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-vd:
+  # 16 December 2026: Sonomix's archive (src/sonomix.py): whole sittings, heard on the Mini on first request.
+  name: Grand Conseil du canton de Vaud
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grand Conseil du canton de Vaud"
+  post_credit: "Video: Grand Conseil du canton de Vaud"
+  retention_days: 30
+  language: fr
+  source: "Sonomix, archives du Grand Conseil (www.sonomix.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-fr:
+  # 16 December 2026: Sonomix's archive (src/sonomix.py): whole sittings, heard on the Mini on first request.
+  name: Grand Conseil du canton de Fribourg
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grand Conseil du canton de Fribourg"
+  post_credit: "Video: Grand Conseil du canton de Fribourg"
+  retention_days: 30
+  language: fr
+  source: "Sonomix, archives du Grand Conseil (www.sonomix.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
+ch-ne:
+  # 16 December 2026: Sonomix's archive (src/sonomix.py): whole sittings, heard on the Mini on first request.
+  name: Grand Conseil de la République et Canton de Neuchâtel
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grand Conseil de la République et Canton de Neuchâtel"
+  post_credit: "Video: Grand Conseil de la République et Canton de Neuchâtel"
+  retention_days: 30
+  language: fr
+  source: "Sonomix, archives du Grand Conseil (www.sonomix.ch)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (16 December
+    2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
+    requested clips only, credited.
+
 de-sn:
   name: Sächsischer Landtag
   # 8 December 2026: by name and day from the Landtag's Plenarvideos (src/regional_video.py sn_find,
@@ -4779,6 +5005,310 @@ br-go:
   logo: true
   retention_days: 30
   language: pt
+
+br-ma:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Maranhão (its own YouTube channel, UCQTEYscjlvwG_1j0a0Wky0w)"
+  fetch: youtube
+  channel: UCQTEYscjlvwG_1j0a0Wky0w
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Maranhão"
+  post_credit: "Video: Assembleia Legislativa do Maranhão (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-al:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Alagoas (its own YouTube channel, UCsUlC3bMIHtmEmaVt9E5G3g)"
+  fetch: youtube
+  channel: UCsUlC3bMIHtmEmaVt9E5G3g
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Alagoas"
+  post_credit: "Video: Assembleia Legislativa de Alagoas (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-ac:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Acre (its own YouTube channel, UCPCdacddyXivYklExiGjrqQ)"
+  fetch: youtube
+  channel: UCPCdacddyXivYklExiGjrqQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Acre"
+  post_credit: "Video: Assembleia Legislativa do Acre (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-ap:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Amapá (its own YouTube channel, UCHakhE3KpoMFlsjy05lGhHA)"
+  fetch: youtube
+  channel: UCHakhE3KpoMFlsjy05lGhHA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Amapá"
+  post_credit: "Video: Assembleia Legislativa do Amapá (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-rn:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Rio Grande do Norte (its own YouTube channel, UC5-iXbFxfrauDImM7kMw_Gg)"
+  fetch: youtube
+  channel: UC5-iXbFxfrauDImM7kMw_Gg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Rio Grande do Norte"
+  post_credit: "Video: Assembleia Legislativa do Rio Grande do Norte (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-sc:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Santa Catarina (its own YouTube channel, UCeBR3fhWb-Jyt8i7Hy6_mjA)"
+  fetch: youtube
+  channel: UCeBR3fhWb-Jyt8i7Hy6_mjA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Santa Catarina"
+  post_credit: "Video: Assembleia Legislativa de Santa Catarina (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-se:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Sergipe (its own YouTube channel, UCs__JVCJx6mWnnf1kKl7tYA)"
+  fetch: youtube
+  channel: UCs__JVCJx6mWnnf1kKl7tYA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Sergipe"
+  post_credit: "Video: Assembleia Legislativa de Sergipe (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+mx-agu:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Aguascalientes (its own YouTube channel, UCR2eBo113VxeGW9yjxShiPw)"
+  fetch: youtube
+  channel: UCR2eBo113VxeGW9yjxShiPw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Aguascalientes"
+  post_credit: "Video: Congreso del Estado de Aguascalientes (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-bcs:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Baja California Sur (its own YouTube channel, UCovBbyUzO4Es_IaPouopvlA)"
+  fetch: youtube
+  channel: UCovBbyUzO4Es_IaPouopvlA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Baja California Sur"
+  post_credit: "Video: Congreso del Estado de Baja California Sur (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-cam:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Campeche (its own YouTube channel, UC6GIbyRZ3I-m44CNnm5V1DQ)"
+  fetch: youtube
+  channel: UC6GIbyRZ3I-m44CNnm5V1DQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Campeche"
+  post_credit: "Video: Congreso del Estado de Campeche (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-chp:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Chiapas (its own YouTube channel, UCqHIqGiyHkYAXBNa3zOBQ5Q)"
+  fetch: youtube
+  channel: UCqHIqGiyHkYAXBNa3zOBQ5Q
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Chiapas"
+  post_credit: "Video: Congreso del Estado de Chiapas (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-coa:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Coahuila de Zaragoza (its own YouTube channel, UCyGEGOPvzt7FmAUdYwyea9w)"
+  fetch: youtube
+  channel: UCyGEGOPvzt7FmAUdYwyea9w
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Coahuila de Zaragoza"
+  post_credit: "Video: Congreso del Estado de Coahuila de Zaragoza (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-col:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Colima (its own YouTube channel, UCXGa0aO7E1n7BFqXbbuQyow)"
+  fetch: youtube
+  channel: UCXGa0aO7E1n7BFqXbbuQyow
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Colima"
+  post_credit: "Video: Congreso del Estado de Colima (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-mex:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de México (its own YouTube channel, UC9kqSF0ZBUhSRp4cyWL_oAA)"
+  fetch: youtube
+  channel: UC9kqSF0ZBUhSRp4cyWL_oAA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de México"
+  post_credit: "Video: Congreso del Estado de México (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-pue:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Puebla (its own YouTube channel, UC_3biGcNq8hEPq_n8zG2OKg)"
+  fetch: youtube
+  channel: UC_3biGcNq8hEPq_n8zG2OKg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Puebla"
+  post_credit: "Video: Congreso del Estado de Puebla (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-roo:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Quintana Roo (its own YouTube channel, UCzLUwd61TfbSsYu9rNU16dQ)"
+  fetch: youtube
+  channel: UCzLUwd61TfbSsYu9rNU16dQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Quintana Roo"
+  post_credit: "Video: Congreso del Estado de Quintana Roo (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-slp:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de San Luis Potosí (its own YouTube channel, UCgBQc5BjTJWnHs4VfeYE8MQ)"
+  fetch: youtube
+  channel: UCgBQc5BjTJWnHs4VfeYE8MQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de San Luis Potosí"
+  post_credit: "Video: Congreso del Estado de San Luis Potosí (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-son:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Sonora (its own YouTube channel, UCqyctA-OkJPMtI3WfrUrtUQ)"
+  fetch: youtube
+  channel: UCqyctA-OkJPMtI3WfrUrtUQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Sonora"
+  post_credit: "Video: Congreso del Estado de Sonora (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-tla:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Tlaxcala (its own YouTube channel, UCu47bqpCsaZOGHj4JhSQTAQ)"
+  fetch: youtube
+  channel: UCu47bqpCsaZOGHj4JhSQTAQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Tlaxcala"
+  post_credit: "Video: Congreso del Estado de Tlaxcala (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
 
 br-pb:
   status: manual

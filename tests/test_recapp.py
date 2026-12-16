@@ -49,6 +49,27 @@ class Base(unittest.TestCase):
         self.addCleanup(shutil.rmtree, self.tmp, True)
 
 
+class OtherCantons(Base):                                # 16 December 2026: the same archive, seven weeks of sittings
+    def test_named_and_surname_first(self):
+        for text, cc in (("clip Tanja Zschokke in the Kantonsrat St. Gallen on 2 December 2026", "ch-sg"),
+                         ("clip Peter Bühler in the Grosser Rat Thurgau on 4 November 2026", "ch-tg"),
+                         ("clip Matthias Hildbrand in the Grand Conseil du Valais on 9 November 2026", "ch-vs"),
+                         ("clip Boris Beuret in the Parlement jurassien on 28 October 2026", "ch-ju"),
+                         ("clip Priska Grünenfelder in the Landrat Glarus on 18 November 2026", "ch-gl")):
+            self.assertEqual(cc, fc.named_country(text))
+            self.assertTrue(fc.sources()[cc]["credit"])
+        self.assertEqual("Matthias Hildbrand", rc.shown("ch-vs", "Hildbrand Matthias"))
+        self.assertEqual("Tanja Zschokke", rc.shown("ch-sg", "Tanja Zschokke"))
+        self.assertTrue(rc.matches("Hildbrand", rc.shown("ch-vs", "Hildbrand Matthias")))
+
+    def test_the_request_names_the_member_in_the_usual_order(self):
+        seg = {"deputyFullname": "Hildbrand Matthias", "politicalGroup": "Die Mitte Oberwallis", "segmentStartTime": 4898.3,
+               "segmentEndTime": 5073.6, "mediaURL": "https://x.test/v.mp4", "agendaItemUid": "u"}
+        req = fc.recapp_floor({"text": "clip Matthias Hildbrand in the Grand Conseil du Valais on 9 November 2026"}, None,
+                              today=datetime.date(2026, 12, 16), find=lambda *a: {"sat": True, "turns": [seg]})
+        self.assertEqual(("ch-vs", "Matthias Hildbrand", "Die Mitte Oberwallis"), (req["country"], req["name"], req["member"]["party"]))
+
+
 class Archive(Base):
     def test_both_sittings_that_day_earliest_first(self):
         got = rc.sittings("ch-zh", DAY, get=archive)

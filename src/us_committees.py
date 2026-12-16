@@ -246,7 +246,13 @@ def in_roll(words, at):
     The member's answer comes just before it: "Senator Sundareshan? Mr. Chair, explain" (Arizona) is a turn."""
     from src import us_mt_turns as mt
     before = [re.sub(r"\W", "", w).lower() for t, w in words if at - 40 <= t < at - 0.001]
-    return bool(before) and before[-1] in mt.ROLL | {"i", "hi", "ay", "yeah"} and sum(w in mt.TITLES for w in before) >= 3
+    ayes = mt.ROLL | {"i", "hi", "ay", "yeah"}
+    if before and before[-1] in ayes and sum(w in mt.TITLES for w in before) >= 3:
+        return True
+    # the answer itself taken for the first word: "Representative Souza. I. Thank you chair. Recommendations adopted"
+    said = [re.sub(r"\W", "", w).lower() for t, w in words if at - 2.5 <= t < at + 12]
+    put = [i for i, w in enumerate(said) if w in ("adopted", "carried", "carries")]
+    return bool(put and put[0] <= 14 and ayes & set(said[:put[0]]) and any(w.startswith(("recommendation", "motion", "measure")) for w in said[:put[0]]))
 
 
 def sat_as(words):
@@ -265,6 +271,14 @@ def opens(words, at):
     said = [re.sub(r"\W", "", w).lower() for t, w in words if at - 0.01 <= t < at + 8]
     said = [w for w in said if w not in ("uh", "um", "yes", "yeah", "okay", "well", "so", "and")][:4]
     return bool({"thank", "thanks", "chair", "good", "mr", "mister", "madam"} & set(said))
+
+
+def other_house(words, at, chamber):
+    """Whether the chair called a member of the other chamber: "Senator Steel" (Steele) in the Georgia Senate's
+    Judicial committee (25 February 2026) is not Representative O'Steen, however near the names sound."""
+    said = [re.sub(r"\W", "", w).lower() for t, w in words if at - 8 <= t < at - 0.001][-6:]
+    title = next((w for w in reversed(said) if w in ("senator", "sen", "representative", "rep", "delegate")), "")
+    return bool(title and chamber) and (title in ("senator", "sen")) != (chamber == "senate")
 
 
 def _ca_words(words, lag):
@@ -561,6 +575,8 @@ def _id(cc, day, get):
 
 
 def listing(cc, day, get, text=""):
+    if not covers(cc):                  # never another state's reader by falling through (Hawaii's Senate, 16 December 2026)
+        raise OSError("no committee archive is read for %s" % cc)
     if cc in TUBE:
         return _tube(cc, day)
     own = _ok if cc == "us-ok-house" else _md if cc in MD else _vah if cc == "us-va-house" else None

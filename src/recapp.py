@@ -1,5 +1,7 @@
 """Swiss cantonal parliaments on Recapp's "shareparl" archive (Zürich's Kantonsrat, Bern's and Basel-Stadt's
-Grosser Rat), for the clip lane by name and day.
+Grosser Rat; since 16 December 2026 St. Gallen's Kantonsrat, Thurgau's Grosser Rat, Valais's Grand Conseil, the
+Parlement jurassien and Glarus's Landrat), for the clip lane by name and day. Basel-Landschaft, Aargau and
+Appenzell Innerrhoden are on it too but publish sound only; Luzern and Schwyz ask for a login.
 
 Each canton's archive viewer (zh.recapp.ch, www.tagblatt.gr.be.ch, ratsprotokolle.grosserrat.bs.ch; robots.txt
 blocks only GPTBot and /editor, read 6 December 2026) answers its own player's JSON under
@@ -22,7 +24,10 @@ import time
 import unicodedata
 
 HOSTS = {"ch-zh": "https://zh.recapp.ch", "ch-be": "https://www.tagblatt.gr.be.ch",
-         "ch-bs": "https://ratsprotokolle.grosserrat.bs.ch"}
+         "ch-bs": "https://ratsprotokolle.grosserrat.bs.ch", "ch-sg": "https://sg.recapp.ch",
+         "ch-tg": "https://tg.recapp.ch", "ch-vs": "https://vs.recapp.ch", "ch-ju": "https://ju.recapp.ch",
+         "ch-gl": "https://gl.recapp.ch"}
+SURNAME_FIRST = {"ch-vs", "ch-ju", "ch-gl"}              # "Hildbrand Matthias"
 API = "/viewer/api/shareparl/"
 RAW = os.path.join("data", "raw", "recapp")
 PAUSE = 2.0
@@ -72,6 +77,12 @@ def segments(cc, day, uid, get=_get):
                  _url(cc, "segments", agendaItemUid=uid, ios="false", language="de"), get) or []
 
 
+def shown(cc, full):
+    """The member's name in the usual order, whatever the canton's."""
+    words = (full or "").split()
+    return " ".join(words[-1:] + words[:-1]) if cc in SURNAME_FIRST else " ".join(words)
+
+
 def matches(asked, full):
     """Every word asked is in the member's name, or the asked surname is the name's last word."""
     want, got = fold(asked).split(), fold(full).split()
@@ -92,7 +103,7 @@ def find(cc, day, name, get=_get, sleep=time.sleep):
         for item in items(cc, day, entry, get):
             sleep(PAUSE)
             for s in segments(cc, day, item["agendaItemUid"], get):
-                if s.get("type") == "speaker" and matches(name, s.get("deputyFullname") or "") and s.get("mediaURL"):
+                if s.get("type") == "speaker" and matches(name, shown(cc, s.get("deputyFullname"))) and s.get("mediaURL"):
                     found.append(s)
     return {"sat": sat, "turns": found}
 

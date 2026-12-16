@@ -231,7 +231,7 @@ class Pennsylvania(unittest.TestCase):
             return '<iframe src="https://player.vimeo.com/video/1237692054?h=23f50eaed6&amp;badge=0">'
         conn = sqlite3.connect(":memory:")
         conn.execute("CREATE TABLE uss_people (name TEXT, party TEXT, state TEXT, chamber TEXT)")
-        conn.execute("INSERT INTO uss_people VALUES ('Dave Argall', 'Republican', 'pa', 'lower')")
+        conn.execute("INSERT INTO uss_people VALUES ('Dave Argall', 'Republican', 'pa', 'upper')")
         req = fc.us_heard_floor({"text": "clip Dave Argall in the Pennsylvania Senate Education committee on 20 October 2026"},
                                 conn, today=datetime.date(2026, 12, 15), src={}, get=get)
         self.assertEqual((req["kind"], req["source"]), ("utleg", {"vimeo": "https://player.vimeo.com/video/1237692054?h=23f50eaed6"}))
@@ -524,6 +524,21 @@ class OwnArchives(unittest.TestCase):
                            ("S. Fitzpatrick", "Steve Fitzpatrick")):
             w = words("Any further question? Representative %s. Thank you, Mr. Chair. " % heard + "It matters to us " * 12)
             self.assertEqual(len(mt.turns(w, who, roster)[0]), 1, heard)
+
+    def test_an_aye_before_the_result_is_no_turn(self):      # Hawaii House Education, 12 February 2026
+        w = words("Representative Moroka. Hi. Representative Souza. I. Thank you chair. Recommendations adopted. Thank you members. "
+                  "Going on to the next bill " + "which is the one " * 20)
+        for at, _end, _h in mt.turns(w, "Kanani Souza", ["Kanani Souza"])[0]:
+            self.assertTrue(uc.in_roll(w, at))
+        w = words("Representative Souza. Thank you chair. I have a question on the motion " + "for the department " * 20)
+        self.assertFalse(uc.in_roll(w, mt.turns(w, "Kanani Souza", ["Kanani Souza"])[0][0][0]))
+
+    def test_a_senator_called_is_not_a_representative(self):   # Georgia Senate Judicial, 25 February 2026
+        w = words("You do have some questions from the committee. Senator Steel. Thank you, Chairman. I know where " + "this is going " * 20)
+        (at, _end, _h), = mt.turns(w, "Angie O'Steen", ["Angie O'Steen"])[0]
+        self.assertTrue(uc.other_house(w, at, "house"))
+        self.assertFalse(uc.other_house(w, at, "senate"))
+        self.assertFalse(uc.other_house(words("Any questions? Representative Olds. Thank you."), 4.0, "house"))
 
     def test_virginias_chair_says_delegate(self):              # General Laws, 10 February 2026
         w = words("It was reported and referred to appropriations. >> All right, >> Delegate Delaney. >> Uh thank you, Mr. Chair. "

@@ -273,6 +273,25 @@ REGIONAL_CHANNELS = {
     "br-pe": ("UCkyG4rLP-0_83lgIS38LXiQ", "Assembleia Legislativa de Pernambuco", "pt"),       # e.g. "REUNIÃO PLENÁRIA | 09/12/2026"; 23 handovers heard (15 December 2026)
     "mx-yuc": ("UCgDj28qosiWZUiQZFPJ31HQ", "Congreso del Estado de Yucatán", "es"),       # e.g. "10/12/2026 Sesión del Pleno"; 13 handovers heard (15 December 2026)
     "mx-gro": ("UCtHos1M2Vv6jToM4m1Uu_SQ", "Congreso del Estado de Guerrero", "es"),       # e.g. "Sesión 09 diciembre 2026."; 14 handovers heard (15 December 2026)
+    "br-ma": ("UCQTEYscjlvwG_1j0a0Wky0w", "Assembleia Legislativa do Maranhão", "pt"),       # e.g. "Sessão Plenária - 15/12/2026"; 13 handovers heard (16 December 2026)
+    "br-al": ("UCsUlC3bMIHtmEmaVt9E5G3g", "Assembleia Legislativa de Alagoas", "pt"),       # e.g. "SESSÃO ORDINÁRIA 15/12/2026"; no captions on the newest, so heard on request (16 December 2026)
+    "br-ac": ("UCPCdacddyXivYklExiGjrqQ", "Assembleia Legislativa do Acre", "pt"),       # e.g. "15.12.2026 - SESSÃO ORDINÁRIA"; 6 handovers heard (16 December 2026)
+    "br-ap": ("UCHakhE3KpoMFlsjy05lGhHA", "Assembleia Legislativa do Amapá", "pt"),       # e.g. "53ª SESSÃO ORDINÁRIA - 4ª SESSÃO LEGISLATIVA DA IX LEGISLATURA"; 6 handovers heard; undated: the video's date (16 December 2026)
+    "br-rn": ("UC5-iXbFxfrauDImM7kMw_Gg", "Assembleia Legislativa do Rio Grande do Norte", "pt"),       # e.g. "TV AL RN - SESSÃO ORDINÁRIA - 08 12 26"; 7 handovers heard (16 December 2026)
+    "br-sc": ("UCeBR3fhWb-Jyt8i7Hy6_mjA", "Assembleia Legislativa de Santa Catarina", "pt"),       # e.g. "Sessão Ordinária - Parte 1 -  15/12/26"; 27 handovers heard (16 December 2026)
+    "br-se": ("UCs__JVCJx6mWnnf1kKl7tYA", "Assembleia Legislativa de Sergipe", "pt"),       # e.g. "Sessão Plenária (15/12/2026)"; 3 handovers heard (16 December 2026)
+    "mx-agu": ("UCR2eBo113VxeGW9yjxShiPw", "Congreso del Estado de Aguascalientes", "es"),       # e.g. "DÉCIMA SEGUNDA SESIÓN ORDINARIA  10 DE DICIEMBRE  DEL 2026"; 14 handovers heard (16 December 2026)
+    "mx-bcs": ("UCovBbyUzO4Es_IaPouopvlA", "Congreso del Estado de Baja California Sur", "es"),       # e.g. "Sesión Pública Extraordinaria del lunes 14 de diciembre de 2026"; 6 handovers heard (16 December 2026)
+    "mx-cam": ("UC6GIbyRZ3I-m44CNnm5V1DQ", "Congreso del Estado de Campeche", "es"),       # e.g. "Vigésima segunda sesión ordinaria del primer período ordinario del tercer año de ejercicio legislativo"; 4 handovers heard; undated: the video's date (16 December 2026)
+    "mx-chp": ("UCqHIqGiyHkYAXBNa3zOBQ5Q", "Congreso del Estado de Chiapas", "es"),       # e.g. "Transmisión en Vivo:  SESIÓN ORDINARIA.  09 de Diciembre de 2026"; 13 handovers heard (16 December 2026)
+    "mx-coa": ("UCyGEGOPvzt7FmAUdYwyea9w", "Congreso del Estado de Coahuila de Zaragoza", "es"),       # e.g. "15/Diciembre/2026 Décima Sexta Sesión del Segundo Período Ordinario"; 20 handovers heard (16 December 2026)
+    "mx-col": ("UCXGa0aO7E1n7BFqXbbuQyow", "Congreso del Estado de Colima", "es"),       # e.g. "Sesión Permanente1 Primer Periodo Ordinario de Sesiones del Tercer Año de Ejercicio Constitucional."; 20 handovers heard; undated: the video's date (16 December 2026)
+    "mx-mex": ("UC9kqSF0ZBUhSRp4cyWL_oAA", "Congreso del Estado de México", "es"),       # e.g. "9/12/2026: Sesión Deliberante"; 3 handovers heard (16 December 2026)
+    "mx-pue": ("UC_3biGcNq8hEPq_n8zG2OKg", "Congreso del Estado de Puebla", "es"),       # e.g. "Sesión Pública Ordinaria 11 de Diciembre 2026"; 24 handovers heard (16 December 2026)
+    "mx-roo": ("UCzLUwd61TfbSsYu9rNU16dQ", "Congreso del Estado de Quintana Roo", "es"),       # e.g. "Sesión número 31 del Primer Periodo de Sesiones Ordinarias del Tercer Año de ... (15/Diciembre/2026)"; 5 handovers heard; its Maya-language version left out (16 December 2026)
+    "mx-slp": ("UCgBQc5BjTJWnHs4VfeYE8MQ", "Congreso del Estado de San Luis Potosí", "es"),       # e.g. "20261208 Sesión Ordinaria 093"; 5 handovers heard (16 December 2026)
+    "mx-son": ("UCqyctA-OkJPMtI3WfrUrtUQ", "Congreso del Estado de Sonora", "es"),       # e.g. "10 de Diciembre 2026 - Sesión Ordinaria"; 6 handovers heard (16 December 2026)
+    "mx-tla": ("UCu47bqpCsaZOGHj4JhSQTAQ", "Congreso del Estado de Tlaxcala", "es"),       # e.g. "Trigésima Sesión Ordinaria, LXV Legislatura, 10 de diciembre de 2026"; 5 handovers heard (16 December 2026)
     "mx-bc": ("UCIS57Yr5az3TVOZkLH0n_cw", "Congreso del Estado de Baja California", "es"),       # e.g. "Sesión Ordinaria Nov 26 2026"; 32 handovers heard (15 December 2026)
 }
 CHANNELS.update(REGIONAL_CHANNELS)
@@ -321,9 +340,10 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # León's or Tocantins's plenaries, nor on Toscana's sittings over two hours): a requested sitting is heard on
 # the Mini first (src/heard.py), and the request answered when it has been
 # their chairs are read by src/latam_turns.py, as the national ones' are (the states added on 15 December 2026)
-READ_AS_LATAM = {"br", "br-senado", "br-go", "br-pb", "br-ro", "br-pe", "mx-yuc", "mx-gro", "mx-bc"}
+READ_AS_LATAM = {"br", "br-senado", "br-go", "br-pb", "br-ro", "br-pe", "mx-yuc", "mx-gro", "mx-bc",
+                 "br-ma", "br-al", "br-ac", "br-ap", "br-rn", "br-sc", "br-se", "mx-agu", "mx-bcs", "mx-cam", "mx-chp", "mx-coa", "mx-col", "mx-mex", "mx-pue", "mx-roo", "mx-slp", "mx-son", "mx-tla"}
 HEAR_ON_REQUEST = {"au-vic", "be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru",
-                   "de-he", "it-lz", "it-ml", "br-go"}
+                   "de-he", "it-lz", "it-ml", "br-go", "br-al"}
 # channels that post a sitting as one video per agenda item, uncaptioned (8 December 2026: the Hessischer
 # Landtag, "Änderung der Hessischen Bauordnung - 12.11.2026 - 81. Plenarsitzung"): a request queues every item
 # of the day at once, so one wait hears the whole sitting
@@ -488,6 +508,25 @@ SITTING.update({
     "br-pe": r"reuni[aã]o plen[aá]ria",
     "mx-yuc": r"^(?!.*comisi[oó]n).*sesi[oó]n (del pleno|ordinaria|extraordinaria)",
     "mx-gro": r"^(?:\w+ )?sesi[oó]n \d",
+    "br-ma": r"^sess[aã]o plen[aá]ria",
+    "br-al": r"^sess[aã]o (ordin|extraordin)",
+    "br-ac": r"sess[aã]o (ordin|extraordin)",
+    "br-ap": r"^\d+ª sess[aã]o (ordin|extraordin)",
+    "br-rn": r"sess[aã]o (ordin|extraordin)[^-]* - \d\d \d\d \d\d",
+    "br-sc": r"^sess[aã]o (ordin|extraordin)",
+    "br-se": r"^sess[aã]o plen[aá]ria",
+    "mx-agu": r"^(?!.*(comisi[oó]n|solemne|comparecencia|resumen|en breve|entrevista)).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-bcs": r"^(?!.*(comisi[oó]n|solemne|comparecencia|resumen|en breve|entrevista)).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-cam": r"^(?!.*(comisi[oó]n|solemne|comparecencia|resumen|en breve|entrevista)).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-chp": r"^(?!.*(comisi[oó]n|solemne|comparecencia|resumen|en breve|entrevista)).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-coa": r"^(?!.*(comisi[oó]n|solemne|comparecencia|resumen|en breve|entrevista)).*sesi[oó]n del (primer|segundo|tercer) per[ií]odo",
+    "mx-col": r"^(?!.*(comisi[oó]n|solemne|comparecencia|resumen|en breve|entrevista)).*sesi[oó]n (p[uú]blica |permanente|ordinaria|extraordinaria)",
+    "mx-mex": r"^\d+/\d+/\d+: sesi[oó]n deliberante",
+    "mx-pue": r"^(?!.*(comisi[oó]n|solemne|comparecencia|resumen|en breve|entrevista)).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-roo": r"^sesi[oó]n n[uú]mero \d",
+    "mx-slp": r"^\d{8} sesi[oó]n (ordinaria|extraordinaria)",
+    "mx-son": r"^(?!.*(comisi[oó]n|solemne|comparecencia|resumen|en breve|entrevista)).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
+    "mx-tla": r"^(?!.*(comisi[oó]n|solemne|comparecencia|resumen|en breve|entrevista)).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
     "mx-bc": r"^(?!.*comisi[oó]n).*sesi[oó]n (ordinaria|extraordinaria|de (clausura|instalaci[oó]n))",
     "mx-chh": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
 })
@@ -500,7 +539,7 @@ RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
 UNDATED = {"pace", "oscepa", "ca-nt", "us-nc-house", "us-nc-sen", "us-al-sen", "us-al-house", "ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
            "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip",
-            "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br", "es-ga"}
+            "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br", "es-ga", "br-ap", "mx-cam", "mx-col"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
 NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "conseller", "consellera",
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
@@ -632,6 +671,8 @@ def date_forms(day, cc=""):
                "%02d.%02d.%02d" % (day.day, day.month, day.year % 100), "%02d.%02d.%d" % (day.day, day.month, day.year)}
         if cc == "br-pr":
             own.add("– %02d/%02d" % (day.day, day.month))
+        if cc == "br-rn":            # "TV AL RN - SESSÃO ORDINÁRIA - 08 12 26"
+            own.add(day.strftime("%d %m %y"))
         return own | date_forms(day)
     mes = MESES[day.month - 1]
     if cc == "cr":                   # "03 Diciembre 2026", and Costa Rica's "Setiembre"
@@ -640,6 +681,9 @@ def date_forms(day, cc=""):
             forms |= {"%02d %s %d" % (day.day, m, day.year), "%d %s %d" % (day.day, m, day.year),
                       "%02d de %s %d" % (day.day, m, day.year), "%d de %s de %d" % (day.day, m, day.year)}
         return forms | date_forms(day)
+    if str(cc).startswith("mx-") and cc not in ("mx-gro", "mx-bc"):     # "10 DE DICIEMBRE DEL 2026", "15/Diciembre/2026", "20261117"
+        return {"%d de %s del %d" % (day.day, mes, day.year), "%02d de %s del %d" % (day.day, mes, day.year),
+                "%d/%s/%d" % (day.day, mes, day.year), "%02d/%s/%d" % (day.day, mes, day.year)} | date_forms(day)
     if cc == "mx-gro":               # "Sesión 09 diciembre 2026."
         return {"%02d %s %d" % (day.day, mes, day.year)} | date_forms(day)
     if cc == "mx-bc":                # "Sesión Ordinaria Nov 26 2026", "Sesión Ordinaria 2da Parte Nov 06 26"
@@ -993,6 +1037,7 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "nl": mark_woord, "au-sen": mark_au_senator,
            "be-fwb": mark_parole, "it-tc": mark_parola, "br-to": mark_palavra, "mx-nle": mark_voz,
            "br-ba": mark_palavra, "br-rs": mark_palavra, "br-df": mark_palavra, "br-pr": mark_palavra, "br-mg": mark_palavra, "br-am": mark_palavra, "br-sp": mark_palavra, "br-pi": mark_palavra, "br-go": mark_palavra, "br-pb": mark_palavra, "br-ro": mark_palavra, "br-pe": mark_palavra, "mx-yuc": mark_voz, "mx-gro": mark_voz, "mx-bc": mark_voz,
+           "br-ma": mark_palavra, "br-al": mark_palavra, "br-ac": mark_palavra, "br-ap": mark_palavra, "br-rn": mark_palavra, "br-sc": mark_palavra, "br-se": mark_palavra, "mx-agu": mark_voz, "mx-bcs": mark_voz, "mx-cam": mark_voz, "mx-chp": mark_voz, "mx-coa": mark_voz, "mx-col": mark_voz, "mx-mex": mark_voz, "mx-pue": mark_voz, "mx-roo": mark_voz, "mx-slp": mark_voz, "mx-son": mark_voz, "mx-tla": mark_voz,
            "be-bru": mark_parole_woord}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own
