@@ -300,7 +300,8 @@ def follow_up(text, prev):
     if cd.is_request(text) and not (again or longer or shorter or times or clean or branded):   # "clip Danny Kruger's speech": new
         return None, None
     if not (shaped or longer or shorter or times or again or clean or branded):
-        return None, FOLLOW_HELP
+        # "Bridget Phillipson at the Joint Committee on Monday" in a clip thread asks for another clip
+        return None, (None if cd.SPOKEN.search(text) else FOLLOW_HELP)
     req = {k: v for k, v in prev.items() if k not in ("id", "from")}
     said = []
     if clean:

@@ -92,12 +92,12 @@ class Locating(unittest.TestCase):
     def test_an_exchange_he_picked_is_cut_where_it_is_heard_or_not_at_all(self):
         lc = live_clip()
         req = {"kind": "archive", "link": UK, "speech_text": self.SAID, "start_in": "0:00:01", "end_in": "0:00:09",
-               "unnamed": True}
+               "estimated": True}
         got = lc.placed(req, {}, words=lambda k: self.words())
         self.assertEqual(got["start_in"][:5], "0:03:"[:5])
         with self.assertRaises(lc.NotFound):
             lc.placed(req, {}, words=lambda k: [(0, "other")], log=lambda *a: None)
-        named = {k: v for k, v in req.items() if k != "unnamed"}
+        named = {k: v for k, v in req.items() if k != "estimated"}
         self.assertEqual(lc.placed(named, {}, words=lambda k: None), named)      # not heard: as before, no wait
 
 
@@ -137,7 +137,7 @@ class InTheLane(unittest.TestCase):
 
     def test_no_link_keeps_the_old_answer(self):
         lc = live_clip()
-        self.assertIsNone(lc.describe_judged({"text": "clip the best speech"}))
+        self.assertIsNone(lc.describe_judged({"text": "clip the best speech"}, client=object()))
         done, sent, _ = self.run_tag(lambda tag, **kw: None, text="clip the best speech yesterday")
         self.assertEqual(done, [("1.0", "help")])
         self.assertIn("whose speech", sent[-1])
@@ -159,6 +159,38 @@ class InTheLane(unittest.TestCase):
         self.assertEqual(asked, [("uk-" + GUID, "https://m", "“The Bill” of 14 December")])
         with self.assertRaisesRegex(ValueError, "still live"):
             lc.describe_judged({"text": ASK}, live=lambda *a: True, **kw)
+
+    def test_a_committee_named_with_its_day_is_found_without_a_link(self):
+        from src import committee_clips as comm
+        lc, seen = live_clip(), []
+        real = comm.find_recording
+        comm.find_recording = lambda words, day, *a, **k: seen.append((words, day)) or (GUID, [])
+        try:
+            got = lc._named_session("Bridget Phillipson at the Joint Committee on the Draft Conversion Practices Bill on "
+                                    "Monday", object(), today=datetime.date(2026, 12, 16))
+            self.assertIsNone(lc._named_session("clip the best speech on Monday", object(), today=datetime.date(2026, 12, 16)))
+        finally:
+            comm.find_recording = real
+        self.assertEqual((got, seen), (GUID, [("conversion draft practices", "2026-12-14")]))
+
+    def test_another_speaker_asked_for_in_a_clip_thread_is_a_new_request(self):
+        prev = {"kind": "archive", "link": UK, "start_in": "1:00", "end_in": "2:00"}
+        self.assertEqual(sc.follow_up("<@U0CLE85KQEQ> Bridget Phillipson at the Joint Committee on Monday", prev), (None, None))
+        self.assertEqual(sc.follow_up("thank you", prev), (None, sc.FOLLOW_HELP))
+
+    def test_a_name_with_a_committee_link_reads_that_session_only(self):
+        lc, seen = live_clip(), {}
+        lc.members = lambda conn, house: [{"id": 1, "name": "Bridget Phillipson", "party": "Labour"}] if house == "Commons" else []
+        lc._page = lambda _c: lambda _u: ('<li class="logouter"><span data-time="2026-12-14T16:18:21Z"></span>'
+                                          "<p>Witness(es): Bridget Phillipson MP</p></li>")
+
+        def committee(member, words, first, last, topics, client, manifest=None, linked=None):
+            seen.update(name=member["name"], day=(first, last), guid=linked[0])
+            return None
+        lc._describe_uk_committee = committee
+        with self.assertRaises(lc.NotFound):                # no transcript: the lane then listens to the recording
+            lc.describe("clip Bridget Phillipson on parents %s" % UK, None, client=object(), today=datetime.date(2026, 12, 20))
+        self.assertEqual(seen, {"name": "Bridget Phillipson", "day": (datetime.date(2026, 12, 14),) * 2, "guid": GUID})
 
     def test_times_in_reply_replace_his_choice(self):
         picks = cj.checked({"choices": [pick(10, 20)]}, cj.sentences(sitting()))

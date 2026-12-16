@@ -29,6 +29,22 @@ class ChoosingTheSpeaker(unittest.TestCase):
         frames = [[face(0.3, m, 0.08), face(0.7, 0.02, 0.14)] for m in (0.01, 0.09, 0.03, 0.11, 0.02, 0.08)]
         self.assertAlmostEqual(sp.speaker_x(frames, 0.45), 0.3)
 
+    def test_a_close_shot_is_centred_on_the_middle_face_not_a_hand_over_a_mouth(self):
+        # Baroness Prentis at 0.51, asking; her neighbour at 0.87, hand on her chin (measured, 16 December 2026)
+        frames = [[{"x": 0.51, "w": 0.133, "mouth": 0.035 + 0.012 * (i % 2)}, {"x": 0.87, "w": 0.123, "mouth": 0.06 + 0.064 * (i % 2)},
+                   {"x": 0.60, "w": 0.06, "mouth": 0.027}] for i in range(17)]
+        self.assertAlmostEqual(sp.speaker_x(frames, 0.45), 0.51, places=2)
+        two = [[dict(f[0], x=0.3), dict(f[1], x=0.7)] for f in frames]       # no one in the middle: the lips decide
+        self.assertAlmostEqual(sp.speaker_x(two, 0.45), 0.7, places=2)
+
+    def test_an_opening_with_no_face_shows_the_whole_room(self):
+        face = [{"x": 0.5, "w": 0.1, "mouth": 0.1}]
+        self.assertEqual(sp.opening([[]] * 22 + [face] * 20, [0, 22]), 5.5)
+        self.assertEqual(sp.opening([face] * 8 + [[]] * 8, [0, 8]), 0.0)
+        self.assertEqual(sp.opening([[]] * 8, [0]), 0.0)
+        self.assertEqual(sp.open_wide("crop=1", 1080, 1350, 0.0, "x"), "crop=1")
+        self.assertIn("enable='lt(t,5.50)'", sp.open_wide("crop=1", 1080, 1350, 5.5, "x"))
+
     def test_unsure_holds_the_faces_it_can_or_takes_the_largest(self):
         close = [[face(0.4, 0.02), face(0.55, 0.02)]] * 6
         self.assertAlmostEqual(sp.speaker_x(close, 0.45), 0.475)

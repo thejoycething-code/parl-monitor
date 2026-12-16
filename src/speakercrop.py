@@ -38,6 +38,8 @@ SAME_FACE = 0.06         # the same face moves less than this share of the width
 MIN_SHOT_S = 1.0         # shorter shots keep the neighbouring shot's centre
 CLEAR_LEAD = 1.4         # the speaker's score must beat the next face's by this much to be sure
 MIN_SEEN = 0.3           # a face seen in under this share of a shot's frames is a passer-by
+CLOSE_W = 0.1            # a shot whose widest face is this share of the width is a close one ...
+MIDDLE, ASIDE = 0.15, 0.25   # ... where the operator has put the speaker within MIDDLE of the centre, others past ASIDE
 CENTRED = 0.2            # check: a face within this share of the frame's width from its centre
 CENTRED_SHARE = 0.6      # ... in at least this share of the sampled frames that show a face
 
@@ -149,6 +151,14 @@ def speaker_x(frames, crop_share):
     widest = max(statistics.mean(t["w"]) for t in ts) or 1.0
     scored = sorted(((score(t, len(frames), widest), t) for t in ts), key=lambda st: -st[0][0])
     steady = [(s, t) for s, t in scored if s[1] >= MIN_SEEN] or scored
+    # A close shot is framed on whoever is speaking. A neighbour at its edge can out-score them: a hand over the
+    # mouth reads as lips moving (Baroness Prentis's question, the conversion practices committee, 16 December 2026).
+    if widest >= CLOSE_W and len(steady) > 1:
+        off = lambda st: abs(statistics.median(st[1]["x"]) - 0.5)
+        middle = [st for st in steady if off(st) <= MIDDLE and statistics.mean(st[1]["w"]) >= 0.7 * widest]
+        if len(middle) == 1 and all(off(st) > ASIDE or statistics.mean(st[1]["w"]) < 0.7 * widest
+                                    for st in steady if st is not middle[0]):
+            return statistics.median(middle[0][1]["x"])
     (best, _seen), t = steady[0]
     runner = steady[1][0][0] if len(steady) > 1 else 0.0
     if best > 0 and best >= CLEAR_LEAD * runner:
@@ -158,6 +168,25 @@ def speaker_x(frames, crop_share):
     if max(xs) - min(xs) <= crop_share * 0.9:
         return (max(xs) + min(xs)) / 2.0
     return statistics.median(max(steady, key=lambda st: statistics.mean(st[1]["w"]))[1]["x"])
+
+
+def opening(faces_by_frame, starts, fps=SAMPLE_FPS):
+    """Seconds of the clip's opening shots in which no face is found (a wide shot of the whole room), 0.0 when it
+    opens on a face or never shows one. There is no one to centre, and a crop showed the backs of chairs (16
+    December 2026), so the narrow shapes show the whole picture over a blurred copy of itself until the first face."""
+    n = len(faces_by_frame)
+    for a, b in zip(starts, list(starts[1:]) + [n]):
+        if sum(1 for f in faces_by_frame[a:b] if f) >= MIN_SEEN * max(1, b - a):
+            return round(a / float(fps), 2) if a / float(fps) >= MIN_SHOT_S else 0.0
+    return 0.0
+
+
+def open_wide(shape, width, height, seconds, tag):
+    """The crop chain `shape`, with the whole picture (wide_fill) in its place for the first `seconds`."""
+    if not seconds:
+        return shape
+    return ("split[%s_w][%s_c];[%s_w]%s[%s_wide];[%s_c]%s[%s_crop];[%s_crop][%s_wide]overlay=enable='lt(t,%.2f)',setsar=1"
+            % (tag, tag, tag, wide_fill(width, height, tag + "o"), tag, tag, shape, tag, tag, tag, seconds))
 
 
 def plan(faces_by_frame, starts, crop_share, fps=SAMPLE_FPS):
@@ -206,8 +235,9 @@ def x_expr(segments, crop_w, frame_w=1920):
     return "'%s'" % expr
 
 
-def find(ff, inputs, prefilter="", crop_share=0.45, log=print, keep=None):
-    """The crop plan for a clip: [(start second, centre share)], [(0, 0.5)] when faces can't be found."""
+def find(ff, inputs, prefilter="", crop_share=0.45, log=print, keep=None, opens=None):
+    """The crop plan for a clip: [(start second, centre share)], [(0, 0.5)] when faces can't be found. `opens`: a
+    list that is given the seconds before the first face (see opening)."""
     exe = helper(log)
     if not exe:
         return [(0.0, 0.5)]
@@ -218,7 +248,10 @@ def find(ff, inputs, prefilter="", crop_share=0.45, log=print, keep=None):
             return [(0.0, 0.5)]
         faces = detect(folder, exe)
         frames = [faces.get(os.path.basename(p), []) for p in paths]
-        segments = plan(frames, cut_points(paths), crop_share)
+        starts = cut_points(paths)
+        segments = plan(frames, starts, crop_share)
+        if opens is not None:
+            opens.append(opening(frames, starts))
         log("  speaker crop: %d shot%s, centres %s" % (len(segments), "" if len(segments) == 1 else "s",
                                                        ", ".join("%.2f" % x for _t, x in segments[:8])))
         return segments

@@ -130,7 +130,8 @@ class JudgedDescribe(unittest.TestCase):
                               client=self.client(), today=datetime.date(2026, 12, 16), manifest=lambda *_a: ("m", start))
         finally:
             lc.tools = old
-        self.assertEqual(got["name"], "Bridget Phillipson")
+        self.assertEqual(got["name"], "")                   # no plate over the questioner; the reply names both
+        self.assertIn("Bridget Phillipson's answer", got["found"])
         self.assertIn("b0d93b02", got["link"])
         self.assertTrue(got["found"].startswith("Baroness Prentis's question and Bridget Phillipson's answer, Draft Conversion"))
         self.assertIn("name a speaker", got["note"])
