@@ -188,7 +188,9 @@ def parse_transcript(text):
         role = (m.group(3) or "").strip(" ()").lower()
         if not m.group(2):
             if (role and role not in _CHAIRS) or name.lower() in guests or len(name.split()) < 2 \
-                    or name.lower().startswith(("the ", "question", "answer")):
+                    or len(name.split()) > 4 or name.lower().startswith(("the ", "question", "answer")) \
+                    or any(w[0].islower() and w not in ("de", "van", "von", "of", "la", "le")
+                           for w in name.split()):
                 continue
         words = " ".join(text[m.end():end].split())
         if words:
