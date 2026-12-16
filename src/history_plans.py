@@ -971,10 +971,12 @@ QUESTIONS = [
          "eu_pqs --year Y lists the year and reads each question's record (the title lives "
          "there), as the weekly does, keeping every row with its areas; --cap 3000 a run, so a "
          "year takes some four runs. Before the 9th term the API's holdings are unknown: the "
-         "plan starts in 2019, as the votes' does.",
+         "plan starts in 2019, as the votes' does. The current year is a period too (16 "
+         "December 2026): the weekly drains newest first at 300 a run, and January to March "
+         "2026 had not been reached.",
          periods=years("eu_pqs.py", lambda y, s0, e0: ["--year", str(y), "--cap", "3000",
                                                        "--budget-seconds", B],
-                       first=2019, last=int(TODAY[:4]) - 1, per=12000),
+                       first=2019, last=int(TODAY[:4]), per=12000),
          hosts=("data.europarl.europa.eu",)),
     Plan("es", "questions", "ready",
          "Congreso website initiative search (tipo 184, written questions), a legislature at a time",
