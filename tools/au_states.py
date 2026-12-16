@@ -1738,7 +1738,7 @@ def sa_history_listings(client, ctrl, root, since):
                 files += extra
             out.append({"files": files})
         # A Parliament older than the window: its successor began before `since`.
-        dates = [votes.iso_dmy_words(f.get("fileName")) for x in out[-len(sessions):]
+        dates = [sa_file_date(f.get("fileName")) for x in out[-len(sessions):]
                  for f in x["files"]]
         dates = [d for d in dates if d]
         if dates and min(dates) < since:
@@ -1746,11 +1746,44 @@ def sa_history_listings(client, ctrl, root, since):
     return out, truncated
 
 
+SA_NUMBERED_DATE = re.compile(r"(\d{1,2})\s*[._-]\s*(\d{1,2})\s*[._-]\s*(\d{4}|\d{2})(?!\d)")
+
+
+def sa_file_date(name):
+    """The sitting day of a library file name: 'Thursday 6 May 2010' (House),
+    or the Council's numbered names '178 - 27.11.2025', '101- 10.12.19',
+    '12 - 03_07_2012', '104 - 01 -03-2016', '45 - 15_09 _2016' (16 December
+    2026: the two-digit years and underscores had been read as no date, so
+    the Council's 2010 to 2022 Minutes were never listed)."""
+    name = name or ""
+    got = votes.iso_dmy_words(name)
+    if got:
+        return got
+    rest = re.sub(r"^\s*\d+\s*-?\s*", "", name)
+    m = SA_NUMBERED_DATE.search(rest)
+    if not m:
+        return None
+    day, month, year = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    year += 2000 if year < 100 else 0
+    try:
+        return datetime.date(year, month, day).isoformat()
+    except ValueError:
+        return None
+
+
+def sa_is_minutes(name):
+    """A Council file marked OD (its Order of the Day, the day's agenda) is
+    not the Minutes: never read as the day's record."""
+    return not re.search(r"(?:^|[\s_-])OD(?:\.pdf)?$", re.sub(r"\.pdf$", "", name or "", flags=re.I).strip())
+
+
 def sa_files(listing, since):
     """[(date, file id, file name)] of a session folder's PDFs on or after `since`."""
     out = []
     for f in (listing or {}).get("files") or []:
-        date = votes.iso_dmy_words(f.get("fileName"))
+        if not sa_is_minutes(f.get("fileName")):
+            continue
+        date = sa_file_date(f.get("fileName"))
         if date and date >= since and (f.get("fileExtension") or "").lower() == ".pdf" and f.get("id"):
             out.append((date, f["id"], f.get("fileName")))
     return sorted(out, reverse=True)
