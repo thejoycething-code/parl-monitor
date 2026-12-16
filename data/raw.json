@@ -6835,7 +6835,7 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 461500010,
+      "bytes": 563524455,
       "feeds": [
         "ar-agenda",
         "ar-jgm-informes",
@@ -6877,6 +6877,7 @@
         "it-allegato-b",
         "it-pq-answers",
         "it-rollcalls",
+        "la",
         "member-intel",
         "members",
         "mx-gaceta",
@@ -6917,11 +6918,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 15225,
-      "parts": 6,
+      "files": 16150,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-16T10:35:42Z",
-      "sha256": "1a8d9a63a36b00838aa7024b3cd9efde20b8269a90dc7571ae9c724e8572cb16"
+      "published_utc": "2026-12-16T10:40:47Z",
+      "sha256": "ac49c7ebfc416b66938d82b5a55663b83e48b69ef9db915c3aae713c1149b481"
     },
     "captions": {
       "bytes": 2035476,
