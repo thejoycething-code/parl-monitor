@@ -6835,7 +6835,7 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 1334298823,
+      "bytes": 1340814406,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6847,6 +6847,7 @@
         "au-agenda",
         "au-rollcalls",
         "au-states",
+        "be-chamber",
         "be-rollcalls",
         "bluesky",
         "bo-rollcalls",
@@ -6938,11 +6939,10 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 21655,
-      "parts": 32,
+      "files": 24388,
       "published_by": "local",
-      "published_utc": "2026-12-16T13:23:18Z",
-      "sha256": "d422892722f60827c5719f865676f9cb4a0bc5b1116b5dc10fe6fd4949efaa55"
+      "published_utc": "2026-12-16T13:32:03Z",
+      "sha256": "c4aa1aa355fabdc995aa0373c6e6c4abd64af0196ed03961f93ad04d5b438bc9"
     },
     "captions": {
       "bytes": 2035476,
