@@ -42,6 +42,18 @@ import json
 import os
 
 SCHEMA = (
+    # A 2026 chamber row that ran two or three members together, as it was
+    # stored before tools/pe_rollcalls.split_rows made it the last one's (16 December 2026).
+    """CREATE TABLE IF NOT EXISTS pe_votes_split (
+    division_key TEXT NOT NULL,     -- a row that held two or three members
+    name_raw     TEXT NOT NULL,     -- as it was stored
+    member_key   TEXT,
+    bancada      TEXT,
+    position     TEXT,
+    made_into    TEXT NOT NULL,     -- the member whose position it was: the last named
+    done         TEXT NOT NULL,
+    PRIMARY KEY (division_key, name_raw)
+) WITHOUT ROWID""",
     # The 2016-2021 bill register's proposals read for the 2016 Congress's
     # roster (tools/pe_congress_roster.py, 10 December 2026): one row each.
     """CREATE TABLE IF NOT EXISTS pe_roster_docs (
@@ -219,7 +231,7 @@ SCHEMA = SCHEMA + (
 )
 
 TABLES = ("pe_members", "pe_bills", "pe_divisions", "pe_votes", "pe_vote_files", "pe_rulings",
-          "pe_vote_ocr", "pe_questions", "pe_roster_docs")
+          "pe_vote_ocr", "pe_questions", "pe_roster_docs", "pe_votes_split")
 
 
 def ensure_schema(conn):
