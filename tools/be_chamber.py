@@ -266,6 +266,20 @@ def speeches(run):
             doc_id, date, len(items), matched))
 
 
+def fill_rapporteurs(conn):
+    """A rapporteur is announced by the office, with no group: the group is taken from
+    the same member's nearest speech of the same legislature that prints one."""
+    if not conn.execute("SELECT 1 FROM sqlite_master WHERE name='be_speeches'").fetchone():
+        return 0
+    return conn.execute(
+        "UPDATE be_speeches SET party = (SELECT o.party FROM be_speeches o WHERE o.speaker = be_speeches.speaker "
+        "AND COALESCE(o.party,'') <> '' AND substr(o.doc_id,1,3) = substr(be_speeches.doc_id,1,3) "
+        "ORDER BY ABS(julianday(o.date) - julianday(be_speeches.date)) LIMIT 1) "
+        "WHERE COALESCE(party,'') = '' AND role LIKE 'rapporteu%' AND EXISTS (SELECT 1 FROM be_speeches o "
+        "WHERE o.speaker = be_speeches.speaker AND COALESCE(o.party,'') <> '' "
+        "AND substr(o.doc_id,1,3) = substr(be_speeches.doc_id,1,3))").rowcount
+
+
 def configure(client):
     from src import pq_answers_be as pqa
     client.set_host_throttle("www.lachambre.be", be.CRAWL_DELAY_S)
