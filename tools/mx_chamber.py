@@ -88,6 +88,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import chamber_store as cs, db, drain, mx_store  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError  # noqa: E402
 
 CC = "mx"
@@ -1074,7 +1075,7 @@ def main(argv=None):
         cs.reclassify(conn, CC, taxes)
         conn.close()
         return 0
-    since = args.since or (datetime.date.today() - datetime.timedelta(days=LOOKBACK_DAYS)).isoformat()
+    since = args.since or (datetime.date.today() - datetime.timedelta(days=sweep.days(LOOKBACK_DAYS, conn))).isoformat()
     if not args.since and not conn.execute(
             "SELECT 1 FROM mx_record_reads WHERE doc_id LIKE 'cronica/%' LIMIT 1").fetchone():
         since = min(since, cs.FIRST_RUN_FROM)

@@ -69,6 +69,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, gt_store, filter as filt  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -414,7 +415,8 @@ def pull_votes(conn, client, today, since=SINCE, tax=None, log=print, budget=Non
     conn.commit()
     done = {r[0] for r in conn.execute(
         "SELECT session_id FROM gt_sessions WHERE fetched_at IS NOT NULL")}
-    cutoff = (datetime.date.fromisoformat(today) - datetime.timedelta(days=REREAD_DAYS)).isoformat()
+    cutoff = (datetime.date.fromisoformat(today)
+              - datetime.timedelta(days=sweep.days(REREAD_DAYS, conn, today=today))).isoformat()
     todo = sorted((s for s in sessions if s["session_id"] not in done or s["date"] >= cutoff),
                   key=lambda s: (s["date"], int(s["session_id"])))
     log("gt-rollcalls: {0} session(s) since {1}, {2} to read".format(len(sessions), since, len(todo)))

@@ -52,6 +52,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import chamber_store as cs  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError  # noqa: E402
 
 CC = "uy"
@@ -307,7 +308,7 @@ def speeches(run):
     since = run.since
     if weekly:
         since = min(since, (datetime.date.fromisoformat(run.today)
-                            - datetime.timedelta(days=WEEKLY_DAYS)).isoformat())
+                            - datetime.timedelta(days=sweep.days(WEEKLY_DAYS, run.conn))).isoformat())
     todo = run.conn.execute(
         "SELECT diario, date, url FROM uy_sittings WHERE chamber='representantes' AND url IS NOT NULL "
         "AND date >= ? AND (? IS NULL OR date <= ?) ORDER BY date DESC, diario DESC",

@@ -56,6 +56,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import bo_store, db, drain, filter as filt  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -391,7 +392,7 @@ def pull_dip_bills(conn, client, today, tax, wl, watch, backfill=False, log=prin
                              "dip-ley-current", gap)
         recs += got
         since = (datetime.date.fromisoformat(today)
-                 - datetime.timedelta(days=RECENT_DAYS)).isoformat() + "T00:00:00"
+                 - datetime.timedelta(days=sweep.days(RECENT_DAYS, today=today))).isoformat() + "T00:00:00"
         got, _ok = _wp_pages(client, base + "&modified_after=" + since, "dip-ley-recent", gap)
         recs += got
     if budget is not None and budget.exhausted():

@@ -79,6 +79,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import cl_store, db, drain, filter as filt  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -1161,7 +1162,7 @@ def main(argv=None):
         first = not conn.execute("SELECT 1 FROM cl_divisions WHERE chamber='senado' "
                                  "LIMIT 1").fetchone()
         nb, nv, ours, unresolved, g = pull_senate(
-            conn, client, tax, today, senators, days=args.senate_days,
+            conn, client, tax, today, senators, days=sweep.days(args.senate_days, conn),
             backfill=args.senate_backfill or first, budget=budget)
         gaps += g
         print("cl-rollcalls: {0} bill(s) with Senate movement, {1} Senate vote(s) read, "

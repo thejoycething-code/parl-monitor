@@ -338,7 +338,9 @@ def window_start(conn, today, since=None):
     (have,) = conn.execute("SELECT COUNT(*) FROM nl_divisions").fetchone()
     if not have:
         return TERM_START
-    start = datetime.date.fromisoformat(today) - datetime.timedelta(days=WINDOW_DAYS)
+    from src import sweep          # a daily sweep: back to the last good run
+    start = datetime.date.fromisoformat(today) - datetime.timedelta(
+        days=sweep.days(WINDOW_DAYS, conn, today=today))
     return max(start.isoformat(), TERM_START)
 
 
