@@ -149,6 +149,11 @@ jobs:
         # 13 November 2026: the store held no Assembly speech; until then
         # tools/ni_speeches.py ran only as a history-backfill plan.
         run: python3 tools/ni_speeches.py --since-days 60 --budget-seconds 600 | tee /tmp/ni-speeches.log
+      - name: Committee evidence sessions on our ground (this session)
+        if: always()
+        # 16 December 2026: committee transcripts are not in the open data;
+        # the AIMS portal's Minutes of Evidence list is read instead.
+        run: python3 tools/ni_committee_evidence.py --sessions latest --budget-seconds 900 --gaps-ok | tee /tmp/ni-committee-evidence.log
       - name: Pull open NI Executive consultations
         if: always()
         run: python3 tools/dg_consultations.py --nation ni | tee /tmp/ni-consultations.log

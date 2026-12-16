@@ -46,6 +46,7 @@ python3 tools/ni_committees.py || rc=1
 # read (tools/ni_speeches.py). Before this the store held none; the history
 # backfill owns the years before.
 python3 tools/ni_speeches.py --since-days 60 --budget-seconds 600 || rc=1
+python3 tools/ni_committee_evidence.py --sessions latest --budget-seconds 900 --gaps-ok || rc=1
 python3 tools/dg_consultations.py --nation ni || rc=1
 python3 tools/devolved_score.py --nation ni --apply || rc=1
 python3 tools/devolved_5ca.py --nation ni || rc=1
