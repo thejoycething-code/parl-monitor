@@ -856,8 +856,43 @@ def own_member(name, people):
     name = (name or "").strip()[:80]
     if not name:
         return None
-    got = lw.match_member(name.split(), people) if people else None
+    got = next((p for p in people or [] if p.get("name") == name), None) \
+        or (lw.match_member(name.split(), people) if people else None)
     return got or {"id": None, "name": name, "party": "", "seat": ""}
+
+
+def session_transcripts(guid, client=None):
+    """The published transcripts (committee_clips.transcript) of the evidence sessions a Parliament TV recording
+    holds; [] for a sitting with no witnesses in its log, or a transcript not out yet."""
+    from src import committee_clips as comm
+    client = client or _client()
+    log = comm.log_times(_page(client)(comm.LOGS.format(guid)))
+    if not any(re.match(r"witness", what, re.I) for _t, what in log):
+        return []
+    day = datetime.datetime.fromtimestamp(log[0][0], london()).date()
+    get_json = lambda u: client.get_json(u, "clips", "committee", archive=False)
+    return [comm.transcript(comm.document(get_json("%s/%s/Document/Html" % (comm.UK_API, x["id"]))))
+            for x in comm.recorded(comm.uk_sessions(day, day, get_json), log)]
+
+
+def who_speaks(passage, guid, named, said_name, transcripts=None, log=print):
+    """The clip's speaker by its committee's transcript (src/clip_speaker.py), or None. Never stops a cut."""
+    from src import clip_speaker as cs
+    try:
+        for got in (transcripts or session_transcripts)(guid):
+            who = cs.speaker(passage, got, named or cs.witness_named(said_name, got))
+            if who:
+                return who
+    except Exception as exc:                                # noqa: BLE001
+        log("  no transcript to name the speaker from: %s" % exc)
+    return None
+
+
+def called(words, people, start, end):
+    """The member the Chair calls just before the clip, when no one else is called in it; else None."""
+    calls = lw.chair_calls(words, people)
+    on = [t for t in lw.turns(words, calls) if t["start_i"] < len(words) and words[t["start_i"]][1] <= end]
+    return on[0]["member"] if len(on) == 1 and words[on[0]["start_i"]][1] <= start + 1 else None
 
 
 def sitting_index(day, slug):
@@ -958,6 +993,8 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
         out_folder = os.path.join(LIVE, "%s-%s" % (page_day, slug))
         os.makedirs(out_folder, exist_ok=True)
         member = own_member(req.get("name"), members(conn, house))
+        if member and not member.get("id"):                 # a joint committee sits members of both Houses
+            member = own_member(req["name"], members(conn, "Commons" if house == "Lords" else "Lords"))
         chunks, words, area = [], [], None
     # Not recorded here (or a hole in it): fetch the span, byte for byte, and
     # hear it for the captions.
@@ -1010,8 +1047,20 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
         req["speech_seconds"] = round(b - a, 1)
     said = [w for w in words if w[1] >= start - 0.05 and w[2] <= end + 0.3]
     cid = "own-" + rid[-10:]
-    clip = {"id": cid, "kind": "custom", "start": start, "end": end, "member": member,
-            "passage": lw.text_of(said, 0, len(said)) or "", "clean": bool(req.get("clean")),
+    passage = lw.text_of(said, 0, len(said)) or ""
+    spoken, speaker = None, None                            # by the transcript: whose words, and which to quote
+    if slug.startswith("arc-") and not req.get("no_site"):
+        if not ie_house:
+            from src import clip_speaker as cs
+            spoken = who_speaks(passage, guid, (member or {}).get("name") or "", req.get("said_name") or "", log=log)
+            if spoken and not member:
+                speaker = cs.as_member(spoken["name"], members(conn, "Commons") + members(conn, "Lords"))
+                # the plate stays on the whole clip, so it is only for someone who speaks all of it
+                member = speaker if spoken["alone"] else None
+        if not member and not speaker:
+            member = called(words, people_for(conn, ie_house or house), start, end)
+    clip = {"id": cid, "kind": "custom", "start": start, "end": end, "member": member, "speaker": speaker,
+            "passage": passage, "clean": bool(req.get("clean")),
             "post_credit": cfg.get("post_credit") or "",
             "house_name": {"dail": "Dáil Éireann", "seanad": "Seanad Éireann"}.get(
                 ie_house or "", otv.committee_name(ie_house) if otv.is_committee(ie_house) else "")}
@@ -1033,14 +1082,19 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
     else:
         link = dp.offset_link(guid, datetime.datetime.fromtimestamp(start, tz=datetime.timezone.utc), event_start)
     pats = patterns_for([])
-    side = lw.side_of(score_of(conn, member, area).get("placement")) if member and member.get("id") else "open"
+    by = member or speaker
+    side = lw.side_of(score_of(conn, by, area).get("placement")) if by and by.get("id") else "open"
     side = "open" if plain else side
-    quote = lw.best_quote(clip["passage"], pats, side=side)
-    head = "" if plain else lw.frame(member, clip["passage"], side, quote)
+    if spoken:                                              # only the speaker's own sentences, never the questioner's
+        words_of = " ".join(spoken["sentences"]) or passage
+        quote = cs.key_line(spoken, pats, side=side)
+    else:
+        words_of, quote = passage, lw.best_quote(passage, pats, side=side)
+    head = "" if plain else lw.frame(by, words_of, side, quote)
     clip.update(files=files, site=site or None, link=link, seconds=files["seconds"], framing=files.get("framing") or "", quote=quote,
                 frame=head,
-                x_text=lw.x_text(lw.who_of(member), quote or clip["passage"], link, side=side, head=head),
-                post_text=lw.post_text(member, house, title, clip["passage"], link, side=side, credit=credit_line),
+                x_text=lw.x_text(lw.who_of(by), quote or words_of, link, side=side, head=head),
+                post_text=lw.post_text(by, house, title, words_of, link, side=side, credit=credit_line),
                 counters=[] if plain else lw.counters(clip["passage"], side, quote=quote),
                 status="on the site" if site else "cut", request=rid)
     own_path = os.path.join(out_folder, "own.json")
@@ -1447,6 +1501,7 @@ def serve(args):
 # once a minute beside the page's queue and answers in the Slack thread.
 
 SLACK_STATE = os.path.join(LIVE, "slack-requests.json")
+SLACK_SEEN = "slack-seen.json"           # in LIVE: the tags taken, so an edited message isn't answered again
 SLACK_THREADS = "slack-threads.json"     # in LIVE: each clip thread's last request, for replies in it
 THREADS_KEPT = 300
 
@@ -1615,7 +1670,8 @@ def failure_text(exc):
 
 def slack_tags(slack, get=None, log=print):
     """The new clip tags: polled channels and James Bot's inbox, oldest first.
-    Each is read once (the inbox files are removed, the poll state saved)."""
+    Each is read once (the inbox files are removed, the poll state saved), and
+    taken once however often its message is edited, across restarts too."""
     from src import slack_clips as sc
     tags = []
     if slack.get("polls", True) and slack.get("channels"):
@@ -1630,11 +1686,32 @@ def slack_tags(slack, get=None, log=print):
             json.dump(state, fh)
     if slack.get("inbox"):
         tags += sc.inbox(slack["inbox"], log=log)
+    if not tags:
+        return tags
+    path = os.path.join(LIVE, SLACK_SEEN)
+    try:
+        with open(path, encoding="utf-8") as fh:
+            seen = list(json.load(fh))
+    except (OSError, ValueError):
+        seen = []
+    tags = sc.once(tags, seen, log=log)
+    os.makedirs(LIVE, exist_ok=True)
+    with open(path + ".tmp", "w", encoding="utf-8") as fh:
+        json.dump(seen, fh)
+    os.replace(path + ".tmp", path)
     return tags
 
 
+def slack_people(link, conn):
+    """Who a clip of this link may name: the Oireachtas House's members, or both Westminster Houses'."""
+    from src import oireachtas_tv as otv
+    if otv.is_link(link):
+        return people_for(conn, otv.parse_link(link)[0])
+    return members(conn, "Commons") + members(conn, "Lords")
+
+
 def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find=None, attach=None, log=print,
-                   threads_path=None, tags=None, judge=None, place=None):
+                   threads_path=None, tags=None, judge=None, place=None, people=None):
     """Read the new tags (or take `tags`) and answer each in turn."""
     from src import heard
     from src import slack_clips as sc
@@ -1705,6 +1782,11 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             req, problem = sc.parse(tag["text"])
             if su.is_supercut(tag["text"]):                 # a supercut is always looked up (src/supercut.py)
                 req, problem = None, "supercut"
+            if req is not None:                             # a name only when it is a member's; a witness's is
+                said = req["name"]                          # looked for in the transcript, at the cut
+                req["name"] = sc.speaker_named(said, (people or slack_people)(req["link"], conn))
+                if said and not req["name"]:
+                    req["said_name"] = said
         if problem:
             # no link and times: a request in words (src/clip_describe.py)
             send(tag["channel"], where, "Looking for it now.")
@@ -1747,7 +1829,8 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             clip = cut(req, cfg, yt, ff, conn)
             report(req, "ready", day)
             clip = dict(clip, speech_seconds=req.get("speech_seconds"), note=req.get("note") or "")
-            if req.get("judged") or not (clip.get("member") or {}).get("name"):
+            if not (clip.get("speaker") or {}).get("name") and (
+                    req.get("judged") or not (clip.get("member") or {}).get("name")):
                 clip.pop("x_text", None)                    # it would put the words in "A member"'s mouth, or the wrong one's
             shapes = req.get("shapes")
             if req.get("kind") == "supercut":
