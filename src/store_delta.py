@@ -518,9 +518,14 @@ ROW_KEY = "cc"      # tools/store_shards.ROW_KEY: a shared table is split by cou
 def _countries(conn, n, name, mode, cols, key, hung, store):
     """The cc values of one staged table's changes, or None when they cannot be
     told. Only for a table whose key holds cc (a changed row cannot come from
-    another country), with nothing hung on it and no column this store lacks."""
+    another country), or a keyless one with a cc column (16 December 2026: its
+    staged rows and deletes are whole rows, so each carries its own cc; the
+    member tables mi_* and ms_* made every weekly's save export 27 to 34 of
+    48 shards), with nothing hung on it and no column this store lacks."""
     cols, key = json.loads(cols), json.loads(key)
-    if store is None or mode != "keyed" or ROW_KEY not in key or name in hung:
+    if store is None or name in hung:
+        return None
+    if not ((mode == "keyed" and ROW_KEY in key) or (mode == "nokey" and ROW_KEY in cols)):
         return None
     if not set(cols) <= {r[1] for r in store.execute("PRAGMA main.table_info({0})".format(q(name)))}:
         return None

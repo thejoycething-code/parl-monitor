@@ -862,6 +862,10 @@ rm -f "$PM_HOST_BREAKER"
 # 14 November 2026): collectors now run side by side (step 0c), and two
 # jobs reading one parliament must not ask it twice as often.
 export PM_HOST_PACE_DIR="$RUNNER/hostpace"
+# Time on the wire against time waiting, per host, for every collector
+# process (src/http.py fetch_report; 16 December 2026): one JSON line each,
+# summed by tools/fetch_stats.py to plan daily sweeps of every parliament.
+export PM_FETCH_STATS="${PM_FETCH_STATS:-$RUNNER/logs/fetch-stats.jsonl}"
 
 # 2b. A backfill YIELDS the lock (12 November 2026, Chris: "Do that fix
 # now"): a hand-run backfill with a four-hour clock held the lock from 10:37

@@ -924,6 +924,100 @@ def shared_gap(host, gap, sleep=time.sleep, wall=time.time, env=None):
     return waited
 
 
+# Fetch timing per host (16 December 2026, daily sweeps of every parliament):
+# how long each job spent on the wire against how long it waited on purpose
+# (its own throttle, the Mini's shared per-host gap, retry backoff). Printed
+# at exit as "[fetch]" lines and, with PM_FETCH_STATS naming a file, one JSON
+# line per process appended to it (tools/fetch_stats.py sums them). Off (no
+# lines) without PM_FETCH_STATS. Never fails a request.
+FETCH_STATS_ENV = "PM_FETCH_STATS"
+FETCH_STATS_LINES = 8
+_FETCH = {}
+_FETCH_GUARD = threading.Lock()
+_FETCH_TOLD = []
+
+
+def fetch_note(host, requests=0, nbytes=0, net=0.0, wait=0.0, retries=0, errors=0,
+               not_modified=0):
+    """Add to `host`'s totals for this process."""
+    if not host:
+        return
+    with _FETCH_GUARD:
+        row = _FETCH.setdefault(host, [0, 0, 0.0, 0.0, 0, 0, 0])
+        row[0] += requests
+        row[1] += nbytes
+        row[2] += net
+        row[3] += wait
+        row[4] += retries
+        row[5] += errors
+        row[6] += not_modified
+    if not _FETCH_TOLD:
+        _FETCH_TOLD.append(True)
+        import atexit
+        atexit.register(fetch_report)
+
+
+def fetch_totals():
+    """{host: {requests, bytes, net_s, wait_s, retries, errors, not_modified}}."""
+    with _FETCH_GUARD:
+        return {h: {"requests": r[0], "bytes": r[1], "net_s": round(r[2], 2),
+                    "wait_s": round(r[3], 2), "retries": r[4], "errors": r[5],
+                    "not_modified": r[6]} for h, r in _FETCH.items()}
+
+
+def fetch_lines(totals=None, limit=FETCH_STATS_LINES):
+    """The "[fetch]" summary: the whole process, then its busiest hosts."""
+    totals = fetch_totals() if totals is None else totals
+    if not totals:
+        return []
+    req = sum(t["requests"] for t in totals.values())
+    net = sum(t["net_s"] for t in totals.values())
+    wait = sum(t["wait_s"] for t in totals.values())
+    mb = sum(t["bytes"] for t in totals.values()) / 1e6
+    out = ["[fetch] {0} request(s) to {1} host(s), {2:.1f} MB: {3:.0f}s on the wire, "
+           "{4:.0f}s waiting (throttle, shared gap, retries)".format(
+               req, len(totals), mb, net, wait)]
+    busiest = sorted(totals.items(), key=lambda kv: -(kv[1]["net_s"] + kv[1]["wait_s"]))
+    for host, t in busiest[:limit]:
+        extra = []
+        if t["not_modified"]:
+            extra.append("{0} unchanged (304)".format(t["not_modified"]))
+        if t["retries"]:
+            extra.append("{0} retr{1}".format(t["retries"], "y" if t["retries"] == 1 else "ies"))
+        if t["errors"]:
+            extra.append("{0} failed".format(t["errors"]))
+        out.append("[fetch]   {0}: {1} req, {2:.1f} MB, {3:.0f}s wire, {4:.0f}s waiting{5}".format(
+            host, t["requests"], t["bytes"] / 1e6, t["net_s"], t["wait_s"],
+            "; " + ", ".join(extra) if extra else ""))
+    return out
+
+
+def fetch_report(env=None, out=None):
+    """At exit: print the summary and append the JSON line (PM_FETCH_STATS)."""
+    env = os.environ if env is None else env
+    path = env.get(FETCH_STATS_ENV)
+    totals = fetch_totals()
+    if not totals or not path:
+        return                      # off unless asked (the Mini's mini_run.sh asks)
+    try:
+        for line in fetch_lines(totals):
+            print(line, file=out or sys.stdout, flush=True)
+    except (OSError, ValueError):
+        pass
+    record = {"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+              "job": env.get("MINI_JOB") or env.get("GITHUB_WORKFLOW") or "",
+              "argv": " ".join(os.path.basename(a) for a in sys.argv[:2]),
+              "hosts": totals}
+    try:
+        folder = os.path.dirname(path)
+        if folder:
+            os.makedirs(folder, exist_ok=True)
+        with open(path, "a", encoding="utf-8") as fh:
+            fh.write(json.dumps(record, sort_keys=True) + "\n")
+    except OSError:
+        pass
+
+
 class _HostState:
     """Per-host throttle lock + concurrency semaphore."""
 
@@ -1513,6 +1607,7 @@ class HttpClient:
         except RobotsRefused:
             raise
         except FetchError as exc:
+            fetch_note(urlsplit(url).netloc, errors=1)
             self._breaker_count(url, exc)
             raise
         if rejection_page(out):
@@ -1545,7 +1640,9 @@ class HttpClient:
             last = pacing.last.get(host)
             now = self._clock()
             if last is not None and now - last < gap:
+                started = time.monotonic()
                 self._sleep(gap - (now - last))
+                fetch_note(host, wait=time.monotonic() - started)
             pacing.last[host] = self._clock()
         pacing.add(host)
 
@@ -1630,6 +1727,14 @@ class HttpClient:
         this host's last request -- this process's, and since 14 November
         2026 any job's on the Mini (shared_gap)."""
         _release_store_writes()      # before the wait, not only before the send
+        started = time.monotonic()
+        try:
+            self._throttle_wait(state, host)
+        finally:
+            if host:
+                fetch_note(host, wait=time.monotonic() - started)
+
+    def _throttle_wait(self, state, host=None):
         with state.lock:
             now = self._clock()
             gap = max(self.throttle, state.min_interval or 0.0)
@@ -1688,7 +1793,10 @@ class HttpClient:
                 last_error = exc
 
             if attempt < self.max_retries:
+                host = urlsplit(url).netloc
+                started = time.monotonic()
                 self._sleep(max(self._backoff_delay(attempt), wait_at_least))
+                fetch_note(host, wait=time.monotonic() - started, retries=1)
 
         raise FetchError(url, feed, slug, attempts, last_error)
 
@@ -1716,6 +1824,15 @@ class HttpClient:
             headers["Accept-Encoding"] = "gzip"
         headers.update(extra_headers or {})
         request = urllib.request.Request(url, headers=headers)
+        started = time.monotonic()
+        try:
+            body = self._request_open_read(request, url, timeout)
+        finally:
+            fetch_note(urlsplit(url).netloc, requests=1, net=time.monotonic() - started)
+        fetch_note(urlsplit(url).netloc, nbytes=len(body) if body else 0)
+        return body
+
+    def _request_open_read(self, request, url, timeout):
         try:
             response = self._open(request, timeout)
         except (ssl.SSLError, urllib.error.URLError) as exc:
