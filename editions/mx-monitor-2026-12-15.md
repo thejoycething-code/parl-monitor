@@ -54,7 +54,12 @@ _Cámara de Diputados. Edition 10, covering 12 December 2026 to 15 December 2026
 
 ### State congresses
 
-Nothing on our ground in the state congresses read this fortnight.
+**1 item(s) on our ground** in 1 state congress(es): 1 law.
+
+- **Law** · slp/po/20400 · 15 Dec · sex-based rights · tier 2
+  *DECRETO 0686.- Que reforma y adiciona al artículo 37 de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de San Luis Potosí.*
+  San Luis Potosí state congress (LXIV Legislature) (from the official gazette). Adopted and published in the state's Periódico Oficial; the congress's own site is not read (docs/mexico-regions-scope.md). Status: “Publicado en el Periódico Oficial”.
+  [Source](https://periodicooficial.slp.gob.mx/menu/consulta/periodico)
 
 _Read cleanly (31 of 32, last 15 December 2026): Aguascalientes, Baja California, Baja California Sur (from the official gazette), Campeche (from the official gazette), Ciudad de México, Chihuahua, Chiapas, Coahuila (from the official gazette), Colima (from the official gazette), Durango (from the official gazette), Guerrero (from the official gazette), Guanajuato (from the official gazette), Hidalgo (from the official gazette), Jalisco (from the official gazette), Michoacán (from the official gazette), Morelos (from the official gazette), Nayarit, Nuevo León (from the official gazette), Oaxaca, Puebla (from the official gazette), Querétaro (from the official gazette), Quintana Roo, Sinaloa, San Luis Potosí (from the official gazette), Sonora (from the official gazette), Tabasco, Tamaulipas, Tlaxcala (from the official gazette), Veracruz (from the official gazette), Yucatán, Zacatecas (from the official gazette). Not read (Estado de México): see docs/mexico-regions-scope.md. Left out by the noise filters: 1 excluded title._
 

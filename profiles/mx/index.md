@@ -1,6 +1,6 @@
 # Mexico: member profiles
 
-Store read 15 December 2026. 4681 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
+Store read 15 December 2026. 4686 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -315,6 +315,7 @@ Store read 15 December 2026. 4681 member(s) listed (sitting, or with a record), 
 | [Arellano Orozco Octavio](arellano-orozco-octavio-65-640.md) |  | Cámara de Diputados |  |  | 1 |  |  |  |
 | [Arellano Reyes Martha Nabetse](arellano-reyes-martha-nabetse-65-339.md) | MORENA | Cámara de Diputados | Sinaloa, Circ. 1 |  | 67 |  |  | 3 area(s) (3 auto) |
 | [Arellano Rodríguez Rubén](arellano-rodriguez-ruben-61-n-arellano-rodriguez-ruben.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
+| Arely Gómez González | PRI | Senado |  |  |  |  |  |  |
 | [Arenas Madrigal Edgar Eduardo](arenas-madrigal-edgar-eduardo-64-662.md) | MORENA | Cámara de Diputados | México, Dtto. 37 |  | 38 |  |  | 3 area(s) (3 auto) |
 | [Arévalo González José Antonio](arevalo-gonzalez-jose-antonio-63-n-arevalo-gonzalez-jose-antonio.md) | PVEM | Cámara de Diputados |  |  | 41 |  |  | 5 area(s) (5 auto) |
 | [Arévalo Sosa Cecilia Soledad](arevalo-sosa-cecilia-soledad-61-n-arevalo-sosa-cecilia-soledad.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
@@ -1459,6 +1460,7 @@ Store read 15 December 2026. 4681 member(s) listed (sitting, or with a record), 
 | Francisco Daniel Barreda Pavón | MC | Senado |  |  |  |  |  |  |
 | Francisco de Paula Búrquez Valenzuela | PAN | Senado |  |  |  |  |  |  |
 | Francisco de Paula Búrquez Valenzuela | PAN | Senado |  |  |  |  |  |  |
+| Francisco Domínguez Servién | PAN | Senado |  |  |  |  |  |  |
 | Francisco Javier García Cabeza de Vaca | PAN | Senado |  |  |  |  |  |  |
 | Francisco Javier García Cabeza de Vaca | PAN | Senado |  |  |  |  |  |  |
 | Francisco Javier Ramírez Acuña | PAN | Senado |  |  |  |  |  |  |
@@ -2538,6 +2540,7 @@ Store read 15 December 2026. 4681 member(s) listed (sitting, or with a record), 
 | Luis Miguel Gerónimo Barbosa Huerta | PT | Senado |  |  |  |  |  |  |
 | Luis Reyes Zavala | Morena | Senado |  |  |  |  |  |  |
 | Luisa Cortés García | Morena | Senado |  |  |  |  |  |  |
+| Luisa María de Guadalupe Calderón Hinojosa | PAN | Senado |  |  |  |  |  |  |
 | Luisa María de Guadalupe Calderón Hinojosa | Sin Partido | Senado |  |  |  |  |  |  |
 | [Luken Garza Gastón](luken-garza-gaston-61-n-luken-garza-gaston.md) | PAN | Cámara de Diputados |  |  | 18 |  |  | 4 area(s) (4 auto) |
 | [Luna Ayala Noemi Berenice](luna-ayala-noemi-berenice-65-351.md) | PAN | Cámara de Diputados | Zacatecas, Circ. 2 |  | 67 |  |  |  |
@@ -3308,6 +3311,7 @@ Store read 15 December 2026. 4681 member(s) listed (sitting, or with a record), 
 | Oscar Eduardo Ramírez Aguilar | Morena | Senado |  |  |  |  |  |  |
 | Oscar Eduardo Ramírez Aguilar | Morena | Senado |  |  |  |  |  |  |
 | Óscar Román Rosas González | PRI | Senado |  |  |  |  |  |  |
+| Óscar Román Rosas González | PRI | Senado |  |  |  |  |  |  |
 | [Oseguera Kernion Adrián](oseguera-kernion-adrian-66-351.md) | MORENA | Cámara de Diputados | Tamaulipas, Circ. 2 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Osorio Ferral Bertha](osorio-ferral-bertha-66-397.md) | MORENA | Cámara de Diputados | Veracruz, Circ. 3 | in the source: legislature 66 | 16 |  |  | 5 area(s) (5 auto) |
 | [Osorno Belmont Susana](osorno-belmont-susana-63-n-osorno-belmont-susana.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
@@ -3641,6 +3645,7 @@ Store read 15 December 2026. 4681 member(s) listed (sitting, or with a record), 
 | Raúl de Jesús Elenes Angulo | Morena | Senado |  |  |  |  |  |  |
 | Raúl Gracia Guzmán | PAN | Senado |  |  |  |  |  |  |
 | Raúl Gracia Guzmán | PAN | Senado |  |  |  |  |  |  |
+| Raúl Morón Orozco | PRD | Senado |  |  |  |  |  |  |
 | Raúl Morón Orozco | PT | Senado |  |  |  |  |  |  |
 | Raúl Morón Orozco | Morena | Senado |  |  |  |  |  |  |
 | Raúl Paz Alonzo | PAN | Senado |  |  |  |  |  |  |
