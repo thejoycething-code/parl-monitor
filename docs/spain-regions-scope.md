@@ -664,7 +664,8 @@ many of Aragon's pages print no signing date, so the date there is now that of t
 are questions known from their answers alone: the bulletin's date there is the answer's, not the question's.
 For Galicia `--only ga-dates` finds the day: every item a bulletin admits is listed with its register number, and its text ends with
 the register's stamp, in the same order. A question's own register number is in its answer's bulletin, so when the items registered
-just before and after it were stamped on one day, that day is its date; otherwise it keeps none. On one bulletin of August 2025,
-81 of 89 items had their title's words in the text matched to them. These are register days; the other Galician dates are the
+just before and after it were stamped on one day, that day is its date; otherwise it keeps none. Some kinds of item carry no
+stamp, so the items of a run of kinds are counted, and where no count agrees a text is matched by its subject's words (66 of 67
+right on three bulletins whose count does agree). Bulletins printed as images give nothing. These are register days; the other Galician dates are the
 bulletin's, some two weeks later.
 Navarre's answers name the bulletin that first printed the question, with its date: `--only nc-dates` reads that. Madrid's print none.
