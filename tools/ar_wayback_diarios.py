@@ -187,7 +187,7 @@ def dd_turns(text):
     return out
 
 
-_INITIALS = re.compile(r"\s*\(([A-ZÁÉÍÓÚÑ]\.\s*(?:[A-ZÁÉÍÓÚÑ]\.\s*)*)\)\s*$")
+_INITIALS = re.compile(r"\s*\(((?:[A-ZÁÉÍÓÚÑ]\.?\s*){1,4})\)\s*$")       # '(A. L.)', '(G.P)'
 
 
 def hits(label, roster):
@@ -200,11 +200,13 @@ def hits(label, roster):
         inits = [c for c in ac.fold(m.group(1)) if c.isalpha()]
         who = who[:m.start()]
     sur, _, given = who.partition(",")
+    # the roster can have lost an Ñ ('DEL CAO, NICOLAS' for Del Caño)
+    lost = ac.fold(re.sub(r"[ñÑ]", "", sur))
     sur, given = ac.fold(sur), ac.fold(given)
     out = []
     for key, name, bloc in roster:
         s, _, g = (name or "").partition(",")
-        if ac.fold(s) != sur:
+        if ac.fold(s) not in (sur, lost):
             continue
         if given and not ac.fold(g).startswith(given):
             continue
