@@ -162,21 +162,37 @@ _TDATE = re.compile(r"(\d{1,2})(?:st|nd|rd|th)? (January|February|March|April|Ma
                     r"September|October|November|December),? (\d{4})")
 
 
+_CHAIRS = {"chair", "chairman", "deputy chair", "deputy chairman", "chairwoman", "deputy chairwoman"}
+
+
 def parse_transcript(text):
     """(iso date or None, [(member name, words)]) of a transcript. Words run on
-    across wrapped lines until the next speaker label; non-Members (the Mayor,
-    guests) close the previous turn and are not kept."""
+    across wrapped lines until the next speaker label. A Member is labelled
+    "Name AM" since about 2015, and by name alone before ("Jenny Jones:",
+    "Darren Johnson (Chair):"); guests carry a role in brackets ("Boris
+    Johnson (Mayor of London):"), and a name that appears with such a role
+    anywhere in the transcript is never taken for a Member."""
     text = (text or "").replace("\r", "\n")
     dm = _TDATE.search(" ".join(text[:500].split()))
     dated = _iso(dm.group(1), dm.group(2)[:3], dm.group(3)) if dm else None
-    out, marks = [], list(_SPEAKER.finditer(text))
+    marks = list(_SPEAKER.finditer(text))
+    guests = set()
+    for m in marks:
+        role = (m.group(3) or "").strip(" ()").lower()
+        if role and role not in _CHAIRS and not m.group(2):
+            guests.add(norm_name(m.group(1)).lower())
+    out = []
     for i, m in enumerate(marks):
         end = marks[i + 1].start() if i + 1 < len(marks) else len(text)
+        name = norm_name(m.group(1))
+        role = (m.group(3) or "").strip(" ()").lower()
         if not m.group(2):
-            continue
+            if (role and role not in _CHAIRS) or name.lower() in guests or len(name.split()) < 2 \
+                    or name.lower().startswith(("the ", "question", "answer")):
+                continue
         words = " ".join(text[m.end():end].split())
         if words:
-            out.append((norm_name(m.group(1)), words))
+            out.append((name, words))
     return dated, out
 
 
