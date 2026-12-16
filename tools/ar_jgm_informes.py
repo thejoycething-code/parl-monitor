@@ -76,9 +76,9 @@ import ar_hcdn_actas as hca  # noqa: E402  (link, date and refusal helpers)
 CC = "ar"
 FEED = "ar-jgm-informes"
 KIND = "jgm-informe"
-READER = "jgm-4"                     # bump when the parser changes: informes are read again
+READER = "jgm-5"                     # bump when the parser changes: informes are read again
 # earlier readers whose reads still stand, but for the informes listed (read again)
-STILL_GOOD = {"jgm-2": set(range(109, 125)) | {84} | set(range(82, 88)), "jgm-3": set(range(82, 88))}   # 84: the sheet gives the wrong year
+STILL_GOOD = {}                      # jgm-5 (16 Dec): every informe read again for its PDF date
 KIND_REPLACED = "jgm-informe-replaced"
 INDEX = "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html"
 HOSTS = ("www.hcdn.gob.ar", "www2.hcdn.gob.ar", "www3.hcdn.gob.ar", "www4.hcdn.gob.ar")
@@ -486,7 +486,23 @@ def bloc_ranges(text):
     return out
 
 
-def informe_date(text, fallback, year=None, before=None):
+def pdf_made(data):
+    """The PDF's CreationDate as ISO, or None: the Jefatura makes the file
+    days before the informe is presented (N° 135: 28 March 2023)."""
+    try:
+        import logging
+        import pypdf
+        logging.getLogger("pypdf").setLevel(logging.CRITICAL)
+        meta = pypdf.PdfReader(io.BytesIO(data)).metadata or {}
+        m = re.match(r"D:(\d{4})(\d{2})(\d{2})", str(meta.get("/CreationDate") or ""))
+        if m:
+            return datetime.date(int(m.group(1)), int(m.group(2)), int(m.group(3))).isoformat()
+    except Exception:  # noqa: BLE001 - no metadata is no date
+        return None
+    return None
+
+
+def informe_date(text, fallback, year=None, before=None, made=None):
     """The first date printed on the first pages when it is of the informe's
     year (or no year is known); else the cover's month ('SEPTIEMBRE DE 2010');
     else a late date of that year in the text (latest_date_in_year);
@@ -497,6 +513,10 @@ def informe_date(text, fallback, year=None, before=None):
         # the cover's month wins over a day date printed after it (an answer's)
         if not first or first[:7] != cover[:7] and not _day_before_cover(text):
             return cover
+    if made and year and made.startswith(str(year)) and (not before or made <= before):
+        # the file's own date when it is of the informe's year (files remade
+        # in 2016 for older informes are not)
+        return made
     if first and (not year or first.startswith(str(year))):
         return first
     if cover and (not year or cover.startswith(str(year))):
@@ -668,6 +688,7 @@ class Run:
         for n in due(links, done, self.max_per_run):
             url = links[n][0]
             texts, size = [], 0
+            made = None
             for k, part in enumerate(links[n]):
                 slug = "jgm-informe-{0}".format(n) + ("-part{0}".format(k + 1) if k else "")
                 data = self.fetch(part, slug, "informe N° {0}".format(n))
@@ -681,6 +702,8 @@ class Run:
                     self.gap("informe N° {0} is not a PDF ({1})".format(n, part))
                     texts = None
                     break
+                if not k:
+                    made = pdf_made(data)
                 try:
                     texts.append(pdf_text(data))
                 except Exception as exc:                # noqa: BLE001 - a bad PDF is a gap
@@ -696,7 +719,7 @@ class Run:
             items = parse_questions(text)
             later = [v.get("date") for k, v in done.items()
                      if str(k).isdigit() and int(k) > n and (v or {}).get("date")]
-            date = informe_date(text, self.today, years.get(n), min(later) if later else None)
+            date = informe_date(text, self.today, years.get(n), min(later) if later else None, made)
             rec = {"reader": READER, "url": url, "date": date, "bytes": size,
                    "chars": len(text), "questions": len(items),
                    "answered": sum(1 for i in items if i["answer"]),

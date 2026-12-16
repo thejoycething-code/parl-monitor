@@ -229,7 +229,7 @@ class CleanUpTest(unittest.TestCase):
         self.assertEqual(jgm.latest_date_in_year(text, 2019, "2019-06-01"), "2019-05-01")
 
     def test_current(self):
-        self.assertTrue(jgm.current("130", {"reader": "jgm-2", "questions": 2613}))
+        self.assertTrue(jgm.current("130", {"reader": jgm.READER, "questions": 2613}))
         self.assertFalse(jgm.current("110", {"reader": "jgm-2"}))
         self.assertFalse(jgm.current("130", {"reader": "jgm-1"}))
 
@@ -260,7 +260,7 @@ class NMarkLayoutTest(unittest.TestCase):
 
     def test_short_read_is_redone(self):
         self.assertFalse(jgm.current("93", {"reader": "jgm-2", "questions": 4}))
-        self.assertTrue(jgm.current("130", {"reader": "jgm-2", "questions": 2613}))
+        self.assertTrue(jgm.current("130", {"reader": jgm.READER, "questions": 2613}))
 
 
 class IndexFirstLayoutTest(unittest.TestCase):
@@ -285,4 +285,12 @@ class IndexFirstLayoutTest(unittest.TestCase):
 
     def test_redo_82_87(self):
         self.assertFalse(jgm.current("87", {"reader": "jgm-3", "questions": 78}))
-        self.assertTrue(jgm.current("110", {"reader": "jgm-3", "questions": 377}))
+        self.assertTrue(jgm.current("110", {"reader": jgm.READER, "questions": 377}))
+
+
+class PdfDateTest(unittest.TestCase):
+    def test_made_wins_in_its_year(self):
+        self.assertEqual(jgm.informe_date("sin fecha", "X", 2023, None, "2023-03-28"), "2023-03-28")
+
+    def test_remade_file_ignored(self):
+        self.assertEqual(jgm.informe_date("sin fecha", "X", 2014, None, "2016-10-31"), "2014-01-01")
