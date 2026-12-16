@@ -6835,7 +6835,7 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 2932941726,
+      "bytes": 2933914758,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -6930,6 +6930,7 @@
         "prov-qc",
         "pt-courts",
         "pt-govdocs",
+        "pt-rollcalls",
         "sd-questions",
         "sd-speeches",
         "si",
@@ -6946,11 +6947,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 25166,
-      "parts": 11,
+      "files": 25189,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-16T21:30:14Z",
-      "sha256": "d3d0ecb7a27c29f8956c718151c35a4371b33c4fcf987fa7cc33fa41bc85d1b4"
+      "published_utc": "2026-12-16T22:09:36Z",
+      "sha256": "7733ea9e68676d47731842a46857991d95082d5540599dc37e6a949a02dbc379"
     },
     "captions": {
       "bytes": 2035476,
