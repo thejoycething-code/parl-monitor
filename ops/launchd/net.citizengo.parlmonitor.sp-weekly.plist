@@ -2,7 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Holyrood weekly on the Mac Mini (jobs/sp-weekly.sh): Fridays 07:00 London,
      the hour the GitHub crons (06:00 and 14:00 UTC) were set for in BST.
-     Time limit 45 minutes; the workflow allows 30.
+     Time limit 2 hours (16 December 2026: the Official Report rolls, now read
+     with proxy votes, ran past an hour and cut off scoring and the 5CA sheets).
      Install: cp to ~/Library/LaunchAgents, then
      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.sp-weekly.plist -->
 <plist version="1.0">
@@ -18,7 +19,7 @@
   <key>EnvironmentVariables</key>
   <dict>
     <key>JOB_TIMEOUT</key>
-    <string>2700</string>
+    <string>7200</string>
   </dict>
   <key>StartCalendarInterval</key>
   <dict><key>Weekday</key><integer>5</integer><key>Hour</key><integer>7</integer><key>Minute</key><integer>0</integer></dict>
