@@ -42,5 +42,27 @@ class ReportTests(unittest.TestCase):
                                  "Abortion Services: Department of Health", "I welcome officials .")])
 
 
+ARCHIVE = """<main role="main"><div class="synopsis"><p><strong>Date:</strong>&nbsp;29 March 2012</p></div>
+<h2>Committee for Justice</h2><p>&nbsp;</p><h3>Foreign National Prisoners</h3>
+<p><strong>The Chairperson: </strong>I welcome Alan Smyth.</p>
+<p><strong>Mr Max Murray (Prison Service): </strong>Thank you.</p>
+<p><strong>Mr Murray: </strong>Some are lifers.</p>
+<p><strong>Mr Givan: </strong>On abortion,</p><p>a second paragraph.</p>
+<p><strong>The Deputy Chairperson: </strong>Thank you.</p></main>
+<aside><h3>Members present</h3><a  href="http://aims.niassembly.gov.uk/mlas/details.aspx?&amp;aff=2380&amp;per=268&amp;sel=1" >
+            Givan, Paul (Chairperson)
+        </a><a href="http://aims.niassembly.gov.uk/mlas/details.aspx?&amp;per=155&amp;sel=1" >McCartney, Raymond (Deputy Chairperson)</a>
+<a href="http://aims.niassembly.gov.uk/mlas/details.aspx?&amp;per=99" >Murray, Bob</a></aside>"""
+
+
+class ArchiveTests(unittest.TestCase):
+    def test_surname_and_chair_matching_and_witness_clash(self):
+        self.assertEqual(ne.parse_archive_report(ARCHIVE), (
+            "2012-03-29", "Committee for Justice",
+            [(1, "268", "The Chairperson", "Foreign National Prisoners", "I welcome Alan Smyth."),
+             (2, "268", "Mr Givan", "Foreign National Prisoners", "On abortion, a second paragraph."),
+             (3, "155", "The Deputy Chairperson", "Foreign National Prisoners", "Thank you.")]))
+
+
 if __name__ == "__main__":
     unittest.main()

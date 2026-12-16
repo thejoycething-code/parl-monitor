@@ -11,6 +11,7 @@
 #
 #     NI_EVIDENCE_SESSIONS   comma list of the form's session values (default: all)
 #     NI_EVIDENCE_SECONDS    time budget (default 18000)
+#     NI_EVIDENCE_ARCHIVE=1  read sessions 2009-10 to 2013-14 from the website instead
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish. Every
@@ -23,7 +24,7 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-NI committee evidence backfill}"
 export PYTHONUNBUFFERED=1
 rc=0
-python3 tools/ni_committee_evidence.py --sessions "${NI_EVIDENCE_SESSIONS:-}" \
+python3 tools/ni_committee_evidence.py --sessions "${NI_EVIDENCE_SESSIONS:-}" ${NI_EVIDENCE_ARCHIVE:+--archive} \
   --budget-seconds "${NI_EVIDENCE_SECONDS:-18000}" --gaps-ok || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc
