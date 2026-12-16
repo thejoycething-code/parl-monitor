@@ -267,9 +267,9 @@ class MissingGroupPage(unittest.TestCase):
         cs.ensure_schema(conn, ("mx",))
         run = self.read_day(conn, fail=True)
         self.assertEqual(run.gaps, 1)
-        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "partial"))
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), (g.ALL_PAGES, "partial"))
         self.read_day(conn, fail=False)
-        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "read"))
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), (g.ALL_PAGES, "read"))
 
     def test_old_read_of_the_listed_day_is_read_again(self):
         # 10 December 2026, run 48666646234: read_proposiciones skipped it too.
@@ -277,7 +277,7 @@ class MissingGroupPage(unittest.TestCase):
         cs.ensure_schema(conn, ("mx",))
         self.run_(conn).read("prop/2023-09-19", "questions", "2023-09-19", "Anexo III", 10, 0, 0)
         self.read_day(conn, fail=False)
-        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), ("Anexo III, all pages", "read"))
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2023-09-19"), (g.ALL_PAGES, "read"))
 
     def test_old_read_of_the_listed_day_is_asked_again(self):
         conn = sqlite3.connect(":memory:")
@@ -601,3 +601,14 @@ class LxiAnexoTests(unittest.TestCase):
         self.assertTrue(g.older_title("Iniciativas y proposiciones", "2010-09-14"))
         self.assertFalse(g.older_title("Dictámenes negativos de proposiciones", "2011-03-09"))
         self.assertFalse(g.older_title("Iniciativas y proposiciones", "2013-04-02"))
+
+    def test_pre_2018_days_read_before_all_anchors_are_asked_again(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        run = cs.Run("mx", conn, None, "2026-12-16", "2026-12-16", None, {})
+        run.read("prop/2011-03-01", "questions", "2011-03-01", g.OLD_ALL_PAGES, 5, 0, 0)
+        run.read("prop/2020-03-01", "questions", "2020-03-01", g.OLD_ALL_PAGES, 5, 0, 0)
+        run.read("prop/2011-03-02", "questions", "2011-03-02", g.ALL_PAGES, 5, 0, 0)
+        self.assertFalse(g.done_day(conn, "prop/2011-03-01"))
+        self.assertTrue(g.done_day(conn, "prop/2020-03-01"))
+        self.assertTrue(g.done_day(conn, "prop/2011-03-02"))
