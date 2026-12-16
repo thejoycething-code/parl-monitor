@@ -283,7 +283,7 @@ def bc_sponsors(ctx):
             "SELECT DISTINCT m.name, t.legislature, m.member_key FROM prov_members m JOIN prov_member_terms t "
             "ON t.prov=m.prov AND t.member_key=m.member_key WHERE m.prov='bc'"):
         people.setdefault((pn.squash(name), leg), set()).add((name, key))
-    wl, named, keyed, unread, again = pc.load_watchlist("bc"), 0, 0, 0, 0
+    tax, wl, named, keyed, unread, again = pc.load_taxonomy(), pc.load_watchlist("bc"), 0, 0, 0, 0
     for n, (key, leg, title, url) in enumerate(rows):
         if ctx.stop():
             ctx.log("  bc: time up; {0} bill(s) wait for the next run".format(len(rows) - n))
@@ -305,7 +305,7 @@ def bc_sponsors(ctx):
             continue
         named += fill(ctx.conn, key, rec)
         if wide:
-            res = pc.classify(ctx.tax, wl, "bc", title=title, texts=[prov_bc.html_text(page)], bill_key=key)
+            res = pc.classify(tax, wl, "bc", title=title, texts=[prov_bc.html_text(page)], bill_key=key)
             ctx.conn.execute("UPDATE prov_bills SET areas=?, matched_terms=?, tier=?, excerpt=? WHERE bill_key=?",
                              (json.dumps(res.areas or []), json.dumps(res.terms or []), res.tier, res.excerpt, key))
             again += 1

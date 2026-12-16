@@ -9,7 +9,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import prov_classify as pc, prov_store as ps  # noqa: E402
+from src import prov_store as ps  # noqa: E402
 from src.http import HttpClient  # noqa: E402
 from src.ingest import prov_bc as bc  # noqa: E402
 from tools import prov_bill_facts as facts  # noqa: E402
@@ -52,7 +52,7 @@ def test_the_member_of_that_parliament_is_linked_and_a_utf16_text_tagged():
     for leg, number, url, sponsor in ((41, "3", "u3", None), (39, "1", "u1", None), (41, "4", "u4", "Kept")):
         ps.store_bill(conn, {"bill_key": "bc-{0}-2/{1}".format(leg, number), "prov": "bc", "legislature": leg, "session": 2,
                              "number": number, "title_en": "Some Act", "text_url": url, "sponsor": sponsor})
-    ctx = argparse.Namespace(conn=conn, dry_run=False, tax=pc.load_taxonomy(), log=lambda *_: None, stop=lambda: False,
+    ctx = argparse.Namespace(conn=conn, dry_run=False, log=lambda *_: None, stop=lambda: False,
                              bytes=lambda url, _slug: pages[url])
     assert facts.bc_sponsors(ctx) == 2
     assert conn.execute("SELECT number, sponsor, sponsor_key FROM prov_bills ORDER BY number").fetchall() == [
