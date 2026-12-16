@@ -141,14 +141,21 @@ def archive_reports(client, log, floor="2010-01-01"):
         for path, year in months:
             if year < floor[:4]:
                 continue
-            try:
-                mpage = client.get_text(WEB + path, FEED, "web-" + path.strip("/").rsplit("/", 1)[-1] + "-" + sess,
-                                        archive=False)
-            except FetchError as exc:
-                gaps.append("{0}: {1}".format(path, exc.cause))
-                continue
-            for rp in re.findall(r'href="({0}[^"]+/)"'.format(re.escape(path)), mpage):
-                out.setdefault(rp, sess)
+            # Ten reports a page; the month's pages run ?pageNo=2, 3, ...
+            for page_no in range(1, 60):
+                url = WEB + path + ("?pageNo={0}".format(page_no) if page_no > 1 else "")
+                try:
+                    mpage = client.get_text(url, FEED, "web-{0}-{1}-p{2}".format(
+                        path.strip("/").rsplit("/", 1)[-1], sess, page_no), archive=False)
+                except FetchError as exc:
+                    gaps.append("{0} page {1}: {2}".format(path, page_no, exc.cause))
+                    break
+                new = [rp for rp in re.findall(r'href="({0}[^"?]+/)"'.format(re.escape(path)), mpage)
+                       if rp not in out]
+                for rp in new:
+                    out[rp] = sess
+                if not new or "?pageNo={0}".format(page_no + 1) not in mpage:
+                    break
         log("archive session {0}: {1} report(s)".format(sess, len(out) - n0))
     return out, gaps
 
