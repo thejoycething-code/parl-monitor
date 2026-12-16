@@ -6835,20 +6835,21 @@
       "sha256": "9de57f70677a40bf03a4ca22f7abed4e92946b95d569ae6ad5033f4872ad5943"
     },
     "2026-12-16": {
-      "bytes": 230059523,
+      "bytes": 230652713,
       "feeds": [
         "ar-jgm-informes",
         "esr-chamber",
         "esr-questions",
         "eu-texts",
         "members",
+        "mx-senate",
         "pl-chamber"
       ],
-      "files": 2344,
-      "parts": 6,
+      "files": 2454,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-16T01:21:27Z",
-      "sha256": "6a59d446a1ead458c183601031ffefd4b6165847558dd2ed6f17355c12ea0bb8"
+      "published_utc": "2026-12-16T01:31:45Z",
+      "sha256": "13e3fea7bba8b4de752feac6887252764746a043c66a6b64006c402c8eba7611"
     },
     "captions": {
       "bytes": 2035476,
