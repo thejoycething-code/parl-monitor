@@ -91,7 +91,7 @@ class StoreTests(unittest.TestCase):
                   "text": "El aborto legal es una deuda de la democracia."}]
         taxes = cs.load_taxonomies("ar")
         members, matched = wd.store(conn, taxes, ("2018-06-13", 1), ("20200101000000", "https://x/y.pdf"),
-                                    turns, [], "2026-12-16")
+                                    turns, ([], []), "2026-12-16")
         self.assertEqual(members, 1)
         self.assertEqual(wd.done(conn), {"diputados/2018-06-13/1"})
         rows = conn.execute("SELECT chamber, speaker FROM ar_speeches").fetchall()
@@ -100,3 +100,25 @@ class StoreTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ResolveTests(unittest.TestCase):
+    def test_voters_first_never_guess(self):
+        voters = [("a1", "ALONSO, LAURA", "X"), ("a2", "ALONSO, MARIA", "Y")]
+        everyone = voters + [("g", "ALONSO, GUMERSINDO FEDERICO", "Z"), ("c", "CARRIO, ELISA MARIA AVELINA", "C")]
+        self.assertIsNone(wd.resolve("Sra. Alonso", voters, everyone))
+        self.assertEqual(wd.resolve("Sra. Carrió", voters, everyone)[0], "c")     # no voter of that name
+        self.assertEqual(wd.resolve("Sra. Alonso (M.)", voters, everyone)[0], "a2")
+
+    def test_deputies_from_votes(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE ar_members (member_key, chamber, name, bloc)")
+        conn.execute("CREATE TABLE ar_votes (division_key, member_key, position)")
+        conn.execute("CREATE TABLE ar_divisions (division_key, chamber, date)")
+        conn.executemany("INSERT INTO ar_members VALUES (?,?,?,?)",
+                         [("m1", "diputados", "CARRIO, ELISA", "CC"), ("m2", "diputados", "MASSOT, NICOLAS", "PRO")])
+        conn.execute("INSERT INTO ar_divisions VALUES ('d1', 'diputados', '2010-05-05')")
+        conn.execute("INSERT INTO ar_votes VALUES ('d1', 'm1', 'AFIRMATIVO')")
+        voters, everyone = wd.deputies(conn, "2010-05-04")
+        self.assertEqual([v[0] for v in voters], ["m1"])
+        self.assertEqual(len(everyone), 2)

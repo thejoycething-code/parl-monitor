@@ -53,8 +53,9 @@ CDX = "https://web.archive.org/cdx/search/cdx"
 RAW = "https://web.archive.org/web/{ts}id_/{url}"
 HOST_PATH = "www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/"
 FIRST_PERIOD, LAST_PERIOD = 128, 144          # 2010 .. 2026
-DIARIO_READER = "dd-2"
+DIARIO_READER = "dd-3"
 THROTTLE_S = 5.0
+NEAR_DAYS = 120          # a voter within this of the sitting is a candidate speaker
 MAX_CAPTURES = 4
 GAPS_EXIT = 3
 
@@ -189,41 +190,71 @@ def dd_turns(text):
 _INITIALS = re.compile(r"\s*\(([A-ZÁÉÍÓÚÑ]\.\s*(?:[A-ZÁÉÍÓÚÑ]\.\s*)*)\)\s*$")
 
 
-def resolve(label, roster):
-    """ac.resolve, and a label with initials ('Sr. Rossi (A. L.)'): the
-    one deputy of that surname whose given names start so."""
-    who = re.sub(r"^Sra?\.\s+", "", label or "").strip()
+def hits(label, roster):
+    """Every roster entry the label can name: surname, then given names
+    ('Sra. López, María') or initials ('Sr. Rossi (A. L.)') when printed."""
+    who = _SENADOR_OR_DIP.sub("", re.sub(r"^Sra?\.\s+", "", label or "").strip())
+    inits = []
     m = _INITIALS.search(who)
-    if not m:
-        return ac.resolve(label, roster)
-    sur = ac.fold(who[:m.start()])
-    inits = [c for c in ac.fold(m.group(1)) if c.isalpha()]
-    hits = []
+    if m:
+        inits = [c for c in ac.fold(m.group(1)) if c.isalpha()]
+        who = who[:m.start()]
+    sur, _, given = who.partition(",")
+    sur, given = ac.fold(sur), ac.fold(given)
+    out = []
     for key, name, bloc in roster:
         s, _, g = (name or "").partition(",")
-        given = [w[0] for w in ac.fold(g).split() if w]
-        if ac.fold(s) == sur and given[:len(inits)] == inits:
-            hits.append((key, name, bloc))
-    return hits[0] if len(hits) == 1 else None
+        if ac.fold(s) != sur:
+            continue
+        if given and not ac.fold(g).startswith(given):
+            continue
+        if inits and [w[0] for w in ac.fold(g).split() if w][:len(inits)] != inits:
+            continue
+        out.append((key, name, bloc))
+    return out
+
+
+_SENADOR_OR_DIP = re.compile(r"(?i)^(?:senador|diputad)[oa]?\s+")
+
+
+def resolve(label, voters, everyone=()):
+    """The one deputy the label names: among those who voted near the
+    sitting first (ar_members keeps only a deputy's latest term, so term
+    dates leave out Carrió in 2010); the whole list only when no voter has
+    the surname. Two candidates: unmatched, never a guess ('Sra. Alonso',
+    2010)."""
+    near = hits(label, voters)
+    if near:
+        return near[0] if len(near) == 1 else None
+    far = hits(label, everyone)
+    return far[0] if len(far) == 1 else None
 
 
 def deputies(conn, date=None):
-    """(key, name, bloc) of the deputies, those sitting on `date` when terms
-    are known (a surname shared over the years, 2014: Ferreyra, Castro)."""
+    """(voters near `date`, everyone): (key, name, bloc) lists. Voters are
+    the deputies with a roll-call vote within NEAR_DAYS of the sitting."""
     try:
-        rows = conn.execute(
-            "SELECT member_key, name, bloc, term_start, term_end FROM ar_members "
-            "WHERE chamber='diputados'").fetchall()
+        rows = conn.execute("SELECT member_key, name, bloc FROM ar_members "
+                            "WHERE chamber='diputados'").fetchall()
     except Exception:  # noqa: BLE001 - no roster yet
-        return []
-    if date:
-        sitting = [r for r in rows if r[3] and r[3] <= date and (not r[4] or date <= r[4])]
-        if sitting:
-            rows = sitting
-    out = {}
-    for key, name, bloc, _, _ in rows:
-        out[name] = (max(key, out[name][0]) if name in out else key, name, bloc)
-    return list(out.values())
+        return [], []
+    people = {}
+    for key, name, bloc in rows:
+        people.setdefault(key, (key, name, bloc))
+    everyone = list({p[1]: p for p in people.values()}.values())
+    if not date:
+        return [], everyone
+    d = datetime.date.fromisoformat(date)
+    lo = (d - datetime.timedelta(days=NEAR_DAYS)).isoformat()
+    hi = (d + datetime.timedelta(days=NEAR_DAYS)).isoformat()
+    try:
+        keys = {r[0] for r in conn.execute(
+            "SELECT DISTINCT v.member_key FROM ar_votes v JOIN ar_divisions d "
+            "ON d.division_key = v.division_key WHERE d.chamber='diputados' AND d.date BETWEEN ? AND ?",
+            (lo, hi))}
+    except Exception:  # noqa: BLE001 - no votes table
+        keys = set()
+    return [people[k] for k in keys if k in people], everyone
 
 
 def opens(data):
@@ -270,7 +301,7 @@ def store(conn, taxes, key, capture, turns, roster, today):
         if not m:
             continue
         matched += 1
-        who = resolve(t["label"], roster)
+        who = resolve(t["label"], *roster)
         sid = "{0}#{1}".format(doc_id, n)
         keep.append(sid)
         cs.store_speech(conn, CC, {
