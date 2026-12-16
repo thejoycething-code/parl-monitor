@@ -11,6 +11,7 @@ speakers stored as 'Name (S)' get the name, the club and the role."""
 import argparse
 import os
 import sys
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -32,22 +33,31 @@ def run(conn):
     import pl_chamber
     import pt_chamber
     import sk_chamber
-    redated = bo_chamber.redate(conn)         # before the parties, which go by the date
-    joined = cl_chamber.join_stored(conn, cl_chamber.Roll(conn))
-    out = {cc: former_members.fill(conn, cc) for cc in former_members.countries() if cc != "pe"}
-    out["co"] = co_chamber.fill_parties(conn, co_chamber.former_members())
-    out["pa"] = pa_chamber.fill_parties(conn, pa_chamber.former_deputies())
-    out["pe"] = pe_chamber.link_stored(conn, pe_chamber.rosters(conn))
-    out["pe groups"] = pe_chamber.fill_groups(conn)          # the group of the day, before the list they won on
-    out["pe elected"] = former_members.fill(conn, "pe")
-    out["at"] = at_chamber.relabel(conn)
-    out["pt"] = pt_chamber.relabel(conn)
-    out["sk clubs"] = sk_chamber.fill_clubs(conn)
-    out["be"] = be_chamber.fill_rapporteurs(conn)
-    out["pl clubs"] = pl_chamber.fill_clubs(conn)
-    out["fr groups"] = fr_chamber.fill_groups(conn)
-    out["bo dates"], out["cl members"] = redated, joined
-    conn.commit()
+    steps = [("bo dates", lambda: bo_chamber.redate(conn)),         # before the parties, which go by the date
+             ("cl members", lambda: cl_chamber.join_stored(conn, cl_chamber.Roll(conn)))]
+    steps += [(cc, lambda cc=cc: former_members.fill(conn, cc)) for cc in former_members.countries() if cc != "pe"]
+    steps += [("co", lambda: co_chamber.fill_parties(conn, co_chamber.former_members())),
+              ("pa", lambda: pa_chamber.fill_parties(conn, pa_chamber.former_deputies())),
+              ("pe", lambda: pe_chamber.link_stored(conn, pe_chamber.rosters(conn))),
+              ("pe groups", lambda: pe_chamber.fill_groups(conn)),  # the group of the day, before the list they won on
+              ("pe elected", lambda: former_members.fill(conn, "pe")),
+              ("at", lambda: at_chamber.relabel(conn)),
+              ("pt", lambda: pt_chamber.relabel(conn)),
+              ("sk clubs", lambda: sk_chamber.fill_clubs(conn)),
+              ("be", lambda: be_chamber.fill_rapporteurs(conn)),
+              ("pl clubs", lambda: pl_chamber.fill_clubs(conn)),
+              ("fr groups", lambda: fr_chamber.fill_groups(conn))]
+    out = {}
+    for name, step in steps:
+        began = time.monotonic()
+        try:
+            out[name] = out.get(name, 0) + step()
+            conn.commit()
+        except Exception as exc:                    # noqa: BLE001 - one country's fault costs the others nothing
+            conn.rollback()
+            print("speech parties: {0} failed: {1}: {2}".format(name, type(exc).__name__, str(exc)[:200]), flush=True)
+        if time.monotonic() - began > 20:
+            print("speech parties: {0} took {1:.0f}s".format(name, time.monotonic() - began), flush=True)
     return out
 
 
