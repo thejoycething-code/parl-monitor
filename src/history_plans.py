@@ -1215,7 +1215,11 @@ SPEECHES += [
                           "--until", "2026-08-31", "--budget-seconds", B), 400),
                   Period("period-2020-2024-r2", "2020-08-16", "2024-08-15",
                          ("tools/do_chamber.py", "--only", "speeches", "--since", "2020-08-16",
-                          "--until", "2024-08-15", "--budget-seconds", B), 600)),
+                          "--until", "2024-08-15", "--budget-seconds", B), 600),
+                  # The old site's Actas, the Internet Archive's copies (16 December 2026).
+                  Period("copies", "2012-02-27", "2016-12-31",
+                         ("tools/do_wayback.py", "--only", "speeches", "--since", "2012-02-27",
+                          "--until", "2016-12-31", "--budget-seconds", B), 40, hosts=("web.archive.org",))),
          hosts=("www.diputadosrd.gob.do", "s-sil.camaradediputados.gob.do")),
     Plan("pe", "speeches", "ready", "Diario de los Debates, a sitting's HTML transcript or PDF", "1992",
          "pe_chamber: 3,268 sittings from December 1992 to July 2026, then the Senate's and the "

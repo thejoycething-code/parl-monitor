@@ -246,12 +246,12 @@ _INTRO = re.compile(r"\b(?:(?:el|la)\s+)?d\s?i\s?p\s?u\s?t\s?a\s?d\s?([oa])\s+"
 _LISTED = re.compile(r"(?i)\bd\s?i\s?p\s?u\s?t\s?a\s?d\s?[oa]")
 
 
-def acta_turns(text):
+def acta_turns(text, intro=_INTRO):
     """[{'office', 'name', 'text'}] from an Acta's narrative record."""
     body = "\n".join(ln for ln in (text or "").split("\n") if not _ACTA_RUNNING.match(ln))
     flat = " ".join(body.split())
     out = []
-    for m in _INTRO.finditer(flat):
+    for m in intro.finditer(flat):
         start = m.end()
         end = flat.find("”", start)
         if end < 0:
