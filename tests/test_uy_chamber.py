@@ -96,7 +96,7 @@ class RunTests(unittest.TestCase):
         class Client:
             def get_bytes(self, url, *a, **k):
                 asked.append(url)
-                return b"%PDF"
+                return b"%PDF" if "/cdx/" not in url else b""
         run = cs.Run("uy", self.conn, Client(), "2026-12-13", since,
                      SimpleNamespace(exhausted=lambda: False), cs.load_taxonomies("uy"), log=lambda *_: None)
         run.until = until
@@ -138,11 +138,14 @@ class RunTests(unittest.TestCase):
     def test_the_diarios_of_2008_have_no_index(self):
         old = uc.pdf_texts
         uc.pdf_texts = lambda raw: ("", "")
+        uc.archived, kept = (lambda listing: {3546: "https://web.archive.org/3546", 3547: "https://web.archive.org/3547"}), \
+            uc.archived
         try:
             asked, _run = self.run_window("2008-11-01", "2008-11-05")
-            self.assertEqual([u[-8:-4] for u in asked], ["3547", "3546"])
+            # the site took them down: the archive's list, then its copies, all over https
+            self.assertEqual(asked, [uc.CDX, "https://web.archive.org/3547", "https://web.archive.org/3546"])
         finally:
-            uc.pdf_texts = old
+            uc.pdf_texts, uc.archived = old, kept
 
     def test_a_run(self):
         old = uc.pdf_texts
