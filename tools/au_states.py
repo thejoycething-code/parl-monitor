@@ -2159,6 +2159,40 @@ def _pdftotext_layout(raw):
     return out.stdout.decode("utf-8", "replace")
 
 
+NT_TS_SEARCH = NT_TS + "/api/search"
+
+
+def nt_minutes_handles(results):
+    """Handles of the Minutes of Proceedings among a Territory Stories search's
+    results (titles 'Minutes of Proceedings for Meeting 73 on ...', 'Minutes
+    of Proceedings Day 2 - Tuesday 9 August 2011', drafts)."""
+    out = set()
+    for r in results or []:
+        title = (r.get("title") or "").strip()
+        m = re.search(r"/10070/(\d+)$", r.get("handle") or "")
+        if m and re.match(r"^(?:Draft )?Minutes of Proceedings\b", title, re.I):
+            out.add(int(m.group(1)))
+    return out
+
+
+def nt_search_minutes(conn, client, today, since):
+    """The history read (16 December 2026): the Minutes before the 15th
+    Assembly sit far below NT_TS_FLOOR among other records, so they are found
+    by the library's own search, a year at a time (it answers up to 1,000
+    results, the Minutes of a year among them)."""
+    found = set()
+    for year in range(int(since[:4]), int(today[:4]) + 1):
+        body = json.dumps({"search": {"query": '"Minutes of Proceedings" {0}'.format(year)}})
+        try:
+            data = client.post_json(NT_TS_SEARCH, body, FEED, "nt-ts-search-{0}".format(year))
+        except (FetchError, ValueError) as e:
+            _gap(conn, today, "NT Territory Stories search {0}: {1}".format(
+                year, _cause(e) if isinstance(e, FetchError) else e))
+            continue
+        found |= nt_minutes_handles((data or {}).get("results"))
+    return found
+
+
 def pull_nt_votes(conn, client, today, tax, budget):
     """The Legislative Assembly's divisions from the Minutes of Proceedings
     on Territory Stories: new handles from the sitemap (newest first, those
@@ -2197,6 +2231,10 @@ def pull_nt_votes(conn, client, today, tax, budget):
         except FetchError as e:
             _gap(conn, today, "NT Territory Stories sitemap shard {0}: {1}".format(k, _cause(e)))
             gaps += 1
+    if HISTORY_SINCE:
+        for h in nt_search_minutes(conn, client, today, HISTORY_SINCE):
+            if h not in seen:
+                cand.setdefault(h, 0)
     asked = 0
     for h in sorted(cand, reverse=True):
         if asked >= NT_TS_RECORDS_PER_RUN or budget.exhausted():
