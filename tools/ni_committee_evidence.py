@@ -5,6 +5,15 @@
     python3 tools/ni_committee_evidence.py                    # every session the list offers
     python3 tools/ni_committee_evidence.py --sessions latest  # the current session only (the weekly)
     python3 tools/ni_committee_evidence.py --dry-run --limit 5
+    python3 tools/ni_committee_evidence.py --archive          # sessions 2009-10 to 2013-14, from the website
+
+The AIMS list starts at session 2014-2015. The sessions before it are on
+www.niassembly.gov.uk (Committee-Minutes-of-Evidence/Session-YYYY-YYYY/,
+month pages, one page per report). There a member speaks as "Mr Givan:" or
+"The Chairperson:", and the page's "Members present" box links each member
+with their PersonId ("Givan, Paul (Chairperson)"): a label is matched to that
+box by surname (or by the chair role), and a surname that a witness of the
+same report also bears is left out as ambiguous ('nicw<page digest>-<n>' keys).
 
 The open data's Hansard is plenary only (tools/ni_committees.py), so NI
 committee scrutiny was a gap Scotland and Wales do not have. The Assembly's
@@ -112,6 +121,99 @@ def parse_report(page):
     return committee, out
 
 
+WEB = "https://www.niassembly.gov.uk"
+ARCHIVE_SESSIONS = ("2009-2010", "2010-2011", "2011-2012", "2012-2013", "2013-2014")
+ARCHIVE_SESSION_URL = WEB + "/assembly-business/official-report/committee-minutes-of-evidence/session-{0}/"
+
+
+def archive_reports(client, log, floor="2010-01-01"):
+    """{report path: session} from the website's month pages; and gaps."""
+    out, gaps = {}, []
+    for sess in ARCHIVE_SESSIONS:
+        try:
+            page = client.get_text(ARCHIVE_SESSION_URL.format(sess), FEED, "web-{0}".format(sess), archive=False)
+        except FetchError as exc:
+            gaps.append("session {0}: {1}".format(sess, exc.cause))
+            continue
+        months = sorted(set(re.findall(r'href="(/assembly-business/official-report/committee-minutes-of-evidence/'
+                                       r'session-{0}/[a-z]+-(\d{{4}})/)"'.format(sess), page, re.I)))
+        n0 = len(out)
+        for path, year in months:
+            if year < floor[:4]:
+                continue
+            # Ten reports a page; the month's pages run ?pageNo=2, 3, ...
+            for page_no in range(1, 60):
+                url = WEB + path + ("?pageNo={0}".format(page_no) if page_no > 1 else "")
+                try:
+                    mpage = client.get_text(url, FEED, "web-{0}-{1}-p{2}".format(
+                        path.strip("/").rsplit("/", 1)[-1], sess, page_no), archive=False)
+                except FetchError as exc:
+                    gaps.append("{0} page {1}: {2}".format(path, page_no, exc.cause))
+                    break
+                new = [rp for rp in re.findall(r'href="({0}[^"?]+/)"'.format(re.escape(path)), mpage)
+                       if rp not in out]
+                for rp in new:
+                    out[rp] = sess
+                if not new or "?pageNo={0}".format(page_no + 1) not in mpage:
+                    break
+        log("archive session {0}: {1} report(s)".format(sess, len(out) - n0))
+    return out, gaps
+
+
+def parse_archive_report(page):
+    """(iso date, committee, [(n, person id, label, heading, text)]) of one website report."""
+    dm = re.search(r"<strong>Date:</strong>(?:&nbsp;|\s)*(\d{1,2}) (\w+) (\d{4})", page)
+    dated = "{0}-{1:02d}-{2:02d}".format(dm.group(3), MONTHS[dm.group(2)], int(dm.group(1))) \
+        if dm and dm.group(2) in MONTHS else None
+    main = page[page.find("<main"):page.find("</main>")] if "<main" in page else page
+    side = page[page.find("Members present"):] if "Members present" in page else ""
+    box = []
+    for per, name in re.findall(r'details\.aspx\?[^"]*?per=(\d+)[^"]*"\s*>\s*([^<]+?)\s*</a>', side):
+        name = _html.unescape(name).strip()
+        role = re.search(r"\(([^)]*)\)", name)
+        surname = name.split(",")[0].strip().lower()
+        box.append((per, surname, (role.group(1).lower() if role else "")))
+    h2 = re.search(r"<h2>([^<]+)</h2>", main)
+    committee = _html.unescape(h2.group(1)).strip() if h2 else ""
+    paras = re.findall(r"<(h3|p)>(.*?)</\1>", main, re.S)
+    witnesses = set()
+    for _tag, body in paras:
+        lab = re.match(r"\s*<strong>([^<]+?):?\s*</strong>", body)
+        if lab and "(" in lab.group(1):
+            witnesses.add(lab.group(1).split("(")[0].split()[-1].lower())
+    out, heading, cur = [], "", None
+    for tag, body in paras:
+        text = _html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body))).replace("\xa0", " ").strip()
+        if tag == "h3":
+            heading, cur = text, None
+            continue
+        if not text:
+            continue
+        lab = re.match(r"\s*<strong>([^<]+?)\s*</strong>", body)
+        if lab:
+            label = _html.unescape(lab.group(1)).replace("\xa0", " ").strip().rstrip(":").strip()
+            words = _html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body[lab.end():]))).replace(
+                "\xa0", " ").strip()
+            per = None
+            low = label.lower()
+            if "(" not in label:
+                if low == "the chairperson":
+                    per = next((p for p, _s, r in box if r == "chairperson"), None)
+                elif low == "the deputy chairperson":
+                    per = next((p for p, _s, r in box if r == "deputy chairperson"), None)
+                else:
+                    sur = low.split()[-1] if low.split() else ""
+                    hits = [p for p, s2, _r in box if s2 == sur]
+                    if len(hits) == 1 and sur not in witnesses:
+                        per = hits[0]
+            cur = [len(out) + 1, per, label, heading, words] if per else None
+            if cur:
+                out.append(cur)
+        elif cur is not None:
+            cur[4] += " " + text
+    return dated, committee, [tuple(c) for c in out]
+
+
 def agendas(client, sessions, log):
     """{agenda id: (iso date, committee label)} for the sessions asked for; and gaps."""
     gaps, out = [], {}
@@ -153,9 +255,74 @@ def agendas(client, sessions, log):
     return out, gaps
 
 
+def run_archive(conn, client, tax, wl, today, deadline, args):
+    import hashlib
+    reports, gaps = archive_reports(client, print)
+    held = {r[0] for r in conn.execute("SELECT agenda_id FROM ni_committee_reads WHERE agenda_id LIKE 'web:%'")}
+    todo = [p for p in sorted(reports, reverse=True) if "web:" + p not in held]
+    print("{0} archived report(s) listed, {1} to read".format(len(reports), len(todo)), flush=True)
+    if args.limit:
+        todo = todo[:args.limit]
+    read = contributions = ours = 0
+    for path in todo:
+        if time.time() > deadline:
+            gaps.append("time budget spent: {0} report(s) left for the next run".format(len(todo) - read))
+            break
+        try:
+            page = client.get_text(WEB + path, FEED, "web-report-" + hashlib.sha1(path.encode()).hexdigest()[:12],
+                                   archive=False)
+        except FetchError as exc:
+            gaps.append("{0}: {1}".format(path, exc.cause))
+            continue
+        dated, committee, rows = parse_archive_report(page)
+        if not dated:
+            gaps.append("{0}: no date".format(path))
+            continue
+        read += 1
+        digest = hashlib.sha1(path.encode()).hexdigest()[:10]
+        n = 0
+        for k, person, speaker, heading, text in rows:
+            contributions += 1
+            matches = filt.match_passages(tax, wl, text, title=heading or "")
+            if not matches:
+                continue
+            areas, terms, excerpt = filt.aggregate_passages(matches)
+            if not areas:
+                continue
+            n += 1
+            if args.dry_run:
+                continue
+            conn.execute(
+                "INSERT INTO ni_speeches (speech_key, dated, person_id, speaker, heading, areas, "
+                "matched_terms, excerpt, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) "
+                "ON CONFLICT(speech_key) DO UPDATE SET areas=excluded.areas, "
+                "matched_terms=excluded.matched_terms, excerpt=excluded.excerpt, "
+                "heading=excluded.heading, last_seen=excluded.last_seen",
+                ("nicw{0}-{1}".format(digest, k), dated, person, speaker,
+                 "{0} -- {1}".format(committee or "Committee", heading or "?"), json.dumps(sorted(areas)),
+                 json.dumps(terms), excerpt, today, today))
+        ours += n
+        if not args.dry_run:
+            conn.execute("INSERT OR REPLACE INTO ni_committee_reads VALUES (?,?,?,?,?,?)",
+                         ("web:" + path, dated, committee, len(rows), n, today))
+            conn.commit()
+        if read % 100 == 0:
+            print("  ...{0} report(s), {1} on our ground (at {2})".format(read, ours, dated), flush=True)
+    for g in gaps[:100]:
+        print("  [gap] " + g)
+    if gaps and not args.dry_run:
+        db.record_gaps(conn, FEED, gaps)
+    print("done (archive): {0} report(s) read, {1} member contribution(s), {2} on our ground{3}; {4} gap(s)".format(
+        read, contributions, ours, " (dry run, nothing stored)" if args.dry_run else "", len(gaps)))
+    conn.close()
+    return 3 if gaps and not args.gaps_ok else 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--sessions", default="", help="comma list of the form's session values (e.g. 29), or 'latest'")
+    ap.add_argument("--archive", action="store_true",
+                    help="read sessions 2009-10 to 2013-14 from the website instead of the AIMS list")
     ap.add_argument("--budget-seconds", type=float, default=18000)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--dry-run", action="store_true")
@@ -168,6 +335,8 @@ def main(argv=None):
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     today = datetime.date.today().isoformat()
     deadline = time.time() + args.budget_seconds
+    if args.archive:
+        return run_archive(conn, client, tax, wl, today, deadline, args)
     try:
         listed, gaps = agendas(client, {s for s in args.sessions.split(",") if s}, print)
     except FetchError as exc:
