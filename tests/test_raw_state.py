@@ -1127,6 +1127,45 @@ class SeedAndStatCacheTests(RawReleaseFixture):
         self.assertTrue(os.path.exists(os.path.join(self.raw, "2026-11-10", "d", "e.pdf.gz")))
         self.assertEqual(self.held["2026-11-10"], [self.digest])
 
+    def write_seed_state(self, held, partial=None):
+        base = os.path.dirname(self.seed)
+        with open(os.path.join(base, ".raw-pulled"), "w") as fh:
+            json.dump(held, fh)
+        if partial is not None:
+            with open(os.path.join(base, ".raw-partial.json"), "w") as fh:
+                json.dump(partial, fh)
+
+    def test_a_seed_that_holds_the_published_digest_plus_new_files_is_used(self):
+        # 16 December 2026: today's folder in the writers' clone had moved
+        # past the published digest, so each lane downloaded 2.7 GB.
+        with open(os.path.join(self.seed, "2026-11-10", "newer.json.gz"), "wb") as fh:
+            fh.write(b"saved by the writers since")
+        self.write_seed_state({"2026-11-10": [self.digest]})
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.assertEqual(self.downloads, [])
+        self.assertTrue(os.path.exists(os.path.join(self.raw, "2026-11-10", "d", "e.pdf.gz")))
+        self.assertTrue(os.path.exists(os.path.join(self.raw, "2026-11-10", "newer.json.gz")))
+        self.assertEqual(self.held["2026-11-10"], [self.digest])
+
+    def test_a_seed_holding_another_digest_or_in_part_is_not_trusted(self):
+        with open(os.path.join(self.seed, "2026-11-10", "newer.json.gz"), "wb") as fh:
+            fh.write(b"x")
+        for held, partial in (({"2026-11-10": ["0" * 64]}, None),
+                              ({"2026-11-10": [self.digest]}, {"2026-11-10": {"pruned": True}})):
+            self.downloads.clear()
+            self.held.clear()
+            shutil.rmtree(self.raw)
+            os.makedirs(self.raw)
+            self.write_seed_state(held, partial)
+            self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+            self.assertEqual(set(self.downloads), {"2026-11-10"})
+
+    def test_a_seed_with_fewer_files_than_published_is_not_trusted(self):
+        os.remove(os.path.join(self.seed, "2026-11-10", "a.json.gz"))
+        self.write_seed_state({"2026-11-10": [self.digest]})
+        self.assertEqual(rs.pull(log=lambda *a: None, seed=self.seed), 0)
+        self.assertEqual(set(self.downloads), {"2026-11-10"})
+
     def test_the_seed_comes_from_the_environment_too(self):
         os.environ["RAW_PULL_SEED"] = self.seed
         try:

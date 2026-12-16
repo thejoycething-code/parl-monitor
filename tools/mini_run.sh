@@ -688,6 +688,17 @@ if [ "${COLLECT_PHASE:-}" = collect ] && [ -n "${WRITERS_CLONE:-}" ]; then
       || { rm -rf "$CLONE/data/$d"; echo "  data/$d: no APFS clone here; the pull fetches it"; }
   done
 fi
+# A LANE'S PULL COPIES FROM THE WRITERS' ARCHIVE (16 December 2026). Today's
+# folder moves with every save, so a lane's clone of it never matched the
+# published digest, and the pull downloaded the whole day from GitHub: 2.7 GB,
+# up to 40 minutes a Canada job, holding up other saves. With the seed set,
+# tools/raw_state.py takes the writers' copy whenever the writers hold the
+# published digest (and only added files since). RAW_PULL_SEED= (empty) to
+# download as before.
+if [ -n "${WRITERS_CLONE:-}" ] && [ "$WRITERS_CLONE" != "$CLONE" ] \
+   && [ -d "$WRITERS_CLONE/data/raw" ] && [ -z "${RAW_PULL_SEED+x}" ]; then
+  export RAW_PULL_SEED="$WRITERS_CLONE/data/raw"
+fi
 # EVERY lane's store starts as a copy-on-write clone of the last published
 # store the writers held (second trial, 14 November 2026: a collect lane's
 # own 2.7 GB store took free disk to the 15 GB floor; the judge and
