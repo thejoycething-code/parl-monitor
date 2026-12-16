@@ -295,7 +295,8 @@ def substitutes(conn):
         rows = conn.execute("SELECT substitutes, party FROM pa_members WHERE substitutes IS NOT NULL AND party IS NOT NULL")
     except Exception:                                   # noqa: BLE001 - no roster yet
         return []
-    return [(TERM_FROM, "9999", words(name), party) for name, party in rows.fetchall()]
+    return [(TERM_FROM, "9999", words(name), party) for name, party in rows.fetchall()] + [
+        f for f in former_deputies() if f[0] >= TERM_FROM]
 
 
 def respell(name, people):

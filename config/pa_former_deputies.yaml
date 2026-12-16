@@ -1,4 +1,4 @@
-# Panama's deputies of 2009 to 2024 with the party they stood for, so that a
+# Panama's deputies of 2009 on with the party they stood for, so that a
 # speech from before the store's roster (July 2024) gets its speaker's party
 # (tools/pa_chamber.py). Not loaded into pa_members, which is the present Asamblea.
 #
@@ -10,7 +10,9 @@
 # Transparencia, articulo_228_0.pdf), read 15 December 2026. The substitutes of 2014 stand
 # under the party of the deputy they were elected with: TVN's list of the 49 pairs sworn in on
 # 1 July 2014 (tvn-2.com, 1_1872283), and for circuits 2-1 and 9-1 La Estrella of 30 August 2014.
-# Not here: the substitutes of the seats still contested that July.
+# Not here: the substitutes of the seats still contested that July. Three deputies won those in the
+# repeat votes of late 2014 (Telemetro, voto2014): Arrocha (2-1) and Rosas (4-6, once of Molirena) for
+# the Panameñistas, Athanasiadis (4-5) for the PRD (TVN, La Prensa and Panamá América; 16 December 2026).
 # first year of the term (from 1 July) -> party -> names
 "2009":
   "Partido Revolucionario Democrático":
@@ -165,6 +167,7 @@
     - "VILMA MONTEZUMA AGUILAR"
 "2014":
   "Partido Revolucionario Democrático":
+    - "Athenas Athanasiadis"
     - "Mónica Quintero Miranda"
     - "Ricardo Zoilo Cerezo Rodríguez"
     - "Abilio Anel Corrales Frías"
@@ -259,6 +262,8 @@
     - "JUAN POVEDA"
     - "ABSALON HERRERA"
   "Partido Panameñista":
+    - "Jorge Iván Arrocha"
+    - "Jorge Alberto Rosas"
     - "Juan Eloy Mitre Tejada"
     - "Carlos Eugenio Aguilera Franceschi"
     - "Jacobo Pérez Famanía"
@@ -439,3 +444,14 @@
     - "Edison Broce"
     - "Raúl Fernández"
     - "Adán Bejerano"
+# Deputies of this term under the fuller or other name the actas print, which the roster's does not match:
+# the party only, never the deputy (16 December 2026).
+"2024":
+  "Partido Panameñista":
+    - "Francisco Javier Brea Tristán"
+  "Partido Cambio Democrático":
+    - "Carlos Afú Decerega"
+  "Libre Postulación":
+    - "Miguel Campos Lima"
+    - "Walkiria Chandler D’orsy"
+    - "Eduardo Alejandro Gaitán Beita"
