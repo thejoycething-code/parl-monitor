@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9185349632,
+  "bytes": 9186078720,
   "form": "shards",
   "gz_bytes": 182742668,
-  "gz_total_bytes": 1851053154,
-  "manifest_sha256": "da51bd7f2e120dc93de7634789d0d648410c3d7178ee7588fb7a8cead11be5eb",
+  "gz_total_bytes": 1851193085,
+  "manifest_sha256": "5671c401135ee75e0aab051dd32e59b91110b41f7b9ad11dc4e50aa1f0dbacb2",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-16T04:32:22Z",
-  "sha256": "ccde034b23ba7e4fbb9c94d3e1a9372a869459cefabe46d68ec6eed6977af432",
+  "published_utc": "2026-12-16T04:52:23Z",
+  "sha256": "8b2baec802d9d6f5cd873589404d3b0289704ff86db64833d418102475a8e8be",
   "shards": {
     "ar": {
       "asset": "store-ar-c5676f4b7aa28fce.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "f1f0d7a3b725576dbfb0ecb1e4fc0fd1ed2a1a4a32dd0cd54f7d6520aa44c69a"
     },
     "core": {
-      "asset": "store-core-e5c81df6779e00a1.db.gz",
-      "bytes": 395870208,
-      "gz_bytes": 70482370,
-      "gz_sha256": "e5c81df6779e00a18b21c5314151bb9e1ee33a061ea61aae2336486a120fea58",
-      "sha256": "7c3fa6307164dea5750d7be8da7ae28b37e3948de50898b27f072683bb6e752b"
+      "asset": "store-core-e2d9053f5359babd.db.gz",
+      "bytes": 395874304,
+      "gz_bytes": 70482518,
+      "gz_sha256": "e2d9053f5359babd1df67a18ec1efc9894358d90e3929d87c923a622eb10e5d5",
+      "sha256": "f705950f67c0bdb5f1cc32ed06a73db38969b33e59dafc8574df599553125a3a"
     },
     "de": {
       "asset": "store-de-821a0d4489319949.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "00930c348bed06a48b2369db9b784e06f7511237073062bd759b4e8989b9d993"
     },
     "runs": {
-      "asset": "store-runs-1c7c910ef8c63a5b.db.gz",
+      "asset": "store-runs-eb0d64c58f36bb71.db.gz",
       "bytes": 217088,
-      "gz_bytes": 67047,
-      "gz_sha256": "1c7c910ef8c63a5b2916daaa671557a97ada1554f111d1da887222f2e23ef751",
-      "sha256": "1b4adf163686a7ae87a83befb69228968b54c58f75b6ee89fac2c694358af9cb"
+      "gz_bytes": 67112,
+      "gz_sha256": "eb0d64c58f36bb713b1f2a0c4fb279f931f085e15e207dc72778ec81e7616bc3",
+      "sha256": "a967f9cd1230759f27195b428a067e209fb96e93698df87c81a344c30b2d7a43"
     },
     "sk": {
       "asset": "store-sk-6b0d291d7f196b85.db.gz",
@@ -306,11 +306,11 @@
       "sha256": "cad8dea0014ae4163da23720a430a47ead6ffa6fdc0f6a9d0fb812840ab06a80"
     },
     "uk": {
-      "asset": "store-uk-ec0ec338dd1229e0.db.gz",
-      "bytes": 243363840,
-      "gz_bytes": 57524845,
-      "gz_sha256": "ec0ec338dd1229e04664c7eaa4ba3de4019441e7bee2e3254ef7f53db45f2244",
-      "sha256": "d16dcc2c5cbb52696131d341def8fc7d34b51a1ec1b645dda5242ea41f1868a4"
+      "asset": "store-uk-640e6c656d527136.db.gz",
+      "bytes": 244043776,
+      "gz_bytes": 57664563,
+      "gz_sha256": "640e6c656d5271363213d59f9d380cc25f673022cf7934ae21ce8a0865151055",
+      "sha256": "bd53494ca7f9862af6e0ad407e0a6376a25d5ebf52344a6b5737b8f955cbc578"
     },
     "un": {
       "asset": "store-un-2abbda702e391eab.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "ccd15726168c71e96d3d5f9984464bc40dcc0ffd40b8362591c991fcf9d53edb",
+  "store_sha": "5997a1e0945ad53233910854bec78324b07bd847714413234c6ac17c655bf34c",
   "tables": {
-    "_delta_applied": 1466,
+    "_delta_applied": 1467,
     "ad_spend": 1569,
     "amendment_text": 124328,
     "amendment_text_tries": 10005,
@@ -687,7 +687,7 @@
     "fr_votes": 4348335,
     "fr_votes_n": 4348335,
     "fundraising_series": 15,
-    "gaps": 69977,
+    "gaps": 69980,
     "gov_departments": 27,
     "gov_doc_runs": 867,
     "gov_doc_text_reads": 5176,
@@ -1013,7 +1013,7 @@
     "uk_bills_history": 76,
     "uk_civic_runs": 29,
     "uk_committee_pubs_history": 142,
-    "uk_court_rulings": 11931,
+    "uk_court_rulings": 13273,
     "uk_petition_counts": 2634,
     "uk_petitions": 1193,
     "uk_sis": 80,
