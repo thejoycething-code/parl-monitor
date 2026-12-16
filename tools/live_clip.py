@@ -2094,7 +2094,18 @@ def _describe_uk_committee(member, words, first, last, topics, client, manifest=
             raise NotFound("I read that committee's transcript %s and couldn't find %s speaking in it. Send the Parliament "
                            "TV link with the times." % (_days(first, last), member["name"]))
         return None
-    chosen = _pick(turns, topics)
+    if words or linked:                                     # one committee: the words about the clip aren't a subject
+        skip = comm.JUDGE_WORDS | comm.PLAIN | set(words or ())
+        topics = [w for w in topics if cd.fold(w) not in skip]
+    if (words or linked) and not topics:
+        # no subject: their sharpest turn of the latest session, said so (Chris, 16 December 2026: "use judgment")
+        latest = max(t["session"]["start"] for t in turns)
+        turns = [dict(t, question=str(t["before"] or "")) for t in turns if t["session"]["start"] == latest]
+        chosen = comm.judge(turns, [])
+        if len(turns) > 1:
+            chosen["note"] = "you didn't name a subject, so I picked their sharpest exchange; name one to change it"
+    else:
+        chosen = _pick(turns, topics)
     at = datetime.datetime.fromisoformat(chosen["session"]["start"])
     name = chosen["session"]["committees"][0]
     guid, marks = linked or comm.find_recording(name, chosen["day"], at.hour * 60 + at.minute, _page(client),
