@@ -16,6 +16,21 @@
   and if it holds per-member positions, ask Zgibor whether the export can
   carry votes under the same credit. Not built; no email sent.
 
+- Slovakia votes from Parlament SR, probed (16 December 2026, weekly routes
+  check): the site's public JSON (`/api/apps/<app>/entities/VotingRecord`,
+  filter `nrsr_vote_id`, the call its vote pages make) holds **per-member
+  positions** (yes/no/abstain/absent, member with `nrsr_id` = PoslanecID,
+  club) for votes through 15 December 2026 (58873, 58878). Checked against
+  the FOI copy of vote 58507: 149 rows against the official 150 (one "for"
+  missing), the other counts equal; 58873 also has 148. So it is close but
+  not exact, and would fail our strict totals check as it stands. No licence
+  on the site; Zgibor's grant covers speeches only. Next: ask Zgibor whether
+  the export can carry votes under the same credit and why a member drops
+  out; keep FOI as the source of record until then. Not built; no email sent.
+  Also seen, no use: volbynrsr.sk (ON Digital) per-member votes stop at
+  18 June 2026; akohlasovali.sk stops in October 2025; no new NR SR datasets
+  on Hugging Face, data.slovensko.sk or news of the Q1 2027 open data.
+
 ## The raw archive is 1.27 million small files (11 December 2026)
 
 On the night of 10-11 December the Mini's lanes spent longer starting and
