@@ -252,12 +252,44 @@ class VoteParseTest(unittest.TestCase):
         self.assertIn("PROPOSICIÓN LEGISLATIVA 98", d["subject"])
         self.assertEqual(per.bill_numbers(d["subject"]), [98])
 
-    def test_broken_layout_is_flagged_not_hidden(self):
-        # pypdf put one senator's name lines out of order on this page: one
-        # position is lost, and the record says its totals no longer add up.
+    def test_a_name_printed_after_its_line_is_put_back(self):
+        # pypdf puts two long names after their own line on this page: 'FP SI',
+        # then 'VELASQUEZ PORTOCARRERO' alone (16 December 2026).
         [d] = per.parse_vote_page(text("senado_20260930_vote_09990_broken_layout.txt"), "senado")
-        self.assertEqual(len(d["positions"]), 59)
+        self.assertEqual(len(d["positions"]), 60)
+        self.assertEqual(d["counts_match"], 1)
+        self.assertIn({"bancada": "FP", "name_raw": "VELÁSQUEZ PORTOCARRERO", "position": "SI"}, d["positions"])
+        self.assertTrue(all(not per.ran_together(p["name_raw"]) for p in d["positions"]))
+
+    def test_the_new_chambers_leaves_end_a_member(self):
+        [d] = per.parse_vote_page(text("diputados_20261203_vote_10123.txt"), "diputados")
+        self.assertEqual((len(d["positions"]), d["counts_match"], d["on_leave"]), (130, 1, 11))
+        at = {p["name_raw"]: p["position"] for p in d["positions"]}
+        self.assertEqual(at["RAMOS ROSALES, MARÍA CANDELARIA"], "LAP")
+        self.assertEqual(at["BARBARÁN REYES, ROSANGELLA ANDREA"], "NO")
+        self.assertEqual(at["ALVARÓN DE LA CRUZ, ÉDGAR ADRIÁN"], "LVO")
+
+    def test_a_mark_not_known_is_flagged_not_hidden(self):
+        # yes and no still add up: the names run together say it.
+        page = text("diputados_20261203_vote_10123.txt").replace("\nLAP\n", "\nLXX\n")
+        [d] = per.parse_vote_page(page, "diputados")
+        self.assertLess(len(d["positions"]), 130)
         self.assertEqual(d["counts_match"], 0)
+
+    def test_stored_rows_that_ran_together_are_put_right(self):
+        conn = store()
+        load_members(conn)
+        [d] = per.parse_vote_page(text("diputados_20261203_vote_10123.txt"), "diputados")
+        key = "diputados/41058-58638-10123"
+        old = "RAMOS ROSALES, MARÍA CANDELARIA LAP FP BARBARÁN REYES, ROSANGELLA ANDREA"
+        conn.execute("INSERT INTO pe_votes VALUES (?,?,?,?,?,NULL)", (key, old, "diputados/ramos", "FP", "NO"))
+        per.store_division(conn, d, "u", TAX, WL, TODAY)
+        rows = dict(conn.execute("SELECT name_raw, position FROM pe_votes WHERE division_key=?", (key,)))
+        self.assertEqual(len(rows), 130)
+        self.assertNotIn(old, rows)
+        self.assertEqual(rows["RAMOS ROSALES, MARÍA CANDELARIA"], "LAP")
+        self.assertEqual(conn.execute("SELECT name_raw, member_key, position, made_into FROM pe_votes_split").fetchall(),
+                         [(old, "diputados/ramos", "NO", "BARBARÁN REYES, ROSANGELLA ANDREA")])
 
     def test_scan_has_no_text_layer(self):
         import pypdf

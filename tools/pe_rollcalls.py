@@ -78,7 +78,12 @@ VOTE_FILE = re.compile(r"(?i)(votaci|asistencia)[^/]*\.pdf$")
 # The vote system's position tokens -> what we store.
 POSITIONS = {"SI": "SI", "NO": "NO", "Abst.": "ABST", "AUS": "AUS", "LO": "LO",
              "LE": "LE", "LP": "LP", "LV": "LV", "SUS": "SUS", "***": "PRES",
-             "SinRes": "SR"}
+             "SinRes": "SR",
+             # The 2026 chambers' own leaves (16 December 2026): for a private
+             # matter, on an official trip, unpaid, at a committee. Unknown until then, they ran
+             # a member into the next one, whose position they were stored with.
+             "LAP": "LAP", "LVO": "LVO", "LSGH": "LSGH", "LSC": "LSC"}
+LEAVES = ("LO", "LE", "LP", "LV", "LAP", "LVO", "LSGH", "LSC")
 _POS_RE = "|".join(re.escape(p) for p in sorted(POSITIONS, key=len, reverse=True))
 RECORD_ID = re.compile(r"(\d{5}) - (\d{5}) - (\d{5}) - ([SDC])\b")
 RECORD_CHAMBER = {"S": "senado", "D": "diputados"}
@@ -328,6 +333,30 @@ def _entry_re(codes):
         r"(?=\s+(?:{0}) \S|\s*$)".format(alt, _POS_RE), re.S)
 
 
+def _put_back(area, codes):
+    """The Senate's sheet of October 2026 prints two long names after their own
+    line: '... ELARD SI FP SI', '... CARLOS SI FP', 'VELASQUEZ PORTOCARRERO',
+    'VENTURA ANGEL, HECTOR SI'. The name standing alone under a line that ends
+    in a bancada is that of the cell printed with none, when there is one of
+    each."""
+    alt = "|".join(re.escape(c) for c in sorted(codes, key=len, reverse=True))
+    pos = r"(?:{0})(?: ---| \+\+\+)?".format(_POS_RE)
+    bare = list(re.finditer(r"(?m)(?<= )({0}) ({1})[ ]*$".format(alt, pos), area))
+    bare = [m for m in bare if re.search(r"(?:^|\s){0} $".format(pos), area[:m.start()])]
+    lone = list(re.finditer(r"(?m)(?<= )(?:{0})[ ]*\n([^\W\d_a-z][^\d,.:*a-z\n]+)\n".format(alt), area))
+    if len(bare) != 1 or len(lone) != 1 or lone[0].start() < bare[0].end():
+        return area
+    b, n = bare[0], lone[0]
+    return "".join((area[:b.end(1)], " ", n.group(1).strip(), " ", area[b.start(2):n.start(1)], area[n.end(1) + 1:]))
+
+
+def ran_together(name):
+    """True for a row that holds more than one member: a mark this reader does
+    not know was taken for part of a name."""
+    return (name or "").count(",") > 1 or bool(re.search(r"(?:^|\s)(?:{0}|---)\s".format(
+        "|".join(re.escape(p) for p in POSITIONS if p not in ("NO",))), name or ""))
+
+
 HEADER_LINE = re.compile(
     r"(?m)^(SENADO DE LA REP[ÚU]BLICA DEL PER[ÚU]|C[ÁA]MARA DE DIPUTADOS[^\n]*|"
     r"CONGRESO DE LA REP[ÚU]BLICA[^\n]*)\s*$")
@@ -369,7 +398,7 @@ def parse_vote_block(block, chamber):
         return None
     entry_re = _entry_re(codes)
     date = re.search(r"Fecha:\s*(\d{2})/(\d{2})/(\d{4})\s*Hora:\s*([\d:]+\s*[AP]M)", block)
-    area = block[marker.end():end]
+    area = _put_back(block[marker.end():end], codes)
     subject = ""
     if "Asunto:" in area:
         # The subject follows 'Asunto:' and runs until the first position.
@@ -421,8 +450,10 @@ def counts_match(d):
     tally = {}
     for p in d["positions"]:
         tally[p["position"]] = tally.get(p["position"], 0) + 1
-    if not d["positions"]:
+    if not d["positions"] or any(ran_together(p["name_raw"]) for p in d["positions"]):
         return False
+    if d.get("on_leave") is not None and sum(tally.get(k, 0) for k in LEAVES) != d["on_leave"]:
+        return False            # yes and no can add up with members missing
     # The presiding member is printed as '***' and counted in SIN RESPUESTA.
     tally["SR"] = tally.get("SR", 0) + tally.get("PRES", 0)
     printed = {"SI": d["yes"], "NO": d["no"], "ABST": d["abstain"], "AUS": d["absent"],
@@ -525,6 +556,40 @@ def _bill_areas(conn, keys):
     return sorted(areas)
 
 
+SPLIT_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_split (
+    division_key TEXT NOT NULL,     -- a row that held two or three members
+    name_raw     TEXT NOT NULL,     -- as it was stored
+    member_key   TEXT,
+    bancada      TEXT,
+    position     TEXT,
+    made_into    TEXT NOT NULL,     -- the member whose position it was: the last named
+    done         TEXT NOT NULL,
+    PRIMARY KEY (division_key, name_raw)
+) WITHOUT ROWID"""
+
+
+def split_rows(conn, key, positions, today):
+    """A stored row of this vote that ran members together becomes the row of
+    the last one named, whose position it holds; the others are stored by the
+    caller. What it was is kept in pe_votes_split. Returns how many."""
+    names, n = {p["name_raw"] for p in positions}, 0
+    for old in conn.execute("SELECT name_raw, member_key, bancada, position FROM pe_votes "
+                            "WHERE division_key=?", (key,)).fetchall():
+        if old[0] in names:
+            continue
+        last = [m for m in names if old[0].endswith(" " + m)]
+        if len(last) != 1 or conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? AND name_raw=?",
+                                          (key, last[0])).fetchone():
+            continue
+        conn.execute(SPLIT_SCHEMA)
+        conn.execute("INSERT OR IGNORE INTO pe_votes_split VALUES (?,?,?,?,?,?,?)",
+                     (key,) + tuple(old) + (last[0], today))
+        conn.execute("UPDATE pe_votes SET name_raw=?, member_key=NULL WHERE division_key=? AND name_raw=?",
+                     (last[0], key, old[0]))
+        n += 1
+    return n
+
+
 def store_division(conn, d, url, tax, wl, today, members=None):
     key = "{0}/{1}".format(d["chamber"], d["record"])
     refs = resolve_bills(conn, d["chamber"], d["subject"])
@@ -546,6 +611,7 @@ def store_division(conn, d, url, tax, wl, today, members=None):
          d["on_leave"], d["counts_match"], pe_store.dumps(own.issue_areas),
          pe_store.dumps(areas), pe_store.dumps(own.matched_terms), own.tier, today, today))
     members = members if members is not None else member_index(conn, d["chamber"])
+    split_rows(conn, key, d["positions"], today)
     for p in d["positions"]:
         mkey = resolve_member(members, p["name_raw"], d["bancadas"].get(p["bancada"]))
         conn.execute("INSERT OR REPLACE INTO pe_votes (division_key, name_raw, member_key, "
@@ -583,7 +649,12 @@ def pull_votes(conn, client, today, tax=None, wl=None, log=print, budget=None):
     tax = tax if tax is not None else load_taxonomy()
     wl = wl if wl is not None else empty_watchlist()
     stored = ours = gaps = 0
-    done = {u for (u,) in conn.execute("SELECT url FROM pe_vote_files")}
+    # A file whose stored votes ran members together is read again (16 December
+    # 2026); store_division puts the rows right.
+    again = {u for u, name in conn.execute(
+        "SELECT d.source_url, v.name_raw FROM pe_divisions d JOIN pe_votes v USING (division_key) "
+        "WHERE d.chamber IN ('senado','diputados')") if ran_together(name)}
+    done = {u for (u,) in conn.execute("SELECT url FROM pe_vote_files")} - again
     members = {ch: member_index(conn, ch) for ch in SITES}
     for chamber in SITES:
         try:

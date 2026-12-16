@@ -38,6 +38,9 @@ vote of 7 December 2022 that removed President Castillo, on a page scanned
 sideways: eight members without a mark and one row blacked out are left out.
 12 October 2023 and 7 March 2024 lacked one and two marks.
 15 and 29 April 2025 (five votes) lacked the last two to four, under the seal.
+18 December 2013, 8 and 15 March 2018 (four votes) and 15 November 2020 (two)
+were read by eye throughout. One member has no mark on each of the 2020 ones and
+is left out; the totals of 2013 leave out whoever presides.
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -94,7 +97,19 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/31355-47805-08692": ({"SI": 81, "NO": 5, "ABST": 7, "SR": 2, "AUS": 20, "LO": 4, "LE": 7,
                                     "LP": 4, "SUS": 0}, "18:30", 130),
     "congreso/31355-47810-08696": ({"SI": 68, "NO": 0, "ABST": 22, "SR": 3, "AUS": 21, "LO": 4, "LE": 8,
-                                    "LP": 4, "SUS": 0}, "19:41", 130)}
+                                    "LP": 4, "SUS": 0}, "19:41", 130),
+    "congreso/sicr-2013-12-18-1321-p8": ({"SI": 81, "NO": 0, "ABST": 0, "SR": 3, "AUS": 28, "LO": 5, "LE": 2,
+                                         "REP": 8, "COM": 0, "JP": 0, "BAN": 0, "SUS": 2, "F": 0}, "13:21", 130),
+    "congreso/sicr-2020-11-15-1659-p3": ({"SI": 19, "NO": 99, "ABST": 1, "AUS": 7, "LE": 2}, "16:59", 129),
+    "congreso/sicr-2020-11-15-1738-p4": ({"SI": 99, "NO": 5, "ABST": 13, "AUS": 9, "LE": 2}, "17:38", 129),
+    "congreso/07276-11007-01377": ({"SI": 98, "NO": 0, "ABST": 0, "SR": 2, "AUS": 19, "LO": 8, "LE": 3,
+                                   "LP": 0, "SUS": 0}, "13:16", 130),
+    "congreso/07276-11011-01380": ({"SI": 94, "NO": 0, "ABST": 0, "SR": 5, "AUS": 12, "LO": 10, "LE": 9,
+                                   "LP": 0, "SUS": 0}, "18:09", 130),
+    "congreso/07273-10982-01360": ({"SI": 70, "NO": 23, "ABST": 11, "SR": 7, "AUS": 10, "LO": 6,
+                                   "LE": 3, "LP": 0, "SUS": 0}, "16:36", 130),
+    "congreso/07273-10986-01365": ({"SI": 79, "NO": 18, "ABST": 7, "SR": 2, "AUS": 11, "LO": 8, "LE": 5,
+                                   "LP": 0, "SUS": 0}, "19:08", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
@@ -191,7 +206,10 @@ def _sheet(key, rows):
         totals, time = PRINTED[key]
         printed, members = dict(zip(CODES, totals)), sum(totals) + 1
     else:
-        n["SR"] = n.get("SR", 0) + n.pop("PRES", 0)
+        chair = n.pop("PRES", 0)
+        more = PRINTED_MORE.get(key)
+        if not (more and chair == 1 and {"SR", "AUS"} <= set(more[0]) and sum(more[0].values()) == more[2] - 1):
+            n["SR"] = n.get("SR", 0) + chair        # else the sheet's totals leave out whoever presides
         if key in PRINTED_2025:
             totals, time = PRINTED_2025[key]
             printed, members = dict(zip(CODES_2025, totals)), sum(totals)
