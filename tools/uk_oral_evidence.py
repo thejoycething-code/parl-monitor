@@ -3,7 +3,7 @@
 thread "Fill all remaining UK gaps").
 
     python3 tools/uk_oral_evidence.py                     # every transcript not yet read
-    python3 tools/uk_oral_evidence.py --since 2026-11-01  # the Sunday pull
+    python3 tools/uk_oral_evidence.py --days 21           # the Sunday pull: the last three weeks
     python3 tools/uk_oral_evidence.py --dry-run --limit 5
 
 tools/pull_committees.py stores each kept inquiry's sessions and witnesses and
@@ -135,12 +135,15 @@ def listing(client, since):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--since", default="2010-01-01")
+    ap.add_argument("--days", type=int, default=0, help="read only the last N days (overrides --since)")
     ap.add_argument("--budget-seconds", type=float, default=18000)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--gaps-ok", action="store_true")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
+    if args.days:
+        args.since = (datetime.date.today() - datetime.timedelta(days=args.days)).isoformat()
     conn = db.init_db(db.connect(args.db))
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
