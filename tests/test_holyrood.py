@@ -531,3 +531,23 @@ class ORNameResolveTests(unittest.TestCase):
     def test_former_surname_by_forename_and_seat(self):
         self.assertEqual(self.resolve("Don, Natalie", "Renfrewshire North and West"), "16181")
         self.assertIsNone(self.resolve("Don, Natalie", "Glasgow"))
+
+
+class ORStaleTwinTests(unittest.TestCase):
+    """A re-edited Report renumbers contributions: the old key is marked, never deleted."""
+
+    def test_old_key_with_a_twin_is_superseded(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import sp_divisions
+        from src import db
+        conn = db.init_db(db.connect(":memory:"))
+        row = ("INSERT INTO sp_divisions (key, title, dated, vote_for, vote_against, amendment_no, "
+               "source, areas, first_seen, last_seen) VALUES (?,?,?,?,?,?,'official-report','[2]','x','x')")
+        conn.execute(row, ("or1", "Bill -- amendment 5", "2026-03-19", 60, 50, "5"))
+        conn.execute(row, ("or2", "Bill -- amendment 5", "2026-03-19", 60, 50, "5"))
+        conn.execute(row, ("or3", "Bill -- amendment 6", "2026-03-19", 61, 49, "6"))
+        self.assertEqual(sp_divisions.supersede_stale(conn, 2026, {"or2"}), 1)
+        got = {k: (s, a) for k, s, a in conn.execute("SELECT key, roll_status, areas FROM sp_divisions")}
+        self.assertEqual(got["or1"], ("superseded", "[]"))
+        self.assertEqual(got["or3"], (None, "[2]"))     # no twin: left
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM sp_divisions").fetchone()[0], 3)
