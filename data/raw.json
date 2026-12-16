@@ -6835,7 +6835,7 @@
       "sha256": "d3f72d6cd3beb2482464a72584253eec429188e3b01f87751702287144f9773f"
     },
     "2026-12-16": {
-      "bytes": 367501798,
+      "bytes": 367853472,
       "feeds": [
         "ar-jgm-informes",
         "at-ris",
@@ -6862,11 +6862,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 11161,
-      "parts": 18,
+      "files": 11245,
+      "parts": 19,
       "published_by": "local",
-      "published_utc": "2026-12-16T04:49:59Z",
-      "sha256": "5aef5f68da617f77f12f9fd88aae1f6562631d33db7f6b5b05eaf7b0921faccc"
+      "published_utc": "2026-12-16T05:31:45Z",
+      "sha256": "692d0ea6bc3757865d5bc8b0b4b5d75fe324010ef61ef6809667bfa98bc5b5ba"
     },
     "captions": {
       "bytes": 2035476,
