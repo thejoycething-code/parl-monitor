@@ -247,6 +247,32 @@ def fetch_past_members(ctx, legislature=None):
 
 
 
+def add_reviewed_members(conn, path=None):
+    """`legislature_members:` (16 December 2026) -- the Members of a Legislature
+    older than the past-members page (the 31st, 2002-2006), so that the bare
+    surname its progress tables give a bill names someone. A Member the store
+    already holds keeps every field; only the term is added."""
+    known = {k for (k,) in conn.execute("SELECT member_key FROM prov_members WHERE prov=?", (PROV,))}
+    n = 0
+    for e in pn._reviewed(PROV, "legislature_members", ("legislature", "document", "verified_against",
+                                                        "why", "members"), path):
+        leg = int(e["legislature"])
+        for m in e["members"]:
+            key = m["member"]
+            if key not in known:
+                given, surname = _split_name(m["name"])
+                ps.upsert_member(conn, PROV, key, name=m["name"], surname=surname, given=given,
+                                 riding=m["riding"], party=m["party"], sitting=0)
+                known.add(key)
+            ps.replace_terms(conn, PROV, key, [{
+                "legislature": leg, "party": m["party"], "riding": m["riding"],
+                "start": str(m["start"]) if m.get("start") else None,
+                "end": str(m["end"]) if m.get("end") else None, "party_dated": 0}],
+                "members-reviewed", legislature=leg)
+            n += 1
+    return n
+
+
 # A Legislature's first sitting: the Clerk reads the returns to the writs,
 # "the Electoral District of Mount Lorne, Steve Cardiff;" (2006) or
 # "“Mount Lorne-Southern Lakes, Kevin Barr;" (2011). The past-members page

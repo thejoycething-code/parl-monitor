@@ -79,6 +79,11 @@
 #                  division lists INSTEAD, that day only, and only while the
 #                  listed record still fails. The Clerk's counts are the
 #                  totals the tally check holds the names to.
+#   legislature_members (yt) A past Legislature's Members, where the
+#                  legislature's own pages start later: each gets a term in it.
+#   unlisted_records (mb, sk) A sitting day's own record the legislature
+#                  serves but its listing leaves out or links wrongly; read as
+#                  if listed.
 #   same_person    (mb, nb, nl, nt) Member keys that are ONE person where the seat rule
 #                  (same surname, same riding, same legislature, given names
 #                  one inside the other) cannot join them: across
@@ -318,6 +323,42 @@ provinces:
           The 39th Parliament's division lists print the surname he then
           sat under; the roster carries only the later one.
   "mb":
+    unlisted_records:
+      - date: "2013-06-27"
+        session: "40-2"
+        record: https://www.gov.mb.ca/legislature/business/40th/2nd/votes_066.pdf
+        verified_against: 'The file prints "Thursday, June 27, 2013" and "VOTES AND PROCEEDINGS No. 66" (read 16 December 2026).'
+        why: "The session's calendar links the day to votes_052.pdf, the 4 June record."
+      - date: "2013-08-15"
+        session: "40-2"
+        record: https://www.gov.mb.ca/legislature/business/40th/2nd/votes_092.pdf
+        verified_against: 'The file prints "Thursday, August 15, 2013" and "VOTES AND PROCEEDINGS No. 92" (read 16 December 2026).'
+        why: "The session's calendar links the day to votes_091.pdf, the 14 August record."
+      - date: "2013-11-20"
+        session: "40-3"
+        record: https://www.gov.mb.ca/legislature/business/40th/3rd/votes_007.pdf
+        verified_against: 'The file prints "Wednesday, November 20, 2013" and "VOTES AND PROCEEDINGS No. 7" (read 16 December 2026).'
+        why: "The session's calendar does not link the file."
+      - date: "2014-03-06"
+        session: "40-3"
+        record: https://www.gov.mb.ca/legislature/business/40th/3rd/votes_023.pdf
+        verified_against: 'The file prints "Thursday, March 6, 2014" and "VOTES AND PROCEEDINGS No. 23" (read 16 December 2026).'
+        why: "The session's calendar does not link the file."
+      - date: "2016-11-23"
+        session: "41-2"
+        record: https://www.gov.mb.ca/legislature/business/41st/2nd/votes_003.pdf
+        verified_against: 'The file prints "Wednesday, November 23, 2016" and "VOTES AND PROCEEDINGS No. 3" (read 16 December 2026).'
+        why: "The session's calendar does not link the file."
+      - date: "2017-11-06"
+        session: "41-2"
+        record: https://www.gov.mb.ca/legislature/business/41st/2nd/votes_079.pdf
+        verified_against: 'The file prints "Monday, November 6, 2017" and "VOTES AND PROCEEDINGS No. 79" (read 16 December 2026).'
+        why: "The session's calendar links the day to its Order Paper (op_080.pdf)."
+      - date: "2026-11-18"
+        session: "43-4"
+        record: https://www.gov.mb.ca/legislature/business/43rd/4th/votes_002.pdf
+        verified_against: 'The file prints "Wednesday, November 18, 2026" and "VOTES AND PROCEEDINGS No. 2" (read 16 December 2026).'
+        why: "The session's calendar links the day to the French file (votes_002.fr.pdf)."
     sponsors:
       - printed: "Mrs. Smith"
         member: "bernadette-smith"
@@ -2387,6 +2428,19 @@ provinces:
           reads both homonyms by riding, Mme Ouellet (Vachon) among those abstaining: the bare
           label is Martine Ouellet.
   "sk":
+    unlisted_records:
+      - date: "2012-11-19"
+        session: "27-2"
+        record: https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/27L2S/121119Minutes.pdf
+        debates: https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/27L2S/121119Debates.pdf
+        verified_against: 'The file prints "No. 14" and "Monday, November 19, 2012" (read 16 December 2026); no recorded division.'
+        why: "The archive page lists the day's Debates and Orders but leaves out its Minutes."
+      - date: "2012-11-26"
+        session: "27-2"
+        record: https://docs.legassembly.sk.ca/legdocs/Assembly/Minutes/27L2S/121126Minutes.pdf
+        debates: https://docs.legassembly.sk.ca/legdocs/Assembly/Debates/27L2S/121126Debates.pdf
+        verified_against: 'The file prints "No. 18" and "Monday, November 26, 2012" (read 16 December 2026); no recorded division.'
+        why: "The archive page lists the day's Debates and Orders but leaves out its Minutes."
     sponsors:
       - printed: "Cheveldayo"
         member: "ken-cheveldayoff"
@@ -2434,6 +2488,39 @@ provinces:
           Bill No. 122, 9 May 2023. The Minutes print "Ritchie" twice under
           NAYS — 10; Hansard reads her once and the Clerk announces 10.
   "yt":
+    legislature_members:
+      - legislature: 31
+        document: "https://en.wikipedia.org/wiki/31st_Legislature_of_Yukon"
+        verified_against: >-
+          The article's table of members (read 16 December 2026), which cites
+          the Chief Electoral Officer's report on the general election of 4
+          November 2002; the by-election of 21 November 2005 in Copperbelt is
+          Arthur Mitchell's. Nineteen people, nineteen surnames.
+        why: >-
+          The Assembly's past-members page starts at the 32nd, so the 53 bills
+          the 31st's progress tables give with a bare surname named nobody. The
+          party is left empty for a member the article shows under more than
+          one during the term.
+        members:
+          - {member: haakon-arntzen, name: "Haakon Arntzen", riding: "Copperbelt", party: null, start: 2002-11-04, end: 2005-09-09}
+          - {member: arthur-mitchell, name: "Arthur Mitchell", riding: "Copperbelt", party: "Liberal Party", start: 2005-11-21}
+          - {member: peter-jenkins, name: "Peter Jenkins", riding: "Klondike", party: null, start: 2002-11-04}
+          - {member: gary-mcrobb, name: "Gary McRobb", riding: "Kluane", party: null, start: 2002-11-04}
+          - {member: brad-cathers, name: "Brad Cathers", riding: "Lake Laberge", party: "Yukon Party", start: 2002-11-04}
+          - {member: eric-fairclough, name: "Eric Fairclough", riding: "Mayo-Tatchun", party: null, start: 2002-11-04}
+          - {member: john-edzerza, name: "John Edzerza", riding: "McIntyre-Takhini", party: "Yukon Party", start: 2002-11-04}
+          - {member: steve-cardiff, name: "Steve Cardiff", riding: "Mount Lorne", party: "New Democratic Party", start: 2002-11-04}
+          - {member: dean-hassard, name: "Dean Hassard", riding: "Pelly-Nisutlin", party: "Yukon Party", start: 2002-11-04}
+          - {member: archie-lang, name: "Archie Lang", riding: "Porter Creek Centre", party: "Yukon Party", start: 2002-11-04}
+          - {member: jim-kenyon, name: "Jim Kenyon", riding: "Porter Creek North", party: "Yukon Party", start: 2002-11-04}
+          - {member: pat-duncan, name: "Pat Duncan", riding: "Porter Creek South", party: "Liberal Party", start: 2002-11-04}
+          - {member: ted-staffen, name: "Ted Staffen", riding: "Riverdale North", party: "Yukon Party", start: 2002-11-04}
+          - {member: glenn-hart, name: "Glenn Hart", riding: "Riverdale South", party: "Yukon Party", start: 2002-11-04}
+          - {member: patrick-rouble, name: "Patrick Rouble", riding: "Southern Lakes", party: "Yukon Party", start: 2002-11-04}
+          - {member: lorraine-peter, name: "Lorraine Peter", riding: "Vuntut Gwitchin", party: "New Democratic Party", start: 2002-11-04}
+          - {member: dennis-fentie, name: "Dennis Fentie", riding: "Watson Lake", party: "Yukon Party", start: 2002-11-04}
+          - {member: todd-hardy, name: "Todd Hardy", riding: "Whitehorse Centre", party: "New Democratic Party", start: 2002-11-04}
+          - {member: elaine-taylor, name: "Elaine Taylor", riding: "Whitehorse West", party: "Yukon Party", start: 2002-11-04}
     other_surnames:
       - member: jeanie-mclean
         surname: "Dendys"

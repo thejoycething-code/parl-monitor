@@ -152,7 +152,9 @@ def list_sessions(ctx):
     return out
 
 
-_CAL = re.compile(r'<table class="calendar">(.*?)</table>', re.S)
+# 43-2's December 2024 table is '<table width="97%" class="calendar">': its
+# four sittings were never listed (16 December 2026).
+_CAL = re.compile(r'<table\b[^>]*\bclass="calendar"[^>]*>(.*?)</table>', re.S)
 _CELL = re.compile(r"<td\b[^>]*>(.*?)(?=<td\b|</td>|</tr>|</tbody>|</table>|$)", re.S)
 _CAL_TITLE = re.compile(r'thead_title">(?:<a[^>]*></a>)?\s*([A-Za-z]+)\s+(\d{4})')
 
@@ -1082,6 +1084,9 @@ def collect(ctx, session=CURRENT_SESSION, roster=True, bills=True):
         ctx.gap("mb V&P: session {0} is not on {1}".format(session, VP_SESSIONS))
     page = ctx.text(vp_url, "vp-list-{0}".format(session)) if vp_url else None
     records = [r for r in list_records(page, vp_url) if r[0] is None or ctx.in_window(r[0])] if page else []
+    listed = {u for _d, u in records}
+    records += [(r["date"], r["record"]) for r in pn.load_unlisted_records(PROV)
+                if r["session"] == session and ctx.in_window(r["date"]) and r["record"] not in listed]
     # every day the session's calendar lists a record for, whatever the window
     ctx.mb_listed = {d: u for d, u in (list_records(page, vp_url) if page else []) if d}
     if page and not list_records(page, vp_url):
