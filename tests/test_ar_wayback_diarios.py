@@ -122,3 +122,12 @@ class ResolveTests(unittest.TestCase):
         voters, everyone = wd.deputies(conn, "2010-05-04")
         self.assertEqual([v[0] for v in voters], ["m1"])
         self.assertEqual(len(everyone), 2)
+
+
+class NameQuirksTests(unittest.TestCase):
+    def test_lost_enye_and_loose_initials(self):
+        roster = [("n", "DEL CAO, NICOLAS", "FIT"), ("g1", "MARTINEZ, GERMAN PEDRO", "UxP"),
+                  ("g2", "MARTINEZ, GERARDO ALBERTO", "X")]
+        self.assertEqual(wd.resolve("Sr. Del Caño", roster)[0], "n")
+        self.assertEqual(wd.resolve("Sr. Martínez (G.P)", roster)[0], "g1")
+        self.assertIsNone(wd.resolve("Sr. Martínez", roster))
