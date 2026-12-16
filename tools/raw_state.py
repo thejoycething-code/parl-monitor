@@ -848,7 +848,54 @@ def _fetch_verified(folder, meta, tmp, log):
     return dest
 
 
-def _seed_folder(seed, folder, sha, path, seed_cache, cache):
+def seed_holds(seed, folder, sha, files):
+    """True when the seed copy of the archive holds the published digest of
+    `folder` and at least its published file count: it unpacked or published
+    that content and has only added files since (16 December 2026: today's
+    folder moves with every save, so the writers' copy was never EXACTLY the
+    published digest, and each collect lane downloaded the whole 2.7 GB day
+    from GitHub, up to 40 minutes for a Canada job, while the writers' clone
+    beside it held all of it). A folder the seed holds only in part (a --feeds
+    pull, or trimmed by RAW_KEEP_DAYS) never counts."""
+    base = os.path.dirname(seed)
+    try:
+        with open(os.path.join(base, os.path.basename(PULLED)), encoding="utf-8") as handle:
+            seed_held = json.load(handle) or {}
+    except (OSError, ValueError):
+        return False
+    if sha not in (seed_held.get(folder) or []):
+        return False
+    try:
+        with open(os.path.join(base, os.path.basename(PARTIAL)), encoding="utf-8") as handle:
+            if folder in (json.load(handle) or {}):
+                return False
+    except (OSError, ValueError):
+        pass
+    src = os.path.join(seed, folder)
+    return sum(len(f) for _r, _d, f in os.walk(src)) >= int(files or 0)
+
+
+def _seed_superset(src, path):
+    """Clone every seed file this copy lacks (never overwriting one); True
+    when each seed file is now here at the seed's size, or was here already."""
+    os.makedirs(path, exist_ok=True)
+    # APFS clones on the Mini; elsewhere (or for a file the writers added
+    # mid-copy) each missing file is copied by hand.
+    subprocess.run(["cp", "-c", "-R", "-n", src + "/.", path + "/"],
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for rel in _files(src):
+        dst = os.path.join(path, rel)
+        if os.path.exists(dst):
+            continue
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        try:
+            shutil.copy2(os.path.join(src, rel), dst)
+        except OSError:
+            return False
+    return True
+
+
+def _seed_folder(seed, folder, sha, path, seed_cache, cache, files=0):
     """Copy a folder from another local copy of the archive instead of
     downloading it (27 November 2026, Chris: "Find efficiencies so it can
     deploy below the current 60 minute limit"). The Mini's deploy lane pulled
@@ -865,6 +912,8 @@ def _seed_folder(seed, folder, sha, path, seed_cache, cache):
     src = os.path.join(seed, folder)
     if not os.path.isdir(src):
         return False
+    if seed_holds(seed, folder, sha, files):
+        return _seed_superset(src, path)
     want = file_shas(src, seed_cache)
     if digest_of(want, src)[0] != sha:
         return False
@@ -977,7 +1026,8 @@ def pull(log=print, since_days=None, today=None, include=None, feeds=None, seed=
                 if seed_cache is None:
                     seed_cache = load_stat_cache(os.path.join(os.path.dirname(seed),
                                                               os.path.basename(STAT_CACHE)))
-                ok = _seed_folder(seed, folder, meta["sha256"], path, seed_cache, cache)
+                ok = _seed_folder(seed, folder, meta["sha256"], path, seed_cache, cache,
+                                  files=meta.get("files") or 0)
                 clock["seed"] += time.time() - t0
             else:
                 ok = False
