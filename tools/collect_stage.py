@@ -303,6 +303,56 @@ def _changed_here_since(base, rel):
     return bool(git("log", "--format=%h", base + "..HEAD", "--", rel).stdout.strip())
 
 
+# A stage that changed only bookkeeping (16 December 2026, Chris: "no
+# publish when a sweep finds nothing new"): the run's heartbeat, gap notes,
+# the delta ledger and the "*_runs"/"*_tries" logs. Such a stage is not
+# merged and nothing is published, so the writers' store stays the published
+# one (no re-download), as long as its job's heartbeat was published today or
+# yesterday (the coverage watch must still see it run). SAVE_SKIP_NOOP=0 off.
+BOOKKEEPING = {"source_runs", "gaps", store_delta.APPLIED}
+BOOKKEEPING_SUFFIXES = ("_runs", "_tries")
+
+
+def news(names):
+    """The names (store_delta.touched) that are more than bookkeeping."""
+    out = []
+    for n in names:
+        table = n.split("#", 1)[0]
+        if table in BOOKKEEPING or table.endswith(BOOKKEEPING_SUFFIXES):
+            continue
+        out.append(n)
+    return sorted(out)
+
+
+def heartbeat_fresh(conn, workflow, today=None):
+    """True when `workflow`'s heartbeat in the store is today's or yesterday's."""
+    if not workflow or conn is None:
+        return False
+    try:
+        row = conn.execute("SELECT last_run FROM source_runs WHERE source=?", (workflow,)).fetchone()
+    except sqlite3.Error:
+        return False
+    if not row or not row[0]:
+        return False
+    today = today or datetime.date.today()
+    try:
+        return (today - datetime.date.fromisoformat(row[0][:10])).days <= 1
+    except ValueError:
+        return False
+
+
+def nothing_new(rec, folder, conn, env=None, today=None):
+    """True when the stage `rec` can be left unmerged (see BOOKKEEPING)."""
+    env = os.environ if env is None else env
+    if env.get("SAVE_SKIP_NOOP", "1") == "0" or not rec.get("db") or conn is None:
+        return False
+    try:
+        names = store_delta.touched(os.path.join(folder, rec["db"]), conn)
+    except sqlite3.Error:
+        return False
+    return not news(names) and heartbeat_fresh(conn, rec.get("workflow"), today)
+
+
 def save(folder=None, db=None, log=print):
     db = db or DB
     folder = stage_dir(folder)
@@ -312,10 +362,15 @@ def save(folder=None, db=None, log=print):
         return EXIT_NOTHING
     conn = sqlite3.connect(db) if os.path.exists(db) else None
     applied, conflicts, names = [], [], set()
+    quiet = []
     try:
         for rec in stages:
             sid = rec["id"]
-            if rec.get("db"):
+            if nothing_new(rec, folder, conn):
+                log("  save: {0}: nothing new since the last publish (bookkeeping only); "
+                    "not merged".format(sid))
+                quiet.append(sid)
+            elif rec.get("db"):
                 if conn is None:
                     log("  save: {0} holds store changes and there is no store here".format(sid))
                     return 1
@@ -377,6 +432,13 @@ def save(folder=None, db=None, log=print):
     raw = {rel.split("/")[0] for r in stages for rel in r.get("raw", []) if "/" in rel}
     with open(os.path.join(folder, ".raw-folders"), "w", encoding="utf-8") as handle:
         handle.write(",".join(sorted(raw)))
+    # Every stage quiet: nothing to publish (tools/collect_save.sh).
+    noop_path = os.path.join(folder, ".noop")
+    if quiet and len(quiet) == len(applied) and not conflicts:
+        with open(noop_path, "w", encoding="utf-8") as handle:
+            handle.write("\n".join(quiet) + "\n")
+    elif os.path.exists(noop_path):
+        os.remove(noop_path)
     workflows = [r.get("workflow") for r in stages if r["id"] in applied and r.get("workflow")]
     with open(os.path.join(folder, ".workflow"), "w", encoding="utf-8") as handle:
         handle.write((workflows[-1] if workflows else "") + "\n")

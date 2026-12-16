@@ -59,6 +59,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, hn_store, filter as filt  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -448,7 +449,7 @@ def pull_sessions(conn, client, today, log=print):
 def sessions_to_read(conn, today, limit=None):
     """Sessions whose agenda is unread, or recent enough that statuses move."""
     cutoff = (datetime.date.fromisoformat(today)
-              - datetime.timedelta(days=REREAD_DAYS)).isoformat()
+              - datetime.timedelta(days=sweep.days(REREAD_DAYS, conn, today=today))).isoformat()
     rows = conn.execute(
         """SELECT room_id FROM hn_sessions
            WHERE agenda_read IS NULL OR substr(schedule, 1, 10) >= ?

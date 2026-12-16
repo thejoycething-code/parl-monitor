@@ -1,0 +1,43 @@
+# Steps a DAILY sweep skips (src/sweep.py, tools/sweep_env.sh; 16 December
+# 2026). They run in each country's weekly as before. One tools/ script name
+# (without .py) or shell glob per line. Two kinds:
+#   * sources that move slowly: rosters, service history, interests,
+#     ministers, seat and election results, courts, petitions, government
+#     documents, attendance registers, member photos and profiles;
+#   * steps that speak to people or render for them: editions (*_monitor),
+#     briefs, debate packs, vote briefs, alerts, 5CA sheets, triage.
+member_intel
+member_service
+member_profiles
+*_profiles
+pull_*
+*_elections
+*_seat_results
+*_party_history
+*_ministers
+*_courts
+*_rulings
+country_courts
+country_gov_docs
+country_petitions
+country_attendance
+*_petitions
+*_petition_decisions
+country_briefs
+country_debate_packs
+country_vote_briefs
+*_briefs
+*_monitor
+*_5ca
+make_*_5ca
+*_triage
+*_judge_eval
+*_stance
+latam_alerts
+us_senate_efd
+fr_hatvp
+*_register_age
+*_wiki_history
+*_backfill
+caption_record
+*_captions

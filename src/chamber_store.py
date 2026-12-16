@@ -887,8 +887,11 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
     if args.reclassify:
         reclassify(conn, cc, taxes, route=route)
         return 0
+    # A daily sweep reads back to the last good run (src/sweep.py, 16 December
+    # 2026); the weekly keeps lookback_days.
+    from src import sweep
     since = args.since or (datetime.date.today()
-                           - datetime.timedelta(days=lookback_days)).isoformat()
+                           - datetime.timedelta(days=sweep.days(lookback_days, conn))).isoformat()
     if not args.since and not conn.execute(
             "SELECT 1 FROM {0}_record_reads LIMIT 1".format(cc)).fetchone():
         since = min(since, FIRST_RUN_FROM)
@@ -903,8 +906,8 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
     # The questions' one-off backfill (QUESTIONS_FROM): never with an explicit
     # --since, and its step goes first so the speeches cannot spend its time.
     back_to = questions_from(cc)
-    backfill = (not args.since and "questions" in steps and questions_backfill_due(conn, cc)
-                and since > back_to)
+    backfill = (not args.since and not sweep.daily() and "questions" in steps
+                and questions_backfill_due(conn, cc) and since > back_to)
     order = list(steps.items())
     if backfill:
         order.sort(key=lambda kv: kv[0] != "questions")

@@ -11,7 +11,8 @@ set -o pipefail
 cd "$(dirname "$0")/.."
 export PYTHONUNBUFFERED=1
 : "${COLLECT_STAGE:?COLLECT_STAGE (the staging folder) is required}"
-rm -f "$COLLECT_STAGE/.conflict" "$COLLECT_STAGE/.published" "$COLLECT_STAGE/.raw-folders"
+rm -f "$COLLECT_STAGE/.conflict" "$COLLECT_STAGE/.published" "$COLLECT_STAGE/.raw-folders" \
+      "$COLLECT_STAGE/.noop"
 rc=0
 python3 tools/collect_stage.py save || rc=$?
 if [ "$rc" = 4 ]; then
@@ -19,6 +20,14 @@ if [ "$rc" = 4 ]; then
   exit 0
 fi
 [ "$rc" = 0 ] || [ "$rc" = 5 ] || exit "$rc"
+# Nothing new (16 December 2026, tools/collect_stage.py nothing_new): no stage
+# was merged, so the store is the published one; its raw files are in place
+# and go with the next publish of their day's folder.
+if [ "$rc" = 0 ] && [ -f "$COLLECT_STAGE/.noop" ]; then
+  echo "save: nothing new since the last publish; not publishing"
+  : > "$COLLECT_STAGE/.published"
+  exit 0
+fi
 # The heartbeat goes under the job's own pipeline name (its stage records it).
 wf=$(cat "$COLLECT_STAGE/.workflow" 2>/dev/null)
 [ -n "$wf" ] && export GITHUB_WORKFLOW="$wf"

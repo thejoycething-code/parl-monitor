@@ -1,0 +1,4 @@
+# Hosts asked with If-None-Match / If-Modified-Since (src/http_validators.py,
+# 16 December 2026). Only hosts the measurements show are worth it: many
+# byte-identical re-downloads and validators offered
+# (python3 tools/fetch_stats.py --conditional on the Mini). One host per line.

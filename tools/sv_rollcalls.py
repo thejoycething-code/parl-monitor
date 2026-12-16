@@ -75,6 +75,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, filter as filt, sv_pdf, sv_store  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -650,7 +651,7 @@ def days_to_read(conn, today, legislature):
     2025) and 98 published no recorded vote at all, yet the archive has
     their dictámenes and piezas."""
     today_d = datetime.date.fromisoformat(today)
-    reread_from = today_d - datetime.timedelta(days=REREAD_DAYS)
+    reread_from = today_d - datetime.timedelta(days=sweep.days(REREAD_DAYS, conn, today=today))
     start = legislature_start(legislature)
     first = datetime.date.fromisoformat(start) if start else reread_from
     done = {r[0]: r[1] for r in conn.execute("SELECT day, archived FROM sv_vote_days")}

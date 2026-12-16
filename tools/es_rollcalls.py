@@ -63,6 +63,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, es_store, filter as filt  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -374,7 +375,8 @@ def pull_votes(conn, client, today, legislature=None, tax=None, log=print, budge
         return leg, 0, 0, 0, 1
     done = {r[0] for r in conn.execute(
         "SELECT day FROM es_vote_days WHERE legislature=?", (leg,))}
-    cutoff = (datetime.date.fromisoformat(today) - datetime.timedelta(days=REREAD_DAYS)).isoformat()
+    cutoff = (datetime.date.fromisoformat(today)
+              - datetime.timedelta(days=sweep.days(REREAD_DAYS, conn, today=today))).isoformat()
     todo = [d for d in all_days if (d not in done or d >= cutoff) and d <= today]
     if days:
         todo = [d for d in todo if d in set(days)]

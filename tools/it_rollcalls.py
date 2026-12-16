@@ -110,6 +110,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, filter as filt, it_store  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient  # noqa: E402
 
 FEED = "it-rollcalls"
@@ -1132,7 +1133,7 @@ def pull_camera_votes(conn, client, today, tax, wl, leg=LEGISLATURE, log=print, 
     cutoff = None
     if row[0]:
         cutoff = (datetime.date.fromisoformat(row[0]) -
-                  datetime.timedelta(days=CAMERA_LOOKBACK_DAYS)).isoformat()
+                  datetime.timedelta(days=sweep.days(CAMERA_LOOKBACK_DAYS, conn))).isoformat()
     refused = True
     seen, gaps = [], 0
     if source != "camera":

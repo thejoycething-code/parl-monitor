@@ -1918,3 +1918,33 @@ A collect lane clones the writers' last two day folders and the undated ones
 job only reads. Cloning all 1.27 million files took 20 to 50 minutes a run.
 `MINI_RAW_LINKS=0` clones them all, as before. Nothing is removed from the
 archive: RAW_KEEP_DAYS and the published copy are unchanged.
+
+## Daily sweeps of every parliament (16 December 2026)
+
+Chris: "Build these now" (daily reads of only what's new, regional sweeps,
+conditional requests where they pay, four lanes, no empty publishes).
+
+- **Regional daily sweeps**: `jobs/sweep-europe.sh` 05:45, `jobs/sweep-asia-pacific.sh`
+  09:45, `jobs/sweep-americas.sh` 12:10 London, every day. Each runs its
+  countries' weeklies (`tools/sweep_plan.py`; not on a country's own weekly
+  day; not us/mx/gt, whose collection is a GitHub dispatch) as daily runs,
+  `SWEEP_PARALLEL` (3) at a time on one lane's store copy, publishes deferred,
+  then publishes once. Install:
+  `cp ops/launchd/net.citizengo.parlmonitor.sweep-*.plist ~/Library/LaunchAgents/`
+  and `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.sweep-<region>.plist`.
+  One region by hand: `tools/mini_run.sh sweep-europe`; one country:
+  `python3 tools/sweep_region.py europe --only nl-weekly` (inside a job only).
+- **Daily runs** (`SWEEP_MODE=daily`, `src/sweep.py`): collectors read back to
+  their pipeline's last publish plus two days (at least three, never more than
+  the weekly's window); `config/sweep-weekly-only.txt` steps (rosters,
+  profiles, courts, petitions, editions, briefs) are skipped through
+  `tools/sweep_env.sh` (BASH_ENV), so a daily run sends no DM.
+- **Four collect lanes** while no backfill lane is busy, two otherwise
+  (`MINI_COLLECT_LANES` still overrides).
+- **No empty publishes**: a save whose stages changed only bookkeeping
+  (heartbeat, gaps, `*_runs`, `*_tries`) is not merged or published while its
+  job's heartbeat is from today or yesterday (`SAVE_SKIP_NOOP=0` turns it off).
+- **Fetch timing and conditional requests**: `~/runner/logs/fetch-stats.jsonl`
+  (`python3 tools/fetch_stats.py --by job|host`), and
+  `~/runner/cache/http-validators.db`; `tools/fetch_stats.py --conditional`
+  lists hosts worth adding to `config/conditional-hosts.txt`.
