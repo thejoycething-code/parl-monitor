@@ -46,7 +46,7 @@
  },
  "https://legislacion.congresoedomex.gob.mx": {
   "first": "2026-11-21",
-  "last": "2026-12-16",
+  "last": "2026-12-15",
   "reason": "<urlopen error timed out>"
  },
  "https://nautilus.parlement-wallon.be": {
@@ -71,7 +71,7 @@
  },
  "https://sjconsulta.csjn.gov.ar": {
   "first": "2026-12-15",
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "reason": "<urlopen error timed out>"
  },
  "https://www.almg.gov.br": {
