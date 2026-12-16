@@ -1829,6 +1829,7 @@ GA_STAMP = re.compile(r"REXISTRO ELECTR.NICO na data (\d\d)/(\d\d)/(\d{4}) \d")
 GA_WORDS = 3               # long words a subject needs to be told apart
 GA_FIT, GA_CLEAR = 0.7, 0.15     # the share of them a text must hold, and by how much more than of any other item's
 GA_RUN = 4                 # items a count must cover to mean anything
+GA_PACE = 190              # register numbers to a bulletin, 2025
 GA_TRIES = 8               # bulletins read for one undated question before it is left
 
 
@@ -1918,6 +1919,16 @@ def ga_guess(marks, n):
     return round(lo[1] + (hi[1] - lo[1]) * (n - lo[0]) / (hi[0] - lo[0]))
 
 
+def ga_steer(regs, reg):
+    """The bulletin number that register number `reg` was probably printed in, from the (register number, bulletin)
+    pairs read so far: between the two around it, or past the last one at the register's usual pace."""
+    below, above = [x for x in regs if x[0] <= reg], [x for x in regs if x[0] > reg]
+    if below and above:
+        return ga_guess([max(below), min(above)], reg)
+    near = max(below) if below else min(above)
+    return near[1] + round((reg - near[0]) / GA_PACE)
+
+
 def galicia_dates(ctx):
     """The day each written question known from its answer alone was registered. The bulletin that admitted it is
     not in the archive, but the ones around it are, and the register runs in one sequence (ga_days, ga_day).
@@ -1937,7 +1948,7 @@ def galicia_dates(ctx):
                     break
                 ctx.sleep(wait)
     rows = ctx.conn.execute("SELECT question_id, date, url FROM esr_questions WHERE question_id LIKE 'ga:%/PRE-%'").fetchall()
-    marks, undated, days, read, answers = {11: [], 12: []}, [], {}, set(), {}
+    marks, regs, undated, days, read, answers = {11: [], 12: []}, {11: [], 12: []}, [], {}, set(), {}
 
     def words(url, key):
         raw = fetch_copy(ctx, url, "ga-q:" + key)
@@ -1974,7 +1985,7 @@ def galicia_dates(ctx):
             if ctx.budget.exhausted():
                 ctx.left += 1
                 break
-            want = ga_guess(marks[leg], n)
+            want = ga_steer(regs[leg], reg) if regs[leg] else ga_guess(marks[leg], n)
             near = [k for k in copies if k.startswith(str(leg)) and k not in read and abs(int(k[2:6]) - want) <= 8]
             if not near:
                 break
@@ -1982,7 +1993,7 @@ def galicia_dates(ctx):
             read.add(key)
             got = ga_days(words(copies[key][0], key))
             days.update(got)
-            marks[leg] += [(k, int(key[2:6])) for _, k in got.values() if k]
+            regs[leg] += [(k, int(key[2:6])) for lg, k in got if lg == leg]
         day = ga_day(days, leg, reg)
         if ctx.listed % 20 == 0:
             ctx.log("  esr-questions: ga dates: {0} of {1} so far, {2} bulletins read".format(ctx.kept, ctx.listed, len(read)))

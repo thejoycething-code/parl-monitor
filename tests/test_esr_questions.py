@@ -221,6 +221,11 @@ class Reader(unittest.TestCase):
         return q.Ctx(self.conn, client, esr_chamber.taxonomies(), "2026-12-11", drain.Budget(600), pages=2,
                      max_items=max_items, log=lambda *a: None)
 
+    def test_galician_search_steers_by_the_register(self):
+        self.assertEqual(q.ga_steer([(45105, 320), (45460, 320)], 39155), 289)          # back at the usual pace
+        self.assertEqual(q.ga_steer([(45105, 320), (29604, 236)], 39155), 288)          # between the two around it
+        self.assertEqual(q.ga_steer([(29604, 236)], 29984), 238)
+
     def test_navarra_answer_gives_the_day_it_was_asked(self):
         text = ("la pregunta formulada por la Ilma. Sra. D.ª\nNuria Medina Santos sobre datos de aten-\nción a\npersonas LGTBI+ del servicio "
                 "Kattalingune, publicada en el Boletín Oficial del Parlamento de Navarra núm. 9 de 20 de enero de 2023.\n"
