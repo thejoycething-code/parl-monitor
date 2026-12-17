@@ -6965,7 +6965,7 @@
       "sha256": "25f236d5e75391013ec28ba9468fd632406e8712309727fb83451377d07229b1"
     },
     "2026-12-17": {
-      "bytes": 260182345,
+      "bytes": 260182389,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7033,6 +7033,7 @@
         "committees",
         "consultation",
         "de-agenda",
+        "division",
         "do-agenda",
         "do-amendment-text",
         "do-chamber",
@@ -7130,11 +7131,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 17917,
-      "parts": 27,
+      "files": 17919,
+      "parts": 28,
       "published_by": "local",
-      "published_utc": "2026-12-17T17:30:25Z",
-      "sha256": "c19fb739de09860a813db57909daf792a887038009ed28a3834c30aec17b61e6"
+      "published_utc": "2026-12-17T19:00:13Z",
+      "sha256": "1cf896ccd9f0fb992db38824166d783aa21c064e1c37c3822166b80a4f066930"
     },
     "captions": {
       "bytes": 2035476,
