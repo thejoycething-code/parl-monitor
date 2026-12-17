@@ -493,7 +493,7 @@ VOTES = [
          periods=years("eu_texts.py", lambda y, s0, e0: ["--year", str(y), "--bodies", "900"],
                        first=2019, last=2025, per=300, prefix="texts-")
          + years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
-                       first=2019, last=2024, per=250, prefix="rcv-")
+                       first=2019, last=2026, per=250, prefix="rcv-")
          # The sitting year too (14 December 2026): the weekly looks back 60
          # days only, so with no period for it 2026's January to April were
          # never read (a dry run found 36 roll calls on our ground there).
