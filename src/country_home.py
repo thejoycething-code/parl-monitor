@@ -1000,15 +1000,13 @@ def ministers_section(conn, code, today, labels):
     # to the country's questions page.
     every = question_rows(conn, code, today, days)
     qs = [q for q in every if q["answer"]]
-    # None answered with words yet (Canada's written questions are answered
-    # by returns 45 days on; Chris's Canada "Known problems" list, 17 December
-    # 2026: Home said no questions while 14 were dated in the window): show
-    # the questions asked, saying no answer is stored, rather than "none".
-    awaiting = not qs and bool(every)
-    if awaiting:
-        qs = every
     if not qs:
-        return None, "no question on our ground stored in the last {0} days".format(days)
+        # The asked-but-unanswered count rides on the note, so the empty
+        # card says so rather than "no question" (Chris's Canada "Known
+        # problems" list, 17 December 2026: 14 questions were dated in the
+        # window, none answered yet).
+        return None, "no answered question on our ground stored in the last {0} days; asked: {1}".format(
+            days, len(every))
     shown = qs[:QUESTIONS_MAX]
     groups = {}
     for q in shown:
@@ -1033,10 +1031,8 @@ def ministers_section(conn, code, today, labels):
                              else "*Answered:* " + _clip(q["answer"], 500))
             if q["why"]:
                 paras.append("*Why it matters:* " + _clip(q["why"], 300))
-    intro = "{0} {1}question{2} on our issues from the last {3}{4}".format(
-        len(qs), "" if awaiting else "answered ", "" if len(qs) == 1 else "s",
-        "three weeks" if days == 21 else "{0} days".format(days),
-        "; no answer to any of them is stored yet" if awaiting else "")
+    intro = "{0} answered question{1} on our issues from the last {2}".format(
+        len(qs), "" if len(qs) == 1 else "s", "three weeks" if days == 21 else "{0} days".format(days))
     if len(qs) > len(shown):
         intro += "; the {0} newest are shown".format(len(shown))
     sec = _section("What ministers were asked - and what they said", intro=[intro + "."], paras=paras)
@@ -1450,8 +1446,12 @@ def gap_lines(code, report, prev_date=None):
         out["statements"] = "No government publication on our issues in the last %d weeks." % (PUBLICATIONS_DAYS // 7)
     if not (report.get("ministers") or (None,))[0]:
         days = QUESTIONS_DAYS_MONTHLY if code == "latam" else QUESTIONS_DAYS
-        out["ministers"] = "No question to the government on our issues in the last {0}.".format(
-            "three weeks" if days == 21 else "{0} days".format(days))
+        span = "three weeks" if days == 21 else "{0} days".format(days)
+        asked = re.search(r"asked: (\d+)", (report.get("ministers") or (None, ""))[1] or "")
+        n = int(asked.group(1)) if asked else 0
+        out["ministers"] = ("{0} question{1} to the government on our issues in the last {2}, none answered yet; "
+                            "they are on the Questions page.".format(n, "" if n == 1 else "s", span) if n else
+                            "No question to the government on our issues in the last {0}.".format(span))
     if not (report.get("what changed") or (None,))[0]:
         out["what-changed"] = ("Nothing on the tracker moved since its snapshot of {0}.".format(_day(prev_date))
                                if prev_date else "Nothing on the tracker is dated in the last 30 days.")

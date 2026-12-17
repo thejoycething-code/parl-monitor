@@ -100,6 +100,16 @@ class ItemCorrections(unittest.TestCase):
             shutil.rmtree(tmp, ignore_errors=True)
 
 
+class HomeQuestions(unittest.TestCase):
+    def test_the_empty_card_counts_questions_asked(self):
+        from src import country_home as ch
+        got = ch.gap_lines("ca", {"ministers": (None, "no answered question on our ground stored in the last 21 days; asked: 14")})
+        self.assertEqual(got["ministers"], "14 questions to the government on our issues in the last three weeks, "
+                                           "none answered yet; they are on the Questions page.")
+        got = ch.gap_lines("ca", {"ministers": (None, "no store")})
+        self.assertTrue(got["ministers"].startswith("No question"))
+
+
 class VoteBriefChamber(unittest.TestCase):
     def test_a_commons_only_brief_names_the_commons(self):
         self.assertEqual(cvb.chamber("ca", [{"chamber": "House of Commons"}]), "House of Commons")
