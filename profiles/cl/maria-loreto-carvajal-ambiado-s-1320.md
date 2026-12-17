@@ -8,19 +8,44 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 17 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
 - Partido Por la Democracia: 11 March 2014 to now (the BCN's militancies)
 
-## Bills and items on our ground they authored or introduced (3)
+## Votes on our ground (22)
 
-| Date | Title | Key | Role | Areas |
+Recorded positions (22): “Si” 21, “No” 1.
+By area (every vote): abortion: “Si” 1; assisted dying: “No” 1; sex-based rights: “Si” 6; parental rights and education: “Si” 2; free speech and civil liberties: “Si” 2; marriage and family: “Si” 10; surrogacy and embryology: “Si” 1; prostitution and trafficking: “Si” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+
+The latest 20:
+
+| Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 7 Oct 2026 | Modifica diversos cuerpos legales, con el objeto de asegurar la investigación oportuna de la violencia de género y otorgar protección a las… | 18717-07 | author | sex-based rights |
-| 4 Aug 2026 | Modifica diversos cuerpos legales, con el objeto de regular la gestación por subrogación altruista | 18546-34 | author | surrogacy and embryology |
-| 17 Jan 2018 | Modifica la ley N° 20.584, que Regula los derechos y deberes que tienen las personas en relación con acciones vinculadas a su atención en s… | 11577-11 | author | assisted dying, **watched** |
+| 24 Jan 2024 | No | Partido Por la Democracia (on the day, BCN) | Proyecto de ley, que regula el cumplimiento alternativo de penas privativas de libertad, para condenados que padezcan enfermedad terminal o… | assisted dying, tier 2 |
+| 10 Jan 2024 | Si | Partido Por la Democracia (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que modifica el Código Civil y otras leyes, regulando el régimen patrimonial de la soci… | sex-based rights, marriage and family, tier 2 |
+| 3 Jan 2024 | Si | Partido Por la Democracia (on the day, BCN) | Proyecto de Ley que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales. (Bol… | free speech and civil liberties, tier 2 |
+| 12 Dec 2023 | Si | Partido Por la Democracia (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que modifica el Código del Trabajo y otros cuerpos legales, en materia de prevención, i… | prostitution and trafficking |
+| 18 Apr 2023 | Si | Partido Por la Democracia (on the day, BCN) | Proyecto de reforma constitucional, en primer trámite constitucional, que modifica la Carta Fundamental, en materia de paridad en el Consej… | sex-based rights, tier 2 |
+| 5 Apr 2023 | Si | Partido Por la Democracia (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que establece un régimen de protección, y reparación integral en favor de las víctimas… | sex-based rights, tier 2 |
+| 22 Mar 2023 | Si | Partido Por la Democracia (on the day, BCN) | Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.120, sobre la investigación científica en el ser humano, su ge… | surrogacy and embryology, tier 1 |
+| 2 Aug 2022 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación en general del proyecto de ley, iniciado en Moción de los Honorables Senadores señores Castro González, Chahuán y Macaya, en pri… | parental rights and education, tier 2 |
+| 15 Jun 2022 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación en general del proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos legales para establecer la mayo… | marriage and family, tier 2 |
+| 9 Mar 2022 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación del informe de la Comisión Mixta, constituida para resolver las divergencias suscitadas entre ambas Cámaras durante la tramitaci… | free speech and civil liberties, tier 2 |
+| 8 Mar 2022 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación en general y en particular del proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos legales para me… | prostitution and trafficking, tier 2 |
+| 7 Dec 2021 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación del informe de la Comisión Mixta, constituida para resolver las divergencias suscitadas entre ambas Cámaras durante la tramitaci… | marriage and family, tier 1 |
+| 29 Sep 2021 | Si | Partido Por la Democracia (on the day, BCN) | Rechazo de indicación formulada al artículo 36, que modifica el número 18 del artículo 1 del proyecto de ley que modifica la ley Nº14.908,… | marriage and family, tier 2 |
+| 8 Sep 2021 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación en general y en particular del proyecto de ley, en segundo trámite constitucional, que modifica la ley N° 18.290, de Tránsito, a… | parental rights and education, tier 2 |
+| 21 Jul 2021 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación de los artículos relativos a filiación y adopción respecto de los cuales se pidió votación separada del proyecto de ley que modi… · their vote meant: to approve the text “Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio…” in its articles (after its approval in general) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 21 Jul 2021 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación de los artículos relativos al matrimonio de personas del mismo sexo respecto de los cuales se pidió votación separada del proyec… · their vote meant: to approve the text “Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio…” in its articles (after its approval in general) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 21 Jul 2021 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación de las normas que no fueron objeto de modificaciones, ni de indicaciones del proyecto de ley, iniciado en Mensaje de la ex Presi… · their vote meant: to adopt the amendment or part put to the vote (“Aprobación de las normas que no fueron objeto de modificaciones, ni…”) on the text “Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 15 Jun 2021 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación en general y en particular del proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Sabat, Goic, Provoste y V… | abortion, tier 2 |
+| 2 Jun 2021 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación en general y en particular del proyecto de ley, en primer trámite constitucional, que suprime la causal de conducta homosexual e… | marriage and family, tier 2 |
+| 4 May 2021 | Si | Partido Por la Democracia (on the day, BCN) | Aprobación en general y en particular el proyecto de ley, en segundo trámite constitucional, que establece la calidad recíproca de carga fa… | sex-based rights, tier 2 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 

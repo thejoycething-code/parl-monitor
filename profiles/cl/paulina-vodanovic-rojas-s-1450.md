@@ -8,11 +8,23 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 17 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
 - Partido Socialista de Chile: 11 March 2026 to now (the BCN's militancies)
+
+## Votes on our ground (2)
+
+Recorded positions (2): “No” 1, “Si” 1.
+By area (every vote): assisted dying: “No” 1; sex-based rights: “Si” 1; marriage and family: “Si” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 24 Jan 2024 | No | P.S. (as listed, not at the vote) | Proyecto de ley, que regula el cumplimiento alternativo de penas privativas de libertad, para condenados que padezcan enfermedad terminal o… | assisted dying, tier 2 |
+| 10 Jan 2024 | Si | P.S. (as listed, not at the vote) | Proyecto de ley, en segundo trámite constitucional, que modifica el Código Civil y otras leyes, regulando el régimen patrimonial de la soci… | sex-based rights, marriage and family, tier 2 |
 
 ## Bills and items on our ground they authored or introduced (1)
 

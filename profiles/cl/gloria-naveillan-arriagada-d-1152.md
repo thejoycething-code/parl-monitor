@@ -17,17 +17,22 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PNL (Partido Nacional Libertario): 30 June 2025 to 10 March 2026 (the Cámara's militancias)
 - PNL (Partido Nacional Libertario): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (199)
+## Votes on our ground (204)
 
-Recorded positions (199): “En Contra” 74, “No Vota” 54, “Afirmativo” 48, “Abstención” 23.
-By area (every vote): abortion: “Afirmativo” 5, “En Contra” 5, “Abstención” 4; assisted dying: “No Vota” 1; gender medicine and children: “No Vota” 7, “Afirmativo” 2, “En Contra” 2; sex-based rights: “En Contra” 24, “Afirmativo” 14, “Abstención” 12, “No Vota” 5; parental rights and education: “No Vota” 38, “En Contra” 35, “Afirmativo” 6, “Abstención” 1; free speech and civil liberties: “Afirmativo” 6, “En Contra” 5, “Abstención” 3, “No Vota” 1; religious freedom: “Abstención” 1, “Afirmativo” 1, “No Vota” 1; marriage and family: “Afirmativo” 8, “En Contra” 4, “No Vota” 2; surrogacy and embryology: “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “Afirmativo” 16, “En Contra” 7, “Abstención” 6, “No Vota” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 62 vote(s): with their party's majority 58, against it 4.
+Recorded positions (204): “En Contra” 75, “No Vota” 57, “Afirmativo” 49, “Abstención” 23.
+By area (every vote): abortion: “Afirmativo” 5, “En Contra” 5, “Abstención” 4; assisted dying: “No Vota” 1; gender medicine and children: “No Vota” 7, “Afirmativo” 2, “En Contra” 2; sex-based rights: “En Contra” 24, “Afirmativo” 14, “Abstención” 12, “No Vota” 5; parental rights and education: “No Vota” 39, “En Contra” 36, “Afirmativo” 7, “Abstención” 1; free speech and civil liberties: “Afirmativo” 6, “En Contra” 5, “Abstención” 3, “No Vota” 1; religious freedom: “Abstención” 1, “Afirmativo” 1, “No Vota” 1; marriage and family: “Afirmativo” 8, “En Contra” 4, “No Vota” 2; surrogacy and embryology: “No Vota” 4, “Afirmativo” 2, “En Contra” 1; prostitution and trafficking: “Afirmativo” 16, “En Contra” 7, “Abstención” 6, “No Vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 70 vote(s): with their party's majority 66, against it 4.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | En Contra | PNL (on the day, militancias) | Boletín N° 16709-11 En votación particular el numeral 3 del artículo único del proyecto, en los términos propuestos por la Comisión de Salu… | parental rights and education, surrogacy and embryology |
+| 15 Dec 2026 | Afirmativo | PNL (on the day, militancias) | Boletín N° 16709-11 En votación particular el numeral 2 del artículo único del proyecto, en los términos propuestos por la Comisión de Salu… | parental rights and education, surrogacy and embryology |
+| 15 Dec 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 16709-11 En votación particular el numeral 1 del artículo único del proyecto, en los términos propuestos por la Comisión de Salu… | parental rights and education, surrogacy and embryology |
+| 15 Dec 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 16708-11 En votación particular el literal a) del numeral 1 del artículo único del proyecto, que consta en la página 1 del compa… | surrogacy and embryology |
+| 15 Dec 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 16708-11 En votación particular el artículo único del proyecto y su disposición transitoria, en los términos propuestos por la C… | surrogacy and embryology |
 | 24 Nov 2026 | En Contra | PNL (on the day, militancias) | Boletín N° 18224-18 Inciso final del artículo 4 del proyecto, cuya votación separada ha sido solicitada por el diputado Felipe Ross, y que… | parental rights and education, free speech and civil liberties |
 | 24 Nov 2026 | Afirmativo | PNL (on the day, militancias) | Boletín N° 18224-18 | parental rights and education, free speech and civil liberties |
 | 23 Nov 2026 | Afirmativo | PNL (on the day, militancias) | Boletín N° 18702-05 Enmienda del Senado que reemplaza la Partida 27, Ministerio de la Mujer y la Equidad de Género, con las modificaciones… | sex-based rights, tier 2 |
@@ -43,17 +48,12 @@ The latest 20:
 | 12 Nov 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir la glosa 33, por u… | gender medicine and children, tier 1 |
 | 12 Nov 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Glosa complementaria Desglose presupuestario nacional. Para agregar, entre las gl… | gender medicine and children, tier 2 |
 | 12 Nov 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agr… | gender medicine and children, tier 2 |
-| 11 Nov 2026 | En Contra | PNL (on the day, militancias) | Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta días siguientes al t… · their vote meant: a No vote rejected that proposed note, so no quarterly reports on fee-contracted staff under this item were added (read by the free session judge) | marriage and family, tier 1 |
-| 10 Nov 2026 | En Contra | PNL (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 07 - Cap 02 - Prog 01 Indicación Para incorporar una glosa X nueva a la Partida 0… | sex-based rights, tier 2 |
-| 10 Nov 2026 | En Contra | PNL (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 03 - Cap 01 - Prog 01 - Sub 21 Para incorporar una glosa X nueva a la Partida 03,… | sex-based rights, tier 2 |
-| 27 Oct 2026 | En Contra | PNL (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
-| 20 Oct 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 
-179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+184 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 95 of 122 sitting(s) (25 excused or with a reason given), 2026-01-05 to 2026-12-02.
+- **Plenary**: present at 98 of 125 sitting(s) (25 excused or with a reason given), 2026-01-05 to 2026-12-16.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
