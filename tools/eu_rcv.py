@@ -81,7 +81,12 @@ TERM_START, TERM_END = "2019-07-02", "2024-07-15"
 # November 2024. The 10th term's annexes (PV-10-<date>-RCV) have the same
 # XML. A sitting that already holds the API's divisions is still skipped.
 TERM10_START, TERM10_END = "2024-07-16", "2024-12-31"
-LAST_END = TERM10_END
+# AND 2025 ON WHERE THE API HOLDS NOTHING (17 December 2026). eu_divisions held
+# no roll call of January or February 2026 and 3 of March: the API's
+# vote-results are thin again, while the annexes are complete (21 January
+# 2026: 112 roll calls, every member resolved). Sittings that already hold the
+# API's divisions are still skipped, so no vote is stored twice.
+LAST_END = "2026-12-31"
 
 
 def term_of(date):
