@@ -1948,3 +1948,7 @@ conditional requests where they pay, four lanes, no empty publishes).
   (`python3 tools/fetch_stats.py --by job|host`), and
   `~/runner/cache/http-validators.db`; `tools/fetch_stats.py --conditional`
   lists hosts worth adding to `config/conditional-hosts.txt`.
+- **Hosts that never answer** (17 December 2026): in a daily sweep a host left
+  unanswered two requests in a row (timeouts, connection errors) is closed for
+  the run, as a refusing host is (`src/http.py` DOWN_TO_CLOSE_DAILY;
+  `PM_DOWN_TO_CLOSE=N`, 0 for off). The weekly still waits them out.
