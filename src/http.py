@@ -595,6 +595,45 @@ def refusal_status(exc):
     return code if code in REFUSAL_STATUS else None
 
 
+# UNREACHABLE HOSTS IN A DAILY SWEEP (17 December 2026). In the first Europe
+# sweep, edziennik.gdansk.uw.gov.pl and ogd.parl.apps.be.ch never answered:
+# each request waited out its timeout on every rung of the retry ladder, about
+# 6 and 7 minutes of a 20-minute job. In a daily sweep (SWEEP_MODE=daily) a
+# host that leaves DOWN_TO_CLOSE requests in a row unanswered (timeouts and
+# connection errors after their retries, no HTTP status) is closed for the run
+# like a refusing host; tomorrow's sweep, and the weekly, ask it again. Any
+# answer resets the count. PM_DOWN_TO_CLOSE=N sets the count (0: off); a
+# weekly (no SWEEP_MODE) keeps waiting as before.
+DOWN_TO_CLOSE_DAILY = 2
+DOWN_ENV = "PM_DOWN_TO_CLOSE"
+
+
+def down_to_close(env=None):
+    env = os.environ if env is None else env
+    raw = (env.get(DOWN_ENV) or "").strip()
+    if raw:
+        try:
+            return max(0, int(raw))
+        except ValueError:
+            return 0
+    return DOWN_TO_CLOSE_DAILY if (env.get("SWEEP_MODE") or "").strip() == "daily" else 0
+
+
+def unreachable(exc):
+    """True when a FetchError ended with no answer from the host at all: a
+    timeout or connection error, not an HTTP status."""
+    if exc is None or isinstance(exc, (RobotsRefused, HostClosed)):
+        return False
+    if getattr(exc, "host_skipped", False) or not getattr(exc, "attempts", 0):
+        return False
+    cause = getattr(exc, "cause", None)
+    if isinstance(cause, urllib.error.HTTPError) or getattr(cause, "code", None):
+        return False
+    if not isinstance(cause, (urllib.error.URLError, socket.timeout, TimeoutError, OSError)):
+        return False
+    return not re.search(r"HTTP(?: Error)? \d{3}\b", str(cause))
+
+
 def _read_shared(path):
     """A job's shared breaker file: {host: {"reason": ..., "at": ...}} for a
     closed host, {host: {"in_a_row": n}} for refusals counted so far. {}
@@ -767,6 +806,7 @@ class _Breaker:
 
     def __init__(self):
         self.in_a_row = 0
+        self.down_in_a_row = 0      # requests in a row the host never answered
         self.closed = None          # the reason, once closed
         self.skipped = 0            # requests not sent since
 
@@ -1568,9 +1608,19 @@ class HttpClient:
             if b.in_a_row and shared:
                 _write_shared(shared, host, {"in_a_row": 0})
             b.in_a_row = 0
+            if exc is not None and unreachable(exc):
+                b.down_in_a_row += 1
+                limit = down_to_close()
+                if limit and b.down_in_a_row >= limit and not b.closed:
+                    self.close_host(host, "no answer to {0} request(s) in a row ({1}); "
+                                    "daily sweep".format(b.down_in_a_row,
+                                                         getattr(exc, "cause", exc)))
+            else:
+                b.down_in_a_row = 0
             return
         # In a Mini job the count is the job's, not the step's: three
         # refusals across three steps close the host as three in one would.
+        b.down_in_a_row = 0
         b.in_a_row = max(b.in_a_row, _shared_count(shared, host) if shared else 0) + 1
         if shared:
             _write_shared(shared, host, {"in_a_row": b.in_a_row})
