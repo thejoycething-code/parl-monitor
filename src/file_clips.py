@@ -47,6 +47,8 @@ CUTTABLE = ("manual", "open", "allowed")
 
 # The parliament named in a message. First match wins, so a province or state
 # comes before its country.
+# "Argentina", and its slips in a quick Slack message ("Agentina's MP", 17 December 2026: read as the US Congress)
+ARGENTINA = r"argentin(a|e|ian|o|os|as)|agentin(a|e|ian)|argetin(a|e|ian)"
 NAMED = [
     ("gb-sct", r"\b(scottish parliament|holyrood|msps?|scottishparliament\.tv)\b"),
     ("gb-wls", r"\b(senedd|welsh parliament|senedd\.tv)\b"),
@@ -241,7 +243,7 @@ NAMED = [
     ("hu", r"\b(hungary|hungarian|orsz[aá]ggy[uű]l[eé]s)\b"),
     ("sk", r"\b(slovakia|slovak)\b"),
     ("hr", r"\b(croatia|croatian|sabor)\b"),
-    ("ar", r"\b(argentina|argentine)\b"),
+    ("ar", r"\b(%s)\b" % ARGENTINA),
     ("us", r"\b(united states|congress|congressman|congresswoman|house floor|senate floor|houselive|"
            r"capitol hill)\b|\bu\.?s\.? (house|senate|congress|representative|senator)\b"),
 ]
@@ -298,7 +300,7 @@ AR_PROVINCES = (("c", r"ciudad (?:aut[oó]noma )?de buenos aires|\bcaba\b|legisl
                 ("j", r"san juan", False), ("d", r"san luis", True), ("z", r"santa cruz", False),
                 ("s", r"santa fe", True), ("g", r"santiago del estero", False), ("v", r"tierra del fuego", False),
                 ("t", r"tucum[aá]n", False))
-AR_CUE = r"argentin|legislatura|provincia|legislador|bonaerense|porte[nñ]|\bpba\b|\bcaba\b|naci[oó]n\b"
+AR_CUE = r"argentin|agentin|argetin|legislatura|provincia|legislador|bonaerense|porte[nñ]|\bpba\b|\bcaba\b|naci[oó]n\b"
 
 
 def ar_chamber(text):
@@ -309,7 +311,7 @@ def ar_chamber(text):
     for code, pattern, two in AR_PROVINCES:
         if re.search(r"\b(?:%s)\b" % pattern, t, re.I):
             return "ar-%s%s" % (code, ("-sen" if senate else "-dip") if two else "")
-    if re.search(r"argentin|de la naci[oó]n|congreso nacional", t, re.I):
+    if re.search(r"argentin|agentin|argetin|de la naci[oó]n|congreso nacional", t, re.I):
         if senate:
             return "ar-sen"
         return "ar-dip" if re.search(r"diputad", t, re.I) else "ar"
