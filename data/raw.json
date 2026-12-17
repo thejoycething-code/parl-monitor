@@ -6965,7 +6965,7 @@
       "sha256": "25f236d5e75391013ec28ba9468fd632406e8712309727fb83451377d07229b1"
     },
     "2026-12-17": {
-      "bytes": 201620177,
+      "bytes": 202721698,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -6976,6 +6976,11 @@
         "at-rollcalls",
         "attendance",
         "au-agenda",
+        "au-committees",
+        "au-regional-agenda",
+        "au-rollcalls",
+        "au-schedule",
+        "au-secleg",
         "au-states",
         "be-agenda",
         "be-chamber",
@@ -7087,11 +7092,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 13694,
-      "parts": 17,
+      "files": 13792,
+      "parts": 18,
       "published_by": "local",
-      "published_utc": "2026-12-17T09:45:30Z",
-      "sha256": "54a84d4667a6ddcbd066f851916cff77babf37dca6304b0a0e98fe035dee4ef1"
+      "published_utc": "2026-12-17T10:08:17Z",
+      "sha256": "80b6d3c36d05ca4a1cd365a49b574020d6fe6e12c8b1323888eac572dae7de9f"
     },
     "captions": {
       "bytes": 2035476,

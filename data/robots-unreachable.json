@@ -119,6 +119,11 @@
   "last": "2026-12-12",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
  },
+ "https://www.legislation.act.gov.au": {
+  "first": "2026-12-17",
+  "last": "2026-12-17",
+  "reason": "999"
+ },
  "https://www.ntassembly.ca": {
   "first": "2026-12-09",
   "last": "2026-12-09",
