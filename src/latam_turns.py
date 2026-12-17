@@ -52,6 +52,7 @@ CLEAR = 0.12                    # how much nearer another member must be before 
 def sound(word):
     """A word by its Spanish sound: "Yamashiro" and "Yamalliro" near, "Vial" and "Bial" the same."""
     w = re.sub(r"[^a-z]", "", ev.fold(word))
+    w = re.sub(r"eaux?$", "o", w)               # a French surname as Spanish captions hear it: "Moreau", "Moró"
     for a, b in (("ll", "y"), ("sh", "s"), ("ph", "f"), ("qu", "k"), ("ck", "k"), ("ch", "x"), ("gue", "ge"),
                  ("gui", "gi"), ("h", ""), ("v", "b"), ("w", "gu"), ("z", "s"), ("ce", "se"), ("ci", "si"), ("c", "k"),
                  ("j", "y")):
@@ -126,7 +127,8 @@ def called(words, roster=()):
     out = []
     for i in range(1, len(words) - 3):
         titled = _f(words, i) in MEMBER
-        if not _ends(words, i - 1) or not titled and (not roster or not words[i][1][:1].isupper()) \
+        start = i - 1 if titled and _f(words, i - 1) in ("si", "bien", "adelante") else i     # "Sí, diputada Moroa."
+        if not _ends(words, start - 1) or not titled and (not roster or not words[i][1][:1].isupper()) \
                 or titled and _ends(words, i):
             continue
         k, name = i + 1 if titled else i, []
@@ -143,7 +145,7 @@ def called(words, roster=()):
                 break
         if not name or not _ends(words, k - 1):
             continue
-        reply = [_f(words, j) for j in range(k, k + 5)]
+        reply = [_f(words, j) for j in range(k, k + 7)]     # "Sí, comenzamos. Sí. Muy breve, presidente."
         if set(reply) & {"presidente", "presidenta"} and reply[0] in (
                 "gracias", "muchas", "muchisimas", "obrigado", "obrigada", "muito", "senhor", "senhora", "presidente", "presidenta", "si", "senor", "senora", "buenos", "buenas",
                 "eh", "bueno") and (titled or len(name) > 1 and max(score(name, n) for n in roster) >= 0.9):
