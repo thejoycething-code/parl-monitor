@@ -135,13 +135,13 @@ divisions:
       lets adults make ADVANCE REQUESTS for MAID after a diagnosis expected
       to take away their capacity (provinces opt in), and ENDS the scheduled
       expansion of MAID to mental illness as the sole condition.
-    # DRAFTED 17 December 2026 (Chris's Canada "Known problems" list: the
+    # DRAFTED and CONFIRMED 17 December 2026 (Chris's Canada "Known problems" list: the
     # judge stored "unclear" with no side). A mixed bill: it expands MAID
     # (advance requests) and closes the mental-illness expansion. Drafted
     # on Chris's rule that a vote for assisted suicide places at "-" at best
     # (15 November 2026), at +/-1 because the bill also does what C-218 asked.
-    # Awaiting Chris's signature: delete `draft: true` to confirm.
-    draft: true
+    # CONFIRMED 17 December 2026 21:09Z (Chris, decision card: "Yea -1,
+    # Nay +1 (drafted)").
     yea: -1
     why_yea: >
       Voted for the principle of C-41, which opens MAID to advance requests
