@@ -278,3 +278,13 @@ class StateChambersEighthDecember(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ArgentinaMisspelt(unittest.TestCase):          # Rocío's tag, 17 December 2026
+    def test_a_slip_in_argentina_is_still_argentina(self):
+        text = ("clip of Cecilia Moreau, Agentina’s MP’s speech during the Ley de Defensa de la Soberanía Nacional debate at "
+                "the Congress. Yesterday Wednesday 15 preaching against the law")
+        self.assertEqual("ar", fc.named_country(text))
+        self.assertEqual("ar", fc.named_country("clip Cecilia Moreau, Argentinian congress, 16 December"))
+        self.assertEqual("us", fc.named_country("clip Nancy Pelosi in the US Congress yesterday"))
+        self.assertEqual("us-ar-house", fc.named_country("clip Jane Doe in the Arkansas House on 3 May"))

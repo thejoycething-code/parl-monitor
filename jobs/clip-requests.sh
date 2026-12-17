@@ -23,4 +23,17 @@ export PYTHONUNBUFFERED=1
 # The site's Blob key and helper (LIVE_PUBLISH), shared with jobs/live-clip.sh.
 . tools/live_blob_env.sh
 [ -n "${LIVE_PUBLISH:-}" ] || { echo "  [gap] no Blob key from the site's settings: no clip requests can be read"; exit 1; }
-python3 tools/live_clip.py serve
+# Started again when it stops before its time (17 December 2026: stopped at 11:49 when the lane was updated, it
+# stayed down until the next morning, and a Slack tag at 16:49 went unanswered). `serve` ends with 0 at 23:30;
+# anything else (killed, crashed) is restarted, a few times at most, so a fault can't loop all evening.
+tries=0
+until python3 tools/live_clip.py serve; do
+  code=$?
+  tries=$((tries + 1))
+  if [ "$tries" -gt "${CLIP_SERVE_RESTARTS:-12}" ]; then
+    echo "  serve stopped $tries times (last exit $code): giving up"
+    exit "$code"
+  fi
+  echo "  serve stopped (exit $code): starting again ($tries)"
+  sleep "${CLIP_SERVE_PAUSE:-15}"
+done
