@@ -120,6 +120,39 @@ divisions:
       Not a straight party line: 5 NDP members, 2 Liberals and the Green
       member voted Yea.
 
+  - key: commons-45-1-193
+    title: "2nd reading of Bill C-41 (Medical Assistance in Dying Safeguards Act: advance requests; ends the mental-illness expansion)"
+    dated: 2026-11-17
+    result: "Agreed 225-89, 14 paired"
+    lobbies: "Yea: Liberal 164, Conservative 37, Bloc 19, NDP 4, Green 1. Nay: Conservative 89. Paired: Liberal 7, Conservative 5, Bloc 2"
+    moved_by: "Government bill"
+    source: "https://www.canada.ca/en/department-justice/news/2026/10/canada-moves-to-allow-advance-requests-for-maid-with-rigorous-safeguards.html; https://www.ourcommons.ca/members/en/votes/45/1/193"
+    text: >
+      That Bill C-41, An Act to amend the Criminal Code and An Act to amend
+      the Criminal Code (medical assistance in dying) and to make related
+      amendments to other Acts, be now read a second time and referred to a
+      committee. Per the Department of Justice (27 October 2026) the bill
+      lets adults make ADVANCE REQUESTS for MAID after a diagnosis expected
+      to take away their capacity (provinces opt in), and ENDS the scheduled
+      expansion of MAID to mental illness as the sole condition.
+    # DRAFTED 17 December 2026 (Chris's Canada "Known problems" list: the
+    # judge stored "unclear" with no side). A mixed bill: it expands MAID
+    # (advance requests) and closes the mental-illness expansion. Drafted
+    # on Chris's rule that a vote for assisted suicide places at "-" at best
+    # (15 November 2026), at +/-1 because the bill also does what C-218 asked.
+    # Awaiting Chris's signature: delete `draft: true` to confirm.
+    draft: true
+    yea: -1
+    why_yea: >
+      Voted for the principle of C-41, which opens MAID to advance requests
+      (while ending the planned expansion to mental illness alone).
+    nay: 1
+    why_nay: >
+      Voted against the principle of C-41, which opens MAID to advance
+      requests.
+    note: >
+      Not a party line: 37 Conservatives voted Yea and 89 Nay.
+
   - key: commons-44-1-641
     title: "2nd reading of Bill C-62 (delay MAID for mental illness to 2027)"
     dated: 2024-02-14
@@ -1057,6 +1090,10 @@ divisions:
     placeable: false
     title: "C-11 time allocation"
     reason: "Procedure, not substance."
+  - key: commons-45-1-191
+    placeable: false
+    title: "C-41 time allocation"
+    reason: "Procedure, not substance (as every time allocation in this file)."
   - key: senate-44-1-579724
     placeable: false
     title: "C-11 Senate pre-study motion"
