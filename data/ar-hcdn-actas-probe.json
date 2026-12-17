@@ -3,6 +3,18 @@
  "history": [
   {
    "actas_listed": 0,
+   "date": "2026-12-17",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "on votaciones (not asked)",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 3,
+   "run_at": "2026-12-17T12:35Z",
+   "verdict": "actas-on-votaciones"
+  },
+  {
+   "actas_listed": 0,
    "date": "2026-12-15",
    "divisions_stored": 0,
    "formats": {},
@@ -132,37 +144,27 @@
    "requests": 1,
    "run_at": "2026-10-24T18:21Z",
    "verdict": "not-found"
-  },
-  {
-   "actas_listed": 0,
-   "date": "2026-10-21",
-   "divisions_stored": 0,
-   "formats": {},
-   "listing_status": "no listing link",
-   "member_by_member": null,
-   "newest_date": null,
-   "requests": 1,
-   "run_at": "2026-10-21T01:30Z",
-   "verdict": "not-found"
   }
  ],
  "latest": {
   "actas_listed": 0,
   "agenda": {
-   "ahead": 4,
+   "ahead": 0,
    "details_read": 0,
-   "meetings": 4,
-   "status": "ok",
+   "meetings": 0,
+   "status": "agenda-unparsed",
    "url": "https://www.hcdn.gob.ar/comisiones/agenda/",
-   "with_subject": 4
+   "with_subject": 0
   },
   "candidates": [],
-  "date": "2026-12-15",
+  "date": "2026-12-17",
   "divisions_stored": 0,
   "doc_hosts": {},
   "documents": [],
   "formats": {},
-  "gaps": [],
+  "gaps": [
+   "committee agenda: the page answered (22387 byte(s)) but no meeting was recognised; agenda-unparsed, the page is in the raw archive (ar-hcdn-actas_agenda) for the parser to be fitted"
+  ],
   "home_status": "ok",
   "host": "www.hcdn.gob.ar",
   "listing_source": null,
@@ -193,7 +195,7 @@
     "disallows_for_us": []
    }
   },
-  "run_at": "2026-12-15T02:26Z",
+  "run_at": "2026-12-17T12:35Z",
   "sesiones_links": [
    {
     "label": "Diario de Sesiones (Versiones Taquigráficas)",
