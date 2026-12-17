@@ -64,6 +64,7 @@ def sessions(first, last, get_json):
                 out.append({"id": x["id"], "start": at, "day": at[:10],
                             "committees": [{"name": c.get("name") or "", "house": c.get("house") or ""}
                                            for c in x.get("committees") or []],
+                            "businesses": [b.get("title") or "" for b in x.get("committeeBusinesses") or []],
                             "witnesses": [w.get("name") for w in x.get("witnesses") or [] if w.get("name")]})
         skip += 30
         if len(items) < 30:

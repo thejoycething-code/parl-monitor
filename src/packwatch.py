@@ -105,14 +105,14 @@ def build_pack(date, ext_id, house, run=subprocess.run, log=print):
     return pack
 
 
-def run(watches, client, today=None, root=None, conn=None, log=print, build=build_pack, evidence=None):
+def run(watches, client, today=None, root=None, conn=None, log=print, build=build_pack, evidence=None, days=DAYS):
     """Build what is due. Returns [(watch, what happened)]."""
     from src import evidencepack as ep
     today = today or datetime.date.today()
     root = root or dp.PACKS
     evidence = evidence or (lambda w: ep.build(w["date"], w["term"], client, conn=conn, root=root, area=w.get("area"), log=log))
     done, built = [], set()
-    for w in due(watches, today):
+    for w in due(watches, today, days):
         recent = w["date"] >= (today - datetime.timedelta(days=RECENT)).isoformat()
         if has_pack(root, w) and not (recent and kind(w) == "hansard"):
             continue
@@ -138,4 +138,92 @@ def run(watches, client, today=None, root=None, conn=None, log=print, build=buil
         except Exception as exc:                            # noqa: BLE001
             log("  [gap] %s %s: %s" % (w["date"], w["term"], exc))
             done.append((w, "failed: %s" % exc))
+    return done
+
+
+# --- Backfill (Chris, 17 December 2026: "Back date to 14 and other dates over the past three months") ---------
+# config/debate_watch.yaml only reaches back to 13 October, and before 17 December it held no statements, so a
+# backfill also reads the days themselves: Hansard's sections whose title earns an area (debatetoday's title gate),
+# and every committee evidence session whose committee's name earns one.
+
+def pack_ext_ids(root):
+    out = set()
+    for f in glob.glob(os.path.join(root, "*", "pack.json")):
+        try:
+            e = json.load(open(f, encoding="utf-8")).get("ext_id")
+        except (OSError, ValueError):
+            continue
+        if e:
+            out.add(e)
+    return out
+
+
+def section_floor(section, title):
+    """Westminster Hall, statements and urgent questions need 4 speakers; anything else 6."""
+    return 4 if re.search(r"westminster hall|statement|urgent question", "%s %s" % (section, title), re.I) else DEFAULT_FLOOR
+
+
+def days_between(first, last):
+    d = first
+    while d <= last:
+        if d.weekday() < 5:
+            yield d
+        d += datetime.timedelta(days=1)
+
+
+def scan_hansard(client, first, last, taxonomy, watchlist, tracker_terms, root=None, log=print, build=build_pack):
+    """Every title-gated debate on [first, last] with enough speakers and no pack -> [(date, title, what)]."""
+    from src import debatetoday as dt
+    root = root or dp.PACKS
+    have, done = pack_ext_ids(root), []
+    for day in days_between(first, last):
+        date = day.isoformat()
+        # Older packs of a public bill committee carry another id for the same sitting: its title on the day counts too.
+        titles = {" ".join((m.get("title") or "").lower().split()) for m in packs_on(root, date).values()}
+        try:
+            rows = dt.sized(client, date, [c for c in dt.candidates(client, date, taxonomy, watchlist, tracker_terms)
+                                           if c[3] not in have and " ".join(c[1].lower().split()) not in titles])
+        except Exception as exc:                            # noqa: BLE001
+            log("  [gap] hansard %s: %s" % (date, exc))
+            continue
+        for r in rows:
+            need = section_floor(r["section"], r["title"])
+            if r["speakers"] < need:
+                continue
+            have.add(r["ext_id"])
+            pack = build(date, r["ext_id"], r["house"], log=log)
+            done.append((date, r["title"], "pack: %s" % pack if pack else "build failed"))
+    return done
+
+
+def scan_evidence(client, first, last, taxonomy, watchlist, root=None, conn=None, log=print, evidence=None):
+    """Every evidence session on [first, last] whose committee's name or inquiry earns an area and has no pack -> [(date, committee, what)]."""
+    from src import evidencepack as ep
+    from src import filter as filt
+    root = root or dp.PACKS
+    get_json = lambda u: client.get_json(u, "committees", "oral-evidence")
+    evidence = evidence or (lambda day, name, area: ep.build(day, name, client, conn=conn, root=root, area=area, log=log))
+    done, seen, found, a = [], set(), [], first
+    while a <= last:                                       # a week at a time: sessions() reads at most 600 items
+        b = min(a + datetime.timedelta(days=6), last)
+        found += ep.sessions(a, b, get_json)
+        a = b + datetime.timedelta(days=1)
+    for s in found:
+        for c in s["committees"]:
+            # The committee's name or the inquiry's title ("Draft Conversion Practices Bill", "Women's health")
+            label = " ".join([c["name"]] + list(s.get("businesses") or []))
+            areas = [a for a in (filt.filter_item(taxonomy, watchlist, label, "").issue_areas or []) if a != 11]
+            key = (s["day"], c["name"])
+            if not areas or key in seen:
+                continue
+            seen.add(key)
+            if any(m.get("kind") == "evidence" and names(c["name"], m.get("committee") or "")
+                   for m in packs_on(root, s["day"]).values()):
+                continue
+            try:
+                folders = evidence(s["day"], c["name"], areas[0])
+                done.append((s["day"], c["name"], "evidence pack: %d" % len(folders)))
+            except Exception as exc:                        # noqa: BLE001
+                log("  [gap] evidence %s %s: %s" % (s["day"], c["name"], exc))
+                done.append((s["day"], c["name"], "failed: %s" % exc))
     return done
