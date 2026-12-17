@@ -154,20 +154,6 @@
    "title": "Despacho (extrato) n.º 14689/2026: Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14689-2026-1201986680"
   },
-  "dr2c:despacho/13775-2026-1193824015": {
-   "body": "Presidência do Conselho de Ministros - Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/13775-2026-1193824015",
-   "doc_type": "regulation",
-   "published": "2026-11-11",
-   "refs": [],
-   "seen": "2026-11-11",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Designa Paulo Jorge Batista Ramos para exercer funções de técnico especialista do Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração.",
-   "title": "Despacho n.º 13775/2026: Designa Paulo Jorge Batista Ramos para exercer funções de técnico especialista do Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/13775-2026-1193824015"
-  },
   "dr2c:despacho/13840-2026-1194799738": {
    "body": "Negócios Estrangeiros - Gabinete do Ministro de Estado e dos Negócios Estrangeiros",
    "closing_date": null,
@@ -618,5 +604,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
