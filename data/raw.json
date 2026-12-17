@@ -6954,6 +6954,16 @@
       "published_utc": "2026-12-16T23:53:58Z",
       "sha256": "509c30d147c3cd90d76ad62afcd70303721af3c7e02d75efc6577212e1fbd87c"
     },
+    "2026-12-17": {
+      "bytes": 749611,
+      "feeds": [
+        "eu-texts"
+      ],
+      "files": 11,
+      "published_by": "local",
+      "published_utc": "2026-12-17T00:08:09Z",
+      "sha256": "c823f4d7aa49e2609bd9c92d64dc63945cc740a0d452f7214e13784366eaf2cf"
+    },
     "captions": {
       "bytes": 2035476,
       "feeds": [
