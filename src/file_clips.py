@@ -33,6 +33,7 @@ Nothing is fetched from the parliament: the file is the person's.
 """
 
 import datetime
+import inspect
 import os
 import re
 import subprocess
@@ -1279,6 +1280,86 @@ def es_link_floor(tag, conn, today=None, src=None, get=None):
     return req
 
 
+WEEKDAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
+
+
+def stated_day(text, day):
+    """The day a message names by weekday and number when they disagree with the day it was read as ("Yesterday
+    Wednesday 15", sent on Thursday 17 December: Wednesday was the 16th) -> the numbered day in that month, else None."""
+    from src import clip_describe as cd
+    m = re.search(r"\b(%s)\s+(\d{1,2})(?:st|nd|rd|th)?\b" % "|".join(WEEKDAYS), cd.fold(text or ""))
+    if not m:
+        return None
+    try:
+        numbered = day.replace(day=int(m.group(2)))
+    except ValueError:
+        return None
+    return numbered if numbered != day else None
+
+
+def day_note(text, asked, said, used, turns):
+    """What the reply says when the day used isn't plainly the one asked for."""
+    from src import clip_describe as cd
+    if used != asked:
+        how = "the date in your message" if used == said else "the nearest sitting"
+        return ". I used %s, %s: I found no turn of theirs on %s" % (how, used.strftime("%A %-d %B"),
+                                                                      asked.strftime("%A %-d %B"))
+    m = re.search(r"\b(%s)\s+(\d{1,2})" % "|".join(WEEKDAYS), cd.fold(text or ""))
+    if said and m:
+        return ". Your message says %s %s, but I found the turn on %s" % (
+            m.group(1).capitalize(), m.group(2), asked.strftime("%A %-d %B"))
+    return ""
+
+
+def _at(seconds):
+    s = int(seconds)
+    return "%d:%02d:%02d" % (s // 3600, s // 60 % 60, s % 60) if s >= 3600 else "%d:%02d" % (s // 60, s % 60)
+
+
+def off_topic(text, name, turn, vocab, turns=1):
+    """A note when the turn found never touches the subject asked about, though the sitting does (17 December 2026:
+    asked for Cecilia Moreau on the Soberanía bill; her one turn was on PAMI)."""
+    from src import clip_describe as cd
+    said = cd.fold(turn.get("said") or "")
+    if not said or not vocab:
+        return ""
+    stem = lambda w: w[:6]
+    asked = [w for w in cd.topic_words(text, {"name": name}) if len(w) >= 6]
+    debated = [w for w in asked if stem(w) in vocab]                     # words of the sitting, not English filler
+    if debated and not any(stem(w) in said for w in debated):
+        return (". This speech doesn't mention %s, which the sitting does: it may be on another subject%s" % (
+            ", ".join("\"%s\"" % w for w in debated[:3]), ". It's their only turn found that day" if turns == 1 else ""))
+    return ""
+
+
+def not_found_reply(name, house, days, notes):
+    """Never a flat "they didn't speak" (17 December 2026): what was searched, where the name was heard all the same,
+    and how to get a stretch cut anyway."""
+    when = " or ".join(d.strftime("%-d %B") for d in days)
+    notes = notes or {}
+    sittings = notes.get("sittings")
+    if notes and not sittings:
+        return ("I couldn't find a sitting of the %s on %s on its YouTube channel. Give the day of the sitting, or send "
+                "the video link with the start and end times." % (house, when))
+    msg = "I couldn't hear %s being given the floor in the %s's sittings of %s on its YouTube channel" % (name, house, when)
+    if sittings:
+        msg += " (%s)" % "; ".join(sittings[:3]) + ("" if len(sittings) <= 3 else " and %d more" % (len(sittings) - 3))
+    near = notes.get("near") or []
+    speaking = [h for h in near if not h.get("vote")]
+    votes = [h for h in near if h.get("vote")]
+    if speaking:
+        h = speaking[0]
+        msg += (". Closest: \"%s\" heard %s into %s (\"...%s...\"). If that's them, send "
+                "https://www.youtube.com/watch?v=%s with the start and end times and I'll cut it" % (
+                    h["heard"], _at(h["at"]), h["title"], h["context"], h["video"]))
+    elif votes:
+        h = votes[0]
+        msg += ". Their name came up only in a vote (\"...%s...\", %s into %s), so no speech of theirs was heard" % (
+            h["context"], _at(h["at"]), h["title"])
+    msg += ". Captions can mishear a name, so if you know they spoke, send the video link and times."
+    return msg
+
+
 def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None, roster=None):
     """A speech in a Spanish chamber whose sittings are on its own YouTube channel (src/es_youtube.py): by
     name and day, found by the chair's "tiene la palabra" in the captions, or from a YouTube link of that
@@ -1348,13 +1429,34 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
             extra["hear"] = lambda video, title, seconds=None: hd.words("yt-" + video) or hd.ask(
                 "yt-" + video, {"youtube": video, "lang": yt.CHANNELS[cc][2]},
                 "the %s's sitting (%s)" % (yt.CHANNELS[cc][1], title), tag=tag, seconds=seconds)
-        try:
-            got = (speeches or yt.speeches)(yt.HEARINGS if hearing else cc, last, name, **extra)
-        except OSError as e:
-            raise ValueError("YouTube didn't answer for the %s (%s)." % (house, e))
+        find = speeches or yt.speeches
+        notes = {} if "notes" in inspect.signature(find).parameters else None
+        asked_day, said_day = last, stated_day(text, last)
+        tried, got = [], []
+        for day in [last] + [d for d in (said_day,) if d and d != last]:
+            tried.append(day)
+            try:
+                got = find(yt.HEARINGS if hearing else cc, day, name, **dict(extra, **({"notes": notes} if notes is not None else {})))
+            except OSError as e:
+                raise ValueError("YouTube didn't answer for the %s (%s)." % (house, e))
+            if got:
+                last = day
+                break
+        if not got and notes is not None and not notes.get("sittings"):   # no sitting that day: the nearest ones
+            for gap in (1, -1, 2, -2):
+                day = asked_day + datetime.timedelta(days=gap)
+                if day > today or day in tried:
+                    continue
+                tried.append(day)
+                try:
+                    got = find(yt.HEARINGS if hearing else cc, day, name, **dict(extra, notes=notes))
+                except OSError:
+                    continue
+                if got:
+                    last = day
+                    break
         if not got:
-            raise ValueError("I couldn't find %s given the floor in the %s's sittings of %s on its YouTube channel."
-                             % (name, house, last.strftime("%-d %B")))
+            raise ValueError(not_found_reply(name, house, tried, notes))
         turn = got[0]
         # from a second after "tiene la palabra": the president's handover is not the deputy's speech
         video, lo, hi, title = turn["video"], turn["at"], turn["end"] + (0 if turn.get("whole_video") else 2), turn["title"]
@@ -1377,6 +1479,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         if turn.get("alike"):
             found += ". %s sits there too, and the chair gave a name they share: check it's the right one" % (
                 " and ".join(turn["alike"][:3]))
+        found += day_note(text, asked_day, said_day, last, len(got))
+        found += off_topic(text, name, turn, (notes or {}).get("vocab", {}).get(turn["video"]), len(got))
     house = yt.CHANNELS[cc][1]
     party = au_party if cc in yt.LATAM_CHANNELS or cc in ("br", "br-senado") or cc in yt.RIDING_CHANNELS and str(cc).startswith("au-") else _yt_party(conn, cc, name)
     member = {"id": "", "name": name, "party": party, "seat": "", "house": house, "x": ""}

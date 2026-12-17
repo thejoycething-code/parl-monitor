@@ -1385,8 +1385,10 @@ def own_index(cc, day):
 
 
 def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=(),
-             hear=None, own=None, roster=(), hearing=None):
+             hear=None, own=None, roster=(), hearing=None, notes=None):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
+    `notes` (a dict), filled for the reply when nothing is found: "sittings" searched, "near" (where the name was heard
+    all the same, `_note`) and "vocab" (each sitting's words, to tell a speech off the topic asked).
     A video of their speech alone that day is the whole of it; else the sittings' captions are searched (by
     `riding` among `ridings` where the Speaker calls members by riding)."""
     channel, _house, lang = CHANNELS[cc]
@@ -1427,6 +1429,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
             days = streamed_on(cc, day, channel, lang, facts_fn)
     if not days and refusals and re.search(r"not a bot|429|Too Many", str(refusals[-1])):
         raise refusals[-1]
+    if notes is not None:
+        notes["sittings"] = [t for _i, t in days]
     alone = own_video(days, name)
     if alone:
         secs = facts_fn(alone[0], lang)[1] or 600.0
@@ -1468,6 +1472,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                             continue
                     else:
                         heard = hear(video, title)   # the words heard on the Mini, or raises heard.Queued
+            _note(notes, video, title, heard, name)
             if latam:
                 out += latam_found(video, title, heard, name, roster)
                 continue
@@ -1505,7 +1510,9 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     for video, title, heard in kept if not out else []:
         out += latam_found(video, title, heard, name, roster)
     for video, title in silent if not out and hear is not None else []:
-        out += latam_found(video, title, hear(video, title, seconds=facts_fn(video, lang)[1]), name, roster)
+        heard = hear(video, title, seconds=facts_fn(video, lang)[1])
+        _note(notes, video, title, heard, name)
+        out += latam_found(video, title, heard, name, roster)
         if out:
             break
     if not out and queued is not None:
@@ -1521,7 +1528,21 @@ def latam_found(video, title, words, name, roster):
     """The member's turns in a Latin American sitting's words (src/latam_turns.py), as `speeches` gives them."""
     from src import latam_turns as lt
     got, alike = lt.turns(words, name, roster)
-    return [{"video": video, "title": title, "at": a, "end": b, "heard": heard, "alike": alike} for a, b, heard in got]
+    return [{"video": video, "title": title, "at": a, "end": b, "heard": heard, "alike": alike,
+             "said": " ".join(str(w[1]) for w in words or () if a <= w[0] <= b)} for a, b, heard in got]
+
+
+def _note(notes, video, title, heard, name):
+    """What a search read, for the reply when it finds no turn (17 December 2026): where the name was heard anyway."""
+    if notes is None or not heard:
+        return
+    from src import latam_turns as lt
+    try:
+        near = lt.heard_at(heard, name)
+    except (TypeError, ValueError, IndexError):          # words of another shape: nothing to add
+        return
+    notes.setdefault("near", []).extend(dict(h, video=video, title=title) for h in near)
+    notes.setdefault("vocab", {})[video] = ev.fold(" ".join(str(w[1]) for w in heard))
 
 
 def channel_of(video):
