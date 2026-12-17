@@ -1735,6 +1735,22 @@ CREATE TABLE IF NOT EXISTS eu_cmte_docs (
   areas TEXT, matched_terms TEXT, tier INTEGER,
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
+-- How each EU government voted in the Council on acts on our ground, 2009 to
+-- May 2023, from the Council's discontinued open dataset via the Wayback
+-- Machine (tools/eu_council_votes.py, 17 December 2026). Governments, not
+-- people: nothing here feeds a member's score.
+CREATE TABLE IF NOT EXISTS eu_council_acts (
+  act_id TEXT PRIMARY KEY,        -- 'CV1-30431' (2009-16 cube), 'CV2-4133' (2016-23)
+  date TEXT, title TEXT, procedure_ref TEXT, policy_area TEXT,
+  council_action TEXT, voting_rule TEXT, configuration TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, inherited_from TEXT, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS eu_council_positions (
+  act_id TEXT NOT NULL, country TEXT NOT NULL,   -- 'AT', 'EL'
+  position TEXT NOT NULL,         -- favor, against, abstention, not participating
+  PRIMARY KEY (act_id, country)
+) WITHOUT ROWID;
 -- Who spoke in which plenary debate on our ground, 2010 to June 2021, from
 -- Parltrack's MEP activities (tools/eu_parltrack_speeches.py, 17 December
 -- 2026). No words: participation only, so never in eu_speeches (whose rows
@@ -2708,6 +2724,8 @@ TABLES = (
     "un_votes",
     "un_resolutions",
     "eu_debate_turns",
+    "eu_council_acts",
+    "eu_council_positions",
     "un_state_votes",
     "sp_items",
     "sp_members",

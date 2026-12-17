@@ -80,6 +80,9 @@ SOURCES = {
 # eu_dossiers surfaced: the guard caught it on its first run.
 EXEMPT = {
     # 17 December 2026 (thread "Close EU and UN data gaps")
+    "eu_council_acts": "governments' votes in the Council 2009 to May 2023 (a closed archive): "
+                       "states, not members, so no stance to judge; the act's title is shown "
+                       "with its taxonomy areas",
     "eu_debate_turns": "participation only, 2010 to June 2021 (who spoke in a debate, from "
                        "Parltrack): no words to judge, and the debate's own votes and texts "
                        "are judged where they are stored",
