@@ -243,3 +243,46 @@ class WatchJobTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# uk-courts-backfill, hand-run on 14 December 2026 with JOB_TIMEOUT=21600 and a
+# five-hour reader clock: DMed as hung at 14:50 (4h36 in), published at 15:18.
+COURTS_OLD = ["2026-12-14T10:14:02Z mini_run uk-courts-backfill (ref main)",
+              "  ...scotland 25 read, 0 on our ground (at 2026-11-30)"]
+COURTS = ["2026-12-14T10:14:02Z mini_run uk-courts-backfill (ref main, timeout 21600s)",
+          "  ...scotland 25 read, 0 on our ground (at 2026-11-30)"]
+
+
+class LoggedTimeoutTests(unittest.TestCase):
+    def test_the_start_line_limit_is_read(self):
+        self.assertEqual(sc.logged_timeouts([COURTS]), {"uk-courts-backfill": 21600})
+        self.assertEqual(sc.logged_timeouts([COURTS_OLD]), {})
+
+    def test_the_latest_start_line_wins(self):
+        later = ["2026-12-15T21:07:00Z mini_run uk-courts-backfill (ref main, timeout 5400s)"]
+        self.assertEqual(sc.logged_timeouts([COURTS, later]), {"uk-courts-backfill": 5400})
+        self.assertEqual(sc.logged_timeouts([later, COURTS]), {"uk-courts-backfill": 5400})
+        self.assertEqual(sc.logged_timeouts([COURTS, later], until=at("2026-12-15T00:00:00Z")),
+                         {"uk-courts-backfill": 21600})
+
+    def test_a_six_hour_hand_run_is_not_called_hung_at_four(self):
+        now = at("2026-12-14T14:50:00Z")
+        with tempfile.TemporaryDirectory() as d:
+            for name, lines in (("old", COURTS_OLD), ("new", COURTS)):
+                path = os.path.join(d, "uk-courts-backfill.log")
+                with open(path, "w") as fh:
+                    fh.write("\n".join(lines) + "\n")
+                got = sc.check(now=now, logs=d, plists=d)
+                if name == "old":
+                    self.assertEqual([s["job"] for s in got], ["uk-courts-backfill"])
+                    self.assertEqual(got[0]["limit"], sc.HAND_RUN_TIMEOUT)
+                else:
+                    self.assertEqual(got, [])
+            self.assertEqual([s["limit"] for s in sc.check(now=at("2026-12-14T17:00:00Z"),
+                                                            logs=d, plists=d)], [21600])
+
+    def test_mini_run_logs_its_limit(self):
+        with open(os.path.join(ROOT, "tools", "mini_run.sh")) as fh:
+            script = fh.read()
+        self.assertIn('mini_run $JOB (ref $REF, timeout ${JOB_TIMEOUT}s)', script)
+        self.assertTrue(hs.START.match("2026-12-14T10:14:02Z mini_run x (ref main, timeout 60s)"))

@@ -102,7 +102,10 @@ fi
 REF="${RUNNER_REF:-main}"
 UPPER=$(echo "$JOB" | tr 'a-z-' 'A-Z_')
 STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-echo "$STARTED mini_run $JOB (ref $REF)"
+# The limit goes in the start line (17 December 2026): a hand-run backfill's
+# JOB_TIMEOUT is set on its command line and recorded nowhere else, so
+# tools/stall_check.py called uk-courts-backfill (six hours) hung at four.
+echo "$STARTED mini_run $JOB (ref $REF, timeout ${JOB_TIMEOUT}s)"
 
 STAGE=start
 TICKET=
