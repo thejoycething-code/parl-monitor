@@ -6965,7 +6965,7 @@
       "sha256": "25f236d5e75391013ec28ba9468fd632406e8712309727fb83451377d07229b1"
     },
     "2026-12-17": {
-      "bytes": 158331169,
+      "bytes": 195601386,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -7003,6 +7003,7 @@
         "es-pq-answers",
         "es-regional-agenda",
         "es-regions",
+        "es-rollcalls",
         "esr-chamber",
         "esr-members",
         "esr-questions",
@@ -7023,12 +7024,17 @@
         "hr-rollcalls",
         "hr-transcripts",
         "hu-felicitas",
+        "hu-gazette",
         "hu-wapi",
         "ie-amendment-text",
         "ie-rollcalls",
         "ie-schedule",
         "it-agenda",
+        "it-chamber",
+        "it-regional-agenda",
+        "it-regions",
         "it-rollcalls",
+        "it-secleg",
         "legislation-gov-uk",
         "member-intel",
         "mx-senate",
@@ -7048,7 +7054,11 @@
         "pe-rollcalls",
         "pl-agenda",
         "pl-chamber",
+        "pl-pq-answers",
+        "pl-regional-agenda",
+        "pl-regions",
         "pl-rollcalls",
+        "pt-agenda",
         "pt-govdocs",
         "pt-regional-agenda",
         "pt-rollcalls",
@@ -7064,11 +7074,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 11214,
-      "parts": 11,
+      "files": 13430,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-17T07:22:09Z",
-      "sha256": "71e5979b8ad635dc58e8489a51e282b9f37b1aa42eba29a8de2878ae5d370354"
+      "published_utc": "2026-12-17T07:33:59Z",
+      "sha256": "167f96d2f985567238fcafe119ae5db56f265e8a61ffd8ce2ac5d49d7376bfba"
     },
     "captions": {
       "bytes": 2035476,
