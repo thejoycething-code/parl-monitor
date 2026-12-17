@@ -37,7 +37,7 @@ PARTS = (
     ("Quotes", ("quotes.md",)),
     ("Social", ("social.md",)),
 )
-_WHO = re.compile(r"\*\*Who spoke:\*\*\s*(\d+) members?, (\d+) contributions?")
+_WHO = re.compile(r"\*\*Who spoke:\*\*\s*(\d+) (?:members?|speakers?), (\d+) contributions?")
 
 
 def place(house, location):
@@ -422,7 +422,8 @@ def render(rows, built=None, coming="", today=None, site_dir=None, root=PACKS):
             "<script>window.PK_TODAY = " + json.dumps(today or {}, ensure_ascii=False) + ";window.PK_QUOTES = " +
             json.dumps(quote_index(root) if root is not None else [], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";</script>"
             "<body>" + head +
-            '<p class="dp-lede">One pack per key debate in Parliament: the round-up, the report, the videos, the key quotes and the social posts.</p>' +
+            '<p class="dp-lede">One pack per key debate in Parliament: the round-up, the report, the videos, the key quotes and the social posts.' +
+            UK_LEDE + '</p>' +
             '<div class="dp-top">' + live + search + '</div>' +
             '<h2 class="dp-h2" id="coming">Coming up</h2><p class="dp-sub">Announced debates on our issues, six weeks ahead. Open one for its prep sheet.</p>' +
             (calendar_html(site_dir) if site_dir else "") +
@@ -432,6 +433,12 @@ def render(rows, built=None, coming="", today=None, site_dir=None, root=PACKS):
             '<p class="dp-foot">UK packs only for now. Footage and thumbnails are Parliament\'s, licensed by the Parliamentary Recording Unit: '
             'check its terms before a clip goes into anything public.' + (" Built " + e(built) + "." if built else "") + '</p>'
             "<script>" + LIB_JS + TODAY_JS + "pkToday(document.querySelector('.dp-lede'), window.PK_TODAY);</script></body></html>")
+
+
+# The UK's own line after the lede (17 December 2026): where packs come from now, and the Clips page. A country
+# edition's library leaves it out (src/country_pages.py).
+UK_LEDE = (' <span class="dp-uk">The chamber, Westminster Hall, Grand Committee and committee evidence sessions. '
+           '<a href="/debate-packs/clips.html"><b>Every clip we have cut →</b></a></span>')
 
 
 def write(site_dir, root=PACKS, built=None):
@@ -1064,7 +1071,9 @@ def page(folder, names=None, site_dir=None):
     social = _read(os.path.join(folder, "social.md"))
     drive_url, vids, captions, doc_url = _drive_files(meta)
     event = meta.get("event")
-    hansard = "https://hansard.parliament.uk/{0}/{1}/debates/{2}/".format(meta.get("house", "Commons"), meta.get("date", ""), meta.get("ext_id", ""))
+    # An evidence session (src/evidencepack.py) links its transcript, not Hansard.
+    hansard = meta.get("record_url") or "https://hansard.parliament.uk/{0}/{1}/debates/{2}/".format(meta.get("house", "Commons"), meta.get("date", ""), meta.get("ext_id", ""))
+    record = meta.get("record_label") or "Hansard"
     footage = "https://parliamentlive.tv/Event/Index/{0}".format(event) if event else ""
     m = re.search(r"Generated ([0-9-]+ [0-9:]+)", roundup)
     nq = sum(len(q[3]) for q in qs)
@@ -1142,7 +1151,7 @@ def page(folder, names=None, site_dir=None):
             at, clock = cue(text, link)
             qcards += ('<div class="pk-quote"><q>{text}</q><div class="who">{tag}{name}{seat}</div><div class="acts">'
                        '<button data-copy="{copy}">Copy</button>{play}'
-                       '<a href="{link}" target="_blank" rel="noopener">Hansard ↗</a></div></div>').format(
+                       '<a href="{link}" target="_blank" rel="noopener">' + e(record) + ' ↗</a></div></div>').format(
                 qattr=e(text, quote=True), key=e(key_by_name.get(name, ""), quote=True),
                 text=e(text), tag=_ptag(party), name=profile_link(e(name), key_by_name.get(name), row["house"]), seat=e(" · " + seat) if seat else "",
                 copy=e('"{0}" ({1}, {2})'.format(text, name, party), quote=True),
@@ -1423,7 +1432,8 @@ def page(folder, names=None, site_dir=None):
         so_html or (markdown(social, drop_title=True) if social else '<p class="pk-empty">No social posts yet: ask for them above.</p>')) + (
         '<p class="pk-note">Drafts to copy and edit; the count is against each platform\'s limit. Nothing is posted from here.</p>' if so_html else "") + '</div></section>'
 
-    files = [("Hansard: the full debate", hansard, "hansard.parliament.uk")]
+    files = [("Hansard: the full debate", hansard, "hansard.parliament.uk") if record == "Hansard" else
+             ("The committee's transcript of the session", hansard, "committees.parliament.uk")]
     if footage:
         files.append(("Parliament TV: the whole sitting", footage, "parliamentlive.tv"))
     if drive_url:
@@ -1447,7 +1457,7 @@ def page(folder, names=None, site_dir=None):
         when = row["date"]
     head = brand.header("Debate pack · {0} · {1}".format(e(row["place"]), e(when)), e(row["title"]))
     pills = ""                                     # no issue or check pills (Christopher, 20 October 2026)
-    links = '<a class="b" href="/debate-packs.html">← All packs</a><a class="b" href="{0}" target="_blank" rel="noopener">Hansard ↗</a>'.format(e(hansard, quote=True)) + (
+    links = '<a class="b" href="/debate-packs.html">← All packs</a><a class="b" href="{0}" target="_blank" rel="noopener">{1} ↗</a>'.format(e(hansard, quote=True), e(record)) + (
         '<a class="b" href="{0}" target="_blank" rel="noopener">Parliament TV ↗</a>'.format(e(footage, quote=True)) if footage else "") + (
         '<a class="b" href="{0}" target="_blank" rel="noopener">Drive folder ↗</a>'.format(e(drive_url, quote=True)) if drive_url else "")
     onside_n = sum(1 for n_, p in speakers.items() if scores.get(key_by_name.get(n_, ""), (p["onside"], ""))[0] == "yes" and p["party"])
@@ -1564,7 +1574,10 @@ def write_prep_pages(site_dir, root=PACKS, today=None):
 
 HIDDEN = {"Migration"}                       # collated, never campaigned
 _DAYN = re.compile(r"\s*[-–(]+\s*(committee stage\s*)?\(?day \d+\)?\s*$", re.I)
-_TIMED = re.compile(r"^\d{1,2}(?:\.\d{2})?(?:am|pm), (?:Commons|Lords) Debate\.\s*", re.I)
+# "11.30am, Commons Debate. " and, for a committee (17 December 2026), "4.00pm, Joint Oral evidence. ": the
+# What's On label's time and kind, which the card shows in its own place.
+_TIMED = re.compile(r"^(?:\d{1,2}(?:\.\d{2})?(?:am|pm)|after other business), (?:Commons|Lords|Joint) [^.]{2,40}\.\s*", re.I)
+_PRIVATE = re.compile(r"\bPrivate Meeting\b", re.I)      # a committee meeting in private: nothing to watch or pack
 
 
 def _page_data(path):
@@ -1586,6 +1599,8 @@ def upcoming(site_dir, today=None, days=42):
     for i in items:
         areas = [a for a in (i.get("areas") or []) if isinstance(a, str) and a not in HIDDEN]
         if i.get("type") != "event" or not areas or not (today <= (i.get("date") or "") <= until):
+            continue
+        if _PRIVATE.search((i.get("title") or "")[:80]):
             continue
         facts = dict(f for f in (i.get("facts") or []) if isinstance(f, list) and len(f) == 2)
         title = _DAYN.sub("", _TIMED.sub("", i.get("title") or "")).strip()
@@ -2367,7 +2382,7 @@ def today_page(site_dir, root=PACKS, today=None):
             "<title>Key debate today · Debate packs</title>"
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500&display=swap\" rel=\"stylesheet\">"
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + PAGE_CSS + TODAY_PAGE_CSS + LIVE_PAGE_CSS + "</style></head><body>" + head +
-            '<div class="pk-meta"><a class="b" href="/debate-packs.html">← All packs</a></div>'
+            '<div class="pk-meta"><a class="b" href="/debate-packs.html">← All packs</a><a class="b" href="/debate-packs/clips.html">Every clip →</a></div>'
             '<div id="lv"></div>'
             '<div id="dd"><p class="pk-note">Loading today\'s debate…</p></div>'
             '<p class="pk-note">Watch the debate as it happens and see who has spoken so far. The evening check makes the pack and scores every '
@@ -2381,6 +2396,99 @@ def write_today_page(site_dir, root=PACKS, today=None):
     os.makedirs(os.path.join(site_dir, "debate-packs"), exist_ok=True)
     with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
         handle.write(home_page.wrap(brand.inject(today_page(site_dir, root, today)), rel))
+    return rel
+
+
+# ---------------------------------------------------------------- every clip (17 December 2026)
+#
+# Chris's Asana task, 17 December 2026: "Every clip James Bot cuts gets a permanent link (a dated pack or a clips
+# page), never debate-packs/today.html, and is listed on the Monitor so staff can find it later." The Mini keeps
+# the catalogue (live/clips.json, src/livewatch.py) and the Blob purge keeps each clip's 4:5, 16:9 and captions;
+# this page lists them all, newest first, by day. James Bot links a clip as clips.html?date=<day>#<clip>.
+
+CLIPS_PAGE_JS = r"""
+(function(){
+  var root = document.getElementById('cl'), q = document.getElementById('cl-q');
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function file(f, dl){ return '/api/live?file=' + encodeURIComponent(f) + (dl ? '&dl=1' : ''); }
+  function day(d){ try { return new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'}); } catch (e) { return d; } }
+  function len(s){ s = Math.round(s || 0); return s >= 60 ? Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2) : s + 's'; }
+  var want = new URLSearchParams(location.search).get('date') || '', all = [];
+  function card(c){
+    var f = c.files || {}, play = f.portrait || f.landscape;
+    return '<div class="cl-c" id="' + esc(c.id) + '">' +
+      (play ? '<video controls preload="none" src="' + file(play) + '"></video>' : '<div class="cl-nv">No video kept</div>') +
+      '<div class="cl-b"><b>' + esc(c.name || 'Not named') + (c.party ? ' <small>' + esc(c.party) + '</small>' : '') + '</b>' +
+      '<span class="cl-t">' + esc(c.title || '') + (c.house ? ' &middot; ' + esc(c.house) : '') + ' &middot; ' + len(c.seconds) + '</span>' +
+      (c.quote ? '<q>' + esc(c.quote) + '</q>' : (c.passage ? '<p>' + esc(c.passage) + '&hellip;</p>' : '')) +
+      '<div class="cl-a">' + (f.portrait ? '<a class="b1" href="' + file(f.portrait, 1) + '">4:5</a>' : '') +
+      (f.landscape ? '<a href="' + file(f.landscape, 1) + '">16:9</a>' : '') + (f.srt ? '<a href="' + file(f.srt, 1) + '">Captions</a>' : '') +
+      (c.link ? '<a href="' + esc(c.link) + '" target="_blank" rel="noopener">Source &#8599;</a>' : '') +
+      '<a href="/debate-packs/today.html?date=' + esc(c.date) + '">The day\'s page</a>' +
+      '<a href="#' + esc(c.id) + '" data-copy="' + esc(location.origin + c.page) + '">Copy link</a></div></div></div>';
+  }
+  function draw(){
+    var t = (q.value || '').toLowerCase(), by = {}, order = [];
+    all.forEach(function(c){
+      if (t && [c.name, c.title, c.quote, c.passage, c.party].join(' ').toLowerCase().indexOf(t) < 0) return;
+      if (!by[c.date]) { by[c.date] = []; order.push(c.date); } by[c.date].push(c);
+    });
+    root.innerHTML = order.length ? order.map(function(d){
+      return '<h2 class="dp-h2' + (d === want ? ' cl-want' : '') + '" id="d-' + esc(d) + '">' + esc(day(d)) + ' <small class="cl-n">' + by[d].length + (by[d].length === 1 ? ' clip' : ' clips') + '</small></h2><div class="cl-g">' + by[d].map(card).join('') + '</div>';
+    }).join('') : '<p class="pk-empty">' + (all.length ? 'No clip matches.' : 'No clips yet: tag James Bot with a Parliament TV link, or cut one on the debate-day page.') + '</p>';
+    var target = location.hash ? document.getElementById(location.hash.slice(1)) : (want ? document.getElementById('d-' + want) : null);
+    if (target) { target.classList.add('cl-hit'); target.scrollIntoView({block: 'center'}); }
+  }
+  root.addEventListener('click', function(ev){
+    var a = ev.target.closest('[data-copy]'); if (!a) return;
+    ev.preventDefault(); try { navigator.clipboard.writeText(a.getAttribute('data-copy')); a.textContent = 'Copied'; } catch (e) {}
+  });
+  q.addEventListener('input', draw);
+  fetch('/api/live?clips=1', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : {clips: []}; })
+    .then(function(d){ all = d.clips || []; draw(); }).catch(function(){ root.innerHTML = '<p class="pk-empty">Couldn\'t load the clips just now.</p>'; });
+})();
+"""
+
+CLIPS_PAGE_CSS = """
+.cl-top { display:flex; gap:.6rem; align-items:center; margin:.6rem 0 1rem; flex-wrap:wrap; }
+.cl-top input { flex:1; min-width:14rem; font:inherit; padding:.55rem .8rem; border:1.5px solid #D5DAE1; border-radius:999px; }
+.cl-g { display:grid; grid-template-columns:repeat(auto-fill, minmax(19rem, 1fr)); gap:.8rem; }
+.cl-c { background:#fff; border-radius:12px; box-shadow:0 1px 3px #2B2F3314; overflow:hidden; display:flex; flex-direction:column; }
+.cl-c video, .cl-nv { width:100%; aspect-ratio:4/5; max-height:22rem; background:#000; object-fit:contain; }
+.cl-nv { display:grid; place-items:center; color:#fff; font-size:.8rem; }
+.cl-b { padding:.7rem .8rem .8rem; display:grid; gap:.35rem; font-size:.86rem; }
+.cl-b small { color:#5F6670; font-weight:400; } .cl-t { color:#5F6670; font-size:.78rem; }
+.cl-b q, .cl-b p { margin:0; max-height:6.5em; overflow:auto; }
+.cl-a { display:flex; flex-wrap:wrap; gap:.35rem; }
+.cl-a a { font:700 .74rem Roboto, sans-serif; border-radius:999px; padding:.35rem .65rem; text-decoration:none; border:1.5px solid #4285f4; color:#4285f4; background:#fff; }
+.cl-a a.b1 { background:#4285f4; color:#fff; }
+.cl-n { font:500 .8rem Roboto, sans-serif; color:#8A9097; margin-left:.3rem; }
+.cl-hit { outline:3px solid #F2B705; outline-offset:2px; } .cl-want { color:#B80000; }
+"""
+
+
+def clips_page():
+    head = brand.header("Debate packs · clips", "Every clip we have cut")
+    return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+            "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+            "<title>Clips · Debate packs</title>"
+            "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Mono:wght@500&display=swap\" rel=\"stylesheet\">"
+            "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + PAGE_CSS + CU_CSS + CLIPS_PAGE_CSS + "</style></head><body>" + head +
+            '<div class="pk-meta"><a class="b" href="/debate-packs.html">← All packs</a><a class="b" href="/debate-packs/today.html">Today\'s debate</a></div>'
+            '<div class="cl-top"><input id="cl-q" type="search" placeholder="Search by member, debate or words" aria-label="Search the clips"></div>'
+            '<div id="cl"><p class="pk-note">Loading the clips…</p></div>'
+            '<p class="pk-note">Every clip cut from Parliament TV or Oireachtas TV, by James Bot or on the debate-day page, newest first. '
+            'Each keeps its 4:5, 16:9 and captions for good; the other shapes are on its day\'s page for three days. '
+            'Footage is Parliament\'s: check its terms before a clip goes into anything public.</p>'
+            "<script>" + CLIPS_PAGE_JS + "</script></body></html>")
+
+
+def write_clips_page(site_dir):
+    from src import home_page
+    rel = "debate-packs/clips.html"
+    os.makedirs(os.path.join(site_dir, "debate-packs"), exist_ok=True)
+    with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as handle:
+        handle.write(home_page.wrap(brand.inject(clips_page()), rel))
     return rel
 
 
