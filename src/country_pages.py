@@ -1578,6 +1578,7 @@ def packs_library(code, packs):
     if debate_packs.TODAY_JS not in page:
         raise ValueError("debate packs template changed: the key-debate script is not the UK's")
     page = page.replace(debate_packs.TODAY_JS, debate_packs.country_today_js(code))
+    page = page.replace(debate_packs.UK_LEDE, "")             # the UK's own sources and its Clips page
     base = "/{0}/debate-packs/".format(code)
     page = page.replace('href="/debate-packs/', 'href="' + base)
     page = page.replace("UK packs only for now. Footage and thumbnails are Parliament's, licensed by the Parliamentary Recording Unit: "

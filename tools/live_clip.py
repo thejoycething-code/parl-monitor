@@ -166,6 +166,27 @@ def publish(local, pathname, ctype):
     return True
 
 
+CATALOGUE = os.path.join(LIVE, "clips.json")
+
+
+def catalogue(entry):
+    """Add a clip to the catalogue (src/livewatch.py, "the clips catalogue") and publish it: live/clips.json, read
+    by the Clips page. Never stops a cut."""
+    if not entry:
+        return
+    try:
+        with LOCK:
+            have = json.load(open(CATALOGUE, encoding="utf-8")) if os.path.exists(CATALOGUE) else {"clips": []}
+            have["clips"] = lw.catalogue_add(have.get("clips") or [], entry)
+            os.makedirs(LIVE, exist_ok=True)
+            with open(CATALOGUE + ".tmp", "w", encoding="utf-8") as fh:
+                json.dump(have, fh, ensure_ascii=False)
+            os.replace(CATALOGUE + ".tmp", CATALOGUE)
+        publish(CATALOGUE, "live/clips.json", "application/json")
+    except Exception as exc:                                # noqa: BLE001
+        print("  catalogue: %s" % exc)
+
+
 def run(cmd, timeout=900):
     out = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, stdin=subprocess.DEVNULL)
     if out.returncode:
@@ -724,6 +745,7 @@ def watch(args):
             lw.save_state(state_path, state)
         print("  clip %s: %s (%.0fs)" % (clip["id"], clip["status"], files["seconds"]))
         push_page(force=True)
+        catalogue(lw.catalogue_entry(day, sitting, clip, meta.get("title"), house, meta.get("venue")))
 
     # Short cuts first; full speeches beside them; the page's player copy apart.
     fast, slow, proxies = (ThreadPoolExecutor(max_workers=1), ThreadPoolExecutor(max_workers=1),
@@ -1122,6 +1144,9 @@ def cut_request(req, cfg, yt, ff, conn, log=print):
         with open(vpath, "w") as fh:
             json.dump(view, fh, ensure_ascii=False)
         publish(vpath, "live/%s/%s/own.json" % (page_day, slug), "application/json")
+    clip["page_day"], clip["page_sitting"] = page_day, slug
+    catalogue(lw.catalogue_entry(page_day, slug, clip, title, house,
+                                 "Oireachtas TV" if ie_house else "Parliament TV" if slug.startswith("arc-") else ""))
     return clip
 
 
@@ -1651,11 +1676,15 @@ class SlackLane:
             t.join(wait)
 
 
-def slack_page():
+def slack_page(clip=None):
+    """The clip's permanent address (the Clips page at its day; Chris's Asana task, 17 December 2026: never
+    debate-packs/today.html, which rolls over at midnight)."""
     import yaml
     with open(os.path.join(ROOT, "config", "settings.yaml"), encoding="utf-8") as fh:
         base = (yaml.safe_load(fh) or {}).get("partner_site_url") or ""
-    return base.rstrip("/") + "/debate-packs/today.html"
+    clip = clip or {}
+    day = clip.get("page_day") or datetime.datetime.now(london()).date().isoformat()
+    return lw.clip_page(base, day, clip.get("id"))
 
 
 def failure_text(exc):
@@ -1829,6 +1858,8 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
             clip = cut(req, cfg, yt, ff, conn)
             report(req, "ready", day)
             clip = dict(clip, speech_seconds=req.get("speech_seconds"), note=req.get("note") or "")
+            if found and clip.get("page_sitting"):          # the catalogue says what was found, not "From Parliament TV"
+                catalogue(lw.catalogue_entry(clip["page_day"], clip["page_sitting"], clip, found, req.get("house") or ""))
             if not (clip.get("speaker") or {}).get("name") and (
                     req.get("judged") or not (clip.get("member") or {}).get("name")):
                 clip.pop("x_text", None)                    # it would put the words in "A member"'s mouth, or the wrong one's
@@ -1845,11 +1876,11 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
                 if not attach(tag["channel"], where, text, sc.files_for(clip, shapes)):
                     send(tag["channel"], where, text + "\n(The files couldn't be attached: ask Christopher.)")
                 done.append((tag["ts"], "ready"))
-            elif attach(tag["channel"], where, sc.answer(clip, slack_page(), shapes, found, attached=True),
+            elif attach(tag["channel"], where, sc.answer(clip, slack_page(clip), shapes, found, attached=True),
                         sc.files_for(clip, shapes)):
                 done.append((tag["ts"], "ready"))
             else:
-                send(tag["channel"], where, sc.answer(clip, slack_page(), shapes, found))
+                send(tag["channel"], where, sc.answer(clip, slack_page(clip), shapes, found))
                 done.append((tag["ts"], "ready"))
         except Exception as exc:                            # noqa: BLE001
             log("  slack request %s: %s" % (req["id"], exc))
@@ -2915,6 +2946,54 @@ def purge(args):
     return 0
 
 
+def rebuild_catalogue(args):
+    """Seed or repair the clips catalogue from the sittings kept on the Mini (data/live/<date>-<sitting>/, or
+    --root, a backup with the same layout). --republish also puts each clip's kept shapes and its day's page files
+    back in the Blob store from the local copies, for a clip the site purged before the catalogue kept it."""
+    root = args.root or LIVE
+    entries = []
+    have = json.load(open(CATALOGUE, encoding="utf-8")) if os.path.exists(CATALOGUE) else {"clips": []}
+    entries = have.get("clips") or []
+    put = 0
+    for folder in sorted(glob.glob(os.path.join(root, "*", ""))):
+        name = os.path.basename(folder.rstrip(os.sep))
+        day, sitting = name[:10], name[11:]
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", day) or not re.match(r"^[A-Za-z0-9_-]{1,40}$", sitting):
+            continue
+        st = lw.load_state(os.path.join(folder, "state.json"))
+        view = json.load(open(os.path.join(folder, "site.json"), encoding="utf-8")) if os.path.exists(os.path.join(folder, "site.json")) else {}
+        title, house = st.get("title") or view.get("title") or "", st.get("house") or view.get("house") or ""
+        own = json.load(open(os.path.join(folder, "own.json"), encoding="utf-8")) if os.path.exists(os.path.join(folder, "own.json")) else {}
+        clips = list((st.get("clips") or {}).values()) if isinstance(st.get("clips"), dict) else []
+        clips += own.get("clips") or []
+        for c in clips:
+            if not c.get("id") or not isinstance(c.get("files"), dict):
+                continue
+            site = c.get("site") or {k: lw.site_path(day, sitting, c["id"], k) for k in lw.KEEP_SHAPES if c["files"].get(k)}
+            if args.republish:
+                for key in lw.KEEP_SHAPES:
+                    local = c["files"].get(key)
+                    if local and not os.path.isabs(local):
+                        local = os.path.join(folder, local)
+                    if local and os.path.exists(local) and publish(local, site.get(key) or lw.site_path(day, sitting, c["id"], key),
+                                                                   "text/plain" if key == "srt" else "video/mp4"):
+                        put += 1
+            entries = lw.catalogue_add(entries, lw.catalogue_entry(day, sitting, dict(c, site=site), title, house))
+        if args.republish:
+            for local, target in (("site.json", "state.json"), ("own-site.json", "own.json")):
+                if os.path.exists(os.path.join(folder, local)):
+                    publish(os.path.join(folder, local), "live/%s/%s/%s" % (day, sitting, target), "application/json")
+            if sitting.startswith("arc-"):
+                sitting_index(day, sitting)
+    os.makedirs(LIVE, exist_ok=True)
+    with open(CATALOGUE, "w", encoding="utf-8") as fh:
+        json.dump({"clips": entries}, fh, ensure_ascii=False)
+    sent = publish(CATALOGUE, "live/clips.json", "application/json")
+    print("catalogue: %d clip(s)%s; %d file(s) put back%s" % (len(entries), "" if sent else " (not published: no LIVE_PUBLISH)",
+                                                              put, "" if args.republish else " (no --republish)"))
+    return 0
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -2935,8 +3014,11 @@ def main(argv=None):
     sv.add_argument("--once", action="store_true", help="look once and stop")
     p = sub.add_parser("purge")
     p.add_argument("--days", type=int)
+    c = sub.add_parser("catalogue", help="seed or repair the Clips page's list from the kept sittings")
+    c.add_argument("--root", help="a folder laid out like data/live/ (a backup)")
+    c.add_argument("--republish", action="store_true", help="put the kept shapes and page files back on the site")
     args = ap.parse_args(argv)
-    return {"watch": watch, "serve": serve, "purge": purge}[args.cmd](args)
+    return {"watch": watch, "serve": serve, "purge": purge, "catalogue": rebuild_catalogue}[args.cmd](args)
 
 
 if __name__ == "__main__":

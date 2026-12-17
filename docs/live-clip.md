@@ -206,7 +206,13 @@ On the Mini, `jobs/live-clip.sh` runs on weekdays at 09:15 London, in its own la
   has been silent for 12 minutes.
 
 What it keeps:
-* Clips and the player copy on the site are deleted after 3 days (`site_days`).
+* The player copy and each clip's raw, 9:16 and 1:1 shapes on the site are deleted after 3 days (`site_days`).
+  Each clip's 4:5, 16:9 and captions, and the day's page files, are kept for good (17 December 2026, Chris's
+  Asana task: every clip gets a permanent link), and every clip is listed in `live/clips.json`, the catalogue the
+  Clips page (`/debate-packs/clips.html`) reads. James Bot links a clip as `clips.html?date=<day>#<clip>`, never
+  `debate-packs/today.html`. `tools/live_clip.py catalogue [--root <backup>] [--republish]` seeds or repairs the
+  catalogue from the sittings kept on the Mini (and puts kept shapes back on the site);
+  `node tools/live_publish.mjs list <date>` shows what the site holds for a day.
 * The recording, the fetched spans and the finished clips on the Mini are
   deleted after 30 days (`keep_days`). There is no permanent copy (Chris,
   29 November 2026): after that, cut from Parliament TV's archive.
