@@ -69,6 +69,37 @@ class UnVotesTests(unittest.TestCase):
         self.assertIsNone(self.votes[0].position("United Kingdom"))
 
 
+OLD_LAYOUT = """
+           22/2.
+                Composition of staff of the Office
+
+                [Adopted by a recorded vote of 25 to 13, with 8 abstentions. The voting was as follows:
+                         In favour :
+                                 Argentina, Austria, Benin, Brazil, Chile, Costa Rica, Czech
+                                 Republic, the former Yugoslav Republic of Macedonia
+                         Abstaining :
+                                 Angola,  Botswana,  Burkina  Faso,  Malaysia]
+
+           22/3.
+                Something adopted without a vote
+"""
+
+
+class OldLayoutTests(unittest.TestCase):
+    """17 December 2026: reports to about 2015 print 'In favour :' with a
+    space, leave out an empty list, and bracket the vote under the
+    resolution's number."""
+
+    def test_spaced_colons_missing_list_and_bracket_end(self):
+        votes = un_votes.parse_votes(OLD_LAYOUT)
+        self.assertEqual(len(votes), 1)
+        v = votes[0]
+        self.assertEqual(v.draft, "A/HRC/RES/22/2")
+        self.assertEqual(v.tally, (8, 0, 4))
+        self.assertIn("The former Yugoslav Republic of Macedonia", v.favour)
+        self.assertEqual(v.abstaining[-1], "Malaysia")
+
+
 if __name__ == "__main__":
     unittest.main()
 

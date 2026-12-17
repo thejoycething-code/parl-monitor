@@ -33,10 +33,20 @@ from dataclasses import dataclass, field
 
 REPORT_SYMBOL = "A/HRC/{session}/2"
 
+# 17 December 2026: reports before about 2018 print "In favour :" with a
+# space, and a vote with no one against (or no one abstaining) prints no such
+# list at all; both groups after "In favour" are optional, and the block ends
+# at the next numbered paragraph.
 _BLOCK = re.compile(
-    r"In favour:(?P<favour>.*?)"
-    r"Against:(?P<against>.*?)"
-    r"Abstaining:(?P<abstaining>.*?)(?=\n\s*\d+\.\s|\Z)", re.S)
+    r"In favour\s*:(?P<favour>.*?)"
+    r"(?:Against\s*:(?P<against>.*?))?"
+    r"(?:Abstaining\s*:(?P<abstaining>.*?))?(?=\n\s*\d+\.\s|\]|\Z)", re.S)
+
+# Reports to about 2015 print each resolution in full, headed by its number
+# alone on a line ("22/2."), with the vote in brackets after its text
+# ("[Adopted by a recorded vote of 25 to 13 ... Malaysia]") and no L. symbol
+# near it. Such a vote is keyed on the resolution: A/HRC/RES/22/2.
+_RES_HEAD = re.compile(r"\n[ \t]*(\d{1,2})/(\d{1,3})\.[ \t]*\n")
 # Symbols look like A/HRC/58/L.30/Rev.1 or A/HRC/58/L.6; a trailing full stop
 # is sentence punctuation, not part of the symbol.
 _SYMBOL = re.compile(r"A/HRC/\d+/L\.\d+(?:/Rev\.\d+)?")
@@ -67,7 +77,7 @@ class Vote:
 # name in the list, which is where a naive split goes wrong: an early version
 # truncated "Bolivia (Plurinational State of)" to "Bolivia (Plurinational".
 _CONNECTORS = frozenset(
-    "of the and de del la republic people's d'ivoire".split())
+    "of the and de del la republic people's d'ivoire former".split())
 
 
 def _states(blob):
@@ -83,6 +93,9 @@ def _states(blob):
     out = []
     for part in (blob or "").split(","):
         text = re.sub(r"\s+", " ", part).strip(" .;")
+        # "the former Yugoslav Republic of Macedonia" (to 2019) is the one
+        # member name that starts in lower case.
+        text = re.sub(r"^the former ", "The former ", text)
         if not text or not re.match(r"^[A-ZÀ-Þ(]", text):
             continue
         # A digit in the FIRST token means the whole entry is page furniture.
@@ -123,9 +136,13 @@ def parse_votes(text, symbol_pattern=_SYMBOL):
     votes = []
     for m in _BLOCK.finditer(text or ""):
         before = text[:m.start()]
-        symbols = symbol_pattern.findall(before)
+        symbols = list(symbol_pattern.finditer(before))
+        heads = list(_RES_HEAD.finditer(before))
+        draft = symbols[-1].group(0) if symbols else None
+        if heads and (not symbols or heads[-1].start() > symbols[-1].start()):
+            draft = "A/HRC/RES/{0}/{1}".format(*heads[-1].groups())
         votes.append(Vote(
-            draft=symbols[-1] if symbols else None,
+            draft=draft,
             favour=_states(m.group("favour")),
             against=_states(m.group("against")),
             abstaining=_states(m.group("abstaining"))))
@@ -136,5 +153,5 @@ def fetch_session_votes(client, session, un_docs):
     """Votes from one HRC session report. un_docs is passed in to avoid a
     circular import and to keep the fetch/parse split testable."""
     symbol = REPORT_SYMBOL.format(session=session)
-    text = un_docs.document_text(client, symbol)
+    text = un_docs.document_text(client, symbol, layout=True)
     return parse_votes(text), symbol
