@@ -6965,7 +6965,7 @@
       "sha256": "25f236d5e75391013ec28ba9468fd632406e8712309727fb83451377d07229b1"
     },
     "2026-12-17": {
-      "bytes": 203746246,
+      "bytes": 203914282,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -7009,6 +7009,7 @@
         "co-petitions",
         "co-rollcalls",
         "co-rulings",
+        "committees",
         "consultation",
         "de-agenda",
         "do-rollcalls",
@@ -7092,11 +7093,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 13981,
-      "parts": 19,
+      "files": 13987,
+      "parts": 20,
       "published_by": "local",
-      "published_utc": "2026-12-17T11:42:30Z",
-      "sha256": "4f6c857c544fc55cd2387144e8269e9d0f69543f3f4a4d3e610c494bbce2c980"
+      "published_utc": "2026-12-17T11:58:25Z",
+      "sha256": "71083f6850875e5b3e9a73763309d17f4d5bf475d9c1118f95b4f1ea2769bb9b"
     },
     "captions": {
       "bytes": 2035476,
