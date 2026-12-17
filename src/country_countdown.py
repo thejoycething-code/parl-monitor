@@ -285,17 +285,44 @@ def _detail(body, kind):
     return b or kind or None
 
 
+def prov_bill_areas(conn):
+    """{(prov, number): [areas]} for each province's bills of its current
+    legislature and session whose text the store has read; {} without the
+    table."""
+    if not _table(conn, "prov_bills"):
+        return {}
+    out = {}
+    try:
+        rows = conn.execute(
+            "SELECT b.prov, b.number, b.areas FROM prov_bills b JOIN (SELECT prov, MAX(legislature * 100 + session) AS ls "
+            "FROM prov_bills GROUP BY prov) m ON m.prov = b.prov AND b.legislature * 100 + b.session = m.ls "
+            "WHERE b.text_read = 1").fetchall()
+    except Exception:                                       # noqa: BLE001 - an older store
+        return {}
+    for prov, number, areas in rows:
+        out[(prov, str(number))] = ce.areas_of(areas)
+    return out
+
+
 def regional_items(conn, cc, today, until):
     """regional_agenda rows (another collector, 16 October 2026) dated today
     to `until` on our ground; [] while the table is absent."""
     if not _table(conn, "regional_agenda"):
         return []
     out = []
+    own = prov_bill_areas(conn) if cc == "ca" else {}
     for r in _select(conn, "regional_agenda", ("cc", "region", "body", "dated", "business", "item_type",
-                                               "url", "source", "areas", "matched_terms"),
+                                               "url", "source", "areas", "matched_terms", "reference"),
                      "WHERE cc = ? AND substr(dated,1,10) >= ? AND substr(dated,1,10) <= ? "
                      "ORDER BY dated", (cc, today, until)):
         areas = ce.areas_of(r["areas"])
+        # A provincial bill's stage takes the bill's own tagging, read from its
+        # full text (Chris's Canada "Known problems" list, 17 December 2026:
+        # Ontario Bill 132, paediatric palliative care, was tagged Assisted
+        # dying on the words "palliative care" in its agenda line).
+        num = re.match(r"bill\s+(?:no\.\s*)?(\w+)$", ce.clean(r["reference"]) or "", re.I)
+        if num and (r["region"], num.group(1)) in own:
+            areas = own[(r["region"], num.group(1))]
         if not areas:
             continue
         key = "reg:" + _short(r["region"], r["dated"], r["business"])
