@@ -490,8 +490,11 @@ VOTES = [
          # year, so no roll call of 2019-25 could take its text's areas (a vote
          # titled "Gender Equality Strategy 2025" names nothing; its text names
          # SRHR and the global gag rule). Re-run the vote years after these.
+         # texts-2026 (17 December 2026): eu_texts held nothing of January to
+         # April 2026 (the weekly looks back weeks only), so the annex roll
+         # calls of those months had no text to inherit from.
          periods=years("eu_texts.py", lambda y, s0, e0: ["--year", str(y), "--bodies", "900"],
-                       first=2019, last=2025, per=300, prefix="texts-")
+                       first=2019, last=2026, per=300, prefix="texts-")
          + years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
                        first=2019, last=2026, per=250, prefix="rcv-")
          # The sitting year too (14 December 2026): the weekly looks back 60
