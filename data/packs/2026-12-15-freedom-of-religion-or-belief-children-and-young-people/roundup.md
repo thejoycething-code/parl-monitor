@@ -1,6 +1,6 @@
 # Freedom of Religion or Belief:  Children and Young People
 
-*Commons, 2026-12-15. [Hansard](https://hansard.parliament.uk/Commons/2026-12-15/debates/DE5D5EC2-605A-499D-BEDB-69D2892F0FDA/) · [Footage](https://parliamentlive.tv/Event/Index/bec43a9f-6191-4179-addc-bfd07a104b4c). Generated 2026-12-17 17:07.*
+*Commons, 2026-12-15. [Hansard](https://hansard.parliament.uk/Commons/2026-12-15/debates/DE5D5EC2-605A-499D-BEDB-69D2892F0FDA/) · [Footage](https://parliamentlive.tv/Event/Index/bec43a9f-6191-4179-addc-bfd07a104b4c). Generated 2026-12-17 22:09.*
 
 **Who spoke:** 13 members, 41 contributions; opened by Jim Shannon (Strangford) (DUP) [R].
 

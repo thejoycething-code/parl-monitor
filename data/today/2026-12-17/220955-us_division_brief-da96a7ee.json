@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-17T22:09:55+00:00",
+ "source": "us_division_brief",
+ "text": "*US Congress: 2 divisions on our ground.*\n\n:ballot_box_with_ballot: *US House, roll call 379, 2026-12-17: H R 185: Epstein Files Transparency Act II*\nQuestion: Passage, Objections of the President To The Contrary Notwithstanding\nResult: Passed. Yea 415, Nay 5, Present 0, Not Voting 12.\nBy party (Yea–Nay): Republican 204–5; Democrat 210–0; Independent 1–0.\nMatched: bill only (Assisted dying, Prostitution, trafficking and sexual exploitation).\n5CA: no 5CA reading for this vote yet (config/us_stance.yaml has no entry).\nBrief: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/us-division-house-119-2-379.md\nRecord: https://clerk.house.gov/Votes/2026379\n\n:ballot_box_with_ballot: *US House, roll call 375, 2026-12-16: S 6019: James T. Woods Act*\nQuestion: On Motion to Suspend the Rules and Pass\nResult: Passed. Yea 423, Nay 0, Present 0, Not Voting 9.\nBy party (Yea–Nay): Republican 214–0; Democrat 208–0; Independent 1–0.\nMatched: bill only (Free speech, privacy and civil liberties).\n5CA: no 5CA reading for this vote yet (config/us_stance.yaml has no entry).\nBrief: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/us-division-house-119-2-375.md\nRecord: https://clerk.house.gov/Votes/2026375",
+ "job": "evening-chain"
+}
