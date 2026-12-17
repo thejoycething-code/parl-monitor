@@ -2714,6 +2714,7 @@ TABLES = (
     "ca_bills",
     "ca_sittings",
     "ca_house_calendar",     # 29 October 2026, tools/pull_ca_house_calendar.py
+    "ca_senate_calendar",    # 17 December 2026, tools/pull_ca_senate_calendar.py
     "ca_speeches",
     "ca_speaker_roles",
     "ca_openparl_politicians",

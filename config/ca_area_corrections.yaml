@@ -54,3 +54,37 @@ bills:
       "of all parental rights" so it cannot recur; this entry takes area 6
       off the division the reader already tagged (Chris, 20 October 2026:
       "fix narrowly").
+
+# Reviewed area corrections for single Canadian ITEMS (17 December 2026,
+# Chris's Canada "Known problems" list: "Mis-tags from loose keywords").
+# Each entry takes `not_areas` off ONE stored row, named by its table and id;
+# the term that misfired keeps working everywhere else. Applied by
+# src/ca_store.correct_item_areas (tools/ca_item_corrections.py, run at the
+# end of the Canada weekly's collection, after every collector that could
+# re-tag the row). An item left with no area is off our ground.
+items:
+  - table: ca_petitions
+    id: e-7340
+    not_areas: [2]
+    reviewed: 2026-12-17
+    why: "Alberta independence petition; tagged assisted dying on 'coercion' (of voters), nothing to do with MAID. Triage already scored it 0."
+  - table: ca_petitions
+    id: e-6575
+    not_areas: [7]
+    reviewed: 2026-12-17
+    why: "Pets petition; tagged free speech on 'misinformation' (about animal care). Triage already scored it 0."
+  - table: ca_petitions
+    id: e-6997
+    not_areas: [6]
+    reviewed: 2026-12-17
+    why: "Obituary-rewriting websites petition; tagged parental rights on 'reasonable punishment' out of context. Triage already scored it 0."
+  - table: ca_questions
+    id: 45-1/q-1571
+    not_areas: [8]
+    reviewed: 2026-12-17
+    why: "Q-1571 (Ruff) asks about the government's paper and electronic forms; 'religious minorit*' matched an incidental phrase. Not religious freedom."
+  - table: gov_docs
+    id: "news:global-affairs/news/2026/12/secretary-of-state-sarai-strengthens-canadaqatar-relations-and-advances-cooperation-on-global-challenges"
+    not_areas: [7]
+    reviewed: 2026-12-17
+    why: "7 December 2026 Canada-Qatar bilateral release; 'Islamophobia' in a list of cooperation topics is not free-speech policy."

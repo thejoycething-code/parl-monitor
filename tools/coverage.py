@@ -260,6 +260,9 @@ FEEDS = [
     # each year read is replaced whole and re-stamped, recess or not. A week's
     # grace, as the Ministry's: the House's hosts refuse the Mini on and off.
     ("ca_house_calendar", "last_seen", 7, 7, "House of Commons sitting calendar (Canada weekly)"),
+    # The Senate's calendar PDF (17 December 2026, tools/pull_ca_senate_calendar.py),
+    # re-read and re-stamped weekly as the House's.
+    ("ca_senate_calendar", "last_seen", 7, 7, "Senate sitting calendar (Canada weekly)"),
     # US Congress (9 October 2026). The BILLSTATUS zips are re-read whole
     # every run and the crosswalk too, so bills and members move every week,
     # recess included. Divisions are new rows only (a vote is final), and

@@ -122,19 +122,47 @@ def house_calendar(conn, code, today):
     return name, days, rows, read
 
 
+SENATE_CALENDAR = "the Senate's sitting calendar (sencanada.ca/en/calendar, its annual PDF)"
+
+
+def senate_calendar(conn, code, today):
+    """As house_calendar, for the Senate's fixed sitting days (17 December
+    2026, src/ca_senate_calendar.py); possible days are only counted."""
+    from src import ca_calendar, ca_senate_calendar, country_countdown as cdn
+    if code != "ca":
+        return None
+    fixed, possible, read = ca_senate_calendar.load(conn)
+    if not fixed:
+        return None
+    name = cdn._title(cdn.chamber_tag("ca", "Senate"))
+    since = (today - datetime.timedelta(days=14)).isoformat()
+    rows = [[name, kind, start, end, "Recess" if kind == "recess" else "Not sitting", "", "", ""]
+            for kind, start, end in ca_calendar.periods(fixed) if end >= since]
+    return name, fixed, rows, read, SENATE_CALENDAR, len([d for d in possible if d >= today.isoformat()])
+
+
 def calendar_data(conn, code, today):
     got = sittings(conn, code, today)
-    cal = house_calendar(conn, code, today)
-    if cal and cal[0] not in got:
-        got[cal[0]] = {"days": {}, "upto": None, "read": "", "src": ""}
+    cals = {}
+    house = house_calendar(conn, code, today)
+    if house:
+        cals[house[0]] = house + (HOUSE_CALENDAR, 0)
+    senate = senate_calendar(conn, code, today)
+    if senate:
+        cals[senate[0]] = senate
+    for name in cals:
+        if name not in got:
+            got[name] = {"days": {}, "upto": None, "read": "", "src": ""}
     legs, rows = [], []
     for i, (name, x) in enumerate(sorted(got.items())):
         upto = max([x["upto"] or ""] + list(x["days"]))
         leg = {"k": name, "col": PALETTE[i % len(PALETTE)], "pattern": [], "listed": True, "word": "plenary",
                "upto": upto, "read": (x["read"] or "")[:10], "src": x["src"]}
-        if cal and name == cal[0]:
+        cal = cals.get(name)
+        if cal:
             leg.update(pattern=[1, 2, 3, 4, 5], until=cal[1][-1], read=max(leg["read"], cal[3][:10]),
-                       src="; ".join(t for t in (x["src"], HOUSE_CALENDAR) if t))
+                       src="; ".join(t for t in (x["src"], cal[4]) if t), possible=cal[5],
+                       senate=cal[4] == SENATE_CALENDAR)
             rows += cal[2]
         legs.append(leg)
         rows += [[name, "plenary", d, d, "", "", label, ""] for d, label in sorted(x["days"].items())]
@@ -143,11 +171,22 @@ def calendar_data(conn, code, today):
 
 
 def _foot_house(data):
-    """The House's paragraph, where its calendar is drawn."""
-    house = next((x for x in data["legs"] if x.get("until")), None)
+    """The House's paragraph, where its calendar is drawn, and the Senate's."""
+    house = next((x for x in data["legs"] if x.get("until") and not x.get("senate")), None)
+    senate = next((x for x in data["legs"] if x.get("senate")), None)
+    out = ""
+    if senate:
+        out = ('<p class="sc-foot"><b>The Senate\'s calendar.</b> The Senate publishes each year\'s calendar, "subject to '
+               'change", shading its fixed sitting days dark and its possible ones light. Beyond its published agenda, a fixed '
+               'day is drawn as expected; the weekdays between are drawn as the House\'s are (three or more a recess, one or '
+               'two a non-sitting day), so a possible day shows as not sitting' +
+               (' ({0} possible day{1} still ahead)'.format(senate["possible"], "" if senate["possible"] == 1 else "s")
+                if senate.get("possible") else '') + '. Read to ' +
+               sp.e(datetime.date.fromisoformat(senate["until"]).strftime("%-d %b %Y")) +
+               '; after that, no list is published yet.</p>')
     if not house:
-        return ""
-    return ('<p class="sc-foot"><b>The House of Commons\' calendar.</b> The House adopts its sitting calendar a year ahead '
+        return out
+    return out + ('<p class="sc-foot"><b>The House of Commons\' calendar.</b> The House adopts its sitting calendar a year ahead '
             '(Standing Order 28). Beyond its published agenda, a weekday the calendar marks as a sitting is drawn as expected; '
             'three or more weekdays in a row without one are a recess, one or two a non-sitting day. The calendar is a plan: a '
             'dissolution or a recall changes it, and only the agenda confirms a sitting. Read to ' +
@@ -159,10 +198,13 @@ def _foot(data):
         when = datetime.date.fromisoformat(x["read"]).strftime("%-d %b %Y") if x["read"] else ""
         return "<b>{0}</b>: {1}{2}".format(sp.e(x["k"]), sp.e(x["src"] or "not read yet"), " (read {0})".format(sp.e(when)) if when else "")
     house = any(x.get("until") for x in data["legs"])
-    return ('<p class="sc-foot"><b>' + ("Confirmed, and expected for the House" if house else "Confirmed only") +
+    both = sum(1 for x in data["legs"] if x.get("until")) > 1
+    return ('<p class="sc-foot"><b>' + ("Confirmed, and expected for the House and the Senate" if both else
+                                        "Confirmed, and expected for the House" if house else "Confirmed only") +
             '.</b> A plenary day on a chamber\'s published agenda is confirmed. Up to the last '
             'day that agenda reaches, a day without a listed plenary is not a sitting; beyond it, the day is shown as no list '
-            'published yet' + (", except in the House of Commons, below. For the other chambers nothing is drawn as expected and "
+            'published yet' + ((", except in the House of Commons and the Senate, below" if both else
+                                ", except in the House of Commons, below") + ". For the other chambers nothing is drawn as expected and "
                                "no recess is shown: they publish no recess calendar we read" if house else
                                ". Nothing is drawn as expected and no recess is shown: this edition keeps no recess calendar or usual "
                                "sitting week for its chambers") + ', and nothing is guessed. Everything is worked out from today\'s date in your browser; '

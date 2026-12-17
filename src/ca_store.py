@@ -25,6 +25,7 @@ misattributes every floor-crosser (src/ni_store.py).
 
 from __future__ import annotations
 
+import json
 import re
 
 SCHEMA = (
@@ -173,6 +174,16 @@ SCHEMA = (
     """CREATE TABLE IF NOT EXISTS ca_house_calendar (
         date         TEXT PRIMARY KEY,   -- ISO day the calendar marks 'chamber-meeting'
         year         INTEGER NOT NULL,   -- the calendar page it came from
+        last_seen    TEXT NOT NULL      -- the read that stored it
+    )""",
+    # The Senate's published sitting calendar (17 December 2026; tools/
+    # pull_ca_senate_calendar.py, src/ca_senate_calendar.py): one row per day
+    # the year's PDF shades, 'fixed' (dark) or 'possible' (light), replaced
+    # whole on each good read of that year.
+    """CREATE TABLE IF NOT EXISTS ca_senate_calendar (
+        date         TEXT PRIMARY KEY,   -- ISO day shaded on the calendar
+        year         INTEGER NOT NULL,   -- the calendar PDF it came from
+        kind         TEXT NOT NULL,      -- 'fixed' or 'possible'
         last_seen    TEXT NOT NULL      -- the read that stored it
     )""",
     """CREATE TABLE IF NOT EXISTS ca_speeches (
@@ -668,6 +679,12 @@ def from_openparliament(row):
 # never alters an existing table, so a store made before the column existed
 # would silently lack it; each is added here if missing.
 ADDED_COLUMNS = (
+    # Senators' names as people read them (17 December 2026, Chris's Canada
+    # "Known problems" list: senators were "Surname, First" next to MPs'
+    # "First Surname"). `name` keeps the Senate's printed form, which every
+    # key, file name and name match is built on; `display_name` is
+    # "First Surname" (member_profiles.senator_display), filled below.
+    ("ca_senators", "display_name", "TEXT"),
     ("ca_divisions", "abstentions", "INTEGER"),   # the Senate records them; the House does not
     # 2 October 2026: Senate debates and committee evidence join ca_speeches.
     # chamber: 'commons' (NULL on older rows means commons) or 'senate';
@@ -788,8 +805,33 @@ def add_columns(conn):
         have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(table))}
         if have and column not in have:
             conn.execute("ALTER TABLE {0} ADD COLUMN {1} {2}".format(table, column, kind))
+    fill_senator_display(conn)
     conn.commit()
     return conn
+
+
+def senator_display(name):
+    """'Simons, Paula' -> 'Paula Simons'; a name with no single comma as it is."""
+    name = " ".join(str(name or "").split())
+    if name.count(",") != 1:
+        return name
+    surname, given = (x.strip() for x in name.split(","))
+    return "{0} {1}".format(given, surname).strip() if given and surname else name
+
+
+def fill_senator_display(conn):
+    """ca_senators.display_name for every row whose name changed or is new."""
+    have = {r[1] for r in conn.execute("PRAGMA table_info(ca_senators)")}
+    if "display_name" not in have:
+        return 0
+    rows = conn.execute("SELECT person_id, name, display_name FROM ca_senators").fetchall()
+    n = 0
+    for pid, name, shown in rows:
+        want = senator_display(name) or None
+        if want != shown:
+            conn.execute("UPDATE ca_senators SET display_name = ? WHERE person_id = ?", (want, pid))
+            n += 1
+    return n
 
 
 _BILL_KEYS = {}
@@ -854,6 +896,53 @@ def area_corrections(path=None):
                                        "speech_titles": list(v.get("speech_titles") or [])}
                               for k, v in (raw.get("bills") or {}).items()}
     return _CORRECTIONS[path]
+
+
+ITEM_TABLES = {"ca_petitions": ("petition_id", ""), "ca_questions": ("question_id", ""),
+               "gov_docs": ("doc_id", " AND cc = 'ca'")}
+
+
+def item_corrections(path=None):
+    """[{table, id, not_areas}] from config/ca_area_corrections.yaml `items:`
+    (17 December 2026): reviewed corrections of single stored rows."""
+    import os
+    import yaml
+    path = path or os.path.join(os.path.dirname(os.path.dirname(
+        os.path.abspath(__file__))), "config", "ca_area_corrections.yaml")
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as fh:
+        raw = yaml.safe_load(fh) or {}
+    return [{"table": e["table"], "id": str(e["id"]), "not_areas": [int(a) for a in e.get("not_areas") or []]}
+            for e in raw.get("items") or [] if e.get("table") in ITEM_TABLES and e.get("id")]
+
+
+def correct_item_areas(conn, path=None):
+    """Take each reviewed item correction's `not_areas` off its stored row
+    (areas and, where the row has one, tier: no area left, no tier). Returns
+    the rows changed. A row not in the store yet is skipped."""
+    changed = 0
+    for c in item_corrections(path):
+        col, extra = ITEM_TABLES[c["table"]]
+        try:
+            row = conn.execute("SELECT areas FROM {0} WHERE {1} = ?{2}".format(c["table"], col, extra),
+                               (c["id"],)).fetchone()
+        except Exception:                                   # noqa: BLE001 - a store without the table
+            continue
+        if not row:
+            continue
+        try:
+            have = [int(a) for a in json.loads(row[0] or "[]")]
+        except (TypeError, ValueError):
+            have = []
+        keep = [a for a in have if a not in c["not_areas"]]
+        if keep == have:
+            continue
+        conn.execute("UPDATE {0} SET areas = ?{1} WHERE {2} = ?{3}".format(
+            c["table"], ", tier = NULL" if not keep else "", col, extra), (json.dumps(keep), c["id"]))
+        changed += 1
+    conn.commit()
+    return changed
 
 
 def _fold_title(text):
