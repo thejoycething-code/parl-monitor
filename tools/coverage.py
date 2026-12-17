@@ -1883,6 +1883,9 @@ ON_DEMAND = {
     "EU HUDOC backfill": "run by hand on the Mac Mini (jobs/eu-hudoc-backfill.sh, "
                          "16 December 2026): Strasbourg judgments 2010 on from HUDOC's RSS "
                          "feed; no cadence is expected.",
+    "EU Parltrack backfill": "run by hand on the Mac Mini (jobs/eu-parltrack-backfill.sh, "
+                             "17 December 2026): EU roll calls 2010 to June 2019 from "
+                             "Parltrack's dumps; no cadence is expected.",
     "UN HRC votes backfill": "run by hand on the Mac Mini (jobs/un-hrc-votes-backfill.sh, "
                              "17 December 2026): Human Rights Council votes from session "
                              "reports 2011 on; no cadence is expected.",
