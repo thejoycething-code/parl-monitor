@@ -1735,6 +1735,18 @@ CREATE TABLE IF NOT EXISTS eu_cmte_docs (
   areas TEXT, matched_terms TEXT, tier INTEGER,
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
+-- Who spoke in which plenary debate on our ground, 2010 to June 2021, from
+-- Parltrack's MEP activities (tools/eu_parltrack_speeches.py, 17 December
+-- 2026). No words: participation only, so never in eu_speeches (whose rows
+-- feed the stance pass).
+CREATE TABLE IF NOT EXISTS eu_debate_turns (
+  reference TEXT NOT NULL,        -- 'P8_CRE-REV(2018)06-12(2-367-0000)'
+  person_id TEXT NOT NULL,
+  date TEXT, debate TEXT, url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
+  PRIMARY KEY (reference, person_id)
+);
 CREATE TABLE IF NOT EXISTS eu_speeches (
   speech_id TEXT PRIMARY KEY,     -- 'MTG-PL-...-OTH-...'
   person_id TEXT, date TEXT,
@@ -2695,6 +2707,7 @@ TABLES = (
     "un_documents",
     "un_votes",
     "un_resolutions",
+    "eu_debate_turns",
     "un_state_votes",
     "sp_items",
     "sp_members",
