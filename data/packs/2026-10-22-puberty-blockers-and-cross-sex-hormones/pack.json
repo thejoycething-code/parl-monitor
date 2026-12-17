@@ -1,0 +1,185 @@
+{
+ "event_start": "2026-10-22T10:05:01+00:00",
+ "title": "Puberty Blockers and Cross-sex Hormones",
+ "house": "Lords",
+ "date": "2026-10-22",
+ "ext_id": "6AEF0EB6-954C-43C0-8F9B-34C5F7783A95",
+ "event": "cd1617a4-c8fe-4d8e-b8b8-43d3db640a8e",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2f0f8fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/cd1617a4-c8fe-4d8e-b8b8-43d3db640a8e_0D62A9b/materials/W4RgQqczJs_0D62A9b/vod-idx-2.ism/.m3u8",
+ "directions": {},
+ "areas": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  10
+ ],
+ "speakers": [
+  {
+   "key": "3756",
+   "name": "Baroness Deech",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-22T15:09:00+01:00",
+     "2026-10-22T15:09:17+01:00"
+    ],
+    [
+     "2026-10-22T15:09:17+01:00",
+     "2026-10-22T15:16:29.032258+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:09:00+01:00"
+  },
+  {
+   "key": "347",
+   "name": "The Parliamentary Under-Secretary of State, Department of Health and Social Care",
+   "party": "Lab",
+   "seat": "Baroness Merron",
+   "spans": [
+    [
+     "2026-10-22T16:00:00+01:00",
+     "2026-10-22T16:06:57+01:00"
+    ]
+   ],
+   "first": "2026-10-22T16:00:00+01:00"
+  },
+  {
+   "key": "3349",
+   "name": "Baroness Buscombe",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-22T15:22:00+01:00",
+     "2026-10-22T15:27:10+01:00"
+    ],
+    [
+     "2026-10-22T15:53:35+01:00",
+     "2026-10-22T15:54:31+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:22:00+01:00"
+  },
+  {
+   "key": "5369",
+   "name": "Baroness Cass",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-22T15:28:00+01:00",
+     "2026-10-22T15:33:00+01:00"
+    ],
+    [
+     "2026-10-22T16:07:03+01:00",
+     "2026-10-22T16:07:09+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:28:00+01:00"
+  },
+  {
+   "key": "1770",
+   "name": "Lord Winston",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-22T15:17:00+01:00",
+     "2026-10-22T15:22:00+01:00"
+    ],
+    [
+     "2026-10-22T16:06:57+01:00",
+     "2026-10-22T16:07:03+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:17:00+01:00"
+  },
+  {
+   "key": "4879",
+   "name": "Lord Frost",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-22T15:33:00+01:00",
+     "2026-10-22T15:38:00+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:33:00+01:00"
+  },
+  {
+   "key": "3692",
+   "name": "Baroness Murphy",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-22T15:38:00+01:00",
+     "2026-10-22T15:43:00+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:38:00+01:00"
+  },
+  {
+   "key": "5387",
+   "name": "Baroness Cash",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-22T15:55:00+01:00",
+     "2026-10-22T15:59:54+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:55:00+01:00"
+  },
+  {
+   "key": "2501",
+   "name": "Baroness Barker",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-22T15:49:00+01:00",
+     "2026-10-22T15:53:35+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:49:00+01:00"
+  },
+  {
+   "key": "4699",
+   "name": "Baroness Meyer",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-22T15:45:00+01:00",
+     "2026-10-22T15:48:39+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:45:00+01:00"
+  },
+  {
+   "key": "5425",
+   "name": "Baroness in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Baroness Hyde of Bemerton",
+   "spans": [
+    [
+     "2026-10-22T15:16:29.032258+01:00",
+     "2026-10-22T15:17:00+01:00"
+    ],
+    [
+     "2026-10-22T15:54:31+01:00",
+     "2026-10-22T15:54:47+01:00"
+    ]
+   ],
+   "first": "2026-10-22T15:16:29.032258+01:00"
+  }
+ ]
+}

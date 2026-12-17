@@ -1,0 +1,95 @@
+{
+ "kind": "evidence",
+ "title": "Communications and Digital Committee: oral evidence from Oliver Griffiths, Mark Bunting and Suzanne Cater",
+ "house": "Lords",
+ "date": "2026-09-15",
+ "location": "Communications and Digital Committee",
+ "committee": "Communications and Digital Committee",
+ "session": 18091,
+ "record_url": "https://committees.parliament.uk/oralevidence/18091/html/",
+ "record_label": "Transcript",
+ "event": "e2a06bfd-c163-47c3-b3c8-63acbbb42845",
+ "event_start": "2026-09-15T13:17:13+00:00",
+ "areas": [
+  7
+ ],
+ "speakers": [
+  {
+   "key": "Oliver Griffiths",
+   "name": "Oliver Griffiths",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Suzanne Cater",
+   "name": "Suzanne Cater",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Mark Bunting",
+   "name": "Mark Bunting",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "1588",
+   "name": "Baroness Keeley",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "chair"
+  },
+  {
+   "key": "5391",
+   "name": "Baroness Caine of Kentish Town",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4238",
+   "name": "Lord Storey",
+   "party": "Liberal Democrat",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4248",
+   "name": "Viscount Colville of Culross",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4889",
+   "name": "Baroness Fleet",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4127",
+   "name": "Baroness Elliott of Whitburn Bay",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4160",
+   "name": "Lord Knight of Weymouth",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5027",
+   "name": "Lord Tarassenko",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "member"
+  }
+ ]
+}

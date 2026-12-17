@@ -1,0 +1,116 @@
+{
+ "kind": "evidence",
+ "title": "Communications and Digital Committee: oral evidence from Jeremy Wright, Damian Collins, Baroness Kidron and others",
+ "house": "Lords",
+ "date": "2026-11-03",
+ "location": "Communications and Digital Committee",
+ "committee": "Communications and Digital Committee",
+ "session": 18263,
+ "record_url": "https://committees.parliament.uk/oralevidence/18263/html/",
+ "record_label": "Transcript",
+ "event": "b6225998-695e-4602-9dce-5df3041a1303",
+ "event_start": "2026-11-03T14:02:30+00:00",
+ "areas": [
+  7
+ ],
+ "speakers": [
+  {
+   "key": "1588",
+   "name": "Baroness Keeley",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "chair"
+  },
+  {
+   "key": "1560",
+   "name": "Jeremy Wright",
+   "party": "Con",
+   "seat": "Kenilworth and Southam",
+   "role": "witness"
+  },
+  {
+   "key": "Lorna Woods",
+   "name": "Lorna Woods",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "3986",
+   "name": "Damian Collins",
+   "party": "Conservative",
+   "seat": "Folkestone and Hythe",
+   "role": "witness"
+  },
+  {
+   "key": "4258",
+   "name": "Baroness Kidron",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "witness"
+  },
+  {
+   "key": "The Lord Bishop of Winchester",
+   "name": "The Lord Bishop of Winchester",
+   "party": "",
+   "seat": "",
+   "role": "member"
+  },
+  {
+   "key": "4294",
+   "name": "Lord Holmes of Richmond",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5027",
+   "name": "Lord Tarassenko",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4248",
+   "name": "Viscount Colville of Culross",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "891",
+   "name": "Lord Kirkhope of Harrogate",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4889",
+   "name": "Baroness Fleet",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4160",
+   "name": "Lord Knight of Weymouth",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4990",
+   "name": "Baroness Owen of Alderley Edge",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5391",
+   "name": "Baroness Caine of Kentish Town",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "kind": "evidence",
+ "title": "Communications and Digital Committee: oral evidence from Clare McGlynn, Janaya Walker, Sophie Mortimer and others",
+ "house": "Lords",
+ "date": "2026-11-10",
+ "location": "Communications and Digital Committee",
+ "committee": "Communications and Digital Committee",
+ "session": 18292,
+ "record_url": "https://committees.parliament.uk/oralevidence/18292/html/",
+ "record_label": "Transcript",
+ "event": "0a34445f-8eed-4b83-bb45-2bc9fedbd427",
+ "event_start": "2026-11-10T14:30:41+00:00",
+ "areas": [
+  7
+ ],
+ "speakers": [
+  {
+   "key": "1588",
+   "name": "Baroness Keeley",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "chair"
+  },
+  {
+   "key": "Alexandra Whiston-Dew",
+   "name": "Alexandra Whiston-Dew",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Janaya Walker",
+   "name": "Janaya Walker",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Sophie Mortimer",
+   "name": "Sophie Mortimer",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Clare McGlynn",
+   "name": "Clare McGlynn",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "4238",
+   "name": "Lord Storey",
+   "party": "Liberal Democrat",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "The Lord Bishop of Winchester",
+   "name": "The Lord Bishop of Winchester",
+   "party": "",
+   "seat": "",
+   "role": "member"
+  },
+  {
+   "key": "4160",
+   "name": "Lord Knight of Weymouth",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4990",
+   "name": "Baroness Owen of Alderley Edge",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "891",
+   "name": "Lord Kirkhope of Harrogate",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4889",
+   "name": "Baroness Fleet",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  }
+ ]
+}

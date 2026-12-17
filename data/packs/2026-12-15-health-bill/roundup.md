@@ -1,6 +1,6 @@
 # Health Bill
 
-*Lords, 2026-12-15. [Hansard](https://hansard.parliament.uk/Lords/2026-12-15/debates/71D9EBC5-02AD-4F40-BB94-68CC6FC82E00/) · [Footage](https://parliamentlive.tv/Event/Index/ca95770a-4a17-4c6d-958f-5187b87e29f2). Generated 2026-12-17 11:58.*
+*Lords, 2026-12-15. [Hansard](https://hansard.parliament.uk/Lords/2026-12-15/debates/71D9EBC5-02AD-4F40-BB94-68CC6FC82E00/) · [Footage](https://parliamentlive.tv/Event/Index/ca95770a-4a17-4c6d-958f-5187b87e29f2). Generated 2026-12-17 17:07.*
 
 **Who spoke:** 20 members, 35 contributions; opened by Lord Bradley (Lab).
 
