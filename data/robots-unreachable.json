@@ -9,6 +9,11 @@
   "last": "2026-12-12",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
+ "https://app.parlamento.pt:443": {
+  "first": "2026-12-17",
+  "last": "2026-12-17",
+  "reason": "Remote end closed connection without response"
+ },
  "https://bip.sejmik.kielce.pl": {
   "first": "2026-11-15",
   "last": "2026-12-13",
@@ -36,8 +41,8 @@
  },
  "https://edziennik.gdansk.uw.gov.pl": {
   "first": "2026-12-13",
-  "last": "2026-12-13",
-  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  "last": "2026-12-16",
+  "reason": "<urlopen error timed out>"
  },
  "https://edziennik.rzeszow.uw.gov.pl": {
   "first": "2026-12-13",
@@ -59,6 +64,11 @@
   "last": "2026-12-12",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
+ "https://ogd.parl.apps.be.ch": {
+  "first": "2026-12-17",
+  "last": "2026-12-17",
+  "reason": "<urlopen error timed out>"
+ },
  "https://sapl.al.ma.leg.br": {
   "first": "2026-11-21",
   "last": "2026-12-12",
@@ -66,7 +76,7 @@
  },
  "https://service.salzburg.gv.at": {
   "first": "2026-11-14",
-  "last": "2026-12-09",
+  "last": "2026-12-17",
   "reason": "503"
  },
  "https://sistemas.asamblea.gob.pa": {
@@ -91,7 +101,7 @@
  },
  "https://www.assemblea.emr.it": {
   "first": "2026-12-15",
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "reason": "Remote end closed connection without response"
  },
  "https://www.chrisevansmp.com": {
@@ -101,7 +111,7 @@
  },
  "https://www.cortsvalencianes.es": {
   "first": "2026-11-21",
-  "last": "2026-12-12",
+  "last": "2026-12-17",
   "reason": "<urlopen error timed out>"
  },
  "https://www.dannykruger.org.uk": {
