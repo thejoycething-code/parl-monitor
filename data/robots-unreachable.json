@@ -39,11 +39,6 @@
   "last": "2026-12-13",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
- "https://edziennik.rzeszow.uw.gov.pl": {
-  "first": "2026-12-13",
-  "last": "2026-12-13",
-  "reason": "500"
- },
  "https://legis-api-portal-prd.al.sp.gov.br": {
   "first": "2026-11-22",
   "last": "2026-11-22",
@@ -66,12 +61,12 @@
  },
  "https://service.salzburg.gv.at": {
   "first": "2026-11-14",
-  "last": "2026-12-09",
+  "last": "2026-12-17",
   "reason": "503"
  },
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
-  "last": "2026-12-17",
+  "last": "2026-12-16",
   "reason": "500"
  },
  "https://sjconsulta.csjn.gov.ar": {
