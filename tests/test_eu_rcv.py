@@ -241,3 +241,21 @@ class OldAnnexTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+
+def test_tenth_term_document_title_finds_its_text():
+    """17 December 2026: 'JOINT MOTION FOR A RESOLUTION on the ...' finds the
+    adopted text titled without the document kind."""
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(eu_texts)")}
+    row = {"identifier": "TA-10-2026-0023", "title": "Brutal repression against protesters in Iran",
+           "date": "2026-01-22", "areas": "[8]", "matched_terms": "[]", "tier": 2,
+           "body_read": "2026-12-17", "first_seen": "2026-12-17", "last_seen": "2026-12-17"}
+    row = {k: v for k, v in row.items() if k in cols}
+    conn.execute("INSERT INTO eu_texts ({0}) VALUES ({1})".format(
+        ",".join(row), ",".join("?" * len(row))), list(row.values()))
+    label = ("JOINT MOTION FOR A RESOLUTION on the brutal repression against protesters in Iran"
+             " \u2013 RC-B10-0070/2026 \u2013 \u00a7 3")
+    cls = eu_rcv.classify(conn, TAX, WL, label, "2026-01-22")
+    assert cls is not None and cls[3] == "TA-10-2026-0023"
