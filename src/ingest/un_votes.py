@@ -32,6 +32,9 @@ import re
 from dataclasses import dataclass, field
 
 REPORT_SYMBOL = "A/HRC/{session}/2"
+# Sessions 13 to 15 (2010) numbered their reports after the session's
+# documents, not /2 (17 December 2026).
+EARLY_REPORTS = {13: "A/HRC/13/56", 14: "A/HRC/14/37", 15: "A/HRC/15/60"}
 
 # 17 December 2026: reports before about 2018 print "In favour :" with a
 # space, and a vote with no one against (or no one abstaining) prints no such
@@ -46,7 +49,7 @@ _BLOCK = re.compile(
 # alone on a line ("22/2."), with the vote in brackets after its text
 # ("[Adopted by a recorded vote of 25 to 13 ... Malaysia]") and no L. symbol
 # near it. Such a vote is keyed on the resolution: A/HRC/RES/22/2.
-_RES_HEAD = re.compile(r"\n[ \t]*(\d{1,2})/(\d{1,3})\.[ \t]*\n")
+_RES_HEAD = re.compile(r"\n[ \t]*(\d{1,2})/(\d{1,3})\.?[ \t]*\n")
 # Symbols look like A/HRC/58/L.30/Rev.1 or A/HRC/58/L.6; a trailing full stop
 # is sentence punctuation, not part of the symbol.
 _SYMBOL = re.compile(r"A/HRC/\d+/L\.\d+(?:/Rev\.\d+)?")
@@ -152,6 +155,6 @@ def parse_votes(text, symbol_pattern=_SYMBOL):
 def fetch_session_votes(client, session, un_docs):
     """Votes from one HRC session report. un_docs is passed in to avoid a
     circular import and to keep the fetch/parse split testable."""
-    symbol = REPORT_SYMBOL.format(session=session)
+    symbol = EARLY_REPORTS.get(int(session)) or REPORT_SYMBOL.format(session=session)
     text = un_docs.document_text(client, symbol, layout=True)
     return parse_votes(text), symbol

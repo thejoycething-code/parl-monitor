@@ -100,6 +100,12 @@ class OldLayoutTests(unittest.TestCase):
         self.assertEqual(v.abstaining[-1], "Malaysia")
 
 
+    def test_early_reports_use_their_own_symbol_and_bare_headings(self):
+        self.assertEqual(un_votes.EARLY_REPORTS[14], "A/HRC/14/37")
+        text = OLD_LAYOUT.replace("22/2.", "22/2")
+        self.assertEqual(un_votes.parse_votes(text)[0].draft, "A/HRC/RES/22/2")
+
+
 if __name__ == "__main__":
     unittest.main()
 
