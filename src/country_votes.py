@@ -923,6 +923,11 @@ GROUND = {
     "ie": "SELECT bill_key, areas, triage_score FROM ie_bills",
     "au": "SELECT bill_id, areas, triage_score FROM au_bills "
           "WHERE parliament = (SELECT MAX(parliament) FROM au_bills)",
+    # Canada (17 December 2026, Chris's "Known problems" list: C-41 missing
+    # from the Bills page): every bill of the current session on our ground,
+    # not only the watchlist's. LEGISinfo bills carry no triage score.
+    "ca": "SELECT bill_key, areas, NULL FROM ca_bills "
+          "WHERE parliament * 100 + session = (SELECT MAX(parliament * 100 + session) FROM ca_bills)",
     "de": "SELECT vorgang_id, areas, triage_score FROM de_vorgaenge "
           "WHERE vorgangstyp = 'Gesetzgebung' AND wahlperiode = "
           "(SELECT MAX(wahlperiode) FROM de_vorgaenge WHERE vorgangstyp = 'Gesetzgebung')",
@@ -1147,6 +1152,8 @@ def timelines(conn, cc, today, config_dir=None):
     extra = eu_texts(conn) if cc == "eu" else {}
     if cc == "sk":
         ground = sk_slovlex(conn, bills, wl)
+    elif cc == "ca":
+        ground = ground_bills(conn, cc)
     for key, evs in (eu_events(conn) if cc == "eu" else {}).items():
         extra.setdefault(key, []).extend(evs)
     conn.row_factory = sqlite3.Row
@@ -1174,7 +1181,8 @@ def timelines(conn, cc, today, config_dir=None):
         keys += [k for k in list(ground) + voted if k not in set(keys)]
         keys = list(dict.fromkeys(keys))
     elif ground:
-        # Slovakia: the bills on our ground Slov-Lex follows (sk_slovlex above).
+        # Slovakia: the bills on our ground Slov-Lex follows (sk_slovlex above);
+        # Canada: the current session's bills on our ground (GROUND).
         keys = list(dict.fromkeys(keys + list(ground)))
     out = []
     for key in keys:
@@ -1239,8 +1247,46 @@ def timelines(conn, cc, today, config_dir=None):
             "stage_date": ce.day(row[3]) if row and row[3] else None,
             "upcoming": [e for e in dated if e[0] > today],
             "events": dated, "last": dated[-1][0]})
+    if cc == "ca":
+        ca_status(conn, out)
     out.sort(key=lambda b: (b["last"], b["key"]), reverse=True)
     return out
+
+
+CA_DEFEATED = re.compile(r"\bdefeated\b|\bnegatived\b", re.I)
+
+
+def ca_status(conn, out):
+    """Canada's bills as LEGISinfo has them now (17 December 2026, Chris's
+    "Known problems" list). The stage shown is LEGISinfo's current status
+    ("At consideration in committee in the House of Commons"), not the last
+    stage completed. A bill LEGISinfo calls defeated ends on its last recorded
+    vote (else its last stage). A bill of an earlier session that never had
+    Royal Assent died on the Order Paper: it ends on that session's last
+    sitting in the store, so it is never shown as live."""
+    rows = {str(k): (st, ls) for k, st, ls in mp._rows(conn, "SELECT bill_key, status, last_stage FROM ca_bills")}
+    last_sitting = {"{0}-{1}".format(p, s): d for p, s, d in mp._rows(
+        conn, "SELECT parliament, session, MAX(date) FROM ca_sittings GROUP BY parliament, session")}
+    current = max(last_sitting, key=lambda k: tuple(int(x) for x in k.split("-")), default=None)
+    for b in out:
+        status, last_stage = rows.get(b["key"], (None, None))
+        if status and not CA_DEFEATED.search(status):
+            b["stage"] = ce.clean(status)
+        elif last_stage and not b.get("stage"):
+            b["stage"] = ce.clean(last_stage)
+        ended = any(e[1] == "end" for e in b["events"])
+        session = b["key"].split("/", 1)[0]
+        end = None
+        if not ended and status and CA_DEFEATED.search(status):
+            votes = [e[0] for e in b["events"] if e[1] == "vote"]
+            end = ((votes or [b.get("stage_date") or b["last"]])[-1], "end", "Defeated", None)
+            b["stage"] = "Defeated"
+        elif not ended and current and session != current and session in last_sitting:
+            end = (ce.day(last_sitting[session]), "end",
+                   "Died on the Order Paper when the session ended", None)
+        if end:
+            b["events"] = sorted(set(b["events"]) | {end}, key=lambda e: (e[0], e[1], e[2]))
+            b["last"] = max(b["last"], end[0])
 
 
 def bill_divisions(conn, cc, key, wl):
