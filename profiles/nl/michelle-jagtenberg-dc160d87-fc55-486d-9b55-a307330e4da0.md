@@ -79,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **vaste commissie voor Binnenlandse Zaken**: took part in 3 of 19 debate(s), 2026-05-21 to 2026-12-14.
 - **vaste commissie voor Defensie**: took part in 9 of 11 debate(s), 2026-04-13 to 2026-10-29.
-- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 6 debate(s), 2026-04-23 to 2026-09-03.
+- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 7 debate(s), 2026-04-23 to 2026-12-16.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

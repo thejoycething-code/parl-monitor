@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 3 of 25 debate(s), 2026-03-04 to 2026-12-09.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 2 of 23 debate(s), 2026-05-21 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 2 of 24 debate(s), 2026-05-21 to 2026-12-16.
 - **vaste commissie voor Financiën**: took part in 7 of 20 debate(s), 2026-03-04 to 2026-12-03.
 - **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 14 debate(s), 2026-03-11 to 2026-12-07.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 0 of 3 debate(s), 2026-11-24 to 2026-12-09.

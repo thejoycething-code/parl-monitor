@@ -27,11 +27,11 @@ Group spells, as the source dates them: PvdA (20 September 2012 to 22 March 2017
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-27; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (947)
+## Votes on our ground (950)
 
 Recorded positions (26): “Tegen” 16, “Voor” 10.
-DERIVED positions (921, from the group's vote, X5; not recorded per member): “Voor” 545, “Tegen” 376.
-By area (every vote): abortion: “Tegen” 31, “Voor” 31; assisted dying: “Voor” 36, “Tegen” 23; gender medicine and children: “Tegen” 10, “Voor” 8; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 63, “Tegen” 29; parental rights and education: “Voor” 68, “Tegen” 33; free speech and civil liberties: “Voor” 90, “Tegen” 88; religious freedom: “Voor” 63, “Tegen” 56; marriage and family: “Voor” 71, “Tegen” 57; surrogacy and embryology: “Voor” 27, “Tegen” 26; prostitution and trafficking: “Voor” 107, “Tegen” 54; organ donation: “Voor” 16, “Tegen” 3.
+DERIVED positions (924, from the group's vote, X5; not recorded per member): “Voor” 546, “Tegen” 378.
+By area (every vote): abortion: “Tegen” 31, “Voor” 31; assisted dying: “Voor” 36, “Tegen” 23; gender medicine and children: “Tegen” 10, “Voor” 8; conversion practices: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 63, “Tegen” 29; parental rights and education: “Voor” 69, “Tegen” 34; free speech and civil liberties: “Voor” 90, “Tegen” 88; religious freedom: “Voor” 63, “Tegen” 56; marriage and family: “Voor” 71, “Tegen” 57; surrogacy and embryology: “Voor” 28, “Tegen” 26; prostitution and trafficking: “Voor” 107, “Tegen” 55; organ donation: “Voor” 16, “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 26, against it 0.
 With us or against us, on the 20 recorded vote(s) with a verdict: with us 3, against us 17 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,7 +60,7 @@ The latest 20:
 | 8 Dec 2026 | Tegen (DERIVED) | PRO (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 21 over het schrappen van de derde-generatieregel; on: Intrekking van…](https://www.tweedekamer.nl/zoeken?qry=2026Z25478) · bill's areas | free speech and civil liberties, tier 2 |
 | 8 Dec 2026 | Tegen (DERIVED) | PRO (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 20 over het doen niet vervallen van de bevoegdheid verkrijging of ver…](https://www.tweedekamer.nl/zoeken?qry=2026Z25477) · bill's areas | free speech and civil liberties, tier 2 |
 
-927 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+930 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 6 of 28 debate(s), 2025-12-15 to 2026-12-09.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 9 of 26 debate(s), 2026-03-26 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 9 of 27 debate(s), 2026-03-26 to 2026-12-16.
 - **vaste commissie voor Financiën**: took part in 0 of 25 debate(s), 2025-11-19 to 2026-12-03.
 - **vaste commissie voor Justitie en Veiligheid**: took part in 2 of 23 debate(s), 2026-06-23 to 2026-12-09.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 19 debate(s), 2026-03-12 to 2026-11-19.

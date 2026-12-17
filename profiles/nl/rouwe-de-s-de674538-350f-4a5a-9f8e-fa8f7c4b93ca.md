@@ -23,11 +23,11 @@ Group spells, as the source dates them: CDA (1 March 2007 to 19 May 2015).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (249)
+## Votes on our ground (250)
 
 Recorded positions (5): “Niet deelgenomen” 4, “Voor” 1.
-DERIVED positions (244, from the group's vote, X5; not recorded per member): “Voor” 125, “Tegen” 119.
-By area (every vote): abortion: “Tegen” 9, “Voor” 4; assisted dying: “Voor” 18, “Tegen” 10; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Tegen” 11, “Voor” 6; parental rights and education: “Tegen” 12, “Voor” 12; free speech and civil liberties: “Tegen” 4, “Voor” 3; religious freedom: “Voor” 16, “Tegen” 12, “Niet deelgenomen” 3; marriage and family: “Tegen” 43, “Voor” 33, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 30, “Tegen” 22; organ donation: “Voor” 3, “Tegen” 1.
+DERIVED positions (245, from the group's vote, X5; not recorded per member): “Voor” 125, “Tegen” 120.
+By area (every vote): abortion: “Tegen” 9, “Voor” 4; assisted dying: “Voor” 18, “Tegen” 10; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Tegen” 11, “Voor” 6; parental rights and education: “Tegen” 12, “Voor” 12; free speech and civil liberties: “Tegen” 4, “Voor” 3; religious freedom: “Voor” 16, “Tegen” 12, “Niet deelgenomen” 3; marriage and family: “Tegen” 43, “Voor” 33, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 30, “Tegen” 23; organ donation: “Voor” 3, “Tegen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -36,6 +36,7 @@ The latest 20:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 28 Apr 2015 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Gewijzigde motie van het lid Dik-Faber c.s. (t.v.v. 29247, nr. 205) over palliatieve zorg voor ernstig zieke kinderen](https://www.tweedekamer.nl/zoeken?qry=2015Z07777) | assisted dying, tier 2 |
+| 22 Apr 2015 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Pechtold over pleiten voor een Europese missie](https://www.tweedekamer.nl/zoeken?qry=2015Z07480) · bill's areas · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 17 Mar 2015 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Segers c.s. over het veroordelen van de aanslagen op religieuze minderheden in Pakistan](https://www.tweedekamer.nl/zoeken?qry=2015Z04661) · their vote meant: a Yes vote backed the motion by Segers and colleagues condemning attacks on religious minorities in Pakistan (read by the free session judge) | religious freedom, tier 1 |
 | 3 Mar 2015 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Amendement van de leden Van der Burg en Van Nispen ter vervanging van nr. 9 dat regelt dat de leden van de Raad voor strafrechtstoepassing…](https://www.tweedekamer.nl/zoeken?qry=2015Z03287) | parental rights and education, tier 2 |
 | 3 Mar 2015 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Vaststelling van een nieuwe Instellingswet Raad voor strafrechtstoepassing en jeugdbescherming (Instellingswet Raad voor strafrechtstoepass…](https://www.tweedekamer.nl/zoeken?qry=2014Z11829) | parental rights and education, tier 2 |
@@ -54,9 +55,8 @@ The latest 20:
 | 14 Oct 2014 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Siderius over dubbel ouderschapsverlof](https://www.tweedekamer.nl/zoeken?qry=2014Z17754) | marriage and family, tier 2 |
 | 14 Oct 2014 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Siderius over de opname van ouderschapsverlof](https://www.tweedekamer.nl/zoeken?qry=2014Z17753) | marriage and family, tier 2 |
 | 14 Oct 2014 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Amendement van het lid Siderius dat regelt dat de leeftijdsgrens van het kind voor de opname van ouderschapsverlof wordt verhoogd naar zest…](https://www.tweedekamer.nl/zoeken?qry=2014Z17647) | marriage and family, tier 2 |
-| 7 Oct 2014 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Gewijzigde motie van het lid Straus c.s. (t.v.v. 31135 nr. 44) over de ongelijkheid tussen openbaar en bijzonder onderwijs](https://www.tweedekamer.nl/zoeken?qry=2014Z17424) · their vote meant: no meant opposing the amended motion on inequality between public and privately governed schools (read by the free session judge) | parental rights and education, tier 1 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

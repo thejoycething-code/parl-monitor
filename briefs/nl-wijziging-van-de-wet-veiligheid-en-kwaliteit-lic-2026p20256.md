@@ -11,7 +11,7 @@
 | Campaign Name | [CAMPAIGNER: campaign name, English, max 60 characters, CitizenGO framing] |
 | Campaigner | cjoyce@citizengo.net |
 | Date of Submission | (set by Zapier when the form is submitted) |
-| Urgency | Urgent |
+| Urgency | Non-Urgent |
 | List | NL BE |
 | Sub-List |  |
 | Notes | Drafted with brief builder, see Builder tab · NOT READY: awaiting sign-off |
@@ -29,18 +29,18 @@ Other
 
 ### ✏️ Main Purposes
 
-Political Impact: a named deciding body and a key date in the record.
+[CAMPAIGNER: no decision date in the record: confirm the purpose]
 
 ### 🔒 Background / Context
 
-What: Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening). Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-12-17). What's next: on the agenda of the Tweede Kamer on 2026-12-17. Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening). Who: [CAMPAIGNER: who brought it]. The decision lies with the Tweede Kamer. Where it stands: Gepland (last recorded event: 2026-12-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening) (2026P20256)
 - Who: [CAMPAIGNER: who brought it]; Tweede Kamer
 - Stage: Gepland (2026-12-17)
-- Next date: 2026-12-17
+- Next date: none published
 - 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Tweede Kamer: VVD 137, CDA 89, PvdA 78, D66 73, PVV 60, SP 44, NSC 28, GroenLinks 24, PRO 20, ChristenUnie 16, FVD 12, GroenLinks-PvdA 12, JA21 11, PvdD 11, BBB 10, SGP 7, Groep Markuszower 7, 50PLUS 7, DENK 6, Volt 3, Groep Van Haga 3, GrBvK 2, Lid Keijzer 1, Fractie Den Haan 1, BIJ1 1, Gündoğan 1, Van Kooten-Arissen 1, Krol 1, Van Vliet 1, Klein 1, Houwers 1, Brinkman 1, Verdonk 1, Nieuw Sociaal Contract 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
@@ -50,7 +50,7 @@ Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nob
 
 ### ✏️ Estimated date for Delivering Signatures
 
-2026-12-15 (two working days before 2026-12-17)
+2026-12-29 (estimate: launch plus 21 days; the record publishes no key date)
 Method:
 1. emails to the Kamerleden during the campaign, one per signature
 2. on the delivery date, each member receives the number of signatures from their own constituency
@@ -58,11 +58,11 @@ Method:
 
 ### ✏️ Ideas for eventual Offline Actions
 
-1. **Handover.** A photographed delivery of the signatures at the Tweede Kamer on 2026-12-15. Cost: €. Owner: Media Campaigner.
-2. **Constituency letters.** Supporters write to their own Kamerleden in the week before 2026-12-15. Cost: €. Owner: Media Campaigner.
+1. **Handover.** A photographed delivery of the signatures at the Tweede Kamer on 2026-12-29. Cost: €. Owner: Media Campaigner.
+2. **Constituency letters.** Supporters write to their own Kamerleden in the week before 2026-12-29. Cost: €. Owner: Media Campaigner.
 3. **Press conference.** With allied experts on the day of the handover, in front of the Tweede Kamer. Cost: €€. Owner: Media Campaigner.
-4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-12-15. Cost: €€. Owner: Media Campaigner.
-5. **Vigil.** Near the Tweede Kamer on the eve of 2026-12-15, where it fits the list. Cost: €. Owner: Media Campaigner.
+4. **Geo-targeted ads.** In the constituencies of the undecided members, in the last two weeks before 2026-12-29. Cost: €€. Owner: Media Campaigner.
+5. **Vigil.** Near the Tweede Kamer on the eve of 2026-12-29, where it fits the list. Cost: €. Owner: Media Campaigner.
 
 ### 🔒 Petitions related TIM project (Targeting Inactive Members)
 
@@ -111,10 +111,7 @@ All members of the Tweede Kamer (Kamerleden).
 
 ### ✏️ Why is it urgent that we take action now?
 
-1. **Launch (Gepland).** The Tweede Kamer takes it up in 9 days.
-2. **Mid-campaign.** 4 days left before the Tweede Kamer decides.
-3. **Final week.** One week before the Tweede Kamer decides.
-4. **Final 48 hours.** Two days before the vote.
+[CAMPAIGNER: why act now: the record publishes no date, and no deadline may be invented]
 
 ### ✏️ Describe a bad outcome if we do not win this campaign:
 
@@ -165,15 +162,16 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the NL store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `2026P20256`, https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=142ed184-1d31-4622-8cd3-5778e3594559, areas 13 (organ donation).
 - Store takeaway: vaste commissie voor Volksgezondheid, Welzijn en Sport, Thu 17 Dec at 10:15; 2026Z27077
-- Key dates: introduced 2026-12-17; last recorded event 2026-12-17; next 2026-12-17 (official agenda, 14 days away).
-- Launch window: earliest 2026-12-08, latest 2026-12-01; delivery 2026-12-15. Working days skip weekends only; the country's public holidays are not checked. URGENT: the key date is too close for a normal run.
+- Key dates: introduced 2026-12-17; last recorded event 2026-12-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Launch window: earliest 2026-12-08; delivery 2026-12-29 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `2026P20256`. Add a `bill_directions` line (direction with/against, why) to config/nl_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc nl --confirm-direction 2026P20256 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Dutch (Netherlands).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
-- Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
+- Campaigner checklist (cells holding [CAMPAIGNER: ...]): Background / Context; Campaign Name; Main Purposes; Petitions related TIM project; Who is the petition addressed to?; What are we asking for in the petition?; What is happening that we are responding to?; Why would they listen to us?; What is the key point of injustice; Why is it urgent that we take action now?; Which sources do you want to include?; What should the image look like?; What are some arguments; Describe a bad outcome; Describe a good outcome; RF#1 comment; RF#2 comment; RF#3 comment; RF#4/1 comment.
 
 Changelog:
 
 - 2026-12-03 tools/country_briefs.py drafted every cell
 - 2026-12-14 tools/country_briefs.py refreshed by the builder
+- 2026-12-17 tools/country_briefs.py refreshed by the builder

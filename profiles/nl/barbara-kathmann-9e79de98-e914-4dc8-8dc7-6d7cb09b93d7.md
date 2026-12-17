@@ -83,9 +83,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 0 of 38 debate(s) as a substitute (Plv. lid), 2025-12-18 to 2026-12-09.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 2 of 23 debate(s), 2025-12-17 to 2026-12-14.
 - **vaste commissie voor Defensie**: took part in 0 of 13 debate(s), 2025-11-26 to 2026-10-29.
-- **vaste commissie voor Digitale Zaken**: took part in 10 of 10 debate(s), 2026-04-08 to 2026-12-10.
-- **vaste commissie voor Economische Zaken**: took part in 0 of 10 debate(s), 2025-12-18 to 2026-11-18.
-- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 7 debate(s), 2026-02-12 to 2026-09-03.
+- **vaste commissie voor Digitale Zaken**: took part in 11 of 11 debate(s), 2026-04-08 to 2026-12-16.
+- **vaste commissie voor Economische Zaken**: took part in 1 of 11 debate(s), 2025-12-18 to 2026-12-16.
+- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 8 debate(s), 2026-02-12 to 2026-12-16.
 - **vaste commissie voor Europese Zaken**: took part in 0 of 4 debate(s), 2026-03-31 to 2026-11-26.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

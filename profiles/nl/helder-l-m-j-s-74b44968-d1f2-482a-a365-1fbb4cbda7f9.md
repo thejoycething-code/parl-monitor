@@ -28,11 +28,11 @@ Group spells, as the source dates them: PVV (17 June 2010 to 31 August 2023); BB
 - surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1192)
+## Votes on our ground (1195)
 
 Recorded positions (21): “Tegen” 13, “Niet deelgenomen” 6, “Voor” 2.
-DERIVED positions (1171, from the group's vote, X5; not recorded per member): “Voor” 610, “Tegen” 561.
-By area (every vote): abortion: “Tegen” 61, “Voor” 61, “Niet deelgenomen” 4; assisted dying: “Voor” 53, “Tegen” 29; gender medicine and children: “Tegen” 18, “Voor” 14; conversion practices: “Voor” 2, “Tegen” 1; sex-based rights: “Tegen” 66, “Voor” 41; parental rights and education: “Voor” 73, “Tegen” 65; free speech and civil liberties: “Tegen” 83, “Voor” 76, “Niet deelgenomen” 1; religious freedom: “Voor” 81, “Tegen” 75; marriage and family: “Voor” 113, “Tegen” 89, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 18, “Tegen” 12; prostitution and trafficking: “Tegen” 97, “Voor” 95; organ donation: “Voor” 10, “Tegen” 8.
+DERIVED positions (1174, from the group's vote, X5; not recorded per member): “Voor” 611, “Tegen” 563.
+By area (every vote): abortion: “Tegen” 61, “Voor” 61, “Niet deelgenomen” 4; assisted dying: “Voor” 53, “Tegen” 29; gender medicine and children: “Tegen” 18, “Voor” 14; conversion practices: “Voor” 2, “Tegen” 1; sex-based rights: “Tegen” 66, “Voor” 41; parental rights and education: “Voor” 74, “Tegen” 66; free speech and civil liberties: “Tegen” 83, “Voor” 76, “Niet deelgenomen” 1; religious freedom: “Voor” 81, “Tegen” 75; marriage and family: “Voor” 113, “Tegen” 89, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 18, “Tegen” 13; prostitution and trafficking: “Tegen” 98, “Voor” 95; organ donation: “Voor” 10, “Tegen” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 13, against it 1.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 2, against us 10 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -61,7 +61,7 @@ The latest 20:
 | 28 Jan 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Gewijzigde motie van het lid Van der Werf c.s. over boa's nationaal handelingsbevoegd maken onder de Wet seksuele misdrijven (t.v.v. 36395-…](https://www.tweedekamer.nl/zoeken?qry=2025Z01191) | prostitution and trafficking, tier 2 |
 | 28 Jan 2025 | Voor (DERIVED) | BBB (group's vote on the day, X5) | [Motie van het lid Eerdmans over met de hogeronderwijsinstellingen een plan maken met daarin concrete maatregelen die elke instelling afzond…](https://www.tweedekamer.nl/zoeken?qry=2025Z01167) · their vote meant: a Yes vote backed Eerdmans' motion asking higher education institutions to draw up plans with concrete measures, each institution taking its own, to strengthen academic freedom (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-1172 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1175 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

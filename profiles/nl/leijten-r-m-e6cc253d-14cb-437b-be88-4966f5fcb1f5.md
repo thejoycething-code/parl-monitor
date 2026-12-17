@@ -28,11 +28,11 @@ Group spells, as the source dates them: SP (30 November 2006 to 5 February 2014)
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (959)
+## Votes on our ground (962)
 
 Recorded positions (16): “Voor” 9, “Tegen” 7.
-DERIVED positions (943, from the group's vote, X5; not recorded per member): “Voor” 734, “Tegen” 209.
-By area (every vote): abortion: “Voor” 82, “Tegen” 25; assisted dying: “Voor” 54, “Tegen” 11; gender medicine and children: “Voor” 19, “Tegen” 3; conversion practices: “Voor” 3; sex-based rights: “Voor” 65, “Tegen” 15; parental rights and education: “Voor” 79, “Tegen” 28; free speech and civil liberties: “Voor” 101, “Tegen” 23; religious freedom: “Voor” 77, “Tegen” 59; marriage and family: “Voor” 140, “Tegen” 28; surrogacy and embryology: “Voor” 20, “Tegen” 6; prostitution and trafficking: “Voor” 123, “Tegen” 23; organ donation: “Voor” 18, “Tegen” 2.
+DERIVED positions (946, from the group's vote, X5; not recorded per member): “Voor” 736, “Tegen” 210.
+By area (every vote): abortion: “Voor” 82, “Tegen” 25; assisted dying: “Voor” 54, “Tegen” 11; gender medicine and children: “Voor” 19, “Tegen” 3; conversion practices: “Voor” 3; sex-based rights: “Voor” 65, “Tegen” 15; parental rights and education: “Voor” 80, “Tegen” 29; free speech and civil liberties: “Voor” 101, “Tegen” 23; religious freedom: “Voor” 77, “Tegen” 59; marriage and family: “Voor” 140, “Tegen” 28; surrogacy and embryology: “Voor” 21, “Tegen” 6; prostitution and trafficking: “Voor” 124, “Tegen” 23; organ donation: “Voor” 18, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 16, against it 0.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 3, against us 8 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -61,7 +61,7 @@ The latest 20:
 | 9 May 2023 | Voor (DERIVED) | SP (group's vote on the day, X5) | [Motie van het lid Bikker over verkennen wat andere landen met een verbod op anonieme donatie doen om activiteiten van buitenlandse klinieke…](https://www.tweedekamer.nl/zoeken?qry=2023Z06570) · bill's areas · their vote meant: voting Yes adopted the motion asking the government to explore what countries that ban anonymous donation do to limit foreign clinics' activities (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 9 May 2023 | Voor (DERIVED) | SP (group's vote on the day, X5) | [Motie van het lid Paulusma over in kaart brengen welke redenen ten grondslag liggen aan de tekorten aan geslachtsceldonoren](https://www.tweedekamer.nl/zoeken?qry=2023Z06568) · bill's areas · their vote meant: voting Yes adopted the motion asking for the reasons behind shortages of sperm and egg donors to be mapped out (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-939 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+942 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (3)
 

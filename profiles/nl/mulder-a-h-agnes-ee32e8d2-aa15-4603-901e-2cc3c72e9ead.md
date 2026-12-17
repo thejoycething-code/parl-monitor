@@ -17,11 +17,11 @@ Group spells, as the source dates them: CDA (20 September 2012 to 9 May 2023).
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (845)
+## Votes on our ground (848)
 
 Recorded positions (11): “Tegen” 7, “Voor” 3, “Niet deelgenomen” 1.
-DERIVED positions (834, from the group's vote, X5; not recorded per member): “Voor” 445, “Tegen” 389.
-By area (every vote): abortion: “Tegen” 49, “Voor” 49; assisted dying: “Voor” 29, “Tegen” 16; gender medicine and children: “Voor” 14, “Tegen” 10; conversion practices: “Voor” 2, “Tegen” 1; sex-based rights: “Voor” 40, “Tegen” 36; parental rights and education: “Voor” 49, “Tegen” 40; free speech and civil liberties: “Tegen” 69, “Voor” 44; religious freedom: “Tegen” 64, “Voor” 59, “Niet deelgenomen” 1; marriage and family: “Voor” 89, “Tegen” 82; surrogacy and embryology: “Tegen” 13, “Voor” 12; prostitution and trafficking: “Voor” 76, “Tegen” 26; organ donation: “Voor” 10, “Tegen” 8.
+DERIVED positions (837, from the group's vote, X5; not recorded per member): “Voor” 446, “Tegen” 391.
+By area (every vote): abortion: “Tegen” 49, “Voor” 49; assisted dying: “Voor” 29, “Tegen” 16; gender medicine and children: “Voor” 14, “Tegen” 10; conversion practices: “Voor” 2, “Tegen” 1; sex-based rights: “Voor” 40, “Tegen” 36; parental rights and education: “Voor” 50, “Tegen” 41; free speech and civil liberties: “Tegen” 69, “Voor” 44; religious freedom: “Tegen” 64, “Voor” 59, “Niet deelgenomen” 1; marriage and family: “Voor” 89, “Tegen” 82; surrogacy and embryology: “Tegen” 13, “Voor” 13; prostitution and trafficking: “Voor” 76, “Tegen” 27; organ donation: “Voor” 10, “Tegen” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 21 Feb 2023 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Gewijzigde motie van het lid Omtzigt c.s. over in het Reglement van Orde een amenderende motie op Europese voorstellen toevoegen als instru…](https://www.tweedekamer.nl/zoeken?qry=2023Z03005) · bill's areas · their vote meant: to reject that motion, so the Standing Orders are not changed to allow amending motions on European proposals (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 21 Feb 2023 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Gewijzigde motie van het lid Drost over de Europese voorstellen inzake digitalisering scherper en krititscher toetsen aan uitgangspunten al…](https://www.tweedekamer.nl/zoeken?qry=2023Z02944) · bill's areas · their vote meant: to adopt a motion asking for stricter scrutiny of EU digitisation proposals against principles such as voluntariness, control of one's own data and transparency (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-825 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+828 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (6)
 

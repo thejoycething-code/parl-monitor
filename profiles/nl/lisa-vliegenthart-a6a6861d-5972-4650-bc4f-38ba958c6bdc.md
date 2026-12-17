@@ -68,7 +68,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 14 of 31 debate(s), 2026-02-02 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 15 of 32 debate(s), 2026-02-02 to 2026-12-16.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 0 of 24 debate(s), 2025-12-17 to 2026-12-09.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 19 debate(s), 2026-03-12 to 2026-11-19.
 - **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 15 debate(s), 2026-01-14 to 2026-12-09.

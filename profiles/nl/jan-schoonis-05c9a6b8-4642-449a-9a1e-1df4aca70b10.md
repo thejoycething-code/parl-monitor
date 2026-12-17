@@ -84,8 +84,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **vaste commissie voor Financiën**: took part in 6 of 19 debate(s), 2026-03-11 to 2026-12-03.
 - **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 17 debate(s), 2026-03-09 to 2026-11-26.
 - **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 15 debate(s), 2026-01-14 to 2026-12-09.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 12 debate(s), 2026-01-29 to 2026-12-10.
-- **vaste commissie voor Economische Zaken**: took part in 3 of 10 debate(s), 2025-12-18 to 2026-11-18.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 13 debate(s), 2026-01-29 to 2026-12-16.
+- **vaste commissie voor Economische Zaken**: took part in 3 of 11 debate(s), 2025-12-18 to 2026-12-16.
 - **vaste commissie voor Europese Zaken**: took part in 0 of 4 debate(s), 2026-03-31 to 2026-11-26.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

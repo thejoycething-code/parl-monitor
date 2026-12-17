@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 19 debate(s), 2026-03-12 to 2026-11-19.
 - **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 1 of 17 debate(s), 2026-03-09 to 2026-11-26.
 - **vaste commissie voor Defensie**: took part in 1 of 13 debate(s), 2025-11-26 to 2026-10-29.
-- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 7 debate(s), 2026-02-12 to 2026-09-03.
+- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 8 debate(s), 2026-02-12 to 2026-12-16.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 2 debate(s) (not a member), 2026-07-01 to 2026-09-08.
 - **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 2 debate(s) (not a member), 2026-03-25 to 2026-11-05.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 1 debate(s) (not a member), 2026-10-15 to 2026-10-15.

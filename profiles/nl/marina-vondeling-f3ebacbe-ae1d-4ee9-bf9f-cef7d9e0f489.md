@@ -76,7 +76,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 - **vaste commissie voor Asiel en Migratie**: took part in 17 of 17 debate(s), 2025-12-09 to 2026-12-14.
 - **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 14 debate(s), 2026-03-11 to 2026-12-07.
 - **vaste commissie voor Defensie**: took part in 0 of 13 debate(s), 2025-11-26 to 2026-10-29.
-- **vaste commissie voor Economische Zaken**: took part in 0 of 10 debate(s), 2025-12-18 to 2026-11-18.
+- **vaste commissie voor Economische Zaken**: took part in 0 of 11 debate(s), 2025-12-18 to 2026-12-16.
 - **vaste commissie voor Europese Zaken**: took part in 0 of 4 debate(s), 2026-03-31 to 2026-11-26.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

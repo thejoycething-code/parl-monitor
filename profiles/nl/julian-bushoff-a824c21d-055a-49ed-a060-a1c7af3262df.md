@@ -70,13 +70,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 9 of 31 debate(s), 2026-02-02 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 9 of 32 debate(s), 2026-02-02 to 2026-12-16.
 - **vaste commissie voor Financiën**: took part in 12 of 25 debate(s), 2025-11-19 to 2026-12-03.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 0 of 24 debate(s), 2025-12-17 to 2026-12-09.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 3 of 23 debate(s), 2025-12-17 to 2026-12-14.
 - **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 18 debate(s) as a substitute (Plv. lid), 2025-12-09 to 2026-12-07.
 - **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 15 debate(s) as a substitute (Plv. lid), 2026-01-14 to 2026-12-09.
-- **vaste commissie voor Economische Zaken**: took part in 0 of 10 debate(s), 2025-12-18 to 2026-11-18.
+- **vaste commissie voor Economische Zaken**: took part in 0 of 11 debate(s), 2025-12-18 to 2026-12-16.
 - **vaste commissie voor Europese Zaken**: took part in 0 of 4 debate(s), 2026-03-31 to 2026-11-26.
 - **vaste commissie voor Asiel en Migratie**: took part in 2 debate(s) (not a member), 2026-06-11 to 2026-09-10.
 

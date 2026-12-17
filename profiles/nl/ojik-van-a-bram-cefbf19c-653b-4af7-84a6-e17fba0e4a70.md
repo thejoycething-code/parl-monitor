@@ -17,11 +17,11 @@ Group spells, as the source dates them: GL (21 April 1993 to 16 May 1994); GL (2
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (481)
+## Votes on our ground (482)
 
 Recorded positions (3): “Voor” 2, “Tegen” 1.
-DERIVED positions (478, from the group's vote, X5; not recorded per member): “Voor” 374, “Tegen” 104.
-By area (every vote): abortion: “Voor” 56, “Tegen” 5; assisted dying: “Voor” 24; gender medicine and children: “Voor” 14, “Tegen” 3; conversion practices: “Voor” 3; sex-based rights: “Voor” 48, “Tegen” 7; parental rights and education: “Voor” 49, “Tegen” 10; free speech and civil liberties: “Voor” 25, “Tegen” 8; religious freedom: “Voor” 39, “Tegen” 37; marriage and family: “Voor” 83, “Tegen” 32; surrogacy and embryology: “Voor” 7, “Tegen” 4; prostitution and trafficking: “Voor” 45, “Tegen” 4; organ donation: “Voor” 7.
+DERIVED positions (479, from the group's vote, X5; not recorded per member): “Voor” 375, “Tegen” 104.
+By area (every vote): abortion: “Voor” 56, “Tegen” 5; assisted dying: “Voor” 24; gender medicine and children: “Voor” 14, “Tegen” 3; conversion practices: “Voor” 3; sex-based rights: “Voor” 48, “Tegen” 7; parental rights and education: “Voor” 49, “Tegen” 10; free speech and civil liberties: “Voor” 25, “Tegen” 8; religious freedom: “Voor” 39, “Tegen” 37; marriage and family: “Voor” 83, “Tegen” 32; surrogacy and embryology: “Voor” 7, “Tegen” 4; prostitution and trafficking: “Voor” 46, “Tegen” 4; organ donation: “Voor” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 25 Feb 2021 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Van den Berge over vervolgonderzoek naar voor- en nadelen van invoering van eenvoudige adoptie (t…](https://www.tweedekamer.nl/zoeken?qry=2021Z03535) | marriage and family, tier 2 |
 | 11 Feb 2021 | Voor (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid Van Toorenburg c.s. over verlagen van de drempel voor grootouders om tot omgang te kunnen verzoeken](https://www.tweedekamer.nl/zoeken?qry=2021Z03019) · bill's areas | marriage and family, tier 2 |
 
-461 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+462 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (5)
 

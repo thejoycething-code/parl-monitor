@@ -25,11 +25,11 @@ Group spells, as the source dates them: GL (17 June 2010 to 19 September 2012); 
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (465)
+## Votes on our ground (468)
 
 Recorded positions (8): “Voor” 5, “Tegen” 3.
-DERIVED positions (457, from the group's vote, X5; not recorded per member): “Voor” 333, “Tegen” 124.
-By area (every vote): abortion: “Voor” 21, “Tegen” 8; assisted dying: “Voor” 32, “Tegen” 11; gender medicine and children: “Voor” 4; sex-based rights: “Voor” 22, “Tegen” 1; parental rights and education: “Voor” 27, “Tegen” 14; free speech and civil liberties: “Voor” 56, “Tegen” 9; religious freedom: “Voor” 42, “Tegen” 33; marriage and family: “Voor” 60, “Tegen” 27; surrogacy and embryology: “Voor” 3, “Tegen” 2; prostitution and trafficking: “Voor” 73, “Tegen” 23; organ donation: “Voor” 10, “Tegen” 2.
+DERIVED positions (460, from the group's vote, X5; not recorded per member): “Voor” 335, “Tegen” 125.
+By area (every vote): abortion: “Voor” 21, “Tegen” 8; assisted dying: “Voor” 32, “Tegen” 11; gender medicine and children: “Voor” 4; sex-based rights: “Voor” 22, “Tegen” 1; parental rights and education: “Voor” 28, “Tegen” 15; free speech and civil liberties: “Voor” 56, “Tegen” 9; religious freedom: “Voor” 42, “Tegen” 33; marriage and family: “Voor” 60, “Tegen” 27; surrogacy and embryology: “Tegen” 3, “Voor” 3; prostitution and trafficking: “Voor” 74, “Tegen” 23; organ donation: “Voor” 10, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 10 Apr 2018 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid De Graaf over sluiting van moskeeën en culturele centra](https://www.tweedekamer.nl/zoeken?qry=2018Z06063) | religious freedom, tier 2 |
 | 10 Apr 2018 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid De Graaf over vervolging van de in België als staatsgevaarlijk aangemerkte imam](https://www.tweedekamer.nl/zoeken?qry=2018Z06062) | religious freedom, tier 2 |
 
-445 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+448 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (5)
 

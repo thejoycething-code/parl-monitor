@@ -73,9 +73,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 - **vaste commissie voor Justitie en Veiligheid**: took part in 4 of 32 debate(s), 2026-04-09 to 2026-12-09.
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 9 of 30 debate(s), 2026-03-19 to 2026-12-09.
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 15 debate(s), 2026-03-03 to 2026-12-14.
-- **vaste commissie voor Digitale Zaken**: took part in 1 of 10 debate(s), 2026-04-08 to 2026-12-10.
-- **vaste commissie voor Economische Zaken**: took part in 0 of 7 debate(s), 2026-04-09 to 2026-11-18.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 4 debate(s), 2026-11-25 to 2026-12-02.
+- **vaste commissie voor Digitale Zaken**: took part in 1 of 11 debate(s), 2026-04-08 to 2026-12-16.
+- **vaste commissie voor Economische Zaken**: took part in 0 of 8 debate(s), 2026-04-09 to 2026-12-16.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 5 debate(s), 2026-11-25 to 2026-12-16.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 1 debate(s) (not a member), 2026-06-22 to 2026-06-22.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

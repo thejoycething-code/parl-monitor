@@ -71,11 +71,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 27 debate(s), 2026-03-09 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 28 debate(s), 2026-03-09 to 2026-12-16.
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 10 of 25 debate(s), 2026-03-04 to 2026-12-09.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 10 of 19 debate(s), 2026-03-09 to 2026-12-09.
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 15 debate(s), 2026-03-03 to 2026-12-14.
 - **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 12 debate(s), 2026-04-08 to 2026-11-26.
+- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 1 debate(s), 2026-12-16 to 2026-12-16.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

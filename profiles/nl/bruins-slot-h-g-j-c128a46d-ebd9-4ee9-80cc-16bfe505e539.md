@@ -25,11 +25,11 @@ Group spells, as the source dates them: CDA (17 June 2010 to 4 June 2019).
 - sex-based rights (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-02-14; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (567)
+## Votes on our ground (570)
 
 Recorded positions (10): “Tegen” 8, “Voor” 2.
-DERIVED positions (557, from the group's vote, X5; not recorded per member): “Tegen” 289, “Voor” 268.
-By area (every vote): abortion: “Tegen” 24, “Voor” 17; assisted dying: “Voor” 30, “Tegen” 18; gender medicine and children: “Voor” 6, “Tegen” 3; conversion practices: “Tegen” 1, “Voor” 1; sex-based rights: “Tegen” 23, “Voor” 13; parental rights and education: “Tegen” 28, “Voor” 21; free speech and civil liberties: “Tegen” 50, “Voor” 23; religious freedom: “Tegen” 46, “Voor” 39; marriage and family: “Tegen” 67, “Voor” 54; surrogacy and embryology: “Voor” 4, “Tegen” 2; prostitution and trafficking: “Voor” 64, “Tegen” 41; organ donation: “Voor” 8, “Tegen” 7.
+DERIVED positions (560, from the group's vote, X5; not recorded per member): “Tegen” 291, “Voor” 269.
+By area (every vote): abortion: “Tegen” 24, “Voor” 17; assisted dying: “Voor” 30, “Tegen” 18; gender medicine and children: “Voor” 6, “Tegen” 3; conversion practices: “Tegen” 1, “Voor” 1; sex-based rights: “Tegen” 23, “Voor” 13; parental rights and education: “Tegen” 29, “Voor” 22; free speech and civil liberties: “Tegen” 50, “Voor” 23; religious freedom: “Tegen” 46, “Voor” 39; marriage and family: “Tegen” 67, “Voor” 54; surrogacy and embryology: “Voor” 5, “Tegen” 2; prostitution and trafficking: “Voor” 64, “Tegen” 42; organ donation: “Voor” 8, “Tegen” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 19 Mar 2019 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Rog over nader specificeren van de burgerschapsopdracht in het toezichtskader](https://www.tweedekamer.nl/zoeken?qry=2019Z05175) | parental rights and education, tier 2 |
 | 19 Mar 2019 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Westerveld c.s. over de wettelijke bescherming van leerlingen tegen antidemocratisch gedachtegoed en extremisme](https://www.tweedekamer.nl/zoeken?qry=2019Z05170) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Westerveld c.s. over de wettelijke bescherming van leerlingen…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
-547 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+550 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (3)
 

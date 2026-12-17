@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **vaste commissie voor Justitie en Veiligheid**: took part in 11 of 44 debate(s), 2025-11-24 to 2026-12-09.
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 0 of 38 debate(s) as a substitute (Plv. lid), 2025-12-18 to 2026-12-09.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 8 of 31 debate(s), 2026-02-02 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 9 of 32 debate(s), 2026-02-02 to 2026-12-16.
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 0 of 28 debate(s) as a substitute (Plv. lid), 2025-12-15 to 2026-12-09.
 - **vaste commissie voor Financiën**: took part in 0 of 26 debate(s) as a substitute (Plv. lid), 2025-11-17 to 2026-12-03.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 4 of 23 debate(s), 2025-12-17 to 2026-12-14.
@@ -92,8 +92,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 17 debate(s) as a substitute (Plv. lid), 2025-12-09 to 2026-12-14.
 - **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 15 debate(s) as a substitute (Plv. lid), 2026-01-14 to 2026-12-09.
 - **vaste commissie voor Defensie**: took part in 2 of 13 debate(s), 2025-11-26 to 2026-10-29.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 12 debate(s) as a substitute (Plv. lid), 2026-01-29 to 2026-12-10.
-- **vaste commissie voor Economische Zaken**: took part in 0 of 10 debate(s) as a substitute (Plv. lid), 2025-12-18 to 2026-11-18.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 13 debate(s) as a substitute (Plv. lid), 2026-01-29 to 2026-12-16.
+- **vaste commissie voor Economische Zaken**: took part in 0 of 11 debate(s) as a substitute (Plv. lid), 2025-12-18 to 2026-12-16.
 - 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

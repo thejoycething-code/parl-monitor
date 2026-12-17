@@ -28,11 +28,11 @@ Group spells, as the source dates them: PvdD (30 November 2006 to 16 November 20
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-27; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1454)
+## Votes on our ground (1457)
 
 Recorded positions (35): “Niet deelgenomen” 13, “Tegen” 11, “Voor” 11.
-DERIVED positions (1419, from the group's vote, X5; not recorded per member): “Voor” 1050, “Tegen” 369.
-By area (every vote): abortion: “Voor” 100, “Tegen” 43, “Niet deelgenomen” 3; assisted dying: “Voor” 77, “Tegen” 17, “Niet deelgenomen” 1; gender medicine and children: “Voor” 27, “Tegen” 8, “Niet deelgenomen” 1; conversion practices: “Voor” 6, “Tegen” 2; sex-based rights: “Voor” 118, “Tegen” 33, “Niet deelgenomen” 1; parental rights and education: “Voor” 127, “Tegen” 40; free speech and civil liberties: “Voor” 148, “Tegen” 62; religious freedom: “Voor” 116, “Tegen” 77; marriage and family: “Voor” 172, “Tegen” 47, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 34, “Tegen” 25, “Niet deelgenomen” 6; prostitution and trafficking: “Voor” 182, “Tegen” 43, “Niet deelgenomen” 1; organ donation: “Voor” 14, “Tegen” 3.
+DERIVED positions (1422, from the group's vote, X5; not recorded per member): “Voor” 1053, “Tegen” 369.
+By area (every vote): abortion: “Voor” 100, “Tegen” 43, “Niet deelgenomen” 3; assisted dying: “Voor” 77, “Tegen” 17, “Niet deelgenomen” 1; gender medicine and children: “Voor” 27, “Tegen” 8, “Niet deelgenomen” 1; conversion practices: “Voor” 6, “Tegen” 2; sex-based rights: “Voor” 118, “Tegen” 33, “Niet deelgenomen” 1; parental rights and education: “Voor” 129, “Tegen” 40; free speech and civil liberties: “Voor” 148, “Tegen” 62; religious freedom: “Voor” 116, “Tegen” 77; marriage and family: “Voor” 172, “Tegen” 47, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 35, “Tegen” 25, “Niet deelgenomen” 6; prostitution and trafficking: “Voor” 183, “Tegen” 43, “Niet deelgenomen” 1; organ donation: “Voor” 14, “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 4, against us 13 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -61,7 +61,7 @@ The latest 20:
 | 8 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 21 over het schrappen van de derde-generatieregel; on: Intrekking van…](https://www.tweedekamer.nl/zoeken?qry=2026Z25478) · bill's areas | free speech and civil liberties, tier 2 |
 | 8 Dec 2026 | Tegen (DERIVED) | PvdD (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 20 over het doen niet vervallen van de bevoegdheid verkrijging of ver…](https://www.tweedekamer.nl/zoeken?qry=2026Z25477) · bill's areas | free speech and civil liberties, tier 2 |
 
-1434 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1437 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

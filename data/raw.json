@@ -6965,7 +6965,7 @@
       "sha256": "25f236d5e75391013ec28ba9468fd632406e8712309727fb83451377d07229b1"
     },
     "2026-12-17": {
-      "bytes": 131705031,
+      "bytes": 134074967,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -6973,6 +6973,7 @@
         "at-regional-agenda",
         "at-ris",
         "at-rollcalls",
+        "attendance",
         "be-agenda",
         "be-chamber",
         "be-regional-agenda",
@@ -7009,11 +7010,19 @@
         "ie-rollcalls",
         "ie-schedule",
         "legislation-gov-uk",
+        "member-intel",
         "mx-senate",
         "ni-marshalled",
         "ni-speeches",
         "niassembly",
         "nl-agenda",
+        "nl-chamber",
+        "nl-courts",
+        "nl-eerstekamer",
+        "nl-govdocs",
+        "nl-ministers",
+        "nl-petitions",
+        "nl-rollcalls",
         "pt-regional-agenda",
         "pt-rollcalls",
         "sk-agenda",
@@ -7024,11 +7033,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 2987,
-      "parts": 4,
+      "files": 3029,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-17T01:41:16Z",
-      "sha256": "70d37956ca086a8042ac8d1f284249a15863fb9085c1bfabef448bb1b460b0f6"
+      "published_utc": "2026-12-17T03:32:39Z",
+      "sha256": "eb3c75bcad5fb685fcba22151ed9aaef7c1d513ac926001c1b6777e2c28df6f1"
     },
     "captions": {
       "bytes": 2035476,

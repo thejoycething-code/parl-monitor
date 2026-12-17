@@ -17,11 +17,11 @@ Group spells, as the source dates them: SP (30 November 2006 to 29 March 2023); 
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (992)
+## Votes on our ground (995)
 
 Recorded positions (16): “Voor” 8, “Tegen” 5, “Niet deelgenomen” 3.
-DERIVED positions (976, from the group's vote, X5; not recorded per member): “Voor” 748, “Tegen” 228.
-By area (every vote): abortion: “Voor” 80, “Tegen” 25, “Niet deelgenomen” 3; assisted dying: “Voor” 57, “Tegen” 11; gender medicine and children: “Voor” 21, “Tegen” 4; conversion practices: “Voor” 3; sex-based rights: “Voor” 68, “Tegen” 16; parental rights and education: “Voor” 79, “Tegen” 31; free speech and civil liberties: “Voor” 97, “Tegen” 23; religious freedom: “Voor” 78, “Tegen” 60; marriage and family: “Voor” 156, “Tegen” 39; surrogacy and embryology: “Voor” 11, “Tegen” 4; prostitution and trafficking: “Voor” 127, “Tegen” 26; organ donation: “Voor” 18, “Tegen” 2.
+DERIVED positions (979, from the group's vote, X5; not recorded per member): “Voor” 750, “Tegen” 229.
+By area (every vote): abortion: “Voor” 80, “Tegen” 25, “Niet deelgenomen” 3; assisted dying: “Voor” 57, “Tegen” 11; gender medicine and children: “Voor” 21, “Tegen” 4; conversion practices: “Voor” 3; sex-based rights: “Voor” 68, “Tegen” 16; parental rights and education: “Voor” 80, “Tegen” 32; free speech and civil liberties: “Voor” 97, “Tegen” 23; religious freedom: “Voor” 78, “Tegen” 60; marriage and family: “Voor” 156, “Tegen” 39; surrogacy and embryology: “Voor” 12, “Tegen” 4; prostitution and trafficking: “Voor” 128, “Tegen” 26; organ donation: “Voor” 18, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 3, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 18 Oct 2023 | Tegen (DERIVED) | SP (group's vote on the day, X5) | [Motie van de leden Slootweg en Kuik over tenminste vasthouden aan het deel van de verordening dat ziet op de verplichting aan communicatied…](https://www.tweedekamer.nl/zoeken?qry=2023Z17673) | prostitution and trafficking, tier 2 |
 | 17 Oct 2023 | Tegen (DERIVED) | SP (group's vote on the day, X5) | [Motie van het lid Stoffer over in EU- en VN-verband steun uitspreken voor het Israëlische recht op zelfverdediging](https://www.tweedekamer.nl/zoeken?qry=2023Z17214) · bill's areas · their vote meant: rejects that motion, so no support in EU and UN settings is voiced for Israel's right to self-defence (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-972 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+975 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

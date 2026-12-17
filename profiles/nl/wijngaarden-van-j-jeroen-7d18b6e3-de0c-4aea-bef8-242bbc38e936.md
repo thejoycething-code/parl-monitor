@@ -17,11 +17,11 @@ Group spells, as the source dates them: VVD (1 July 2014 to 22 March 2017); VVD 
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (696)
+## Votes on our ground (699)
 
 Recorded positions (10): “Tegen” 6, “Voor” 4.
-DERIVED positions (686, from the group's vote, X5; not recorded per member): “Tegen” 343, “Voor” 343.
-By area (every vote): abortion: “Tegen” 45, “Voor” 38; assisted dying: “Tegen” 19, “Voor” 19; gender medicine and children: “Tegen” 10, “Voor” 10; conversion practices: “Voor” 3; sex-based rights: “Voor” 36, “Tegen” 27; parental rights and education: “Voor” 54, “Tegen” 39; free speech and civil liberties: “Tegen” 66, “Voor” 42; religious freedom: “Tegen” 54, “Voor” 36; marriage and family: “Voor” 58, “Tegen” 52; surrogacy and embryology: “Tegen” 10, “Voor” 10; prostitution and trafficking: “Voor” 52, “Tegen” 37; organ donation: “Voor” 8, “Tegen” 5.
+DERIVED positions (689, from the group's vote, X5; not recorded per member): “Tegen” 346, “Voor” 343.
+By area (every vote): abortion: “Tegen” 45, “Voor” 38; assisted dying: “Tegen” 19, “Voor” 19; gender medicine and children: “Tegen” 10, “Voor” 10; conversion practices: “Voor” 3; sex-based rights: “Voor” 36, “Tegen” 27; parental rights and education: “Voor” 54, “Tegen” 41; free speech and civil liberties: “Tegen” 66, “Voor” 42; religious freedom: “Tegen” 54, “Voor” 36; marriage and family: “Voor” 58, “Tegen” 52; surrogacy and embryology: “Voor” 11, “Tegen” 10; prostitution and trafficking: “Voor” 52, “Tegen” 38; organ donation: “Voor” 8, “Tegen” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 9, against it 1.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 0, against us 8 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 18 Oct 2023 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Slootweg en Kuik over tenminste vasthouden aan het deel van de verordening dat ziet op de verplichting aan communicatied…](https://www.tweedekamer.nl/zoeken?qry=2023Z17673) | prostitution and trafficking, tier 2 |
 | 17 Oct 2023 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Stoffer over in EU- en VN-verband steun uitspreken voor het Israëlische recht op zelfverdediging](https://www.tweedekamer.nl/zoeken?qry=2023Z17214) · bill's areas · their vote meant: adopts a motion asking for support, in EU and UN settings, for Israel's right to self-defence (read by the free session judge) | free speech and civil liberties, tier 1 |
 
-676 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+679 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

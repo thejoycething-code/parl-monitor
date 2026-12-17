@@ -85,14 +85,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **vaste commissie voor Justitie en Veiligheid**: took part in 1 of 44 debate(s), 2025-11-24 to 2026-12-09.
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 1 of 38 debate(s), 2025-12-18 to 2026-12-09.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 11 of 31 debate(s), 2026-02-02 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 12 of 32 debate(s), 2026-02-02 to 2026-12-16.
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 8 of 28 debate(s), 2025-12-15 to 2026-12-09.
 - **vaste commissie voor Financiën**: took part in 3 of 25 debate(s), 2025-11-19 to 2026-12-03.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 3 of 24 debate(s), 2025-12-17 to 2026-12-09.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 4 of 23 debate(s), 2025-12-17 to 2026-12-14.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 19 debate(s), 2026-03-12 to 2026-11-19.
-- **vaste commissie voor Digitale Zaken**: took part in 1 of 12 debate(s), 2026-01-29 to 2026-12-10.
-- **vaste commissie voor Economische Zaken**: took part in 1 of 10 debate(s), 2025-12-18 to 2026-11-18.
+- **vaste commissie voor Digitale Zaken**: took part in 2 of 13 debate(s), 2026-01-29 to 2026-12-16.
+- **vaste commissie voor Economische Zaken**: took part in 1 of 11 debate(s), 2025-12-18 to 2026-12-16.
 - **vaste commissie voor Europese Zaken**: took part in 3 of 4 debate(s), 2026-03-31 to 2026-11-26.
 - **vaste commissie voor Buitenlandse Zaken**: took part in 1 debate(s) (not a member), 2026-07-01 to 2026-07-01.
 - 1 more body(ies) in the store.
