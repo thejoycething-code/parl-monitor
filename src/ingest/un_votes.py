@@ -34,7 +34,19 @@ from dataclasses import dataclass, field
 REPORT_SYMBOL = "A/HRC/{session}/2"
 # Sessions 13 to 15 (2010) numbered their reports after the session's
 # documents, not /2 (17 December 2026).
-EARLY_REPORTS = {13: "A/HRC/13/56", 14: "A/HRC/14/37", 15: "A/HRC/15/60"}
+EARLY_REPORTS = {13: "A/HRC/13/56", 14: "A/HRC/14/37", 15: "A/HRC/15/60",
+                 # 17 December 2026: A/HRC/23/2 is not on docs.un.org (an
+                 # error page); the session's report survives only inside the
+                 # General Assembly's record A/68/53, which also holds the
+                 # 22nd session, so its votes are kept by their session number.
+                 23: "A/68/53"}
+SHARED_REPORTS = {23}
+
+
+def of_session(votes, session):
+    """Votes whose draft or resolution symbol belongs to this session."""
+    mark = "/{0}/".format(int(session))
+    return [v for v in votes if v.draft and mark in v.draft]
 
 # 17 December 2026: reports before about 2018 print "In favour :" with a
 # space, and a vote with no one against (or no one abstaining) prints no such
@@ -157,4 +169,7 @@ def fetch_session_votes(client, session, un_docs):
     circular import and to keep the fetch/parse split testable."""
     symbol = EARLY_REPORTS.get(int(session)) or REPORT_SYMBOL.format(session=session)
     text = un_docs.document_text(client, symbol, layout=True)
-    return parse_votes(text), symbol
+    votes = parse_votes(text)
+    if int(session) in SHARED_REPORTS:
+        votes = of_session(votes, session)
+    return votes, symbol
