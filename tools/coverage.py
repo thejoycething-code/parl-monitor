@@ -2104,6 +2104,8 @@ ONCE_EVER = {
                      "authors are fixed once a Drucksache is printed, so "
                      "rows are re-stamped only when a run happens",
     "un_votes": "UN pipeline is paused",
+    "un_resolutions": "a backfill run by hand (jobs/un-dl-votes-backfill.sh, 17 December "
+                      "2026), not a feed: last_seen moves only when it is re-run",
     "un_documents": "UN pipeline is paused",
     "un_calendar": "UN pipeline is paused",
 }

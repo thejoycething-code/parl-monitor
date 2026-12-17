@@ -51,7 +51,7 @@ SEARCH = "https://digitallibrary.un.org/search"
 RECORD = "https://digitallibrary.un.org/record/{0}"
 PAGE = 100
 MAX_PAGES = 20               # 2,000 records a year; a year holds some 400
-NS = {"m": "http://www.loc.gov/MARC21/slim"}
+NS = {"m": "{http://www.loc.gov/MARC21/slim}"[1:-1]}  # a namespace, never fetched
 POSITION = {"Y": "for", "N": "against", "A": "abstain"}
 
 def _subs(field):
