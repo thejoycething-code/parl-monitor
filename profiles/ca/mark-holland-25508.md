@@ -66,7 +66,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2](https://www.parl.ca/legisinfo/en/bill/44-1/c-62) | 44-1/C-62 | sponsor | assisted dying, **watched** |
+| 1 Feb 2024 | [An Act to amend An Act to amend the Criminal Code (medical assistance in dying), No. 2](https://www.parl.ca/legisinfo/en/bill/44-1/c-62) | 44-1/C-62 | sponsor | assisted dying, **watched** |
 
 ## Debates on our ground they spoke in (26)
 
@@ -84,7 +84,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 21 May 2024 | [Pharmacare](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-314/hansard) | House of Commons | 1 | abortion |
 | 10 May 2024 | [Government Business No. 39 - Proceedings on Bill C-64 (Bill C-64)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-313/hansard) | House of Commons | 1 | abortion |
 | 6 May 2024 | [Pharmacare Act - Bill C‑64 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-309/hansard) | House of Commons | 2 | abortion |
-| 14 Feb 2024 | [Criminal Code - Consideration of Subject Matter in Committee of the Whole (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/179db_2024-02-14-e) | Senate | 1 | assisted dying |
+| 14 Feb 2024 | [Criminal Code - Consideration of Subject Matter in Committee of the Whole (Bill C-62)](https://sencanada.ca/en/content/sen/chamber/441/debates/179db_2024-02-14-e) | Senate | 36 | assisted dying |
 | 14 Feb 2024 | [Subject Matter of Bill C-62](https://www.ourcommons.ca/DocumentViewer/en/44-1/HESA/meeting-102/evidence) | House of Commons committee HESA | 8 | assisted dying |
 | 1 Feb 2024 | [Health](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-273/hansard) | House of Commons | 1 | abortion |
 | 1 Feb 2024 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-273/hansard) | House of Commons | 1 | assisted dying |

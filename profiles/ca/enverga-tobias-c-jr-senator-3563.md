@@ -13,7 +13,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 11 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-06-17; weak (automatic verdict, not signed off)).
 - Sex based rights (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).

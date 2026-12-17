@@ -64,7 +64,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Canadian Human Rights Act (protecting freedom)](https://www.parl.ca/legisinfo/en/bill/41-1/c-304) | 41-1/C-304 | sponsor | free speech and civil liberties, **watched** |
+| 30 Sep 2011 | [An Act to amend the Canadian Human Rights Act (protecting freedom)](https://www.parl.ca/legisinfo/en/bill/41-1/c-304) | 41-1/C-304 | sponsor | free speech and civil liberties, **watched** |
 
 ## Debates on our ground they spoke in (7)
 

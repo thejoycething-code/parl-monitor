@@ -63,9 +63,9 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/42-1/c-38) | 42-1/C-38 | sponsor | prostitution and trafficking |
-|  | [An Act to amend the Canadian Human Rights Act and the Criminal Code](https://www.parl.ca/legisinfo/en/bill/42-1/c-16) | 42-1/C-16 | sponsor | sex-based rights, **watched** |
-|  | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/42-1/c-14) | 42-1/C-14 | sponsor | assisted dying |
+| 9 Feb 2017 | [An Act to amend An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/42-1/c-38) | 42-1/C-38 | sponsor | prostitution and trafficking |
+| 17 May 2016 | [An Act to amend the Canadian Human Rights Act and the Criminal Code](https://www.parl.ca/legisinfo/en/bill/42-1/c-16) | 42-1/C-16 | sponsor | sex-based rights, **watched** |
+| 14 Apr 2016 | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/42-1/c-14) | 42-1/C-14 | sponsor | assisted dying |
 
 ## Debates on our ground they spoke in (33)
 
@@ -90,7 +90,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 14 Jun 2016 | [Physician-Assisted Dying](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-72/hansard) | House of Commons | 2 | assisted dying |
 | 9 Jun 2016 | [Physician-Assisted Dying](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-69/hansard) | House of Commons | 4 | assisted dying |
 | 6 Jun 2016 | [Physician-Assisted Dying](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-66/hansard) | House of Commons | 2 | assisted dying |
-| 1 Jun 2016 | [Criminal Code - Bill to Amend - Consideration on Subject Matter in Committee of the Whole (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/041db_2016-06-01-e) | Senate | 1 | assisted dying |
+| 1 Jun 2016 | [Criminal Code - Bill to Amend - Consideration on Subject Matter in Committee of the Whole (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/041db_2016-06-01-e) | Senate | 46 | abortion, assisted dying |
 | 31 May 2016 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-62/hansard) | House of Commons | 4 | assisted dying |
 | 30 May 2016 | [Physician-Assisted Dying](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-61/hansard) | House of Commons | 3 | assisted dying |
 

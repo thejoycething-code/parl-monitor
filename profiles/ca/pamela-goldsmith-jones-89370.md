@@ -15,7 +15,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 11 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
@@ -59,13 +59,34 @@ The latest 20:
 
 3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (1)
+## Debates on our ground they spoke in (23)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 29 Jan 2019 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-373/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
+| 17 Oct 2018 | [Hospice Palliative Care](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-336/hansard) | House of Commons | 1 | assisted dying |
+| 11 Jun 2018 | [Business of Supply - Opposition Motion - Iran](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-312/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 20 Nov 2017 | [National Security Act, 2017 (Bill C-59)](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-234/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 13 Jun 2017 | [Justice for Victims of Corrupt Foreign Officials Act (Bill S-226)](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-193/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 1 Dec 2016 | [Business of Supply - Opposition Motion - Cuba](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-119/hansard) | House of Commons | 2 | free speech and civil liberties, religious freedom |
+| 16 Nov 2016 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-108/hansard) | House of Commons | 1 | abortion, religious freedom |
+| 27 Oct 2016 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-99/hansard) | House of Commons | 1 | religious freedom |
+| 29 Sep 2016 | [Business of Supply - Opposition Motion - Creation of a Standing Committee on Arms Exports Review](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-84/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 26 Sep 2016 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-81/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 22 Sep 2016 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-79/hansard) | House of Commons | 2 | religious freedom |
+| 9 Jun 2016 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-69/hansard) | House of Commons | 1 | religious freedom |
+| 9 Jun 2016 | [Business of Supply - Opposition Motion - ISIS](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-69/hansard) | House of Commons | 1 | religious freedom |
+| 1 Jun 2016 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-63/hansard) | House of Commons | 1 | free speech and civil liberties |
+| 31 May 2016 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-62/hansard) | House of Commons | 2 | religious freedom |
+| 18 Apr 2016 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-41/hansard) | House of Commons | 1 | religious freedom |
+| 11 Apr 2016 | [Human Rights](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-36/hansard) | House of Commons | 1 | religious freedom |
+| 21 Mar 2016 | [Foreign Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-32/hansard) | House of Commons | 2 | free speech and civil liberties, religious freedom |
+| 21 Mar 2016 | [Business of Supply - Opposition Motion - Office of Religious Freedom](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-32/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
+| 18 Feb 2016 | [Business of Supply - Opposition Motion - Israel](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-20/hansard) | House of Commons | 1 | free speech and civil liberties |
+
+3 earlier debate(s) are in the store.
 
 ## Notes
 

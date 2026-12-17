@@ -65,10 +65,10 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Competition Act and the Food and Drugs Act (child protection against advertising exploitation)](https://www.parl.ca/legisinfo/en/bill/41-2/c-430) | 41-2/C-430 | sponsor | parental rights and education |
-|  | [An Act to amend the Competition Act and the Food and Drugs Act (child protection against advertising exploitation)](https://www.parl.ca/legisinfo/en/bill/41-1/c-430) | 41-1/C-430 | sponsor | parental rights and education |
-|  | [An Act to amend the Criminal Code (cracking down on child pornography)](https://www.parl.ca/legisinfo/en/bill/40-3/c-484) | 40-3/C-484 | sponsor | free speech and civil liberties |
-|  | [An Act to amend the Competition Act and the Food and Drugs Act (child protection against advertising exploitation)](https://www.parl.ca/legisinfo/en/bill/40-3/c-324) | 40-3/C-324 | sponsor | parental rights and education |
+| 6 Jun 2012 | [An Act to amend the Competition Act and the Food and Drugs Act (child protection against advertising exploitation)](https://www.parl.ca/legisinfo/en/bill/41-2/c-430) | 41-2/C-430 | sponsor | parental rights and education |
+| 6 Jun 2012 | [An Act to amend the Competition Act and the Food and Drugs Act (child protection against advertising exploitation)](https://www.parl.ca/legisinfo/en/bill/41-1/c-430) | 41-1/C-430 | sponsor | parental rights and education |
+| 26 Nov 2009 | [An Act to amend the Criminal Code (cracking down on child pornography)](https://www.parl.ca/legisinfo/en/bill/40-3/c-484) | 40-3/C-484 | sponsor | free speech and civil liberties |
+| 25 Feb 2009 | [An Act to amend the Competition Act and the Food and Drugs Act (child protection against advertising exploitation)](https://www.parl.ca/legisinfo/en/bill/40-3/c-324) | 40-3/C-324 | sponsor | parental rights and education |
 
 ## Debates on our ground they spoke in (74)
 

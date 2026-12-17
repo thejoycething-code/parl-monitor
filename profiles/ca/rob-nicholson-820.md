@@ -64,7 +64,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service](https://www.parl.ca/legisinfo/en/bill/40-3/c-22) | 40-3/C-22 | sponsor | free speech and civil liberties |
+| 6 May 2010 | [An Act respecting the mandatory reporting of Internet child pornography by persons who provide an Internet service](https://www.parl.ca/legisinfo/en/bill/40-3/c-22) | 40-3/C-22 | sponsor | free speech and civil liberties |
 
 ## Debates on our ground they spoke in (15)
 

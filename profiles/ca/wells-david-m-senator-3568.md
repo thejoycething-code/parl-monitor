@@ -57,17 +57,20 @@ The latest 20:
 
 31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (9)
+## Debates on our ground they spoke in (12)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
 | 3 Nov 2026 | [Living Donor Recognition Medal Bill - Third Reading (Bill C-234)](https://sencanada.ca/en/content/sen/chamber/451/debates/099db_2026-11-03-e) | Senate | 1 | organ donation |
+| 15 Jun 2026 | [Bill C-234, An Act respecting the establishment and award of a Living Donor Recognition Medal](https://sencanada.ca/en/content/sen/committee/451/ridr/24ev-57798-e) | Senate committee RIDR | 3 | organ donation |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 1 | free speech and civil liberties, religious freedom |
+| 1 Jun 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/22ev-57737-e) | Senate committee RIDR | 24 | free speech and civil liberties, religious freedom |
 | 28 May 2026 | [Living Donor Recognition Medal Bill - Second Reading - Debate Adjourned (Bill C-234)](https://sencanada.ca/en/content/sen/chamber/451/debates/076db_2026-05-28-e) | Senate | 1 | organ donation |
 | 30 Apr 2026 | [Criminal Code - Bill to Amend - Second Reading (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/070db_2026-04-30-e) | Senate | 1 | free speech and civil liberties, religious freedom |
 | 28 Apr 2026 | [Criminal Code - Bill to Amend - Second Reading - Debate Postponed (Bill S-240)](https://sencanada.ca/en/content/sen/chamber/451/debates/068db_2026-04-28-e) | Senate | 1 | parental rights and education |
+| 4 Feb 2026 | [The subject matter of those elements contained in Divisions 30 and 31 of Part 5 of Bill C-15, An Act to implement certain provisions of the…](https://sencanada.ca/en/content/sen/committee/451/lcjc/22ev-57466-e) | Senate committee LCJC | 1 | free speech and civil liberties |
 | 28 Mar 2023 | [Criminal Code - Bill to Amend - Second Reading - Debate Continued (Bill S-250)](https://sencanada.ca/en/content/sen/chamber/441/debates/109db_2023-03-28-e) | Senate | 1 | abortion |
 | 30 Nov 2021 | [Protecting Young Persons from Exposure to Pornography Bill - Second Reading - Debate Adjourned (Bill S-210)](https://sencanada.ca/en/content/sen/chamber/441/debates/005db_2021-11-30-e) | Senate | 1 | parental rights and education, free speech and civil liberties |
 | 11 Dec 2019 | [Tributes - The Honourable Serge Joyal, P.C., O.C., O.Q.](https://sencanada.ca/en/content/sen/chamber/431/debates/003db_2019-12-11-e) | Senate | 1 | assisted dying |

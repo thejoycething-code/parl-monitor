@@ -64,7 +64,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code (provincial medical assistance in dying framework)](https://www.parl.ca/legisinfo/en/bill/44-1/c-390) | 44-1/C-390 | sponsor | assisted dying |
+| 22 May 2024 | [An Act to amend the Criminal Code (provincial medical assistance in dying framework)](https://www.parl.ca/legisinfo/en/bill/44-1/c-390) | 44-1/C-390 | sponsor | assisted dying |
 
 ## Debates on our ground they spoke in (9)
 

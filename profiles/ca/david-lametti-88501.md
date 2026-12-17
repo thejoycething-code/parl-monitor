@@ -65,13 +65,13 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code (conversion therapy)](https://www.parl.ca/legisinfo/en/bill/44-1/c-4) | 44-1/C-4 | sponsor | conversion practices |
-|  | [An Act to amend An Act to amend the Criminal Code (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/44-1/c-39) | 44-1/C-39 | sponsor | assisted dying |
-|  | [An Act to amend the Criminal Code (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/43-2/c-7) | 43-2/C-7 | sponsor | assisted dying, **watched** |
-|  | [An Act to amend the Criminal Code (conversion therapy)](https://www.parl.ca/legisinfo/en/bill/43-2/c-6) | 43-2/C-6 | sponsor | conversion practices |
-|  | [An Act to amend the Criminal Code and the Canadian Human Rights Act and to make related amendments to another Act (hate propaganda, hate cr…](https://www.parl.ca/legisinfo/en/bill/43-2/c-36) | 43-2/C-36 | sponsor | free speech and civil liberties |
-|  | [An Act to amend the Criminal Code (conversion therapy)](https://www.parl.ca/legisinfo/en/bill/43-1/c-8) | 43-1/C-8 | sponsor | conversion practices |
-|  | [An Act to amend the Criminal Code (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/43-1/c-7) | 43-1/C-7 | sponsor | assisted dying |
+| 2 Feb 2023 | [An Act to amend An Act to amend the Criminal Code (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/44-1/c-39) | 44-1/C-39 | sponsor | assisted dying |
+| 29 Nov 2021 | [An Act to amend the Criminal Code (conversion therapy)](https://www.parl.ca/legisinfo/en/bill/44-1/c-4) | 44-1/C-4 | sponsor | conversion practices |
+| 23 Jun 2021 | [An Act to amend the Criminal Code and the Canadian Human Rights Act and to make related amendments to another Act (hate propaganda, hate cr…](https://www.parl.ca/legisinfo/en/bill/43-2/c-36) | 43-2/C-36 | sponsor | free speech and civil liberties |
+| 5 Oct 2020 | [An Act to amend the Criminal Code (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/43-2/c-7) | 43-2/C-7 | sponsor | assisted dying, **watched** |
+| 1 Oct 2020 | [An Act to amend the Criminal Code (conversion therapy)](https://www.parl.ca/legisinfo/en/bill/43-2/c-6) | 43-2/C-6 | sponsor | conversion practices |
+| 9 Mar 2020 | [An Act to amend the Criminal Code (conversion therapy)](https://www.parl.ca/legisinfo/en/bill/43-1/c-8) | 43-1/C-8 | sponsor | conversion practices |
+| 24 Feb 2020 | [An Act to amend the Criminal Code (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/43-1/c-7) | 43-1/C-7 | sponsor | assisted dying |
 
 ## Debates on our ground they spoke in (47)
 
@@ -82,7 +82,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 30 Jan 2024 | [Fall Economic Statement Implementation Act, 2023 (Bill C-59)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-271/hansard) | House of Commons | 1 | assisted dying, conversion practices |
 | 19 Jun 2023 | [Canada Business Corporations Act - Bill C-42 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-216/hansard) | House of Commons | 1 | conversion practices |
 | 12 Jun 2023 | [Miscarriage of Justice Review Commission Act (David and Joyce Milgaard's Law) (Bill C-40)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-211/hansard) | House of Commons | 1 | assisted dying |
-| 8 Mar 2023 | [Criminal Code - Bill to Amend - Consideration of Subject Matter in Committee of the Whole (Bill C-39)](https://sencanada.ca/en/content/sen/chamber/441/debates/104db_2023-03-08-e) | Senate | 1 | assisted dying |
+| 8 Mar 2023 | [Criminal Code - Bill to Amend - Consideration of Subject Matter in Committee of the Whole (Bill C-39)](https://sencanada.ca/en/content/sen/chamber/441/debates/104db_2023-03-08-e) | Senate | 20 | assisted dying, free speech and civil liberties |
 | 14 Feb 2023 | [Subject Matter of Bill C-39](https://www.ourcommons.ca/DocumentViewer/en/44-1/JUST/meeting-50/evidence) | House of Commons committee JUST | 11 | assisted dying, free speech and civil liberties |
 | 13 Feb 2023 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-159/hansard) | House of Commons | 4 | assisted dying, free speech and civil liberties |
 | 9 Feb 2023 | [Business of Supply - Opposition Motion - Use of the Notwithstanding Clause](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-157/hansard) | House of Commons | 1 | free speech and civil liberties |

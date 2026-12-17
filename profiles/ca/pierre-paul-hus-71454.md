@@ -34,14 +34,14 @@ Party spells, as the source dates them: Conservative (19 October 2015 to now).
 Recorded positions (77): “Yea” 47, “Nay” 30.
 By area (every vote): abortion: “Yea” 2, “Nay” 1; assisted dying: “Yea” 21, “Nay” 15; conversion practices: “Yea” 2; sex-based rights: “Nay” 4; parental rights and education: “Yea” 4, “Nay” 3; free speech and civil liberties: “Nay” 10, “Yea” 9; religious freedom: “Yea” 10, “Nay” 6; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 77 vote(s): with their party's majority 67, against it 10.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 24, against us 5 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 24, against us 6 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Dec 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to give Bill C-255 (mischief, religious property) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 17 Nov 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · **against their party's majority** (derived from the roll call) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 Nov 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · **against their party's majority** (derived from the roll call) · **against us** (confirmed reading) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Nay | Conservative (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Jun 2026 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/168) · **watched** · their vote meant: against that motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
@@ -67,7 +67,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code and An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/43-2/c-277) | 43-2/C-277 | sponsor | prostitution and trafficking |
+| 23 Mar 2021 | [An Act to amend the Criminal Code and An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/43-2/c-277) | 43-2/C-277 | sponsor | prostitution and trafficking |
 
 ## Debates on our ground they spoke in (12)
 

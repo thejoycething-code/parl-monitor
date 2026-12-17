@@ -34,14 +34,14 @@ Party spells, as the source dates them: Conservative (19 October 2015 to now).
 Recorded positions (81): “Yea” 44, “Nay” 37.
 By area (every vote): abortion: “Yea” 3; assisted dying: “Nay” 22, “Yea” 17; conversion practices: “Nay” 1, “Yea” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Yea” 5, “Nay” 4; free speech and civil liberties: “Nay” 10, “Yea” 10; religious freedom: “Yea” 11, “Nay” 6; prostitution and trafficking: “Yea” 2; organ donation: “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 81 vote(s): with their party's majority 81, against it 0.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 31, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 32, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Dec 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to give Bill C-255 (mischief, religious property) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 17 Nov 2026 | Nay | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 Nov 2026 | Nay | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · **with us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Nay | Conservative (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Jun 2026 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/168) · **watched** · their vote meant: against that motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
@@ -63,7 +63,7 @@ The latest 20:
 
 61 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (78)
+## Debates on our ground they spoke in (94)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -90,7 +90,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 2 May 2024 | [Bill C-316, An Act to amend the Department of Canadian Heritage Act](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-117/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 | 18 Apr 2024 | [Bill C-316, An Act to amend the Department of Canadian Heritage Act](https://www.ourcommons.ca/DocumentViewer/en/44-1/CHPC/meeting-116/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 
-58 earlier debate(s) are in the store.
+74 earlier debate(s) are in the store.
 
 ## Committees and groups (2)
 

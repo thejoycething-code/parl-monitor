@@ -63,7 +63,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to Prevent Coercion of Pregnant Women to Abort (Roxanne's Law)](https://www.parl.ca/legisinfo/en/bill/40-3/c-510) | 40-3/C-510 | sponsor | abortion |
+| 14 Apr 2010 | [An Act to Prevent Coercion of Pregnant Women to Abort (Roxanne's Law)](https://www.parl.ca/legisinfo/en/bill/40-3/c-510) | 40-3/C-510 | sponsor | abortion |
 
 ## Debates on our ground they spoke in (9)
 

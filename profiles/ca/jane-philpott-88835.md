@@ -15,7 +15,7 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 11 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
@@ -68,11 +68,11 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 3 Apr 2017 | [Health](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-158/hansard) | House of Commons | 1 | assisted dying |
 | 9 Mar 2017 | [Health](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-151/hansard) | House of Commons | 1 | assisted dying |
 | 23 Feb 2017 | [Health](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-146/hansard) | House of Commons | 1 | assisted dying |
-| 23 Nov 2016 | [Ministry of Health - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/421/debates/075db_2016-11-23-e) | Senate | 1 | assisted dying |
+| 23 Nov 2016 | [Ministry of Health - Medical Assistance in Dying](https://sencanada.ca/en/content/sen/chamber/421/debates/075db_2016-11-23-e) | Senate | 2 | assisted dying |
 | 16 Jun 2016 | [Health](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-74/hansard) | House of Commons | 1 | organ donation |
 | 16 Jun 2016 | [An Act to Amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) (Bill C-14)](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-74/hansard) | House of Commons | 4 | assisted dying |
 | 9 Jun 2016 | [Physician-Assisted Dying](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-69/hansard) | House of Commons | 2 | assisted dying |
-| 1 Jun 2016 | [Criminal Code - Bill to Amend - Consideration on Subject Matter in Committee of the Whole (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/041db_2016-06-01-e) | Senate | 1 | assisted dying |
+| 1 Jun 2016 | [Criminal Code - Bill to Amend - Consideration on Subject Matter in Committee of the Whole (Bill C-14)](https://sencanada.ca/en/content/sen/chamber/421/debates/041db_2016-06-01-e) | Senate | 46 | abortion, assisted dying |
 | 31 May 2016 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-62/hansard) | House of Commons | 3 | assisted dying |
 | 30 May 2016 | [Physician-Assisted Dying](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-61/hansard) | House of Commons | 1 | assisted dying |
 | 19 May 2016 | [Privilege - Reference to the Standing Committee on Procedure and House Affairs](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-59/hansard) | House of Commons | 1 | assisted dying |

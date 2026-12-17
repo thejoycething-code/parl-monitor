@@ -62,9 +62,9 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Internet Child Pornography Prevention Act](https://www.parl.ca/legisinfo/en/bill/41-2/c-271) | 41-2/C-271 | sponsor | free speech and civil liberties |
-|  | [Internet Child Pornography Prevention Act](https://www.parl.ca/legisinfo/en/bill/41-1/c-271) | 41-1/C-271 | sponsor | free speech and civil liberties |
-|  | [Internet Child Pornography Prevention Act](https://www.parl.ca/legisinfo/en/bill/40-3/c-209) | 40-3/C-209 | sponsor | free speech and civil liberties |
+| 19 Sep 2011 | [Internet Child Pornography Prevention Act](https://www.parl.ca/legisinfo/en/bill/41-2/c-271) | 41-2/C-271 | sponsor | free speech and civil liberties |
+| 19 Sep 2011 | [Internet Child Pornography Prevention Act](https://www.parl.ca/legisinfo/en/bill/41-1/c-271) | 41-1/C-271 | sponsor | free speech and civil liberties |
+| 21 Nov 2008 | [Internet Child Pornography Prevention Act](https://www.parl.ca/legisinfo/en/bill/40-3/c-209) | 40-3/C-209 | sponsor | free speech and civil liberties |
 
 ## Notes
 

@@ -17,7 +17,7 @@ Party spells, as the source dates them: Liberal (28 June 2004 to now).
 ## 5CA placement
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Assisted dying (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
+- Assisted dying (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 4 weeks ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
@@ -35,14 +35,14 @@ Party spells, as the source dates them: Liberal (28 June 2004 to now).
 Recorded positions (103): “Yea” 54, “Nay” 49.
 By area (every vote): abortion: “Nay” 5; assisted dying: “Yea” 23, “Nay” 19; conversion practices: “Yea” 2; sex-based rights: “Yea” 5, “Nay” 2; parental rights and education: “Yea” 6, “Nay” 2; free speech and civil liberties: “Nay” 13, “Yea” 13; religious freedom: “Yea” 10, “Nay” 9; prostitution and trafficking: “Nay” 5, “Yea” 4; organ donation: “Nay” 1, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 103 vote(s): with their party's majority 101, against it 2.
-With us or against us, on the 43 recorded vote(s) with a verdict: with us 2, against us 41 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 2, against us 42 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Dec 2026 | Nay | Liberal (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 17 Nov 2026 | Yea | Liberal (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 Nov 2026 | Yea | Liberal (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · **against us** (confirmed reading) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Yea | Liberal (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: to limit, by time allocation, the time left for debate on Bill C-41 (Medical Assistance in Dying Safeguards Act) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Nay | Liberal (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Jun 2026 | Yea | Liberal (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/168) · **watched** · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-9 (hate propaganda, hate crime and access to religious or cultural places): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
@@ -64,7 +64,7 @@ The latest 20:
 
 83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (31)
+## Debates on our ground they spoke in (32)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
@@ -91,7 +91,7 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 31 May 2016 | [Petitions - Falun Gong](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-62/hansard) | House of Commons | 1 | organ donation |
 | 3 May 2016 | [Criminal Code (Bill C-14)](https://www.ourcommons.ca/DocumentViewer/en/42-1/house/sitting-47/hansard) | House of Commons | 1 | assisted dying |
 
-11 earlier debate(s) are in the store.
+12 earlier debate(s) are in the store.
 
 ## Committees and groups (9)
 

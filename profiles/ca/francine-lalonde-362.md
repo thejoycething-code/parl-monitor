@@ -40,7 +40,7 @@ Every vote:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code (right to die with dignity)](https://www.parl.ca/legisinfo/en/bill/40-3/c-384) | 40-3/C-384 | sponsor | assisted dying |
+| 13 May 2009 | [An Act to amend the Criminal Code (right to die with dignity)](https://www.parl.ca/legisinfo/en/bill/40-3/c-384) | 40-3/C-384 | sponsor | assisted dying |
 
 ## Debates on our ground they spoke in (2)
 

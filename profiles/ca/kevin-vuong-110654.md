@@ -62,7 +62,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code and the Canadian Human Rights Act and to make related amendments to another Act (hate propaganda, hate cr…](https://www.parl.ca/legisinfo/en/bill/44-1/c-261) | 44-1/C-261 | sponsor | free speech and civil liberties |
+| 28 Mar 2022 | [An Act to amend the Criminal Code and the Canadian Human Rights Act and to make related amendments to another Act (hate propaganda, hate cr…](https://www.parl.ca/legisinfo/en/bill/44-1/c-261) | 44-1/C-261 | sponsor | free speech and civil liberties |
 
 ## Debates on our ground they spoke in (8)
 

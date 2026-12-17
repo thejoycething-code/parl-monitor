@@ -63,7 +63,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Immigration and Refugee Protection Act (victims of trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/40-3/c-646) | 40-3/C-646 | sponsor | prostitution and trafficking |
+| 25 Mar 2011 | [An Act to amend the Immigration and Refugee Protection Act (victims of trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/40-3/c-646) | 40-3/C-646 | sponsor | prostitution and trafficking |
 
 ## Debates on our ground they spoke in (13)
 

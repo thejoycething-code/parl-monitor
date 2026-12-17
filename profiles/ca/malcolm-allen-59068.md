@@ -62,9 +62,9 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Organ Donor Registry Act](https://www.parl.ca/legisinfo/en/bill/41-2/c-477) | 41-2/C-477 | sponsor | organ donation |
-|  | [Organ Donor Registry Act](https://www.parl.ca/legisinfo/en/bill/41-1/c-477) | 41-1/C-477 | sponsor | organ donation |
-|  | [Organ Donor Registry Act](https://www.parl.ca/legisinfo/en/bill/40-3/c-369) | 40-3/C-369 | sponsor | organ donation |
+| 27 Feb 2013 | [Organ Donor Registry Act](https://www.parl.ca/legisinfo/en/bill/41-2/c-477) | 41-2/C-477 | sponsor | organ donation |
+| 27 Feb 2013 | [Organ Donor Registry Act](https://www.parl.ca/legisinfo/en/bill/41-1/c-477) | 41-1/C-477 | sponsor | organ donation |
+| 23 Apr 2009 | [Organ Donor Registry Act](https://www.parl.ca/legisinfo/en/bill/40-3/c-369) | 40-3/C-369 | sponsor | organ donation |
 
 ## Debates on our ground they spoke in (4)
 

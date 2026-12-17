@@ -56,12 +56,13 @@ The latest 20:
 
 6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (8)
+## Debates on our ground they spoke in (9)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | [The Senate - Motion for Adjournment, to Authorize Committees to Meet During Adjournment of the Senate and for Legal and Constitutional Affa…](https://sencanada.ca/en/content/sen/chamber/451/debates/116db_2026-12-16-e) | Senate | 1 | assisted dying |
 | 4 Jun 2026 | [Criminal Code - Bill to Amend - Third Reading - Debate (Bill C-9)](https://sencanada.ca/en/content/sen/chamber/451/debates/079db_2026-06-04-e) | Senate | 2 | free speech and civil liberties, religious freedom |
 | 1 Jun 2026 | [Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or cultural places)](https://sencanada.ca/en/content/sen/committee/451/ridr/22ev-57737-e) | Senate committee RIDR | 9 | free speech and civil liberties, religious freedom |
 | 7 May 2026 | [Human Rights - Committee Authorized to Meet During Sittings and Adjournment of the Senate](https://sencanada.ca/en/content/sen/chamber/451/debates/073db_2026-05-07-e) | Senate | 1 | free speech and civil liberties, religious freedom |

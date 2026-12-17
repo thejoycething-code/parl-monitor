@@ -65,9 +65,9 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression)](https://www.parl.ca/legisinfo/en/bill/42-1/c-204) | 42-1/C-204 | sponsor | sex-based rights |
-|  | [An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity)](https://www.parl.ca/legisinfo/en/bill/41-2/c-279) | 41-2/C-279 | sponsor | sex-based rights |
-|  | [An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity)](https://www.parl.ca/legisinfo/en/bill/41-1/c-279) | 41-1/C-279 | sponsor | sex-based rights, **watched** |
+| 9 Dec 2015 | [An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression)](https://www.parl.ca/legisinfo/en/bill/42-1/c-204) | 42-1/C-204 | sponsor | sex-based rights |
+| 21 Sep 2011 | [An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity)](https://www.parl.ca/legisinfo/en/bill/41-2/c-279) | 41-2/C-279 | sponsor | sex-based rights |
+| 21 Sep 2011 | [An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity)](https://www.parl.ca/legisinfo/en/bill/41-1/c-279) | 41-1/C-279 | sponsor | sex-based rights, **watched** |
 
 ## Debates on our ground they spoke in (81)
 

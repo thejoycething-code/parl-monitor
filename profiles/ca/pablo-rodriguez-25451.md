@@ -65,7 +65,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Online Streaming Act](https://www.parl.ca/legisinfo/en/bill/44-1/c-11) | 44-1/C-11 | sponsor | free speech and civil liberties, **watched** |
+| 2 Feb 2022 | [Online Streaming Act](https://www.parl.ca/legisinfo/en/bill/44-1/c-11) | 44-1/C-11 | sponsor | free speech and civil liberties, **watched** |
 
 ## Debates on our ground they spoke in (22)
 

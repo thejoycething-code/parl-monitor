@@ -64,7 +64,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Assisted Human Reproduction Act (surrogacy)](https://www.parl.ca/legisinfo/en/bill/41-2/c-607) | 41-2/C-607 | sponsor | surrogacy and embryology |
+| 2 Jun 2014 | [An Act to amend the Assisted Human Reproduction Act (surrogacy)](https://www.parl.ca/legisinfo/en/bill/41-2/c-607) | 41-2/C-607 | sponsor | surrogacy and embryology |
 
 ## Debates on our ground they spoke in (7)
 

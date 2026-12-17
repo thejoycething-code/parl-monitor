@@ -17,7 +17,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; thin (only 1 evidence item on record)).
 - Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; neutral (spoke, no stance)).
-- Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 14 months ago; neutral (spoke, no stance)).
+- Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 15 months ago; neutral (spoke, no stance)).
 - Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; consistent (3 items)).
 - Sex based rights (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; neutral (spoke, no stance)).
 - Surrogacy embryology (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 years ago; thin (only 1 evidence item on record)).
@@ -118,7 +118,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 98 of 98 sitting(s), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 62 of 64 sitting(s), 2025-09-24 to 2026-11-26.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 64 of 66 sitting(s), 2025-09-24 to 2026-12-03.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) (not a member), 2025-11-17 to 2026-02-10.
 - **The Standing Senate Committee on Human Rights**: attended 1 sitting(s) (not a member), 2026-11-02 to 2026-11-02.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 1 sitting(s) (not a member), 2026-02-23 to 2026-02-23.

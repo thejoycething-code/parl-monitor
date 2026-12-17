@@ -62,7 +62,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-1/c-310) | 41-1/C-310 | sponsor | prostitution and trafficking, **watched** |
+| 3 Oct 2011 | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-1/c-310) | 41-1/C-310 | sponsor | prostitution and trafficking, **watched** |
 
 ## Debates on our ground they spoke in (23)
 

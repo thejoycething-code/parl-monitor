@@ -64,7 +64,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Protection of Freedom of Conscience Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-268) | 42-1/C-268 | sponsor | assisted dying, religious freedom |
+| 5 May 2016 | [Protection of Freedom of Conscience Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-268) | 42-1/C-268 | sponsor | assisted dying, religious freedom |
 
 ## Debates on our ground they spoke in (70)
 

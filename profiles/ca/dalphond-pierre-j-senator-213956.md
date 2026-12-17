@@ -123,7 +123,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 93 of 98 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 32 of 64 sitting(s), 2025-09-24 to 2026-11-26.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 34 of 66 sitting(s), 2025-09-24 to 2026-12-03.
 - **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 8 sitting(s) as a member (absences not recorded), 2026-03-10 to 2026-06-09.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 5 sitting(s) as a member (absences not recorded), 2026-02-23 to 2026-11-23.
 

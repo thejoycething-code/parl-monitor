@@ -66,7 +66,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/44-1/c-314) | 44-1/C-314 | sponsor | assisted dying |
+| 10 Feb 2023 | [An Act to amend the Criminal Code (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/44-1/c-314) | 44-1/C-314 | sponsor | assisted dying |
 
 ## Debates on our ground they spoke in (35)
 

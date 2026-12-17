@@ -66,10 +66,10 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Violence Against Pregnant Women Act](https://www.parl.ca/legisinfo/en/bill/44-1/c-311) | 44-1/C-311 | sponsor | abortion, **watched** |
-|  | [Sex-selective Abortion Act](https://www.parl.ca/legisinfo/en/bill/43-2/c-233) | 43-2/C-233 | sponsor | abortion |
-|  | [Sex-selective Abortion Act](https://www.parl.ca/legisinfo/en/bill/43-1/c-233) | 43-1/C-233 | sponsor | abortion |
-|  | [Protection of Pregnant Women and Their Preborn Children Act (Cassie and Molly's Law)](https://www.parl.ca/legisinfo/en/bill/42-1/c-225) | 42-1/C-225 | sponsor | abortion, **watched** |
+| 31 Jan 2023 | [Violence Against Pregnant Women Act](https://www.parl.ca/legisinfo/en/bill/44-1/c-311) | 44-1/C-311 | sponsor | abortion, **watched** |
+| 26 Feb 2020 | [Sex-selective Abortion Act](https://www.parl.ca/legisinfo/en/bill/43-2/c-233) | 43-2/C-233 | sponsor | abortion |
+| 26 Feb 2020 | [Sex-selective Abortion Act](https://www.parl.ca/legisinfo/en/bill/43-1/c-233) | 43-1/C-233 | sponsor | abortion |
+| 23 Feb 2016 | [Protection of Pregnant Women and Their Preborn Children Act (Cassie and Molly's Law)](https://www.parl.ca/legisinfo/en/bill/42-1/c-225) | 42-1/C-225 | sponsor | abortion, **watched** |
 
 ## Debates on our ground they spoke in (121)
 

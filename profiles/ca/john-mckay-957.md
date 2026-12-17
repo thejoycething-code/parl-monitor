@@ -64,7 +64,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Modern Slavery Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-423) | 42-1/C-423 | sponsor | prostitution and trafficking |
+| 13 Dec 2018 | [Modern Slavery Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-423) | 42-1/C-423 | sponsor | prostitution and trafficking |
 
 ## Debates on our ground they spoke in (16)
 

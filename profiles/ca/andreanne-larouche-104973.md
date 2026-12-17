@@ -37,14 +37,14 @@ Party spells, as the source dates them: Bloc Québécois (21 October 2019 to now
 Recorded positions (59): “Yea” 33, “Nay” 26.
 By area (every vote): abortion: “Nay” 2; assisted dying: “Nay” 10, “Yea” 10; conversion practices: “Yea” 2; sex-based rights: “Nay” 3, “Yea” 2; parental rights and education: “Yea” 6, “Nay” 3; free speech and civil liberties: “Yea” 11, “Nay” 9; religious freedom: “Yea” 9, “Nay” 5; prostitution and trafficking: “Nay” 1, “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 59 vote(s): with their party's majority 59, against it 0.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 2, against us 19 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 2, against us 20 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Dec 2026 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 17 Nov 2026 | Yea | Bloc Québécois (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 Nov 2026 | Yea | Bloc Québécois (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · **against us** (confirmed reading) · their vote meant: to give Bill C-41 (Medical Assistance in Dying Safeguards Act) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Nay | Bloc Québécois (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Nay | Bloc Québécois (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **against us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Jun 2026 | Yea | Bloc Québécois (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/168) · **watched** · their vote meant: to adopt the motion responding to the Senate's amendments to Bill C-9 (hate propaganda, hate crime and access to religious or cultural places): accepting, amending or rejecting them as it sets out (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
@@ -66,12 +66,15 @@ The latest 20:
 
 39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (61)
+## Debates on our ground they spoke in (64)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 2 Dec 2026 | [State of Fertility in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-60/evidence) | House of Commons committee FEWO | 1 | surrogacy and embryology |
+| 1 Dec 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-59/evidence) | House of Commons committee HUMA | 3 | free speech and civil liberties |
+| 30 Nov 2026 | [State of Fertility in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-59/evidence) | House of Commons committee FEWO | 2 | surrogacy and embryology |
 | 26 Nov 2026 | [Bill S-209; Committee Business; Homelessness in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-58/evidence) | House of Commons committee HUMA | 2 | free speech and civil liberties |
 | 25 Nov 2026 | [State of Fertility in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-58/evidence) | House of Commons committee FEWO | 1 | surrogacy and embryology |
 | 24 Nov 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-57/evidence) | Senate committee HUMA | 1 | free speech and civil liberties |
@@ -89,11 +92,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 8 Dec 2025 | [Antifeminist Ideology](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-19/evidence) | House of Commons committee FEWO | 1 | free speech and civil liberties |
 | 23 Oct 2025 | [Keeping Children Safe Act (Bill C-223)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-42/hansard) | House of Commons | 1 | parental rights and education |
 | 16 Dec 2024 | [Hate Motivated Violence Targeting the 2SLGBTQI+ Community](https://www.ourcommons.ca/DocumentViewer/en/44-1/FEWO/meeting-139/evidence) | House of Commons committee FEWO | 1 | conversion practices |
-| 11 Dec 2024 | [Hate Motivated Violence Targeting the 2SLGBTQI+ Community](https://www.ourcommons.ca/DocumentViewer/en/44-1/FEWO/meeting-138/evidence) | House of Commons committee FEWO | 1 | free speech and civil liberties |
-| 9 Dec 2024 | [Hate Motivated Violence Targeting the 2SLGBTQI+ Community](https://www.ourcommons.ca/DocumentViewer/en/44-1/FEWO/meeting-137/evidence) | House of Commons committee FEWO | 2 | conversion practices, free speech and civil liberties |
-| 5 Dec 2024 | [Committees of the House - Resumption of Debate on the Motion for Concurrence](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-383/hansard) | House of Commons | 2 | abortion, conversion practices, parental rights and education, free speech and civil liberties |
 
-41 earlier debate(s) are in the store.
+44 earlier debate(s) are in the store.
 
 ## Committees and groups (16)
 

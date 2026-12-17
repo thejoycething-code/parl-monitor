@@ -45,8 +45,8 @@ Every vote:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Conscientious Objection Act](https://www.parl.ca/legisinfo/en/bill/40-3/c-390) | 40-3/C-390 | sponsor | abortion |
-|  | [An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression)](https://www.parl.ca/legisinfo/en/bill/40-3/c-389) | 40-3/C-389 | sponsor | sex-based rights, **watched** |
+| 15 May 2009 | [Conscientious Objection Act](https://www.parl.ca/legisinfo/en/bill/40-3/c-390) | 40-3/C-390 | sponsor | abortion |
+| 15 May 2009 | [An Act to amend the Canadian Human Rights Act and the Criminal Code (gender identity and gender expression)](https://www.parl.ca/legisinfo/en/bill/40-3/c-389) | 40-3/C-389 | sponsor | sex-based rights, **watched** |
 
 ## Debates on our ground they spoke in (8)
 

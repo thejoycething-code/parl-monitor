@@ -63,8 +63,8 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Canadian Commission on Physician-Assisted Death](https://www.parl.ca/legisinfo/en/bill/41-2/c-582) | 41-2/C-582 | sponsor | assisted dying |
-|  | [An Act to amend the Criminal Code (physician-assisted death)](https://www.parl.ca/legisinfo/en/bill/41-2/c-581) | 41-2/C-581 | sponsor | assisted dying |
+| 27 Mar 2014 | [Canadian Commission on Physician-Assisted Death](https://www.parl.ca/legisinfo/en/bill/41-2/c-582) | 41-2/C-582 | sponsor | assisted dying |
+| 27 Mar 2014 | [An Act to amend the Criminal Code (physician-assisted death)](https://www.parl.ca/legisinfo/en/bill/41-2/c-581) | 41-2/C-581 | sponsor | assisted dying |
 
 ## Debates on our ground they spoke in (8)
 

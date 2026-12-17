@@ -113,7 +113,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 97 of 98 sitting(s) (1 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 64 of 64 sitting(s), 2025-09-24 to 2026-11-26.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 66 of 66 sitting(s), 2025-09-24 to 2026-12-03.
 - **The Standing Senate Committee on Human Rights**: attended 3 sitting(s) (not a member), 2026-05-25 to 2026-06-01.
 - **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 3 sitting(s) (not a member), 2026-02-23 to 2026-11-23.
 

@@ -63,7 +63,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Protection of Communities and Exploited Persons Act](https://www.parl.ca/legisinfo/en/bill/41-2/c-36) | 41-2/C-36 | sponsor | prostitution and trafficking, **watched** |
+| 4 Jun 2014 | [Protection of Communities and Exploited Persons Act](https://www.parl.ca/legisinfo/en/bill/41-2/c-36) | 41-2/C-36 | sponsor | prostitution and trafficking, **watched** |
 
 ## Debates on our ground they spoke in (5)
 

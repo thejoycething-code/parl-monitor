@@ -66,7 +66,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code and the Judges Act (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/42-1/c-461) | 42-1/C-461 | sponsor | prostitution and trafficking |
+| 17 Jun 2019 | [An Act to amend the Criminal Code and the Judges Act (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/42-1/c-461) | 42-1/C-461 | sponsor | prostitution and trafficking |
 
 ## Debates on our ground they spoke in (24)
 

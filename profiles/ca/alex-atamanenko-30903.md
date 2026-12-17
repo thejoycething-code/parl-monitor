@@ -62,8 +62,8 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Conscientious Objection Act](https://www.parl.ca/legisinfo/en/bill/41-2/c-363) | 41-2/C-363 | sponsor | abortion |
-|  | [Conscientious Objection Act](https://www.parl.ca/legisinfo/en/bill/41-1/c-363) | 41-1/C-363 | sponsor | abortion |
+| 28 Nov 2011 | [Conscientious Objection Act](https://www.parl.ca/legisinfo/en/bill/41-2/c-363) | 41-2/C-363 | sponsor | abortion |
+| 28 Nov 2011 | [Conscientious Objection Act](https://www.parl.ca/legisinfo/en/bill/41-1/c-363) | 41-1/C-363 | sponsor | abortion |
 
 ## Debates on our ground they spoke in (4)
 

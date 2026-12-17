@@ -14,7 +14,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 years ago; conflicting (3 items point the other way)).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 14 years ago; conflicting (3 items point the other way)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
 
@@ -56,13 +56,21 @@ The latest 20:
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (2)
+## Debates on our ground they spoke in (10)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 6 Apr 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/09ev-55460-e) | Senate committee LCJC | 5 | parental rights and education, free speech and civil liberties |
+| 2 Mar 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/05ev-55401-e) | Senate committee LCJC | 6 | parental rights and education, free speech and civil liberties |
+| 9 Feb 2022 | [Bill S-210, An Act to restrict young persons' online access to sexually explicit material](https://sencanada.ca/en/content/sen/committee/441/lcjc/04ev-55371-e) | Senate committee LCJC | 5 | parental rights and education, free speech and civil liberties |
+| 3 Feb 2021 | [Bill C-7, An Act to amend the Criminal Code (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/432/lcjc/12ev-55130-e) | Senate committee LCJC | 1 | assisted dying |
 | 2 May 2019 | [Canada Revenue Agency Act - Bill to Amend - Second Reading - Debate Continued (Bill C-316)](https://sencanada.ca/en/content/sen/chamber/421/debates/283db_2019-05-02-e) | Senate | 1 | organ donation |
+| 7 Jun 2016 | [Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying); Bill S-1001, An Ac…](https://sencanada.ca/en/content/sen/committee/421/lcjc/10ev-52669-e) | Senate committee LCJC | 1 | assisted dying |
+| 12 May 2016 | [Subject matter of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying)](https://sencanada.ca/en/content/sen/committee/421/lcjc/09ev-52593-e) | Senate committee LCJC | 3 | assisted dying |
+| 5 May 2016 | [Subject matter of Bill C-14, An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying);…](https://sencanada.ca/en/content/sen/committee/421/lcjc/08ev-52552-e) | Senate committee LCJC | 10 | assisted dying |
+| 26 Feb 2015 | [Bill C-452, An Act to amend the Criminal Code (exploitation and trafficking in persons); Bill C-279, An Act to amend the Canadian Human Rig…](https://sencanada.ca/en/content/sen/committee/412/lcjc/27ev-51949-e) | Senate committee LCJC | 3 | sex-based rights, prostitution and trafficking |
 | 17 Jun 2013 | [Canadian Human Rights Act - Bill to Amend - Second Reading - Debate continued (Bill C-304)](https://sencanada.ca/en/content/sen/chamber/411/debates/175db_2013-06-17-e) | Senate | 1 | free speech and civil liberties |
 
 ## Notes

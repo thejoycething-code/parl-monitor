@@ -60,10 +60,10 @@ Every vote:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-2/c-452) | 41-2/C-452 | sponsor | prostitution and trafficking |
-|  | [An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-1/c-452) | 41-1/C-452 | sponsor | prostitution and trafficking, **watched** |
-|  | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/40-3/c-612) | 40-3/C-612 | sponsor | prostitution and trafficking |
-|  | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/40-3/c-602) | 40-3/C-602 | sponsor | prostitution and trafficking |
+| 16 Oct 2012 | [An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-2/c-452) | 41-2/C-452 | sponsor | prostitution and trafficking |
+| 16 Oct 2012 | [An Act to amend the Criminal Code (exploitation and trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/41-1/c-452) | 41-1/C-452 | sponsor | prostitution and trafficking, **watched** |
+| 15 Dec 2010 | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/40-3/c-612) | 40-3/C-612 | sponsor | prostitution and trafficking |
+| 9 Dec 2010 | [An Act to amend the Criminal Code (trafficking in persons)](https://www.parl.ca/legisinfo/en/bill/40-3/c-602) | 40-3/C-602 | sponsor | prostitution and trafficking |
 
 ## Debates on our ground they spoke in (12)
 

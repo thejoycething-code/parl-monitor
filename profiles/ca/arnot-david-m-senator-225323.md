@@ -14,7 +14,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 months ago; consistent (5 items)).
+- Freedom of religion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; consistent (5 items)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
@@ -86,7 +86,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 88 of 98 sitting(s) (5 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 53 of 64 sitting(s), 2025-09-24 to 2026-11-26.
+- **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 55 of 66 sitting(s), 2025-09-24 to 2026-12-03.
 - **The Standing Senate Committee on Human Rights**: attended 17 of 28 sitting(s), 2025-10-20 to 2026-11-30.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 2 sitting(s) as a member (absences not recorded), 2025-11-17 to 2025-11-18.
 

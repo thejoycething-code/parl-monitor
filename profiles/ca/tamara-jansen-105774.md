@@ -37,14 +37,14 @@ Party spells, as the source dates them: Conservative (21 October 2019 to 19 Sept
 Recorded positions (28): “Nay” 17, “Yea” 11.
 By area (every vote): abortion: “Yea” 1; assisted dying: “Nay” 7, “Yea” 3; conversion practices: “Nay” 1; sex-based rights: “Nay” 4, “Yea” 1; parental rights and education: “Nay” 4, “Yea” 1; free speech and civil liberties: “Nay” 5, “Yea” 2; religious freedom: “Yea” 6, “Nay” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 28 vote(s): with their party's majority 28, against it 0.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 15, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Dec 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property); on: An Act to amend the Criminal Code (mischi…](https://www.ourcommons.ca/Members/en/votes/45/1/233) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to give Bill C-255 (mischief, religious property) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
-| 17 Nov 2026 | Nay | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 17 Nov 2026 | Nay | Conservative (at the vote) | [2nd reading of Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to make…](https://www.ourcommons.ca/Members/en/votes/45/1/193) · **with us** (confirmed reading) · their vote meant: against giving it a second reading (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 16 Nov 2026 | Nay | Conservative (at the vote) | [Time allocation for Bill C-41, An Act to amend the Criminal Code and An Act to amend the Criminal Code (medical assistance in dying) and to…](https://www.ourcommons.ca/Members/en/votes/45/1/191) · their vote meant: against limiting the debate (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 7 Oct 2026 | Yea | Conservative (at the vote) | [2nd reading of Bill C-218, An Act to amend the Criminal Code (medical assistance in dying); on: An Act to amend the Criminal Code (medical…](https://www.ourcommons.ca/Members/en/votes/45/1/177) · **watched** · **with us** (confirmed reading) · their vote meant: to give Bill C-218 (medical assistance in dying) a second reading: agree its principle and send it to committee (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Jun 2026 | Nay | Conservative (at the vote) | [Motion respecting Senate amendments to Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious or…](https://www.ourcommons.ca/Members/en/votes/45/1/168) · **watched** · their vote meant: against that motion (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 2 |
@@ -72,12 +72,13 @@ The latest 20:
 |---|---|---|---|---|
 | 20 Jun 2025 | [An Act to amend the Criminal Code (medical assistance in dying)](https://www.parl.ca/legisinfo/en/bill/45-1/c-218) | 45-1/C-218 | sponsor | assisted dying, **watched** |
 
-## Debates on our ground they spoke in (56)
+## Debates on our ground they spoke in (57)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 30 Nov 2026 | [Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-49/evidence) | House of Commons committee JUST | 1 | assisted dying |
 | 26 Nov 2026 | [Bill C-41; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-48/evidence) | House of Commons committee JUST | 4 | assisted dying |
 | 23 Nov 2026 | [Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-47/evidence) | House of Commons committee JUST | 2 | assisted dying |
 | 19 Nov 2026 | [Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-46/evidence) | House of Commons committee JUST | 4 | assisted dying |
@@ -97,9 +98,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 10 Mar 2026 | [Government Business No. 6 - Proceedings on Bill C-9 - Consideration of Government Business No.](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-93/hansard) | House of Commons | 1 | free speech and civil liberties |
 | 28 Jan 2026 | [Petitions - Religious Freedom](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-75/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 28 Jan 2026 | [Petitions - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-75/hansard) | House of Commons | 1 | assisted dying |
-| 9 Dec 2025 | [Bill C-9, Combatting Hate Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-14/evidence) | House of Commons committee JUST | 1 | assisted dying, free speech and civil liberties, religious freedom |
 
-36 earlier debate(s) are in the store.
+37 earlier debate(s) are in the store.
 
 ## Committees and groups (9)
 

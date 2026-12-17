@@ -64,7 +64,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [Protection of Freedom of Conscience Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-418) | 42-1/C-418 | sponsor | assisted dying, religious freedom |
+| 30 Oct 2018 | [Protection of Freedom of Conscience Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-418) | 42-1/C-418 | sponsor | assisted dying, religious freedom |
 
 ## Debates on our ground they spoke in (66)
 

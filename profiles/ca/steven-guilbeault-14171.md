@@ -19,9 +19,9 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 - Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
-- Parental rights education (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; neutral (spoke, no stance)).
+- Parental rights education (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 7 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
@@ -29,10 +29,10 @@ Canada, House of Commons. From the parliamentary monitor's store; positions are 
 
 ## Votes on our ground (52)
 
-Recorded positions (52): “Yea” 32, “Nay” 19, “Paired” 1.
-By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 11, “Nay” 6; conversion practices: “Yea” 2; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Yea” 5, “Nay” 2, “Paired” 1; free speech and civil liberties: “Yea” 12, “Nay” 7, “Paired” 1; religious freedom: “Yea” 7, “Nay” 4; prostitution and trafficking: “Nay” 1, “Yea” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 51 vote(s): with their party's majority 51, against it 0.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 0, against us 18 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (52): “Yea” 32, “Nay” 20.
+By area (every vote): abortion: “Nay” 2; assisted dying: “Yea” 11, “Nay” 6; conversion practices: “Yea” 2; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Yea” 5, “Nay” 3; free speech and civil liberties: “Yea” 12, “Nay” 8; religious freedom: “Yea” 7, “Nay” 4; prostitution and trafficking: “Nay” 1, “Yea” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 52 vote(s): with their party's majority 52, against it 0.
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 0, against us 19 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

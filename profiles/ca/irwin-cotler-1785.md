@@ -58,7 +58,7 @@ Every vote:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Canadian Human Rights Act (hate speech)](https://www.parl.ca/legisinfo/en/bill/41-2/c-671) | 41-2/C-671 | sponsor | free speech and civil liberties |
+| 27 Apr 2015 | [An Act to amend the Canadian Human Rights Act (hate speech)](https://www.parl.ca/legisinfo/en/bill/41-2/c-671) | 41-2/C-671 | sponsor | free speech and civil liberties |
 
 ## Debates on our ground they spoke in (53)
 

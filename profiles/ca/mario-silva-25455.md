@@ -45,7 +45,7 @@ Every vote:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to amend the Criminal Code (failure to prevent access to child pornography)](https://www.parl.ca/legisinfo/en/bill/40-3/c-404) | 40-3/C-404 | sponsor | free speech and civil liberties |
+| 3 Jun 2009 | [An Act to amend the Criminal Code (failure to prevent access to child pornography)](https://www.parl.ca/legisinfo/en/bill/40-3/c-404) | 40-3/C-404 | sponsor | free speech and civil liberties |
 
 ## Debates on our ground they spoke in (6)
 

@@ -66,7 +66,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-|  | [An Act to enact the Online Harms Act, to amend the Criminal Code, the Canadian Human Rights Act and An Act respecting the mandatory reporti…](https://www.parl.ca/legisinfo/en/bill/44-1/c-63) | 44-1/C-63 | sponsor | parental rights and education, free speech and civil liberties |
+| 26 Feb 2024 | [An Act to enact the Online Harms Act, to amend the Criminal Code, the Canadian Human Rights Act and An Act respecting the mandatory reporti…](https://www.parl.ca/legisinfo/en/bill/44-1/c-63) | 44-1/C-63 | sponsor | parental rights and education, free speech and civil liberties |
 
 ## Debates on our ground they spoke in (109)
 
