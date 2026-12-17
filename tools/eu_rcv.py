@@ -98,6 +98,8 @@ MEP_IDS = os.path.join(ROOT, "config", "eu-mep-ids.json")
 REFERENCE = re.compile(r"^(RC-)?([ABC])(\d+)-(\d{4})/(\d{4})\b")
 # A label with its title: 'Foreign interference ... – A9-0022/2022 – Sandra Kalniete – § 3'.
 TITLED = re.compile(r"^(.+?)\s+[-\u2013]\s+((?:RC-)?[ABC]\d+-\d{4}/\d{4})\b")
+DOC_KIND = re.compile(r"^(?:joint\s+)?(?:motion for a resolution|report|recommendation"
+                      r"(?: for second reading)?)\s+on\s+(?:the\s+)?", re.I)
 STAMP = re.compile(r"\s*\d{2}/\d{2}/\d{4} \d{2}:\d{2}:\d{2}(?:\.\d+)?\s*$")
 POSITIONS = (("Result.For", "favor"), ("Result.Against", "against"),
              ("Result.Abstention", "abstention"))
@@ -250,6 +252,13 @@ def classify(conn, tax, wl, label, date):
         m = TITLED.match(label or "")
         if m:
             text = eur.inherit_from_text(conn, m.group(1), date)
+            # The 10th term's annexes give the document's own title, 'REPORT
+            # on ...' or 'JOINT MOTION FOR A RESOLUTION on the ...', while the
+            # adopted text is titled without it (17 December 2026: no roll
+            # call of January to April 2026 found its text).
+            bare = DOC_KIND.sub("", m.group(1))
+            if text is None and bare != m.group(1):
+                text = eur.inherit_from_text(conn, bare, date)
     if text is None:
         return None
     return json.loads(text[2] or "[]"), json.loads(text[3] or "[]"), text[4], text[0]
