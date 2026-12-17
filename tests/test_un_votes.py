@@ -100,6 +100,17 @@ class OldLayoutTests(unittest.TestCase):
         self.assertEqual(v.abstaining[-1], "Malaysia")
 
 
+    def test_shared_report_keeps_only_its_sessions_votes(self):
+        text = ("22/24.\n  Some text\n  [Adopted by a recorded vote of 2 to 1.\n"
+                "  In favour:\n   Angola, Benin\n  Against:\n   Austria]\n\n"
+                "23/3.\n  Other text\n  [Adopted by a recorded vote of 1 to 1.\n"
+                "  In favour:\n   Chile\n  Against:\n   Japan]\n")
+        votes = un_votes.parse_votes(text)
+        self.assertEqual(len(votes), 2)
+        kept = un_votes.of_session(votes, 23)
+        self.assertEqual([v.draft for v in kept], ["A/HRC/RES/23/3"])
+        self.assertEqual(un_votes.EARLY_REPORTS[23], "A/68/53")
+
     def test_early_reports_use_their_own_symbol_and_bare_headings(self):
         self.assertEqual(un_votes.EARLY_REPORTS[14], "A/HRC/14/37")
         text = OLD_LAYOUT.replace("22/2.", "22/2")
