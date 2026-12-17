@@ -212,3 +212,26 @@ class Chambers(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ArgentinasShortHandover(unittest.TestCase):     # Cecilia Moreau, Diputados, 16 December 2026 (Rocío's request)
+    def words(self, text, at=0.0):
+        return [(at + n * 0.4, w) for n, w in enumerate(text.split())]
+
+    def test_si_diputada_name_answered_by_the_member(self):
+        w = self.words("Queda rechazada la moción. Sí, diputada Moroa. Sí, comenzamos. Sí. Muy breve, presidente. Mire, "
+                       "hoy la Cámara de Diputados está dando un espectáculo dantesco. Gracias. En consideración los "
+                       "dictámenes. Tiene la palabra la diputada Giselle Castelnuevo. Muchas gracias, señor presidente.")
+        got, _alike = lt.turns(w, "Cecilia Moreau")
+        self.assertEqual(1, len(got))
+        self.assertEqual("moroa", got[0][2])
+
+    def test_a_roll_call_is_not_a_handover(self):
+        w = self.words("Afirmativo, diputado Carlos García. Afirmativo. Afirmativo, diputada Cecilia Moró. Negativo, "
+                       "diputada Dorotea Salzman. Negativo. Diputada Tolosa Paz. Negativo.")
+        self.assertEqual([], lt.turns(w, "Cecilia Moreau")[0])
+
+    def test_a_french_surname_as_spanish_captions_hear_it(self):
+        self.assertGreaterEqual(lt.score(["moroa"], "Cecilia Moreau"), lt.NEAR)
+        self.assertGreaterEqual(lt.score(["moro"], "Cecilia Moreau"), lt.NEAR)
+        self.assertEqual(0.0, lt.score(["morales"], "Cecilia Moreau"))
