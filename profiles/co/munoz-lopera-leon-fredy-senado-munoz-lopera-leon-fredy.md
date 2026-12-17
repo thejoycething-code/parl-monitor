@@ -5,10 +5,11 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/munoz lopera leon fredy`
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “yes” 2.
-By area (every vote): sex-based rights: “yes” 2.
+Recorded positions (3): “yes” 3.
+By area (every vote): assisted dying: “yes” 1; sex-based rights: “yes” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -16,6 +17,7 @@ Every vote:
 |---|---|---|---|---|
 | 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 247 de 2024 Senado por medio de la cual se adop… | sex-based rights, tier 2 |
 | 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 2°, 4º, 10, 13, 16… | sex-based rights, tier 2 |
+| 1 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, bloque del articulado con las proposiciones modificativas a los artículos 2º y 4º avaladas títul… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 
 ## Notes
 

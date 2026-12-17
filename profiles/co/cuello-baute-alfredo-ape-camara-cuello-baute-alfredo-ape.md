@@ -1,0 +1,37 @@
+# CUELLO BAUTE ALFREDO APE
+
+Colombia, Cámara de Representantes. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Colombia members](index.md).
+
+- **Party:** CONSERVADOR; as listed on the member roster, not party at the vote, X6
+- **Constituency or region:** CESAR
+- **Source id:** `camara/cuello baute alfredo ape`
+
+## Votes on our ground (2)
+
+Recorded positions (2): “no” 1, “yes” 1.
+By area (every vote): conversion practices: “no” 1, “yes” 1; sex-based rights: “no” 1, “yes” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 20 Mar 2024 | yes | CONSERVADOR (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULO NUEVO HR. DANIEL PEÑUELA Y OTROS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAM… | conversion practices, sex-based rights, tier 1 |
+| 20 Mar 2024 | no | CONSERVADOR (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
+
+## Committees and groups (2)
+
+- **Committees:** Comisión Legal de Ética y Estatuto del Congresista (Integrante); Comisión Tercera (Presidente).
+
+As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
+
+## Attendance
+
+- **Plenary**: present at 5 of 5 sitting(s), 2026-07-20 to 2026-08-25.
+- **Plenary**: present at 4 of 4 sitting(s), 2026-07-27 to 2026-08-19.
+
+Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+
+## Notes
+
+- Party: Colombia's vote files print no party; the party shown is the member list's latest, as listed, not party at the vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

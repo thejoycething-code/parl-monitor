@@ -6,6 +6,21 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** GUAVIARE
 - **Source id:** `camara/quevedo herrera jorge alexander`
 
+## Votes on our ground (5)
+
+Recorded positions (5): “yes” 4, “no” 1.
+By area (every vote): conversion practices: “no” 1, “yes” 1; sex-based rights: “yes” 4, “no” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 20 Mar 2024 | no | CONSERVADOR (as listed, not at the vote) | PL,272-2022C INCONVERTIBLES - INFORME DE PONENCIA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEX… | conversion practices, sex-based rights, tier 1 |
+| 20 Mar 2024 | yes | CONSERVADOR (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
+| 24 May 2023 | yes | CONSERVADOR (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Bloque de artículos con proposiciones avaladas 1,2,3,5,6: VIOLENCIA CONTRA LA MUJER… | sex-based rights, tier 2 |
+| 24 May 2023 | yes | CONSERVADOR (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA-Informe como termina la ponencia: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio… | sex-based rights, tier 2 |
+| 24 May 2023 | yes | CONSERVADOR (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Título y Pregunta: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio de la cual se… | sex-based rights, tier 2 |
+
 ## Bills and items on our ground they authored or introduced (1)
 
 | Date | Title | Key | Role | Areas |
