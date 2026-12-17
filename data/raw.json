@@ -6965,7 +6965,7 @@
       "sha256": "25f236d5e75391013ec28ba9468fd632406e8712309727fb83451377d07229b1"
     },
     "2026-12-17": {
-      "bytes": 238230364,
+      "bytes": 257844325,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7055,6 +7055,7 @@
         "fr-rollcalls",
         "fr-senat",
         "fr-senat-amendment-text",
+        "gt-rollcalls",
         "hansard",
         "hn-chamber",
         "hn-rollcalls",
@@ -7129,11 +7130,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 16372,
-      "parts": 23,
+      "files": 17697,
+      "parts": 24,
       "published_by": "local",
-      "published_utc": "2026-12-17T13:33:35Z",
-      "sha256": "bc59305d83368bb9b0ba091194b6fb58cc9dd62193ece3d5f2638e9965b49d3b"
+      "published_utc": "2026-12-17T14:55:41Z",
+      "sha256": "b6398bafad5d7e6a0d593cc4c78ea5443634381715c1495889caff5114805379"
     },
     "captions": {
       "bytes": 2035476,
