@@ -998,9 +998,17 @@ def ministers_section(conn, code, today, labels):
     # Only questions with an answer to show (Christopher, 23 October 2026):
     # a tabled one, or one recorded as answered with no words stored, is left
     # to the country's questions page.
-    qs = [q for q in question_rows(conn, code, today, days) if q["answer"]]
+    every = question_rows(conn, code, today, days)
+    qs = [q for q in every if q["answer"]]
+    # None answered with words yet (Canada's written questions are answered
+    # by returns 45 days on; Chris's Canada "Known problems" list, 17 December
+    # 2026: Home said no questions while 14 were dated in the window): show
+    # the questions asked, saying no answer is stored, rather than "none".
+    awaiting = not qs and bool(every)
+    if awaiting:
+        qs = every
     if not qs:
-        return None, "no answered question on our ground stored in the last {0} days".format(days)
+        return None, "no question on our ground stored in the last {0} days".format(days)
     shown = qs[:QUESTIONS_MAX]
     groups = {}
     for q in shown:
@@ -1025,8 +1033,10 @@ def ministers_section(conn, code, today, labels):
                              else "*Answered:* " + _clip(q["answer"], 500))
             if q["why"]:
                 paras.append("*Why it matters:* " + _clip(q["why"], 300))
-    intro = "{0} answered question{1} on our issues from the last {2}".format(
-        len(qs), "" if len(qs) == 1 else "s", "three weeks" if days == 21 else "{0} days".format(days))
+    intro = "{0} {1}question{2} on our issues from the last {3}{4}".format(
+        len(qs), "" if awaiting else "answered ", "" if len(qs) == 1 else "s",
+        "three weeks" if days == 21 else "{0} days".format(days),
+        "; no answer to any of them is stored yet" if awaiting else "")
     if len(qs) > len(shown):
         intro += "; the {0} newest are shown".format(len(shown))
     sec = _section("What ministers were asked - and what they said", intro=[intro + "."], paras=paras)
