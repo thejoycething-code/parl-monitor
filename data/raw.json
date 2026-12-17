@@ -6965,7 +6965,7 @@
       "sha256": "25f236d5e75391013ec28ba9468fd632406e8712309727fb83451377d07229b1"
     },
     "2026-12-17": {
-      "bytes": 130498823,
+      "bytes": 131705031,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -7009,6 +7009,7 @@
         "ie-rollcalls",
         "ie-schedule",
         "legislation-gov-uk",
+        "mx-senate",
         "ni-marshalled",
         "ni-speeches",
         "niassembly",
@@ -7023,11 +7024,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 2794,
-      "parts": 3,
+      "files": 2987,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-17T01:35:37Z",
-      "sha256": "342cfb00f458dca867b9a36215f81ec2dfefb4c8fcc05ffdec7034d83302cb07"
+      "published_utc": "2026-12-17T01:41:16Z",
+      "sha256": "70d37956ca086a8042ac8d1f284249a15863fb9085c1bfabef448bb1b460b0f6"
     },
     "captions": {
       "bytes": 2035476,
