@@ -67,7 +67,10 @@ class DiskCheckTests(unittest.TestCase):
     def test_alert_only_under_the_floor_and_once_in_the_window(self):
         stamp = os.path.join(tempfile.mkdtemp(), "locks", "disk-alerted")
         sent = []
-        with mock.patch.object(dc, "STAMP", stamp), mock.patch.object(dc, "biggest", lambda: []):
+        # internal_free is pinned: on the Mini ~/runner/logs is on another disk from the data, so the real one
+        # would call the patched free_gb with a path (the deploy gate's failure on 17 December 2026).
+        with mock.patch.object(dc, "STAMP", stamp), mock.patch.object(dc, "biggest", lambda: []), \
+                mock.patch.object(dc, "internal_free", lambda: (None, None)):
             with mock.patch.object(dc, "free_gb", lambda: (50.0, 245.0)):
                 dc.alert(send=sent.append)
             self.assertEqual(sent, [])
